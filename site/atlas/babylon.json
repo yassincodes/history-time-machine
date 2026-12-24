@@ -94,11 +94,12 @@
     "count": [{"min": 80000, "max": 80000, "year": -1200}],
     "language": "Akkadian for writing; the early rulers spoke Kassite",
     "religion": "Polytheism, with Marduk foremost",
-    "food": null,
+    "food": "bread, broths and stews of mutton, beef and game with onions, leeks and garlic; cheese and dates",
     "clothes": null,
     "work": null,
     "money": null,
-    "src": ["s9"]
+    "src": ["s9", "s17"],
+    "wider": ["food"]
    },
    "city": {"look": "Babylon under the Kassite kings", "has": null, "area_km2": null},
    "standing": ["old-ziggurat-of-babylon", "the-old-esagila"],
@@ -458,10 +459,11 @@
     "language": "Texts were still written in Babylonian until a late date",
     "religion": "The Babylonian Akitu festival continued",
     "food": null,
-    "clothes": null,
+    "clothes": "belted tunic or jacket over wide, folded trousers for the Parthian upper class; rich women a long-sleeved robe over a dress",
     "work": "Chaldean astronomers continue their observations",
     "money": null,
-    "src": ["s5"]
+    "src": ["s5", "s16"],
+    "wider": ["clothes"]
    },
    "city": {"look": "A shrinking city under Parthian rule, among old crumbling buildings", "has": null, "area_km2": null},
    "standing": [
@@ -496,7 +498,17 @@
     {"name": "Vologases VI", "title": "Parthian King of Kings", "years": [208, 216], "did": null, "src": ["s1"]},
     {"name": "Artabanus IV", "title": "Parthian King of Kings", "years": [216, 224], "did": null, "src": ["s1"]}
    ],
-   "people": {"count": null, "language": null, "religion": null, "food": null, "clothes": null, "work": null, "money": null},
+   "people": {
+    "count": null,
+    "language": null,
+    "religion": null,
+    "food": null,
+    "clothes": "belted tunic or jacket over wide, folded trousers for the Parthian upper class; rich women a long-sleeved robe over a dress",
+    "work": null,
+    "money": null,
+    "src": ["s16"],
+    "wider": ["clothes"]
+   },
    "city": {"look": null, "has": null, "area_km2": null},
    "standing": [
     "ishtar-gate",
@@ -793,6 +805,8 @@
   "s12": {"title": "R. Koldewey, The Excavations at Babylon", "url": "https://gutenberg.org/cache/epub/71398/pg71398.txt"},
   "s13": {"title": "Babylon, Oracc (BTMAo)", "url": "https://oracc.museum.upenn.edu/btmao/babylon/"},
   "s14": {"title": "Berossus (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Berossus"},
-  "s15": {"title": "Nabonidus (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Nabonidus"}
+  "s15": {"title": "Nabonidus (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Nabonidus"},
+  "s16": {"title": "Parthian Empire (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Parthian_Empire"},
+  "s17": {"title": "Iraqi cuisine (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Iraqi_cuisine"}
  }
 }

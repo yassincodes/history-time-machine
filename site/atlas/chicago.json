@@ -55,10 +55,12 @@
     "language": null,
     "religion": null,
     "food": null,
-    "clothes": null,
+    "clothes": "men wear a frock coat, waistcoat and detachable collar; women a wide bell-shaped skirt with a fitted bodice and a bonnet or cap",
     "work": null,
     "money": null,
-    "note": "350 in 1833, over 4,000 in 1840, 299,000 in 1870"
+    "note": "350 in 1833, over 4,000 in 1840, 299,000 in 1870",
+    "src": ["s12"],
+    "wider": ["clothes"]
    },
    "city": {"look": "Streets of timber houses, railways and grain", "has": ["railway"], "area_km2": null},
    "standing": ["second-fort-dearborn", "water-tower"],
@@ -75,10 +77,12 @@
     "language": null,
     "religion": null,
     "food": null,
-    "clothes": null,
+    "clothes": "men wear a coat, waistcoat and hat; women a tight corseted dress with a bustle",
     "work": null,
     "money": null,
-    "note": "about 300,000 at the fire"
+    "note": "about 300,000 at the fire",
+    "src": ["s13"],
+    "wider": ["clothes"]
    },
    "city": {"look": "Wide black ruins, then brick and stone by strict new fire rules", "has": ["ruins"], "area_km2": null},
    "standing": ["water-tower"],
@@ -95,7 +99,17 @@
    "title": "First skyscrapers",
    "state": "United States",
    "leaders": null,
-   "people": {"count": null, "language": null, "religion": null, "food": null, "clothes": null, "work": null, "money": null},
+   "people": {
+    "count": null,
+    "language": null,
+    "religion": null,
+    "food": null,
+    "clothes": "men wear a coat, waistcoat and hat; women a tight corseted dress with a bustle",
+    "work": null,
+    "money": null,
+    "src": ["s13"],
+    "wider": ["clothes"]
+   },
    "city": {"look": "Office blocks of ten and more floors, and in 1893 a white fair on the lake", "has": null, "area_km2": null},
    "standing": ["water-tower", "home-insurance-building", "rookery-building", "auditorium-building", "white-city-of-the-world-s-fair", "first-ferris-wheel"],
    "known_people": [
@@ -217,6 +231,8 @@
   "s8": {"title": "Rookery Building (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Rookery_Building"},
   "s9": {"title": "Jane Addams (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Jane_Addams"},
   "s10": {"title": "Louis Sullivan (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Louis_Sullivan"},
-  "s11": {"title": "Ida B. Wells (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Ida_B._Wells"}
+  "s11": {"title": "Ida B. Wells (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Ida_B._Wells"},
+  "s12": {"title": "1850s in Western fashion (Wikipedia)", "url": "https://en.wikipedia.org/wiki/1850s_in_Western_fashion"},
+  "s13": {"title": "1880s in Western fashion (Wikipedia)", "url": "https://en.wikipedia.org/wiki/1880s_in_Western_fashion"}
  }
 }

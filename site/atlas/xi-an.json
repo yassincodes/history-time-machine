@@ -23,11 +23,13 @@
     "count": [{"min": 246200, "max": 246200, "year": 2}],
     "language": null,
     "religion": null,
-    "food": null,
-    "clothes": null,
+    "food": "wheat, barley, rice, millet and beans, with pears, plums, melons, mustard greens and taro",
+    "clothes": "wrapped upper garment closed to the right with a skirt or trousers; silk for the rich, hemp and ramie for the poor",
     "work": null,
     "money": null,
-    "note": "246,200 inside the walls in the year 2"
+    "note": "246,200 inside the walls in the year 2",
+    "src": ["s13", "s15"],
+    "wider": ["clothes", "food"]
    },
    "city": {"look": "Palaces of wood on high platforms of beaten earth, then a wall of 25.7 km around 36 square km", "has": ["walls", "palaces", "platforms"], "area_km2": 36.0},
    "standing": ["weiyang-palace", "han-city-wall"],
@@ -39,7 +41,17 @@
    "title": "Between the empires",
    "state": "many dynasties",
    "leaders": null,
-   "people": {"count": null, "language": null, "religion": null, "food": null, "clothes": null, "work": null, "money": null},
+   "people": {
+    "count": null,
+    "language": null,
+    "religion": null,
+    "food": null,
+    "clothes": "wrapped upper garment closed to the right with a skirt or trousers; silk for the rich, hemp and ramie for the poor",
+    "work": null,
+    "money": null,
+    "src": ["s13"],
+    "wider": ["clothes"]
+   },
    "city": {"look": "The old Han city, destroyed in 24, is used again on and off by smaller courts", "has": null, "area_km2": null},
    "standing": ["han-city-wall"],
    "known_people": null,
@@ -59,7 +71,17 @@
      "src": ["s1", "s6"]
     }
    ],
-   "people": {"count": null, "language": null, "religion": null, "food": null, "clothes": null, "work": null, "money": null},
+   "people": {
+    "count": null,
+    "language": null,
+    "religion": null,
+    "food": null,
+    "clothes": "wrapped upper garment closed to the right with a skirt or trousers; silk for the rich, hemp and ramie for the poor",
+    "work": null,
+    "money": null,
+    "src": ["s13"],
+    "wider": ["clothes"]
+   },
    "city": {"look": "Daxing, a new capital planned southeast of the old one", "has": null, "area_km2": null},
    "standing": ["tang-city-wall-and-imperial-way"],
    "known_people": [{"name": "Xuanzang", "title": "monk and traveler", "years": [602, 664], "did": "brings books from India and translates them here", "src": ["s11"]}],
@@ -84,10 +106,11 @@
     "language": "Chinese, Syriac among Christians",
     "religion": "Buddhist, Taoist and, from 635, Christian communities",
     "food": "pancakes, greens, wheat, soybeans, rice, millet, barley",
-    "clothes": null,
+    "clothes": "women leave the veil off and wear caps, or men's riding clothes and boots; rich ladies wear high hair with combs and ornaments",
     "work": "silk road trade, tea shops",
     "money": null,
-    "src": ["s1", "s6"]
+    "src": ["s1", "s6", "s14"],
+    "wider": ["clothes"]
    },
    "city": {
     "look": "A rectangle of about 9.7 by 8 km. Streets 25 to 150 m wide divide it into walled quarters, with palaces in the north",
@@ -107,7 +130,17 @@
    "title": "Smaller town",
    "state": "several dynasties, Mongol Yuan",
    "leaders": null,
-   "people": {"count": null, "language": null, "religion": null, "food": null, "clothes": null, "work": null, "money": null},
+   "people": {
+    "count": null,
+    "language": null,
+    "religion": null,
+    "food": "wheat noodles and dumplings, as in all the north, more than rice",
+    "clothes": null,
+    "work": null,
+    "money": null,
+    "src": ["s15"],
+    "wider": ["food"]
+   },
    "city": {"look": "A provincial city on part of the old ground, with the two pagodas outside it", "has": null, "area_km2": null},
    "standing": ["giant-wild-goose-pagoda", "small-wild-goose-pagoda"],
    "known_people": null,
@@ -127,7 +160,17 @@
      "src": ["s7"]
     }
    ],
-   "people": {"count": null, "language": null, "religion": null, "food": null, "clothes": null, "work": null, "money": null},
+   "people": {
+    "count": null,
+    "language": null,
+    "religion": null,
+    "food": "wheat noodles and dumplings, as in all the north, more than rice",
+    "clothes": null,
+    "work": null,
+    "money": null,
+    "src": ["s15"],
+    "wider": ["food"]
+   },
    "city": {"look": "A strong wall with gate towers and a moat, a drum tower in the middle", "has": ["walls", "moat", "gates", "towers"], "area_km2": null},
    "standing": ["giant-wild-goose-pagoda", "small-wild-goose-pagoda", "ming-city-wall", "drum-tower"],
    "known_people": null,
@@ -266,6 +309,9 @@
   "s9": {"title": "Li Bai (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Li_Bai"},
   "s10": {"title": "Du Fu (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Du_Fu"},
   "s11": {"title": "Xuanzang (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Xuanzang"},
-  "s12": {"title": "Sima Qian (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Sima_Qian"}
+  "s12": {"title": "Sima Qian (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Sima_Qian"},
+  "s13": {"title": "Hanfu (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Hanfu"},
+  "s14": {"title": "Tang dynasty (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Tang_dynasty"},
+  "s15": {"title": "History of Chinese cuisine (Wikipedia)", "url": "https://en.wikipedia.org/wiki/History_of_Chinese_cuisine"}
  }
 }

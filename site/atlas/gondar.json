@@ -10,7 +10,17 @@
    "title": "Founded by Fasilides",
    "state": "Emperor Fasilides",
    "leaders": null,
-   "people": {"count": null, "language": null, "religion": null, "food": null, "clothes": null, "work": null, "money": null},
+   "people": {
+    "count": null,
+    "language": null,
+    "religion": null,
+    "food": "flat sourdough bread of teff with spiced stews of meat, lentils or beans; many fasts without meat or milk",
+    "clothes": "white cotton cloth woven in strips: a long dress for women, trousers and a knee-length shirt for men, a shawl for both",
+    "work": null,
+    "money": null,
+    "src": ["s6", "s7"],
+    "wider": ["clothes", "food"]
+   },
    "city": {
     "look": "A new capital where the caravans from Sudan and the Red Sea meet. A great castle of stone and lime rises in the royal compound",
     "has": null,
@@ -40,11 +50,12 @@
     "language": null,
     "religion": "Christians, Muslims and Jews in separate quarters by order of 1669 to 1670",
     "food": "cattle, honey",
-    "clothes": null,
+    "clothes": "white cotton cloth woven in strips: a long dress for women, trousers and a knee-length shirt for men, a shawl for both",
     "work": "cotton, cloth, salt, saddles, shoes, ornaments",
     "money": null,
     "note": "more than 60,000 under Iyasu I",
-    "src": ["s1"]
+    "src": ["s1", "s6"],
+    "wider": ["clothes"]
    },
    "city": {"look": "New palaces, a library and a chancellery join the compound, and churches spread over the hills", "has": ["palaces", "churches"], "area_km2": null},
    "standing": ["castle-of-fasilides", "royal-compound-wall", "palace-of-iyasu-i", "bath-of-fasilides", "debre-berhan-selassie-church"],
@@ -61,10 +72,11 @@
     "language": null,
     "religion": "Christians, Muslims and Jews in separate quarters by order of 1669 to 1670",
     "food": "cattle, honey",
-    "clothes": null,
+    "clothes": "white cotton cloth woven in strips: a long dress for women, trousers and a knee-length shirt for men, a shawl for both",
     "work": "cotton, cloth, salt, saddles, shoes, ornaments",
     "money": null,
-    "src": ["s1"]
+    "src": ["s1", "s6"],
+    "wider": ["clothes"]
    },
    "city": {"look": "The compound holds six groups of buildings. The Qusquam palace and church stand on a hill outside", "has": ["palaces", "churches"], "area_km2": null},
    "standing": ["castle-of-fasilides", "royal-compound-wall", "palace-of-iyasu-i", "hall-of-dawit", "bath-of-fasilides", "debre-berhan-selassie-church"],
@@ -84,10 +96,11 @@
     "language": null,
     "religion": "Christians, Muslims and Jews in separate quarters by order of 1669 to 1670",
     "food": "cattle, honey",
-    "clothes": null,
+    "clothes": "white cotton cloth woven in strips: a long dress for women, trousers and a knee-length shirt for men, a shawl for both",
     "work": "cotton, cloth, salt, saddles, shoes, ornaments",
     "money": null,
-    "src": ["s1"]
+    "src": ["s1", "s6"],
+    "wider": ["clothes"]
    },
    "city": {"look": "The palaces age. The court has little money and unrest reaches the city", "has": ["palaces"], "area_km2": null},
    "standing": ["castle-of-fasilides", "royal-compound-wall", "palace-of-iyasu-i", "hall-of-dawit", "bath-of-fasilides", "debre-berhan-selassie-church"],
@@ -106,11 +119,13 @@
     "count": [{"min": 8000, "max": 8000, "year": null}],
     "language": null,
     "religion": null,
-    "food": null,
-    "clothes": null,
+    "food": "flat sourdough bread of teff with spiced stews of meat, lentils or beans; many fasts without meat or milk",
+    "clothes": "white cotton cloth woven in strips: a long dress for women, trousers and a knee-length shirt for men, a shawl for both",
     "work": null,
     "money": null,
-    "note": "about 8,000 in the 1870s"
+    "note": "about 8,000 in the 1870s",
+    "src": ["s6", "s7"],
+    "wider": ["clothes", "food"]
    },
    "city": {"look": "Sacked in 1864, its churches burned in 1888. Late in the century it is close to an empty town among ruins", "has": ["churches", "ruins"], "area_km2": null},
    "standing": ["castle-of-fasilides", "royal-compound-wall", "palace-of-iyasu-i", "hall-of-dawit", "bath-of-fasilides", "debre-berhan-selassie-church"],
@@ -200,6 +215,8 @@
   "s2": {"title": "Fasil Ghebbi (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Fasil_Ghebbi"},
   "s3": {"title": "UNESCO World Heritage: Fasil Ghebbi", "url": "https://whc.unesco.org/en/list/19/"},
   "s4": {"title": "Mentewab (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Mentewab"},
-  "s5": {"title": "James Bruce (Wikipedia)", "url": "https://en.wikipedia.org/wiki/James_Bruce"}
+  "s5": {"title": "James Bruce (Wikipedia)", "url": "https://en.wikipedia.org/wiki/James_Bruce"},
+  "s6": {"title": "Culture of Ethiopia (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Culture_of_Ethiopia"},
+  "s7": {"title": "Ethiopian cuisine (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Ethiopian_cuisine"}
  }
 }

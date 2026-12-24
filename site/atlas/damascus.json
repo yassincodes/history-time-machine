@@ -77,7 +77,17 @@
     {"name": "Commodus", "title": "Emperor", "years": [180, 193], "did": null, "src": ["s6"]},
     {"name": "Septimius Severus", "title": "Emperor", "years": [193, 211], "did": null, "src": ["s6"]}
    ],
-   "people": {"count": null, "language": null, "religion": "Worship of Jupiter and other gods", "food": null, "clothes": null, "work": null, "money": null, "src": ["s2"]},
+   "people": {
+    "count": null,
+    "language": null,
+    "religion": "Worship of Jupiter and other gods",
+    "food": "bread, legumes, vegetables, some meat and fish, olive oil, and wine mixed with water",
+    "clothes": "tunics for both sexes, longer for women, with cloaks and sandals or boots",
+    "work": null,
+    "money": null,
+    "src": ["s2", "s15", "s17"],
+    "wider": ["clothes", "food"]
+   },
    "city": {"look": "A Roman city grows around the temple of Jupiter", "has": ["temples"], "area_km2": null},
    "standing": ["old-temple-of-damascus", "temple-of-jupiter", "straight-street", "straight-street-2", "bab-sharqi", "bab-tuma", "bab-al-jabiya"],
    "known_people": null,
@@ -120,7 +130,17 @@
     {"name": "Valens", "title": "Emperor", "years": [364, 379], "did": null, "src": ["s6"]},
     {"name": "Theodosius I", "title": "Emperor", "years": [379, 395], "did": null, "src": ["s6"]}
    ],
-   "people": {"count": null, "language": null, "religion": "Worship of Jupiter and other gods", "food": null, "clothes": null, "work": null, "money": null, "src": ["s2"]},
+   "people": {
+    "count": null,
+    "language": null,
+    "religion": "Worship of Jupiter and other gods",
+    "food": "bread, legumes, vegetables, some meat and fish, olive oil, and wine mixed with water",
+    "clothes": "tunics for both sexes, longer for women, with cloaks and sandals or boots",
+    "work": null,
+    "money": null,
+    "src": ["s2", "s15", "s17"],
+    "wider": ["clothes", "food"]
+   },
    "city": {"look": "Roman Damascus with its colonnaded main street", "has": null, "area_km2": null},
    "standing": [
     "temple-of-jupiter",
@@ -229,11 +249,12 @@
     "count": null,
     "language": null,
     "religion": "Islam, with the Umayyad Mosque as the main mosque",
-    "food": null,
+    "food": "flat and white wheat bread from the oven, lamb and chicken, yoghurt, legumes and vegetables such as leeks, onions and okra, with herbs and spices",
     "clothes": null,
     "work": null,
     "money": null,
-    "src": ["s2"]
+    "src": ["s2", "s19"],
+    "wider": ["food"]
    },
    "city": {"look": "Capital of the Umayyad Caliphate", "has": null, "area_km2": null},
    "standing": [
@@ -307,11 +328,12 @@
     "count": null,
     "language": null,
     "religion": "Islam, with the Umayyad Mosque as the main mosque",
-    "food": null,
+    "food": "flat and white wheat bread from the oven, lamb and chicken, yoghurt, legumes and vegetables such as leeks, onions and okra, with herbs and spices",
     "clothes": null,
     "work": null,
     "money": null,
-    "src": ["s2"]
+    "src": ["s2", "s19"],
+    "wider": ["food"]
    },
    "city": {"look": "A provincial city after the capital moved to Baghdad", "has": null, "area_km2": null},
    "standing": ["umayyad-mosque", "western-gateway-of-the-temple", "roman-arch-on-straight-street", "bab-sharqi", "bab-tuma", "bab-al-jabiya"],
@@ -348,11 +370,12 @@
     "count": null,
     "language": null,
     "religion": "Islam, with the Umayyad Mosque as the main mosque",
-    "food": null,
+    "food": "flat and white wheat bread from the oven, lamb and chicken, yoghurt, legumes and vegetables such as leeks, onions and okra, with herbs and spices",
     "clothes": null,
     "work": null,
     "money": null,
-    "src": ["s2"]
+    "src": ["s2", "s19"],
+    "wider": ["food"]
    },
    "city": {"look": "Seljuk and Burid Damascus with its first citadel", "has": null, "area_km2": null},
    "standing": ["umayyad-mosque", "western-gateway-of-the-temple", "bab-sharqi", "bab-tuma", "bab-al-jabiya", "citadel-of-damascus"],
@@ -387,11 +410,12 @@
     "count": null,
     "language": null,
     "religion": "Islam, with the Umayyad Mosque as the main mosque",
-    "food": null,
+    "food": "flat and white wheat bread from the oven, lamb and chicken, yoghurt, legumes and vegetables such as leeks, onions and okra, with herbs and spices",
     "clothes": null,
     "work": null,
     "money": null,
-    "src": ["s2"]
+    "src": ["s2", "s19"],
+    "wider": ["food"]
    },
    "city": {"look": "The city of Nur al-Din, Saladin and the Ayyubids", "has": null, "area_km2": null},
    "standing": ["umayyad-mosque", "western-gateway-of-the-temple", "bab-sharqi", "bab-tuma", "bab-al-jabiya", "citadel-of-damascus", "mausoleum-of-saladin", "hospital-of-nur-al-din"],
@@ -461,11 +485,12 @@
     "count": null,
     "language": null,
     "religion": "Islam, with the Umayyad Mosque as the main mosque",
-    "food": null,
+    "food": "flat and white wheat bread from the oven, lamb and chicken, yoghurt, legumes and vegetables such as leeks, onions and okra, with herbs and spices",
     "clothes": null,
     "work": null,
     "money": null,
-    "src": ["s2"]
+    "src": ["s2", "s19"],
+    "wider": ["food"]
    },
    "city": {"look": "Second city of the Mamluk Sultanate", "has": null, "area_km2": null},
    "standing": [
@@ -538,11 +563,12 @@
     "count": null,
     "language": null,
     "religion": "Islam, with the Umayyad Mosque as the main mosque",
-    "food": null,
-    "clothes": null,
+    "food": "wheat bread, porridge dishes, rice and pilaf, stuffed vegetables and leaves, fish by the sea",
+    "clothes": "under the Ottomans men wear loose trousers, a sash, a vest or short jacket and a long robe, with a turban or later the fez; the rich have caftans with fur and embroidery",
     "work": null,
     "money": null,
-    "src": ["s2"]
+    "src": ["s2", "s16", "s18"],
+    "wider": ["clothes", "food"]
    },
    "city": {"look": "An Ottoman provincial capital", "has": null, "area_km2": null},
    "standing": [
@@ -586,11 +612,12 @@
     "count": null,
     "language": null,
     "religion": "Islam, with the Umayyad Mosque as the main mosque",
-    "food": null,
-    "clothes": null,
+    "food": "wheat bread, porridge dishes, rice and pilaf, stuffed vegetables and leaves, fish by the sea",
+    "clothes": "under the Ottomans men wear loose trousers, a sash, a vest or short jacket and a long robe, with a turban or later the fez; the rich have caftans with fur and embroidery",
     "work": null,
     "money": null,
-    "src": ["s2"]
+    "src": ["s2", "s16", "s18"],
+    "wider": ["clothes", "food"]
    },
    "city": {"look": "Late Ottoman Damascus and its covered markets", "has": ["markets"], "area_km2": null},
    "standing": [
@@ -887,6 +914,11 @@
   "s11": {"title": "List of rulers of Islamic Egypt", "url": "https://en.wikipedia.org/wiki/List_of_rulers_of_Islamic_Egypt"},
   "s12": {"title": "John of Damascus (Wikipedia)", "url": "https://en.wikipedia.org/wiki/John_of_Damascus"},
   "s13": {"title": "Ibn al-Nafis (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Ibn_al-Nafis"},
-  "s14": {"title": "Ibn Asakir (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Ibn_Asakir"}
+  "s14": {"title": "Ibn Asakir (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Ibn_Asakir"},
+  "s15": {"title": "Clothing in ancient Rome (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Clothing_in_ancient_Rome"},
+  "s16": {"title": "Ottoman clothing (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Ottoman_clothing"},
+  "s17": {"title": "Food and dining in the Roman Empire (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Food_and_dining_in_the_Roman_Empire"},
+  "s18": {"title": "Ottoman cuisine (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Ottoman_cuisine"},
+  "s19": {"title": "Arab cuisine (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Arab_cuisine"}
  }
 }

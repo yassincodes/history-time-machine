@@ -11,7 +11,7 @@ ROSTER = {r['id']: r for r in csv.DictReader(open(os.path.join(R, 'atlas/roster.
 NEED = {'city': 'id name at years about eras places open sources', 'era': 'years title state leaders people known_people city standing src',
         'people': 'count language religion food clothes work money', 'look': 'look has area_km2', 'place': 'id name kind years where size made_of look sure src',
         'person': 'name title years did src', 'where': 'text near metres bearing', 'size': 'width depth height'}
-MORE = {'city': 'scene leaders_without_years leaders_note', 'era': 'events', 'people': 'note src', 'look': '', 'place': 'changes', 'person': 'depict years_are', 'where': 'from', 'size': None}
+MORE = {'city': 'scene leaders_without_years leaders_note', 'era': 'events', 'people': 'note src wider', 'look': '', 'place': 'changes', 'person': 'depict years_are', 'where': 'from', 'size': None}
 nxt = lambda y: 1 if y == -1 else y + 1
 number = lambda v: isinstance(v, (int, float)) and not isinstance(v, bool)
 load = lambda i: json.load(open(os.path.join(D, i + '.json'), encoding='utf8'))
@@ -100,6 +100,8 @@ def check(i, o):
                 if {*c} != {'min', 'max', 'year'} or c['min'] is None and c['max'] is None or None not in (c['min'], c['max']) and c['min'] > c['max']: e(w, 'bad count', c)
                 elif max(c['min'] or 0, c['max'] or 0) > 8e6: e(w, 'more people than any city had before 1900')
             count(*(r['people'][k] for k in NEED['people'].split())); r['people'].get('src') and cite(r['people']['src'], w)
+            for k in r['people'].get('wider', []):
+                if not r['people'].get(k): e(w, 'wider names an empty field', k)
         if shape(r['city'], 'look', w): count(*(r['city'][k] for k in NEED['look'].split()))
         count(r['state'], r['leaders'], r['known_people'])
         real = [k for k in ids if k in P and P[k]['years'][0] <= y[1] and P[k]['years'][1] >= y[0]]

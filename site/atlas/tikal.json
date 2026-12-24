@@ -16,10 +16,11 @@
     "language": null,
     "religion": "Honoring ancestors and watching the sunrise",
     "food": "Maize",
-    "clothes": null,
+    "clothes": "men wear a cotton breechcloth and sometimes a sleeveless shirt, white or dyed; cotton is linked with the elite",
     "work": "Farming and building platforms",
     "money": null,
-    "src": ["s4"]
+    "src": ["s4", "s6"],
+    "wider": ["clothes"]
    },
    "city": {"look": null, "has": null, "area_km2": null},
    "standing": [],
@@ -37,10 +38,11 @@
     "language": null,
     "religion": "Honoring ancestors and watching the sunrise",
     "food": "Maize",
-    "clothes": null,
+    "clothes": "men wear a cotton breechcloth and sometimes a sleeveless shirt, white or dyed; cotton is linked with the elite",
     "work": "Farming and building platforms",
     "money": null,
-    "src": ["s4"]
+    "src": ["s4", "s6"],
+    "wider": ["clothes"]
    },
    "city": {"look": "A large village building its first pyramids", "has": null, "area_km2": null},
    "standing": ["north-acropolis", "lost-world-mundo-perdido"],
@@ -61,10 +63,11 @@
     "language": null,
     "religion": "Honoring ancestors and watching the sunrise",
     "food": "Maize",
-    "clothes": null,
+    "clothes": "men wear a cotton breechcloth and sometimes a sleeveless shirt, white or dyed; cotton is linked with the elite",
     "work": "Farming and building platforms",
     "money": null,
-    "src": ["s4"]
+    "src": ["s4", "s6"],
+    "wider": ["clothes"]
    },
    "city": {"look": "A rising city with red temples and stucco masks", "has": ["temples"], "area_km2": null},
    "standing": ["north-acropolis", "lost-world-mundo-perdido"],
@@ -99,10 +102,11 @@
     "language": "A Mayan language written in glyphs",
     "religion": "Maya gods, including the jaguar god, and honoring royal ancestors",
     "food": "Maize, maize gruel and cacao drink",
-    "clothes": null,
+    "clothes": "men wear a cotton breechcloth and sometimes a sleeveless shirt, white or dyed; cotton is linked with the elite",
     "work": "Farming and building, and trade in flint, copal incense and cedar wood",
     "money": null,
-    "src": ["s4"]
+    "src": ["s4", "s6"],
+    "wider": ["clothes"]
    },
    "city": {"look": "The powerful kingdom of Mutul, its kings shown on the stelae", "has": null, "area_km2": null},
    "standing": ["north-acropolis", "central-acropolis", "lost-world-mundo-perdido", "talud-tablero-temple", "east-plaza"],
@@ -130,10 +134,11 @@
     "language": "A Mayan language written in glyphs",
     "religion": "Maya gods, including the jaguar god, and honoring royal ancestors",
     "food": "Maize, maize gruel and cacao drink",
-    "clothes": null,
+    "clothes": "men wear a cotton breechcloth and sometimes a sleeveless shirt, white or dyed; cotton is linked with the elite",
     "work": "Farming and building, and trade in flint, copal incense and cedar wood",
     "money": null,
-    "src": ["s4"]
+    "src": ["s4", "s6"],
+    "wider": ["clothes"]
    },
    "city": {"look": "Years of defeat after the war of 562", "has": null, "area_km2": null},
    "standing": ["north-acropolis", "central-acropolis", "lost-world-mundo-perdido", "talud-tablero-temple", "plaza-of-the-seven-temples", "east-plaza"],
@@ -164,10 +169,11 @@
     "language": "A Mayan language written in glyphs",
     "religion": "Maya gods, including the jaguar god, and honoring royal ancestors",
     "food": "Maize, maize gruel and cacao drink",
-    "clothes": null,
+    "clothes": "men wear a cotton breechcloth and sometimes a sleeveless shirt, white or dyed; cotton is linked with the elite",
     "work": "Farming and building, and trade in flint, copal incense and cedar wood",
     "money": null,
-    "src": ["s4"]
+    "src": ["s4", "s6"],
+    "wider": ["clothes"]
    },
    "city": {"look": "Age of the great pyramids and the white causeways", "has": null, "area_km2": null},
    "standing": [
@@ -212,10 +218,11 @@
     "language": "A Mayan language written in glyphs",
     "religion": "Maya gods, including the jaguar god, and honoring royal ancestors",
     "food": "Maize, maize gruel and cacao drink",
-    "clothes": null,
+    "clothes": "men wear a cotton breechcloth and sometimes a sleeveless shirt, white or dyed; cotton is linked with the elite",
     "work": "Farming and building, and trade in flint, copal incense and cedar wood",
     "money": null,
-    "src": ["s4"]
+    "src": ["s4", "s6"],
+    "wider": ["clothes"]
    },
    "city": {"look": "The last inhabitants among temples whose colors are fading", "has": ["temples"], "area_km2": null},
    "standing": [
@@ -247,10 +254,12 @@
     "count": [{"min": 0, "max": 0, "year": 1100}, {"min": 0, "max": 0, "year": 1200}],
     "language": null,
     "religion": null,
-    "food": null,
+    "food": "maize above all, with beans, squash and chili peppers",
     "clothes": null,
     "work": null,
-    "money": null
+    "money": null,
+    "src": ["s7"],
+    "wider": ["food"]
    },
    "city": {"look": "An empty city swallowed by the forest", "has": null, "area_km2": null},
    "standing": [
@@ -541,6 +550,8 @@
   "s2": {"title": "List of lords of Tikal (Wikipedia)", "url": "https://en.wikipedia.org/wiki/List_of_lords_of_Tikal"},
   "s3": {"title": "Tikal, Expedition Magazine (Penn Museum)", "url": "https://www.penn.museum/sites/expedition/tikal-2/"},
   "s4": {"title": "Tikal (World History Encyclopedia)", "url": "https://www.worldhistory.org/Tikal/"},
-  "s5": {"title": "Tikal (The Mayan Ruins Website)", "url": "https://themayanruinswebsite.com/tikal.html"}
+  "s5": {"title": "Tikal (The Mayan Ruins Website)", "url": "https://themayanruinswebsite.com/tikal.html"},
+  "s6": {"title": "Maya textiles (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Maya_textiles"},
+  "s7": {"title": "Maya cuisine (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Maya_cuisine"}
  }
 }

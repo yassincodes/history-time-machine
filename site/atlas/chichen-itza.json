@@ -10,7 +10,17 @@
    "title": "Older city in the south",
    "state": "Maya lords, later the Itza",
    "leaders": null,
-   "people": {"count": null, "language": null, "religion": null, "food": null, "clothes": null, "work": null, "money": null},
+   "people": {
+    "count": null,
+    "language": null,
+    "religion": null,
+    "food": "maize above all, with beans, squash and chili peppers",
+    "clothes": "men wear a cotton breechcloth and sometimes a sleeveless shirt, white or dyed; cotton is linked with the elite",
+    "work": null,
+    "money": null,
+    "src": ["s6", "s7"],
+    "wider": ["clothes", "food"]
+   },
    "city": {"look": "Stone buildings in Puuc style with rich carved upper walls near two natural wells", "has": ["walls"], "area_km2": null},
    "standing": ["akab-dzib", "sacred-cenote"],
    "known_people": null,
@@ -25,11 +35,12 @@
     "count": null,
     "language": "Maya",
     "religion": null,
-    "food": null,
-    "clothes": null,
+    "food": "maize above all, with beans, squash and chili peppers",
+    "clothes": "men wear a cotton breechcloth and sometimes a sleeveless shirt, white or dyed; cotton is linked with the elite",
     "work": "gold, jade, copal, pottery, flint, obsidian, cotton; sea trade through Isla Cerritos",
     "money": null,
-    "src": ["s1", "s3"]
+    "src": ["s1", "s3", "s6", "s7"],
+    "wider": ["clothes", "food"]
    },
    "city": {
     "look": "A great leveled square with the stepped pyramid, thirteen ball courts, halls of columns and raised white roads. Walls were painted red, green, blue and purple",
@@ -49,11 +60,12 @@
     "count": null,
     "language": "Maya",
     "religion": null,
-    "food": null,
-    "clothes": null,
+    "food": "maize above all, with beans, squash and chili peppers",
+    "clothes": "men wear a cotton breechcloth and sometimes a sleeveless shirt, white or dyed; cotton is linked with the elite",
     "work": "gold, jade, copal, pottery, flint, obsidian, cotton; sea trade through Isla Cerritos",
     "money": null,
-    "src": ["s1", "s3"]
+    "src": ["s1", "s3", "s6", "s7"],
+    "wider": ["clothes", "food"]
    },
    "city": {"look": "No large new buildings, then the center is given up in the 13th century", "has": null, "area_km2": null},
    "standing": ["el-castillo", "great-ball-court", "el-caracol", "akab-dzib", "white-road-to-the-great-well", "sacred-cenote"],
@@ -65,7 +77,17 @@
    "title": "Place of pilgrimage",
    "state": "Maya lords of the region",
    "leaders": null,
-   "people": {"count": null, "language": null, "religion": null, "food": null, "clothes": null, "work": null, "money": null},
+   "people": {
+    "count": null,
+    "language": null,
+    "religion": null,
+    "food": "maize above all, with beans, squash and chili peppers",
+    "clothes": null,
+    "work": null,
+    "money": null,
+    "src": ["s7"],
+    "wider": ["food"]
+   },
    "city": {"look": "Ruins among small villages; people still come to the great well", "has": ["ruins"], "area_km2": null},
    "standing": ["el-castillo", "great-ball-court", "el-caracol", "akab-dzib", "white-road-to-the-great-well", "sacred-cenote"],
    "known_people": null,
@@ -152,6 +174,8 @@
   "s2": {"title": "El Castillo, Chichen Itza (Wikipedia)", "url": "https://en.wikipedia.org/wiki/El_Castillo,_Chichen_Itza"},
   "s3": {"title": "El Caracol, Chichen Itza (Wikipedia)", "url": "https://en.wikipedia.org/wiki/El_Caracol,_Chichen_Itza"},
   "s4": {"title": "Sacred Cenote (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Sacred_Cenote"},
-  "s5": {"title": "UNESCO World Heritage: Pre-Hispanic City of Chichen-Itza", "url": "https://whc.unesco.org/en/list/483/"}
+  "s5": {"title": "UNESCO World Heritage: Pre-Hispanic City of Chichen-Itza", "url": "https://whc.unesco.org/en/list/483/"},
+  "s6": {"title": "Maya textiles (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Maya_textiles"},
+  "s7": {"title": "Maya cuisine (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Maya_cuisine"}
  }
 }

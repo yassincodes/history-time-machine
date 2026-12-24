@@ -26,7 +26,7 @@ To get a point: open the city file, take the one entry in `eras` whose `years` h
       state                 kingdom, empire or country in power
       leaders[]             name, title, years, did, src
       known_people[]        artists, scholars, builders, travelers: name, title, years (life), did, src
-      people                count [{min, max, year}], language, religion, food, clothes, work, money, note, src
+      people                count [{min, max, year}], language, religion, food, clothes, work, money, note, src, wider
       city                  look (what one would see), has [parts of the city], area_km2
       standing[]            ids of the places that stand in this era
       events[]              year, what, src
@@ -44,6 +44,8 @@ To get a point: open the city file, take the one entry in `eras` whose `years` h
     sources                 s1: {title, url}
 
 Two marks on people: `years_are` says the years are only when the source mentions them, not the whole reign. `depict: false` means the name belongs in the record but the figure is never built.
+
+`people.wider` lists the fields that come from the culture or empire of that time, not from a source about this very city. Good for dressing and feeding a scene; a source about the city itself is better and replaces it.
 
 ## Rules for writing
 

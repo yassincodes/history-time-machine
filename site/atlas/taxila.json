@@ -10,7 +10,17 @@
    "title": "First town on the Bhir Mound",
    "state": null,
    "leaders": null,
-   "people": {"count": null, "language": null, "religion": null, "food": null, "clothes": null, "work": null, "money": null},
+   "people": {
+    "count": null,
+    "language": null,
+    "religion": null,
+    "food": "cereals, rice or wheat, with lentils and vegetables",
+    "clothes": "Greeks wear draped cloth: a chiton of linen or wool under a cloak, to the ankle for women, mostly to the knee for men",
+    "work": null,
+    "money": null,
+    "src": ["s9", "s11"],
+    "wider": ["clothes", "food"]
+   },
    "city": {"look": "A small town of rough stone houses", "has": null, "area_km2": null},
    "standing": [],
    "known_people": null,
@@ -21,7 +31,17 @@
    "title": "Under Persia",
    "state": "Achaemenid Empire",
    "leaders": null,
-   "people": {"count": null, "language": null, "religion": null, "food": null, "clothes": null, "work": null, "money": null},
+   "people": {
+    "count": null,
+    "language": null,
+    "religion": null,
+    "food": "cereals, rice or wheat, with lentils and vegetables",
+    "clothes": "Greeks wear draped cloth: a chiton of linen or wool under a cloak, to the ankle for women, mostly to the knee for men",
+    "work": null,
+    "money": null,
+    "src": ["s9", "s11"],
+    "wider": ["clothes", "food"]
+   },
    "city": {"look": "The Bhir Mound town, about 1 km by 600 m, with winding streets", "has": ["winding streets", "platforms"], "area_km2": null},
    "standing": [],
    "known_people": null,
@@ -45,11 +65,12 @@
     "count": null,
     "language": "Sanskrit",
     "religion": "Hindu, Buddhist and Greek temples side by side",
-    "food": null,
-    "clothes": null,
+    "food": "cereals, rice or wheat, with lentils and vegetables",
+    "clothes": "Greeks wear draped cloth: a chiton of linen or wool under a cloak, to the ankle for women, mostly to the knee for men",
     "work": "silk, sandalwood, horses, cotton, silver, pearls, spices",
     "money": null,
-    "src": ["s1"]
+    "src": ["s1", "s9", "s11"],
+    "wider": ["clothes", "food"]
    },
    "city": {"look": "The same winding town. Ashoka founds a great stupa outside it in the 3rd century BC", "has": ["winding streets", "temples"], "area_km2": null},
    "standing": ["dharmarajika-stupa"],
@@ -74,11 +95,12 @@
     "count": null,
     "language": "Sanskrit",
     "religion": "Hindu, Buddhist and Greek temples side by side",
-    "food": null,
-    "clothes": null,
+    "food": "cereals, rice or wheat, with lentils and vegetables",
+    "clothes": "belted tunic or jacket over wide, folded trousers for the Parthian upper class; rich women a long-sleeved robe over a dress",
     "work": "silk, sandalwood, horses, cotton, silver, pearls, spices",
     "money": null,
-    "src": ["s1"]
+    "src": ["s1", "s10", "s11"],
+    "wider": ["clothes", "food"]
    },
    "city": {"look": "A new city on a grid: one main avenue, fifteen cross streets, a stone wall", "has": ["grid", "great avenue", "walls"], "area_km2": null},
    "standing": ["sirkap", "dharmarajika-stupa", "temple-of-jandial"],
@@ -94,11 +116,12 @@
     "count": null,
     "language": "Sanskrit",
     "religion": "Hindu, Buddhist and Greek temples side by side",
-    "food": null,
-    "clothes": null,
+    "food": "cereals, rice or wheat, with lentils and vegetables",
+    "clothes": "belted tunic or jacket over wide, folded trousers for the Parthian upper class; rich women a long-sleeved robe over a dress",
     "work": "silk, sandalwood, horses, cotton, silver, pearls, spices",
     "money": null,
-    "src": ["s1"]
+    "src": ["s1", "s10", "s11"],
+    "wider": ["clothes", "food"]
    },
    "city": {"look": "Sirkap is repaired, with shrines and rows of houses along the avenue", "has": ["great avenue", "temples"], "area_km2": null},
    "standing": ["sirkap", "apsidal-temple", "dharmarajika-stupa", "temple-of-jandial"],
@@ -114,11 +137,12 @@
     "count": null,
     "language": "Sanskrit",
     "religion": "Hindu, Buddhist and Greek temples side by side",
-    "food": null,
+    "food": "cereals, rice or wheat, with lentils and vegetables",
     "clothes": null,
     "work": "silk, sandalwood, horses, cotton, silver, pearls, spices",
     "money": null,
-    "src": ["s1"]
+    "src": ["s1", "s11"],
+    "wider": ["food"]
    },
    "city": {"look": "A larger rectangular city 1.5 km to the northeast, and monasteries on the hills", "has": ["churches"], "area_km2": null},
    "standing": ["sirkap", "apsidal-temple", "dharmarajika-stupa", "jaulian-monastery", "mohra-muradu-monastery", "walls-of-sirsukh", "temple-of-jandial"],
@@ -134,11 +158,12 @@
     "count": null,
     "language": "Sanskrit",
     "religion": "Hindu, Buddhist and Greek temples side by side",
-    "food": null,
+    "food": "cereals, rice or wheat, with lentils and vegetables",
     "clothes": null,
     "work": "silk, sandalwood, horses, cotton, silver, pearls, spices",
     "money": null,
-    "src": ["s1"]
+    "src": ["s1", "s11"],
+    "wider": ["food"]
    },
    "city": {"look": "The monasteries are burned and left in the 450s", "has": ["churches"], "area_km2": null},
    "standing": ["dharmarajika-stupa", "jaulian-monastery", "mohra-muradu-monastery", "walls-of-sirsukh"],
@@ -242,6 +267,9 @@
   "s5": {"title": "Bhir Mound (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Bhir_Mound"},
   "s6": {"title": "Mohra Muradu (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Mohra_Muradu"},
   "s7": {"title": "Sirsukh (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Sirsukh"},
-  "s8": {"title": "UNESCO World Heritage: Taxila", "url": "https://whc.unesco.org/en/list/139/"}
+  "s8": {"title": "UNESCO World Heritage: Taxila", "url": "https://whc.unesco.org/en/list/139/"},
+  "s9": {"title": "Clothing in ancient Greece (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Clothing_in_ancient_Greece"},
+  "s10": {"title": "Parthian Empire (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Parthian_Empire"},
+  "s11": {"title": "Indian cuisine (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Indian_cuisine"}
  }
 }

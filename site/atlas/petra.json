@@ -16,10 +16,11 @@
     "language": null,
     "religion": "Nabataean gods, above all Dushara",
     "food": null,
-    "clothes": null,
+    "clothes": "men wear a tunic and a mantle of wool, women a long tunic with scarf and mantle; purple for the king",
     "work": "Caravan trade in incense, storing water",
     "money": null,
-    "src": ["s1"]
+    "src": ["s1", "s14"],
+    "wider": ["clothes"]
    },
    "city": {"look": null, "has": null, "area_km2": null},
    "standing": [],
@@ -37,10 +38,11 @@
     "language": null,
     "religion": "Nabataean gods, above all Dushara",
     "food": null,
-    "clothes": null,
+    "clothes": "men wear a tunic and a mantle of wool, women a long tunic with scarf and mantle; purple for the king",
     "work": "Caravan trade in incense, storing water",
     "money": null,
-    "src": ["s1"]
+    "src": ["s1", "s14"],
+    "wider": ["clothes"]
    },
    "city": {"look": "A sheltered valley where Nabataean traders camp and store water", "has": null, "area_km2": null},
    "standing": ["the-siq"],
@@ -63,10 +65,11 @@
     "language": null,
     "religion": "Dushara, with the goddesses al-Uzza, Allat and Manat",
     "food": null,
-    "clothes": null,
+    "clothes": "men wear a tunic and a mantle of wool, women a long tunic with scarf and mantle; purple for the king",
     "work": "Caravan trade in incense, stone cutting, channels, dams and cisterns",
     "money": "Coins of the Nabataean kings, some showing king and queen together",
-    "src": ["s1"]
+    "src": ["s1", "s14"],
+    "wider": ["clothes"]
    },
    "city": {"look": "The young capital of the Nabataeans grows among the cliffs", "has": null, "area_km2": null},
    "standing": ["the-siq"],
@@ -93,11 +96,12 @@
     "count": [{"min": 20000, "max": 20000, "year": 50}],
     "language": null,
     "religion": "Dushara, with the goddesses al-Uzza, Allat and Manat",
-    "food": null,
-    "clothes": null,
+    "food": "bread, legumes, vegetables, some meat and fish, olive oil, and wine mixed with water",
+    "clothes": "men wear a tunic and a mantle of wool, women a long tunic with scarf and mantle; purple for the king",
     "work": "Caravan trade in incense, stone cutting, channels, dams and cisterns",
     "money": "Coins of the Nabataean kings, some showing king and queen together",
-    "src": ["s1"]
+    "src": ["s1", "s14", "s15"],
+    "wider": ["clothes", "food"]
    },
    "city": {"look": "The rich capital of the Nabataean kings, fed by the trade in incense", "has": null, "area_km2": null},
    "standing": [
@@ -172,11 +176,12 @@
     "count": null,
     "language": null,
     "religion": "Dushara and other local gods",
-    "food": null,
-    "clothes": null,
+    "food": "bread, legumes, vegetables, some meat and fish, olive oil, and wine mixed with water",
+    "clothes": "men wear a tunic and a mantle of wool, women a long tunic with scarf and mantle; purple for the king",
     "work": "Trade, which slowly moved to Palmyra and the sea",
     "money": "Local city coins until about the 220s",
-    "src": ["s1"]
+    "src": ["s1", "s14", "s15"],
+    "wider": ["clothes", "food"]
    },
    "city": {"look": "A city of Roman Arabia with a new street of columns", "has": null, "area_km2": null},
    "standing": [
@@ -644,6 +649,8 @@
   "s10": {"title": "Ottoman Sultans (Ashmolean, Jameel Centre)", "url": "https://www.jameelcentre.ashmolean.org/Iznik/sultans.htm"},
   "s11": {"title": "Hagia Sophia (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Hagia_Sophia"},
   "s12": {"title": "Malichus II (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Malichus_II"},
-  "s13": {"title": "Johann Ludwig Burckhardt (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Johann_Ludwig_Burckhardt"}
+  "s13": {"title": "Johann Ludwig Burckhardt (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Johann_Ludwig_Burckhardt"},
+  "s14": {"title": "Nabataeans (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Nabataeans"},
+  "s15": {"title": "Food and dining in the Roman Empire (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Food_and_dining_in_the_Roman_Empire"}
  }
 }

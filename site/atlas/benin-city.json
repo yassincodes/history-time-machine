@@ -20,7 +20,17 @@
      "src": ["s4"]
     }
    ],
-   "people": {"count": null, "language": null, "religion": null, "food": null, "clothes": null, "work": null, "money": null},
+   "people": {
+    "count": null,
+    "language": null,
+    "religion": null,
+    "food": "yams, black-eyed peas, okra and palm oil, with fish, goat and chicken",
+    "clothes": null,
+    "work": null,
+    "money": null,
+    "src": ["s6"],
+    "wider": ["food"]
+   },
    "city": {"look": "A palace at the heart of the city, built by Oba Ewedo", "has": ["palaces"], "area_km2": null},
    "standing": ["palace-of-the-oba"],
    "known_people": null,
@@ -35,11 +45,12 @@
     "count": null,
     "language": null,
     "religion": null,
-    "food": null,
+    "food": "yams, black-eyed peas, okra and palm oil, with fish, goat and chicken",
     "clothes": null,
     "work": "pepper and ivory sold to Europeans; a great market on the cross street",
     "money": null,
-    "src": ["s1", "s4"]
+    "src": ["s1", "s4", "s6"],
+    "wider": ["food"]
    },
    "city": {
     "look": "A deep ditch and high earth bank ring the city and the palace, joined to a wide web of smaller banks and ditches around the villages",
@@ -64,7 +75,17 @@
    "title": "Shrinking city",
    "state": "Obas of Benin",
    "leaders": null,
-   "people": {"count": null, "language": null, "religion": null, "food": null, "clothes": null, "work": null, "money": null},
+   "people": {
+    "count": null,
+    "language": null,
+    "religion": null,
+    "food": "yams, black-eyed peas, okra and palm oil, with fish, goat and chicken",
+    "clothes": null,
+    "work": null,
+    "money": null,
+    "src": ["s6"],
+    "wider": ["food"]
+   },
    "city": {
     "look": "In 1820 a visitor finds the walls partly gone after a civil war and the lived-in area no more than two or three miles around. In 1897 it is described as groups of houses parted by patches of bush, about a mile and a half by a mile",
     "has": ["walls"],
@@ -79,7 +100,17 @@
    "title": "Burned",
    "state": "British force",
    "leaders": null,
-   "people": {"count": null, "language": null, "religion": null, "food": null, "clothes": null, "work": null, "money": null},
+   "people": {
+    "count": null,
+    "language": null,
+    "religion": null,
+    "food": "yams, black-eyed peas, okra and palm oil, with fish, goat and chicken",
+    "clothes": null,
+    "work": null,
+    "money": null,
+    "src": ["s6"],
+    "wider": ["food"]
+   },
    "city": {"look": "1,200 British troops capture, sack and burn the city and the palace", "has": ["palaces"], "area_km2": null},
    "standing": ["inner-moat-and-rampart", "second-moat", "city-gates", "palace-of-the-oba"],
    "known_people": null,
@@ -153,6 +184,7 @@
   "s2": {"title": "Benin Moat (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Benin_Moat"},
   "s3": {"title": "Royal Palace of the Oba of Benin (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Royal_Palace_of_the_Oba_of_Benin"},
   "s4": {"title": "Walls of Benin (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Walls_of_Benin"},
-  "s5": {"title": "Idia (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Idia"}
+  "s5": {"title": "Idia (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Idia"},
+  "s6": {"title": "Nigerian cuisine (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Nigerian_cuisine"}
  }
 }

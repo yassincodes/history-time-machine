@@ -15,11 +15,12 @@
     "count": null,
     "language": "Latin, after the Romans arrived",
     "religion": null,
-    "food": null,
-    "clothes": null,
+    "food": "bread, wheat for the rich and barley for the poor, with legumes, vegetables, cheese, some meat and fish, olive oil, fish sauce, and wine mixed with water",
+    "clothes": "men wear a knee-length tunic, women a longer sleeved one; citizens put a woolen toga over it on formal days, married women a stola and a mantle called palla",
     "work": "Administration of the province of Baetica and trade along the river",
     "money": null,
-    "src": ["s1"]
+    "src": ["s1", "s29", "s31"],
+    "wider": ["clothes", "food"]
    },
    "city": {"look": null, "has": null, "area_km2": null},
    "standing": [],
@@ -44,11 +45,12 @@
     "count": null,
     "language": "Latin, after the Romans arrived",
     "religion": null,
-    "food": null,
-    "clothes": null,
+    "food": "bread, wheat for the rich and barley for the poor, with legumes, vegetables, cheese, some meat and fish, olive oil, fish sauce, and wine mixed with water",
+    "clothes": "men wear a knee-length tunic, women a longer sleeved one; citizens put a woolen toga over it on formal days, married women a stola and a mantle called palla",
     "work": "Administration of the province of Baetica and trade along the river",
     "money": null,
-    "src": ["s1"]
+    "src": ["s1", "s29", "s31"],
+    "wider": ["clothes", "food"]
    },
    "city": {"look": "The first Roman Corduba, north of the river", "has": ["river"], "area_km2": null},
    "standing": ["forum"],
@@ -102,11 +104,12 @@
     "count": null,
     "language": "Latin, after the Romans arrived",
     "religion": null,
-    "food": null,
-    "clothes": null,
+    "food": "bread, wheat for the rich and barley for the poor, with legumes, vegetables, cheese, some meat and fish, olive oil, fish sauce, and wine mixed with water",
+    "clothes": "men wear a knee-length tunic, women a longer sleeved one; citizens put a woolen toga over it on formal days, married women a stola and a mantle called palla",
     "work": "Administration of the province of Baetica and trade along the river",
     "money": null,
-    "src": ["s1"]
+    "src": ["s1", "s29", "s31"],
+    "wider": ["clothes", "food"]
    },
    "city": {"look": "Colonia Patricia, capital of the Roman province of Baetica", "has": null, "area_km2": null},
    "standing": ["roman-bridge", "bridge-gate", "temple-on-claudio-marcelo-street", "roman-circus", "roman-theater", "forum", "roman-amphitheater"],
@@ -142,7 +145,17 @@
     {"name": "Justinian", "title": "Byzantine emperor", "years": [552, 565], "did": null, "src": ["s4"]},
     {"name": "Justin II", "title": "Byzantine emperor", "years": [565, 572], "did": null, "src": ["s4"]}
    ],
-   "people": {"count": null, "language": "Latin", "religion": "Christianity, and the city had a bishop", "food": null, "clothes": null, "work": null, "money": null, "src": ["s2"]},
+   "people": {
+    "count": null,
+    "language": "Latin",
+    "religion": "Christianity, and the city had a bishop",
+    "food": "bread, wheat for the rich and barley for the poor, with legumes, vegetables, cheese, some meat and fish, olive oil, fish sauce, and wine mixed with water",
+    "clothes": "a sewn T-shaped tunic of wool or linen, mostly undyed, with a belt; leggings for men; brooches to close the cloak",
+    "work": null,
+    "money": null,
+    "src": ["s2", "s30", "s31"],
+    "wider": ["clothes", "food"]
+   },
    "city": {"look": "Cordoba in the late Roman period", "has": null, "area_km2": null},
    "standing": ["roman-bridge", "bridge-gate", "temple-on-claudio-marcelo-street", "roman-circus", "roman-theater", "forum", "roman-amphitheater", "governor-s-palace"],
    "known_people": null,
@@ -173,7 +186,17 @@
     {"name": "Wittiza", "title": "King of the Visigoths", "years": [702, 710], "did": null, "src": ["s21"]},
     {"name": "Roderic", "title": "King of the Visigoths", "years": [710, 711], "did": null, "src": ["s21"]}
    ],
-   "people": {"count": null, "language": null, "religion": "Christianity", "food": null, "clothes": null, "work": null, "money": null, "src": ["s1"]},
+   "people": {
+    "count": null,
+    "language": null,
+    "religion": "Christianity",
+    "food": "bread, porridge and gruel of cereals for everybody, with vegetables, fruits and cheese; meat, game and spices for the rich; fish on fast days",
+    "clothes": "a sewn T-shaped tunic of wool or linen, mostly undyed, with a belt; leggings for men; brooches to close the cloak",
+    "work": null,
+    "money": null,
+    "src": ["s1", "s30", "s32"],
+    "wider": ["clothes", "food"]
+   },
    "city": {"look": "Cordoba in the time of the Visigoths", "has": null, "area_km2": null},
    "standing": ["roman-bridge", "bridge-gate", "temple-on-claudio-marcelo-street", "church-of-the-visigothic-city", "governor-s-palace"],
    "known_people": null,
@@ -208,11 +231,12 @@
     "count": null,
     "language": "Arabic was the language of government",
     "religion": "Islam was the religion of the rulers, alongside Christians and Jews",
-    "food": null,
-    "clothes": null,
+    "food": "wheat, olives and grapes, rice and saffron; wine is still drunk",
+    "clothes": "a sewn T-shaped tunic of wool or linen, mostly undyed, with a belt; leggings for men; brooches to close the cloak",
     "work": null,
     "money": null,
-    "src": ["s1"]
+    "src": ["s1", "s30", "s33"],
+    "wider": ["clothes", "food"]
    },
    "city": {"look": "Cordoba, capital of the governors of al-Andalus", "has": null, "area_km2": null},
    "standing": ["roman-bridge", "bridge-gate", "church-of-the-visigothic-city", "governor-s-palace"],
@@ -243,11 +267,12 @@
     "count": [{"min": 75000, "max": 160000, "year": 850}],
     "language": "Arabic was the language of government",
     "religion": "Islam was the religion of the rulers, alongside Christians and Jews",
-    "food": null,
-    "clothes": null,
+    "food": "wheat, olives and grapes, rice and saffron; wine is still drunk",
+    "clothes": "a sewn T-shaped tunic of wool or linen, mostly undyed, with a belt; leggings for men; brooches to close the cloak",
     "work": null,
     "money": null,
-    "src": ["s1"]
+    "src": ["s1", "s30", "s33"],
+    "wider": ["clothes", "food"]
    },
    "city": {"look": "Capital of the Umayyad emirate in al-Andalus", "has": null, "area_km2": null},
    "standing": [
@@ -297,10 +322,11 @@
     "language": "Arabic",
     "religion": "Islam, alongside Christians and Jews",
     "food": "Fruit, vegetables, herbs and spices",
-    "clothes": null,
+    "clothes": "a sewn T-shaped tunic of wool or linen, mostly undyed, with a belt; leggings for men; brooches to close the cloak",
     "work": "Leather, metalwork, glazed tiles and textiles, with cotton, linen and silk",
     "money": null,
-    "src": ["s1"]
+    "src": ["s1", "s30"],
+    "wider": ["clothes"]
    },
    "city": {"look": "Capital of the Umayyad caliphate in al-Andalus", "has": null, "area_km2": null},
    "standing": [
@@ -346,11 +372,12 @@
     "count": [{"min": 65000, "max": 65000, "year": 1050}],
     "language": "Arabic",
     "religion": "Islam",
-    "food": null,
-    "clothes": null,
+    "food": "wheat, olives and grapes, rice and saffron; wine is still drunk",
+    "clothes": "a sewn T-shaped tunic of wool or linen, mostly undyed, with a belt; leggings for men; brooches to close the cloak",
     "work": null,
     "money": "Dinar and dirham",
-    "src": ["s8"]
+    "src": ["s8", "s30", "s33"],
+    "wider": ["clothes", "food"]
    },
    "city": {"look": "Cordoba in the time of the taifa kings", "has": null, "area_km2": null},
    "standing": [
@@ -382,7 +409,17 @@
     {"name": "Tashfin ibn Ali", "title": "Emir of the Almoravids", "years": [1143, 1145], "did": null, "src": ["s7"]},
     {"name": "Abd al-Mu'min ibn Ali", "title": "Almohad caliph", "years": [1147, 1163], "did": null, "src": ["s7"]}
    ],
-   "people": {"count": null, "language": "Arabic", "religion": "Islam", "food": null, "clothes": null, "work": null, "money": null, "src": ["s1"]},
+   "people": {
+    "count": null,
+    "language": "Arabic",
+    "religion": "Islam",
+    "food": "wheat, olives and grapes, rice and saffron; wine is still drunk",
+    "clothes": null,
+    "work": null,
+    "money": null,
+    "src": ["s1", "s33"],
+    "wider": ["food"]
+   },
    "city": {"look": "Cordoba in the time of the Almoravids", "has": null, "area_km2": null},
    "standing": [
     "great-mosque",
@@ -420,7 +457,17 @@
     {"name": "Muhammad ibn Yusuf ibn Hud", "title": "Andalusi emir", "years": [1229, 1233], "did": null, "src": ["s1"]},
     {"name": "Muhammad ibn al-Ahmar", "title": "Andalusi emir", "years": [1233, 1236], "did": null, "src": ["s1"]}
    ],
-   "people": {"count": null, "language": "Arabic", "religion": "Islam", "food": null, "clothes": null, "work": null, "money": null, "src": ["s1"]},
+   "people": {
+    "count": null,
+    "language": "Arabic",
+    "religion": "Islam",
+    "food": "wheat, olives and grapes, rice and saffron; wine is still drunk",
+    "clothes": null,
+    "work": null,
+    "money": null,
+    "src": ["s1", "s33"],
+    "wider": ["food"]
+   },
    "city": {"look": "Cordoba in the time of the Almohads", "has": null, "area_km2": null},
    "standing": [
     "great-mosque",
@@ -460,11 +507,12 @@
     "count": null,
     "language": "Castilian",
     "religion": "Christianity, and the city had a Jewish quarter and a synagogue",
-    "food": null,
+    "food": "bread, porridge and gruel of cereals for everybody, with vegetables, fruits and cheese; meat, game and spices for the rich; fish on fast days",
     "clothes": null,
     "work": null,
     "money": null,
-    "src": ["s1"]
+    "src": ["s1", "s32"],
+    "wider": ["food"]
    },
    "city": {"look": "Cordoba in the Kingdom of Castile", "has": null, "area_km2": null},
    "standing": [
@@ -513,11 +561,12 @@
     "count": [{"min": 50000, "max": 50000, "year": 1571}],
     "language": "Spanish",
     "religion": "Catholic Christianity",
-    "food": null,
+    "food": "bread, coarse for the poor and white for the rich, gruels and pottage; pepper and cinnamon grow cheaper, and coffee, tea and chocolate arrive",
     "clothes": null,
     "work": "Crop trade and clothes making",
     "money": null,
-    "src": ["s1"]
+    "src": ["s1", "s34"],
+    "wider": ["food"]
    },
    "city": {"look": "Cordoba in the time of the kings of Spain", "has": null, "area_km2": null},
    "standing": [
@@ -573,11 +622,12 @@
     "count": [{"min": 20000, "max": 20000, "year": 1750}, {"min": 42092, "max": 42092, "year": 1842}, {"min": 42909, "max": 42909, "year": 1857}],
     "language": "Spanish",
     "religion": "Catholic Christianity",
-    "food": null,
+    "food": "wheat bread, olive oil, wine, rice, fish and seafood",
     "clothes": null,
     "work": "Farming, then railways from 1859",
     "money": null,
-    "src": ["s1"]
+    "src": ["s1", "s33"],
+    "wider": ["food"]
    },
    "city": {"look": "Quiet Cordoba with its white patios", "has": null, "area_km2": null},
    "standing": [
@@ -981,6 +1031,12 @@
   "s25": {"title": "Averroes (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Averroes"},
   "s26": {"title": "Al-Zahrawi (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Al-Zahrawi"},
   "s27": {"title": "Wallada bint al-Mustakfi (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Wallada_bint_al-Mustakfi"},
-  "s28": {"title": "Seneca the Younger (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Seneca_the_Younger"}
+  "s28": {"title": "Seneca the Younger (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Seneca_the_Younger"},
+  "s29": {"title": "Clothing in ancient Rome (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Clothing_in_ancient_Rome"},
+  "s30": {"title": "Early medieval European dress (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Early_medieval_European_dress"},
+  "s31": {"title": "Food and dining in the Roman Empire (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Food_and_dining_in_the_Roman_Empire"},
+  "s32": {"title": "Medieval cuisine (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Medieval_cuisine"},
+  "s33": {"title": "Spanish cuisine (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Spanish_cuisine"},
+  "s34": {"title": "Early modern European cuisine (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Early_modern_European_cuisine"}
  }
 }

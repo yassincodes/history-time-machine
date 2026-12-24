@@ -11,7 +11,17 @@
    "title": "The Parisii, a Gallic tribe",
    "state": "The Parisii, a Gallic tribe",
    "leaders": null,
-   "people": {"count": null, "language": null, "religion": null, "food": null, "clothes": null, "work": "River trade", "money": "Gallic coins made by the tribe", "src": ["s1"]},
+   "people": {
+    "count": null,
+    "language": null,
+    "religion": null,
+    "food": "bread, wheat for the rich and barley for the poor, with legumes, vegetables, cheese, some meat and fish, olive oil, fish sauce, and wine mixed with water",
+    "clothes": "men wear a knee-length tunic, women a longer sleeved one; citizens put a woolen toga over it on formal days, married women a stola and a mantle called palla",
+    "work": "River trade",
+    "money": "Gallic coins made by the tribe",
+    "src": ["s1", "s19", "s23"],
+    "wider": ["clothes", "food"]
+   },
    "city": {"look": null, "has": null, "area_km2": null},
    "standing": [],
    "known_people": null,
@@ -27,11 +37,12 @@
     "count": [{"min": 25000, "max": 25000, "year": -59}],
     "language": null,
     "religion": null,
-    "food": null,
-    "clothes": null,
+    "food": "bread, wheat for the rich and barley for the poor, with legumes, vegetables, cheese, some meat and fish, olive oil, fish sauce, and wine mixed with water",
+    "clothes": "men wear a knee-length tunic, women a longer sleeved one; citizens put a woolen toga over it on formal days, married women a stola and a mantle called palla",
     "work": "River trade",
     "money": "Gallic coins made by the tribe",
-    "src": ["s1"]
+    "src": ["s1", "s19", "s23"],
+    "wider": ["clothes", "food"]
    },
    "city": {"look": null, "has": null, "area_km2": null},
    "standing": [],
@@ -76,10 +87,11 @@
     "language": null,
     "religion": "Roman and Gallic gods together",
     "food": "Wine, olive oil and imported oysters",
-    "clothes": null,
+    "clothes": "in the colder parts of the empire people also wear full-length trousers and cloaks with the tunic",
     "work": "River transport, plaster making and pottery",
     "money": null,
-    "src": ["s2"]
+    "src": ["s2", "s19"],
+    "wider": ["clothes"]
    },
    "city": {"look": "Roman Lutetia on the Left Bank", "has": null, "area_km2": null},
    "standing": ["pillar-of-the-boatmen", "forum", "cluny-baths", "arena-of-lutetia"],
@@ -128,11 +140,12 @@
     "count": null,
     "language": null,
     "religion": "Christianity spreading, with the first known bishop in 346",
-    "food": null,
-    "clothes": null,
+    "food": "bread, wheat for the rich and barley for the poor, with legumes, vegetables, cheese, some meat and fish, olive oil, fish sauce, and wine mixed with water",
+    "clothes": "in the colder parts of the empire people also wear full-length trousers and cloaks with the tunic",
     "work": null,
     "money": null,
-    "src": ["s1"]
+    "src": ["s1", "s19", "s23"],
+    "wider": ["clothes", "food"]
    },
    "city": {"look": "The city has shrunk to the island behind its wall", "has": ["walls"], "area_km2": null},
    "standing": ["pillar-of-the-boatmen", "forum", "cluny-baths", "arena-of-lutetia", "palace-on-the-island"],
@@ -181,11 +194,12 @@
     "count": [{"min": 30000, "max": 30000, "year": 510}, {"min": 20000, "max": 30000, "year": 700}],
     "language": null,
     "religion": "Christianity",
-    "food": null,
-    "clothes": null,
+    "food": "bread, porridge and gruel of cereals for everybody, with vegetables, fruits and cheese; meat, game and spices for the rich; fish on fast days",
+    "clothes": "a sewn T-shaped tunic of wool or linen, mostly undyed, with a belt; leggings for men; brooches to close the cloak",
     "work": "Monasteries and churches around the city",
     "money": null,
-    "src": ["s1"]
+    "src": ["s1", "s20", "s24"],
+    "wider": ["clothes", "food"]
    },
    "city": {"look": "Frankish Paris, capital of Clovis", "has": null, "area_km2": null},
    "standing": ["cluny-baths", "arena-of-lutetia", "palace-on-the-island", "old-cathedral-of-saint-stephen", "abbey-of-saint-germain-des-pres"],
@@ -223,11 +237,12 @@
     "count": [{"min": 15000, "max": 15000, "year": 1000}],
     "language": null,
     "religion": "Catholic Christianity",
-    "food": null,
-    "clothes": null,
+    "food": "bread, porridge and gruel of cereals for everybody, with vegetables, fruits and cheese; meat, game and spices for the rich; fish on fast days",
+    "clothes": "a sewn T-shaped tunic of wool or linen, mostly undyed, with a belt; leggings for men; brooches to close the cloak",
     "work": "River merchants, crafts, the markets of Les Halles and the university",
     "money": null,
-    "src": ["s1"]
+    "src": ["s1", "s20", "s24"],
+    "wider": ["clothes", "food"]
    },
    "city": {"look": "City of the first Capetian kings", "has": null, "area_km2": null},
    "standing": [
@@ -268,11 +283,12 @@
     "count": [{"min": 44000, "max": 44000, "year": 1200}, {"min": 75000, "max": 75000, "year": 1300}, {"min": 83000, "max": 200000, "year": 1328}],
     "language": null,
     "religion": "Catholic Christianity",
-    "food": null,
+    "food": "bread, porridge and gruel of cereals for everybody, with vegetables, fruits and cheese; meat, game and spices for the rich; fish on fast days",
     "clothes": null,
     "work": "River merchants, crafts, the markets of Les Halles and the university",
     "money": null,
-    "src": ["s1"]
+    "src": ["s1", "s24"],
+    "wider": ["food"]
    },
    "city": {"look": "City of the cathedral and the university, behind the wall of Philip Augustus", "has": ["walls", "churches"], "area_km2": null},
    "standing": [
@@ -315,11 +331,12 @@
     "count": [{"min": 54000, "max": 54000, "year": 1400}, {"min": 100000, "max": 100000, "year": 1436}, {"min": 94000, "max": 250000, "year": 1500}],
     "language": null,
     "religion": "Catholic Christianity",
-    "food": null,
-    "clothes": null,
+    "food": "bread, porridge and gruel of cereals for everybody, with vegetables, fruits and cheese; meat, game and spices for the rich; fish on fast days",
+    "clothes": "women wear a long gown over an undergown and a linen chemise, with veils, caps or draped hats; fur trims for the rich",
     "work": "River merchants, crafts, the markets of Les Halles and the university",
     "money": null,
-    "src": ["s1"]
+    "src": ["s1", "s21", "s24"],
+    "wider": ["clothes", "food"]
    },
    "city": {"look": "Late medieval Paris and its new wall", "has": ["walls"], "area_km2": null},
    "standing": [
@@ -365,11 +382,12 @@
     "count": [{"min": 168000, "max": 168000, "year": 1550}, {"min": 300000, "max": 300000, "year": 1600}, {"min": 387000, "max": 400000, "year": 1650}],
     "language": null,
     "religion": "Catholicism, with a Protestant minority",
-    "food": null,
+    "food": "bread, coarse for the poor and white for the rich, gruels and pottage; pepper and cinnamon grow cheaper, and coffee, tea and chocolate arrive",
     "clothes": null,
     "work": "Printing, crafts and palace building",
     "money": null,
-    "src": ["s1"]
+    "src": ["s1", "s25"],
+    "wider": ["food"]
    },
    "city": {"look": "Paris of the Renaissance and its palaces", "has": ["palaces"], "area_km2": null},
    "standing": [
@@ -417,11 +435,12 @@
     "count": [{"min": 500000, "max": 500000, "year": 1700}, {"min": 524000, "max": 524000, "year": 1750}, {"min": 530000, "max": 640000, "year": 1789}],
     "language": null,
     "religion": "Catholicism, with a Protestant minority",
-    "food": null,
+    "food": "bread, coarse for the poor and white for the rich, gruels and pottage; pepper and cinnamon grow cheaper, and coffee, tea and chocolate arrive",
     "clothes": null,
     "work": "Printing, crafts and palace building",
     "money": null,
-    "src": ["s1"]
+    "src": ["s1", "s25"],
+    "wider": ["food"]
    },
    "city": {"look": "A large city without walls, ringed by tree-lined boulevards", "has": ["ring streets"], "area_km2": null},
    "standing": [
@@ -487,10 +506,11 @@
     "language": null,
     "religion": null,
     "food": null,
-    "clothes": null,
+    "clothes": "men wear a coat, waistcoat and hat; women a tight corseted dress with a bustle",
     "work": "Trade, construction and world's fairs",
     "money": "The franc",
-    "src": ["s1"]
+    "src": ["s1", "s22"],
+    "wider": ["clothes"]
    },
    "city": {"look": "Paris of the wide avenues, in Haussmann's time and after", "has": ["great avenue"], "area_km2": null},
    "standing": [
@@ -945,6 +965,13 @@
   "s15": {"title": "Victor Hugo (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Victor_Hugo"},
   "s16": {"title": "Marie-Thérèse Rodet Geoffrin (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Marie_Th%C3%A9r%C3%A8se_Geoffrin"},
   "s17": {"title": "Georges-Eugène Haussmann (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Georges-Eug%C3%A8ne_Haussmann"},
-  "s18": {"title": "Peter Abelard (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Peter_Abelard"}
+  "s18": {"title": "Peter Abelard (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Peter_Abelard"},
+  "s19": {"title": "Clothing in ancient Rome (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Clothing_in_ancient_Rome"},
+  "s20": {"title": "Early medieval European dress (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Early_medieval_European_dress"},
+  "s21": {"title": "1400–1500 in European fashion (Wikipedia)", "url": "https://en.wikipedia.org/wiki/1400%E2%80%931500_in_European_fashion"},
+  "s22": {"title": "1880s in Western fashion (Wikipedia)", "url": "https://en.wikipedia.org/wiki/1880s_in_Western_fashion"},
+  "s23": {"title": "Food and dining in the Roman Empire (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Food_and_dining_in_the_Roman_Empire"},
+  "s24": {"title": "Medieval cuisine (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Medieval_cuisine"},
+  "s25": {"title": "Early modern European cuisine (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Early_modern_European_cuisine"}
  }
 }

@@ -27,7 +27,17 @@
      "src": ["s5"]
     }
    ],
-   "people": {"count": null, "language": null, "religion": null, "food": null, "clothes": null, "work": null, "money": null},
+   "people": {
+    "count": null,
+    "language": null,
+    "religion": null,
+    "food": "rice with fish, vegetables and curries",
+    "clothes": "men and women wear a wrapped lower cloth, the chong kraben, cotton for commoners and silk for the court; nobles add a silk robe and a tall pointed hat",
+    "work": null,
+    "money": null,
+    "src": ["s12", "s13"],
+    "wider": ["clothes", "food"]
+   },
    "city": {"look": "A wooden palace, then the first great towers. People had already lived here before 1351", "has": ["palaces", "towers"], "area_km2": null},
    "standing": ["wooden-royal-palace", "wat-mahathat", "wat-ratchaburana"],
    "known_people": null,
@@ -59,11 +69,13 @@
     "count": [{"min": 300000, "max": 300000, "year": 1600}],
     "language": null,
     "religion": null,
-    "food": null,
-    "clothes": null,
+    "food": "rice with fish, vegetables and curries",
+    "clothes": "men and women wear a wrapped lower cloth, the chong kraben, cotton for commoners and silk for the court; nobles add a silk robe and a tall pointed hat",
     "work": null,
     "money": null,
-    "note": "about 300,000 near 1600"
+    "note": "about 300,000 near 1600",
+    "src": ["s12", "s13"],
+    "wider": ["clothes", "food"]
    },
    "city": {"look": "The king moves his palace north and gives the old ground to a royal temple", "has": ["palaces", "temples"], "area_km2": null},
    "standing": ["wat-phra-si-sanphet", "wat-mahathat", "wat-ratchaburana"],
@@ -79,12 +91,13 @@
     "count": [{"min": 1000000, "max": 1000000, "year": 1700}],
     "language": "Thai",
     "religion": "Buddhism",
-    "food": null,
-    "clothes": null,
+    "food": "rice with fish, vegetables and curries",
+    "clothes": "men and women wear a wrapped lower cloth, the chong kraben, cotton for commoners and silk for the court; nobles add a silk robe and a tall pointed hat",
     "work": "foreign merchants and craftsmen, a Chinese quarter, sea markets by the fort",
     "money": null,
     "note": "perhaps 1,000,000 near 1700, an uncertain number",
-    "src": ["s8"]
+    "src": ["s8", "s12", "s13"],
+    "wider": ["clothes", "food"]
    },
    "city": {"look": "A strict grid of roads, canals and moats, gilded temples, foreign traders and ambassadors", "has": ["grid", "moat", "canals", "temples"], "area_km2": null},
    "standing": ["wat-phra-si-sanphet", "wat-mahathat", "wat-ratchaburana", "wat-chaiwatthanaram"],
@@ -104,11 +117,12 @@
     "count": null,
     "language": "Thai",
     "religion": "Buddhism",
-    "food": null,
+    "food": "rice with fish, vegetables and curries",
     "clothes": null,
     "work": "foreign merchants and craftsmen, a Chinese quarter, sea markets by the fort",
     "money": null,
-    "src": ["s8"]
+    "src": ["s8", "s13"],
+    "wider": ["food"]
    },
    "city": {"look": "Bare brick towers and broken walls in the trees, with a provincial town growing beside them", "has": ["walls", "towers"], "area_km2": null},
    "standing": ["wat-phra-si-sanphet", "wat-mahathat", "wat-ratchaburana", "wat-chaiwatthanaram"],
@@ -198,6 +212,8 @@
   "s8": {"title": "Ayutthaya (city) (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Ayutthaya_(city)"},
   "s9": {"title": "Yamada Nagamasa (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Yamada_Nagamasa"},
   "s10": {"title": "Constantine Phaulkon (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Constantine_Phaulkon"},
-  "s11": {"title": "Maria Guyomar de Pinha (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Maria_Guyomar_de_Pinha"}
+  "s11": {"title": "Maria Guyomar de Pinha (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Maria_Guyomar_de_Pinha"},
+  "s12": {"title": "Chut thai (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Chut_thai"},
+  "s13": {"title": "Thai cuisine (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Thai_cuisine"}
  }
 }

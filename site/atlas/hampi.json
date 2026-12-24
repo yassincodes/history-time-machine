@@ -10,7 +10,17 @@
    "title": "Place of pilgrimage",
    "state": "Hoysala kings, and a small kingdom nearby",
    "leaders": null,
-   "people": {"count": null, "language": null, "religion": null, "food": null, "clothes": null, "work": null, "money": null},
+   "people": {
+    "count": null,
+    "language": null,
+    "religion": null,
+    "food": "rice or wheat with lentils, vegetables and spices, and milk products",
+    "clothes": null,
+    "work": null,
+    "money": null,
+    "src": ["s9"],
+    "wider": ["food"]
+   },
    "city": {
     "look": "A temple of Virupaksha and small shrines by the river. Armies from Delhi pass through in the early 14th century",
     "has": ["river", "temples"],
@@ -38,11 +48,12 @@
     "count": null,
     "language": null,
     "religion": "mostly Hindu, with Jains and Muslims",
-    "food": null,
-    "clothes": null,
+    "food": "rice in the wet areas, wheat, sorghum and pulses in the dry ones; betel leaves to chew",
+    "clothes": "well-to-do men wear a tall turban of silk decorated with gold",
     "work": "market streets, trade by sea ports",
     "money": null,
-    "src": ["s1", "s2"]
+    "src": ["s1", "s2", "s8"],
+    "wider": ["clothes", "food"]
    },
    "city": {"look": "Walls, a royal centre and markets grow among the rocks, with channels and tanks for water", "has": ["walls", "canals", "markets", "ponds"], "area_km2": null},
    "standing": ["virupaksha-temple", "virupaksha-market-street", "hall-of-a-hundred-columns"],
@@ -61,12 +72,13 @@
     "count": [{"min": 500000, "max": 500000, "year": null}],
     "language": null,
     "religion": "mostly Hindu, with Jains and Muslims",
-    "food": null,
-    "clothes": null,
+    "food": "rice in the wet areas, wheat, sorghum and pulses in the dry ones; betel leaves to chew",
+    "clothes": "well-to-do men wear a tall turban of silk decorated with gold",
     "work": "market streets, trade by sea ports",
     "money": null,
     "note": "about 500,000 by travellers' accounts, which some doubt",
-    "src": ["s1", "s2"]
+    "src": ["s1", "s2", "s8"],
+    "wider": ["clothes", "food"]
    },
    "city": {
     "look": "Temple towns with long stone market streets, a royal quarter with platforms and pavilions, forts and gates, farms between the quarters",
@@ -97,11 +109,12 @@
     "count": null,
     "language": null,
     "religion": "mostly Hindu, with Jains and Muslims",
-    "food": null,
+    "food": "rice or wheat with lentils, vegetables and spices",
     "clothes": null,
     "work": "market streets, trade by sea ports",
     "money": null,
-    "src": ["s1", "s2"]
+    "src": ["s1", "s2", "s9"],
+    "wider": ["food"]
    },
    "city": {"look": "Burned stone halls and broken towers. More than 1,600 remains survive in all", "has": ["towers"], "area_km2": null},
    "standing": ["virupaksha-temple", "virupaksha-market-street", "vitthala-temple", "krishna-temple", "narasimha-statue", "hall-of-a-hundred-columns"],
@@ -114,7 +127,17 @@
    "title": "Village by the temple",
    "state": "British India",
    "leaders": null,
-   "people": {"count": null, "language": null, "religion": null, "food": null, "clothes": null, "work": null, "money": null},
+   "people": {
+    "count": null,
+    "language": null,
+    "religion": null,
+    "food": "rice or wheat with lentils, vegetables and spices",
+    "clothes": null,
+    "work": null,
+    "money": null,
+    "src": ["s9"],
+    "wider": ["food"]
+   },
    "city": {
     "look": "A living temple among ruins, with its broken gate towers repaired in the early 19th century",
     "has": ["gates", "temples", "towers", "ruins"],
@@ -221,6 +244,8 @@
   "s4": {"title": "UNESCO World Heritage: Group of Monuments at Hampi", "url": "https://whc.unesco.org/en/list/241/"},
   "s5": {"title": "Tenali Ramakrishna (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Tenali_Rama"},
   "s6": {"title": "Domingo Paes (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Domingo_Paes"},
-  "s7": {"title": "Purandara Dasa (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Purandara_Dasa"}
+  "s7": {"title": "Purandara Dasa (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Purandara_Dasa"},
+  "s8": {"title": "Vijayanagara Empire (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Vijayanagara_Empire"},
+  "s9": {"title": "Indian cuisine (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Indian_cuisine"}
  }
 }

@@ -10,7 +10,17 @@
    "title": "First village",
    "state": "ancestral Shona communities",
    "leaders": null,
-   "people": {"count": null, "language": null, "religion": null, "food": null, "clothes": null, "work": null, "money": null},
+   "people": {
+    "count": null,
+    "language": null,
+    "religion": null,
+    "food": "sorghum porridge and beer, beef and goat",
+    "clothes": "animal skins in front and back, and later cloth, traded or woven here",
+    "work": null,
+    "money": null,
+    "src": ["s3"],
+    "wider": ["clothes", "food"]
+   },
    "city": {"look": "A settlement of earth and pole houses on and below a granite hill", "has": null, "area_km2": null},
    "standing": [],
    "known_people": null,
@@ -26,10 +36,11 @@
     "language": null,
     "religion": null,
     "food": "cattle, farming",
-    "clothes": null,
+    "clothes": "animal skins in front and back, and later cloth, traded or woven here",
     "work": "gold, ivory, copper and iron work, soapstone figures; gold and ivory go to the coast",
     "money": null,
-    "src": ["s1"]
+    "src": ["s1", "s3"],
+    "wider": ["clothes"]
    },
    "city": {
     "look": "Rough granite blocks join the natural boulders into enclosures with narrow, partly covered passages. Houses are of thick daga, a mix of clay and granite sand",
@@ -50,11 +61,12 @@
     "language": null,
     "religion": null,
     "food": "cattle, farming",
-    "clothes": null,
+    "clothes": "animal skins in front and back, and later cloth, traded or woven here",
     "work": "gold, ivory, copper and iron work, soapstone figures; gold and ivory go to the coast",
     "money": null,
     "note": "10,000 at most by a recent study, 20,000 by older estimates",
-    "src": ["s1"]
+    "src": ["s1", "s3"],
+    "wider": ["clothes"]
    },
    "city": {
     "look": "The Great Enclosure stands in the valley, its outer wall up to 11 m high, with daga houses, courts and stone dividing walls inside and many more earth houses around",
@@ -144,6 +156,7 @@
  ],
  "sources": {
   "s1": {"title": "Great Zimbabwe (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Great_Zimbabwe"},
-  "s2": {"title": "UNESCO World Heritage: Great Zimbabwe", "url": "https://whc.unesco.org/en/list/364/"}
+  "s2": {"title": "UNESCO World Heritage: Great Zimbabwe", "url": "https://whc.unesco.org/en/list/364/"},
+  "s3": {"title": "Shona people (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Shona_people"}
  }
 }

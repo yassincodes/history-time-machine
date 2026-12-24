@@ -57,11 +57,12 @@
     "count": null,
     "language": "Arabic, with Berber (Amazigh) in the countryside",
     "religion": "Islam",
-    "food": null,
+    "food": "flat and white wheat bread from the oven, lamb and chicken, yoghurt, legumes and vegetables such as leeks, onions and okra, with herbs and spices",
     "clothes": null,
     "work": "The naval base and administration",
     "money": null,
-    "src": ["s10"]
+    "src": ["s10", "s24"],
+    "wider": ["food"]
    },
    "city": {"look": "A new Arab town and naval base beside the ruins of Carthage", "has": ["ruins"], "area_km2": null},
    "standing": ["first-mosque-of-tunis", "al-zaytuna-mosque"],
@@ -95,11 +96,12 @@
     "count": null,
     "language": "Arabic and Berber (Amazigh)",
     "religion": "Sunni Islam",
-    "food": null,
+    "food": "flat and white wheat bread from the oven, lamb and chicken, yoghurt, legumes and vegetables such as leeks, onions and okra, with herbs and spices",
     "clothes": null,
     "work": null,
     "money": "Silver dirham",
-    "src": ["s12"]
+    "src": ["s12", "s24"],
+    "wider": ["food"]
    },
    "city": {"look": "One of the main cities of the Aghlabids", "has": null, "area_km2": null},
    "standing": ["al-zaytuna-mosque", "al-zaytuna-mosque-864-to-1900", "bab-el-bhar", "bab-souika"],
@@ -157,7 +159,17 @@
     {"name": "Ahmad ibn Abd al-Aziz", "title": "Emir", "years": [1107, 1128], "did": null, "src": ["s6"]},
     {"name": "Abdallah ibn Abd al-Aziz", "title": "Emir", "years": [1149, 1159], "did": null, "src": ["s6"]}
    ],
-   "people": {"count": null, "language": null, "religion": "Sunni Islam", "food": null, "clothes": null, "work": "Trade", "money": null, "src": ["s6"]},
+   "people": {
+    "count": null,
+    "language": null,
+    "religion": "Sunni Islam",
+    "food": "flat and white wheat bread from the oven, lamb and chicken, yoghurt, legumes and vegetables such as leeks, onions and okra, with herbs and spices",
+    "clothes": null,
+    "work": "Trade",
+    "money": null,
+    "src": ["s6", "s24"],
+    "wider": ["food"]
+   },
    "city": {"look": "Capital of the small Khurasanid state", "has": null, "area_km2": null},
    "standing": ["al-zaytuna-mosque-864-to-1900", "bab-el-bhar", "bab-souika"],
    "known_people": null,
@@ -184,11 +196,12 @@
     "count": null,
     "language": "Arabic and Berber (Amazigh)",
     "religion": "Islam",
-    "food": null,
+    "food": "flat and white wheat bread from the oven, lamb and chicken, yoghurt, legumes and vegetables such as leeks, onions and okra, with herbs and spices",
     "clothes": null,
     "work": null,
     "money": "Dinar and dirham",
-    "src": ["s15"]
+    "src": ["s15", "s24"],
+    "wider": ["food"]
    },
    "city": {"look": "Capital of the Almohad province of Ifriqiya", "has": null, "area_km2": null},
    "standing": ["al-zaytuna-mosque-864-to-1900", "bab-el-bhar", "bab-souika"],
@@ -232,11 +245,12 @@
     "count": [{"min": 100000, "max": 100000, "year": 1350}],
     "language": "Arabic",
     "religion": "Sunni Islam of the Maliki school, with Jewish and Christian minorities",
-    "food": null,
+    "food": "olive oil, wheat couscous, seafood, lamb and spices",
     "clothes": null,
     "work": "Sea trade, Saharan caravans and scholarship",
     "money": "Gold dinar and silver dirham",
-    "src": ["s15"]
+    "src": ["s15", "s25"],
+    "wider": ["food"]
    },
    "city": {"look": "The Hafsid capital, one of the richest cities in the Islamic world", "has": null, "area_km2": null},
    "standing": ["al-zaytuna-mosque-864-to-1900", "kasbah-mosque", "palace-in-the-kasbah", "bab-el-bhar", "bab-souika", "bab-jedid", "souk-el-attarine"],
@@ -268,11 +282,12 @@
     "count": null,
     "language": "Arabic",
     "religion": "Sunni Islam of the Maliki school, with Jewish and Christian minorities",
-    "food": null,
-    "clothes": null,
+    "food": "wheat bread, porridge dishes, rice and pilaf, stuffed vegetables and leaves, fish by the sea",
+    "clothes": "under the Ottomans men wear loose trousers, a sash, a vest or short jacket and a long robe, with a turban or later the fez; the rich have caftans with fur and embroidery",
     "work": "Sea trade, Saharan caravans and scholarship",
     "money": "Gold dinar and silver dirham",
-    "src": ["s15"]
+    "src": ["s15", "s22", "s23"],
+    "wider": ["clothes", "food"]
    },
    "city": {"look": "A city fought over by the Ottomans and Spain", "has": null, "area_km2": null},
    "standing": ["al-zaytuna-mosque-864-to-1900", "kasbah-mosque", "palace-in-the-kasbah", "bab-el-bhar", "bab-souika", "bab-jedid", "souk-el-attarine"],
@@ -319,10 +334,11 @@
     "language": "Arabic, with Turkish in government",
     "religion": "Sunni Islam of the Maliki and Hanafi schools, with a Jewish community",
     "food": "Grain",
-    "clothes": null,
+    "clothes": "under the Ottomans men wear loose trousers, a sash, a vest or short jacket and a long robe, with a turban or later the fez; the rich have caftans with fur and embroidery",
     "work": "Trade, crafts, grain exports and corsair ships",
     "money": "Tunisian rial",
-    "src": ["s18"]
+    "src": ["s18", "s22"],
+    "wider": ["clothes"]
    },
    "city": {"look": "The city of the deys and the Muradid beys", "has": null, "area_km2": null},
    "standing": [
@@ -373,10 +389,11 @@
     "language": "Arabic, with Turkish among the ruling class",
     "religion": "Sunni Islam of the Maliki and Hanafi schools, with a Jewish community",
     "food": "Grain and olive oil",
-    "clothes": null,
+    "clothes": "under the Ottomans men wear loose trousers, a sash, a vest or short jacket and a long robe, with a turban or later the fez; the rich have caftans with fur and embroidery",
     "work": "Olive growing, grain and trade",
     "money": "Tunisian rial",
-    "src": ["s18"]
+    "src": ["s18", "s22"],
+    "wider": ["clothes"]
    },
    "city": {"look": "The Husaynid capital", "has": null, "area_km2": null},
    "standing": [
@@ -433,11 +450,12 @@
     "count": [{"min": 114121, "max": 114121, "year": 1891}],
     "language": "Arabic, with French in government",
     "religion": "Sunni Islam, with Jewish and Christian communities",
-    "food": null,
-    "clothes": null,
+    "food": "wheat bread, porridge dishes, rice and pilaf, stuffed vegetables and leaves, fish by the sea",
+    "clothes": "under the Ottomans men wear loose trousers, a sash, a vest or short jacket and a long robe, with a turban or later the fez; the rich have caftans with fur and embroidery",
     "work": null,
     "money": null,
-    "src": ["s18"]
+    "src": ["s18", "s22", "s23"],
+    "wider": ["clothes", "food"]
    },
    "city": {"look": "The old medina and the new European town under the French protectorate", "has": null, "area_km2": null},
    "standing": [
@@ -753,6 +771,10 @@
   "s18": {"title": "Ottoman Tunisia (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Ottoman_Tunisia"},
   "s19": {"title": "Ibn Khaldun (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Ibn_Khaldun"},
   "s20": {"title": "Aziza Othmana (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Aziza_Othmana"},
-  "s21": {"title": "Hayreddin Pasha (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Hayreddin_Pasha"}
+  "s21": {"title": "Hayreddin Pasha (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Hayreddin_Pasha"},
+  "s22": {"title": "Ottoman clothing (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Ottoman_clothing"},
+  "s23": {"title": "Ottoman cuisine (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Ottoman_cuisine"},
+  "s24": {"title": "Arab cuisine (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Arab_cuisine"},
+  "s25": {"title": "Tunisian cuisine (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Tunisian_cuisine"}
  }
 }

@@ -103,7 +103,17 @@
    "title": "Holy town among ruins",
    "state": null,
    "leaders": null,
-   "people": {"count": null, "language": null, "religion": null, "food": null, "clothes": null, "work": null, "money": null},
+   "people": {
+    "count": null,
+    "language": null,
+    "religion": null,
+    "food": "flat sourdough bread of teff with stews of meat, lentils or beans",
+    "clothes": "cotton cloth woven in strips, a long dress for women, trousers and shirt for men, a shawl for both",
+    "work": null,
+    "money": null,
+    "src": ["s10", "s11"],
+    "wider": ["clothes", "food"]
+   },
    "city": {
     "look": "Fallen and standing stelae around the church. A visitor of the early 1500s saw one-storey houses with water spouts of stone lions and dogs",
     "has": ["churches"],
@@ -118,7 +128,17 @@
    "title": "Sacked and rebuilt",
    "state": "Emperors of Ethiopia",
    "leaders": null,
-   "people": {"count": null, "language": null, "religion": null, "food": null, "clothes": null, "work": null, "money": null},
+   "people": {
+    "count": null,
+    "language": null,
+    "religion": null,
+    "food": "flat sourdough bread of teff with stews of meat, lentils or beans",
+    "clothes": "cotton cloth woven in strips, a long dress for women, trousers and shirt for men, a shawl for both",
+    "work": null,
+    "money": null,
+    "src": ["s10", "s11"],
+    "wider": ["clothes", "food"]
+   },
    "city": {"look": "The town and its church are burned in 1535, rebuilt from 1580, and burned again in 1611", "has": ["churches"], "area_km2": null},
    "standing": ["great-stele", "obelisk-of-axum", "king-ezana-s-stele", "ezana-stone"],
    "known_people": null,
@@ -134,7 +154,17 @@
    "title": "Around the church of Fasilides",
    "state": "Emperors of Ethiopia",
    "leaders": null,
-   "people": {"count": null, "language": null, "religion": null, "food": null, "clothes": null, "work": null, "money": null},
+   "people": {
+    "count": null,
+    "language": null,
+    "religion": null,
+    "food": "flat sourdough bread of teff with stews of meat, lentils or beans",
+    "clothes": "cotton cloth woven in strips, a long dress for women, trousers and shirt for men, a shawl for both",
+    "work": null,
+    "money": null,
+    "src": ["s10", "s11"],
+    "wider": ["clothes", "food"]
+   },
    "city": {"look": "A small town around the 17th century church, with the stelae field open to the sky", "has": ["churches", "fields"], "area_km2": null},
    "standing": ["great-stele", "obelisk-of-axum", "king-ezana-s-stele", "old-church-of-mary-of-zion", "ezana-stone"],
    "known_people": null,
@@ -230,6 +260,8 @@
   "s6": {"title": "Kingdom of Aksum (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Kingdom_of_Aksum"},
   "s7": {"title": "UNESCO World Heritage: Aksum", "url": "https://whc.unesco.org/en/list/15/"},
   "s8": {"title": "Frumentius (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Frumentius"},
-  "s9": {"title": "Yared (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Yared"}
+  "s9": {"title": "Yared (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Yared"},
+  "s10": {"title": "Culture of Ethiopia (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Culture_of_Ethiopia"},
+  "s11": {"title": "Ethiopian cuisine (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Ethiopian_cuisine"}
  }
 }

@@ -14,11 +14,12 @@
     "count": null,
     "language": "Aboriginal languages of the region",
     "religion": null,
-    "food": null,
-    "clothes": null,
+    "food": "oysters, mullet and larger fish, taken with nets, lines and spears",
+    "clothes": "possum-skin cloaks in the cold season",
     "work": "tools and weapons of stone, wood, plants, bone and shell",
     "money": null,
-    "src": ["s1"]
+    "src": ["s1", "s14", "s18"],
+    "wider": ["clothes", "food"]
    },
    "city": {
     "look": "People fish and gather around the harbour, as they did for tens of thousands of years. The first year is only where this text begins",
@@ -43,7 +44,17 @@
      "src": ["s1"]
     }
    ],
-   "people": {"count": null, "language": null, "religion": null, "food": null, "clothes": null, "work": null, "money": null},
+   "people": {
+    "count": null,
+    "language": null,
+    "religion": null,
+    "food": "bread, salted meat, tea and rum, with some native game and plants",
+    "clothes": "coats, waistcoats and stockings, slimmer and in earthier colors; women's dress grows simpler, with light white gowns, shawls and sashes",
+    "work": null,
+    "money": null,
+    "src": ["s15", "s19"],
+    "wider": ["clothes", "food"]
+   },
    "city": {"look": "Tents, then huts around Sydney Cove. In 1789 smallpox kills about half of the Aboriginal people of the region", "has": null, "area_km2": null},
    "standing": [],
    "known_people": [
@@ -67,7 +78,17 @@
      "src": ["s1", "s2", "s9"]
     }
    ],
-   "people": {"count": null, "language": null, "religion": null, "food": null, "clothes": null, "work": null, "money": null},
+   "people": {
+    "count": null,
+    "language": null,
+    "religion": null,
+    "food": "much meat, beef and mutton, with wheat bread and tea, after British and Irish habits",
+    "clothes": "men wear a coat with broad shoulders and narrow waist and long trousers; women full skirts, wide sleeves, bonnets and caps",
+    "work": null,
+    "money": null,
+    "src": ["s16", "s19"],
+    "wider": ["clothes", "food"]
+   },
    "city": {"look": "The first planned public buildings of brick and sandstone, made by convicts", "has": null, "area_km2": null},
    "standing": ["hyde-park-barracks", "fort-macquarie"],
    "known_people": [
@@ -86,11 +107,13 @@
     "count": [{"min": 95600, "max": 95600, "year": 1861}, {"min": 386900, "max": 386900, "year": 1891}],
     "language": null,
     "religion": null,
-    "food": null,
-    "clothes": null,
+    "food": "much meat, beef and mutton, with wheat bread and tea, after British and Irish habits",
+    "clothes": "men wear a coat, waistcoat and hat; women a tight corseted dress with a bustle",
     "work": null,
     "money": null,
-    "note": "95,600 in 1861, 386,900 in 1891, with suburbs"
+    "note": "95,600 in 1861, 386,900 in 1891, with suburbs",
+    "src": ["s17", "s19"],
+    "wider": ["clothes", "food"]
    },
    "city": {"look": "Cathedrals, post office, town hall and arcades; terraces of houses spread outward", "has": ["churches", "platforms"], "area_km2": null},
    "standing": [
@@ -220,6 +243,12 @@
   "s10": {"title": "UNESCO World Heritage: Australian Convict Sites", "url": "https://whc.unesco.org/en/list/1306/"},
   "s11": {"title": "Francis Greenway (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Francis_Greenway"},
   "s12": {"title": "Bennelong (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Bennelong"},
-  "s13": {"title": "Mary Reibey (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Mary_Reibey"}
+  "s13": {"title": "Mary Reibey (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Mary_Reibey"},
+  "s14": {"title": "Possum-skin cloak (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Possum-skin_cloak"},
+  "s15": {"title": "1775–1795 in Western fashion (Wikipedia)", "url": "https://en.wikipedia.org/wiki/1775%E2%80%931795_in_Western_fashion"},
+  "s16": {"title": "1820s in Western fashion (Wikipedia)", "url": "https://en.wikipedia.org/wiki/1820s_in_Western_fashion"},
+  "s17": {"title": "1880s in Western fashion (Wikipedia)", "url": "https://en.wikipedia.org/wiki/1880s_in_Western_fashion"},
+  "s18": {"title": "Eora (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Eora"},
+  "s19": {"title": "Australian cuisine (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Australian_cuisine"}
  }
 }

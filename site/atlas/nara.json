@@ -33,10 +33,11 @@
     "language": "Japanese",
     "religion": "Buddhism and the worship of the shrines",
     "food": "rice",
-    "clothes": null,
+    "clothes": "Chinese styles of dress from the Tang court",
     "work": "merchants and learned people from China, Korea and India",
     "money": null,
-    "src": ["s1", "s3", "s8"]
+    "src": ["s1", "s3", "s8", "s12"],
+    "wider": ["clothes"]
    },
    "city": {
     "look": "A grid of streets, a palace of 120 hectares in the north, and a main avenue about 75 m wide and 3.7 km long. The court was away from 740 to 745",
@@ -55,7 +56,17 @@
    "title": "City of temples",
    "state": "Emperors in Kyoto, great temples",
    "leaders": null,
-   "people": {"count": null, "language": null, "religion": null, "food": null, "clothes": null, "work": null, "money": null},
+   "people": {
+    "count": null,
+    "language": null,
+    "religion": null,
+    "food": "rice, often mixed with millet for peasants, seafood and vegetables; little meat, for Buddhist reasons",
+    "clothes": "Chinese styles of dress from the Tang court",
+    "work": null,
+    "money": null,
+    "src": ["s12", "s13"],
+    "wider": ["clothes", "food"]
+   },
    "city": {"look": "The palace turns to fields. Life gathers near the temples in the east", "has": ["palaces", "temples", "fields"], "area_km2": null},
    "standing": ["great-buddha-hall-of-todai-ji", "pagodas-of-todai-ji", "yakushi-ji", "toshodai-ji", "kofuku-ji"],
    "known_people": [{"name": "Unkei", "title": "sculptor", "years": [1150, 1223], "did": "carves the giant gate guards", "src": ["s11"]}],
@@ -66,7 +77,17 @@
    "title": "Fires and rebuilding",
    "state": "warriors and great temples",
    "leaders": null,
-   "people": {"count": null, "language": null, "religion": null, "food": null, "clothes": null, "work": null, "money": null},
+   "people": {
+    "count": null,
+    "language": null,
+    "religion": null,
+    "food": "rice, often mixed with millet for peasants, seafood and vegetables; little meat, for Buddhist reasons",
+    "clothes": "the kosode, a wrapped robe closed left over right with a sash",
+    "work": null,
+    "money": null,
+    "src": ["s12", "s13"],
+    "wider": ["clothes", "food"]
+   },
    "city": {"look": "Temples burn in the wars and are built again, some never", "has": ["temples"], "area_km2": null},
    "standing": ["great-buddha-hall-of-todai-ji", "pagodas-of-todai-ji", "great-south-gate-of-todai-ji", "yakushi-ji", "toshodai-ji", "kofuku-ji"],
    "known_people": [{"name": "Unkei", "title": "sculptor", "years": [1150, 1223], "did": "carves the giant gate guards", "src": ["s11"]}],
@@ -77,7 +98,17 @@
    "title": "Temple town",
    "state": "shoguns, then the Meiji government",
    "leaders": null,
-   "people": {"count": null, "language": null, "religion": null, "food": null, "clothes": null, "work": null, "money": null},
+   "people": {
+    "count": null,
+    "language": null,
+    "religion": null,
+    "food": "rice, often mixed with millet for peasants, seafood and vegetables; little meat, for Buddhist reasons",
+    "clothes": "the kosode, a wrapped robe closed left over right with a sash",
+    "work": null,
+    "money": null,
+    "src": ["s12", "s13"],
+    "wider": ["clothes", "food"]
+   },
    "city": {"look": "A town beside the forest of the shrine; the great hall is built again in 1709, smaller", "has": ["temples"], "area_km2": null},
    "standing": ["great-buddha-hall-of-todai-ji-2", "great-south-gate-of-todai-ji", "yakushi-ji", "toshodai-ji", "kofuku-ji"],
    "known_people": null,
@@ -206,6 +237,8 @@
   "s8": {"title": "UNESCO World Heritage: Historic Monuments of Ancient Nara", "url": "https://whc.unesco.org/en/list/870/"},
   "s9": {"title": "Jianzhen (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Jianzhen"},
   "s10": {"title": "Gyōki (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Gy%C5%8Dki"},
-  "s11": {"title": "Unkei (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Unkei"}
+  "s11": {"title": "Unkei (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Unkei"},
+  "s12": {"title": "Kimono (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Kimono"},
+  "s13": {"title": "History of Japanese cuisine (Wikipedia)", "url": "https://en.wikipedia.org/wiki/History_of_Japanese_cuisine"}
  }
 }

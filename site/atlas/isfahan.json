@@ -30,7 +30,17 @@
     {"name": "Al-Muqtadir", "title": "Caliph in Baghdad", "years": [908, 932], "did": null, "src": ["s6"]},
     {"name": "Al-Qahir", "title": "Caliph in Baghdad", "years": [932, 934], "did": null, "src": ["s6"]}
    ],
-   "people": {"count": null, "language": null, "religion": "Islam, with a Jewish quarter", "food": null, "clothes": null, "work": null, "money": null, "src": ["s1"]},
+   "people": {
+    "count": null,
+    "language": null,
+    "religion": "Islam, with a Jewish quarter",
+    "food": "bread is the staple; rice mostly for the wealthy; meat cooked with fruits such as plums, pomegranates and quince, vegetables and nuts",
+    "clothes": "fitted coats and trousers at court beside the older loose robes",
+    "work": null,
+    "money": null,
+    "src": ["s1", "s11", "s12"],
+    "wider": ["clothes", "food"]
+   },
    "city": {"look": "A growing Arab and Persian town around its Friday mosque", "has": ["mosques"], "area_km2": null},
    "standing": ["friday-mosque"],
    "known_people": null,
@@ -42,7 +52,17 @@
    "title": "A walled city that grew rich in the age of the Buyid princes",
    "state": "Buyid dynasty",
    "leaders": null,
-   "people": {"count": null, "language": null, "religion": "Islam, with a Jewish quarter", "food": null, "clothes": null, "work": null, "money": null, "src": ["s1"]},
+   "people": {
+    "count": null,
+    "language": null,
+    "religion": "Islam, with a Jewish quarter",
+    "food": "bread is the staple; rice mostly for the wealthy; meat cooked with fruits such as plums, pomegranates and quince, vegetables and nuts",
+    "clothes": "fitted coats and trousers at court beside the older loose robes",
+    "work": null,
+    "money": null,
+    "src": ["s1", "s11", "s12"],
+    "wider": ["clothes", "food"]
+   },
    "city": {"look": "A walled city that grew rich in the age of the Buyid princes", "has": ["walls"], "area_km2": null},
    "standing": ["friday-mosque"],
    "known_people": [{"name": "Avicenna", "title": "physician", "years": [980, 1037], "did": "spends his last years here", "src": ["s7"]}],
@@ -71,7 +91,17 @@
     {"name": "Ala al-Din Muhammad", "title": "Khwarazmshah", "years": [1200, 1220], "did": null, "src": ["s5"]},
     {"name": "Jalal al-Din Mangburni", "title": "Khwarazmshah", "years": [1220, 1231], "did": null, "src": ["s5"]}
    ],
-   "people": {"count": null, "language": null, "religion": "Islam, with a Jewish community", "food": null, "clothes": null, "work": null, "money": null, "src": ["s1"]},
+   "people": {
+    "count": null,
+    "language": null,
+    "religion": "Islam, with a Jewish community",
+    "food": "bread is the staple; rice mostly for the wealthy; meat cooked with fruits such as plums, pomegranates and quince, vegetables and nuts",
+    "clothes": null,
+    "work": null,
+    "money": null,
+    "src": ["s1", "s12"],
+    "wider": ["food"]
+   },
    "city": {"look": "A Seljuk capital, then a city of the Khwarazm shahs", "has": null, "area_km2": null},
    "standing": ["friday-mosque", "chihil-dukhtaran-minaret"],
    "known_people": [{"name": "Omar Khayyam", "title": "mathematician and poet", "years": [1048, 1131], "did": "works on the calendar here", "src": ["s8"]}],
@@ -103,7 +133,17 @@
     {"name": "Abu Ishaq Inju", "title": "Governor", "years": [1341, 1356], "did": null, "src": ["s3"]},
     {"name": "Mubariz al-Din Muhammad and the Muzaffarids", "title": "Local rulers", "years": [1356, 1387], "did": null, "src": ["s3"]}
    ],
-   "people": {"count": null, "language": null, "religion": "Islam, with a Jewish community", "food": null, "clothes": null, "work": null, "money": null, "src": ["s1"]},
+   "people": {
+    "count": null,
+    "language": null,
+    "religion": "Islam, with a Jewish community",
+    "food": "bread is the staple; rice mostly for the wealthy; meat cooked with fruits such as plums, pomegranates and quince, vegetables and nuts",
+    "clothes": null,
+    "work": null,
+    "money": null,
+    "src": ["s1", "s12"],
+    "wider": ["food"]
+   },
    "city": {"look": "A quieter city under Mongol and local rulers", "has": null, "area_km2": null},
    "standing": ["friday-mosque", "chihil-dukhtaran-minaret", "imamzadeh-ja-far"],
    "known_people": null,
@@ -141,7 +181,17 @@
     {"name": "Mohammad Khodabanda", "title": "Shah", "years": [1578, 1587], "did": null, "src": ["s5"]},
     {"name": "Abbas I", "title": "Shah", "years": [1587, 1629], "did": null, "src": ["s5"]}
    ],
-   "people": {"count": null, "language": null, "religion": "Islam, with a Jewish community", "food": null, "clothes": null, "work": null, "money": null, "src": ["s1"]},
+   "people": {
+    "count": null,
+    "language": null,
+    "religion": "Islam, with a Jewish community",
+    "food": "bread is the staple; rice mostly for the wealthy; meat cooked with fruits such as plums, pomegranates and quince, vegetables and nuts",
+    "clothes": "a shirt and thick trousers under a long robe, the qaba, with a sash; the wealthy add fur-lined outer garments, and women a head covering",
+    "work": null,
+    "money": null,
+    "src": ["s1", "s11", "s12"],
+    "wider": ["clothes", "food"]
+   },
    "city": {"look": "A city slowly healing after Timur's massacre", "has": null, "area_km2": null},
    "standing": ["friday-mosque", "chihil-dukhtaran-minaret", "imamzadeh-ja-far"],
    "known_people": [
@@ -167,10 +217,11 @@
     "language": "Persian, with Armenian and Georgian",
     "religion": "Shia Islam, with Armenian Christians and Jews",
     "food": "Coffee was drunk in houses by the bazaar gate",
-    "clothes": null,
+    "clothes": "a shirt and thick trousers under a long robe, the qaba, with a sash; the wealthy add fur-lined outer garments, and women a head covering",
     "work": "Silk trade, crafts, the court",
     "money": null,
-    "src": ["s2"]
+    "src": ["s2", "s11"],
+    "wider": ["clothes"]
    },
    "city": {"look": "The new capital of Shah Abbas, full of building sites", "has": null, "area_km2": null},
    "standing": [
@@ -214,10 +265,11 @@
     "language": "Persian, with Armenian and Georgian",
     "religion": "Shia Islam, with Armenian Christians and Jews",
     "food": "Coffee was drunk in houses by the bazaar gate",
-    "clothes": null,
+    "clothes": "a shirt and thick trousers under a long robe, the qaba, with a sash; the wealthy add fur-lined outer garments, and women a head covering",
     "work": "Silk trade, crafts, the court",
     "money": null,
-    "src": ["s2"]
+    "src": ["s2", "s11"],
+    "wider": ["clothes"]
    },
    "city": {"look": "Capital of the Safavid Empire at its height", "has": null, "area_km2": null},
    "standing": [
@@ -269,11 +321,12 @@
     "count": null,
     "language": "Persian",
     "religion": "Islam, with Armenian Christians and Jews",
-    "food": null,
-    "clothes": null,
+    "food": "bread is the staple; rice dishes with meat, fruits, vegetables and nuts, first at the court and then in rich homes",
+    "clothes": "a shirt and thick trousers under a long robe, the qaba, with a sash; the wealthy add fur-lined outer garments, and women a head covering",
     "work": null,
     "money": null,
-    "src": ["s1"]
+    "src": ["s1", "s11", "s12"],
+    "wider": ["clothes", "food"]
    },
    "city": {"look": "After the Afghan siege, a shrunken city", "has": null, "area_km2": null},
    "standing": [
@@ -312,11 +365,12 @@
     "count": [{"min": 60000, "max": 76000, "year": 1870}, {"min": 73600, "max": 73700, "year": 1882}, {"min": 90000, "max": 90000, "year": 1890}],
     "language": "Persian",
     "religion": "Islam, with Armenian Christians and Jews",
-    "food": null,
-    "clothes": null,
+    "food": "bread is the staple; rice dishes with meat, fruits, vegetables and nuts, first at the court and then in rich homes",
+    "clothes": "a shirt and thick trousers under a long robe, the qaba, with a sash; the wealthy add fur-lined outer garments, and women a head covering",
     "work": null,
     "money": null,
-    "src": ["s1"]
+    "src": ["s1", "s11", "s12"],
+    "wider": ["clothes", "food"]
    },
    "city": {"look": "A provincial city of Qajar Iran", "has": null, "area_km2": null},
    "standing": [
@@ -557,6 +611,8 @@
   "s7": {"title": "Avicenna (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Avicenna"},
   "s8": {"title": "Omar Khayyam (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Omar_Khayyam"},
   "s9": {"title": "Reza Abbasi (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Reza_Abbasi"},
-  "s10": {"title": "Baha' al-din al-'Amili (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Baha_al-Din_al-Amili"}
+  "s10": {"title": "Baha' al-din al-'Amili (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Baha_al-Din_al-Amili"},
+  "s11": {"title": "Persian clothing (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Persian_clothing"},
+  "s12": {"title": "Iranian cuisine (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Iranian_cuisine"}
  }
 }

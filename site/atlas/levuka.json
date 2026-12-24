@@ -10,7 +10,17 @@
    "title": "Fijian villages",
    "state": "Fijian chiefs",
    "leaders": null,
-   "people": {"count": null, "language": null, "religion": null, "food": null, "clothes": null, "work": null, "money": null},
+   "people": {
+    "count": null,
+    "language": null,
+    "religion": null,
+    "food": "taro and other tubers, coconuts, fish, shellfish and greens, cooked in earth ovens",
+    "clothes": "barkcloth (masi) and wrapped skirts, short for single women and long for married women",
+    "work": null,
+    "money": null,
+    "src": ["s5", "s6"],
+    "wider": ["clothes", "food"]
+   },
    "city": {
     "look": "Villages by the creeks, among them Totoga and Nasau. The first year is only a starting point for the scene, the villages may be older",
     "has": null,
@@ -25,7 +35,17 @@
    "title": "Foreign traders arrive",
    "state": "Fijian chiefs",
    "leaders": null,
-   "people": {"count": null, "language": null, "religion": null, "food": null, "clothes": null, "work": null, "money": null},
+   "people": {
+    "count": null,
+    "language": null,
+    "religion": null,
+    "food": "taro and other tubers, coconuts, fish, shellfish and greens, cooked in earth ovens",
+    "clothes": "barkcloth (masi) and wrapped skirts, short for single women and long for married women",
+    "work": null,
+    "money": null,
+    "src": ["s5", "s6"],
+    "wider": ["clothes", "food"]
+   },
    "city": {"look": "Houses and stores of European and American traders on the beach next to the villages", "has": null, "area_km2": null},
    "standing": ["village-houses-of-totoga-and-nasau"],
    "known_people": [{"name": "John Bates Thurston", "title": "official", "years": [1836, 1897], "did": "helps the change from kingdom to colony", "src": ["s3"]}],
@@ -40,11 +60,13 @@
     "count": [{"min": 2000, "max": null, "year": 1870}],
     "language": null,
     "religion": null,
-    "food": null,
-    "clothes": null,
+    "food": "taro and other tubers, coconuts, fish, shellfish and greens, cooked in earth ovens",
+    "clothes": "barkcloth (masi) and wrapped skirts, short for single women and long for married women",
     "work": null,
     "money": null,
-    "note": "more than 2,000 in 1870"
+    "note": "more than 2,000 in 1870",
+    "src": ["s5", "s6"],
+    "wider": ["clothes", "food"]
    },
    "city": {"look": "Catholic and Wesleyan missions, a newspaper from 1869, hotels and stores along Beach Street", "has": null, "area_km2": null},
    "standing": ["beach-street-and-the-sea-wall", "sacred-heart-church-and-priests-house", "royal-hotel", "village-houses-of-totoga-and-nasau"],
@@ -65,7 +87,17 @@
      "src": ["s1", "s2"]
     }
    ],
-   "people": {"count": null, "language": null, "religion": null, "food": null, "clothes": null, "work": null, "money": null},
+   "people": {
+    "count": null,
+    "language": null,
+    "religion": null,
+    "food": "tubers, coconuts and seafood, and now rice, wheat and tea",
+    "clothes": "barkcloth (masi) and wrapped skirts, short for single women and long for married women",
+    "work": null,
+    "money": null,
+    "src": ["s5", "s6"],
+    "wider": ["clothes", "food"]
+   },
    "city": {"look": "Fiji's first modern state is founded here in 1871", "has": null, "area_km2": null},
    "standing": ["beach-street-and-the-sea-wall", "sacred-heart-church-and-priests-house", "royal-hotel", "village-houses-of-totoga-and-nasau"],
    "known_people": [{"name": "John Bates Thurston", "title": "official", "years": [1836, 1897], "did": "helps the change from kingdom to colony", "src": ["s3"]}],
@@ -85,7 +117,17 @@
      "src": ["s1", "s2"]
     }
    ],
-   "people": {"count": null, "language": null, "religion": null, "food": null, "clothes": null, "work": null, "money": null},
+   "people": {
+    "count": null,
+    "language": null,
+    "religion": null,
+    "food": "tubers, coconuts and seafood, and now rice, wheat and tea",
+    "clothes": "men wear a coat, waistcoat and hat; women a tight corseted dress with a bustle",
+    "work": null,
+    "money": null,
+    "src": ["s4", "s6"],
+    "wider": ["clothes", "food"]
+   },
    "city": {"look": "Fiji is given to Britain here in 1874. The government begins to move to Suva in 1877", "has": null, "area_km2": null},
    "standing": ["beach-street-and-the-sea-wall", "sacred-heart-church-and-priests-house", "royal-hotel", "morris-hedstrom-store", "village-houses-of-totoga-and-nasau"],
    "known_people": [{"name": "John Bates Thurston", "title": "official", "years": [1836, 1897], "did": "helps the change from kingdom to colony", "src": ["s3"]}],
@@ -96,7 +138,17 @@
    "title": "Quiet trading port",
    "state": "British Empire",
    "leaders": null,
-   "people": {"count": null, "language": null, "religion": null, "food": null, "clothes": null, "work": null, "money": null},
+   "people": {
+    "count": null,
+    "language": null,
+    "religion": null,
+    "food": "tubers, coconuts and seafood, and now rice, wheat and tea",
+    "clothes": "men wear a coat, waistcoat and hat; women a tight corseted dress with a bustle",
+    "work": null,
+    "money": null,
+    "src": ["s4", "s6"],
+    "wider": ["clothes", "food"]
+   },
    "city": {"look": "The capital is gone, the trading houses stay and still build", "has": null, "area_km2": null},
    "standing": ["beach-street-and-the-sea-wall", "sacred-heart-church-and-priests-house", "royal-hotel", "morris-hedstrom-store", "town-hall"],
    "known_people": [{"name": "John Bates Thurston", "title": "official", "years": [1836, 1897], "did": "helps the change from kingdom to colony", "src": ["s3"]}],
@@ -181,6 +233,9 @@
  "sources": {
   "s1": {"title": "Levuka (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Levuka"},
   "s2": {"title": "UNESCO World Heritage: Levuka Historical Port Town", "url": "https://whc.unesco.org/en/list/1399/"},
-  "s3": {"title": "John Bates Thurston (Wikipedia)", "url": "https://en.wikipedia.org/wiki/John_Bates_Thurston"}
+  "s3": {"title": "John Bates Thurston (Wikipedia)", "url": "https://en.wikipedia.org/wiki/John_Bates_Thurston"},
+  "s4": {"title": "1880s in Western fashion (Wikipedia)", "url": "https://en.wikipedia.org/wiki/1880s_in_Western_fashion"},
+  "s5": {"title": "Culture of Fiji (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Culture_of_Fiji"},
+  "s6": {"title": "Fijian cuisine (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Fijian_cuisine"}
  }
 }

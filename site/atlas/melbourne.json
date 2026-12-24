@@ -14,11 +14,13 @@
     "count": [{"min": null, "max": 20000, "year": null}],
     "language": null,
     "religion": null,
-    "food": null,
-    "clothes": null,
+    "food": "yam daisies, eels, fish and possum",
+    "clothes": "the Wurundjeri people wear possum-skin cloaks",
     "work": null,
     "money": null,
-    "note": "fewer than 20,000 in all of today's Victoria"
+    "note": "fewer than 20,000 in all of today's Victoria",
+    "src": ["s13", "s16"],
+    "wider": ["clothes", "food"]
    },
    "city": {"look": "River, wetlands and camps. The first year is only where this text begins", "has": ["river"], "area_km2": null},
    "standing": [],
@@ -47,7 +49,17 @@
      "src": ["s1"]
     }
    ],
-   "people": {"count": [{"min": 23000, "max": 23000, "year": 1851}], "language": null, "religion": null, "food": null, "clothes": null, "work": null, "money": null},
+   "people": {
+    "count": [{"min": 23000, "max": 23000, "year": 1851}],
+    "language": null,
+    "religion": null,
+    "food": "yam daisies, eels, fish and possum",
+    "clothes": "the Wurundjeri people wear possum-skin cloaks",
+    "work": null,
+    "money": null,
+    "src": ["s13", "s16"],
+    "wider": ["clothes", "food"]
+   },
    "city": {"look": "A grid of wide streets, planned in 1837, with houses of wood. Almost nothing from this time is left", "has": ["grid"], "area_km2": null},
    "standing": ["old-princes-bridge"],
    "known_people": [
@@ -71,7 +83,17 @@
      "src": ["s4"]
     }
    ],
-   "people": {"count": [{"min": 280000, "max": 280000, "year": 1880}], "language": null, "religion": null, "food": null, "clothes": null, "work": null, "money": null},
+   "people": {
+    "count": [{"min": 280000, "max": 280000, "year": 1880}],
+    "language": null,
+    "religion": null,
+    "food": "much meat, beef and mutton, with wheat bread and tea, after British and Irish habits",
+    "clothes": "men wear a frock coat, waistcoat and detachable collar; women a wide bell-shaped skirt with a fitted bodice and a bonnet or cap",
+    "work": null,
+    "money": null,
+    "src": ["s14", "s17"],
+    "wider": ["clothes", "food"]
+   },
    "city": {"look": "Stone and brick banks, a library, a parliament that is never finished, the first railway in Australia in 1854", "has": ["railway"], "area_km2": null},
    "standing": ["parliament-house", "state-library", "town-hall", "old-princes-bridge", "general-post-office"],
    "known_people": [
@@ -85,7 +107,17 @@
    "title": "Boom and crash",
    "state": "Colony of Victoria",
    "leaders": null,
-   "people": {"count": [{"min": 445000, "max": 445000, "year": 1889}], "language": null, "religion": null, "food": null, "clothes": null, "work": null, "money": null},
+   "people": {
+    "count": [{"min": 445000, "max": 445000, "year": 1889}],
+    "language": null,
+    "religion": null,
+    "food": "much meat, beef and mutton, with wheat bread and tea, after British and Irish habits",
+    "clothes": "men wear a coat, waistcoat and hat; women a tight corseted dress with a bustle",
+    "work": null,
+    "money": null,
+    "src": ["s15", "s17"],
+    "wider": ["clothes", "food"]
+   },
    "city": {"look": "Exhibition domes and tall hotels, then building almost stops in the 1890s", "has": null, "area_km2": null},
    "standing": ["royal-exhibition-building", "parliament-house", "state-library", "town-hall", "old-princes-bridge", "princes-bridge", "general-post-office", "federal-coffee-palace"],
    "known_people": [
@@ -213,6 +245,11 @@
   "s9": {"title": "UNESCO World Heritage: Royal Exhibition Building and Carlton Gardens", "url": "https://whc.unesco.org/en/list/1131/"},
   "s10": {"title": "William Barak (Wikipedia)", "url": "https://en.wikipedia.org/wiki/William_Barak"},
   "s11": {"title": "Joseph Reed (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Joseph_Reed_(architect)"},
-  "s12": {"title": "John Batman (Wikipedia)", "url": "https://en.wikipedia.org/wiki/John_Batman"}
+  "s12": {"title": "John Batman (Wikipedia)", "url": "https://en.wikipedia.org/wiki/John_Batman"},
+  "s13": {"title": "Possum-skin cloak (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Possum-skin_cloak"},
+  "s14": {"title": "1850s in Western fashion (Wikipedia)", "url": "https://en.wikipedia.org/wiki/1850s_in_Western_fashion"},
+  "s15": {"title": "1880s in Western fashion (Wikipedia)", "url": "https://en.wikipedia.org/wiki/1880s_in_Western_fashion"},
+  "s16": {"title": "Wurundjeri (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Wurundjeri"},
+  "s17": {"title": "Australian cuisine (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Australian_cuisine"}
  }
 }

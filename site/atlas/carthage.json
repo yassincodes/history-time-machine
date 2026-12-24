@@ -80,7 +80,17 @@
    "title": "Roman Republic",
    "state": "Roman Republic",
    "leaders": null,
-   "people": {"count": null, "language": null, "religion": null, "food": null, "clothes": null, "work": null, "money": null},
+   "people": {
+    "count": null,
+    "language": null,
+    "religion": null,
+    "food": "fish, fresh, salted and as fish sauce",
+    "clothes": "men wear a knee-length tunic, women a longer sleeved one; citizens put a woolen toga over it on formal days, married women a stola and a mantle called palla",
+    "work": null,
+    "money": null,
+    "src": ["s25", "s26"],
+    "wider": ["clothes", "food"]
+   },
    "city": {"look": null, "has": null, "area_km2": null},
    "standing": [
     "temple-of-eshmun",
@@ -105,7 +115,17 @@
    "title": "Ruins of Punic Carthage after its fall in 146 BC",
    "state": "Roman Republic",
    "leaders": null,
-   "people": {"count": null, "language": null, "religion": null, "food": null, "clothes": null, "work": null, "money": null},
+   "people": {
+    "count": null,
+    "language": null,
+    "religion": null,
+    "food": "bread, wheat for the rich and barley for the poor, with legumes, vegetables, cheese, some meat and fish, olive oil, fish sauce, and wine mixed with water",
+    "clothes": "men wear a knee-length tunic, women a longer sleeved one; citizens put a woolen toga over it on formal days, married women a stola and a mantle called palla",
+    "work": null,
+    "money": null,
+    "src": ["s25", "s27"],
+    "wider": ["clothes", "food"]
+   },
    "city": {"look": "Ruins of Punic Carthage after its fall in 146 BC", "has": ["ruins"], "area_km2": null},
    "standing": ["ruined-citadel", "burned-houses", "the-dead-square", "silted-war-harbor", "the-tophet-145-to-59"],
    "known_people": null,
@@ -125,10 +145,11 @@
     "language": null,
     "religion": null,
     "food": "Grain, olives and vines",
-    "clothes": null,
+    "clothes": "men wear a knee-length tunic, women a longer sleeved one; citizens put a woolen toga over it on formal days, married women a stola and a mantle called palla",
     "work": "Grain export, shops and trade",
     "money": null,
-    "src": ["s1"]
+    "src": ["s1", "s25"],
+    "wider": ["clothes"]
    },
    "city": {"look": "The new colony founded by Julius Caesar", "has": null, "area_km2": null},
    "standing": ["ruined-citadel", "burned-houses", "silted-war-harbor", "the-tophet-145-to-59"],
@@ -160,10 +181,11 @@
     "language": null,
     "religion": null,
     "food": "Grain, olives and vines",
-    "clothes": null,
+    "clothes": "men wear a knee-length tunic, women a longer sleeved one; citizens put a woolen toga over it on formal days, married women a stola and a mantle called palla",
     "work": "Grain export, shops and trade",
     "money": null,
-    "src": ["s1"]
+    "src": ["s1", "s25"],
+    "wider": ["clothes"]
    },
    "city": {"look": "A Roman colony laid out on a regular grid", "has": ["grid"], "area_km2": null},
    "standing": ["byrsa-forum", "capitol", "silted-war-harbor", "the-tophet-145-to-59"],
@@ -198,10 +220,11 @@
     "language": null,
     "religion": null,
     "food": "Grain, olives and vines",
-    "clothes": null,
+    "clothes": "men wear a knee-length tunic, women a longer sleeved one; citizens put a woolen toga over it on formal days, married women a stola and a mantle called palla",
     "work": "Grain export, shops and trade",
     "money": null,
-    "src": ["s1"]
+    "src": ["s1", "s25"],
+    "wider": ["clothes"]
    },
    "city": {"look": "Capital of the Roman province of Africa", "has": null, "area_km2": null},
    "standing": [
@@ -309,11 +332,12 @@
     "count": [{"min": 300000, "max": 500000, "year": 200}, {"min": 300000, "max": 500000, "year": 300}, {"min": 300000, "max": 300000, "year": 405}],
     "language": "Latin",
     "religion": "Roman gods and a growing Christian church, which held councils here",
-    "food": null,
-    "clothes": null,
+    "food": "bread, wheat for the rich and barley for the poor, with legumes, vegetables, cheese, some meat and fish, olive oil, fish sauce, and wine mixed with water",
+    "clothes": "men wear a knee-length tunic, women a longer sleeved one; citizens put a woolen toga over it on formal days, married women a stola and a mantle called palla",
     "work": "Trade through the harbors, workshops and government",
     "money": null,
-    "src": ["s2"]
+    "src": ["s2", "s25", "s27"],
+    "wider": ["clothes", "food"]
    },
    "city": {"look": "One of the largest cities of the Roman Empire", "has": null, "area_km2": null},
    "standing": [
@@ -999,6 +1023,9 @@
   "s21": {"title": "Houses of Punic Carthage", "url": "https://historyandarchaeologyonline.com/the-houses-of-punic-carthage"},
   "s22": {"title": "Magon Quarter, Gerión", "url": "https://revistas.ucm.es/index.php/GERI/en/article/view/79214"},
   "s23": {"title": "Hannibal (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Hannibal"},
-  "s24": {"title": "Tertullian (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Tertullian"}
+  "s24": {"title": "Tertullian (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Tertullian"},
+  "s25": {"title": "Clothing in ancient Rome (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Clothing_in_ancient_Rome"},
+  "s26": {"title": "Ancient Carthage (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Ancient_Carthage"},
+  "s27": {"title": "Food and dining in the Roman Empire (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Food_and_dining_in_the_Roman_Empire"}
  }
 }

@@ -14,11 +14,12 @@
     "count": null,
     "language": null,
     "religion": "Buddhism, against the wish of many nobles at first",
-    "food": null,
-    "clothes": null,
+    "food": "steamed rice, barley and millet, vegetables, legumes, fish, and fermented foods",
+    "clothes": "a short jacket (jeogori) with trousers for men and a skirt for women, and a coat over it",
     "work": "a capital market from 490, an east market from 509",
     "money": null,
-    "src": ["s1", "s2"]
+    "src": ["s1", "s2", "s13", "s14"],
+    "wider": ["clothes", "food"]
    },
    "city": {"look": "Villages around a hill fort shaped like a half moon. Kings lie under great round mounds", "has": ["platforms"], "area_km2": null},
    "standing": ["cheonmachong-and-the-royal-mounds"],
@@ -44,11 +45,12 @@
     "count": null,
     "language": null,
     "religion": "Buddhism, against the wish of many nobles at first",
-    "food": null,
-    "clothes": null,
+    "food": "steamed rice, barley and millet, vegetables, legumes, fish, and fermented foods",
+    "clothes": "a short jacket (jeogori) with trousers for men and a skirt for women, and a coat over it",
     "work": "a capital market from 490, an east market from 509",
     "money": null,
-    "src": ["s1", "s2"]
+    "src": ["s1", "s2", "s13", "s14"],
+    "wider": ["clothes", "food"]
    },
    "city": {"look": "Great temples, a wooden tower of nine floors, a stone tower for watching the stars", "has": ["temples", "towers"], "area_km2": null},
    "standing": ["pagoda-of-hwangnyongsa", "cheomseongdae", "brick-like-pagoda-of-bunhwangsa", "cheonmachong-and-the-royal-mounds"],
@@ -77,12 +79,13 @@
     "count": null,
     "language": null,
     "religion": "Buddhism, against the wish of many nobles at first",
-    "food": null,
-    "clothes": null,
+    "food": "steamed rice, barley and millet, vegetables, legumes, fish, and fermented foods",
+    "clothes": "a short jacket (jeogori) with trousers for men and a skirt for women, and a coat over it",
     "work": "a capital market from 490, an east market from 509",
     "money": null,
     "note": "178,936 households in an old text, close to a million people, much disputed",
-    "src": ["s1", "s2"]
+    "src": ["s1", "s2", "s13", "s14"],
+    "wider": ["clothes", "food"]
    },
    "city": {"look": "A rich city with palaces on a pond and temples on the hills", "has": ["palaces", "temples", "ponds"], "area_km2": null},
    "standing": ["pagoda-of-hwangnyongsa", "cheomseongdae", "donggung-palace-and-wolji-pond", "bulguksa", "brick-like-pagoda-of-bunhwangsa", "cheonmachong-and-the-royal-mounds"],
@@ -98,7 +101,17 @@
    "title": "Eastern Capital",
    "state": "Goryeo",
    "leaders": null,
-   "people": {"count": null, "language": null, "religion": null, "food": null, "clothes": null, "work": null, "money": null},
+   "people": {
+    "count": null,
+    "language": null,
+    "religion": null,
+    "food": "steamed rice, barley and millet, vegetables, legumes, fish, and fermented foods",
+    "clothes": "a short jacket (jeogori) with trousers for men and a skirt for women, and a coat over it",
+    "work": null,
+    "money": null,
+    "src": ["s13", "s14"],
+    "wider": ["clothes", "food"]
+   },
    "city": {"look": "A regional town. Mongol troops burn the great tower in 1238", "has": ["towers"], "area_km2": null},
    "standing": ["pagoda-of-hwangnyongsa", "cheomseongdae", "bulguksa", "brick-like-pagoda-of-bunhwangsa", "cheonmachong-and-the-royal-mounds"],
    "known_people": null,
@@ -109,7 +122,17 @@
    "title": "Country town",
    "state": "Joseon",
    "leaders": null,
-   "people": {"count": null, "language": null, "religion": null, "food": null, "clothes": null, "work": null, "money": null},
+   "people": {
+    "count": null,
+    "language": null,
+    "religion": null,
+    "food": "steamed rice, barley and millet, vegetables, legumes, fish, and fermented foods",
+    "clothes": "a short jacket (jeogori) with trousers for men and a skirt for women, and a coat over it",
+    "work": null,
+    "money": null,
+    "src": ["s13", "s14"],
+    "wider": ["clothes", "food"]
+   },
    "city": {"look": "Japanese troops burn the temple of Bulguksa in the 1590s; it is rebuilt", "has": ["temples"], "area_km2": null},
    "standing": ["cheomseongdae", "bulguksa", "brick-like-pagoda-of-bunhwangsa", "cheonmachong-and-the-royal-mounds"],
    "known_people": null,
@@ -207,6 +230,8 @@
   "s9": {"title": "Donggung Palace and Wolji Pond in Gyeongju (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Donggung_Palace_and_Wolji_Pond_in_Gyeongju"},
   "s10": {"title": "Kim Yu-sin (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Kim_Yu-sin"},
   "s11": {"title": "Wonhyo (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Wonhyo"},
-  "s12": {"title": "Hyecho (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Hyech'o"}
+  "s12": {"title": "Hyecho (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Hyech'o"},
+  "s13": {"title": "Hanbok (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Hanbok"},
+  "s14": {"title": "Korean cuisine (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Korean_cuisine"}
  }
 }

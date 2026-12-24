@@ -26,10 +26,11 @@
     "language": null,
     "religion": "Zoroastrian, with Buddhists, Manichaeans and Christians",
     "food": "wheat, millet, barley, melons, rice",
-    "clothes": null,
+    "clothes": "belted tunic or jacket over wide, folded trousers; rich women a long-sleeved robe over a dress, with jewelry",
     "work": "cotton; fresh horses and camels for traders",
     "money": null,
-    "src": ["s1"]
+    "src": ["s1", "s5"],
+    "wider": ["clothes"]
    },
    "city": {
     "look": "A nearly square walled city, sides about 2 km long, with the old fort as its citadel. Inside, a Buddhist stupa and monastery and an oval building on a platform",
@@ -91,11 +92,13 @@
     "count": [{"min": 200000, "max": 200000, "year": 1150}, {"min": 500000, "max": 500000, "year": null}],
     "language": null,
     "religion": null,
-    "food": null,
+    "food": "bread baked in a clay oven, mutton and mutton fat, rice with meat, carrots and onions, horse meat, and grapes",
     "clothes": null,
     "work": null,
     "money": null,
-    "note": "about 200,000 in 1150; other estimates go up to 500,000"
+    "note": "about 200,000 in 1150; other estimates go up to 500,000",
+    "src": ["s6"],
+    "wider": ["food"]
    },
    "city": {
     "look": "Sultan Kala, a new walled city with a walled citadel, a palace with four halls around a court, and the great domed tomb of Sultan Sanjar that is seen from far off",
@@ -120,7 +123,17 @@
    "title": "Destroyed by the Mongols",
    "state": "Mongol khans",
    "leaders": null,
-   "people": {"count": null, "language": null, "religion": null, "food": null, "clothes": null, "work": null, "money": null},
+   "people": {
+    "count": null,
+    "language": null,
+    "religion": null,
+    "food": "bread baked in a clay oven, mutton and mutton fat, rice with meat, carrots and onions, horse meat, and grapes",
+    "clothes": null,
+    "work": null,
+    "money": null,
+    "src": ["s6"],
+    "wider": ["food"]
+   },
    "city": {"look": "The city is burned, its people are killed. Dry clay ruins", "has": ["ruins"], "area_km2": null},
    "standing": ["tomb-of-sultan-sanjar"],
    "known_people": null,
@@ -132,7 +145,17 @@
    "title": "Small later town",
    "state": "Timurids, Safavids and others",
    "leaders": null,
-   "people": {"count": null, "language": null, "religion": null, "food": null, "clothes": null, "work": null, "money": null},
+   "people": {
+    "count": null,
+    "language": null,
+    "religion": null,
+    "food": "bread baked in a clay oven, mutton and mutton fat, rice with meat, carrots and onions, horse meat, and grapes",
+    "clothes": null,
+    "work": null,
+    "money": null,
+    "src": ["s6"],
+    "wider": ["food"]
+   },
    "city": {"look": "A smaller walled town, Abdullah Khan Kala, south of the ruins. It is razed in 1788 and 1789", "has": ["walls", "ruins"], "area_km2": null},
    "standing": ["tomb-of-sultan-sanjar"],
    "known_people": null,
@@ -219,6 +242,8 @@
   "s1": {"title": "Merv (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Merv"},
   "s2": {"title": "Tomb of Ahmad Sanjar (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Tomb_of_Ahmad_Sanjar"},
   "s3": {"title": "UNESCO World Heritage: Ancient Merv", "url": "https://whc.unesco.org/en/list/886/"},
-  "s4": {"title": "Al-Khazini (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Al-Khazini"}
+  "s4": {"title": "Al-Khazini (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Al-Khazini"},
+  "s5": {"title": "Parthian Empire (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Parthian_Empire"},
+  "s6": {"title": "Uzbek cuisine (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Uzbek_cuisine"}
  }
 }

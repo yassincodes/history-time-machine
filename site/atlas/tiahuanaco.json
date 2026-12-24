@@ -10,7 +10,17 @@
    "title": "Small town",
    "state": null,
    "leaders": null,
-   "people": {"count": null, "language": null, "religion": null, "food": null, "clothes": null, "work": null, "money": null},
+   "people": {
+    "count": null,
+    "language": null,
+    "religion": null,
+    "food": "llama meat, potatoes, quinoa, beans and maize; freeze-dried potatoes for storage",
+    "clothes": null,
+    "work": null,
+    "money": null,
+    "src": ["s7"],
+    "wider": ["food"]
+   },
    "city": {"look": "Villages, then the first sunken temple square", "has": ["squares", "temples"], "area_km2": null},
    "standing": ["sunken-temple"],
    "known_people": null,
@@ -26,10 +36,11 @@
     "language": null,
     "religion": null,
     "food": "llama meat, potatoes, quinoa, beans, maize",
-    "clothes": null,
+    "clothes": "tunics of woven tapestry",
     "work": "llama caravans, great work feasts",
     "money": null,
-    "src": ["s7"]
+    "src": ["s7"],
+    "wider": ["clothes"]
    },
    "city": {"look": "Large platforms facing the four directions, drains of stone under the ground", "has": ["platforms"], "area_km2": null},
    "standing": ["kalasasaya", "sunken-temple"],
@@ -46,11 +57,12 @@
     "language": null,
     "religion": null,
     "food": "llama meat, potatoes, quinoa, beans, maize",
-    "clothes": null,
+    "clothes": "tunics of woven tapestry",
     "work": "llama caravans, great work feasts",
     "money": null,
     "note": "more than 10,000",
-    "src": ["s7"]
+    "src": ["s7"],
+    "wider": ["clothes"]
    },
    "city": {"look": "About 4 square km. Red and grey stone buildings in the center, houses of mud brick around them", "has": null, "area_km2": 4.0},
    "standing": ["akapana", "pumapunku", "kalasasaya", "sunken-temple", "gate-of-the-sun"],
@@ -67,10 +79,11 @@
     "language": null,
     "religion": null,
     "food": "llama meat, potatoes, quinoa, beans, maize",
-    "clothes": null,
+    "clothes": "tunics of woven tapestry",
     "work": "llama caravans, great work feasts",
     "money": null,
-    "src": ["s7"]
+    "src": ["s7"],
+    "wider": ["clothes"]
    },
    "city": {"look": "Building stops and people leave; the reason is debated", "has": null, "area_km2": null},
    "standing": ["akapana", "pumapunku", "kalasasaya", "sunken-temple", "gate-of-the-sun"],

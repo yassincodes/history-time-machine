@@ -19,7 +19,17 @@
      "src": ["s1", "s5"]
     }
    ],
-   "people": {"count": null, "language": null, "religion": null, "food": null, "clothes": null, "work": null, "money": null},
+   "people": {
+    "count": null,
+    "language": null,
+    "religion": null,
+    "food": "rice or wheat with lentils, vegetables and spices, and milk products",
+    "clothes": null,
+    "work": null,
+    "money": null,
+    "src": ["s9"],
+    "wider": ["food"]
+   },
    "city": {"look": "A small fort near the Ganges grows into the seat of the kings", "has": ["river"], "area_km2": null},
    "standing": [],
    "known_people": null,
@@ -30,7 +40,17 @@
    "title": "Capital of the Maurya",
    "state": "Maurya Empire",
    "leaders": null,
-   "people": {"count": [{"min": 150000, "max": 400000, "year": null}], "language": null, "religion": null, "food": null, "clothes": null, "work": null, "money": null},
+   "people": {
+    "count": [{"min": 150000, "max": 400000, "year": null}],
+    "language": null,
+    "religion": null,
+    "food": "rice or wheat with lentils, vegetables and spices, and milk products",
+    "clothes": null,
+    "work": null,
+    "money": null,
+    "src": ["s9"],
+    "wider": ["food"]
+   },
    "city": {
     "look": "A long city shaped like a parallelogram, about 14.5 by 2.4 km, inside a wooden wall with 64 gates. Palaces first of wood, later partly of stone",
     "has": ["walls", "gates", "palaces"],
@@ -54,7 +74,17 @@
    "title": "Smaller city",
    "state": "Shunga and later kings",
    "leaders": null,
-   "people": {"count": null, "language": null, "religion": null, "food": null, "clothes": null, "work": null, "money": null},
+   "people": {
+    "count": null,
+    "language": null,
+    "religion": null,
+    "food": "rice or wheat with lentils, vegetables and spices, and milk products",
+    "clothes": null,
+    "work": null,
+    "money": null,
+    "src": ["s9"],
+    "wider": ["food"]
+   },
    "city": {"look": "The old timber wall decays", "has": ["walls"], "area_km2": null},
    "standing": ["timber-city-wall", "hall-of-eighty-pillars", "palace-with-stone-capitals"],
    "known_people": null,
@@ -65,7 +95,17 @@
    "title": "Capital of the Gupta",
    "state": "Gupta Empire",
    "leaders": null,
-   "people": {"count": null, "language": null, "religion": null, "food": null, "clothes": null, "work": null, "money": null},
+   "people": {
+    "count": null,
+    "language": null,
+    "religion": null,
+    "food": "rice or wheat with lentils, vegetables and spices, and milk products",
+    "clothes": null,
+    "work": null,
+    "money": null,
+    "src": ["s9"],
+    "wider": ["food"]
+   },
    "city": {"look": "A learned city with monasteries. A Chinese monk visits about 400", "has": ["churches"], "area_km2": null},
    "standing": [],
    "known_people": [{"name": "Aryabhata", "title": "mathematician and astronomer", "years": [476, 550], "did": "writes his book here in 499", "src": ["s6"]}],
@@ -80,11 +120,13 @@
     "count": [{"min": 1000, "max": 1000, "year": null}],
     "language": null,
     "religion": null,
-    "food": null,
+    "food": "rice or wheat with lentils, vegetables and spices, and milk products",
     "clothes": null,
     "work": null,
     "money": null,
-    "note": "about 1,000 in the 7th century"
+    "note": "about 1,000 in the 7th century",
+    "src": ["s9"],
+    "wider": ["food"]
    },
    "city": {"look": "The old city is empty, only foundation walls remain, and a small walled town lies on the bank of the Ganges", "has": ["walls", "river"], "area_km2": null},
    "standing": [],
@@ -96,7 +138,17 @@
    "title": "River town again",
    "state": "Sur dynasty, Mughals, nawabs of Bengal",
    "leaders": null,
-   "people": {"count": null, "language": null, "religion": null, "food": null, "clothes": null, "work": null, "money": null},
+   "people": {
+    "count": null,
+    "language": null,
+    "religion": null,
+    "food": "rice or wheat with lentils, vegetables and spices",
+    "clothes": null,
+    "work": null,
+    "money": null,
+    "src": ["s9"],
+    "wider": ["food"]
+   },
    "city": {"look": "A trading town along the river", "has": ["river"], "area_km2": null},
    "standing": [],
    "known_people": [{"name": "Guru Gobind Singh", "title": "Sikh Guru", "years": [1666, 1708], "did": "born here", "depict": false, "src": ["s8"]}],
@@ -107,7 +159,17 @@
    "title": "British Patna",
    "state": "British India",
    "leaders": null,
-   "people": {"count": null, "language": null, "religion": null, "food": null, "clothes": null, "work": null, "money": null},
+   "people": {
+    "count": null,
+    "language": null,
+    "religion": null,
+    "food": "rice or wheat with lentils, vegetables and spices",
+    "clothes": null,
+    "work": null,
+    "money": null,
+    "src": ["s9"],
+    "wider": ["food"]
+   },
    "city": {"look": "A long river town with a huge brick grain store to its west", "has": ["river"], "area_km2": null},
    "standing": ["golghar-grain-store"],
    "known_people": null,
@@ -178,6 +240,7 @@
   "s5": {"title": "Patna (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Patna"},
   "s6": {"title": "Aryabhata (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Aryabhata"},
   "s7": {"title": "Megasthenes (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Megasthenes"},
-  "s8": {"title": "Guru Gobind Singh (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Guru_Gobind_Singh"}
+  "s8": {"title": "Guru Gobind Singh (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Guru_Gobind_Singh"},
+  "s9": {"title": "Indian cuisine (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Indian_cuisine"}
  }
 }

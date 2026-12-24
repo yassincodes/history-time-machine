@@ -20,10 +20,11 @@
     "language": "Classical Nahuatl",
     "religion": "Aztec religion, with the Templo Mayor of Huitzilopochtli and Tlaloc at its center",
     "food": "Crops from the chinampas, garden plots built in the lake",
-    "clothes": null,
+    "clothes": "men wear a loincloth and a cloak tied on; women a long skirt with a sash and a loose blouse; only people of rank may wear cotton with color and feathers",
     "work": "Farming, crafts and long distance trade by the pochteca",
     "money": null,
-    "src": ["s1"]
+    "src": ["s1", "s13"],
+    "wider": ["clothes"]
    },
    "city": {"look": null, "has": null, "area_km2": null},
    "standing": [],
@@ -47,10 +48,11 @@
     "language": "Classical Nahuatl",
     "religion": "Aztec religion, with the Templo Mayor of Huitzilopochtli and Tlaloc at its center",
     "food": "Crops from the chinampas, garden plots built in the lake",
-    "clothes": null,
+    "clothes": "men wear a loincloth and a cloak tied on; women a long skirt with a sash and a loose blouse; only people of rank may wear cotton with color and feathers",
     "work": "Farming, crafts and long distance trade by the pochteca",
     "money": null,
-    "src": ["s1"]
+    "src": ["s1", "s13"],
+    "wider": ["clothes"]
    },
    "city": {"look": null, "has": null, "area_km2": null},
    "standing": [],
@@ -76,10 +78,11 @@
     "language": "Classical Nahuatl",
     "religion": "Aztec religion, with the Templo Mayor of Huitzilopochtli and Tlaloc at its center",
     "food": "Crops from the chinampas, garden plots built in the lake",
-    "clothes": null,
+    "clothes": "men wear a loincloth and a cloak tied on; women a long skirt with a sash and a loose blouse; only people of rank may wear cotton with color and feathers",
     "work": "Farming, crafts and long distance trade by the pochteca",
     "money": null,
-    "src": ["s1"]
+    "src": ["s1", "s13"],
+    "wider": ["clothes"]
    },
    "city": {"look": "Capital of the Mexica (Aztecs) on Lake Texcoco", "has": null, "area_km2": null},
    "standing": [
@@ -160,7 +163,17 @@
     {"name": "Félix María Calleja del Rey, 1st Count of Calderón", "title": "Viceroy", "years": [1813, 1816], "did": null, "src": ["s5"]},
     {"name": "Juan Ruiz de Apodaca, 1st Count of Venadito", "title": "Viceroy", "years": [1816, 1821], "did": null, "src": ["s5"]}
    ],
-   "people": {"count": [{"min": 112926, "max": 112926, "year": 1790}], "language": null, "religion": null, "food": null, "clothes": null, "work": null, "money": null},
+   "people": {
+    "count": [{"min": 112926, "max": 112926, "year": 1790}],
+    "language": null,
+    "religion": null,
+    "food": "maize as tortillas, beans, squash and chili, now with wheat, beef, pork, chicken and cheese from Spain",
+    "clothes": null,
+    "work": null,
+    "money": null,
+    "src": ["s15"],
+    "wider": ["food"]
+   },
    "city": {"look": null, "has": null, "area_km2": null},
    "standing": [
     "templo-mayor",
@@ -216,7 +229,17 @@
     {"name": "Manuel González Flores", "title": "President", "years": [1880, 1884], "did": null, "src": ["s6"]},
     {"name": "Porfirio Díaz", "title": "President", "years": [1884, 1900], "did": null, "src": ["s6"]}
    ],
-   "people": {"count": null, "language": null, "religion": null, "food": null, "clothes": null, "work": null, "money": null},
+   "people": {
+    "count": null,
+    "language": null,
+    "religion": null,
+    "food": "maize tortillas, beans, squash, chili, tomatoes and meat",
+    "clothes": "men wear a frock coat, waistcoat and detachable collar; women a wide bell-shaped skirt with a fitted bodice and a bonnet or cap",
+    "work": null,
+    "money": null,
+    "src": ["s14", "s15"],
+    "wider": ["clothes", "food"]
+   },
    "city": {"look": null, "has": null, "area_km2": null},
    "standing": [],
    "known_people": null,
@@ -395,6 +418,9 @@
   "s9": {"title": "Cortés describes Tenochtitlan (AHA)", "url": "https://www.historians.org/resource/cortes-describes-tenochtitlan/"},
   "s10": {"title": "Sor Juana (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Juana_In%C3%A9s_de_la_Cruz"},
   "s11": {"title": "Moctezuma II (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Moctezuma_II"},
-  "s12": {"title": "Bernardino de Sahagún (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Bernardino_de_Sahag%C3%BAn"}
+  "s12": {"title": "Bernardino de Sahagún (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Bernardino_de_Sahag%C3%BAn"},
+  "s13": {"title": "Aztec clothing (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Aztec_clothing"},
+  "s14": {"title": "1850s in Western fashion (Wikipedia)", "url": "https://en.wikipedia.org/wiki/1850s_in_Western_fashion"},
+  "s15": {"title": "Mexican cuisine (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Mexican_cuisine"}
  }
 }

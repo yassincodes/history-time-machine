@@ -10,7 +10,17 @@
    "title": "Founded on the river",
    "state": "Kings of Bagan",
    "leaders": null,
-   "people": {"count": null, "language": null, "religion": null, "food": null, "clothes": null, "work": null, "money": null},
+   "people": {
+    "count": null,
+    "language": null,
+    "religion": null,
+    "food": "rice, with pulses, sesame and millet",
+    "clothes": null,
+    "work": null,
+    "money": null,
+    "src": ["s11"],
+    "wider": ["food"]
+   },
    "city": {"look": "A small settlement. The main brick wall goes up only about 1020; anything earlier was of mud or wood", "has": ["walls"], "area_km2": null},
    "standing": ["walls-and-tharabha-gate"],
    "known_people": null,
@@ -37,11 +47,12 @@
     "count": null,
     "language": null,
     "religion": "Buddhism, with Hindu schools and local spirits",
-    "food": null,
-    "clothes": null,
+    "food": "rice, with pulses, sesame and millet",
+    "clothes": "mostly cotton, with imported silk, satin and velvet for the rich",
     "work": "brick making, metal, wood carving, pottery",
     "money": null,
-    "src": ["s1"]
+    "src": ["s1", "s10", "s11"],
+    "wider": ["clothes", "food"]
    },
    "city": {
     "look": "A walled core of 140 hectares and a strip of about 9 km of temples along the east bank. Building reaches its peak in the 13th century",
@@ -57,7 +68,17 @@
    "title": "After the empire",
    "state": "Myinsaing and later kingdoms",
    "leaders": null,
-   "people": {"count": null, "language": null, "religion": null, "food": null, "clothes": null, "work": null, "money": null},
+   "people": {
+    "count": null,
+    "language": null,
+    "religion": null,
+    "food": "rice, with pulses, sesame and millet",
+    "clothes": null,
+    "work": null,
+    "money": null,
+    "src": ["s11"],
+    "wider": ["food"]
+   },
    "city": {"look": "No longer the capital, but some new temples still go up", "has": ["temples"], "area_km2": null},
    "standing": ["ananda-temple", "thatbyinnyu-temple", "dhammayangyi-temple", "shwesandaw-pagoda", "shwezigon-pagoda", "walls-and-tharabha-gate"],
    "known_people": null,
@@ -68,7 +89,17 @@
    "title": "Plain of old temples",
    "state": "later Burmese kingdoms, then the British",
    "leaders": null,
-   "people": {"count": null, "language": null, "religion": null, "food": null, "clothes": null, "work": null, "money": null},
+   "people": {
+    "count": null,
+    "language": null,
+    "religion": null,
+    "food": "rice with curries, soup and vegetables, and pickled tea leaves",
+    "clothes": null,
+    "work": null,
+    "money": null,
+    "src": ["s12"],
+    "wider": ["food"]
+   },
    "city": {
     "look": "Fewer than 200 temples are built in five centuries. Old ones are plastered over again between 1752 and 1885, often not like the originals",
     "has": ["temples"],
@@ -167,6 +198,9 @@
   "s6": {"title": "Shwesandaw Pagoda (Bagan) (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Shwesandaw_Pagoda_(Bagan)"},
   "s7": {"title": "Tharabha Gate (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Tharabha_Gate"},
   "s8": {"title": "UNESCO World Heritage: Bagan", "url": "https://whc.unesco.org/en/list/1588/"},
-  "s9": {"title": "Shin Arahan (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Shin_Arahan"}
+  "s9": {"title": "Shin Arahan (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Shin_Arahan"},
+  "s10": {"title": "Burmese clothing (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Burmese_clothing"},
+  "s11": {"title": "Pagan Kingdom (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Pagan_Kingdom"},
+  "s12": {"title": "Burmese cuisine (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Burmese_cuisine"}
  }
 }

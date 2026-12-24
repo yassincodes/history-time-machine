@@ -10,7 +10,17 @@
    "title": "Before the empire",
    "state": "Killke people, then the first Incas",
    "leaders": null,
-   "people": {"count": null, "language": null, "religion": null, "food": null, "clothes": null, "work": null, "money": null},
+   "people": {
+    "count": null,
+    "language": null,
+    "religion": null,
+    "food": "potatoes, maize, quinoa and chili pepper",
+    "clothes": null,
+    "work": null,
+    "money": null,
+    "src": ["s14"],
+    "wider": ["food"]
+   },
    "city": {"look": "A town in a high valley with a walled place on the hill above", "has": ["walls"], "area_km2": null},
    "standing": [],
    "known_people": null,
@@ -25,11 +35,12 @@
     "count": null,
     "language": null,
     "religion": "temple of the sun",
-    "food": null,
-    "clothes": null,
+    "food": "potatoes, maize and guanaco meat",
+    "clothes": "men wear the unku, a tunic, women a long dress; llama and alpaca wool in the highlands, and the finest cloth, vicuna and cumbi, for the rulers",
     "work": "weaving and dyeing of wool and brewing of chicha by chosen women",
     "money": null,
-    "src": ["s2"]
+    "src": ["s2", "s12", "s13"],
+    "wider": ["clothes", "food"]
    },
    "city": {
     "look": "Pachacuti lays the city out anew: palaces and temples of fitted stone around large squares, farms and workshops outside",
@@ -54,7 +65,17 @@
      "src": ["s1"]
     }
    ],
-   "people": {"count": null, "language": null, "religion": null, "food": null, "clothes": null, "work": null, "money": null},
+   "people": {
+    "count": null,
+    "language": null,
+    "religion": null,
+    "food": "potatoes, maize and chili, now with rice, wheat, beef, pork and chicken from Spain",
+    "clothes": null,
+    "work": null,
+    "money": null,
+    "src": ["s14"],
+    "wider": ["food"]
+   },
    "city": {"look": "Palaces become churches and houses, arcades go around the main square", "has": ["squares", "palaces", "churches"], "area_km2": null},
    "standing": ["sacsayhuaman", "coricancha", "hatun-rumiyoc-street"],
    "known_people": [
@@ -68,7 +89,17 @@
    "title": "Rebuilt after the earthquake",
    "state": "Spanish Empire",
    "leaders": null,
-   "people": {"count": null, "language": null, "religion": null, "food": null, "clothes": null, "work": null, "money": null},
+   "people": {
+    "count": null,
+    "language": null,
+    "religion": null,
+    "food": "potatoes, maize and chili, now with rice, wheat, beef, pork and chicken from Spain",
+    "clothes": null,
+    "work": null,
+    "money": null,
+    "src": ["s14"],
+    "wider": ["food"]
+   },
    "city": {"look": "Almost every colonial building falls in 1650; the city is rebuilt in a rich local baroque", "has": null, "area_km2": null},
    "standing": ["sacsayhuaman", "church-of-santo-domingo", "cathedral", "church-of-the-company-of-jesus", "hatun-rumiyoc-street"],
    "known_people": [
@@ -83,7 +114,17 @@
    "title": "City of Peru",
    "state": "Peru",
    "leaders": null,
-   "people": {"count": null, "language": null, "religion": null, "food": null, "clothes": null, "work": null, "money": null},
+   "people": {
+    "count": null,
+    "language": null,
+    "religion": null,
+    "food": "potatoes, maize and chili, now with rice, wheat, beef, pork and chicken from Spain",
+    "clothes": null,
+    "work": null,
+    "money": null,
+    "src": ["s14"],
+    "wider": ["food"]
+   },
    "city": {"look": "Quiet mountain town of white walls, tiled roofs and Inca stone", "has": ["walls"], "area_km2": null},
    "standing": ["sacsayhuaman", "church-of-santo-domingo", "cathedral", "church-of-the-company-of-jesus", "hatun-rumiyoc-street"],
    "known_people": null,
@@ -178,6 +219,9 @@
   "s8": {"title": "Neo-Inca State (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Neo-Inca_State"},
   "s9": {"title": "Inca Garcilaso de la Vega (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Inca_Garcilaso_de_la_Vega"},
   "s10": {"title": "Diego Quispe Tito (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Diego_Quispe_Tito"},
-  "s11": {"title": "Túpac Amaru II (Wikipedia)", "url": "https://en.wikipedia.org/wiki/T%C3%BApac_Amaru_II"}
+  "s11": {"title": "Túpac Amaru II (Wikipedia)", "url": "https://en.wikipedia.org/wiki/T%C3%BApac_Amaru_II"},
+  "s12": {"title": "Andean textiles (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Andean_textiles"},
+  "s13": {"title": "Inca Empire (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Inca_Empire"},
+  "s14": {"title": "Peruvian cuisine (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Peruvian_cuisine"}
  }
 }

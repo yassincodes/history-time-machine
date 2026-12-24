@@ -54,7 +54,17 @@
    "title": "Islamic city on the same mound",
    "state": "Arab governors, Samanids, Karakhanids, Khwarazm at the end",
    "leaders": [{"name": "Ibrahim Tamgach Khan", "title": "khan", "years": [1040, 1068], "did": "founds the Western Qarakhanid state", "src": ["s1"]}],
-   "people": {"count": null, "language": null, "religion": null, "food": null, "clothes": null, "work": null, "money": null},
+   "people": {
+    "count": null,
+    "language": null,
+    "religion": null,
+    "food": "bread baked in a clay oven, mutton and mutton fat, rice with meat, carrots and onions, horse meat, and grapes",
+    "clothes": "turbans, kaftans and sleeved coats",
+    "work": null,
+    "money": null,
+    "src": ["s13", "s14"],
+    "wider": ["clothes", "food"]
+   },
    "city": {
     "look": "A great mosque, a citadel with a palace, houses lined with carved gypsum. It is a capital in the 9th century and again from 1040 to 1212",
     "has": ["palaces", "mosques"],
@@ -69,7 +79,17 @@
    "title": "After the Mongols",
    "state": "Mongol khans",
    "leaders": null,
-   "people": {"count": null, "language": null, "religion": null, "food": null, "clothes": null, "work": null, "money": null},
+   "people": {
+    "count": null,
+    "language": null,
+    "religion": null,
+    "food": "bread baked in a clay oven, mutton and mutton fat, rice with meat, carrots and onions, horse meat, and grapes",
+    "clothes": null,
+    "work": null,
+    "money": null,
+    "src": ["s14"],
+    "wider": ["food"]
+   },
    "city": {"look": "The city on the mound is destroyed. People settle on the plain to the south", "has": ["platforms"], "area_km2": null},
    "standing": ["shah-i-zinda-tombs", "great-mosque-of-afrasiyab"],
    "known_people": null,
@@ -87,11 +107,13 @@
     "count": [{"min": 150000, "max": 150000, "year": null}],
     "language": null,
     "religion": null,
-    "food": null,
+    "food": "bread baked in a clay oven, mutton and mutton fat, rice with meat, carrots and onions, horse meat, and grapes",
     "clothes": null,
     "work": null,
     "money": null,
-    "note": "about 150,000 under Timur"
+    "note": "about 150,000 under Timur",
+    "src": ["s14"],
+    "wider": ["food"]
    },
    "city": {
     "look": "Building sites everywhere: a giant mosque, royal tombs, the first madrasa of the Registan, a round observatory outside the town, all in brick with blue, white and turquoise tiles",
@@ -114,7 +136,17 @@
    "title": "City of the khans of Bukhara",
    "state": "Shaybanids, Ashtarkhanids, emirs of Bukhara",
    "leaders": [{"name": "Yalangtush Bahadur", "title": "governor", "years": [1612, 1656], "did": "builds two madrasas on the Registan", "src": ["s1"]}],
-   "people": {"count": null, "language": null, "religion": null, "food": null, "clothes": null, "work": null, "money": null},
+   "people": {
+    "count": null,
+    "language": null,
+    "religion": null,
+    "food": "bread baked in a clay oven, mutton and mutton fat, rice with meat, carrots and onions, horse meat, and grapes",
+    "clothes": "men wear a long striped coat, the chapan, a shirt, loose trousers and a sash, with a turban or skullcap",
+    "work": null,
+    "money": null,
+    "src": ["s12", "s14"],
+    "wider": ["clothes", "food"]
+   },
    "city": {
     "look": "Two more great madrasas close the Registan in the 17th century. Mud brick houses with courtyards and painted wooden ceilings fill narrow lanes",
     "has": ["winding streets"],
@@ -129,7 +161,17 @@
    "title": "Russian city beside the old one",
    "state": "Russian Empire",
    "leaders": null,
-   "people": {"count": null, "language": null, "religion": null, "food": null, "clothes": null, "work": null, "money": null},
+   "people": {
+    "count": null,
+    "language": null,
+    "religion": null,
+    "food": "bread baked in a clay oven, mutton and mutton fat, rice with meat, carrots and onions, horse meat, and grapes",
+    "clothes": "men wear a long striped coat, the chapan, a shirt, loose trousers and a sash, with a turban or skullcap",
+    "work": null,
+    "money": null,
+    "src": ["s12", "s14"],
+    "wider": ["clothes", "food"]
+   },
    "city": {"look": "A new European-style quarter grows to the west of the old town. An earthquake in 1897 damages the old monuments", "has": null, "area_km2": null},
    "standing": ["ulugh-beg-madrasa", "bibi-khanym-mosque", "gur-e-amir", "shah-i-zinda-tombs", "sher-dor-madrasa", "chorsu"],
    "known_people": null,
@@ -254,6 +296,9 @@
   "s8": {"title": "Ulugh Beg Madrasa (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Ulugh_Beg_Madrasa"},
   "s9": {"title": "UNESCO World Heritage: Samarkand, Crossroad of Cultures", "url": "https://whc.unesco.org/en/list/603/"},
   "s10": {"title": "Ali Qushji (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Ali_Qushji"},
-  "s11": {"title": "Jamshid al-Kashi (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Jamshid_al-Kashi"}
+  "s11": {"title": "Jamshid al-Kashi (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Jamshid_al-Kashi"},
+  "s12": {"title": "Uzbek clothing (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Uzbek_clothing"},
+  "s13": {"title": "Sogdia (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Sogdia"},
+  "s14": {"title": "Uzbek cuisine (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Uzbek_cuisine"}
  }
 }

@@ -19,7 +19,17 @@
      "src": ["s1", "s2", "s3"]
     }
    ],
-   "people": {"count": null, "language": null, "religion": null, "food": null, "clothes": null, "work": null, "money": null},
+   "people": {
+    "count": null,
+    "language": null,
+    "religion": null,
+    "food": "roasted barley flour (tsampa), noodles in broth, meat",
+    "clothes": null,
+    "work": null,
+    "money": null,
+    "src": ["s9"],
+    "wider": ["food"]
+   },
    "city": {"look": "A first palace on the red hill, the first temple below it. The place was called Rasa", "has": ["palaces", "temples"], "area_km2": null},
    "standing": ["first-palace-on-the-red-hill", "jokhang-temple"],
    "known_people": [{"name": "Princess Wencheng", "title": "queen", "years": [620, 680], "did": "comes from China, by tradition with a famous statue", "src": ["s7"]}],
@@ -30,7 +40,17 @@
    "title": "Without kings",
    "state": "local lords and monasteries",
    "leaders": null,
-   "people": {"count": null, "language": null, "religion": null, "food": null, "clothes": null, "work": null, "money": null},
+   "people": {
+    "count": null,
+    "language": null,
+    "religion": null,
+    "food": "roasted barley flour (tsampa), noodles in broth, meat",
+    "clothes": null,
+    "work": null,
+    "money": null,
+    "src": ["s9"],
+    "wider": ["food"]
+   },
    "city": {"look": "Holy places are damaged in the 9th century. The temple lives on and pilgrims come", "has": ["temples"], "area_km2": null},
    "standing": ["first-palace-on-the-red-hill", "jokhang-temple", "ramoche-temple"],
    "known_people": null,
@@ -54,11 +74,12 @@
     "count": null,
     "language": "Tibetan",
     "religion": "Buddhism, two Tibetan Muslim communities, older Bon",
-    "food": null,
+    "food": "roasted barley flour (tsampa), noodles in broth, meat",
     "clothes": null,
     "work": null,
     "money": null,
-    "src": ["s1", "s3"]
+    "src": ["s1", "s3", "s9"],
+    "wider": ["food"]
    },
    "city": {"look": "The new Potala rises, white from 1645, red from 1690", "has": null, "area_km2": null},
    "standing": ["jokhang-temple", "potala-palace", "ramoche-temple", "western-gate"],
@@ -74,11 +95,12 @@
     "count": null,
     "language": "Tibetan",
     "religion": "Buddhism, two Tibetan Muslim communities, older Bon",
-    "food": null,
+    "food": "roasted barley flour (tsampa), noodles in broth, meat",
     "clothes": null,
     "work": null,
     "money": null,
-    "src": ["s1", "s3"]
+    "src": ["s1", "s3", "s9"],
+    "wider": ["food"]
    },
    "city": {"look": "A summer palace with gardens west of the city. Pilgrims walk an 8 km path around the city", "has": ["palaces", "gardens"], "area_km2": null},
    "standing": ["jokhang-temple", "potala-palace", "ramoche-temple", "norbulingka", "western-gate"],
@@ -179,6 +201,7 @@
   "s5": {"title": "Norbulingka (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Norbulingka"},
   "s6": {"title": "UNESCO World Heritage: Historic Ensemble of the Potala Palace, Lhasa", "url": "https://whc.unesco.org/en/list/707/"},
   "s7": {"title": "Princess Wencheng (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Princess_Wencheng"},
-  "s8": {"title": "Desi Sangye Gyatso (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Desi_Sangye_Gyatso"}
+  "s8": {"title": "Desi Sangye Gyatso (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Desi_Sangye_Gyatso"},
+  "s9": {"title": "Tibetan cuisine (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Tibetan_cuisine"}
  }
 }

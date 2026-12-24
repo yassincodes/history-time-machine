@@ -18,11 +18,12 @@
     "count": [{"min": 10000, "max": 10000, "year": 60}],
     "language": "Latin, the language of administration",
     "religion": "Worship of Roman gods, including Mithras",
-    "food": null,
-    "clothes": null,
+    "food": "bread, wheat for the rich and barley for the poor, with legumes, vegetables, cheese, some meat and fish, olive oil, fish sauce, and wine mixed with water",
+    "clothes": "in the colder parts of the empire people also wear full-length trousers and cloaks with the tunic",
     "work": "Port, trade and administration",
     "money": null,
-    "src": ["s1"]
+    "src": ["s1", "s24", "s33"],
+    "wider": ["clothes", "food"]
    },
    "city": {"look": "A new port on the Thames, a few years after the Romans arrived", "has": ["river", "harbor"], "area_km2": null},
    "standing": ["roman-bridge"],
@@ -56,11 +57,12 @@
     "count": [{"min": 45000, "max": 60000, "year": 140}, {"min": 30000, "max": 30000, "year": 150}],
     "language": "Latin, the language of administration",
     "religion": "Worship of Roman gods, including Mithras",
-    "food": null,
-    "clothes": null,
+    "food": "bread, wheat for the rich and barley for the poor, with legumes, vegetables, cheese, some meat and fish, olive oil, fish sauce, and wine mixed with water",
+    "clothes": "in the colder parts of the empire people also wear full-length trousers and cloaks with the tunic",
     "work": "Port, trade and administration",
     "money": null,
-    "src": ["s1"]
+    "src": ["s1", "s24", "s33"],
+    "wider": ["clothes", "food"]
    },
    "city": {"look": "Londinium, capital of Roman Britain", "has": null, "area_km2": null},
    "standing": ["roman-bridge", "first-roman-forum", "forum-and-basilica", "roman-amphitheater", "roman-amphitheater-120-to-599"],
@@ -117,11 +119,12 @@
     "count": [{"min": 10000, "max": 20000, "year": 300}],
     "language": "Latin, the language of administration",
     "religion": "Worship of Roman gods, including Mithras",
-    "food": null,
-    "clothes": null,
+    "food": "bread, wheat for the rich and barley for the poor, with legumes, vegetables, cheese, some meat and fish, olive oil, fish sauce, and wine mixed with water",
+    "clothes": "in the colder parts of the empire people also wear full-length trousers and cloaks with the tunic",
     "work": "Port, trade and administration",
     "money": null,
-    "src": ["s1"]
+    "src": ["s1", "s24", "s33"],
+    "wider": ["clothes", "food"]
    },
    "city": {"look": "A Roman city inside a stone wall", "has": ["walls"], "area_km2": null},
    "standing": ["roman-bridge", "forum-and-basilica", "roman-amphitheater-120-to-599", "temple-of-mithras"],
@@ -140,7 +143,17 @@
    "title": "Abandoned Roman walls and a few houses",
    "state": null,
    "leaders": [{"name": "Honorius", "title": "Emperor", "years": [395, 410], "did": null, "src": ["s13"]}],
-   "people": {"count": null, "language": null, "religion": null, "food": null, "clothes": null, "work": null, "money": null},
+   "people": {
+    "count": null,
+    "language": null,
+    "religion": null,
+    "food": "bread, porridge and gruel of cereals for everybody, with vegetables, fruits and cheese; meat, game and spices for the rich; fish on fast days",
+    "clothes": "a sewn T-shaped tunic of wool or linen, mostly undyed, with a belt; leggings for men; brooches to close the cloak",
+    "work": null,
+    "money": null,
+    "src": ["s25", "s34"],
+    "wider": ["clothes", "food"]
+   },
    "city": {"look": "Abandoned Roman walls and a few houses", "has": ["walls"], "area_km2": null},
    "standing": ["roman-amphitheater-120-to-599"],
    "known_people": null,
@@ -159,11 +172,12 @@
     "count": [{"min": 10000, "max": 12000, "year": 800}],
     "language": "Old English",
     "religion": "Christianity replacing the old Saxon religion",
-    "food": null,
-    "clothes": null,
+    "food": "bread, porridge and gruel of cereals for everybody, with vegetables, fruits and cheese; meat, game and spices for the rich; fish on fast days",
+    "clothes": "a tunic with a belt for men; women pin their gowns with brooches",
     "work": "Trade at the port of Lundenwic",
     "money": null,
-    "src": ["s14"]
+    "src": ["s14", "s26", "s34"],
+    "wider": ["clothes", "food"]
    },
    "city": {"look": "Saxon Lundenwic, west of the old Roman wall", "has": ["walls"], "area_km2": null},
    "standing": ["first-st-paul-s"],
@@ -201,11 +215,12 @@
     "count": [{"min": 20000, "max": 25000, "year": 1000}],
     "language": "Old English",
     "religion": "Christianity",
-    "food": null,
-    "clothes": null,
+    "food": "bread, porridge and gruel of cereals for everybody, with vegetables, fruits and cheese; meat, game and spices for the rich; fish on fast days",
+    "clothes": "a tunic with a belt for men; women pin their gowns with brooches",
     "work": null,
     "money": null,
-    "src": ["s14"]
+    "src": ["s14", "s26", "s34"],
+    "wider": ["clothes", "food"]
    },
    "city": {"look": "Alfred brings people back inside the old wall", "has": ["walls"], "area_km2": null},
    "standing": ["wooden-bridge", "first-st-paul-s", "westminster-abbey"],
@@ -241,11 +256,12 @@
     "count": [{"min": 20000, "max": 20000, "year": 1066}, {"min": 10000, "max": 20000, "year": 1100}, {"min": 20000, "max": 25000, "year": 1200}],
     "language": "English, and French after the Norman Conquest",
     "religion": null,
-    "food": null,
+    "food": "bread, porridge and gruel of cereals for everybody, with vegetables, fruits and cheese; meat, game and spices for the rich; fish on fast days",
     "clothes": null,
     "work": "Crafts and trade",
     "money": null,
-    "src": ["s3"]
+    "src": ["s3", "s34"],
+    "wider": ["food"]
    },
    "city": {"look": "A Norman city growing around the bridge and the castle", "has": ["bridges"], "area_km2": null},
    "standing": [
@@ -284,11 +300,12 @@
     "count": [{"min": 25000, "max": 50000, "year": 1350}],
     "language": null,
     "religion": null,
-    "food": null,
+    "food": "bread, porridge and gruel of cereals for everybody, with vegetables, fruits and cheese; meat, game and spices for the rich; fish on fast days",
     "clothes": null,
     "work": "Guilds of craftsmen and merchants",
     "money": null,
-    "src": ["s3"]
+    "src": ["s3", "s34"],
+    "wider": ["food"]
    },
    "city": {"look": "London during the Black Death and after", "has": null, "area_km2": null},
    "standing": [
@@ -329,11 +346,12 @@
     "count": [{"min": 50000, "max": 100000, "year": 1500}, {"min": 120000, "max": 120000, "year": 1550}],
     "language": null,
     "religion": null,
-    "food": null,
-    "clothes": null,
+    "food": "bread, porridge and gruel of cereals for everybody, with vegetables, fruits and cheese; meat, game and spices for the rich; fish on fast days",
+    "clothes": "women wear a long gown over an undergown and a linen chemise, with veils, caps or draped hats; fur trims for the rich",
     "work": "Guilds of craftsmen and merchants",
     "money": null,
-    "src": ["s3"]
+    "src": ["s3", "s27", "s34"],
+    "wider": ["clothes", "food"]
    },
    "city": {"look": "City of merchants and guilds", "has": null, "area_km2": null},
    "standing": [
@@ -368,11 +386,12 @@
     "count": [{"min": 100000, "max": 200000, "year": 1600}, {"min": 350000, "max": 400000, "year": 1650}],
     "language": "Early Modern English",
     "religion": null,
-    "food": null,
-    "clothes": null,
+    "food": "bread, coarse for the poor and white for the rich, gruels and pottage; pepper and cinnamon grow cheaper, and coffee, tea and chocolate arrive",
+    "clothes": "women wear a bodice and petticoat with a loose gown over it, and married women a linen cap or coif",
     "work": "Overseas trade, printing and theater",
     "money": null,
-    "src": ["s3"]
+    "src": ["s3", "s28", "s35"],
+    "wider": ["clothes", "food"]
    },
    "city": {"look": "The London of Shakespeare, theaters and ships", "has": null, "area_km2": null},
    "standing": [
@@ -410,11 +429,12 @@
     "count": null,
     "language": "English",
     "religion": null,
-    "food": null,
-    "clothes": null,
+    "food": "bread, coarse for the poor and white for the rich, gruels and pottage; pepper and cinnamon grow cheaper, and coffee, tea and chocolate arrive",
+    "clothes": "men wear coat, waistcoat and breeches, with a wig for the fashionable; women a bodice and skirt, later the draped mantua",
     "work": "Port, banks, insurance and silk weaving",
     "money": null,
-    "src": ["s3"]
+    "src": ["s3", "s29", "s35"],
+    "wider": ["clothes", "food"]
    },
    "city": {"look": "The Great Fire, September 1666", "has": null, "area_km2": null},
    "standing": [
@@ -451,11 +471,12 @@
     "count": [{"min": 550000, "max": 600000, "year": 1700}],
     "language": "English",
     "religion": null,
-    "food": null,
-    "clothes": null,
+    "food": "bread, coarse for the poor and white for the rich, gruels and pottage; pepper and cinnamon grow cheaper, and coffee, tea and chocolate arrive",
+    "clothes": "men wear coat, waistcoat and breeches, with a wig for the fashionable; women a bodice and skirt, later the draped mantua",
     "work": "Port, banks, insurance and silk weaving",
     "money": null,
-    "src": ["s3"]
+    "src": ["s3", "s29", "s35"],
+    "wider": ["clothes", "food"]
    },
    "city": {"look": "A city being rebuilt in brick and stone", "has": null, "area_km2": null},
    "standing": [
@@ -493,11 +514,12 @@
     "count": [{"min": 700000, "max": 700000, "year": 1750}, {"min": 959300, "max": 1011157, "year": 1801}],
     "language": "English",
     "religion": null,
-    "food": null,
-    "clothes": null,
+    "food": "bread, coarse for the poor and white for the rich, gruels and pottage; pepper and cinnamon grow cheaper, and coffee, tea and chocolate arrive",
+    "clothes": "men wear coat, waistcoat and breeches with stockings; women of fashion a gown over hoops with lace and ribbons",
     "work": "Port, banks, insurance and silk weaving",
     "money": null,
-    "src": ["s3"]
+    "src": ["s3", "s30", "s35"],
+    "wider": ["clothes", "food"]
    },
    "city": {"look": "Georgian London: the dome of St Paul's above all the rooftops", "has": null, "area_km2": null},
    "standing": [
@@ -534,11 +556,12 @@
     "count": [{"min": 1655000, "max": 1729949, "year": 1831}],
     "language": "English",
     "religion": null,
-    "food": null,
-    "clothes": null,
+    "food": "bread and cheese, roasted and stewed meats, meat pies, boiled vegetables, broths and fish",
+    "clothes": "men wear a coat with broad shoulders and narrow waist and long trousers; women full skirts, wide sleeves, bonnets and caps",
     "work": "Docks, banking and clothing",
     "money": null,
-    "src": ["s3"]
+    "src": ["s3", "s31", "s36"],
+    "wider": ["clothes", "food"]
    },
    "city": {"look": "The first city to light its streets with gas", "has": null, "area_km2": null},
    "standing": [
@@ -575,11 +598,12 @@
     "count": [{"min": 2286609, "max": 2363000, "year": 1851}, {"min": 3094391, "max": 3094391, "year": 1861}, {"min": 3902178, "max": 3902178, "year": 1871}],
     "language": "English",
     "religion": null,
-    "food": null,
-    "clothes": null,
+    "food": "bread and cheese, roasted and stewed meats, meat pies, boiled vegetables, broths and fish",
+    "clothes": "men wear a frock coat, waistcoat and detachable collar; women a wide bell-shaped skirt with a fitted bodice and a bonnet or cap",
     "work": "Docks, banking and clothing",
     "money": null,
-    "src": ["s3"]
+    "src": ["s3", "s32", "s36"],
+    "wider": ["clothes", "food"]
    },
    "city": {"look": "Victorian London, the largest city in the world", "has": null, "area_km2": null},
    "standing": [
@@ -1028,6 +1052,19 @@
   "s20": {"title": "William Shakespeare (Wikipedia)", "url": "https://en.wikipedia.org/wiki/William_Shakespeare"},
   "s21": {"title": "Christopher Wren (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Christopher_Wren"},
   "s22": {"title": "Samuel Pepys (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Samuel_Pepys"},
-  "s23": {"title": "Mary Seacole (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Mary_Seacole"}
+  "s23": {"title": "Mary Seacole (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Mary_Seacole"},
+  "s24": {"title": "Clothing in ancient Rome (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Clothing_in_ancient_Rome"},
+  "s25": {"title": "Early medieval European dress (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Early_medieval_European_dress"},
+  "s26": {"title": "Anglo-Saxon dress (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Anglo-Saxon_dress"},
+  "s27": {"title": "1400–1500 in European fashion (Wikipedia)", "url": "https://en.wikipedia.org/wiki/1400%E2%80%931500_in_European_fashion"},
+  "s28": {"title": "1600–1650 in Western fashion (Wikipedia)", "url": "https://en.wikipedia.org/wiki/1600%E2%80%931650_in_Western_fashion"},
+  "s29": {"title": "1650–1700 in Western fashion (Wikipedia)", "url": "https://en.wikipedia.org/wiki/1650%E2%80%931700_in_Western_fashion"},
+  "s30": {"title": "1700–1750 in Western fashion (Wikipedia)", "url": "https://en.wikipedia.org/wiki/1700%E2%80%931750_in_Western_fashion"},
+  "s31": {"title": "1820s in Western fashion (Wikipedia)", "url": "https://en.wikipedia.org/wiki/1820s_in_Western_fashion"},
+  "s32": {"title": "1850s in Western fashion (Wikipedia)", "url": "https://en.wikipedia.org/wiki/1850s_in_Western_fashion"},
+  "s33": {"title": "Food and dining in the Roman Empire (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Food_and_dining_in_the_Roman_Empire"},
+  "s34": {"title": "Medieval cuisine (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Medieval_cuisine"},
+  "s35": {"title": "Early modern European cuisine (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Early_modern_European_cuisine"},
+  "s36": {"title": "English cuisine (Wikipedia)", "url": "https://en.wikipedia.org/wiki/English_cuisine"}
  }
 }

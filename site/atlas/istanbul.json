@@ -16,10 +16,11 @@
     "language": "Greek",
     "religion": "Greek gods, with temples on the acropolis",
     "food": "Fish, and grain from the fertile land around the city",
-    "clothes": null,
+    "clothes": "Greeks wear draped cloth: a chiton of linen or wool under a cloak, to the ankle for women, mostly to the knee for men",
     "work": "Fishing and tolls on passing ships",
     "money": null,
-    "src": ["s5"]
+    "src": ["s5", "s23"],
+    "wider": ["clothes"]
    },
    "city": {"look": null, "has": null, "area_km2": null},
    "standing": [],
@@ -37,10 +38,11 @@
     "language": "Greek",
     "religion": "Greek gods, with temples on the acropolis",
     "food": "Fish, and grain from the fertile land around the city",
-    "clothes": null,
+    "clothes": "Greeks wear draped cloth: a chiton of linen or wool under a cloak, to the ankle for women, mostly to the knee for men",
     "work": "Fishing and tolls on passing ships",
     "money": null,
-    "src": ["s5"]
+    "src": ["s5", "s23"],
+    "wider": ["clothes"]
    },
    "city": {"look": null, "has": null, "area_km2": null},
    "standing": [],
@@ -58,10 +60,11 @@
     "language": "Greek",
     "religion": "Greek gods, with temples on the acropolis",
     "food": "Fish, and grain from the fertile land around the city",
-    "clothes": null,
+    "clothes": "Greeks wear draped cloth: a chiton of linen or wool under a cloak, to the ankle for women, mostly to the knee for men",
     "work": "Fishing and tolls on passing ships",
     "money": null,
-    "src": ["s5"]
+    "src": ["s5", "s23"],
+    "wider": ["clothes"]
    },
    "city": {"look": "A Greek city living on fishing and ship tolls", "has": null, "area_km2": null},
    "standing": ["temple-on-the-acropolis", "second-temple", "the-theater", "square-of-the-four-porticoes"],
@@ -126,10 +129,11 @@
     "language": null,
     "religion": "Christianity",
     "food": "Bread made from Egyptian wheat and handed out to the people",
-    "clothes": null,
+    "clothes": "a tunic to the ankles for women and men of rank, shorter for workers, with a cloak pinned at the shoulder; the rich in brocade",
     "work": "Service to the palace and the state, and trade",
     "money": null,
-    "src": ["s6"]
+    "src": ["s6", "s24"],
+    "wider": ["clothes"]
    },
    "city": {"look": "The new capital of the Roman Empire", "has": null, "area_km2": null},
    "standing": [
@@ -224,11 +228,12 @@
     "count": [{"min": 300000, "max": 500000, "year": 537}, {"min": 30000, "max": 50000, "year": 750}, {"min": 200000, "max": 250000, "year": 1100}],
     "language": null,
     "religion": "Christianity",
-    "food": null,
-    "clothes": null,
+    "food": "bread, legumes, vegetables, fruit, fish and shellfish, some meat, fish sauce, honey, and wine; long fasts without meat, milk or eggs",
+    "clothes": "a tunic to the ankles for women and men of rank, shorter for workers, with a cloak pinned at the shoulder; the rich in brocade",
     "work": "Trade, with large communities from Venice and elsewhere",
     "money": null,
-    "src": ["s6"]
+    "src": ["s6", "s24", "s26"],
+    "wider": ["clothes", "food"]
    },
    "city": {"look": "Capital of the Byzantines and the largest city in Europe in its day", "has": null, "area_km2": null},
    "standing": [
@@ -289,10 +294,12 @@
     "count": [{"min": 35000, "max": 35000, "year": 1261}, {"min": 80000, "max": 80000, "year": 1348}, {"min": 70000, "max": 70000, "year": 1420}],
     "language": null,
     "religion": null,
-    "food": null,
-    "clothes": null,
+    "food": "bread, legumes, vegetables, fruit, fish and shellfish, some meat, fish sauce, honey, and wine; long fasts without meat, milk or eggs",
+    "clothes": "a tunic to the ankles for women and men of rank, shorter for workers, with a cloak pinned at the shoulder; the rich in brocade",
     "work": null,
-    "money": null
+    "money": null,
+    "src": ["s24", "s26"],
+    "wider": ["clothes", "food"]
    },
    "city": {"look": "A city that lost many of its people and buildings after 1204", "has": null, "area_km2": null},
    "standing": [
@@ -331,10 +338,11 @@
     "language": "Turkish among the people, and many other languages",
     "religion": "Islam, alongside Orthodox Christians, Armenians, Jews and Catholics",
     "food": "Bread, with its price set by the state",
-    "clothes": null,
+    "clothes": "men: loose trousers, sash, a vest or short jacket, a long robe and a turban; women: loose trousers, a long chemise, a jacket or long robe, and a dark covering robe outside; the rich in fur-lined caftans",
     "work": "Markets and trade between the East and Europe",
     "money": null,
-    "src": ["s7"]
+    "src": ["s7", "s25"],
+    "wider": ["clothes"]
    },
    "city": {"look": "The new Ottoman capital being repopulated and rebuilt", "has": null, "area_km2": null},
    "standing": [
@@ -393,10 +401,11 @@
     "language": "Turkish among the people, and many other languages",
     "religion": "Islam, alongside Orthodox Christians, Armenians, Jews and Catholics",
     "food": "Bread, with its price set by the state",
-    "clothes": null,
+    "clothes": "men: loose trousers, sash, a vest or short jacket, a long robe and a turban; women: loose trousers, a long chemise, a jacket or long robe, and a dark covering robe outside; the rich in fur-lined caftans",
     "work": "Markets and trade between the East and Europe",
     "money": null,
-    "src": ["s7"]
+    "src": ["s7", "s25"],
+    "wider": ["clothes"]
    },
    "city": {"look": "Capital of the Ottoman Empire, with its domes and minarets", "has": ["mosques"], "area_km2": null},
    "standing": [
@@ -444,10 +453,11 @@
     "language": "Turkish among the people, and many other languages",
     "religion": "Islam, alongside Orthodox Christians, Armenians, Jews and Catholics",
     "food": "Bread, with its price set by the state",
-    "clothes": null,
+    "clothes": "officials wear trousers, jacket and fez, while common people keep the traditional clothes",
     "work": "Markets and trade between the East and Europe",
     "money": null,
-    "src": ["s7"]
+    "src": ["s7", "s25"],
+    "wider": ["clothes"]
    },
    "city": {"look": "The Ottoman capital in the age of bridges and trains", "has": ["bridges"], "area_km2": null},
    "standing": [
@@ -873,6 +883,10 @@
   "s19": {"title": "Mimar Sinan (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Mimar_Sinan"},
   "s20": {"title": "Anna Komnene (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Anna_Komnene"},
   "s21": {"title": "Evliya Çelebi (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Evliya_%C3%87elebi"},
-  "s22": {"title": "Isidore of Miletus (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Isidore_of_Miletus"}
+  "s22": {"title": "Isidore of Miletus (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Isidore_of_Miletus"},
+  "s23": {"title": "Clothing in ancient Greece (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Clothing_in_ancient_Greece"},
+  "s24": {"title": "Byzantine dress (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Byzantine_dress"},
+  "s25": {"title": "Ottoman clothing (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Ottoman_clothing"},
+  "s26": {"title": "Byzantine cuisine (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Byzantine_cuisine"}
  }
 }

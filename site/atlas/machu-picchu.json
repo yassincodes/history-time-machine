@@ -14,7 +14,17 @@
     {"name": "Yahuar Huacac", "title": "Inca king in Cusco", "years": [1400, 1410], "did": null, "src": ["s5"]},
     {"name": "Viracocha Inca", "title": "Inca king in Cusco", "years": [1410, 1438], "did": null, "src": ["s5"]}
    ],
-   "people": {"count": [{"min": 0, "max": 0, "year": 1419}], "language": null, "religion": null, "food": null, "clothes": null, "work": null, "money": null},
+   "people": {
+    "count": [{"min": 0, "max": 0, "year": 1419}],
+    "language": null,
+    "religion": null,
+    "food": "potatoes and other tubers, maize, guinea pig and llama meat, chili, and chicha to drink",
+    "clothes": "men wear the unku, a tunic, women a long dress, of llama and alpaca wool",
+    "work": null,
+    "money": null,
+    "src": ["s15", "s16"],
+    "wider": ["clothes", "food"]
+   },
    "city": {"look": null, "has": null, "area_km2": null},
    "standing": [],
    "known_people": [{"name": "Pachacuti", "title": "Inca emperor", "years": [1403, 1471], "did": "the estate is thought to be his", "src": ["s14"]}],
@@ -34,10 +44,11 @@
     "language": "Quechua",
     "religion": "Worship of the sun god Inti and reverence for the mountains",
     "food": "Corn, potatoes and legumes",
-    "clothes": null,
+    "clothes": "men wear the unku, a tunic, women a long dress, of llama and alpaca wool",
     "work": "Building walls and terraces, and cutting granite",
     "money": null,
-    "src": ["s2"]
+    "src": ["s2", "s15"],
+    "wider": ["clothes"]
    },
    "city": {"look": "A great building site: the summit is leveled, and terraces and temples are built", "has": ["temples", "platforms"], "area_km2": null},
    "standing": [
@@ -82,10 +93,11 @@
     "language": "Quechua",
     "religion": "Worship of the sun god Inti and reverence for the mountains",
     "food": "Corn, potatoes, legumes, fish and llama meat",
-    "clothes": null,
+    "clothes": "men wear the unku, a tunic, women a long dress, of llama and alpaca wool",
     "work": "Service on the king's estate, farming and crafts",
     "money": null,
-    "src": ["s2"]
+    "src": ["s2", "s15"],
+    "wider": ["clothes"]
    },
    "city": {"look": "An estate of the Inca kings among mountains and clouds", "has": null, "area_km2": null},
    "standing": [
@@ -131,10 +143,11 @@
     "language": "Quechua",
     "religion": "Worship of the sun god Inti and reverence for the mountains",
     "food": "Corn, potatoes, legumes, fish and llama meat",
-    "clothes": null,
+    "clothes": "men wear the unku, a tunic, women a long dress, of llama and alpaca wool",
     "work": "Service on the king's estate, farming and crafts",
     "money": null,
-    "src": ["s2"]
+    "src": ["s2", "s15"],
+    "wider": ["clothes"]
    },
    "city": {"look": "Years of abandonment: most people left after the Spanish arrived", "has": null, "area_km2": null},
    "standing": [
@@ -560,6 +573,8 @@
   },
   "s12": {"title": "Machu Picchu, el centro sagrado (Reinhard)", "url": "https://www.machupicchu.gob.pe/wp-content/uploads/2022/02/08-Art.-Machu-Picchu-el-centro-sagrado.pdf"},
   "s13": {"title": "In the Wonderland of Peru (Bingham, 1913)", "url": "https://dn790008.ca.archive.org/0/items/inwonderlandofpe00bing/inwonderlandofpe00bing_djvu.txt"},
-  "s14": {"title": "Pachacuti (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Pachacuti"}
+  "s14": {"title": "Pachacuti (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Pachacuti"},
+  "s15": {"title": "Andean textiles (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Andean_textiles"},
+  "s16": {"title": "Inca cuisine (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Inca_cuisine"}
  }
 }

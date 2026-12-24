@@ -19,7 +19,17 @@
     {"name": "Servius Tullius", "title": "King", "years": [-578, -534], "did": null, "src": ["s3"]},
     {"name": "Lucius Tarquinius Superbus", "title": "King", "years": [-534, -509], "did": null, "src": ["s3"]}
    ],
-   "people": {"count": null, "language": "Latin, with Etruscan and Greek influences", "religion": null, "food": null, "clothes": null, "work": null, "money": null, "src": ["s1"]},
+   "people": {
+    "count": null,
+    "language": "Latin, with Etruscan and Greek influences",
+    "religion": null,
+    "food": "mostly a grain porridge, the puls, with vegetables; the wealthy add eggs, cheese, honey, and at times meat or fish",
+    "clothes": "men wear a tunic, and citizens a woolen toga on formal days; women a longer tunic",
+    "work": null,
+    "money": null,
+    "src": ["s1", "s31", "s35"],
+    "wider": ["clothes", "food"]
+   },
    "city": {"look": null, "has": null, "area_km2": null},
    "standing": [],
    "known_people": null,
@@ -34,7 +44,17 @@
    "title": "Roman Republic",
    "state": "Roman Republic",
    "leaders": [{"name": "Lucius Tarquinius Superbus", "title": "King", "years": [-534, -509], "did": null, "src": ["s3"]}],
-   "people": {"count": null, "language": "Latin, with Etruscan and Greek influences", "religion": null, "food": null, "clothes": null, "work": null, "money": null, "src": ["s1"]},
+   "people": {
+    "count": null,
+    "language": "Latin, with Etruscan and Greek influences",
+    "religion": null,
+    "food": "mostly a grain porridge, the puls, with vegetables; the wealthy add eggs, cheese, honey, and at times meat or fish",
+    "clothes": "men wear a tunic, and citizens a woolen toga on formal days; women a longer tunic",
+    "work": null,
+    "money": null,
+    "src": ["s1", "s31", "s35"],
+    "wider": ["clothes", "food"]
+   },
    "city": {"look": null, "has": null, "area_km2": null},
    "standing": [],
    "known_people": null,
@@ -45,7 +65,17 @@
    "title": "A small town on the hills near the river crossing, early in the Republic",
    "state": "Roman Republic",
    "leaders": null,
-   "people": {"count": null, "language": "Latin, with Etruscan and Greek influences", "religion": null, "food": null, "clothes": null, "work": null, "money": null, "src": ["s1"]},
+   "people": {
+    "count": null,
+    "language": "Latin, with Etruscan and Greek influences",
+    "religion": null,
+    "food": "mostly a grain porridge, the puls, with vegetables; the wealthy add eggs, cheese, honey, and at times meat or fish",
+    "clothes": "men wear a tunic, and citizens a woolen toga on formal days; women a longer tunic",
+    "work": null,
+    "money": null,
+    "src": ["s1", "s31", "s35"],
+    "wider": ["clothes", "food"]
+   },
    "city": {"look": "A small town on the hills near the river crossing, early in the Republic", "has": ["river"], "area_km2": null},
    "standing": ["temple-of-capitoline-jupiter", "roman-forum", "circus-maximus"],
    "known_people": null,
@@ -57,7 +87,17 @@
    "title": "Capital of the Republic after the Gallic invasion, protected by a stone wall",
    "state": "Roman Republic",
    "leaders": null,
-   "people": {"count": null, "language": "Latin, with Etruscan and Greek influences", "religion": null, "food": null, "clothes": null, "work": null, "money": null, "src": ["s1"]},
+   "people": {
+    "count": null,
+    "language": "Latin, with Etruscan and Greek influences",
+    "religion": null,
+    "food": "mostly a grain porridge, the puls, with vegetables; the wealthy add eggs, cheese, honey, and at times meat or fish",
+    "clothes": "men wear a tunic, and citizens a woolen toga on formal days; women a longer tunic",
+    "work": null,
+    "money": null,
+    "src": ["s1", "s31", "s35"],
+    "wider": ["clothes", "food"]
+   },
    "city": {"look": "Capital of the Republic after the Gallic invasion, protected by a stone wall", "has": ["walls"], "area_km2": null},
    "standing": ["temple-of-capitoline-jupiter", "roman-forum", "circus-maximus"],
    "known_people": null,
@@ -72,7 +112,17 @@
    "title": "A crowded city that rules the Mediterranean",
    "state": "Roman Republic",
    "leaders": null,
-   "people": {"count": null, "language": "Latin, with Etruscan and Greek influences", "religion": null, "food": null, "clothes": null, "work": null, "money": null, "src": ["s1"]},
+   "people": {
+    "count": null,
+    "language": "Latin, with Etruscan and Greek influences",
+    "religion": null,
+    "food": "bread, wheat for the rich and barley for the poor, with legumes, vegetables, cheese, some meat and fish, olive oil, fish sauce, and wine mixed with water",
+    "clothes": "men wear a knee-length tunic, women a longer sleeved one; citizens put a woolen toga over it on formal days, married women a stola and a mantle called palla",
+    "work": null,
+    "money": null,
+    "src": ["s1", "s31", "s36"],
+    "wider": ["clothes", "food"]
+   },
    "city": {"look": "A crowded city that rules the Mediterranean", "has": null, "area_km2": null},
    "standing": ["temple-of-capitoline-jupiter", "roman-forum", "palatine-palaces", "circus-maximus"],
    "known_people": [
@@ -109,10 +159,11 @@
     "language": "Latin",
     "religion": null,
     "food": "Imported grain, part of it paid for by the state",
-    "clothes": null,
+    "clothes": "men wear a knee-length tunic, women a longer sleeved one; citizens put a woolen toga over it on formal days, married women a stola and a mantle called palla",
     "work": null,
     "money": null,
-    "src": ["s1"]
+    "src": ["s1", "s31"],
+    "wider": ["clothes"]
    },
    "city": {"look": "Capital of the Empire in the age of great building", "has": null, "area_km2": null},
    "standing": [
@@ -170,10 +221,11 @@
     "language": "Latin",
     "religion": null,
     "food": "Imported grain, part of it paid for by the state",
-    "clothes": null,
+    "clothes": "men wear a knee-length tunic, women a longer sleeved one; citizens put a woolen toga over it on formal days, married women a stola and a mantle called palla",
     "work": null,
     "money": null,
-    "src": ["s1"]
+    "src": ["s1", "s31"],
+    "wider": ["clothes"]
    },
    "city": {"look": "The largest city of the Roman world", "has": null, "area_km2": null},
    "standing": [
@@ -234,10 +286,11 @@
     "language": null,
     "religion": "Christianity, the official religion from 380",
     "food": "Grain from Africa until the middle of the 5th century",
-    "clothes": null,
+    "clothes": "men wear a knee-length tunic, women a longer sleeved one; citizens put a woolen toga over it on formal days, married women a stola and a mantle called palla",
     "work": null,
     "money": null,
-    "src": ["s1"]
+    "src": ["s1", "s31"],
+    "wider": ["clothes"]
    },
    "city": {"look": "An old capital the emperors have moved away from", "has": null, "area_km2": null},
    "standing": [
@@ -304,10 +357,11 @@
     "language": "Latin, with Greek among officials and churchmen",
     "religion": "Christianity",
     "food": "Food from the estates of the popes, above all in Sicily",
-    "clothes": null,
+    "clothes": "a sewn T-shaped tunic of wool or linen, mostly undyed, with a belt; leggings for men; brooches to close the cloak",
     "work": null,
     "money": null,
-    "src": ["s1"]
+    "src": ["s1", "s32"],
+    "wider": ["clothes"]
    },
    "city": {"look": "A city shrinking inside its vast walls", "has": ["walls"], "area_km2": null},
    "standing": [
@@ -429,11 +483,12 @@
     "count": null,
     "language": null,
     "religion": "Catholic Christianity, with the pope as the local ruler",
-    "food": null,
-    "clothes": null,
+    "food": "bread, porridge and gruel of cereals for everybody, with vegetables, fruits and cheese; meat, game and spices for the rich; fish on fast days",
+    "clothes": "a sewn T-shaped tunic of wool or linen, mostly undyed, with a belt; leggings for men; brooches to close the cloak",
     "work": null,
     "money": null,
-    "src": ["s1"]
+    "src": ["s1", "s32", "s37"],
+    "wider": ["clothes", "food"]
    },
    "city": {"look": "City of popes and towers, with its people in the bend of the river", "has": ["river", "towers"], "area_km2": null},
    "standing": [
@@ -483,11 +538,12 @@
     "count": null,
     "language": null,
     "religion": "Catholic Christianity, with the pope as the local ruler",
-    "food": null,
+    "food": "bread, porridge and gruel of cereals for everybody, with vegetables, fruits and cheese; meat, game and spices for the rich; fish on fast days",
     "clothes": null,
     "work": null,
     "money": null,
-    "src": ["s1"]
+    "src": ["s1", "s37"],
+    "wider": ["food"]
    },
    "city": {"look": "The years of the popes' absence in Avignon and after", "has": null, "area_km2": null},
    "standing": [
@@ -541,11 +597,12 @@
     "count": null,
     "language": null,
     "religion": "Catholic Christianity, with the pope as the local ruler",
-    "food": null,
-    "clothes": null,
+    "food": "bread, coarse for the poor and white for the rich, gruels and pottage; pepper and cinnamon grow cheaper, and coffee, tea and chocolate arrive",
+    "clothes": "women wear a long gown over an undergown and a linen chemise, with veils, caps or draped hats; fur trims for the rich",
     "work": null,
     "money": null,
-    "src": ["s1"]
+    "src": ["s1", "s33", "s38"],
+    "wider": ["clothes", "food"]
    },
    "city": {"look": "Renaissance Rome", "has": null, "area_km2": null},
    "standing": [
@@ -600,11 +657,12 @@
     "count": null,
     "language": null,
     "religion": "Catholic Christianity, with the pope as the local ruler",
-    "food": null,
+    "food": "bread, coarse for the poor and white for the rich, gruels and pottage; pepper and cinnamon grow cheaper, and coffee, tea and chocolate arrive",
     "clothes": null,
     "work": null,
     "money": null,
-    "src": ["s1"]
+    "src": ["s1", "s38"],
+    "wider": ["food"]
    },
    "city": {"look": "Baroque Rome with its fountains and domes", "has": null, "area_km2": null},
    "standing": [
@@ -645,11 +703,12 @@
     "count": null,
     "language": null,
     "religion": "Catholic Christianity, with the pope as the local ruler",
-    "food": null,
+    "food": "bread and pasta, vegetables, cheese, lamb and pork, fish and wine",
     "clothes": null,
     "work": null,
     "money": null,
-    "src": ["s1"]
+    "src": ["s1", "s39"],
+    "wider": ["food"]
    },
    "city": {"look": "The last decades of papal rule over the city", "has": null, "area_km2": null},
    "standing": [
@@ -681,7 +740,17 @@
     {"name": "Victor Emmanuel II of Italy", "title": "King", "years": [1870, 1878], "did": null, "src": ["s5"]},
     {"name": "Umberto I of Italy", "title": "King", "years": [1878, 1900], "did": null, "src": ["s5"]}
    ],
-   "people": {"count": null, "language": null, "religion": null, "food": null, "clothes": null, "work": null, "money": null},
+   "people": {
+    "count": null,
+    "language": null,
+    "religion": null,
+    "food": "bread and pasta, vegetables, cheese, lamb and pork, fish and wine",
+    "clothes": "men wear a coat, waistcoat and hat; women a tight corseted dress with a bustle",
+    "work": null,
+    "money": null,
+    "src": ["s34", "s39"],
+    "wider": ["clothes", "food"]
+   },
    "city": {"look": "Capital of the Kingdom of Italy", "has": null, "area_km2": null},
    "standing": [
     "roman-forum",
@@ -1011,6 +1080,15 @@
   "s27": {"title": "Cicero (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Cicero"},
   "s28": {"title": "Virgil (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Virgil"},
   "s29": {"title": "Michelangelo (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Michelangelo"},
-  "s30": {"title": "Artemisia Gentileschi (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Artemisia_Gentileschi"}
+  "s30": {"title": "Artemisia Gentileschi (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Artemisia_Gentileschi"},
+  "s31": {"title": "Clothing in ancient Rome (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Clothing_in_ancient_Rome"},
+  "s32": {"title": "Early medieval European dress (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Early_medieval_European_dress"},
+  "s33": {"title": "1400–1500 in European fashion (Wikipedia)", "url": "https://en.wikipedia.org/wiki/1400%E2%80%931500_in_European_fashion"},
+  "s34": {"title": "1880s in Western fashion (Wikipedia)", "url": "https://en.wikipedia.org/wiki/1880s_in_Western_fashion"},
+  "s35": {"title": "Ancient Roman cuisine (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Ancient_Roman_cuisine"},
+  "s36": {"title": "Food and dining in the Roman Empire (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Food_and_dining_in_the_Roman_Empire"},
+  "s37": {"title": "Medieval cuisine (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Medieval_cuisine"},
+  "s38": {"title": "Early modern European cuisine (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Early_modern_European_cuisine"},
+  "s39": {"title": "Italian cuisine (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Italian_cuisine"}
  }
 }

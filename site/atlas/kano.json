@@ -13,7 +13,17 @@
     {"name": "Gijimasu", "title": "king", "years": [1095, 1134], "did": "begins the city wall at the foot of Dala hill", "src": ["s1"]},
     {"name": "Tsaraki", "title": "king", "years": [1136, 1194], "did": "finishes the wall", "src": ["s1"]}
    ],
-   "people": {"count": null, "language": null, "religion": null, "food": null, "clothes": null, "work": null, "money": null},
+   "people": {
+    "count": null,
+    "language": null,
+    "religion": null,
+    "food": "millet, sorghum and rice, black-eyed peas, vegetables, beef, goat and mutton",
+    "clothes": null,
+    "work": null,
+    "money": null,
+    "src": ["s7"],
+    "wider": ["food"]
+   },
    "city": {"look": "A town at the foot of Dala Hill, where people had long worked iron. King Gijimasu starts the walls", "has": ["walls"], "area_km2": null},
    "standing": ["city-walls", "dala-hill"],
    "known_people": null,
@@ -24,7 +34,17 @@
    "title": "Walls closed",
    "state": "Kings of Kano",
    "leaders": null,
-   "people": {"count": null, "language": null, "religion": null, "food": null, "clothes": null, "work": null, "money": null},
+   "people": {
+    "count": null,
+    "language": null,
+    "religion": null,
+    "food": "millet, sorghum and rice, black-eyed peas, vegetables, beef, goat and mutton",
+    "clothes": "cotton cloth, woven, dyed and embroidered in the region; men wear a shirt, an embroidered cap or a turban, and leather sandals",
+    "work": null,
+    "money": null,
+    "src": ["s6", "s7"],
+    "wider": ["clothes", "food"]
+   },
    "city": {"look": "The clay wall is complete", "has": ["walls"], "area_km2": null},
    "standing": ["city-walls", "dala-hill"],
    "known_people": null,
@@ -40,10 +60,11 @@
     "language": null,
     "religion": null,
     "food": "rice, corn, citrus fruits",
-    "clothes": null,
+    "clothes": "cotton cloth, woven, dyed and embroidered in the region; men wear a shirt, an embroidered cap or a turban, and leather sandals",
     "work": "cotton cloth, weaving, dyeing, leather, sold as far as Tripoli and Morocco",
     "money": null,
-    "src": ["s1", "s4"]
+    "src": ["s1", "s4", "s6"],
+    "wider": ["clothes"]
    },
    "city": {"look": "A new palace on the edge of town, the Kurmi market, and a longer wall in the 16th century", "has": ["walls", "markets", "palaces"], "area_km2": null},
    "standing": ["city-walls", "gidan-rumfa", "kurmi-market", "dala-hill"],
@@ -60,10 +81,11 @@
     "language": null,
     "religion": null,
     "food": "rice, corn, citrus fruits",
-    "clothes": null,
+    "clothes": "cotton cloth, woven, dyed and embroidered in the region; men wear a shirt, an embroidered cap or a turban, and leather sandals",
     "work": "cotton cloth, weaving, dyeing, leather, sold as far as Tripoli and Morocco",
     "money": null,
-    "src": ["s1", "s4"]
+    "src": ["s1", "s4", "s6"],
+    "wider": ["clothes"]
    },
    "city": {
     "look": "Clay houses, workshops and markets inside a wall about 10 miles long and 30 ft high, as Heinrich Barth saw it in 1851",
@@ -84,10 +106,11 @@
     "language": null,
     "religion": null,
     "food": "rice, corn, citrus fruits",
-    "clothes": null,
+    "clothes": "cotton cloth, woven, dyed and embroidered in the region; men wear a shirt, an embroidered cap or a turban, and leather sandals",
     "work": "cotton cloth, weaving, dyeing, leather, sold as far as Tripoli and Morocco",
     "money": null,
-    "src": ["s1", "s4"]
+    "src": ["s1", "s4", "s6"],
+    "wider": ["clothes"]
    },
    "city": {"look": "The walled city still whole", "has": ["walls"], "area_km2": null},
    "standing": ["city-walls", "gidan-rumfa", "kurmi-market", "dala-hill"],
@@ -163,6 +186,8 @@
   "s2": {"title": "Ancient Kano City Walls (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Ancient_Kano_City_Walls"},
   "s3": {"title": "Gidan Rumfa (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Gidan_Rumfa"},
   "s4": {"title": "Kurmi Market (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Kurmi_Market"},
-  "s5": {"title": "Abdullahi dan Fodio (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Abdullahi_dan_Fodio"}
+  "s5": {"title": "Abdullahi dan Fodio (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Abdullahi_dan_Fodio"},
+  "s6": {"title": "Hausa people (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Hausa_people"},
+  "s7": {"title": "Nigerian cuisine (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Nigerian_cuisine"}
  }
 }

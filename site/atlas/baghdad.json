@@ -325,11 +325,12 @@
     "count": null,
     "language": "Arabic, with Persian for government and poetry, and Turkic widespread",
     "religion": "Islam",
-    "food": null,
+    "food": "rice, bread, lamb, chicken and river fish, dates, lentils and vegetables",
     "clothes": null,
     "work": "Copying illustrated books, and trade",
     "money": null,
-    "src": ["s12"]
+    "src": ["s12", "s32"],
+    "wider": ["food"]
    },
    "city": {"look": "After the Mongol invasion: a smaller city tries to recover", "has": null, "area_km2": null},
    "standing": [
@@ -424,11 +425,12 @@
     "count": [{"min": 14000, "max": 14000, "year": 1652}, {"min": 80000, "max": 80000, "year": 1823}],
     "language": "Iraqi Arabic",
     "religion": "Islam, alongside Christianity, Judaism and Mandaeism",
-    "food": null,
-    "clothes": null,
+    "food": "rice, bread, lamb, chicken and river fish, dates, lentils and vegetables",
+    "clothes": "under the Ottomans men wear loose trousers, a sash, a vest or short jacket and a long robe, with a turban or later the fez; the rich have caftans with fur and embroidery",
     "work": "Trade with the Gulf and Europe, and canal clearing",
     "money": null,
-    "src": ["s14"]
+    "src": ["s14", "s31", "s32"],
+    "wider": ["clothes", "food"]
    },
    "city": {"look": "Baghdad, an Ottoman province on the Tigris", "has": ["river"], "area_km2": null},
    "standing": [
@@ -492,10 +494,12 @@
     "count": [{"min": 65000, "max": 65000, "year": 1871}, {"min": 100000, "max": 100000, "year": 1895}, {"min": 145000, "max": 145000, "year": 1900}],
     "language": null,
     "religion": null,
-    "food": null,
-    "clothes": null,
+    "food": "rice, bread, lamb, chicken and river fish, dates, lentils and vegetables",
+    "clothes": "under the Ottomans men wear loose trousers, a sash, a vest or short jacket and a long robe, with a turban or later the fez; the rich have caftans with fur and embroidery",
     "work": null,
-    "money": null
+    "money": null,
+    "src": ["s31", "s32"],
+    "wider": ["clothes", "food"]
    },
    "city": {"look": "End of the Ottoman period: brick houses and palm groves", "has": null, "area_km2": null},
    "standing": [
@@ -913,6 +917,8 @@
   "s27": {"title": "Al-Khwarizmi (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Al-Khwarizmi"},
   "s28": {"title": "Al-Kindi (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Al-Kindi"},
   "s29": {"title": "Hunayn ibn Ishaq (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Hunayn_ibn_Ishaq"},
-  "s30": {"title": "Ibn al-Haytham (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Ibn_al-Haytham"}
+  "s30": {"title": "Ibn al-Haytham (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Ibn_al-Haytham"},
+  "s31": {"title": "Ottoman clothing (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Ottoman_clothing"},
+  "s32": {"title": "Iraqi cuisine (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Iraqi_cuisine"}
  }
 }

@@ -15,11 +15,12 @@
     "count": null,
     "language": "Venetian and Latin",
     "religion": "Christianity",
-    "food": null,
-    "clothes": null,
+    "food": "bread, porridge and gruel of cereals for everybody, with vegetables, fruits and cheese; meat, game and spices for the rich; fish on fast days",
+    "clothes": "a sewn T-shaped tunic of wool or linen, mostly undyed, with a belt; leggings for men; brooches to close the cloak",
     "work": "Salt trade and seafaring",
     "money": null,
-    "src": ["s7"]
+    "src": ["s7", "s29", "s33"],
+    "wider": ["clothes", "food"]
    },
    "city": {"look": null, "has": null, "area_km2": null},
    "standing": [],
@@ -47,11 +48,12 @@
     "count": null,
     "language": "Venetian and Latin",
     "religion": "Christianity",
-    "food": null,
-    "clothes": null,
+    "food": "bread, porridge and gruel of cereals for everybody, with vegetables, fruits and cheese; meat, game and spices for the rich; fish on fast days",
+    "clothes": "a sewn T-shaped tunic of wool or linen, mostly undyed, with a belt; leggings for men; brooches to close the cloak",
     "work": "Salt trade and seafaring",
     "money": null,
-    "src": ["s7"]
+    "src": ["s7", "s29", "s33"],
+    "wider": ["clothes", "food"]
    },
    "city": {"look": "Islands in the lagoon with wooden houses, while the doge still rules from elsewhere", "has": null, "area_km2": null},
    "standing": ["san-giorgio-maggiore"],
@@ -90,11 +92,12 @@
     "count": null,
     "language": "Venetian and Latin",
     "religion": "Christianity",
-    "food": null,
-    "clothes": null,
+    "food": "bread, porridge and gruel of cereals for everybody, with vegetables, fruits and cheese; meat, game and spices for the rich; fish on fast days",
+    "clothes": "a sewn T-shaped tunic of wool or linen, mostly undyed, with a belt; leggings for men; brooches to close the cloak",
     "work": "Salt trade and seafaring",
     "money": null,
-    "src": ["s7"]
+    "src": ["s7", "s29", "s33"],
+    "wider": ["clothes", "food"]
    },
    "city": {"look": "The doge's seat moved to Rialto, and the city began to grow", "has": null, "area_km2": null},
    "standing": ["st-mark-s-basilica", "doge-s-palace", "bell-tower-campanile", "san-giorgio-maggiore"],
@@ -130,11 +133,12 @@
     "count": [{"min": 60000, "max": 60000, "year": 1000}],
     "language": "Venetian and Latin",
     "religion": "Christianity",
-    "food": null,
-    "clothes": null,
+    "food": "bread, porridge and gruel of cereals for everybody, with vegetables, fruits and cheese; meat, game and spices for the rich; fish on fast days",
+    "clothes": "a sewn T-shaped tunic of wool or linen, mostly undyed, with a belt; leggings for men; brooches to close the cloak",
     "work": "Salt trade and seafaring",
     "money": null,
-    "src": ["s7"]
+    "src": ["s7", "s29", "s33"],
+    "wider": ["clothes", "food"]
    },
    "city": {"look": "A rising naval power, with the new basilica going up", "has": null, "area_km2": null},
    "standing": ["st-mark-s-basilica", "doge-s-palace", "bell-tower-campanile", "san-giorgio-maggiore", "arsenal-and-its-great-gate"],
@@ -174,11 +178,12 @@
     "count": [{"min": 80000, "max": 80000, "year": 1200}, {"min": 110000, "max": 180000, "year": 1300}],
     "language": "Venetian and Latin",
     "religion": "Catholic Christianity",
-    "food": null,
+    "food": "bread, porridge and gruel of cereals for everybody, with vegetables, fruits and cheese; meat, game and spices for the rich; fish on fast days",
     "clothes": null,
     "work": "Shipbuilding, sea trade and salt",
     "money": null,
-    "src": ["s7"]
+    "src": ["s7", "s33"],
+    "wider": ["food"]
    },
    "city": {"look": "A wide square paved with brick, and trade that reaches the East", "has": ["squares"], "area_km2": null},
    "standing": ["st-mark-s-basilica", "doge-s-palace", "bell-tower-campanile", "rialto-bridge", "san-giorgio-maggiore", "arsenal-and-its-great-gate"],
@@ -226,11 +231,12 @@
     "count": [{"min": 180000, "max": 180000, "year": 1490}],
     "language": "Venetian, Italian and Latin",
     "religion": "Catholic Christianity",
-    "food": null,
-    "clothes": null,
+    "food": "bread, porridge and gruel of cereals for everybody, with vegetables, fruits and cheese; meat, game and spices for the rich; fish on fast days",
+    "clothes": "women wear a long gown over an undergown and a linen chemise, with veils, caps or draped hats; fur trims for the rich",
     "work": "Shipbuilding, the spice and silk trade, and Murano glass",
     "money": "Ducat and Venetian lira",
-    "src": ["s7"]
+    "src": ["s7", "s30", "s33"],
+    "wider": ["clothes", "food"]
    },
    "city": {"look": "Age of Gothic facades and the height of maritime trade", "has": null, "area_km2": null},
    "standing": [
@@ -287,11 +293,12 @@
     "count": [{"min": 158069, "max": 158069, "year": 1548}, {"min": 168000, "max": 168000, "year": 1563}, {"min": 175000, "max": 175000, "year": 1575}],
     "language": "Venetian, Italian and Latin",
     "religion": "Catholic Christianity, with Greek and Jewish communities",
-    "food": null,
+    "food": "bread, coarse for the poor and white for the rich, gruels and pottage; pepper and cinnamon grow cheaper, and coffee, tea and chocolate arrive",
     "clothes": null,
     "work": "Trade, shipbuilding, printing and glass",
     "money": "Ducat and Venetian lira",
-    "src": ["s7"]
+    "src": ["s7", "s34"],
+    "wider": ["food"]
    },
    "city": {"look": "The Renaissance: the library, the new tower and the stone bridge", "has": ["bridges", "towers"], "area_km2": null},
    "standing": [
@@ -351,10 +358,11 @@
     "language": "Venetian, Italian and Latin",
     "religion": "Catholic Christianity, with Greek, Jewish and Armenian communities",
     "food": "Coffee and coffeehouses spread",
-    "clothes": null,
+    "clothes": "men wear coat, waistcoat and breeches with stockings; women of fashion a gown over hoops with lace and ribbons",
     "work": "Printing, theaters and trade",
     "money": "Ducat and Venetian lira",
-    "src": ["s9"]
+    "src": ["s9", "s31"],
+    "wider": ["clothes"]
    },
    "city": {"look": "The last centuries of the Republic: the Salute church, the cafes and the theaters", "has": ["churches"], "area_km2": null},
    "standing": [
@@ -441,10 +449,11 @@
     "language": "Venetian and Italian",
     "religion": "Catholic Christianity",
     "food": "Lagoon fish, rice and polenta",
-    "clothes": null,
+    "clothes": "men wear a coat, waistcoat and hat; women a tight corseted dress with a bustle",
     "work": null,
     "money": "Italian lira",
-    "src": ["s1"]
+    "src": ["s1", "s32"],
+    "wider": ["clothes"]
    },
    "city": {"look": "Venice is part of the Kingdom of Italy", "has": null, "area_km2": null},
    "standing": [
@@ -677,6 +686,12 @@
   "s25": {"title": "Marco Polo (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Marco_Polo"},
   "s26": {"title": "Titian (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Titian"},
   "s27": {"title": "Antonio Vivaldi (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Antonio_Vivaldi"},
-  "s28": {"title": "Elena Cornaro Piscopia (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Elena_Cornaro_Piscopia"}
+  "s28": {"title": "Elena Cornaro Piscopia (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Elena_Cornaro_Piscopia"},
+  "s29": {"title": "Early medieval European dress (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Early_medieval_European_dress"},
+  "s30": {"title": "1400–1500 in European fashion (Wikipedia)", "url": "https://en.wikipedia.org/wiki/1400%E2%80%931500_in_European_fashion"},
+  "s31": {"title": "1700–1750 in Western fashion (Wikipedia)", "url": "https://en.wikipedia.org/wiki/1700%E2%80%931750_in_Western_fashion"},
+  "s32": {"title": "1880s in Western fashion (Wikipedia)", "url": "https://en.wikipedia.org/wiki/1880s_in_Western_fashion"},
+  "s33": {"title": "Medieval cuisine (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Medieval_cuisine"},
+  "s34": {"title": "Early modern European cuisine (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Early_modern_European_cuisine"}
  }
 }

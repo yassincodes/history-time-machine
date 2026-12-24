@@ -20,11 +20,12 @@
     "count": null,
     "language": "Arabic, with Berber at the court",
     "religion": "Islam was the religion of the rulers, alongside a strong Jewish community and Christians",
-    "food": null,
+    "food": "wheat, olives and grapes, rice and saffron; wine is still drunk",
     "clothes": null,
     "work": null,
     "money": "Dirham and dinar",
-    "src": ["s9"]
+    "src": ["s9", "s14"],
+    "wider": ["food"]
    },
    "city": {"look": "Capital of the Zirid kings of Granada", "has": null, "area_km2": null},
    "standing": ["old-fort-on-sabika-hill", "banuelo", "great-mosque"],
@@ -42,7 +43,17 @@
    "title": "Granada in the time of the Almoravids",
    "state": "Almoravid dynasty",
    "leaders": [{"name": "Abdallah ibn Buluggin", "title": "King", "years": [1073, 1090], "did": null, "src": ["s9"]}],
-   "people": {"count": null, "language": "Arabic", "religion": "Islam", "food": null, "clothes": null, "work": null, "money": null, "src": ["s1"]},
+   "people": {
+    "count": null,
+    "language": "Arabic",
+    "religion": "Islam",
+    "food": "wheat, olives and grapes, rice and saffron; wine is still drunk",
+    "clothes": null,
+    "work": null,
+    "money": null,
+    "src": ["s1", "s14"],
+    "wider": ["food"]
+   },
    "city": {"look": "Granada in the time of the Almoravids", "has": null, "area_km2": null},
    "standing": ["old-fort-on-sabika-hill", "banuelo", "great-mosque"],
    "known_people": null,
@@ -54,7 +65,17 @@
    "title": "Granada in the time of the Almohads",
    "state": "Almohad Caliphate, then rival Andalusi rulers",
    "leaders": null,
-   "people": {"count": null, "language": "Arabic", "religion": "Islam", "food": null, "clothes": null, "work": null, "money": null, "src": ["s1"]},
+   "people": {
+    "count": null,
+    "language": "Arabic",
+    "religion": "Islam",
+    "food": "bread, porridge and gruel of cereals for everybody, with vegetables, fruits and cheese; meat, game and spices for the rich; fish on fast days",
+    "clothes": null,
+    "work": null,
+    "money": null,
+    "src": ["s1", "s15"],
+    "wider": ["food"]
+   },
    "city": {"look": "Granada in the time of the Almohads", "has": null, "area_km2": null},
    "standing": ["old-fort-on-sabika-hill", "banuelo", "great-mosque"],
    "known_people": null,
@@ -159,11 +180,12 @@
     "count": [{"min": 50000, "max": 50000, "year": 1492}, {"min": 45000, "max": 45000, "year": 1561}],
     "language": "Castilian and Arabic",
     "religion": "Catholic Christianity. Many people of Muslim origin kept their faith in secret",
-    "food": null,
+    "food": "bread, coarse for the poor and white for the rich, gruels and pottage; pepper and cinnamon grow cheaper, and coffee, tea and chocolate arrive",
     "clothes": null,
     "work": null,
     "money": null,
-    "src": ["s1"]
+    "src": ["s1", "s16"],
+    "wider": ["food"]
    },
    "city": {"look": "Granada under the Crown of Castile", "has": null, "area_km2": null},
    "standing": [
@@ -216,11 +238,12 @@
     "count": [{"min": 55000, "max": 55000, "year": 1600}, {"min": 55000, "max": 55000, "year": 1700}],
     "language": "Spanish",
     "religion": "Catholic Christianity",
-    "food": null,
+    "food": "bread, coarse for the poor and white for the rich, gruels and pottage; pepper and cinnamon grow cheaper, and coffee, tea and chocolate arrive",
     "clothes": null,
     "work": null,
     "money": null,
-    "src": ["s1"]
+    "src": ["s1", "s16"],
+    "wider": ["food"]
    },
    "city": {"look": "Granada in the time of the kings of Spain", "has": null, "area_km2": null},
    "standing": [
@@ -269,11 +292,12 @@
     "count": [{"min": 61610, "max": 61610, "year": 1842}, {"min": 68743, "max": 68743, "year": 1857}, {"min": 76219, "max": 76219, "year": 1877}],
     "language": "Spanish",
     "religion": "Catholic Christianity",
-    "food": null,
+    "food": "wheat bread, olive oil, wine, rice, fish and seafood",
     "clothes": null,
     "work": null,
     "money": null,
-    "src": ["s1"]
+    "src": ["s1", "s14"],
+    "wider": ["food"]
    },
    "city": {"look": "The city that Romantic travelers came to see", "has": null, "area_km2": null},
    "standing": [
@@ -577,6 +601,9 @@
   "s10": {"title": "Rulers of Spain since 1474 (encyclopedia.com)", "url": "https://www.encyclopedia.com/node/598246"},
   "s11": {"title": "Ibn al-Khatib (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Ibn_al-Khatib"},
   "s12": {"title": "Ibn Zamrak (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Ibn_Zamrak"},
-  "s13": {"title": "Leo Africanus (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Leo_Africanus"}
+  "s13": {"title": "Leo Africanus (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Leo_Africanus"},
+  "s14": {"title": "Spanish cuisine (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Spanish_cuisine"},
+  "s15": {"title": "Medieval cuisine (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Medieval_cuisine"},
+  "s16": {"title": "Early modern European cuisine (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Early_modern_European_cuisine"}
  }
 }

@@ -26,11 +26,12 @@
     "count": null,
     "language": "Attic Greek",
     "religion": "The Greek gods, with Athena as protector of the city",
-    "food": null,
-    "clothes": null,
+    "food": "barley bread, wine, olives and figs, with legumes, vegetables, cheese and fish; wheat cakes with honey",
+    "clothes": "draped cloth: a chiton or peplos of linen or wool under a cloak, the himation; to the ankle for women, mostly to the knee for men",
     "work": null,
     "money": null,
-    "src": ["s2"]
+    "src": ["s2", "s27", "s31"],
+    "wider": ["clothes", "food"]
    },
    "city": {"look": "A small Greek city growing around the rock of the Acropolis", "has": null, "area_km2": null},
    "standing": ["rock-of-the-acropolis", "propylaia"],
@@ -49,11 +50,12 @@
     "count": null,
     "language": "Attic Greek",
     "religion": "The Greek gods, with Athena as protector of the city",
-    "food": null,
-    "clothes": null,
+    "food": "barley bread, wine, olives and figs, with legumes, vegetables, cheese and fish; wheat cakes with honey",
+    "clothes": "draped cloth: a chiton or peplos of linen or wool under a cloak, the himation; to the ankle for women, mostly to the knee for men",
     "work": null,
     "money": null,
-    "src": ["s2"]
+    "src": ["s2", "s27", "s31"],
+    "wider": ["clothes", "food"]
    },
    "city": {"look": "The time of Solon, then of the tyrant Peisistratos and his sons", "has": null, "area_km2": null},
    "standing": ["rock-of-the-acropolis", "hekatompedon", "old-temple-of-athena", "propylaia", "agora", "theater-of-dionysus", "temple-of-olympian-zeus"],
@@ -76,11 +78,12 @@
     "count": null,
     "language": "Attic Greek",
     "religion": "The Greek gods, with Athena as protector of the city",
-    "food": null,
-    "clothes": null,
+    "food": "barley bread, wine, olives and figs, with legumes, vegetables, cheese and fish; wheat cakes with honey",
+    "clothes": "draped cloth: a chiton or peplos of linen or wool under a cloak, the himation; to the ankle for women, mostly to the knee for men",
     "work": null,
     "money": null,
-    "src": ["s2"]
+    "src": ["s2", "s27", "s31"],
+    "wider": ["clothes", "food"]
    },
    "city": {"look": "The birth of democracy and the time of the wars with the Persians", "has": null, "area_km2": null},
    "standing": ["rock-of-the-acropolis", "hekatompedon", "the-first-parthenon", "old-temple-of-athena", "propylaia", "agora", "theater-of-dionysus", "temple-of-olympian-zeus"],
@@ -103,11 +106,12 @@
     "count": [{"min": 120000, "max": 180000, "year": -410}],
     "language": "Attic Greek",
     "religion": "The Greek gods, with Athena as protector of the city",
-    "food": null,
-    "clothes": null,
+    "food": "barley bread, wine, olives and figs, with legumes, vegetables, cheese and fish; wheat cakes with honey",
+    "clothes": "draped cloth: a chiton or peplos of linen or wool under a cloak, the himation; to the ankle for women, mostly to the knee for men",
     "work": "The silver mines of Laurion, pottery and the fleet",
     "money": "Silver drachma",
-    "src": ["s2"]
+    "src": ["s2", "s27", "s31"],
+    "wider": ["clothes", "food"]
    },
    "city": {"look": "The Golden Age, the time of Pericles and Socrates", "has": null, "area_km2": null},
    "standing": [
@@ -152,11 +156,12 @@
     "count": null,
     "language": "Attic Greek",
     "religion": "The Greek gods, with Athena as protector of the city",
-    "food": null,
-    "clothes": null,
+    "food": "barley bread, wine, olives and figs, with legumes, vegetables, cheese and fish; wheat cakes with honey",
+    "clothes": "draped cloth: a chiton or peplos of linen or wool under a cloak, the himation; to the ankle for women, mostly to the knee for men",
     "work": "The silver mines of Laurion, pottery and the fleet",
     "money": "Silver drachma",
-    "src": ["s2"]
+    "src": ["s2", "s27", "s31"],
+    "wider": ["clothes", "food"]
    },
    "city": {"look": "The city of Plato, Aristotle and the orators", "has": null, "area_km2": null},
    "standing": [
@@ -193,11 +198,12 @@
     "count": null,
     "language": "Greek",
     "religion": "The Greek and Roman gods",
-    "food": null,
-    "clothes": null,
+    "food": "barley bread, wine, olives and figs, with legumes, vegetables, cheese and fish; wheat cakes with honey",
+    "clothes": "draped cloth: a chiton or peplos of linen or wool under a cloak, the himation; to the ankle for women, mostly to the knee for men",
     "work": "Schools of philosophy and rhetoric",
     "money": null,
-    "src": ["s1"]
+    "src": ["s1", "s27", "s31"],
+    "wider": ["clothes", "food"]
    },
    "city": {"look": "A city of learning in the shadow of the kings of Macedon", "has": null, "area_km2": null},
    "standing": [
@@ -259,10 +265,11 @@
     "language": "Greek",
     "religion": "The Greek and Roman gods",
     "food": null,
-    "clothes": null,
+    "clothes": "men wear a knee-length tunic, women a longer sleeved one; citizens put a woolen toga over it on formal days, married women a stola and a mantle called palla",
     "work": "Schools of philosophy and rhetoric",
     "money": null,
-    "src": ["s1"]
+    "src": ["s1", "s28"],
+    "wider": ["clothes"]
    },
    "city": {"look": "A university city loved by the Romans", "has": null, "area_km2": null},
    "standing": [
@@ -324,7 +331,17 @@
     {"name": "Tiberius II", "title": "Emperor", "years": [578, 582], "did": null, "src": ["s6"]},
     {"name": "Maurice", "title": "Emperor", "years": [582, 602], "did": null, "src": ["s6"]}
    ],
-   "people": {"count": null, "language": "Greek", "religion": "Christianity", "food": null, "clothes": null, "work": null, "money": null, "src": ["s1"]},
+   "people": {
+    "count": null,
+    "language": "Greek",
+    "religion": "Christianity",
+    "food": "bread, legumes, vegetables, fruit, fish and shellfish, some meat, fish sauce, honey, and wine; long fasts without meat, milk or eggs",
+    "clothes": "a tunic to the ankles for women and men of rank, shorter for workers, with a cloak pinned at the shoulder; the rich in brocade",
+    "work": null,
+    "money": null,
+    "src": ["s1", "s29", "s32"],
+    "wider": ["clothes", "food"]
+   },
    "city": {"look": "A smaller city behind a new wall after the Herulian raid", "has": ["walls"], "area_km2": null},
    "standing": [
     "rock-of-the-acropolis",
@@ -408,7 +425,17 @@
     {"name": "Isaac II", "title": "Emperor", "years": [1185, 1195], "did": null, "src": ["s6"]},
     {"name": "Alexios III", "title": "Emperor", "years": [1195, 1203], "did": null, "src": ["s6"]}
    ],
-   "people": {"count": null, "language": "Greek", "religion": "Christianity", "food": null, "clothes": null, "work": null, "money": null, "src": ["s1"]},
+   "people": {
+    "count": null,
+    "language": "Greek",
+    "religion": "Christianity",
+    "food": "bread, legumes, vegetables, fruit, fish and shellfish, some meat, fish sauce, honey, and wine; long fasts without meat, milk or eggs",
+    "clothes": "a tunic to the ankles for women and men of rank, shorter for workers, with a cloak pinned at the shoulder; the rich in brocade",
+    "work": null,
+    "money": null,
+    "src": ["s1", "s29", "s32"],
+    "wider": ["clothes", "food"]
+   },
    "city": {"look": "A quiet Byzantine town among the ancient ruins", "has": ["ruins"], "area_km2": null},
    "standing": [
     "rock-of-the-acropolis",
@@ -466,11 +493,12 @@
     "count": null,
     "language": null,
     "religion": "Christianity; the main church, in the Parthenon, is Catholic",
-    "food": null,
-    "clothes": null,
+    "food": "bread, legumes, vegetables, fruit, fish and shellfish, some meat, fish sauce, honey, and wine; long fasts without meat, milk or eggs",
+    "clothes": "a tunic to the ankles for women and men of rank, shorter for workers, with a cloak pinned at the shoulder; the rich in brocade",
     "work": null,
     "money": null,
-    "src": ["s4"]
+    "src": ["s4", "s29", "s32"],
+    "wider": ["clothes", "food"]
    },
    "city": {"look": "Seat of the Latin Duchy of Athens", "has": null, "area_km2": null},
    "standing": [
@@ -535,11 +563,12 @@
     "count": [{"min": 10000, "max": 10000, "year": 1760}, {"min": 9040, "max": 9040, "year": 1824}, {"min": 4000, "max": 12000, "year": 1833}],
     "language": null,
     "religion": "Most residents are Orthodox Christians, alongside Muslims",
-    "food": null,
-    "clothes": null,
+    "food": "wheat bread, porridge dishes, rice and pilaf, stuffed vegetables and leaves, fish by the sea",
+    "clothes": "under the Ottomans men wear loose trousers, a sash, a vest or short jacket and a long robe, with a turban or later the fez; the rich have caftans with fur and embroidery",
     "work": "Silk weaving, soap making and leather tanning",
     "money": null,
-    "src": ["s9"]
+    "src": ["s9", "s30", "s33"],
+    "wider": ["clothes", "food"]
    },
    "city": {"look": "An Ottoman town below the Acropolis", "has": null, "area_km2": null},
    "standing": [
@@ -581,11 +610,12 @@
     "count": [{"min": 24000, "max": 26500, "year": 1839}, {"min": 44500, "max": 44500, "year": 1870}, {"min": 100000, "max": 110000, "year": 1889}],
     "language": "Greek",
     "religion": "Orthodox Christianity",
-    "food": null,
-    "clothes": null,
+    "food": "wheat bread, porridge dishes, rice and pilaf, stuffed vegetables and leaves, fish by the sea",
+    "clothes": "under the Ottomans men wear loose trousers, a sash, a vest or short jacket and a long robe, with a turban or later the fez; the rich have caftans with fur and embroidery",
     "work": null,
     "money": null,
-    "src": ["s9"]
+    "src": ["s9", "s30", "s33"],
+    "wider": ["clothes", "food"]
    },
    "city": {"look": "Capital of the new Kingdom of Greece", "has": null, "area_km2": null},
    "standing": [
@@ -985,6 +1015,13 @@
   "s23": {"title": "Socrates (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Socrates"},
   "s24": {"title": "Plato (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Plato"},
   "s25": {"title": "Phidias (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Phidias"},
-  "s26": {"title": "Sophocles (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Sophocles"}
+  "s26": {"title": "Sophocles (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Sophocles"},
+  "s27": {"title": "Clothing in ancient Greece (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Clothing_in_ancient_Greece"},
+  "s28": {"title": "Clothing in ancient Rome (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Clothing_in_ancient_Rome"},
+  "s29": {"title": "Byzantine dress (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Byzantine_dress"},
+  "s30": {"title": "Ottoman clothing (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Ottoman_clothing"},
+  "s31": {"title": "Ancient Greek cuisine (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Ancient_Greek_cuisine"},
+  "s32": {"title": "Byzantine cuisine (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Byzantine_cuisine"},
+  "s33": {"title": "Ottoman cuisine (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Ottoman_cuisine"}
  }
 }

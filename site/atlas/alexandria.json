@@ -19,11 +19,12 @@
     "count": null,
     "language": "Greek, and Egyptian in the older quarter",
     "religion": "Greek and Egyptian gods, above all Serapis, and a large Jewish community",
-    "food": null,
-    "clothes": null,
+    "food": "barley and wheat bread, wine, olives, figs, legumes, vegetables and fish in Greek homes",
+    "clothes": "Greeks wear draped cloth: a chiton of linen or wool under a cloak, to the ankle for women, mostly to the knee for men",
     "work": "Shipping, royal service and scholarship",
     "money": null,
-    "src": ["s4"]
+    "src": ["s4", "s32", "s34"],
+    "wider": ["clothes", "food"]
    },
    "city": {"look": null, "has": null, "area_km2": null},
    "standing": [],
@@ -62,11 +63,12 @@
     "count": null,
     "language": "Greek, and Egyptian in the older quarter",
     "religion": "Greek and Egyptian gods, above all Serapis, and a large Jewish community",
-    "food": null,
-    "clothes": null,
+    "food": "barley and wheat bread, wine, olives, figs, legumes, vegetables and fish in Greek homes",
+    "clothes": "Greeks wear draped cloth: a chiton of linen or wool under a cloak, to the ankle for women, mostly to the knee for men",
     "work": "Shipping, royal service and scholarship",
     "money": null,
-    "src": ["s4"]
+    "src": ["s4", "s32", "s34"],
+    "wider": ["clothes", "food"]
    },
    "city": {"look": "Capital of the Ptolemies, with two harbors and a great lighthouse", "has": ["harbor"], "area_km2": null},
    "standing": [
@@ -226,11 +228,12 @@
     "count": null,
     "language": "Greek and Coptic",
     "religion": "Christianity, split into two churches after the council of 451",
-    "food": null,
-    "clothes": null,
+    "food": "bread, legumes, vegetables, fruit, fish and shellfish, some meat, fish sauce, honey, and wine; long fasts without meat, milk or eggs",
+    "clothes": "a tunic to the ankles for women and men of rank, shorter for workers, with a cloak pinned at the shoulder; the rich in brocade",
     "work": "Trade and shipping",
     "money": null,
-    "src": ["s3"]
+    "src": ["s3", "s33", "s35"],
+    "wider": ["clothes", "food"]
    },
    "city": {"look": "A Christian city under the eastern Roman emperors", "has": null, "area_km2": null},
    "standing": [
@@ -294,11 +297,12 @@
     "count": null,
     "language": null,
     "religion": "Islam and Christianity",
-    "food": null,
-    "clothes": null,
+    "food": "bread, legumes, vegetables, fruit, fish and shellfish, some meat, fish sauce, honey, and wine; long fasts without meat, milk or eggs",
+    "clothes": "a tunic to the ankles for women and men of rank, shorter for workers, with a cloak pinned at the shoulder; the rich in brocade",
     "work": "Sea trade and a border garrison",
     "money": null,
-    "src": ["s9"]
+    "src": ["s9", "s33", "s35"],
+    "wider": ["clothes", "food"]
    },
    "city": {"look": "An Arab port city among ancient colonnades; the capital has moved to Fustat", "has": ["harbor"], "area_km2": null},
    "standing": ["lighthouse-of-alexandria", "canopic-street", "canopic-street-2", "caesareum", "serapeum", "mosque-of-amr"],
@@ -364,11 +368,12 @@
     "count": null,
     "language": null,
     "religion": "Islam and Christianity",
-    "food": null,
-    "clothes": null,
+    "food": "flat and white wheat bread from the oven, lamb and chicken, yoghurt, legumes and vegetables such as leeks, onions and okra, with herbs and spices",
+    "clothes": "a tunic to the ankles for women and men of rank, shorter for workers, with a cloak pinned at the shoulder; the rich in brocade",
     "work": "Sea trade and a border garrison",
     "money": null,
-    "src": ["s9"]
+    "src": ["s9", "s33", "s36"],
+    "wider": ["clothes", "food"]
    },
    "city": {"look": "A smaller walled port that trades with Venice and Genoa", "has": ["walls", "harbor"], "area_km2": null},
    "standing": ["lighthouse-of-alexandria", "caesareum", "serapeum", "mosque-of-amr", "sea-gate"],
@@ -422,11 +427,12 @@
     "count": null,
     "language": "Arabic",
     "religion": "Islam, with Christians and Jews",
-    "food": null,
-    "clothes": null,
+    "food": "flat and white wheat bread from the oven, lamb and chicken, yoghurt, legumes and vegetables such as leeks, onions and okra, with herbs and spices",
+    "clothes": "a tunic to the ankles for women and men of rank, shorter for workers, with a cloak pinned at the shoulder; the rich in brocade",
     "work": "Spice trade with Venice, Genoa and other sea cities",
     "money": null,
-    "src": ["s4"]
+    "src": ["s4", "s33", "s36"],
+    "wider": ["clothes", "food"]
    },
    "city": {"look": "A Mamluk port living from the spice trade, with its lighthouse in ruins", "has": ["harbor", "ruins"], "area_km2": null},
    "standing": ["lighthouse-of-alexandria", "citadel-of-qaitbay", "caesareum", "serapeum", "mosque-of-amr", "sea-gate", "pharillon"],
@@ -471,11 +477,12 @@
     "count": [{"min": 8000, "max": 15000, "year": 1798}, {"min": 6000, "max": 6000, "year": 1806}],
     "language": "Arabic",
     "religion": "Islam, with Christians and Jews",
-    "food": null,
+    "food": "wheat bread, porridge dishes, rice and pilaf, stuffed vegetables and leaves, fish by the sea",
     "clothes": null,
     "work": "A small port and orchards inside the old walls",
     "money": null,
-    "src": ["s10"]
+    "src": ["s10", "s37"],
+    "wider": ["food"]
    },
    "city": {"look": "A small Ottoman town on the silted causeway, beside a half-empty old city", "has": null, "area_km2": null},
    "standing": ["citadel-of-qaitbay", "caesareum", "serapeum", "sea-gate", "pharillon", "mosque-of-abu-al-abbas-al-mursi"],
@@ -915,6 +922,12 @@
   "s28": {"title": "Euclid (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Euclid"},
   "s29": {"title": "Hypatia (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Hypatia"},
   "s30": {"title": "Eratosthenes (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Eratosthenes"},
-  "s31": {"title": "Ptolemy (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Ptolemy"}
+  "s31": {"title": "Ptolemy (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Ptolemy"},
+  "s32": {"title": "Clothing in ancient Greece (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Clothing_in_ancient_Greece"},
+  "s33": {"title": "Byzantine dress (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Byzantine_dress"},
+  "s34": {"title": "Ancient Greek cuisine (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Ancient_Greek_cuisine"},
+  "s35": {"title": "Byzantine cuisine (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Byzantine_cuisine"},
+  "s36": {"title": "Arab cuisine (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Arab_cuisine"},
+  "s37": {"title": "Ottoman cuisine (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Ottoman_cuisine"}
  }
 }

@@ -24,11 +24,12 @@
     "count": [{"min": 22000, "max": 60000, "year": 938}, {"min": 50000, "max": 150000, "year": 1113}],
     "language": null,
     "religion": "Buddhist temples, and a mosque in the Niujie district since 996",
-    "food": null,
+    "food": "wheat noodles and dumplings, as in all the north, more than rice",
     "clothes": null,
     "work": null,
     "money": null,
-    "src": ["s1"]
+    "src": ["s1", "s14"],
+    "wider": ["food"]
    },
    "city": {"look": "Nanjing, southern capital of the Liao dynasty", "has": null, "area_km2": null},
    "standing": ["tianning-temple-pagoda", "niujie-mosque", "minzhong-pavilion"],
@@ -55,11 +56,12 @@
     "count": [{"min": 48000, "max": 82000, "year": 1125}, {"min": 100000, "max": 130000, "year": 1150}],
     "language": null,
     "religion": "Buddhist temples, and a mosque in the Niujie district since 996",
-    "food": null,
+    "food": "wheat noodles and dumplings, as in all the north, more than rice",
     "clothes": null,
     "work": null,
     "money": null,
-    "src": ["s1"]
+    "src": ["s1", "s14"],
+    "wider": ["food"]
    },
    "city": {"look": "Yanjing after the end of Liao rule", "has": null, "area_km2": null},
    "standing": ["tianning-temple-pagoda", "niujie-mosque", "minzhong-pavilion", "jin-palace-in-zhongdu"],
@@ -81,11 +83,12 @@
     "count": [{"min": 130000, "max": 400000, "year": 1207}],
     "language": null,
     "religion": "Buddhist temples, and a mosque in the Niujie district since 996",
-    "food": null,
+    "food": "wheat noodles and dumplings, as in all the north, more than rice",
     "clothes": null,
     "work": null,
     "money": null,
-    "src": ["s1"]
+    "src": ["s1", "s14"],
+    "wider": ["food"]
    },
    "city": {"look": "Zhongdu, capital of the Jin dynasty", "has": null, "area_km2": null},
    "standing": ["guanghan-hall-on-the-island", "tianning-temple-pagoda", "niujie-mosque", "minzhong-pavilion", "jin-palace-in-zhongdu"],
@@ -109,7 +112,17 @@
     {"name": "Güyük Khan", "title": "Great Khan", "years": [1246, 1248], "did": null, "src": ["s8"]},
     {"name": "Oghul Qaimish", "title": "Great Khan", "years": [1248, 1251], "did": null, "src": ["s8"]}
    ],
-   "people": {"count": [{"min": 91000, "max": 140000, "year": 1216}], "language": null, "religion": null, "food": null, "clothes": null, "work": null, "money": null},
+   "people": {
+    "count": [{"min": 91000, "max": 140000, "year": 1216}],
+    "language": null,
+    "religion": null,
+    "food": "wheat noodles and dumplings, as in all the north, more than rice",
+    "clothes": null,
+    "work": null,
+    "money": null,
+    "src": ["s14"],
+    "wider": ["food"]
+   },
    "city": {"look": "Yanjing after the Mongols destroyed Zhongdu", "has": null, "area_km2": null},
    "standing": ["guanghan-hall-on-the-island", "tianning-temple-pagoda", "niujie-mosque", "minzhong-pavilion", "jin-palace-in-zhongdu"],
    "known_people": [{"name": "Guo Shoujing", "title": "astronomer and engineer", "years": [1231, 1314], "did": "builds canals and instruments for the Yuan capital", "src": ["s9"]}],
@@ -138,10 +151,11 @@
     "language": null,
     "religion": "Buddhism, Islam, Christianity and Confucianism side by side",
     "food": "Grain arriving on Grand Canal boats",
-    "clothes": null,
+    "clothes": "Mongol men wear a robe with tight sleeves and pleats at the waist; Chinese people keep their own dress",
     "work": "Court service, construction and canal trade",
     "money": null,
-    "src": ["s1"]
+    "src": ["s1", "s13"],
+    "wider": ["clothes"]
    },
    "city": {"look": "Dadu, or Khanbaliq, capital of Kublai Khan", "has": null, "area_km2": null},
    "standing": [
@@ -621,6 +635,8 @@
   "s9": {"title": "Guo Shoujing (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Guo_Shoujing"},
   "s10": {"title": "Kuai Xiang (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Kuai_Xiang"},
   "s11": {"title": "Cao Xueqin (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Cao_Xueqin"},
-  "s12": {"title": "Matteo Ricci (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Matteo_Ricci"}
+  "s12": {"title": "Matteo Ricci (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Matteo_Ricci"},
+  "s13": {"title": "Fashion in the Yuan dynasty (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Fashion_in_the_Yuan_dynasty"},
+  "s14": {"title": "History of Chinese cuisine (Wikipedia)", "url": "https://en.wikipedia.org/wiki/History_of_Chinese_cuisine"}
  }
 }

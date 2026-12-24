@@ -10,7 +10,17 @@
    "title": "Hamlet under the mountain",
    "state": "Inca Empire, then the Spanish",
    "leaders": null,
-   "people": {"count": null, "language": null, "religion": null, "food": null, "clothes": null, "work": null, "money": null},
+   "people": {
+    "count": null,
+    "language": null,
+    "religion": null,
+    "food": "potatoes, maize, quinoa and beans",
+    "clothes": null,
+    "work": null,
+    "money": null,
+    "src": ["s5"],
+    "wider": ["food"]
+   },
    "city": {"look": "A few houses in the cold high land", "has": null, "area_km2": null},
    "standing": ["cerro-rico"],
    "known_people": null,
@@ -21,7 +31,17 @@
    "title": "Silver town",
    "state": "Spanish Empire",
    "leaders": null,
-   "people": {"count": null, "language": null, "religion": null, "food": null, "clothes": null, "work": null, "money": null},
+   "people": {
+    "count": null,
+    "language": null,
+    "religion": null,
+    "food": "potatoes, maize, quinoa and beans, with wheat, rice, beef and pork brought by the Spanish",
+    "clothes": null,
+    "work": null,
+    "money": null,
+    "src": ["s5"],
+    "wider": ["food"]
+   },
    "city": {"look": "Huts and houses thrown up without a plan after silver is found in the mountain", "has": null, "area_km2": null},
    "standing": ["cerro-rico"],
    "known_people": null,
@@ -45,12 +65,13 @@
     "count": [{"min": 160000, "max": 200000, "year": null}],
     "language": null,
     "religion": "Catholic churches of five orders",
-    "food": null,
+    "food": "potatoes, maize, quinoa and beans, with wheat, rice, beef and pork brought by the Spanish",
     "clothes": null,
     "work": "forced native miners, merchants and native traders",
     "money": null,
     "note": "160,000 to 200,000 in the 17th century",
-    "src": ["s1", "s3"]
+    "src": ["s1", "s3", "s5"],
+    "wider": ["food"]
    },
    "city": {
     "look": "Straight streets, big churches, and a channel driving mills between the Spanish town and the quarters of forced workers",
@@ -70,11 +91,12 @@
     "count": null,
     "language": null,
     "religion": "Catholic churches of five orders",
-    "food": null,
+    "food": "potatoes, maize, quinoa and beans, with wheat, rice, beef and pork brought by the Spanish",
     "clothes": null,
     "work": "forced native miners, merchants and native traders",
     "money": null,
-    "src": ["s1", "s3"]
+    "src": ["s1", "s3", "s5"],
+    "wider": ["food"]
    },
    "city": {"look": "Fewer people, but a new giant mint and carved baroque church fronts", "has": ["churches"], "area_km2": null},
    "standing": ["cerro-rico", "first-mint", "second-mint", "mills-along-the-channel", "quarters-of-the-forced-workers"],
@@ -86,7 +108,17 @@
    "title": "City of Bolivia",
    "state": "Bolivia",
    "leaders": null,
-   "people": {"count": null, "language": null, "religion": null, "food": null, "clothes": null, "work": null, "money": null},
+   "people": {
+    "count": null,
+    "language": null,
+    "religion": null,
+    "food": "potatoes, maize, quinoa and beans, with wheat, rice, beef and pork brought by the Spanish",
+    "clothes": null,
+    "work": null,
+    "money": null,
+    "src": ["s5"],
+    "wider": ["food"]
+   },
    "city": {"look": "A poor city with grand old buildings under the mountain", "has": null, "area_km2": null},
    "standing": ["cerro-rico", "second-mint"],
    "known_people": null,
@@ -160,6 +192,7 @@
   "s1": {"title": "Potosí (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Potos%C3%AD"},
   "s2": {"title": "National Mint of Bolivia (Wikipedia)", "url": "https://en.wikipedia.org/wiki/National_Mint_of_Bolivia"},
   "s3": {"title": "UNESCO World Heritage: City of Potosi", "url": "https://whc.unesco.org/en/list/420/"},
-  "s4": {"title": "Melchor Pérez de Holguín (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Melchor_P%C3%A9rez_de_Holgu%C3%ADn"}
+  "s4": {"title": "Melchor Pérez de Holguín (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Melchor_P%C3%A9rez_de_Holgu%C3%ADn"},
+  "s5": {"title": "Bolivian cuisine (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Bolivian_cuisine"}
  }
 }

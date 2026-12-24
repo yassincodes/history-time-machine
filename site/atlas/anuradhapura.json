@@ -30,7 +30,17 @@
      "src": ["s1"]
     }
    ],
-   "people": {"count": null, "language": null, "religion": null, "food": null, "clothes": null, "work": null, "money": null},
+   "people": {
+    "count": null,
+    "language": null,
+    "religion": null,
+    "food": "rice, finger millet, milk, curd, ghee and butter; killing animals for food is looked down on",
+    "clothes": "cotton cloth, grown in the kingdom",
+    "work": null,
+    "money": null,
+    "src": ["s11"],
+    "wider": ["clothes", "food"]
+   },
    "city": {"look": "A city with gates and separate quarters for traders", "has": ["gates"], "area_km2": null},
    "standing": [],
    "known_people": [{"name": "Sanghamitta", "title": "nun", "years": [-282, -203], "did": "brings the sapling of the sacred fig tree", "src": ["s10"]}],
@@ -46,10 +56,11 @@
     "language": null,
     "religion": "Buddhism, with Hindu influence",
     "food": "rice",
-    "clothes": null,
+    "clothes": "cotton cloth, grown in the kingdom",
     "work": "beads, ivory and gold work found in the stupas",
     "money": null,
-    "src": ["s1", "s3", "s8"]
+    "src": ["s1", "s3", "s8", "s11"],
+    "wider": ["clothes"]
    },
    "city": {"look": "A small first stupa, a sacred fig tree on a high terrace, then the great white dome of King Dutugemunu", "has": ["temples", "platforms"], "area_km2": null},
    "standing": ["ruwanwelisaya", "thuparamaya", "terrace-of-the-sacred-fig-tree"],
@@ -66,10 +77,11 @@
     "language": null,
     "religion": "Buddhism, with Hindu influence",
     "food": "rice",
-    "clothes": null,
+    "clothes": "cotton cloth, grown in the kingdom",
     "work": "beads, ivory and gold work found in the stupas",
     "money": null,
-    "src": ["s1", "s3", "s8"]
+    "src": ["s1", "s3", "s8", "s11"],
+    "wider": ["clothes"]
    },
    "city": {
     "look": "The Abhayagiri monastery grows north of the city, with buildings of many floors roofed with gilt bronze or glazed tiles",
@@ -93,10 +105,11 @@
     "language": null,
     "religion": "Buddhism, with Hindu influence",
     "food": "rice",
-    "clothes": null,
+    "clothes": "cotton cloth, grown in the kingdom",
     "work": "beads, ivory and gold work found in the stupas",
     "money": null,
-    "src": ["s1", "s3", "s8"]
+    "src": ["s1", "s3", "s8", "s11"],
+    "wider": ["clothes"]
    },
    "city": {"look": "The Jetavana dome, 122 m, rises over monasteries, ponds and streets", "has": ["churches", "ponds"], "area_km2": null},
    "standing": ["jetavanaramaya", "ruwanwelisaya", "abhayagiri-monastery", "thuparamaya", "terrace-of-the-sacred-fig-tree"],
@@ -113,10 +126,11 @@
     "language": null,
     "religion": "Buddhism, with Hindu influence",
     "food": "rice",
-    "clothes": null,
+    "clothes": "cotton cloth, grown in the kingdom",
     "work": "beads, ivory and gold work found in the stupas",
     "money": null,
-    "src": ["s1", "s3", "s8"]
+    "src": ["s1", "s3", "s8", "s11"],
+    "wider": ["clothes"]
    },
    "city": {"look": "The city is destroyed and people leave; forest covers it later", "has": null, "area_km2": null},
    "standing": ["jetavanaramaya", "ruwanwelisaya", "abhayagiri-monastery", "thuparamaya", "terrace-of-the-sacred-fig-tree"],
@@ -210,6 +224,7 @@
   "s7": {"title": "UNESCO World Heritage: Sacred City of Anuradhapura", "url": "https://whc.unesco.org/en/list/200/"},
   "s8": {"title": "Abhayagiri vihāra (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Abhayagiri_vih%C4%81ra"},
   "s9": {"title": "Buddhaghosa (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Buddhaghosa"},
-  "s10": {"title": "Sanghamitta (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Sanghamitta"}
+  "s10": {"title": "Sanghamitta (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Sanghamitta"},
+  "s11": {"title": "Anuradhapura period (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Anuradhapura_period"}
  }
 }

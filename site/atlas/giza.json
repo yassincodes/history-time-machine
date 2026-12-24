@@ -16,7 +16,17 @@
     {"name": "Sneferu", "title": "Pharaoh", "years": [-2613, -2589], "did": null, "src": ["s6"]},
     {"name": "Khufu", "title": "Pharaoh", "years": [-2589, -2566], "did": null, "src": ["s7"]}
    ],
-   "people": {"count": null, "language": "Ancient Egyptian", "religion": "Ancient Egyptian religion", "food": null, "clothes": null, "work": null, "money": null, "src": ["s7"]},
+   "people": {
+    "count": null,
+    "language": "Ancient Egyptian",
+    "religion": "Ancient Egyptian religion",
+    "food": "bread of emmer wheat and beer, with vegetables, legumes and fruits, and meat for the rich; fish and ducks",
+    "clothes": "white linen: a wrapped kilt for men, a long sheath dress with one or two straps for women; the rich add collars, sandals and wigs, the poorest often wear nothing",
+    "work": null,
+    "money": null,
+    "src": ["s7", "s22", "s23"],
+    "wider": ["clothes", "food"]
+   },
    "city": {"look": "A quiet rocky plateau near a branch of the Nile, before the pyramids", "has": ["river"], "area_km2": null},
    "standing": ["tombs-of-the-first-dynasties"],
    "known_people": [
@@ -44,10 +54,11 @@
     "language": "Ancient Egyptian",
     "religion": "Ancient Egyptian religion, with the king as an image of Horus",
     "food": "Bread, beef and fish",
-    "clothes": null,
+    "clothes": "white linen: a wrapped kilt for men, a long sheath dress with one or two straps for women; the rich add collars, sandals and wigs, the poorest often wear nothing",
     "work": "Cutting and hauling stone, building and baking",
     "money": null,
-    "src": ["s1"]
+    "src": ["s1", "s22"],
+    "wider": ["clothes"]
    },
    "city": {"look": "Thousands of workers are building Khufu's pyramid", "has": null, "area_km2": null},
    "standing": [
@@ -95,10 +106,11 @@
     "language": "Ancient Egyptian",
     "religion": "Ancient Egyptian religion, with the king as an image of Horus",
     "food": "Bread, beef and fish",
-    "clothes": null,
+    "clothes": "white linen: a wrapped kilt for men, a long sheath dress with one or two straps for women; the rich add collars, sandals and wigs, the poorest often wear nothing",
     "work": "Cutting and hauling stone, building and baking",
     "money": null,
-    "src": ["s1"]
+    "src": ["s1", "s22"],
+    "wider": ["clothes"]
    },
    "city": {"look": "The largest building site of the ancient world", "has": null, "area_km2": null},
    "standing": [
@@ -150,11 +162,12 @@
     "count": null,
     "language": "Ancient Egyptian",
     "religion": "Ancient Egyptian religion, and the worship of the sun god Ra",
-    "food": null,
-    "clothes": null,
+    "food": "bread of emmer wheat and beer, with vegetables, legumes and fruits, and meat for the rich; fish and ducks",
+    "clothes": "white linen: a wrapped kilt for men, a long sheath dress with one or two straps for women; the rich add collars, sandals and wigs, the poorest often wear nothing",
     "work": "Tending the pyramid temples and building tombs",
     "money": null,
-    "src": ["s7"]
+    "src": ["s7", "s22", "s23"],
+    "wider": ["clothes", "food"]
    },
    "city": {"look": "A city for departed kings, served by priests", "has": null, "area_km2": null},
    "standing": [
@@ -209,11 +222,12 @@
     "count": null,
     "language": null,
     "religion": "Worship of the Sphinx under the name Horemakhet",
-    "food": null,
-    "clothes": null,
+    "food": "bread of emmer wheat and beer, with vegetables, legumes and fruits, and meat for the rich; fish and ducks",
+    "clothes": "white linen: a wrapped kilt for men, a long sheath dress with one or two straps for women; the rich add collars, sandals and wigs, the poorest often wear nothing",
     "work": null,
     "money": null,
-    "src": ["s6"]
+    "src": ["s6", "s22", "s23"],
+    "wider": ["clothes", "food"]
    },
    "city": {"look": "The temples are deserted and sand covers the Sphinx up to its neck", "has": ["temples"], "area_km2": null},
    "standing": [
@@ -273,11 +287,12 @@
     "count": null,
     "language": null,
     "religion": "Worship of the Sphinx under the name Horemakhet",
-    "food": null,
-    "clothes": null,
+    "food": "bread of emmer wheat and beer, with vegetables, legumes and fruits, and meat for the rich; fish and ducks",
+    "clothes": "white linen: a wrapped kilt for men, a long sheath dress with one or two straps for women; the rich add collars, sandals and wigs, the poorest often wear nothing",
     "work": null,
     "money": null,
-    "src": ["s6"]
+    "src": ["s6", "s22", "s23"],
+    "wider": ["clothes", "food"]
    },
    "city": {"look": "The Sphinx is a god named Horemakhet, and princes visit him", "has": null, "area_km2": null},
    "standing": [
@@ -364,7 +379,17 @@
     {"name": "Ptolemy XII", "title": "King", "years": [-55, -51], "did": null, "src": ["s8"]},
     {"name": "Cleopatra VII", "title": "Queen", "years": [-51, -30], "did": null, "src": ["s8"]}
    ],
-   "people": {"count": null, "language": null, "religion": null, "food": null, "clothes": null, "work": null, "money": null},
+   "people": {
+    "count": null,
+    "language": null,
+    "religion": null,
+    "food": "bread of emmer wheat and beer, with vegetables, legumes and fruits, and meat for the rich; fish and ducks",
+    "clothes": "white linen: a wrapped kilt for men, a long sheath dress with one or two straps for women; the rich add collars, sandals and wigs, the poorest often wear nothing",
+    "work": null,
+    "money": null,
+    "src": ["s22", "s23"],
+    "wider": ["clothes", "food"]
+   },
    "city": {"look": "An ancient shrine in the time of the late dynasties and the Ptolemies", "has": ["temples"], "area_km2": null},
    "standing": [
     "pyramid-of-khufu-great-pyramid",
@@ -648,7 +673,17 @@
     {"name": "Yazid ibn Abdallah", "title": "Governor", "years": [856, 867], "did": null, "src": ["s11"]},
     {"name": "Muzahim ibn Khaqan", "title": "Governor", "years": [867, 868], "did": null, "src": ["s11"]}
    ],
-   "people": {"count": null, "language": null, "religion": null, "food": null, "clothes": null, "work": null, "money": null},
+   "people": {
+    "count": null,
+    "language": null,
+    "religion": null,
+    "food": "wheat bread, legumes and vegetables, lamb and chicken, yoghurt",
+    "clothes": null,
+    "work": null,
+    "money": null,
+    "src": ["s24"],
+    "wider": ["food"]
+   },
    "city": {"look": "Pyramids that Arab travelers describe and marvel at", "has": null, "area_km2": null},
    "standing": [
     "pyramid-of-khufu-great-pyramid",
@@ -723,7 +758,17 @@
     {"name": "Abdul Hamid I", "title": "Sultan", "years": [1774, 1789], "did": null, "src": ["s12"]},
     {"name": "Selim III", "title": "Sultan", "years": [1789, 1798], "did": null, "src": ["s12"]}
    ],
-   "people": {"count": null, "language": null, "religion": null, "food": null, "clothes": null, "work": null, "money": null},
+   "people": {
+    "count": null,
+    "language": null,
+    "religion": null,
+    "food": "wheat bread, legumes and vegetables, lamb and chicken, yoghurt",
+    "clothes": null,
+    "work": null,
+    "money": null,
+    "src": ["s24"],
+    "wider": ["food"]
+   },
    "city": {"look": "Most of the white casing has been removed for the buildings of Cairo", "has": null, "area_km2": null},
    "standing": [
     "pyramid-of-khufu-great-pyramid",
@@ -766,7 +811,17 @@
     {"name": "Tewfik", "title": "Khedive", "years": [1879, 1892], "did": null, "src": ["s13"]},
     {"name": "Abbas Hilmi II", "title": "Khedive", "years": [1892, 1900], "did": null, "src": ["s13"]}
    ],
-   "people": {"count": null, "language": null, "religion": null, "food": null, "clothes": null, "work": null, "money": null},
+   "people": {
+    "count": null,
+    "language": null,
+    "religion": null,
+    "food": "wheat bread, legumes and vegetables, lamb and chicken, yoghurt",
+    "clothes": null,
+    "work": null,
+    "money": null,
+    "src": ["s24"],
+    "wider": ["food"]
+   },
    "city": {"look": "Scholars, travelers and tourists around the pyramids", "has": null, "area_km2": null},
    "standing": [
     "pyramid-of-khufu-great-pyramid",
@@ -1094,6 +1149,9 @@
    "url": "https://gizamedia.rc.fas.harvard.edu/images/MFA-images/Giza/GizaImage/full/library/lehner_urbanism.pdf"
   },
   "s20": {"title": "Hemiunu (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Hemiunu"},
-  "s21": {"title": "Merer (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Diary_of_Merer"}
+  "s21": {"title": "Merer (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Diary_of_Merer"},
+  "s22": {"title": "Clothing in ancient Egypt (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Clothing_in_ancient_Egypt"},
+  "s23": {"title": "Ancient Egyptian cuisine (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Ancient_Egyptian_cuisine"},
+  "s24": {"title": "Arab cuisine (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Arab_cuisine"}
  }
 }
