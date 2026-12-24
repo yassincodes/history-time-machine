@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <title>Time Machine</title>
-<meta name="claude:search" content="A time machine for cities. Type any city, old or modern name, or spin a satellite globe and tap any place, turn the year dial between 10,000 BC and 1900, and press Go to walk that place in 3D at street level, by touch or keyboard, by day or night. Thirty-one cities, among them Rome, Athens, Giza, Baghdad, Istanbul, Beijing, Paris and Tenochtitlan, have their own landmarks, each shown only in its own years. Walk up to people in the street and chat with them: imagined characters, voiced by AI, who know only what was known there in that year. Every other place is an imagined scene in the style of its region and era, and the About page says what is known and what is imagined. A globe whose city names change with the year, a short city guide, and a page that gives any city and year as text for an AI agent. Dark space, a blue Earth and yellow. Like Google Earth and Street View for the past.">
+<meta name="claude:search" content="A time machine for cities. Type any city, old or modern name, or tap the world map, flat or as a globe, turn the year dial between 10,000 BC and 1900, and press Go to walk that place in 3D at street level, by touch or keyboard, by day or night. Thirty-one cities, among them Rome, Athens, Giza, Baghdad, Istanbul, Beijing, Paris and Tenochtitlan, have their own landmarks, each shown only in its own years. Walk up to people in the street and chat with them: imagined characters, voiced by AI, who know only what was known there in that year. Every other place is an imagined scene in the style of its region and era, and the About page says what is known and what is imagined. A globe whose city names change with the year, a short city guide, and a page that gives any city and year as text for an AI agent. Dark space, a blue Earth and yellow. Like Google Earth and Street View for the past.">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600&family=Passion+One:wght@400;700&display=swap">
 <style>
@@ -23,9 +23,9 @@ button{cursor:pointer;border:0;background:none;touch-action:manipulation}
 #globe{position:absolute;inset:0;width:100%;height:100%;display:block;touch-action:none;cursor:grab}#globe:active{cursor:grabbing}#globe:focus-visible{outline-offset:-3px}
 #mtools{position:absolute;right:max(16px,env(safe-area-inset-right,0px));top:calc(14px + env(safe-area-inset-top,0px))}.tabs{display:flex;padding:4px;gap:2px;border-radius:26px;background:var(--glass,#075856)}.tabs button,.tabs a{display:flex;align-items:center;height:44px;padding:0 15px;border-radius:22px;font-weight:600;font-size:15px;color:#fff;text-decoration:none;white-space:nowrap}.tabs :hover{background:#ffffff24}.tabs [aria-current]{background:#fff;color:#0a2f2e;cursor:default}
 @media(max-width:799px){#mtools{right:0;left:0;margin:auto;width:max-content}#machine #find{top:calc(74px + env(safe-area-inset-top,0px));right:16px;margin:auto}#machine #note{top:calc(138px + env(safe-area-inset-top,0px))}}@media(max-width:359px){.tabs button,.tabs a{padding:0 10px;font-size:14px}}
-#ztools{position:relative;align-self:flex-end;display:flex;flex-direction:column;margin:0 max(16px,env(safe-area-inset-right,0px)) 12px;border-radius:26px;background:var(--glass)}
+#low{position:relative;display:flex;justify-content:space-between;align-items:flex-end;margin:0 max(16px,env(safe-area-inset-right,0px)) 12px max(16px,env(safe-area-inset-left,0px));pointer-events:none}#low>*{pointer-events:auto}#ball{display:flex;align-items:center;gap:8px;height:48px;padding:0 18px 0 13px;border-radius:24px;background:var(--glass);font-weight:600}#ztools{display:flex;flex-direction:column;border-radius:26px;background:var(--glass)}
 #ztools button{width:48px;height:48px;border-radius:50%;display:grid;place-items:center}#ztools button:hover{background:#ffffff24}#ztools button:disabled{opacity:.4;cursor:default}
-#ztools svg{width:24px;height:24px;display:block;fill:none;stroke:#fff;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+#ztools svg,#ball svg{width:24px;height:24px;display:block;fill:none;stroke:#fff;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
 #note{position:absolute;left:16px;right:16px;top:calc(80px + env(safe-area-inset-top,0px));margin:0 auto;max-width:460px;padding:12px 18px;border-radius:18px;background:var(--enamel);color:var(--ink);font-weight:500;box-shadow:0 6px 24px #0005}
 #find{position:absolute;top:calc(14px + env(safe-area-inset-top,0px));left:max(16px,env(safe-area-inset-left,0px));right:80px;max-width:420px}
 #place{width:100%;height:52px;border:0;border-radius:26px;padding:0 20px 0 52px;background:#fff url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%2347625f' stroke-width='2.2' stroke-linecap='round'%3E%3Ccircle cx='10.500' cy='10.500' r='6.500'/%3E%3Cpath d='M15.500 15.500L21 21'/%3E%3C/svg%3E") 18px 50%/22px no-repeat;color:var(--ink);font-size:18px;font-weight:500;box-shadow:0 2px 10px #0006}
@@ -111,9 +111,15 @@ button{cursor:pointer;border:0;background:none;touch-action:manipulation}
 @media(max-width:339px){#year{width:92px;font-size:38px}}
 @media(min-width:600px){#panel{flex-wrap:nowrap;gap:16px;padding:10px 16px;width:min(1060px,calc(100% - 32px));margin:0 auto 16px}#dial{order:2;width:auto;flex:1 1 200px}#go{order:3;flex:0 0 130px}}
 @media(min-width:860px){#mini{width:120px;height:120px}#tools{width:120px;top:142px}#year{width:150px;font-size:62px;height:60px}#dial{height:72px}#go{flex-basis:170px;height:60px;border-radius:30px;font-size:38px}}
-@media(max-height:480px){#panel{padding-block:6px;margin-bottom:8px}#ztools{flex-direction:row;margin-bottom:8px}#year{font-size:46px;height:46px;width:116px}#dial{height:50px}#go{height:46px}}
+@media(max-height:480px){#panel{padding-block:6px;margin-bottom:8px}#ztools{flex-direction:row}#low{margin-bottom:8px}#year{font-size:46px;height:46px;width:116px}#dial{height:50px}#go{height:46px}}
 @media(min-width:860px) and (min-height:481px){#card{margin-inline:0 auto;width:440px}#hour{margin-inline:0 auto;width:440px;bottom:16px}#stick{bottom:200px}}
 @media(max-height:480px){#hour{inset:auto 112px 12px 150px}#card{max-height:86%}}
+/* the flat map: turquoise, white enamel and yellow. .space is the globe */
+#machine:not(.space){--glass:var(--tile);background:var(--tile)}#machine:not(.space) #earth,#machine:not(.space) #zin,#machine:not(.space) #zout{display:none}
+#machine:not(.space) #globe{cursor:crosshair}#machine:not(.space) .seg{background:var(--deep)}#machine:not(.space) #dial{background:var(--enamel)}
+#machine:not(.space) #panel{width:auto;margin:0;border-radius:0;padding:10px max(16px,env(safe-area-inset-right,0px)) calc(14px + env(safe-area-inset-bottom,0px))}#machine:not(.space) #place{background-color:var(--enamel);box-shadow:0 3px 0 #0003}
+#machine:not(.space) :is(#ball,#ztools,.tabs){box-shadow:0 2px 0 #0003}
+@media(min-width:600px){#machine:not(.space) #panel{padding-inline:max(16px,calc(50% - 560px))}}@media(min-width:1140px){#machine:not(.space) #find{left:0;right:0;margin:auto}}
 @media(prefers-reduced-motion:reduce){#trip g{animation:none}#trip{transition:none}}
 </style>
 </head>
@@ -151,12 +157,15 @@ button{cursor:pointer;border:0;background:none;touch-action:manipulation}
     <canvas id="globe" tabindex="0" role="application" aria-label="Globe. Drag or use the arrow keys to turn it, plus and minus to zoom, tap any place to choose it"></canvas>
     <div id="find"><input id="place" type="search" autocomplete="off" spellcheck="false" enterkeyhint="search" placeholder="Search a city" aria-label="Place" role="combobox" aria-expanded="false" aria-controls="hits"><ul id="hits" hidden></ul></div>
     <p id="note" role="alert" hidden></p>
-    <nav id="mtools" class="tabs" aria-label="Pages"><button aria-current="page">Globe</button><a class="link" href="agent.html">Link your agent</a><button id="facts">About</button></nav>
+    <nav id="mtools" class="tabs" aria-label="Pages"><button aria-current="page">Map</button><a class="link" href="agent.html">Link your agent</a><button id="facts">About</button></nav>
   </section>
+  <div id="low">
+    <button id="ball" aria-label="Show the globe"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c3.2 2.600 3.2 15.400 0 18M12 3c-3.200 2.600-3.200 15.400 0 18"/></svg><span>Globe</span></button>
   <div id="ztools">
-    <button id="wide" aria-label="Whole world"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c3.2 2.600 3.2 15.400 0 18M12 3c-3.200 2.600-3.200 15.400 0 18"/></svg></button>
+    <button id="wide" aria-label="Whole world"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9V4h5M20 9V4h-5M4 15v5h5M20 15v5h-5"/></svg></button>
     <button id="zin" aria-label="Zoom in"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></button>
     <button id="zout" aria-label="Zoom out"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14"/></svg></button>
+  </div>
   </div>
   <section id="panel" aria-label="Year and departure">
     <div id="when"><input id="year" inputmode="numeric" maxlength="5" aria-label="Year"><div class="seg" role="group" aria-label="BC or AD"><button id="bc">BC</button><button id="ad">AD</button></div></div>
@@ -165,7 +174,7 @@ button{cursor:pointer;border:0;background:none;touch-action:manipulation}
   </section>
 </main>
 <section id="about" aria-labelledby="atitle" hidden>
-  <header><h1 id="atitle" class="sr">About</h1><nav class="tabs" aria-label="Pages"><button id="aback">Globe</button><a class="link" href="agent.html">Link your agent</a><button aria-current="page">About</button></nav><claude-share style="--claude-color:#fff"></claude-share></header>
+  <header><h1 id="atitle" class="sr">About</h1><nav class="tabs" aria-label="Pages"><button id="aback">Map</button><a class="link" href="agent.html">Link your agent</a><button aria-current="page">About</button></nav><claude-share style="--claude-color:#fff"></claude-share></header>
   <div id="abody"></div>
 </section>
 <div id="trip" hidden><svg viewBox="-100 -100 200 200" aria-hidden="true"><g><circle r="92" fill="none" stroke="#f8f6ef" stroke-width="7" stroke-dasharray=".5 2.39"/></g><g><circle r="66" fill="none" stroke="#ffd02e" stroke-width="5" stroke-dasharray=".6 3.55"/></g><g><circle r="42" fill="none" stroke="#f8f6ef" stroke-width="4" stroke-dasharray=".5 2.14"/></g></svg><div><b id="roll"></b><span id="to"></span></div></div>

@@ -34,6 +34,10 @@ const view = TM.earthView = (G, k, w, h, cx, cy) => {
   const from = (px, py) => { const x = (px - cx) / f, y = (cy - py) / f, n = 1 / sqrt(x * x + y * y + 1), b = -D * n, q = b * b - D * D + 1; if (q < 0) return null; const t = -b - sqrt(q), X = x * n * t, Y = y * n * t, Z = D - n * t, S = Y * cp + Z * sp; return [((G.x + atan2(X, Z * cp - Y * sp) / R) % 360 + 540) % 360 - 180, asin(Math.min(1, max(-1, S))) / R]; };
   return { at, from, f, D, r: f / sqrt(D * D - 1), cx, cy, w, h }; };
 
+// the flat map, the one the machine opens with: the same questions, answered on a plain sheet that goes round
+TM.flatView = (G, k, w, h, cx, cy) => { const out = [0, 0, 1], t = d => ((d % 360) + 540) % 360 - 180;
+  return { flat: 1, k, x: G.x, y: G.y, cx, cy, w, h, at: (lo, la) => { out[0] = cx + t(lo - G.x) * k; out[1] = cy - (la - G.y) * k; return out; }, from: (px, py) => { const la = G.y - (py - cy) / k; return Math.abs(la) > 90 ? null : [t(G.x + (px - cx) / k), la]; } }; };
+
 let gl = null, U = null, cv = null, dead = 0, tick = null; const on = [0, 0];
 const make = () => { try { gl = cv.getContext('webgl2', { alpha: false, antialias: false, depth: false, powerPreference: 'low-power' }); if (!gl) throw 0;
   const p = gl.createProgram(); for (const [t, s] of [[gl.VERTEX_SHADER, VS], [gl.FRAGMENT_SHADER, FS]]) { const x = gl.createShader(t); gl.shaderSource(x, s); gl.compileShader(x); if (!gl.getShaderParameter(x, gl.COMPILE_STATUS)) throw Error(gl.getShaderInfoLog(x)); gl.attachShader(p, x); }
