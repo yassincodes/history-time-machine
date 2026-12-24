@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width">
+<title>متابعة RESIM</title>
+<meta name="claude:search" content="A live tracker in Arabic for RESIM, a text of world history written city by city for AI agents. It shows a turquoise world map of 1,306 cities, how many are written, and a year slider that lights up the cities the text knows about in that year. Pick a city and a year to read its rulers, events, people and buildings with their sources. Like a historical atlas with a progress bar.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Alexandria:wght@400;500;700&display=swap">
+<style>
+:root{color-scheme:light dark;--glaze:light-dark(#0a7c86,#06464e);--land:light-dark(#086570,#0a5a64);--on:#fff;--soft:light-dark(#d3f1f0,#a9d5d6);--gold:#ffd84d;--bg:light-dark(#fff,#04252a);--ink:light-dark(#08272c,#e6f6f5);--mut:light-dark(#48666a,#93b5b7);--line:light-dark(#cfe2e2,#1b4a50);--tint:light-dark(#e3f4f3,#07353b)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}html{scroll-padding-top:16px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.65 Alexandria,"Segoe UI",Tahoma,sans-serif;overflow-x:clip}
+.band{padding:clamp(20px,3vw,44px) max(4vw,16px)}.in{max-width:1240px;margin:auto}
+#top{background:var(--glaze);color:var(--on);padding-bottom:20px}
+h1{font-size:clamp(32px,5vw,50px);line-height:1.1;margin:0 0 14px;font-weight:700}h2{font-size:clamp(24px,3vw,34px);line-height:1.2;margin:0 0 4px;font-weight:700}h3{font-size:17px;margin:26px 0 8px;font-weight:700}p{margin:0 0 10px;max-width:68ch}
+bdi,.en{direction:ltr;unicode-bidi:isolate}.en{text-align:left}
+#bar{display:flex;height:26px;background:var(--land);overflow:hidden;border-radius:4px}#bar i{display:block;height:100%}#bar .r{background:var(--gold)}#bar .p{background:#fff}
+#nums{display:flex;flex-wrap:wrap;gap:6px 34px;margin:12px 0 10px}#nums b{font-size:clamp(24px,3.4vw,36px);font-weight:700;line-height:1.1;margin-inline-end:8px}#nums div{display:flex;align-items:baseline}#nums .g b{color:var(--gold)}
+#map{display:block;width:100%;touch-action:manipulation;cursor:pointer}
+#when{display:flex;align-items:center;gap:14px;flex-wrap:wrap}#when output{font-size:clamp(24px,3.4vw,36px);font-weight:700;min-width:8.2em;line-height:1.2}#when input{flex:1 1 260px;height:44px;accent-color:var(--gold);direction:ltr}
+button,input[type=search]{font:inherit;min-height:44px;border-radius:4px;border:0;padding:0 18px}button{background:var(--gold);color:#08272c;font-weight:700;cursor:pointer}
+:focus-visible{outline:3px solid var(--gold);outline-offset:2px}#pt :focus-visible,#reg :focus-visible{outline-color:var(--glaze)}
+#find{position:relative;max-width:460px;margin-bottom:22px}#q{width:100%;background:var(--tint);color:var(--ink);border:2px solid var(--glaze)}
+#hits{position:absolute;inset-inline:0;top:48px;background:var(--bg);border:2px solid var(--glaze);z-index:3;border-radius:4px}#hits button{display:block;width:100%;background:none;color:var(--ink);text-align:start;font-weight:500}#hits button:hover{background:var(--tint)}
+.st{display:inline-block;padding:2px 12px;border-radius:4px;font-size:14px;font-weight:500;background:var(--tint)}.st.s2{background:var(--gold);color:#08272c}
+.cols{display:grid;grid-template-columns:minmax(0,3fr) minmax(0,2fr);gap:0 48px}
+ol,ul{list-style:none;margin:0;padding:0}li{padding:9px 0;border-top:1px solid var(--line);overflow-wrap:anywhere}#ev li{display:grid;grid-template-columns:5.6em minmax(0,1fr);gap:14px;padding:11px 0}#ev time{font-weight:700;font-size:15px}#ev li.now{background:var(--tint);margin-inline:-10px;padding-inline:10px}
+.mut{color:var(--mut);font-size:14px}a{color:inherit}
+#reg li{display:grid;grid-template-columns:minmax(0,13em) minmax(0,1fr) 5.4em;gap:14px;align-items:center}#reg .t{height:16px;background:var(--line);display:flex;border-radius:3px;overflow:hidden}#reg .t i{height:100%}#reg .r{background:var(--gold)}#reg .p{background:var(--glaze)}
+#has{background:var(--glaze);color:var(--on)}#has dl{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:22px;margin:18px 0 0}#has dt{color:var(--soft)}#has dd{margin:0;font-size:clamp(28px,4vw,44px);font-weight:700;line-height:1.1}
+@media(max-width:760px){.cols{grid-template-columns:minmax(0,1fr)}#reg li{grid-template-columns:minmax(0,1fr) 5.4em}#reg .t{grid-column:1/-1;grid-row:2}#ev li{grid-template-columns:minmax(0,1fr);gap:2px}}
+</style></head><body>
+<section class="band" id="top"><div class="in">
+<h1>وين وصلت لغة RESIM</h1>
+<div id="bar" role="img" aria-label="نسبة المدن"></div>
+<div id="nums"></div>
+<canvas id="map" role="img" aria-label="خريطة العالم بمدن القائمة، اضغط على مدينة لتفتحها"></canvas>
+<div id="when"><button id="play">شغّل التاريخ</button><output id="yo" for="y"></output><input id="y" type="range" min="-3000" max="1900" step="10" value="1200" aria-label="السنة"></div>
+<p id="lit" style="margin:4px 0 0;color:var(--soft)"></p>
+</div></section>
+<section class="band" id="pt"><div class="in">
+<div id="find"><input id="q" type="search" placeholder="اكتب اسم مدينة، عربي أو إنجليزي" autocomplete="off" aria-label="ابحث عن مدينة"><div id="hits" hidden></div></div>
+<div id="out" aria-live="polite">جاري التحميل…</div>
+</div></section>
+<section class="band" id="has"><div class="in"><h2>شو في اللغة لحد الآن</h2><dl id="tot"></dl></div></section>
+<section class="band" id="regs"><div class="in"><h2>كل منطقة وين وصلت</h2><p class="mut">الأصفر: مدن انقرت وانفحصت. الفيروزي: مسحوبة من ويكيبيديا بالسكريبت ولسه ما انقرت.</p><ul id="reg"></ul><p class="mut" style="margin-top:22px">النصوص الإنجليزية المسحوبة جمل من ويكيبيديا، برخصة <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>، ومصدر كل مدينة مكتوب معها. الدول وحكّامها من Wikidata، والحدود تقريبية. <span id="date"></span></p></div></section>
+<script>
+{
+const $=i=>document.getElementById(i),f=n=>n.toLocaleString('en-US'),h=s=>String(s??'').replace(/[&<>"']/g,c=>'&#'+c.charCodeAt(0)+';'),yr=y=>y<0?`${-y} ق.م`:`${y} م`,get=u=>fetch(u).then(r=>{if(!r.ok)throw Error(u);return r.json()}),cache={},once=u=>cache[u]??=get(u).catch(e=>{delete cache[u];throw e});
+const AR={'Africa south of the Sahara':'أفريقيا جنوب الصحراء','Central and North Asia':'وسط وشمال آسيا','East Asia':'شرق آسيا','Europe':'أوروبا','Middle America and Caribbean':'أمريكا الوسطى والكاريبي','North Africa':'شمال أفريقيا','North America':'أمريكا الشمالية','Oceania':'أوقيانوسيا','South America':'أمريكا الجنوبية','South Asia':'جنوب آسيا','Southeast Asia':'جنوب شرق آسيا','West Asia':'غرب آسيا'};
+const ST=['لسه ما بدأت','مسحوبة بالسكريبت، لسه ما انقرت','مقروءة ومفحوصة'];
+const nm=c=>c[8]||c[1];let C=[],land=[],cur=null,Y=1200,run=0,W=0,H=0,base=null,tk=0;const cv=$('map'),cx=cv.getContext('2d'),TOP=78,BOT=-56;
+const X=l=>(l+180)/360*W,V=l=>(TOP-l)/(TOP-BOT)*H,col=n=>{const e=document.createElement('i');e.style.color=`var(${n})`;document.body.append(e);const c=getComputedStyle(e).color;e.remove();return c};
+const near=(a,y,d)=>{let lo=0,hi=a.length;while(lo<hi){const m=lo+hi>>1;a[m]<y-d?lo=m+1:hi=m}return lo<a.length&&a[lo]<=y+d};
+const size=()=>{const r=devicePixelRatio||1;W=cv.clientWidth;H=Math.round(W*(TOP-BOT)/360*1.12);cv.height=H*r;cv.width=W*r;cv.style.height=H+'px';base=document.createElement('canvas');base.width=cv.width;base.height=cv.height;const b=base.getContext('2d');b.scale(r,r);b.fillStyle=col('--land');for(const p of land){b.beginPath();for(let i=0;i<p.length;i+=2)b.lineTo(X(p[i]),V(p[i+1]));b.fill()}draw()};
+const draw=()=>{if(!base)return;const r=devicePixelRatio||1;cx.setTransform(1,0,0,1,0,0);cx.clearRect(0,0,cv.width,cv.height);cx.drawImage(base,0,0);cx.scale(r,r);const u=Math.max(1.3,W/620);let n=0;const L=[];
+for(const c of C){const on=near(c[7],Y,15);if(on){n++;L.push(c);continue}cx.globalAlpha=c[5]?.6:.28;cx.fillStyle=c[5]===2?'#ffd84d':'#fff';cx.beginPath();cx.arc(X(c[3]),V(c[2]),u*.75,0,7);cx.fill()}
+for(const c of L){cx.fillStyle=c[5]===2?'#ffd84d':'#fff';cx.globalAlpha=.25;cx.beginPath();cx.arc(X(c[3]),V(c[2]),u*3.4,0,7);cx.fill();cx.globalAlpha=1;cx.beginPath();cx.arc(X(c[3]),V(c[2]),u*1.6,0,7);cx.fill()}
+cx.globalAlpha=1;if(cur){const x=X(cur[3]),y=V(cur[2]);cx.strokeStyle='#fff';cx.lineWidth=2;cx.beginPath();cx.arc(x,y,u*5,0,7);cx.stroke();cx.font=`700 ${W<600?13:16}px Alexandria,sans-serif`;cx.fillStyle='#fff';cx.direction='ltr';const w=cx.measureText(nm(cur)).width,left=x+w+20>W;cx.textAlign=left?'right':'left';cx.fillText(nm(cur),left?x-u*5-6:x+u*5+6,y+5)}
+$('yo').textContent=yr(Y);$('lit').textContent=n?`${f(n)} مدينة عنها شي مكتوب حوالي هالسنة`:'ما في شي مكتوب حوالي هالسنة'};
+const src=(o,k)=>{k=Array.isArray(k)?k[0]:k;const s=o.sources?.[k];return s&&/^https:\/\//.test(s.url)?` <a class="mut" href="${h(s.url)}" target="_blank" rel="noopener">المصدر</a>`:''};
+const list=(t,a)=>a.length?`<h3>${t}</h3><ul class="en">${a.join('')}</ul>`:'';
+const evs=(o,E)=>{E=E.filter(e=>e.year<=1900).sort((a,b)=>a.year-b.year);let k=E.findIndex(e=>e.year>=Y);if(k<0)k=E.length;const s=E.slice(Math.max(0,k-5),k+6);return s.length?`<ol id="ev">${s.map(e=>`<li${Math.abs(e.year-Y)<=15?' class="now"':''}><time>${e.about?'حوالي ':''}${yr(e.year)}</time><span class="en">${h(e.what)}${src(o,e.src)}</span></li>`).join('')}</ol>`:'<p class="mut">ما في أحداث مؤرّخة بعد.</p>'};
+const life=v=>v?`${v[0]??'?'} – ${v[1]??'?'}`:'';
+const pulled=async c=>(await once(`data/pulled/${c[6]}.json`))[c[0]];
+const show=async()=>{const c=cur,t=++tk;if(!c)return;const head=`<h2><bdi>${h(nm(c))}</bdi>، ${yr(Y)}</h2><p><span class="st s${c[5]}">${ST[c[5]]}</span></p>`;
+if(!c[5]){$('out').innerHTML=head+'<p>هاي المدينة على القائمة، ولسه ما انكتب عنها شي.</p>';return}
+try{const d=await pulled(c).catch(()=>null);let a='',b='';
+if(c[5]===2){const o=(await once(`data/read/${c[6]}.json`))[c[0]],r=o.eras.find(r=>r.years[0]<=Y&&Y<=r.years[1]);
+if(r){const L=(r.leaders||[]).filter(p=>p.years&&p.years[0]<=Y&&Y<=p.years[1]),p=r.people;a=`<p class="en"><b>${h(r.title)}</b>. ${h(r.state)}</p>`+(r.city.look?`<p class="en">${h(r.city.look)}</p>`:'');
+b+=list('مين كان يحكم',(L.length?L:(r.leaders||[]).slice(0,6)).map(p=>`<li>${h(p.name)} <span class="mut">${h(p.title)}, ${life(p.years)}</span></li>`));
+if(['rome','baghdad','istanbul'].includes(c[0])){const w=await once('data/power.json'),wn=i=>h((w.people[i]||w.groups[i]).name),k=w.turns.filter(x=>x.city===c[0]).sort((m,n)=>Math.abs(m.year-Y)-Math.abs(n.year-Y)).slice(0,3).sort((m,n)=>m.year-n.year);b+=list('كيف انتقلت القوة',k.map(x=>`<li><b><bdi>${x.year<0?-x.year+' BC':x.year}</bdi></b> ${wn(x.from)} → ${wn(x.to)}<br><span class="mut">${h(x.what)}</span></li>`))}
+b+=list('حياة الناس',[['food','Food'],['clothes','Clothes'],['work','Work'],['language','Language'],['money','Money']].filter(k=>p[k[0]]).map(k=>`<li><b>${k[1]}</b> ${h(p[k[0]])}</li>`));
+b+=list('مباني واقفة هالسنة',o.places.filter(q=>q.years[0]<=Y&&Y<=q.years[1]).slice(0,12).map(q=>`<li>${h(q.name)} <span class="mut">${h(q.size.text||'')}</span></li>`))}
+else a=`<p class="mut">المكتوب عن هالمدينة من ${yr(o.years[0])} لـ ${yr(o.years[1])}.</p>`;
+const seen=new Set((d?.events||[]).map(e=>e.what));a+='<h3>الأحداث الأقرب</h3>'+((d?.events||[]).length?evs(d,d.events):evs(o,o.eras.flatMap(r=>r.events||[])))}
+else if(d){a=(d.about?`<p class="en">${h(d.about)}</p>`:'')+'<h3>الأحداث الأقرب</h3>'+evs(d,d.events||[]);
+const Z=await once('data/states.json').catch(()=>[]),now=(d.states||[]).filter(v=>v.years[0]<=Y&&Y<=v.years[1]);b+=list('مين كان يحكم',now.map(v=>{const z=Z[v.id],q=(z?.r||[]).filter(x=>x[2]<=Y&&Y<=x[3]).slice(0,3);return`<li>${h(v.state)}${q.map(x=>`<br>${h(x[0])} <span class="mut">${h(x[1])}${x[1]?', ':''}${x[2]} – ${x[3]}</span>`).join('')}</li>`}));const pp=(d.people||[]).filter(p=>{const l=p.life||p.active;return(l[0]??l[1]-70)<=Y&&Y<=(l[1]??l[0]+70)});b+=list('مشاهيرها الأحياء هالسنة',pp.slice(0,10).map(p=>`<li>${h(p.name)} <span class="mut">${life(p.life||p.active)}${p.known_as?', '+h(p.known_as):''}</span></li>`));
+b+=list('عدد السكان',(d.population||[]).slice().sort((m,n)=>Math.abs(m.year-Y)-Math.abs(n.year-Y)).slice(0,4).sort((m,n)=>m.year-n.year).map(p=>`<li><b>${p.year}</b> ${f(p.people)}</li>`));
+b+=list('مباني مذكورة في صفحتها',(d.buildings||[]).slice(0,14).map(q=>`<li>${h(q.name)}</li>`))}
+if(t!==tk)return;const S=Object.values({...(d?.sources||{})}).map(s=>`<a href="${h(s.url)}" target="_blank" rel="noopener"><bdi>${h(s.title)}</bdi></a>`).join('، ');
+$('out').innerHTML=head+`<div class="cols"><div>${a}</div><div>${b||'<p class="mut">لسه ما في ناس أو مباني مسجّلة لهالسنة.</p>'}</div></div>`+(S?`<p class="mut" style="margin-top:20px">من ويكيبيديا: ${S}</p>`:'')}
+catch(e){if(t===tk)$('out').innerHTML=head+'<p>ما قدرت أحمّل بيانات المدينة. جرّب تضغط عليها كمان مرة.</p>'}};
+let later;const setY=y=>{Y=+y===0?1:+y;$('y').value=y;draw();clearTimeout(later);later=setTimeout(show,run?400:120)};
+const pick=(c,go)=>{cur=c;draw();show();if(go)$('pt').scrollIntoView({behavior:matchMedia('(prefers-reduced-motion:reduce)').matches?'auto':'smooth'})};
+const stop=()=>{clearInterval(run);run=0;$('play').textContent='شغّل التاريخ'};
+$('play').onclick=()=>{if(run)return stop();if(Y>=1900)setY(-3000);$('play').textContent='وقّف';run=setInterval(()=>{const y=+$('y').value+10;if(y>1900)return stop();setY(y)},70)};
+$('y').oninput=e=>{if(run)stop();setY(e.target.value)};
+cv.onclick=e=>{const r=cv.getBoundingClientRect(),x=e.clientX-r.left,y=e.clientY-r.top;let b=null,m=26**2;for(const c of C){const d=(X(c[3])-x)**2+(V(c[2])-y)**2-(near(c[7],Y,15)?30:0);if(d<m){m=d;b=c}}if(b)pick(b,1)};
+const key=s=>s.normalize('NFKD').replace(/[\u0300-\u036f\u064b-\u0655]/g,'').replace(/[أإآ]/g,'ا').replace(/ة/g,'ه').replace(/ى/g,'ي').toLowerCase();
+const hits=()=>{const q=key($('q').value.trim()),B=$('hits');B.textContent='';if(!q||!C.length){B.hidden=true;return}const at=c=>Math.min(...[c[1],c[8]||''].map(s=>{const i=key(s).indexOf(q);return i<0?99:i})),R=C.filter(c=>at(c)<99).sort((a,b)=>at(a)-at(b)||b[5]-a[5]).slice(0,7);for(const c of R){const b=document.createElement('button');b.textContent=`${nm(c)}، ${AR[c[4]]}`;b.onclick=()=>{B.hidden=true;$('q').value=nm(c);pick(c)};B.append(b)}if(!R.length)B.textContent='ما لقيتها على القائمة';B.hidden=false};
+$('q').oninput=hits;$('q').onkeydown=e=>{if(e.key==='Enter')$('hits').querySelector('button')?.click();if(e.key==='Escape')$('hits').hidden=true};document.addEventListener('pointerdown',e=>{if(!$('find').contains(e.target))$('hits').hidden=true});
+Promise.all([once('data/cities.json'),once('data/land.json')]).then(([o,l])=>{C=o.cities;land=l;const n=C.length,r=C.filter(c=>c[5]===2).length,p=C.filter(c=>c[5]===1).length,pc=v=>(100*v/n).toFixed(1)+'%';
+$('bar').innerHTML=`<i class="r" style="width:${100*r/n}%"></i><i class="p" style="width:${100*p/n}%"></i>`;
+$('nums').innerHTML=`<div class="g"><b>${pc(r)}</b> مقروءة ومفحوصة (${f(r)})</div><div><b>${pc(p)}</b> مسحوبة بالسكريبت (${f(p)})</div><div><b>${f(n-r-p)}</b> لسه، من أصل ${f(n)}</div>`;
+$('tot').innerHTML=[['حدث مؤرّخ بمصدره',o.totals.events],['حاكم بسنين حكمه',o.totals.rulers||0],['شخص مشهور مسحوب',o.totals.people],['مبنى مذكور',o.totals.buildings],['رقم سكان بسنته',o.totals.population],['حاكم وشخص مقروء',o.read.people],['مبنى مقروء بمكانه وسنينه',o.read.places]].map(x=>`<div><dt>${x[0]}</dt><dd>${f(x[1])}</dd></div>`).join('');
+$('reg').innerHTML=Object.keys(AR).map(k=>{const a=C.filter(c=>c[4]===k),q=v=>a.filter(c=>c[5]===v).length;return[k,a.length,q(2),q(1)]}).sort((a,b)=>b[1]-a[1]).map(x=>`<li><span>${AR[x[0]]}</span><span class="t"><i class="r" style="width:${100*x[2]/x[1]}%"></i><i class="p" style="width:${100*x[3]/x[1]}%"></i></span><bdi>${x[2]+x[3]} / ${x[1]}</bdi></li>`).join('');
+if(o.date)$('date').textContent='آخر تحديث: '+o.date;
+const ro=new ResizeObserver(()=>{if(cv.clientWidth!==W)size()});ro.observe(cv);const mo=new MutationObserver(size);mo.observe(document.documentElement,{attributes:true,attributeFilter:['data-theme']});matchMedia('(prefers-color-scheme:dark)').addEventListener('change',size);document.fonts?.ready.then(draw);
+cur=C.find(c=>c[0]==='baghdad')||C[0];size();show()}).catch(()=>{$('out').textContent='ما قدرت أحمّل البيانات. حدّث الصفحة.'});
+}
+</script></body></html>
