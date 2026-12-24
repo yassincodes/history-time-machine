@@ -1,4 +1,4 @@
-# The text of history
+# The text of history (internal name: RESIM)
 
 The files are in `../site/atlas/`, one JSON file for each city. The format and the rules are in `../site/atlas/README.md`; the page serves the same files.
 

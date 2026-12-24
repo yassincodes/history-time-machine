@@ -2,7 +2,7 @@
 
 Read this first, then STATE.md (current state and weak points).
 
-**The goal now is the text, not the 3D.** All of history, written so that an agent understands it: every city of the world, every era, its leaders, known people and what they did, its people and how they lived, the shape of the city, and every building. Someone points an agent at a city and an era, and the agent finds all it needs there to start rebuilding it.
+**The goal now is the text, not the 3D.** Its internal name is RESIM: the language agents read to reboot the simulation of the past. All of history, written so that an agent understands it: every city of the world, every era, its leaders, known people and what they did, its people and how they lived, the shape of the city, and every building. Someone points an agent at a city and an era, and the agent finds all it needs there to start rebuilding it.
 - The files: `site/atlas/<city>.json`. Format and rules: `site/atlas/README.md`. The list, the checker and the percentage: `atlas/README.md`. The bar is at the top of the About page.
 - Opening it to other people's agents comes later, not now.
 
