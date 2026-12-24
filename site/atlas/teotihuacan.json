@@ -1,0 +1,483 @@
+{
+ "id": "teotihuacan",
+ "name": "Teotihuacan",
+ "at": [19.69, -98.84],
+ "years": [-200, 1900],
+ "scene": "teotihuacan",
+ "about": "This city already stands in the time machine in 3D, with 10 named landmarks. Farming villages growing together in a high valley. After the fire: burned temples in a city still lived in. Fields and grassy mounds in the Mexican countryside.",
+ "eras": [
+  {
+   "years": [-200, -151],
+   "title": "Farming villages, no known state",
+   "state": "Farming villages, no known state",
+   "leaders": null,
+   "people": {"count": null, "language": null, "religion": null, "food": null, "clothes": null, "work": null, "money": null},
+   "city": {"look": null, "has": null, "area_km2": null},
+   "standing": [],
+   "known_people": null,
+   "events": [{"year": -200, "what": "Scattered villages near the springs begin to grow together", "src": ["s1"], "about": true}],
+   "src": ["s1"]
+  },
+  {
+   "years": [-150, -1],
+   "title": "Farming villages growing together in a high valley",
+   "state": "Farming villages, no known state; City state of Teotihuacan",
+   "leaders": null,
+   "people": {"count": null, "language": null, "religion": null, "food": "Maize, beans, squash and amaranth", "clothes": null, "work": "Farming", "money": null, "src": ["s1"]},
+   "city": {"look": null, "has": null, "area_km2": null},
+   "standing": [],
+   "known_people": null,
+   "events": [{"year": -100, "what": "Rapid growth of the town. An eruption of the Xitle volcano near Cuicuilco may have sent people here", "src": ["s1"], "about": true}],
+   "src": ["s1"]
+  },
+  {
+   "years": [1, 149],
+   "title": "A fast growing town begins its first great buildings",
+   "state": "City state of Teotihuacan",
+   "leaders": null,
+   "people": {
+    "count": [{"min": 25000, "max": 80000, "year": 100}],
+    "language": null,
+    "religion": null,
+    "food": "Maize, beans, squash and amaranth",
+    "clothes": null,
+    "work": "Farming",
+    "money": null,
+    "src": ["s1"]
+   },
+   "city": {"look": "A fast growing town begins its first great buildings", "has": null, "area_km2": null},
+   "standing": ["pyramid-of-the-sun", "pyramid-of-the-moon"],
+   "known_people": null,
+   "events": [
+    {"year": 100, "what": "The first platform of the Pyramid of the Moon, about 23.5 meters on a side", "src": ["s6"], "about": true},
+    {"year": 101, "what": "The great body of the Pyramid of the Sun rises in the 100s. Sources differ on the exact dates", "src": ["s6"], "about": true}
+   ],
+   "src": null
+  },
+  {
+   "years": [150, 249],
+   "title": "Age of the great pyramids and the long avenue",
+   "state": "City state of Teotihuacan",
+   "leaders": null,
+   "people": {
+    "count": [{"min": 80000, "max": 100000, "year": 200}],
+    "language": "Unknown. Early Nahuatl, Totonac or Otomi are among the guesses",
+    "religion": "A great goddess, a storm god and the Feathered Serpent, with human sacrifice at temples",
+    "food": "Maize, beans, squash, tomatoes, chili peppers, turkey, dog and wild game",
+    "clothes": null,
+    "work": "Obsidian tools, pottery, cloth, farming and long distance trade",
+    "money": null,
+    "src": ["s2"]
+   },
+   "city": {"look": "Age of the great pyramids and the long avenue", "has": ["great avenue"], "area_km2": null},
+   "standing": ["pyramid-of-the-sun", "pyramid-of-the-moon", "temples-along-the-avenue", "sunken-courts-of-the-avenue", "ciudadela", "pyramid-of-the-feathered-serpent"],
+   "known_people": null,
+   "events": [
+    {"year": 150, "what": "The Avenue of the Dead is laid out from the Pyramid of the Moon to the south", "src": ["s6"], "about": true},
+    {"year": 200, "what": "The Feathered Serpent Pyramid is built. About 200 people were sacrificed and buried under it", "src": ["s4"], "about": true},
+    {"year": 201, "what": "A tunnel under the Feathered Serpent Pyramid is sealed", "src": ["s1"], "about": true}
+   ],
+   "src": null
+  },
+  {
+   "years": [250, 549],
+   "title": "One of the largest cities in the world, laid out on a strict grid",
+   "state": "City state of Teotihuacan",
+   "leaders": null,
+   "people": {
+    "count": [{"min": 100000, "max": 100000, "year": 300}, {"min": 100000, "max": 200000, "year": 400}, {"min": 100000, "max": 200000, "year": 500}],
+    "language": "Unknown. Early Nahuatl, Totonac or Otomi are among the guesses",
+    "religion": "A great goddess, a storm god and the Feathered Serpent, with human sacrifice at temples",
+    "food": "Maize, beans, squash, tomatoes, chili peppers, turkey, dog and wild game",
+    "clothes": null,
+    "work": "Obsidian tools, pottery, cloth, farming and long distance trade",
+    "money": null,
+    "src": ["s2"]
+   },
+   "city": {"look": "One of the largest cities in the world, laid out on a strict grid", "has": ["grid"], "area_km2": null},
+   "standing": [
+    "pyramid-of-the-sun",
+    "pyramid-of-the-moon",
+    "plaza-of-the-moon",
+    "quetzalpapalotl-palace",
+    "temples-along-the-avenue",
+    "sunken-courts-of-the-avenue",
+    "apartment-compound",
+    "ciudadela",
+    "pyramid-of-the-feathered-serpent",
+    "great-compound"
+   ],
+   "known_people": null,
+   "events": [
+    {"year": 250, "what": "The Pyramid of the Moon is rebuilt nine times larger", "src": ["s6"], "about": true},
+    {"year": 251, "what": "Walled apartment compounds begin to replace older houses across the city", "src": ["s3"], "about": true},
+    {"year": 300, "what": "A stepped platform is built against the front of the Feathered Serpent Pyramid and hides it", "src": ["s4"], "about": true},
+    {"year": 350, "what": "The Pyramid of the Moon is enlarged to about 144 meters wide", "src": ["s5"], "about": true},
+    {"year": 378, "what": "Siyaj K'ak', linked to Teotihuacan, arrives at the Maya city of Tikal", "src": ["s1"]},
+    {"year": 400, "what": "The city is near its peak and covers about 20 square kilometers", "src": ["s3"], "about": true},
+    {"year": 426, "what": "A new dynasty with ties to Teotihuacan is founded at the Maya city of Copán", "src": ["s1"]},
+    {"year": 450, "what": "The last building stage of the Pyramid of the Moon", "src": ["s6"], "about": true},
+    {"year": 535, "what": "Years of cold and drought may have weakened the city", "src": ["s1"], "about": true}
+   ],
+   "src": null
+  },
+  {
+   "years": [550, 649],
+   "title": "After the fire: burned temples in a city still lived in",
+   "state": "City state of Teotihuacan",
+   "leaders": null,
+   "people": {
+    "count": null,
+    "language": "Unknown",
+    "religion": null,
+    "food": "Maize, beans and amaranth, with signs of hunger in young skeletons",
+    "clothes": null,
+    "work": "Farming and crafts",
+    "money": null,
+    "src": ["s1"]
+   },
+   "city": {"look": "After the fire: burned temples in a city still lived in", "has": ["temples"], "area_km2": null},
+   "standing": [
+    "pyramid-of-the-sun",
+    "pyramid-of-the-moon",
+    "plaza-of-the-moon",
+    "quetzalpapalotl-palace",
+    "temples-along-the-avenue",
+    "sunken-courts-of-the-avenue",
+    "apartment-compound",
+    "ciudadela",
+    "pyramid-of-the-feathered-serpent",
+    "great-compound"
+   ],
+   "known_people": null,
+   "events": [
+    {"year": 550, "what": "The temples and great houses in the center are burned", "src": ["s3"], "about": true},
+    {"year": 600, "what": "The population begins to fall sharply", "src": ["s3"], "about": true}
+   ],
+   "src": null
+  },
+  {
+   "years": [650, 749],
+   "title": "The last inhabitants among falling walls",
+   "state": "City state of Teotihuacan",
+   "leaders": null,
+   "people": {
+    "count": [{"min": 0, "max": 30000, "year": 650}],
+    "language": "Unknown",
+    "religion": null,
+    "food": "Maize, beans and amaranth, with signs of hunger in young skeletons",
+    "clothes": null,
+    "work": "Farming and crafts",
+    "money": null,
+    "src": ["s1"]
+   },
+   "city": {"look": "The last inhabitants among falling walls", "has": ["walls"], "area_km2": null},
+   "standing": [
+    "pyramid-of-the-sun",
+    "pyramid-of-the-moon",
+    "plaza-of-the-moon",
+    "quetzalpapalotl-palace",
+    "temples-along-the-avenue",
+    "sunken-courts-of-the-avenue",
+    "apartment-compound",
+    "ciudadela",
+    "pyramid-of-the-feathered-serpent",
+    "great-compound"
+   ],
+   "known_people": null,
+   "src": null
+  },
+  {
+   "years": [750, 1199],
+   "title": "An empty city turning into hills",
+   "state": "No known state here, a largely abandoned city",
+   "leaders": null,
+   "people": {"count": [{"min": 0, "max": 30000, "year": 790}], "language": null, "religion": null, "food": null, "clothes": null, "work": null, "money": null},
+   "city": {"look": "An empty city turning into hills", "has": null, "area_km2": null},
+   "standing": [
+    "pyramid-of-the-sun",
+    "pyramid-of-the-moon",
+    "plaza-of-the-moon",
+    "quetzalpapalotl-palace",
+    "temples-along-the-avenue",
+    "sunken-courts-of-the-avenue",
+    "apartment-compound",
+    "ciudadela",
+    "pyramid-of-the-feathered-serpent",
+    "great-compound"
+   ],
+   "known_people": null,
+   "events": [{"year": 750, "what": "The city is largely abandoned", "src": ["s1"], "about": true}],
+   "src": null
+  },
+  {
+   "years": [1200, 1524],
+   "title": "Sacred ruins, named and honored by Nahuatl speakers",
+   "state": "Lordship of Huexotla; Aztec Empire",
+   "leaders": null,
+   "people": {
+    "count": null,
+    "language": "Nahuatl, with some Otomi and Popoloca",
+    "religion": "Aztec gods. The ruins were a place of pilgrimage",
+    "food": null,
+    "clothes": null,
+    "work": "Farming",
+    "money": null,
+    "src": ["s1"]
+   },
+   "city": {"look": "Sacred ruins, named and honored by Nahuatl speakers", "has": ["ruins"], "area_km2": null},
+   "standing": [
+    "pyramid-of-the-sun",
+    "pyramid-of-the-moon",
+    "plaza-of-the-moon",
+    "quetzalpapalotl-palace",
+    "temples-along-the-avenue",
+    "sunken-courts-of-the-avenue",
+    "apartment-compound",
+    "ciudadela",
+    "pyramid-of-the-feathered-serpent",
+    "great-compound"
+   ],
+   "known_people": null,
+   "events": [
+    {"year": 1250, "what": "Nahuatl speaking migrants settle in the area", "src": ["s1"], "about": true},
+    {"year": 1409, "what": "Huetzin becomes lord of Huexotla, the town that held this area", "src": ["s1"]},
+    {"year": 1418, "what": "Tezozomoc of Azcapotzalco invades the area", "src": ["s1"]},
+    {"year": 1427, "what": "The Aztec Empire is formed. Its people honor the ruins as the place where the world was created", "src": ["s1"]},
+    {"year": 1510, "what": "The Aztec ruler Moctezuma makes several pilgrimages to the ruins", "src": ["s2"], "about": true}
+   ],
+   "src": null
+  },
+  {
+   "years": [1525, 1900],
+   "title": "Fields and grassy mounds in the Mexican countryside",
+   "state": null,
+   "leaders": null,
+   "people": {
+    "count": null,
+    "language": "Nahuatl, with some Otomi and Popoloca (report of 1580)",
+    "religion": null,
+    "food": null,
+    "clothes": null,
+    "work": "Farming among the mounds",
+    "money": null,
+    "src": ["s1"]
+   },
+   "city": {"look": "Fields and grassy mounds in the Mexican countryside", "has": ["platforms", "fields"], "area_km2": null},
+   "standing": [
+    "pyramid-of-the-sun",
+    "pyramid-of-the-moon",
+    "plaza-of-the-moon",
+    "quetzalpapalotl-palace",
+    "temples-along-the-avenue",
+    "sunken-courts-of-the-avenue",
+    "apartment-compound",
+    "ciudadela",
+    "pyramid-of-the-feathered-serpent",
+    "great-compound"
+   ],
+   "known_people": null,
+   "events": [
+    {"year": 1580, "what": "A Spanish report says that most people here speak Nahuatl, and some Otomi or Popoloca", "src": ["s1"]},
+    {"year": 1675, "what": "Carlos de Sigüenza y Góngora digs near the Pyramid of the Sun", "src": ["s1"], "about": true},
+    {"year": 1865, "what": "A survey measures the Pyramid of the Sun as 232 by 224 meters", "src": ["s6"]},
+    {"year": 1897, "what": "A law on monuments places the ruins under the Mexican state", "src": ["s1"]}
+   ],
+   "src": null
+  }
+ ],
+ "places": [
+  {
+   "id": "pyramid-of-the-sun",
+   "name": "Pyramid of the Sun",
+   "kind": "pyramid",
+   "years": [100, 1900],
+   "where": {"text": null, "near": "center", "metres": 340, "bearing": 45, "from": "our 3D scene, distances may be shortened"},
+   "size": {"width": null, "depth": null, "height": null, "model_plan": [233, 306]},
+   "made_of": null,
+   "look": "The largest building in the city, about 225 meters wide and 63 to 65 meters high, with a cave tunnel far below it. It stands on the east side of the avenue",
+   "changes": [
+    {"year": 100, "what": "Work on the great pyramid goes on for generations. Baskets of earth and stone fill a core of more than a million cubic meters"},
+    {"year": 550, "what": "The temples along the avenue were burned around 550. The pyramid still stands, blackened and without its temple"},
+    {"year": 650, "what": "The plaster is falling off and grass grows on the ledges"},
+    {"year": 900, "what": "A hill of earth, grass and cactus. A survey in 1865 measured its base as 232 by 224 meters. It was not dug out and restored until after 1900"}
+   ],
+   "sure": {
+    "level": "partly",
+    "why": "Size and place are documented. Sources date it between 100 and 250, so 200 is a middle date. The colors, the temple on top and the exact steps are estimates"
+   },
+   "src": ["s5", "s6"]
+  },
+  {
+   "id": "pyramid-of-the-moon",
+   "name": "Pyramid of the Moon",
+   "kind": "pyramid",
+   "years": [100, 1900],
+   "where": {"text": null, "near": "center", "metres": 615, "bearing": 0, "from": "our 3D scene, distances may be shortened"},
+   "size": {"width": null, "depth": null, "height": null, "model_plan": [158, 238]},
+   "made_of": null,
+   "look": "The pyramid at the north end of the avenue, about 152 by 156 meters and 45 meters high. Six older pyramids are hidden inside it",
+   "changes": [
+    {"year": 100, "what": "The first small platform, about 23.5 meters on a side. Six larger pyramids will later be built over it"},
+    {"year": 150, "what": "The second platform, about 29 meters on a side, built over the first one"},
+    {"year": 225, "what": "The third platform, about 31 meters wide"},
+    {"year": 250, "what": "The first great pyramid on this spot, about 89 meters on a side and nine times the area of the one before"},
+    {"year": 300, "what": "The fifth building, with a new stepped front in the city's own style of slope and panel"},
+    {"year": 350, "what": "The sixth building, about 144 meters wide"},
+    {"year": 550, "what": "Burned around 550 with the other great monuments"},
+    {"year": 650, "what": "The plaster is falling off and grass covers the ledges"},
+    {"year": 900, "what": "A green hill at the end of the old avenue, with the higher hills behind it"}
+   ],
+   "sure": {
+    "level": "partly",
+    "why": "The seven stages, their widths and the final size are documented. Dates carry an error of about 50 years. Heights of the early stages, colors and the temple are estimates"
+   },
+   "src": ["s6"]
+  },
+  {
+   "id": "plaza-of-the-moon",
+   "name": "Plaza of the Moon",
+   "kind": "square",
+   "years": [250, 1900],
+   "where": {"text": null, "near": "center", "metres": 435, "bearing": 0, "from": "our 3D scene, distances may be shortened"},
+   "size": {"width": null, "depth": null, "height": null, "model_plan": [206, 136]},
+   "made_of": null,
+   "look": "An open square in front of the pyramid, ringed by platforms with temples, with an altar in the middle",
+   "sure": {"level": "partly", "why": "The square and its ring of platforms are real. Their number, size and colors are estimates"},
+   "src": null
+  },
+  {
+   "id": "quetzalpapalotl-palace",
+   "name": "Quetzalpapalotl Palace",
+   "kind": "palace",
+   "years": [450, 1900],
+   "where": {"text": null, "near": "center", "metres": 345, "bearing": 0, "from": "our 3D scene, distances may be shortened"},
+   "size": {"width": null, "depth": null, "height": null, "model_plan": [50, 58]},
+   "made_of": null,
+   "look": "A fine house by the Plaza of the Moon. Its rooms open on a court with square pillars carved with birds",
+   "changes": [
+    {"year": 550, "what": "Roofs of the great houses burned and fell around 550"},
+    {"year": 650, "what": "Broken walls and fallen pillars"},
+    {"year": 900, "what": "Nothing shows but a low mound. The court was dug out and rebuilt only in the 1960s"}
+   ],
+   "sure": {"level": "partly", "why": "Place and court are documented. The date, size, carvings and colors are estimates in a general style"},
+   "src": null
+  },
+  {
+   "id": "temples-along-the-avenue",
+   "name": "Temples along the avenue",
+   "kind": "temple",
+   "years": [200, 1900],
+   "where": {"text": null, "near": "center", "metres": 220, "bearing": 0, "from": "our 3D scene, distances may be shortened"},
+   "size": {"width": null, "depth": null, "height": null, "model_plan": [186, 32]},
+   "made_of": null,
+   "look": "Platforms with a sloping foot and a framed upright panel, each with its own stair and temple. This profile is the mark of the city and was copied far away",
+   "sure": {"level": "partly", "why": "The style of slope and framed panel is documented. The number, size, colors and murals of these platforms are estimates"},
+   "src": null
+  },
+  {
+   "id": "sunken-courts-of-the-avenue",
+   "name": "Sunken courts of the avenue",
+   "kind": "street",
+   "years": [200, 1900],
+   "where": {"text": null, "near": "center", "metres": 30, "bearing": 0, "from": "our 3D scene, distances may be shortened"},
+   "size": {"width": null, "depth": null, "height": null, "model_plan": [46, 160]},
+   "made_of": null,
+   "look": "South of the Pyramid of the Sun, low platforms cross the avenue and divide it into sunken courts. People climbed up and down to walk along it",
+   "changes": [{"year": 900, "what": "The cross platforms have become low banks across the old avenue"}],
+   "sure": {"level": "partly", "why": "The courts are real. Their number, spacing and height are estimates"},
+   "src": null
+  },
+  {
+   "id": "apartment-compound",
+   "name": "Apartment compound",
+   "kind": "shrine",
+   "years": [250, 1900],
+   "where": {"text": null, "near": "center", "metres": 245, "bearing": 0, "from": "our 3D scene, distances may be shortened"},
+   "size": {"width": null, "depth": null, "height": null, "model_plan": [60, 60]},
+   "made_of": null,
+   "look": "Most people lived in walled compounds like this one, about 60 meters on a side, home to 60 to 100 people. Families shared courts, porches and shrines with painted walls",
+   "changes": [
+    {"year": 550, "what": "The fires of about 550 struck mainly the temples and great houses. People still live in compounds like this one"},
+    {"year": 650, "what": "Half empty. The city is losing its people"},
+    {"year": 900, "what": "More than 2,000 compounds lie under fields and low mounds like this one"}
+   ],
+   "sure": {
+    "level": "documented",
+    "why": "Size, number of people and shared courts are documented. The plan, murals and place of this one are typical, not a copy of a real house"
+   },
+   "src": null
+  },
+  {
+   "id": "ciudadela",
+   "name": "Ciudadela",
+   "kind": "temple",
+   "years": [170, 1900],
+   "where": {"text": null, "near": "center", "metres": 425, "bearing": 180, "from": "our 3D scene, distances may be shortened"},
+   "size": {"width": null, "depth": null, "height": null, "model_plan": [400, 400]},
+   "made_of": null,
+   "look": "A huge square closed in by four platforms about 400 meters long, with fifteen smaller temples on top. The Spanish name means citadel, but it was a place for ceremonies",
+   "changes": [
+    {"year": 170, "what": "Four long platforms rise around a square that could hold the whole city"},
+    {"year": 900, "what": "Long grassy banks around a wide hollow of fields"}
+   ],
+   "sure": {"level": "partly", "why": "Size, the fifteen temples and the western entrance are documented. Heights, colors and the houses inside are estimates"},
+   "src": ["s4"]
+  },
+  {
+   "id": "pyramid-of-the-feathered-serpent",
+   "name": "Pyramid of the Feathered Serpent",
+   "kind": "pyramid",
+   "years": [170, 1900],
+   "where": {"text": null, "near": "center", "metres": 475, "bearing": 135, "from": "our 3D scene, distances may be shortened"},
+   "size": {"width": null, "depth": null, "height": null, "model_plan": [70, 104]},
+   "made_of": ["stone"],
+   "look": "The third largest pyramid, about 65 meters on a side and 20 meters high. Feathered serpents and hundreds of projecting stone heads cover its steps",
+   "changes": [
+    {"year": 170, "what": "The pyramid is being built. About 200 people were sacrificed and buried under it"},
+    {"year": 300, "what": "About a century after it was built, a stepped platform was set against its west front and hid the carved heads there"},
+    {"year": 550, "what": "Attackers broke many of the carved heads, and the city center was burned around 550"},
+    {"year": 650, "what": "Most of the heads are broken or buried"},
+    {"year": 900, "what": "A mound of earth. The carved front lay hidden inside until it was dug out after 1900"}
+   ],
+   "sure": {
+    "level": "partly",
+    "why": "Size, date and the two kinds of heads are documented. The number of heads is reduced, and the colors and carvings are our own simple version"
+   },
+   "src": null
+  },
+  {
+   "id": "great-compound",
+   "name": "Great Compound",
+   "kind": "market",
+   "years": [250, 1900],
+   "where": {"text": null, "near": "center", "metres": 410, "bearing": 225, "from": "our 3D scene, distances may be shortened"},
+   "size": {"width": null, "depth": null, "height": null, "model_plan": [330, 330]},
+   "made_of": null,
+   "look": "Two raised wings with buildings around an open square, across the avenue from the Ciudadela. It was probably the main market",
+   "changes": [{"year": 900, "what": "Low banks around flat ground"}],
+   "sure": {"level": "partly", "why": "The place is documented and the use as a market is likely but unproven. Size and buildings are estimates"},
+   "src": null
+  }
+ ],
+ "open": [
+  "Estimated so far: Distances along the avenue between the great monuments are halved. Buildings keep their true size",
+  "Estimated so far: Relative distances were set from general knowledge of the site map, not measured from a survey",
+  "Estimated so far: Temples on top of the pyramids, stairs, colors and murals are drawn in a general style",
+  "Estimated so far: Dates differ between sources by up to 100 years, above all for the Pyramid of the Sun",
+  "Estimated so far: Ordinary compounds, fields, trees and the village after 1200 are imagined",
+  "Estimated so far: The slow change from ruin to grassy mound is an estimate",
+  "Tie each building to the one source that proves it, and give its real place on the ground instead of its place in our scene"
+ ],
+ "sources": {
+  "s1": {"title": "Teotihuacan (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Teotihucan"},
+  "s2": {"title": "Teotihuacan (World History Encyclopedia)", "url": "https://www.worldhistory.org/Teotihuacan/"},
+  "s3": {"title": "Teotihuacan (The Metropolitan Museum of Art)", "url": "https://www.metmuseum.org/essays/teotihuacan"},
+  "s4": {"title": "Teotihuacan: Ciudadela (The Metropolitan Museum of Art)", "url": "https://www.metmuseum.org/en/essays/teotihuacan-ciudadela"},
+  "s5": {"title": "Pyramids of Teotihuacan (University of Wisconsin)", "url": "https://ancientengrtech.wisc.edu/teotihuacan/pyramids/"},
+  "s6": {
+   "title": "Moon Pyramid project, 2023 (Kanazawa University)",
+   "url": "https://kanazawa-u.repo.nii.ac.jp/record/63043/files/2023%20Japanese%20Contributions%20to%20the%20Studies%20of%20Mesoamerican%20Civilizations-103-117.pdf"
+  }
+ }
+}

@@ -1,0 +1,148 @@
+{
+ "id": "benin-city",
+ "name": "Benin City",
+ "at": [6.34, 5.63],
+ "years": [1255, 1897],
+ "about": "Capital of the kingdom of Benin, held inside one of the largest earthworks ever dug by hand. It was burned by a British force in 1897.",
+ "eras": [
+  {
+   "years": [1255, 1459],
+   "title": "City of Oba Ewedo",
+   "state": "Obas of Benin",
+   "leaders": [
+    {"name": "Ewedo", "title": "oba", "years": [1255, 1280], "did": "builds the first palace in the heart of the city", "src": ["s3"]},
+    {
+     "name": "Oguola",
+     "title": "oba",
+     "years": [1280, 1280],
+     "years_are": "seen in the source, not the whole reign",
+     "did": "digs and deepens the great ditches",
+     "src": ["s4"]
+    }
+   ],
+   "people": {"count": null, "language": null, "religion": null, "food": null, "clothes": null, "work": null, "money": null},
+   "city": {"look": "A palace at the heart of the city, built by Oba Ewedo", "has": ["palaces"], "area_km2": null},
+   "standing": ["palace-of-the-oba"],
+   "known_people": null,
+   "src": ["s3"]
+  },
+  {
+   "years": [1460, 1699],
+   "title": "Inside the great moat",
+   "state": "Obas of Benin",
+   "leaders": null,
+   "people": {
+    "count": null,
+    "language": null,
+    "religion": null,
+    "food": null,
+    "clothes": null,
+    "work": "pepper and ivory sold to Europeans; a great market on the cross street",
+    "money": null,
+    "src": ["s1", "s4"]
+   },
+   "city": {
+    "look": "A deep ditch and high earth bank ring the city and the palace, joined to a wide web of smaller banks and ditches around the villages",
+    "has": ["moat", "palaces"],
+    "area_km2": null
+   },
+   "standing": ["inner-moat-and-rampart", "second-moat", "city-gates", "palace-of-the-oba"],
+   "known_people": null,
+   "src": ["s2", "s3"]
+  },
+  {
+   "years": [1700, 1896],
+   "title": "Shrinking city",
+   "state": "Obas of Benin",
+   "leaders": null,
+   "people": {"count": null, "language": null, "religion": null, "food": null, "clothes": null, "work": null, "money": null},
+   "city": {
+    "look": "In 1820 a visitor finds the walls partly gone after a civil war and the lived-in area no more than two or three miles around. In 1897 it is described as groups of houses parted by patches of bush, about a mile and a half by a mile",
+    "has": ["walls"],
+    "area_km2": null
+   },
+   "standing": ["inner-moat-and-rampart", "second-moat", "city-gates", "palace-of-the-oba"],
+   "known_people": null,
+   "src": ["s1"]
+  },
+  {
+   "years": [1897, 1897],
+   "title": "Burned",
+   "state": "British force",
+   "leaders": null,
+   "people": {"count": null, "language": null, "religion": null, "food": null, "clothes": null, "work": null, "money": null},
+   "city": {"look": "1,200 British troops capture, sack and burn the city and the palace", "has": ["palaces"], "area_km2": null},
+   "standing": ["inner-moat-and-rampart", "second-moat", "city-gates", "palace-of-the-oba"],
+   "known_people": null,
+   "src": ["s1", "s3"]
+  }
+ ],
+ "places": [
+  {
+   "id": "inner-moat-and-rampart",
+   "name": "Inner moat and rampart",
+   "kind": "wall",
+   "years": [1460, 1897],
+   "where": {"text": "around the city and the palace", "near": null, "metres": null, "bearing": null},
+   "size": {
+    "width": null,
+    "depth": null,
+    "height": null,
+    "length": 12000,
+    "text": "about 12 km long; up to 17 m from the bottom of the ditch to the top of the bank; bank up to 9 m"
+   },
+   "made_of": ["earth"],
+   "look": "A steep ditch with the dug earth piled as a bank on the inner side",
+   "sure": {"level": "documented", "why": "Measured on the ground, about 1460"},
+   "src": ["s2"]
+  },
+  {
+   "id": "second-moat",
+   "name": "Second moat",
+   "kind": "wall",
+   "years": [1500, 1897],
+   "where": {"text": "encloses an area south of the first", "near": null, "metres": null, "bearing": null},
+   "size": {"width": null, "depth": null, "height": null},
+   "made_of": null,
+   "look": "A later and smaller ditch and bank",
+   "sure": {"level": "partly", "why": "It was dug after the first one; the year is an estimate"},
+   "src": ["s2"]
+  },
+  {
+   "id": "city-gates",
+   "name": "City gates",
+   "kind": "gate",
+   "years": [1460, 1897],
+   "where": {"text": "where the roads cut the bank", "near": null, "metres": null, "bearing": null},
+   "size": {"width": null, "depth": null, "height": null},
+   "made_of": ["wood"],
+   "look": "Wooden gates, perhaps with timber facing beside the opening",
+   "sure": {"level": "estimated", "why": "Early texts speak of them, remains have not been found"},
+   "src": ["s2"]
+  },
+  {
+   "id": "palace-of-the-oba",
+   "name": "Palace of the Oba",
+   "kind": "palace",
+   "years": [1255, 1897],
+   "where": {"text": "in the middle of the city", "near": null, "metres": null, "bearing": null},
+   "size": {"width": null, "depth": null, "height": null},
+   "made_of": null,
+   "look": "A royal compound of courts. Its form has still to be looked up in museum pages",
+   "sure": {"level": "estimated", "why": "The builder and the place are given, the look is not"},
+   "src": ["s3"]
+  }
+ ],
+ "leaders_without_years": [{"name": "Ewuare", "title": "oba", "did": "deepens the ditches again", "src": ["s4"]}],
+ "open": [
+  "What did the palace look like around 1600, with its courts, towers and brass plaques?",
+  "Where were the streets that early visitors described, and how wide were they?",
+  "How many people lived inside the moat at its height?"
+ ],
+ "sources": {
+  "s1": {"title": "Benin City (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Benin_City"},
+  "s2": {"title": "Benin Moat (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Benin_Moat"},
+  "s3": {"title": "Royal Palace of the Oba of Benin (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Royal_Palace_of_the_Oba_of_Benin"},
+  "s4": {"title": "Walls of Benin (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Walls_of_Benin"}
+ }
+}

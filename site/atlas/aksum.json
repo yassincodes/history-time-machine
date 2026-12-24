@@ -1,0 +1,223 @@
+{
+ "id": "aksum",
+ "name": "Aksum",
+ "at": [14.13, 38.72],
+ "years": [1, 1900],
+ "about": "Capital of a kingdom that traded with Rome, Arabia and India, known for carved granite stelae up to 33 m long. It lost the court after the 8th century but stayed the place where Ethiopian emperors were crowned.",
+ "eras": [
+  {
+   "years": [1, 299],
+   "title": "Rise of the kingdom",
+   "state": "Kings of Aksum",
+   "leaders": [{"name": "Endybis", "title": "king", "years": [270, 310], "did": "strikes the first coins of Aksum", "src": ["s6"]}],
+   "people": {
+    "count": null,
+    "language": null,
+    "religion": null,
+    "food": "teff, finger millet, sorghum, wheat, barley, oats",
+    "clothes": null,
+    "work": "sells ivory and tortoiseshell between India and the Mediterranean",
+    "money": null,
+    "src": ["s6"]
+   },
+   "city": {
+    "look": "A highland town on the ivory road to the Red Sea port of Adulis. The first stelae are plain, later ones carefully dressed in granite",
+    "has": ["harbor"],
+    "area_km2": null
+   },
+   "standing": [],
+   "known_people": null,
+   "src": ["s1", "s6", "s7"]
+  },
+  {
+   "years": [300, 599],
+   "title": "Age of the great stelae and of King Ezana",
+   "state": "Kings of Aksum, Christian from Ezana in the 4th century",
+   "leaders": [
+    {"name": "Endybis", "title": "king", "years": [270, 310], "did": "strikes the first coins of Aksum", "src": ["s6"]},
+    {
+     "name": "Ezana",
+     "title": "king",
+     "years": [350, 350],
+     "years_are": "seen in the source, not the whole reign",
+     "did": "campaigns against Kush; the great standing stele carries his name",
+     "src": ["s4"]
+    },
+    {"name": "Kaleb", "title": "king", "years": [514, 542], "did": "crosses the Red Sea and invades Himyar", "src": ["s6"]}
+   ],
+   "people": {
+    "count": null,
+    "language": null,
+    "religion": null,
+    "food": "teff, finger millet, sorghum, wheat, barley, oats",
+    "clothes": null,
+    "work": "sells ivory and tortoiseshell between India and the Mediterranean",
+    "money": null,
+    "src": ["s6"]
+   },
+   "city": {
+    "look": "Granite stelae carved like towers of many floors, multi-storey palaces of dressed granite corners, small rough stones in mud mortar, brick arches and wooden beam ends that stick out of the walls. A visitor in the 6th century saw a four-towered royal palace with bronze unicorns",
+    "has": ["walls", "palaces", "towers"],
+    "area_km2": null
+   },
+   "standing": ["great-stele", "obelisk-of-axum", "king-ezana-s-stele", "ezana-stone"],
+   "known_people": null,
+   "src": ["s1", "s2", "s6", "s7"]
+  },
+  {
+   "years": [600, 899],
+   "title": "The court leaves",
+   "state": "Kings of Aksum, whose capital moved away",
+   "leaders": null,
+   "people": {
+    "count": null,
+    "language": null,
+    "religion": null,
+    "food": "teff, finger millet, sorghum, wheat, barley, oats",
+    "clothes": null,
+    "work": "sells ivory and tortoiseshell between India and the Mediterranean",
+    "money": null,
+    "src": ["s6"]
+   },
+   "city": {
+    "look": "The mansion at Dungur is still built in this time. By the end of the 9th century the town is largely abandoned and in ruins",
+    "has": ["ruins"],
+    "area_km2": null
+   },
+   "standing": ["great-stele", "obelisk-of-axum", "king-ezana-s-stele", "dungur-mansion", "ezana-stone"],
+   "known_people": null,
+   "src": ["s1", "s3", "s6"]
+  },
+  {
+   "years": [900, 1534],
+   "title": "Holy town among ruins",
+   "state": null,
+   "leaders": null,
+   "people": {"count": null, "language": null, "religion": null, "food": null, "clothes": null, "work": null, "money": null},
+   "city": {
+    "look": "Fallen and standing stelae around the church. A visitor of the early 1500s saw one-storey houses with water spouts of stone lions and dogs",
+    "has": ["churches"],
+    "area_km2": null
+   },
+   "standing": ["great-stele", "obelisk-of-axum", "king-ezana-s-stele", "ezana-stone"],
+   "known_people": null,
+   "src": ["s1", "s7"]
+  },
+  {
+   "years": [1535, 1664],
+   "title": "Sacked and rebuilt",
+   "state": "Emperors of Ethiopia",
+   "leaders": null,
+   "people": {"count": null, "language": null, "religion": null, "food": null, "clothes": null, "work": null, "money": null},
+   "city": {"look": "The town and its church are burned in 1535, rebuilt from 1580, and burned again in 1611", "has": ["churches"], "area_km2": null},
+   "standing": ["great-stele", "obelisk-of-axum", "king-ezana-s-stele", "ezana-stone"],
+   "known_people": null,
+   "events": [
+    {"year": 1535, "what": "The troops of Ahmad ibn Ibrahim al-Ghazi sack and burn the town and its church", "src": ["s1", "s5"]},
+    {"year": 1580, "what": "Emperor Sarsa Dengel rebuilds the town, restores the church and is crowned there", "src": ["s1"]},
+    {"year": 1611, "what": "Oromo forces sack the town and set fire to the church", "src": ["s1"]}
+   ],
+   "src": ["s1", "s5"]
+  },
+  {
+   "years": [1665, 1900],
+   "title": "Around the church of Fasilides",
+   "state": "Emperors of Ethiopia",
+   "leaders": null,
+   "people": {"count": null, "language": null, "religion": null, "food": null, "clothes": null, "work": null, "money": null},
+   "city": {"look": "A small town around the 17th century church, with the stelae field open to the sky", "has": ["churches", "fields"], "area_km2": null},
+   "standing": ["great-stele", "obelisk-of-axum", "king-ezana-s-stele", "old-church-of-mary-of-zion", "ezana-stone"],
+   "known_people": null,
+   "events": [{"year": 1678, "what": "The governor of Salawa burns the town; the church survives", "src": ["s1"]}],
+   "src": ["s1", "s5"]
+  }
+ ],
+ "places": [
+  {
+   "id": "great-stele",
+   "name": "Great Stele",
+   "kind": "tower",
+   "years": [300, 1900],
+   "where": {"text": "in the northern stelae field, the largest stone there", "near": null, "metres": null, "bearing": null},
+   "size": {"width": null, "depth": null, "height": null, "length": 33, "text": "33 m long"},
+   "made_of": ["granite", "stone"],
+   "look": "One block of granite-like stone carved as a tower of many floors. It lies broken where it fell",
+   "sure": {"level": "partly", "why": "Length and place are certain. It is believed to have fallen while it was being raised"},
+   "src": ["s1", "s2", "s7"]
+  },
+  {
+   "id": "obelisk-of-axum",
+   "name": "Obelisk of Axum",
+   "kind": "tower",
+   "years": [300, 1900],
+   "where": {"text": "in the northern stelae field", "near": null, "metres": null, "bearing": null},
+   "size": {"width": null, "depth": null, "height": 24, "text": "24 m high, 160 t"},
+   "made_of": ["granite"],
+   "look": "A single block of phonolite, granite-like and grey, carved with false doors, windows and floors",
+   "sure": {"level": "documented", "why": "Height, stone and 4th century date are given; the year it fell is not known"},
+   "src": ["s1", "s2"]
+  },
+  {
+   "id": "king-ezana-s-stele",
+   "name": "King Ezana's Stele",
+   "kind": "tower",
+   "years": [330, 1900],
+   "where": {"text": "at the entrance of the main stelae field", "near": null, "metres": null, "bearing": null},
+   "size": {"width": null, "depth": null, "height": null, "text": "24 m by one source, over 23 m by another"},
+   "made_of": null,
+   "look": "The tallest one still standing, carved as a building of nine floors",
+   "sure": {"level": "documented", "why": "It still stands; the exact year is an estimate"},
+   "src": ["s1", "s7"]
+  },
+  {
+   "id": "dungur-mansion",
+   "name": "Dungur mansion",
+   "kind": "palace",
+   "years": [600, 899],
+   "where": {"text": "in the west of the town, near a field of stelae", "near": null, "metres": null, "bearing": null},
+   "size": {"width": null, "depth": null, "height": null, "area_m2": 3250, "text": "base and outbuildings cover about 3,250 square metres"},
+   "made_of": ["stone", "wood"],
+   "look": "A large house with rooms around a central block, walls of dressed and rough stone, stone piers that probably carried wooden columns or floors, and brickwork",
+   "sure": {"level": "partly", "why": "The plan is excavated and dated to the 6th or 7th century; the upper floors are not known and the end year is an estimate"},
+   "src": ["s1", "s3"]
+  },
+  {
+   "id": "old-church-of-mary-of-zion",
+   "name": "Old church of Mary of Zion",
+   "kind": "church",
+   "years": [1665, 1900],
+   "where": {"text": "beside the stelae field, on the base of older churches", "near": null, "metres": null, "bearing": null},
+   "size": {"width": null, "depth": null, "height": null},
+   "made_of": ["stone"],
+   "look": "Stone and mortar church of the time of Fasilides, on an ancient stepped base",
+   "sure": {"level": "partly", "why": "The rebuilding by Fasilides is documented, earlier churches on the site are known from texts"},
+   "src": ["s1", "s5", "s7"]
+  },
+  {
+   "id": "ezana-stone",
+   "name": "Ezana Stone",
+   "kind": "stone",
+   "years": [330, 1900],
+   "where": {"text": "in the town", "near": null, "metres": null, "bearing": null},
+   "size": {"width": null, "depth": null, "height": null},
+   "made_of": ["stone"],
+   "look": "An upright stone with the same royal text in Greek, Sabaean and Ge'ez",
+   "sure": {"level": "documented", "why": "The text dates it to King Ezana, 4th century"},
+   "src": ["s1", "s4"]
+  }
+ ],
+ "open": [
+  "How large was the town in each century, and how many people lived there?",
+  "What did the ancient cathedral that Alvares described look like, and how big was it?",
+  "Side lengths in metres of Dungur and of the Ta'akha Maryam palace"
+ ],
+ "sources": {
+  "s1": {"title": "Axum (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Axum"},
+  "s2": {"title": "Obelisk of Axum (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Obelisk_of_Axum"},
+  "s3": {"title": "Dungur (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Dungur"},
+  "s4": {"title": "Ezana Stone (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Ezana_Stone"},
+  "s5": {"title": "Church of Our Lady Mary of Zion (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Church_of_Our_Lady_Mary_of_Zion"},
+  "s6": {"title": "Kingdom of Aksum (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Kingdom_of_Aksum"},
+  "s7": {"title": "UNESCO World Heritage: Aksum", "url": "https://whc.unesco.org/en/list/15/"}
+ }
+}

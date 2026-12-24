@@ -2,6 +2,10 @@
 
 Read this first, then STATE.md (current state and weak points).
 
+**The goal now is the text, not the 3D.** All of history, written so that an agent understands it: every city of the world, every era, its leaders, known people and what they did, its people and how they lived, the shape of the city, and every building. Someone points an agent at a city and an era, and the agent finds all it needs there to start rebuilding it.
+- The files: `site/atlas/<city>.json`. Format and rules: `site/atlas/README.md`. The list, the checker and the percentage: `atlas/README.md`. The bar is at the top of the About page.
+- Opening it to other people's agents comes later, not now.
+
 - `site/` is the whole page: plain HTML and JavaScript, no build step. Everything else here is source data, tools and tests.
 - Run locally from this folder: `python3 -m http.server 8000 --directory site`, then open http://localhost:8000
 - "Talk" with people uses the `sample` capability of claude.ai artifacts, so it does not answer on localhost.
@@ -16,5 +20,5 @@ Rules for the page
 - Every city matters equally, not only Baghdad.
 - Do not build: standing still while the years run and the city grows.
 
-Paused: deeper facts for the cities other than Baghdad, for the talks (TALK.md).
+Paused: new 3D scenes, and deeper facts for the cities other than Baghdad, for the talks (TALK.md).
 Never tested: a real phone, sound by ear.

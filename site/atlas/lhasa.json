@@ -1,0 +1,182 @@
+{
+ "id": "lhasa",
+ "name": "Lhasa",
+ "at": [29.65, 91.14],
+ "years": [637, 1900],
+ "about": "Holy city of Tibet at 3,656 metres. A white and red palace on its rock looks over a small town of stone houses around the oldest temple.",
+ "eras": [
+  {
+   "years": [637, 841],
+   "title": "Capital of the Tibetan Empire",
+   "state": "Songtsen Gampo and his heirs",
+   "leaders": [
+    {
+     "name": "Songtsen Gampo",
+     "title": "king",
+     "years": [637, 649],
+     "years_are": "seen in the source, not the whole reign",
+     "did": "moves the capital here, first palace and temple",
+     "src": ["s1", "s2", "s3"]
+    }
+   ],
+   "people": {"count": null, "language": null, "religion": null, "food": null, "clothes": null, "work": null, "money": null},
+   "city": {"look": "A first palace on the red hill, the first temple below it. The place was called Rasa", "has": ["palaces", "temples"], "area_km2": null},
+   "standing": ["first-palace-on-the-red-hill", "jokhang-temple"],
+   "known_people": null,
+   "src": ["s1", "s3"]
+  },
+  {
+   "years": [842, 1641],
+   "title": "Without kings",
+   "state": "local lords and monasteries",
+   "leaders": null,
+   "people": {"count": null, "language": null, "religion": null, "food": null, "clothes": null, "work": null, "money": null},
+   "city": {"look": "Holy places are damaged in the 9th century. The temple lives on and pilgrims come", "has": ["temples"], "area_km2": null},
+   "standing": ["first-palace-on-the-red-hill", "jokhang-temple", "ramoche-temple"],
+   "known_people": null,
+   "src": ["s1"]
+  },
+  {
+   "years": [1642, 1720],
+   "title": "City of the Dalai Lamas",
+   "state": "Dalai Lamas",
+   "leaders": [
+    {
+     "name": "The 5th Dalai Lama, Lobsang Gyatso",
+     "title": "Dalai Lama",
+     "years": [1642, 1682],
+     "years_are": "seen in the source, not the whole reign",
+     "did": "moves his government here and begins the Potala",
+     "src": ["s1", "s2"]
+    }
+   ],
+   "people": {
+    "count": null,
+    "language": "Tibetan",
+    "religion": "Buddhism, two Tibetan Muslim communities, older Bon",
+    "food": null,
+    "clothes": null,
+    "work": null,
+    "money": null,
+    "src": ["s1", "s3"]
+   },
+   "city": {"look": "The new Potala rises, white from 1645, red from 1690", "has": null, "area_km2": null},
+   "standing": ["jokhang-temple", "potala-palace", "ramoche-temple", "western-gate"],
+   "known_people": null,
+   "src": ["s1", "s2"]
+  },
+  {
+   "years": [1721, 1900],
+   "title": "Under the eye of the Qing",
+   "state": "Dalai Lamas, with Chinese officials called ambans",
+   "leaders": null,
+   "people": {
+    "count": null,
+    "language": "Tibetan",
+    "religion": "Buddhism, two Tibetan Muslim communities, older Bon",
+    "food": null,
+    "clothes": null,
+    "work": null,
+    "money": null,
+    "src": ["s1", "s3"]
+   },
+   "city": {"look": "A summer palace with gardens west of the city. Pilgrims walk an 8 km path around the city", "has": ["palaces", "gardens"], "area_km2": null},
+   "standing": ["jokhang-temple", "potala-palace", "ramoche-temple", "norbulingka", "western-gate"],
+   "known_people": null,
+   "src": ["s1", "s5"]
+  }
+ ],
+ "places": [
+  {
+   "id": "first-palace-on-the-red-hill",
+   "name": "First palace on the red hill",
+   "kind": "palace",
+   "years": [637, 842],
+   "where": {"text": "on Marpori, where the Potala stands later", "near": null, "metres": null, "bearing": null},
+   "size": {"width": null, "depth": null, "height": null},
+   "made_of": ["stone"],
+   "look": "A royal stone castle",
+   "sure": {"level": "estimated", "why": "Known from tradition; the end year is an estimate"},
+   "src": ["s1", "s2"]
+  },
+  {
+   "id": "jokhang-temple",
+   "name": "Jokhang Temple",
+   "kind": "temple",
+   "years": [652, 1900],
+   "where": {"text": "in the middle of the old town", "near": null, "metres": null, "bearing": null},
+   "size": {"width": null, "depth": null, "height": null, "ground.area_m2": 25000, "text": "grounds 2.5 hectares"},
+   "made_of": ["stone", "wood"],
+   "look": "A temple of stone and wood with a court, carved beams and cells of monks on four sides",
+   "sure": {"level": "partly", "why": "Some carved wood is from the 7th century, much is later. Gilded roofs need a year"},
+   "src": ["s3", "s6"]
+  },
+  {
+   "id": "potala-palace",
+   "name": "Potala Palace",
+   "kind": "palace",
+   "years": [1648, 1900],
+   "where": {"text": "on the red hill", "near": null, "metres": null, "bearing": null},
+   "size": {
+    "width": 400,
+    "depth": 350,
+    "height": 119,
+    "storeys": 13,
+    "wall.thickness": 3,
+    "base_thickness": 5,
+    "text": "400 m by 350 m; 13 storeys; 119 m above the hill; walls 3 m thick, 5 m at the base"
+   },
+   "made_of": ["stone"],
+   "look": "Leaning white stone walls with rows of small windows, many stairs up the rock",
+   "changes": [{"year": 1694, "what": "The Red Palace is added in the middle, between 1690 and 1694"}],
+   "sure": {"level": "documented", "why": "Still standing. Only the outside is to be built"},
+   "src": ["s2", "s6"]
+  },
+  {
+   "id": "ramoche-temple",
+   "name": "Ramoche Temple",
+   "kind": "temple",
+   "years": [1474, 1900],
+   "where": {"text": "in the north of the old town", "near": null, "metres": null, "bearing": null},
+   "size": {"width": null, "depth": null, "height": null, "storeys": 3, "text": "three storeys"},
+   "made_of": ["stone"],
+   "look": "A stone temple in Chinese and Tibetan style",
+   "sure": {"level": "partly", "why": "The first temple burned; this one is from 1474"},
+   "src": ["s4"]
+  },
+  {
+   "id": "norbulingka",
+   "name": "Norbulingka",
+   "kind": "palace",
+   "years": [1783, 1900],
+   "where": {"text": "west of the city, southwest of the Potala", "near": null, "metres": null, "bearing": null},
+   "size": {"width": null, "depth": null, "height": null, "area_m2": 360000, "text": "about 36 hectares"},
+   "made_of": null,
+   "look": "Small palaces in a walled park of fruit trees and evergreens",
+   "sure": {"level": "documented", "why": "Built from 1755, finished in 1783"},
+   "src": ["s5", "s6"]
+  },
+  {
+   "id": "western-gate",
+   "name": "Western gate, Pargo Kaling",
+   "kind": "gate",
+   "years": [1700, 1900],
+   "where": {"text": "below the Potala, on the road from the west", "near": null, "metres": null, "bearing": null},
+   "size": {"width": null, "depth": null, "height": null},
+   "made_of": null,
+   "look": "A shrine shaped like a dome with a road running through its base",
+   "sure": {"level": "estimated", "why": "Known from a photograph of 1905; the first year is an estimate"},
+   "src": ["s1"]
+  }
+ ],
+ "leaders_without_years": [{"name": "The 8th Dalai Lama, Jamphel Gyatso", "title": "Dalai Lama", "did": "enlarges the Norbulingka", "src": ["s5"]}],
+ "open": ["What did the first palace look like?", "How many people lived here in 1700, and how many were monks?", "Year and shape of the gilded roofs of the Jokhang"],
+ "sources": {
+  "s1": {"title": "Lhasa (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Lhasa"},
+  "s2": {"title": "Potala Palace (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Potala_Palace"},
+  "s3": {"title": "Jokhang (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Jokhang"},
+  "s4": {"title": "Ramoche Temple (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Ramoche_Temple"},
+  "s5": {"title": "Norbulingka (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Norbulingka"},
+  "s6": {"title": "UNESCO World Heritage: Historic Ensemble of the Potala Palace, Lhasa", "url": "https://whc.unesco.org/en/list/707/"}
+ }
+}

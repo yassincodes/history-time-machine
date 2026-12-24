@@ -1,0 +1,167 @@
+{
+ "id": "kano",
+ "name": "Kano",
+ "at": [12.0, 8.52],
+ "years": [1095, 1900],
+ "about": "A Hausa city of clay behind some of the longest city walls in Africa. In the 19th century it was a busy town of trade and workshops.",
+ "eras": [
+  {
+   "years": [1095, 1349],
+   "title": "Walls begun",
+   "state": "Kings of Kano",
+   "leaders": [
+    {"name": "Gijimasu", "title": "king", "years": [1095, 1134], "did": "begins the city wall at the foot of Dala hill", "src": ["s1"]},
+    {"name": "Tsaraki", "title": "king", "years": [1136, 1194], "did": "finishes the wall", "src": ["s1"]}
+   ],
+   "people": {"count": null, "language": null, "religion": null, "food": null, "clothes": null, "work": null, "money": null},
+   "city": {"look": "A town at the foot of Dala Hill, where people had long worked iron. King Gijimasu starts the walls", "has": ["walls"], "area_km2": null},
+   "standing": ["city-walls", "dala-hill"],
+   "known_people": null,
+   "src": ["s1", "s2"]
+  },
+  {
+   "years": [1350, 1462],
+   "title": "Walls closed",
+   "state": "Kings of Kano",
+   "leaders": null,
+   "people": {"count": null, "language": null, "religion": null, "food": null, "clothes": null, "work": null, "money": null},
+   "city": {"look": "The clay wall is complete", "has": ["walls"], "area_km2": null},
+   "standing": ["city-walls", "dala-hill"],
+   "known_people": null,
+   "src": ["s1", "s2"]
+  },
+  {
+   "years": [1463, 1599],
+   "title": "City of Muhammad Rumfa and after",
+   "state": "Kings of Kano",
+   "leaders": [{"name": "Muhammad Rumfa", "title": "king", "years": [1463, 1499], "did": "builds the palace and enlarges the city", "src": ["s1"]}],
+   "people": {
+    "count": null,
+    "language": null,
+    "religion": null,
+    "food": "rice, corn, citrus fruits",
+    "clothes": null,
+    "work": "cotton cloth, weaving, dyeing, leather, sold as far as Tripoli and Morocco",
+    "money": null,
+    "src": ["s1", "s4"]
+   },
+   "city": {"look": "A new palace on the edge of town, the Kurmi market, and a longer wall in the 16th century", "has": ["walls", "markets", "palaces"], "area_km2": null},
+   "standing": ["city-walls", "gidan-rumfa", "kurmi-market", "dala-hill"],
+   "known_people": null,
+   "src": ["s1", "s2", "s3", "s4"]
+  },
+  {
+   "years": [1600, 1899],
+   "title": "Great market of the savanna",
+   "state": "Kings, then emirs of Kano",
+   "leaders": [{"name": "Mohammed Sharef", "title": "king", "years": [1703, 1731], "did": "thirty-seventh king by the chronicle", "src": ["s1"]}],
+   "people": {
+    "count": [{"min": 30000, "max": 30000, "year": 1851}],
+    "language": null,
+    "religion": null,
+    "food": "rice, corn, citrus fruits",
+    "clothes": null,
+    "work": "cotton cloth, weaving, dyeing, leather, sold as far as Tripoli and Morocco",
+    "money": null,
+    "src": ["s1", "s4"]
+   },
+   "city": {
+    "look": "Clay houses, workshops and markets inside a wall about 10 miles long and 30 ft high, as Heinrich Barth saw it in 1851",
+    "has": ["walls", "markets", "workshops"],
+    "area_km2": null
+   },
+   "standing": ["city-walls", "gidan-rumfa", "kurmi-market", "dala-hill"],
+   "known_people": null,
+   "src": ["s1"]
+  },
+  {
+   "years": [1900, 1900],
+   "title": "Last years of the emirate before British rule",
+   "state": "Emir of Kano",
+   "leaders": null,
+   "people": {
+    "count": null,
+    "language": null,
+    "religion": null,
+    "food": "rice, corn, citrus fruits",
+    "clothes": null,
+    "work": "cotton cloth, weaving, dyeing, leather, sold as far as Tripoli and Morocco",
+    "money": null,
+    "src": ["s1", "s4"]
+   },
+   "city": {"look": "The walled city still whole", "has": ["walls"], "area_km2": null},
+   "standing": ["city-walls", "gidan-rumfa", "kurmi-market", "dala-hill"],
+   "known_people": null,
+   "src": ["s1", "s2"]
+  }
+ ],
+ "places": [
+  {
+   "id": "city-walls",
+   "name": "City walls",
+   "kind": "wall",
+   "years": [1134, 1900],
+   "where": {"text": "around the whole city, including Dala Hill, the market and the palace", "near": "dala-hill", "metres": null, "bearing": null},
+   "size": {
+    "width": null,
+    "depth": null,
+    "height": 9,
+    "length": 16000,
+    "text": "about 16 km long and 9 m high in 1851; older sources say 12 m thick at the base and up to 15 m high"
+   },
+   "made_of": ["clay"],
+   "look": "Sun-dried clay, thick at the base and narrow at the top, with 15 gates",
+   "changes": [{"year": 1350, "what": "The wall is completed about this time"}, {"year": 1550, "what": "The wall is extended in the 16th century"}],
+   "sure": {"level": "partly", "why": "Length and height come from Barth; the greater numbers are estimates of the original"},
+   "src": ["s1", "s2"]
+  },
+  {
+   "id": "gidan-rumfa",
+   "name": "Gidan Rumfa, the palace",
+   "kind": "palace",
+   "years": [1490, 1900],
+   "where": {"text": "first on the edge of the town, inside the later wall", "near": null, "metres": null, "bearing": null},
+   "size": {"width": null, "depth": null, "height": null, "area_m2": 130000, "wall.height": 4.5, "text": "about 13 hectares, walls up to 4.5 m high"},
+   "made_of": ["clay"],
+   "look": "A walled palace with open courts, offices, a mosque and living quarters in clay",
+   "changes": [{"year": 1870, "what": "Emir Abdullahi Maje Karofi builds the south gate, Kofar Kudu, about this time"}],
+   "sure": {"level": "partly", "why": "Still in use, so later parts are mixed in; built in the late 15th century"},
+   "src": ["s3"]
+  },
+  {
+   "id": "kurmi-market",
+   "name": "Kurmi market",
+   "kind": "market",
+   "years": [1470, 1900],
+   "where": {"text": "in the old city", "near": null, "metres": null, "bearing": null},
+   "size": {"width": null, "depth": null, "height": null},
+   "made_of": null,
+   "look": "Rows of small stalls and narrow lanes",
+   "sure": {"level": "partly", "why": "Founded by Rumfa in the 15th century; the old market was taken down in 1904 and its look is an estimate"},
+   "src": ["s1", "s4"]
+  },
+  {
+   "id": "dala-hill",
+   "name": "Dala Hill",
+   "kind": "hill",
+   "years": [1095, 1900],
+   "where": {"text": "inside the walls, the oldest lived-in place", "near": null, "metres": null, "bearing": null},
+   "size": {"width": null, "depth": null, "height": null},
+   "made_of": ["clay"],
+   "look": "A flat-topped hill over the clay roofs",
+   "sure": {"level": "documented", "why": "The hill is there; what stood on it is not known"},
+   "src": ["s1", "s2"]
+  }
+ ],
+ "open": [
+  "Which of the 15 gates stood where, and what did each look like?",
+  "How much of the walled area was fields and how much was houses in 1851?",
+  "The form of clay houses and their painted fronts in the 19th century"
+ ],
+ "sources": {
+  "s1": {"title": "Kano (city) (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Kano_(city)"},
+  "s2": {"title": "Ancient Kano City Walls (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Ancient_Kano_City_Walls"},
+  "s3": {"title": "Gidan Rumfa (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Gidan_Rumfa"},
+  "s4": {"title": "Kurmi Market (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Kurmi_Market"}
+ }
+}

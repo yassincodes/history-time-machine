@@ -1,0 +1,214 @@
+{
+ "id": "merv",
+ "name": "Merv",
+ "at": [37.66, 62.19],
+ "years": [-550, 1789],
+ "about": "Several walled cities side by side in an oasis of the Karakum desert, each built when the one before was left. In the 12th century it was among the largest cities in the world.",
+ "eras": [
+  {
+   "years": [-550, -331],
+   "title": "Persian fortress",
+   "state": "Achaemenid Empire",
+   "leaders": null,
+   "people": {"count": null, "language": null, "religion": null, "food": null, "clothes": null, "work": null, "money": null},
+   "city": {"look": "Erk Kala, a walled and moated fort of about 20 hectares with a citadel", "has": ["walls", "moat"], "area_km2": 0.2},
+   "standing": ["erk-kala"],
+   "known_people": null,
+   "src": ["s1", "s3"]
+  },
+  {
+   "years": [-330, 650],
+   "title": "Square city of Gyaur Kala",
+   "state": "Seleucids, Greco-Bactrians, Parthians, Sasanians",
+   "leaders": [{"name": "Antiochus I Soter", "title": "king", "years": [-281, -261], "did": "enlarges the city and gives it his name", "src": ["s1"]}],
+   "people": {
+    "count": null,
+    "language": null,
+    "religion": "Zoroastrian, with Buddhists, Manichaeans and Christians",
+    "food": "wheat, millet, barley, melons, rice",
+    "clothes": null,
+    "work": "cotton; fresh horses and camels for traders",
+    "money": null,
+    "src": ["s1"]
+   },
+   "city": {
+    "look": "A nearly square walled city, sides about 2 km long, with the old fort as its citadel. Inside, a Buddhist stupa and monastery and an oval building on a platform",
+    "has": ["walls", "squares", "temples", "churches", "platforms"],
+    "area_km2": null
+   },
+   "standing": ["erk-kala", "walls-of-gyaur-kala"],
+   "known_people": null,
+   "src": ["s1", "s3"]
+  },
+  {
+   "years": [651, 1036],
+   "title": "Arab garrison and capital of a caliph",
+   "state": "Umayyad and Abbasid caliphs, then local dynasties",
+   "leaders": [
+    {
+     "name": "al-Ma'mun",
+     "title": "caliph",
+     "years": [813, 818],
+     "years_are": "seen in the source, not the whole reign",
+     "did": "rules the caliphate from Merv",
+     "src": ["s1"]
+    }
+   ],
+   "people": {
+    "count": null,
+    "language": null,
+    "religion": "Zoroastrian, with Buddhists, Manichaeans and Christians",
+    "food": "wheat, millet, barley, melons, rice",
+    "clothes": null,
+    "work": "cotton; fresh horses and camels for traders",
+    "money": null,
+    "src": ["s1"]
+   },
+   "city": {
+    "look": "Seat of al-Ma'mun from 813 to 818. The town spreads west out of the old walls, with palaces, groves, gardens and streams",
+    "has": ["walls", "palaces", "gardens"],
+    "area_km2": null
+   },
+   "standing": ["erk-kala", "walls-of-gyaur-kala", "corrugated-houses"],
+   "known_people": null,
+   "src": ["s1"]
+  },
+  {
+   "years": [1037, 1220],
+   "title": "Seljuk capital",
+   "state": "Seljuk sultans, Khwarazm at the end",
+   "leaders": [
+    {
+     "name": "Ahmad Sanjar",
+     "title": "sultan",
+     "years": [1097, 1157],
+     "years_are": "seen in the source, not the whole reign",
+     "did": "rules eastern Persia from Merv; his tomb stands in the middle",
+     "src": ["s2"]
+    }
+   ],
+   "people": {
+    "count": [{"min": 200000, "max": 200000, "year": 1150}, {"min": 500000, "max": 500000, "year": null}],
+    "language": null,
+    "religion": null,
+    "food": null,
+    "clothes": null,
+    "work": null,
+    "money": null,
+    "note": "about 200,000 in 1150; other estimates go up to 500,000"
+   },
+   "city": {
+    "look": "Sultan Kala, a new walled city with a walled citadel, a palace with four halls around a court, and the great domed tomb of Sultan Sanjar that is seen from far off",
+    "has": ["walls", "palaces"],
+    "area_km2": null
+   },
+   "standing": ["tomb-of-sultan-sanjar", "erk-kala", "walls-of-sultan-kala", "palace-in-shahriyar-ark", "corrugated-houses"],
+   "known_people": null,
+   "src": ["s1", "s2", "s3"]
+  },
+  {
+   "years": [1221, 1408],
+   "title": "Destroyed by the Mongols",
+   "state": "Mongol khans",
+   "leaders": null,
+   "people": {"count": null, "language": null, "religion": null, "food": null, "clothes": null, "work": null, "money": null},
+   "city": {"look": "The city is burned, its people are killed. Dry clay ruins", "has": ["ruins"], "area_km2": null},
+   "standing": ["tomb-of-sultan-sanjar"],
+   "known_people": null,
+   "events": [{"year": 1221, "what": "The city opens its gates to Tolui, son of Genghis Khan, and is destroyed", "src": ["s1", "s2"]}],
+   "src": ["s1", "s2"]
+  },
+  {
+   "years": [1409, 1789],
+   "title": "Small later town",
+   "state": "Timurids, Safavids and others",
+   "leaders": null,
+   "people": {"count": null, "language": null, "religion": null, "food": null, "clothes": null, "work": null, "money": null},
+   "city": {"look": "A smaller walled town, Abdullah Khan Kala, south of the ruins. It is razed in 1788 and 1789", "has": ["walls", "ruins"], "area_km2": null},
+   "standing": ["tomb-of-sultan-sanjar"],
+   "known_people": null,
+   "src": ["s1", "s3"]
+  }
+ ],
+ "places": [
+  {
+   "id": "tomb-of-sultan-sanjar",
+   "name": "Tomb of Sultan Sanjar",
+   "kind": "tomb",
+   "years": [1157, 1789],
+   "where": {"text": "in the middle of Sultan Kala", "near": null, "metres": null, "bearing": null},
+   "size": {"width": 27, "depth": 27, "height": 27, "wall.height": 14, "text": "27 m a side by one page, 17 m by another; 27 m high, walls 14 m high"},
+   "made_of": ["brick", "stucco"],
+   "look": "A cube of brick with a gallery under the dome, inner dome on crossing ribs, outer dome of blue glazed brick, stucco and paint inside",
+   "changes": [{"year": 1221, "what": "The Mongols burn it, the outer dome and much of the brick face are lost"}],
+   "sure": {"level": "documented", "why": "Measured, still standing. The two pages disagree on the length of a side"},
+   "src": ["s1", "s2", "s3"]
+  },
+  {
+   "id": "erk-kala",
+   "name": "Erk Kala",
+   "kind": "wall",
+   "years": [-550, 1220],
+   "where": {"text": "north part of Gyaur Kala", "near": null, "metres": null, "bearing": null},
+   "size": {"width": null, "depth": null, "height": null, "area_m2": 200000, "wall.height": 30, "text": "about 20 hectares, walls still some 30 m high"},
+   "made_of": ["mud brick"],
+   "look": "A many-sided fortress of mud brick with a moat and an inner citadel, three walls built one over the other",
+   "sure": {"level": "documented", "why": "Excavated in part"},
+   "src": ["s1", "s3"]
+  },
+  {
+   "id": "walls-of-gyaur-kala",
+   "name": "Walls of Gyaur Kala",
+   "kind": "wall",
+   "years": [-280, 1000],
+   "where": {"text": "around the ancient square city", "near": null, "metres": null, "bearing": null},
+   "size": {"width": null, "depth": null, "height": null, "length": 2000, "text": "sides about 2 km long"},
+   "made_of": ["mud brick"],
+   "look": "Mud brick walls stepped on the inside, straight on the outside",
+   "sure": {"level": "partly", "why": "The line is clear on the ground; first and last years are estimates"},
+   "src": ["s1", "s3"]
+  },
+  {
+   "id": "walls-of-sultan-kala",
+   "name": "Walls of Sultan Kala",
+   "kind": "wall",
+   "years": [1080, 1220],
+   "where": {"text": "around the Seljuk city and its citadel, west of the older city", "near": null, "metres": null, "bearing": null},
+   "size": {"width": null, "depth": null, "height": null, "text": "about 12 km in all"},
+   "made_of": ["mud brick"],
+   "look": "Mud brick with rooms for archers inside, horseshoe towers every 15 to 35 m, a lower wall in front",
+   "sure": {"level": "documented", "why": "Much of it still stands; built in the 11th century"},
+   "src": ["s1", "s3"]
+  },
+  {
+   "id": "palace-in-shahriyar-ark",
+   "name": "Palace in Shahriyar Ark",
+   "kind": "palace",
+   "years": [1120, 1220],
+   "where": {"text": "in the citadel at the north of Sultan Kala", "near": null, "metres": null, "bearing": null},
+   "size": {"width": null, "depth": null, "height": null},
+   "made_of": ["mud brick"],
+   "look": "Tall one-storey rooms around a court with a deep arched hall on each side, mud brick",
+   "sure": {"level": "partly", "why": "The walls survive in part; it was probably built by Sanjar"},
+   "src": ["s1"]
+  },
+  {
+   "id": "corrugated-houses",
+   "name": "Corrugated houses, the koshks",
+   "kind": "houses",
+   "years": [800, 1220],
+   "where": {"text": "outside the walls", "near": null, "metres": null, "bearing": null},
+   "size": {"width": null, "depth": null, "height": null, "storeys": 2, "text": "two storeys"},
+   "made_of": ["mud brick"],
+   "look": "Fortified houses of mud brick whose outer walls look like rows of half columns, living rooms upstairs",
+   "sure": {"level": "partly", "why": "Several stand as ruins; the years are estimates"},
+   "src": ["s1"]
+  }
+ ],
+ "open": ["Which size of the tomb is right for the outside?", "Street plan of Sultan Kala", "Measured plan of the Great Kyz Qala, the largest corrugated house"],
+ "sources": {
+  "s1": {"title": "Merv (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Merv"},
+  "s2": {"title": "Tomb of Ahmad Sanjar (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Tomb_of_Ahmad_Sanjar"},
+  "s3": {"title": "UNESCO World Heritage: Ancient Merv", "url": "https://whc.unesco.org/en/list/886/"}
+ }
+}

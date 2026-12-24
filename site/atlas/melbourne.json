@@ -1,0 +1,205 @@
+{
+ "id": "melbourne",
+ "name": "Melbourne",
+ "at": [-37.81, 144.96],
+ "years": [1800, 1900],
+ "about": "Land of the Wurundjeri, Boonwurrung and Wathaurong. Then a small colonial town that gold turned into one of the richest cities of the 1880s.",
+ "eras": [
+  {
+   "years": [1800, 1834],
+   "title": "Before the town",
+   "state": "Wurundjeri, Boonwurrung and Wathaurong peoples",
+   "leaders": null,
+   "people": {
+    "count": [{"min": null, "max": 20000, "year": null}],
+    "language": null,
+    "religion": null,
+    "food": null,
+    "clothes": null,
+    "work": null,
+    "money": null,
+    "note": "fewer than 20,000 in all of today's Victoria"
+   },
+   "city": {"look": "River, wetlands and camps. The first year is only where this text begins", "has": ["river"], "area_km2": null},
+   "standing": [],
+   "known_people": null,
+   "src": ["s1"]
+  },
+  {
+   "years": [1835, 1850],
+   "title": "Timber town",
+   "state": "British colony",
+   "leaders": [
+    {
+     "name": "Richard Bourke",
+     "title": "governor",
+     "years": [1836, 1837],
+     "years_are": "seen in the source, not the whole reign",
+     "did": "makes it a district and orders the street plan",
+     "src": ["s1"]
+    },
+    {
+     "name": "Robert Hoddle",
+     "title": "surveyor",
+     "years": [1837, 1837],
+     "years_are": "seen in the source, not the whole reign",
+     "did": "draws the grid of streets",
+     "src": ["s1"]
+    }
+   ],
+   "people": {"count": [{"min": 23000, "max": 23000, "year": 1851}], "language": null, "religion": null, "food": null, "clothes": null, "work": null, "money": null},
+   "city": {"look": "A grid of wide streets, planned in 1837, with houses of wood. Almost nothing from this time is left", "has": ["grid"], "area_km2": null},
+   "standing": ["old-princes-bridge"],
+   "known_people": null,
+   "src": ["s1"]
+  },
+  {
+   "years": [1851, 1879],
+   "title": "Gold",
+   "state": "Colony of Victoria",
+   "leaders": [
+    {
+     "name": "Charles Hotham",
+     "title": "governor",
+     "years": [1854, 1854],
+     "years_are": "seen in the source, not the whole reign",
+     "did": "lays the first stone of the library",
+     "src": ["s4"]
+    }
+   ],
+   "people": {"count": [{"min": 280000, "max": 280000, "year": 1880}], "language": null, "religion": null, "food": null, "clothes": null, "work": null, "money": null},
+   "city": {"look": "Stone and brick banks, a library, a parliament that is never finished, the first railway in Australia in 1854", "has": ["railway"], "area_km2": null},
+   "standing": ["parliament-house", "state-library", "town-hall", "old-princes-bridge", "general-post-office"],
+   "known_people": null,
+   "src": ["s1", "s3", "s4"]
+  },
+  {
+   "years": [1880, 1900],
+   "title": "Boom and crash",
+   "state": "Colony of Victoria",
+   "leaders": null,
+   "people": {"count": [{"min": 445000, "max": 445000, "year": 1889}], "language": null, "religion": null, "food": null, "clothes": null, "work": null, "money": null},
+   "city": {"look": "Exhibition domes and tall hotels, then building almost stops in the 1890s", "has": null, "area_km2": null},
+   "standing": ["royal-exhibition-building", "parliament-house", "state-library", "town-hall", "old-princes-bridge", "princes-bridge", "general-post-office", "federal-coffee-palace"],
+   "known_people": null,
+   "src": ["s1", "s2", "s8"]
+  }
+ ],
+ "places": [
+  {
+   "id": "royal-exhibition-building",
+   "name": "Royal Exhibition Building",
+   "kind": "hall",
+   "years": [1880, 1900],
+   "where": {"text": "in Carlton Gardens, north of the center", "near": null, "metres": null, "bearing": null},
+   "size": {"width": null, "depth": null, "height": null, "length": 150, "dome.height": 68, "dome.diameter": 18.3, "text": "150 m long, dome 68 m high and 18.3 m across"},
+   "made_of": null,
+   "look": "A long cross-shaped hall with round windows over the doors and one great dome",
+   "sure": {"level": "documented", "why": "Still standing"},
+   "src": ["s2", "s9"]
+  },
+  {
+   "id": "parliament-house",
+   "name": "Parliament House",
+   "kind": "hall",
+   "years": [1856, 1900],
+   "where": {"text": "at the top of Bourke Street", "near": null, "metres": null, "bearing": null},
+   "size": {"width": null, "depth": null, "height": null},
+   "made_of": ["stone"],
+   "look": "A heavy stone house, plain at first",
+   "changes": [{"year": 1892, "what": "The long front of columns toward Bourke Street is complete. The year is an estimate"}],
+   "sure": {"level": "documented", "why": "The planned dome was never built, so do not add it"},
+   "src": ["s3"]
+  },
+  {
+   "id": "state-library",
+   "name": "State Library",
+   "kind": "library",
+   "years": [1856, 1900],
+   "where": {"text": "on Swanston Street", "near": null, "metres": null, "bearing": null},
+   "size": {"width": null, "depth": null, "height": null},
+   "made_of": ["stone"],
+   "look": "A long front of pale stone",
+   "changes": [{"year": 1870, "what": "The porch with columns is added"}],
+   "sure": {"level": "documented", "why": "The famous round reading room is later than 1900, so do not add it"},
+   "src": ["s4"]
+  },
+  {
+   "id": "town-hall",
+   "name": "Town Hall",
+   "kind": "hall",
+   "years": [1870, 1900],
+   "where": {"text": "corner of Swanston and Collins Street", "near": null, "metres": null, "bearing": null},
+   "size": {"width": null, "depth": null, "height": null, "clock_face.diameter": 2.44, "text": "clock face 2.44 m across"},
+   "made_of": null,
+   "look": "A French style town hall with a corner clock tower",
+   "changes": [{"year": 1887, "what": "A porch with columns is added at the front"}],
+   "sure": {"level": "documented", "why": "Stone laid in 1867; the tower clock starts in 1874"},
+   "src": ["s5"]
+  },
+  {
+   "id": "old-princes-bridge",
+   "name": "Old Princes Bridge",
+   "kind": "bridge",
+   "years": [1850, 1885],
+   "where": {"text": "over the Yarra at Swanston Street", "near": null, "metres": null, "bearing": null},
+   "size": {"width": null, "depth": null, "height": null, "text": "one arch of 46 m, rising 7 m", "length": 46},
+   "made_of": ["granite"],
+   "look": "A single flat arch of bluestone and granite",
+   "sure": {"level": "documented", "why": "The end year is an estimate just before the new bridge"},
+   "src": ["s6"]
+  },
+  {
+   "id": "princes-bridge",
+   "name": "Princes Bridge",
+   "kind": "bridge",
+   "years": [1888, 1900],
+   "where": {"text": "on the same place", "near": null, "metres": null, "bearing": null},
+   "size": {"width": 30, "depth": null, "height": null, "length": 120, "text": "120 m long, 30 m wide"},
+   "made_of": ["granite", "iron"],
+   "look": "Three iron arches on bluestone piers with short granite columns",
+   "sure": {"level": "documented", "why": "Begun in 1886, still standing; the opening year has to be checked"},
+   "src": ["s6"]
+  },
+  {
+   "id": "general-post-office",
+   "name": "General Post Office",
+   "kind": "hall",
+   "years": [1867, 1900],
+   "where": {"text": "corner of Bourke and Elizabeth Street", "near": null, "metres": null, "bearing": null},
+   "size": {"width": null, "depth": null, "height": null},
+   "made_of": ["stone"],
+   "look": "Stone arcades with a clock tower at the corner",
+   "sure": {"level": "partly", "why": "Built in stages, the upper floor and the tower top are later than 1867"},
+   "src": ["s7"]
+  },
+  {
+   "id": "federal-coffee-palace",
+   "name": "Federal Coffee Palace",
+   "kind": "hall",
+   "years": [1888, 1900],
+   "where": {"text": "on Collins Street", "near": null, "metres": null, "bearing": null},
+   "size": {"width": null, "depth": null, "height": 50, "storeys": 7, "text": "50 m high, 7 storeys and a tower of 2 more"},
+   "made_of": null,
+   "look": "A giant hotel without alcohol, covered in ornaments, with a dome at the corner",
+   "sure": {"level": "documented", "why": "Later pulled down, known from photographs"},
+   "src": ["s8"]
+  }
+ ],
+ "open": [
+  "Camps, paths and names of the river people before 1835",
+  "What did a timber street of 1845 look like?",
+  "Heights and ground plans of Parliament House and the Town Hall"
+ ],
+ "sources": {
+  "s1": {"title": "History of Melbourne (Wikipedia)", "url": "https://en.wikipedia.org/wiki/History_of_Melbourne"},
+  "s2": {"title": "Royal Exhibition Building (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Royal_Exhibition_Building"},
+  "s3": {"title": "Parliament House, Melbourne (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Parliament_House,_Melbourne"},
+  "s4": {"title": "State Library Victoria (Wikipedia)", "url": "https://en.wikipedia.org/wiki/State_Library_Victoria"},
+  "s5": {"title": "Melbourne Town Hall (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Melbourne_Town_Hall"},
+  "s6": {"title": "Princes Bridge (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Princes_Bridge"},
+  "s7": {"title": "General Post Office, Melbourne (Wikipedia)", "url": "https://en.wikipedia.org/wiki/General_Post_Office,_Melbourne"},
+  "s8": {"title": "Federal Coffee Palace (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Federal_Coffee_Palace"},
+  "s9": {"title": "UNESCO World Heritage: Royal Exhibition Building and Carlton Gardens", "url": "https://whc.unesco.org/en/list/1131/"}
+ }
+}

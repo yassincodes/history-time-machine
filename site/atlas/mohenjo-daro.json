@@ -1,0 +1,132 @@
+{
+ "id": "mohenjo-daro",
+ "name": "Mohenjo-daro",
+ "at": [27.33, 68.14],
+ "years": [-2500, -1700],
+ "about": "One of the first planned cities in the world, built of baked brick on the Indus. It had straight streets, private wells and covered drains, and we cannot read its writing.",
+ "eras": [
+  {
+   "years": [-2500, -2301],
+   "title": "Built to a plan",
+   "state": null,
+   "leaders": null,
+   "people": {"count": null, "language": null, "religion": null, "food": null, "clothes": null, "work": null, "money": null},
+   "city": {
+    "look": "A mud brick platform for the high town in the west, wells and drains laid early, streets crossing at right angles in the lower town to the east",
+    "has": ["grid", "platforms"],
+    "area_km2": null
+   },
+   "standing": ["great-bath", "high-town-platform", "great-granary", "large-residence-and-assembly-halls", "house-in-the-lower-town"],
+   "known_people": null,
+   "src": ["s1", "s2", "s3"]
+  },
+  {
+   "years": [-2300, -1901],
+   "title": "Great city of the Indus",
+   "state": null,
+   "leaders": null,
+   "people": {
+    "count": [{"min": 40000, "max": null, "year": null}],
+    "language": null,
+    "religion": null,
+    "food": null,
+    "clothes": null,
+    "work": null,
+    "money": null,
+    "note": "at least 40,000, a weak estimate"
+   },
+   "city": {
+    "look": "About 250 to 300 hectares of brick houses, most of fired brick, some with mud brick and wooden upper parts. Drains run along the streets",
+    "has": null,
+    "area_km2": 3.0
+   },
+   "standing": ["great-bath", "high-town-platform", "great-granary", "large-residence-and-assembly-halls", "house-in-the-lower-town"],
+   "known_people": null,
+   "src": ["s1", "s3"]
+  },
+  {
+   "years": [-1900, -1700],
+   "title": "Decline",
+   "state": null,
+   "leaders": null,
+   "people": {"count": null, "language": null, "religion": null, "food": null, "clothes": null, "work": null, "money": null},
+   "city": {"look": "Building gets worse, floods and repairs follow each other, and the city is left", "has": null, "area_km2": null},
+   "standing": ["great-bath", "high-town-platform", "great-granary", "large-residence-and-assembly-halls", "house-in-the-lower-town"],
+   "known_people": null,
+   "src": ["s1"]
+  }
+ ],
+ "places": [
+  {
+   "id": "great-bath",
+   "name": "Great Bath",
+   "kind": "bath",
+   "years": [-2450, -1700],
+   "where": {"text": "on the high town", "near": null, "metres": null, "bearing": null},
+   "size": {"width": null, "depth": null, "height": null, "pool.width": 12, "pool.depth": 7, "depth_down": 2.4, "text": "pool about 12 by 7 m, 2.4 m deep"},
+   "made_of": ["brick"],
+   "look": "A brick pool with steps at both ends, tight brick set in gypsum and sealed with bitumen, inside a court with pillars",
+   "sure": {"level": "documented", "why": "Excavated whole; roof and upper floor are unknown"},
+   "src": ["s1", "s2"]
+  },
+  {
+   "id": "high-town-platform",
+   "name": "High town platform",
+   "kind": "hill",
+   "years": [-2500, -1700],
+   "where": {"text": "west part of the city", "near": null, "metres": null, "bearing": null},
+   "size": {"width": null, "depth": null, "height": 12, "text": "about 12 m high"},
+   "made_of": ["mud brick", "earth"],
+   "look": "A great mound of mud brick and earth carrying the public buildings",
+   "sure": {"level": "documented", "why": "Excavated in part"},
+   "src": ["s1", "s3"]
+  },
+  {
+   "id": "great-granary",
+   "name": "Great Granary",
+   "kind": "granary",
+   "years": [-2450, -1700],
+   "where": {"text": "beside the Great Bath", "near": null, "metres": null, "bearing": null},
+   "size": {"width": null, "depth": null, "height": null},
+   "made_of": ["brick", "wood"],
+   "look": "Blocks of brick with narrow gaps between them, perhaps under a wooden building",
+   "sure": {"level": "estimated", "why": "The brick base is real, but its use as a granary is only a guess and the wooden part is lost"},
+   "src": ["s1", "s3"]
+  },
+  {
+   "id": "large-residence-and-assembly-halls",
+   "name": "Large residence and assembly halls",
+   "kind": "hall",
+   "years": [-2400, -1700],
+   "where": {"text": "on the high town", "near": null, "metres": null, "bearing": null},
+   "size": {"width": null, "depth": null, "height": null},
+   "made_of": null,
+   "look": "A big building with many rooms, and two halls with rows of pillars",
+   "sure": {"level": "estimated", "why": "The walls are excavated; the use is a guess"},
+   "src": ["s1"]
+  },
+  {
+   "id": "house-in-the-lower-town",
+   "name": "House in the lower town",
+   "kind": "houses",
+   "years": [-2500, -1700],
+   "where": {"text": "along the straight streets of the east", "near": null, "metres": null, "bearing": null},
+   "size": {"width": null, "depth": null, "height": null},
+   "made_of": ["brick"],
+   "look": "Baked brick walls almost without windows to the street, rooms around a court, a well, a washing floor with a drain to the street",
+   "sure": {"level": "partly", "why": "Many are excavated; height and roofs are estimates"},
+   "src": ["s1", "s3"]
+  }
+ ],
+ "leaders_note": "No ruler is known; the writing cannot be read",
+ "open": [
+  "Did the city have a wall all around, or only banks against the river?",
+  "Who ruled, and where did they live? No palace has been found",
+  "Sizes of streets and of typical houses in metres"
+ ],
+ "sources": {
+  "s1": {"title": "Mohenjo-daro (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Mohenjo-daro"},
+  "s2": {"title": "Great Bath (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Great_Bath"},
+  "s3": {"title": "UNESCO World Heritage: Archaeological Ruins at Moenjodaro", "url": "https://whc.unesco.org/en/list/138/"}
+ }
+}

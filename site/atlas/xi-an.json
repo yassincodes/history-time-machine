@@ -1,0 +1,263 @@
+{
+ "id": "xi-an",
+ "name": "Xi'an",
+ "at": [34.27, 108.95],
+ "years": [-202, 1900],
+ "about": "The Chang'an of old China, capital of the Han and the Tang. The Tang city was a giant chessboard of walled quarters; the Ming city inside today's walls is only a part of it.",
+ "eras": [
+  {
+   "years": [-202, 24],
+   "title": "Capital of the Han",
+   "state": "Han dynasty",
+   "leaders": [
+    {
+     "name": "Liu Bang (Emperor Gaozu of Han)",
+     "title": "emperor",
+     "years": [-202, -202],
+     "years_are": "seen in the source, not the whole reign",
+     "did": "makes the place his capital",
+     "src": ["s1"]
+    }
+   ],
+   "people": {
+    "count": [{"min": 246200, "max": 246200, "year": 2}],
+    "language": null,
+    "religion": null,
+    "food": null,
+    "clothes": null,
+    "work": null,
+    "money": null,
+    "note": "246,200 inside the walls in the year 2"
+   },
+   "city": {"look": "Palaces of wood on high platforms of beaten earth, then a wall of 25.7 km around 36 square km", "has": ["walls", "palaces", "platforms"], "area_km2": 36.0},
+   "standing": ["weiyang-palace", "han-city-wall"],
+   "known_people": null,
+   "src": ["s1", "s4", "s6"]
+  },
+  {
+   "years": [25, 581],
+   "title": "Between the empires",
+   "state": "many dynasties",
+   "leaders": null,
+   "people": {"count": null, "language": null, "religion": null, "food": null, "clothes": null, "work": null, "money": null},
+   "city": {"look": "The old Han city, destroyed in 24, is used again on and off by smaller courts", "has": null, "area_km2": null},
+   "standing": ["han-city-wall"],
+   "known_people": null,
+   "src": ["s1"]
+  },
+  {
+   "years": [582, 617],
+   "title": "New city laid out",
+   "state": "Sui dynasty",
+   "leaders": [
+    {
+     "name": "Emperor Wen of Sui",
+     "title": "emperor",
+     "years": [582, 582],
+     "years_are": "seen in the source, not the whole reign",
+     "did": "founds the new city of Daxing",
+     "src": ["s1", "s6"]
+    }
+   ],
+   "people": {"count": null, "language": null, "religion": null, "food": null, "clothes": null, "work": null, "money": null},
+   "city": {"look": "Daxing, a new capital planned southeast of the old one", "has": null, "area_km2": null},
+   "standing": ["tang-city-wall-and-imperial-way"],
+   "known_people": null,
+   "src": ["s6"]
+  },
+  {
+   "years": [618, 904],
+   "title": "Capital of the Tang",
+   "state": "Tang dynasty",
+   "leaders": [
+    {
+     "name": "Emperor Gaozong of Tang",
+     "title": "emperor",
+     "years": [663, 663],
+     "years_are": "seen in the source, not the whole reign",
+     "did": "finishes the Daming Palace",
+     "src": ["s2"]
+    }
+   ],
+   "people": {
+    "count": null,
+    "language": "Chinese, Syriac among Christians",
+    "religion": "Buddhist, Taoist and, from 635, Christian communities",
+    "food": "pancakes, greens, wheat, soybeans, rice, millet, barley",
+    "clothes": null,
+    "work": "silk road trade, tea shops",
+    "money": null,
+    "src": ["s1", "s6"]
+   },
+   "city": {
+    "look": "A rectangle of about 9.7 by 8 km. Streets 25 to 150 m wide divide it into walled quarters, with palaces in the north",
+    "has": ["walls", "palaces"],
+    "area_km2": null
+   },
+   "standing": ["tang-city-wall-and-imperial-way", "daming-palace", "giant-wild-goose-pagoda", "small-wild-goose-pagoda"],
+   "known_people": null,
+   "src": ["s1", "s2"]
+  },
+  {
+   "years": [905, 1369],
+   "title": "Smaller town",
+   "state": "several dynasties, Mongol Yuan",
+   "leaders": null,
+   "people": {"count": null, "language": null, "religion": null, "food": null, "clothes": null, "work": null, "money": null},
+   "city": {"look": "A provincial city on part of the old ground, with the two pagodas outside it", "has": null, "area_km2": null},
+   "standing": ["giant-wild-goose-pagoda", "small-wild-goose-pagoda"],
+   "known_people": null,
+   "src": ["s6", "s7"]
+  },
+  {
+   "years": [1370, 1900],
+   "title": "Walled city of the Ming and Qing",
+   "state": "Ming, then Qing",
+   "leaders": [
+    {
+     "name": "Zhu Yuanzhang",
+     "title": "emperor",
+     "years": [1370, 1370],
+     "years_are": "seen in the source, not the whole reign",
+     "did": "orders the city wall",
+     "src": ["s7"]
+    }
+   ],
+   "people": {"count": null, "language": null, "religion": null, "food": null, "clothes": null, "work": null, "money": null},
+   "city": {"look": "A strong wall with gate towers and a moat, a drum tower in the middle", "has": ["walls", "moat", "gates", "towers"], "area_km2": null},
+   "standing": ["giant-wild-goose-pagoda", "small-wild-goose-pagoda", "ming-city-wall", "drum-tower"],
+   "known_people": null,
+   "events": [{"year": 1556, "what": "The Shaanxi earthquake", "src": ["s5", "s6"]}],
+   "src": ["s6", "s7", "s8"]
+  }
+ ],
+ "places": [
+  {
+   "id": "weiyang-palace",
+   "name": "Weiyang Palace",
+   "kind": "palace",
+   "years": [-200, 24],
+   "where": {"text": "in the southwest of the Han city", "near": null, "metres": null, "bearing": null},
+   "size": {"width": 2150, "depth": 2250, "height": null, "wall.width": 2150, "wall.depth": 2250, "text": "walls 2,150 by 2,250 m"},
+   "made_of": ["wood", "earth"],
+   "look": "Halls of wood on a huge stepped platform of beaten earth, one gate in each side",
+   "sure": {"level": "partly", "why": "Platforms and walls are excavated; the halls above are estimates"},
+   "src": ["s4"]
+  },
+  {
+   "id": "han-city-wall",
+   "name": "Han city wall",
+   "kind": "wall",
+   "years": [-190, 581],
+   "where": {"text": "around the Han city, northwest of today's center", "near": null, "metres": null, "bearing": null},
+   "size": {
+    "width": null,
+    "depth": null,
+    "height": 12,
+    "length": 25700,
+    "thickness": [12, 16],
+    "moat.width": 8,
+    "moat.depth": 3,
+    "text": "25.7 km long, 12 m high, 12 to 16 m thick at the base; moat 8 m wide and 3 m deep"
+   },
+   "made_of": ["stone", "earth"],
+   "look": "Plain walls of beaten earth with gates and stone bridges",
+   "sure": {"level": "partly", "why": "Traces stand. The end year is an estimate"},
+   "src": ["s1", "s6"]
+  },
+  {
+   "id": "tang-city-wall-and-imperial-way",
+   "name": "Tang city wall and Imperial Way",
+   "kind": "wall",
+   "years": [582, 904],
+   "where": {"text": "around the Tang city", "near": null, "metres": null, "bearing": null},
+   "size": {"width": null, "depth": null, "height": null, "wall.height": 5.5, "street.width": 150, "text": "wall about 5.5 m high; main street 150 m wide"},
+   "made_of": ["earth"],
+   "look": "A low straight wall of beaten earth and a very wide road of earth running to the palace in the north",
+   "sure": {"level": "partly", "why": "Lines are known from digs and old texts; the pages read do not show gate towers"},
+   "src": ["s1"]
+  },
+  {
+   "id": "daming-palace",
+   "name": "Daming Palace",
+   "kind": "palace",
+   "years": [663, 904],
+   "where": {"text": "outside the north wall of the Tang city", "near": null, "metres": null, "bearing": null},
+   "size": {"width": null, "depth": null, "height": null},
+   "made_of": ["wood"],
+   "look": "A huge walled park with timber halls on high ground",
+   "sure": {"level": "partly", "why": "Foundations are excavated. Finished about 663; the end year is an estimate"},
+   "src": ["s1", "s2"]
+  },
+  {
+   "id": "giant-wild-goose-pagoda",
+   "name": "Giant Wild Goose Pagoda",
+   "kind": "stupa",
+   "years": [652, 1900],
+   "where": {"text": "in the south of the Tang city", "near": null, "metres": null, "bearing": null},
+   "size": {"width": 25, "depth": 25, "height": 64, "text": "today 64 m high, 25 m a side at the foot; first tower 60 m high"},
+   "made_of": ["brick"],
+   "look": "A square brick tower that gets narrower with every floor, an arch on each side of each floor",
+   "changes": [
+    {"year": 704, "what": "The five-storey tower is rebuilt under Wu Zetian. The year is an estimate"},
+    {"year": 1600, "what": "Its brick skin is renewed under the Ming. The year is an estimate"}
+   ],
+   "sure": {"level": "documented", "why": "Still standing"},
+   "src": ["s3"]
+  },
+  {
+   "id": "small-wild-goose-pagoda",
+   "name": "Small Wild Goose Pagoda",
+   "kind": "stupa",
+   "years": [709, 1900],
+   "where": {"text": "south of the Ming city", "near": null, "metres": null, "bearing": null},
+   "size": {"width": 11.38, "depth": 11.38, "height": 45, "storeys": 15, "text": "first about 45 m high with 15 storeys; 43.4 m and 13 storeys today; 11.38 m a side"},
+   "made_of": ["brick"],
+   "look": "A slim square brick tower with many close eaves and a softly curved outline",
+   "changes": [{"year": 1556, "what": "A great earthquake breaks off the two upper storeys"}],
+   "sure": {"level": "documented", "why": "Still standing"},
+   "src": ["s5", "s6"]
+  },
+  {
+   "id": "ming-city-wall",
+   "name": "Ming city wall",
+   "kind": "wall",
+   "years": [1370, 1900],
+   "where": {"text": "around the middle of today's city", "near": null, "metres": null, "bearing": null},
+   "size": {"width": null, "depth": null, "height": 12, "length": 13740, "text": "13.74 km long, 12 m high, 15 m or more thick at the base"},
+   "made_of": ["earth"],
+   "look": "A wide wall of beaten earth with gate towers, corner towers and a moat",
+   "changes": [{"year": 1568, "what": "The wall is covered with blue-grey brick"}],
+   "sure": {"level": "documented", "why": "Still standing. Other counts give 11.9 km"},
+   "src": ["s6", "s7"]
+  },
+  {
+   "id": "drum-tower",
+   "name": "Drum Tower",
+   "kind": "tower",
+   "years": [1380, 1900],
+   "where": {"text": "in the middle of the Ming city", "near": null, "metres": null, "bearing": null},
+   "size": {"width": null, "depth": null, "height": null},
+   "made_of": ["brick", "wood"],
+   "look": "A long timber hall with tiled roofs on a brick base, drums along the terrace",
+   "sure": {"level": "documented", "why": "Still standing; no height in the page read"},
+   "src": ["s8"]
+  }
+ ],
+ "leaders_without_years": [{"name": "Wu Zetian", "title": "empress", "did": "rebuilds the Giant Wild Goose Pagoda", "src": ["s3"]}],
+ "open": [
+  "Heights and roofs of the halls of the Daming Palace",
+  "Inside of one walled quarter and of the two great markets of the Tang city",
+  "Population of the Tang city, with a source"
+ ],
+ "sources": {
+  "s1": {"title": "Chang'an (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Chang%27an"},
+  "s2": {"title": "Daming Palace (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Daming_Palace"},
+  "s3": {"title": "Giant Wild Goose Pagoda (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Giant_Wild_Goose_Pagoda"},
+  "s4": {"title": "Weiyang Palace (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Weiyang_Palace"},
+  "s5": {"title": "Small Wild Goose Pagoda (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Small_Wild_Goose_Pagoda"},
+  "s6": {"title": "Xi'an (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Xi%27an"},
+  "s7": {"title": "Fortifications of Xi'an (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Fortifications_of_Xi%27an"},
+  "s8": {"title": "Drum Tower of Xi'an (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Drum_Tower_of_Xi%27an"}
+ }
+}

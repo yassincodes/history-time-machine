@@ -1,0 +1,824 @@
+{
+ "id": "moscow",
+ "name": "Moscow",
+ "at": [55.75, 37.62],
+ "years": [1147, 1900],
+ "scene": "moscow",
+ "about": "This city already stands in the time machine in 3D, with 17 named landmarks. A small settlement on a wooded hill. Capital of Ivan the Terrible, the first tsar. A city of railways, factories and merchants.",
+ "eras": [
+  {
+   "years": [1147, 1155],
+   "title": "A small settlement on a wooded hill",
+   "state": "Principality of Vladimir",
+   "leaders": [{"name": "Yuri Dolgoruky", "title": "Prince", "years": [1147, 1157], "did": null, "src": ["s1"]}],
+   "people": {
+    "count": null,
+    "language": null,
+    "religion": "Orthodox Christianity",
+    "food": null,
+    "clothes": null,
+    "work": "Work in and around a small wooden fort",
+    "money": null,
+    "src": ["s1"]
+   },
+   "city": {"look": null, "has": null, "area_km2": null},
+   "standing": [],
+   "known_people": null,
+   "events": [{"year": 1147, "what": "Moscow is named for the first time, as the place where Yuri Dolgoruky met an ally", "src": ["s1"]}],
+   "src": ["s1"]
+  },
+  {
+   "years": [1156, 1237],
+   "title": "A wooden border fort of the princes of Vladimir",
+   "state": "Principality of Vladimir",
+   "leaders": [{"name": "Yuri Dolgoruky", "title": "Prince", "years": [1147, 1157], "did": null, "src": ["s1"]}],
+   "people": {
+    "count": [{"min": 4000, "max": 4000, "year": 1200}],
+    "language": null,
+    "religion": "Orthodox Christianity",
+    "food": null,
+    "clothes": null,
+    "work": "Work in and around a small wooden fort",
+    "money": null,
+    "src": ["s1"]
+   },
+   "city": {"look": "A wooden border fort of the princes of Vladimir", "has": null, "area_km2": null},
+   "standing": ["wooden-fort-of-yuri-dolgoruky"],
+   "known_people": null,
+   "events": [{"year": 1156, "what": "Yuri Dolgoruky protects the town with a timber wall and a moat", "src": ["s1"]}],
+   "src": null
+  },
+  {
+   "years": [1238, 1239],
+   "title": "Burnt by the Mongols",
+   "state": "Principality of Vladimir, under the Golden Horde",
+   "leaders": null,
+   "people": {
+    "count": null,
+    "language": null,
+    "religion": "Orthodox Christianity",
+    "food": null,
+    "clothes": null,
+    "work": "Work in and around a small wooden fort",
+    "money": null,
+    "src": ["s1"]
+   },
+   "city": {"look": null, "has": null, "area_km2": null},
+   "standing": [],
+   "known_people": null,
+   "events": [{"year": 1238, "what": "The Mongols take and burn Moscow", "src": ["s1"]}],
+   "src": ["s1"]
+  },
+  {
+   "years": [1240, 1282],
+   "title": "A small fort under Mongol overlords",
+   "state": "Principality of Vladimir, under the Golden Horde",
+   "leaders": null,
+   "people": {
+    "count": null,
+    "language": null,
+    "religion": "Orthodox Christianity",
+    "food": null,
+    "clothes": null,
+    "work": "Work in and around a small wooden fort",
+    "money": null,
+    "src": ["s1"]
+   },
+   "city": {"look": "A small fort under Mongol overlords", "has": null, "area_km2": null},
+   "standing": ["wooden-fort"],
+   "known_people": null,
+   "events": [{"year": 1282, "what": "Prince Daniel founds the first monastery of Moscow, now called Danilov", "src": ["s1"]}],
+   "src": null
+  },
+  {
+   "years": [1283, 1338],
+   "title": "Seat of the princes of Moscow",
+   "state": "Principality of Moscow, under the Golden Horde; Grand Principality of Moscow, under the Golden Horde",
+   "leaders": [
+    {"name": "Daniel", "title": "Prince of Moscow", "years": [1283, 1303], "did": null, "src": ["s1"]},
+    {"name": "Yuri III", "title": "Prince of Moscow", "years": [1303, 1325], "did": null, "src": ["s1"]},
+    {"name": "Ivan I Kalita", "title": "Prince of Moscow, Grand Prince from 1328", "years": [1325, 1340], "did": null, "src": ["s2"]}
+   ],
+   "people": {
+    "count": [{"min": 15000, "max": 15000, "year": 1300}, {"min": 22000, "max": 22000, "year": 1337}],
+    "language": null,
+    "religion": "Orthodox Christianity",
+    "food": null,
+    "clothes": null,
+    "work": "Work in and around a small wooden fort",
+    "money": null,
+    "src": ["s1"]
+   },
+   "city": {"look": "Seat of the princes of Moscow", "has": null, "area_km2": null},
+   "standing": ["wooden-fort", "dormition-cathedral"],
+   "known_people": null,
+   "src": null
+  },
+  {
+   "years": [1339, 1366],
+   "title": "The oak Kremlin of Ivan Kalita",
+   "state": "Grand Principality of Moscow, under the Golden Horde",
+   "leaders": [
+    {"name": "Ivan I Kalita", "title": "Prince of Moscow, Grand Prince from 1328", "years": [1325, 1340], "did": null, "src": ["s2"]},
+    {"name": "Simeon the Proud", "title": "Grand Prince", "years": [1340, 1353], "did": null, "src": ["s2"]},
+    {"name": "Ivan II the Fair", "title": "Grand Prince", "years": [1353, 1359], "did": null, "src": ["s2"]},
+    {"name": "Dmitry Donskoy", "title": "Prince of Moscow, Grand Prince from 1363", "years": [1359, 1389], "did": null, "src": ["s2"]}
+   ],
+   "people": {
+    "count": [{"min": 35000, "max": 35000, "year": 1343}],
+    "language": null,
+    "religion": "Orthodox Christianity",
+    "food": null,
+    "clothes": null,
+    "work": "Work in and around a small wooden fort",
+    "money": null,
+    "src": ["s1"]
+   },
+   "city": {"look": "The oak Kremlin of Ivan Kalita", "has": null, "area_km2": null},
+   "standing": ["oak-kremlin-of-ivan-kalita", "dormition-cathedral", "palace-of-facets"],
+   "known_people": null,
+   "events": [{"year": 1339, "what": "Ivan Kalita rebuilds the Kremlin with oak walls", "src": ["s3"]}],
+   "src": null
+  },
+  {
+   "years": [1367, 1484],
+   "title": "The white stone city of the grand princes",
+   "state": "Grand Principality of Moscow, under the Golden Horde; Grand Principality of Moscow",
+   "leaders": [
+    {"name": "Dmitry Donskoy", "title": "Prince of Moscow, Grand Prince from 1363", "years": [1359, 1389], "did": null, "src": ["s2"]},
+    {"name": "Vasily I", "title": "Grand Prince of Moscow", "years": [1389, 1425], "did": null, "src": ["s2"]},
+    {"name": "Vasily II", "title": "Grand Prince of Moscow", "years": [1425, 1434], "did": null, "src": ["s2"]},
+    {"name": "Yuri of Zvenigorod and Vasily the Squint", "title": "Grand Princes in a family war", "years": [1434, 1435], "did": null, "src": ["s2"]},
+    {"name": "Vasily II", "title": "Grand Prince of Moscow", "years": [1435, 1446], "did": null, "src": ["s2"]},
+    {"name": "Dmitry Shemyaka", "title": "Grand Prince of Moscow", "years": [1446, 1447], "did": null, "src": ["s2"]},
+    {"name": "Vasily II the Dark", "title": "Grand Prince of Moscow", "years": [1447, 1462], "did": null, "src": ["s2"]},
+    {"name": "Ivan III the Great", "title": "Grand Prince of Moscow", "years": [1462, 1505], "did": null, "src": ["s2"]}
+   ],
+   "people": {
+    "count": [{"min": 30000, "max": 30000, "year": 1400}],
+    "language": null,
+    "religion": "Orthodox Christianity, with stone cathedrals in the Kremlin",
+    "food": null,
+    "clothes": null,
+    "work": "Building in white stone and brick, and trade by the river",
+    "money": null,
+    "src": ["s3"]
+   },
+   "city": {"look": "The white stone city of the grand princes", "has": null, "area_km2": null},
+   "standing": ["white-stone-kremlin", "dormition-cathedral", "annunciation-cathedral", "palace-of-facets"],
+   "known_people": null,
+   "events": [
+    {"year": 1368, "what": "White limestone walls replace the oak ones under Dmitry Donskoy", "src": ["s3"]},
+    {"year": 1380, "what": "Dmitry Donskoy defeats a Mongol army at Kulikovo", "src": ["s1"]},
+    {"year": 1406, "what": "Theophanes the Greek and Andrei Rublev paint the Annunciation church", "src": ["s3"]},
+    {"year": 1479, "what": "The Dormition Cathedral by Aristotele Fioravanti is finished", "src": ["s3"]},
+    {"year": 1480, "what": "Ivan III breaks free from Tatar control", "src": ["s1"]}
+   ],
+   "src": null
+  },
+  {
+   "years": [1485, 1546],
+   "title": "Capital of Ivan III and Vasily III, rebuilt in brick",
+   "state": "Grand Principality of Moscow",
+   "leaders": [
+    {"name": "Ivan III the Great", "title": "Grand Prince of Moscow", "years": [1462, 1505], "did": null, "src": ["s2"]},
+    {"name": "Vasily III", "title": "Grand Prince of Moscow", "years": [1505, 1533], "did": null, "src": ["s2"]},
+    {"name": "Ivan IV", "title": "Grand Prince of Moscow", "years": [1533, 1547], "did": null, "src": ["s2"]}
+   ],
+   "people": {
+    "count": [{"min": 36000, "max": 100000, "year": 1500}, {"min": 90000, "max": 90000, "year": 1520}],
+    "language": null,
+    "religion": "Orthodox Christianity, with a chain of fortified monasteries around the city",
+    "food": null,
+    "clothes": null,
+    "work": "Market stalls and trading rows on the square in front of the Kremlin",
+    "money": null,
+    "src": ["s1"]
+   },
+   "city": {"look": "Capital of Ivan III and Vasily III, rebuilt in brick", "has": null, "area_km2": null},
+   "standing": [
+    "spasskaya-tower-and-kremlin-walls",
+    "dormition-cathedral",
+    "annunciation-cathedral",
+    "cathedral-of-the-archangel-michael",
+    "ivan-the-great-bell-tower",
+    "palace-of-facets"
+   ],
+   "known_people": null,
+   "events": [
+    {"year": 1485, "what": "Italian masters begin the brick walls of the Kremlin", "src": ["s3"]},
+    {"year": 1491, "what": "The Palace of Facets and the Spasskaya Tower are built", "src": ["s3"]},
+    {"year": 1495, "what": "The brick walls and towers of the Kremlin are finished", "src": ["s3"]},
+    {"year": 1508, "what": "The Ivan the Great Bell Tower and the Archangel Cathedral are finished, and work on the moat begins", "src": ["s3"]},
+    {"year": 1521, "what": "Crimean Tatars burn the suburbs", "src": ["s1"]}
+   ],
+   "src": null
+  },
+  {
+   "years": [1547, 1570],
+   "title": "Capital of Ivan the Terrible, the first tsar",
+   "state": "Tsardom of Russia",
+   "leaders": [
+    {"name": "Ivan IV", "title": "Grand Prince of Moscow", "years": [1533, 1547], "did": null, "src": ["s2"]},
+    {"name": "Ivan IV the Terrible", "title": "Tsar", "years": [1547, 1584], "did": null, "src": ["s2"]}
+   ],
+   "people": {
+    "count": [{"min": 75000, "max": 75000, "year": 1550}, {"min": 120000, "max": 200000, "year": 1570}],
+    "language": null,
+    "religion": "Orthodox Christianity, with a chain of fortified monasteries around the city",
+    "food": null,
+    "clothes": null,
+    "work": "Market stalls and trading rows on the square in front of the Kremlin",
+    "money": null,
+    "src": ["s1"]
+   },
+   "city": {"look": "Capital of Ivan the Terrible, the first tsar", "has": null, "area_km2": null},
+   "standing": [
+    "spasskaya-tower-and-kremlin-walls",
+    "dormition-cathedral",
+    "annunciation-cathedral",
+    "cathedral-of-the-archangel-michael",
+    "ivan-the-great-bell-tower",
+    "palace-of-facets",
+    "st-basil-s-cathedral",
+    "lobnoye-mesto"
+   ],
+   "known_people": null,
+   "events": [
+    {"year": 1547, "what": "Two fires destroy much of the city in the year Ivan IV becomes the first tsar", "src": ["s1"]},
+    {"year": 1561, "what": "St Basil's Cathedral is consecrated", "src": ["s5"]}
+   ],
+   "src": null
+  },
+  {
+   "years": [1571, 1572],
+   "title": "After the great fire of 1571",
+   "state": "Tsardom of Russia",
+   "leaders": [{"name": "Ivan IV the Terrible", "title": "Tsar", "years": [1547, 1584], "did": null, "src": ["s2"]}],
+   "people": {
+    "count": null,
+    "language": null,
+    "religion": "Orthodox Christianity, with a chain of fortified monasteries around the city",
+    "food": null,
+    "clothes": null,
+    "work": "Market stalls and trading rows on the square in front of the Kremlin",
+    "money": null,
+    "src": ["s1"]
+   },
+   "city": {"look": "After the great fire of 1571", "has": null, "area_km2": null},
+   "standing": [
+    "spasskaya-tower-and-kremlin-walls",
+    "dormition-cathedral",
+    "annunciation-cathedral",
+    "cathedral-of-the-archangel-michael",
+    "ivan-the-great-bell-tower",
+    "palace-of-facets",
+    "st-basil-s-cathedral",
+    "lobnoye-mesto"
+   ],
+   "known_people": null,
+   "events": [{"year": 1571, "what": "Crimean Tatars burn Moscow, and most of the wooden city is lost", "src": ["s1"]}],
+   "src": null
+  },
+  {
+   "years": [1573, 1612],
+   "title": "Capital of the tsars, from Fyodor I to the Time of Troubles",
+   "state": "Tsardom of Russia",
+   "leaders": [
+    {"name": "Ivan IV the Terrible", "title": "Tsar", "years": [1547, 1584], "did": null, "src": ["s2"]},
+    {"name": "Feodor I", "title": "Tsar", "years": [1584, 1598], "did": null, "src": ["s2"]},
+    {"name": "Boris Godunov", "title": "Tsar", "years": [1598, 1605], "did": null, "src": ["s2"]},
+    {"name": "False Dmitry I", "title": "Tsar", "years": [1605, 1606], "did": null, "src": ["s2"]},
+    {"name": "Vasily IV Shuysky", "title": "Tsar", "years": [1606, 1610], "did": null, "src": ["s2"]}
+   ],
+   "people": {
+    "count": [{"min": 60000, "max": 60000, "year": 1575}, {"min": 80000, "max": 100000, "year": 1600}, {"min": 130000, "max": 130000, "year": 1611}],
+    "language": null,
+    "religion": "Orthodox Christianity, with a chain of fortified monasteries around the city",
+    "food": null,
+    "clothes": null,
+    "work": "Market stalls and trading rows on the square in front of the Kremlin",
+    "money": null,
+    "src": ["s1"]
+   },
+   "city": {"look": "Capital of the tsars, from Fyodor I to the Time of Troubles", "has": null, "area_km2": null},
+   "standing": [
+    "spasskaya-tower-and-kremlin-walls",
+    "dormition-cathedral",
+    "annunciation-cathedral",
+    "cathedral-of-the-archangel-michael",
+    "ivan-the-great-bell-tower",
+    "palace-of-facets",
+    "st-basil-s-cathedral",
+    "upper-trading-rows-gum",
+    "lobnoye-mesto"
+   ],
+   "known_people": null,
+   "events": [
+    {"year": 1592, "what": "An earth rampart with 50 towers is raised around the outer city", "src": ["s1"]},
+    {"year": 1600, "what": "The Ivan the Great Bell Tower is raised to 81 meters", "src": ["s3"]},
+    {"year": 1601, "what": "A great famine begins and lasts until 1603. Perhaps 100,000 people die in Moscow", "src": ["s1"]},
+    {"year": 1612, "what": "The Polish and Lithuanian forces are driven out", "src": ["s1"]}
+   ],
+   "src": null
+  },
+  {
+   "years": [1613, 1711],
+   "title": "Capital of the first Romanov tsars",
+   "state": "Tsardom of Russia",
+   "leaders": [
+    {"name": "Michael Romanov", "title": "Tsar", "years": [1613, 1645], "did": null, "src": ["s2"]},
+    {"name": "Alexis", "title": "Tsar", "years": [1645, 1676], "did": null, "src": ["s2"]},
+    {"name": "Feodor III", "title": "Tsar", "years": [1676, 1682], "did": null, "src": ["s2"]},
+    {"name": "Peter I and Ivan V", "title": "Tsars together", "years": [1682, 1696], "did": null, "src": ["s2"]},
+    {"name": "Peter I the Great", "title": "Tsar", "years": [1696, 1721], "did": null, "src": ["s2"]}
+   ],
+   "people": {
+    "count": [{"min": 105000, "max": 200000, "year": 1650}, {"min": 114000, "max": 200000, "year": 1700}],
+    "language": null,
+    "religion": "Orthodox Christianity, with a chain of fortified monasteries around the city",
+    "food": null,
+    "clothes": null,
+    "work": "Market stalls and trading rows on the square in front of the Kremlin",
+    "money": null,
+    "src": ["s1"]
+   },
+   "city": {"look": "Capital of the first Romanov tsars", "has": null, "area_km2": null},
+   "standing": [
+    "spasskaya-tower-and-kremlin-walls",
+    "dormition-cathedral",
+    "annunciation-cathedral",
+    "cathedral-of-the-archangel-michael",
+    "ivan-the-great-bell-tower",
+    "palace-of-facets",
+    "arsenal",
+    "st-basil-s-cathedral",
+    "kazan-cathedral",
+    "upper-trading-rows-gum",
+    "lobnoye-mesto"
+   ],
+   "known_people": null,
+   "events": [
+    {"year": 1613, "what": "Michael, the first Romanov, is elected tsar", "src": ["s1"]},
+    {"year": 1625, "what": "The Spasskaya Tower gets a stone tent roof and a clock by Christopher Galloway", "src": ["s4"]},
+    {"year": 1636, "what": "The stone Kazan Cathedral is built on Red Square", "src": ["s4"]},
+    {"year": 1654, "what": "Plague strikes for two years and kills a large part of the people", "src": ["s1"]},
+    {"year": 1661, "what": "The name Red Square is recorded around this time", "src": ["s4"], "about": true},
+    {"year": 1683, "what": "St Basil's gets its covered galleries and bell tower", "src": ["s5"]}
+   ],
+   "src": null
+  },
+  {
+   "years": [1712, 1811],
+   "title": "The old capital, while the court lives in Saint Petersburg",
+   "state": "Tsardom of Russia; Russian Empire",
+   "leaders": [
+    {"name": "Peter I the Great", "title": "Tsar", "years": [1696, 1721], "did": null, "src": ["s2"]},
+    {"name": "Peter I the Great", "title": "Emperor", "years": [1721, 1725], "did": null, "src": ["s2"]},
+    {"name": "Catherine I", "title": "Empress", "years": [1725, 1727], "did": null, "src": ["s2"]},
+    {"name": "Peter II", "title": "Emperor", "years": [1727, 1730], "did": null, "src": ["s2"]},
+    {"name": "Anna", "title": "Empress", "years": [1730, 1740], "did": null, "src": ["s2"]},
+    {"name": "Ivan VI", "title": "Emperor", "years": [1740, 1741], "did": null, "src": ["s2"]},
+    {"name": "Elizabeth", "title": "Empress", "years": [1741, 1762], "did": null, "src": ["s2"]},
+    {"name": "Catherine II the Great", "title": "Empress", "years": [1762, 1796], "did": null, "src": ["s2"]},
+    {"name": "Paul I", "title": "Emperor", "years": [1796, 1801], "did": null, "src": ["s2"]},
+    {"name": "Alexander I", "title": "Emperor", "years": [1801, 1825], "did": null, "src": ["s2"]}
+   ],
+   "people": {
+    "count": [{"min": 135000, "max": 135000, "year": 1732}, {"min": 130000, "max": 146000, "year": 1750}, {"min": 152800, "max": 152800, "year": 1770}],
+    "language": null,
+    "religion": "Orthodox Christianity",
+    "food": null,
+    "clothes": null,
+    "work": "Trade in the rows, books sold on the bridge to the Kremlin, and the first university",
+    "money": "Silver coins, struck for a time in a mint by Red Square",
+    "src": ["s4"]
+   },
+   "city": {"look": "The old capital, while the court lives in Saint Petersburg", "has": null, "area_km2": null},
+   "standing": [
+    "spasskaya-tower-and-kremlin-walls",
+    "dormition-cathedral",
+    "annunciation-cathedral",
+    "cathedral-of-the-archangel-michael",
+    "ivan-the-great-bell-tower",
+    "palace-of-facets",
+    "arsenal",
+    "st-basil-s-cathedral",
+    "kazan-cathedral",
+    "upper-trading-rows-gum",
+    "lobnoye-mesto"
+   ],
+   "known_people": null,
+   "events": [
+    {"year": 1712, "what": "Peter the Great moves the government to Saint Petersburg", "src": ["s1"]},
+    {"year": 1730, "what": "Moscow gets permanent street lights", "src": ["s1"]},
+    {"year": 1755, "what": "Moscow University, the first in Russia, is founded", "src": ["s1"]},
+    {"year": 1804, "what": "Water starts to arrive through a pipe from Mytishchi, begun in 1781", "src": ["s1"]}
+   ],
+   "src": null
+  },
+  {
+   "years": [1812, 1814],
+   "title": "After the great fire of 1812",
+   "state": "Russian Empire",
+   "leaders": [{"name": "Alexander I", "title": "Emperor", "years": [1801, 1825], "did": null, "src": ["s2"]}],
+   "people": {
+    "count": null,
+    "language": null,
+    "religion": "Orthodox Christianity",
+    "food": null,
+    "clothes": null,
+    "work": "Rebuilding the burnt city, and trade in the new rows",
+    "money": null,
+    "src": ["s1"]
+   },
+   "city": {"look": "After the great fire of 1812", "has": null, "area_km2": null},
+   "standing": [
+    "spasskaya-tower-and-kremlin-walls",
+    "dormition-cathedral",
+    "annunciation-cathedral",
+    "cathedral-of-the-archangel-michael",
+    "ivan-the-great-bell-tower",
+    "palace-of-facets",
+    "arsenal",
+    "st-basil-s-cathedral",
+    "kazan-cathedral",
+    "upper-trading-rows-gum",
+    "lobnoye-mesto"
+   ],
+   "known_people": null,
+   "events": [{"year": 1812, "what": "Napoleon enters Moscow, a great fire breaks out, and the French blow up parts of the Kremlin as they leave", "src": ["s1"]}],
+   "src": null
+  },
+  {
+   "years": [1815, 1859],
+   "title": "Rebuilt after the war with Napoleon",
+   "state": "Russian Empire",
+   "leaders": [
+    {"name": "Alexander I", "title": "Emperor", "years": [1801, 1825], "did": null, "src": ["s2"]},
+    {"name": "Nicholas I", "title": "Emperor", "years": [1825, 1855], "did": null, "src": ["s2"]},
+    {"name": "Alexander II", "title": "Emperor", "years": [1855, 1881], "did": null, "src": ["s2"]}
+   ],
+   "people": {
+    "count": [{"min": 257000, "max": 257000, "year": 1825}, {"min": 373800, "max": 440000, "year": 1850}],
+    "language": null,
+    "religion": "Orthodox Christianity",
+    "food": null,
+    "clothes": null,
+    "work": "Rebuilding the burnt city, and trade in the new rows",
+    "money": null,
+    "src": ["s1"]
+   },
+   "city": {"look": "Rebuilt after the war with Napoleon", "has": null, "area_km2": null},
+   "standing": [
+    "spasskaya-tower-and-kremlin-walls",
+    "dormition-cathedral",
+    "annunciation-cathedral",
+    "cathedral-of-the-archangel-michael",
+    "ivan-the-great-bell-tower",
+    "palace-of-facets",
+    "arsenal",
+    "st-basil-s-cathedral",
+    "kazan-cathedral",
+    "upper-trading-rows-gum",
+    "cathedral-of-christ-the-saviour",
+    "lobnoye-mesto"
+   ],
+   "known_people": null,
+   "events": [
+    {"year": 1818, "what": "The monument to Minin and Pozharsky is unveiled on Red Square", "src": ["s4"]},
+    {"year": 1849, "what": "The Grand Kremlin Palace is finished", "src": ["s3"]},
+    {"year": 1851, "what": "The railway to Saint Petersburg opens", "src": ["s1"]}
+   ],
+   "src": null
+  },
+  {
+   "years": [1860, 1900],
+   "title": "A city of railways, factories and merchants",
+   "state": "Russian Empire",
+   "leaders": [
+    {"name": "Alexander II", "title": "Emperor", "years": [1855, 1881], "did": null, "src": ["s2"]},
+    {"name": "Alexander III", "title": "Emperor", "years": [1881, 1894], "did": null, "src": ["s2"]},
+    {"name": "Nicholas II", "title": "Emperor", "years": [1894, 1900], "did": null, "src": ["s2"]}
+   ],
+   "people": {
+    "count": [{"min": 600000, "max": 600000, "year": 1875}, {"min": 1038000, "max": 1120000, "year": 1900}],
+    "language": null,
+    "religion": "Orthodox Christianity",
+    "food": null,
+    "clothes": null,
+    "work": "Railways, large trading houses and shops",
+    "money": null,
+    "src": ["s1"]
+   },
+   "city": {"look": "A city of railways, factories and merchants", "has": ["workshops", "railway"], "area_km2": null},
+   "standing": [
+    "spasskaya-tower-and-kremlin-walls",
+    "dormition-cathedral",
+    "annunciation-cathedral",
+    "cathedral-of-the-archangel-michael",
+    "ivan-the-great-bell-tower",
+    "palace-of-facets",
+    "arsenal",
+    "st-basil-s-cathedral",
+    "kazan-cathedral",
+    "upper-trading-rows-gum",
+    "historical-museum",
+    "cathedral-of-christ-the-saviour",
+    "lobnoye-mesto"
+   ],
+   "known_people": null,
+   "events": [
+    {"year": 1867, "what": "Many streets are lit by gas", "src": ["s1"]},
+    {"year": 1883, "what": "The Cathedral of Christ the Saviour is consecrated and the Historical Museum opens", "src": ["s6"]},
+    {"year": 1892, "what": "Electric lamps light Red Square", "src": ["s4"]},
+    {"year": 1893, "what": "The new Upper Trading Rows open with a glass roof of about 60,000 panes", "src": ["s4"]}
+   ],
+   "src": null
+  }
+ ],
+ "places": [
+  {
+   "id": "wooden-fort-of-yuri-dolgoruky",
+   "name": "Wooden fort of Yuri Dolgoruky",
+   "kind": "fort",
+   "years": [1156, 1237],
+   "where": {"text": null, "near": "center", "metres": 275, "bearing": 225, "from": "our 3D scene, distances may be shortened"},
+   "size": {"width": null, "depth": null, "height": null, "model_plan": [2, 2]},
+   "made_of": ["logs", "earth"],
+   "look": "The first known fort of Moscow, built of logs and earth in 1156 on a hill where the small Neglinnaya met the Moskva River",
+   "sure": {"level": "partly", "why": "The year, the builder and the timber walls come from sources. The exact line of the walls and the number of towers are estimates"},
+   "src": null
+  },
+  {
+   "id": "wooden-fort",
+   "name": "Wooden fort",
+   "kind": "fort",
+   "years": [1240, 1338],
+   "where": {"text": null, "near": "center", "metres": 275, "bearing": 225, "from": "our 3D scene, distances may be shortened"},
+   "size": {"width": null, "depth": null, "height": null, "model_plan": [2, 2]},
+   "made_of": ["logs"],
+   "look": "The log fort was rebuilt after the Mongols burned Moscow in the winter of 1237 to 1238",
+   "sure": {"level": "partly", "why": "The burning is recorded. The shape of the rebuilt fort is an estimate"},
+   "src": null
+  },
+  {
+   "id": "oak-kremlin-of-ivan-kalita",
+   "name": "Oak Kremlin of Ivan Kalita",
+   "kind": "fort",
+   "years": [1339, 1366],
+   "where": {"text": null, "near": "center", "metres": 140, "bearing": 225, "from": "our 3D scene, distances may be shortened"},
+   "size": {"width": null, "depth": null, "height": null, "model_plan": [2, 2]},
+   "made_of": null,
+   "look": "Ivan I rebuilt the fort in 1339 with strong oak walls and made it larger",
+   "sure": {"level": "partly", "why": "The year and the oak walls come from sources. The line of the walls and the towers are estimates"},
+   "src": null
+  },
+  {
+   "id": "white-stone-kremlin",
+   "name": "White stone Kremlin",
+   "kind": "fort",
+   "years": [1367, 1484],
+   "where": {"text": null, "near": "center", "metres": 60, "bearing": 180, "from": "our 3D scene, distances may be shortened"},
+   "size": {"width": null, "depth": null, "height": null, "model_plan": [2, 2]},
+   "made_of": ["limestone"],
+   "look": "Dmitry Donskoy replaced the oak walls with white limestone between 1366 and 1368. It was nearly as large as the Kremlin of today",
+   "sure": {"level": "partly", "why": "The date and the limestone come from sources. The towers and the exact line are estimates"},
+   "src": null
+  },
+  {
+   "id": "spasskaya-tower-and-kremlin-walls",
+   "name": "Spasskaya Tower and Kremlin walls",
+   "kind": "wall",
+   "years": [1485, 1900],
+   "where": {"text": null, "near": "center", "metres": 255, "bearing": 90, "from": "our 3D scene, distances may be shortened"},
+   "size": {"width": null, "depth": null, "height": null, "model_plan": [2, 2]},
+   "made_of": ["brick", "stone"],
+   "look": "Italian masters built the red brick walls and towers between 1485 and 1495. The Spasskaya Tower of 1491 is the main gate and got its stone tent roof and clock in 1624 to 1625",
+   "changes": [
+    {"year": 1485, "what": "Italian masters are replacing the white stone walls with brick, tower by tower, from 1485 to 1495"},
+    {"year": 1495, "what": "The main gate, finished in 1491. The towers were still plain and low, without the tall tent roofs of later years"},
+    {
+     "year": 1812,
+     "what": "Napoleon ordered the Kremlin blown up as he left in October 1812. Several towers and pieces of wall fell. Rain damaged the fuses and saved the rest"
+    }
+   ],
+   "sure": {
+    "level": "partly",
+    "why": "The line of the walls follows the real plan at full size: 2,235 meters. Most tower heights come from a source and some are estimates. Painted white in part in later centuries, which is not shown"
+   },
+   "src": null
+  },
+  {
+   "id": "dormition-cathedral",
+   "name": "Dormition Cathedral",
+   "kind": "cathedral",
+   "years": [1327, 1900],
+   "where": {"text": null, "near": "center", "metres": 95, "bearing": 180, "from": "our 3D scene, distances may be shortened"},
+   "size": {"width": null, "depth": null, "height": null, "model_plan": [47, 27]},
+   "made_of": null,
+   "look": "The main church of old Russia, finished in 1479 by the Italian Aristotele Fioravanti. Rulers of Russia were crowned here",
+   "changes": [
+    {"year": 1327, "what": "The first stone church in Moscow, begun in 1326 under Ivan Kalita"},
+    {"year": 1472, "what": "The old church has been taken down so that a larger one can take its place"},
+    {"year": 1475, "what": "Aristotele Fioravanti from Bologna is building a new cathedral of white stone"}
+   ],
+   "sure": {"level": "partly", "why": "The date and architect come from sources. The size and the window pattern are close estimates from the building that still stands"},
+   "src": null
+  },
+  {
+   "id": "annunciation-cathedral",
+   "name": "Annunciation Cathedral",
+   "kind": "cathedral",
+   "years": [1405, 1900],
+   "where": {"text": null, "near": "center", "metres": 195, "bearing": 180, "from": "our 3D scene, distances may be shortened"},
+   "size": {"width": null, "depth": null, "height": null, "model_plan": [30, 27]},
+   "made_of": null,
+   "look": "The private church of the rulers, built by masters from Pskov and finished in 1489. It had three domes at first and nine about a century later",
+   "changes": [{"year": 1405, "what": "An earlier small stone church, painted in 1405 to 1406 by Theophanes the Greek, Prokhor and Andrei Rublev"}],
+   "sure": {"level": "documented", "why": "The dates and the number of domes come from sources. The year 1564 for the change to nine domes is from general knowledge"},
+   "src": null
+  },
+  {
+   "id": "cathedral-of-the-archangel-michael",
+   "name": "Cathedral of the Archangel Michael",
+   "kind": "cathedral",
+   "years": [1505, 1900],
+   "where": {"text": null, "near": "center", "metres": 175, "bearing": 180, "from": "our 3D scene, distances may be shortened"},
+   "size": {"width": null, "depth": null, "height": null, "model_plan": [41, 24]},
+   "made_of": null,
+   "look": "Built from 1505 to 1508 by an Italian architect, with shell shapes under the roof as in Venice. The rulers of Moscow were buried here until Peter the Great",
+   "sure": {"level": "partly", "why": "The date 1508 comes from sources. The architect and the burials are from general knowledge. The size is a close estimate"},
+   "src": null
+  },
+  {
+   "id": "ivan-the-great-bell-tower",
+   "name": "Ivan the Great Bell Tower",
+   "kind": "tower",
+   "years": [1505, 1900],
+   "where": {"text": null, "near": "center", "metres": 95, "bearing": 180, "from": "our 3D scene, distances may be shortened"},
+   "size": {"width": null, "depth": null, "height": null, "model_plan": [30, 62]},
+   "made_of": null,
+   "look": "Built from 1505 to 1508 and raised to 81 meters in 1600 under Boris Godunov. For a long time it was the tallest building in Moscow",
+   "changes": [
+    {"year": 1508, "what": "The bell tower of 1508, before it was raised. In 1600 it reached 81 meters"},
+    {"year": 1599, "what": "Boris Godunov is having the tower raised to 81 meters"},
+    {"year": 1812, "what": "The French blew up the belfry beside the tower in October 1812. The great tower itself stayed up"}
+   ],
+   "sure": {"level": "documented", "why": "The dates and the height come from sources. The years of the two buildings beside it (1543 and 1624) are from general knowledge"},
+   "src": null
+  },
+  {
+   "id": "palace-of-facets",
+   "name": "Palace of Facets",
+   "kind": "palace",
+   "years": [1339, 1900],
+   "where": {"text": null, "near": "center", "metres": 200, "bearing": 225, "from": "our 3D scene, distances may be shortened"},
+   "size": {"width": null, "depth": null, "height": null, "model_plan": [132, 124]},
+   "made_of": ["stone"],
+   "look": "The throne hall of Ivan III, finished in 1491. It is named after the stones of its east front, cut like diamonds, and is the oldest secular building still standing in the Kremlin",
+   "changes": [
+    {"year": 1339, "what": "The wooden halls of the princes of Moscow stood on the edge of the hill, above the river"},
+    {"year": 1571, "what": "The fire of 1571 also reached the wooden palace buildings"},
+    {"year": 1838, "what": "Konstantin Thon is building a new palace for Nicholas I above the river"},
+    {
+     "year": 1849,
+     "what": "Built by Konstantin Thon for Nicholas I and finished in 1849. Its long front looks over the river, and the older Terem Palace and Palace of Facets are joined to it"
+    }
+   ],
+   "sure": {"level": "partly", "why": "The date comes from sources. The palace buildings around it are simplified, and the old wooden halls are guesses"},
+   "src": null
+  },
+  {
+   "id": "arsenal",
+   "name": "Arsenal",
+   "kind": "fort",
+   "years": [1702, 1900],
+   "where": {"text": null, "near": "center", "metres": 275, "bearing": 0, "from": "our 3D scene, distances may be shortened"},
+   "size": {"width": null, "depth": null, "height": null, "model_plan": [2, 2]},
+   "made_of": null,
+   "look": "A great store of arms begun by Peter the Great in 1701 in the north corner of the Kremlin. The French blew it up in 1812 and it was rebuilt by 1828",
+   "sure": {"level": "documented", "why": "The start and the explosion come from sources. The years 1736 and 1828 are from general knowledge"},
+   "src": null
+  },
+  {
+   "id": "st-basil-s-cathedral",
+   "name": "St Basil's Cathedral",
+   "kind": "cathedral",
+   "years": [1555, 1900],
+   "where": {"text": null, "near": "center", "metres": 350, "bearing": 90, "from": "our 3D scene, distances may be shortened"},
+   "size": {"width": null, "depth": null, "height": null, "model_plan": [62, 58]},
+   "made_of": null,
+   "look": "Ivan the Terrible had it built from 1555 to 1561 after the capture of Kazan. Eight churches stand around a ninth with a tall tent roof, 47.5 meters high",
+   "changes": [
+    {"year": 1555, "what": "A new church is rising beside the moat to mark the capture of Kazan. It will be finished in 1561"},
+    {
+     "year": 1561,
+     "what": "Finished in 1561: eight churches around a ninth. The walls were red brick with white patterns, and the first domes were plain gilded metal. The low chapel of Basil the Blessed was added in 1588"
+    },
+    {
+     "year": 1683,
+     "what": "The covered gallery, the porches and the bell tower were built from 1680 to 1683. The domes were painted in bright colors step by step over the next 165 years"
+    }
+   ],
+   "sure": {
+    "level": "partly",
+    "why": "The dates, the plan and the height come from sources. The domes had their present colors by 1848. Which pattern sits on which dome is simplified"
+   },
+   "src": ["s5"]
+  },
+  {
+   "id": "kazan-cathedral",
+   "name": "Kazan Cathedral",
+   "kind": "cathedral",
+   "years": [1625, 1900],
+   "where": {"text": null, "near": "center", "metres": 445, "bearing": 0, "from": "our 3D scene, distances may be shortened"},
+   "size": {"width": null, "depth": null, "height": null, "model_plan": [25, 27]},
+   "made_of": ["stone", "wood"],
+   "look": "Built in stone in 1636 to remember the year 1612, when the Polish forces were driven out of Moscow. A wooden church stood here first",
+   "changes": [{"year": 1625, "what": "A wooden church built in the 1620s to thank God for the victory of 1612"}],
+   "sure": {"level": "documented", "why": "The date comes from sources. The look is based on the original form. In the 19th century the church was changed, which is not shown"},
+   "src": null
+  },
+  {
+   "id": "upper-trading-rows-gum",
+   "name": "Upper Trading Rows (GUM)",
+   "kind": null,
+   "years": [1595, 1900],
+   "where": {"text": null, "near": "center", "metres": 405, "bearing": 45, "from": "our 3D scene, distances may be shortened"},
+   "size": {"width": null, "depth": null, "height": null, "model_plan": [250, 88]},
+   "made_of": null,
+   "look": "A shopping gallery opened in December 1893, with a glass roof of about 60,000 panes by the engineer Vladimir Shukhov",
+   "changes": [
+    {"year": 1595, "what": "Rows of shops, rebuilt in stone from 1595. Each row sold its own kind of goods"},
+    {"year": 1812, "what": "The trading rows burned in the great fire of September 1812"},
+    {"year": 1815, "what": "The rows were rebuilt by 1815 with columns, in the Empire style"},
+    {"year": 1890, "what": "The old rows are gone, and a vast new gallery with a glass roof is being built"}
+   ],
+   "sure": {"level": "documented", "why": "The dates and the number of panes come from sources. The front follows the real one in simple form"},
+   "src": null
+  },
+  {
+   "id": "historical-museum",
+   "name": "Historical Museum",
+   "kind": "hall",
+   "years": [1875, 1900],
+   "where": {"text": null, "near": "center", "metres": 410, "bearing": 0, "from": "our 3D scene, distances may be shortened"},
+   "size": {"width": null, "depth": null, "height": null, "model_plan": [116, 56]},
+   "made_of": null,
+   "look": "A dark red building in the old Russian style by Vladimir Sherwood. It was built from 1875 and opened in 1883",
+   "sure": {"level": "partly", "why": "The dates and the architect come from sources. The size is an estimate and the towers are simplified"},
+   "src": null
+  },
+  {
+   "id": "cathedral-of-christ-the-saviour",
+   "name": "Cathedral of Christ the Saviour",
+   "kind": "cathedral",
+   "years": [1839, 1900],
+   "where": {"text": null, "near": "center", "metres": 675, "bearing": 225, "from": "our 3D scene, distances may be shortened"},
+   "size": {"width": null, "depth": null, "height": null, "model_plan": [82, 82]},
+   "made_of": ["stone"],
+   "look": "A church of thanks for the victory of 1812, designed by Konstantin Thon. The first stone was laid in 1839 and it was consecrated in 1883",
+   "changes": [{"year": 1860, "what": "The scaffolding came down in 1860, but artists worked inside until 1883"}],
+   "sure": {
+    "level": "documented",
+    "why": "The dates and architect come from sources. The height of about 103 meters is from general knowledge. It stands here at a third of its real distance from the Kremlin"
+   },
+   "src": ["s6"]
+  },
+  {
+   "id": "lobnoye-mesto",
+   "name": "Lobnoye Mesto",
+   "kind": "hill",
+   "years": [1549, 1900],
+   "where": {"text": null, "near": "center", "metres": 335, "bearing": 90, "from": "our 3D scene, distances may be shortened"},
+   "size": {"width": null, "depth": null, "height": null, "model_plan": [2, 2]},
+   "made_of": ["stone"],
+   "look": "A platform for reading out the orders of the tsar, first mentioned in 1549. The stone one dates from the late 1590s",
+   "sure": {"level": "documented", "why": "The dates come from sources. In 1786 it was moved a few meters, which is not shown"},
+   "src": null
+  }
+ ],
+ "open": [
+  "Estimated so far: The Cathedral of Christ the Saviour stands at about a third of its real distance, and the merchants' quarter is about 40 percent narrower",
+  "Estimated so far: Ordinary houses, side streets and small churches are imagined in the local style",
+  "Estimated so far: The line of the wooden walls and of the white stone walls, and the look of the old palace halls",
+  "Estimated so far: The outer rings of the city, the White City wall and the Earthen Rampart, lie outside the scene",
+  "Estimated so far: The Kremlin walls were whitewashed at times in the 18th and 19th centuries. They stay red here",
+  "Estimated so far: Many exact years of smaller buildings are from general knowledge and could not be checked against an open source",
+  "Tie each building to the one source that proves it, and give its real place on the ground instead of its place in our scene"
+ ],
+ "sources": {
+  "s1": {"title": "History of Moscow (Wikipedia)", "url": "https://en.wikipedia.org/wiki/History_of_Moscow"},
+  "s2": {"title": "List of Russian monarchs (Wikipedia)", "url": "https://en.wikipedia.org/wiki/List_of_Russian_monarchs"},
+  "s3": {"title": "Moscow Kremlin (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Moscow_Kremlin"},
+  "s4": {"title": "Red Square (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Red_Square"},
+  "s5": {"title": "Saint Basil's Cathedral (Wikipedia)", "url": "https://en.wikipedia.org/wiki/St_Basil's_Cathedral"},
+  "s6": {"title": "Cathedral of Christ the Saviour (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Cathedral_of_Christ_the_Saviour"},
+  "s7": {
+   "title": "Historical city populations, from a local copy of the Buringh and Reba datasets (Reba builds on Chandler and Modelski). The linked page itself could not be opened",
+   "url": "https://doi.org/10.1038/sdata.2016.34"
+  },
+  "s8": {"title": "List of Moscow Kremlin towers (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Senate_Tower"}
+ }
+}

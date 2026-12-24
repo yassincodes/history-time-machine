@@ -1,0 +1,133 @@
+{
+ "id": "palenque",
+ "name": "Palenque",
+ "at": [17.48, -92.05],
+ "years": [-226, 1900],
+ "about": "A Maya city of light and fine stone buildings on a forest slope. Under one of its pyramids lies the grave of its great king Pakal.",
+ "eras": [
+  {
+   "years": [-226, 499],
+   "title": "First town",
+   "state": null,
+   "leaders": null,
+   "people": {"count": null, "language": null, "religion": null, "food": null, "clothes": null, "work": null, "money": null},
+   "city": {"look": "A small settlement that begins before or around the beginning of the common era; the first year is from one page only", "has": null, "area_km2": null},
+   "standing": [],
+   "known_people": null,
+   "src": ["s1", "s4"]
+  },
+  {
+   "years": [500, 614],
+   "title": "Capital of a region",
+   "state": "Kings of Palenque",
+   "leaders": null,
+   "people": {"count": null, "language": null, "religion": null, "food": null, "clothes": null, "work": null, "money": null},
+   "city": {"look": "Early parts of the palace on a wide terrace", "has": ["palaces", "platforms"], "area_km2": null},
+   "standing": [],
+   "known_people": null,
+   "src": ["s1", "s4"]
+  },
+  {
+   "years": [615, 711],
+   "title": "Pakal and his sons",
+   "state": "Kings of Palenque",
+   "leaders": [
+    {"name": "K'inich Janaab' Pakal", "title": "king", "years": [615, 683], "did": "great builder; his grave is under the pyramid", "src": ["s1", "s2"]},
+    {"name": "K'inich Kan Bahlam", "title": "king", "years": [684, 702], "did": "builds the Cross group", "src": ["s3"]},
+    {
+     "name": "K'inich K'an Joy Chitam II",
+     "title": "king",
+     "years": [711, 711],
+     "years_are": "seen in the source, not the whole reign",
+     "did": "taken prisoner by Tonina",
+     "src": ["s1"]
+    }
+   ],
+   "people": {"count": null, "language": null, "religion": null, "food": null, "clothes": null, "work": null, "money": null},
+   "city": {"look": "The palace grows in 654, 661 and 668; temples stand on steep pyramids, plaster figures are painted red", "has": ["palaces", "temples"], "area_km2": null},
+   "standing": ["temple-of-the-inscriptions", "palace", "temple-of-the-cross-group", "water-channel"],
+   "known_people": null,
+   "src": ["s1", "s2", "s3"]
+  },
+  {
+   "years": [712, 799],
+   "title": "After the attack",
+   "state": "Kings of Palenque",
+   "leaders": null,
+   "people": {"count": null, "language": null, "religion": null, "food": null, "clothes": null, "work": null, "money": null},
+   "city": {"look": "Tonina attacks in 711 and takes the king. Large building slows down and ends", "has": null, "area_km2": null},
+   "standing": ["temple-of-the-inscriptions", "palace", "temple-of-the-cross-group", "water-channel"],
+   "known_people": null,
+   "src": ["s1", "s3"]
+  },
+  {
+   "years": [800, 1900],
+   "title": "Forest",
+   "state": "farmers for a few generations, then nobody",
+   "leaders": null,
+   "people": {"count": null, "language": null, "religion": null, "food": null, "clothes": null, "work": null, "money": null},
+   "city": {"look": "The forest covers the city. About 1,400 buildings are known, only one in ten explored", "has": null, "area_km2": null},
+   "standing": ["temple-of-the-inscriptions", "palace", "temple-of-the-cross-group", "water-channel"],
+   "known_people": null,
+   "src": ["s1", "s4"]
+  }
+ ],
+ "places": [
+  {
+   "id": "temple-of-the-inscriptions",
+   "name": "Temple of the Inscriptions",
+   "kind": "temple",
+   "years": [683, 1900],
+   "where": {"text": "in the center, next to the palace", "near": "palace", "metres": null, "bearing": null},
+   "size": {"width": 60, "depth": 42.5, "height": 27.2, "temple.width": 25.5, "temple.depth": 10.5, "text": "60 by 42.5 m, 27.2 m high; temple 25.5 by 10.5 m, 11.4 m high"},
+   "made_of": ["plaster"],
+   "look": "A steep stepped pyramid with a temple of five doors and plaster figures between them",
+   "sure": {"level": "documented", "why": "Measured. The grave below is not to be built; the year is an estimate"},
+   "src": ["s1", "s2"]
+  },
+  {
+   "id": "palace",
+   "name": "Palace",
+   "kind": "palace",
+   "years": [654, 1900],
+   "where": {"text": "in the center on a wide terrace", "near": null, "metres": null, "bearing": null},
+   "size": {"width": null, "depth": null, "height": null, "base.width": 97, "base.depth": 73, "tower.storeys": 4, "text": "base 97 by 73 m; tower of four storeys"},
+   "made_of": ["stone"],
+   "look": "Courts, long rooms with stone vaults and a square tower",
+   "changes": [{"year": 720, "what": "The square tower is added. The year is an estimate"}],
+   "sure": {"level": "documented", "why": "Measured; it grew over four centuries"},
+   "src": ["s1"]
+  },
+  {
+   "id": "temple-of-the-cross-group",
+   "name": "Temple of the Cross group",
+   "kind": "temple",
+   "years": [692, 1900],
+   "where": {"text": "on the slope east of the palace", "near": "palace", "metres": null, "bearing": 90},
+   "size": {"width": null, "depth": null, "height": null},
+   "made_of": null,
+   "look": "Three temples on stepped pyramids around a small square, with openwork crests on their roofs",
+   "sure": {"level": "partly", "why": "Built under King Kan Bahlam, 684 to 702; the year is an estimate"},
+   "src": ["s3"]
+  },
+  {
+   "id": "water-channel",
+   "name": "Water channel",
+   "kind": "water",
+   "years": [650, 1900],
+   "where": {"text": "under and beside the palace", "near": "palace", "metres": null, "bearing": null},
+   "size": {"width": null, "depth": null, "height": null},
+   "made_of": ["stone", "lead"],
+   "look": "A stone channel leads the stream through the center and pushes water out under pressure",
+   "sure": {"level": "partly", "why": "Part is excavated; the year is an estimate"},
+   "src": ["s1"]
+  }
+ ],
+ "open": ["How many people lived here in 683?", "Heights and plans of the three Cross temples", "What colors did the outside walls carry, and where?"],
+ "sources": {
+  "s1": {"title": "Palenque (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Palenque"},
+  "s2": {"title": "Temple of the Inscriptions (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Temple_of_the_Inscriptions"},
+  "s3": {"title": "Temple of the Cross Complex (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Temple_of_the_Cross_Complex"},
+  "s4": {"title": "UNESCO World Heritage: Pre-Hispanic City and National Park of Palenque", "url": "https://whc.unesco.org/en/list/411/"}
+ }
+}

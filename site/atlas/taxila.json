@@ -1,0 +1,247 @@
+{
+ "id": "taxila",
+ "name": "Taxila",
+ "at": [33.75, 72.83],
+ "years": [-800, 500],
+ "about": "Three cities built one after the other in the same valley, on the road between India, Persia and Central Asia. Around them stood dozens of Buddhist monasteries.",
+ "eras": [
+  {
+   "years": [-800, -519],
+   "title": "First town on the Bhir Mound",
+   "state": null,
+   "leaders": null,
+   "people": {"count": null, "language": null, "religion": null, "food": null, "clothes": null, "work": null, "money": null},
+   "city": {"look": "A small town of rough stone houses", "has": null, "area_km2": null},
+   "standing": [],
+   "known_people": null,
+   "src": ["s1", "s5"]
+  },
+  {
+   "years": [-518, -327],
+   "title": "Under Persia",
+   "state": "Achaemenid Empire",
+   "leaders": null,
+   "people": {"count": null, "language": null, "religion": null, "food": null, "clothes": null, "work": null, "money": null},
+   "city": {"look": "The Bhir Mound town, about 1 km by 600 m, with winding streets", "has": ["winding streets", "platforms"], "area_km2": null},
+   "standing": [],
+   "known_people": null,
+   "src": ["s1", "s5", "s8"]
+  },
+  {
+   "years": [-326, -181],
+   "title": "Alexander and the Maurya",
+   "state": "Macedonians, then the Maurya Empire",
+   "leaders": [
+    {
+     "name": "Taxiles (Ambhi)",
+     "title": "king",
+     "years": [-326, -326],
+     "years_are": "seen in the source, not the whole reign",
+     "did": "gives the city to Alexander without a battle",
+     "src": ["s1"]
+    }
+   ],
+   "people": {
+    "count": null,
+    "language": "Sanskrit",
+    "religion": "Hindu, Buddhist and Greek temples side by side",
+    "food": null,
+    "clothes": null,
+    "work": "silk, sandalwood, horses, cotton, silver, pearls, spices",
+    "money": null,
+    "src": ["s1"]
+   },
+   "city": {"look": "The same winding town. Ashoka founds a great stupa outside it in the 3rd century BC", "has": ["winding streets", "temples"], "area_km2": null},
+   "standing": ["dharmarajika-stupa"],
+   "known_people": null,
+   "src": ["s3", "s5", "s8"]
+  },
+  {
+   "years": [-180, 29],
+   "title": "Greek city of Sirkap",
+   "state": "Indo-Greek, Indo-Scythian and Indo-Parthian kings",
+   "leaders": [
+    {
+     "name": "Demetrius",
+     "title": "king",
+     "years": [-180, -180],
+     "years_are": "seen in the source, not the whole reign",
+     "did": "founds the new city of Sirkap",
+     "src": ["s2"]
+    }
+   ],
+   "people": {
+    "count": null,
+    "language": "Sanskrit",
+    "religion": "Hindu, Buddhist and Greek temples side by side",
+    "food": null,
+    "clothes": null,
+    "work": "silk, sandalwood, horses, cotton, silver, pearls, spices",
+    "money": null,
+    "src": ["s1"]
+   },
+   "city": {"look": "A new city on a grid: one main avenue, fifteen cross streets, a stone wall", "has": ["grid", "great avenue", "walls"], "area_km2": null},
+   "standing": ["sirkap", "dharmarajika-stupa", "temple-of-jandial"],
+   "known_people": null,
+   "src": ["s1", "s2"]
+  },
+  {
+   "years": [30, 79],
+   "title": "Rebuilt after an earthquake",
+   "state": "Indo-Parthians",
+   "leaders": null,
+   "people": {
+    "count": null,
+    "language": "Sanskrit",
+    "religion": "Hindu, Buddhist and Greek temples side by side",
+    "food": null,
+    "clothes": null,
+    "work": "silk, sandalwood, horses, cotton, silver, pearls, spices",
+    "money": null,
+    "src": ["s1"]
+   },
+   "city": {"look": "Sirkap is repaired, with shrines and rows of houses along the avenue", "has": ["great avenue", "temples"], "area_km2": null},
+   "standing": ["sirkap", "apsidal-temple", "dharmarajika-stupa", "temple-of-jandial"],
+   "known_people": null,
+   "src": ["s2"]
+  },
+  {
+   "years": [80, 449],
+   "title": "Kushan city of Sirsukh",
+   "state": "Kushan Empire and its heirs",
+   "leaders": null,
+   "people": {
+    "count": null,
+    "language": "Sanskrit",
+    "religion": "Hindu, Buddhist and Greek temples side by side",
+    "food": null,
+    "clothes": null,
+    "work": "silk, sandalwood, horses, cotton, silver, pearls, spices",
+    "money": null,
+    "src": ["s1"]
+   },
+   "city": {"look": "A larger rectangular city 1.5 km to the northeast, and monasteries on the hills", "has": ["churches"], "area_km2": null},
+   "standing": ["sirkap", "apsidal-temple", "dharmarajika-stupa", "jaulian-monastery", "mohra-muradu-monastery", "walls-of-sirsukh", "temple-of-jandial"],
+   "known_people": null,
+   "src": ["s4", "s6", "s7"]
+  },
+  {
+   "years": [450, 500],
+   "title": "Destroyed",
+   "state": "White Huns",
+   "leaders": null,
+   "people": {
+    "count": null,
+    "language": "Sanskrit",
+    "religion": "Hindu, Buddhist and Greek temples side by side",
+    "food": null,
+    "clothes": null,
+    "work": "silk, sandalwood, horses, cotton, silver, pearls, spices",
+    "money": null,
+    "src": ["s1"]
+   },
+   "city": {"look": "The monasteries are burned and left in the 450s", "has": ["churches"], "area_km2": null},
+   "standing": ["dharmarajika-stupa", "jaulian-monastery", "mohra-muradu-monastery", "walls-of-sirsukh"],
+   "known_people": null,
+   "src": ["s3", "s4", "s7"]
+  }
+ ],
+ "places": [
+  {
+   "id": "sirkap",
+   "name": "Sirkap, main avenue and houses",
+   "kind": "city part",
+   "years": [-180, 80],
+   "where": {"text": "on the other side of the stream from the Bhir Mound", "near": null, "metres": null, "bearing": null},
+   "size": {"width": 1200, "depth": 400, "height": null, "wall.length": 4800, "wall.thickness": [5, 7], "text": "about 1,200 by 400 m; wall 4.8 km long and 5 to 7 m thick"},
+   "made_of": ["stone"],
+   "look": "A straight avenue with fifteen cross streets, stone houses around courts, small stupas between them",
+   "sure": {"level": "documented", "why": "Excavated; house fronts and roofs are estimates"},
+   "src": ["s2", "s8"]
+  },
+  {
+   "id": "apsidal-temple",
+   "name": "Apsidal Temple",
+   "kind": "temple",
+   "years": [30, 80],
+   "where": {"text": "on the main avenue of Sirkap", "near": "sirkap", "metres": null, "bearing": null},
+   "size": {"width": 70, "depth": 40, "height": null, "text": "about 70 by 40 m"},
+   "made_of": null,
+   "look": "A Buddhist shrine with a rounded end, in the middle of a wide court",
+   "sure": {"level": "documented", "why": "The plan is excavated, the roof is not known"},
+   "src": ["s2"]
+  },
+  {
+   "id": "dharmarajika-stupa",
+   "name": "Dharmarajika Stupa",
+   "kind": "stupa",
+   "years": [-250, 455],
+   "where": {"text": "outside the cities, in the valley", "near": null, "metres": null, "bearing": null},
+   "size": {"width": null, "depth": null, "height": null},
+   "made_of": ["stone"],
+   "look": "A great round stone dome, a ring of small stupas, and cells of monks around courts to the north and east",
+   "changes": [{"year": 150, "what": "The stupa is rebuilt in the 2nd century"}],
+   "sure": {"level": "partly", "why": "Founded by Ashoka by tradition, enlarged in Kushan times"},
+   "src": ["s3"]
+  },
+  {
+   "id": "jaulian-monastery",
+   "name": "Jaulian monastery",
+   "kind": "monastery",
+   "years": [150, 455],
+   "where": {"text": "on a hill 100 m above the valley", "near": null, "metres": null, "bearing": null},
+   "size": {"width": null, "depth": null, "height": null},
+   "made_of": ["plaster", "stucco"],
+   "look": "A main stupa thickly covered with stucco figures, and a two-storey court of cells with painted plaster, kitchen and mills",
+   "sure": {"level": "partly", "why": "The ruin stands. Two storeys still need a second source"},
+   "src": ["s4"]
+  },
+  {
+   "id": "mohra-muradu-monastery",
+   "name": "Mohra Muradu monastery",
+   "kind": "monastery",
+   "years": [150, 455],
+   "where": {"text": "in a quiet side valley about 1.5 km from Sirsukh", "near": null, "metres": null, "bearing": null},
+   "size": {"width": null, "depth": null, "height": null, "base.height": 4.75, "text": "base of the main stupa over 4.75 m high, 27 rooms"},
+   "made_of": ["wood"],
+   "look": "A stupa on a high base and a court of cells with a pool, wooden galleries, one small painted stupa about 4 m high inside a cell",
+   "sure": {"level": "documented", "why": "The ruin stands, dated to the 2nd century"},
+   "src": ["s6"]
+  },
+  {
+   "id": "walls-of-sirsukh",
+   "name": "Walls of Sirsukh",
+   "kind": "wall",
+   "years": [80, 455],
+   "where": {"text": "around the Kushan city", "near": null, "metres": null, "bearing": null},
+   "size": {"width": 2300, "depth": 1000, "height": null, "length": 5000, "thickness": 5.4, "text": "about 5 km long and 5.4 m thick, area about 2,300 by 1,000 m"},
+   "made_of": ["stone"],
+   "look": "Large stones with small ones between them, round bastions with holes for archers",
+   "sure": {"level": "documented", "why": "Parts are excavated, the inside of the city is almost unknown"},
+   "src": ["s7"]
+  },
+  {
+   "id": "temple-of-jandial",
+   "name": "Temple of Jandial",
+   "kind": "temple",
+   "years": [-150, 80],
+   "where": {"text": "650 m from Sirkap", "near": "sirkap", "metres": null, "bearing": null},
+   "size": {"width": null, "depth": null, "height": null},
+   "made_of": null,
+   "look": "A temple with Ionic columns in the Greek way",
+   "sure": {"level": "partly", "why": "The plan is known, the god is not; years are estimates"},
+   "src": ["s2"]
+  }
+ ],
+ "open": ["What lies inside Sirsukh? It has hardly been dug", "Diameter and height of the Dharmarajika Stupa", "The date the first town began: sources give 1000, 800 and 550 BC"],
+ "sources": {
+  "s1": {"title": "Taxila (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Taxila"},
+  "s2": {"title": "Sirkap (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Sirkap"},
+  "s3": {"title": "Dharmarajika Stupa (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Dharmarajika_Stupa"},
+  "s4": {"title": "Jaulian (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Jaulian"},
+  "s5": {"title": "Bhir Mound (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Bhir_Mound"},
+  "s6": {"title": "Mohra Muradu (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Mohra_Muradu"},
+  "s7": {"title": "Sirsukh (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Sirsukh"},
+  "s8": {"title": "UNESCO World Heritage: Taxila", "url": "https://whc.unesco.org/en/list/139/"}
+ }
+}

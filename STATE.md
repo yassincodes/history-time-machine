@@ -7,6 +7,11 @@ About (#about, function about() in app.js): this place and year, the three level
 Removed from scene, landmark cards and guide: the level line, the evidence line, Sources, estimate notes. Kept: "Imagined character, voiced by AI" in the talk header, and the walking hint that fades on arrival.
 Map on a 390x780 phone: about 634 px high, was about 290 to 340. Same layout on all sizes. Test: tests/front.js W H tag mapHeight.
 
+## All of history, in text (the main work now)
+68 of 1,306 places (5.2%). 31 of them come from the cities that already have a 3D scene, 37 are new. `python3 atlas/tools/check.py` gives the numbers of today.
+Weak points: the check proves the form, not the truth. The new texts rest mostly on Wikipedia and UNESCO pages. In the 31 scene cities the eras and buildings are not yet tied to one source each (`src: null`), and building sizes there are ground plans of our models, not measurements. Clothes are unknown everywhere; language, food, work, known people and many sizes are often still null.
+Lists of rulers in the scene cities are complete reigns; in the new cities only the rulers named in the pages read.
+
 ## Talking with people
 talk.js: what is known in a year (notes), who a figure is (cast), the instructions (rules), the fact sheet on the city card. app.js: section "talking with people". life.js: a held figure stands still and faces the visitor.
 Facts: site/talk/<city>.json, format in TALK.md, tools in talk-tools/ (chk_talk.py, merge_talk.py). Add the id to TM.talk.have([...]) at the end of talk.js.

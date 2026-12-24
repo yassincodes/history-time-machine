@@ -1,0 +1,214 @@
+{
+ "id": "sydney",
+ "name": "Sydney",
+ "at": [-33.87, 151.21],
+ "years": [1770, 1900],
+ "about": "Aboriginal land for tens of thousands of years, then a British prison colony on a deep harbour, then in one century a city of golden sandstone.",
+ "eras": [
+  {
+   "years": [1770, 1787],
+   "title": "Harbour of the first peoples",
+   "state": "Aboriginal clans",
+   "leaders": null,
+   "people": {
+    "count": null,
+    "language": "Aboriginal languages of the region",
+    "religion": null,
+    "food": null,
+    "clothes": null,
+    "work": "tools and weapons of stone, wood, plants, bone and shell",
+    "money": null,
+    "src": ["s1"]
+   },
+   "city": {
+    "look": "People fish and gather around the harbour, as they did for tens of thousands of years. The first year is only where this text begins",
+    "has": ["harbor"],
+    "area_km2": null
+   },
+   "standing": [],
+   "known_people": null,
+   "src": ["s1"]
+  },
+  {
+   "years": [1788, 1809],
+   "title": "Prison camp",
+   "state": "British colony of New South Wales",
+   "leaders": [
+    {
+     "name": "Arthur Phillip",
+     "title": "governor",
+     "years": [1788, 1788],
+     "years_are": "seen in the source, not the whole reign",
+     "did": "first plan for a town at the cove",
+     "src": ["s1"]
+    }
+   ],
+   "people": {"count": null, "language": null, "religion": null, "food": null, "clothes": null, "work": null, "money": null},
+   "city": {"look": "Tents, then huts around Sydney Cove. In 1789 smallpox kills about half of the Aboriginal people of the region", "has": null, "area_km2": null},
+   "standing": [],
+   "known_people": null,
+   "src": ["s1", "s10"]
+  },
+  {
+   "years": [1810, 1850],
+   "title": "Town of Governor Macquarie and after",
+   "state": "British colony of New South Wales",
+   "leaders": [
+    {
+     "name": "Lachlan Macquarie",
+     "title": "governor",
+     "years": [1816, 1821],
+     "years_are": "seen in the source, not the whole reign",
+     "did": "barracks, fort, gardens, first cathedral; also sends soldiers against Aboriginal people, at least 14 are killed at Appin in 1816",
+     "src": ["s1", "s2", "s9"]
+    }
+   ],
+   "people": {"count": null, "language": null, "religion": null, "food": null, "clothes": null, "work": null, "money": null},
+   "city": {"look": "The first planned public buildings of brick and sandstone, made by convicts", "has": null, "area_km2": null},
+   "standing": ["hyde-park-barracks", "fort-macquarie"],
+   "known_people": null,
+   "src": ["s1", "s2", "s3"]
+  },
+  {
+   "years": [1851, 1900],
+   "title": "City of sandstone",
+   "state": "New South Wales",
+   "leaders": null,
+   "people": {
+    "count": [{"min": 95600, "max": 95600, "year": 1861}, {"min": 386900, "max": 386900, "year": 1891}],
+    "language": null,
+    "religion": null,
+    "food": null,
+    "clothes": null,
+    "work": null,
+    "money": null,
+    "note": "95,600 in 1861, 386,900 in 1891, with suburbs"
+   },
+   "city": {"look": "Cathedrals, post office, town hall and arcades; terraces of houses spread outward", "has": ["churches", "platforms"], "area_km2": null},
+   "standing": [
+    "hyde-park-barracks",
+    "fort-macquarie",
+    "sydney-observatory",
+    "garden-palace",
+    "general-post-office",
+    "sydney-town-hall",
+    "queen-victoria-building",
+    "st-mary-s-cathedral"
+   ],
+   "known_people": null,
+   "events": [{"year": 1882, "what": "The Garden Palace burns down in the early morning of 22 September", "src": ["s7"]}],
+   "src": ["s1", "s4", "s5", "s6", "s9"]
+  }
+ ],
+ "places": [
+  {
+   "id": "hyde-park-barracks",
+   "name": "Hyde Park Barracks",
+   "kind": "fort",
+   "years": [1819, 1900],
+   "where": {"text": "on Macquarie Street", "near": null, "metres": null, "bearing": null},
+   "size": {"width": null, "depth": null, "height": null, "ground.area_m2": 22000, "text": "grounds about 2.2 hectares"},
+   "made_of": ["brick"],
+   "look": "A plain three-storey brick house with a clock in its gable, inside a walled yard with low buildings",
+   "sure": {"level": "documented", "why": "Still standing, by Francis Greenway"},
+   "src": ["s3"]
+  },
+  {
+   "id": "fort-macquarie",
+   "name": "Fort Macquarie",
+   "kind": "fort",
+   "years": [1821, 1900],
+   "where": {"text": "on Bennelong Point", "near": null, "metres": null, "bearing": null},
+   "size": {"width": null, "depth": null, "height": null, "tower.perimeter": 27.4, "storeys": 2, "text": "tower 27.4 m around, two storeys"},
+   "made_of": null,
+   "look": "A small square fort with battlements and a round tower, by the water",
+   "sure": {"level": "documented", "why": "The fort was replaced by a tram depot after our time; the Opera House stands there today"},
+   "src": ["s2"]
+  },
+  {
+   "id": "sydney-observatory",
+   "name": "Sydney Observatory",
+   "kind": "observatory",
+   "years": [1859, 1900],
+   "where": {"text": "on the hill above Millers Point", "near": null, "metres": null, "bearing": null},
+   "size": {"width": null, "depth": null, "height": null, "tower.storeys": 4, "text": "tower of four storeys"},
+   "made_of": ["sandstone"],
+   "look": "A sandstone house with two domes and a tower with a ball that dropped to show the time",
+   "sure": {"level": "documented", "why": "Still standing"},
+   "src": ["s8"]
+  },
+  {
+   "id": "garden-palace",
+   "name": "Garden Palace",
+   "kind": "hall",
+   "years": [1879, 1882],
+   "where": {"text": "in the park beside the harbour", "near": null, "metres": null, "bearing": null},
+   "size": {"width": null, "depth": null, "height": null, "length": 244, "dome.diameter": 30.5, "dome.height": 64, "text": "over 244 m long; dome 30.5 m across and 64 m high"},
+   "made_of": ["brick", "wood"],
+   "look": "An exhibition hall like a cathedral, of timber, brick and metal sheets, with towers at the four ends",
+   "sure": {"level": "documented", "why": "Known from drawings and photographs"},
+   "src": ["s7"]
+  },
+  {
+   "id": "general-post-office",
+   "name": "General Post Office",
+   "kind": "hall",
+   "years": [1891, 1900],
+   "where": {"text": "on Martin Place", "near": null, "metres": null, "bearing": null},
+   "size": {"width": null, "depth": null, "height": null, "front.length": 114, "text": "north front 114 m long"},
+   "made_of": ["sandstone", "marble"],
+   "look": "Sandstone arcade with a clock tower and a white marble group of Queen Victoria",
+   "sure": {"level": "documented", "why": "Finished in stages, still standing"},
+   "src": ["s6"]
+  },
+  {
+   "id": "sydney-town-hall",
+   "name": "Sydney Town Hall",
+   "kind": "hall",
+   "years": [1889, 1900],
+   "where": {"text": "on George Street", "near": null, "metres": null, "bearing": null},
+   "size": {"width": null, "depth": null, "height": null},
+   "made_of": ["brick", "stone"],
+   "look": "A rich stone and brick hall with a clock tower",
+   "sure": {"level": "documented", "why": "Built from 1869 to 1889, still standing"},
+   "src": ["s5"]
+  },
+  {
+   "id": "queen-victoria-building",
+   "name": "Queen Victoria Building",
+   "kind": "market",
+   "years": [1898, 1900],
+   "where": {"text": "on George Street, next to the town hall", "near": null, "metres": null, "bearing": null},
+   "size": {"width": 190, "depth": 30, "height": 59.7, "dome.diameter": 18.9, "text": "190 by 30 m, main dome 18.9 m across, 59.7 m high"},
+   "made_of": ["sandstone", "copper"],
+   "look": "A long arcade of sandstone with a great copper dome and 20 small ones",
+   "sure": {"level": "documented", "why": "Still standing"},
+   "src": ["s4"]
+  },
+  {
+   "id": "st-mary-s-cathedral",
+   "name": "St Mary's Cathedral",
+   "kind": "cathedral",
+   "years": [1882, 1900],
+   "where": {"text": "beside Hyde Park", "near": null, "metres": null, "bearing": null},
+   "size": {"width": null, "depth": null, "height": null, "length": 107, "nave.height": 30.3, "text": "107 m long when complete; nave roof 30.3 m high"},
+   "made_of": ["sandstone", "gold"],
+   "look": "Gothic church of golden sandstone. In 1900 only part of it stands and the spires are missing",
+   "sure": {"level": "partly", "why": "Begun in 1868; what stood in which year has to be checked"},
+   "src": ["s9"]
+  }
+ ],
+ "open": ["Clans, camps and fishing places around Sydney Cove before 1788", "What did the first huts and streets of 1800 look like?", "How much of the cathedral stood in 1900?"],
+ "sources": {
+  "s1": {"title": "History of Sydney (Wikipedia)", "url": "https://en.wikipedia.org/wiki/History_of_Sydney"},
+  "s2": {"title": "Fort Macquarie (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Fort_Macquarie"},
+  "s3": {"title": "Hyde Park Barracks, Sydney (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Hyde_Park_Barracks,_Sydney"},
+  "s4": {"title": "Queen Victoria Building (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Queen_Victoria_Building"},
+  "s5": {"title": "Sydney Town Hall (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Sydney_Town_Hall"},
+  "s6": {"title": "General Post Office, Sydney (Wikipedia)", "url": "https://en.wikipedia.org/wiki/General_Post_Office,_Sydney"},
+  "s7": {"title": "Garden Palace (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Garden_Palace"},
+  "s8": {"title": "Sydney Observatory (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Sydney_Observatory"},
+  "s9": {"title": "St Mary's Cathedral, Sydney (Wikipedia)", "url": "https://en.wikipedia.org/wiki/St_Mary%27s_Cathedral,_Sydney"},
+  "s10": {"title": "UNESCO World Heritage: Australian Convict Sites", "url": "https://whc.unesco.org/en/list/1306/"}
+ }
+}

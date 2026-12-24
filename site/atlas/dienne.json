@@ -1,0 +1,179 @@
+{
+ "id": "dienne",
+ "name": "Dienne",
+ "at": [15.03, -16.35],
+ "years": [850, 1900],
+ "about": "A town of earth on the inner Niger, heir to one of the oldest cities of West Africa. Its houses and its mosque are built from sun-dried brick and plastered again and again.",
+ "eras": [
+  {
+   "years": [850, 1099],
+   "title": "Old Djenné at its largest",
+   "state": null,
+   "leaders": null,
+   "people": {"count": null, "language": null, "religion": null, "food": null, "clothes": null, "work": null, "money": null},
+   "city": {
+    "look": "The walled town of Djenné-Djenno covers more than 33 hectares about 1000. Houses and the town wall are of round-formed mud bricks",
+    "has": ["walls"],
+    "area_km2": 0.33
+   },
+   "standing": ["wall-of-old-djenne"],
+   "known_people": null,
+   "src": ["s1", "s2"]
+  },
+  {
+   "years": [1100, 1399],
+   "title": "People move to the new town",
+   "state": null,
+   "leaders": [
+    {
+     "name": "Kunburu",
+     "title": "sultan",
+     "years": [1200, 1200],
+     "years_are": "seen in the source, not the whole reign",
+     "did": "becomes a Muslim, pulls down his palace and makes it a mosque, by the chronicle",
+     "src": ["s3"]
+    }
+   ],
+   "people": {
+    "count": null,
+    "language": null,
+    "religion": null,
+    "food": "barley, rice, fish, livestock",
+    "clothes": null,
+    "work": "cotton sent north; cloth, copper, brass and salt brought in; gold passes through",
+    "money": null,
+    "src": ["s1", "s2"]
+   },
+   "city": {"look": "The old site slowly empties and is left by 1400. The present town grows about 2.5 km away, on the river plain", "has": ["river"], "area_km2": null},
+   "standing": ["wall-of-old-djenne", "first-great-mosque"],
+   "known_people": null,
+   "src": ["s1", "s2"]
+  },
+  {
+   "years": [1400, 1590],
+   "title": "Market town of Mali and Songhai",
+   "state": "Songhai Empire in the later part",
+   "leaders": null,
+   "people": {
+    "count": [{"min": 40000, "max": 40000, "year": null}],
+    "language": null,
+    "religion": null,
+    "food": "barley, rice, fish, livestock",
+    "clothes": null,
+    "work": "cotton sent north; cloth, copper, brass and salt brought in; gold passes through",
+    "money": null,
+    "note": "about 40,000 under the Songhai",
+    "src": ["s1", "s2"]
+   },
+   "city": {"look": "Flat-roofed earth houses around a great earth mosque, a key market of the middle Niger", "has": ["markets", "mosques"], "area_km2": null},
+   "standing": ["wall-of-old-djenne", "first-great-mosque", "merchant-houses"],
+   "known_people": null,
+   "src": ["s1", "s3"]
+  },
+  {
+   "years": [1591, 1817],
+   "title": "After the Moroccan conquest",
+   "state": "Moroccan force from Timbuktu, later local powers",
+   "leaders": null,
+   "people": {
+    "count": null,
+    "language": null,
+    "religion": null,
+    "food": "barley, rice, fish, livestock",
+    "clothes": null,
+    "work": "cotton sent north; cloth, copper, brass and salt brought in; gold passes through",
+    "money": null,
+    "src": ["s1", "s2"]
+   },
+   "city": {"look": "The same town of earth houses. A Malian attack fails outside the walls in 1599", "has": ["walls"], "area_km2": null},
+   "standing": ["first-great-mosque", "merchant-houses"],
+   "known_people": null,
+   "src": ["s1"]
+  },
+  {
+   "years": [1818, 1892],
+   "title": "Under the Fulani state of Seku Amadu and his successors",
+   "state": "Massina state, then the Toucouleur",
+   "leaders": null,
+   "people": {"count": null, "language": null, "religion": null, "food": null, "clothes": null, "work": null, "money": null},
+   "city": {"look": "The old mosque is left to fall. A plain new mosque stands to the east, on the ground of the former palace", "has": ["palaces", "mosques"], "area_km2": null},
+   "standing": ["first-great-mosque", "mosque-of-seku-amadu", "merchant-houses"],
+   "known_people": null,
+   "src": ["s1", "s3"]
+  },
+  {
+   "years": [1893, 1900],
+   "title": "First French years",
+   "state": "France",
+   "leaders": null,
+   "people": {"count": null, "language": null, "religion": null, "food": null, "clothes": null, "work": null, "money": null},
+   "city": {"look": "Two-storey houses with high fronts, the old mosque a ruin", "has": ["mosques", "ruins"], "area_km2": null},
+   "standing": ["mosque-of-seku-amadu", "merchant-houses"],
+   "known_people": null,
+   "src": ["s1", "s3"]
+  }
+ ],
+ "places": [
+  {
+   "id": "wall-of-old-djenne",
+   "name": "Wall of old Djenné",
+   "kind": "wall",
+   "years": [850, 1400],
+   "where": {"text": "around Djenné-Djenno, 2.5 to 3 km southeast of the present town", "near": "center", "metres": 3000, "bearing": 135},
+   "size": {"width": 3.7, "depth": null, "height": null, "perimeter": 2000, "text": "3.7 m wide at the base, almost 2 km around"},
+   "made_of": ["mud brick"],
+   "look": "A wall of cylindrical mud bricks",
+   "sure": {"level": "documented", "why": "Excavated. It was probably built between 500 and 1000; the start year here is an estimate"},
+   "src": ["s1", "s2"]
+  },
+  {
+   "id": "first-great-mosque",
+   "name": "First great mosque",
+   "kind": "mosque",
+   "years": [1300, 1834],
+   "where": {"text": "in the middle of the present town", "near": null, "metres": null, "bearing": null},
+   "size": {"width": null, "depth": null, "height": null},
+   "made_of": ["earth"],
+   "look": "A large earth mosque with towers and an outer wall",
+   "changes": [{"year": 1830, "what": "The Fulani ruler has the roof timbers taken off"}],
+   "sure": {"level": "partly", "why": "Known from texts and from its ruin; the first year is an estimate and scholars disagree on how often it was rebuilt"},
+   "src": ["s3"]
+  },
+  {
+   "id": "mosque-of-seku-amadu",
+   "name": "Mosque of Seku Amadu",
+   "kind": "mosque",
+   "years": [1836, 1900],
+   "where": {"text": "east of the old mosque, on the site of the former palace", "near": null, "metres": null, "bearing": null},
+   "size": {"width": null, "depth": null, "height": null},
+   "made_of": ["earth"],
+   "look": "A low, plain earth mosque without towers",
+   "sure": {"level": "partly", "why": "Built between 1834 and 1836; the lack of towers still needs a second source"},
+   "src": ["s3"]
+  },
+  {
+   "id": "merchant-houses",
+   "name": "Merchant houses",
+   "kind": "houses",
+   "years": [1400, 1900],
+   "where": {"text": "along the lanes of the town", "near": null, "metres": null, "bearing": null},
+   "size": {"width": null, "depth": null, "height": null, "storeys": 2, "text": "two storeys"},
+   "made_of": ["brick", "earth", "plaster"],
+   "look": "Sun-dried brick with smooth earth plaster, flat roof, small inner courtyard, a tall front with buttresses and a row of pinnacles above the door",
+   "changes": [{"year": 1862, "what": "Some fronts get a deep covered porch between two heavy buttresses, called the Toucouleur style. The year is approximate"}],
+   "sure": {"level": "documented", "why": "Houses of this kind still stand; the first year of the style is an estimate"},
+   "src": ["s1", "s4"]
+  }
+ ],
+ "open": [
+  "Plan and height of the first great mosque",
+  "How large was the present town in the 16th century, and where did its wall run?",
+  "What did houses look like before the high fronts known today?"
+ ],
+ "sources": {
+  "s1": {"title": "Djenné (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Djenn%C3%A9"},
+  "s2": {"title": "Djenné-Djenno (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Djenn%C3%A9-Djenno"},
+  "s3": {"title": "Great Mosque of Djenné (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Great_Mosque_of_Djenn%C3%A9"},
+  "s4": {"title": "UNESCO World Heritage: Old Towns of Djenné", "url": "https://whc.unesco.org/en/list/116/"}
+ }
+}

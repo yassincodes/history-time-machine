@@ -1,0 +1,675 @@
+{
+ "id": "venice",
+ "name": "Venice",
+ "at": [45.44, 12.33],
+ "years": [697, 1900],
+ "scene": "venice",
+ "about": "This city already stands in the time machine in 3D, with 11 named landmarks. Islands in the lagoon with wooden houses, while the doge still rules from elsewhere. Age of Gothic facades and the height of maritime trade. Venice is part of the Kingdom of Italy.",
+ "eras": [
+  {
+   "years": [697, 699],
+   "title": "Duchy of Venice under the Byzantine Empire",
+   "state": "Duchy of Venice under the Byzantine Empire",
+   "leaders": [{"name": "Paolo Lucio Anafesto", "title": "Doge", "years": [697, 717], "did": null, "src": ["s4"]}],
+   "people": {
+    "count": null,
+    "language": "Venetian and Latin",
+    "religion": "Christianity",
+    "food": null,
+    "clothes": null,
+    "work": "Salt trade and seafaring",
+    "money": null,
+    "src": ["s7"]
+   },
+   "city": {"look": null, "has": null, "area_km2": null},
+   "standing": [],
+   "known_people": null,
+   "events": [{"year": 697, "what": "Traditional year for the election of the first doge in the lagoon, which historians now doubt", "src": ["s9"], "about": true}],
+   "src": ["s7"]
+  },
+  {
+   "years": [700, 810],
+   "title": "Islands in the lagoon with wooden houses, while the doge still rules from elsewhere",
+   "state": "Duchy of Venice under the Byzantine Empire",
+   "leaders": [
+    {"name": "Paolo Lucio Anafesto", "title": "Doge", "years": [697, 717], "did": null, "src": ["s4"]},
+    {"name": "Marcello Tegalliano", "title": "Doge", "years": [717, 726], "did": null, "src": ["s4"]},
+    {"name": "Orso Ipato", "title": "Doge", "years": [726, 737], "did": null, "src": ["s4"]},
+    {"name": "Military commanders elected each year", "title": "Master of the soldiers", "years": [737, 742], "did": null, "src": ["s5"]},
+    {"name": "Teodato Ipato", "title": "Doge", "years": [742, 755], "did": null, "src": ["s4"]},
+    {"name": "Galla Gaulo", "title": "Doge", "years": [755, 756], "did": null, "src": ["s4"]},
+    {"name": "Domenico Monegario", "title": "Doge", "years": [756, 764], "did": null, "src": ["s4"]},
+    {"name": "Maurizio Galbaio", "title": "Doge", "years": [764, 787], "did": null, "src": ["s4"]},
+    {"name": "Giovanni Galbaio", "title": "Doge", "years": [787, 804], "did": null, "src": ["s4"]},
+    {"name": "Obelerio degli Antenori", "title": "Doge", "years": [804, 811], "did": null, "src": ["s4"]}
+   ],
+   "people": {
+    "count": null,
+    "language": "Venetian and Latin",
+    "religion": "Christianity",
+    "food": null,
+    "clothes": null,
+    "work": "Salt trade and seafaring",
+    "money": null,
+    "src": ["s7"]
+   },
+   "city": {"look": "Islands in the lagoon with wooden houses, while the doge still rules from elsewhere", "has": null, "area_km2": null},
+   "standing": ["san-giorgio-maggiore"],
+   "known_people": null,
+   "events": [
+    {"year": 742, "what": "The seat of government moved from Heraclea to Malamocco under Teodato Ipato", "src": ["s8"], "about": true},
+    {"year": 774, "what": "A bishopric was founded on the island of Olivolo", "src": ["s9"]},
+    {"year": 810, "what": "Pepin, king of Italy, tried to storm the lagoon and failed, then the doge's seat moved to the Rialto islands", "src": ["s9"], "about": true}
+   ],
+   "src": null
+  },
+  {
+   "years": [811, 999],
+   "title": "The doge's seat moved to Rialto, and the city began to grow",
+   "state": "Duchy of Venice under the Byzantine Empire; Republic of Venice",
+   "leaders": [
+    {"name": "Obelerio degli Antenori", "title": "Doge", "years": [804, 811], "did": null, "src": ["s4"]},
+    {"name": "Agnello Participazio", "title": "Doge", "years": [811, 827], "did": null, "src": ["s4"]},
+    {"name": "Giustiniano Participazio", "title": "Doge", "years": [827, 829], "did": null, "src": ["s4"]},
+    {"name": "Giovanni I Participazio", "title": "Doge", "years": [829, 836], "did": null, "src": ["s4"]},
+    {"name": "Pietro Tradonico", "title": "Doge", "years": [836, 864], "did": null, "src": ["s4"]},
+    {"name": "Orso I Participazio", "title": "Doge", "years": [864, 881], "did": null, "src": ["s4"]},
+    {"name": "Giovanni II Participazio", "title": "Doge", "years": [881, 887], "did": null, "src": ["s4"]},
+    {"name": "Pietro Tribuno", "title": "Doge", "years": [887, 912], "did": null, "src": ["s4"]},
+    {"name": "Orso II Participazio", "title": "Doge", "years": [912, 932], "did": null, "src": ["s4"]},
+    {"name": "Pietro II Candiano", "title": "Doge", "years": [932, 939], "did": null, "src": ["s4"]},
+    {"name": "Pietro Participazio", "title": "Doge", "years": [939, 942], "did": null, "src": ["s4"]},
+    {"name": "Pietro III Candiano", "title": "Doge", "years": [942, 959], "did": null, "src": ["s4"]},
+    {"name": "Pietro IV Candiano", "title": "Doge", "years": [959, 976], "did": null, "src": ["s4"]},
+    {"name": "Pietro I Orseolo", "title": "Doge", "years": [976, 978], "did": null, "src": ["s4"]},
+    {"name": "Vitale Candiano", "title": "Doge", "years": [978, 979], "did": null, "src": ["s4"]},
+    {"name": "Tribuno Memmo", "title": "Doge", "years": [979, 991], "did": null, "src": ["s4"]},
+    {"name": "Pietro II Orseolo", "title": "Doge", "years": [991, 1009], "did": null, "src": ["s4"]}
+   ],
+   "people": {
+    "count": null,
+    "language": "Venetian and Latin",
+    "religion": "Christianity",
+    "food": null,
+    "clothes": null,
+    "work": "Salt trade and seafaring",
+    "money": null,
+    "src": ["s7"]
+   },
+   "city": {"look": "The doge's seat moved to Rialto, and the city began to grow", "has": null, "area_km2": null},
+   "standing": ["st-mark-s-basilica", "doge-s-palace", "bell-tower-campanile", "san-giorgio-maggiore"],
+   "known_people": null,
+   "events": [
+    {"year": 828, "what": "The relics of Saint Mark arrived from Alexandria, and he became the city's patron saint", "src": ["s9"], "about": true},
+    {"year": 836, "what": "The first church of Saint Mark was completed beside the palace", "src": ["s10"]},
+    {"year": 840, "what": "Lothair's treaty recognized the independence of Venice in practice", "src": ["s7"]},
+    {"year": 976, "what": "Rebels burned the Doge's Palace, and the church was damaged", "src": ["s10"]}
+   ],
+   "src": null
+  },
+  {
+   "years": [1000, 1171],
+   "title": "A rising naval power, with the new basilica going up",
+   "state": "Republic of Venice",
+   "leaders": [
+    {"name": "Pietro II Orseolo", "title": "Doge", "years": [991, 1009], "did": null, "src": ["s4"]},
+    {"name": "Otto Orseolo", "title": "Doge", "years": [1009, 1026], "did": null, "src": ["s4"]},
+    {"name": "Pietro Barbolano", "title": "Doge", "years": [1026, 1030], "did": null, "src": ["s4"]},
+    {"name": "Domenico Flabanico", "title": "Doge", "years": [1032, 1041], "did": null, "src": ["s4"]},
+    {"name": "Domenico I Contarini", "title": "Doge", "years": [1041, 1071], "did": null, "src": ["s4"]},
+    {"name": "Domenico Selvo", "title": "Doge", "years": [1071, 1084], "did": null, "src": ["s4"]},
+    {"name": "Vitale Faliero", "title": "Doge", "years": [1084, 1095], "did": null, "src": ["s4"]},
+    {"name": "Vitale I Michiel", "title": "Doge", "years": [1095, 1102], "did": null, "src": ["s4"]},
+    {"name": "Ordelafo Faliero", "title": "Doge", "years": [1102, 1117], "did": null, "src": ["s4"]},
+    {"name": "Domenico Michiel", "title": "Doge", "years": [1117, 1130], "did": null, "src": ["s4"]},
+    {"name": "Pietro Polani", "title": "Doge", "years": [1130, 1148], "did": null, "src": ["s4"]},
+    {"name": "Domenico Morosini", "title": "Doge", "years": [1148, 1156], "did": null, "src": ["s4"]},
+    {"name": "Vitale II Michiel", "title": "Doge", "years": [1156, 1172], "did": null, "src": ["s4"]}
+   ],
+   "people": {
+    "count": [{"min": 60000, "max": 60000, "year": 1000}],
+    "language": "Venetian and Latin",
+    "religion": "Christianity",
+    "food": null,
+    "clothes": null,
+    "work": "Salt trade and seafaring",
+    "money": null,
+    "src": ["s7"]
+   },
+   "city": {"look": "A rising naval power, with the new basilica going up", "has": null, "area_km2": null},
+   "standing": ["st-mark-s-basilica", "doge-s-palace", "bell-tower-campanile", "san-giorgio-maggiore", "arsenal-and-its-great-gate"],
+   "known_people": null,
+   "events": [
+    {"year": 1000, "what": "The Venetian fleet defeated the Adriatic pirates, and the Marriage of the Sea ceremony began", "src": ["s8"]},
+    {"year": 1063, "what": "Construction of the present basilica began", "src": ["s10"]},
+    {"year": 1094, "what": "The new basilica was consecrated", "src": ["s10"]},
+    {"year": 1097, "what": "The market was set up at Rialto", "src": ["s9"]},
+    {"year": 1104, "what": "Traditional date for the beginning of the Arsenal, the shipyard", "src": ["s11"], "about": true}
+   ],
+   "src": null
+  },
+  {
+   "years": [1172, 1339],
+   "title": "A wide square paved with brick, and trade that reaches the East",
+   "state": "Republic of Venice",
+   "leaders": [
+    {"name": "Vitale II Michiel", "title": "Doge", "years": [1156, 1172], "did": null, "src": ["s4"]},
+    {"name": "Sebastiano Ziani", "title": "Doge", "years": [1172, 1178], "did": null, "src": ["s4"]},
+    {"name": "Orio Mastropiero", "title": "Doge", "years": [1178, 1192], "did": null, "src": ["s4"]},
+    {"name": "Enrico Dandolo", "title": "Doge", "years": [1192, 1205], "did": null, "src": ["s4"]},
+    {"name": "Pietro Ziani", "title": "Doge", "years": [1205, 1229], "did": null, "src": ["s4"]},
+    {"name": "Jacopo Tiepolo", "title": "Doge", "years": [1229, 1249], "did": null, "src": ["s4"]},
+    {"name": "Marino Morosini", "title": "Doge", "years": [1249, 1253], "did": null, "src": ["s4"]},
+    {"name": "Reniero Zeno", "title": "Doge", "years": [1253, 1268], "did": null, "src": ["s4"]},
+    {"name": "Lorenzo Tiepolo", "title": "Doge", "years": [1268, 1275], "did": null, "src": ["s4"]},
+    {"name": "Jacopo Contarini", "title": "Doge", "years": [1275, 1280], "did": null, "src": ["s4"]},
+    {"name": "Giovanni Dandolo", "title": "Doge", "years": [1280, 1289], "did": null, "src": ["s4"]},
+    {"name": "Pietro Gradenigo", "title": "Doge", "years": [1289, 1311], "did": null, "src": ["s4"]},
+    {"name": "Marino Zorzi", "title": "Doge", "years": [1311, 1312], "did": null, "src": ["s4"]},
+    {"name": "Giovanni Soranzo", "title": "Doge", "years": [1312, 1329], "did": null, "src": ["s4"]},
+    {"name": "Francesco Dandolo", "title": "Doge", "years": [1329, 1339], "did": null, "src": ["s4"]},
+    {"name": "Bartolomeo Gradenigo", "title": "Doge", "years": [1339, 1343], "did": null, "src": ["s4"]}
+   ],
+   "people": {
+    "count": [{"min": 80000, "max": 80000, "year": 1200}, {"min": 110000, "max": 180000, "year": 1300}],
+    "language": "Venetian and Latin",
+    "religion": "Catholic Christianity",
+    "food": null,
+    "clothes": null,
+    "work": "Shipbuilding, sea trade and salt",
+    "money": null,
+    "src": ["s7"]
+   },
+   "city": {"look": "A wide square paved with brick, and trade that reaches the East", "has": ["squares"], "area_km2": null},
+   "standing": ["st-mark-s-basilica", "doge-s-palace", "bell-tower-campanile", "rialto-bridge", "san-giorgio-maggiore", "arsenal-and-its-great-gate"],
+   "known_people": null,
+   "events": [
+    {"year": 1172, "what": "Doge Ziani filled in a canal and enlarged St. Mark's Square", "src": ["s12"], "about": true},
+    {"year": 1204, "what": "Venice took part in the sack of Constantinople, from which the bronze horses and marble came", "src": ["s9"]},
+    {"year": 1255, "what": "A wooden bridge was built at Rialto, with a middle section that lifted to let ships pass", "src": ["s13"]},
+    {"year": 1291, "what": "The glassmakers were moved to the island of Murano", "src": ["s9"]},
+    {"year": 1297, "what": "Membership of the Great Council was limited to certain families", "src": ["s9"]},
+    {"year": 1310, "what": "Bajamonte Tiepolo's conspiracy failed", "src": ["s9"]},
+    {"year": 1320, "what": "The Arsenal was enlarged", "src": ["s11"]}
+   ],
+   "src": null
+  },
+  {
+   "years": [1340, 1513],
+   "title": "Age of Gothic facades and the height of maritime trade",
+   "state": "Republic of Venice",
+   "leaders": [
+    {"name": "Bartolomeo Gradenigo", "title": "Doge", "years": [1339, 1343], "did": null, "src": ["s4"]},
+    {"name": "Andrea Dandolo", "title": "Doge", "years": [1343, 1354], "did": null, "src": ["s4"]},
+    {"name": "Marino Faliero", "title": "Doge", "years": [1354, 1355], "did": null, "src": ["s4"]},
+    {"name": "Giovanni Gradenigo", "title": "Doge", "years": [1355, 1356], "did": null, "src": ["s4"]},
+    {"name": "Giovanni Dolfin", "title": "Doge", "years": [1356, 1361], "did": null, "src": ["s4"]},
+    {"name": "Lorenzo Celsi", "title": "Doge", "years": [1361, 1365], "did": null, "src": ["s4"]},
+    {"name": "Marco Cornaro", "title": "Doge", "years": [1365, 1368], "did": null, "src": ["s4"]},
+    {"name": "Andrea Contarini", "title": "Doge", "years": [1368, 1382], "did": null, "src": ["s4"]},
+    {"name": "Antonio Venier", "title": "Doge", "years": [1382, 1400], "did": null, "src": ["s4"]},
+    {"name": "Michele Steno", "title": "Doge", "years": [1400, 1414], "did": null, "src": ["s4"]},
+    {"name": "Tommaso Mocenigo", "title": "Doge", "years": [1414, 1423], "did": null, "src": ["s4"]},
+    {"name": "Francesco Foscari", "title": "Doge", "years": [1423, 1457], "did": null, "src": ["s4"]},
+    {"name": "Pasquale Malipiero", "title": "Doge", "years": [1457, 1462], "did": null, "src": ["s4"]},
+    {"name": "Cristoforo Moro", "title": "Doge", "years": [1462, 1471], "did": null, "src": ["s4"]},
+    {"name": "Nicolò Tron", "title": "Doge", "years": [1471, 1473], "did": null, "src": ["s4"]},
+    {"name": "Nicolò Marcello", "title": "Doge", "years": [1473, 1474], "did": null, "src": ["s4"]},
+    {"name": "Pietro Mocenigo", "title": "Doge", "years": [1474, 1476], "did": null, "src": ["s4"]},
+    {"name": "Andrea Vendramin", "title": "Doge", "years": [1476, 1478], "did": null, "src": ["s4"]},
+    {"name": "Giovanni Mocenigo", "title": "Doge", "years": [1478, 1485], "did": null, "src": ["s4"]},
+    {"name": "Marco Barbarigo", "title": "Doge", "years": [1485, 1486], "did": null, "src": ["s4"]},
+    {"name": "Agostino Barbarigo", "title": "Doge", "years": [1486, 1501], "did": null, "src": ["s4"]},
+    {"name": "Leonardo Loredan", "title": "Doge", "years": [1501, 1521], "did": null, "src": ["s4"]}
+   ],
+   "people": {
+    "count": [{"min": 180000, "max": 180000, "year": 1490}],
+    "language": "Venetian, Italian and Latin",
+    "religion": "Catholic Christianity",
+    "food": null,
+    "clothes": null,
+    "work": "Shipbuilding, the spice and silk trade, and Murano glass",
+    "money": "Ducat and Venetian lira",
+    "src": ["s7"]
+   },
+   "city": {"look": "Age of Gothic facades and the height of maritime trade", "has": null, "area_km2": null},
+   "standing": [
+    "st-mark-s-basilica",
+    "doge-s-palace",
+    "bell-tower-campanile",
+    "clock-tower",
+    "rialto-bridge",
+    "ca-d-oro-house-of-gold",
+    "san-giorgio-maggiore",
+    "arsenal-and-its-great-gate",
+    "santi-giovanni-e-paolo"
+   ],
+   "known_people": null,
+   "events": [
+    {"year": 1340, "what": "Construction of the Gothic wing of the Doge's Palace began", "src": ["s14"], "about": true},
+    {"year": 1348, "what": "Plague swept the city", "src": ["s9"]},
+    {"year": 1380, "what": "Venice defeated the Genoese fleet at the Battle of Chioggia", "src": ["s8"]},
+    {"year": 1423, "what": "A quarantine station was set up on an island to isolate the sick", "src": ["s9"]},
+    {"year": 1469, "what": "The city's first printing press began work", "src": ["s9"]},
+    {"year": 1499, "what": "The Clock Tower was opened", "src": ["s15"]}
+   ],
+   "src": null
+  },
+  {
+   "years": [1514, 1630],
+   "title": "The Renaissance: the library, the new tower and the stone bridge",
+   "state": "Republic of Venice",
+   "leaders": [
+    {"name": "Leonardo Loredan", "title": "Doge", "years": [1501, 1521], "did": null, "src": ["s4"]},
+    {"name": "Antonio Grimani", "title": "Doge", "years": [1521, 1523], "did": null, "src": ["s4"]},
+    {"name": "Andrea Gritti", "title": "Doge", "years": [1523, 1538], "did": null, "src": ["s4"]},
+    {"name": "Pietro Lando", "title": "Doge", "years": [1538, 1545], "did": null, "src": ["s4"]},
+    {"name": "Francesco Donato", "title": "Doge", "years": [1545, 1553], "did": null, "src": ["s4"]},
+    {"name": "Marcantonio Trevisan", "title": "Doge", "years": [1553, 1554], "did": null, "src": ["s4"]},
+    {"name": "Francesco Venier", "title": "Doge", "years": [1554, 1556], "did": null, "src": ["s4"]},
+    {"name": "Lorenzo Priuli", "title": "Doge", "years": [1556, 1559], "did": null, "src": ["s4"]},
+    {"name": "Girolamo Priuli", "title": "Doge", "years": [1559, 1567], "did": null, "src": ["s4"]},
+    {"name": "Pietro Loredan", "title": "Doge", "years": [1567, 1570], "did": null, "src": ["s4"]},
+    {"name": "Alvise I Mocenigo", "title": "Doge", "years": [1570, 1577], "did": null, "src": ["s4"]},
+    {"name": "Sebastiano Venier", "title": "Doge", "years": [1577, 1578], "did": null, "src": ["s4"]},
+    {"name": "Nicolò da Ponte", "title": "Doge", "years": [1578, 1585], "did": null, "src": ["s4"]},
+    {"name": "Pasquale Cicogna", "title": "Doge", "years": [1585, 1595], "did": null, "src": ["s4"]},
+    {"name": "Marino Grimani", "title": "Doge", "years": [1595, 1606], "did": null, "src": ["s4"]},
+    {"name": "Leonardo Donato", "title": "Doge", "years": [1606, 1612], "did": null, "src": ["s4"]},
+    {"name": "Marcantonio Memmo", "title": "Doge", "years": [1612, 1615], "did": null, "src": ["s4"]},
+    {"name": "Giovanni Bembo", "title": "Doge", "years": [1615, 1618], "did": null, "src": ["s4"]},
+    {"name": "Antonio Priuli", "title": "Doge", "years": [1618, 1623], "did": null, "src": ["s4"]},
+    {"name": "Francesco Contarini", "title": "Doge", "years": [1623, 1625], "did": null, "src": ["s4"]},
+    {"name": "Giovanni I Cornaro", "title": "Doge", "years": [1625, 1630], "did": null, "src": ["s4"]},
+    {"name": "Nicolò Contarini", "title": "Doge", "years": [1630, 1631], "did": null, "src": ["s4"]}
+   ],
+   "people": {
+    "count": [{"min": 158069, "max": 158069, "year": 1548}, {"min": 168000, "max": 168000, "year": 1563}, {"min": 175000, "max": 175000, "year": 1575}],
+    "language": "Venetian, Italian and Latin",
+    "religion": "Catholic Christianity, with Greek and Jewish communities",
+    "food": null,
+    "clothes": null,
+    "work": "Trade, shipbuilding, printing and glass",
+    "money": "Ducat and Venetian lira",
+    "src": ["s7"]
+   },
+   "city": {"look": "The Renaissance: the library, the new tower and the stone bridge", "has": ["bridges", "towers"], "area_km2": null},
+   "standing": [
+    "st-mark-s-basilica",
+    "doge-s-palace",
+    "bell-tower-campanile",
+    "clock-tower",
+    "library-of-st-mark-and-the-mint",
+    "rialto-bridge",
+    "ca-d-oro-house-of-gold",
+    "san-giorgio-maggiore",
+    "arsenal-and-its-great-gate",
+    "santi-giovanni-e-paolo"
+   ],
+   "known_people": null,
+   "events": [
+    {"year": 1514, "what": "The bell tower was completed in its final form, and the Rialto area burned", "src": ["s16"]},
+    {"year": 1516, "what": "The Ghetto was established, the quarter where Jews were required to live", "src": ["s9"]},
+    {"year": 1571, "what": "Venetian ships took part in the Battle of Lepanto", "src": ["s8"]},
+    {"year": 1577, "what": "An epidemic that killed about 50,000 people in three years ended", "src": ["s6"], "about": true},
+    {"year": 1591, "what": "The stone Rialto Bridge was completed", "src": ["s13"]},
+    {"year": 1630, "what": "Plague killed about a third of the population, and the church of the Salute was vowed", "src": ["s8"]}
+   ],
+   "src": null
+  },
+  {
+   "years": [1631, 1796],
+   "title": "The last centuries of the Republic: the Salute church, the cafes and the theaters",
+   "state": "Republic of Venice",
+   "leaders": [
+    {"name": "Nicolò Contarini", "title": "Doge", "years": [1630, 1631], "did": null, "src": ["s4"]},
+    {"name": "Francesco Erizzo", "title": "Doge", "years": [1631, 1646], "did": null, "src": ["s4"]},
+    {"name": "Francesco Molin", "title": "Doge", "years": [1646, 1655], "did": null, "src": ["s4"]},
+    {"name": "Carlo Contarini", "title": "Doge", "years": [1655, 1656], "did": null, "src": ["s4"]},
+    {"name": "Bertuccio Valier", "title": "Doge", "years": [1656, 1658], "did": null, "src": ["s4"]},
+    {"name": "Giovanni Pesaro", "title": "Doge", "years": [1658, 1659], "did": null, "src": ["s4"]},
+    {"name": "Domenico II Contarini", "title": "Doge", "years": [1659, 1675], "did": null, "src": ["s4"]},
+    {"name": "Nicolò Sagredo", "title": "Doge", "years": [1675, 1676], "did": null, "src": ["s4"]},
+    {"name": "Alvise Contarini", "title": "Doge", "years": [1676, 1684], "did": null, "src": ["s4"]},
+    {"name": "Marcantonio Giustinian", "title": "Doge", "years": [1684, 1688], "did": null, "src": ["s4"]},
+    {"name": "Francesco Morosini", "title": "Doge", "years": [1688, 1694], "did": null, "src": ["s4"]},
+    {"name": "Silvestro Valier", "title": "Doge", "years": [1694, 1700], "did": null, "src": ["s4"]},
+    {"name": "Alvise II Mocenigo", "title": "Doge", "years": [1700, 1709], "did": null, "src": ["s4"]},
+    {"name": "Giovanni II Cornaro", "title": "Doge", "years": [1709, 1722], "did": null, "src": ["s4"]},
+    {"name": "Alvise III Mocenigo", "title": "Doge", "years": [1722, 1732], "did": null, "src": ["s4"]},
+    {"name": "Carlo Ruzzini", "title": "Doge", "years": [1732, 1735], "did": null, "src": ["s4"]},
+    {"name": "Alvise Pisani", "title": "Doge", "years": [1735, 1741], "did": null, "src": ["s4"]},
+    {"name": "Pietro Grimani", "title": "Doge", "years": [1741, 1752], "did": null, "src": ["s4"]},
+    {"name": "Francesco Loredan", "title": "Doge", "years": [1752, 1762], "did": null, "src": ["s4"]},
+    {"name": "Marco Foscarini", "title": "Doge", "years": [1762, 1763], "did": null, "src": ["s4"]},
+    {"name": "Alvise IV Mocenigo", "title": "Doge", "years": [1763, 1779], "did": null, "src": ["s4"]},
+    {"name": "Paolo Renier", "title": "Doge", "years": [1779, 1789], "did": null, "src": ["s4"]},
+    {"name": "Ludovico Manin", "title": "Doge", "years": [1789, 1797], "did": null, "src": ["s4"]}
+   ],
+   "people": {
+    "count": [{"min": 100000, "max": 100000, "year": 1631}, {"min": 140256, "max": 140256, "year": 1706}, {"min": 139095, "max": 139095, "year": 1785}],
+    "language": "Venetian, Italian and Latin",
+    "religion": "Catholic Christianity, with Greek, Jewish and Armenian communities",
+    "food": "Coffee and coffeehouses spread",
+    "clothes": null,
+    "work": "Printing, theaters and trade",
+    "money": "Ducat and Venetian lira",
+    "src": ["s9"]
+   },
+   "city": {"look": "The last centuries of the Republic: the Salute church, the cafes and the theaters", "has": ["churches"], "area_km2": null},
+   "standing": [
+    "st-mark-s-basilica",
+    "doge-s-palace",
+    "bell-tower-campanile",
+    "clock-tower",
+    "library-of-st-mark-and-the-mint",
+    "rialto-bridge",
+    "ca-d-oro-house-of-gold",
+    "santa-maria-della-salute",
+    "san-giorgio-maggiore",
+    "arsenal-and-its-great-gate",
+    "santi-giovanni-e-paolo"
+   ],
+   "known_people": null,
+   "events": [
+    {"year": 1637, "what": "The Teatro San Cassiano opera house opened", "src": ["s9"]},
+    {"year": 1669, "what": "Venice lost the island of Crete", "src": ["s8"]},
+    {"year": 1678, "what": "The composer Antonio Vivaldi was born", "src": ["s9"]},
+    {"year": 1720, "what": "Caffè Florian opened", "src": ["s9"]},
+    {"year": 1792, "what": "The La Fenice theater was built", "src": ["s9"]}
+   ],
+   "src": null
+  },
+  {
+   "years": [1797, 1865],
+   "title": "The Republic ended, and the French and the Austrians ruled the city in turn",
+   "state": "Provisional municipality under French rule; First Austrian rule; Napoleon's Kingdom of Italy; Kingdom of Lombardy-Venetia under Austrian rule; Republic of San Marco",
+   "leaders": [
+    {"name": "Ludovico Manin", "title": "Doge", "years": [1789, 1797], "did": null, "src": ["s4"]},
+    {"name": "Francis I", "title": "King of Lombardy-Venetia", "years": [1815, 1835], "did": null, "src": ["s2"]},
+    {"name": "Ferdinand I", "title": "King of Lombardy-Venetia", "years": [1835, 1848], "did": null, "src": ["s2"]},
+    {"name": "Daniele Manin", "title": "Leader of the Republic of San Marco", "years": [1848, 1849], "did": null, "src": ["s6"]},
+    {"name": "Franz Joseph I", "title": "King of Lombardy-Venetia", "years": [1849, 1866], "did": null, "src": ["s2"]}
+   ],
+   "people": {
+    "count": [{"min": 118173, "max": 118173, "year": 1857}],
+    "language": "Venetian and Italian",
+    "religion": "Catholic Christianity",
+    "food": "Lagoon fish, rice and polenta",
+    "clothes": null,
+    "work": null,
+    "money": "Lira, then florin",
+    "src": ["s2"]
+   },
+   "city": {"look": "The Republic ended, and the French and the Austrians ruled the city in turn", "has": null, "area_km2": null},
+   "standing": [
+    "st-mark-s-basilica",
+    "doge-s-palace",
+    "bell-tower-campanile",
+    "clock-tower",
+    "library-of-st-mark-and-the-mint",
+    "rialto-bridge",
+    "ca-d-oro-house-of-gold",
+    "santa-maria-della-salute",
+    "san-giorgio-maggiore",
+    "arsenal-and-its-great-gate",
+    "santi-giovanni-e-paolo"
+   ],
+   "known_people": null,
+   "events": [
+    {"year": 1797, "what": "The city surrendered to Napoleon and the Republic ended", "src": ["s7"]},
+    {"year": 1848, "what": "The people rose up under Daniele Manin and declared a republic, which fell in 1849", "src": ["s6"]},
+    {"year": 1854, "what": "The Accademia Bridge opened, the second bridge over the Grand Canal", "src": ["s9"]},
+    {"year": 1861, "what": "Santa Lucia railway station opened", "src": ["s9"]}
+   ],
+   "src": null
+  },
+  {
+   "years": [1866, 1900],
+   "title": "Venice is part of the Kingdom of Italy",
+   "state": "Kingdom of Italy",
+   "leaders": [
+    {"name": "Franz Joseph I", "title": "King of Lombardy-Venetia", "years": [1849, 1866], "did": null, "src": ["s2"]},
+    {"name": "Victor Emmanuel II", "title": "King of Italy", "years": [1866, 1878], "did": null, "src": ["s1"]},
+    {"name": "Umberto I", "title": "King of Italy", "years": [1878, 1900], "did": null, "src": ["s1"]}
+   ],
+   "people": {
+    "count": [{"min": 128901, "max": 128901, "year": 1871}, {"min": 132826, "max": 132826, "year": 1881}, {"min": 155899, "max": 155899, "year": 1897}],
+    "language": "Venetian and Italian",
+    "religion": "Catholic Christianity",
+    "food": "Lagoon fish, rice and polenta",
+    "clothes": null,
+    "work": null,
+    "money": "Italian lira",
+    "src": ["s1"]
+   },
+   "city": {"look": "Venice is part of the Kingdom of Italy", "has": null, "area_km2": null},
+   "standing": [
+    "st-mark-s-basilica",
+    "doge-s-palace",
+    "bell-tower-campanile",
+    "clock-tower",
+    "library-of-st-mark-and-the-mint",
+    "rialto-bridge",
+    "ca-d-oro-house-of-gold",
+    "santa-maria-della-salute",
+    "san-giorgio-maggiore",
+    "arsenal-and-its-great-gate",
+    "santi-giovanni-e-paolo"
+   ],
+   "known_people": null,
+   "events": [{"year": 1866, "what": "Venice joined the Kingdom of Italy", "src": ["s6"]}, {"year": 1895, "what": "The first art Biennale was held", "src": ["s9"]}],
+   "src": null
+  }
+ ],
+ "places": [
+  {
+   "id": "st-mark-s-basilica",
+   "name": "St. Mark's Basilica",
+   "kind": "church",
+   "years": [829, 1900],
+   "where": {"text": null, "near": "center", "metres": 75, "bearing": 90, "from": "our 3D scene, distances may be shortened"},
+   "size": {"width": null, "depth": null, "height": null, "model_plan": [63, 80]},
+   "made_of": ["brick"],
+   "look": "The first church was built around 829 beside the doge's palace, in brick",
+   "changes": [
+    {"year": 1063, "what": "The church was rebuilt and enlarged from 1063 under Doge Domenico Contarini"},
+    {"year": 1094, "what": "A brick church with five domes, consecrated in 1094. Its facade had not yet been covered in marble"},
+    {
+     "year": 1250,
+     "what": "After 1204 the facade was covered with marble and columns brought from Constantinople, four bronze horses were placed above the door, and the domes were raised"
+    },
+    {
+     "year": 1420,
+     "what": "Five domes and a facade of marble and mosaic, with pointed Gothic crowns added in the late 14th and early 15th centuries. It is about 76 meters long"
+    }
+   ],
+   "sure": {"level": "partly", "why": "The construction date is documented; the form of the first church is an estimate"},
+   "src": ["s10"]
+  },
+  {
+   "id": "doge-s-palace",
+   "name": "Doge's Palace",
+   "kind": "palace",
+   "years": [811, 1900],
+   "where": {"text": null, "near": "center", "metres": 135, "bearing": 135, "from": "our 3D scene, distances may be shortened"},
+   "size": {"width": null, "depth": null, "height": null, "model_plan": [72, 88]},
+   "made_of": ["stone"],
+   "look": "The seat of the doge and the councils of the Republic. The Gothic wing on the water was begun around 1340, and the wing on the Piazzetta in 1424. Its wall is white and pink stone above two rows of arches",
+   "changes": [
+    {"year": 811, "what": "The doge's seat moved here around 810. It was probably a fortified building with towers, surrounded by water, and no trace of it remains"},
+    {"year": 1172, "what": "Doge Sebastiano Ziani rebuilt the palace between 1172 and 1178 with round arches in the Byzantine style"},
+    {"year": 1340, "what": "The palace under construction: the lower arches and the loggia are up, but the upper wall is not yet finished"},
+    {"year": 1424, "what": "The palace under construction: the lower arches and the loggia are up, but the upper wall is not yet finished"}
+   ],
+   "sure": {"level": "partly", "why": "The stages are documented; the number of arches and the height are approximate"},
+   "src": ["s14", "s17"]
+  },
+  {
+   "id": "bell-tower-campanile",
+   "name": "Bell tower (Campanile)",
+   "kind": "tower",
+   "years": [912, 1900],
+   "where": {"text": null, "near": "center", "metres": 55, "bearing": 180, "from": "our 3D scene, distances may be shortened"},
+   "size": {"width": null, "depth": null, "height": null, "model_plan": [15, 15]},
+   "made_of": null,
+   "look": "It took its final form in 1514 at a height of about 98.6 meters, with a gilded angel on top that turns with the wind. It stood until it collapsed in 1902",
+   "changes": [
+    {"year": 912, "what": "Construction of the tower began in the early 10th century and progressed slowly"},
+    {"year": 942, "what": "Construction of the tower began in the early 10th century and progressed slowly"},
+    {"year": 1071, "what": "The tower was raised to about 40 meters under Doge Domenico Selvo"},
+    {"year": 1156, "what": "The first belfry was added around 1156 to 1172, topped by a pointed wooden roof covered in copper that burned more than once"},
+    {"year": 1489, "what": "Lightning struck the wooden top in August 1489 and it burned, and the tower was given a temporary roof"},
+    {"year": 1511, "what": "After the earthquake of 1511 the tower was repaired and a new belfry of white stone was built"}
+   ],
+   "sure": {"level": "documented", "why": "Form and height are documented"},
+   "src": null
+  },
+  {
+   "id": "clock-tower",
+   "name": "Clock tower",
+   "kind": "tower",
+   "years": [1496, 1900],
+   "where": {"text": null, "near": "center", "metres": 25, "bearing": 0, "from": "our 3D scene, distances may be shortened"},
+   "size": {"width": null, "depth": null, "height": null, "model_plan": [11, 10]},
+   "made_of": ["bronze", "gold"],
+   "look": "Opened in February 1499. It has a blue and gold clock, a winged lion on a starry sky, and two bronze figures on top that strike the bell. The merchants' street to Rialto begins beneath it",
+   "sure": {"level": "partly", "why": "Documented; the height is approximate"},
+   "src": ["s15"]
+  },
+  {
+   "id": "library-of-st-mark-and-the-mint",
+   "name": "Library of St. Mark and the Mint",
+   "kind": "library",
+   "years": [1537, 1900],
+   "where": {"text": null, "near": "center", "metres": 105, "bearing": 180, "from": "our 3D scene, distances may be shortened"},
+   "size": {"width": null, "depth": null, "height": null, "model_plan": [84, 12]},
+   "made_of": ["stone"],
+   "look": "Designed by Jacopo Sansovino in 1537 and completed by Scamozzi in 1588. It has twenty-one white stone arches facing the Doge's Palace",
+   "sure": {"level": "partly", "why": "The number of arches and the dates are documented; the dimensions are approximate"},
+   "src": null
+  },
+  {
+   "id": "rialto-bridge",
+   "name": "Rialto Bridge",
+   "kind": "bridge",
+   "years": [1173, 1900],
+   "where": {"text": null, "near": "center", "metres": 205, "bearing": 315, "from": "our 3D scene, distances may be shortened"},
+   "size": {"width": null, "depth": null, "height": null, "model_plan": [12, 50]},
+   "made_of": ["stone"],
+   "look": "A single-arch stone bridge designed by Antonio da Ponte and built between 1588 and 1591. It carries two rows of shops",
+   "changes": [
+    {"year": 1173, "what": "The first crossing over the Grand Canal was a bridge on boats, from the 12th century. It was called the Coin Bridge"},
+    {"year": 1255, "what": "A wooden bridge built in 1255, with a middle section that was raised to let tall ships pass"},
+    {
+     "year": 1430,
+     "what": "Two rows of shops were added in the 15th century, and its middle section was raised to let ships pass. It collapsed in 1444 and 1524 and was rebuilt"
+    },
+    {"year": 1588, "what": "The stone bridge is being built in place of the wooden one between 1588 and 1591"}
+   ],
+   "sure": {"level": "documented", "why": "The form is documented; the width is about 22.9 meters"},
+   "src": ["s13"]
+  },
+  {
+   "id": "ca-d-oro-house-of-gold",
+   "name": "Ca' d'Oro (House of Gold)",
+   "kind": "houses",
+   "years": [1421, 1900],
+   "where": {"text": null, "near": "center", "metres": 375, "bearing": 315, "from": "our 3D scene, distances may be shortened"},
+   "size": {"width": null, "depth": null, "height": null, "model_plan": [22, 20]},
+   "made_of": ["gold"],
+   "look": "Marino Contarini's palace on the Grand Canal, built between 1421 and 1437. The ornaments of its facade were gilded in 1431, and none of the gold was left by 1600",
+   "sure": {"level": "partly", "why": "The form is documented; the dimensions are approximate"},
+   "src": null
+  },
+  {
+   "id": "santa-maria-della-salute",
+   "name": "Santa Maria della Salute",
+   "kind": "hall",
+   "years": [1631, 1900],
+   "where": {"text": null, "near": "center", "metres": 290, "bearing": 225, "from": "our 3D scene, distances may be shortened"},
+   "size": {"width": null, "depth": null, "height": null, "model_plan": [48, 74]},
+   "made_of": ["stone"],
+   "look": "Vowed after the plague of 1630 and designed by Baldassare Longhena. It is an octagonal building under a large dome supported by stone scrolls. Sources say it was completed in 1681 or 1687",
+   "sure": {"level": "partly", "why": "The length of 70 meters and width of 47 are documented; the height is an estimate"},
+   "src": ["s22"]
+  },
+  {
+   "id": "san-giorgio-maggiore",
+   "name": "San Giorgio Maggiore",
+   "kind": "church",
+   "years": [790, 1900],
+   "where": {"text": null, "near": "center", "metres": 375, "bearing": 135, "from": "our 3D scene, distances may be shortened"},
+   "size": {"width": null, "depth": null, "height": null, "model_plan": [38, 78]},
+   "made_of": null,
+   "look": "A church designed by Andrea Palladio and begun in 1566, with its white facade completed in 1610. Its tower fell in 1774 and was rebuilt in 1791",
+   "changes": [
+    {"year": 790, "what": "A small church built on the island around 790"},
+    {"year": 982, "what": "The island was given to Benedictine monks in 982. An earthquake destroyed its buildings in 1223, and they were rebuilt"}
+   ],
+   "sure": {"level": "partly", "why": "The dates are documented; the dimensions are estimates"},
+   "src": ["s23"]
+  },
+  {
+   "id": "arsenal-and-its-great-gate",
+   "name": "Arsenal and its great gate",
+   "kind": "gate",
+   "years": [1104, 1900],
+   "where": {"text": null, "near": "center", "metres": 440, "bearing": 90, "from": "our 3D scene, distances may be shortened"},
+   "size": {"width": null, "depth": null, "height": null, "model_plan": [54, 16]},
+   "made_of": null,
+   "look": "The shipyard. Its gate, in the form of a triumphal arch, was built around 1460, and two lions were added in 1687. At its peak it finished almost one ship a day",
+   "changes": [
+    {"year": 1104, "what": "A shipyard whose beginning is usually dated to about 1104"},
+    {"year": 1320, "what": "The shipyard was enlarged in 1320 to bring the building of warships and merchant ships together in one place"}
+   ],
+   "sure": {"level": "documented", "why": "The gate is documented; the shipyard here is much smaller than in reality"},
+   "src": ["s11"]
+  },
+  {
+   "id": "santi-giovanni-e-paolo",
+   "name": "Santi Giovanni e Paolo",
+   "kind": "church",
+   "years": [1430, 1900],
+   "where": {"text": null, "near": "center", "metres": 315, "bearing": 45, "from": "our 3D scene, distances may be shortened"},
+   "size": {"width": null, "depth": null, "height": null, "model_plan": [36, 92]},
+   "made_of": ["brick"],
+   "look": "A huge Gothic brick church, rebuilt and completed around 1430",
+   "sure": {"level": "partly", "why": "The date is documented; the details are simplified"},
+   "src": null
+  }
+ ],
+ "open": [
+  "Estimated so far: Distances outside St. Mark's Square are shortened to about half, and the buildings are at their real size",
+  "Estimated so far: The houses, alleys and small canals are simplified, and the positions of the palaces on the Grand Canal are approximate",
+  "Estimated so far: The form of the first castle, the first church and the tower before 1514 is an estimate",
+  "Estimated so far: In the early centuries the islands were more scattered, with marshes between them that are not shown here",
+  "Tie each building to the one source that proves it, and give its real place on the ground instead of its place in our scene"
+ ],
+ "sources": {
+  "s1": {"title": "Kingdom of Italy (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Reign_of_Italy"},
+  "s2": {"title": "Kingdom of Lombardy–Venetia (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Kingdom_of_Lombardy%E2%80%93Venetia"},
+  "s3": {"title": "Venetian cuisine (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Venetian_cuisine"},
+  "s4": {"title": "List of doges of Venice (Wikipedia)", "url": "https://en.wikipedia.org/wiki/List_of_doges_of_Venice"},
+  "s5": {"title": "The History Files: Venice", "url": "https://www.historyfiles.co.uk/KingListsEurope/ItalyVenice.htm"},
+  "s6": {"title": "Venice (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Venice"},
+  "s7": {"title": "Republic of Venice (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Republic_of_Venice"},
+  "s8": {"title": "History of the Republic of Venice (Wikipedia)", "url": "https://en.wikipedia.org/wiki/History_of_the_Republic_of_Venice"},
+  "s9": {"title": "Timeline of Venice (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Timeline_of_Venice"},
+  "s10": {"title": "St Mark's Basilica (Wikipedia)", "url": "https://en.wikipedia.org/wiki/St_Mark%27s_Basilica"},
+  "s11": {"title": "Venetian Arsenal (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Venetian_Arsenal"},
+  "s12": {"title": "Piazza San Marco (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Piazza_San_Marco"},
+  "s13": {"title": "Rialto Bridge (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Rialto_Bridge"},
+  "s14": {"title": "Doge's Palace (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Doge%27s_Palace"},
+  "s15": {"title": "St Mark's Clocktower (Wikipedia)", "url": "https://en.wikipedia.org/wiki/St_Mark%27s_Clocktower"},
+  "s16": {"title": "St Mark's Campanile (Wikipedia)", "url": "https://en.wikipedia.org/wiki/St_Mark%27s_Campanile"},
+  "s17": {"title": "History of the Doge's Palace (Wikipedia)", "url": "https://en.wikipedia.org/wiki/History_of_the_Doge%27s_Palace_in_Venice"},
+  "s18": {"title": "Procuratie (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Procuratie"},
+  "s19": {"title": "Biblioteca Marciana (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Biblioteca_Marciana"},
+  "s20": {"title": "Grand Canal (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Grand_Canal_(Venice)"},
+  "s21": {"title": "Ca' d'Oro (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Ca%27_d%27Oro"},
+  "s22": {"title": "Santa Maria della Salute (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Santa_Maria_della_Salute"},
+  "s23": {"title": "San Giorgio Maggiore (Wikipedia)", "url": "https://en.wikipedia.org/wiki/San_Giorgio_Maggiore_(church),_Venice"},
+  "s24": {"title": "The Venice Insider: Piazza facts", "url": "https://theveniceinsider.com/?p=2347"}
+ }
+}

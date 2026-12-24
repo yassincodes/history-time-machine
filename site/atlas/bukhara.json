@@ -1,0 +1,304 @@
+{
+ "id": "bukhara",
+ "name": "Bukhara",
+ "at": [39.77, 64.42],
+ "years": [-300, 1900],
+ "about": "One of the best kept old cities of Central Asia, grown around the fortress called the Ark. Its skyline is plain brick, one tall minaret and blue domes.",
+ "eras": [
+  {
+   "years": [-300, 499],
+   "title": "First fortress",
+   "state": null,
+   "leaders": null,
+   "people": {"count": null, "language": null, "religion": null, "food": null, "clothes": null, "work": null, "money": null},
+   "city": {"look": "A walled strongpoint of raw clay under the later Ark", "has": ["walls"], "area_km2": null},
+   "standing": [],
+   "known_people": null,
+   "src": ["s5"]
+  },
+  {
+   "years": [500, 708],
+   "title": "City of the Bukhar Khudahs",
+   "state": "Bukhar Khudahs",
+   "leaders": null,
+   "people": {
+    "count": null,
+    "language": null,
+    "religion": "Islam; older Zoroastrian traces",
+    "food": null,
+    "clothes": null,
+    "work": "trade on the Silk Road and learning",
+    "money": null,
+    "src": ["s1"]
+   },
+   "city": {"look": "The Ark is rebuilt with a palace in the 7th century, said to follow the shape of the Great Bear", "has": ["palaces"], "area_km2": null},
+   "standing": ["the-ark"],
+   "known_people": null,
+   "src": ["s5"]
+  },
+  {
+   "years": [709, 849],
+   "title": "Under the caliphs",
+   "state": "Umayyad and Abbasid governors",
+   "leaders": null,
+   "people": {
+    "count": null,
+    "language": null,
+    "religion": "Islam; older Zoroastrian traces",
+    "food": null,
+    "clothes": null,
+    "work": "trade on the Silk Road and learning",
+    "money": null,
+    "src": ["s1"]
+   },
+   "city": {"look": "A first Friday mosque stands south of the Ark, burned and rebuilt more than once", "has": ["mosques"], "area_km2": null},
+   "standing": ["the-ark"],
+   "known_people": null,
+   "src": ["s3", "s8"]
+  },
+  {
+   "years": [850, 999],
+   "title": "Samanid capital",
+   "state": "Samanids",
+   "leaders": null,
+   "people": {
+    "count": null,
+    "language": null,
+    "religion": "Islam; older Zoroastrian traces",
+    "food": null,
+    "clothes": null,
+    "work": "trade on the Silk Road and learning",
+    "money": null,
+    "src": ["s1"]
+   },
+   "city": {"look": "A palace with a portal on the Registan square west of the Ark, and a small brick tomb of the ruling family", "has": ["squares", "palaces"], "area_km2": null},
+   "standing": ["samanid-mausoleum", "the-ark"],
+   "known_people": null,
+   "src": ["s1", "s4", "s5"]
+  },
+  {
+   "years": [1000, 1219],
+   "title": "Karakhanid city",
+   "state": "Karakhanids, Khwarazm at the end",
+   "leaders": [
+    {
+     "name": "Arslan Khan",
+     "title": "khan",
+     "years": [1127, 1127],
+     "years_are": "seen in the source, not the whole reign",
+     "did": "builds the great minaret",
+     "src": ["s2"]
+    }
+   ],
+   "people": {
+    "count": null,
+    "language": null,
+    "religion": "Islam; older Zoroastrian traces",
+    "food": null,
+    "clothes": null,
+    "work": "trade on the Silk Road and learning",
+    "money": null,
+    "src": ["s1"]
+   },
+   "city": {"look": "A new Friday mosque with the great minaret of 1127, brick everywhere", "has": ["mosques"], "area_km2": null},
+   "standing": ["kalyan-minaret", "samanid-mausoleum", "the-ark"],
+   "known_people": null,
+   "src": ["s1", "s2", "s3"]
+  },
+  {
+   "years": [1220, 1499],
+   "title": "After Genghis Khan",
+   "state": "Mongol khans, then Timurids",
+   "leaders": null,
+   "people": {
+    "count": null,
+    "language": null,
+    "religion": "Islam; older Zoroastrian traces",
+    "food": null,
+    "clothes": null,
+    "work": "trade on the Silk Road and learning",
+    "money": null,
+    "src": ["s1"]
+   },
+   "city": {"look": "The mosque is destroyed, the minaret is spared. A madrasa of Ulugh Beg is built in the 15th century", "has": ["mosques"], "area_km2": null},
+   "standing": ["kalyan-minaret", "samanid-mausoleum", "the-ark"],
+   "known_people": null,
+   "events": [{"year": 1220, "what": "Genghis Khan destroys the Friday mosque and spares the minaret", "src": ["s2", "s3"]}],
+   "src": ["s2", "s3", "s8"]
+  },
+  {
+   "years": [1500, 1784],
+   "title": "Capital of the khanate",
+   "state": "Shaybanids, then Janids",
+   "leaders": [{"name": "Imam Quli Khan", "title": "khan", "years": [1611, 1642], "did": "his minister builds beside the pond", "src": ["s6"]}],
+   "people": {
+    "count": null,
+    "language": null,
+    "religion": "Islam; older Zoroastrian traces",
+    "food": null,
+    "clothes": null,
+    "work": "trade on the Silk Road and learning",
+    "money": null,
+    "src": ["s1"]
+   },
+   "city": {
+    "look": "The city takes the form it still has: great mosque and madrasas in facing pairs, domed markets at the crossings, ponds with trees",
+    "has": ["markets", "mosques", "ponds"],
+    "area_km2": null
+   },
+   "standing": ["kalyan-minaret", "kalyan-mosque", "mir-i-arab-madrasa", "samanid-mausoleum", "the-ark", "lab-i-hauz-pond-and-its-buildings"],
+   "known_people": null,
+   "src": ["s1", "s3", "s6", "s8"]
+  },
+  {
+   "years": [1785, 1867],
+   "title": "Emirate",
+   "state": "Manghit emirs",
+   "leaders": null,
+   "people": {
+    "count": null,
+    "language": null,
+    "religion": "Islam; older Zoroastrian traces",
+    "food": null,
+    "clothes": null,
+    "work": "trade on the Silk Road and learning",
+    "money": null,
+    "src": ["s1"]
+   },
+   "city": {"look": "The emir lives in the Ark. The four-towered Chor Minor is built in 1807", "has": null, "area_km2": null},
+   "standing": ["kalyan-minaret", "kalyan-mosque", "mir-i-arab-madrasa", "samanid-mausoleum", "the-ark", "lab-i-hauz-pond-and-its-buildings", "chor-minor"],
+   "known_people": null,
+   "src": ["s1", "s7"]
+  },
+  {
+   "years": [1868, 1900],
+   "title": "Emirate under Russian control",
+   "state": "Manghit emirs",
+   "leaders": null,
+   "people": {
+    "count": null,
+    "language": null,
+    "religion": "Islam; older Zoroastrian traces",
+    "food": null,
+    "clothes": null,
+    "work": "trade on the Silk Road and learning",
+    "money": null,
+    "src": ["s1"]
+   },
+   "city": {"look": "The old city is little changed. A summer palace is begun outside it about 1870", "has": ["palaces"], "area_km2": null},
+   "standing": ["kalyan-minaret", "kalyan-mosque", "mir-i-arab-madrasa", "samanid-mausoleum", "the-ark", "lab-i-hauz-pond-and-its-buildings", "chor-minor"],
+   "known_people": null,
+   "src": ["s1"]
+  }
+ ],
+ "places": [
+  {
+   "id": "kalyan-minaret",
+   "name": "Kalyan Minaret",
+   "kind": "tower",
+   "years": [1127, 1900],
+   "where": {"text": "beside the Kalyan Mosque, southeast of the Ark", "near": "kalyan-mosque", "metres": null, "bearing": 135},
+   "size": {"width": null, "depth": null, "height": 45.6, "diameter": [9, 9.7], "text": "45.6 m high, 48 m with its tip, 9 to 9.7 m across at the base, 6 m near the top"},
+   "made_of": ["brick"],
+   "look": "A round tapering tower of baked brick in bands of pattern, unglazed, with a lantern of arches on top",
+   "sure": {"level": "documented", "why": "Measured, still standing"},
+   "src": ["s2"]
+  },
+  {
+   "id": "kalyan-mosque",
+   "name": "Kalyan Mosque",
+   "kind": "mosque",
+   "years": [1515, 1900],
+   "where": {"text": "at the foot of the minaret", "near": null, "metres": null, "bearing": null},
+   "size": {"width": 130, "depth": 81, "height": null, "dome.height": 30, "text": "130 by 81 m, blue dome 30 m high"},
+   "made_of": ["tiles"],
+   "look": "A court ringed by halls with 288 small domes, a large blue dome over the end wall, blue and white tile mosaic",
+   "sure": {"level": "documented", "why": "Measured, still standing"},
+   "src": ["s3"]
+  },
+  {
+   "id": "mir-i-arab-madrasa",
+   "name": "Mir-i-Arab Madrasa",
+   "kind": "madrasa",
+   "years": [1535, 1900],
+   "where": {"text": "across the square from the mosque", "near": null, "metres": null, "bearing": null},
+   "size": {"width": 73, "depth": 55, "height": null, "court.width": 37, "court.depth": 33, "text": "73 by 55 m, court 37 by 33 m"},
+   "made_of": ["brick"],
+   "look": "A brick madrasa around a court, with a portal toward the square",
+   "sure": {"level": "documented", "why": "Size is measured; begun or finished in 1535, the page does not say which"},
+   "src": ["s3"]
+  },
+  {
+   "id": "samanid-mausoleum",
+   "name": "Samanid Mausoleum",
+   "kind": "tomb",
+   "years": [943, 1900],
+   "where": {"text": "west of the Ark, outside the old core", "near": "the-ark", "metres": null, "bearing": 270},
+   "size": {"width": null, "depth": null, "height": null, "dome.diameter": 7, "text": "dome about 7 m across"},
+   "made_of": ["brick"],
+   "look": "A small cube of baked brick laid like basketwork, one dome and four little ones, an arch in each side",
+   "sure": {"level": "documented", "why": "Still standing. Built between 892 and 943"},
+   "src": ["s1", "s4"]
+  },
+  {
+   "id": "the-ark",
+   "name": "The Ark",
+   "kind": "fort",
+   "years": [500, 1900],
+   "where": {"text": "west part of the old city", "near": null, "metres": null, "bearing": null},
+   "size": {
+    "width": null,
+    "depth": null,
+    "height": null,
+    "perimeter": 789.6,
+    "area_m2": 39600,
+    "wall.height": [16, 20],
+    "text": "789.6 m around, 3.96 hectares, walls 16 to 20 m high"
+   },
+   "made_of": ["brick", "clay"],
+   "look": "A fortress on a mound of its own ruins, sloping brick-faced clay walls, a gate to the square on the west",
+   "sure": {"level": "documented", "why": "Measured. What stands now is mostly later rebuilding"},
+   "src": ["s5", "s8"]
+  },
+  {
+   "id": "lab-i-hauz-pond-and-its-buildings",
+   "name": "Lab-i Hauz pond and its buildings",
+   "kind": "water",
+   "years": [1623, 1900],
+   "where": {"text": "in the southeast of the old city", "near": null, "metres": null, "bearing": null},
+   "size": {"width": null, "depth": null, "height": null, "pond.width": 46, "pond.depth": 36, "text": "pond 46 by 36 m"},
+   "made_of": null,
+   "look": "A stepped pond under old trees, with the Kukeldash Madrasa of 1569 on the north, a khanaqah of 1620 on the west and a madrasa of 1622 on the east",
+   "sure": {"level": "documented", "why": "Dated and still standing"},
+   "src": ["s6"]
+  },
+  {
+   "id": "chor-minor",
+   "name": "Chor Minor",
+   "kind": "gate",
+   "years": [1807, 1900],
+   "where": {"text": "in the eastern lanes", "near": null, "metres": null, "bearing": null},
+   "size": {"width": null, "depth": null, "height": null},
+   "made_of": null,
+   "look": "A square gatehouse with four corner towers, each under a blue tiled dome",
+   "sure": {"level": "documented", "why": "Still standing; the madrasa behind it is gone"},
+   "src": ["s7"]
+  }
+ ],
+ "leaders_without_years": [{"name": "Ismail Samani", "title": "amir", "did": "founder of the Samanid state; his family tomb stands", "src": ["s4"]}],
+ "open": [
+  "How many people lived here in the 10th and in the 16th century?",
+  "The Samanid palace on the Registan is known only from texts. Is there any plan?",
+  "Course, height and gates of the outer city wall"
+ ],
+ "sources": {
+  "s1": {"title": "Bukhara (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Bukhara"},
+  "s2": {"title": "Kalyan Minaret (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Kalyan_Minaret"},
+  "s3": {"title": "Po-i-Kalyan (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Po-i-Kalyan"},
+  "s4": {"title": "Samanid Mausoleum (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Samanid_Mausoleum"},
+  "s5": {"title": "Ark of Bukhara (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Ark_of_Bukhara"},
+  "s6": {"title": "Lab-i Hauz (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Lab-i_Hauz"},
+  "s7": {"title": "Chor Minor (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Chor_Minor"},
+  "s8": {"title": "UNESCO World Heritage: Historic Centre of Bukhara", "url": "https://whc.unesco.org/en/list/602/"}
+ }
+}

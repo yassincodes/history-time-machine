@@ -1,0 +1,185 @@
+{
+ "id": "levuka",
+ "name": "Levuka",
+ "at": [-17.68, 178.83],
+ "years": [1700, 1900],
+ "about": "First colonial capital of Fiji, a small port of wooden houses between the sea and the steep green slopes of an old volcano.",
+ "eras": [
+  {
+   "years": [1700, 1819],
+   "title": "Fijian villages",
+   "state": "Fijian chiefs",
+   "leaders": null,
+   "people": {"count": null, "language": null, "religion": null, "food": null, "clothes": null, "work": null, "money": null},
+   "city": {
+    "look": "Villages by the creeks, among them Totoga and Nasau. The first year is only a starting point for the scene, the villages may be older",
+    "has": null,
+    "area_km2": null
+   },
+   "standing": ["village-houses-of-totoga-and-nasau"],
+   "known_people": null,
+   "src": ["s2"]
+  },
+  {
+   "years": [1820, 1857],
+   "title": "Foreign traders arrive",
+   "state": "Fijian chiefs",
+   "leaders": null,
+   "people": {"count": null, "language": null, "religion": null, "food": null, "clothes": null, "work": null, "money": null},
+   "city": {"look": "Houses and stores of European and American traders on the beach next to the villages", "has": null, "area_km2": null},
+   "standing": ["village-houses-of-totoga-and-nasau"],
+   "known_people": null,
+   "src": ["s1", "s2"]
+  },
+  {
+   "years": [1858, 1870],
+   "title": "Mission and port",
+   "state": "Fijian chiefs",
+   "leaders": null,
+   "people": {
+    "count": [{"min": 2000, "max": null, "year": 1870}],
+    "language": null,
+    "religion": null,
+    "food": null,
+    "clothes": null,
+    "work": null,
+    "money": null,
+    "note": "more than 2,000 in 1870"
+   },
+   "city": {"look": "Catholic and Wesleyan missions, a newspaper from 1869, hotels and stores along Beach Street", "has": null, "area_km2": null},
+   "standing": ["beach-street-and-the-sea-wall", "sacred-heart-church-and-priests-house", "royal-hotel", "village-houses-of-totoga-and-nasau"],
+   "known_people": null,
+   "src": ["s1", "s2"]
+  },
+  {
+   "years": [1871, 1873],
+   "title": "Capital of a kingdom",
+   "state": "King Cakobau",
+   "leaders": [
+    {
+     "name": "Seru Epenisa Cakobau",
+     "title": "king",
+     "years": [1871, 1874],
+     "years_are": "seen in the source, not the whole reign",
+     "did": "crowned here in 1871, gives Fiji to Britain in 1874",
+     "src": ["s1", "s2"]
+    }
+   ],
+   "people": {"count": null, "language": null, "religion": null, "food": null, "clothes": null, "work": null, "money": null},
+   "city": {"look": "Fiji's first modern state is founded here in 1871", "has": null, "area_km2": null},
+   "standing": ["beach-street-and-the-sea-wall", "sacred-heart-church-and-priests-house", "royal-hotel", "village-houses-of-totoga-and-nasau"],
+   "known_people": null,
+   "src": ["s1"]
+  },
+  {
+   "years": [1874, 1881],
+   "title": "Colonial capital",
+   "state": "British Empire",
+   "leaders": [
+    {
+     "name": "Seru Epenisa Cakobau",
+     "title": "king",
+     "years": [1871, 1874],
+     "years_are": "seen in the source, not the whole reign",
+     "did": "crowned here in 1871, gives Fiji to Britain in 1874",
+     "src": ["s1", "s2"]
+    }
+   ],
+   "people": {"count": null, "language": null, "religion": null, "food": null, "clothes": null, "work": null, "money": null},
+   "city": {"look": "Fiji is given to Britain here in 1874. The government begins to move to Suva in 1877", "has": null, "area_km2": null},
+   "standing": ["beach-street-and-the-sea-wall", "sacred-heart-church-and-priests-house", "royal-hotel", "morris-hedstrom-store", "village-houses-of-totoga-and-nasau"],
+   "known_people": null,
+   "src": ["s1", "s2"]
+  },
+  {
+   "years": [1882, 1900],
+   "title": "Quiet trading port",
+   "state": "British Empire",
+   "leaders": null,
+   "people": {"count": null, "language": null, "religion": null, "food": null, "clothes": null, "work": null, "money": null},
+   "city": {"look": "The capital is gone, the trading houses stay and still build", "has": null, "area_km2": null},
+   "standing": ["beach-street-and-the-sea-wall", "sacred-heart-church-and-priests-house", "royal-hotel", "morris-hedstrom-store", "town-hall"],
+   "known_people": null,
+   "src": ["s1", "s2"]
+  }
+ ],
+ "places": [
+  {
+   "id": "beach-street-and-the-sea-wall",
+   "name": "Beach Street and the sea wall",
+   "kind": "street",
+   "years": [1870, 1900],
+   "where": {"text": "along the shore", "near": null, "metres": null, "bearing": null},
+   "size": {"width": null, "depth": null, "height": null},
+   "made_of": ["stone", "wood", "concrete"],
+   "look": "A row of one and two-storey timber shops with metal roofs and wide verandas behind a sea wall of stone and concrete",
+   "sure": {"level": "partly", "why": "The street stands, but many buildings and the wall have several dates"},
+   "src": ["s2"]
+  },
+  {
+   "id": "sacred-heart-church-and-priests-house",
+   "name": "Sacred Heart Church and priests' house",
+   "kind": "church",
+   "years": [1862, 1900],
+   "where": {"text": "on Beach Street", "near": null, "metres": null, "bearing": null},
+   "size": {"width": null, "depth": null, "height": null},
+   "made_of": ["wood"],
+   "look": "A timber church with a house for the priests",
+   "sure": {"level": "partly", "why": "From the 1860s; the exact year is an estimate"},
+   "src": ["s2"]
+  },
+  {
+   "id": "royal-hotel",
+   "name": "Royal Hotel",
+   "kind": "hall",
+   "years": [1868, 1900],
+   "where": {"text": "by the creek", "near": null, "metres": null, "bearing": null},
+   "size": {"width": null, "depth": null, "height": null, "storeys": 2, "text": "two storeys"},
+   "made_of": ["wood"],
+   "look": "A white timber hotel with verandas",
+   "sure": {"level": "partly", "why": "Founded in the late 1860s; the present building may be later"},
+   "src": ["s2"]
+  },
+  {
+   "id": "morris-hedstrom-store",
+   "name": "Morris Hedstrom store",
+   "kind": "market",
+   "years": [1878, 1900],
+   "where": {"text": "on Beach Street", "near": null, "metres": null, "bearing": null},
+   "size": {"width": null, "depth": null, "height": null},
+   "made_of": null,
+   "look": "A long trading store with a metal roof, a bond store beside it",
+   "sure": {"level": "documented", "why": "Built in 1878, now the community centre"},
+   "src": ["s1", "s2"]
+  },
+  {
+   "id": "town-hall",
+   "name": "Town hall",
+   "kind": "hall",
+   "years": [1898, 1900],
+   "where": {"text": "in the town", "near": null, "metres": null, "bearing": null},
+   "size": {"width": null, "depth": null, "height": null},
+   "made_of": null,
+   "look": "A hall built for the jubilee of Queen Victoria",
+   "sure": {"level": "documented", "why": "Built in 1898"},
+   "src": ["s1"]
+  },
+  {
+   "id": "village-houses-of-totoga-and-nasau",
+   "name": "Village houses of Totoga and Nasau",
+   "kind": "houses",
+   "years": [1700, 1874],
+   "where": {"text": "on flat land by the creeks behind the beach", "near": null, "metres": null, "bearing": null},
+   "size": {"width": null, "depth": null, "height": null},
+   "made_of": ["earth"],
+   "look": "High thatched roofs on earth platforms",
+   "sure": {"level": "estimated", "why": "The village places are known; the houses follow the general Fijian kind and need a source"},
+   "src": ["s2"]
+  }
+ ],
+ "open": ["Measured plan of any house on Beach Street", "Shape and number of the houses of Totoga and Nasau", "Which buildings were lost in fires and storms before 1900?"],
+ "sources": {
+  "s1": {"title": "Levuka (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Levuka"},
+  "s2": {"title": "UNESCO World Heritage: Levuka Historical Port Town", "url": "https://whc.unesco.org/en/list/1399/"}
+ }
+}

@@ -1,0 +1,202 @@
+{
+ "id": "gyeongju",
+ "name": "Gyeongju",
+ "at": [35.86, 129.22],
+ "years": [-57, 1900],
+ "about": "Capital of the kingdom of Silla for almost a thousand years. Round grass tombs of kings stand like hills between the houses.",
+ "eras": [
+  {
+   "years": [-57, 526],
+   "title": "Town of the first Silla kings",
+   "state": "Kings of Silla",
+   "leaders": null,
+   "people": {
+    "count": null,
+    "language": null,
+    "religion": "Buddhism, against the wish of many nobles at first",
+    "food": null,
+    "clothes": null,
+    "work": "a capital market from 490, an east market from 509",
+    "money": null,
+    "src": ["s1", "s2"]
+   },
+   "city": {"look": "Villages around a hill fort shaped like a half moon. Kings lie under great round mounds", "has": ["platforms"], "area_km2": null},
+   "standing": ["cheonmachong-and-the-royal-mounds"],
+   "known_people": null,
+   "src": ["s1", "s7", "s8"]
+  },
+  {
+   "years": [527, 667],
+   "title": "Buddhism arrives",
+   "state": "Kings and queens of Silla",
+   "leaders": [
+    {
+     "name": "Jinheung",
+     "title": "king",
+     "years": [553, 553],
+     "years_are": "seen in the source, not the whole reign",
+     "did": "begins the temple of Hwangnyongsa",
+     "src": ["s2"]
+    },
+    {"name": "Seondeok", "title": "queen", "years": [634, 634], "years_are": "seen in the source, not the whole reign", "did": "founds Bunhwangsa", "src": ["s6"]}
+   ],
+   "people": {
+    "count": null,
+    "language": null,
+    "religion": "Buddhism, against the wish of many nobles at first",
+    "food": null,
+    "clothes": null,
+    "work": "a capital market from 490, an east market from 509",
+    "money": null,
+    "src": ["s1", "s2"]
+   },
+   "city": {"look": "Great temples, a wooden tower of nine floors, a stone tower for watching the stars", "has": ["temples", "towers"], "area_km2": null},
+   "standing": ["pagoda-of-hwangnyongsa", "cheomseongdae", "brick-like-pagoda-of-bunhwangsa", "cheonmachong-and-the-royal-mounds"],
+   "known_people": null,
+   "src": ["s2", "s3", "s4", "s6"]
+  },
+  {
+   "years": [668, 935],
+   "title": "Capital of most of Korea",
+   "state": "Unified Silla",
+   "leaders": [
+    {"name": "Munmu", "title": "king", "years": [674, 674], "years_are": "seen in the source, not the whole reign", "did": "has the palace pond dug", "src": ["s9"]},
+    {
+     "name": "Gyeongdeok",
+     "title": "king",
+     "years": [750, 750],
+     "years_are": "seen in the source, not the whole reign",
+     "did": "stone stairs and pagodas of Bulguksa",
+     "src": ["s4"]
+    }
+   ],
+   "people": {
+    "count": null,
+    "language": null,
+    "religion": "Buddhism, against the wish of many nobles at first",
+    "food": null,
+    "clothes": null,
+    "work": "a capital market from 490, an east market from 509",
+    "money": null,
+    "note": "178,936 households in an old text, close to a million people, much disputed",
+    "src": ["s1", "s2"]
+   },
+   "city": {"look": "A rich city with palaces on a pond and temples on the hills", "has": ["palaces", "temples", "ponds"], "area_km2": null},
+   "standing": ["pagoda-of-hwangnyongsa", "cheomseongdae", "donggung-palace-and-wolji-pond", "bulguksa", "brick-like-pagoda-of-bunhwangsa", "cheonmachong-and-the-royal-mounds"],
+   "known_people": null,
+   "src": ["s1", "s5", "s8"]
+  },
+  {
+   "years": [936, 1391],
+   "title": "Eastern Capital",
+   "state": "Goryeo",
+   "leaders": null,
+   "people": {"count": null, "language": null, "religion": null, "food": null, "clothes": null, "work": null, "money": null},
+   "city": {"look": "A regional town. Mongol troops burn the great tower in 1238", "has": ["towers"], "area_km2": null},
+   "standing": ["pagoda-of-hwangnyongsa", "cheomseongdae", "bulguksa", "brick-like-pagoda-of-bunhwangsa", "cheonmachong-and-the-royal-mounds"],
+   "known_people": null,
+   "src": ["s1", "s2"]
+  },
+  {
+   "years": [1392, 1900],
+   "title": "Country town",
+   "state": "Joseon",
+   "leaders": null,
+   "people": {"count": null, "language": null, "religion": null, "food": null, "clothes": null, "work": null, "money": null},
+   "city": {"look": "Japanese troops burn the temple of Bulguksa in the 1590s; it is rebuilt", "has": ["temples"], "area_km2": null},
+   "standing": ["cheomseongdae", "bulguksa", "brick-like-pagoda-of-bunhwangsa", "cheonmachong-and-the-royal-mounds"],
+   "known_people": null,
+   "src": ["s1", "s4"]
+  }
+ ],
+ "places": [
+  {
+   "id": "pagoda-of-hwangnyongsa",
+   "name": "Pagoda of Hwangnyongsa",
+   "kind": "stupa",
+   "years": [645, 1238],
+   "where": {"text": "on the plain near the palace", "near": null, "metres": null, "bearing": null},
+   "size": {"width": null, "depth": null, "height": [68, 80], "storeys": 9, "text": "68 or 80 m high, nine storeys"},
+   "made_of": ["wood"],
+   "look": "A giant square wooden tower without iron nails",
+   "sure": {"level": "partly", "why": "The base is excavated, the height comes from an old text. The first year is an estimate in the 7th century"},
+   "src": ["s2"]
+  },
+  {
+   "id": "cheomseongdae",
+   "name": "Cheomseongdae",
+   "kind": "observatory",
+   "years": [640, 1900],
+   "where": {"text": "near the half moon palace", "near": null, "metres": null, "bearing": null},
+   "size": {"width": null, "depth": null, "height": 9.17, "base.width": 5.7, "base.depth": 5.7, "text": "9.17 m high, base 5.7 m a side"},
+   "made_of": ["granite"],
+   "look": "A bottle-shaped tower of about 365 cut granite blocks with one square window",
+   "sure": {"level": "documented", "why": "Still standing, year is an estimate from the 7th century"},
+   "src": ["s3"]
+  },
+  {
+   "id": "donggung-palace-and-wolji-pond",
+   "name": "Donggung Palace and Wolji Pond",
+   "kind": "palace",
+   "years": [674, 935],
+   "where": {"text": "beside the palace hill", "near": null, "metres": null, "bearing": null},
+   "size": {"width": null, "depth": null, "height": null, "pond.width": 200, "pond.depth": 180, "text": "pond 200 by 180 m"},
+   "made_of": ["stone", "wood"],
+   "look": "A pond with stone banks and islands, five timber halls along its west and south",
+   "sure": {"level": "partly", "why": "The bases are excavated, halls are modern rebuildings. The first year is an estimate"},
+   "src": ["s5"]
+  },
+  {
+   "id": "bulguksa",
+   "name": "Bulguksa",
+   "kind": "temple",
+   "years": [751, 1593],
+   "where": {"text": "on a mountain slope southeast of the city", "near": null, "metres": null, "bearing": null},
+   "size": {"width": null, "depth": null, "height": null, "text": "pagodas 8.2 m and 10.4 m high"},
+   "made_of": ["stone", "wood"],
+   "look": "Stone terraces with stairs like bridges, timber halls, one plain and one rich stone pagoda",
+   "sure": {"level": "partly", "why": "Stone parts are original; the year is an estimate"},
+   "src": ["s4"]
+  },
+  {
+   "id": "brick-like-pagoda-of-bunhwangsa",
+   "name": "Brick-like pagoda of Bunhwangsa",
+   "kind": "stupa",
+   "years": [634, 1900],
+   "where": {"text": "near Hwangnyongsa", "near": null, "metres": null, "bearing": null},
+   "size": {"width": null, "depth": null, "height": null},
+   "made_of": ["brick", "stone"],
+   "look": "A square tower of black stone cut like bricks",
+   "sure": {"level": "partly", "why": "Built in 634; only the lower part is left and the first number of floors is unknown"},
+   "src": ["s6"]
+  },
+  {
+   "id": "cheonmachong-and-the-royal-mounds",
+   "name": "Cheonmachong and the royal mounds",
+   "kind": "tomb",
+   "years": [500, 1900],
+   "where": {"text": "in the middle of the city", "near": null, "metres": null, "bearing": null},
+   "size": {"width": null, "depth": null, "height": 12.7, "diameter": 47, "text": "47 m across, 12.7 m high"},
+   "made_of": ["stone", "earth"],
+   "look": "A round hill of earth and stones covered with grass, among many others",
+   "sure": {"level": "documented", "why": "Measured; the year is an estimate"},
+   "src": ["s7"]
+  }
+ ],
+ "open": [
+  "What stood on the half moon hill, the palace of Wolseong?",
+  "Street grid of the capital in the 8th century",
+  "Is the number of 178,936 households right, or a copying mistake?"
+ ],
+ "sources": {
+  "s1": {"title": "Gyeongju (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Gyeongju"},
+  "s2": {"title": "Hwangnyongsa (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Hwangnyongsa"},
+  "s3": {"title": "Cheomseongdae (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Cheomseongdae"},
+  "s4": {"title": "Bulguksa (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Bulguksa"},
+  "s5": {"title": "Donggung Palace and Wolji Pond (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Donggung_Palace_and_Wolji_Pond"},
+  "s6": {"title": "Bunhwangsa (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Bunhwangsa"},
+  "s7": {"title": "Cheonmachong (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Cheonmachong"},
+  "s8": {"title": "UNESCO World Heritage: Gyeongju Historic Areas", "url": "https://whc.unesco.org/en/list/976/"},
+  "s9": {"title": "Donggung Palace and Wolji Pond in Gyeongju (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Donggung_Palace_and_Wolji_Pond_in_Gyeongju"}
+ }
+}

@@ -1,0 +1,211 @@
+{
+ "id": "chicago",
+ "name": "Chicago",
+ "at": [41.85, -87.65],
+ "years": [1696, 1900],
+ "about": "From a river mouth with one fort to a city of over a million within a lifetime. It burned in 1871, and the tall building with a metal frame grew up in its place.",
+ "eras": [
+  {
+   "years": [1696, 1802],
+   "title": "River mouth",
+   "state": "Wea, Miami and later the Potawatomi",
+   "leaders": [
+    {
+     "name": "Jean Baptiste Point du Sable",
+     "title": "settler and trader",
+     "years": [1788, 1790],
+     "years_are": "seen in the source, not the whole reign",
+     "did": "builds the first farm at the river mouth",
+     "src": ["s1"]
+    }
+   ],
+   "people": {"count": null, "language": null, "religion": null, "food": null, "clothes": null, "work": null, "money": null},
+   "city": {"look": "A French mission for a few years, villages, then the farm of Jean Baptiste Point du Sable around 1790", "has": ["fields"], "area_km2": null},
+   "standing": [],
+   "known_people": null,
+   "src": ["s1", "s6"]
+  },
+  {
+   "years": [1803, 1832],
+   "title": "Fort and trading post",
+   "state": "United States",
+   "leaders": null,
+   "people": {
+    "count": [{"min": null, "max": 100, "year": null}],
+    "language": null,
+    "religion": null,
+    "food": null,
+    "clothes": null,
+    "work": null,
+    "money": null,
+    "note": "fewer than 100"
+   },
+   "city": {"look": "A log fort and a few cabins on a slow river", "has": ["river"], "area_km2": null},
+   "standing": ["first-fort-dearborn", "second-fort-dearborn"],
+   "known_people": null,
+   "src": ["s1", "s6"]
+  },
+  {
+   "years": [1833, 1870],
+   "title": "Boom town",
+   "state": "United States",
+   "leaders": null,
+   "people": {
+    "count": [{"min": 350, "max": 350, "year": 1833}, {"min": 4000, "max": null, "year": 1840}, {"min": 299000, "max": 299000, "year": 1870}],
+    "language": null,
+    "religion": null,
+    "food": null,
+    "clothes": null,
+    "work": null,
+    "money": null,
+    "note": "350 in 1833, over 4,000 in 1840, 299,000 in 1870"
+   },
+   "city": {"look": "Streets of timber houses, railways and grain", "has": ["railway"], "area_km2": null},
+   "standing": ["second-fort-dearborn", "water-tower"],
+   "known_people": null,
+   "src": ["s1"]
+  },
+  {
+   "years": [1871, 1884],
+   "title": "After the fire",
+   "state": "United States",
+   "leaders": null,
+   "people": {
+    "count": [{"min": 300000, "max": 300000, "year": null}],
+    "language": null,
+    "religion": null,
+    "food": null,
+    "clothes": null,
+    "work": null,
+    "money": null,
+    "note": "about 300,000 at the fire"
+   },
+   "city": {"look": "Wide black ruins, then brick and stone by strict new fire rules", "has": ["ruins"], "area_km2": null},
+   "standing": ["water-tower"],
+   "known_people": null,
+   "events": [{"year": 1871, "what": "Great fire from 8 to 10 October, about 17,000 buildings lost and about 300 dead", "src": ["s1", "s7"]}],
+   "src": ["s1", "s7"]
+  },
+  {
+   "years": [1885, 1900],
+   "title": "First skyscrapers",
+   "state": "United States",
+   "leaders": null,
+   "people": {"count": null, "language": null, "religion": null, "food": null, "clothes": null, "work": null, "money": null},
+   "city": {"look": "Office blocks of ten and more floors, and in 1893 a white fair on the lake", "has": null, "area_km2": null},
+   "standing": ["water-tower", "home-insurance-building", "rookery-building", "auditorium-building", "white-city-of-the-world-s-fair", "first-ferris-wheel"],
+   "known_people": null,
+   "src": ["s2", "s3", "s5", "s8"]
+  }
+ ],
+ "places": [
+  {
+   "id": "first-fort-dearborn",
+   "name": "First Fort Dearborn",
+   "kind": "fort",
+   "years": [1804, 1812],
+   "where": {"text": "on the south side of the river mouth", "near": null, "metres": null, "bearing": null},
+   "size": {"width": null, "depth": null, "height": null},
+   "made_of": ["wood", "logs"],
+   "look": "A log fort with two wooden fences around it",
+   "sure": {"level": "partly", "why": "Built from 1803, plan known, size still missing"},
+   "src": ["s1", "s6"]
+  },
+  {
+   "id": "second-fort-dearborn",
+   "name": "Second Fort Dearborn",
+   "kind": "fort",
+   "years": [1816, 1857],
+   "where": {"text": "on the same place", "near": null, "metres": null, "bearing": null},
+   "size": {"width": null, "depth": null, "height": null},
+   "made_of": ["logs"],
+   "look": "A new log fort with a blockhouse",
+   "sure": {"level": "partly", "why": "Parts are lost in 1855 and 1857, the last in 1871. Another page gives 1818"},
+   "src": ["s6"]
+  },
+  {
+   "id": "water-tower",
+   "name": "Water Tower",
+   "kind": "tower",
+   "years": [1869, 1900],
+   "where": {"text": "north of the river", "near": null, "metres": null, "bearing": null},
+   "size": {"width": null, "depth": null, "height": 55.6, "text": "55.6 m high"},
+   "made_of": ["limestone"],
+   "look": "A slim tower of yellowish limestone with small castle turrets",
+   "sure": {"level": "documented", "why": "It lived through the fire and still stands"},
+   "src": ["s4"]
+  },
+  {
+   "id": "home-insurance-building",
+   "name": "Home Insurance Building",
+   "kind": "hall",
+   "years": [1885, 1900],
+   "where": {"text": "in the business center", "near": null, "metres": null, "bearing": null},
+   "size": {"width": null, "depth": null, "height": 42, "storeys": 10, "text": "42 m high, 10 storeys"},
+   "made_of": ["brick", "stone", "iron"],
+   "look": "A block of stone and brick on an iron frame, one of the first of its kind",
+   "changes": [{"year": 1891, "what": "Two storeys are added, now 55 m high"}],
+   "sure": {"level": "documented", "why": "Later pulled down, known from photographs"},
+   "src": ["s3"]
+  },
+  {
+   "id": "rookery-building",
+   "name": "Rookery Building",
+   "kind": "hall",
+   "years": [1888, 1900],
+   "where": {"text": "on LaSalle Street", "near": null, "metres": null, "bearing": null},
+   "size": {"width": null, "depth": null, "height": 55, "storeys": 12, "text": "55 m high, 12 storeys"},
+   "made_of": ["brick", "granite"],
+   "look": "Rough granite below, brown-red brick above, with a glass-roofed court inside",
+   "sure": {"level": "documented", "why": "Still standing"},
+   "src": ["s8"]
+  },
+  {
+   "id": "auditorium-building",
+   "name": "Auditorium Building",
+   "kind": "hall",
+   "years": [1889, 1900],
+   "where": {"text": "on Michigan Avenue", "near": null, "metres": null, "bearing": null},
+   "size": {"width": null, "depth": null, "height": null, "storeys": 10, "theatre.width": 75, "theatre.depth": 36, "text": "10 storeys, tower of 17; theatre 75 by 36 m"},
+   "made_of": null,
+   "look": "A massive block with great arches and a tower on the south side",
+   "sure": {"level": "documented", "why": "Still standing"},
+   "src": ["s5"]
+  },
+  {
+   "id": "white-city-of-the-world-s-fair",
+   "name": "White City of the World's Fair",
+   "kind": "hall",
+   "years": [1893, 1894],
+   "where": {"text": "on the lake, in the south of the city", "near": null, "metres": null, "bearing": null},
+   "size": {"width": null, "depth": null, "height": null, "area_m2": 2790000, "text": "about 279 hectares"},
+   "made_of": ["plaster"],
+   "look": "Huge white halls of plaster over frames, around water basins",
+   "sure": {"level": "documented", "why": "Built for one summer; how each hall ended has to be checked"},
+   "src": ["s2"]
+  },
+  {
+   "id": "first-ferris-wheel",
+   "name": "First Ferris wheel",
+   "kind": "wheel",
+   "years": [1893, 1894],
+   "where": {"text": "at the fair", "near": null, "metres": null, "bearing": null},
+   "size": {"width": null, "depth": null, "height": 80.5, "text": "80.5 m high, 36 cars for 40 people each"},
+   "made_of": ["steel"],
+   "look": "A giant steel wheel",
+   "sure": {"level": "documented", "why": "Known from photographs"},
+   "src": ["s2"]
+  }
+ ],
+ "open": ["Villages and paths of the Potawatomi around the river mouth", "Course and width of the river before 1855", "Plan and measures of both forts"],
+ "sources": {
+  "s1": {"title": "History of Chicago (Wikipedia)", "url": "https://en.wikipedia.org/wiki/History_of_Chicago"},
+  "s2": {"title": "World's Columbian Exposition (Wikipedia)", "url": "https://en.wikipedia.org/wiki/World%27s_Columbian_Exposition"},
+  "s3": {"title": "Home Insurance Building (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Home_Insurance_Building"},
+  "s4": {"title": "Chicago Water Tower (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Chicago_Water_Tower"},
+  "s5": {"title": "Auditorium Building (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Auditorium_Building"},
+  "s6": {"title": "Fort Dearborn (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Fort_Dearborn"},
+  "s7": {"title": "Great Chicago Fire (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Great_Chicago_Fire"},
+  "s8": {"title": "Rookery Building (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Rookery_Building"}
+ }
+}

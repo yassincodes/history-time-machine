@@ -1,0 +1,209 @@
+{
+ "id": "hampi",
+ "name": "Hampi",
+ "at": [15.34, 76.46],
+ "years": [1200, 1900],
+ "about": "Ruins of Vijayanagara, capital of a South Indian empire, set among granite boulders on the Tungabhadra river. It was looted for months in 1565 and never lived in as a capital again.",
+ "eras": [
+  {
+   "years": [1200, 1335],
+   "title": "Place of pilgrimage",
+   "state": "Hoysala kings, and a small kingdom nearby",
+   "leaders": null,
+   "people": {"count": null, "language": null, "religion": null, "food": null, "clothes": null, "work": null, "money": null},
+   "city": {
+    "look": "A temple of Virupaksha and small shrines by the river. Armies from Delhi pass through in the early 14th century",
+    "has": ["river", "temples"],
+    "area_km2": null
+   },
+   "standing": [],
+   "known_people": null,
+   "src": ["s1", "s2", "s3"]
+  },
+  {
+   "years": [1336, 1499],
+   "title": "New capital",
+   "state": "Vijayanagara Empire",
+   "leaders": [
+    {
+     "name": "Devaraya II",
+     "title": "king",
+     "years": [1426, 1439],
+     "years_are": "seen in the source, not the whole reign",
+     "did": "temples and a hall are built under him",
+     "src": ["s1"]
+    }
+   ],
+   "people": {
+    "count": null,
+    "language": null,
+    "religion": "mostly Hindu, with Jains and Muslims",
+    "food": null,
+    "clothes": null,
+    "work": "market streets, trade by sea ports",
+    "money": null,
+    "src": ["s1", "s2"]
+   },
+   "city": {"look": "Walls, a royal centre and markets grow among the rocks, with channels and tanks for water", "has": ["walls", "canals", "markets", "ponds"], "area_km2": null},
+   "standing": ["virupaksha-temple", "virupaksha-market-street", "hall-of-a-hundred-columns"],
+   "known_people": null,
+   "src": ["s1", "s2", "s4"]
+  },
+  {
+   "years": [1500, 1564],
+   "title": "One of the great cities of Asia",
+   "state": "Vijayanagara Empire",
+   "leaders": null,
+   "people": {
+    "count": [{"min": 500000, "max": 500000, "year": null}],
+    "language": null,
+    "religion": "mostly Hindu, with Jains and Muslims",
+    "food": null,
+    "clothes": null,
+    "work": "market streets, trade by sea ports",
+    "money": null,
+    "note": "about 500,000 by travellers' accounts, which some doubt",
+    "src": ["s1", "s2"]
+   },
+   "city": {
+    "look": "Temple towns with long stone market streets, a royal quarter with platforms and pavilions, forts and gates, farms between the quarters",
+    "has": ["gates", "markets", "temples", "platforms", "fields"],
+    "area_km2": null
+   },
+   "standing": ["virupaksha-temple", "virupaksha-market-street", "vitthala-temple", "krishna-temple", "narasimha-statue", "hall-of-a-hundred-columns"],
+   "known_people": null,
+   "src": ["s1", "s2", "s4"]
+  },
+  {
+   "years": [1565, 1799],
+   "title": "Sacked and empty",
+   "state": "sultanates of the Deccan, later powers",
+   "leaders": null,
+   "people": {
+    "count": null,
+    "language": null,
+    "religion": "mostly Hindu, with Jains and Muslims",
+    "food": null,
+    "clothes": null,
+    "work": "market streets, trade by sea ports",
+    "money": null,
+    "src": ["s1", "s2"]
+   },
+   "city": {"look": "Burned stone halls and broken towers. More than 1,600 remains survive in all", "has": ["towers"], "area_km2": null},
+   "standing": ["virupaksha-temple", "virupaksha-market-street", "vitthala-temple", "krishna-temple", "narasimha-statue", "hall-of-a-hundred-columns"],
+   "known_people": null,
+   "events": [{"year": 1565, "what": "After the battle of Talikota the city is looted, burned and destroyed over several months", "src": ["s1", "s2"]}],
+   "src": ["s1", "s2", "s4"]
+  },
+  {
+   "years": [1800, 1900],
+   "title": "Village by the temple",
+   "state": "British India",
+   "leaders": null,
+   "people": {"count": null, "language": null, "religion": null, "food": null, "clothes": null, "work": null, "money": null},
+   "city": {
+    "look": "A living temple among ruins, with its broken gate towers repaired in the early 19th century",
+    "has": ["gates", "temples", "towers", "ruins"],
+    "area_km2": null
+   },
+   "standing": ["virupaksha-temple", "virupaksha-market-street", "vitthala-temple", "krishna-temple", "narasimha-statue"],
+   "known_people": null,
+   "src": ["s1", "s3"]
+  }
+ ],
+ "places": [
+  {
+   "id": "virupaksha-temple",
+   "name": "Virupaksha Temple",
+   "kind": "temple",
+   "years": [1336, 1900],
+   "where": {"text": "at the west end of the old market street, by the river", "near": null, "metres": null, "bearing": null},
+   "size": {"width": null, "depth": null, "height": null, "tower.height": 50, "storeys": 9, "text": "east gate tower 50 m high, nine tiers"},
+   "made_of": ["brick", "stone"],
+   "look": "Courts with pillared halls, a gate tower with a stone base and brick upper part",
+   "changes": [{"year": 1810, "what": "Broken towers over the north and east gates are restored early in the century"}],
+   "sure": {"level": "documented", "why": "Still in use. The first shrine is from the 7th century; the date of the great tower is not given"},
+   "src": ["s1", "s3"]
+  },
+  {
+   "id": "virupaksha-market-street",
+   "name": "Virupaksha market street",
+   "kind": "market",
+   "years": [1400, 1900],
+   "where": {"text": "from the temple east to a great stone bull", "near": null, "metres": null, "bearing": null},
+   "size": {"width": null, "depth": null, "height": null, "length": 750, "text": "750 m long"},
+   "made_of": ["stone"],
+   "look": "A straight street between two rows of stone pillared stalls",
+   "sure": {"level": "partly", "why": "The ruin stands; the first year is an estimate"},
+   "src": ["s1"]
+  },
+  {
+   "id": "vitthala-temple",
+   "name": "Vitthala Temple",
+   "kind": "temple",
+   "years": [1530, 1900],
+   "where": {"text": "over 3 km northeast of the Virupaksha Temple, near the river", "near": "virupaksha-temple", "metres": 3000, "bearing": 45},
+   "size": {
+    "width": null,
+    "depth": null,
+    "height": null,
+    "court.width": 152,
+    "court.depth": 91,
+    "enclosure.area_m2": 13000,
+    "text": "court about 152 by 91 m, whole enclosure about 1.3 hectares"
+   },
+   "made_of": ["granite", "lead"],
+   "look": "Low granite halls on richly carved pillars inside a walled court with a triple row of pillars. A market street almost 1 km long leads to it",
+   "sure": {"level": "documented", "why": "The ruin stands. Its date is disputed, most say early to middle 16th century"},
+   "src": ["s1", "s4"]
+  },
+  {
+   "id": "krishna-temple",
+   "name": "Krishna Temple",
+   "kind": "temple",
+   "years": [1515, 1900],
+   "where": {"text": "about 1 km south of the Virupaksha Temple, behind Hemakuta hill", "near": "virupaksha-temple", "metres": 1000, "bearing": 180},
+   "size": {"width": null, "depth": null, "height": null},
+   "made_of": null,
+   "look": "A temple in a walled court with its own market street",
+   "sure": {"level": "partly", "why": "It stands; the year is an estimate from the early 16th century"},
+   "src": ["s1", "s4"]
+  },
+  {
+   "id": "narasimha-statue",
+   "name": "Narasimha statue",
+   "kind": "statue",
+   "years": [1528, 1900],
+   "where": {"text": "south of the Krishna Temple", "near": "krishna-temple", "metres": null, "bearing": 180},
+   "size": {"width": null, "depth": null, "height": 6.7, "text": "6.7 m high"},
+   "made_of": ["granite"],
+   "look": "A seated lion-headed figure cut from one granite boulder",
+   "sure": {"level": "partly", "why": "Height is measured; the year is an estimate"},
+   "src": ["s1", "s4"]
+  },
+  {
+   "id": "hall-of-a-hundred-columns",
+   "name": "Hall of a hundred columns, the audience hall",
+   "kind": "hall",
+   "years": [1450, 1565],
+   "where": {"text": "near the great platform in the royal centre", "near": null, "metres": null, "bearing": null},
+   "size": {"width": null, "depth": null, "height": null},
+   "made_of": ["stone", "wood"],
+   "look": "A wooden hall standing on 100 stone footings, open at the sides",
+   "sure": {"level": "estimated", "why": "Only the footings are left, it was burned"},
+   "src": ["s1"]
+  }
+ ],
+ "leaders_without_years": [{"name": "Krishnadevaraya", "title": "king", "did": "great temple building", "src": ["s1"]}],
+ "open": [
+  "Where did the houses of ordinary people stand, and what were they built of?",
+  "Measured plan of the royal centre with its stepped tank, platform and Lotus Mahal",
+  "Course and length of the rings of walls"
+ ],
+ "sources": {
+  "s1": {"title": "Hampi (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Hampi"},
+  "s2": {"title": "Vijayanagara (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Vijayanagara"},
+  "s3": {"title": "Virupaksha Temple, Hampi (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Virupaksha_Temple,_Hampi"},
+  "s4": {"title": "UNESCO World Heritage: Group of Monuments at Hampi", "url": "https://whc.unesco.org/en/list/241/"}
+ }
+}

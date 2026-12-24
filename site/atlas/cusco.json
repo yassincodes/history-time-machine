@@ -1,0 +1,174 @@
+{
+ "id": "cusco",
+ "name": "Cusco",
+ "at": [-13.52, -71.98],
+ "years": [1100, 1900],
+ "about": "Capital of the Inca Empire at 3,400 metres. The Spanish put churches and arcades on top of Inca walls so well fitted that they outlived the earthquakes.",
+ "eras": [
+  {
+   "years": [1100, 1437],
+   "title": "Before the empire",
+   "state": "Killke people, then the first Incas",
+   "leaders": null,
+   "people": {"count": null, "language": null, "religion": null, "food": null, "clothes": null, "work": null, "money": null},
+   "city": {"look": "A town in a high valley with a walled place on the hill above", "has": ["walls"], "area_km2": null},
+   "standing": [],
+   "known_people": null,
+   "src": ["s1", "s3"]
+  },
+  {
+   "years": [1438, 1532],
+   "title": "Capital of the Inca",
+   "state": "Inca Empire",
+   "leaders": [{"name": "Pachacuti", "title": "Inca emperor", "years": [1438, 1471], "did": "rebuilds the whole city", "src": ["s8"]}],
+   "people": {
+    "count": null,
+    "language": null,
+    "religion": "temple of the sun",
+    "food": null,
+    "clothes": null,
+    "work": "weaving and dyeing of wool and brewing of chicha by chosen women",
+    "money": null,
+    "src": ["s2"]
+   },
+   "city": {
+    "look": "Pachacuti lays the city out anew: palaces and temples of fitted stone around large squares, farms and workshops outside",
+    "has": ["squares", "palaces", "temples", "fields", "workshops"],
+    "area_km2": null
+   },
+   "standing": ["sacsayhuaman", "coricancha", "hatun-rumiyoc-street"],
+   "known_people": null,
+   "src": ["s1", "s2", "s7"]
+  },
+  {
+   "years": [1533, 1649],
+   "title": "Spanish city on Inca walls",
+   "state": "Spanish Empire",
+   "leaders": [
+    {
+     "name": "Francisco Pizarro",
+     "title": "conqueror",
+     "years": [1535, 1535],
+     "years_are": "seen in the source, not the whole reign",
+     "did": "takes the city for Spain",
+     "src": ["s1"]
+    }
+   ],
+   "people": {"count": null, "language": null, "religion": null, "food": null, "clothes": null, "work": null, "money": null},
+   "city": {"look": "Palaces become churches and houses, arcades go around the main square", "has": ["squares", "palaces", "churches"], "area_km2": null},
+   "standing": ["sacsayhuaman", "coricancha", "hatun-rumiyoc-street"],
+   "known_people": null,
+   "src": ["s1", "s4", "s5"]
+  },
+  {
+   "years": [1650, 1820],
+   "title": "Rebuilt after the earthquake",
+   "state": "Spanish Empire",
+   "leaders": null,
+   "people": {"count": null, "language": null, "religion": null, "food": null, "clothes": null, "work": null, "money": null},
+   "city": {"look": "Almost every colonial building falls in 1650; the city is rebuilt in a rich local baroque", "has": null, "area_km2": null},
+   "standing": ["sacsayhuaman", "church-of-santo-domingo", "cathedral", "church-of-the-company-of-jesus", "hatun-rumiyoc-street"],
+   "known_people": null,
+   "events": [{"year": 1650, "what": "An earthquake destroys almost all colonial buildings", "src": ["s1", "s4", "s5"]}],
+   "src": ["s1", "s4", "s5"]
+  },
+  {
+   "years": [1821, 1900],
+   "title": "City of Peru",
+   "state": "Peru",
+   "leaders": null,
+   "people": {"count": null, "language": null, "religion": null, "food": null, "clothes": null, "work": null, "money": null},
+   "city": {"look": "Quiet mountain town of white walls, tiled roofs and Inca stone", "has": ["walls"], "area_km2": null},
+   "standing": ["sacsayhuaman", "church-of-santo-domingo", "cathedral", "church-of-the-company-of-jesus", "hatun-rumiyoc-street"],
+   "known_people": null,
+   "src": ["s1", "s7"]
+  }
+ ],
+ "places": [
+  {
+   "id": "sacsayhuaman",
+   "name": "Sacsayhuaman",
+   "kind": "fort",
+   "years": [1450, 1900],
+   "where": {"text": "on the hill above the city, 3,701 m above the sea", "near": null, "metres": null, "bearing": null},
+   "size": {"width": null, "depth": null, "height": null, "wall.length": 400, "wall.height": 6, "text": "longest wall about 400 m long, walls about 6 m high"},
+   "made_of": ["stone"],
+   "look": "Three zigzag walls of giant stones fitted without mortar",
+   "changes": [{"year": 1540, "what": "The Spanish begin to take its smaller stones for the city. The year is an estimate"}],
+   "sure": {"level": "partly", "why": "The walls stand; the date of the walls is an estimate in the 15th century"},
+   "src": ["s1", "s3"]
+  },
+  {
+   "id": "coricancha",
+   "name": "Coricancha, temple of the sun",
+   "kind": "temple",
+   "years": [1440, 1535],
+   "where": {"text": "in the south of the center", "near": null, "metres": null, "bearing": null},
+   "size": {"width": null, "depth": null, "height": null},
+   "made_of": ["stone", "gold"],
+   "look": "Rooms of smooth grey stone with leaning walls, once with sheets of gold, around a court",
+   "sure": {"level": "partly", "why": "Four rooms and the outer wall stand; roofs and gold are from old reports"},
+   "src": ["s2"]
+  },
+  {
+   "id": "church-of-santo-domingo",
+   "name": "Church of Santo Domingo",
+   "kind": "church",
+   "years": [1680, 1900],
+   "where": {"text": "on the walls of the Coricancha", "near": "coricancha", "metres": null, "bearing": null},
+   "size": {"width": null, "depth": null, "height": null},
+   "made_of": null,
+   "look": "A baroque church on a curved Inca wall",
+   "sure": {"level": "partly", "why": "Built after 1650; the exact year is an estimate"},
+   "src": ["s2"]
+  },
+  {
+   "id": "cathedral",
+   "name": "Cathedral",
+   "kind": "cathedral",
+   "years": [1664, 1900],
+   "where": {"text": "on the main square, over the palace of Viracocha", "near": null, "metres": null, "bearing": null},
+   "size": {"width": null, "depth": null, "height": null},
+   "made_of": ["stone"],
+   "look": "A broad heavy stone church with two short towers",
+   "sure": {"level": "documented", "why": "Built from 1560 to 1664"},
+   "src": ["s1", "s4"]
+  },
+  {
+   "id": "church-of-the-company-of-jesus",
+   "name": "Church of the Company of Jesus",
+   "kind": "church",
+   "years": [1673, 1900],
+   "where": {"text": "on the main square, over an Inca palace", "near": null, "metres": null, "bearing": null},
+   "size": {"width": null, "depth": null, "height": null},
+   "made_of": null,
+   "look": "A baroque church with a rich carved front and a dome",
+   "sure": {"level": "documented", "why": "Rebuilt after 1650"},
+   "src": ["s1", "s5"]
+  },
+  {
+   "id": "hatun-rumiyoc-street",
+   "name": "Hatun Rumiyoc street",
+   "kind": "street",
+   "years": [1450, 1900],
+   "where": {"text": "northeast of the main square", "near": null, "metres": null, "bearing": null},
+   "size": {"width": 3, "depth": null, "height": null, "length": 141, "text": "141 m long, 3 m wide"},
+   "made_of": ["stone"],
+   "look": "A narrow lane along a wall of green-grey stone; one block has twelve corners",
+   "sure": {"level": "documented", "why": "The wall stands; the first year is an estimate"},
+   "src": ["s1", "s6"]
+  }
+ ],
+ "leaders_without_years": [{"name": "Manco Capac", "title": "first Inca", "did": "founds the city by tradition", "src": ["s1"]}],
+ "open": ["Plan of the main square and its palaces in 1530", "How many people lived here in 1530?", "Roofs of the Inca palaces: height and shape"],
+ "sources": {
+  "s1": {"title": "Cusco (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Cusco"},
+  "s2": {"title": "Coricancha (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Coricancha"},
+  "s3": {"title": "Sacsayhuamán (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Sacsayhuam%C3%A1n"},
+  "s4": {"title": "Cusco Cathedral (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Cusco_Cathedral"},
+  "s5": {"title": "Iglesia de la Compañía de Jesús, Cusco (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Iglesia_de_la_Compa%C3%B1%C3%ADa_de_Jes%C3%BAs,_Cusco"},
+  "s6": {"title": "Hatun Rumiyoc (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Hatun_Rumiyoc"},
+  "s7": {"title": "UNESCO World Heritage: City of Cuzco", "url": "https://whc.unesco.org/en/list/273/"},
+  "s8": {"title": "Neo-Inca State (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Neo-Inca_State"}
+ }
+}

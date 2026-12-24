@@ -1,0 +1,154 @@
+{
+ "id": "tiahuanaco",
+ "name": "Tiahuanaco",
+ "at": [-16.55, -68.68],
+ "years": [110, 1000],
+ "about": "Holy city of an Andean state near Lake Titicaca, at 3,850 metres. Its stone blocks are cut as exactly as if by a machine.",
+ "eras": [
+  {
+   "years": [110, 399],
+   "title": "Small town",
+   "state": null,
+   "leaders": null,
+   "people": {"count": null, "language": null, "religion": null, "food": null, "clothes": null, "work": null, "money": null},
+   "city": {"look": "Villages, then the first sunken temple square", "has": ["squares", "temples"], "area_km2": null},
+   "standing": ["sunken-temple"],
+   "known_people": null,
+   "src": ["s1", "s6"]
+  },
+  {
+   "years": [400, 599],
+   "title": "Planned city",
+   "state": "rulers of Tiwanaku",
+   "leaders": null,
+   "people": {
+    "count": null,
+    "language": null,
+    "religion": null,
+    "food": "llama meat, potatoes, quinoa, beans, maize",
+    "clothes": null,
+    "work": "llama caravans, great work feasts",
+    "money": null,
+    "src": ["s7"]
+   },
+   "city": {"look": "Large platforms facing the four directions, drains of stone under the ground", "has": ["platforms"], "area_km2": null},
+   "standing": ["kalasasaya", "sunken-temple"],
+   "known_people": null,
+   "src": ["s1", "s6"]
+  },
+  {
+   "years": [600, 900],
+   "title": "Capital of the high plain",
+   "state": "rulers of Tiwanaku",
+   "leaders": null,
+   "people": {
+    "count": [{"min": 10000, "max": null, "year": null}],
+    "language": null,
+    "religion": null,
+    "food": "llama meat, potatoes, quinoa, beans, maize",
+    "clothes": null,
+    "work": "llama caravans, great work feasts",
+    "money": null,
+    "note": "more than 10,000",
+    "src": ["s7"]
+   },
+   "city": {"look": "About 4 square km. Red and grey stone buildings in the center, houses of mud brick around them", "has": null, "area_km2": 4.0},
+   "standing": ["akapana", "pumapunku", "kalasasaya", "sunken-temple", "gate-of-the-sun"],
+   "known_people": null,
+   "src": ["s1", "s2", "s6"]
+  },
+  {
+   "years": [901, 1000],
+   "title": "End",
+   "state": "rulers of Tiwanaku",
+   "leaders": null,
+   "people": {
+    "count": null,
+    "language": null,
+    "religion": null,
+    "food": "llama meat, potatoes, quinoa, beans, maize",
+    "clothes": null,
+    "work": "llama caravans, great work feasts",
+    "money": null,
+    "src": ["s7"]
+   },
+   "city": {"look": "Building stops and people leave; the reason is debated", "has": null, "area_km2": null},
+   "standing": ["akapana", "pumapunku", "kalasasaya", "sunken-temple", "gate-of-the-sun"],
+   "known_people": null,
+   "src": ["s1"]
+  }
+ ],
+ "places": [
+  {
+   "id": "akapana",
+   "name": "Akapana",
+   "kind": "temple",
+   "years": [600, 1000],
+   "where": {"text": "in the center, south of the Kalasasaya", "near": "kalasasaya", "metres": null, "bearing": 180},
+   "size": {"width": 257, "depth": 197, "height": 16.5, "text": "257 by 197 m, 16.5 m high"},
+   "made_of": ["stone", "earth"],
+   "look": "A stepped hill of earth faced with fitted stone, seven levels, in the form of half a cross",
+   "sure": {"level": "partly", "why": "Measured as a ruin. UNESCO gives over 18 m. The year is an estimate"},
+   "src": ["s4", "s6"]
+  },
+  {
+   "id": "pumapunku",
+   "name": "Pumapunku",
+   "kind": "hill",
+   "years": [600, 1000],
+   "where": {"text": "southwest of the center", "near": null, "metres": null, "bearing": null},
+   "size": {"width": 167.4, "depth": 116.7, "height": 5, "terrace.width": 38.7, "terrace.depth": 6.8, "text": "167.4 by 116.7 m, 5 m high; stone terrace 38.7 by 6.8 m"},
+   "made_of": null,
+   "look": "A low platform with a terrace of giant red slabs and finely cut grey blocks",
+   "sure": {"level": "partly", "why": "Built between 536 and 600; the buildings on top have fallen apart"},
+   "src": ["s1", "s2"]
+  },
+  {
+   "id": "kalasasaya",
+   "name": "Kalasasaya",
+   "kind": "temple",
+   "years": [500, 1000],
+   "where": {"text": "in the center, north of the Akapana", "near": "akapana", "metres": null, "bearing": 0},
+   "size": {"width": 130, "depth": 120, "height": null, "text": "130 by 120 m"},
+   "made_of": ["stone"],
+   "look": "A walled court of tall standing stones with smaller blocks between them",
+   "sure": {"level": "partly", "why": "Today's wall is a poor modern rebuilding; the year is an estimate"},
+   "src": ["s1", "s3"]
+  },
+  {
+   "id": "sunken-temple",
+   "name": "Sunken temple",
+   "kind": "temple",
+   "years": [300, 1000],
+   "where": {"text": "beside the Kalasasaya", "near": "kalasasaya", "metres": null, "bearing": null},
+   "size": {"width": null, "depth": null, "height": null},
+   "made_of": ["stone"],
+   "look": "A square court below the ground with carved stone heads in the walls",
+   "sure": {"level": "partly", "why": "It stands, repaired; the year is an estimate"},
+   "src": ["s1"]
+  },
+  {
+   "id": "gate-of-the-sun",
+   "name": "Gate of the Sun",
+   "kind": "gate",
+   "years": [600, 1000],
+   "where": {"text": "found in the Kalasasaya, its first place is not known", "near": "kalasasaya", "metres": null, "bearing": null},
+   "size": {"width": 4, "depth": null, "height": 3, "text": "3 m high, 4 m wide"},
+   "made_of": ["stone"],
+   "look": "One block of stone cut into a gate, with a figure with a staff and rows of winged beings",
+   "sure": {"level": "documented", "why": "Measured; the year is an estimate"},
+   "src": ["s1", "s5"]
+  }
+ ],
+ "leaders_note": "No name of a ruler is known",
+ "open": ["Where did the Gate of the Sun first stand?", "Shape of the building on top of the Pumapunku", "How many people lived here? Estimates differ widely"],
+ "sources": {
+  "s1": {"title": "Tiwanaku (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Tiwanaku"},
+  "s2": {"title": "Pumapunku (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Pumapunku"},
+  "s3": {"title": "Kalasasaya (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Kalasasaya"},
+  "s4": {"title": "Akapana (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Akapana"},
+  "s5": {"title": "Gate of the Sun (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Gate_of_the_Sun"},
+  "s6": {"title": "UNESCO World Heritage: Tiwanaku", "url": "https://whc.unesco.org/en/list/567/"},
+  "s7": {"title": "Tiwanaku Empire (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Tiwanaku_Empire"}
+ }
+}

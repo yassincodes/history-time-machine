@@ -1,0 +1,149 @@
+{
+ "id": "great-zimbabwe",
+ "name": "Great Zimbabwe",
+ "at": [-20.27, 30.93],
+ "years": [1000, 1700],
+ "about": "The largest old stone city south of the Sahara, capital of a Shona state rich in gold and cattle. Its granite walls were laid without mortar.",
+ "eras": [
+  {
+   "years": [1000, 1099],
+   "title": "First village",
+   "state": "ancestral Shona communities",
+   "leaders": null,
+   "people": {"count": null, "language": null, "religion": null, "food": null, "clothes": null, "work": null, "money": null},
+   "city": {"look": "A settlement of earth and pole houses on and below a granite hill", "has": null, "area_km2": null},
+   "standing": [],
+   "known_people": null,
+   "src": ["s1", "s2"]
+  },
+  {
+   "years": [1100, 1299],
+   "title": "Walls on the hill",
+   "state": "rulers of the growing state",
+   "leaders": null,
+   "people": {
+    "count": null,
+    "language": null,
+    "religion": null,
+    "food": "cattle, farming",
+    "clothes": null,
+    "work": "gold, ivory, copper and iron work, soapstone figures; gold and ivory go to the coast",
+    "money": null,
+    "src": ["s1"]
+   },
+   "city": {
+    "look": "Rough granite blocks join the natural boulders into enclosures with narrow, partly covered passages. Houses are of thick daga, a mix of clay and granite sand",
+    "has": null,
+    "area_km2": null
+   },
+   "standing": ["hill-ruins"],
+   "known_people": null,
+   "src": ["s1", "s2"]
+  },
+  {
+   "years": [1300, 1449],
+   "title": "Capital at its height",
+   "state": "Kings of Great Zimbabwe",
+   "leaders": null,
+   "people": {
+    "count": [{"min": null, "max": 10000, "year": null}],
+    "language": null,
+    "religion": null,
+    "food": "cattle, farming",
+    "clothes": null,
+    "work": "gold, ivory, copper and iron work, soapstone figures; gold and ivory go to the coast",
+    "money": null,
+    "note": "10,000 at most by a recent study, 20,000 by older estimates",
+    "src": ["s1"]
+   },
+   "city": {
+    "look": "The Great Enclosure stands in the valley, its outer wall up to 11 m high, with daga houses, courts and stone dividing walls inside and many more earth houses around",
+    "has": ["walls"],
+    "area_km2": null
+   },
+   "standing": ["great-enclosure", "conical-tower", "hill-ruins", "valley-houses"],
+   "known_people": null,
+   "src": ["s1", "s2"]
+  },
+  {
+   "years": [1450, 1700],
+   "title": "Leaving the city",
+   "state": null,
+   "leaders": null,
+   "people": {
+    "count": null,
+    "language": null,
+    "religion": null,
+    "food": "cattle, farming",
+    "clothes": null,
+    "work": "gold, ivory, copper and iron work, soapstone figures; gold and ivory go to the coast",
+    "money": null,
+    "src": ["s1"]
+   },
+   "city": {"look": "People leave step by step in the 16th or 17th century. Roofs and earth walls go, the stone walls stay", "has": ["walls"], "area_km2": null},
+   "standing": ["great-enclosure", "conical-tower", "hill-ruins", "valley-houses"],
+   "known_people": null,
+   "src": ["s1", "s2"]
+  }
+ ],
+ "places": [
+  {
+   "id": "great-enclosure",
+   "name": "Great Enclosure",
+   "kind": "palace",
+   "years": [1300, 1700],
+   "where": {"text": "in the valley, south of the hill", "near": null, "metres": null, "bearing": null},
+   "size": {"width": null, "depth": null, "height": null, "wall.height": 11, "wall.perimeter": 250, "text": "outer wall up to 11 m high and about 250 m around"},
+   "made_of": ["granite"],
+   "look": "An ellipse of cut granite blocks in regular courses without mortar, with bands of chevron pattern. A narrow passage runs between the inner wall and the later outer wall",
+   "sure": {"level": "documented", "why": "Measured, still standing. Sources date it to the 13th or 14th century"},
+   "src": ["s1", "s2"]
+  },
+  {
+   "id": "conical-tower",
+   "name": "Conical Tower",
+   "kind": "tower",
+   "years": [1300, 1700],
+   "where": {"text": "inside the Great Enclosure, between the two walls", "near": "great-enclosure", "metres": null, "bearing": null},
+   "size": {"width": null, "depth": null, "height": 9, "diameter": 5.5, "text": "5.5 m across and 9 m high"},
+   "made_of": ["granite"],
+   "look": "A round tapering tower of granite blocks with no door",
+   "sure": {"level": "documented", "why": "Measured, still standing; its purpose is unknown"},
+   "src": ["s1", "s2"]
+  },
+  {
+   "id": "hill-ruins",
+   "name": "Hill Ruins",
+   "kind": "hill",
+   "years": [1100, 1700],
+   "where": {"text": "on the granite hill north of the Great Enclosure", "near": "great-enclosure", "metres": null, "bearing": 0},
+   "size": {"width": null, "depth": null, "height": null},
+   "made_of": null,
+   "look": "Enclosures of rubble blocks between huge boulders. The west enclosure is thought to be the ruler's home. The east one held six soapstone posts topped with birds",
+   "sure": {"level": "partly", "why": "The walls stand; the use of each part is an interpretation"},
+   "src": ["s1", "s2"]
+  },
+  {
+   "id": "valley-houses",
+   "name": "Valley houses",
+   "kind": "houses",
+   "years": [1300, 1700],
+   "where": {"text": "scattered in the valley between hill and enclosure", "near": "great-enclosure", "metres": null, "bearing": null},
+   "size": {"width": null, "depth": null, "height": null},
+   "made_of": ["stone"],
+   "look": "Family courts behind dry stone walls, usually a kitchen, two living huts and a yard. Round daga huts with moulded floors and benches",
+   "sure": {"level": "partly", "why": "The floors are excavated; roofs are an estimate. UNESCO's page gives a later date for these ruins"},
+   "src": ["s2"]
+  }
+ ],
+ "leaders_note": "No name of a ruler is known from the pages read",
+ "open": [
+  "Where exactly were the houses of ordinary people, and how many stood at one time?",
+  "What do the sources mean by a 19th century date for the Valley Ruins?",
+  "Height and course of each wall on the hill, in metres"
+ ],
+ "sources": {
+  "s1": {"title": "Great Zimbabwe (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Great_Zimbabwe"},
+  "s2": {"title": "UNESCO World Heritage: Great Zimbabwe", "url": "https://whc.unesco.org/en/list/364/"}
+ }
+}

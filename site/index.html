@@ -52,6 +52,9 @@ button{cursor:pointer;border:0;background:none;touch-action:manipulation}
 #abody h2{font:700 30px/1.08 var(--big);margin:26px 0 8px;overflow-wrap:anywhere}
 #abody h3{font:600 17px/1.4 var(--body);margin:16px 0 2px}
 #abody p{margin:0 0 8px}#abody ul{margin:0 0 8px;padding-inline-start:20px}#abody li{margin-bottom:4px}#abody a{color:#07605e;overflow-wrap:anywhere}
+.bar{height:14px;border-radius:7px;background:#0a2f2e1f;overflow:hidden}.bar i{display:block;height:100%;min-width:3px;border-radius:7px;background:var(--tile)}
+#abody .pc{font:700 56px/1 var(--big);margin:0 0 6px}.pc+.bar{height:22px;border-radius:11px;margin-bottom:8px}
+.regs{display:grid;grid-template-columns:minmax(0,auto) minmax(60px,1fr) auto;gap:6px 12px;align-items:center;margin:14px 0;font-size:14px}.regs .bar{height:8px}#abody summary{cursor:pointer;font-weight:600;padding:8px 0}
 .lv{display:flex;align-items:center;gap:9px}.lv::before{content:"";width:16px;height:16px;border-radius:50%;border:3px solid #0a2f2e;flex:none}
 .lv[data-l=doc]::before{background:var(--yolk)}.lv[data-l=part]::before{background:linear-gradient(90deg,var(--yolk) 50%,transparent 50%)}
 #trip{position:fixed;inset:0;z-index:9;background:var(--night);display:grid;place-items:center;overflow:hidden;transition:opacity .7s}

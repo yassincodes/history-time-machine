@@ -1,0 +1,164 @@
+{
+ "id": "potosi",
+ "name": "Potosi",
+ "at": [-19.58, -65.75],
+ "years": [1500, 1900],
+ "about": "A city at 4,000 metres under a mountain full of silver. Its coins changed the money of the world, and forced labour in its mines cost countless lives.",
+ "eras": [
+  {
+   "years": [1500, 1544],
+   "title": "Hamlet under the mountain",
+   "state": "Inca Empire, then the Spanish",
+   "leaders": null,
+   "people": {"count": null, "language": null, "religion": null, "food": null, "clothes": null, "work": null, "money": null},
+   "city": {"look": "A few houses in the cold high land", "has": null, "area_km2": null},
+   "standing": ["cerro-rico"],
+   "known_people": null,
+   "src": ["s3"]
+  },
+  {
+   "years": [1545, 1571],
+   "title": "Silver town",
+   "state": "Spanish Empire",
+   "leaders": null,
+   "people": {"count": null, "language": null, "religion": null, "food": null, "clothes": null, "work": null, "money": null},
+   "city": {"look": "Huts and houses thrown up without a plan after silver is found in the mountain", "has": null, "area_km2": null},
+   "standing": ["cerro-rico"],
+   "known_people": null,
+   "src": ["s1", "s3"]
+  },
+  {
+   "years": [1572, 1699],
+   "title": "Imperial City",
+   "state": "Spanish Empire",
+   "leaders": [
+    {
+     "name": "Francisco de Toledo",
+     "title": "viceroy",
+     "years": [1572, 1572],
+     "years_are": "seen in the source, not the whole reign",
+     "did": "orders the town, the mint and the forced labour",
+     "src": ["s3"]
+    }
+   ],
+   "people": {
+    "count": [{"min": 160000, "max": 200000, "year": null}],
+    "language": null,
+    "religion": "Catholic churches of five orders",
+    "food": null,
+    "clothes": null,
+    "work": "forced native miners, merchants and native traders",
+    "money": null,
+    "note": "160,000 to 200,000 in the 17th century",
+    "src": ["s1", "s3"]
+   },
+   "city": {
+    "look": "Straight streets, big churches, and a channel driving mills between the Spanish town and the quarters of forced workers",
+    "has": ["canals", "churches"],
+    "area_km2": null
+   },
+   "standing": ["cerro-rico", "first-mint", "mills-along-the-channel", "quarters-of-the-forced-workers"],
+   "known_people": null,
+   "src": ["s1", "s3"]
+  },
+  {
+   "years": [1700, 1824],
+   "title": "Less silver",
+   "state": "Spanish Empire",
+   "leaders": null,
+   "people": {
+    "count": null,
+    "language": null,
+    "religion": "Catholic churches of five orders",
+    "food": null,
+    "clothes": null,
+    "work": "forced native miners, merchants and native traders",
+    "money": null,
+    "src": ["s1", "s3"]
+   },
+   "city": {"look": "Fewer people, but a new giant mint and carved baroque church fronts", "has": ["churches"], "area_km2": null},
+   "standing": ["cerro-rico", "first-mint", "second-mint", "mills-along-the-channel", "quarters-of-the-forced-workers"],
+   "known_people": null,
+   "src": ["s1", "s2", "s3"]
+  },
+  {
+   "years": [1825, 1900],
+   "title": "City of Bolivia",
+   "state": "Bolivia",
+   "leaders": null,
+   "people": {"count": null, "language": null, "religion": null, "food": null, "clothes": null, "work": null, "money": null},
+   "city": {"look": "A poor city with grand old buildings under the mountain", "has": null, "area_km2": null},
+   "standing": ["cerro-rico", "second-mint"],
+   "known_people": null,
+   "src": ["s1"]
+  }
+ ],
+ "places": [
+  {
+   "id": "cerro-rico",
+   "name": "Cerro Rico, the silver mountain",
+   "kind": "hill",
+   "years": [1500, 1900],
+   "where": {"text": "south of the city", "near": null, "metres": null, "bearing": null},
+   "size": {"width": null, "depth": null, "height": 757, "text": "top at 4,824 m, about 750 m above the city"},
+   "made_of": null,
+   "look": "A red cone full of holes and heaps, with paths and huts of miners",
+   "sure": {"level": "documented", "why": "Its shape has changed through mining"},
+   "src": ["s1", "s3"]
+  },
+  {
+   "id": "first-mint",
+   "name": "First mint",
+   "kind": "hall",
+   "years": [1575, 1767],
+   "where": {"text": "by the main square", "near": null, "metres": null, "bearing": null},
+   "size": {"width": null, "depth": null, "height": null},
+   "made_of": null,
+   "look": "A mint house by Jeronimo Leto",
+   "sure": {"level": "partly", "why": "Begun in 1572 and finished in three years; its look needs a source; coins are made there until 1767"},
+   "src": ["s2"]
+  },
+  {
+   "id": "second-mint",
+   "name": "Second mint",
+   "kind": "hall",
+   "years": [1770, 1900],
+   "where": {"text": "one square away from the main square", "near": null, "metres": null, "bearing": null},
+   "size": {"width": null, "depth": null, "height": null},
+   "made_of": null,
+   "look": "A fortress-like block with thick walls and several courts",
+   "sure": {"level": "documented", "why": "Built from 1757 to 1770, in use from 1773, still standing"},
+   "src": ["s2"]
+  },
+  {
+   "id": "mills-along-the-channel",
+   "name": "Mills along the channel",
+   "kind": "water",
+   "years": [1580, 1800],
+   "where": {"text": "on the channel between the two parts of the city", "near": null, "metres": null, "bearing": null},
+   "size": {"width": null, "depth": null, "height": null},
+   "made_of": ["stone"],
+   "look": "Stone water wheels in a row, walled yards for crushing ore, fed from lakes in the hills",
+   "sure": {"level": "partly", "why": "Remains are left; years are estimates"},
+   "src": ["s3"]
+  },
+  {
+   "id": "quarters-of-the-forced-workers",
+   "name": "Quarters of the forced workers",
+   "kind": "houses",
+   "years": [1573, 1812],
+   "where": {"text": "on the mountain side of the channel", "near": null, "metres": null, "bearing": null},
+   "size": {"width": null, "depth": null, "height": null},
+   "made_of": ["mud brick"],
+   "look": "Low houses of mud brick around many small churches",
+   "sure": {"level": "estimated", "why": "Their place is certain, the look of the houses is not; the end year is an estimate"},
+   "src": ["s3"]
+  }
+ ],
+ "open": ["Plan of the city around 1650 with its churches", "Measures of both mints", "Number and place of the mills"],
+ "sources": {
+  "s1": {"title": "Potosí (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Potos%C3%AD"},
+  "s2": {"title": "National Mint of Bolivia (Wikipedia)", "url": "https://en.wikipedia.org/wiki/National_Mint_of_Bolivia"},
+  "s3": {"title": "UNESCO World Heritage: City of Potosi", "url": "https://whc.unesco.org/en/list/420/"}
+ }
+}

@@ -1,0 +1,536 @@
+{
+ "id": "timbuktu",
+ "name": "Timbuktu",
+ "at": [16.77, -3.01],
+ "years": [1100, 1900],
+ "scene": "timbuktu",
+ "about": "This city already stands in the time machine in 3D, with 13 named landmarks. A seasonal camp that is becoming a permanent settlement. The golden age of scholars and books under the Askia rulers of Songhai. Timbuktu in the first years of French rule.",
+ "eras": [
+  {
+   "years": [1100, 1199],
+   "title": "A seasonal camp that is becoming a permanent settlement",
+   "state": null,
+   "leaders": null,
+   "people": {
+    "count": null,
+    "language": null,
+    "religion": "Islam",
+    "food": "Milk, butter and grain",
+    "clothes": null,
+    "work": "Herding and desert trade",
+    "money": null,
+    "src": ["s1"]
+   },
+   "city": {"look": "A seasonal camp that is becoming a permanent settlement", "has": null, "area_km2": null},
+   "standing": ["tuareg-camp", "well", "landing-on-the-flood-water"],
+   "known_people": null,
+   "events": [{"year": 1100, "what": "A seasonal camp becomes a permanent settlement early in the 12th century", "src": ["s1"], "about": true}],
+   "src": null
+  },
+  {
+   "years": [1200, 1324],
+   "title": "A young trading town between the desert and the river",
+   "state": null,
+   "leaders": null,
+   "people": {
+    "count": [{"min": 10000, "max": 10000, "year": 1300}],
+    "language": null,
+    "religion": "Islam",
+    "food": "Milk, butter and grain",
+    "clothes": null,
+    "work": "Herding and desert trade",
+    "money": null,
+    "src": ["s1"]
+   },
+   "city": {"look": "A young trading town between the desert and the river", "has": ["river"], "area_km2": null},
+   "standing": ["well", "landing-on-the-flood-water"],
+   "known_people": null,
+   "events": [
+    {"year": 1213, "what": "One later account, by Leo Africanus, gives this as the time the town was founded", "src": ["s1"], "about": true},
+    {"year": 1300, "what": "The town becomes part of the Mali Empire early in the 14th century", "src": ["s1"], "about": true}
+   ],
+   "src": null
+  },
+  {
+   "years": [1325, 1432],
+   "title": "A trading city of the Mali Empire, rich in salt, gold and ivory",
+   "state": "Mali Empire",
+   "leaders": [{"name": "Mansa Musa", "title": "Ruler of Mali", "years": [1325, 1328], "did": null, "src": ["s2"]}],
+   "people": {
+    "count": [{"min": 20000, "max": 20000, "year": 1400}],
+    "language": "Arabic for faith and learning",
+    "religion": "Islam",
+    "food": "Rice, grain, beef, milk and butter",
+    "clothes": null,
+    "work": "Trade in salt, gold and ivory",
+    "money": null,
+    "src": ["s1"]
+   },
+   "city": {"look": "A trading city of the Mali Empire, rich in salt, gold and ivory", "has": null, "area_km2": null},
+   "standing": [
+    "djinguereber-mosque",
+    "sankore-mosque",
+    "sidi-yahya-mosque",
+    "grand-market",
+    "caravan-camp",
+    "merchant-s-house",
+    "merchant-s-house-1360-to-1900",
+    "landing-on-the-flood-water"
+   ],
+   "known_people": null,
+   "events": [
+    {"year": 1325, "what": "Mansa Musa of Mali visits, and more trade routes turn toward the city", "src": ["s1"], "about": true},
+    {"year": 1327, "what": "The Djinguereber mosque is finished", "src": ["s2"]},
+    {"year": 1352, "what": "The traveler Ibn Battuta visits the city", "src": ["s3"]},
+    {"year": 1400, "what": "Sheikh El-Mokhtar Hamalla begins the Sidi Yahya mosque", "src": ["s4"], "about": true}
+   ],
+   "src": null
+  },
+  {
+   "years": [1433, 1467],
+   "title": "Timbuktu under the Tuareg leader Akil",
+   "state": "Tuareg rule",
+   "leaders": [
+    {"name": "Akil", "title": "Tuareg leader", "years": [1433, 1468], "did": null, "src": ["s4"]},
+    {"name": "Mohammed Naddi", "title": "Governor of the city", "years": [1433, 1442], "did": null, "src": ["s4"]}
+   ],
+   "people": {
+    "count": null,
+    "language": "Arabic for faith and learning",
+    "religion": "Islam",
+    "food": "Rice, grain, beef, milk and butter",
+    "clothes": null,
+    "work": "Trade in salt, gold and ivory",
+    "money": null,
+    "src": ["s1"]
+   },
+   "city": {"look": "Timbuktu under the Tuareg leader Akil", "has": null, "area_km2": null},
+   "standing": [
+    "djinguereber-mosque",
+    "sankore-mosque",
+    "sidi-yahya-mosque",
+    "grand-market",
+    "caravan-camp",
+    "merchant-s-house",
+    "merchant-s-house-1360-to-1900",
+    "scholar-s-house",
+    "landing-on-the-flood-water"
+   ],
+   "known_people": null,
+   "events": [
+    {"year": 1433, "what": "The Tuareg leader Akil takes the city", "src": ["s4"]},
+    {"year": 1440, "what": "The Sidi Yahya mosque is finished", "src": ["s4"]},
+    {"year": 1441, "what": "Sidi Yahya al-Tadelsi becomes the first imam of the mosque that carries his name", "src": ["s4"]},
+    {"year": 1450, "what": "The Aqit family settles here and strengthens the study of Islamic law", "src": ["s3"], "about": true}
+   ],
+   "src": null
+  },
+  {
+   "years": [1468, 1492],
+   "title": "Timbuktu in the Songhai Empire of Sunni Ali",
+   "state": "Songhai Empire",
+   "leaders": [
+    {"name": "Akil", "title": "Tuareg leader", "years": [1433, 1468], "did": null, "src": ["s4"]},
+    {"name": "Sunni Ali", "title": "Ruler of Songhai", "years": [1468, 1470], "did": null, "src": ["s1"]}
+   ],
+   "people": {
+    "count": null,
+    "language": "Arabic for faith and learning",
+    "religion": "Islam",
+    "food": "Rice, grain, beef, milk and butter",
+    "clothes": null,
+    "work": "Trade in salt, gold and books, and teaching",
+    "money": null,
+    "src": ["s1"]
+   },
+   "city": {"look": "Timbuktu in the Songhai Empire of Sunni Ali", "has": null, "area_km2": null},
+   "standing": [
+    "djinguereber-mosque",
+    "sankore-mosque",
+    "sidi-yahya-mosque",
+    "grand-market",
+    "caravan-camp",
+    "merchant-s-house",
+    "merchant-s-house-1360-to-1900",
+    "scholar-s-house",
+    "landing-on-the-flood-water"
+   ],
+   "known_people": null,
+   "events": [{"year": 1468, "what": "Sunni Ali brings Timbuktu into the Songhai Empire, and many scholars leave for Walata", "src": ["s1"]}],
+   "src": null
+  },
+  {
+   "years": [1493, 1590],
+   "title": "The golden age of scholars and books under the Askia rulers of Songhai",
+   "state": "Songhai Empire",
+   "leaders": [
+    {"name": "Askia Dawud", "title": "Ruler of Songhai", "years": [1570, 1574], "did": null, "src": ["s2"]},
+    {"name": "Al-Aqib ibn Mahmud", "title": "Chief judge", "years": [1569, 1583], "did": null, "src": ["s3"]}
+   ],
+   "people": {
+    "count": [{"min": 25000, "max": 25000, "year": 1500}],
+    "language": "Arabic for faith and learning",
+    "religion": "Islam",
+    "food": "Rice, grain, beef, milk and butter",
+    "clothes": null,
+    "work": "Trade in salt, gold and books, and teaching",
+    "money": null,
+    "src": ["s1"]
+   },
+   "city": {"look": "The golden age of scholars and books under the Askia rulers of Songhai", "has": null, "area_km2": null},
+   "standing": [
+    "djinguereber-mosque",
+    "sankore-mosque",
+    "sidi-yahya-mosque",
+    "grand-market",
+    "caravan-camp",
+    "merchant-s-house",
+    "merchant-s-house-1360-to-1900",
+    "scholar-s-house",
+    "landing-on-the-flood-water"
+   ],
+   "known_people": null,
+   "events": [
+    {"year": 1493, "what": "The Askia rulers take power in Songhai, and learning in Timbuktu flourishes", "src": ["s3"]},
+    {"year": 1526, "what": "Leo Africanus describes the busy book trade of Timbuktu", "src": ["s3"]},
+    {"year": 1569, "what": "The judge al-Aqib restores the Sidi Yahya mosque", "src": ["s4"]},
+    {"year": 1570, "what": "Al-Aqib begins to renew the Djinguereber mosque under Askia Dawud", "src": ["s2"]},
+    {"year": 1578, "what": "Al-Aqib starts to rebuild the Sankore mosque and finishes in 1582", "src": ["s3"]},
+    {"year": 1590, "what": "Morocco invades the Songhai Empire", "src": ["s1"]}
+   ],
+   "src": null
+  },
+  {
+   "years": [1591, 1611],
+   "title": "A city occupied by the army of Morocco",
+   "state": "Morocco",
+   "leaders": [{"name": "Ahmad al-Mansur", "title": "Sultan of Morocco", "years": [1591, 1595], "did": null, "src": ["s3"]}],
+   "people": {
+    "count": [{"min": 25000, "max": 25000, "year": 1600}],
+    "language": "Arabic for faith and learning",
+    "religion": "Islam, with a yearly Mawlid festival",
+    "food": null,
+    "clothes": null,
+    "work": "Trade, with gold going on to Europe",
+    "money": null,
+    "src": ["s1"]
+   },
+   "city": {"look": "A city occupied by the army of Morocco", "has": null, "area_km2": null},
+   "standing": [
+    "djinguereber-mosque",
+    "sankore-mosque",
+    "sidi-yahya-mosque",
+    "grand-market",
+    "caravan-camp",
+    "merchant-s-house",
+    "merchant-s-house-1360-to-1900",
+    "scholar-s-house",
+    "moroccan-garrison",
+    "landing-on-the-flood-water"
+   ],
+   "known_people": null,
+   "events": [
+    {"year": 1591, "what": "Moroccan troops occupy Timbuktu", "src": ["s1"]},
+    {"year": 1594, "what": "Scholars of Sankore, among them Ahmad Baba, are arrested and taken away with their books", "src": ["s3"]},
+    {"year": 1600, "what": "The Mawlid festival, for the birthday of the Prophet, comes to Timbuktu", "src": ["s1"], "about": true}
+   ],
+   "src": null
+  },
+  {
+   "years": [1612, 1749],
+   "title": "Timbuktu under the Arma, almost independent of Morocco",
+   "state": "Arma rule, almost independent of Morocco",
+   "leaders": null,
+   "people": {
+    "count": null,
+    "language": "Arabic for faith and learning",
+    "religion": "Islam, with a yearly Mawlid festival",
+    "food": null,
+    "clothes": null,
+    "work": "Trade, with gold going on to Europe",
+    "money": null,
+    "src": ["s1"]
+   },
+   "city": {"look": "Timbuktu under the Arma, almost independent of Morocco", "has": null, "area_km2": null},
+   "standing": [
+    "djinguereber-mosque",
+    "sankore-mosque",
+    "sidi-yahya-mosque",
+    "grand-market",
+    "caravan-camp",
+    "merchant-s-house",
+    "merchant-s-house-1360-to-1900",
+    "scholar-s-house",
+    "moroccan-garrison",
+    "landing-on-the-flood-water"
+   ],
+   "known_people": null,
+   "events": [{"year": 1612, "what": "The Arma, who rule the city, become almost independent of Morocco", "src": ["s1"]}],
+   "src": null
+  },
+  {
+   "years": [1750, 1893],
+   "title": "A smaller city where power changes hands often",
+   "state": "Arma rule, almost independent of Morocco; Changing local and tribal rule",
+   "leaders": null,
+   "people": {
+    "count": [{"min": 12000, "max": 12000, "year": 1828}, {"min": 13000, "max": 13000, "year": 1850}],
+    "language": "Arabic for faith and learning",
+    "religion": "Islam, with a yearly Mawlid festival",
+    "food": null,
+    "clothes": null,
+    "work": null,
+    "money": null,
+    "src": ["s1"]
+   },
+   "city": {"look": "A smaller city where power changes hands often", "has": null, "area_km2": null},
+   "standing": [
+    "djinguereber-mosque",
+    "sankore-mosque",
+    "sidi-yahya-mosque",
+    "grand-market",
+    "caravan-camp",
+    "merchant-s-house",
+    "merchant-s-house-1360-to-1900",
+    "scholar-s-house",
+    "moroccan-garrison",
+    "landing-on-the-flood-water"
+   ],
+   "known_people": null,
+   "events": [
+    {"year": 1770, "what": "What is left of Moroccan control weakens, and power changes hands quickly", "src": ["s1"], "about": true},
+    {"year": 1795, "what": "The explorer Mungo Park sets out and fails to reach Timbuktu by 1797", "src": ["s1"]},
+    {"year": 1820, "what": "An account by the traveler Shabeni is published. He guessed 40,000 people, without slaves and foreigners", "src": ["s1"]},
+    {"year": 1830, "what": "In his account, Rene Caillie describes a mass of houses built of earth", "src": ["s1"], "about": true},
+    {"year": 1857, "what": "Maps by the explorer Heinrich Barth are published", "src": ["s1"]}
+   ],
+   "src": null
+  },
+  {
+   "years": [1894, 1900],
+   "title": "Timbuktu in the first years of French rule",
+   "state": "French Sudan",
+   "leaders": null,
+   "people": {
+    "count": null,
+    "language": "Arabic for faith and learning",
+    "religion": "Islam, with a yearly Mawlid festival",
+    "food": null,
+    "clothes": null,
+    "work": null,
+    "money": null,
+    "src": ["s1"]
+   },
+   "city": {"look": "Timbuktu in the first years of French rule", "has": null, "area_km2": null},
+   "standing": [
+    "djinguereber-mosque",
+    "sankore-mosque",
+    "sidi-yahya-mosque",
+    "grand-market",
+    "caravan-camp",
+    "merchant-s-house",
+    "merchant-s-house-1360-to-1900",
+    "scholar-s-house",
+    "french-post",
+    "landing-on-the-flood-water"
+   ],
+   "known_people": null,
+   "events": [{"year": 1894, "what": "France takes the city around this time and makes it part of French Sudan", "src": ["s1"], "about": true}],
+   "src": null
+  }
+ ],
+ "places": [
+  {
+   "id": "tuareg-camp",
+   "name": "Tuareg camp",
+   "kind": null,
+   "years": [1100, 1199],
+   "where": {"text": null, "near": "center", "metres": 25, "bearing": 225, "from": "our 3D scene, distances may be shortened"},
+   "size": {"width": null, "depth": null, "height": null, "model_plan": [40, 32]},
+   "made_of": null,
+   "look": "Timbuktu began as a seasonal camp and became a permanent settlement early in the 12th century",
+   "sure": {"level": "partly", "why": "The start as a seasonal place is documented; the tents and their positions are imagined"},
+   "src": null
+  },
+  {
+   "id": "well",
+   "name": "Well",
+   "kind": "water",
+   "years": [1100, 1324],
+   "where": {"text": null, "near": "center", "metres": 105, "bearing": 225, "from": "our 3D scene, distances may be shortened"},
+   "size": {"width": null, "depth": null, "height": null, "model_plan": [7, 6]},
+   "made_of": null,
+   "look": "A well for people and herds, the kind of place where a camp could settle",
+   "sure": {"level": "partly", "why": "Imagined, as a typical feature of a desert camp"},
+   "src": null
+  },
+  {
+   "id": "djinguereber-mosque",
+   "name": "Djinguereber mosque",
+   "kind": "mosque",
+   "years": [1325, 1900],
+   "where": {"text": null, "near": "center", "metres": 305, "bearing": 225, "from": "our 3D scene, distances may be shortened"},
+   "size": {"width": null, "depth": null, "height": null, "model_plan": [62, 48]},
+   "made_of": ["wood", "straw", "earth"],
+   "look": "The great mosque of Timbuktu, raised under Mansa Musa of Mali from 1325 and finished in 1327. It is built almost entirely of earth, straw and wood",
+   "changes": [
+    {"year": 1325, "what": "The great mosque is being built of earth, straw and wood under Mansa Musa. It was finished in 1327"},
+    {"year": 1570, "what": "Al-Aqib, the chief judge of Timbuktu, renews the mosque in the time of the Songhai ruler Askia Dawud"},
+    {
+     "year": 1574,
+     "what": "The great mosque from 1327, renewed in the 1570s. It has 25 rows of pillars, three inner courts, two minarets and room for about 2,000 people"
+    }
+   ],
+   "sure": {"level": "partly", "why": "The dates, materials and position are documented; the size and the shape before 1570 are estimates"},
+   "src": ["s2"]
+  },
+  {
+   "id": "sankore-mosque",
+   "name": "Sankore mosque",
+   "kind": "mosque",
+   "years": [1400, 1900],
+   "where": {"text": null, "near": "center", "metres": 395, "bearing": 45, "from": "our 3D scene, distances may be shortened"},
+   "size": {"width": null, "depth": null, "height": null, "model_plan": [34, 32]},
+   "made_of": null,
+   "look": "The mosque of the scholars' quarter, paid for by a Tuareg woman of the Aghlal. Classes were held in its open court",
+   "changes": [
+    {"year": 1578, "what": "The chief judge al-Aqib takes down the sanctuary and rebuilds it, with the measurements of the Kaaba in Mecca as his model"},
+    {"year": 1582, "what": "The mosque of the scholars' quarter, with its pyramid minaret of earth and wooden beams. The judge al-Aqib rebuilt it between 1578 and 1582"}
+   ],
+   "sure": {"level": "partly", "why": "The position and patron are documented; it was founded in the 14th or early 15th century, and the size is an estimate"},
+   "src": ["s3"]
+  },
+  {
+   "id": "sidi-yahya-mosque",
+   "name": "Sidi Yahya mosque",
+   "kind": "mosque",
+   "years": [1400, 1900],
+   "where": {"text": null, "near": "center", "metres": 70, "bearing": 135, "from": "our 3D scene, distances may be shortened"},
+   "size": {"width": null, "depth": null, "height": null, "model_plan": [36, 32]},
+   "made_of": null,
+   "look": "Finished in 1440 and named after its first imam, Sidi Yahya al-Tadelsi. Its minaret is lower than those of the other two great mosques",
+   "changes": [
+    {"year": 1400, "what": "This mosque was begun around 1400 by Sheikh El-Mokhtar Hamalla and took about 40 years to finish"},
+    {"year": 1569, "what": "The judge al-Aqib restored this mosque in 1569, shortly before his work on the great mosque"}
+   ],
+   "sure": {"level": "partly", "why": "The position and dates are documented; the size is an estimate, and the form is simplified because the mosque was rebuilt in 1939"},
+   "src": ["s4"]
+  },
+  {
+   "id": "grand-market",
+   "name": "Grand market",
+   "kind": "market",
+   "years": [1325, 1900],
+   "where": {"text": null, "near": "center", "metres": 65, "bearing": 225, "from": "our 3D scene, distances may be shortened"},
+   "size": {"width": null, "depth": null, "height": null, "model_plan": [46, 9]},
+   "made_of": ["gold"],
+   "look": "Salt from the desert met gold, ivory and grain here. In 1526 Leo Africanus also described a trade in books in Timbuktu",
+   "sure": {"level": "partly", "why": "The trade is documented; the arcade, its place and its shape are estimates"},
+   "src": null
+  },
+  {
+   "id": "caravan-camp",
+   "name": "Caravan camp",
+   "kind": null,
+   "years": [1325, 1900],
+   "where": {"text": null, "near": "center", "metres": 490, "bearing": 0, "from": "our 3D scene, distances may be shortened"},
+   "size": {"width": null, "depth": null, "height": null, "model_plan": [62, 42]},
+   "made_of": null,
+   "look": "Camels rest at the northern edge of the city after crossing the Sahara with slabs of rock salt from Taghaza and Taoudenni",
+   "sure": {"level": "partly", "why": "The salt trade is documented; we did not check which mine supplied the city in which year, and the camp and its place are estimates"},
+   "src": null
+  },
+  {
+   "id": "merchant-s-house",
+   "name": "Merchant's house",
+   "kind": "houses",
+   "years": [1420, 1900],
+   "where": {"text": null, "near": "center", "metres": 135, "bearing": 135, "from": "our 3D scene, distances may be shortened"},
+   "size": {"width": null, "depth": null, "height": null, "model_plan": [17, 18]},
+   "made_of": ["stone", "wood", "earth"],
+   "look": "A town house of earth and stone with a studded wooden door and carved window screens",
+   "sure": {"level": "partly", "why": "A typical house; this one, its owner and its place are imagined"},
+   "src": null
+  },
+  {
+   "id": "merchant-s-house-1360-to-1900",
+   "name": "Merchant's house (1360 to 1900)",
+   "kind": "houses",
+   "years": [1360, 1900],
+   "where": {"text": null, "near": "center", "metres": 135, "bearing": 225, "from": "our 3D scene, distances may be shortened"},
+   "size": {"width": null, "depth": null, "height": null, "model_plan": [17, 18]},
+   "made_of": ["earth", "gold"],
+   "look": "A flat-roofed earth house on the market. Wealth here came from salt, gold and ivory",
+   "sure": {"level": "partly", "why": "A typical house; this one and its place are imagined"},
+   "src": null
+  },
+  {
+   "id": "scholar-s-house",
+   "name": "Scholar's house",
+   "kind": "houses",
+   "years": [1450, 1900],
+   "where": {"text": null, "near": "center", "metres": 395, "bearing": 45, "from": "our 3D scene, distances may be shortened"},
+   "size": {"width": null, "depth": null, "height": null, "model_plan": [17, 18]},
+   "made_of": null,
+   "look": "By the 16th century Timbuktu had 150 to 180 schools for the Quran. The scholar Ahmad Baba owned about 1,600 books",
+   "changes": [{"year": 1591, "what": "Moroccan troops arrested many scholars of Sankore in 1594, among them Ahmad Baba, and took them away with their books"}],
+   "sure": {"level": "partly", "why": "The schools and books are documented; this house is imagined"},
+   "src": null
+  },
+  {
+   "id": "moroccan-garrison",
+   "name": "Moroccan garrison",
+   "kind": null,
+   "years": [1591, 1893],
+   "where": {"text": null, "near": "center", "metres": 295, "bearing": 90, "from": "our 3D scene, distances may be shortened"},
+   "size": {"width": null, "depth": null, "height": null, "model_plan": [52, 46]},
+   "made_of": null,
+   "look": "Troops of the Moroccan sultan Ahmad al-Mansur took Timbuktu in 1591. The Arma who ruled here were almost independent of Morocco from 1612",
+   "changes": [{"year": 1591, "what": "The army of the Moroccan sultan Ahmad al-Mansur has just taken Timbuktu and is digging in"}],
+   "sure": {"level": "partly", "why": "The occupation is documented; the place and shape of this compound are imagined"},
+   "src": null
+  },
+  {
+   "id": "french-post",
+   "name": "French post",
+   "kind": null,
+   "years": [1894, 1900],
+   "where": {"text": null, "near": "center", "metres": 295, "bearing": 90, "from": "our 3D scene, distances may be shortened"},
+   "size": {"width": null, "depth": null, "height": null, "model_plan": [52, 46]},
+   "made_of": null,
+   "look": "France took Timbuktu in the 1890s and made it part of French Sudan",
+   "sure": {"level": "partly", "why": "The French takeover is documented; the place and shape of this post are imagined"},
+   "src": null
+  },
+  {
+   "id": "landing-on-the-flood-water",
+   "name": "Landing on the flood water",
+   "kind": "water",
+   "years": [1100, 1900],
+   "where": {"text": null, "near": "center", "metres": 470, "bearing": 225, "from": "our 3D scene, distances may be shortened"},
+   "size": {"width": null, "depth": null, "height": null, "model_plan": [20, 12]},
+   "made_of": null,
+   "look": "In years of heavy rain the flood of the Niger once reached the western edge of the city. Other goods came by land from the river port of Kabara",
+   "sure": {"level": "partly", "why": "The high floods are documented; this landing place and the shape of the water are imagined"},
+   "src": null
+  }
+ ],
+ "open": [
+  "Estimated so far: The streets, quarters and ordinary houses are imagined",
+  "Estimated so far: The sizes of the mosques are estimates, as the sources we read give no measurements",
+  "Estimated so far: The shapes of the mosques before the works of the 1570s are estimates",
+  "Estimated so far: The market, the caravan camp and the garrison stand at likely places, not proven ones",
+  "Estimated so far: The flood water, the landing place and the dunes are imagined; Kabara itself lies outside this scene",
+  "Estimated so far: Sources differ on the year of the French takeover; we use 1894",
+  "Estimated so far: The size of the city follows estimates of its population and is approximate",
+  "Tie each building to the one source that proves it, and give its real place on the ground instead of its place in our scene"
+ ],
+ "sources": {
+  "s1": {"title": "Timbuktu (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Timbuktu"},
+  "s2": {"title": "Djinguereber Mosque (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Djinguereber_Mosque"},
+  "s3": {"title": "Sankore Madrasah (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Sankore_Madrasah"},
+  "s4": {"title": "Sidi Yahya Mosque (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Sidi_Yahya_Mosque"},
+  "s5": {"title": "Reba, Reitsma & Seto 2016 (Chandler, Modelski)", "url": "https://doi.org/10.1038/sdata.2016.34"},
+  "s6": {"title": "Timbuktu (Smarthistory)", "url": "https://smarthistory.org/timbuktu/"}
+ }
+}

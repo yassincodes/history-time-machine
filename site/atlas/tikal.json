@@ -1,0 +1,546 @@
+{
+ "id": "tikal",
+ "name": "Tikal",
+ "at": [17.22, -89.62],
+ "years": [-600, 1900],
+ "scene": "tikal",
+ "about": "This city already stands in the time machine in 3D, with 14 named landmarks. A large village building its first pyramids. Age of the great pyramids and the white causeways. Ruins in the forest, reached by the first explorers.",
+ "eras": [
+  {
+   "years": [-600, -401],
+   "title": "Maya community before the ruling dynasty",
+   "state": "Maya community before the ruling dynasty",
+   "leaders": null,
+   "people": {
+    "count": null,
+    "language": null,
+    "religion": "Honoring ancestors and watching the sunrise",
+    "food": "Maize",
+    "clothes": null,
+    "work": "Farming and building platforms",
+    "money": null,
+    "src": ["s4"]
+   },
+   "city": {"look": null, "has": null, "area_km2": null},
+   "standing": [],
+   "known_people": null,
+   "events": [{"year": -500, "what": "Beginning of the Lost World complex", "src": ["s5"], "about": true}],
+   "src": ["s3"]
+  },
+  {
+   "years": [-400, -101],
+   "title": "A large village building its first pyramids",
+   "state": "Maya community before the ruling dynasty",
+   "leaders": null,
+   "people": {
+    "count": null,
+    "language": null,
+    "religion": "Honoring ancestors and watching the sunrise",
+    "food": "Maize",
+    "clothes": null,
+    "work": "Farming and building platforms",
+    "money": null,
+    "src": ["s4"]
+   },
+   "city": {"look": "A large village building its first pyramids", "has": null, "area_km2": null},
+   "standing": ["north-acropolis", "lost-world-mundo-perdido"],
+   "known_people": null,
+   "events": [{"year": -350, "what": "Construction begins on the North Acropolis", "src": ["s5"], "about": true}],
+   "src": null
+  },
+  {
+   "years": [-100, 249],
+   "title": "A rising city with red temples and stucco masks",
+   "state": "Maya community before the ruling dynasty; Kingdom of Mutul (Tikal)",
+   "leaders": [
+    {"name": "Yax Ehb Xook", "title": "Ruler of Mutul", "years": [90, 110], "did": null, "src": ["s2"]},
+    {"name": "Chak Tok Ich'aak I", "title": "Ruler of Mutul", "years": [212, 280], "did": null, "src": ["s2"]}
+   ],
+   "people": {
+    "count": null,
+    "language": null,
+    "religion": "Honoring ancestors and watching the sunrise",
+    "food": "Maize",
+    "clothes": null,
+    "work": "Farming and building platforms",
+    "money": null,
+    "src": ["s4"]
+   },
+   "city": {"look": "A rising city with red temples and stucco masks", "has": ["temples"], "area_km2": null},
+   "standing": ["north-acropolis", "lost-world-mundo-perdido"],
+   "known_people": null,
+   "events": [
+    {"year": -50, "what": "Early tombs with red-painted walls and black drawings", "src": ["s3"], "about": true},
+    {"year": 50, "what": "A large new platform for the North Acropolis", "src": ["s3"], "about": true},
+    {"year": 90, "what": "Beginning of the reign of the dynasty's founder, Yax Ehb Xook", "src": ["s2"], "about": true}
+   ],
+   "src": null
+  },
+  {
+   "years": [250, 561],
+   "title": "The powerful kingdom of Mutul, its kings shown on the stelae",
+   "state": "Kingdom of Mutul (Tikal)",
+   "leaders": [
+    {"name": "Chak Tok Ich'aak I", "title": "Ruler of Mutul", "years": [212, 280], "did": null, "src": ["s2"]},
+    {"name": "K'inich Ehb", "title": "Ruler of Mutul", "years": [280, 300], "did": null, "src": ["s2"]},
+    {"name": "Siyaj Chan K'awiil I", "title": "Ruler of Mutul", "years": [307, 310], "did": null, "src": ["s2"]},
+    {"name": "Unen Bahlam", "title": "Ruler of Mutul", "years": [317, 320], "did": null, "src": ["s2"]},
+    {"name": "K'inich Muwaan Jol", "title": "Ruler of Mutul", "years": [330, 359], "did": null, "src": ["s2"]},
+    {"name": "Chak Tok Ich'aak II", "title": "Ruler of Mutul", "years": [360, 378], "did": null, "src": ["s2"]},
+    {"name": "Yax Nuun Ahiin I", "title": "Ruler of Mutul", "years": [379, 404], "did": null, "src": ["s2"]},
+    {"name": "Siyaj Chan K'awiil II", "title": "Ruler of Mutul", "years": [411, 456], "did": null, "src": ["s2"]},
+    {"name": "K'an Chitam", "title": "Ruler of Mutul", "years": [458, 486], "did": null, "src": ["s2"]},
+    {"name": "Chak Tok Ich'aak III", "title": "Ruler of Mutul", "years": [486, 508], "did": null, "src": ["s2"]},
+    {"name": "Lady of Tikal (Ix Yo K'in)", "title": "Ruler of Mutul", "years": [511, 527], "did": null, "src": ["s2"]},
+    {"name": "Wak Chan K'awiil", "title": "Ruler of Mutul", "years": [537, 562], "did": null, "src": ["s2"]}
+   ],
+   "people": {
+    "count": null,
+    "language": "A Mayan language written in glyphs",
+    "religion": "Maya gods, including the jaguar god, and honoring royal ancestors",
+    "food": "Maize, maize gruel and cacao drink",
+    "clothes": null,
+    "work": "Farming and building, and trade in flint, copal incense and cedar wood",
+    "money": null,
+    "src": ["s4"]
+   },
+   "city": {"look": "The powerful kingdom of Mutul, its kings shown on the stelae", "has": null, "area_km2": null},
+   "standing": ["north-acropolis", "central-acropolis", "lost-world-mundo-perdido", "talud-tablero-temple", "east-plaza"],
+   "known_people": null,
+   "events": [
+    {"year": 292, "what": "Oldest dated monument in the city, Stela 29", "src": ["s5"]},
+    {"year": 378, "what": "Siyaj K'ak' arrives from the west and King Chak Tok Ich'aak dies", "src": ["s1"]},
+    {"year": 379, "what": "The boy Yax Nuun Ahiin I is crowned", "src": ["s1"]},
+    {"year": 457, "what": "Date painted in the tomb of King Siyaj Chan K'awiil II", "src": ["s5"]},
+    {"year": 510, "what": "First twin pyramids, in the East Plaza", "src": ["s1"], "about": true}
+   ],
+   "src": null
+  },
+  {
+   "years": [562, 681],
+   "title": "Years of defeat after the war of 562",
+   "state": "Kingdom of Mutul (Tikal)",
+   "leaders": [
+    {"name": "Wak Chan K'awiil", "title": "Ruler of Mutul", "years": [537, 562], "did": null, "src": ["s2"]},
+    {"name": "Animal Skull (K'inich Waaw II)", "title": "Ruler of Mutul", "years": [590, 620], "did": null, "src": ["s2"]},
+    {"name": "Nuun Ujol Chaak", "title": "Ruler of Mutul", "years": [655, 680], "did": null, "src": ["s2"]}
+   ],
+   "people": {
+    "count": null,
+    "language": "A Mayan language written in glyphs",
+    "religion": "Maya gods, including the jaguar god, and honoring royal ancestors",
+    "food": "Maize, maize gruel and cacao drink",
+    "clothes": null,
+    "work": "Farming and building, and trade in flint, copal incense and cedar wood",
+    "money": null,
+    "src": ["s4"]
+   },
+   "city": {"look": "Years of defeat after the war of 562", "has": null, "area_km2": null},
+   "standing": ["north-acropolis", "central-acropolis", "lost-world-mundo-perdido", "talud-tablero-temple", "plaza-of-the-seven-temples", "east-plaza"],
+   "known_people": null,
+   "events": [
+    {"year": 562, "what": "Defeat by Caracol and Calakmul, and the start of a time without monuments", "src": ["s1"]},
+    {"year": 629, "what": "Tikal founds the city of Dos Pilas in the southwest", "src": ["s1"]},
+    {"year": 657, "what": "Dos Pilas attacks Tikal, and its king leaves the city for a time", "src": ["s1"]},
+    {"year": 672, "what": "Tikal strikes back and attacks Dos Pilas", "src": ["s1"]}
+   ],
+   "src": null
+  },
+  {
+   "years": [682, 868],
+   "title": "Age of the great pyramids and the white causeways",
+   "state": "Kingdom of Mutul (Tikal)",
+   "leaders": [
+    {"name": "Jasaw Chan K'awiil I", "title": "Ruler of Mutul", "years": [682, 734], "did": null, "src": ["s2"]},
+    {"name": "Yik'in Chan K'awiil", "title": "Ruler of Mutul", "years": [734, 746], "did": null, "src": ["s2"]},
+    {"name": "A king whose name is not known", "title": "Ruler of Mutul", "years": [766, 768], "did": null, "src": ["s2"]},
+    {"name": "Yax Nuun Ahiin II", "title": "Ruler of Mutul", "years": [768, 794], "did": null, "src": ["s2"]},
+    {"name": "Nuun Ujol K'inich", "title": "Ruler of Mutul", "years": [800, 801], "did": null, "src": ["s2"]},
+    {"name": "Dark Sun", "title": "Ruler of Mutul", "years": [810, 811], "did": null, "src": ["s2"]},
+    {"name": "Jewel K'awiil", "title": "Ruler of Mutul", "years": [849, 850], "did": null, "src": ["s2"]}
+   ],
+   "people": {
+    "count": [{"min": 10000, "max": 90000, "year": 800}, {"min": 10000, "max": 90000, "year": 830}],
+    "language": "A Mayan language written in glyphs",
+    "religion": "Maya gods, including the jaguar god, and honoring royal ancestors",
+    "food": "Maize, maize gruel and cacao drink",
+    "clothes": null,
+    "work": "Farming and building, and trade in flint, copal incense and cedar wood",
+    "money": null,
+    "src": ["s4"]
+   },
+   "city": {"look": "Age of the great pyramids and the white causeways", "has": null, "area_km2": null},
+   "standing": [
+    "temple-i-temple-of-the-great-jaguar",
+    "temple-ii-temple-of-the-masks",
+    "temple-iii-temple-of-the-jaguar-priest",
+    "temple-iv-temple-of-the-two-headed-serpent",
+    "temple-v",
+    "north-acropolis",
+    "central-acropolis",
+    "lost-world-mundo-perdido",
+    "talud-tablero-temple",
+    "plaza-of-the-seven-temples",
+    "east-plaza",
+    "complex-q-twin-pyramids",
+    "complex-r-twin-pyramids",
+    "complex-p-north-group"
+   ],
+   "known_people": null,
+   "events": [
+    {"year": 682, "what": "Jasaw Chan K'awiil I takes the throne and restores the city's power", "src": ["s1"]},
+    {"year": 695, "what": "Victory over Calakmul", "src": ["s1"]},
+    {"year": 700, "what": "Temple II and Temple V are built", "src": ["s1"], "about": true},
+    {"year": 711, "what": "Complex N, a pair of twin pyramids, is built", "src": ["s1"]},
+    {"year": 734, "what": "King Jasaw Chan K'awiil I is buried at the site of Temple I", "src": ["s1"]},
+    {"year": 741, "what": "Date carved on the lintels of Temple IV", "src": ["s1"]},
+    {"year": 766, "what": "The Temple of the Inscriptions opens in the southeast", "src": ["s1"]},
+    {"year": 771, "what": "Complex Q marks the end of a period of about twenty years", "src": ["s1"]},
+    {"year": 790, "what": "Complex R is built", "src": ["s1"]},
+    {"year": 810, "what": "A stela at the foot of Temple III, the last of the great pyramids", "src": ["s1"]},
+    {"year": 830, "what": "The end of a great calendar cycle passes with no inscribed celebration", "src": ["s1"]}
+   ],
+   "src": null
+  },
+  {
+   "years": [869, 949],
+   "title": "The last inhabitants among temples whose colors are fading",
+   "state": "Kingdom of Mutul (Tikal); No known state here, an abandoned city in the forest",
+   "leaders": [{"name": "Jasaw Chan K'awiil II", "title": "Ruler of Mutul", "years": [869, 889], "did": null, "src": ["s2"]}],
+   "people": {
+    "count": null,
+    "language": "A Mayan language written in glyphs",
+    "religion": "Maya gods, including the jaguar god, and honoring royal ancestors",
+    "food": "Maize, maize gruel and cacao drink",
+    "clothes": null,
+    "work": "Farming and building, and trade in flint, copal incense and cedar wood",
+    "money": null,
+    "src": ["s4"]
+   },
+   "city": {"look": "The last inhabitants among temples whose colors are fading", "has": ["temples"], "area_km2": null},
+   "standing": [
+    "temple-i-temple-of-the-great-jaguar",
+    "temple-ii-temple-of-the-masks",
+    "temple-iii-temple-of-the-jaguar-priest",
+    "temple-iv-temple-of-the-two-headed-serpent",
+    "temple-v",
+    "north-acropolis",
+    "central-acropolis",
+    "lost-world-mundo-perdido",
+    "talud-tablero-temple",
+    "plaza-of-the-seven-temples",
+    "east-plaza",
+    "complex-q-twin-pyramids",
+    "complex-r-twin-pyramids",
+    "complex-p-north-group"
+   ],
+   "known_people": null,
+   "events": [{"year": 869, "what": "Last dated monument in the city, Stela 11", "src": ["s1"]}],
+   "src": null
+  },
+  {
+   "years": [950, 1847],
+   "title": "An empty city swallowed by the forest",
+   "state": "No known state here, an abandoned city in the forest",
+   "leaders": null,
+   "people": {
+    "count": [{"min": 0, "max": 0, "year": 1100}, {"min": 0, "max": 0, "year": 1200}],
+    "language": null,
+    "religion": null,
+    "food": null,
+    "clothes": null,
+    "work": null,
+    "money": null
+   },
+   "city": {"look": "An empty city swallowed by the forest", "has": null, "area_km2": null},
+   "standing": [
+    "temple-i-temple-of-the-great-jaguar",
+    "temple-ii-temple-of-the-masks",
+    "temple-iii-temple-of-the-jaguar-priest",
+    "temple-iv-temple-of-the-two-headed-serpent",
+    "temple-v",
+    "north-acropolis",
+    "central-acropolis",
+    "lost-world-mundo-perdido",
+    "talud-tablero-temple",
+    "plaza-of-the-seven-temples",
+    "east-plaza",
+    "complex-q-twin-pyramids",
+    "complex-r-twin-pyramids",
+    "complex-p-north-group"
+   ],
+   "known_people": null,
+   "events": [
+    {"year": 950, "what": "The city is almost empty", "src": ["s1"], "about": true},
+    {"year": 1525, "what": "Hernán Cortés passes a few kilometers away and does not mention the ruins", "src": ["s1"]},
+    {"year": 1696, "what": "Friar Andrés de Avendaño describes ruins that may have been Tikal", "src": ["s1"]}
+   ],
+   "src": null
+  },
+  {
+   "years": [1848, 1900],
+   "title": "Ruins in the forest, reached by the first explorers",
+   "state": "Guatemala",
+   "leaders": null,
+   "people": {"count": null, "language": null, "religion": null, "food": null, "clothes": null, "work": null, "money": null},
+   "city": {"look": "Ruins in the forest, reached by the first explorers", "has": ["ruins"], "area_km2": null},
+   "standing": [
+    "temple-i-temple-of-the-great-jaguar",
+    "temple-ii-temple-of-the-masks",
+    "temple-iii-temple-of-the-jaguar-priest",
+    "temple-iv-temple-of-the-two-headed-serpent",
+    "temple-v",
+    "north-acropolis",
+    "central-acropolis",
+    "lost-world-mundo-perdido",
+    "talud-tablero-temple",
+    "plaza-of-the-seven-temples",
+    "east-plaza",
+    "complex-q-twin-pyramids",
+    "complex-r-twin-pyramids",
+    "complex-p-north-group"
+   ],
+   "known_people": null,
+   "events": [
+    {"year": 1848, "what": "Modesto Méndez and Ambrosio Tut write the first description of the ruins", "src": ["s1"]},
+    {"year": 1853, "what": "The account of the expedition is published in Germany", "src": ["s1"]},
+    {"year": 1877, "what": "Carved wooden lintels from Temples I and IV are taken to Basel", "src": ["s5"]},
+    {"year": 1881, "what": "Alfred Maudslay visits the site and begins clearing and recording it", "src": ["s1"]},
+    {"year": 1894, "what": "The researcher Teobert Maler arrives", "src": ["s5"]}
+   ],
+   "src": null
+  }
+ ],
+ "places": [
+  {
+   "id": "temple-i-temple-of-the-great-jaguar",
+   "name": "Temple I (Temple of the Great Jaguar)",
+   "kind": "temple",
+   "years": [734, 1900],
+   "where": {"text": null, "near": "center", "metres": 245, "bearing": 135, "from": "our 3D scene, distances may be shortened"},
+   "size": {"width": null, "depth": null, "height": null, "model_plan": [34, 37]},
+   "made_of": null,
+   "look": "A nine-stepped pyramid about 47 meters high, above the tomb of King Jasaw Chan K'awiil I. It was completed between about 740 and 750",
+   "changes": [
+    {"year": 734, "what": "The pyramid is being built above the tomb of King Jasaw Chan K'awiil I, who was buried here in 734"},
+    {"year": 950, "what": "People abandoned the city and the forest covered the pyramid. The roof comb stayed visible above the trees"},
+    {"year": 1881, "what": "People abandoned the city and the forest covered the pyramid. The roof comb stayed visible above the trees"}
+   ],
+   "sure": {"level": "partly", "why": "Height, steps and location are documented. The size of the base and the placement of colors are estimates"},
+   "src": null
+  },
+  {
+   "id": "temple-ii-temple-of-the-masks",
+   "name": "Temple II (Temple of the Masks)",
+   "kind": "temple",
+   "years": [695, 1900],
+   "where": {"text": null, "near": "center", "metres": 165, "bearing": 135, "from": "our 3D scene, distances may be shortened"},
+   "size": {"width": null, "depth": null, "height": null, "model_plan": [41, 44.6]},
+   "made_of": null,
+   "look": "It faces Temple I across the plaza. It has three large steps, is about 38 meters high, and was built around 700 in honor of the king's wife",
+   "changes": [
+    {"year": 950, "what": "The two large masks by the stairway have eroded, and plants cover the steps"},
+    {"year": 1881, "what": "The two large masks by the stairway have eroded, and plants cover the steps"}
+   ],
+   "sure": {"level": "partly", "why": "The height and base (about 38 by 41 meters) are documented. The colors are an estimate"},
+   "src": null
+  },
+  {
+   "id": "temple-iii-temple-of-the-jaguar-priest",
+   "name": "Temple III (Temple of the Jaguar Priest)",
+   "kind": "temple",
+   "years": [803, 1900],
+   "where": {"text": null, "near": "center", "metres": 155, "bearing": 225, "from": "our 3D scene, distances may be shortened"},
+   "size": {"width": null, "depth": null, "height": null, "model_plan": [54, 55]},
+   "made_of": null,
+   "look": "The last of the great pyramids at Tikal. It is about 55 meters high, and in front of it stands a stela dated to 810",
+   "changes": [{"year": 950, "what": "Most of it is still under earth and trees today"}, {"year": 1881, "what": "Most of it is still under earth and trees today"}],
+   "sure": {
+    "level": "partly",
+    "why": "Height and date are documented. The number of steps and the shape of the base are estimates because the pyramid has not been fully restored"
+   },
+   "src": null
+  },
+  {
+   "id": "temple-iv-temple-of-the-two-headed-serpent",
+   "name": "Temple IV (Temple of the Two-Headed Serpent)",
+   "kind": "temple",
+   "years": [734, 1900],
+   "where": {"text": null, "near": "center", "metres": 525, "bearing": 270, "from": "our 3D scene, distances may be shortened"},
+   "size": {"width": null, "depth": null, "height": null, "model_plan": [126, 102]},
+   "made_of": ["wood"],
+   "look": "The tallest building in Tikal, about 65 meters, from the reign of King Yik'in Chan K'awiil. Its carved wooden lintels are dated to 741",
+   "changes": [
+    {"year": 950, "what": "From its top you can see the temple roof combs rising out of the forest canopy. Some of its wooden lintels were taken to Basel in 1877"},
+    {"year": 1881, "what": "From its top you can see the temple roof combs rising out of the forest canopy. Some of its wooden lintels were taken to Basel in 1877"}
+   ],
+   "sure": {"level": "documented", "why": "Sources give a height between 65 and 70 meters. The platform under the pyramid is smaller here than the real one"},
+   "src": null
+  },
+  {
+   "id": "temple-v",
+   "name": "Temple V",
+   "kind": "temple",
+   "years": [690, 1900],
+   "where": {"text": null, "near": "center", "metres": 445, "bearing": 135, "from": "our 3D scene, distances may be shortened"},
+   "size": {"width": null, "depth": null, "height": null, "model_plan": [53, 48]},
+   "made_of": null,
+   "look": "It is about 57 meters high, with a wide stairway of about 19 meters and rounded corners, unlike the other temples. It faces north",
+   "changes": [{"year": 950, "what": "The forest canopy hides most of the pyramid"}, {"year": 1881, "what": "The forest canopy hides most of the pyramid"}],
+   "sure": {"level": "partly", "why": "Height, stairway and corners are documented. The date of about 700 is approximate, and the base is an estimate"},
+   "src": null
+  },
+  {
+   "id": "north-acropolis",
+   "name": "North Acropolis",
+   "kind": "hill",
+   "years": [-350, 1900],
+   "where": {"text": null, "near": "center", "metres": 155, "bearing": 90, "from": "our 3D scene, distances may be shortened"},
+   "size": {"width": null, "depth": null, "height": null, "model_plan": [112, 130]},
+   "made_of": null,
+   "look": "The burial place of the kings, north of the plaza. A platform of about 100 by 80 meters with temples on top, and beneath each temple older ones",
+   "changes": [
+    {"year": -350, "what": "The first platform here, less than three meters high, painted red and cream with small buildings on top"},
+    {"year": -100, "what": "The platform was enlarged to about twice its size and holds shrines with large stucco masks"},
+    {"year": 292, "what": "The oldest dated stela in Tikal bears a date in 292"},
+    {
+     "year": 680,
+     "what": "The burial place of the kings, north of the plaza. Its tallest temple is Temple 33 in the center, about 33 meters high, with rows of stelae and altars in front"
+    },
+    {"year": 950, "what": "The roofs collapsed, some stelae fell, and trees grew over the tombs of the kings"},
+    {"year": 1881, "what": "The roofs collapsed, some stelae fell, and trees grew over the tombs of the kings"}
+   ],
+   "sure": {
+    "level": "partly",
+    "why": "The platform and the front temples are documented by excavation. The forms of the older temples are simplified, and the colors come from traces of paint and from estimates"
+   },
+   "src": null
+  },
+  {
+   "id": "central-acropolis",
+   "name": "Central Acropolis",
+   "kind": "hill",
+   "years": [360, 1900],
+   "where": {"text": null, "near": "center", "metres": 300, "bearing": 135, "from": "our 3D scene, distances may be shortened"},
+   "size": {"width": null, "depth": null, "height": null, "model_plan": [190, 110]},
+   "made_of": null,
+   "look": "The palaces of the ruling dynasty: long halls around a series of courtyards, some with several stories, south of the Great Plaza",
+   "changes": [
+    {"year": 360, "what": "The first palaces, including one from the reign of King Chak Tok Ich'aak. The complex will grow until it fills the south side of the plaza"},
+    {"year": 950, "what": "Halls without inhabitants; many of their roofs have fallen"},
+    {"year": 1881, "what": "Halls without inhabitants; many of their roofs have fallen"}
+   ],
+   "sure": {"level": "partly", "why": "Location, function and stories are documented. The layout of the halls here is simplified"},
+   "src": null
+  },
+  {
+   "id": "lost-world-mundo-perdido",
+   "name": "Lost World (Mundo Perdido)",
+   "kind": "pyramid",
+   "years": [-400, 1900],
+   "where": {"text": null, "near": "center", "metres": 375, "bearing": 180, "from": "our 3D scene, distances may be shortened"},
+   "size": {"width": null, "depth": null, "height": null, "model_plan": [176, 134]},
+   "made_of": null,
+   "look": "A pyramid with stairways on all four sides, about 30 meters high, and to its east a long platform of about 124 meters. Together they tracked the sunrise",
+   "changes": [
+    {"year": -400, "what": "The oldest ceremonial place in Tikal: a small pyramid to the west and a platform to the east for watching the sun"},
+    {"year": -200, "what": "The old pyramid was enlarged over itself several times, and the eastern platform marks the points of sunrise"},
+    {"year": 950, "what": "A mound covered by trees, which is why archaeologists called it the Lost World"},
+    {"year": 1881, "what": "A mound covered by trees, which is why archaeologists called it the Lost World"}
+   ],
+   "sure": {"level": "partly", "why": "The height of the pyramid and the length of the platform are documented. The dimensions of the early stages and the base are estimates"},
+   "src": null
+  },
+  {
+   "id": "talud-tablero-temple",
+   "name": "Talud-tablero temple",
+   "kind": "temple",
+   "years": [350, 1900],
+   "where": {"text": null, "near": "center", "metres": 305, "bearing": 225, "from": "our 3D scene, distances may be shortened"},
+   "size": {"width": null, "depth": null, "height": null, "model_plan": [38, 44]},
+   "made_of": null,
+   "look": "A 4th-century temple in the style of Teotihuacan: a sloping section topped by an upright framed panel. It is about 22 meters high",
+   "sure": {"level": "partly", "why": "Size and style are documented. The colors are an estimate"},
+   "src": null
+  },
+  {
+   "id": "plaza-of-the-seven-temples",
+   "name": "Plaza of the Seven Temples",
+   "kind": "temple",
+   "years": [650, 1900],
+   "where": {"text": null, "near": "center", "metres": 375, "bearing": 180, "from": "our 3D scene, distances may be shortened"},
+   "size": {"width": null, "depth": null, "height": null, "model_plan": [84, 116]},
+   "made_of": null,
+   "look": "Seven small temples in a single row, the middle one the largest. To the north are three ball courts side by side, which is rare among the Maya",
+   "sure": {"level": "partly", "why": "The layout is documented. The date of its form here is an estimate"},
+   "src": null
+  },
+  {
+   "id": "east-plaza",
+   "name": "East Plaza",
+   "kind": "square",
+   "years": [510, 1900],
+   "where": {"text": null, "near": "center", "metres": 310, "bearing": 90, "from": "our 3D scene, distances may be shortened"},
+   "size": {"width": null, "depth": null, "height": null, "model_plan": [92, 82]},
+   "made_of": null,
+   "look": "A ball court and a square building around a courtyard, behind Temple I",
+   "changes": [{"year": 510, "what": "In the early 6th century the first twin pyramids in Tikal were built here, to celebrate the end of each period of about twenty years"}],
+   "sure": {"level": "partly", "why": "The location, ball court and courtyard are documented. The date of the change from the two pyramids to the ball court is an estimate"},
+   "src": null
+  },
+  {
+   "id": "complex-q-twin-pyramids",
+   "name": "Complex Q (twin pyramids)",
+   "kind": "pyramid",
+   "years": [765, 1900],
+   "where": {"text": null, "near": "center", "metres": 480, "bearing": 45, "from": "our 3D scene, distances may be shortened"},
+   "size": {"width": null, "depth": null, "height": null, "model_plan": [122, 96]},
+   "made_of": null,
+   "look": "King Yax Nuun Ahiin II built it in 771 for the end of the k'atun, a period of about twenty years. To the north is a small enclosure with the king's stela",
+   "changes": [{"year": 950, "what": "The king's stela is still inside the small enclosure"}, {"year": 1881, "what": "The king's stela is still inside the small enclosure"}],
+   "sure": {"level": "partly", "why": "Date and layout are documented. The size of the two pyramids is an estimate, and the location is approximate"},
+   "src": null
+  },
+  {
+   "id": "complex-r-twin-pyramids",
+   "name": "Complex R (twin pyramids)",
+   "kind": "pyramid",
+   "years": [784, 1900],
+   "where": {"text": null, "near": "center", "metres": 350, "bearing": 45, "from": "our 3D scene, distances may be shortened"},
+   "size": {"width": null, "depth": null, "height": null, "model_plan": [122, 96]},
+   "made_of": null,
+   "look": "Twin pyramids from 790, near the Maler Causeway, from the reign of the same king who built Complex Q",
+   "sure": {"level": "partly", "why": "The date is documented. The location is approximate and the size is an estimate"},
+   "src": null
+  },
+  {
+   "id": "complex-p-north-group",
+   "name": "Complex P (North Group)",
+   "kind": "pyramid",
+   "years": [751, 1900],
+   "where": {"text": null, "near": "center", "metres": 500, "bearing": 0, "from": "our 3D scene, distances may be shortened"},
+   "size": {"width": null, "depth": null, "height": null, "model_plan": [122, 96]},
+   "made_of": null,
+   "look": "Twin pyramids in Group H, where the Maler and Maudslay causeways meet in the north",
+   "sure": {"level": "partly", "why": "The existence of the complex and the two causeways is documented. The construction date here and the size are estimates"},
+   "src": null
+  }
+ ],
+ "open": [
+  "Estimated so far: Distances are close to reality, but the locations and sizes of the outlying complexes are approximate. Temple IV here is 660 meters from the plaza, while the source gives about 750",
+  "Estimated so far: The starting years of construction and the middle stages of enlargement, including the final form of Temple 33 around 680",
+  "Estimated so far: The houses, their number and locations, and the fields and trees",
+  "Estimated so far: The placement of colors on each temple: red, cream and white are known from traces of paint, but not all of their positions",
+  "Estimated so far: Ornaments and carvings are drawn in a general style and are not copies of the originals",
+  "Estimated so far: The ground here is flat; the real site is hills sloping toward the swamps",
+  "Estimated so far: We kept the plaza clear after the city was abandoned so the temples can be seen, though trees covered it",
+  "Tie each building to the one source that proves it, and give its real place on the ground instead of its place in our scene"
+ ],
+ "sources": {
+  "s1": {"title": "Tikal (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Tikal"},
+  "s2": {"title": "List of lords of Tikal (Wikipedia)", "url": "https://en.wikipedia.org/wiki/List_of_lords_of_Tikal"},
+  "s3": {"title": "Tikal, Expedition Magazine (Penn Museum)", "url": "https://www.penn.museum/sites/expedition/tikal-2/"},
+  "s4": {"title": "Tikal (World History Encyclopedia)", "url": "https://www.worldhistory.org/Tikal/"},
+  "s5": {"title": "Tikal (The Mayan Ruins Website)", "url": "https://themayanruinswebsite.com/tikal.html"}
+ }
+}

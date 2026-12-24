@@ -1,0 +1,110 @@
+{
+ "id": "caral",
+ "name": "Caral",
+ "at": [-10.89, -77.52],
+ "years": [-2600, -2000],
+ "about": "One of the oldest cities of the Americas, in a dry valley of Peru, as old as the pyramids of Giza. People built stone platforms and sunken round squares.",
+ "eras": [
+  {
+   "years": [-2600, -2301],
+   "title": "City grows",
+   "state": null,
+   "leaders": null,
+   "people": {
+    "count": [{"min": 3000, "max": 3000, "year": null}],
+    "language": null,
+    "religion": null,
+    "food": "squash, beans, sweet potato, guava, fish from the coast",
+    "clothes": null,
+    "work": "cotton for clothes, bags and nets",
+    "money": null,
+    "src": ["s1", "s2"]
+   },
+   "city": {
+    "look": "A high center of about 65 hectares with stepped platforms, sunken round squares and houses, above green fields by the river",
+    "has": ["river", "squares", "platforms", "fields"],
+    "area_km2": 0.65
+   },
+   "standing": ["great-pyramid", "sunken-round-square", "smaller-platforms-around-the-open-space", "houses"],
+   "known_people": null,
+   "src": ["s1", "s2", "s3"]
+  },
+  {
+   "years": [-2300, -2000],
+   "title": "Late city",
+   "state": null,
+   "leaders": null,
+   "people": {
+    "count": [{"min": 3000, "max": 3000, "year": null}],
+    "language": null,
+    "religion": null,
+    "food": "squash, beans, sweet potato, guava, fish from the coast",
+    "clothes": null,
+    "work": "cotton for clothes, bags and nets",
+    "money": null,
+    "src": ["s1", "s2"]
+   },
+   "city": {"look": "Platforms are filled and raised again, then the city is left", "has": ["platforms"], "area_km2": null},
+   "standing": ["great-pyramid", "sunken-round-square", "smaller-platforms-around-the-open-space", "houses"],
+   "known_people": null,
+   "src": ["s1", "s2"]
+  }
+ ],
+ "places": [
+  {
+   "id": "great-pyramid",
+   "name": "Great Pyramid",
+   "kind": "pyramid",
+   "years": [-2500, -2000],
+   "where": {"text": "at the north edge of the center", "near": null, "metres": null, "bearing": null},
+   "size": {"width": 160, "depth": 150, "height": 18, "text": "160 by 150 m, 18 m high"},
+   "made_of": ["stone"],
+   "look": "A stepped platform of stone filled with net bags of rocks, a wide stair and a sunken round square in front",
+   "sure": {"level": "partly", "why": "Another page gives 150 by 110 m and 28 m high. The year is an estimate"},
+   "src": ["s1", "s2"]
+  },
+  {
+   "id": "sunken-round-square",
+   "name": "Sunken round square",
+   "kind": "square",
+   "years": [-2500, -2000],
+   "where": {"text": "in front of the Great Pyramid", "near": "great-pyramid", "metres": null, "bearing": null},
+   "size": {"width": null, "depth": null, "height": null},
+   "made_of": null,
+   "look": "A round court below the ground with two stairs facing each other",
+   "sure": {"level": "partly", "why": "Excavated; size is missing"},
+   "src": ["s1", "s3"]
+  },
+  {
+   "id": "smaller-platforms-around-the-open-space",
+   "name": "Smaller platforms around the open space",
+   "kind": "hill",
+   "years": [-2500, -2000],
+   "where": {"text": "around the center", "near": null, "metres": null, "bearing": null},
+   "size": {"width": null, "depth": null, "height": null},
+   "made_of": null,
+   "look": "Several stepped platforms with plastered walls",
+   "sure": {"level": "partly", "why": "Excavated in part; the pages read give no measures"},
+   "src": ["s1", "s3"]
+  },
+  {
+   "id": "houses",
+   "name": "Houses",
+   "kind": "houses",
+   "years": [-2600, -2000],
+   "where": {"text": "beside the platforms and at the edge of the terrace", "near": null, "metres": null, "bearing": null},
+   "size": {"width": null, "depth": null, "height": null},
+   "made_of": ["stone", "canes"],
+   "look": "Small rooms of canes, mud and stone",
+   "sure": {"level": "estimated", "why": "Homes are attested; the materials need a source"},
+   "src": ["s2"]
+  }
+ ],
+ "leaders_note": "No ruler is known; there was no writing we can read",
+ "open": ["Color of the plaster and number of repaintings", "Diameter and depth of the round squares", "Where did the fields and channels run?"],
+ "sources": {
+  "s1": {"title": "Caral–Supe civilization (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Caral%E2%80%93Supe_civilization"},
+  "s2": {"title": "Caral (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Caral"},
+  "s3": {"title": "UNESCO World Heritage: Sacred City of Caral-Supe", "url": "https://whc.unesco.org/en/list/1269/"}
+ }
+}
