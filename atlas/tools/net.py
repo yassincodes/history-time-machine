@@ -1,5 +1,6 @@
 #!/usr/bin/env python3
 """Joins the network of one or more cities into site/atlas/power.json: net.py folder/rome.json ...
+With --try it only says what is wrong and writes nothing.
 The same person written by two cities (same name, lives that fit) becomes one. The form of the small files: atlas/README.md"""
 import json, os, sys, urllib.parse
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__))); import check, source
@@ -29,7 +30,8 @@ def join(o, i, n):
     o['cities'].append(i); return o
 if __name__ == '__main__':
     o = json.load(open(F, encoding='utf8')); T = source.files()
-    for f in sys.argv[1:]:
+    dry = '--try' in sys.argv
+    for f in [a for a in sys.argv[1:] if a != '--try']:
         i = os.path.basename(f)[:-5]
         if i in o['cities']: print(i, 'is already in'); continue
         try:
@@ -41,6 +43,8 @@ if __name__ == '__main__':
                 E += [f"year {y} is not on {x['page']}: {x.get('name') or x.get('what') or x.get('tie')}" for y in ys if str(abs(y)) not in b.split() and str(abs(y)) not in r]
         except (KeyError, ValueError, TypeError) as x: E = [repr(x)]
         if E: print('REFUSED', i, *E, sep='\n   ')
+        elif dry: print(i, 'is good')
         else: o = t; print(i, 'joined')
+    if dry: sys.exit()
     o['about'] = f"RESIM: who stood by whom, who held what, and how power moved. Written so far for {len(o['cities'])} cities."
     open(F, 'w', encoding='utf8').write(dump(o) + '\n')
