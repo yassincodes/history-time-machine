@@ -9,13 +9,13 @@ The files are in `../site/atlas/`, one JSON file for each city. The format and t
       python3 atlas/tools/check.py aksum              one city, with every fault
       python3 atlas/tools/check.py point cairo 1200   everything known about one city in one year
       python3 atlas/tools/check.py todo cairo         what is still unknown
+      python3 atlas/tools/check.py power rome -44     who ruled, who held what, who stood with or against whom
 
-Clothes, food and real sizes were filled on 2026-12-24 as far as the pages allowed. Next: the network of power below, or more cities toward 10%. Letting outside agents in comes later.
+Clothes, food and real sizes were filled on 2026-12-24 as far as the pages allowed. The network of power is started in three cities. Next: more cities toward 10%, each written with its network. Letting outside agents in comes later.
 
-## Next in the language: the network of power (idea, not built yet)
-Asked for on 2026-12-24: tie the people to each other, so an agent can see from the inside how power moved.
-- One file, `../site/atlas/people.json`: every person once, with an id. Today a ruler of an empire is written again in each city: 457 of the 2,245 names stand in more than one city, and that is where the net already begins.
-- One line for each tie: from, to, kind, years, src, sure. Kinds: parent, spouse, sibling, successor, appointed, serves, advises, teaches, allied, rival, at war, overthrew, killed, pays tribute to, patron of, trades with.
-- Groups are points too: army, court, clergy, guilds, merchant families, tribes, so power that is not in one hand can be shown.
-- Power itself: what each one holds (army, land, tax, faith, trade, water, birth) and over whom. Then `check.py point` can answer who leads, who stands behind them, who wants them gone, and what changed.
-- A source is needed for every tie; a guess about motive is marked as a guess.
+## The network of power (started 2026-12-24)
+`../site/atlas/power.json`, written for Baghdad, Rome and Istanbul: 163 people, 19 groups, 206 ties, 45 turns. The form is in `../site/atlas/README.md`.
+- It is not in the percentage: that still counts cities only.
+- Every line names its page. A script looked for both names and every year in that page, and the killings and overthrows were looked at once more. That does not prove each sentence; most `what` texts are our own short wording.
+- Thin places: Baghdad 1258 to 1830, Rome 1100 to 1290 and 1530 to 1840, Istanbul before 527 and 1261 to 1450. Only the turning points are written, not every year. `faith`, `land`, `trade` and `water` are not used as kinds of power yet.
+- Sources are Wikipedia pages only.

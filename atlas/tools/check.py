@@ -4,7 +4,8 @@
     check.py                 every file, and the percentage (writes site/atlas/index.json)
     check.py aksum merv      only these, with every fault
     check.py point cairo 1200   everything known about one city in one year, ready to build from
-    check.py todo cairo      what is still null in one city"""
+    check.py todo cairo      what is still null in one city
+    check.py power rome -44  who ruled, who held what, who stood with or against whom, and how power moved"""
 import csv, json, os, re, sys
 R = os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', '..'); D = os.path.join(R, 'site/atlas')
 ROSTER = {r['id']: r for r in csv.DictReader(open(os.path.join(R, 'atlas/roster.tsv'), encoding='utf8'), delimiter='\t', quoting=csv.QUOTE_NONE)}
@@ -135,12 +136,80 @@ def todo(o):
         if v: print(p['id'], ' '.join(v))
     for q in o['open']: print('?', q)
 
+def check_power(o):
+    """the network: every name used exists, nobody acts outside their life, every line has a source"""
+    E = []; e = lambda *a: E.append(' '.join(map(str, a))); P, G, S = o['people'], o['groups'], o['sources']; used = set()
+    if set(P) & set(G): e('one id for a person and a group', set(P) & set(G))
+    def who(i, w):
+        if i not in P and i not in G: e(w, 'unknown id', i)
+        else: used.add(i)
+    def src(x, w):
+        if not x.get('src') or any(k not in S for k in x['src']): e(w, 'needs a source')
+    def alive(i, a, b, w):
+        l = (P.get(i) or {}).get('life') or [None, None]
+        if a is not None and l[1] is not None and a > l[1]: e(w, i, 'was dead in', a)
+        if b is not None and l[0] is not None and b < l[0]: e(w, i, 'was not born in', b)
+    def years(v, w):
+        if v is None: return None, None
+        if len(v) != 2 or 0 in v or None not in v and v[0] > v[1]: e(w, 'bad years', v)
+        return v
+    for i, p in P.items():
+        src(p, i); years(p['life'], i)
+    for i, g in G.items(): src(g, i)
+    for x in o['power']:
+        w = 'power of ' + x['who']; who(x['who'], w); src(x, w); alive(x['who'], *years(x['years'], w), w)
+        for h in x['holds']:
+            if h not in o['holds']: e(w, 'unknown kind of power', h)
+    seen = set()
+    for x in o['ties']:
+        w = f"{x['from']} {x['tie']} {x['to']}"; who(x['from'], w); who(x['to'], w); src(x, w); a, b = years(x['years'], w)
+        if x['tie'] not in o['kinds_of_tie']: e(w, 'unknown tie')
+        if x['from'] == x['to']: e(w, 'tie to oneself')
+        if x.get('sure') not in ('accepted', 'doubted'): e(w, 'sure must be accepted or doubted')
+        if (w, str(x['years'])) in seen: e(w, 'written twice')
+        seen.add((w, str(x['years'])))
+        for i in (x['from'], x['to']): alive(i, a, b, w)
+        f, t = (P.get(x[k], {}).get('life') or [None, None] for k in ('from', 'to'))
+        if x['tie'] == 'parent' and None not in (f[0], t[0]) and f[0] + 12 > t[0]: e(w, 'parent too young')
+        if x['tie'] == 'killed' and x['to'] in P and t[1] is not None and a != t[1]: e(w, 'killed in', a, 'but died in', t[1])
+    for x in o['turns']:
+        w = f"turn {x['year']} {x['city']}"; src(x, w)
+        for i in (x['from'], x['to']): who(i, w); alive(i, x['year'], x['year'], w)
+    for i in {**P, **G}:
+        if i not in used: e(i, 'is tied to nobody')
+    return E
+
+def power(i, y):
+    o = load('power'); ALL = {**o['people'], **o['groups']}; name = lambda k: ALL[k]['name']; r = None
+    if i not in o['cities']: sys.exit('the network is written for: ' + ', '.join(o['cities']))
+    def now(v, gap):  # a missing end is not "for ever": it reaches at most `gap` years from the end we know
+        if not v or v == [None, None]: return False
+        a, b = v; a = b - gap if a is None else a; b = a + gap if b is None else b
+        return a <= y <= b
+    c = load(i); r = next((r for r in c['eras'] if r['years'][0] <= y <= r['years'][1]), None)
+    live = lambda k: k in o['groups'] or now(o['people'][k]['life'], 80)
+    maybe = lambda k: k in o['groups'] or not o['people'][k]['life'] or live(k)
+    def kin(x):  # a dead father still explains a claim, so the child is enough
+        return live(x['to']) if x['tie'] == 'parent' and x['to'] in o['people'] else live(x['from']) and live(x['to']) and (x['from'] in o['people'] or x['to'] in o['people'])
+    line = lambda x: ' '.join([name(x['from']), x['tie'], name(x['to'])]) + (f" ({x['years'][0] or '?'} to {x['years'][1] or '?'})" if x['years'] else '') + (': ' + x['what'] if x['what'] else '') + (' [doubted]' if x['sure'] == 'doubted' else '')
+    T = [x for x in o['ties'] if x['city'] == i]
+    return {'city': c['name'], 'year': y,
+            'on_the_throne': [f"{p['name']}, {p['title']}, {p['years'][0]} to {p['years'][1]}" for p in (r or {}).get('leaders') or [] if p['years'][0] <= y <= p['years'][1]] or None,
+            'who_holds_what': [f"{name(x['who'])}: {', '.join(x['holds'])}. {x['what']}" for x in o['power'] if x['city'] == i and now(x['years'], 20) and maybe(x['who'])] or None,
+            'ties_of_this_year': [line(x) for x in T if x['years'] and now(x['years'], 20) and maybe(x['from']) and maybe(x['to'])] or None,
+            'family_and_groups': [line(x) for x in T if not x['years'] and kin(x)] or None,
+            'how_power_moved': [f"{x['year']}, {x['how']}: from {name(x['from'])} to {name(x['to'])}. {x['what']}" for x in o['turns'] if x['city'] == i and abs(x['year'] - y) <= 30] or None}
+
 def main():
     A = sys.argv[1:]
     if A[:1] == ['point']: return print(json.dumps(point(A[1], int(A[2])), ensure_ascii=False, indent=1))
     if A[:1] == ['todo']: return todo(load(A[1]))
-    ok = []; bad = 0
-    for i in A or sorted(f[:-5] for f in os.listdir(D) if f.endswith('.json') and f != 'index.json'):
+    if A[:1] == ['power']: return print(json.dumps(power(A[1], int(A[2])), ensure_ascii=False, indent=1))
+    ok = []; bad = 0; net = None
+    if not A and os.path.exists(os.path.join(D, 'power.json')):
+        net = load('power'); E = check_power(net); bad += bool(E)
+        if E: print('REFUSED power'); [print('   ', l) for l in E]
+    for i in A or sorted(f[:-5] for f in os.listdir(D) if f.endswith('.json') and f not in ('index.json', 'power.json')):
         try: E, x = check(i, load(i))
         except (ValueError, OSError, KeyError, TypeError, AttributeError) as z: E, x = [f'cannot be read: {type(z).__name__} {z}'], None
         if E: bad += 1; print('REFUSED', i); [print('   ', l) for l in (E if A else E[:6])]
@@ -155,6 +224,7 @@ def main():
     json.dump({'done': len(ok), 'total': len(ROSTER), 'regions': reg, 'cities': [{k: v for k, v in x.items() if v is not None} for x in ok]}, open(os.path.join(D, 'index.json'), 'w', encoding='utf8'), ensure_ascii=False, separators=(',', ':'))
     print(f"{len(ok)} of {len(ROSTER)} places accepted, {bad} refused: {pc:.1f}%")
     for k, (n, m) in reg.items(): print(f'  {k:30} {n:4} of {m}')
+    if net: print('  network of power:', len(net['people']), 'people', len(net['groups']), 'groups', len(net['ties']), 'ties', len(net['turns']), 'turns, in', ', '.join(net['cities']))
     if ok: print('  eras', sum(x['eras'] for x in ok), ' places to build', sum(x['places'] for x in ok), ' people', sum(x['people'] for x in ok), ' fields known in these cities', f"{sum(x['known'] for x in ok) / len(ok):.0f}%", ' cities with facts not tied to one source', sum(x['loose'] > 0 for x in ok))
     sys.exit(bad > 0)
 if __name__ == '__main__': main()

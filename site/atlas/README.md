@@ -56,3 +56,19 @@ Two marks on people: `years_are` says the years are only when the source mention
 4. English, own words, short. Neutral on rulers, religion and territory. Every city counts the same.
 5. Prophets and other founders of religions are not built as figures, and no worship in progress or holy interior in use. The outside of holy buildings is fine.
 6. Run `python3 atlas/tools/check.py <city id>` until it says accepted. The check proves the form: no missing year, no unknown field, no source missing, no person in the wrong era, no building outside its city's time. It cannot prove that a source says what the file claims. Open the source for that.
+
+## The network of power: `power.json`
+Who stood by whom, who held what, and how power moved. Written so far for the cities in its `cities`.
+In the project folder: `python3 atlas/tools/check.py power istanbul 1651`
+
+    kinds_of_tie   what each tie means, always read from -> to ("A killed B", "A parent B": A is the parent)
+    holds          the kinds of power: office, army, tax, money, court, birth, people
+    people         id -> name, life [born, died], city, ruled_or_lived_in {city file: the name used there}, src
+    groups         id -> name, kind, city, src. Power that is not in one hand: a guard, a family, the crowd
+    power          who, holds [], city, years, what, src
+    ties           from, tie, to, city, years, what, sure (accepted or doubted), src
+    turns          year, city, from, to, how, what, src. The moments when power changed hands
+    sources        id -> title, url
+
+`null` is unknown, also inside `years` and `life`. A missing end is not "for ever". A tie without years is family or membership.
+To play a point: take the rulers from the city file, then the power held that year, then the ties, then the nearest turns before and after. A doubted tie is a rumour of the time: use it as one.
