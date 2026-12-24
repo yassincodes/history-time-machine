@@ -6,7 +6,6 @@ Front = search, map, year, BC/AD, dial, Go, plus two round buttons on the map (w
 About (#about, function about() in app.js): this place and year, the three levels, landmark evidence, estimates, sources of scene and guide, per-fact sources of the talk notes, data credits (GeoNames CC BY 4.0 etc.).
 Removed from scene, landmark cards and guide: the level line, the evidence line, Sources, estimate notes. Kept: "Imagined character, voiced by AI" in the talk header, and the walking hint that fades on arrival.
 Map on a 390x780 phone: about 634 px high, was about 290 to 340. Same layout on all sizes. Test: tests/front.js W H tag mapHeight.
-Known small bug, not touched: typing a year above 1900 while AD is on, then tapping BC, gives 1900 BC (choose BC first).
 
 ## Talking with people
 talk.js: what is known in a year (notes), who a figure is (cast), the instructions (rules), the fact sheet on the city card. app.js: section "talking with people". life.js: a held figure stands still and faces the visitor.
@@ -20,7 +19,7 @@ Tests: tests/chat1.js W H City year (whole flow in jsdom, fake Claude), tests/ge
 The folders engine/, data/, batch2/ are the pieces as delivered; batch2/carthage2 has windows floating in the air, fixed only in site/.
 
 ## Never tested
-A real phone, a real browser, sound by ear, real answers from inside the page (they were tested with the same prompts outside it).
+A real phone, a real graphics card, sound by ear, real answers from inside the page (they were tested with the same prompts outside it).
 
 ## Known weak points
 Borders approximate. Ruler gaps: Tunis Hafsids 1394-1435 and early Ottoman, Carthage before 146 BC, Muhammad Ali, Charlemagne. Populations thin in Africa and Asia. Many positions and sizes in the second batch are estimates. Paris has few lamps at night.
