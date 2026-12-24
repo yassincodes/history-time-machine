@@ -24,11 +24,11 @@
     "language": null,
     "religion": null,
     "food": "roasted barley flour (tsampa), noodles in broth, meat",
-    "clothes": null,
+    "clothes": "the chuba, a robe, with a fur hat in winter",
     "work": null,
     "money": null,
-    "src": ["s9"],
-    "wider": ["food"]
+    "src": ["s9", "s10"],
+    "wider": ["food", "clothes"]
    },
    "city": {"look": "A first palace on the red hill, the first temple below it. The place was called Rasa", "has": ["palaces", "temples"], "area_km2": null},
    "standing": ["first-palace-on-the-red-hill", "jokhang-temple"],
@@ -45,11 +45,11 @@
     "language": null,
     "religion": null,
     "food": "roasted barley flour (tsampa), noodles in broth, meat",
-    "clothes": null,
+    "clothes": "the chuba, a robe, with a fur hat in winter",
     "work": null,
     "money": null,
-    "src": ["s9"],
-    "wider": ["food"]
+    "src": ["s9", "s10"],
+    "wider": ["food", "clothes"]
    },
    "city": {"look": "Holy places are damaged in the 9th century. The temple lives on and pilgrims come", "has": ["temples"], "area_km2": null},
    "standing": ["first-palace-on-the-red-hill", "jokhang-temple", "ramoche-temple"],
@@ -75,11 +75,11 @@
     "language": "Tibetan",
     "religion": "Buddhism, two Tibetan Muslim communities, older Bon",
     "food": "roasted barley flour (tsampa), noodles in broth, meat",
-    "clothes": null,
+    "clothes": "the chuba, a robe, with a fur hat in winter",
     "work": null,
     "money": null,
-    "src": ["s1", "s3", "s9"],
-    "wider": ["food"]
+    "src": ["s1", "s3", "s9", "s10"],
+    "wider": ["food", "clothes"]
    },
    "city": {"look": "The new Potala rises, white from 1645, red from 1690", "has": null, "area_km2": null},
    "standing": ["jokhang-temple", "potala-palace", "ramoche-temple", "western-gate"],
@@ -96,11 +96,11 @@
     "language": "Tibetan",
     "religion": "Buddhism, two Tibetan Muslim communities, older Bon",
     "food": "roasted barley flour (tsampa), noodles in broth, meat",
-    "clothes": null,
+    "clothes": "the chuba, a robe, with a fur hat in winter",
     "work": null,
     "money": null,
-    "src": ["s1", "s3", "s9"],
-    "wider": ["food"]
+    "src": ["s1", "s3", "s9", "s10"],
+    "wider": ["food", "clothes"]
    },
    "city": {"look": "A summer palace with gardens west of the city. Pilgrims walk an 8 km path around the city", "has": ["palaces", "gardens"], "area_km2": null},
    "standing": ["jokhang-temple", "potala-palace", "ramoche-temple", "norbulingka", "western-gate"],
@@ -202,6 +202,7 @@
   "s6": {"title": "UNESCO World Heritage: Historic Ensemble of the Potala Palace, Lhasa", "url": "https://whc.unesco.org/en/list/707/"},
   "s7": {"title": "Princess Wencheng (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Princess_Wencheng"},
   "s8": {"title": "Desi Sangye Gyatso (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Desi_Sangye_Gyatso"},
-  "s9": {"title": "Tibetan cuisine (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Tibetan_cuisine"}
+  "s9": {"title": "Tibetan cuisine (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Tibetan_cuisine"},
+  "s10": {"title": "Tibetan clothing (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Tibetan_clothing"}
  }
 }

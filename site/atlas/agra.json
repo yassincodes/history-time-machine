@@ -16,11 +16,11 @@
     "language": null,
     "religion": null,
     "food": "rice or wheat with lentils, vegetables and spices, and milk products",
-    "clothes": null,
+    "clothes": "cotton cloth tied around the body: the sari for women, the dhoti for men, with a turban",
     "work": null,
     "money": null,
-    "src": ["s17"],
-    "wider": ["food"]
+    "src": ["s17", "s18"],
+    "wider": ["food", "clothes"]
    },
    "city": {"look": "A small town around a brick fort", "has": null, "area_km2": null},
    "standing": ["lodi-palace"],
@@ -41,11 +41,11 @@
     "language": null,
     "religion": null,
     "food": "rice or wheat with lentils, vegetables and spices, and milk products",
-    "clothes": null,
+    "clothes": "cotton cloth tied around the body: the sari for women, the dhoti for men, with a turban",
     "work": null,
     "money": null,
-    "src": ["s17"],
-    "wider": ["food"]
+    "src": ["s17", "s18"],
+    "wider": ["food", "clothes"]
    },
    "city": {"look": "Capital of the Lodi sultans of Delhi", "has": null, "area_km2": null},
    "standing": ["lodi-palace"],
@@ -303,10 +303,11 @@
     "language": null,
     "religion": null,
     "food": "Millet, pulses, barley and wheat from the surrounding countryside",
-    "clothes": null,
+    "clothes": "cotton cloth tied around the body: the sari for women, the dhoti for men, with a turban",
     "work": "Cotton ginning and weaving, a tannery, a shoe factory and a flour mill",
     "money": null,
-    "src": ["s10"]
+    "src": ["s10", "s18"],
+    "wider": ["clothes"]
    },
    "city": {"look": "A city in British India and a railway hub", "has": ["railway"], "area_km2": null},
    "standing": [
@@ -546,6 +547,7 @@
   "s14": {"title": "Abu'l-Fazl ibn Mubarak (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Abul_Fazl"},
   "s15": {"title": "Mughal clothing (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Mughal_clothing"},
   "s16": {"title": "Mughlai cuisine (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Mughlai_cuisine"},
-  "s17": {"title": "Indian cuisine (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Indian_cuisine"}
+  "s17": {"title": "Indian cuisine (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Indian_cuisine"},
+  "s18": {"title": "History of clothing in the Indian subcontinent (Wikipedia)", "url": "https://en.wikipedia.org/wiki/History_of_clothing_in_the_Indian_subcontinent"}
  }
 }

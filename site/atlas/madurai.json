@@ -15,11 +15,11 @@
     "language": null,
     "religion": null,
     "food": "rice with legumes and lentils, curd and buttermilk, spiced vegetables and meat, served on a leaf",
-    "clothes": null,
+    "clothes": "cotton cloth tied around the body: the sari for women, the dhoti for men, with a turban",
     "work": null,
     "money": null,
-    "src": ["s5"],
-    "wider": ["food"]
+    "src": ["s5", "s6"],
+    "wider": ["food", "clothes"]
    },
    "city": {"look": "A walled city around older temples that are now lost or built over", "has": ["walls", "temples"], "area_km2": null},
    "standing": [],
@@ -36,11 +36,11 @@
     "language": null,
     "religion": null,
     "food": "rice with legumes and lentils, curd and buttermilk, spiced vegetables and meat, served on a leaf",
-    "clothes": null,
+    "clothes": "cotton cloth tied around the body: the sari for women, the dhoti for men, with a turban",
     "work": null,
     "money": null,
-    "src": ["s5"],
-    "wider": ["food"]
+    "src": ["s5", "s6"],
+    "wider": ["food", "clothes"]
    },
    "city": {"look": "The oldest gate tower of the temple, on the east, goes up early in the 13th century", "has": ["gates", "temples", "towers"], "area_km2": null},
    "standing": ["east-gate-tower"],
@@ -57,11 +57,11 @@
     "language": null,
     "religion": null,
     "food": "rice with legumes and lentils, curd and buttermilk, spiced vegetables and meat, served on a leaf",
-    "clothes": null,
+    "clothes": "cotton cloth tied around the body: the sari for women, the dhoti for men, with a turban",
     "work": null,
     "money": null,
-    "src": ["s5"],
-    "wider": ["food"]
+    "src": ["s5", "s6"],
+    "wider": ["food", "clothes"]
    },
    "city": {"look": "Pillared halls are added to the temple", "has": ["temples"], "area_km2": null},
    "standing": ["east-gate-tower"],
@@ -96,10 +96,11 @@
     "language": "Tamil",
     "religion": "Hinduism",
     "food": "rice, pulses, millet",
-    "clothes": null,
+    "clothes": "cotton cloth tied around the body: the sari for women, the dhoti for men, with a turban",
     "work": "cotton, sugarcane",
     "money": null,
-    "src": ["s1"]
+    "src": ["s1", "s6"],
+    "wider": ["clothes"]
    },
    "city": {
     "look": "Viswanatha Nayak lays the city out anew by the old rules of architecture. The temple is rebuilt between 1623 and 1655, and a great palace with giant columns is finished in 1636",
@@ -120,10 +121,11 @@
     "language": "Tamil",
     "religion": "Hinduism",
     "food": "rice, pulses, millet",
-    "clothes": null,
+    "clothes": "cotton cloth tied around the body: the sari for women, the dhoti for men, with a turban",
     "work": "cotton, sugarcane",
     "money": null,
-    "src": ["s1"]
+    "src": ["s1", "s6"],
+    "wider": ["clothes"]
    },
    "city": {"look": "The temple stays whole, much of the palace is taken down", "has": ["palaces", "temples"], "area_km2": null},
    "standing": ["meenakshi-temple", "south-gate-tower", "east-gate-tower", "palace-of-thirumalai-nayak"],
@@ -209,6 +211,7 @@
   "s2": {"title": "Meenakshi Temple (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Meenakshi_Temple"},
   "s3": {"title": "Thirumalai Nayakkar Mahal (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Thirumalai_Nayakkar_Mahal"},
   "s4": {"title": "Meenakshi Temple, Madurai (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Meenakshi_Temple,_Madurai"},
-  "s5": {"title": "Tamil cuisine (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Tamil_cuisine"}
+  "s5": {"title": "Tamil cuisine (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Tamil_cuisine"},
+  "s6": {"title": "History of clothing in the Indian subcontinent (Wikipedia)", "url": "https://en.wikipedia.org/wiki/History_of_clothing_in_the_Indian_subcontinent"}
  }
 }

@@ -45,11 +45,11 @@
     "language": null,
     "religion": null,
     "food": "rice or wheat with lentils, vegetables and spices, and milk products",
-    "clothes": null,
+    "clothes": "wrapped lower cloth and shawl; the first stitched clothes for women, with an embroidered waistband",
     "work": null,
     "money": null,
-    "src": ["s9"],
-    "wider": ["food"]
+    "src": ["s9", "s10"],
+    "wider": ["food", "clothes"]
    },
    "city": {
     "look": "A long city shaped like a parallelogram, about 14.5 by 2.4 km, inside a wooden wall with 64 gates. Palaces first of wood, later partly of stone",
@@ -100,11 +100,11 @@
     "language": null,
     "religion": null,
     "food": "rice or wheat with lentils, vegetables and spices, and milk products",
-    "clothes": null,
+    "clothes": "cut and sewn garments beside the wrapped dhoti; tunic with side slits and tight trousers",
     "work": null,
     "money": null,
-    "src": ["s9"],
-    "wider": ["food"]
+    "src": ["s9", "s10"],
+    "wider": ["food", "clothes"]
    },
    "city": {"look": "A learned city with monasteries. A Chinese monk visits about 400", "has": ["churches"], "area_km2": null},
    "standing": [],
@@ -121,12 +121,12 @@
     "language": null,
     "religion": null,
     "food": "rice or wheat with lentils, vegetables and spices, and milk products",
-    "clothes": null,
+    "clothes": "cotton cloth tied around the body: the sari for women, the dhoti for men, with a turban",
     "work": null,
     "money": null,
     "note": "about 1,000 in the 7th century",
-    "src": ["s9"],
-    "wider": ["food"]
+    "src": ["s9", "s10"],
+    "wider": ["food", "clothes"]
    },
    "city": {"look": "The old city is empty, only foundation walls remain, and a small walled town lies on the bank of the Ganges", "has": ["walls", "river"], "area_km2": null},
    "standing": [],
@@ -143,11 +143,11 @@
     "language": null,
     "religion": null,
     "food": "rice or wheat with lentils, vegetables and spices",
-    "clothes": null,
+    "clothes": "men wear a side-fastened coat, the jama, with a waist sash, trousers and a turban; women wear trousers and long robes",
     "work": null,
     "money": null,
-    "src": ["s9"],
-    "wider": ["food"]
+    "src": ["s9", "s11"],
+    "wider": ["food", "clothes"]
    },
    "city": {"look": "A trading town along the river", "has": ["river"], "area_km2": null},
    "standing": [],
@@ -164,11 +164,11 @@
     "language": null,
     "religion": null,
     "food": "rice or wheat with lentils, vegetables and spices",
-    "clothes": null,
+    "clothes": "cotton cloth tied around the body: the sari for women, the dhoti for men, with a turban",
     "work": null,
     "money": null,
-    "src": ["s9"],
-    "wider": ["food"]
+    "src": ["s9", "s10"],
+    "wider": ["food", "clothes"]
    },
    "city": {"look": "A long river town with a huge brick grain store to its west", "has": ["river"], "area_km2": null},
    "standing": ["golghar-grain-store"],
@@ -241,6 +241,8 @@
   "s6": {"title": "Aryabhata (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Aryabhata"},
   "s7": {"title": "Megasthenes (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Megasthenes"},
   "s8": {"title": "Guru Gobind Singh (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Guru_Gobind_Singh"},
-  "s9": {"title": "Indian cuisine (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Indian_cuisine"}
+  "s9": {"title": "Indian cuisine (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Indian_cuisine"},
+  "s10": {"title": "History of clothing in the Indian subcontinent (Wikipedia)", "url": "https://en.wikipedia.org/wiki/History_of_clothing_in_the_Indian_subcontinent"},
+  "s11": {"title": "Mughal clothing (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Mughal_clothing"}
  }
 }

@@ -34,11 +34,11 @@
     "language": "Arabic and Coptic",
     "religion": "Islam and Coptic Christianity",
     "food": "flat and white wheat bread from the oven, lamb and chicken, yoghurt, legumes and vegetables such as leeks, onions and okra, with herbs and spices",
-    "clothes": null,
+    "clothes": "the rulers wear Persian-style coats with pantaloons and a turban, and high officials silk, satin and brocade",
     "work": "Soldiers and merchants, and the port on the Nile",
     "money": null,
-    "src": ["s7", "s38"],
-    "wider": ["food"]
+    "src": ["s7", "s38", "s39"],
+    "wider": ["food", "clothes"]
    },
    "city": {"look": "Fustat, the soldiers' city beside the Babylon Fortress", "has": null, "area_km2": null},
    "standing": ["mosque-of-amr-ibn-al-as", "babylon-fortress"],
@@ -74,11 +74,11 @@
     "language": "Arabic and Coptic",
     "religion": "Islam and Coptic Christianity",
     "food": "flat and white wheat bread from the oven, lamb and chicken, yoghurt, legumes and vegetables such as leeks, onions and okra, with herbs and spices",
-    "clothes": null,
+    "clothes": "turbans and robes; the ruler gives loyal men a robe of honor with embroidered bands that carry his name",
     "work": "Soldiers and merchants, and the port on the Nile",
     "money": null,
-    "src": ["s7", "s38"],
-    "wider": ["food"]
+    "src": ["s7", "s38", "s39"],
+    "wider": ["food", "clothes"]
    },
    "city": {"look": "Fustat and al-Askar, capital of the governors", "has": null, "area_km2": null},
    "standing": ["mosque-of-amr-ibn-al-as", "babylon-fortress", "nilometer"],
@@ -105,11 +105,11 @@
     "language": "Arabic",
     "religion": "Islam, Christianity and Judaism",
     "food": "flat and white wheat bread from the oven, lamb and chicken, yoghurt, legumes and vegetables such as leeks, onions and okra, with herbs and spices",
-    "clothes": null,
+    "clothes": "turbans and robes; the ruler gives loyal men a robe of honor with embroidered bands that carry his name",
     "work": "Trade, pottery and glass",
     "money": null,
-    "src": ["s7", "s38"],
-    "wider": ["food"]
+    "src": ["s7", "s38", "s39"],
+    "wider": ["food", "clothes"]
    },
    "city": {"look": "Al-Qatai, capital of Ahmad ibn Tulun", "has": null, "area_km2": null},
    "standing": ["mosque-of-amr-ibn-al-as", "babylon-fortress", "nilometer", "mosque-of-ibn-tulun", "governor-s-palace-in-al-qatai"],
@@ -141,11 +141,11 @@
     "language": "Arabic",
     "religion": "Islam, Christianity and Judaism",
     "food": "flat and white wheat bread from the oven, lamb and chicken, yoghurt, legumes and vegetables such as leeks, onions and okra, with herbs and spices",
-    "clothes": null,
+    "clothes": "turbans and robes; the ruler gives loyal men a robe of honor with embroidered bands that carry his name",
     "work": "Trade, pottery and glass",
     "money": null,
-    "src": ["s7", "s38"],
-    "wider": ["food"]
+    "src": ["s7", "s38", "s39"],
+    "wider": ["food", "clothes"]
    },
    "city": {"look": "Great Fustat on the Nile", "has": ["river"], "area_km2": null},
    "standing": ["mosque-of-amr-ibn-al-as", "babylon-fortress", "nilometer", "mosque-of-ibn-tulun"],
@@ -176,10 +176,11 @@
     "language": "Arabic",
     "religion": "Islam, with an Ismaili caliphate, along with Christians and Jews",
     "food": "Fruit even in winter, as Nasir Khusraw wrote",
-    "clothes": null,
+    "clothes": "turbans and robes; the ruler gives loyal men a robe of honor with embroidered bands that carry his name",
     "work": "Ceramics, rock crystal and trade reaching China and al-Andalus",
     "money": null,
-    "src": ["s7"]
+    "src": ["s7", "s39"],
+    "wider": ["clothes"]
    },
    "city": {"look": "Fatimid Cairo, city of palaces", "has": ["palaces"], "area_km2": null},
    "standing": [
@@ -225,11 +226,11 @@
     "language": "Arabic",
     "religion": "Islam, with Christians and Jews",
     "food": "flat and white wheat bread from the oven, lamb and chicken, yoghurt, legumes and vegetables such as leeks, onions and okra, with herbs and spices",
-    "clothes": null,
+    "clothes": "turbans and robes; the ruler gives loyal men a robe of honor with embroidered bands that carry his name",
     "work": "Spice trade, markets and caravanserais",
     "money": null,
-    "src": ["s6", "s38"],
-    "wider": ["food"]
+    "src": ["s6", "s38", "s39"],
+    "wider": ["food", "clothes"]
    },
    "city": {"look": "Ayyubid Cairo and its new citadel", "has": null, "area_km2": null},
    "standing": [
@@ -305,11 +306,11 @@
     "language": "Arabic",
     "religion": "Islam, with Christians and Jews",
     "food": "flat and white wheat bread from the oven, lamb and chicken, yoghurt, legumes and vegetables such as leeks, onions and okra, with herbs and spices",
-    "clothes": null,
+    "clothes": "men wear a long-sleeved robe to the ankles, the thawb",
     "work": "Spice trade, markets and caravanserais",
     "money": null,
-    "src": ["s6", "s38"],
-    "wider": ["food"]
+    "src": ["s6", "s38", "s40"],
+    "wider": ["food", "clothes"]
    },
    "city": {"look": "Mamluk Cairo, city of minarets", "has": ["mosques"], "area_km2": null},
    "standing": [
@@ -854,6 +855,8 @@
   "s35": {"title": "Shajar al-Durr (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Shajar_al-Durr"},
   "s36": {"title": "Ottoman clothing (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Ottoman_clothing"},
   "s37": {"title": "Ottoman cuisine (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Ottoman_cuisine"},
-  "s38": {"title": "Arab cuisine (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Arab_cuisine"}
+  "s38": {"title": "Arab cuisine (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Arab_cuisine"},
+  "s39": {"title": "Tiraz (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Tiraz"},
+  "s40": {"title": "Thawb (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Thawb"}
  }
 }

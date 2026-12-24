@@ -58,11 +58,11 @@
     "language": "Arabic, with Berber (Amazigh) in the countryside",
     "religion": "Islam",
     "food": "flat and white wheat bread from the oven, lamb and chicken, yoghurt, legumes and vegetables such as leeks, onions and okra, with herbs and spices",
-    "clothes": null,
+    "clothes": "the rulers wear Persian-style coats with pantaloons and a turban, and high officials silk, satin and brocade",
     "work": "The naval base and administration",
     "money": null,
-    "src": ["s10", "s24"],
-    "wider": ["food"]
+    "src": ["s10", "s24", "s26"],
+    "wider": ["food", "clothes"]
    },
    "city": {"look": "A new Arab town and naval base beside the ruins of Carthage", "has": ["ruins"], "area_km2": null},
    "standing": ["first-mosque-of-tunis", "al-zaytuna-mosque"],
@@ -97,11 +97,11 @@
     "language": "Arabic and Berber (Amazigh)",
     "religion": "Sunni Islam",
     "food": "flat and white wheat bread from the oven, lamb and chicken, yoghurt, legumes and vegetables such as leeks, onions and okra, with herbs and spices",
-    "clothes": null,
+    "clothes": "turbans and robes; the ruler gives loyal men a robe of honor with embroidered bands that carry his name",
     "work": null,
     "money": "Silver dirham",
-    "src": ["s12", "s24"],
-    "wider": ["food"]
+    "src": ["s12", "s24", "s26"],
+    "wider": ["food", "clothes"]
    },
    "city": {"look": "One of the main cities of the Aghlabids", "has": null, "area_km2": null},
    "standing": ["al-zaytuna-mosque", "al-zaytuna-mosque-864-to-1900", "bab-el-bhar", "bab-souika"],
@@ -132,10 +132,11 @@
     "language": "Arabic and Berber (Amazigh)",
     "religion": "Islam",
     "food": "Wheat, olives, dates, chickpeas and fish",
-    "clothes": null,
+    "clothes": "turbans and robes; the ruler gives loyal men a robe of honor with embroidered bands that carry his name",
     "work": "Farming, weaving and sea trade",
     "money": "Dinar",
-    "src": ["s13"]
+    "src": ["s13", "s26"],
+    "wider": ["clothes"]
    },
    "city": {"look": "A port city under the Fatimids and Zirids", "has": ["harbor"], "area_km2": null},
    "standing": ["al-zaytuna-mosque-864-to-1900", "bab-el-bhar", "bab-souika"],
@@ -164,11 +165,11 @@
     "language": null,
     "religion": "Sunni Islam",
     "food": "flat and white wheat bread from the oven, lamb and chicken, yoghurt, legumes and vegetables such as leeks, onions and okra, with herbs and spices",
-    "clothes": null,
+    "clothes": "turbans and robes; the ruler gives loyal men a robe of honor with embroidered bands that carry his name",
     "work": "Trade",
     "money": null,
-    "src": ["s6", "s24"],
-    "wider": ["food"]
+    "src": ["s6", "s24", "s26"],
+    "wider": ["food", "clothes"]
    },
    "city": {"look": "Capital of the small Khurasanid state", "has": null, "area_km2": null},
    "standing": ["al-zaytuna-mosque-864-to-1900", "bab-el-bhar", "bab-souika"],
@@ -197,11 +198,11 @@
     "language": "Arabic and Berber (Amazigh)",
     "religion": "Islam",
     "food": "flat and white wheat bread from the oven, lamb and chicken, yoghurt, legumes and vegetables such as leeks, onions and okra, with herbs and spices",
-    "clothes": null,
+    "clothes": "turbans and robes; the ruler gives loyal men a robe of honor with embroidered bands that carry his name",
     "work": null,
     "money": "Dinar and dirham",
-    "src": ["s15", "s24"],
-    "wider": ["food"]
+    "src": ["s15", "s24", "s26"],
+    "wider": ["food", "clothes"]
    },
    "city": {"look": "Capital of the Almohad province of Ifriqiya", "has": null, "area_km2": null},
    "standing": ["al-zaytuna-mosque-864-to-1900", "bab-el-bhar", "bab-souika"],
@@ -246,11 +247,11 @@
     "language": "Arabic",
     "religion": "Sunni Islam of the Maliki school, with Jewish and Christian minorities",
     "food": "olive oil, wheat couscous, seafood, lamb and spices",
-    "clothes": null,
+    "clothes": "men wear the burnous, a long cloak of coarse wool with a pointed hood, often white",
     "work": "Sea trade, Saharan caravans and scholarship",
     "money": "Gold dinar and silver dirham",
-    "src": ["s15", "s25"],
-    "wider": ["food"]
+    "src": ["s15", "s25", "s27"],
+    "wider": ["food", "clothes"]
    },
    "city": {"look": "The Hafsid capital, one of the richest cities in the Islamic world", "has": null, "area_km2": null},
    "standing": ["al-zaytuna-mosque-864-to-1900", "kasbah-mosque", "palace-in-the-kasbah", "bab-el-bhar", "bab-souika", "bab-jedid", "souk-el-attarine"],
@@ -775,6 +776,8 @@
   "s22": {"title": "Ottoman clothing (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Ottoman_clothing"},
   "s23": {"title": "Ottoman cuisine (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Ottoman_cuisine"},
   "s24": {"title": "Arab cuisine (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Arab_cuisine"},
-  "s25": {"title": "Tunisian cuisine (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Tunisian_cuisine"}
+  "s25": {"title": "Tunisian cuisine (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Tunisian_cuisine"},
+  "s26": {"title": "Tiraz (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Tiraz"},
+  "s27": {"title": "Burnous (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Burnous"}
  }
 }
