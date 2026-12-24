@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="utf-8">
+<title>Time Machine</title>
+<meta name="claude:search" content="A time machine for cities. Type any city, old or modern name, or tap the world map, turn the year dial between 10,000 BC and 1900, and press Go to walk that place in 3D at street level, by touch or keyboard, by day or night. Thirty-one cities, among them Rome, Athens, Giza, Baghdad, Istanbul, Beijing, Paris and Tenochtitlan, have their own landmarks, each shown only in its own years. Walk up to people in the street and chat with them: imagined characters, voiced by AI, who know only what was known there in that year. Every other place is an imagined scene in the style of its region and era, and the About page says what is known and what is imagined. A map whose city names change with the year and a short city guide. Turquoise, white enamel and yellow. Like Street View for the past.">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600&family=Passion+One:wght@400;700&display=swap">
+<style>
+:root{color-scheme:light;--tile:#0b7f7d;--deep:#075856;--night:#04302f;--enamel:#f8f6ef;--ink:#0a2f2e;--yolk:#ffd02e;--line:#ffffff40;--big:"Passion One",Impact,"Arial Narrow Bold",sans-serif;--body:Figtree,Verdana,"Noto Sans Arabic",Tahoma,sans-serif}
+:root[data-theme=dark]{--tile:#086362;--deep:#05413f}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]){--tile:#086362;--deep:#05413f}}
+*{box-sizing:border-box;min-width:0}
+html,body{height:100%;margin:0}
+body{background:var(--tile);color:#fff;font:16px/1.55 var(--body);overflow:hidden;-webkit-tap-highlight-color:transparent}
+button,input{font:inherit;color:inherit}
+button{cursor:pointer;border:0;background:none;touch-action:manipulation}
+:focus-visible{outline:3px solid var(--yolk);outline-offset:2px}
+[hidden]{display:none!important}
+#machine{position:fixed;inset:0;display:flex;flex-direction:column;padding-top:env(safe-area-inset-top,0px);background:var(--tile);z-index:5;overflow-y:auto}
+.sr{position:absolute;width:1px;height:1px;margin:-1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+#map{position:relative;flex:1 1 200px;min-height:170px;background:var(--deep);overflow:hidden;touch-action:none}
+#globe{position:absolute;inset:0;width:100%;height:100%;display:block;touch-action:none;cursor:crosshair}
+#mtools{position:absolute;right:12px;bottom:12px;display:flex;gap:8px}
+#mtools button{width:46px;height:46px;border-radius:50%;background:var(--tile);display:grid;place-items:center;box-shadow:0 2px 0 #0003}
+#mtools svg{width:24px;height:24px;display:block;fill:none;stroke:#fff;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+#note{position:absolute;left:16px;right:16px;bottom:70px;margin:0 auto;max-width:460px;padding:12px 18px;border-radius:18px;background:var(--enamel);color:var(--ink);font-weight:500;box-shadow:0 6px 24px #0005}
+#find{position:absolute;inset:12px 16px auto;max-width:460px;margin-inline:auto}
+#place{width:100%;height:52px;border:0;border-radius:26px;padding:0 22px;background:var(--enamel);color:var(--ink);font-size:18px;font-weight:500;box-shadow:0 3px 0 #0003}
+#place::placeholder{color:#4c6b69}
+#hits{list-style:none;margin:8px 0 0;padding:6px;background:var(--enamel);color:var(--ink);border-radius:20px;max-height:min(380px,46vh);overflow:auto;box-shadow:0 6px 24px #0005}
+#hits button{display:flex;width:100%;min-height:46px;align-items:center;gap:10px;padding:6px 14px;border-radius:14px;text-align:start}
+#hits button:hover,#hits button.on{background:#0b7f7d1f}
+#hits b{font-weight:600}#hits span{color:#47625f;font-size:14px}
+#hits p{margin:8px 14px;font-size:15px}
+#panel{position:relative;flex:none;display:flex;flex-wrap:wrap;align-items:center;gap:10px;padding:10px max(16px,env(safe-area-inset-right,0px)) calc(14px + env(safe-area-inset-bottom,0px));background:var(--tile)}
+#when{order:1;flex:none;display:flex;align-items:center;gap:10px}
+#year{flex:none;width:122px;background:none;border:0;text-align:center;font:700 50px/1 var(--big);padding:0;height:52px;border-radius:14px}
+.seg{display:flex;background:var(--deep);border-radius:22px;padding:4px}
+.seg button{min-width:48px;height:44px;border-radius:20px;font-weight:600}
+.seg button[aria-pressed=true]{background:var(--enamel);color:var(--ink)}
+#dial{order:3;width:100%;height:60px;flex:none;display:block;border-radius:14px;background:var(--enamel);touch-action:none;cursor:ew-resize}
+#go{order:2;flex:1 1 70px;height:52px;border-radius:26px;background:var(--yolk);color:#1d2b10;font:700 32px/1 var(--big);letter-spacing:.5px;box-shadow:0 4px 0 #b98c00}
+#go:active{transform:translateY(3px);box-shadow:0 1px 0 #b98c00}
+#go:disabled{opacity:.6}
+#about{position:fixed;inset:0;z-index:6;overflow-y:auto;background:var(--enamel);color:var(--ink);overscroll-behavior:contain}
+#about>header{position:sticky;top:0;z-index:1;display:flex;align-items:center;gap:12px;padding:calc(10px + env(safe-area-inset-top,0px)) 16px 10px;background:var(--tile);color:#fff}
+#about h1{flex:1;font:700 34px/1 var(--big);margin:0}
+#aback{width:46px;height:46px;border-radius:50%;background:var(--deep);display:grid;place-items:center}
+#aback svg{width:24px;height:24px;fill:none;stroke:#fff;stroke-width:2.4;stroke-linecap:round;stroke-linejoin:round}
+#abody{max-width:720px;margin:0 auto;padding:6px 20px calc(40px + env(safe-area-inset-bottom,0px))}
+#abody h2{font:700 30px/1.08 var(--big);margin:26px 0 8px;overflow-wrap:anywhere}
+#abody h3{font:600 17px/1.4 var(--body);margin:16px 0 2px}
+#abody p{margin:0 0 8px}#abody ul{margin:0 0 8px;padding-inline-start:20px}#abody li{margin-bottom:4px}#abody a{color:#07605e;overflow-wrap:anywhere}
+.lv{display:flex;align-items:center;gap:9px}.lv::before{content:"";width:16px;height:16px;border-radius:50%;border:3px solid #0a2f2e;flex:none}
+.lv[data-l=doc]::before{background:var(--yolk)}.lv[data-l=part]::before{background:linear-gradient(90deg,var(--yolk) 50%,transparent 50%)}
+#trip{position:fixed;inset:0;z-index:9;background:var(--night);display:grid;place-items:center;overflow:hidden;transition:opacity .7s}
+#trip svg{position:absolute;width:150vmax;height:150vmax;opacity:.5}
+#trip g{transform-origin:0 0;animation:r 9s linear infinite}#trip g:nth-child(2){animation-direction:reverse;animation-duration:6s}#trip g:nth-child(3){animation-duration:3.4s}
+@keyframes r{to{transform:rotate(360deg)}}
+#trip div{position:relative;text-align:center}
+#roll{font:700 clamp(72px,23vw,170px)/1 var(--big);font-variant-numeric:tabular-nums;display:block}
+#to{font-size:20px;font-weight:500}
+#street{position:fixed;inset:0;background:#cfd9d8}
+#view{position:absolute;inset:0;width:100%;height:100%;display:block;touch-action:none;cursor:grab}
+#tags{position:absolute;inset:0;pointer-events:none;overflow:hidden}
+#tags button{position:absolute;left:0;top:0;pointer-events:auto;background:var(--enamel);color:var(--ink);font-weight:600;font-size:14px;line-height:1.25;padding:9px 14px;border-radius:20px;white-space:nowrap;box-shadow:0 2px 0 #0004;will-change:transform}
+#tags button::after{content:"";position:absolute;left:50%;top:100%;width:2px;height:16px;background:var(--enamel)}
+#tags small{font-weight:400;font-size:13px;color:#47625f}
+#bar{position:absolute;inset:calc(10px + env(safe-area-inset-top,0px)) 12px auto;display:flex;align-items:flex-start;justify-content:space-between;gap:8px;pointer-events:none}
+#bar>*{pointer-events:auto}
+#here{background:var(--tile);border-radius:20px;padding:6px 8px 8px;display:flex;flex-direction:column;gap:3px;max-width:calc(100vw - 120px)}
+#here strong{font:700 26px/1.05 var(--big);padding-inline:8px}
+#jump{display:flex;align-items:center;gap:4px}
+#jump button{height:44px;padding:0 10px;border-radius:16px;background:var(--deep);font-size:14px;font-weight:600;white-space:nowrap}
+#jump output{padding-inline:6px;font-weight:600;white-space:nowrap}
+#mini{width:88px;height:88px;border-radius:50%;border:4px solid var(--enamel);background:var(--deep);padding:0;overflow:hidden;flex:none}
+#mini canvas,#big canvas{width:100%;height:100%;display:block}
+#tools{position:absolute;right:12px;top:calc(110px + env(safe-area-inset-top,0px));width:88px;display:flex;flex-direction:column;align-items:center;gap:8px;pointer-events:none}
+#tools button{pointer-events:auto;width:48px;height:48px;border-radius:50%;background:var(--tile);display:grid;place-items:center}
+#tools svg{width:26px;height:26px;fill:none;stroke:#fff;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+#tools [aria-pressed=true],#tools [aria-expanded=true]{background:var(--yolk)}#tools [aria-pressed=true] svg,#tools [aria-expanded=true] svg{stroke:#1d2b10}
+#bsound[aria-pressed=false] .on,#bsound[aria-pressed=true] .off{display:none}
+#hour{position:absolute;z-index:2;inset:auto 12px calc(76px + env(safe-area-inset-bottom,0px));margin-inline:auto;max-width:460px;background:var(--tile);border-radius:22px;padding:10px 14px 12px}
+#hour>div{display:flex;align-items:center;gap:8px}#hnow{flex:1;font-weight:600;font-variant-numeric:tabular-nums}
+#hour button{height:44px;border-radius:22px;padding:0 14px;background:var(--deep);font-weight:600;font-size:15px}#hset button{flex:1;padding:0 6px}
+#hour button[aria-pressed=true]{background:var(--yolk);color:#1d2b10}#hx{width:44px;font-size:22px!important;padding:0!important}
+#hrange{width:100%;height:44px;margin:0;accent-color:var(--yolk);touch-action:none}
+.pick{display:flex;flex-direction:column;gap:8px;margin:8px 0}.pick button{min-height:48px;border-radius:16px;padding:6px 16px;text-align:start;background:#0a2f2e14;font-weight:600}.pick button small{display:block;font-weight:400;font-size:14px;color:#47625f}.pick button[aria-pressed=true]{background:var(--tile);color:#fff}.pick button[aria-pressed=true] small{color:#fff}
+#foot{position:absolute;inset:auto 12px calc(16px + env(safe-area-inset-bottom,0px));display:flex;justify-content:flex-end;gap:8px;pointer-events:none}
+#foot button{pointer-events:auto;height:48px;padding:0 16px;border-radius:24px;background:var(--tile);font-weight:600}
+#foot #leave{background:var(--yolk);color:#1d2b10}
+#stick{position:absolute;left:26px;bottom:calc(34px + env(safe-area-inset-bottom,0px));width:112px;height:112px;border-radius:50%;border:3px solid #fff9;background:#0a2f2e40;pointer-events:none}
+#stick i{position:absolute;left:50%;top:50%;width:50px;height:50px;margin:-25px;border-radius:50%;background:#fffd}
+#hint{position:absolute;left:50%;top:60%;transform:translate(-50%,-50%);background:#0a2f2ee0;padding:14px 20px;border-radius:20px;text-align:center;width:min(320px,82vw);pointer-events:none}
+#card{position:absolute;z-index:3;inset:auto 12px calc(12px + env(safe-area-inset-bottom,0px));margin-inline:auto;max-width:520px;max-height:72%;overflow:auto;background:var(--enamel);color:var(--ink);border-radius:24px;padding:18px 20px;box-shadow:0 10px 40px #0007}
+#card h2{font:700 31px/1.05 var(--big);margin:0 0 6px;padding-right:52px}
+#card h3{font:600 16px/1.4 var(--body);margin:12px 0 2px}
+#card p{margin:0 0 8px}#card ul{margin:0;padding-inline-start:20px}
+#card a{color:#07605e}
+#card .sure{font-size:15px;border-top:1px solid #0a2f2e33;padding-top:8px}
+#x{position:sticky;float:right;top:0;width:44px;height:44px;margin:-6px -8px 0 0;border-radius:50%;background:#0a2f2e14;font-size:22px;line-height:1}
+#card .act{height:48px;border-radius:24px;padding:0 20px;background:var(--tile);color:#fff;font-weight:600}
+#big{width:100%;aspect-ratio:1;border-radius:16px;overflow:hidden;cursor:pointer;touch-action:manipulation}
+#oops{position:absolute;inset:0;display:grid;place-items:center;text-align:center;padding:30px;background:var(--tile);z-index:8}
+@media(max-width:379px){#panel{gap:8px;padding-inline:12px}#when{gap:8px}#year{width:104px;font-size:43px}#go{font-size:29px}}
+@media(max-width:339px){#year{width:92px;font-size:38px}}
+@media(min-width:600px){#panel{flex-wrap:nowrap;gap:16px;padding-inline:max(16px,calc(50% - 560px))}#dial{order:2;width:auto;flex:1 1 200px}#go{order:3;flex:0 0 130px}}
+@media(min-width:860px){#find{top:20px}#mini{width:120px;height:120px}#tools{width:120px;top:142px}#year{width:150px;font-size:62px;height:60px}#dial{height:72px}#go{flex-basis:170px;height:60px;border-radius:30px;font-size:38px}}
+@media(max-height:480px){#panel{padding-block:8px 10px}#year{font-size:46px;height:46px;width:116px}#dial{height:50px}#go{height:46px}}
+@media(min-width:860px) and (min-height:481px){#card{margin-inline:0 auto;width:440px}#hour{margin-inline:0 auto;width:440px;bottom:16px}#stick{bottom:200px}}
+@media(max-height:480px){#hour{inset:auto 112px 12px 150px}#card{max-height:86%}}
+@media(prefers-reduced-motion:reduce){#trip g{animation:none}#trip{transition:none}}
+</style>
+</head>
+<body>
+<div id="street" hidden>
+  <canvas id="view" aria-label="A 3D scene you can walk through"></canvas>
+  <div id="tags"></div>
+  <div id="bar">
+    <div id="here"><strong id="hname"></strong><div id="jump"><button id="back100" aria-label="Go back a hundred years">−100 yr</button><output id="hyear"></output><button id="fwd100" aria-label="Go forward a hundred years">+100 yr</button></div></div>
+    <button id="mini" aria-label="Open the map"><canvas width="176" height="176"></canvas></button>
+  </div>
+  <div id="stick" aria-hidden="true"><i></i></div>
+  <div id="hint"></div>
+  <div id="tools">
+    <button id="bhour" aria-label="Time of day" aria-expanded="false" aria-controls="hour"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4.4"/><path d="M12 2.5v3M12 18.500v3M2.5 12h3M18.5 12h3M5.3 5.300l2.1 2.100M16.6 16.600l2.1 2.100M5.3 18.700l2.1-2.100M16.6 7.400l2.1-2.1"/></svg></button>
+    <button id="bsound" aria-label="Turn sound on" aria-pressed="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9.500v5h3.500L12 19V5L7.5 9.500z"/><path class="off" d="M16 9.500l5 5M21 9.500l-5 5"/><path class="on" d="M15.5 9c1.7 1.7 1.7 4.3 0 6M18 6.500c3.1 3.1 3.1 7.9 0 11"/></svg></button>
+    <button id="bqual" aria-label="Picture quality"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h9M17 7h3M4 17h3M11 17h9"/><circle cx="15" cy="7" r="2.2"/><circle cx="9" cy="17" r="2.2"/></svg></button>
+  </div>
+  <div id="hour" hidden><div><output id="hnow"></output><button id="hplay" aria-pressed="false">Play the day</button><button id="hx" aria-label="Close">×</button></div><input id="hrange" type="range" min="0" max="24" step=".05" dir="ltr" aria-label="Hour of the day"><div id="hset"><button data-h="6.2">Sunrise</button><button data-h="12">Noon</button><button data-h="17.6">Sunset</button><button data-h="21.5">Night</button></div></div>
+  <button id="meet" hidden></button>
+  <div id="foot"><button id="tour">City guide</button><button id="leave">New trip</button></div>
+  <section id="talk" aria-labelledby="tname" hidden>
+    <header><h2 id="tname"></h2><p id="twork"></p><p>Imagined character, voiced by AI</p><button id="tnotes">What this person knows</button><button id="tx" aria-label="End the talk">×</button></header>
+    <div id="tlog" aria-live="polite"></div>
+    <div id="tback" hidden></div>
+    <div id="task"></div>
+    <form id="tform"><input id="tin" type="text" maxlength="500" autocomplete="off" enterkeyhint="send" dir="auto" placeholder="Say something, in any language" aria-label="Your words"><button id="tgo" type="submit">Say</button></form>
+  </section>
+  <div id="card" role="dialog" aria-labelledby="ctitle" hidden></div>
+</div>
+<main id="machine">
+  <h1 class="sr">Time Machine</h1>
+  <section id="map" aria-label="Place">
+    <canvas id="globe" aria-label="World map, tap any place to choose it"></canvas>
+    <div id="find"><input id="place" type="search" autocomplete="off" spellcheck="false" enterkeyhint="search" placeholder="Search a city" aria-label="Place" role="combobox" aria-expanded="false" aria-controls="hits"><ul id="hits" hidden></ul></div>
+    <p id="note" role="alert" hidden></p>
+    <div id="mtools">
+      <button id="wide" aria-label="Whole world" hidden><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c3.2 2.600 3.2 15.400 0 18M12 3c-3.200 2.600-3.200 15.400 0 18"/></svg></button>
+      <button id="facts" aria-label="About"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 11v5.500M12 7.500v.01"/></svg></button>
+    </div>
+  </section>
+  <section id="panel" aria-label="Year and departure">
+    <div id="when"><input id="year" inputmode="numeric" maxlength="5" aria-label="Year"><div class="seg" role="group" aria-label="BC or AD"><button id="bc">BC</button><button id="ad">AD</button></div></div>
+    <canvas id="dial" role="slider" tabindex="0" aria-label="Year dial" aria-valuemin="-10000" aria-valuemax="1900"></canvas>
+    <button id="go" disabled>Go</button>
+  </section>
+</main>
+<section id="about" aria-labelledby="atitle" hidden>
+  <header><button id="aback" aria-label="Back"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14.500 5l-7 7 7 7"/></svg></button><h1 id="atitle">About</h1><claude-share style="--claude-color:#fff"></claude-share></header>
+  <div id="abody"></div>
+</section>
+<div id="trip" hidden><svg viewBox="-100 -100 200 200" aria-hidden="true"><g><circle r="92" fill="none" stroke="#f8f6ef" stroke-width="7" stroke-dasharray=".5 2.39"/></g><g><circle r="66" fill="none" stroke="#ffd02e" stroke-width="5" stroke-dasharray=".6 3.55"/></g><g><circle r="42" fill="none" stroke="#f8f6ef" stroke-width="4" stroke-dasharray=".5 2.14"/></g></svg><div><b id="roll"></b><span id="to"></span></div></div>
+<script src="three.min.js"></script>
+<script src="core.js"></script>
+<script src="house.js"></script>
+<script src="world.js"></script>
+<script src="models.js"></script>
+<script src="kits.js"></script>
+<script src="places.js"></script>
+<script src="hist.js"></script>
+<script src="guide.js"></script>
+<script src="talk.js"></script>
+<script src="city.js"></script>
+<script src="look.js"></script>
+<script src="life.js"></script>
+<script src="view.js"></script>
+<script src="sound.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

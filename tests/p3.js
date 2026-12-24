@@ -1,0 +1,3 @@
+(async()=>{const p=await require('./page')(390,780,{sizes:{globe:[390,300],dial:[358,66]}});await p.wait(1800);const $=p.$;p.dump('out/m1.html');$('go').click();await p.wait(6500);const v=p.w.TM.view;p.dump('out/m2.html');const go=async(x,z,y,pi,n)=>{v.put(x,z,y);v.pitch=pi;await p.wait(1200);p.dump(n)};await go(-150,-245,.8,.08,'out/m3.html');await go(-262,-372,3.7,-.05,'out/m4.html');$('about').click();p.dump('out/m5.html');console.log($('card').textContent);
+// sea tap, Claude lookup with a mock
+$('card').querySelector('#x').click();$('leave').click();p.ptr('globe','pointerdown',60,150);p.ptr('globe','pointerup',60,150);await p.wait(500);console.log('tap:',$('place').value,'|',$('say').textContent);console.log('errors',p.errs.length,p.errs[0]||'');process.exit()})()

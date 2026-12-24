@@ -1,0 +1,1 @@
+const H=require('/root/w/t/h');for(const [n,y] of [['Carthage',-150],['Carthage',200],['Carthage',-120],['Tunis',1700],['Tunis',300],['New York',1895],['Delhi',1660],['Petra',50]]){const v=TM.search(n)[0];let r;try{r=TM.docOf(v,y)}catch(e){r=e.message}console.log(n,y,r)}process.exit()

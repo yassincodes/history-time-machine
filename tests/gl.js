@@ -1,0 +1,1 @@
+const createGL=require('gl');const gl=createGL(64,64,{preserveDrawingBuffer:true});console.log(!!gl, gl&&gl.getParameter(gl.VERSION), gl&&gl.getParameter(gl.RENDERER), gl&&gl.getSupportedExtensions().join(' '));

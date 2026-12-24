@@ -1,0 +1,14 @@
+# Data sources and credits
+
+The files in `data/` and the place and ruler files in `site/` are built from these sources. Values were selected, matched, merged and simplified.
+
+- Wikidata, https://www.wikidata.org: CC0. States, rulers, dates, populations, names (`data/names/wikidata/`, `data/rulers/wdq/`).
+- Pleiades, https://pleiades.stoa.org: CC BY 3.0. Ancient places. R. Bagnall et al. (eds.), Pleiades: A Gazetteer of Past Places.
+- GeoNames, https://www.geonames.org: CC BY 4.0. Today's cities.
+- Reba, Reitsma and Seto 2016, Spatializing 6,000 years of global urbanization from 3700 BC to AD 2000, https://doi.org/10.1038/sdata.2016.34: CC BY 4.0. City populations, after Chandler and Modelski.
+- E. Buringh, European urban population 700 to 2000, https://doi.org/10.17026/dans-xzy-u62q: CC0.
+- T. Hotham, The Renamed World, https://github.com/Tristan-Hotham/renamed-world: CC0. Built on Wikidata.
+
+Single facts looked up on other pages name the page next to the fact, in each file's `src`, `sources` or last column.
+
+`site/three.min.js` is three.js, MIT licence, Copyright 2010-2023 Three.js Authors.

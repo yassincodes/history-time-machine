@@ -1,0 +1,3 @@
+const H=require('./h'),fs=require('fs'),vm=require('vm');global.location={href:'x'};global.fetch=async u=>{const p=H.S+'/'+String(u).replace(/^\.\//,'');if(!fs.existsSync(p))return{ok:false};const t=fs.readFileSync(p,'utf8');return{ok:true,text:async()=>t,json:async()=>JSON.parse(t)}};
+for(const f of ['hist.js','guide.js'])if(!(TM.hist&&f==='hist.js'))load(f);
+(async()=>{console.log(Object.keys(TM).filter(k=>/guide|hist/i.test(k)));for(const [n,y] of [['Tunis',1700],['Tunis',1300],['Carthage',200],['New York',1895],['Delhi',1660],['Rome',120],['Petra',50],['Istanbul',1650],['Fez',1350]]){const v=TM.search(n)[0];TM.docOf(v,y);const g=await TM.guideAt(v,y);console.log(n,y,JSON.stringify(g).slice(0,420))}process.exit()})().catch(e=>{console.log(e.stack);process.exit()})

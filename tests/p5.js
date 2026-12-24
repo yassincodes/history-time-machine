@@ -1,0 +1,1 @@
+(async()=>{const [W,H,n]=process.argv.slice(2);const p=await require('./page')(+W,+H,{sizes:{globe:n==='d'?[860,800]:[+W-350,+H],dial:[n==='d'?364:318,n==='d'?84:52]}});await p.wait(1500);p.dump('out/z'+n+'.html');process.exit()})()

@@ -1,0 +1,3 @@
+from rq import *
+L=['Nguyen dynasty','House of Nguyễn Phúc','Nguyễn Dynasty','Đại Nam','Dai Nam','Empire of Dai Nam','Vietnam under Nguyễn dynasty','Celtiberians','Iberians','Native Americans','Indigenous peoples of North America','Indigenous peoples of the United States','American Indian','Eretna','Hafsid Sultanate','Husainid dynasty','Karamanlı dynasty','Governor of Ottoman Tripolitania']
+q('st_8','SELECT ?l ?i ?d ?n ?s ?e WHERE {VALUES ?l {%s} {?i rdfs:label ?l} UNION {?i skos:altLabel ?l} ?i wikibase:sitelinks ?n. FILTER(?n>5) OPTIONAL{?i wdt:P571 ?s} OPTIONAL{?i wdt:P576 ?e} OPTIONAL{?i schema:description ?d. FILTER(lang(?d)="en")}}'%' '.join('"%s"@en'%x for x in L))
