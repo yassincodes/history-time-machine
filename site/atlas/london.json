@@ -664,7 +664,15 @@
    "kind": "bridge",
    "years": [1176, 1830],
    "where": {"text": null, "near": "center", "metres": 390, "bearing": 90, "from": "our 3D scene, distances may be shortened"},
-   "size": {"width": null, "depth": null, "height": null, "model_plan": [240, 24]},
+   "size": {
+    "width": [6.1, 7.3],
+    "depth": null,
+    "height": null,
+    "length": 282,
+    "text": "282 m long, 6.1 to 7.3 m wide where houses stood (926 and 20 to 24 ft), nineteen piers",
+    "model_plan": [240, 24],
+    "src": ["s6"]
+   },
    "made_of": ["stone"],
    "look": "A stone bridge with nineteen arches, completed in 1209. It carried houses, shops and a small chapel, and its houses numbered 140 in the 14th century",
    "changes": [
@@ -696,7 +704,16 @@
    "kind": "bridge",
    "years": [1886, 1900],
    "where": {"text": null, "near": "center", "metres": 750, "bearing": 90, "from": "our 3D scene, distances may be shortened"},
-   "size": {"width": null, "depth": null, "height": null, "model_plan": [292, 26]},
+   "size": {
+    "width": null,
+    "depth": null,
+    "height": null,
+    "length": 287,
+    "tower.height": 65,
+    "text": "287 m long, towers 65 m high (940 and 213 ft)",
+    "model_plan": [292, 26],
+    "src": ["s19"]
+   },
    "made_of": ["stone", "steel"],
    "look": "A movable bridge whose middle lifts to let ships pass, opened on June 30, 1894. Its two towers are steel clad in stone, each 65 meters high",
    "changes": [{"year": 1886, "what": "Construction began in 1886: two piers in the river, then a steel frame clad in stone"}],
@@ -787,7 +804,15 @@
    "kind": "cathedral",
    "years": [1087, 1674],
    "where": {"text": null, "near": "center", "metres": 210, "bearing": 45, "from": "our 3D scene, distances may be shortened"},
-   "size": {"width": null, "depth": null, "height": null, "model_plan": [90, 184]},
+   "size": {
+    "width": 30,
+    "depth": 178,
+    "height": 149,
+    "transept.width": 88,
+    "text": "178 m long, 30 m wide, 88 m at the transepts, spire about 149 m (489 ft)",
+    "model_plan": [90, 184],
+    "src": ["s5"]
+   },
    "made_of": null,
    "look": "One of the longest churches in Europe: about 178 meters. Its spire is said to have reached 149 meters",
    "changes": [
@@ -805,7 +830,7 @@
    "kind": "cathedral",
    "years": [1675, 1900],
    "where": {"text": null, "near": "center", "metres": 210, "bearing": 45, "from": "our 3D scene, distances may be shortened"},
-   "size": {"width": null, "depth": null, "height": null, "model_plan": [78, 182]},
+   "size": {"width": null, "depth": 158, "height": 111, "text": "158 m long, 111 m high (518 and 365 ft)", "model_plan": [78, 182], "src": ["s16"]},
    "made_of": null,
    "look": "Christopher Wren's masterpiece. Its dome rises with the cross to 111 meters, and it was declared complete in 1711",
    "changes": [{"year": 1675, "what": "Christopher Wren began construction in 1675. The first service was held in 1697, and the last stone was laid in 1708"}],
@@ -818,7 +843,7 @@
    "kind": "tower",
    "years": [1078, 1900],
    "where": {"text": null, "near": "center", "metres": 590, "bearing": 90, "from": "our 3D scene, distances may be shortened"},
-   "size": {"width": null, "depth": null, "height": null, "model_plan": [42, 44]},
+   "size": {"width": 36, "depth": 32, "height": 27, "text": "36 by 32 m, 27 m high", "model_plan": [42, 44], "src": ["s39"]},
    "made_of": null,
    "look": "The heart of the Tower of London: its base is 36 by 32 meters and it is 27 meters high. It was completed around 1100",
    "changes": [
@@ -847,7 +872,7 @@
    "kind": "church",
    "years": [1065, 1900],
    "where": {"text": null, "near": "center", "metres": 775, "bearing": 225, "from": "our 3D scene, distances may be shortened"},
-   "size": {"width": null, "depth": null, "height": null, "model_plan": [66, 158]},
+   "size": {"width": null, "depth": null, "height": 31, "text": "31 m high inside (101 ft)", "model_plan": [66, 158], "src": ["s40"]},
    "made_of": null,
    "look": "The coronation church of the kings of England. Its two western towers were completed in 1745 to a design by Nicholas Hawksmoor",
    "changes": [
@@ -864,7 +889,16 @@
    "kind": "palace",
    "years": [1097, 1839],
    "where": {"text": null, "near": "center", "metres": 670, "bearing": 225, "from": "our 3D scene, distances may be shortened"},
-   "size": {"width": null, "depth": null, "height": null, "model_plan": [66, 80]},
+   "size": {
+    "width": null,
+    "depth": null,
+    "height": null,
+    "hall.width": 20.7,
+    "hall.depth": 73.2,
+    "text": "Westminster Hall 73.2 by 20.7 m",
+    "model_plan": [66, 80],
+    "src": ["s41"]
+   },
    "made_of": null,
    "look": "A great hall built in 1097, surrounded by the palace of the kings and later Parliament",
    "changes": [{"year": 1834, "what": "The old palace burned in 1834, and the great hall survived"}],
@@ -896,7 +930,7 @@
    "kind": "tower",
    "years": [1843, 1900],
    "where": {"text": null, "near": "center", "metres": 580, "bearing": 225, "from": "our 3D scene, distances may be shortened"},
-   "size": {"width": null, "depth": null, "height": null, "model_plan": [14, 14]},
+   "size": {"width": 12, "depth": 12, "height": 96, "text": "12 m a side, 96 m high (40 and 316 ft)", "model_plan": [14, 14], "src": ["s42"]},
    "made_of": null,
    "look": "Big Ben is the name of the great bell inside. The clock began running in 1859",
    "changes": [{"year": 1843, "what": "The clock tower rises little by little; its clock started running in 1859"}],
@@ -912,7 +946,18 @@
    "kind": "theater",
    "years": [1599, 1644],
    "where": {"text": null, "near": "center", "metres": 275, "bearing": 135, "from": "our 3D scene, distances may be shortened"},
-   "size": {"width": null, "depth": null, "height": null, "model_plan": [33, 33]},
+   "size": {
+    "width": null,
+    "depth": null,
+    "height": null,
+    "diameter": 30,
+    "storeys": 3,
+    "stage.width": 13,
+    "stage.depth": 8,
+    "text": "about 30 m across, three storeys, stage about 13 by 8 m",
+    "model_plan": [33, 33],
+    "src": ["s8"]
+   },
    "made_of": null,
    "look": "The theater of Shakespeare and his company, built in 1599. A twenty-sided polygon about 30 meters across, it held three thousand people",
    "changes": [
@@ -928,7 +973,7 @@
    "kind": "tower",
    "years": [1671, 1900],
    "where": {"text": null, "near": "center", "metres": 430, "bearing": 90, "from": "our 3D scene, distances may be shortened"},
-   "size": {"width": null, "depth": null, "height": null, "model_plan": [10, 10]},
+   "size": {"width": null, "depth": null, "height": 62, "text": "62 m high (202 ft)", "model_plan": [10, 10], "src": ["s43"]},
    "made_of": ["copper"],
    "look": "A Doric column in memory of the Great Fire, near the place where it began. It was completed in 1677 and is topped by a copper urn with gilded flames coming out of it",
    "sure": {
@@ -943,7 +988,7 @@
    "kind": "church",
    "years": [1200, 1900],
    "where": {"text": null, "near": "center", "metres": 275, "bearing": 45, "from": "our 3D scene, distances may be shortened"},
-   "size": {"width": null, "depth": null, "height": null, "model_plan": [22, 34]},
+   "size": {"width": null, "depth": null, "height": null, "tower.height": 67.6, "text": "tower 67.6 m high", "model_plan": [22, 34], "src": ["s44"]},
    "made_of": null,
    "look": "One of Christopher Wren's churches built after the fire. It is said that a true Londoner is one born within the sound of its bells",
    "changes": [{"year": 1200, "what": "An old church on Cheapside, burned in 1666"}],
@@ -998,7 +1043,7 @@
    "kind": "square",
    "years": [1843, 1900],
    "where": {"text": null, "near": "center", "metres": 565, "bearing": 270, "from": "our 3D scene, distances may be shortened"},
-   "size": {"width": null, "depth": null, "height": null, "model_plan": [70, 60]},
+   "size": {"width": null, "depth": null, "height": null, "column.height": 51.5, "text": "Nelson's Column 51.5 m high (169 ft)", "model_plan": [70, 60], "src": ["s45"]},
    "made_of": null,
    "look": "Nelson's Column in the middle of the square, put up in 1843",
    "sure": {
@@ -1067,6 +1112,13 @@
   "s35": {"title": "Early modern European cuisine (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Early_modern_European_cuisine"},
   "s36": {"title": "English cuisine (Wikipedia)", "url": "https://en.wikipedia.org/wiki/English_cuisine"},
   "s37": {"title": "1200–1300 in European fashion (Wikipedia)", "url": "https://en.wikipedia.org/wiki/1200%E2%80%931300_in_European_fashion"},
-  "s38": {"title": "1300–1400 in European fashion (Wikipedia)", "url": "https://en.wikipedia.org/wiki/1300%E2%80%931400_in_European_fashion"}
+  "s38": {"title": "1300–1400 in European fashion (Wikipedia)", "url": "https://en.wikipedia.org/wiki/1300%E2%80%931400_in_European_fashion"},
+  "s39": {"title": "White Tower (Tower of London) (Wikipedia)", "url": "https://en.wikipedia.org/wiki/White_Tower_(Tower_of_London)"},
+  "s40": {"title": "Westminster Abbey (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Westminster_Abbey"},
+  "s41": {"title": "Palace of Westminster (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Palace_of_Westminster"},
+  "s42": {"title": "Big Ben (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Big_Ben"},
+  "s43": {"title": "Monument to the Great Fire of London (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Monument_to_the_Great_Fire_of_London"},
+  "s44": {"title": "St Mary-le-Bow (Wikipedia)", "url": "https://en.wikipedia.org/wiki/St_Mary-le-Bow"},
+  "s45": {"title": "Trafalgar Square (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Trafalgar_Square"}
  }
 }

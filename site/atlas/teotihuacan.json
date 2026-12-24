@@ -293,7 +293,7 @@
    "kind": "pyramid",
    "years": [100, 1900],
    "where": {"text": null, "near": "center", "metres": 340, "bearing": 45, "from": "our 3D scene, distances may be shortened"},
-   "size": {"width": null, "depth": null, "height": null, "model_plan": [233, 306]},
+   "size": {"width": 225, "depth": 225, "height": [65.5, 75], "text": "about 225 m a side; 65.5 to 75 m high by different figures", "model_plan": [233, 306], "src": ["s7"]},
    "made_of": null,
    "look": "The largest building in the city, about 225 meters wide and 63 to 65 meters high, with a cave tunnel far below it. It stands on the east side of the avenue",
    "changes": [
@@ -314,7 +314,7 @@
    "kind": "pyramid",
    "years": [100, 1900],
    "where": {"text": null, "near": "center", "metres": 615, "bearing": 0, "from": "our 3D scene, distances may be shortened"},
-   "size": {"width": null, "depth": null, "height": null, "model_plan": [158, 238]},
+   "size": {"width": 147, "depth": 130, "height": 43, "text": "147 by 130 m, 43 m high", "model_plan": [158, 238], "src": ["s8"]},
    "made_of": null,
    "look": "The pyramid at the north end of the avenue, about 152 by 156 meters and 45 meters high. Six older pyramids are hidden inside it",
    "changes": [
@@ -430,7 +430,7 @@
    "kind": "pyramid",
    "years": [170, 1900],
    "where": {"text": null, "near": "center", "metres": 475, "bearing": 135, "from": "our 3D scene, distances may be shortened"},
-   "size": {"width": null, "depth": null, "height": null, "model_plan": [70, 104]},
+   "size": {"width": null, "depth": null, "height": 20, "text": "20 m high", "model_plan": [70, 104], "src": ["s9"]},
    "made_of": ["stone"],
    "look": "The third largest pyramid, about 65 meters on a side and 20 meters high. Feathered serpents and hundreds of projecting stone heads cover its steps",
    "changes": [
@@ -478,6 +478,9 @@
   "s6": {
    "title": "Moon Pyramid project, 2023 (Kanazawa University)",
    "url": "https://kanazawa-u.repo.nii.ac.jp/record/63043/files/2023%20Japanese%20Contributions%20to%20the%20Studies%20of%20Mesoamerican%20Civilizations-103-117.pdf"
-  }
+  },
+  "s7": {"title": "Pyramid of the Sun (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Pyramid_of_the_Sun"},
+  "s8": {"title": "Pyramid of the Moon (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Pyramid_of_the_Moon"},
+  "s9": {"title": "Temple of the Feathered Serpent, Teotihuacan (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Temple_of_the_Feathered_Serpent,_Teotihuacan"}
  }
 }

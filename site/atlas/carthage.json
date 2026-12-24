@@ -659,7 +659,7 @@
    "kind": "palace",
    "years": [-300, -146],
    "where": {"text": null, "near": "center", "metres": 565, "bearing": 180, "from": "our 3D scene, distances may be shortened"},
-   "size": {"width": null, "depth": null, "height": null, "model_plan": [60, 40]},
+   "size": {"width": null, "depth": null, "height": null, "area_m2": 6000, "text": "about 6,000 square metres", "model_plan": [60, 40], "src": ["s28"]},
    "made_of": null,
    "look": "An open-air enclosure with buried urns and carved stelae for the deities Baal Hammon and Tanit. Scholars still disagree about its meaning",
    "sure": {"level": "documented", "why": "Documented by excavations west of the merchant harbor"},
@@ -751,7 +751,7 @@
    "kind": "bath",
    "years": [145, 900],
    "where": {"text": null, "near": "center", "metres": 815, "bearing": 45, "from": "our 3D scene, distances may be shortened"},
-   "size": {"width": null, "depth": null, "height": null, "model_plan": [204, 112]},
+   "size": {"width": null, "depth": null, "height": 40, "area_m2": 35000, "text": "about 35,000 square metres, 40 m high", "model_plan": [204, 112], "src": ["s10"]},
    "made_of": null,
    "look": "The largest Roman baths in Africa, built on the shore from 145 to 162. The cold hall in the middle rose more than 29 meters, about as high as a six-story building",
    "changes": [
@@ -798,7 +798,16 @@
    "kind": "theater",
    "years": [80, 900],
    "where": {"text": null, "near": "center", "metres": 910, "bearing": 315, "from": "our 3D scene, distances may be shortened"},
-   "size": {"width": null, "depth": null, "height": null, "model_plan": [140, 114]},
+   "size": {
+    "width": 156,
+    "depth": 128,
+    "height": null,
+    "arena.width": 64.66,
+    "arena.depth": 36.7,
+    "text": "enlarged to 156 by 128 m, arena 64.66 by 36.7 m",
+    "model_plan": [140, 114],
+    "src": ["s29"]
+   },
    "made_of": null,
    "look": "The arena for fights and animal hunts, in the plain below the hill of La Malga. One estimate gives it 30,000 seats",
    "changes": [
@@ -814,7 +823,7 @@
    "kind": "theater",
    "years": [225, 900],
    "where": {"text": null, "near": "center", "metres": 685, "bearing": 225, "from": "our 3D scene, distances may be shortened"},
-   "size": {"width": null, "depth": null, "height": null, "model_plan": [488, 116]},
+   "size": {"width": null, "depth": null, "height": null, "length": 470, "text": "more than 470 m long", "model_plan": [488, 116], "src": ["s30"]},
    "made_of": null,
    "look": "The chariot race track, more than 470 meters long. Estimates of its seats run from 45,000 to 60,000",
    "changes": [
@@ -830,7 +839,17 @@
    "kind": "water",
    "years": [128, 900],
    "where": {"text": null, "near": "center", "metres": 930, "bearing": 315, "from": "our 3D scene, distances may be shortened"},
-   "size": {"width": null, "depth": null, "height": null, "model_plan": [180, 102]},
+   "size": {
+    "width": null,
+    "depth": null,
+    "height": null,
+    "vault.length": 102,
+    "vault.width": 7.4,
+    "vault.height": 7,
+    "text": "each vault 102 m long, 7.4 m wide, 7 m high",
+    "model_plan": [180, 102],
+    "src": ["s31"]
+   },
    "made_of": null,
    "look": "Rows of long vaulted tanks that stored the water of the aqueduct. Together they held about 50,000 to 60,000 cubic meters",
    "changes": [{"year": 698, "what": "The water was cut in 698 and the vaults are slowly breaking"}],
@@ -843,7 +862,7 @@
    "kind": "water",
    "years": [128, 900],
    "where": {"text": null, "near": "center", "metres": 1080, "bearing": 315, "from": "our 3D scene, distances may be shortened"},
-   "size": {"width": null, "depth": null, "height": null, "model_plan": [200, 4]},
+   "size": {"width": null, "depth": null, "height": null, "length": 132000, "text": "132 km with all its branches", "model_plan": [200, 4], "src": ["s32"]},
    "made_of": null,
    "look": "It carried spring water from the mountain of Zaghouan, far to the south, to the cisterns of Carthage. Emperor Hadrian promoted it after his visit in 128",
    "changes": [{"year": 698, "what": "The conquerors cut the water in 698. The arches still march over the fields"}],
@@ -1026,6 +1045,11 @@
   "s24": {"title": "Tertullian (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Tertullian"},
   "s25": {"title": "Clothing in ancient Rome (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Clothing_in_ancient_Rome"},
   "s26": {"title": "Ancient Carthage (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Ancient_Carthage"},
-  "s27": {"title": "Food and dining in the Roman Empire (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Food_and_dining_in_the_Roman_Empire"}
+  "s27": {"title": "Food and dining in the Roman Empire (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Food_and_dining_in_the_Roman_Empire"},
+  "s28": {"title": "Carthage tophet (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Carthage_tophet"},
+  "s29": {"title": "Carthage amphitheatre (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Carthage_amphitheatre"},
+  "s30": {"title": "Circus of Carthage (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Circus_of_Carthage"},
+  "s31": {"title": "Cisterns of La Malga (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Cisterns_of_La_Malga"},
+  "s32": {"title": "Zaghouan Aqueduct (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Zaghouan_Aqueduct"}
  }
 }

@@ -780,7 +780,7 @@
    "kind": "temple",
    "years": [-500, 1143],
    "where": {"text": null, "near": "center", "metres": 95, "bearing": 45, "from": "our 3D scene, distances may be shortened"},
-   "size": {"width": null, "depth": null, "height": null, "model_plan": [58, 78]},
+   "size": {"width": 60, "depth": 60, "height": null, "text": "perhaps almost 60 by 60 m, disputed", "model_plan": [58, 78], "src": ["s11"]},
    "made_of": null,
    "look": "The largest temple in Rome, on the Capitoline Hill. Tradition says it was dedicated in 509 BC; it then burned and was rebuilt three times",
    "changes": [
@@ -800,7 +800,7 @@
    "kind": "market",
    "years": [-500, 1900],
    "where": {"text": null, "near": "center", "metres": 290, "bearing": 90, "from": "our 3D scene, distances may be shortened"},
-   "size": {"width": null, "depth": null, "height": null, "model_plan": [196, 118]},
+   "size": {"width": 50, "depth": 130, "height": null, "text": "open square about 130 by 50 m under the emperors", "model_plan": [196, 118], "src": ["s12"]},
    "made_of": null,
    "look": "The square of government, courts and market, between the Capitoline and Palatine hills. The open space was about 130 by 50 meters",
    "changes": [
@@ -832,7 +832,7 @@
    "kind": "theater",
    "years": [-500, 999],
    "where": {"text": null, "near": "center", "metres": 465, "bearing": 135, "from": "our 3D scene, distances may be shortened"},
-   "size": {"width": null, "depth": null, "height": null, "model_plan": [392, 104]},
+   "size": {"width": 118, "depth": null, "height": null, "length": 621, "text": "621 by 118 m", "model_plan": [392, 104], "src": ["s16"]},
    "made_of": null,
    "look": "The chariot-racing track between the Palatine and Aventine hills. Its real length is 621 meters and its width 118 meters, with room for about 150,000 spectators",
    "sure": {"level": "partly", "why": "Location and dimensions are known; it is much shorter here than in reality, and its first wooden stands are an estimate"},
@@ -844,7 +844,16 @@
    "kind": "theater",
    "years": [70, 1900],
    "where": {"text": null, "near": "center", "metres": 605, "bearing": 90, "from": "our 3D scene, distances may be shortened"},
-   "size": {"width": null, "depth": null, "height": null, "model_plan": [190, 158]},
+   "size": {
+    "width": 189,
+    "depth": 156,
+    "height": 48,
+    "arena.width": 83,
+    "arena.depth": 48,
+    "text": "189 by 156 m, 48 m high, arena 83 by 48 m",
+    "model_plan": [190, 158],
+    "src": ["s10"]
+   },
    "made_of": null,
    "look": "The Flavian Amphitheater: about 189 meters long and 48 meters high, with 80 entrances. Titus opened it around 80, and awnings shaded the spectators",
    "changes": [
@@ -865,7 +874,7 @@
    "kind": "gate",
    "years": [315, 1900],
    "where": {"text": null, "near": "center", "metres": 510, "bearing": 90, "from": "our 3D scene, distances may be shortened"},
-   "size": {"width": null, "depth": null, "height": null, "model_plan": [28, 12]},
+   "size": {"width": 25.9, "depth": 7.4, "height": 21, "text": "25.9 by 7.4 m, 21 m high", "model_plan": [28, 12], "src": ["s19"]},
    "made_of": null,
    "look": "Dedicated in 315 to mark Constantine's victory over Maxentius at the Milvian Bridge. It is 21 meters high, and many of its reliefs were taken from older monuments",
    "sure": {"level": "partly", "why": "Still standing, with certain dimensions; the gilded chariot on top is an estimate"},
@@ -877,7 +886,17 @@
    "kind": "church",
    "years": [312, 1900],
    "where": {"text": null, "near": "center", "metres": 465, "bearing": 90, "from": "our 3D scene, distances may be shortened"},
-   "size": {"width": null, "depth": null, "height": null, "model_plan": [102, 68]},
+   "size": {
+    "width": null,
+    "depth": null,
+    "height": null,
+    "nave.width": 25,
+    "nave.depth": 80,
+    "nave.height": 35,
+    "text": "nave 80 by 25 m, 35 m high, side aisles 24.5 m",
+    "model_plan": [102, 68],
+    "src": ["s21"]
+   },
    "made_of": null,
    "look": "A huge hall begun by Maxentius in 308 and finished by Constantine in 312. The ceiling of its central nave was more than 35 meters high",
    "changes": [
@@ -895,7 +914,7 @@
    "kind": "market",
    "years": [113, 1900],
    "where": {"text": null, "near": "center", "metres": 415, "bearing": 45, "from": "our 3D scene, distances may be shortened"},
-   "size": {"width": null, "depth": null, "height": null, "model_plan": [150, 184]},
+   "size": {"width": 185, "depth": 300, "height": null, "column.height": 38, "text": "300 by 185 m, Trajan's Column 38 m high", "model_plan": [150, 184], "src": ["s41"]},
    "made_of": ["brick"],
    "look": "A large square, a basilica and two libraries, with the victory column behind them and the brick-built markets alongside",
    "changes": [{"year": 800, "what": "Most of the forum was lost, but the column and the crescent of the markets remained, and a brick tower rose above them in the Middle Ages"}],
@@ -908,7 +927,16 @@
    "kind": "temple",
    "years": [-25, 1900],
    "where": {"text": null, "near": "center", "metres": 375, "bearing": 0, "from": "our 3D scene, distances may be shortened"},
-   "size": {"width": null, "depth": null, "height": null, "model_plan": [60, 92]},
+   "size": {
+    "width": 58,
+    "depth": 84,
+    "height": null,
+    "dome.diameter": 43.3,
+    "dome.height": 43.3,
+    "text": "84 by 58 m; dome 43.3 m across and as high inside",
+    "model_plan": [60, 92],
+    "src": ["s15"]
+   },
    "made_of": null,
    "look": "Hadrian rebuilt it around 126 and kept on the facade the name of Agrippa, who built the first temple. The dome is about 43 meters across inside, with an opening for light at its center",
    "changes": [
@@ -943,7 +971,7 @@
    "kind": "bath",
    "years": [216, 1900],
    "where": {"text": null, "near": "center", "metres": 850, "bearing": 135, "from": "our 3D scene, distances may be shortened"},
-   "size": {"width": null, "depth": null, "height": null, "model_plan": [216, 128]},
+   "size": {"width": 214, "depth": 110, "height": 44, "text": "main building 214 by 110 m, 44 m high", "model_plan": [216, 128], "src": ["s18"]},
    "made_of": null,
    "look": "Opened in 216. The main building is 214 by 110 meters and has a round hot room with a dome about 36 meters across",
    "changes": [{"year": 537, "what": "The baths stopped working in 537 when the Goths cut off the city's water, and the earthquake of 847 then destroyed a large part of them"}],
@@ -956,7 +984,7 @@
    "kind": "theater",
    "years": [-13, 1900],
    "where": {"text": null, "near": "center", "metres": 50, "bearing": 315, "from": "our 3D scene, distances may be shortened"},
-   "size": {"width": null, "depth": null, "height": null, "model_plan": [108, 76]},
+   "size": {"width": null, "depth": null, "height": null, "diameter": 111, "text": "111 m across", "model_plan": [108, 76], "src": ["s22"]},
    "made_of": null,
    "look": "Completed in 13 BC and named after the son of Augustus's sister. It is 111 meters across and held at least 11,000 spectators",
    "changes": [
@@ -992,7 +1020,7 @@
    "kind": "church",
    "years": [326, 1505],
    "where": {"text": null, "near": "center", "metres": 860, "bearing": 315, "from": "our 3D scene, distances may be shortened"},
-   "size": {"width": null, "depth": null, "height": null, "model_plan": [100, 214]},
+   "size": {"width": null, "depth": 107, "height": 30, "text": "over 107 m long, over 30 m high (350 and 100 ft)", "model_plan": [100, 214], "src": ["s42"]},
    "made_of": null,
    "look": "Constantine began it around 319. It was more than 100 meters long, with a colonnaded courtyard in front, and it stood for more than a thousand years",
    "sure": {"level": "partly", "why": "Plan from texts and old drawings; colors and bell tower are estimates"},
@@ -1004,7 +1032,15 @@
    "kind": "church",
    "years": [1506, 1900],
    "where": {"text": null, "near": "center", "metres": 780, "bearing": 315, "from": "our 3D scene, distances may be shortened"},
-   "size": {"width": null, "depth": null, "height": null, "model_plan": [198, 414]},
+   "size": {
+    "width": 150,
+    "depth": 220,
+    "height": 136.57,
+    "dome.diameter": 41.47,
+    "text": "220 by 150 m, 136.57 m high to the cross, dome 41.47 m across",
+    "model_plan": [198, 414],
+    "src": ["s13"]
+   },
    "made_of": null,
    "look": "Consecrated in 1626. It is about 136 meters high to the top of the cross and 220 meters long. Its colonnaded square is the work of Bernini, between 1656 and 1667",
    "changes": [
@@ -1035,7 +1071,7 @@
    "kind": "water",
    "years": [1762, 1900],
    "where": {"text": null, "near": "center", "metres": 530, "bearing": 0, "from": "our 3D scene, distances may be shortened"},
-   "size": {"width": null, "depth": null, "height": null, "model_plan": [52, 40]},
+   "size": {"width": 49.15, "depth": null, "height": 26.3, "text": "49.15 m wide, 26.3 m high", "model_plan": [52, 40], "src": ["s43"]},
    "made_of": null,
    "look": "A large fountain set against the facade of a palace, with the god Oceanus at its center on rocks with water running over them",
    "sure": {"level": "partly", "why": "Still standing; the statues here are simplified"},
@@ -1090,6 +1126,9 @@
   "s37": {"title": "Medieval cuisine (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Medieval_cuisine"},
   "s38": {"title": "Early modern European cuisine (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Early_modern_European_cuisine"},
   "s39": {"title": "Italian cuisine (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Italian_cuisine"},
-  "s40": {"title": "1300–1400 in European fashion (Wikipedia)", "url": "https://en.wikipedia.org/wiki/1300%E2%80%931400_in_European_fashion"}
+  "s40": {"title": "1300–1400 in European fashion (Wikipedia)", "url": "https://en.wikipedia.org/wiki/1300%E2%80%931400_in_European_fashion"},
+  "s41": {"title": "Trajan's Forum (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Trajan%27s_Forum"},
+  "s42": {"title": "Old St. Peter's Basilica (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Old_St._Peter%27s_Basilica"},
+  "s43": {"title": "Trevi Fountain (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Trevi_Fountain"}
  }
 }

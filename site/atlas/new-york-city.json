@@ -470,7 +470,7 @@
    "kind": "church",
    "years": [1697, 1900],
    "where": {"text": null, "near": "center", "metres": 275, "bearing": 270, "from": "our 3D scene, distances may be shortened"},
-   "size": {"width": null, "depth": null, "height": null, "model_plan": [27, 52]},
+   "size": {"width": null, "depth": null, "height": 85.6, "text": "the church of 1846: spire and cross 85.6 m (281 ft)", "model_plan": [27, 52], "src": ["s18"]},
    "made_of": null,
    "look": "The first church on this spot, finished in 1698 at the head of Wall Street",
    "changes": [
@@ -538,7 +538,7 @@
    "kind": "fort",
    "years": [1811, 1900],
    "where": {"text": null, "near": "center", "metres": 520, "bearing": 225, "from": "our 3D scene, distances may be shortened"},
-   "size": {"width": null, "depth": null, "height": null, "model_plan": [62, 62]},
+   "size": {"width": null, "depth": null, "height": null, "wall.thickness": 2.4, "text": "wall 2.4 m thick (8 ft)", "model_plan": [62, 62], "src": ["s19"]},
    "made_of": ["wood"],
    "look": "A round fort built in 1811 on rocks off the tip of the island, reached by a wooden causeway",
    "changes": [
@@ -556,7 +556,17 @@
    "kind": "bridge",
    "years": [1870, 1900],
    "where": {"text": null, "near": "center", "metres": 395, "bearing": 90, "from": "our 3D scene, distances may be shortened"},
-   "size": {"width": null, "depth": null, "height": null, "model_plan": [932, 30]},
+   "size": {
+    "width": 25.9,
+    "depth": null,
+    "height": null,
+    "length": 1834,
+    "span.length": 486,
+    "tower.height": 85,
+    "text": "1,834 m long, 25.9 m wide, main span 486 m, towers 85 m high",
+    "model_plan": [932, 30],
+    "src": ["s3"]
+   },
    "made_of": ["stone", "steel"],
    "look": "Two stone towers 84 meters high hold four steel cables. It opened on May 24, 1883, and 150,300 people crossed on the first day",
    "changes": [
@@ -577,7 +587,16 @@
    "kind": "statue",
    "years": [1500, 1900],
    "where": {"text": null, "near": "center", "metres": 765, "bearing": 225, "from": "our 3D scene, distances may be shortened"},
-   "size": {"width": null, "depth": null, "height": null, "model_plan": [112, 112]},
+   "size": {
+    "width": null,
+    "depth": null,
+    "height": null,
+    "statue.height": 46,
+    "base.height": 27,
+    "text": "statue 46 m (151 ft) on a pedestal of 27 m (89 ft)",
+    "model_plan": [112, 112],
+    "src": ["s20"]
+   },
    "made_of": ["copper"],
    "look": "A gift from France, dedicated on October 28, 1886. The statue is made of copper sheets and was brown at first; the green color came years later",
    "changes": [
@@ -597,7 +616,7 @@
    "kind": "hall",
    "years": [1889, 1900],
    "where": {"text": null, "near": "center", "metres": 260, "bearing": 0, "from": "our 3D scene, distances may be shortened"},
-   "size": {"width": null, "depth": null, "height": null, "model_plan": [36, 44]},
+   "size": {"width": null, "depth": null, "height": 94, "text": "94 m high (309 ft)", "model_plan": [36, 44], "src": ["s21"]},
    "made_of": null,
    "look": "The home of the newspaper The World, 309 feet (94 meters) high. In 1890 it became the first tall building to rise above the spire of Trinity Church",
    "changes": [{"year": 1889, "what": "The new home of the newspaper The World is going up on Park Row"}],
@@ -740,6 +759,10 @@
   "s14": {"title": "1820s in Western fashion (Wikipedia)", "url": "https://en.wikipedia.org/wiki/1820s_in_Western_fashion"},
   "s15": {"title": "1850s in Western fashion (Wikipedia)", "url": "https://en.wikipedia.org/wiki/1850s_in_Western_fashion"},
   "s16": {"title": "1880s in Western fashion (Wikipedia)", "url": "https://en.wikipedia.org/wiki/1880s_in_Western_fashion"},
-  "s17": {"title": "Culinary history of New York City (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Culinary_history_of_New_York_City"}
+  "s17": {"title": "Culinary history of New York City (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Culinary_history_of_New_York_City"},
+  "s18": {"title": "Trinity Church (Manhattan) (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Trinity_Church_(Manhattan)"},
+  "s19": {"title": "Castle Clinton (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Castle_Clinton"},
+  "s20": {"title": "Statue of Liberty (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Statue_of_Liberty"},
+  "s21": {"title": "New York World Building (Wikipedia)", "url": "https://en.wikipedia.org/wiki/New_York_World_Building"}
  }
 }

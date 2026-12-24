@@ -663,7 +663,15 @@
    "kind": "mosque",
    "years": [785, 1900],
    "where": {"text": null, "near": "center", "metres": 125, "bearing": 225, "from": "our 3D scene, distances may be shortened"},
-   "size": {"width": null, "depth": null, "height": null, "model_plan": [130, 185]},
+   "size": {
+    "width": 130,
+    "depth": 180,
+    "height": null,
+    "minaret.height": 47,
+    "text": "180 by 130 m after all enlargements (590 by 425 ft); first building about 74 to 79 m a side; old minaret 47 m high",
+    "model_plan": [130, 185],
+    "src": ["s36"]
+   },
    "made_of": null,
    "look": "One of the largest mosques of its time, about 180 by 130 meters. It has 19 aisles and a minaret 47 meters high",
    "changes": [
@@ -701,7 +709,15 @@
    "kind": "bridge",
    "years": [-20, 1900],
    "where": {"text": null, "near": "center", "metres": 405, "bearing": 180, "from": "our 3D scene, distances may be shortened"},
-   "size": {"width": null, "depth": null, "height": null, "model_plan": [9.6, 292]},
+   "size": {
+    "width": 9,
+    "depth": null,
+    "height": null,
+    "length": [247, 331],
+    "text": "247 or 331 m long by two figures on one page, about 9 m wide",
+    "model_plan": [9.6, 292],
+    "src": ["s14"]
+   },
    "made_of": null,
    "look": "A Roman bridge over the Guadalquivir River. It was the city's only bridge for about twenty centuries",
    "changes": [
@@ -825,7 +841,7 @@
    "kind": "houses",
    "years": [1315, 1900],
    "where": {"text": null, "near": "center", "metres": 275, "bearing": 270, "from": "our 3D scene, distances may be shortened"},
-   "size": {"width": null, "depth": null, "height": null, "model_plan": [13, 17]},
+   "size": {"width": null, "depth": null, "height": 11.5, "text": "11.5 m to the top of the gables", "model_plan": [13, 17], "src": ["s24"]},
    "made_of": ["stucco"],
    "look": "A small synagogue built around 1315 in the Jewish quarter, decorated with stucco and inscriptions",
    "changes": [
@@ -855,7 +871,7 @@
    "kind": "temple",
    "years": [45, 699],
    "where": {"text": null, "near": "center", "metres": 295, "bearing": 45, "from": "our 3D scene, distances may be shortened"},
-   "size": {"width": null, "depth": null, "height": null, "model_plan": [66, 74]},
+   "size": {"width": 16, "depth": 32, "height": 9, "base.height": 3.5, "text": "32 by 16 m, 9 m high on a podium of 3.5 m", "model_plan": [66, 74], "src": ["s13"]},
    "made_of": null,
    "look": "A Corinthian temple about 32 meters long and 16 wide, with six columns on its front. It was begun under Claudius and completed under Domitian",
    "changes": [{"year": 400, "what": "The temple was closed in the late Roman period, and people took its stones"}],
@@ -1038,6 +1054,7 @@
   "s32": {"title": "Medieval cuisine (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Medieval_cuisine"},
   "s33": {"title": "Spanish cuisine (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Spanish_cuisine"},
   "s34": {"title": "Early modern European cuisine (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Early_modern_European_cuisine"},
-  "s35": {"title": "Tiraz (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Tiraz"}
+  "s35": {"title": "Tiraz (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Tiraz"},
+  "s36": {"title": "Mosque–Cathedral of Córdoba (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Mosque%E2%80%93Cathedral_of_C%C3%B3rdoba"}
  }
 }

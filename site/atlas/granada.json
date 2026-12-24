@@ -369,7 +369,18 @@
    "kind": "palace",
    "years": [1314, 1900],
    "where": {"text": null, "near": "center", "metres": 175, "bearing": 90, "from": "our 3D scene, distances may be shortened"},
-   "size": {"width": null, "depth": null, "height": null, "model_plan": [42, 80]},
+   "size": {
+    "width": null,
+    "depth": null,
+    "height": null,
+    "court.width": 23.5,
+    "court.depth": 36.6,
+    "tower.width": 16,
+    "tower.height": 45,
+    "text": "court 36.6 by 23 to 23.5 m, tower 16 m wide and 45 m high",
+    "model_plan": [42, 80],
+    "src": ["s19"]
+   },
    "made_of": null,
    "look": "The seat of the sultan, around the Court of the Myrtles. The great north tower holds the Hall of the Ambassadors",
    "changes": [
@@ -389,7 +400,7 @@
    "kind": "palace",
    "years": [1362, 1900],
    "where": {"text": null, "near": "center", "metres": 225, "bearing": 90, "from": "our 3D scene, distances may be shortened"},
-   "size": {"width": null, "depth": null, "height": null, "model_plan": [56, 58]},
+   "size": {"width": 28.7, "depth": 15.6, "height": null, "text": "court 28.7 by 15.6 m", "model_plan": [56, 58], "src": ["s6"]},
    "made_of": ["marble"],
    "look": "Muhammad V's palace. Twelve marble lions carry the fountain, and slender columns stand singly and in groups around the court",
    "changes": [
@@ -444,7 +455,7 @@
    "kind": "palace",
    "years": [1527, 1900],
    "where": {"text": null, "near": "center", "metres": 220, "bearing": 135, "from": "our 3D scene, distances may be shortened"},
-   "size": {"width": null, "depth": null, "height": null, "model_plan": [66, 66]},
+   "size": {"width": 63, "depth": 63, "height": 17, "text": "63 m a side, 17 m high", "model_plan": [66, 66], "src": ["s7"]},
    "made_of": null,
    "look": "A Renaissance palace, 63 meters on each side, with a round court inside. It was abandoned in 1637 without a roof",
    "changes": [
@@ -558,7 +569,17 @@
    "kind": "market",
    "years": [1336, 1900],
    "where": {"text": null, "near": "center", "metres": 335, "bearing": 225, "from": "our 3D scene, distances may be shortened"},
-   "size": {"width": null, "depth": null, "height": null, "model_plan": [34, 38]},
+   "size": {
+    "width": null,
+    "depth": null,
+    "height": null,
+    "court.width": 16.8,
+    "court.depth": 15.6,
+    "storeys": 3,
+    "text": "court 16.8 by 15.6 m, three storeys",
+    "model_plan": [34, 38],
+    "src": ["s20"]
+   },
    "made_of": null,
    "look": "An inn and storehouse for merchants, built in the 1330s, with galleries around a court",
    "changes": [{"year": 1500, "what": "Built in the 1330s as an inn for merchants. After the conquest it was later used as a theater"}],
@@ -606,6 +627,8 @@
   "s15": {"title": "Medieval cuisine (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Medieval_cuisine"},
   "s16": {"title": "Early modern European cuisine (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Early_modern_European_cuisine"},
   "s17": {"title": "Tiraz (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Tiraz"},
-  "s18": {"title": "1500–1550 in European fashion (Wikipedia)", "url": "https://en.wikipedia.org/wiki/1500%E2%80%931550_in_European_fashion"}
+  "s18": {"title": "1500–1550 in European fashion (Wikipedia)", "url": "https://en.wikipedia.org/wiki/1500%E2%80%931550_in_European_fashion"},
+  "s19": {"title": "Comares Palace (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Comares_Palace"},
+  "s20": {"title": "Corral del Carbón (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Corral_del_Carb%C3%B3n"}
  }
 }

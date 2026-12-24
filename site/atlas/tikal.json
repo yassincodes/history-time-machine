@@ -327,7 +327,7 @@
    "kind": "temple",
    "years": [734, 1900],
    "where": {"text": null, "near": "center", "metres": 245, "bearing": 135, "from": "our 3D scene, distances may be shortened"},
-   "size": {"width": null, "depth": null, "height": null, "model_plan": [34, 37]},
+   "size": {"width": null, "depth": null, "height": [47, 55], "text": "47 or 55 m high by two figures on one page", "model_plan": [34, 37], "src": ["s8"]},
    "made_of": null,
    "look": "A nine-stepped pyramid about 47 meters high, above the tomb of King Jasaw Chan K'awiil I. It was completed between about 740 and 750",
    "changes": [
@@ -344,7 +344,7 @@
    "kind": "temple",
    "years": [695, 1900],
    "where": {"text": null, "near": "center", "metres": 165, "bearing": 135, "from": "our 3D scene, distances may be shortened"},
-   "size": {"width": null, "depth": null, "height": null, "model_plan": [41, 44.6]},
+   "size": {"width": 41, "depth": 37.6, "height": 42, "text": "base 41 by 37.6 m, about 42 m high when new, 38 m now", "model_plan": [41, 44.6], "src": ["s9"]},
    "made_of": null,
    "look": "It faces Temple I across the plaza. It has three large steps, is about 38 meters high, and was built around 700 in honor of the king's wife",
    "changes": [
@@ -360,7 +360,7 @@
    "kind": "temple",
    "years": [803, 1900],
    "where": {"text": null, "near": "center", "metres": 155, "bearing": 225, "from": "our 3D scene, distances may be shortened"},
-   "size": {"width": null, "depth": null, "height": null, "model_plan": [54, 55]},
+   "size": {"width": null, "depth": null, "height": 55, "text": "about 55 m high", "model_plan": [54, 55], "src": ["s10"]},
    "made_of": null,
    "look": "The last of the great pyramids at Tikal. It is about 55 meters high, and in front of it stands a stela dated to 810",
    "changes": [{"year": 950, "what": "Most of it is still under earth and trees today"}, {"year": 1881, "what": "Most of it is still under earth and trees today"}],
@@ -376,7 +376,7 @@
    "kind": "temple",
    "years": [734, 1900],
    "where": {"text": null, "near": "center", "metres": 525, "bearing": 270, "from": "our 3D scene, distances may be shortened"},
-   "size": {"width": null, "depth": null, "height": null, "model_plan": [126, 102]},
+   "size": {"width": 88, "depth": 65, "height": 70, "text": "lowest level 88 by 65 m, 70 m high", "model_plan": [126, 102], "src": ["s11"]},
    "made_of": ["wood"],
    "look": "The tallest building in Tikal, about 65 meters, from the reign of King Yik'in Chan K'awiil. Its carved wooden lintels are dated to 741",
    "changes": [
@@ -392,7 +392,7 @@
    "kind": "temple",
    "years": [690, 1900],
    "where": {"text": null, "near": "center", "metres": 445, "bearing": 135, "from": "our 3D scene, distances may be shortened"},
-   "size": {"width": null, "depth": null, "height": null, "model_plan": [53, 48]},
+   "size": {"width": 51, "depth": 36, "height": 57, "stairs.width": 20, "text": "base 51 by 36 m, 57 m high, stairway 20 m wide", "model_plan": [53, 48], "src": ["s12"]},
    "made_of": null,
    "look": "It is about 57 meters high, with a wide stairway of about 19 meters and rounded corners, unlike the other temples. It faces north",
    "changes": [{"year": 950, "what": "The forest canopy hides most of the pyramid"}, {"year": 1881, "what": "The forest canopy hides most of the pyramid"}],
@@ -448,7 +448,16 @@
    "kind": "pyramid",
    "years": [-400, 1900],
    "where": {"text": null, "near": "center", "metres": 375, "bearing": 180, "from": "our 3D scene, distances may be shortened"},
-   "size": {"width": null, "depth": null, "height": null, "model_plan": [176, 134]},
+   "size": {
+    "width": null,
+    "depth": null,
+    "height": null,
+    "pyramid.width": 67.5,
+    "pyramid.height": 31,
+    "text": "great pyramid 67.5 m wide, about 31 m high",
+    "model_plan": [176, 134],
+    "src": ["s13"]
+   },
    "made_of": null,
    "look": "A pyramid with stairways on all four sides, about 30 meters high, and to its east a long platform of about 124 meters. Together they tracked the sunrise",
    "changes": [
@@ -552,6 +561,12 @@
   "s4": {"title": "Tikal (World History Encyclopedia)", "url": "https://www.worldhistory.org/Tikal/"},
   "s5": {"title": "Tikal (The Mayan Ruins Website)", "url": "https://themayanruinswebsite.com/tikal.html"},
   "s6": {"title": "Maya textiles (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Maya_textiles"},
-  "s7": {"title": "Maya cuisine (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Maya_cuisine"}
+  "s7": {"title": "Maya cuisine (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Maya_cuisine"},
+  "s8": {"title": "Tikal Temple I (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Tikal_Temple_I"},
+  "s9": {"title": "Tikal Temple II (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Tikal_Temple_II"},
+  "s10": {"title": "Tikal Temple III (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Tikal_Temple_III"},
+  "s11": {"title": "Tikal Temple IV (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Tikal_Temple_IV"},
+  "s12": {"title": "Tikal Temple V (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Tikal_Temple_V"},
+  "s13": {"title": "Mundo Perdido, Tikal (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Mundo_Perdido,_Tikal"}
  }
 }

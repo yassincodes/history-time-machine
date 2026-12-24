@@ -512,7 +512,21 @@
    "kind": "mosque",
    "years": [836, 1900],
    "where": {"text": null, "near": "center", "metres": 300, "bearing": 90, "from": "our 3D scene, distances may be shortened"},
-   "size": {"width": null, "depth": null, "height": null, "model_plan": [88, 133]},
+   "size": {
+    "width": null,
+    "depth": null,
+    "height": null,
+    "perimeter": 405,
+    "hall.width": 70.6,
+    "hall.depth": 37.5,
+    "court.width": 67,
+    "court.depth": 52,
+    "minaret.height": 31.5,
+    "minaret.width": 10.7,
+    "text": "405 m around; hall 70.6 by 37.5 m, court about 67 by 52 m, minaret 31.5 m high on a base of 10.7 m",
+    "model_plan": [88, 133],
+    "src": ["s35"]
+   },
    "made_of": null,
    "look": "Built by the Aghlabid emir Ziyadat Allah I in 836. Its square minaret has three tiers and is 31.5 meters high",
    "changes": [
@@ -546,7 +560,17 @@
    "kind": "water",
    "years": [862, 1900],
    "where": {"text": null, "near": "center", "metres": 360, "bearing": 0, "from": "our 3D scene, distances may be shortened"},
-   "size": {"width": null, "depth": null, "height": null, "model_plan": [140, 140]},
+   "size": {
+    "width": null,
+    "depth": null,
+    "height": null,
+    "diameter": 128,
+    "depth_down": 4.8,
+    "pool.diameter": 37.4,
+    "text": "large basin 128 m across and 4.8 m deep, small one 37.4 m",
+    "model_plan": [140, 140],
+    "src": ["s9"]
+   },
    "made_of": null,
    "look": "Two water reservoirs built between 860 and 862 under Abu Ibrahim Ahmad. The large basin is 128 meters across and about 5 meters deep, and al-Bakri described a small dome at its center",
    "changes": [
@@ -762,6 +786,7 @@
   "s31": {"title": "Arab cuisine (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Arab_cuisine"},
   "s32": {"title": "Tunisian cuisine (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Tunisian_cuisine"},
   "s33": {"title": "Tiraz (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Tiraz"},
-  "s34": {"title": "Burnous (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Burnous"}
+  "s34": {"title": "Burnous (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Burnous"},
+  "s35": {"title": "Great Mosque of Kairouan (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Great_Mosque_of_Kairouan"}
  }
 }

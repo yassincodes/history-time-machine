@@ -549,7 +549,16 @@
    "kind": "temple",
    "years": [1052, 1192],
    "where": {"text": null, "near": "center", "metres": 615, "bearing": 225, "from": "our 3D scene, distances may be shortened"},
-   "size": {"width": null, "depth": null, "height": null, "model_plan": [74, 60]},
+   "size": {
+    "width": null,
+    "depth": null,
+    "height": null,
+    "pillar.height": 7.21,
+    "pillar.diameter": 0.41,
+    "text": "iron pillar 7.21 m, of which 1.12 m is below ground",
+    "model_plan": [74, 60],
+    "src": ["s25"]
+   },
    "made_of": ["iron"],
    "look": "The Tomar king Anangpal is said to have moved the Iron Pillar here in 1052. The pillar itself is from about 400. The temples around it were later taken down for the first mosque",
    "sure": {"level": "documented", "why": "The pillar and the story are from the sources. The temples are drawn in a general style"},
@@ -561,7 +570,16 @@
    "kind": "mosque",
    "years": [1193, 1900],
    "where": {"text": null, "near": "center", "metres": 615, "bearing": 225, "from": "our 3D scene, distances may be shortened"},
-   "size": {"width": null, "depth": null, "height": null, "model_plan": [104, 196]},
+   "size": {
+    "width": null,
+    "depth": null,
+    "height": null,
+    "court.width": 43,
+    "court.depth": 32,
+    "text": "courtyard 43 by 32 m (141 by 105 ft)",
+    "model_plan": [104, 196],
+    "src": ["s7"]
+   },
    "made_of": ["stone", "iron"],
    "look": "The first great mosque of Delhi, begun in 1193 with stones from 27 temples. A screen of arches up to 16 meters high was added in 1196, and the Iron Pillar, about 7.2 meters high, stands in the court",
    "changes": [
@@ -577,7 +595,16 @@
    "kind": "market",
    "years": [1199, 1900],
    "where": {"text": null, "near": "center", "metres": 640, "bearing": 225, "from": "our 3D scene, distances may be shortened"},
-   "size": {"width": null, "depth": null, "height": null, "model_plan": [17, 17]},
+   "size": {
+    "width": null,
+    "depth": null,
+    "height": 72.5,
+    "base.diameter": 14.3,
+    "top.diameter": 2.7,
+    "text": "72.5 m high, 14.3 m across at the base and 2.7 m at the top",
+    "model_plan": [17, 17],
+    "src": ["s26"]
+   },
    "made_of": ["sandstone"],
    "look": "A tower of red and buff sandstone about 72.5 meters high, with five storeys and 379 steps. Qutbuddin Aibak began it, and Iltutmish added three storeys",
    "changes": [
@@ -599,7 +626,16 @@
    "kind": "mosque",
    "years": [1311, 1900],
    "where": {"text": null, "near": "center", "metres": 655, "bearing": 225, "from": "our 3D scene, distances may be shortened"},
-   "size": {"width": null, "depth": null, "height": null, "model_plan": [21, 24]},
+   "size": {
+    "width": null,
+    "depth": null,
+    "height": 18.3,
+    "wall.thickness": 3.4,
+    "dome.height": 14.3,
+    "text": "18.3 m high, walls 3.4 m thick (60 and 11 ft)",
+    "model_plan": [21, 24],
+    "src": ["s27"]
+   },
    "made_of": ["marble", "stone"],
    "look": "The south gate of the enlarged mosque, built by Alauddin Khalji in 1311. It has a dome, pointed arches, and red stone inlaid with white marble",
    "sure": {"level": "partly", "why": "The year, the material and the form are from the sources. The size is an estimate"},
@@ -623,7 +659,7 @@
    "kind": "palace",
    "years": [1354, 1900],
    "where": {"text": null, "near": "center", "metres": 345, "bearing": 45, "from": "our 3D scene, distances may be shortened"},
-   "size": {"width": null, "depth": null, "height": null, "model_plan": [88, 92]},
+   "size": {"width": null, "depth": null, "height": 13.1, "text": "pillar 13.1 m high", "model_plan": [88, 92], "src": ["s31"]},
    "made_of": ["stone"],
    "look": "Firuz Shah brought this polished stone pillar, about 13 meters long and from the 200s BC, to his new palace in 1356 and set it on a stepped building",
    "changes": [
@@ -664,7 +700,7 @@
    "kind": "tomb",
    "years": [1565, 1900],
    "where": {"text": null, "near": "center", "metres": 360, "bearing": 135, "from": "our 3D scene, distances may be shortened"},
-   "size": {"width": null, "depth": null, "height": null, "model_plan": [184, 188]},
+   "size": {"width": 91, "depth": 91, "height": 47, "text": "47 m high, plinth 91 m wide", "model_plan": [184, 188], "src": ["s28"]},
    "made_of": ["sandstone", "marble"],
    "look": "The tomb of the emperor Humayun, ordered by his widow and designed by the Persian Mirak Mirza Ghiyath. Red sandstone and white marble rise from a terrace about 7 meters high",
    "changes": [{"year": 1565, "what": "Workers are building the tomb of the emperor Humayun"}],
@@ -680,7 +716,15 @@
    "kind": "gate",
    "years": [1639, 1900],
    "where": {"text": null, "near": "center", "metres": 480, "bearing": 0, "from": "our 3D scene, distances may be shortened"},
-   "size": {"width": null, "depth": null, "height": null, "model_plan": [40, 96]},
+   "size": {
+    "width": null,
+    "depth": null,
+    "height": null,
+    "wall.height": [18, 33],
+    "text": "fort walls 18 m high on the river side, 33 m on the city side",
+    "model_plan": [40, 96],
+    "src": ["s29"]
+   },
    "made_of": null,
    "look": "The main gate of Shah Jahan's fort, begun in 1639 and finished in 1648. Behind it runs a covered market street. City side walls reach about 33 meters in height",
    "changes": [
@@ -725,7 +769,18 @@
    "kind": "mosque",
    "years": [1650, 1900],
    "where": {"text": null, "near": "center", "metres": 340, "bearing": 0, "from": "our 3D scene, distances may be shortened"},
-   "size": {"width": null, "depth": null, "height": null, "model_plan": [122, 134]},
+   "size": {
+    "width": null,
+    "depth": null,
+    "height": null,
+    "hall.width": 61,
+    "hall.depth": 27,
+    "minaret.height": 41,
+    "court.width": 99,
+    "text": "prayer hall 61 by 27 m, court at least 99 m a side, minarets 41 m",
+    "model_plan": [122, 134],
+    "src": ["s30"]
+   },
    "made_of": ["marble"],
    "look": "Shah Jahan's great mosque, finished in 1656. It has three marble domes and two minarets about 41 meters high",
    "changes": [{"year": 1650, "what": "The great mosque of Shah Jahan is under construction"}],
@@ -793,6 +848,13 @@
   "s21": {"title": "Mughal clothing (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Mughal_clothing"},
   "s22": {"title": "Mughlai cuisine (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Mughlai_cuisine"},
   "s23": {"title": "Indian cuisine (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Indian_cuisine"},
-  "s24": {"title": "History of clothing in the Indian subcontinent (Wikipedia)", "url": "https://en.wikipedia.org/wiki/History_of_clothing_in_the_Indian_subcontinent"}
+  "s24": {"title": "History of clothing in the Indian subcontinent (Wikipedia)", "url": "https://en.wikipedia.org/wiki/History_of_clothing_in_the_Indian_subcontinent"},
+  "s25": {"title": "Iron pillar of Delhi (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Iron_pillar_of_Delhi"},
+  "s26": {"title": "Qutb Minar (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Qutb_Minar"},
+  "s27": {"title": "Alai Darwaza (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Alai_Darwaza"},
+  "s28": {"title": "Humayun's Tomb (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Humayun%27s_Tomb"},
+  "s29": {"title": "Red Fort (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Red_Fort"},
+  "s30": {"title": "Jama Masjid, Delhi (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Jama_Masjid,_Delhi"},
+  "s31": {"title": "Feroz Shah Kotla (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Feroz_Shah_Kotla"}
  }
 }

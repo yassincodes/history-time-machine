@@ -9,7 +9,7 @@ Map on a 390x780 phone: about 634 px high, was about 290 to 340. Same layout on 
 
 ## All of history, in text (the main work now)
 68 of 1,306 places (5.2%). 31 of them come from the cities that already have a 3D scene, 37 are new. `python3 atlas/tools/check.py` gives the numbers of today.
-Weak points: the check proves the form, not the truth. The new texts rest mostly on Wikipedia and UNESCO pages. In the 31 scene cities the eras and buildings are not yet tied to one source each (`src: null`), and building sizes there are ground plans of our models, not measurements. Clothes are unknown everywhere; language, food, work, known people and many sizes are often still null.
+Weak points: the check proves the form, not the truth. The new texts rest mostly on Wikipedia and UNESCO pages. In the 31 scene cities the eras and buildings are not yet tied to one source each (`src: null`), and where a size is only `model_plan` it is the ground plan of our model, not a measurement. Clothes are known in 76% of the eras and food in 87%, but nearly always from the wider culture of the time (`people.wider`), not from the city itself. Real sizes: 292 of 779 places; the rest have only the plan of our own model, or nothing. Language, money, population and city area are the emptiest fields now.
 Lists of rulers in the scene cities are complete reigns; in the new cities only the rulers named in the pages read.
 
 ## Talking with people

@@ -596,7 +596,7 @@
    "kind": "temple",
    "years": [1035, 1900],
    "where": {"text": null, "near": "center", "metres": 575, "bearing": 315, "from": "our 3D scene, distances may be shortened"},
-   "size": {"width": null, "depth": null, "height": null, "model_plan": [104, 126]},
+   "size": {"width": 120, "depth": 100, "height": 34, "text": "base 120 m east to west by 100 m, 34 m high without its lost tower", "model_plan": [104, 126], "src": ["s12"]},
    "made_of": ["bronze"],
    "look": "A state temple from the middle of the 11th century, with a base of 120 by 100 meters. Zhou Daguan called it the bronze tower",
    "changes": [
@@ -613,7 +613,16 @@
    "kind": "temple",
    "years": [1113, 1900],
    "where": {"text": null, "near": "center", "metres": 475, "bearing": 180, "from": "our 3D scene, distances may be shortened"},
-   "size": {"width": null, "depth": null, "height": null, "model_plan": [192, 222]},
+   "size": {
+    "width": 1024,
+    "depth": 802,
+    "height": 65,
+    "moat.width": 190,
+    "wall.height": 4.5,
+    "text": "outer wall 1024 by 802 m, moat 190 m wide, central tower 65 m above the ground",
+    "model_plan": [192, 222],
+    "src": ["s1"]
+   },
    "made_of": null,
    "look": "The largest temple of Angkor, built by Suryavarman II between about 1113 and 1150 for the god Vishnu. It has five towers like lotus buds, the tallest 65 meters high. It later became a Buddhist temple",
    "changes": [
@@ -646,7 +655,7 @@
    "kind": "monastery",
    "years": [1181, 1900],
    "where": {"text": null, "near": "center", "metres": 510, "bearing": 90, "from": "our 3D scene, distances may be shortened"},
-   "size": {"width": null, "depth": null, "height": null, "model_plan": [108, 122]},
+   "size": {"width": 1000, "depth": 650, "height": null, "text": "outer wall 1000 by 650 m", "model_plan": [108, 122], "src": ["s11"]},
    "made_of": null,
    "look": "A Buddhist monastery founded by Jayavarman VII in 1186. Its inscription says that 12640 people lived within its walls. Face towers were added to its gates in the 13th century",
    "changes": [{"year": 1500, "what": "People left it, and huge trees grew on the walls and wrapped their roots around the doorways"}],
@@ -659,7 +668,7 @@
    "kind": "temple",
    "years": [1185, 1900],
    "where": {"text": null, "near": "center", "metres": 360, "bearing": 315, "from": "our 3D scene, distances may be shortened"},
-   "size": {"width": null, "depth": null, "height": null, "model_plan": [146, 176]},
+   "size": {"width": null, "depth": null, "height": 43, "text": "43 m high", "model_plan": [146, 176], "src": ["s13"]},
    "made_of": null,
    "look": "The state temple at the center of Angkor Thom, built by Jayavarman VII. Dozens of towers carry about 200 large, calm faces, and the central tower rises 43 meters",
    "changes": [
@@ -688,7 +697,7 @@
    "kind": "hill",
    "years": [1190, 1900],
    "where": {"text": null, "near": "center", "metres": 580, "bearing": 0, "from": "our 3D scene, distances may be shortened"},
-   "size": {"width": null, "depth": null, "height": null, "model_plan": [235, 22]},
+   "size": {"width": null, "depth": null, "height": null, "length": 350, "text": "about 350 m long", "model_plan": [235, 22], "src": ["s14"]},
    "made_of": ["wood"],
    "look": "A long platform overlooking the royal square, with elephants carved close to life size on its wall. Wooden buildings once stood on top",
    "sure": {"level": "partly", "why": "The real length is about 350 meters, and here it is 235 meters. The wooden buildings on top are estimates"},

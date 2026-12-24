@@ -543,7 +543,7 @@
    "kind": "tower",
    "years": [269, 1900],
    "where": {"text": null, "near": "center", "metres": 545, "bearing": 90, "from": "our 3D scene, distances may be shortened"},
-   "size": {"width": null, "depth": null, "height": null, "model_plan": [6, 6]},
+   "size": {"width": null, "depth": null, "height": 18.5, "text": "18.5 m high", "model_plan": [6, 6], "src": ["s28"]},
    "made_of": ["marble"],
    "look": "A marble column recalling the defeat of the Goths in 269. It still stands today",
    "sure": {"level": "partly", "why": "The date comes from the sources; the height is an estimate"},
@@ -592,7 +592,15 @@
    "kind": "church",
    "years": [532, 1900],
    "where": {"text": null, "near": "center", "metres": 300, "bearing": 135, "from": "our 3D scene, distances may be shortened"},
-   "size": {"width": null, "depth": null, "height": null, "model_plan": [94, 112]},
+   "size": {
+    "width": 73,
+    "depth": 82,
+    "height": 55.6,
+    "dome.diameter": [31, 33],
+    "text": "82 by 73 m, dome 55.6 m above the floor and 31 to 33 m across",
+    "model_plan": [94, 112],
+    "src": ["s8"]
+   },
    "made_of": null,
    "look": "A church built by the emperor Justinian in five years. Its dome was rebuilt higher than the first in 562",
    "changes": [
@@ -626,7 +634,7 @@
    "kind": "church",
    "years": [548, 1900],
    "where": {"text": null, "near": "center", "metres": 345, "bearing": 90, "from": "our 3D scene, distances may be shortened"},
-   "size": {"width": null, "depth": null, "height": null, "model_plan": [36, 66]},
+   "size": {"width": null, "depth": null, "height": 35, "dome.diameter": 15, "text": "dome 15 m wide, 35 m high", "model_plan": [36, 66], "src": ["s27"]},
    "made_of": ["brick"],
    "look": "A Byzantine brick church with a wide dome. After 1453 it became an arms store inside the palace",
    "sure": {"level": "partly", "why": "The building stands today; the date of this form and the sizes are approximate"},
@@ -638,7 +646,7 @@
    "kind": "theater",
    "years": [203, 1608],
    "where": {"text": null, "near": "center", "metres": 340, "bearing": 180, "from": "our 3D scene, distances may be shortened"},
-   "size": {"width": null, "depth": null, "height": null, "model_plan": [122, 432]},
+   "size": {"width": 130, "depth": null, "height": null, "length": 450, "text": "about 450 by 130 m", "model_plan": [122, 432], "src": ["s9"]},
    "made_of": null,
    "look": "A chariot-racing track about 450 meters long. It held about a hundred thousand spectators",
    "changes": [
@@ -692,7 +700,15 @@
    "kind": "market",
    "years": [330, 1452],
    "where": {"text": null, "near": "center", "metres": 180, "bearing": 225, "from": "our 3D scene, distances may be shortened"},
-   "size": {"width": null, "depth": null, "height": null, "model_plan": [140, 140]},
+   "size": {
+    "width": null,
+    "depth": null,
+    "height": null,
+    "column.height": [37, 40],
+    "text": "column 37 to 40 m high, nearly 50 m with the statue",
+    "model_plan": [140, 140],
+    "src": ["s12"]
+   },
    "made_of": null,
    "look": "A round square with a porphyry column at its center, dedicated in 330 and topped by a statue of Constantine. With the statue it reached about 50 meters",
    "changes": [
@@ -722,7 +738,7 @@
    "kind": "water",
    "years": [368, 1900],
    "where": {"text": null, "near": "center", "metres": 460, "bearing": 270, "from": "our 3D scene, distances may be shortened"},
-   "size": {"width": null, "depth": null, "height": null, "model_plan": [250, 8]},
+   "size": {"width": [7.75, 8.24], "depth": null, "height": 29, "length": 971, "text": "971 m long, about 8 m wide, up to 29 m high", "model_plan": [250, 8], "src": ["s29"]},
    "made_of": null,
    "look": "A water bridge with two tiers of arches between two hills. It was completed under the emperor Valens around 368 and is about 29 meters high",
    "sure": {"level": "documented", "why": "The structure stands today; its real length is about 970 meters, and only part of it is drawn"},
@@ -746,7 +762,17 @@
    "kind": "wall",
    "years": [413, 1900],
    "where": {"text": null, "near": "center", "metres": 655, "bearing": 270, "from": "our 3D scene, distances may be shortened"},
-   "size": {"width": null, "depth": null, "height": null, "model_plan": [960, 62]},
+   "size": {
+    "width": null,
+    "depth": null,
+    "height": 12,
+    "length": 5700,
+    "wall.thickness": [4.5, 6],
+    "tower.height": [15, 20],
+    "text": "5.7 km; inner wall 12 m high and 4.5 to 6 m thick, towers 15 to 20 m",
+    "model_plan": [960, 62],
+    "src": ["s10"]
+   },
    "made_of": null,
    "look": "A moat, an outer wall, and an inner wall about 12 meters high with towers up to 20 meters. The first wall was completed around 413 and the rest after the earthquake of 447",
    "changes": [{"year": 413, "what": "The inner wall, completed around 413. The moat and outer wall were added after the earthquake of 447"}],
@@ -799,7 +825,16 @@
    "kind": "mosque",
    "years": [1550, 1900],
    "where": {"text": null, "near": "center", "metres": 375, "bearing": 315, "from": "our 3D scene, distances may be shortened"},
-   "size": {"width": null, "depth": null, "height": null, "model_plan": [78, 150]},
+   "size": {
+    "width": 58.5,
+    "depth": 57.5,
+    "height": 53,
+    "dome.diameter": 26.5,
+    "minaret.height": 76,
+    "text": "58.5 by 57.5 m inside, dome 53 m high and 26.5 m across, tall minarets 76 m",
+    "model_plan": [78, 150],
+    "src": ["s15"]
+   },
    "made_of": ["gold"],
    "look": "Built by the architect Sinan for Sultan Suleiman from 1550 to 1557, on a hill overlooking the Golden Horn. The dome is about 53 meters high",
    "changes": [{"year": 1550, "what": "Work began in 1550 and the mosque opened in 1557"}],
@@ -812,7 +847,16 @@
    "kind": "mosque",
    "years": [1609, 1900],
    "where": {"text": null, "near": "center", "metres": 415, "bearing": 180, "from": "our 3D scene, distances may be shortened"},
-   "size": {"width": null, "depth": null, "height": null, "model_plan": [86, 140]},
+   "size": {
+    "width": 65,
+    "depth": 73,
+    "height": 43,
+    "dome.diameter": 23.5,
+    "minaret.height": 64,
+    "text": "73 by 65 m, dome 43 m high and 23.5 m across, minarets 64 m",
+    "model_plan": [86, 140],
+    "src": ["s30"]
+   },
    "made_of": null,
    "look": "Built by the architect Mehmed Agha from 1609 to 1616, with six minarets and four half-domes. Its dome is 23.5 meters across",
    "changes": [{"year": 1609, "what": "Construction began in 1609 on land of the old palace and one side of the Hippodrome"}],
@@ -825,7 +869,15 @@
    "kind": "tower",
    "years": [1348, 1900],
    "where": {"text": null, "near": "center", "metres": 580, "bearing": 0, "from": "our 3D scene, distances may be shortened"},
-   "size": {"width": null, "depth": null, "height": null, "model_plan": [20, 20]},
+   "size": {
+    "width": null,
+    "depth": null,
+    "height": 62.59,
+    "diameter": 16.45,
+    "text": "62.59 m to the tip of the roof of today, 16.45 m across",
+    "model_plan": [20, 20],
+    "src": ["s17"]
+   },
    "made_of": null,
    "look": "A tower built by the Genoese in 1348 at the highest point of their district's wall, about 63 meters high",
    "changes": [
@@ -841,7 +893,7 @@
    "kind": "bridge",
    "years": [1845, 1900],
    "where": {"text": null, "near": "center", "metres": 360, "bearing": 0, "from": "our 3D scene, distances may be shortened"},
-   "size": {"width": null, "depth": null, "height": null, "model_plan": [12, 196]},
+   "size": {"width": 14, "depth": null, "height": null, "length": 480, "text": "the bridge of 1875: 480 by 14 m, on 24 pontoons", "model_plan": [12, 196], "src": ["s11"]},
    "made_of": ["wood", "gold"],
    "look": "A floating bridge over the Golden Horn linking the old city with Galata. It was first built of wood in 1845, then renewed in 1863 and 1875",
    "sure": {"level": "documented", "why": "The dates come from the sources; the length here is shorter than the real one (about 480 meters in 1875)"},
@@ -887,6 +939,10 @@
   "s23": {"title": "Clothing in ancient Greece (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Clothing_in_ancient_Greece"},
   "s24": {"title": "Byzantine dress (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Byzantine_dress"},
   "s25": {"title": "Ottoman clothing (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Ottoman_clothing"},
-  "s26": {"title": "Byzantine cuisine (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Byzantine_cuisine"}
+  "s26": {"title": "Byzantine cuisine (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Byzantine_cuisine"},
+  "s27": {"title": "Hagia Irene (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Hagia_Irene"},
+  "s28": {"title": "Column of the Goths (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Column_of_the_Goths"},
+  "s29": {"title": "Aqueduct of Valens (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Aqueduct_of_Valens"},
+  "s30": {"title": "Blue Mosque, Istanbul (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Blue_Mosque,_Istanbul"}
  }
 }

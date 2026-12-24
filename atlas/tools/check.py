@@ -73,11 +73,12 @@ def check(i, o):
             count(p['where']['near'], p['where']['metres'])
         if shape(p['size'], 'size', w):
             for k, v in p['size'].items():
-                if k == 'text' or v is None: continue
+                if k in ('text', 'src') or v is None: continue
                 for n in v if isinstance(v, list) else [v]:
                     if not number(n) or n <= 0: e(w, 'size', k, 'must be a number in metres')
                 if k == 'height' and p['kind'] != 'hill' and max(v if isinstance(v, list) else [v]) > 330: e(w, 'is higher than anything built before 1900')
-            m = [k for k, v in p['size'].items() if k not in ('text', 'model_plan') and v is not None]; sized += bool(m) or 'model_plan' in p['size']; count(True if m else None)
+            if 'src' in p['size']: cite(p['size']['src'], w + ' size')
+            m = [k for k, v in p['size'].items() if k not in ('text', 'model_plan', 'src') and v is not None]; sized += bool(m) or 'model_plan' in p['size']; count(True if m else None)
         count(p['kind'], p['made_of'], p['look'])
         if (p['sure'] or {}).get('level') not in ('documented', 'partly', 'estimated') or not p['sure'].get('why'): e(w, 'sure needs a level (documented, partly, estimated) and why')
         for c in p.get('changes', []):

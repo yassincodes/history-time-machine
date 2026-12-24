@@ -481,7 +481,7 @@
    "kind": "church",
    "years": [829, 1900],
    "where": {"text": null, "near": "center", "metres": 75, "bearing": 90, "from": "our 3D scene, distances may be shortened"},
-   "size": {"width": null, "depth": null, "height": null, "model_plan": [63, 80]},
+   "size": {"width": 62.6, "depth": 76.5, "height": null, "dome.height": 43, "text": "76.5 by 62.6 m, domes 43 m high", "model_plan": [63, 80], "src": ["s10"]},
    "made_of": ["brick"],
    "look": "The first church was built around 829 beside the doge's palace, in brick",
    "changes": [
@@ -523,7 +523,7 @@
    "kind": "tower",
    "years": [912, 1900],
    "where": {"text": null, "near": "center", "metres": 55, "bearing": 180, "from": "our 3D scene, distances may be shortened"},
-   "size": {"width": null, "depth": null, "height": null, "model_plan": [15, 15]},
+   "size": {"width": 12, "depth": 12, "height": 98.6, "text": "98.6 m high, shaft 12 m a side", "model_plan": [15, 15], "src": ["s16"]},
    "made_of": null,
    "look": "It took its final form in 1514 at a height of about 98.6 meters, with a gilded angel on top that turns with the wind. It stood until it collapsed in 1902",
    "changes": [
@@ -567,7 +567,16 @@
    "kind": "bridge",
    "years": [1173, 1900],
    "where": {"text": null, "near": "center", "metres": 205, "bearing": 315, "from": "our 3D scene, distances may be shortened"},
-   "size": {"width": null, "depth": null, "height": null, "model_plan": [12, 50]},
+   "size": {
+    "width": 22.9,
+    "depth": null,
+    "height": null,
+    "span.length": 31.8,
+    "span.height": 7.32,
+    "text": "one arch of 31.8 m, 7.32 m high, 22.9 m wide",
+    "model_plan": [12, 50],
+    "src": ["s13"]
+   },
    "made_of": ["stone"],
    "look": "A single-arch stone bridge designed by Antonio da Ponte and built between 1588 and 1591. It carries two rows of shops",
    "changes": [
@@ -600,7 +609,7 @@
    "kind": "hall",
    "years": [1631, 1900],
    "where": {"text": null, "near": "center", "metres": 290, "bearing": 225, "from": "our 3D scene, distances may be shortened"},
-   "size": {"width": null, "depth": null, "height": null, "model_plan": [48, 74]},
+   "size": {"width": 47, "depth": 70, "height": null, "text": "70 by 47 m", "model_plan": [48, 74], "src": ["s22"]},
    "made_of": ["stone"],
    "look": "Vowed after the plague of 1630 and designed by Baldassare Longhena. It is an octagonal building under a large dome supported by stone scrolls. Sources say it was completed in 1681 or 1687",
    "sure": {"level": "partly", "why": "The length of 70 meters and width of 47 are documented; the height is an estimate"},
@@ -644,7 +653,7 @@
    "kind": "church",
    "years": [1430, 1900],
    "where": {"text": null, "near": "center", "metres": 315, "bearing": 45, "from": "our 3D scene, distances may be shortened"},
-   "size": {"width": null, "depth": null, "height": null, "model_plan": [36, 92]},
+   "size": {"width": 32, "depth": 101.6, "height": null, "text": "101.6 by 32 m", "model_plan": [36, 92], "src": ["s36"]},
    "made_of": ["brick"],
    "look": "A huge Gothic brick church, rebuilt and completed around 1430",
    "sure": {"level": "partly", "why": "The date is documented; the details are simplified"},
@@ -693,6 +702,7 @@
   "s32": {"title": "1880s in Western fashion (Wikipedia)", "url": "https://en.wikipedia.org/wiki/1880s_in_Western_fashion"},
   "s33": {"title": "Medieval cuisine (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Medieval_cuisine"},
   "s34": {"title": "Early modern European cuisine (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Early_modern_European_cuisine"},
-  "s35": {"title": "1200–1300 in European fashion (Wikipedia)", "url": "https://en.wikipedia.org/wiki/1200%E2%80%931300_in_European_fashion"}
+  "s35": {"title": "1200–1300 in European fashion (Wikipedia)", "url": "https://en.wikipedia.org/wiki/1200%E2%80%931300_in_European_fashion"},
+  "s36": {"title": "Santi Giovanni e Paolo, Venice (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Santi_Giovanni_e_Paolo,_Venice"}
  }
 }

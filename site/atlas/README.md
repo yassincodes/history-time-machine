@@ -35,6 +35,7 @@ To get a point: open the city file, take the one entry in `eras` whose `years` h
       id, name, kind, years
       where                 near, metres, bearing, text
       size                  width, depth, height, and named parts such as "dome.height"; text is what the source gives
+                            src here is the page the numbers come from, when it is not the one of the whole place
                             model_plan is [width, depth] of our own 3D model, not a measurement
       made_of[], look
       changes[]             year, what

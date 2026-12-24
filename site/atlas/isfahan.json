@@ -408,7 +408,7 @@
    "kind": "mosque",
    "years": [771, 1900],
    "where": {"text": null, "near": "center", "metres": 700, "bearing": 45, "from": "our 3D scene, distances may be shortened"},
-   "size": {"width": null, "depth": null, "height": null, "model_plan": [118, 146]},
+   "size": {"width": 88, "depth": 128, "height": null, "text": "second building about 88 by 128 m, the first about 52 by 90 m", "model_plan": [118, 146], "src": ["s13"]},
    "made_of": ["brick"],
    "look": "The great mosque of the old city, founded about 771 and rebuilt again and again. Its brick domes of 1086 to 1088 come from the age of the Seljuk sultans",
    "changes": [
@@ -454,7 +454,7 @@
    "kind": "square",
    "years": [1598, 1900],
    "where": {"text": null, "near": "center", "metres": 145, "bearing": 45, "from": "our 3D scene, distances may be shortened"},
-   "size": {"width": null, "depth": null, "height": null, "model_plan": [184, 584]},
+   "size": {"width": 160, "depth": 560, "height": null, "text": "560 by 160 m", "model_plan": [184, 584], "src": ["s2"]},
    "made_of": null,
    "look": "Shah Abbas's great square, 560 meters long and 160 wide. Shops filled the arches at ground level, and polo was played in the middle",
    "changes": [{"year": 1598, "what": "Shah Abbas has made Isfahan his capital. His new square is being laid out, 560 meters long and 160 wide"}],
@@ -479,7 +479,17 @@
    "kind": "mosque",
    "years": [1603, 1900],
    "where": {"text": null, "near": "center", "metres": 195, "bearing": 45, "from": "our 3D scene, distances may be shortened"},
-   "size": {"width": null, "depth": null, "height": null, "model_plan": [42, 50]},
+   "size": {
+    "width": null,
+    "depth": null,
+    "height": null,
+    "hall.width": 19,
+    "hall.depth": 19,
+    "dome.diameter": 13,
+    "text": "domed room 19 m a side, dome 13 m across",
+    "model_plan": [42, 50],
+    "src": ["s14"]
+   },
    "made_of": null,
    "look": "The private mosque of the royal court, built from 1603 to 1619. It has no minarets, and its cream colored dome stands to one side of the entrance",
    "changes": [{"year": 1603, "what": "A small mosque for the royal court is rising on the east side of the square"}],
@@ -505,7 +515,17 @@
    "kind": "mosque",
    "years": [1611, 1900],
    "where": {"text": null, "near": "center", "metres": 225, "bearing": 180, "from": "our 3D scene, distances may be shortened"},
-   "size": {"width": null, "depth": null, "height": null, "model_plan": [146, 146]},
+   "size": {
+    "width": 100,
+    "depth": 130,
+    "height": 52,
+    "portal.height": 27.5,
+    "minaret.height": 33.5,
+    "dome.diameter": 25,
+    "text": "100 by 130 m, dome 52 m high and about 25 m across, portal 27.5 m, minarets 33.5 m",
+    "model_plan": [146, 146],
+    "src": ["s15"]
+   },
    "made_of": null,
    "look": "Built for Shah Abbas from 1611 to about 1630. The portal faces the square, and the mosque behind it turns southwest toward Mecca",
    "changes": [{"year": 1611, "what": "The great mosque under construction. The portal on the square comes first, and the domed hall follows"}],
@@ -558,7 +578,7 @@
    "kind": "gate",
    "years": [1599, 1900],
    "where": {"text": null, "near": "center", "metres": 605, "bearing": 225, "from": "our 3D scene, distances may be shortened"},
-   "size": {"width": null, "depth": null, "height": null, "model_plan": [330, 17]},
+   "size": {"width": 14.75, "depth": null, "height": null, "length": 297.76, "text": "297.76 m long, 14.75 m wide", "model_plan": [330, 17], "src": ["s16"]},
    "made_of": null,
    "look": "The Bridge of Thirty Three Arches, finished in 1602. It joined the garden avenue to New Julfa across the Zayandeh River",
    "changes": [{"year": 1599, "what": "The long bridge is growing across the river, arch by arch"}],
@@ -571,7 +591,7 @@
    "kind": "bridge",
    "years": [1650, 1900],
    "where": {"text": null, "near": "center", "metres": 615, "bearing": 135, "from": "our 3D scene, distances may be shortened"},
-   "size": {"width": null, "depth": null, "height": null, "model_plan": [164, 26]},
+   "size": {"width": 12, "depth": null, "height": null, "length": 133, "text": "133 m long, 12 m wide", "model_plan": [164, 26], "src": ["s17"]},
    "made_of": null,
    "look": "Built in 1650 under Shah Abbas II. It is a bridge and a dam in one, with a pavilion in the middle where the court could enjoy the river",
    "sure": {
@@ -613,6 +633,11 @@
   "s9": {"title": "Reza Abbasi (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Reza_Abbasi"},
   "s10": {"title": "Baha' al-din al-'Amili (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Baha_al-Din_al-Amili"},
   "s11": {"title": "Persian clothing (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Persian_clothing"},
-  "s12": {"title": "Iranian cuisine (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Iranian_cuisine"}
+  "s12": {"title": "Iranian cuisine (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Iranian_cuisine"},
+  "s13": {"title": "Jameh Mosque of Isfahan (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Jameh_Mosque_of_Isfahan"},
+  "s14": {"title": "Sheikh Lotfollah Mosque (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Sheikh_Lotfollah_Mosque"},
+  "s15": {"title": "Shah Mosque (Isfahan) (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Shah_Mosque_(Isfahan)"},
+  "s16": {"title": "Allahverdi Khan Bridge (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Allahverdi_Khan_Bridge"},
+  "s17": {"title": "Khaju Bridge (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Khaju_Bridge"}
  }
 }

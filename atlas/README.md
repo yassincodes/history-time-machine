@@ -10,7 +10,7 @@ The files are in `../site/atlas/`, one JSON file for each city. The format and t
       python3 atlas/tools/check.py point cairo 1200   everything known about one city in one year
       python3 atlas/tools/check.py todo cairo         what is still unknown
 
-Now: fill clothes, food and real sizes in the 68 cities. Then more cities toward 10%. Letting outside agents in comes later.
+Clothes, food and real sizes were filled on 2026-12-24 as far as the pages allowed. Next: the network of power below, or more cities toward 10%. Letting outside agents in comes later.
 
 ## Next in the language: the network of power (idea, not built yet)
 Asked for on 2026-12-24: tie the people to each other, so an agent can see from the inside how power moved.

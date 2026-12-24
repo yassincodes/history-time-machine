@@ -662,7 +662,7 @@
    "kind": "temple",
    "years": [-15, 390],
    "where": {"text": null, "near": "center", "metres": 90, "bearing": 0, "from": "our 3D scene, distances may be shortened"},
-   "size": {"width": null, "depth": null, "height": null, "model_plan": [156, 97]},
+   "size": {"width": 450, "depth": 350, "height": null, "text": "outer enclosure about 450 by 350 m", "model_plan": [156, 97], "src": ["s22"]},
    "made_of": null,
    "look": "The Romans rebuilt the old sanctuary on a huge scale, probably from the time of Augustus. Its enclosure walls still surround the great mosque",
    "sure": {"level": "partly", "why": "The enclosure of about 156 by 97 meters is real; the temple building inside is an estimate"},
@@ -686,7 +686,16 @@
    "kind": "mosque",
    "years": [706, 1900],
    "where": {"text": null, "near": "center", "metres": 90, "bearing": 0, "from": "our 3D scene, distances may be shortened"},
-   "size": {"width": null, "depth": null, "height": null, "model_plan": [156, 97]},
+   "size": {
+    "width": 156,
+    "depth": 97,
+    "height": null,
+    "dome.height": 36,
+    "minaret.height": 77,
+    "text": "156 by 97 m, dome 36 m high, tallest minaret about 77 m",
+    "model_plan": [156, 97],
+    "src": ["s2"]
+   },
    "made_of": ["gold"],
    "look": "Caliph al-Walid I ordered this mosque in 706, and it was finished by 715. Gold mosaics of rivers, trees and houses covered its courtyard walls",
    "changes": [
@@ -717,7 +726,7 @@
    "kind": "street",
    "years": [120, 749],
    "where": {"text": null, "near": "center", "metres": 185, "bearing": 180, "from": "our 3D scene, distances may be shortened"},
-   "size": {"width": null, "depth": null, "height": null, "model_plan": [440, 20]},
+   "size": {"width": null, "depth": null, "height": null, "length": 1500, "text": "about 1,500 m long", "model_plan": [440, 20], "src": ["s23"]},
    "made_of": null,
    "look": "The main street crossed the whole city from west to east. Rows of columns lined it in Roman times",
    "changes": [{"year": 560, "what": "Shops and walls slowly filled the wide Roman street, and many columns fell"}],
@@ -792,7 +801,7 @@
    "kind": "fort",
    "years": [1076, 1900],
    "where": {"text": null, "near": "center", "metres": 305, "bearing": 315, "from": "our 3D scene, distances may be shortened"},
-   "size": {"width": null, "depth": null, "height": null, "model_plan": [236, 156]},
+   "size": {"width": 230, "depth": 150, "height": null, "tower.height": [15, 25], "text": "230 by 150 m, towers 15 to 25 m high", "model_plan": [236, 156], "src": ["s3"]},
    "made_of": null,
    "look": "Al-Adil, brother of Saladin, rebuilt the citadel between 1203 and 1216. It measures about 230 by 150 meters and had 14 towers up to 25 meters high",
    "changes": [
@@ -921,6 +930,8 @@
   "s18": {"title": "Ottoman cuisine (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Ottoman_cuisine"},
   "s19": {"title": "Arab cuisine (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Arab_cuisine"},
   "s20": {"title": "Tiraz (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Tiraz"},
-  "s21": {"title": "Thawb (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Thawb"}
+  "s21": {"title": "Thawb (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Thawb"},
+  "s22": {"title": "Temple of Jupiter, Damascus (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Temple_of_Jupiter,_Damascus"},
+  "s23": {"title": "Straight Street (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Straight_Street"}
  }
 }

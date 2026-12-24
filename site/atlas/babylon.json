@@ -548,7 +548,7 @@
    "kind": "gate",
    "years": [-580, 200],
    "where": {"text": null, "near": "center", "metres": 335, "bearing": 0, "from": "our 3D scene, distances may be shortened"},
-   "size": {"width": null, "depth": null, "height": null, "model_plan": [32, 52]},
+   "size": {"width": null, "depth": null, "height": 15, "text": "15 m high, foundations 14 m deeper", "model_plan": [32, 52], "src": ["s10"]},
    "made_of": ["brick"],
    "look": "A double gate in the northern wall, in blue glazed brick. Rows of bulls of the god Adad alternate on it with dragons of the god Marduk",
    "changes": [
@@ -567,7 +567,7 @@
    "kind": "street",
    "years": [-580, 200],
    "where": {"text": null, "near": "center", "metres": 450, "bearing": 0, "from": "our 3D scene, distances may be shortened"},
-   "size": {"width": null, "depth": null, "height": null, "model_plan": [36, 178]},
+   "size": {"width": 20, "depth": null, "height": null, "length": 800, "text": "traced for over 800 m, up to 20 m wide", "model_plan": [36, 178], "src": ["s10"]},
    "made_of": null,
    "look": "Its ancient name was Ay-ibur-shabu. At the New Year festival the processions of the gods passed along it. On its walls are about 120 lions, each about two meters long",
    "sure": {"level": "partly", "why": "The 180 meter lion frieze, the 7 meter thick walls and the paving are from Koldewey's excavations; the height of the walls is an estimate"},
@@ -699,7 +699,14 @@
    "kind": "tower",
    "years": [-625, 200],
    "where": {"text": null, "near": "center", "metres": 195, "bearing": 225, "from": "our 3D scene, distances may be shortened"},
-   "size": {"width": null, "depth": null, "height": null, "model_plan": [94, 156]},
+   "size": {
+    "width": 91,
+    "depth": 91,
+    "height": [54, 91],
+    "text": "base 91 m a side; a tablet says 91 m high, modern studies say 54 to 66 m",
+    "model_plan": [94, 156],
+    "src": ["s11"]
+   },
    "made_of": null,
    "look": "The ziggurat of the god Marduk. Its base is about 91 by 91 meters, and an ancient tablet gives its height as 91 meters. Many link it to the story of the Tower of Babel",
    "changes": [
