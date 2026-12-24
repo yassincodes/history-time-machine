@@ -21,9 +21,11 @@ button{cursor:pointer;border:0;background:none;touch-action:manipulation}
 .sr{position:absolute;width:1px;height:1px;margin:-1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
 #map{position:absolute;inset:0;overflow:hidden;touch-action:none}#earth{position:absolute;inset:0;width:100%;height:100%;display:block}
 #globe{position:absolute;inset:0;width:100%;height:100%;display:block;touch-action:none;cursor:grab}#globe:active{cursor:grabbing}#globe:focus-visible{outline-offset:-3px}
-#mtools{position:absolute;right:max(16px,env(safe-area-inset-right,0px));top:calc(16px + env(safe-area-inset-top,0px));display:flex;gap:8px}#ztools{position:relative;align-self:flex-end;display:flex;flex-direction:column;margin:0 max(16px,env(safe-area-inset-right,0px)) 12px;border-radius:26px;background:var(--glass)}
-#mtools button,#ztools button{width:48px;height:48px;border-radius:50%;display:grid;place-items:center}#mtools button{background:var(--glass)}#mtools button:hover,#ztools button:hover{background:#ffffff24}#ztools button:disabled{opacity:.4;cursor:default}
-#mtools svg,#ztools svg{width:24px;height:24px;display:block;fill:none;stroke:#fff;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+#mtools{position:absolute;right:max(16px,env(safe-area-inset-right,0px));top:calc(14px + env(safe-area-inset-top,0px))}.tabs{display:flex;padding:4px;gap:2px;border-radius:26px;background:var(--glass,#075856)}.tabs button,.tabs a{display:flex;align-items:center;height:44px;padding:0 15px;border-radius:22px;font-weight:600;font-size:15px;color:#fff;text-decoration:none;white-space:nowrap}.tabs :hover{background:#ffffff24}.tabs [aria-current]{background:#fff;color:#0a2f2e;cursor:default}
+@media(max-width:799px){#mtools{right:0;left:0;margin:auto;width:max-content}#machine #find{top:calc(74px + env(safe-area-inset-top,0px));right:16px;margin:auto}#machine #note{top:calc(138px + env(safe-area-inset-top,0px))}}@media(max-width:359px){.tabs button,.tabs a{padding:0 10px;font-size:14px}}
+#ztools{position:relative;align-self:flex-end;display:flex;flex-direction:column;margin:0 max(16px,env(safe-area-inset-right,0px)) 12px;border-radius:26px;background:var(--glass)}
+#ztools button{width:48px;height:48px;border-radius:50%;display:grid;place-items:center}#ztools button:hover{background:#ffffff24}#ztools button:disabled{opacity:.4;cursor:default}
+#ztools svg{width:24px;height:24px;display:block;fill:none;stroke:#fff;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
 #note{position:absolute;left:16px;right:16px;top:calc(80px + env(safe-area-inset-top,0px));margin:0 auto;max-width:460px;padding:12px 18px;border-radius:18px;background:var(--enamel);color:var(--ink);font-weight:500;box-shadow:0 6px 24px #0005}
 #find{position:absolute;top:calc(14px + env(safe-area-inset-top,0px));left:max(16px,env(safe-area-inset-left,0px));right:80px;max-width:420px}
 #place{width:100%;height:52px;border:0;border-radius:26px;padding:0 20px 0 52px;background:#fff url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%2347625f' stroke-width='2.2' stroke-linecap='round'%3E%3Ccircle cx='10.500' cy='10.500' r='6.500'/%3E%3Cpath d='M15.500 15.500L21 21'/%3E%3C/svg%3E") 18px 50%/22px no-repeat;color:var(--ink);font-size:18px;font-weight:500;box-shadow:0 2px 10px #0006}
@@ -45,9 +47,8 @@ button{cursor:pointer;border:0;background:none;touch-action:manipulation}
 #go:disabled{opacity:.6}
 #about{position:fixed;inset:0;z-index:6;overflow-y:auto;background:var(--enamel);color:var(--ink);overscroll-behavior:contain}
 #about>header{position:sticky;top:0;z-index:1;display:flex;align-items:center;gap:12px;padding:calc(10px + env(safe-area-inset-top,0px)) 16px 10px;background:var(--tile);color:#fff}
-#about h1{flex:1;font:700 34px/1 var(--big);margin:0}
-#aback{width:46px;height:46px;border-radius:50%;background:var(--deep);display:grid;place-items:center}
-#aback svg{width:24px;height:24px;fill:none;stroke:#fff;stroke-width:2.4;stroke-linecap:round;stroke-linejoin:round}
+#about>header{justify-content:center}#about claude-share{position:absolute;right:16px}
+@media(max-width:480px){#about>header{justify-content:flex-start;padding-inline:10px}}
 #abody{max-width:720px;margin:0 auto;padding:6px 20px calc(40px + env(safe-area-inset-bottom,0px))}
 #abody h2{font:700 30px/1.08 var(--big);margin:26px 0 8px;overflow-wrap:anywhere}
 #abody h3{font:600 17px/1.4 var(--body);margin:16px 0 2px}
@@ -150,9 +151,7 @@ button{cursor:pointer;border:0;background:none;touch-action:manipulation}
     <canvas id="globe" tabindex="0" role="application" aria-label="Globe. Drag or use the arrow keys to turn it, plus and minus to zoom, tap any place to choose it"></canvas>
     <div id="find"><input id="place" type="search" autocomplete="off" spellcheck="false" enterkeyhint="search" placeholder="Search a city" aria-label="Place" role="combobox" aria-expanded="false" aria-controls="hits"><ul id="hits" hidden></ul></div>
     <p id="note" role="alert" hidden></p>
-    <div id="mtools">
-      <button id="facts" aria-label="About"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 11v5.500M12 7.500v.01"/></svg></button>
-    </div>
+    <nav id="mtools" class="tabs" aria-label="Pages"><button aria-current="page">Globe</button><a class="link" href="agent.html">Link your agent</a><button id="facts">About</button></nav>
   </section>
   <div id="ztools">
     <button id="wide" aria-label="Whole world"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c3.2 2.600 3.2 15.400 0 18M12 3c-3.200 2.600-3.200 15.400 0 18"/></svg></button>
@@ -166,7 +165,7 @@ button{cursor:pointer;border:0;background:none;touch-action:manipulation}
   </section>
 </main>
 <section id="about" aria-labelledby="atitle" hidden>
-  <header><button id="aback" aria-label="Back"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14.500 5l-7 7 7 7"/></svg></button><h1 id="atitle">About</h1><claude-share style="--claude-color:#fff"></claude-share></header>
+  <header><h1 id="atitle" class="sr">About</h1><nav class="tabs" aria-label="Pages"><button id="aback">Globe</button><a class="link" href="agent.html">Link your agent</a><button aria-current="page">About</button></nav><claude-share style="--claude-color:#fff"></claude-share></header>
   <div id="abody"></div>
 </section>
 <div id="trip" hidden><svg viewBox="-100 -100 200 200" aria-hidden="true"><g><circle r="92" fill="none" stroke="#f8f6ef" stroke-width="7" stroke-dasharray=".5 2.39"/></g><g><circle r="66" fill="none" stroke="#ffd02e" stroke-width="5" stroke-dasharray=".6 3.55"/></g><g><circle r="42" fill="none" stroke="#f8f6ef" stroke-width="4" stroke-dasharray=".5 2.14"/></g></svg><div><b id="roll"></b><span id="to"></span></div></div>

@@ -46,5 +46,5 @@ if __name__ == '__main__':
         elif dry: print(i, 'is good')
         else: o = t; print(i, 'joined')
     if dry: sys.exit()
-    o['about'] = f"RESIM: who stood by whom, who held what, and how power moved. Written so far for {len(o['cities'])} cities."
+    o['about'] = f"Who stood by whom, who held what, and how power moved. Written so far for {len(o['cities'])} cities."
     open(F, 'w', encoding='utf8').write(dump(o) + '\n')

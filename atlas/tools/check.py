@@ -221,7 +221,7 @@ def main():
     if A: sys.exit(bad > 0)
     reg = {}
     for r in ROSTER.values(): reg.setdefault(r['region'], [0, 0])[1] += 1
-    for x in ok: x['region'] = ROSTER[x['id']]['region']; reg[x['region']][0] += 1
+    for x in ok: x['region'] = ROSTER[x['id']]['region']; x['at'] = load(x['id'])['at']; reg[x['region']][0] += 1
     pc = 100 * len(ok) / len(ROSTER); reg = dict(sorted(reg.items()))
     json.dump({'done': len(ok), 'total': len(ROSTER), 'regions': reg, 'cities': [{k: v for k, v in x.items() if v is not None} for x in ok]}, open(os.path.join(D, 'index.json'), 'w', encoding='utf8'), ensure_ascii=False, separators=(',', ':'))
     print(f"{len(ok)} of {len(ROSTER)} places accepted, {bad} refused: {pc:.1f}%")
