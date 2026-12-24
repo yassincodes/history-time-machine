@@ -1,0 +1,711 @@
+{
+ "id": "mosul",
+ "name": "Mosul",
+ "at": [36.3417, 43.1292],
+ "years": [-700, 1900],
+ "about": "A trading city on the west bank of the Tigris, across the river from the ruins of Nineveh. Famous for its walls, its leaning minaret and its brass inlaid with silver.",
+ "eras": [
+  {
+   "years": [-700, -613],
+   "title": "Nineveh across the river, capital of Assyria",
+   "state": "Neo-Assyrian Empire",
+   "leaders": [
+    {
+     "name": "Sennacherib",
+     "title": "King of Assyria",
+     "years": [-705, -681],
+     "did": "makes Nineveh, across the river, the capital around 700 BC and builds on a huge scale",
+     "src": ["s5", "s1"]
+    },
+    {"name": "Esarhaddon", "title": "King of Assyria", "years": [-681, -669], "did": "has a palace on the mound of Kuyunjik", "src": ["s5", "s1"]},
+    {"name": "Ashurbanipal", "title": "King of Assyria", "years": [-669, -631], "did": "founds his great library at Nineveh", "src": ["s5", "s1"]},
+    {"name": "Ashur-etil-ilani", "title": "King of Assyria", "years": [-631, -627], "did": null, "src": ["s5"]},
+    {"name": "Sinsharishkun", "title": "King of Assyria", "years": [-627, -612], "did": "is killed defending the city in 612 BC", "src": ["s5", "s1"]}
+   ],
+   "people": {
+    "count": null,
+    "language": null,
+    "religion": "goddess Ishtar and the other gods of Assyria",
+    "food": null,
+    "clothes": null,
+    "work": null,
+    "money": null,
+    "src": ["s1"]
+   },
+   "known_people": null,
+   "city": {
+    "look": "East of the river lies Nineveh, then the largest city of the world, with royal palaces on the mound of Kuyunjik. A town on the later site of Mosul is not known yet",
+    "has": ["palaces", "library"],
+    "area_km2": null
+   },
+   "standing": [],
+   "events": [
+    {"year": -700, "what": "Sennacherib makes Nineveh the capital about this year", "src": ["s1"]},
+    {"year": -616, "what": "A wide alliance of Babylonians, Medes and others attacks Assyria", "src": ["s1"]}
+   ],
+   "src": ["s1"]
+  },
+  {
+   "years": [-612, 636],
+   "title": "A small bridge town after the fall of Nineveh",
+   "state": "Median, Achaemenid, Seleucid, Parthian, then Sasanian empires",
+   "leaders": [
+    {"name": "Sinsharishkun", "title": "King of Assyria", "years": [-627, -612], "did": null, "src": ["s5"]},
+    {"name": "Nabopolassar", "title": "King of Babylon", "years": [-626, -605], "did": null, "src": ["s6"]},
+    {"name": "Ashur-uballit II", "title": "King of Assyria", "years": [-612, -609], "did": null, "src": ["s5"]},
+    {"name": "Nebuchadnezzar II", "title": "King of Babylon", "years": [-605, -562], "did": null, "src": ["s6"]},
+    {"name": "Amel-Marduk", "title": "King of Babylon", "years": [-562, -560], "did": null, "src": ["s6"]},
+    {"name": "Neriglissar", "title": "King of Babylon", "years": [-560, -556], "did": null, "src": ["s6"]},
+    {"name": "Cyrus the Great", "title": "King of Kings", "years": [-559, -530], "did": null, "src": ["s7"]},
+    {"name": "Nabonidus", "title": "King of Babylon", "years": [-556, -539], "did": null, "src": ["s6"]},
+    {"name": "Cambyses II", "title": "King of Kings", "years": [-530, -522], "did": null, "src": ["s7"]},
+    {"name": "Darius I", "title": "King of Kings", "years": [-522, -486], "did": null, "src": ["s7"]},
+    {"name": "Xerxes I", "title": "King of Kings", "years": [-486, -465], "did": null, "src": ["s7"]},
+    {"name": "Artaxerxes I (Ardashir I)", "title": "King of Kings", "years": [-465, -424], "did": null, "src": ["s7"]},
+    {"name": "Darius II", "title": "King of Kings", "years": [-424, -404], "did": null, "src": ["s7"]},
+    {"name": "Artaxerxes II (Ardashir II)", "title": "King of Kings", "years": [-404, -358], "did": null, "src": ["s7"]},
+    {"name": "Artaxerxes III (Ardashir III)", "title": "King of Kings", "years": [-358, -338], "did": null, "src": ["s7"]},
+    {"name": "Artaxerxes IV", "title": "King of Kings", "years": [-338, -336], "did": null, "src": ["s7"]},
+    {"name": "Darius III", "title": "King of Kings", "years": [-336, -330], "did": null, "src": ["s7"]},
+    {"name": "Alexander the Great", "title": "King", "years": [-331, -323], "did": null, "src": ["s6"]},
+    {"name": "Philip III", "title": "King", "years": [-323, -317], "did": null, "src": ["s6"]},
+    {"name": "Alexander IV", "title": "King", "years": [-317, -305], "did": null, "src": ["s6"]},
+    {"name": "Seleucus I", "title": "King", "years": [-305, -281], "did": null, "src": ["s8"]},
+    {"name": "Antiochus I", "title": "King", "years": [-281, -261], "did": null, "src": ["s8"]},
+    {"name": "Antiochus II", "title": "King", "years": [-261, -246], "did": null, "src": ["s8"]},
+    {"name": "Seleucus II", "title": "King", "years": [-246, -225], "did": null, "src": ["s8"]},
+    {"name": "Seleucus III", "title": "King", "years": [-225, -223], "did": null, "src": ["s8"]},
+    {"name": "Antiochus III", "title": "King", "years": [-223, -187], "did": null, "src": ["s8"]},
+    {"name": "Seleucus IV", "title": "King", "years": [-187, -175], "did": null, "src": ["s8"]},
+    {"name": "Antiochus IV", "title": "King", "years": [-175, -164], "did": null, "src": ["s8"]},
+    {"name": "Mithridates I", "title": "King of Kings", "years": [-171, -132], "did": null, "src": ["s7"]},
+    {"name": "Antiochus V", "title": "King", "years": [-164, -162], "did": null, "src": ["s8"]},
+    {"name": "Demetrius I", "title": "King", "years": [-162, -150], "did": null, "src": ["s8"]},
+    {"name": "Alexander Balas", "title": "King", "years": [-150, -145], "did": null, "src": ["s8"]},
+    {"name": "Demetrius II", "title": "King", "years": [-145, -138], "did": null, "src": ["s8"]},
+    {"name": "Phraates II", "title": "King of Kings", "years": [-132, -127], "did": null, "src": ["s7"]},
+    {"name": "Artabanus I", "title": "King of Kings", "years": [-127, -123], "did": null, "src": ["s7"]},
+    {"name": "Mithridates II", "title": "King of Kings", "years": [-123, -91], "did": null, "src": ["s7"]},
+    {"name": "Gotarzes I", "title": "King of Kings", "years": [-91, -87], "did": null, "src": ["s7"]},
+    {"name": "Orodes I", "title": "King of Kings", "years": [-87, -78], "did": null, "src": ["s7"]},
+    {"name": "Sinatruces", "title": "King of Kings", "years": [-78, -70], "did": null, "src": ["s7"]},
+    {"name": "Phraates III", "title": "King of Kings", "years": [-70, -57], "did": null, "src": ["s7"]},
+    {"name": "Orodes II", "title": "King of Kings", "years": [-57, -37], "did": null, "src": ["s7"]},
+    {"name": "Phraates IV", "title": "King of Kings", "years": [-37, -2], "did": null, "src": ["s7"]},
+    {"name": "Phraates V", "title": "King of Kings", "years": [-2, 4], "did": null, "src": ["s7"]},
+    {"name": "Orodes III", "title": "King of Kings", "years": [4, 6], "did": null, "src": ["s7"]},
+    {"name": "Vonones I", "title": "King of Kings", "years": [6, 12], "did": null, "src": ["s7"]},
+    {"name": "Artabanus II", "title": "King of Kings", "years": [12, 38], "did": null, "src": ["s7"]},
+    {"name": "Gotarzes II", "title": "King of Kings", "years": [38, 51], "did": null, "src": ["s7"]},
+    {"name": "Vologases I", "title": "King of Kings", "years": [51, 78], "did": null, "src": ["s7"]},
+    {"name": "Pacorus II", "title": "King of Kings", "years": [78, 115], "did": null, "src": ["s7"]},
+    {"name": "Vologases II", "title": "King of Kings", "years": [115, 117], "did": null, "src": ["s7"]},
+    {"name": "Osroes I", "title": "King of Kings", "years": [117, 128], "did": null, "src": ["s7"]},
+    {"name": "Mithridates IV", "title": "King of Kings", "years": [128, 148], "did": null, "src": ["s7"]},
+    {"name": "Vologases III", "title": "King of Kings", "years": [148, 191], "did": null, "src": ["s7"]},
+    {"name": "Vologases IV", "title": "King of Kings", "years": [191, 207], "did": null, "src": ["s7"]},
+    {"name": "Vologases V", "title": "King of Kings", "years": [207, 213], "did": null, "src": ["s7"]},
+    {"name": "Artabanus IV", "title": "King of Kings", "years": [213, 224], "did": null, "src": ["s7"]},
+    {"name": "Artaxerxes I (Ardashir I)", "title": "King of Kings", "years": [224, 240], "did": null, "src": ["s7"]},
+    {"name": "Shapur I", "title": "King of Kings", "years": [240, 270], "did": null, "src": ["s7"]},
+    {"name": "Hormizd I", "title": "King of Kings", "years": [270, 271], "did": null, "src": ["s7"]},
+    {"name": "Bahram I", "title": "King of Kings", "years": [271, 274], "did": null, "src": ["s7"]},
+    {"name": "Bahram II", "title": "King of Kings", "years": [274, 293], "did": null, "src": ["s7"]},
+    {"name": "Narseh", "title": "King of Kings", "years": [293, 303], "did": null, "src": ["s7"]},
+    {"name": "Hormizd II", "title": "King of Kings", "years": [303, 310], "did": null, "src": ["s7"]},
+    {"name": "Shapur II", "title": "King of Kings", "years": [310, 379], "did": null, "src": ["s7"]},
+    {"name": "Artaxerxes II (Ardashir II)", "title": "King of Kings", "years": [379, 383], "did": null, "src": ["s7"]},
+    {"name": "Shapur III", "title": "King of Kings", "years": [383, 388], "did": null, "src": ["s7"]},
+    {"name": "Bahram IV", "title": "King of Kings", "years": [388, 399], "did": null, "src": ["s7"]},
+    {"name": "Yazdegerd I", "title": "King of Kings", "years": [399, 420], "did": null, "src": ["s7"]},
+    {"name": "Bahram V", "title": "King of Kings", "years": [420, 438], "did": null, "src": ["s7"]},
+    {"name": "Yazdegerd II", "title": "King of Kings", "years": [438, 457], "did": null, "src": ["s7"]},
+    {"name": "Peroz I", "title": "King of Kings", "years": [457, 484], "did": null, "src": ["s7"]},
+    {"name": "Balash", "title": "King of Kings", "years": [484, 488], "did": null, "src": ["s7"]},
+    {"name": "Kavad I", "title": "King of Kings", "years": [488, 497], "did": null, "src": ["s7"]},
+    {"name": "Jamasp", "title": "King of Kings", "years": [497, 499], "did": null, "src": ["s7"]},
+    {"name": "Kavad I", "title": "King of Kings", "years": [499, 531], "did": null, "src": ["s7"]},
+    {"name": "Khosrow I Anushirvan", "title": "King of Kings", "years": [531, 579], "did": null, "src": ["s7"]},
+    {"name": "Hormizd IV", "title": "King of Kings", "years": [579, 590], "did": null, "src": ["s7"]},
+    {"name": "Khosrow II Parviz", "title": "King of Kings", "years": [590, 628], "did": null, "src": ["s7"]},
+    {"name": "Artaxerxes III (Ardashir III)", "title": "King of Kings", "years": [628, 630], "did": null, "src": ["s7"]},
+    {"name": "Boran", "title": "Queen", "years": [630, 631], "did": null, "src": ["s7"]},
+    {"name": "Hormizd VI", "title": "King of Kings", "years": [631, 633], "did": null, "src": ["s7"]},
+    {"name": "Yazdegerd III", "title": "King of Kings", "years": [633, 651], "did": null, "src": ["s7"]}
+   ],
+   "people": {
+    "count": null,
+    "language": null,
+    "religion": "old gods of Mesopotamia until the 4th century; Christians from the 1st century, with a bishop in the 6th",
+    "food": null,
+    "clothes": null,
+    "work": null,
+    "money": null,
+    "src": ["s1"]
+   },
+   "known_people": [
+    {
+     "name": "Xenophon",
+     "title": "Greek writer",
+     "years": [-401, -401],
+     "did": "passes a small town called Mepsila near here",
+     "src": ["s1"],
+     "years_are": "seen in the source, not the whole reign"
+    }
+   ],
+   "city": {"look": "A small town at the river crossing that links Assyria and Anatolia; Nineveh lies in ruins", "has": ["river crossing", "churches"], "area_km2": null},
+   "standing": [],
+   "events": [
+    {"year": -612, "what": "Nineveh falls after a siege and fighting from house to house", "src": ["s1"]},
+    {"year": -401, "what": "Xenophon notes a small town, Mepsila, on the Tigris; it may be Old Mosul, 30 km to the north", "src": ["s1"]},
+    {"year": 225, "what": "The town passes to the Sasanian Empire", "src": ["s1"]}
+   ],
+   "src": ["s1"]
+  },
+  {
+   "years": [637, 892],
+   "title": "Under the caliphs",
+   "state": "Rashidun, Umayyad and Abbasid caliphates",
+   "leaders": [
+    {"name": "Yazdegerd III", "title": "King of Kings", "years": [633, 651], "did": null, "src": ["s7"]},
+    {"name": "Umar ibn al-Khattab", "title": "Caliph", "years": [634, 644], "did": null, "src": ["s9"]},
+    {"name": "Ishaq ibn Kundaj", "title": "Turkic ruler", "years": null, "did": "seizes the city in the late 9th century", "src": ["s1"]},
+    {
+     "name": "Utba ibn Farqad al-Sulami",
+     "title": "commander",
+     "years": [637, 637],
+     "did": "takes Mosul for the caliph Umar",
+     "src": ["s1"],
+     "years_are": "seen in the source, not the whole reign"
+    },
+    {"name": "Uthman ibn Affan", "title": "Caliph", "years": [644, 656], "did": null, "src": ["s9"]},
+    {"name": "Ali ibn Abi Talib", "title": "Caliph", "years": [656, 661], "did": null, "src": ["s9"]},
+    {"name": "Mu'awiya I", "title": "Caliph", "years": [661, 680], "did": null, "src": ["s9"]},
+    {"name": "Yazid I", "title": "Caliph", "years": [680, 683], "did": null, "src": ["s9"]},
+    {"name": "Mu'awiya II", "title": "Caliph", "years": [683, 684], "did": null, "src": ["s9"]},
+    {"name": "Marwan I", "title": "Caliph", "years": [684, 685], "did": null, "src": ["s9"]},
+    {"name": "Abd al-Malik", "title": "Caliph", "years": [685, 705], "did": null, "src": ["s9"]},
+    {"name": "Al-Walid I", "title": "Caliph", "years": [705, 715], "did": null, "src": ["s9"]},
+    {"name": "Sulayman", "title": "Caliph", "years": [715, 717], "did": null, "src": ["s9"]},
+    {"name": "Umar II (Umar ibn Abd al-Aziz)", "title": "Caliph", "years": [717, 720], "did": null, "src": ["s9"]},
+    {"name": "Yazid II", "title": "Caliph", "years": [720, 724], "did": null, "src": ["s9"]},
+    {"name": "Hisham", "title": "Caliph", "years": [724, 743], "did": null, "src": ["s9"]},
+    {"name": "Al-Walid II", "title": "Caliph", "years": [743, 744], "did": null, "src": ["s9"]},
+    {"name": "Marwan II", "title": "Caliph", "years": [744, 750], "did": null, "src": ["s9"]},
+    {"name": "Al-Saffah", "title": "Caliph", "years": [750, 754], "did": null, "src": ["s9"]},
+    {"name": "Al-Mansur", "title": "Caliph", "years": [754, 775], "did": null, "src": ["s9"]},
+    {"name": "Al-Mahdi", "title": "Caliph", "years": [775, 785], "did": null, "src": ["s9"]},
+    {"name": "Al-Hadi", "title": "Caliph", "years": [785, 786], "did": null, "src": ["s9"]},
+    {"name": "Harun al-Rashid", "title": "Caliph", "years": [786, 809], "did": null, "src": ["s9"]},
+    {"name": "Al-Amin", "title": "Caliph", "years": [809, 813], "did": null, "src": ["s9"]},
+    {"name": "Al-Ma'mun", "title": "Caliph", "years": [813, 833], "did": null, "src": ["s9"]},
+    {"name": "Al-Mu'tasim", "title": "Caliph", "years": [833, 842], "did": null, "src": ["s9"]},
+    {"name": "Al-Wathiq", "title": "Caliph", "years": [842, 847], "did": null, "src": ["s9"]},
+    {"name": "Al-Mutawakkil", "title": "Caliph", "years": [847, 861], "did": null, "src": ["s9"]},
+    {"name": "Al-Muntasir", "title": "Caliph", "years": [861, 862], "did": null, "src": ["s9"]},
+    {"name": "Al-Musta'in", "title": "Caliph", "years": [862, 866], "did": null, "src": ["s9"]},
+    {"name": "Al-Mu'tazz", "title": "Caliph", "years": [866, 869], "did": null, "src": ["s9"]},
+    {"name": "Al-Muhtadi", "title": "Caliph", "years": [869, 870], "did": null, "src": ["s9"]},
+    {"name": "Al-Mu'tamid", "title": "Caliph", "years": [870, 892], "did": null, "src": ["s9"]},
+    {"name": "Al-Mu'tadid", "title": "Caliph", "years": [892, 902], "did": null, "src": ["s9"]}
+   ],
+   "people": {"count": null, "language": null, "religion": "Islam and Christianity", "food": null, "clothes": null, "work": null, "money": null, "src": ["s1"]},
+   "known_people": null,
+   "city": {"look": "A growing Arab town with old churches among its lanes", "has": ["churches"], "area_km2": null},
+   "standing": ["saint-thomas-church", "tahira-church"],
+   "events": [{"year": 637, "what": "The city joins the Rashidun Caliphate; other sources say 641", "src": ["s1"]}],
+   "src": ["s1"]
+  },
+  {
+   "years": [893, 1126],
+   "title": "Capital of Arab emirs",
+   "state": "Hamdanids, then Uqaylids, then Seljuks",
+   "leaders": [
+    {"name": "Al-Mu'tadid", "title": "Caliph", "years": [892, 902], "did": null, "src": ["s9"]},
+    {"name": "Abdallah ibn Hamdan", "title": "Hamdanid governor", "years": null, "did": "rules Upper Mesopotamia from here in the early 10th century", "src": ["s1"]},
+    {"name": "Nasir al-Dawla", "title": "Hamdanid emir", "years": null, "did": "son of Abdallah, in fact independent", "src": ["s1"]},
+    {"name": "Mawdud", "title": "atabeg", "years": null, "did": "half independent ruler under the Seljuks", "src": ["s1"]},
+    {"name": "Al-Muktafi", "title": "Caliph", "years": [902, 908], "did": null, "src": ["s9"]},
+    {"name": "Al-Muqtadir", "title": "Caliph", "years": [908, 932], "did": null, "src": ["s9"]},
+    {"name": "Al-Qahir", "title": "Caliph", "years": [932, 934], "did": null, "src": ["s9"]},
+    {"name": "Al-Radi", "title": "Caliph", "years": [934, 940], "did": null, "src": ["s9"]},
+    {"name": "Al-Muttaqi", "title": "Caliph", "years": [940, 944], "did": null, "src": ["s9"]},
+    {"name": "Al-Mustakfi", "title": "Caliph", "years": [944, 946], "did": null, "src": ["s9"]},
+    {"name": "Tughril Beg", "title": "Sultan", "years": [1038, 1063], "did": null, "src": ["s7"]},
+    {"name": "Alp Arslan", "title": "Sultan", "years": [1063, 1072], "did": null, "src": ["s7"]},
+    {"name": "Malik-Shah I", "title": "Sultan", "years": [1072, 1092], "did": null, "src": ["s7"]},
+    {"name": "Berkyaruq", "title": "Sultan", "years": [1092, 1105], "did": null, "src": ["s7"]},
+    {"name": "Muhammad I Tapar", "title": "Sultan", "years": [1105, 1118], "did": null, "src": ["s7"]},
+    {"name": "Ahmad Sanjar", "title": "Sultan", "years": [1118, 1157], "did": null, "src": ["s7"]}
+   ],
+   "people": {
+    "count": null,
+    "language": "Arabic for the most part in the town centre",
+    "religion": "Islam, with Christians and Jews",
+    "food": null,
+    "clothes": null,
+    "work": "iron goods, buckets, knives and chains for export; markets",
+    "money": null,
+    "src": ["s1"]
+   },
+   "known_people": [
+    {
+     "name": "Ibn Hawqal",
+     "title": "geographer",
+     "years": [969, 969],
+     "did": "finds a fine town with excellent markets",
+     "src": ["s1"],
+     "years_are": "seen in the source, not the whole reign"
+    },
+    {
+     "name": "Al-Muqaddasi",
+     "title": "geographer",
+     "years": null,
+     "did": "writes that Mosul sends out iron, buckets, knives and chains, late 10th century",
+     "src": ["s1"]
+    }
+   ],
+   "city": {"look": "A fortified capital, a fine town with excellent markets", "has": ["walls", "markets", "churches"], "area_km2": null},
+   "standing": ["saint-thomas-church", "tahira-church", "mar-hudeni"],
+   "events": [{"year": 893, "what": "The Abbasid caliph takes direct control again", "src": ["s1"]}, {"year": 969, "what": "The geographer Ibn Hawqal visits", "src": ["s1"]}],
+   "src": ["s1"]
+  },
+  {
+   "years": [1127, 1261],
+   "title": "Golden age of the Zengids and Badr al-Din Lu'lu'",
+   "state": "Zengid dynasty, then Badr al-Din Lu'lu'",
+   "leaders": [
+    {"name": "Imad al-Din Zengi", "title": "Atabeg", "years": [1128, 1146], "did": null, "src": ["s10"]},
+    {
+     "name": "Nur al-Din",
+     "title": "Zengid ruler",
+     "years": [1172, 1172],
+     "did": "has the great mosque built in 1172 to 1173",
+     "src": ["s1", "s2"],
+     "years_are": "seen in the source, not the whole reign"
+    },
+    {
+     "name": "Mas'ud",
+     "title": "Zengid emir",
+     "years": [1182, 1186],
+     "did": "holds the city twice against Saladin, makes peace in March 1186",
+     "src": ["s1"],
+     "years_are": "seen in the source, not the whole reign"
+    },
+    {
+     "name": "Badr al-Din Lu'lu'",
+     "title": "ruler",
+     "years": [1234, 1259],
+     "did": "rules a rich capital, submits to the Mongols in 1258 and saves the city",
+     "src": ["s1"]
+    }
+   ],
+   "people": {
+    "count": null,
+    "language": null,
+    "religion": "Islam, with Christians and a Jewish community of about 7,000 in 1165",
+    "food": null,
+    "clothes": null,
+    "work": "brass inlaid with silver, many other crafts, trade",
+    "money": null,
+    "src": ["s1"]
+   },
+   "known_people": [
+    {
+     "name": "Ibrahim ibn Mawaliya",
+     "title": "brass master",
+     "years": [1200, 1200],
+     "did": "makes an inlaid ewer about this year; trains others",
+     "src": ["s1"],
+     "years_are": "seen in the source, not the whole reign"
+    },
+    {
+     "name": "Shuja' ibn Man'a",
+     "title": "brass master",
+     "years": [1232, 1232],
+     "did": "makes the Blacas ewer in Mosul",
+     "src": ["s1"],
+     "years_are": "seen in the source, not the whole reign"
+    },
+    {
+     "name": "Ali ibn Yahya",
+     "title": "brass master",
+     "years": [1255, 1256],
+     "did": "makes a pen box inlaid with silver in Mosul",
+     "src": ["s1"],
+     "years_are": "seen in the source, not the whole reign"
+    },
+    {"name": "Ahmad al-Dhaki", "title": "brass master", "years": null, "did": "runs a workshop in the first half of the 13th century", "src": ["s1"]},
+    {
+     "name": "Benjamin of Tudela",
+     "title": "traveller",
+     "years": [1165, 1165],
+     "did": "describes a Jewish community of about 7,000",
+     "src": ["s1"],
+     "years_are": "seen in the source, not the whole reign"
+    },
+    {
+     "name": "Ibn Sa'id",
+     "title": "geographer",
+     "years": [1250, 1250],
+     "did": "praises the inlaid brass vessels sent to rulers",
+     "src": ["s1"],
+     "years_are": "seen in the source, not the whole reign"
+    }
+   ],
+   "city": {
+    "look": "A rich walled capital with a new great mosque, a leaning brick minaret and a palace over the river",
+    "has": ["walls", "mosques", "palaces", "churches", "workshops"],
+    "area_km2": null
+   },
+   "standing": ["al-nuri-mosque", "saint-thomas-church", "qara-saray", "tahira-church", "mar-hudeni", "shamoun-al-safa"],
+   "events": [
+    {"year": 1127, "what": "Mosul becomes the centre of Zengid power", "src": ["s1"]},
+    {"year": 1182, "what": "Saladin besieges the city without success", "src": ["s1"]},
+    {"year": 1186, "what": "A treaty leaves the city to the Zengids, who owe Saladin troops", "src": ["s1"]},
+    {"year": 1258, "what": "Badr al-Din Lu'lu', about 80 years old, goes to submit to Hulagu", "src": ["s1"]},
+    {"year": 1260, "what": "His son turns against the Mongols", "src": ["s1"]}
+   ],
+   "src": ["s1"]
+  },
+  {
+   "years": [1262, 1537],
+   "title": "After the Mongol siege",
+   "state": "Ilkhanate, Jalairids, Aq Qoyunlu, then Safavids",
+   "leaders": [
+    {"name": "Hulagu Khan", "title": "Ilkhan", "years": [1256, 1265], "did": "besieges the city for nine months and destroys it in 1262", "src": ["s7", "s1"]},
+    {"name": "Abaqa Khan", "title": "Ilkhan", "years": [1265, 1282], "did": null, "src": ["s7"]},
+    {"name": "Ahmad Tekuder", "title": "Ilkhan", "years": [1282, 1284], "did": null, "src": ["s7"]},
+    {"name": "Arghun", "title": "Ilkhan", "years": [1284, 1291], "did": null, "src": ["s7"]},
+    {"name": "Gaykhatu", "title": "Ilkhan", "years": [1291, 1295], "did": null, "src": ["s7"]},
+    {"name": "Ghazan", "title": "Ilkhan", "years": [1295, 1304], "did": null, "src": ["s7"]},
+    {"name": "Oljaitu", "title": "Ilkhan", "years": [1304, 1316], "did": null, "src": ["s7"]},
+    {"name": "Abu Sa'id", "title": "Ilkhan", "years": [1316, 1335], "did": null, "src": ["s7"]},
+    {"name": "Jahan Shah", "title": "Sultan", "years": [1438, 1467], "did": null, "src": ["s7"]},
+    {"name": "Hasan Ali", "title": "Sultan", "years": [1467, 1469], "did": null, "src": ["s7"]},
+    {"name": "Uzun Hasan", "title": "Sultan", "years": [1469, 1478], "did": null, "src": ["s7"]},
+    {"name": "Ya'qub", "title": "Sultan", "years": [1478, 1490], "did": null, "src": ["s7"]},
+    {"name": "Baysunghur", "title": "Sultan", "years": [1490, 1492], "did": null, "src": ["s7"]},
+    {"name": "Rustam", "title": "Sultan", "years": [1492, 1497], "did": null, "src": ["s7"]},
+    {"name": "Alvand", "title": "Sultan", "years": [1497, 1500], "did": null, "src": ["s7"]},
+    {"name": "Murad", "title": "Sultan", "years": [1500, 1508], "did": null, "src": ["s7"]},
+    {"name": "Ismail I", "title": "Shah", "years": [1501, 1524], "did": "conquers the city in 1508", "src": ["s7", "s1"]},
+    {"name": "Selim I", "title": "Sultan", "years": [1512, 1520], "did": null, "src": ["s11"]},
+    {"name": "Suleiman the Magnificent", "title": "Sultan", "years": [1520, 1566], "did": null, "src": ["s11"]},
+    {"name": "Tahmasp I", "title": "Shah", "years": [1524, 1576], "did": null, "src": ["s7"]}
+   ],
+   "people": {
+    "count": null,
+    "language": null,
+    "religion": "Islam, Christianity, Judaism",
+    "food": null,
+    "clothes": null,
+    "work": "some inlaid brass is still made until about 1325",
+    "money": null,
+    "src": ["s1"]
+   },
+   "known_people": [{"name": "Ibn Battuta", "title": "traveller", "years": null, "did": "finds a marble fountain in the great mosque in the 14th century", "src": ["s1"]}],
+   "city": {
+    "look": "A city rebuilding after destruction; the great mosque with its marble fountain still stands, a shrine mosque of Jirjis is built in the late 14th century",
+    "has": ["mosques", "churches"],
+    "area_km2": null
+   },
+   "standing": ["al-nuri-mosque", "saint-thomas-church", "qara-saray", "tahira-church", "mar-hudeni", "shamoun-al-safa", "jirjis-mosque"],
+   "events": [
+    {"year": 1262, "what": "Hulagu takes and destroys the city after nine months", "src": ["s1"]},
+    {"year": 1508, "what": "The Safavids of Iran conquer the city", "src": ["s1"]}
+   ],
+   "src": ["s1"]
+  },
+  {
+   "years": [1538, 1725],
+   "title": "Ottoman fortress and trading town",
+   "state": "Ottoman Empire, with a short Persian break",
+   "leaders": [
+    {"name": "Suleiman the Magnificent", "title": "Sultan", "years": [1520, 1566], "did": "captures the city from the Safavids in 1538", "src": ["s11", "s1"]},
+    {"name": "Selim II", "title": "Sultan", "years": [1566, 1574], "did": null, "src": ["s11"]},
+    {"name": "Murad III", "title": "Sultan", "years": [1574, 1595], "did": null, "src": ["s11"]},
+    {"name": "Mehmed III", "title": "Sultan", "years": [1595, 1603], "did": null, "src": ["s11"]},
+    {"name": "Ahmed I", "title": "Sultan", "years": [1603, 1617], "did": null, "src": ["s11"]},
+    {"name": "Mustafa I", "title": "Sultan", "years": [1617, 1618], "did": null, "src": ["s11"]},
+    {"name": "Osman II", "title": "Sultan", "years": [1618, 1622], "did": null, "src": ["s11"]},
+    {
+     "name": "Qasem Sultan Afshar",
+     "title": "Safavid governor",
+     "years": [1622, 1622],
+     "did": "named governor during the Persian return",
+     "src": ["s1"],
+     "years_are": "seen in the source, not the whole reign"
+    },
+    {"name": "Mustafa I", "title": "Sultan", "years": [1622, 1623], "did": null, "src": ["s11"]},
+    {"name": "Murad IV", "title": "Sultan", "years": [1623, 1640], "did": null, "src": ["s11"]},
+    {"name": "Ibrahim I", "title": "Sultan", "years": [1640, 1648], "did": null, "src": ["s11"]},
+    {"name": "Mehmed IV", "title": "Sultan", "years": [1648, 1687], "did": null, "src": ["s11"]},
+    {"name": "Suleiman II", "title": "Sultan", "years": [1687, 1691], "did": null, "src": ["s11"]},
+    {"name": "Ahmed II", "title": "Sultan", "years": [1691, 1695], "did": null, "src": ["s11"]},
+    {"name": "Mustafa II", "title": "Sultan", "years": [1695, 1703], "did": null, "src": ["s11"]},
+    {"name": "Ahmed III", "title": "Sultan", "years": [1703, 1730], "did": null, "src": ["s11"]}
+   ],
+   "people": {
+    "count": null,
+    "language": "Arabic; Turkish is only the language of the state",
+    "religion": "Sunni Islam for the most part, with a large Christian community and Jews",
+    "food": null,
+    "clothes": null,
+    "work": "fabrics and other trades, caravan trade",
+    "money": null,
+    "src": ["s1"]
+   },
+   "known_people": null,
+   "city": {
+    "look": "Walls with seven gates and big towers, a well known hospital and a covered market",
+    "has": ["walls", "hospital", "covered market", "mosques", "churches"],
+    "area_km2": null
+   },
+   "standing": ["al-nuri-mosque", "saint-thomas-church", "qara-saray", "bash-tapia", "tahira-church", "mar-hudeni", "shamoun-al-safa", "jirjis-mosque"],
+   "events": [
+    {"year": 1538, "what": "Suleiman takes Mosul for the Ottoman Empire", "src": ["s1"]},
+    {"year": 1623, "what": "Persia holds the city for a short time", "src": ["s1"]},
+    {"year": 1638, "what": "After Baghdad is retaken Mosul becomes a province of its own", "src": ["s1"]}
+   ],
+   "src": ["s1"]
+  },
+  {
+   "years": [1726, 1833],
+   "title": "Rule of the Jalili family",
+   "state": "Ottoman Empire, governed by the Jalili family",
+   "leaders": [
+    {"name": "Ahmed III", "title": "Sultan", "years": [1703, 1730], "did": null, "src": ["s11"]},
+    {"name": "Mahmud I", "title": "Sultan", "years": [1730, 1754], "did": null, "src": ["s11"]},
+    {
+     "name": "Hussein Pasha al-Jalili",
+     "title": "governor",
+     "years": [1743, 1743],
+     "did": "raises an army and defends the city against Nadir Shah",
+     "src": ["s1"],
+     "years_are": "seen in the source, not the whole reign"
+    },
+    {"name": "Osman III", "title": "Sultan", "years": [1754, 1757], "did": null, "src": ["s11"]},
+    {"name": "Mustafa III", "title": "Sultan", "years": [1757, 1774], "did": null, "src": ["s11"]},
+    {"name": "Abdulhamid I", "title": "Sultan", "years": [1774, 1789], "did": null, "src": ["s11"]},
+    {"name": "Selim III", "title": "Sultan", "years": [1789, 1807], "did": null, "src": ["s11"]},
+    {"name": "Mustafa IV", "title": "Sultan", "years": [1807, 1808], "did": null, "src": ["s11"]},
+    {"name": "Mahmud II", "title": "Sultan", "years": [1808, 1839], "did": null, "src": ["s11"]}
+   ],
+   "people": {
+    "count": null,
+    "language": "Arabic; Turkish is only the language of the state",
+    "religion": "Sunni Islam for the most part, with a large Christian community and Jews",
+    "food": null,
+    "clothes": null,
+    "work": "caravan trade, manufacture, rents from land",
+    "money": null,
+    "src": ["s1"]
+   },
+   "known_people": null,
+   "city": {"look": "A proud walled Arab town of narrow lanes, ruled by its own notables", "has": ["walls", "covered market", "mosques", "churches"], "area_km2": null},
+   "standing": ["al-nuri-mosque", "saint-thomas-church", "qara-saray", "bash-tapia", "tahira-church", "mar-hudeni", "shamoun-al-safa", "jirjis-mosque"],
+   "events": [
+    {"year": 1743, "what": "Nadir Shah of Iran attacks; Hussein Pasha al-Jalili leads the defence", "src": ["s1"]},
+    {"year": 1750, "what": "Dominican fathers arrive, sent by Pope Benedict XIV", "src": ["s1"]}
+   ],
+   "src": ["s1"]
+  },
+  {
+   "years": [1834, 1900],
+   "title": "Back under central rule",
+   "state": "Ottoman Empire",
+   "leaders": [
+    {"name": "Mahmud II", "title": "Sultan", "years": [1808, 1839], "did": null, "src": ["s11"]},
+    {
+     "name": "Bayraktar Mehmed Pasha",
+     "title": "governor",
+     "years": [1834, 1838],
+     "did": "first governor sent from outside after the Jalili family is put aside",
+     "src": ["s1"]
+    },
+    {"name": "Abdulmejid I", "title": "Sultan", "years": [1839, 1861], "did": null, "src": ["s11"]},
+    {"name": "Abdulaziz", "title": "Sultan", "years": [1861, 1876], "did": null, "src": ["s11"]},
+    {"name": "Abdulhamid II", "title": "Sultan", "years": [1876, 1900], "did": null, "src": ["s11"]}
+   ],
+   "people": {
+    "count": null,
+    "language": "Arabic; Turkish is only the language of the state",
+    "religion": "Sunni Islam for the most part, with a large Christian community and Jews",
+    "food": null,
+    "clothes": null,
+    "work": "trade, weaker after the Suez Canal opens; schools, a printing press and sewing workshops of the Dominican nuns",
+    "money": null,
+    "src": ["s1"]
+   },
+   "known_people": [{"name": "Hormuzd Rassam", "title": "archaeologist and diplomat", "years": [1826, 1910], "did": "Assyrian archaeologist from Mosul", "src": ["s1"]}],
+   "city": {
+    "look": "A maze of streets with 19th century houses, castle ruins over the river and new church buildings",
+    "has": ["walls", "mosques", "churches", "schools"],
+    "area_km2": null
+   },
+   "standing": [
+    "al-nuri-mosque",
+    "saint-thomas-church",
+    "qara-saray",
+    "bash-tapia",
+    "tahira-church",
+    "mar-hudeni",
+    "shamoun-al-safa",
+    "al-tahera-church",
+    "jirjis-mosque",
+    "hamou-qado-mosque"
+   ],
+   "events": [
+    {"year": 1834, "what": "The sultan ends elections for governor and sends his own man", "src": ["s1"]},
+    {"year": 1862, "what": "Al-Tahera Church of the Syriac Catholics is completed", "src": ["s1"]},
+    {"year": 1873, "what": "Dominican nuns arrive and open schools, clinics and a printing press", "src": ["s1"]},
+    {"year": 1893, "what": "The Dominicans build a Roman Catholic church in Nineveh Street", "src": ["s1"]}
+   ],
+   "src": ["s1"]
+  }
+ ],
+ "places": [
+  {
+   "id": "al-nuri-mosque",
+   "name": "Great Mosque of al-Nuri",
+   "kind": "mosque",
+   "years": [1173, 1900],
+   "where": {"text": "in the old city", "near": "center", "metres": 273, "bearing": 305},
+   "size": {"width": null, "depth": null, "height": null, "minaret.height": 45, "text": "the minaret stood 45 m high"},
+   "made_of": ["brick", "stone", "marble", "tiles"],
+   "look": "A great mosque with a round leaning minaret in seven bands of patterned brick, called al-Hadba, the hunchback; a marble fountain in the court",
+   "sure": {"level": "documented", "why": "Built in 1172 to 1173; the height is that of the minaret when new"},
+   "src": ["s1", "s2"]
+  },
+  {
+   "id": "saint-thomas-church",
+   "name": "Church of Saint Thomas",
+   "kind": "church",
+   "years": [770, 1900],
+   "where": {"text": "in the old city", "near": "center", "metres": 355, "bearing": 254},
+   "size": {"width": null, "depth": null, "height": null},
+   "made_of": null,
+   "look": "One of the oldest churches of the city, in its present form of the 13th century",
+   "changes": [{"year": 1743, "what": "damaged in the siege by Nadir Shah"}, {"year": 1744, "what": "repaired"}, {"year": 1848, "what": "repaired again"}],
+   "sure": {"level": "partly", "why": "First named in 770; the building that stands is of the 13th century"},
+   "src": ["s1", "s3"]
+  },
+  {
+   "id": "qara-saray",
+   "name": "Qara Saray",
+   "kind": "palace",
+   "years": [1234, 1900],
+   "where": {"text": "in the old city", "near": null, "metres": null, "bearing": null},
+   "size": {"width": null, "depth": null, "height": null},
+   "made_of": null,
+   "look": "The Black Palace, remains of the palace of Badr al-Din Lu'lu'",
+   "sure": {"level": "partly", "why": "Only remains are left. The years are those of the reign of its owner"},
+   "src": ["s1"]
+  },
+  {
+   "id": "bash-tapia",
+   "name": "Bash Tapia Castle",
+   "kind": "fort",
+   "years": [1538, 1900],
+   "where": {"text": "above the Tigris, at the old city walls", "near": null, "metres": null, "bearing": null},
+   "size": {"width": null, "depth": null, "height": null},
+   "made_of": null,
+   "look": "A castle, later a ruin, rising high over the Tigris, part of the old walls",
+   "sure": {"level": "estimated", "why": "The page gives no building year; the start used here is the Ottoman conquest"},
+   "src": ["s1"]
+  },
+  {
+   "id": "tahira-church",
+   "name": "Ancient Tahira Church",
+   "kind": "church",
+   "years": [650, 1900],
+   "where": {"text": "near Bash Tapia", "near": "bash-tapia", "metres": null, "bearing": null},
+   "size": {"width": null, "depth": null, "height": null, "depth.below_street": 3, "text": "3 m below street level"},
+   "made_of": null,
+   "look": "A very old church sunk below the street",
+   "changes": [{"year": 1743, "what": "rebuilt for the last time"}],
+   "sure": {"level": "partly", "why": "The page dates it to the 7th century; the start year is an estimate"},
+   "src": ["s1"]
+  },
+  {
+   "id": "mar-hudeni",
+   "name": "Mar Hudeni Church",
+   "kind": "church",
+   "years": [950, 1900],
+   "where": {"text": "in the old city", "near": null, "metres": null, "bearing": null},
+   "size": {"width": null, "depth": null, "height": null, "depth.below_street": 7, "text": "7 m below street level"},
+   "made_of": null,
+   "look": "A church far below street level with a mineral well in its yard",
+   "sure": {"level": "partly", "why": "The page dates it to the 10th century; the start year is an estimate"},
+   "src": ["s1"]
+  },
+  {
+   "id": "shamoun-al-safa",
+   "name": "Church of Shamoun Al-Safa",
+   "kind": "church",
+   "years": [1250, 1900],
+   "where": {"text": "in the old city", "near": null, "metres": null, "bearing": null},
+   "size": {"width": null, "depth": null, "height": null},
+   "made_of": null,
+   "look": "A church named after Saint Peter",
+   "sure": {"level": "partly", "why": "The page dates it to the 13th century; the start year is an estimate"},
+   "src": ["s1"]
+  },
+  {
+   "id": "al-tahera-church",
+   "name": "Al-Tahera Church",
+   "kind": "church",
+   "years": [1862, 1900],
+   "where": {"text": "in the old city", "near": "center", "metres": 436, "bearing": 44},
+   "size": {"width": null, "depth": null, "height": null, "walls.thickness": 1.8, "text": "walls 180 cm thick"},
+   "made_of": ["limestone", "alabaster"],
+   "look": "A church with a high vaulted nave between two lower vaulted aisles, round arches and alabaster facing",
+   "sure": {"level": "documented", "why": "Built from 1859 to 1862, beside an older church it replaced"},
+   "src": ["s1", "s4"]
+  },
+  {
+   "id": "jirjis-mosque",
+   "name": "Mosque and shrine of Prophet Jirjis",
+   "kind": "shrine",
+   "years": [1390, 1900],
+   "where": {"text": "in the old city", "near": null, "metres": null, "bearing": null},
+   "size": {"width": null, "depth": null, "height": null},
+   "made_of": null,
+   "look": "A shrine mosque built over an old cemetery",
+   "sure": {"level": "partly", "why": "The page says late 14th century; the start year is an estimate"},
+   "src": ["s1"]
+  },
+  {
+   "id": "hamou-qado-mosque",
+   "name": "Hamou Qado Mosque",
+   "kind": "mosque",
+   "years": [1881, 1900],
+   "where": {"text": "in the central Maydan area", "near": null, "metres": null, "bearing": null},
+   "size": {"width": null, "depth": null, "height": null},
+   "made_of": null,
+   "look": "A small Ottoman mosque holding a tomb that people visit on Thursdays and Fridays",
+   "sure": {"level": "documented", "why": "Built in 1881"},
+   "src": ["s1"]
+  }
+ ],
+ "open": [
+  "When exactly did a town first stand on the west bank? Mepsila may be another place 30 km north.",
+  "How many people lived here in any century before 1900?",
+  "Course and height of the city walls with their seven gates",
+  "Plan of the 13th century palace over the river"
+ ],
+ "sources": {
+  "s1": {"title": "Mosul (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Mosul"},
+  "s2": {"title": "Great Mosque of al-Nuri, Mosul (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Great_Mosque_of_al-Nuri,_Mosul"},
+  "s3": {"title": "Church of Saint Thomas, Mosul (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Church_of_Saint_Thomas,_Mosul"},
+  "s4": {"title": "Al-Tahera Church, Mosul (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Al-Tahera_Church,_Mosul"},
+  "s5": {"title": "Rulers: Neo-Assyrian Empire", "url": "https://en.wikipedia.org/wiki/List_of_Assyrian_kings"},
+  "s6": {"title": "Rulers: Neo-Babylonian Empire", "url": "https://en.wikipedia.org/wiki/List_of_kings_of_Babylon"},
+  "s7": {"title": "Rulers: Achaemenid Empire", "url": "https://en.wikipedia.org/wiki/List_of_monarchs_of_Iran"},
+  "s8": {"title": "Rulers: Seleucid Empire", "url": "https://en.wikipedia.org/wiki/List_of_Seleucid_rulers"},
+  "s9": {"title": "Rulers: Rashidun Caliphate", "url": "https://en.wikipedia.org/wiki/List_of_caliphs"},
+  "s10": {"title": "Rulers: Zengid dynasty", "url": "https://en.wikipedia.org/wiki/List_of_rulers_of_Aleppo"},
+  "s11": {"title": "Rulers: Ottoman Empire", "url": "https://en.wikipedia.org/wiki/List_of_sultans_of_the_Ottoman_Empire"}
+ }
+}

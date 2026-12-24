@@ -1,0 +1,361 @@
+{
+ "id": "zanzibar",
+ "name": "Zanzibar",
+ "at": [-6.165, 39.199],
+ "years": [1001, 1900],
+ "about": "The coral stone port of Unguja island, grown from the fishing town of Shangani around an Omani fort. In the 19th century it was a sultan's capital, living from cloves and the trade in enslaved people.",
+ "eras": [
+  {
+   "years": [1001, 1499],
+   "title": "Fishing town of Shangani",
+   "state": "Swahili towns of Unguja",
+   "leaders": null,
+   "people": {
+    "count": null,
+    "language": null,
+    "religion": null,
+    "food": null,
+    "clothes": null,
+    "work": "fishing",
+    "money": null,
+    "src": ["s2"],
+    "note": "The page says only that Shangani was founded in the 11th century."
+   },
+   "city": {"look": "A small fishing town of little weight on a natural harbour; the powers of the island live in other towns", "has": ["harbour"], "area_km2": null},
+   "standing": [],
+   "known_people": null,
+   "src": ["s2"]
+  },
+  {
+   "years": [1500, 1698],
+   "title": "Portuguese church, queen's house",
+   "state": "Portuguese on the coast, with local Swahili rulers",
+   "leaders": null,
+   "people": {"count": null, "language": null, "religion": null, "food": null, "clothes": null, "work": "fishing", "money": null, "src": ["s2"]},
+   "city": {
+    "look": "A fishing town with a Portuguese church and, from the middle of the 17th century, a house of the queen of northern Unguja",
+    "has": ["churches", "harbour"],
+    "area_km2": null
+   },
+   "standing": ["portuguese-church"],
+   "known_people": null,
+   "src": ["s1", "s2"],
+   "events": [{"year": 1592, "what": "The first English ship comes into port", "src": ["s1"]}]
+  },
+  {
+   "years": [1699, 1823],
+   "title": "The Omani fort",
+   "state": "Oman, beside the local ruler called Mwinyi Mkuu",
+   "leaders": [
+    {
+     "name": "Fatima",
+     "title": "queen, the Mwinyi Mkuu",
+     "years": [1710, 1710],
+     "did": "still holds most of the political power while Oman keeps a garrison",
+     "src": ["s2", "s3"],
+     "years_are": "seen in the source, not the whole reign"
+    }
+   ],
+   "people": {"count": null, "language": null, "religion": null, "food": null, "clothes": null, "work": null, "money": null},
+   "city": {
+    "look": "A square fort with high brown walls, holding about fifty soldiers, with a fishing village around it. The first stone houses probably appear in the early 1800s",
+    "has": ["fort", "harbour"],
+    "area_km2": null
+   },
+   "standing": ["old-fort"],
+   "known_people": null,
+   "src": ["s2", "s3", "s4"],
+   "events": [
+    {"year": 1699, "what": "The Omanis finish the fort; the timeline says about 1700", "src": ["s2", "s4"]},
+    {"year": 1746, "what": "An Arab garrison is placed in the fort", "src": ["s3"]},
+    {"year": 1753, "what": "The Mazrui of Mombasa attack the fort without success", "src": ["s3"]},
+    {"year": 1784, "what": "Zanzibar becomes part of Oman, by the timeline", "src": ["s3"]},
+    {"year": 1822, "what": "The Moresby Treaty is signed", "src": ["s3"]}
+   ]
+  },
+  {
+   "years": [1824, 1860],
+   "title": "Capital of Oman and Zanzibar",
+   "state": "Sultanate of Oman and Zanzibar",
+   "leaders": [
+    {
+     "name": "Said bin Sultan",
+     "title": "sultan",
+     "years": [1824, 1832],
+     "did": "moves his capital here from Muscat, in 1824 by two pages and 1832 by the timeline; has cloves planted",
+     "src": ["s1", "s2", "s3"],
+     "years_are": "seen in the source, not the whole reign"
+    },
+    {"name": "Majid bin Said Al Busaidi", "title": "Sultan", "years": [1856, 1870], "did": null, "src": ["s6"]}
+   ],
+   "people": {
+    "count": null,
+    "language": null,
+    "religion": "Islam",
+    "food": null,
+    "clothes": null,
+    "work": "trade in cloves and other spices, and in enslaved people",
+    "money": null,
+    "src": ["s1", "s2"],
+    "note": "In 1846 the whole island is said to have 450,000 people, 360,000 of them enslaved. That is not a count of the town."
+   },
+   "city": {
+    "look": "A fast growing town where stone houses replace the huts around the fort. Palaces and baths are built in the country nearby",
+    "has": ["fort", "palaces", "harbour", "slave market"],
+    "area_km2": null
+   },
+   "standing": ["old-fort", "slave-market", "mtoni-palace", "kidichi-baths"],
+   "known_people": null,
+   "src": ["s1", "s2", "s3"],
+   "events": [
+    {"year": 1824, "what": "Said bin Sultan makes the town his capital", "src": ["s1", "s2"]},
+    {"year": 1828, "what": "The sultan orders cloves to be planted, and more enslaved people are brought in", "src": ["s3"]},
+    {"year": 1836, "what": "The United States open a consulate", "src": ["s3"]},
+    {"year": 1841, "what": "A British consulate opens", "src": ["s3"]},
+    {"year": 1845, "what": "The Hamerton Treaty is signed", "src": ["s3"]}
+   ]
+  },
+  {
+   "years": [1861, 1889],
+   "title": "Sultanate of its own",
+   "state": "Sultanate of Zanzibar",
+   "leaders": [
+    {"name": "Majid bin Said Al Busaidi", "title": "Sultan", "years": [1856, 1870], "did": "first sultan of a Zanzibar separate from Oman", "src": ["s6", "s2"]},
+    {"name": "Barghash bin Said Al Busaidi", "title": "Sultan", "years": [1870, 1888], "did": "builds six palaces, among them the House of Wonders", "src": ["s6", "s5"]},
+    {"name": "Khalifah bin Said Al Busaidi", "title": "Sultan", "years": [1888, 1890], "did": null, "src": ["s6"]}
+   ],
+   "people": {
+    "count": [{"min": 70000, "max": 70000, "year": 1870}],
+    "language": null,
+    "religion": "Islam; a small Christian mission in later years",
+    "food": null,
+    "clothes": null,
+    "work": "trade in cloves and other spices, and in enslaved people; merchants from Oman, Persia and India",
+    "money": null,
+    "src": ["s1", "s2", "s3"]
+   },
+   "city": {
+    "look": "A maze of narrow lanes between coral stone houses with carved doors, stone benches and wooden verandas. Wider streets and palaces line the sea, with the tall House of Wonders from 1883. A creek divides the town from Ng'ambo",
+    "has": ["fort", "palaces", "harbour", "bazaars", "mosques", "churches", "baths"],
+    "area_km2": null
+   },
+   "standing": ["old-fort", "slave-market", "mtoni-palace", "kidichi-baths", "christ-church", "marhubi-palace", "house-of-wonders", "beit-al-hukum", "hamamni-baths"],
+   "known_people": [
+    {"name": "David Livingstone", "title": "explorer and missionary", "years": [1813, 1873], "did": "stays here in 1866 to prepare his last journey", "src": ["s1", "s2"]},
+    {"name": "Tippu Tip", "title": "slave trader", "years": null, "did": "lives in the town", "src": ["s1", "s2"]},
+    {
+     "name": "Edward Steere",
+     "title": "bishop",
+     "years": [1879, 1879],
+     "did": "builds the Anglican church on the old slave market",
+     "src": ["s2", "s3"],
+     "years_are": "seen in the source, not the whole life"
+    }
+   ],
+   "src": ["s1", "s2", "s3", "s5"],
+   "events": [
+    {"year": 1861, "what": "Zanzibar and Oman separate after a war of succession", "src": ["s2"]},
+    {"year": 1866, "what": "David Livingstone stays in the town", "src": ["s1", "s2"]},
+    {"year": 1872, "what": "A cyclone strikes", "src": ["s3"]},
+    {"year": 1873, "what": "A treaty with Britain closes the slave market", "src": ["s3"]},
+    {"year": 1883, "what": "The House of Wonders is completed", "src": ["s3", "s5"]}
+   ]
+  },
+  {
+   "years": [1890, 1900],
+   "title": "British protectorate",
+   "state": "Sultanate of Zanzibar under British protection",
+   "leaders": [
+    {"name": "Khalifah bin Said Al Busaidi", "title": "Sultan", "years": [1888, 1890], "did": null, "src": ["s6"]},
+    {"name": "Ali bin Said Al Busaidi", "title": "Sultan", "years": [1890, 1893], "did": null, "src": ["s6"]},
+    {"name": "Hamad bin Thuwaini Al Busaidi", "title": "Sultan", "years": [1893, 1896], "did": null, "src": ["s6"]}
+   ],
+   "people": {
+    "count": null,
+    "language": null,
+    "religion": "Islam; a small Christian mission in later years",
+    "food": null,
+    "clothes": null,
+    "work": "trade; a free port from 1892",
+    "money": null,
+    "src": ["s1", "s2"]
+   },
+   "city": {
+    "look": "The stone town with a clock tower on the House of Wonders after 1897 and two church spires. A garden lies where the Beit al-Hukum palace was shelled",
+    "has": ["fort", "palaces", "harbour", "bazaars", "mosques", "churches", "gardens"],
+    "area_km2": null
+   },
+   "standing": ["old-fort", "mtoni-palace", "kidichi-baths", "christ-church", "marhubi-palace", "house-of-wonders", "beit-al-hukum", "hamamni-baths", "old-dispensary", "st-josephs"],
+   "known_people": null,
+   "src": ["s1", "s2", "s3", "s5"],
+   "events": [
+    {"year": 1890, "what": "Zanzibar comes under British protection; buying and selling people is forbidden", "src": ["s2", "s3"]},
+    {"year": 1892, "what": "It is declared a free port", "src": ["s1"]},
+    {"year": 1896, "what": "British ships shell the town on 27 August; the sultan gives up after 45 minutes", "src": ["s2", "s3", "s5"]},
+    {"year": 1897, "what": "Slavery is ended, with an exception that lasts until 1909", "src": ["s3"]}
+   ]
+  }
+ ],
+ "places": [
+  {
+   "id": "old-fort",
+   "name": "Old Fort",
+   "kind": "fort",
+   "years": [1699, 1900],
+   "where": {"text": "on the seafront, beside the House of Wonders", "near": "center", "metres": 1155, "bearing": 290},
+   "size": {"width": null, "depth": null, "height": null},
+   "made_of": ["stone"],
+   "look": "A rough square of high brown walls with merlons around an open yard, which holds remains of a Portuguese church",
+   "sure": {"level": "documented", "why": "Still standing, dated 1699. One page says the Portuguese began it"},
+   "src": ["s4", "s2", "s3"],
+   "changes": [{"year": 1746, "what": "an Arab garrison is placed here"}, {"year": 1753, "what": "attacked without success"}]
+  },
+  {
+   "id": "portuguese-church",
+   "name": "Portuguese church at Shangani",
+   "kind": "church",
+   "years": [1550, 1698],
+   "where": {"text": "where the Old Fort stands now", "near": "old-fort", "metres": null, "bearing": null},
+   "size": {"width": null, "depth": null, "height": null},
+   "made_of": null,
+   "look": "Known only from remains; part of it was built into the fort",
+   "sure": {"level": "estimated", "why": "Built in the early 16th century, no exact year; both years here are estimates"},
+   "src": ["s2", "s4"]
+  },
+  {
+   "id": "slave-market",
+   "name": "Slave market",
+   "kind": "market",
+   "years": [1824, 1873],
+   "where": {"text": "in the middle of the town, on Mkunazini Road", "near": null, "metres": null, "bearing": null},
+   "size": {"width": null, "depth": null, "height": null},
+   "made_of": null,
+   "look": "A large open area, the biggest slave market of Zanzibar",
+   "sure": {"level": "partly", "why": "Closed in 1873; the first year is that of the new capital, an estimate"},
+   "src": ["s2", "s3"]
+  },
+  {
+   "id": "mtoni-palace",
+   "name": "Mtoni Palace",
+   "kind": "palace",
+   "years": [1830, 1900],
+   "where": {"text": "outside the town", "near": null, "metres": null, "bearing": null},
+   "size": {"width": null, "depth": null, "height": null},
+   "made_of": null,
+   "look": "A country palace of the sultan",
+   "sure": {"level": "partly", "why": "Dated 1830; its state in 1900 is not told"},
+   "src": ["s3"]
+  },
+  {
+   "id": "kidichi-baths",
+   "name": "Kidichi Baths",
+   "kind": "bath",
+   "years": [1850, 1900],
+   "where": {"text": "outside the town", "near": null, "metres": null, "bearing": null},
+   "size": {"width": null, "depth": null, "height": null},
+   "made_of": null,
+   "look": "A bath house in the country",
+   "sure": {"level": "partly", "why": "Dated 1850; its state in 1900 is not told"},
+   "src": ["s3"]
+  },
+  {
+   "id": "christ-church",
+   "name": "Anglican Christ Church",
+   "kind": "church",
+   "years": [1879, 1900],
+   "where": {"text": "on Mkunazini Road, on the old slave market", "near": "slave-market", "metres": null, "bearing": null},
+   "size": {"width": null, "depth": null, "height": null},
+   "made_of": null,
+   "look": "A church put on purpose where the market was, to mark the end of slavery",
+   "sure": {"level": "documented", "why": "Still standing; the timeline gives 1879, another page the end of the 19th century"},
+   "src": ["s2", "s3"]
+  },
+  {
+   "id": "marhubi-palace",
+   "name": "Marhubi Palace",
+   "kind": "palace",
+   "years": [1880, 1900],
+   "where": {"text": "outside the town", "near": null, "metres": null, "bearing": null},
+   "size": {"width": null, "depth": null, "height": null},
+   "made_of": null,
+   "look": "A palace near the town",
+   "sure": {"level": "partly", "why": "Dated 1880; how long it stood is not told"},
+   "src": ["s3"]
+  },
+  {
+   "id": "house-of-wonders",
+   "name": "House of Wonders",
+   "kind": "palace",
+   "years": [1883, 1900],
+   "where": {"text": "on the seafront between the Old Fort and the Sultan's Palace", "near": "center", "metres": 1135, "bearing": 294},
+   "size": {"width": 50, "depth": 50, "height": 39, "text": "39 m tall, 50 m long, 50 m wide"},
+   "made_of": ["coral rag", "concrete", "mangrove poles", "steel", "cast iron"],
+   "look": "The tallest building of the town: wide verandas on cast-iron columns on the outside, a covered court with galleries inside, marble floors, carved doors, electric light and a lift",
+   "sure": {"level": "documented", "why": "Measured; stood until parts fell in 2020"},
+   "src": ["s5", "s2", "s3"],
+   "changes": [{"year": 1896, "what": "slightly damaged in the shelling"}, {"year": 1897, "what": "a clock tower is added to the front"}]
+  },
+  {
+   "id": "beit-al-hukum",
+   "name": "Beit al-Hukum",
+   "kind": "palace",
+   "years": [1883, 1896],
+   "where": {"text": "beside the House of Wonders", "near": "house-of-wonders", "metres": null, "bearing": null},
+   "size": {"width": null, "depth": null, "height": null},
+   "made_of": null,
+   "look": "A palace joined to its neighbours by covered passages above the street",
+   "sure": {"level": "partly", "why": "Destroyed on 27 August 1896 and not rebuilt; it stood by 1883, its first year is not given"},
+   "src": ["s5"]
+  },
+  {
+   "id": "hamamni-baths",
+   "name": "Hamamni Persian Baths",
+   "kind": "bath",
+   "years": [1888, 1900],
+   "where": {"text": "in the town", "near": null, "metres": null, "bearing": null},
+   "size": {"width": null, "depth": null, "height": null},
+   "made_of": null,
+   "look": "Baths in the Persian manner",
+   "sure": {"level": "documented", "why": "Dated 1888"},
+   "src": ["s3"]
+  },
+  {
+   "id": "old-dispensary",
+   "name": "Old Dispensary",
+   "kind": "hospital",
+   "years": [1894, 1900],
+   "where": {"text": "in Stone Town", "near": null, "metres": null, "bearing": null},
+   "size": {"width": null, "depth": null, "height": null},
+   "made_of": null,
+   "look": "A richly decorated house with large carved wooden balconies, coloured glass and stucco",
+   "sure": {"level": "documented", "why": "Still standing. Built from 1887 to 1894"},
+   "src": ["s2"]
+  },
+  {
+   "id": "st-josephs",
+   "name": "St. Joseph's Cathedral",
+   "kind": "church",
+   "years": [1897, 1900],
+   "where": {"text": "in Stone Town", "near": null, "metres": null, "bearing": null},
+   "size": {"width": null, "depth": null, "height": null},
+   "made_of": null,
+   "look": "A church with two high spires, modelled on the cathedral of Marseille, seen from far out at sea",
+   "sure": {"level": "documented", "why": "Still standing. Built from 1893 to 1897; the timeline says 1898"},
+   "src": ["s2", "s3"]
+  }
+ ],
+ "open": [
+  "Length and height of the walls of the Old Fort",
+  "How many people lived here before 1870 and in 1900?",
+  "Course of the old creek between Stone Town and Ng'ambo",
+  "Which sultan ruled from 1896 to 1900?"
+ ],
+ "sources": {
+  "s1": {"title": "Zanzibar City (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Zanzibar_City"},
+  "s2": {"title": "Stone Town (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Stone_Town"},
+  "s3": {"title": "Timeline of Zanzibar City (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Timeline_of_Zanzibar_City"},
+  "s4": {"title": "Old Fort of Zanzibar (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Old_Fort_of_Zanzibar"},
+  "s5": {"title": "House of Wonders (Wikipedia)", "url": "https://en.wikipedia.org/wiki/House_of_Wonders"},
+  "s6": {"title": "Rulers: Sultanate of Zanzibar", "url": "https://www.wikidata.org/wiki/Q157904"}
+ }
+}

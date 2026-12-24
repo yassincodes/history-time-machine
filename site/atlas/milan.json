@@ -1,0 +1,661 @@
+{
+ "id": "milan",
+ "name": "Milan",
+ "at": [45.4669, 9.19],
+ "years": [-590, 1900],
+ "about": "Celtic town on the Lombard plain, capital of the late Roman West, a city republic flattened by an emperor and rebuilt, then the rich duchy of the Visconti and Sforza, ruled afterwards from Madrid, Vienna and Paris.",
+ "eras": [
+  {
+   "years": [-590, -223],
+   "title": "Town of the Insubres",
+   "state": "Insubres, a Celtic people",
+   "leaders": null,
+   "people": {
+    "count": null,
+    "language": null,
+    "religion": "Celtic gods, Belisama among them",
+    "food": null,
+    "clothes": null,
+    "work": "farming; wool",
+    "money": null,
+    "src": ["s1", "s2"]
+   },
+   "city": {"look": "Wooden houses around a sanctuary, with a temple of the goddess Belisama near the later cathedral", "has": ["temple"], "area_km2": null},
+   "standing": [],
+   "known_people": null,
+   "events": [{"year": -590, "what": "Settled about this year under the name Medhelanon", "src": ["s1"]}],
+   "src": ["s1", "s2"]
+  },
+  {
+   "years": [-222, 285],
+   "title": "Roman Mediolanum",
+   "state": "Roman Republic, then Roman Empire",
+   "leaders": [
+    {"name": "Augustus", "title": "Emperor", "years": [-27, 14], "did": "in his time the town has a theatre and a great amphitheatre", "src": ["s9", "s2"]},
+    {"name": "Tiberius", "title": "Emperor", "years": [14, 37], "did": null, "src": ["s9"]},
+    {"name": "Caligula", "title": "Emperor", "years": [37, 41], "did": null, "src": ["s9"]},
+    {"name": "Claudius", "title": "Emperor", "years": [41, 54], "did": null, "src": ["s9"]},
+    {"name": "Nero", "title": "Emperor", "years": [54, 68], "did": null, "src": ["s9"]},
+    {"name": "Galba", "title": "Emperor", "years": [68, 69], "did": null, "src": ["s9"]},
+    {"name": "Vespasian", "title": "Emperor", "years": [69, 79], "did": null, "src": ["s9"]},
+    {"name": "Titus", "title": "Emperor", "years": [79, 81], "did": null, "src": ["s9"]},
+    {"name": "Domitian", "title": "Emperor", "years": [81, 96], "did": null, "src": ["s9"]},
+    {"name": "Nerva", "title": "Emperor", "years": [96, 98], "did": null, "src": ["s9"]},
+    {"name": "Trajan", "title": "Emperor", "years": [98, 117], "did": null, "src": ["s9"]},
+    {"name": "Hadrian", "title": "Emperor", "years": [117, 138], "did": null, "src": ["s9"]},
+    {"name": "Antoninus Pius", "title": "Emperor", "years": [138, 161], "did": null, "src": ["s9"]},
+    {"name": "Marcus Aurelius", "title": "Emperor", "years": [161, 180], "did": null, "src": ["s9"]},
+    {"name": "Commodus", "title": "Emperor", "years": [180, 192], "did": null, "src": ["s9"]},
+    {"name": "Pertinax", "title": "Emperor", "years": [192, 193], "did": null, "src": ["s9"]},
+    {"name": "Septimius Severus", "title": "Emperor", "years": [193, 211], "did": null, "src": ["s9"]},
+    {"name": "Caracalla", "title": "Emperor", "years": [211, 217], "did": null, "src": ["s9"]},
+    {"name": "Macrinus", "title": "Emperor", "years": [217, 218], "did": null, "src": ["s9"]},
+    {"name": "Elagabalus", "title": "Emperor", "years": [218, 222], "did": null, "src": ["s9"]},
+    {"name": "Severus Alexander", "title": "Emperor", "years": [222, 235], "did": null, "src": ["s9"]},
+    {"name": "Maximinus Thrax", "title": "Emperor", "years": [235, 238], "did": null, "src": ["s9"]},
+    {"name": "Gordian III", "title": "Emperor", "years": [238, 244], "did": null, "src": ["s9"]},
+    {"name": "Philip the Arab", "title": "Emperor", "years": [244, 249], "did": null, "src": ["s9"]},
+    {"name": "Decius", "title": "Emperor", "years": [249, 251], "did": null, "src": ["s9"]},
+    {"name": "Trebonianus Gallus", "title": "Emperor", "years": [251, 253], "did": null, "src": ["s9"]},
+    {"name": "Valerian", "title": "Emperor", "years": [253, 260], "did": null, "src": ["s9"]},
+    {"name": "Gallienus", "title": "Emperor", "years": [260, 268], "did": null, "src": ["s9"]},
+    {"name": "Claudius Gothicus", "title": "Emperor", "years": [268, 270], "did": null, "src": ["s9"]},
+    {"name": "Aurelian", "title": "Emperor", "years": [270, 275], "did": null, "src": ["s9"]},
+    {"name": "Tacitus", "title": "Emperor", "years": [275, 276], "did": null, "src": ["s9"]},
+    {"name": "Probus", "title": "Emperor", "years": [276, 282], "did": null, "src": ["s9"]},
+    {"name": "Carus", "title": "Emperor", "years": [282, 283], "did": null, "src": ["s9"]},
+    {"name": "Numerian", "title": "Emperor", "years": [283, 284], "did": null, "src": ["s9"]},
+    {"name": "Carinus", "title": "Emperor", "years": [284, 285], "did": null, "src": ["s9"]},
+    {"name": "Diocletian", "title": "Emperor", "years": [285, 305], "did": null, "src": ["s9"]}
+   ],
+   "people": {
+    "count": null,
+    "language": null,
+    "religion": "Roman gods",
+    "food": null,
+    "clothes": null,
+    "work": "wool, wine and grain of the plain; schools",
+    "money": null,
+    "src": ["s2"]
+   },
+   "city": {
+    "look": "A walled Roman town with schools, a theatre and one of the largest amphitheatres of Italy",
+    "has": ["walls", "theatre", "amphitheatre", "forum"],
+    "area_km2": null
+   },
+   "standing": [],
+   "known_people": [
+    {
+     "name": "Gnaeus Cornelius Scipio Calvus",
+     "title": "consul",
+     "years": [-222, -222],
+     "did": "takes the town",
+     "src": ["s1", "s2"],
+     "years_are": "seen in the source, not the whole reign"
+    }
+   ],
+   "events": [{"year": -222, "what": "Taken by the Romans", "src": ["s1", "s2"]}, {"year": -49, "what": "The people get Roman town rights", "src": ["s2"]}],
+   "src": ["s1", "s2"]
+  },
+  {
+   "years": [286, 475],
+   "title": "Capital of the Western Empire",
+   "state": "Roman Empire",
+   "leaders": [
+    {"name": "Diocletian", "title": "Emperor", "years": [285, 305], "did": null, "src": ["s9"]},
+    {"name": "Constantius Chlorus", "title": "Emperor", "years": [305, 306], "did": null, "src": ["s9"]},
+    {"name": "Galerius", "title": "Emperor", "years": [306, 311], "did": null, "src": ["s9"]},
+    {"name": "Maxentius", "title": "Emperor", "years": [311, 312], "did": null, "src": ["s9"]},
+    {"name": "Constantine the Great", "title": "Emperor", "years": [312, 337], "did": null, "src": ["s9"]},
+    {"name": "Constantine II", "title": "Emperor", "years": [337, 340], "did": null, "src": ["s9"]},
+    {"name": "Constans", "title": "Emperor", "years": [340, 350], "did": null, "src": ["s9"]},
+    {"name": "Constantius II", "title": "Emperor", "years": [350, 361], "did": null, "src": ["s9"]},
+    {"name": "Julian", "title": "Emperor", "years": [361, 363], "did": null, "src": ["s9"]},
+    {"name": "Jovian", "title": "Emperor", "years": [363, 364], "did": null, "src": ["s9"]},
+    {"name": "Valentinian I", "title": "Emperor", "years": [364, 375], "did": null, "src": ["s9"]},
+    {"name": "Valens", "title": "Emperor", "years": [375, 378], "did": null, "src": ["s9"]},
+    {"name": "Gratian", "title": "Emperor", "years": [378, 383], "did": null, "src": ["s9"]},
+    {"name": "Valentinian II", "title": "Emperor", "years": [383, 392], "did": null, "src": ["s9"]},
+    {"name": "Theodosius I", "title": "Emperor", "years": [392, 395], "did": null, "src": ["s9"]},
+    {"name": "Honorius", "title": "Emperor", "years": [395, 423], "did": null, "src": ["s9"]},
+    {"name": "Valentinian III", "title": "Emperor", "years": [424, 455], "did": null, "src": ["s9"]},
+    {"name": "Avitus", "title": "Emperor", "years": [455, 456], "did": null, "src": ["s9"]},
+    {"name": "Majorian", "title": "Emperor", "years": [457, 461], "did": null, "src": ["s9"]},
+    {"name": "Libius Severus", "title": "Emperor", "years": [461, 465], "did": null, "src": ["s9"]},
+    {"name": "Anthemius", "title": "Emperor", "years": [467, 472], "did": null, "src": ["s9"]},
+    {"name": "Glycerius", "title": "Emperor", "years": [473, 474], "did": null, "src": ["s9"]},
+    {"name": "Julius Nepos", "title": "Emperor", "years": [474, 475], "did": null, "src": ["s9"]},
+    {"name": "Romulus Augustus", "title": "Emperor", "years": [475, 476], "did": null, "src": ["s9"]}
+   ],
+   "people": {
+    "count": null,
+    "language": null,
+    "religion": "Christian, legal from 313",
+    "food": null,
+    "clothes": null,
+    "work": "court, mint, ivory and silver work",
+    "money": null,
+    "src": ["s1", "s2"]
+   },
+   "city": {
+    "look": "Palaces, a circus 470 m long, big public baths, longer walls with many-sided towers, and new churches at the gates",
+    "has": ["walls", "palaces", "circus", "baths", "churches"],
+    "area_km2": null
+   },
+   "standing": ["roman-walls", "circus", "san-simpliciano", "santeustorgio"],
+   "known_people": [{"name": "Ambrose", "title": "bishop", "years": [374, 397], "did": "founds the great churches at the city gates", "src": ["s1", "s2"]}],
+   "events": [
+    {"year": 286, "what": "The emperor moves the capital here from Rome", "src": ["s1"]},
+    {"year": 313, "what": "Edict of Milan: Christians may worship freely", "src": ["s1", "s2"]},
+    {"year": 402, "what": "Siege by the Visigoths; the court goes to Ravenna", "src": ["s1"]},
+    {"year": 452, "what": "Attila attacks", "src": ["s2"]}
+   ],
+   "src": ["s1", "s2", "s3"]
+  },
+  {
+   "years": [476, 1044],
+   "title": "Goths, Lombards and Franks",
+   "state": "Ostrogoths, Lombards, Franks, then Holy Roman Empire",
+   "leaders": [
+    {"name": "Odoacer", "title": "King", "years": [476, 493], "did": null, "src": ["s10"]},
+    {"name": "Theodoric the Great", "title": "King", "years": [493, 526], "did": null, "src": ["s11"]},
+    {"name": "Athalaric", "title": "King", "years": [526, 534], "did": null, "src": ["s11"]},
+    {"name": "Theodahad", "title": "King", "years": [534, 536], "did": null, "src": ["s11"]},
+    {"name": "Vitiges", "title": "King", "years": [536, 540], "did": null, "src": ["s11"]},
+    {"name": "Totila", "title": "King", "years": [541, 552], "did": null, "src": ["s11"]},
+    {"name": "Alboin", "title": "King", "years": [568, 572], "did": null, "src": ["s12"]},
+    {"name": "Cleph", "title": "King", "years": [572, 574], "did": null, "src": ["s12"]},
+    {"name": "Authari", "title": "King", "years": [584, 590], "did": null, "src": ["s12"]},
+    {"name": "Agilulf", "title": "King", "years": [591, 616], "did": null, "src": ["s12"]},
+    {"name": "Liutprand, King of the Lombards", "title": "King", "years": [712, 744], "did": null, "src": ["s12"]},
+    {"name": "Louis the Pious", "title": "King", "years": [814, 840], "did": null, "src": ["s13"]},
+    {"name": "Otto I the Great", "title": "Emperor", "years": [962, 973], "did": null, "src": ["s14"]},
+    {"name": "Otto II", "title": "Emperor", "years": [973, 983], "did": null, "src": ["s14"]},
+    {"name": "Otto III", "title": "Emperor", "years": [996, 1002], "did": null, "src": ["s14"]},
+    {"name": "Henry II, Holy Roman Emperor", "title": "ruler", "years": [1014, 1024], "did": null, "src": ["s14"]},
+    {"name": "Conrad II", "title": "Emperor", "years": [1027, 1039], "did": null, "src": ["s14"]}
+   ],
+   "people": {"count": null, "language": null, "religion": "Christian", "food": null, "clothes": null, "work": "wool", "money": null, "src": ["s2"]},
+   "city": {"look": "A reduced county town inside the Roman walls, with the old churches", "has": ["walls", "churches"], "area_km2": null},
+   "standing": ["roman-walls", "san-simpliciano", "santeustorgio"],
+   "known_people": [
+    {
+     "name": "Uraias",
+     "title": "Gothic commander",
+     "years": [539, 539],
+     "did": "takes and wrecks the city",
+     "src": ["s2"],
+     "years_are": "seen in the source, not the whole reign"
+    }
+   ],
+   "events": [
+    {"year": 539, "what": "The Goths wreck the city; Procopius claims 300,000 dead", "src": ["s2"]},
+    {"year": 569, "what": "The Lombards take it", "src": ["s2"]},
+    {"year": 774, "what": "Surrender to Charlemagne", "src": ["s2"]}
+   ],
+   "src": ["s2", "s3"]
+  },
+  {
+   "years": [1045, 1276],
+   "title": "City republic",
+   "state": "Commune of Milan",
+   "leaders": [
+    {
+     "name": "Martino della Torre",
+     "title": "captain of the people",
+     "years": [1259, 1259],
+     "did": "takes power with the guilds; paves streets and digs canals",
+     "src": ["s2"],
+     "years_are": "seen in the source, not the whole reign"
+    }
+   ],
+   "people": {"count": null, "language": null, "religion": "Christian", "food": null, "clothes": null, "work": "armour and wool", "money": null, "src": ["s2"]},
+   "city": {
+    "look": "A walled city within a round moat, destroyed in 1162 and built again; a brick town hall on arches in its middle",
+    "has": ["walls", "moat", "town hall", "churches", "canals"],
+    "area_km2": null
+   },
+   "standing": ["roman-walls", "san-simpliciano", "santeustorgio", "palazzo-ragione"],
+   "known_people": [
+    {
+     "name": "Frederick I Barbarossa",
+     "title": "emperor",
+     "years": [1158, 1162],
+     "did": "besieges the city and has it destroyed",
+     "src": ["s1", "s2", "s3"],
+     "years_are": "seen in the source, not the whole reign"
+    },
+    {
+     "name": "Ottone Visconti",
+     "title": "archbishop",
+     "years": [1262, 1262],
+     "did": "named by the pope against the della Torre family",
+     "src": ["s2"],
+     "years_are": "seen in the source, not the whole reign"
+    }
+   ],
+   "events": [
+    {"year": 1157, "what": "Round moat dug", "src": ["s3"]},
+    {"year": 1162, "what": "Frederick I has most of the city destroyed", "src": ["s1", "s2"]},
+    {"year": 1183, "what": "Peace of Constance: the Lombard cities rule themselves", "src": ["s2"]},
+    {"year": 1233, "what": "Palazzo della Ragione built", "src": ["s3"]}
+   ],
+   "src": ["s1", "s2", "s3"]
+  },
+  {
+   "years": [1277, 1449],
+   "title": "Visconti lords and dukes",
+   "state": "Lordship, then Duchy of Milan",
+   "leaders": [
+    {
+     "name": "Ottone Visconti",
+     "title": "archbishop and lord",
+     "years": [1277, 1277],
+     "did": "wins the city at Desio",
+     "src": ["s2"],
+     "years_are": "seen in the source, not the whole reign"
+    },
+    {
+     "name": "Matteo I Visconti",
+     "title": "lord",
+     "years": [1302, 1311],
+     "did": "driven out in 1302 and brought back in 1311",
+     "src": ["s3"],
+     "years_are": "seen in the source, not the whole reign"
+    },
+    {
+     "name": "Gian Galeazzo Visconti",
+     "title": "Duke",
+     "years": [1395, 1402],
+     "did": "becomes the first duke in 1395; gives the cathedral its own marble quarry",
+     "src": ["s15", "s1", "s4"]
+    },
+    {"name": "Gian Maria Visconti", "title": "Duke", "years": [1402, 1412], "did": null, "src": ["s15"]},
+    {"name": "Filippo Maria Visconti", "title": "Duke", "years": [1412, 1447], "did": null, "src": ["s15"]}
+   ],
+   "people": {"count": null, "language": null, "religion": "Christian", "food": null, "clothes": null, "work": "armour, wool, trade", "money": null, "src": ["s2"]},
+   "city": {
+    "look": "One of the largest cities of Europe: a white marble cathedral rising beside brick churches, a fortress at the wall",
+    "has": ["walls", "cathedral", "castle", "town hall", "canals"],
+    "area_km2": null
+   },
+   "standing": ["san-simpliciano", "santeustorgio", "palazzo-ragione", "cathedral", "castle"],
+   "known_people": [
+    {
+     "name": "Antonio da Saluzzo",
+     "title": "archbishop",
+     "years": [1386, 1386],
+     "did": "begins the cathedral",
+     "src": ["s4"],
+     "years_are": "seen in the source, not the whole reign"
+    }
+   ],
+   "events": [
+    {"year": 1277, "what": "Battle of Desio", "src": ["s2"]},
+    {"year": 1360, "what": "Building of the castle begins", "src": ["s3"]},
+    {"year": 1386, "what": "Cathedral begun", "src": ["s3", "s4"]},
+    {"year": 1395, "what": "Milan becomes a duchy", "src": ["s1", "s2"]},
+    {"year": 1447, "what": "Ambrosian Republic, for three years", "src": ["s1", "s2"]}
+   ],
+   "src": ["s1", "s2", "s3", "s4"]
+  },
+  {
+   "years": [1450, 1534],
+   "title": "Sforza dukes and Italian wars",
+   "state": "Duchy of Milan",
+   "leaders": [
+    {
+     "name": "Francesco I Sforza",
+     "title": "Duke",
+     "years": [1450, 1466],
+     "did": "takes the city in 1450; enlarges the castle and founds the great hospital",
+     "src": ["s15", "s1", "s2"]
+    },
+    {"name": "Galeazzo Maria Sforza", "title": "Duke", "years": [1466, 1477], "did": null, "src": ["s15"]},
+    {"name": "Gian Galeazzo Sforza", "title": "Duke", "years": [1477, 1494], "did": null, "src": ["s15"]},
+    {"name": "Ludovico Sforza", "title": "Duke", "years": [1494, 1500], "did": null, "src": ["s15"]},
+    {"name": "Maximilian Sforza", "title": "Duke", "years": [1512, 1515], "did": null, "src": ["s15"]},
+    {"name": "Francesco II Sforza", "title": "Duke", "years": [1521, 1524], "did": null, "src": ["s15"]},
+    {"name": "Francesco II Sforza", "title": "Duke", "years": [1525, 1535], "did": null, "src": ["s15"]}
+   ],
+   "people": {
+    "count": null,
+    "language": null,
+    "religion": "Christian",
+    "food": null,
+    "clothes": null,
+    "work": "silk from mulberry trees, armour",
+    "money": null,
+    "src": ["s1", "s2"]
+   },
+   "city": {
+    "look": "A Renaissance court in the enlarged castle, a great hospital, Bramante's domed choir at Santa Maria delle Grazie",
+    "has": ["walls", "cathedral", "castle", "hospital", "canals"],
+    "area_km2": null
+   },
+   "standing": ["san-simpliciano", "santeustorgio", "palazzo-ragione", "cathedral", "castle", "delle-grazie"],
+   "known_people": [
+    {
+     "name": "Leonardo da Vinci",
+     "title": "painter and engineer",
+     "years": [1482, 1498],
+     "did": "paints the Last Supper, improves the canals",
+     "src": ["s2", "s3"],
+     "years_are": "seen in the source, not the whole reign"
+    },
+    {"name": "Donato Bramante", "title": "architect", "years": null, "did": "works on Santa Maria presso San Satiro and Santa Maria delle Grazie", "src": ["s1", "s2"]},
+    {"name": "Filarete", "title": "architect", "years": null, "did": "builds the entrance tower of the castle", "src": ["s1"]}
+   ],
+   "events": [
+    {"year": 1456, "what": "Great hospital begun", "src": ["s3"]},
+    {"year": 1500, "what": "Louis XII of France takes the duchy", "src": ["s2"]},
+    {"year": 1515, "what": "French victory at Marignano", "src": ["s2", "s3"]},
+    {"year": 1525, "what": "Charles V defeats the French at Pavia", "src": ["s2", "s3"]}
+   ],
+   "src": ["s1", "s2", "s3"]
+  },
+  {
+   "years": [1535, 1705],
+   "title": "Spanish rule",
+   "state": "Duchy of Milan, ruled by the kings of Spain",
+   "leaders": [
+    {"name": "Juana I of Castile", "title": "Duke", "years": [1540, 1555], "did": null, "src": ["s15"]},
+    {"name": "Charles V, Holy Roman Emperor", "title": "Duke", "years": [1555, 1556], "did": null, "src": ["s15"]},
+    {"name": "Philip II of Spain", "title": "Duke", "years": [1556, 1598], "did": null, "src": ["s15"]},
+    {"name": "Philip III of Spain", "title": "Duke", "years": [1598, 1621], "did": null, "src": ["s15"]},
+    {"name": "Philip IV of Spain", "title": "Duke", "years": [1621, 1665], "did": null, "src": ["s15"]},
+    {"name": "Charles II of Spain", "title": "Duke", "years": [1665, 1700], "did": null, "src": ["s15"]}
+   ],
+   "people": {
+    "count": [{"min": 130000, "max": 130000, "year": 1629}],
+    "language": null,
+    "religion": "Catholic",
+    "food": null,
+    "clothes": null,
+    "work": "arms for the Spanish army, silk",
+    "money": null,
+    "src": ["s2"],
+    "note": "130,000 before the plague of 1629 to 1631"
+   },
+   "city": {
+    "look": "A garrison city with new church fronts and a public library; the cathedral still unfinished",
+    "has": ["walls", "cathedral", "castle", "library", "churches"],
+    "area_km2": null
+   },
+   "standing": ["san-simpliciano", "santeustorgio", "palazzo-ragione", "cathedral", "castle", "delle-grazie"],
+   "known_people": [
+    {"name": "Federico Borromeo", "title": "archbishop", "years": null, "did": "directs work in the cathedral", "src": ["s4"]},
+    {
+     "name": "Carlo Buzzi",
+     "title": "architect",
+     "years": [1649, 1649],
+     "did": "turns the cathedral front back to Gothic",
+     "src": ["s4"],
+     "years_are": "seen in the source, not the whole reign"
+    }
+   ],
+   "events": [
+    {"year": 1577, "what": "Cathedral consecrated", "src": ["s4"]},
+    {"year": 1609, "what": "Ambrosiana library opens", "src": ["s3"]},
+    {"year": 1629, "what": "Plague begins: 60,000 die by 1631", "src": ["s1", "s2"]}
+   ],
+   "src": ["s1", "s2", "s3", "s4"]
+  },
+  {
+   "years": [1706, 1814],
+   "title": "Austria, then Napoleon",
+   "state": "Habsburg Austria, then French client states and the Kingdom of Italy",
+   "leaders": [
+    {"name": "Maria Theresa of Austria", "title": "Duke", "years": [1740, 1780], "did": null, "src": ["s15"]},
+    {"name": "Napoleon", "title": "king of Italy", "years": [1805, 1814], "did": "crowned in the cathedral", "src": ["s1", "s2", "s3"]}
+   ],
+   "people": {"count": null, "language": null, "religion": "Catholic", "food": null, "clothes": null, "work": null, "money": null, "src": ["s1"]},
+   "city": {
+    "look": "New classical palaces, a great opera house, public gardens, a round arena and a triumphal arch begun",
+    "has": ["walls", "cathedral", "theatre", "palaces", "arena", "castle"],
+    "area_km2": null
+   },
+   "standing": ["san-simpliciano", "santeustorgio", "palazzo-ragione", "cathedral", "castle", "delle-grazie", "la-scala", "royal-villa"],
+   "known_people": [
+    {
+     "name": "Giuseppe Piermarini",
+     "title": "architect",
+     "years": [1778, 1778],
+     "did": "builds La Scala",
+     "src": ["s1", "s3"],
+     "years_are": "seen in the source, not the whole reign"
+    },
+    {
+     "name": "Luigi Cagnola",
+     "title": "architect",
+     "years": [1807, 1807],
+     "did": "begins the Arch of Peace",
+     "src": ["s2", "s7"],
+     "years_are": "seen in the source, not the whole reign"
+    }
+   ],
+   "events": [
+    {"year": 1778, "what": "La Scala opens", "src": ["s1", "s3"]},
+    {"year": 1796, "what": "French troops enter; capital of a new republic", "src": ["s1", "s2"]},
+    {"year": 1805, "what": "Napoleon is crowned King of Italy", "src": ["s3"]}
+   ],
+   "src": ["s1", "s2", "s3", "s7"]
+  },
+  {
+   "years": [1815, 1900],
+   "title": "Austrian again, then Italy's workshop",
+   "state": "Austrian Empire, then Kingdom of Italy",
+   "leaders": [
+    {"name": "Francis II, Holy Roman Emperor", "title": "ruler", "years": [1792, 1835], "did": null, "src": ["s16"]},
+    {"name": "Ferdinand I of Austria", "title": "Emperor", "years": [1835, 1848], "did": null, "src": ["s16"]},
+    {"name": "Franz Joseph I of Austria", "title": "Emperor", "years": [1848, 1900], "did": null, "src": ["s16"]},
+    {"name": "Victor Emmanuel II of Italy", "title": "King", "years": [1861, 1878], "did": null, "src": ["s17"]},
+    {"name": "Umberto I of Italy", "title": "King", "years": [1878, 1900], "did": null, "src": ["s17"]}
+   ],
+   "people": {
+    "count": [{"min": 261976, "max": 261976, "year": 1871}, {"min": 321839, "max": 321839, "year": 1881}, {"min": 470558, "max": 470558, "year": 1897}],
+    "language": null,
+    "religion": "Catholic",
+    "food": null,
+    "clothes": null,
+    "work": "industry, banking, silk",
+    "money": null,
+    "src": ["s1", "s3"]
+   },
+   "city": {
+    "look": "The cathedral front finished, a glass-roofed arcade beside it, railway stations, factories and electric light",
+    "has": ["cathedral", "theatre", "arcade", "railway", "factories"],
+    "area_km2": null
+   },
+   "standing": ["san-simpliciano", "santeustorgio", "palazzo-ragione", "cathedral", "castle", "delle-grazie", "la-scala", "arch-of-peace", "royal-villa"],
+   "known_people": [
+    {
+     "name": "Joseph Radetzky",
+     "title": "field marshal",
+     "years": [1848, 1848],
+     "did": "has to leave the city for a time",
+     "src": ["s1", "s2"],
+     "years_are": "seen in the source, not the whole reign"
+    },
+    {
+     "name": "Fiorenzo Bava Beccaris",
+     "title": "general",
+     "years": [1898, 1898],
+     "did": "has troops fire on the crowd",
+     "src": ["s2"],
+     "years_are": "seen in the source, not the whole reign"
+    }
+   ],
+   "events": [
+    {"year": 1840, "what": "Railway to Monza", "src": ["s3"]},
+    {"year": 1848, "what": "Five Days: the people drive out the Austrian army for some months", "src": ["s1", "s2"]},
+    {"year": 1877, "what": "Galleria Vittorio Emanuele II built", "src": ["s3"]},
+    {"year": 1883, "what": "Electric power station opens", "src": ["s3"]},
+    {"year": 1898, "what": "Riots over the price of food are put down by the army", "src": ["s2"]}
+   ],
+   "src": ["s1", "s2", "s3"]
+  }
+ ],
+ "places": [
+  {
+   "id": "roman-walls",
+   "name": "Walls of Maximian",
+   "kind": "wall",
+   "years": [286, 1162],
+   "where": {"text": "around the late Roman city", "near": null, "metres": null, "bearing": null},
+   "size": {"width": null, "depth": null, "height": null, "length": 4500, "tower.height": 16.6, "text": "about 4.5 km long; one tower still 16.6 m high"},
+   "made_of": ["stone"],
+   "look": "A stone wall with many 24-sided towers",
+   "sure": {"level": "partly", "why": "Built under Maximian, exact year not given; 1162 is the year the city was destroyed, not a year given for the wall"},
+   "src": ["s1", "s2"]
+  },
+  {
+   "id": "circus",
+   "name": "Circus",
+   "kind": "circus",
+   "years": [286, 402],
+   "where": {"text": null, "near": null, "metres": null, "bearing": null},
+   "size": {"width": 85, "depth": null, "height": null, "length": 470, "text": "470 by 85 m"},
+   "made_of": null,
+   "look": null,
+   "sure": {"level": "partly", "why": "Built under Maximian; when it fell out of use is not given"},
+   "src": ["s1"]
+  },
+  {
+   "id": "san-simpliciano",
+   "name": "San Simpliciano",
+   "kind": "church",
+   "years": [401, 1900],
+   "where": {"text": "at a gate of the Roman city", "near": "center", "metres": 889, "bearing": 331},
+   "size": {"width": null, "depth": null, "height": 22, "text": "original walls kept up to 22 m"},
+   "made_of": null,
+   "look": "An early Christian church in the plan of a Latin cross, with a later Romanesque look",
+   "sure": {"level": "estimated", "why": "The start year is an estimate: the page says begun by Ambrose, who died in 397, and finished by the next bishop"},
+   "src": ["s1", "s5"]
+  },
+  {
+   "id": "santeustorgio",
+   "name": "Sant'Eustorgio",
+   "kind": "church",
+   "years": [350, 1900],
+   "where": {"text": "at a gate of the Roman city", "near": "center", "metres": 1587, "bearing": 205},
+   "size": {"width": null, "depth": null, "height": null},
+   "made_of": null,
+   "look": "A Romanesque church on an early Christian site",
+   "sure": {"level": "partly", "why": "Probably founded in the 4th century; 350 stands for the middle of it"},
+   "src": ["s1", "s6"]
+  },
+  {
+   "id": "palazzo-ragione",
+   "name": "Palazzo della Ragione",
+   "kind": "town hall",
+   "years": [1233, 1900],
+   "where": {"text": null, "near": null, "metres": null, "bearing": null},
+   "size": {"width": null, "depth": null, "height": null},
+   "made_of": null,
+   "look": null,
+   "sure": {"level": "documented", "why": "Year from the timeline"},
+   "src": ["s3"]
+  },
+  {
+   "id": "cathedral",
+   "name": "Milan Cathedral",
+   "kind": "church",
+   "years": [1386, 1900],
+   "where": {"text": "in the centre", "near": "center", "metres": 319, "bearing": 160},
+   "size": {"width": 92, "depth": 158.6, "height": 108, "text": "158.6 m long, 92 m wide, 108 m high"},
+   "made_of": ["brick", "marble"],
+   "look": "A huge Gothic church covered in marble",
+   "changes": [{"year": 1510, "what": "octagonal dome finished"}, {"year": 1577, "what": "consecrated"}, {"year": 1762, "what": "gilded statue of the Virgin set on the top spire"}],
+   "sure": {"level": "documented", "why": "Begun 1386; the sizes are of the finished church"},
+   "src": ["s3", "s4"]
+  },
+  {
+   "id": "castle",
+   "name": "Sforza Castle",
+   "kind": "castle",
+   "years": [1360, 1900],
+   "where": {"text": null, "near": null, "metres": null, "bearing": null},
+   "size": {"width": null, "depth": null, "height": null},
+   "made_of": null,
+   "look": "A large fortress with a high entrance tower in the middle",
+   "changes": [{"year": 1450, "what": "rebuilding under Francesco Sforza"}],
+   "sure": {"level": "documented", "why": "Begun 1360 as a Visconti castle, enlarged by the Sforza"},
+   "src": ["s1", "s2", "s3"]
+  },
+  {
+   "id": "delle-grazie",
+   "name": "Santa Maria delle Grazie",
+   "kind": "church",
+   "years": [1482, 1900],
+   "where": {"text": null, "near": null, "metres": null, "bearing": null},
+   "size": {"width": null, "depth": null, "height": null},
+   "made_of": null,
+   "look": null,
+   "changes": [{"year": 1498, "what": "Leonardo finishes the Last Supper in the dining hall"}],
+   "sure": {"level": "partly", "why": "1482 is the year in the timeline; the choir is by Bramante"},
+   "src": ["s1", "s3"]
+  },
+  {
+   "id": "la-scala",
+   "name": "La Scala",
+   "kind": "theatre",
+   "years": [1778, 1900],
+   "where": {"text": null, "near": null, "metres": null, "bearing": null},
+   "size": {"width": null, "depth": null, "height": null},
+   "made_of": null,
+   "look": null,
+   "sure": {"level": "documented", "why": "Opening year is given"},
+   "src": ["s1", "s3"]
+  },
+  {
+   "id": "arch-of-peace",
+   "name": "Arch of Peace",
+   "kind": "gate",
+   "years": [1838, 1900],
+   "where": {"text": null, "near": "center", "metres": 1686, "bearing": 306},
+   "size": {"width": 24, "depth": null, "height": 25, "text": "25 m high, 24 m wide"},
+   "made_of": ["marble", "bronze"],
+   "look": "A triumphal arch with Corinthian columns, reliefs and statues",
+   "sure": {"level": "documented", "why": "Begun 1807, finished 1838"},
+   "src": ["s2", "s7"]
+  },
+  {
+   "id": "royal-villa",
+   "name": "Royal Villa (Villa Belgiojoso)",
+   "kind": "palace",
+   "years": [1796, 1900],
+   "where": {"text": null, "near": "center", "metres": 980, "bearing": 51},
+   "size": {"width": null, "depth": null, "height": null},
+   "made_of": null,
+   "look": "A Neoclassical town palace",
+   "sure": {"level": "documented", "why": "Built 1790 to 1796 by Leopoldo Pollack"},
+   "src": ["s1", "s8"]
+  }
+ ],
+ "open": [
+  "Who led the city between 1259 and 1378, year by year?",
+  "What stood in the city just after 1162?",
+  "Size of the Sforza castle",
+  "Daily dress and food of the ducal city"
+ ],
+ "sources": {
+  "s1": {"title": "Milan (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Milan"},
+  "s2": {"title": "History of Milan (Wikipedia)", "url": "https://en.wikipedia.org/wiki/History_of_Milan"},
+  "s3": {"title": "Timeline of Milan (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Timeline_of_Milan"},
+  "s4": {"title": "Milan Cathedral (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Milan_Cathedral"},
+  "s5": {"title": "Basilica of San Simpliciano (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Basilica_of_San_Simpliciano"},
+  "s6": {"title": "Basilica of Sant'Eustorgio (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Basilica_of_Sant'Eustorgio"},
+  "s7": {"title": "Porta Sempione (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Porta_Sempione"},
+  "s8": {"title": "Villa Belgiojoso Bonaparte (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Villa_Belgiojoso_Bonaparte"},
+  "s9": {"title": "Rulers: Roman Empire", "url": "https://www.wikidata.org/wiki/Q2277"},
+  "s10": {"title": "Rulers: Kingdom of Odoacer", "url": "https://www.wikidata.org/wiki/Q3755547"},
+  "s11": {"title": "Rulers: Ostrogothic Kingdom", "url": "https://www.wikidata.org/wiki/Q583038"},
+  "s12": {"title": "Rulers: Kingdom of the Lombards", "url": "https://www.wikidata.org/wiki/Q854415"},
+  "s13": {"title": "Rulers: Frankish Kingdom", "url": "https://www.wikidata.org/wiki/Q146246"},
+  "s14": {"title": "Rulers: Holy Roman Empire", "url": "https://www.wikidata.org/wiki/Q12548"},
+  "s15": {"title": "Rulers: Duchy of Milan", "url": "https://www.wikidata.org/wiki/Q153529"},
+  "s16": {"title": "Rulers: Austria under the Habsburgs", "url": "https://www.wikidata.org/wiki/Q699964"},
+  "s17": {"title": "Rulers: Kingdom of Italy", "url": "https://www.wikidata.org/wiki/Q172579"}
+ }
+}

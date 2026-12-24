@@ -1,0 +1,196 @@
+{
+ "people": {
+  "fatima": {
+   "name": "Fatima, queen and Mwinyi Mkuu",
+   "life": null,
+   "page": "Stone Town"
+  },
+  "said": {
+   "name": "Said bin Sultan",
+   "life": null,
+   "page": "Stone Town"
+  },
+  "majid": {
+   "name": "Majid bin Said",
+   "life": null,
+   "page": "Stone Town"
+  },
+  "barghash": {
+   "name": "Barghash bin Said",
+   "life": null,
+   "page": "Stone Town"
+  },
+  "steere": {
+   "name": "Edward Steere",
+   "life": null,
+   "page": "Stone Town"
+  },
+  "tippu": {
+   "name": "Tippu Tip",
+   "life": null,
+   "page": "Stone Town"
+  }
+ },
+ "groups": {
+  "patricians": {
+   "name": "Local patricians",
+   "kind": "town families",
+   "page": "Stone Town"
+  },
+  "oman": {
+   "name": "Sultanate of Oman",
+   "kind": "state",
+   "page": "Stone Town"
+  },
+  "mazrui": {
+   "name": "Mazrui of Mombasa",
+   "kind": "ruling family",
+   "page": "Stone Town"
+  },
+  "britain": {
+   "name": "Britain",
+   "kind": "empire",
+   "page": "Stone Town"
+  },
+  "sultanate": {
+   "name": "Sultanate of Zanzibar",
+   "kind": "state",
+   "page": "Stone Town"
+  }
+ },
+ "power": [
+  {
+   "who": "fatima",
+   "holds": [
+    "office",
+    "people"
+   ],
+   "years": [
+    1710,
+    1710
+   ],
+   "what": "Keeps most political power beside the Omani governor",
+   "page": "Stone Town"
+  },
+  {
+   "who": "oman",
+   "holds": [
+    "army"
+   ],
+   "years": [
+    1699,
+    null
+   ],
+   "what": "Keeps about fifty soldiers in the fort",
+   "page": "Stone Town"
+  },
+  {
+   "who": "said",
+   "holds": [
+    "office",
+    "money"
+   ],
+   "years": [
+    1824,
+    null
+   ],
+   "what": "Rules from the town and has cloves planted",
+   "page": "Timeline of Zanzibar City"
+  },
+  {
+   "who": "barghash",
+   "holds": [
+    "office"
+   ],
+   "years": [
+    1870,
+    null
+   ],
+   "what": "Second sultan, builder of six palaces",
+   "page": "Timeline of Zanzibar City"
+  },
+  {
+   "who": "tippu",
+   "holds": [
+    "money"
+   ],
+   "years": null,
+   "what": "Slave trader living in the town",
+   "page": "Zanzibar City"
+  },
+  {
+   "who": "steere",
+   "holds": [
+    "office"
+   ],
+   "years": null,
+   "what": "Third bishop, builds a church on the old slave market",
+   "page": "Stone Town"
+  }
+ ],
+ "ties": [
+  {
+   "from": "patricians",
+   "tie": "allied",
+   "to": "oman",
+   "years": null,
+   "what": "They invite the sultan for defence against the Portuguese",
+   "sure": "accepted",
+   "page": "Stone Town"
+  },
+  {
+   "from": "mazrui",
+   "tie": "at war",
+   "to": "oman",
+   "years": [
+    1753,
+    1753
+   ],
+   "what": "Attack the fort without success",
+   "sure": "accepted",
+   "page": "Timeline of Zanzibar City"
+  },
+  {
+   "from": "majid",
+   "tie": "member",
+   "to": "sultanate",
+   "years": [
+    1861,
+    null
+   ],
+   "what": "First to rule it apart from Oman",
+   "sure": "accepted",
+   "page": "Stone Town"
+  },
+  {
+   "from": "britain",
+   "tie": "at war",
+   "to": "sultanate",
+   "years": [
+    1896,
+    1896
+   ],
+   "what": "Shells the town for 45 minutes until the sultan gives up",
+   "sure": "accepted",
+   "page": "Stone Town"
+  }
+ ],
+ "turns": [
+  {
+   "year": 1861,
+   "from": "oman",
+   "to": "sultanate",
+   "how": "separation",
+   "what": "A war of succession splits Zanzibar from Oman",
+   "page": "Stone Town"
+  },
+  {
+   "year": 1890,
+   "from": "sultanate",
+   "to": "britain",
+   "how": "treaty",
+   "what": "Zanzibar becomes a British protectorate, the sultan keeps some power",
+   "page": "Stone Town"
+  }
+ ]
+}

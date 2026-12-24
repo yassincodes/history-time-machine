@@ -1,0 +1,494 @@
+{
+ "id": "manila",
+ "name": "Manila",
+ "at": [14.5958, 120.9772],
+ "years": [1258, 1900],
+ "about": "A port at the mouth of the Pasig: a rajah's stockade, then the walled Spanish city of the galleon trade, facing the Chinese quarter of Binondo.",
+ "eras": [
+  {
+   "years": [1258, 1479],
+   "title": "Fortified town on the Pasig",
+   "state": "Local rulers; Majapahit claims it in the 14th century",
+   "leaders": [
+    {
+     "name": "Avirjirkaya",
+     "title": "rajah",
+     "years": [1258, 1258],
+     "did": "by later family histories, ruler beaten by a commander from Brunei",
+     "src": ["s2"],
+     "years_are": "seen in the source, not the whole reign"
+    }
+   ],
+   "people": {
+    "count": null,
+    "language": "Tagalog",
+    "religion": "local beliefs with Hindu influence",
+    "food": null,
+    "clothes": null,
+    "work": "trade with China; boats, rice, tubers",
+    "money": null,
+    "src": ["s1", "s2"],
+    "wider": ["work"]
+   },
+   "city": {"look": "A stockaded settlement and trading place south of the river mouth, thatched houses on posts", "has": ["walls", "harbour"], "area_km2": null},
+   "standing": [],
+   "known_people": null,
+   "events": [{"year": 1258, "what": "By a genealogy, Rajah Ahmad of Brunei beats Avirjirkaya here", "src": ["s2"]}],
+   "src": ["s1", "s2"]
+  },
+  {
+   "years": [1480, 1570],
+   "title": "Maynila of the rajahs",
+   "state": "Rajahs of Maynila, tied to Brunei",
+   "leaders": [
+    {
+     "name": "Salalila",
+     "title": "rajah",
+     "years": [1480, 1480],
+     "did": "about this year rajah; Islamic line that rivals Tondo",
+     "src": ["s2", "s3"],
+     "years_are": "seen in the source, not the whole reign"
+    },
+    {
+     "name": "Rajah Matanda",
+     "title": "rajah",
+     "years": [1521, 1570],
+     "did": "Prince Ache, a kinsman of the rulers of Brunei",
+     "src": ["s1", "s2", "s3"],
+     "years_are": "seen in the source, not the whole reign"
+    },
+    {
+     "name": "Rajah Sulayman",
+     "title": "rajah",
+     "years": [1570, 1571],
+     "did": "refuses to submit to Spain; falls in the battle of Bangkusay by the city page",
+     "src": ["s1", "s2", "s3"],
+     "years_are": "seen in the source, not the whole reign"
+    }
+   ],
+   "people": {
+    "count": null,
+    "language": "Tagalog, with Malay for rule and trade",
+    "religion": "Islam and local beliefs",
+    "food": null,
+    "clothes": null,
+    "work": "trade with China, Brunei and the islands",
+    "money": null,
+    "src": ["s1", "s2"]
+   },
+   "city": {"look": "A fortified town on the south bank, facing Tondo on the north bank", "has": ["walls", "harbour"], "area_km2": null},
+   "standing": [],
+   "known_people": [{"name": "Lakandula", "title": "ruler of Tondo", "years": null, "did": "rules the town across the river and makes peace with the Spanish", "src": ["s2"]}],
+   "events": [
+    {"year": 1521, "what": "Prince Ache becomes rajah", "src": ["s3"]},
+    {"year": 1570, "what": "Martin de Goiti attacks and takes the town; it burns", "src": ["s2", "s3"]}
+   ],
+   "src": ["s1", "s2", "s3"]
+  },
+  {
+   "years": [1571, 1589],
+   "title": "Spanish town of wood",
+   "state": "Spanish Empire",
+   "leaders": [
+    {"name": "Miguel López de Legazpi", "title": "Governor-General", "years": [1566, 1572], "did": "founds the Spanish city in 1571", "src": ["s9", "s1", "s2", "s3"]},
+    {"name": "Guido de Lavezaris", "title": "Governor-General", "years": [1572, 1575], "did": null, "src": ["s9"]},
+    {"name": "Francisco de Sande", "title": "Governor-General", "years": [1575, 1580], "did": null, "src": ["s9"]},
+    {"name": "Gonzalo Ronquillo de Peñalosa", "title": "Governor-General", "years": [1580, 1583], "did": null, "src": ["s9"]},
+    {"name": "Diego Ronquillo", "title": "Governor-General", "years": [1583, 1584], "did": null, "src": ["s9"]},
+    {"name": "Santiago de Vera", "title": "Governor-General", "years": [1584, 1590], "did": null, "src": ["s9"]}
+   ],
+   "people": {
+    "count": null,
+    "language": "Tagalog, Spanish",
+    "religion": "Catholicism, Islam and local beliefs",
+    "food": null,
+    "clothes": null,
+    "work": "Mexican silver for Chinese silk, Indian gems and spices; the yearly galleon to Acapulco",
+    "money": null,
+    "src": ["s1", "s2"]
+   },
+   "city": {"look": "A new Spanish town on the ashes of the old one, with a fort at the river mouth", "has": ["fort", "houses", "churches"], "area_km2": null},
+   "standing": ["manila-cathedral", "quiapo-church"],
+   "known_people": [
+    {"name": "Juan de Salcedo", "title": "captain", "years": null, "did": "grandson of Legazpi, takes part in the conquest", "src": ["s1", "s2"]},
+    {"name": "Martin de Goiti", "title": "captain", "years": null, "did": "takes the town in 1570", "src": ["s2", "s3"]}
+   ],
+   "events": [
+    {"year": 1571, "what": "Legazpi takes the site and gives it the title of city", "src": ["s1", "s2"]},
+    {"year": 1574, "what": "The fleet of the pirate Limahong attacks and is beaten off", "src": ["s1", "s2", "s3"]},
+    {"year": 1579, "what": "Manila gets a Catholic bishop", "src": ["s3"]},
+    {"year": 1581, "what": "The first cathedral, of nipa, wood and bamboo, is consecrated", "src": ["s6"]},
+    {"year": 1583, "what": "A great fire", "src": ["s3"]}
+   ],
+   "src": ["s1", "s2", "s3"]
+  },
+  {
+   "years": [1590, 1761],
+   "title": "Walled city of the galleon trade",
+   "state": "Spanish Empire",
+   "leaders": [
+    {"name": "Santiago de Vera", "title": "Governor-General", "years": [1584, 1590], "did": null, "src": ["s9"]},
+    {"name": "Gómez Pérez Dasmariñas", "title": "Governor-General", "years": [1590, 1593], "did": null, "src": ["s9"]},
+    {"name": "Luis Pérez Dasmariñas", "title": "Governor-General", "years": [1593, 1596], "did": null, "src": ["s9"]},
+    {"name": "Francisco de Tello de Guzmán", "title": "Governor-General", "years": [1596, 1602], "did": null, "src": ["s9"]},
+    {"name": "Pedro Bravo de Acuña", "title": "Governor-General", "years": [1602, 1606], "did": null, "src": ["s9"]},
+    {"name": "Rodrigo de Vivero y Aberrucia", "title": "Governor-General", "years": [1608, 1609], "did": null, "src": ["s9"]},
+    {"name": "Juan de Silva", "title": "Governor-General", "years": [1609, 1616], "did": null, "src": ["s9"]},
+    {"name": "Andrés Alcaraz", "title": "Governor-General", "years": [1616, 1618], "did": null, "src": ["s9"]},
+    {"name": "Juan Niño de Tabora", "title": "Governor-General", "years": [1626, 1632], "did": null, "src": ["s9"]},
+    {"name": "Sebastián Hurtado de Corcuera", "title": "Governor-General", "years": [1635, 1644], "did": null, "src": ["s9"]},
+    {"name": "Diego Fajardo Chacón", "title": "Governor-General", "years": [1644, 1653], "did": null, "src": ["s9"]},
+    {"name": "Sabiniano Manrique de Lara", "title": "Governor-General", "years": [1653, 1663], "did": null, "src": ["s9"]},
+    {"name": "Diego de Salcedo", "title": "Governor-General", "years": [1663, 1668], "did": null, "src": ["s9"]},
+    {"name": "Juan Manuel de la Peña Bonifaz", "title": "Governor-General", "years": [1668, 1669], "did": null, "src": ["s9"]},
+    {"name": "Manuel de León y Saravia", "title": "Governor-General", "years": [1669, 1677], "did": null, "src": ["s9"]},
+    {"name": "Juan de Vargas y Hurtado", "title": "Governor-General", "years": [1678, 1684], "did": null, "src": ["s9"]},
+    {"name": "Gabriel de Curucealegui y Arriola", "title": "Governor-General", "years": [1684, 1689], "did": null, "src": ["s9"]},
+    {"name": "Fernando Manuel de Bustillo Bustamante y Rueda", "title": "Governor-General", "years": [1717, 1719], "did": null, "src": ["s9"]},
+    {"name": "Toribio José Cosio y Campo", "title": "Governor-General", "years": [1721, 1729], "did": null, "src": ["s9"]},
+    {"name": "Gaspar de la Torre y Ayala", "title": "Governor-General", "years": [1739, 1745], "did": null, "src": ["s9"]},
+    {"name": "Francisco José de Ovando, 1st Marquis of Brindisi", "title": "Governor-General", "years": [1750, 1754], "did": null, "src": ["s9"]},
+    {"name": "Miguel Lino de Ezpeleta", "title": "Governor-General", "years": [1759, 1761], "did": null, "src": ["s9"]},
+    {"name": "Manuel Rojo del Río y Vieyra", "title": "Governor-General", "years": [1761, 1762], "did": null, "src": ["s9"]}
+   ],
+   "people": {
+    "count": null,
+    "language": "Tagalog, Spanish, Chinese and many others",
+    "religion": "Catholicism",
+    "food": null,
+    "clothes": null,
+    "work": "Mexican silver for Chinese silk, Indian gems and spices; the yearly galleon to Acapulco",
+    "money": "Mexican silver",
+    "note": "In 1603 there were 25,000 Chinese, 14,437 native families and 3,528 mixed Spanish and Filipino families",
+    "src": ["s1"]
+   },
+   "city": {
+    "look": "Stone walls round a tight Spanish town of convents and churches, Intramuros, its guns turned on the Chinese quarter of Binondo across the river. Low, thick, buttressed buildings against earthquakes",
+    "has": ["walls", "churches", "convents", "fort", "markets", "harbour"],
+    "area_km2": null
+   },
+   "standing": ["intramuros-walls", "san-agustin", "san-ignacio-old", "manila-cathedral", "quiapo-church"],
+   "known_people": null,
+   "events": [
+    {"year": 1590, "what": "Work begins on the walls; a printing press is set up", "src": ["s3"]},
+    {"year": 1595, "what": "Manila is decreed capital of the Philippines", "src": ["s2"]},
+    {"year": 1603, "what": "A Chinese rising", "src": ["s3"]},
+    {"year": 1611, "what": "The University of Santo Tomas is founded", "src": ["s3"]},
+    {"year": 1645, "what": "Great earthquakes destroy the cathedral", "src": ["s3", "s6"]},
+    {"year": 1662, "what": "The Chinese revolt again", "src": ["s2"]}
+   ],
+   "src": ["s1", "s2", "s3"]
+  },
+  {
+   "years": [1762, 1763],
+   "title": "British occupation",
+   "state": "Great Britain",
+   "leaders": [
+    {"name": "Manuel Rojo del Río y Vieyra", "title": "Governor-General", "years": [1761, 1762], "did": null, "src": ["s9"]},
+    {"name": "Dawsonne Drake", "title": "Governor-General", "years": [1762, 1764], "did": null, "src": ["s9"]}
+   ],
+   "people": {"count": null, "language": "Tagalog, Spanish, Chinese", "religion": "Catholicism", "food": null, "clothes": null, "work": null, "money": null, "src": ["s1", "s2"]},
+   "city": {"look": null, "has": ["walls", "churches", "fort"], "area_km2": null},
+   "standing": ["intramuros-walls", "san-agustin", "san-ignacio-old", "manila-cathedral", "quiapo-church"],
+   "known_people": [{"name": "Simón de Anda y Salazar", "title": "governor", "years": null, "did": "holds out against the British from Bulacan and Bacolor", "src": ["s2"]}],
+   "events": [
+    {"year": 1762, "what": "British forces take the city in October; Archbishop Rojo signs the surrender", "src": ["s1", "s2"]},
+    {"year": 1763, "what": "The Treaty of Paris ends the war; the British leave the next year", "src": ["s1"]}
+   ],
+   "src": ["s1", "s2"]
+  },
+  {
+   "years": [1764, 1820],
+   "title": "Last years of the galleons",
+   "state": "Spanish Empire",
+   "leaders": [
+    {"name": "Dawsonne Drake", "title": "Governor-General", "years": [1762, 1764], "did": null, "src": ["s9"]},
+    {"name": "Francisco Javier de la Torre", "title": "Governor-General", "years": [1764, 1765], "did": null, "src": ["s9"]},
+    {"name": "José Antonio Raón Gutiérrez", "title": "Governor-General", "years": [1765, 1770], "did": null, "src": ["s9"]},
+    {"name": "Simón de Anda y Salazar", "title": "Governor-General", "years": [1770, 1776], "did": null, "src": ["s9"]},
+    {"name": "Pedro de Sarrio", "title": "Governor-General", "years": [1776, 1778], "did": null, "src": ["s9"]},
+    {"name": "Félix Berenguer de Marquina", "title": "Governor-General", "years": [1788, 1793], "did": null, "src": ["s9"]},
+    {"name": "Rafael María de Aguilar", "title": "Governor-General", "years": [1793, 1806], "did": null, "src": ["s9"]},
+    {"name": "Mariano Fernández de Folgueras", "title": "Governor-General", "years": [1806, 1810], "did": null, "src": ["s9"]},
+    {"name": "José Gardoqui Jaraveitia", "title": "Governor-General", "years": [1813, 1816], "did": null, "src": ["s9"]},
+    {"name": "Mariano Fernández de Folgueras", "title": "Governor-General", "years": [1816, 1822], "did": null, "src": ["s9"]}
+   ],
+   "people": {
+    "count": null,
+    "language": "Tagalog, Spanish, Chinese",
+    "religion": "Catholicism",
+    "food": null,
+    "clothes": null,
+    "work": "Mexican silver for Chinese silk, Indian gems and spices; the yearly galleon to Acapulco, until 1815",
+    "money": null,
+    "src": ["s1"]
+   },
+   "city": {"look": "The walled city again under Spain, with the Mexican soldiers' suburb of Ermita to the south", "has": ["walls", "churches", "fort"], "area_km2": null},
+   "standing": ["intramuros-walls", "san-agustin", "san-ignacio-old", "manila-cathedral", "quiapo-church"],
+   "known_people": null,
+   "events": [
+    {"year": 1787, "what": "La Perouse finds a regiment of 1,300 Mexicans in garrison", "src": ["s1"]},
+    {"year": 1798, "what": "A British squadron slips into the harbour in January and takes three gunboats", "src": ["s2"]},
+    {"year": 1815, "what": "The galleon trade ends", "src": ["s2"]}
+   ],
+   "src": ["s1", "s2"]
+  },
+  {
+   "years": [1821, 1895],
+   "title": "Open port under direct Spanish rule",
+   "state": "Spain",
+   "leaders": [
+    {"name": "Mariano Fernández de Folgueras", "title": "Governor-General", "years": [1816, 1822], "did": null, "src": ["s9"]},
+    {"name": "Mariano Ricafort Palacín y Abarca", "title": "Governor-General", "years": [1825, 1830], "did": null, "src": ["s9"]},
+    {"name": "Pedro Antonio Salazar y Salazar", "title": "Governor-General", "years": [1835, 1837], "did": null, "src": ["s9"]},
+    {"name": "Andrés García Camba", "title": "Governor-General", "years": [1837, 1838], "did": null, "src": ["s9"]},
+    {"name": "Marcelino de Oraá Lecumberri", "title": "Governor-General", "years": [1841, 1843], "did": null, "src": ["s9"]},
+    {"name": "Narciso Clavería y Zaldúa", "title": "Governor-General", "years": [1844, 1849], "did": null, "src": ["s9"]},
+    {"name": "Juan Antonio de Urbiztondo", "title": "Governor-General", "years": [1850, 1853], "did": null, "src": ["s9"]},
+    {"name": "Fernando Norzagaray y Escudero", "title": "Governor-General", "years": [1857, 1860], "did": null, "src": ["s9"]},
+    {"name": "José Lémery", "title": "Governor-General", "years": [1860, 1862], "did": null, "src": ["s9"]},
+    {"name": "Rafael Echagüe", "title": "Governor-General", "years": [1862, 1865], "did": null, "src": ["s9"]},
+    {"name": "Juan de Lara", "title": "Governor-General", "years": [1865, 1866], "did": null, "src": ["s9"]},
+    {"name": "Manuel Rodríguez-Fito y Bueno", "title": "Governor-General", "years": [1866, 1867], "did": null, "src": ["s9"]},
+    {"name": "José de la Gándara y Navarro", "title": "Governor-General", "years": [1867, 1869], "did": null, "src": ["s9"]},
+    {"name": "Carlos María de la Torre y Nava Cerrada", "title": "Governor-General", "years": [1869, 1871], "did": null, "src": ["s9"]},
+    {"name": "Rafael de Izquierdo y Gutiérrez", "title": "Governor-General", "years": [1871, 1873], "did": null, "src": ["s9"]},
+    {"name": "Juan Alaminos y Vivar", "title": "Governor-General", "years": [1873, 1874], "did": null, "src": ["s9"]},
+    {"name": "Manuel Blanco Valderrama", "title": "Governor-General", "years": [1874, 1877], "did": null, "src": ["s9"]},
+    {"name": "Domingo Moriones i Murillo", "title": "Governor-General", "years": [1877, 1880], "did": null, "src": ["s9"]},
+    {"name": "Fernando Primo de Rivera y Sobremonte", "title": "Governor-General", "years": [1880, 1883], "did": null, "src": ["s9"]},
+    {"name": "Joaquín Jovellar y Soler", "title": "Governor-General", "years": [1883, 1885], "did": null, "src": ["s9"]},
+    {"name": "Antonio Candalija y Uribe", "title": "Governor-General", "years": [1885, 1886], "did": null, "src": ["s9"]},
+    {"name": "Emilio Terrero y Perinat", "title": "Governor-General", "years": [1886, 1888], "did": null, "src": ["s9"]},
+    {"name": "Valeriano Weyler", "title": "Governor-General", "years": [1888, 1891], "did": null, "src": ["s9"]},
+    {"name": "Eulogio Despujol", "title": "Governor-General", "years": [1891, 1893], "did": null, "src": ["s9"]},
+    {"name": "Ramón Blanco y Erenas", "title": "Governor-General", "years": [1893, 1896], "did": null, "src": ["s9"]}
+   ],
+   "people": {
+    "count": [{"min": 38000, "max": 38000, "year": 1823}, {"min": 93595, "max": 93595, "year": 1876}, {"min": 176777, "max": 176777, "year": 1887}],
+    "language": "Tagalog, Spanish, Chinese",
+    "religion": "Catholicism",
+    "food": null,
+    "clothes": null,
+    "work": "banking, shipping, cigars, indigo, printing",
+    "money": null,
+    "src": ["s1", "s3"]
+   },
+   "city": {
+    "look": "Bridges, roads, a railway and a larger port; shophouses in Binondo and Quiapo, electric light at the end",
+    "has": ["walls", "churches", "bridges", "factories", "harbour", "station"],
+    "area_km2": null
+   },
+   "standing": [
+    "intramuros-walls",
+    "san-agustin",
+    "san-ignacio-old",
+    "san-sebastian-church",
+    "san-ignacio-new",
+    "flor-de-la-isabela",
+    "manila-cathedral",
+    "binondo-church",
+    "quiapo-church"
+   ],
+   "known_people": [
+    {"name": "José Rizal", "title": "writer", "years": null, "did": "writes against the rule of the friars; founds La Liga Filipina in 1892", "src": ["s2", "s3"]},
+    {"name": "Andrés Bonifacio", "title": "revolutionary", "years": null, "did": "founds the Katipunan in Tondo", "src": ["s2"]},
+    {"name": "Andrés Novales", "title": "officer", "years": null, "did": "leads a revolt of soldiers in the city", "src": ["s1"]}
+   ],
+   "events": [
+    {"year": 1837, "what": "The port opens to foreign trade", "src": ["s3"]},
+    {"year": 1863, "what": "An earthquake on 3 June", "src": ["s3"]},
+    {"year": 1880, "what": "Another in July; the cathedral loses its bell tower this year", "src": ["s3", "s6"]},
+    {"year": 1882, "what": "Piped water comes to the city", "src": ["s3"]},
+    {"year": 1892, "what": "The railway to Dagupan starts; Rizal founds La Liga Filipina and Bonifacio the Katipunan", "src": ["s2", "s3"]},
+    {"year": 1891, "what": "The steel church of San Sebastian is consecrated on 16 August", "src": ["s4"]}
+   ],
+   "src": ["s1", "s2", "s3"]
+  },
+  {
+   "years": [1896, 1900],
+   "title": "Revolution and American conquest",
+   "state": "Spain, the United States from 1898",
+   "leaders": [
+    {"name": "Ramón Blanco y Erenas", "title": "Governor-General", "years": [1893, 1896], "did": null, "src": ["s9"]},
+    {"name": "Camilo de Polavieja", "title": "Governor-General", "years": [1896, 1897], "did": null, "src": ["s9"]},
+    {"name": "Fernando Primo de Rivera y Sobremonte", "title": "Governor-General", "years": [1897, 1898], "did": null, "src": ["s9"]},
+    {"name": "William McKinley", "title": "President of the United States", "years": [1898, 1900], "did": null, "src": ["s10"]}
+   ],
+   "people": {
+    "count": null,
+    "language": "Tagalog, Spanish, Chinese, English",
+    "religion": "Catholicism",
+    "food": null,
+    "clothes": null,
+    "work": null,
+    "money": null,
+    "src": ["s1", "s2"]
+   },
+   "city": {"look": "A walled city under two sieges in three years, foreign warships in the bay", "has": ["walls", "churches", "fort", "bridges", "harbour"], "area_km2": null},
+   "standing": ["intramuros-walls", "san-agustin", "san-sebastian-church", "san-ignacio-new", "flor-de-la-isabela", "manila-cathedral", "binondo-church", "quiapo-church"],
+   "known_people": [
+    {"name": "José Rizal", "title": "writer", "years": null, "did": "executed here in 1896", "src": ["s2", "s3"]},
+    {"name": "Emilio Aguinaldo", "title": "president", "years": null, "did": "leads the First Philippine Republic against the Americans", "src": ["s1", "s2"]},
+    {"name": "George Dewey", "title": "admiral", "years": null, "did": "sinks the Spanish squadron in the bay", "src": ["s2"]}
+   ],
+   "events": [
+    {"year": 1896, "what": "The Katipunan rises in August; Rizal is shot at Bagumbayan on 30 December", "src": ["s2", "s3"]},
+    {"year": 1898, "what": "The American fleet wins in the bay on 1 May and the city falls in August", "src": ["s2", "s3"]},
+    {"year": 1899, "what": "Fighting starts between Filipinos and Americans on 4 February", "src": ["s2", "s3"]}
+   ],
+   "src": ["s1", "s2", "s3"]
+  }
+ ],
+ "places": [
+  {
+   "id": "intramuros-walls",
+   "name": "Walls of Intramuros",
+   "kind": "wall",
+   "years": [1590, 1900],
+   "where": {"text": "on the south bank at the mouth of the Pasig", "near": null, "metres": null, "bearing": null},
+   "size": {"width": null, "depth": null, "height": null},
+   "made_of": null,
+   "look": "Stone walls and guns around the Spanish city",
+   "sure": {"level": "partly", "why": "The timeline has work start in 1590; the pages read do not give length or height"},
+   "src": ["s1", "s2", "s3"]
+  },
+  {
+   "id": "san-agustin",
+   "name": "San Agustin Church",
+   "kind": "church",
+   "years": [1607, 1900],
+   "where": {"text": "inside Intramuros", "near": "intramuros-walls", "metres": null, "bearing": null},
+   "size": {"width": null, "depth": null, "height": null},
+   "made_of": null,
+   "look": null,
+   "sure": {"level": "documented", "why": "Consecrated in 1607"},
+   "src": ["s3"]
+  },
+  {
+   "id": "san-ignacio-old",
+   "name": "First San Ignacio Church",
+   "kind": "church",
+   "years": [1632, 1852],
+   "where": {"text": "inside Intramuros", "near": "intramuros-walls", "metres": null, "bearing": null},
+   "size": {"width": null, "depth": null, "height": null},
+   "made_of": ["stone"],
+   "look": "A Jesuit stone church with two bell towers, painted inside in 1700",
+   "sure": {"level": "documented", "why": "Third church on its site, begun in 1626 and finished in 1632; an earthquake in 1852 left only the towers and part of the nave"},
+   "src": ["s5"]
+  },
+  {
+   "id": "san-sebastian-church",
+   "name": "San Sebastian Church",
+   "kind": "church",
+   "years": [1891, 1900],
+   "where": {"text": "north of the Pasig, in Quiapo", "near": null, "metres": null, "bearing": null},
+   "size": {"width": null, "depth": null, "height": null, "spire.height": 32, "nave.height": 12, "text": "nave 12 m to the dome, 32 m to the tips of the towers"},
+   "made_of": ["steel"],
+   "look": "A church all of steel in the Gothic manner, with two pointed towers",
+   "sure": {"level": "documented", "why": "Built from 1888 to 1891, measured, still standing"},
+   "src": ["s1", "s4"]
+  },
+  {
+   "id": "san-ignacio-new",
+   "name": "San Ignacio Church",
+   "kind": "church",
+   "years": [1889, 1900],
+   "where": {"text": "on Calle Arzobispo, inside Intramuros", "near": "center", "metres": 794, "bearing": 213},
+   "size": {"width": null, "depth": null, "height": null},
+   "made_of": ["brick", "stone", "wood"],
+   "look": "A neoclassical church with a rich carved hardwood inside",
+   "sure": {"level": "partly", "why": "The page gives both 1889 and 1899 for its completion; destroyed in 1945"},
+   "src": ["s1", "s5"]
+  },
+  {
+   "id": "flor-de-la-isabela",
+   "name": "La Flor de la Isabela cigar factory",
+   "kind": "factory",
+   "years": [1889, 1900],
+   "where": {"text": "in Paco, south of the walls", "near": null, "metres": null, "bearing": null},
+   "size": {"width": null, "depth": null, "height": null},
+   "made_of": null,
+   "look": null,
+   "sure": {"level": "documented", "why": "Dated by the timeline"},
+   "src": ["s3"]
+  },
+  {
+   "id": "manila-cathedral",
+   "name": "Manila Cathedral",
+   "kind": "cathedral",
+   "years": [1581, 1900],
+   "where": {"text": "inside Intramuros", "near": "center", "metres": 615, "bearing": 219},
+   "size": {"width": null, "depth": null, "height": null},
+   "made_of": ["stone"],
+   "look": "Rebuilt again and again on its site: first nipa, wood and bamboo, then stone. The building of 1760 looked much like the Gesu church in Rome; the one of 1879 loses its bell tower after a year",
+   "sure": {"level": "documented", "why": "Seven buildings before 1900, each dated; none is measured on the page. The church of today is from 1958"},
+   "src": ["s6"],
+   "changes": [
+    {"year": 1583, "what": "the first building is destroyed"},
+    {"year": 1592, "what": "second building, of stone"},
+    {"year": 1600, "what": "destroyed by an earthquake on 31 December"},
+    {"year": 1614, "what": "third building, with three naves"},
+    {"year": 1645, "what": "destroyed by earthquakes"},
+    {"year": 1662, "what": "fourth building is blessed"},
+    {"year": 1751, "what": "pulled down"},
+    {"year": 1760, "what": "fifth building opens"},
+    {"year": 1852, "what": "damaged by an earthquake"},
+    {"year": 1858, "what": "sixth building opens"},
+    {"year": 1863, "what": "ruined by an earthquake"},
+    {"year": 1870, "what": "the ruins are cleared"},
+    {"year": 1879, "what": "seventh building is consecrated"},
+    {"year": 1880, "what": "an earthquake topples the bell tower"}
+   ]
+  },
+  {
+   "id": "binondo-church",
+   "name": "Binondo Church",
+   "kind": "church",
+   "years": [1852, 1900],
+   "where": {"text": "in Binondo, the Chinese quarter north of the Pasig", "near": "center", "metres": 558, "bearing": 331},
+   "size": {"width": null, "depth": null, "height": null},
+   "made_of": ["granite"],
+   "look": "A granite church with an eight-sided bell tower like a pagoda",
+   "sure": {"level": "documented", "why": "Founded in 1596 for Chinese converts; this building was finished in 1852"},
+   "src": ["s8"],
+   "changes": [{"year": 1863, "what": "damaged by an earthquake"}]
+  },
+  {
+   "id": "quiapo-church",
+   "name": "Quiapo Church",
+   "kind": "church",
+   "years": [1588, 1900],
+   "where": {"text": "in Quiapo, north of the Pasig", "near": "center", "metres": 785, "bearing": 65},
+   "size": {"width": null, "depth": null, "height": null},
+   "made_of": null,
+   "look": "At first bamboo and nipa leaves, later a full church, rebuilt after 1863",
+   "sure": {"level": "partly", "why": "Dates of the rebuildings differ on the page; the measures it gives are of the church of today"},
+   "src": ["s7"],
+   "changes": [
+    {"year": 1603, "what": "burns down"},
+    {"year": 1686, "what": "full building begins"},
+    {"year": 1791, "what": "a fire"},
+    {"year": 1863, "what": "destroyed by an earthquake; a temporary church follows"},
+    {"year": 1899, "what": "rebuilding is finished"}
+   ]
+  }
+ ],
+ "open": [
+  "Length, height and gates of the walls of Intramuros",
+  "What did the town of the rajahs look like, and where exactly did it stand?",
+  "How many people lived inside and outside the walls before 1823?"
+ ],
+ "sources": {
+  "s1": {"title": "Manila (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Manila"},
+  "s2": {"title": "History of Manila (Wikipedia)", "url": "https://en.wikipedia.org/wiki/History_of_Manila"},
+  "s3": {"title": "Timeline of Manila (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Timeline_of_Manila"},
+  "s4": {"title": "San Sebastian Church (Manila) (Wikipedia)", "url": "https://en.wikipedia.org/wiki/San_Sebastian_Church_(Manila)"},
+  "s5": {"title": "San Ignacio Church (Manila) (Wikipedia)", "url": "https://en.wikipedia.org/wiki/San_Ignacio_Church_(Manila)"},
+  "s6": {"title": "Manila Cathedral (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Manila_Cathedral"},
+  "s7": {"title": "Quiapo Church (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Quiapo_Church"},
+  "s8": {"title": "Binondo Church (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Binondo_Church"},
+  "s9": {"title": "Rulers: Spanish Philippines", "url": "https://www.wikidata.org/wiki/Q2721139"},
+  "s10": {"title": "Rulers: Philippines under United States rule", "url": "https://www.wikidata.org/wiki/Q6042084"}
+ }
+}

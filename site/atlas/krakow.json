@@ -1,0 +1,644 @@
+{
+ "id": "krakow",
+ "name": "Kraków",
+ "at": [50.0614, 19.9372],
+ "years": [965, 1900],
+ "about": "A castle hill over the Vistula and a great market square, seat of the Polish kings until about 1600, later a free city and an Austrian provincial town.",
+ "eras": [
+  {
+   "years": [965, 1037],
+   "title": "Trading fort on Wawel Hill",
+   "state": "Duchy of Bohemia, then the Polish Piast state",
+   "leaders": [
+    {
+     "name": "Boleslaus I the Cruel",
+     "title": "duke of Bohemia",
+     "years": [955, 966],
+     "did": "took the town in 955 and held it when it was first described",
+     "src": ["s1", "s2"],
+     "years_are": "seen in the source, not the whole reign"
+    },
+    {"name": "Mieszko I", "title": "duke of Poland", "years": null, "did": "took the town from the Bohemians towards the end of his reign", "src": ["s2"]}
+   ],
+   "known_people": [
+    {
+     "name": "Abraham ben Jacob",
+     "title": "Jewish traveller",
+     "years": [965, 966],
+     "did": "described the town as a notable centre of trade",
+     "src": ["s1", "s2"],
+     "years_are": "seen in the source, not the whole life"
+    }
+   ],
+   "people": {
+    "count": null,
+    "language": null,
+    "religion": "Christianity arriving; a diocese from 1000",
+    "food": null,
+    "clothes": null,
+    "work": "long distance trade",
+    "money": null,
+    "src": ["s1", "s2", "s3"]
+   },
+   "city": {
+    "look": "A fort on Wawel Hill by the river, with the first brick buildings of a castle, a round church and a cathedral",
+    "has": ["fort", "castle", "round church"],
+    "area_km2": null
+   },
+   "standing": [],
+   "events": [
+    {"year": 965, "what": "The name of the town is written down for the first time, in 965 or 966", "src": ["s1", "s2"]},
+    {"year": 1000, "what": "A Catholic diocese is set up", "src": ["s3"]}
+   ],
+   "src": ["s1", "s2"]
+  },
+  {
+   "years": [1038, 1240],
+   "title": "Seat of the Piast rulers",
+   "state": "Kingdom of Poland, from 1138 divided among dukes",
+   "leaders": [
+    {
+     "name": "Casimir I the Restorer",
+     "title": "duke",
+     "years": [1038, 1042],
+     "did": "made the town the seat of Polish government; the pages give 1038 and \"after 1042\"",
+     "src": ["s1", "s2"],
+     "years_are": "seen in the source, not the whole reign"
+    },
+    {
+     "name": "Bolesław II the Generous",
+     "title": "king",
+     "years": [1079, 1079],
+     "did": "had the bishop Stanislaus killed at Skalka",
+     "src": ["s2"],
+     "years_are": "seen in the source, not the whole reign"
+    },
+    {
+     "name": "Bolesław III Wrymouth",
+     "title": "duke",
+     "years": [1138, 1138],
+     "did": "his testament made the town the seat of the high duke",
+     "src": ["s2"],
+     "years_are": "seen in the source, not the whole reign"
+    }
+   ],
+   "known_people": [
+    {
+     "name": "Stanislaus of Szczepanów",
+     "title": "bishop",
+     "years": [1079, 1079],
+     "did": "killed on the order of the king; later a saint",
+     "src": ["s2"],
+     "years_are": "seen in the source, not the whole life"
+    }
+   ],
+   "people": {
+    "count": [{"min": 5000, "max": 5000, "year": 1100}],
+    "language": null,
+    "religion": "Catholic Christianity; Jews from the early 12th century",
+    "food": null,
+    "clothes": null,
+    "work": "trade; seat of the court",
+    "money": null,
+    "src": ["s1", "s2"]
+   },
+   "city": {"look": "Castle, cathedral and basilica on the hill, stone churches in the settlement below", "has": ["castle", "cathedral", "churches"], "area_km2": null},
+   "standing": [],
+   "events": [
+    {"year": 1038, "what": "The seat of the Polish rulers moves here", "src": ["s1", "s2"]},
+    {"year": 1079, "what": "Bishop Stanislaus is killed", "src": ["s2"]},
+    {"year": 1138, "what": "Poland is divided; the town is the seat of the high duke", "src": ["s2"]},
+    {"year": 1142, "what": "A cathedral is built about this year", "src": ["s3"]}
+   ],
+   "src": ["s1", "s2"]
+  },
+  {
+   "years": [1241, 1319],
+   "title": "Burned and laid out again",
+   "state": "Duchies of divided Poland",
+   "leaders": [
+    {
+     "name": "Bolesław V the Chaste",
+     "title": "high duke",
+     "years": [1257, 1257],
+     "did": "gave the town its rights on the model of Magdeburg",
+     "src": ["s1"],
+     "years_are": "seen in the source, not the whole reign"
+    },
+    {
+     "name": "Wenceslaus II of Bohemia",
+     "title": "king of Bohemia",
+     "years": [1290, 1290],
+     "did": "captured the town",
+     "src": ["s3"],
+     "years_are": "seen in the source, not the whole reign"
+    },
+    {
+     "name": "Władysław I",
+     "title": "high duke, later king",
+     "years": [1306, 1311],
+     "did": "took the town in 1306 and put down the revolt of the burghers in 1311",
+     "src": ["s2", "s3"],
+     "years_are": "seen in the source, not the whole reign"
+    }
+   ],
+   "known_people": [
+    {
+     "name": "Albert",
+     "title": "head of the town, wojt",
+     "years": [1311, 1311],
+     "did": "led a rebellion of the burghers",
+     "src": ["s2"],
+     "years_are": "seen in the source, not the whole life"
+    }
+   ],
+   "people": {
+    "count": [{"min": 10000, "max": 10000, "year": 1300}],
+    "language": "Polish and German; German speakers led the council and trade",
+    "religion": "Catholic Christianity; Jews",
+    "food": null,
+    "clothes": null,
+    "work": "trade under town law with tax benefits",
+    "money": null,
+    "src": ["s1", "s2"]
+   },
+   "city": {
+    "look": "A planned town with a vast market square, first walls and gates, the castle hill at its south end",
+    "has": ["market square", "walls", "castle", "churches"],
+    "area_km2": null
+   },
+   "standing": ["wawel-castle", "main-market-square", "krakow-town-hall", "st-florians-gate", "city-walls"],
+   "events": [
+    {"year": 1241, "what": "The Mongols burn the town", "src": ["s1", "s2"]},
+    {"year": 1257, "what": "New plan and town rights", "src": ["s1", "s2"]},
+    {"year": 1259, "what": "Second Mongol raid", "src": ["s1", "s2"]},
+    {"year": 1287, "what": "A third Mongol attack fails", "src": ["s1", "s2"]},
+    {"year": 1306, "what": "Wladyslaw Lokietek takes the town", "src": ["s3"]},
+    {"year": 1311, "what": "Rebellion of Albert", "src": ["s2"]}
+   ],
+   "src": ["s1", "s2"]
+  },
+  {
+   "years": [1320, 1506],
+   "title": "Royal capital",
+   "state": "Kingdom of Poland",
+   "leaders": [
+    {
+     "name": "Władysław I the Elbow-high",
+     "title": "King",
+     "years": [1320, 1333],
+     "did": "crowned here on 20 January 1320 and buried in the cathedral in 1333",
+     "src": ["s4", "s3"]
+    },
+    {
+     "name": "Casimir III the Great",
+     "title": "King",
+     "years": [1333, 1370],
+     "did": "founded the university in 1364 and the new town of Kazimierz in 1335",
+     "src": ["s4", "s1", "s2"]
+    },
+    {"name": "Louis I of Hungary", "title": "King", "years": [1370, 1382], "did": null, "src": ["s4"]},
+    {"name": "Jadwiga I of Poland", "title": "Queen", "years": [1384, 1399], "did": "crowned in the cathedral in 1384", "src": ["s4", "s3"]},
+    {"name": "Władysław II Jagiełło", "title": "King", "years": [1399, 1434], "did": "baptised, married and crowned in the cathedral in 1386", "src": ["s4", "s3"]},
+    {"name": "Władysław III of Poland", "title": "King", "years": [1434, 1444], "did": null, "src": ["s4"]},
+    {"name": "Casimir IV Jagiellon", "title": "King", "years": [1447, 1492], "did": "artists came to the city in his reign", "src": ["s4", "s1", "s2"]},
+    {"name": "John I Albert", "title": "King", "years": [1492, 1501], "did": "expelled the Jews from the city to Kazimierz in 1495", "src": ["s4", "s2"]},
+    {"name": "Alexander Jagiellon", "title": "King", "years": [1501, 1506], "did": null, "src": ["s4"]}
+   ],
+   "known_people": [
+    {
+     "name": "Veit Stoss",
+     "title": "sculptor",
+     "years": [1489, 1489],
+     "did": "finished the high altar of St. Mary's Church",
+     "src": ["s2"],
+     "years_are": "seen in the source, not the whole life"
+    },
+    {
+     "name": "Nicolaus Copernicus",
+     "title": "student",
+     "years": [1491, 1491],
+     "did": "began his studies here",
+     "src": ["s2", "s3"],
+     "years_are": "seen in the source, not the whole life"
+    },
+    {
+     "name": "Filip Callimachus",
+     "title": "Italian scholar",
+     "years": [1468, 1468],
+     "did": "taught the children of the king",
+     "src": ["s2"],
+     "years_are": "seen in the source, not the whole life"
+    },
+    {
+     "name": "Conrad Celtes",
+     "title": "poet",
+     "years": [1488, 1488],
+     "did": "founded a learned society",
+     "src": ["s2"],
+     "years_are": "seen in the source, not the whole life"
+    },
+    {
+     "name": "Johann Haller",
+     "title": "printer",
+     "years": [1500, 1500],
+     "did": "had a printing press in the city by this year",
+     "src": ["s2"],
+     "years_are": "seen in the source, not the whole life"
+    }
+   ],
+   "people": {
+    "count": [{"min": 14000, "max": 14000, "year": 1400}],
+    "language": "Polish and German, Latin at the university",
+    "religion": "Catholic Christianity; Jews in Kazimierz from 1495",
+    "food": null,
+    "clothes": null,
+    "work": "guilds of craftsmen, trade, printing, the court and the university",
+    "money": null,
+    "src": ["s1", "s2", "s3"]
+   },
+   "city": {
+    "look": "A brick Gothic town inside 3 km of walls with 46 towers, a cloth hall and tall churches on the square, and the walled town of Kazimierz across an arm of the river",
+    "has": ["walls with 46 towers and seven gates", "market square and Cloth Hall", "castle and cathedral", "university", "Kazimierz"],
+    "area_km2": null
+   },
+   "standing": ["wawel-castle", "main-market-square", "cloth-hall", "krakow-town-hall", "town-hall-tower", "st-florians-gate", "city-walls", "old-synagogue"],
+   "events": [
+    {"year": 1320, "what": "First royal coronation in the cathedral", "src": ["s3"]},
+    {"year": 1335, "what": "Casimir III founds Kazimierz", "src": ["s1"]},
+    {"year": 1364, "what": "The university is founded", "src": ["s1", "s2"]},
+    {"year": 1473, "what": "First printed work in Poland", "src": ["s1"]},
+    {"year": 1494, "what": "Fire, followed by attacks on Jews", "src": ["s2"]},
+    {"year": 1495, "what": "The Jews are expelled to Kazimierz", "src": ["s2"]}
+   ],
+   "src": ["s1", "s2"]
+  },
+  {
+   "years": [1507, 1595],
+   "title": "Renaissance capital",
+   "state": "Kingdom of Poland, from 1569 Polish-Lithuanian Commonwealth",
+   "leaders": [
+    {
+     "name": "Sigismund I the Old",
+     "title": "King",
+     "years": [1507, 1548],
+     "did": "had Wawel Castle rebuilt as a Renaissance palace and brought in Italian cooks",
+     "src": ["s4", "s2"]
+    },
+    {"name": "Sigismund II Augustus", "title": "King", "years": [1548, 1572], "did": "last of his dynasty, died childless in 1572", "src": ["s4", "s1", "s2"]},
+    {"name": "Henry III of France", "title": "King", "years": [1573, 1574], "did": "held the throne only briefly", "src": ["s4", "s2"]},
+    {"name": "Stephen Báthory", "title": "King", "years": [1576, 1586], "did": null, "src": ["s4"]},
+    {"name": "Sigismund III Vasa", "title": "King", "years": [1587, 1632], "did": null, "src": ["s4"]}
+   ],
+   "known_people": [
+    {"name": "Bartolommeo Berrecci", "title": "architect", "years": null, "did": "led the rebuilding of Wawel Castle", "src": ["s2"]},
+    {"name": "Bona Sforza", "title": "queen", "years": null, "did": "wife of Sigismund I, from a leading family of Milan", "src": ["s2"]},
+    {"name": "Hans Dürer", "title": "painter", "years": null, "did": "court painter of Sigismund I", "src": ["s2"]},
+    {
+     "name": "Hans Behem",
+     "title": "bell founder",
+     "years": [1520, 1520],
+     "did": "cast the Sigismund Bell",
+     "src": ["s1", "s2"],
+     "years_are": "seen in the source, not the whole life"
+    }
+   ],
+   "people": {
+    "count": [{"min": 18000, "max": 18000, "year": 1550}],
+    "language": "Polish, with Italian and German artists",
+    "religion": "Catholic Christianity; a self-governing Jewish community in Kazimierz",
+    "food": "Italian cooking at the court",
+    "clothes": null,
+    "work": "court, crafts, printing, post and trade with Venice",
+    "money": null,
+    "src": ["s1", "s2"]
+   },
+   "city": {
+    "look": "Renaissance arcades and decorated parapets on Gothic brick, a palace on the hill",
+    "has": ["Renaissance palace", "Cloth Hall", "walls", "Jewish town in Kazimierz"],
+    "area_km2": null
+   },
+   "standing": ["wawel-castle", "main-market-square", "cloth-hall", "krakow-town-hall", "town-hall-tower", "st-florians-gate", "city-walls", "old-synagogue"],
+   "events": [
+    {"year": 1520, "what": "The Sigismund Bell is cast", "src": ["s1", "s2"]},
+    {"year": 1525, "what": "The Prussian duke pays homage", "src": ["s3"]},
+    {"year": 1553, "what": "The Jewish town in Kazimierz may build its own inner walls", "src": ["s1"]},
+    {"year": 1558, "what": "A regular post to Venice", "src": ["s2", "s3"]},
+    {"year": 1587, "what": "Siege by Maximilian of Austria", "src": ["s3"]}
+   ],
+   "src": ["s1", "s2"]
+  },
+  {
+   "years": [1596, 1794],
+   "title": "After the court left for Warsaw",
+   "state": "Polish-Lithuanian Commonwealth",
+   "leaders": [
+    {"name": "Sigismund III Vasa", "title": "King", "years": [1587, 1632], "did": "moved the government to Warsaw in 1596", "src": ["s4", "s1", "s2"]},
+    {"name": "Władysław IV Vasa", "title": "King", "years": [1632, 1648], "did": null, "src": ["s4"]},
+    {"name": "John II Casimir Vasa", "title": "King", "years": [1648, 1668], "did": null, "src": ["s4"]},
+    {"name": "Michał Korybut Wiśniowiecki", "title": "King", "years": [1669, 1673], "did": null, "src": ["s4"]},
+    {"name": "John III Sobieski", "title": "King", "years": [1674, 1696], "did": null, "src": ["s4"]},
+    {"name": "Augustus II the Strong", "title": "King", "years": [1697, 1706], "did": null, "src": ["s4"]},
+    {"name": "Stanisław Leszczyński", "title": "King", "years": [1706, 1709], "did": null, "src": ["s4"]},
+    {"name": "Augustus II the Strong", "title": "King", "years": [1709, 1733], "did": null, "src": ["s4"]},
+    {"name": "Stanisław Leszczyński", "title": "King", "years": [1733, 1736], "did": null, "src": ["s4"]},
+    {"name": "Augustus III of Poland", "title": "King", "years": [1736, 1763], "did": null, "src": ["s4"]},
+    {"name": "Stanisław August Poniatowski", "title": "King", "years": [1764, 1795], "did": null, "src": ["s4"]}
+   ],
+   "known_people": [
+    {
+     "name": "Tadeusz Kościuszko",
+     "title": "general",
+     "years": [1794, 1794],
+     "did": "began his uprising in the market square",
+     "src": ["s1", "s2"],
+     "years_are": "seen in the source, not the whole life"
+    },
+    {
+     "name": "George II Rákóczi",
+     "title": "prince of Transylvania",
+     "years": [1656, 1656],
+     "did": "his troops occupied the city in December",
+     "src": ["s2"],
+     "years_are": "seen in the source, not the whole life"
+    }
+   ],
+   "people": {
+    "count": [{"min": 28000, "max": 28000, "year": 1625}],
+    "language": null,
+    "religion": "Catholic Christianity; Jews in Kazimierz",
+    "food": "bagels, first mentioned in 1610",
+    "clothes": null,
+    "work": "crafts, trade, the university",
+    "money": null,
+    "note": "28,000 is given for the early 17th century; 1625 stands for that",
+    "src": ["s1", "s2", "s3"]
+   },
+   "city": {
+    "look": "A shrinking old capital with new baroque churches, damaged by sieges and plague",
+    "has": ["walls", "market square", "baroque churches", "Kazimierz", "castle"],
+    "area_km2": null
+   },
+   "standing": ["wawel-castle", "main-market-square", "cloth-hall", "krakow-town-hall", "town-hall-tower", "st-florians-gate", "city-walls", "old-synagogue"],
+   "events": [
+    {"year": 1596, "what": "The government moves to Warsaw", "src": ["s1", "s2"]},
+    {"year": 1655, "what": "The Swedes besiege and take the city", "src": ["s1", "s2"]},
+    {"year": 1702, "what": "Charles XII of Sweden takes the city", "src": ["s3"]},
+    {"year": 1707, "what": "Plague kills 20,000", "src": ["s1"]},
+    {"year": 1791, "what": "Kazimierz becomes a district of the city", "src": ["s1"]},
+    {"year": 1794, "what": "Kosciuszko proclaims his uprising; the Prussians take the city in June and loot the royal treasure", "src": ["s2"]}
+   ],
+   "src": ["s1", "s2"]
+  },
+  {
+   "years": [1795, 1845],
+   "title": "Austrian town and Free City",
+   "state": "Austria to 1809, Duchy of Warsaw to 1815, then the Free City of Cracow",
+   "leaders": [{"name": "Francis II, Holy Roman Emperor", "title": "ruler", "years": [1792, 1835], "did": "the city was his only until 1809", "src": ["s5", "s1", "s2"]}],
+   "known_people": [
+    {
+     "name": "Fryderyk Chopin",
+     "title": "composer",
+     "years": [1829, 1829],
+     "did": "visited the city",
+     "src": ["s3"],
+     "years_are": "seen in the source, not the whole life"
+    }
+   ],
+   "people": {
+    "count": [
+     {"min": 22000, "max": 22000, "year": 1796},
+     {"min": 26000, "max": 26000, "year": 1809},
+     {"min": 23612, "max": 23612, "year": 1810},
+     {"min": 43000, "max": 43000, "year": 1845}
+    ],
+    "language": "Polish; German was the official language of the town from 1802",
+    "religion": "Catholic; Jews rose from 20.8 to 30.4 percent",
+    "food": null,
+    "clothes": null,
+    "work": "officials, clergy, workshops; free trade under the Free City",
+    "money": null,
+    "note": "43,000 is the size at the end of the Free City; 1845 stands for that",
+    "src": ["s1", "s3"]
+   },
+   "city": {
+    "look": "The old walls are gone and a ring of gardens, the Planty, takes their place; only the tower is left of the town hall",
+    "has": ["Planty gardens", "market square", "castle", "town hall tower", "Kazimierz"],
+    "area_km2": null
+   },
+   "standing": ["wawel-castle", "main-market-square", "cloth-hall", "krakow-town-hall", "town-hall-tower", "st-florians-gate", "city-walls", "old-synagogue", "planty"],
+   "events": [
+    {"year": 1795, "what": "Austria takes the city", "src": ["s2", "s3"]},
+    {"year": 1809, "what": "The city joins the Duchy of Warsaw", "src": ["s1", "s2"]},
+    {"year": 1813, "what": "Flood and Russian occupation", "src": ["s1"]},
+    {"year": 1815, "what": "The Congress of Vienna makes it a free city", "src": ["s1", "s2"]},
+    {"year": 1820, "what": "Most of the town hall is torn down", "src": ["s3"]},
+    {"year": 1822, "what": "The gardens on the line of the walls are begun", "src": ["s1"]}
+   ],
+   "src": ["s1", "s2"]
+  },
+  {
+   "years": [1846, 1900],
+   "title": "Polish centre under Austria",
+   "state": "Austrian Empire, from 1867 Austria-Hungary; Grand Duchy of Cracow",
+   "leaders": [
+    {"name": "Ferdinand I of Austria", "title": "Emperor", "years": [1835, 1848], "did": null, "src": ["s5"]},
+    {"name": "Franz Joseph I of Austria", "title": "Emperor", "years": [1848, 1900], "did": null, "src": ["s5"]}
+   ],
+   "known_people": [
+    {"name": "Jan Matejko", "title": "painter", "years": null, "did": "lived and worked in the city", "src": ["s1", "s2"]},
+    {"name": "Stanisław Wyspiański", "title": "writer and artist", "years": null, "did": "lived and worked in the city", "src": ["s1", "s2"]},
+    {
+     "name": "Henryk Jordan",
+     "title": "founder of a park",
+     "years": [1889, 1889],
+     "did": "founded the first public park of its kind in Europe",
+     "src": ["s1"],
+     "years_are": "seen in the source, not the whole life"
+    },
+    {
+     "name": "Karol Olszewski",
+     "title": "scientist",
+     "years": [1883, 1883],
+     "did": "with Zygmunt Wroblewski turned oxygen and nitrogen liquid for the first time",
+     "src": ["s3"],
+     "years_are": "seen in the source, not the whole life"
+    }
+   ],
+   "people": {
+    "count": [{"min": 41086, "max": 41086, "year": 1851}, {"min": 76025, "max": 76025, "year": 1890}, {"min": 91310, "max": 91310, "year": 1900}],
+    "language": "Polish, language of government after 1866",
+    "religion": "Catholic; a large Jewish community",
+    "food": null,
+    "clothes": null,
+    "work": "university, arts, officials, builders",
+    "money": null,
+    "src": ["s1", "s2", "s3"]
+   },
+   "city": {
+    "look": "The old town in its ring of gardens, new boulevards and apartment houses outside, a railway station; no running water before 1901",
+    "has": ["old town", "Planty", "railway station", "theatre", "museum", "boulevards"],
+    "area_km2": null
+   },
+   "standing": ["wawel-castle", "main-market-square", "cloth-hall", "town-hall-tower", "st-florians-gate", "old-synagogue", "planty"],
+   "events": [
+    {"year": 1846, "what": "An uprising is crushed and Austria annexes the city", "src": ["s1", "s2"]},
+    {"year": 1850, "what": "A fire destroys about a tenth of the city", "src": ["s2", "s3"]},
+    {"year": 1866, "what": "Austria gives the region some self-rule", "src": ["s1", "s2"]},
+    {"year": 1879, "what": "The National Museum is founded", "src": ["s1", "s3"]},
+    {"year": 1893, "what": "The Municipal Theatre opens", "src": ["s3"]}
+   ],
+   "src": ["s1", "s2"]
+  }
+ ],
+ "places": [
+  {
+   "id": "wawel-castle",
+   "name": "Wawel Castle",
+   "kind": "castle",
+   "years": [1300, 1900],
+   "where": {"text": "On a limestone hill on the left bank of the Vistula", "near": "center", "metres": 853, "bearing": 192},
+   "size": {"width": null, "depth": null, "height": null, "area_m2": 7040},
+   "made_of": ["stone"],
+   "look": "Royal castle and cathedral together on a rock over the river.",
+   "sure": {"level": "partly", "why": "The page says 13th and 14th centuries; 1300 stands for that"},
+   "src": ["s6"]
+  },
+  {
+   "id": "main-market-square",
+   "name": "Main Market Square",
+   "kind": "square",
+   "years": [1257, 1900],
+   "where": {"text": "In the middle of the old town", "near": "center", "metres": 33, "bearing": 0},
+   "size": {"width": null, "depth": null, "height": null},
+   "made_of": null,
+   "look": "Square space with three evenly spaced streets on each side, brick houses around it and the Cloth Hall in the middle.",
+   "changes": [
+    {"year": 1364, "what": "A congress of kings and princes meets here"},
+    {"year": 1555, "what": "Fire guts the Cloth Hall"},
+    {"year": 1820, "what": "The town hall is pulled down"}
+   ],
+   "sure": {"level": "documented", "why": "The plan of 1257 is described"},
+   "src": ["s7", "s8"]
+  },
+  {
+   "id": "cloth-hall",
+   "name": "Cloth Hall",
+   "kind": "market hall",
+   "years": [1358, 1900],
+   "where": {"text": "In the centre of the Main Market Square", "near": "center", "metres": 34, "bearing": 12},
+   "size": {"width": null, "depth": null, "height": null},
+   "made_of": null,
+   "look": "Long Renaissance hall with a decorated parapet and carved masks; arcades from the 19th century.",
+   "changes": [{"year": 1559, "what": "Rebuilt after the fire"}, {"year": 1879, "what": "Restored; a gallery of Polish painting opens upstairs"}],
+   "sure": {"level": "documented", "why": "The page gives three building years"},
+   "src": ["s9", "s7"]
+  },
+  {
+   "id": "krakow-town-hall",
+   "name": "Kraków Town Hall",
+   "kind": "town hall",
+   "years": [1316, 1820],
+   "where": {"text": "Beside the Cloth Hall in the Main Market Square", "near": "center", "metres": 57, "bearing": 270},
+   "size": {"width": null, "depth": null, "height": null},
+   "made_of": ["brick"],
+   "look": "Seat of council and mayor, enlarged many times.",
+   "changes": [{"year": 1820, "what": "Pulled down; only the tower is kept"}],
+   "sure": {"level": "documented", "why": "The page gives both years"},
+   "src": ["s8"]
+  },
+  {
+   "id": "town-hall-tower",
+   "name": "Town Hall Tower",
+   "kind": "tower",
+   "years": [1400, 1900],
+   "where": {"text": "In the Main Market Square", "near": "center", "metres": 58, "bearing": 281},
+   "size": {"width": null, "depth": null, "height": 70},
+   "made_of": ["stone", "brick"],
+   "look": "Massive Gothic tower that leans a little.",
+   "changes": [
+    {"year": 1686, "what": "New Baroque top after the lightning fire of 1680"},
+    {"year": 1703, "what": "A storm makes it lean 55 cm"},
+    {"year": 1783, "what": "The top is replaced by a smaller one"}
+   ],
+   "sure": {"level": "partly", "why": "Built at the end of the 14th century; 1400 stands for that"},
+   "src": ["s10"]
+  },
+  {
+   "id": "st-florians-gate",
+   "name": "St. Florian's Gate",
+   "kind": "city gate",
+   "years": [1307, 1900],
+   "where": {"text": "At the head of the Royal Road into the old town", "near": "center", "metres": 491, "bearing": 38},
+   "size": {"width": null, "depth": null, "height": 33.5},
+   "made_of": ["wild stone"],
+   "look": "Rectangular Gothic gate tower with a metal helmet, linked by a bridge to a round brick barbican.",
+   "changes": [{"year": 1660, "what": "Baroque helmet"}, {"year": 1882, "what": "Stone eagle on the north face"}],
+   "sure": {"level": "documented", "why": "First mentioned in 1307"},
+   "src": ["s11"]
+  },
+  {
+   "id": "city-walls",
+   "name": "City walls",
+   "kind": "city walls",
+   "years": [1285, 1822],
+   "where": {"text": "Round the old town", "near": null, "metres": null, "bearing": null},
+   "size": {
+    "width": 2.4,
+    "depth": null,
+    "height": [6, 7],
+    "length": 3000,
+    "towers.height": 10,
+    "text": "About 3 km long; the inner wall 2.4 m wide and 6 to 7 m high, towers 10 m high"
+   },
+   "made_of": ["stone"],
+   "look": "Two rings of wall and a moat with 46 or 47 towers and seven or eight gates.",
+   "sure": {"level": "partly", "why": "1285 is the permit; most was pulled down early in the 19th century and a garden belt begun in 1822 took its place"},
+   "src": ["s1", "s11"]
+  },
+  {
+   "id": "old-synagogue",
+   "name": "Old Synagogue",
+   "kind": "synagogue",
+   "years": [1407, 1900],
+   "where": {"text": "On Szeroka Street in Kazimierz", "near": null, "metres": null, "bearing": null},
+   "size": {"width": null, "depth": null, "height": null},
+   "made_of": null,
+   "look": null,
+   "sure": {"level": "documented", "why": "The page gives the year"},
+   "src": ["s12"]
+  },
+  {
+   "id": "planty",
+   "name": "Planty",
+   "kind": "park",
+   "years": [1822, 1900],
+   "where": {"text": "In a ring round the old town", "near": null, "metres": null, "bearing": null},
+   "size": {"width": null, "depth": null, "height": null},
+   "made_of": null,
+   "look": "Belt of small gardens and monuments where the walls stood.",
+   "changes": [{"year": 1830, "what": "The ring is complete"}],
+   "sure": {"level": "documented", "why": "The years are given"},
+   "src": ["s1"]
+  }
+ ],
+ "open": [
+  "Is the town first named in 965 or 966?",
+  "Did the wall have 46 or 47 towers, and seven or eight gates? The pages differ.",
+  "How many people lived here before the Swedish siege of 1655?"
+ ],
+ "sources": {
+  "s1": {"title": "Kraków (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Krak%C3%B3w"},
+  "s2": {"title": "History of Kraków (Wikipedia)", "url": "https://en.wikipedia.org/wiki/History_of_Krak%C3%B3w"},
+  "s3": {"title": "Timeline of Kraków (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Timeline_of_Krak%C3%B3w"},
+  "s4": {"title": "Rulers: Kingdom of Poland and Commonwealth", "url": "https://www.wikidata.org/wiki/Q172107"},
+  "s5": {"title": "Rulers: Habsburg Monarchy and Austrian Empire", "url": "https://www.wikidata.org/wiki/Q153136"},
+  "s6": {"title": "Wawel Castle (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Wawel_Castle"},
+  "s7": {"title": "Main Square, Kraków (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Main_Square,_Krak%C3%B3w"},
+  "s8": {"title": "Kraków Town Hall (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Krak%C3%B3w_Town_Hall"},
+  "s9": {"title": "Kraków Cloth Hall (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Krak%C3%B3w_Cloth_Hall"},
+  "s10": {"title": "Town Hall Tower (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Town_Hall_Tower"},
+  "s11": {"title": "St. Florian's Gate (Wikipedia)", "url": "https://en.wikipedia.org/wiki/St._Florian's_Gate"},
+  "s12": {"title": "Synagogues of Kraków (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Synagogues_of_Krak%C3%B3w"}
+ }
+}

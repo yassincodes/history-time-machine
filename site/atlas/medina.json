@@ -1,0 +1,584 @@
+{
+ "id": "medina",
+ "name": "Medina",
+ "at": [24.47, 39.61],
+ "years": [-850, 1900],
+ "about": "An oasis city of the Hejaz between hills of dark volcanic rock, called Yathrib before 622. It was the first capital of the Muslim state and stayed one of the holy cities of Islam.",
+ "eras": [
+  {
+   "years": [-850, 499],
+   "title": "Yathrib, an oasis of date palms",
+   "state": null,
+   "leaders": null,
+   "known_people": null,
+   "people": {
+    "count": null,
+    "language": null,
+    "religion": "Jewish and Arab tribes in the later centuries",
+    "food": "dates",
+    "clothes": null,
+    "work": "date palms and other farming",
+    "money": null,
+    "note": "Lived in from about the 9th century BC. The name stands in an inscription of a Babylonian king of the 6th century BC",
+    "src": ["s1"]
+   },
+   "city": {"look": "Palm groves on a plain between volcanic hills, fed by valleys", "has": ["palm groves"], "area_km2": null},
+   "standing": ["mount-uhud"],
+   "events": [],
+   "src": ["s1"]
+  },
+  {
+   "years": [500, 621],
+   "title": "The Aws and the Khazraj",
+   "state": "Tribes of the oasis",
+   "leaders": null,
+   "known_people": [
+    {
+     "name": "Abd Allah ibn Ubayy",
+     "title": "chief of the Khazraj",
+     "years": null,
+     "did": "kept out of the last war and was the most respected man of the town",
+     "src": ["s1"]
+    }
+   ],
+   "people": {
+    "count": null,
+    "language": null,
+    "religion": "Jewish tribes, and Arab tribes with older beliefs",
+    "food": "dates",
+    "clothes": null,
+    "work": "date palms and other farming",
+    "money": null,
+    "src": ["s1"]
+   },
+   "city": {
+    "look": "Settlements with strongholds among the palms; a few stone defence towers are all that is left from the time around 622",
+    "has": ["strongholds", "palm groves"],
+    "area_km2": null
+   },
+   "standing": ["mount-uhud"],
+   "events": [{"year": 502, "what": "The long feud between the Aws and the Khazraj begins about now: it had lasted 120 years in 622", "src": ["s1"]}],
+   "src": ["s1"]
+  },
+  {
+   "years": [622, 661],
+   "title": "First capital of the Muslim state",
+   "state": "State of Medina, then the Rashidun Caliphate",
+   "leaders": [
+    {
+     "name": "Muhammad",
+     "title": "founder of the state, prophet of Islam",
+     "years": [622, 632],
+     "did": "accepted as leader of the town in 622; the renamed city became the centre of his state",
+     "src": ["s1", "s2"],
+     "depict": false
+    },
+    {"name": "Abu Bakr", "title": "caliph", "years": [632, 634], "did": "ruled from the city", "src": ["s1", "s2"]},
+    {"name": "Umar", "title": "caliph", "years": [634, 644], "did": "ruled from the city", "src": ["s1", "s2"]},
+    {"name": "Uthman ibn Affan", "title": "caliph", "years": [644, 656], "did": "ruled from the city; killed in his house here in 656", "src": ["s1", "s2"]},
+    {"name": "Ali", "title": "caliph", "years": [656, 661], "did": "moved the capital to Kufa", "src": ["s1", "s2"]}
+   ],
+   "known_people": [
+    {"name": "Salman al-Farsi", "title": "companion, a Persian", "years": null, "did": "advised digging the trench of 627", "src": ["s1"]},
+    {"name": "Sa'd ibn Mu'adh", "title": "chief of the Aws", "years": null, "did": "named judge over the Qurayza after the siege of 627", "src": ["s1"]}
+   ],
+   "people": {
+    "count": null,
+    "language": null,
+    "religion": "Islam, with Jewish tribes in the first years",
+    "food": "dates",
+    "clothes": null,
+    "work": "farming, trade, rule of a fast growing empire",
+    "money": null,
+    "src": ["s1"]
+   },
+   "city": {
+    "look": "Low town among palms, dark lava fields to the east and west; the first mosque was an open yard with houses beside it",
+    "has": ["Prophet's Mosque", "Quba mosque", "Baqi cemetery", "palm groves"],
+    "area_km2": null
+   },
+   "standing": ["prophets-mosque", "quba-mosque", "masjid-al-qiblatayn", "al-baqi", "mount-uhud"],
+   "events": [
+    {"year": 622, "what": "Muhammad and about 70 followers come from Mecca; the first mosques are built", "src": ["s1", "s2"]},
+    {"year": 625, "what": "Battle of Uhud, north of the city", "src": ["s1"]},
+    {"year": 627, "what": "A Meccan army is held off by a trench during a siege of a month", "src": ["s1"]},
+    {"year": 656, "what": "Rebels from Egypt attack the city and kill the caliph Uthman", "src": ["s1"]},
+    {"year": 661, "what": "The Umayyads take over and rule from Damascus", "src": ["s2"]}
+   ],
+   "src": ["s1", "s2"]
+  },
+  {
+   "years": [662, 749],
+   "title": "Governors of the Umayyads",
+   "state": "Umayyad Caliphate",
+   "leaders": [
+    {
+     "name": "Mu'awiya I",
+     "title": "Caliph",
+     "years": [661, 680],
+     "did": "his governors dug the Blue Spring and its underground channels and built dams",
+     "src": ["s5", "s1"]
+    },
+    {"name": "Yazid I", "title": "Caliph", "years": [680, 683], "did": null, "src": ["s5"]},
+    {"name": "Abd Allah ibn al-Zubayr", "title": "rival caliph", "years": [682, 692], "did": "the people of the city swore loyalty to him in 682", "src": ["s1"]},
+    {"name": "Mu'awiya II", "title": "Caliph", "years": [683, 684], "did": null, "src": ["s5"]},
+    {"name": "Marwan I", "title": "Caliph", "years": [684, 685], "did": null, "src": ["s5"]},
+    {"name": "Abd al-Malik", "title": "Caliph", "years": [685, 705], "did": null, "src": ["s5"]},
+    {"name": "Al-Walid I", "title": "Caliph", "years": [705, 715], "did": "the great mosque was rebuilt in his time", "src": ["s5", "s4"]},
+    {"name": "Sulayman", "title": "Caliph", "years": [715, 717], "did": null, "src": ["s5"]},
+    {
+     "name": "Umar II (Umar ibn Abd al-Aziz)",
+     "title": "Caliph",
+     "years": [717, 720],
+     "did": "governor of the city from 706; a time of peace and plenty",
+     "src": ["s5", "s1", "s2"]
+    },
+    {"name": "Yazid II", "title": "Caliph", "years": [720, 724], "did": null, "src": ["s5"]},
+    {"name": "Hisham", "title": "Caliph", "years": [724, 743], "did": null, "src": ["s5"]},
+    {"name": "Al-Walid II", "title": "Caliph", "years": [743, 744], "did": null, "src": ["s5"]},
+    {"name": "Marwan II", "title": "Caliph", "years": [744, 750], "did": null, "src": ["s5"]}
+   ],
+   "known_people": [
+    {
+     "name": "Malik ibn Anas",
+     "title": "scholar of law",
+     "years": [711, 795],
+     "did": "counted among the notable people of the city; life years approximate",
+     "src": ["s1"]
+    },
+    {
+     "name": "Ja'far al-Sadiq",
+     "title": "scholar, sixth Shia imam",
+     "years": [702, 765],
+     "did": "counted among the notable people of the city; life years approximate",
+     "src": ["s1"]
+    }
+   ],
+   "people": {
+    "count": null,
+    "language": null,
+    "religion": "Islam",
+    "food": "dates",
+    "clothes": null,
+    "work": "farming with irrigation and dams, trade, study of law",
+    "money": null,
+    "src": ["s1", "s2"]
+   },
+   "city": {"look": "Green banks along the Wadi al-Aqiq, dams and channels, a rebuilt great mosque", "has": ["dams", "underground channels", "great mosque"], "area_km2": null},
+   "standing": ["prophets-mosque", "quba-mosque", "masjid-al-qiblatayn", "al-baqi", "mount-uhud"],
+   "events": [
+    {"year": 682, "what": "The city turns to Ibn al-Zubayr; hard years follow", "src": ["s1"]},
+    {"year": 683, "what": "An Umayyad army sacks the city", "src": ["s2"]},
+    {"year": 692, "what": "The Umayyads are back and trade grows", "src": ["s1"]},
+    {"year": 707, "what": "The great mosque is rebuilt", "src": ["s2"]}
+   ],
+   "src": ["s1", "s2"]
+  },
+  {
+   "years": [750, 973],
+   "title": "Under the early Abbasids",
+   "state": "Abbasid Caliphate",
+   "leaders": [
+    {"name": "Marwan II", "title": "Caliph", "years": [744, 750], "did": null, "src": ["s5"]},
+    {"name": "Al-Saffah", "title": "Caliph", "years": [750, 754], "did": null, "src": ["s5"]},
+    {"name": "Al-Mansur", "title": "Caliph", "years": [754, 775], "did": null, "src": ["s5"]},
+    {"name": "Al-Mahdi", "title": "Caliph", "years": [775, 785], "did": null, "src": ["s5"]},
+    {"name": "Al-Hadi", "title": "Caliph", "years": [785, 786], "did": null, "src": ["s5"]},
+    {"name": "Harun al-Rashid", "title": "Caliph", "years": [786, 809], "did": null, "src": ["s5"]},
+    {"name": "Al-Amin", "title": "Caliph", "years": [809, 813], "did": null, "src": ["s5"]},
+    {"name": "Al-Ma'mun", "title": "Caliph", "years": [813, 833], "did": null, "src": ["s5"]},
+    {"name": "Al-Mu'tasim", "title": "Caliph", "years": [833, 842], "did": null, "src": ["s5"]},
+    {"name": "Al-Wathiq", "title": "Caliph", "years": [842, 847], "did": null, "src": ["s5"]},
+    {"name": "Al-Mutawakkil", "title": "Caliph", "years": [847, 861], "did": null, "src": ["s5"]},
+    {"name": "Al-Muntasir", "title": "Caliph", "years": [861, 862], "did": null, "src": ["s5"]},
+    {"name": "Al-Musta'in", "title": "Caliph", "years": [862, 866], "did": null, "src": ["s5"]},
+    {"name": "Al-Mu'tazz", "title": "Caliph", "years": [866, 869], "did": null, "src": ["s5"]},
+    {"name": "Al-Muhtadi", "title": "Caliph", "years": [869, 870], "did": null, "src": ["s5"]},
+    {"name": "Al-Mu'tamid", "title": "Caliph", "years": [870, 892], "did": null, "src": ["s5"]},
+    {"name": "Al-Mu'tadid", "title": "Caliph", "years": [892, 902], "did": null, "src": ["s5"]},
+    {"name": "Al-Muktafi", "title": "Caliph", "years": [902, 908], "did": null, "src": ["s5"]},
+    {"name": "Al-Muqtadir", "title": "Caliph", "years": [908, 932], "did": null, "src": ["s5"]},
+    {"name": "Al-Qahir", "title": "Caliph", "years": [932, 934], "did": null, "src": ["s5"]},
+    {"name": "Al-Radi", "title": "Caliph", "years": [934, 940], "did": null, "src": ["s5"]},
+    {"name": "Al-Muttaqi", "title": "Caliph", "years": [940, 944], "did": null, "src": ["s5"]},
+    {"name": "Al-Mustakfi", "title": "Caliph", "years": [944, 946], "did": null, "src": ["s5"]},
+    {"name": "Al-Muti", "title": "Caliph", "years": [946, 974], "did": null, "src": ["s5"]}
+   ],
+   "known_people": null,
+   "people": {"count": null, "language": null, "religion": "Islam", "food": "dates", "clothes": null, "work": null, "money": null, "src": ["s1"]},
+   "city": {"look": "The town around the great mosque, without a full wall until the 10th century", "has": null, "area_km2": null},
+   "standing": ["prophets-mosque", "quba-mosque", "masjid-al-qiblatayn", "al-baqi", "mount-uhud"],
+   "events": [{"year": 763, "what": "Revolt of the slaves of the city", "src": ["s2"]}],
+   "src": ["s1", "s2"]
+  },
+  {
+   "years": [974, 1253],
+   "title": "The Sharifs of Medina and a city wall",
+   "state": "Sharifate of Medina, loyal in turn to Fatimids, Zengids and Ayyubids",
+   "leaders": [
+    {
+     "name": "Nuruddin Zengi",
+     "title": "emir",
+     "years": [1151, 1162],
+     "did": "repaired roads, streets and water; ordered a new outer wall on his visit in 1162",
+     "src": ["s1"],
+     "years_are": "years when the source mentions them, not the whole reign"
+    },
+    {
+     "name": "Saladin",
+     "title": "Sultan in Damascus",
+     "years": [1174, 1193],
+     "did": "supported the sharif Qasim ibn Muhanna, paid for the city, cut the taxes on pilgrims",
+     "src": ["s6", "s1"]
+    }
+   ],
+   "known_people": null,
+   "people": {"count": null, "language": null, "religion": "Islam", "food": "dates", "clothes": null, "work": "farming, care for pilgrims", "money": null, "src": ["s1"]},
+   "city": {
+    "look": "An oval city inside a strong wall with towers and four gates, the Gate of Peace the finest; low houses, yards and gardens outside to the west and south",
+    "has": ["oval wall with towers", "four gates", "suburbs", "gardens"],
+    "area_km2": null
+   },
+   "standing": ["prophets-mosque", "quba-mosque", "masjid-al-qiblatayn", "al-baqi", "city-wall", "mount-uhud"],
+   "events": [
+    {"year": 975, "what": "A city wall is built", "src": ["s2"]},
+    {"year": 976, "what": "The Sharifate of Medina begins", "src": ["s2"]},
+    {"year": 1162, "what": "A new wall takes in the suburbs", "src": ["s1"]}
+   ],
+   "src": ["s1", "s2"]
+  },
+  {
+   "years": [1254, 1516],
+   "title": "Under the Mamluks of Egypt",
+   "state": "Mamluk Sultanate",
+   "leaders": [
+    {"name": "Al-Zahir Baybars", "title": "Sultan", "years": [1260, 1277], "did": null, "src": ["s7"]},
+    {"name": "Al-Sa'id Baraka", "title": "Sultan", "years": [1277, 1279], "did": null, "src": ["s7"]},
+    {
+     "name": "Al-Mansur Qalawun",
+     "title": "Sultan",
+     "years": [1279, 1290],
+     "did": "had a wooden dome built over the tomb chamber of the great mosque",
+     "src": ["s7", "s3"]
+    },
+    {"name": "Al-Ashraf Khalil", "title": "Sultan", "years": [1290, 1293], "did": null, "src": ["s7"]},
+    {"name": "Al-Nasir Muhammad ibn Qalawun", "title": "Sultan", "years": [1293, 1294], "did": null, "src": ["s7"]},
+    {"name": "Al-Adil Kitbugha", "title": "Sultan", "years": [1294, 1296], "did": null, "src": ["s7"]},
+    {"name": "Al-Mansur Lajin", "title": "Sultan", "years": [1296, 1298], "did": null, "src": ["s7"]},
+    {"name": "Al-Nasir Muhammad ibn Qalawun", "title": "Sultan", "years": [1298, 1309], "did": null, "src": ["s7"]},
+    {"name": "Baybars al-Jashnakir", "title": "Sultan", "years": [1309, 1310], "did": null, "src": ["s7"]},
+    {"name": "Al-Nasir Muhammad ibn Qalawun", "title": "Sultan", "years": [1310, 1341], "did": null, "src": ["s7"]},
+    {"name": "Al-Ashraf Kujuk", "title": "Sultan", "years": [1341, 1342], "did": null, "src": ["s7"]},
+    {"name": "Al-Salih Isma'il", "title": "Sultan", "years": [1342, 1345], "did": null, "src": ["s7"]},
+    {"name": "Al-Kamil Sha'ban", "title": "Sultan", "years": [1345, 1346], "did": null, "src": ["s7"]},
+    {"name": "Al-Muzaffar Hajji", "title": "Sultan", "years": [1346, 1347], "did": null, "src": ["s7"]},
+    {"name": "Al-Nasir Hasan", "title": "Sultan", "years": [1347, 1351], "did": null, "src": ["s7"]},
+    {"name": "Al-Salih Salih", "title": "Sultan", "years": [1351, 1354], "did": null, "src": ["s7"]},
+    {"name": "Al-Nasir Hasan", "title": "Sultan", "years": [1354, 1361], "did": null, "src": ["s7"]},
+    {"name": "Al-Mansur Muhammad", "title": "Sultan", "years": [1361, 1363], "did": null, "src": ["s7"]},
+    {"name": "Al-Ashraf Sha'ban", "title": "Sultan", "years": [1363, 1377], "did": null, "src": ["s7"]},
+    {"name": "Al-Mansur Ali II", "title": "Sultan", "years": [1377, 1381], "did": null, "src": ["s7"]},
+    {"name": "Al-Salih Hajji", "title": "Sultan", "years": [1381, 1382], "did": null, "src": ["s7"]},
+    {"name": "Al-Zahir Barquq", "title": "Sultan", "years": [1382, 1389], "did": null, "src": ["s7"]},
+    {"name": "Al-Salih Hajji", "title": "Sultan", "years": [1389, 1390], "did": null, "src": ["s7"]},
+    {"name": "Al-Zahir Barquq", "title": "Sultan", "years": [1390, 1399], "did": null, "src": ["s7"]},
+    {"name": "Al-Nasir Faraj", "title": "Sultan", "years": [1399, 1412], "did": null, "src": ["s7"]},
+    {"name": "Al-Mu'ayyad Shaykh", "title": "Sultan", "years": [1412, 1421], "did": null, "src": ["s7"]},
+    {"name": "Al-Zahir Tatar", "title": "Sultan", "years": [1421, 1422], "did": null, "src": ["s7"]},
+    {"name": "Al-Ashraf Barsbay", "title": "Sultan", "years": [1422, 1438], "did": null, "src": ["s7"]},
+    {"name": "Al-Zahir Jaqmaq", "title": "Sultan", "years": [1438, 1453], "did": null, "src": ["s7"]},
+    {"name": "Al-Ashraf Inal", "title": "Sultan", "years": [1453, 1461], "did": null, "src": ["s7"]},
+    {"name": "Al-Zahir Khushqadam", "title": "Sultan", "years": [1461, 1467], "did": null, "src": ["s7"]},
+    {"name": "Al-Zahir Timurbugha", "title": "Sultan", "years": [1467, 1468], "did": null, "src": ["s7"]},
+    {"name": "Al-Ashraf Qaytbay", "title": "Sultan", "years": [1468, 1496], "did": "rebuilt the mosque and the dome after the fire of 1481", "src": ["s7", "s3"]},
+    {"name": "Al-Nasir Muhammad ibn Qaytbay", "title": "Sultan", "years": [1496, 1498], "did": null, "src": ["s7"]},
+    {"name": "Al-Zahir Qansuh", "title": "Sultan", "years": [1498, 1500], "did": null, "src": ["s7"]},
+    {"name": "Al-Ashraf Janbalat", "title": "Sultan", "years": [1500, 1501], "did": null, "src": ["s7"]},
+    {"name": "Qansuh al-Ghuri", "title": "Sultan", "years": [1501, 1516], "did": null, "src": ["s7"]},
+    {"name": "Tuman Bay", "title": "Sultan", "years": [1516, 1517], "did": null, "src": ["s7"]}
+   ],
+   "known_people": [
+    {"name": "Ibn Farhun", "title": "scholar", "years": null, "did": "settled in the city", "src": ["s1"]},
+    {"name": "Al Sakhawi", "title": "scholar", "years": null, "did": "settled in the city", "src": ["s1"]}
+   ],
+   "people": {"count": null, "language": null, "religion": "Islam", "food": null, "clothes": null, "work": "scholarship, care for pilgrims, farming", "money": null, "src": ["s1"]},
+   "city": {"look": "The walled oval town; from 1279 a dome of bare wood rises over the great mosque", "has": ["city wall", "great mosque with a dome"], "area_km2": null},
+   "standing": ["prophets-mosque", "green-dome", "quba-mosque", "masjid-al-qiblatayn", "al-baqi", "city-wall", "mount-uhud"],
+   "events": [
+    {"year": 1256, "what": "Fire burns the whole great mosque", "src": ["s1"]},
+    {"year": 1258, "what": "Lava comes close, then turns north; the timeline puts an eruption in 1266", "src": ["s1"]},
+    {"year": 1481, "what": "Lightning sets the great mosque on fire", "src": ["s1", "s3"]}
+   ],
+   "src": ["s1", "s2", "s3"]
+  },
+  {
+   "years": [1517, 1804],
+   "title": "Ottoman city with a fortress",
+   "state": "Ottoman Empire",
+   "leaders": [
+    {"name": "Selim I", "title": "Sultan", "years": [1512, 1520], "did": "took over the city with the conquest of Mamluk Egypt in 1517", "src": ["s8", "s1"]},
+    {"name": "Tuman Bay", "title": "Sultan", "years": [1516, 1517], "did": null, "src": ["s7"]},
+    {
+     "name": "Suleiman the Magnificent",
+     "title": "Sultan",
+     "years": [1520, 1566],
+     "did": "built a fortress and a strong castle with an Ottoman garrison in 1532",
+     "src": ["s8", "s1"]
+    },
+    {"name": "Selim II", "title": "Sultan", "years": [1566, 1574], "did": null, "src": ["s8"]},
+    {"name": "Murad III", "title": "Sultan", "years": [1574, 1595], "did": null, "src": ["s8"]},
+    {"name": "Mehmed III", "title": "Sultan", "years": [1595, 1603], "did": null, "src": ["s8"]},
+    {"name": "Ahmed I", "title": "Sultan", "years": [1603, 1617], "did": null, "src": ["s8"]},
+    {"name": "Mustafa I", "title": "Sultan", "years": [1617, 1618], "did": null, "src": ["s8"]},
+    {"name": "Osman II", "title": "Sultan", "years": [1618, 1622], "did": null, "src": ["s8"]},
+    {"name": "Mustafa I", "title": "Sultan", "years": [1622, 1623], "did": null, "src": ["s8"]},
+    {"name": "Murad IV", "title": "Sultan", "years": [1623, 1640], "did": null, "src": ["s8"]},
+    {"name": "Ibrahim I", "title": "Sultan", "years": [1640, 1648], "did": null, "src": ["s8"]},
+    {"name": "Mehmed IV", "title": "Sultan", "years": [1648, 1687], "did": null, "src": ["s8"]},
+    {"name": "Suleiman II", "title": "Sultan", "years": [1687, 1691], "did": null, "src": ["s8"]},
+    {"name": "Ahmed II", "title": "Sultan", "years": [1691, 1695], "did": null, "src": ["s8"]},
+    {"name": "Mustafa II", "title": "Sultan", "years": [1695, 1703], "did": null, "src": ["s8"]},
+    {"name": "Ahmed III", "title": "Sultan", "years": [1703, 1730], "did": null, "src": ["s8"]},
+    {"name": "Mahmud I", "title": "Sultan", "years": [1730, 1754], "did": null, "src": ["s8"]},
+    {"name": "Osman III", "title": "Sultan", "years": [1754, 1757], "did": null, "src": ["s8"]},
+    {"name": "Mustafa III", "title": "Sultan", "years": [1757, 1774], "did": null, "src": ["s8"]},
+    {"name": "Abdulhamid I", "title": "Sultan", "years": [1774, 1789], "did": null, "src": ["s8"]},
+    {"name": "Selim III", "title": "Sultan", "years": [1789, 1807], "did": null, "src": ["s8"]}
+   ],
+   "known_people": null,
+   "people": {
+    "count": null,
+    "language": null,
+    "religion": "Islam",
+    "food": null,
+    "clothes": null,
+    "work": "pilgrims, farming; money and aid came from the sultans",
+    "money": null,
+    "src": ["s1"]
+   },
+   "city": {
+    "look": "A walled city with a castle and garrison; the suburbs had walls and gates too",
+    "has": ["city wall", "castle", "walled suburbs", "great mosque"],
+    "area_km2": null
+   },
+   "standing": ["prophets-mosque", "green-dome", "quba-mosque", "masjid-al-qiblatayn", "al-baqi", "city-wall", "ottoman-castle", "mount-uhud"],
+   "events": [{"year": 1517, "what": "The city becomes Ottoman", "src": ["s1"]}, {"year": 1532, "what": "Suleiman builds the fortress", "src": ["s1"]}],
+   "src": ["s1"]
+  },
+  {
+   "years": [1805, 1839],
+   "title": "Saudi rule, then Muhammad Ali of Egypt",
+   "state": "First Saudi State until 1811, then Muhammad Ali of Egypt",
+   "leaders": [
+    {
+     "name": "Saud bin Abdulaziz",
+     "title": "ruler of the First Saudi State",
+     "years": [1805, 1811],
+     "did": "took the city; the domes over most tombs were pulled down",
+     "src": ["s1", "s3"]
+    },
+    {"name": "Muhammad Ali of Egypt", "title": "governor of Egypt", "years": [1811, 1840], "did": "his sons Towson and Ibrahim governed the city in turn", "src": ["s1"]}
+   ],
+   "known_people": null,
+   "people": {
+    "count": null,
+    "language": null,
+    "religion": "Islam",
+    "food": "a large food store gave bread and alms to the poor",
+    "clothes": null,
+    "work": null,
+    "money": null,
+    "src": ["s1"]
+   },
+   "city": {
+    "look": "Repaired walls and mosque; the dome of the great mosque is painted green in 1837",
+    "has": ["repaired city wall", "food store for the poor", "green dome"],
+    "area_km2": null
+   },
+   "standing": ["prophets-mosque", "green-dome", "quba-mosque", "masjid-al-qiblatayn", "al-baqi", "city-wall", "ottoman-castle", "mount-uhud"],
+   "events": [
+    {"year": 1805, "what": "Saud bin Abdulaziz takes the city; the timeline says 1804", "src": ["s1"]},
+    {"year": 1812, "what": "Egyptian troops take the city back", "src": ["s2"]},
+    {"year": 1837, "what": "The dome is painted green for the first time", "src": ["s2", "s3"]}
+   ],
+   "src": ["s1", "s2", "s3"]
+  },
+  {
+   "years": [1840, 1900],
+   "title": "Ottoman again",
+   "state": "Ottoman Empire",
+   "leaders": [
+    {"name": "Abdulmejid I", "title": "Sultan", "years": [1839, 1861], "did": "ordered the great mosque renovated", "src": ["s8", "s1"]},
+    {
+     "name": "Davud Pasha",
+     "title": "Ottoman governor",
+     "years": [1844, 1844],
+     "did": "renovated the great mosque for the sultan",
+     "src": ["s1"],
+     "years_are": "years when the source mentions them, not the whole reign"
+    },
+    {"name": "Abdulaziz", "title": "Sultan", "years": [1861, 1876], "did": null, "src": ["s8"]},
+    {
+     "name": "Abdulhamid II",
+     "title": "Sultan",
+     "years": [1876, 1900],
+     "did": "brought modern works to the city, such as a telegraph line to Constantinople",
+     "src": ["s8", "s1"]
+    }
+   ],
+   "known_people": null,
+   "people": {
+    "count": [{"min": 16000, "max": 20000, "year": 1900}],
+    "language": null,
+    "religion": "Islam",
+    "food": "dates and vegetables",
+    "clothes": null,
+    "work": "pilgrims, dates and other farming",
+    "money": null,
+    "src": ["s1", "s2"]
+   },
+   "city": {
+    "look": "Old walled town around the great mosque with its green dome, palm gardens outside",
+    "has": ["city wall", "great mosque with green dome", "castle", "palm gardens"],
+    "area_km2": null
+   },
+   "standing": ["prophets-mosque", "green-dome", "quba-mosque", "masjid-al-qiblatayn", "al-baqi", "city-wall", "ottoman-castle", "mount-uhud"],
+   "events": [
+    {"year": 1840, "what": "Muhammad Ali hands the city back to the Ottomans", "src": ["s1"]},
+    {"year": 1844, "what": "Davud Pasha becomes governor", "src": ["s1"]},
+    {"year": 1872, "what": "The city becomes part of the Hejaz province", "src": ["s2"]},
+    {"year": 1896, "what": "A telephone line is laid", "src": ["s2"]}
+   ],
+   "src": ["s1", "s2"]
+  }
+ ],
+ "places": [
+  {
+   "id": "prophets-mosque",
+   "name": "Prophet's Mosque (al-Masjid an-Nabawi)",
+   "kind": "mosque",
+   "years": [622, 1900],
+   "where": {"text": "in the centre of the old city", "near": null, "metres": null, "bearing": null},
+   "size": {"width": null, "depth": null, "height": null},
+   "made_of": null,
+   "look": "Begun as an open yard, enlarged and rebuilt many times; domes, minaret and a green dome in the southeast corner by 1837",
+   "changes": [{"year": 707, "what": "rebuilt"}, {"year": 1256, "what": "burned down"}, {"year": 1481, "what": "burned after lightning"}],
+   "sure": {"level": "documented", "why": "Stands to this day, but nothing of the first building is left to see. No sizes on the pages"},
+   "src": ["s1", "s2"]
+  },
+  {
+   "id": "green-dome",
+   "name": "Green Dome",
+   "kind": "dome",
+   "years": [1279, 1900],
+   "where": {"text": "southeast corner of the great mosque", "near": "center", "metres": 302, "bearing": 152},
+   "size": {"width": null, "depth": null, "height": null},
+   "made_of": ["wood", "brick", "lead"],
+   "look": "A dome over the tomb chamber: first bare wood, later under lead, then white, blue and silver, green since 1837",
+   "changes": [{"year": 1481, "what": "burned, then rebuilt with brick below"}, {"year": 1818, "what": "the present dome"}, {"year": 1837, "what": "painted green"}],
+   "sure": {"level": "partly", "why": "The dome page gives AH 678, about 1279; the city page says 1297"},
+   "src": ["s1", "s3"]
+  },
+  {
+   "id": "quba-mosque",
+   "name": "Quba Mosque",
+   "kind": "mosque",
+   "years": [622, 1900],
+   "where": {"text": "in Quba village, south of the old city", "near": "center", "metres": 3501, "bearing": 168},
+   "size": {"width": null, "depth": null, "height": null},
+   "made_of": null,
+   "look": "A village mosque among gardens, rebuilt several times, with one minaret in former times",
+   "changes": [{"year": 684, "what": "enlarged"}, {"year": 1044, "what": "renovated"}],
+   "sure": {
+    "level": "documented",
+    "why": "Founded in 622 by all accounts; the old building was replaced in 1986. The mosque page counts 6 km from the old town, the city page 3 km"
+   },
+   "src": ["s1", "s4"]
+  },
+  {
+   "id": "masjid-al-qiblatayn",
+   "name": "Masjid al-Qiblatayn",
+   "kind": "mosque",
+   "years": [623, 1900],
+   "where": {"text": "not given on the pages", "near": null, "metres": null, "bearing": null},
+   "size": {"width": null, "depth": null, "height": null},
+   "made_of": null,
+   "look": "A mosque known for the change of the direction of prayer",
+   "sure": {"level": "partly", "why": "Year from the timeline"},
+   "src": ["s1", "s2"]
+  },
+  {
+   "id": "al-baqi",
+   "name": "Al-Baqi cemetery",
+   "kind": "cemetery",
+   "years": [622, 1900],
+   "where": {"text": "just southeast of the great mosque", "near": "prophets-mosque", "metres": null, "bearing": 135},
+   "size": {"width": null, "depth": null, "height": null},
+   "made_of": null,
+   "look": "An old burial ground; domes stood over some tombs",
+   "changes": [{"year": 1805, "what": "domes pulled down"}],
+   "sure": {"level": "documented", "why": "Still there"},
+   "src": ["s1", "s2", "s3"]
+  },
+  {
+   "id": "city-wall",
+   "name": "City wall of Medina",
+   "kind": "wall",
+   "years": [975, 1900],
+   "where": {"text": "around the old city", "near": null, "metres": null, "bearing": null},
+   "size": {"width": null, "depth": null, "height": [9.1, 12.2], "text": "30 to 40 feet high"},
+   "made_of": null,
+   "look": "An oval wall with towers and four gates, among them the beautiful Bab al-Salam",
+   "changes": [{"year": 1162, "what": "new wall around the suburbs"}],
+   "sure": {"level": "partly", "why": "First built in 975, enlarged in 1162; pulled down in the 20th century. The height belongs to the wall of the 12th century"},
+   "src": ["s1", "s2"]
+  },
+  {
+   "id": "ottoman-castle",
+   "name": "Ottoman fortress",
+   "kind": "fort",
+   "years": [1532, 1900],
+   "where": {"text": "at the city; exact place not given", "near": null, "metres": null, "bearing": null},
+   "size": {"width": null, "depth": null, "height": null},
+   "made_of": null,
+   "look": "A strong castle for an Ottoman garrison",
+   "sure": {"level": "partly", "why": "Built in 1532; when it went is not on the pages"},
+   "src": ["s1"]
+  },
+  {
+   "id": "mount-uhud",
+   "name": "Mount Uhud",
+   "kind": "hill",
+   "years": [-850, 1900],
+   "where": {"text": "north of the city", "near": "center", "metres": null, "bearing": 0},
+   "size": {
+    "width": null,
+    "depth": null,
+    "height": 457,
+    "top_above_sea": 1077,
+    "text": "its top is 1,077 m above the sea; the city lies at about 620 m, so it rises about 457 m above it"
+   },
+   "made_of": ["rock"],
+   "look": "The highest mountain near the city",
+   "sure": {"level": "documented", "why": "A mountain; the first year is only the start of this file"},
+   "src": ["s1"]
+  }
+ ],
+ "leaders_without_years": [{"name": "Qasim ibn Muhanna", "title": "sharif of Medina", "years": null, "did": "ruled the city in the time of Saladin", "src": ["s1"]}],
+ "open": [
+  "Size of the great mosque in each age: the pages give none",
+  "Length and course of the walls of 975 and 1162",
+  "How many people lived here before 1900?",
+  "Names and years of the Sharifs of Medina"
+ ],
+ "sources": {
+  "s1": {"title": "Medina (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Medina"},
+  "s2": {"title": "Timeline of Medina (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Timeline_of_Medina"},
+  "s3": {"title": "Green Dome (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Green_Dome"},
+  "s4": {"title": "Quba Mosque (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Quba_Mosque"},
+  "s5": {"title": "Rulers: Umayyad Caliphate", "url": "https://en.wikipedia.org/wiki/List_of_caliphs"},
+  "s6": {"title": "Rulers: Ayyubid dynasty", "url": "https://en.wikipedia.org/wiki/List_of_Ayyubid_rulers"},
+  "s7": {"title": "Rulers: Mamluk Sultanate", "url": "https://en.wikipedia.org/wiki/Mamluk_Sultanate"},
+  "s8": {"title": "Rulers: Ottoman Empire", "url": "https://en.wikipedia.org/wiki/List_of_sultans_of_the_Ottoman_Empire"}
+ }
+}

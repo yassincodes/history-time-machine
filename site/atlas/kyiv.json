@@ -1,0 +1,629 @@
+{
+ "id": "kyiv",
+ "name": "Kyiv",
+ "at": [50.45, 30.5233],
+ "years": [882, 1900],
+ "about": "Hills over the Dnieper where the rulers of Rus built their capital; sacked in 1240, later a border town, a centre of Orthodox learning and a city of the Russian Empire.",
+ "eras": [
+  {
+   "years": [882, 987],
+   "title": "Trading town of the early princes",
+   "state": "Kyivan Rus",
+   "leaders": [
+    {
+     "name": "Oleg the Wise",
+     "title": "Grand Prince",
+     "years": [882, 912],
+     "did": "took the town in 882 by the Primary Chronicle; some historians doubt the date and think Khazar rule lasted to the 920s",
+     "src": ["s2", "s1", "s3"]
+    },
+    {"name": "Igor of Kiev", "title": "Grand Prince", "years": [912, 945], "did": null, "src": ["s2"]},
+    {"name": "Sviatoslav I of Kiev", "title": "Grand Prince", "years": [945, 972], "did": null, "src": ["s2"]},
+    {"name": "Yaropolk I of Kyiv", "title": "Grand Prince", "years": [972, 978], "did": null, "src": ["s2"]},
+    {"name": "Vladimir the Great", "title": "Grand Prince", "years": [980, 1015], "did": null, "src": ["s2"]}
+   ],
+   "known_people": [
+    {
+     "name": "Askold and Dir",
+     "title": "rulers before Oleg",
+     "years": [882, 882],
+     "did": "killed by Oleg, by the chronicle",
+     "src": ["s1"],
+     "years_are": "seen in the source, not the whole life"
+    }
+   ],
+   "people": {
+    "count": null,
+    "language": "Slavic, Norse and others",
+    "religion": "Slavic and Norse beliefs, with Christians, Jews and Muslims",
+    "food": null,
+    "clothes": null,
+    "work": "trade on the river road between Scandinavia and Constantinople",
+    "money": null,
+    "src": ["s1", "s3"]
+   },
+   "city": {"look": "Log houses in the Podil quarter by the river and forts on the hills above", "has": ["Podil", "hill forts"], "area_km2": null},
+   "standing": [],
+   "events": [
+    {"year": 882, "what": "Oleg takes the town and makes it the capital", "src": ["s1", "s3", "s4"]},
+    {"year": 887, "what": "The oldest dated log house in Podil", "src": ["s3"]},
+    {"year": 968, "what": "The Pechenegs besiege the town", "src": ["s1", "s3"]}
+   ],
+   "src": ["s1", "s3"]
+  },
+  {
+   "years": [988, 1131],
+   "title": "Christian capital of Rus",
+   "state": "Kyivan Rus",
+   "leaders": [
+    {
+     "name": "Vladimir the Great",
+     "title": "Grand Prince",
+     "years": [980, 1015],
+     "did": "became Christian in 988 and had the people baptised in the river",
+     "src": ["s2", "s3"]
+    },
+    {"name": "Sviatopolk I of Kiev", "title": "Grand Prince", "years": [1015, 1016], "did": null, "src": ["s2"]},
+    {
+     "name": "Yaroslav the Wise",
+     "title": "Grand Prince",
+     "years": [1016, 1018],
+     "did": "built the cathedral of St. Sophia; the golden age of the city",
+     "src": ["s2", "s1", "s3"]
+    },
+    {"name": "Sviatopolk I of Kiev", "title": "Grand Prince", "years": [1018, 1019], "did": null, "src": ["s2"]},
+    {"name": "Yaroslav the Wise", "title": "Grand Prince", "years": [1019, 1054], "did": null, "src": ["s2"]},
+    {"name": "Iziaslav I of Kiev", "title": "Grand Prince", "years": [1054, 1068], "did": null, "src": ["s2"]},
+    {"name": "Iziaslav I of Kiev", "title": "Grand Prince", "years": [1069, 1073], "did": null, "src": ["s2"]},
+    {"name": "Vsevolod I of Kiev", "title": "Grand Prince", "years": [1076, 1077], "did": null, "src": ["s2"]},
+    {"name": "Iziaslav I of Kiev", "title": "Grand Prince", "years": [1077, 1078], "did": null, "src": ["s2"]},
+    {"name": "Vsevolod I of Kiev", "title": "Grand Prince", "years": [1078, 1093], "did": null, "src": ["s2"]},
+    {"name": "Sviatopolk II of Kiev", "title": "Grand Prince", "years": [1093, 1113], "did": null, "src": ["s2"]},
+    {"name": "Mstislav I of Kiev", "title": "Grand Prince", "years": [1125, 1132], "did": null, "src": ["s2"]}
+   ],
+   "known_people": [
+    {
+     "name": "Hilarion",
+     "title": "metropolitan bishop",
+     "years": [1051, 1051],
+     "did": "first native-born head of the church of Rus",
+     "src": ["s3"],
+     "years_are": "seen in the source, not the whole life"
+    },
+    {"name": "Anthony of Kiev", "title": "monk", "years": null, "did": "founded the Monastery of the Caves in the 11th century", "src": ["s1"]}
+   ],
+   "people": {
+    "count": [{"min": 45000, "max": 45000, "year": 1000}],
+    "language": "Slavic; Church Slavonic for writing",
+    "religion": "Orthodox Christianity",
+    "food": null,
+    "clothes": null,
+    "work": "trade, church building; an Armenian trading house",
+    "money": null,
+    "src": ["s1", "s3"]
+   },
+   "city": {
+    "look": "A city of churches on the hill inside ramparts with a golden gate, crowded wooden quarters by the river; a visitor's chronicle counted over 400 churches and 8 markets",
+    "has": ["St. Sophia", "Golden Gate", "Podil", "8 markets", "Monastery of the Caves"],
+    "area_km2": null
+   },
+   "standing": ["golden-gate", "saint-sophia-cathedral", "st-michaels-golden-domed-monastery"],
+   "events": [
+    {"year": 988, "what": "The people are baptised in the Dnieper", "src": ["s3", "s4"]},
+    {"year": 996, "what": "The Church of the Tithes is consecrated", "src": ["s4"]},
+    {"year": 1017, "what": "A fire", "src": ["s4"]},
+    {"year": 1037, "what": "St. Sophia and the Golden Gate", "src": ["s4"]},
+    {"year": 1051, "what": "The Monastery of the Caves is founded", "src": ["s4"]},
+    {"year": 1108, "what": "The monastery of St. Michael is founded", "src": ["s4"]}
+   ],
+   "src": ["s1", "s3"]
+  },
+  {
+   "years": [1132, 1239],
+   "title": "A prize for rival princes",
+   "state": "Principality of Kyiv",
+   "leaders": [
+    {"name": "Mstislav I of Kiev", "title": "Grand Prince", "years": [1125, 1132], "did": null, "src": ["s2"]},
+    {"name": "Yaropolk II of Kiev", "title": "Grand Prince", "years": [1132, 1139], "did": null, "src": ["s2"]},
+    {"name": "Sviatoslav III of Kiev", "title": "Grand Prince", "years": [1176, 1194], "did": null, "src": ["s2"]},
+    {
+     "name": "Gleb",
+     "title": "prince",
+     "years": [1169, 1171],
+     "did": "put on the throne by his brother Andrey Bogolyubsky",
+     "src": ["s3"],
+     "years_are": "seen in the source, not the whole reign"
+    },
+    {
+     "name": "Mstislav II Izyaslavich",
+     "title": "prince",
+     "years": [1169, 1169],
+     "did": "lost the city to the army of Andrey Bogolyubsky",
+     "src": ["s3"],
+     "years_are": "seen in the source, not the whole reign"
+    },
+    {
+     "name": "Rurik Rostislavich",
+     "title": "prince",
+     "years": [1203, 1203],
+     "did": "captured and burned the city with Kipchak allies",
+     "src": ["s1", "s3"],
+     "years_are": "seen in the source, not the whole reign"
+    }
+   ],
+   "known_people": [
+    {
+     "name": "Andrey Bogolyubsky",
+     "title": "prince of Vladimir-Suzdal",
+     "years": [1169, 1173],
+     "did": "his army sacked the city in 1169; a second attempt failed in 1173",
+     "src": ["s1", "s3"],
+     "years_are": "seen in the source, not the whole life"
+    },
+    {
+     "name": "Kliment Smoliatich",
+     "title": "metropolitan bishop",
+     "years": [1146, 1146],
+     "did": "appointed head of the church",
+     "src": ["s3"],
+     "years_are": "seen in the source, not the whole life"
+    }
+   ],
+   "people": {
+    "count": [{"min": 36000, "max": 50000, "year": 1200}],
+    "language": "Slavic",
+    "religion": "Orthodox Christianity",
+    "food": null,
+    "clothes": null,
+    "work": "trade and crafts",
+    "money": null,
+    "note": "The city changed hands 47 times between 1146 and 1246",
+    "src": ["s1", "s3"]
+   },
+   "city": {"look": "The great churches still stand among burned quarters", "has": ["St. Sophia", "monasteries", "Podil"], "area_km2": null},
+   "standing": ["golden-gate", "saint-sophia-cathedral", "st-michaels-golden-domed-monastery", "st-cyrils-monastery"],
+   "events": [
+    {"year": 1140, "what": "The monastery of St. Cyril is founded", "src": ["s4"]},
+    {"year": 1169, "what": "The city is sacked for three days", "src": ["s1", "s3"]},
+    {"year": 1173, "what": "The attackers are beaten at Vyshgorod", "src": ["s3"]},
+    {"year": 1203, "what": "Rurik Rostislavich burns the city", "src": ["s1", "s3"]}
+   ],
+   "src": ["s1", "s3"]
+  },
+  {
+   "years": [1240, 1361],
+   "title": "Ruins under the Golden Horde",
+   "state": "Golden Horde overlords",
+   "leaders": [
+    {
+     "name": "Batu Khan",
+     "title": "Mongol commander",
+     "years": [1240, 1240],
+     "did": "took and destroyed the city",
+     "src": ["s1", "s3"],
+     "years_are": "seen in the source, not the whole reign"
+    },
+    {
+     "name": "Gediminas",
+     "title": "grand duke of Lithuania",
+     "years": [1320, 1325],
+     "did": "conquered the city in the early 1320s, but it still paid tribute to the Horde",
+     "src": ["s1", "s4"],
+     "years_are": "seen in the source, not the whole reign"
+    }
+   ],
+   "known_people": null,
+   "people": {
+    "count": [{"min": 2000, "max": 2000, "year": 1246}],
+    "language": "Slavic",
+    "religion": "Orthodox Christianity",
+    "food": null,
+    "clothes": null,
+    "work": null,
+    "money": null,
+    "note": "The 2,000 is a modern estimate and is disputed",
+    "src": ["s1", "s3"]
+   },
+   "city": {"look": "A broken city of few people around damaged churches", "has": ["St. Sophia", "ruins"], "area_km2": null},
+   "standing": ["golden-gate", "saint-sophia-cathedral", "st-michaels-golden-domed-monastery", "st-cyrils-monastery"],
+   "events": [
+    {"year": 1240, "what": "The Mongols destroy the city on 6 December", "src": ["s1", "s3"]},
+    {"year": 1299, "what": "The metropolitan bishop moves to Vladimir", "src": ["s4"]},
+    {"year": 1324, "what": "The Tatars strike back and demand tribute, in 1324 and 1325", "src": ["s1"]}
+   ],
+   "src": ["s1", "s3"]
+  },
+  {
+   "years": [1362, 1568],
+   "title": "Lithuanian border town",
+   "state": "Grand Duchy of Lithuania",
+   "leaders": [
+    {"name": "Algirdas", "title": "Grand Duke", "years": [1345, 1377], "did": "took the city after the Battle of Blue Waters in 1362", "src": ["s5", "s1", "s3"]},
+    {"name": "Kęstutis", "title": "Grand Duke", "years": [1381, 1382], "did": null, "src": ["s5"]},
+    {"name": "Vytautas", "title": "Grand Duke", "years": [1392, 1430], "did": "used the castle as a residence", "src": ["s5", "s1"]},
+    {"name": "Švitrigaila / Svidrigiello", "title": "Grand Duke", "years": [1430, 1432], "did": null, "src": ["s5"]},
+    {"name": "Sigismund Kęstutaitis", "title": "Grand Duke", "years": [1432, 1440], "did": null, "src": ["s5"]},
+    {"name": "Casimir IV Jagiellon", "title": "Grand Duke", "years": [1440, 1492], "did": "ended the principality in 1471 and set up a voivodeship", "src": ["s5", "s3"]},
+    {
+     "name": "Sigismund I the Old",
+     "title": "grand duke and king",
+     "years": [1516, 1516],
+     "did": "gave the charter that completed the town rights",
+     "src": ["s3"],
+     "years_are": "seen in the source, not the whole reign"
+    }
+   ],
+   "known_people": [
+    {"name": "Vladimir Olgerdovich", "title": "prince of Kyiv", "years": null, "did": "lived in the castle", "src": ["s1"]},
+    {
+     "name": "Martynas Goštautas",
+     "title": "voivode",
+     "years": [1471, 1471],
+     "did": "first voivode, met with hostility",
+     "src": ["s3"],
+     "years_are": "seen in the source, not the whole life"
+    }
+   ],
+   "people": {
+    "count": [{"min": 4500, "max": 4500, "year": 1552}],
+    "language": null,
+    "religion": "Orthodox Christianity; a Jewish community",
+    "food": null,
+    "clothes": null,
+    "work": "trade in Podil under town rights",
+    "money": null,
+    "src": ["s1", "s3"]
+   },
+   "city": {
+    "look": "A town in Podil by the river under a castle with 18 towers on Zamkova hill, old churches on the empty upper city",
+    "has": ["Podil", "castle", "old churches"],
+    "area_km2": null
+   },
+   "standing": ["saint-sophia-cathedral", "st-michaels-golden-domed-monastery", "st-cyrils-monastery"],
+   "events": [
+    {"year": 1362, "what": "Lithuania takes the city", "src": ["s1", "s3"]},
+    {"year": 1471, "what": "The principality becomes a voivodeship", "src": ["s3"]},
+    {"year": 1482, "what": "Crimean Tatars sack and burn the city", "src": ["s1", "s3"]},
+    {"year": 1516, "what": "Charter of town rights", "src": ["s3"]}
+   ],
+   "src": ["s1", "s3"]
+  },
+  {
+   "years": [1569, 1648],
+   "title": "Under the Polish crown",
+   "state": "Polish-Lithuanian Commonwealth",
+   "leaders": [
+    {"name": "Sigismund II Augustus", "title": "King", "years": [1548, 1572], "did": null, "src": ["s6"]},
+    {"name": "Henry III of France", "title": "King", "years": [1573, 1574], "did": null, "src": ["s6"]},
+    {"name": "Stephen Báthory", "title": "King", "years": [1576, 1586], "did": null, "src": ["s6"]},
+    {"name": "Sigismund III Vasa", "title": "King", "years": [1587, 1632], "did": null, "src": ["s6"]},
+    {"name": "Władysław IV Vasa", "title": "King", "years": [1632, 1648], "did": null, "src": ["s6"]},
+    {"name": "John II Casimir Vasa", "title": "King", "years": [1648, 1668], "did": null, "src": ["s6"]}
+   ],
+   "known_people": [
+    {"name": "Petro Mohyla", "title": "metropolitan bishop", "years": [1596, 1647], "did": "founded the academy in 1632", "src": ["s1", "s3"]},
+    {"name": "Petro Konashevych-Sahaidachnyi", "title": "Cossack hetman", "years": null, "did": "moved his administration to the city", "src": ["s1"]}
+   ],
+   "people": {
+    "count": [{"min": 6250, "max": 6250, "year": 1571}, {"min": 11000, "max": 11000, "year": 1622}, {"min": 15000, "max": 15000, "year": 1647}],
+    "language": null,
+    "religion": "Orthodox and Catholic Christianity; the Jews were expelled in 1619",
+    "food": null,
+    "clothes": null,
+    "work": "trade, printing and learning",
+    "money": null,
+    "src": ["s1", "s3", "s4"]
+   },
+   "city": {
+    "look": "A busy lower town in Podil with a college, the cave monastery on its own hill to the south",
+    "has": ["Podil", "college", "castle", "Monastery of the Caves"],
+    "area_km2": null
+   },
+   "standing": ["saint-sophia-cathedral", "st-michaels-golden-domed-monastery", "st-cyrils-monastery"],
+   "events": [
+    {"year": 1569, "what": "The city passes to the Polish crown", "src": ["s1", "s3"]},
+    {"year": 1619, "what": "The Jews are expelled", "src": ["s4"]},
+    {"year": 1632, "what": "The college of Mohyla is founded", "src": ["s3", "s4"]}
+   ],
+   "src": ["s1", "s3"]
+  },
+  {
+   "years": [1649, 1810],
+   "title": "Cossack Hetmanate and Russian garrison",
+   "state": "Cossack Hetmanate; Tsardom of Russia from 1667, later Russian Empire",
+   "leaders": [
+    {
+     "name": "Bohdan Khmelnytsky",
+     "title": "hetman",
+     "years": [1649, 1656],
+     "did": "entered the city in 1649 and signed the Treaty of Pereyaslav in 1654",
+     "src": ["s1", "s3"],
+     "years_are": "seen in the source, not the whole reign"
+    },
+    {
+     "name": "Ivan Vyhovsky",
+     "title": "hetman",
+     "years": [1658, 1658],
+     "did": "wanted the city as capital of a Grand Duchy of Rus",
+     "src": ["s1", "s3"],
+     "years_are": "seen in the source, not the whole reign"
+    },
+    {
+     "name": "Yuri Khmelnytsky",
+     "title": "hetman",
+     "years": [1659, 1659],
+     "did": "signed a second treaty with Russia",
+     "src": ["s3"],
+     "years_are": "seen in the source, not the whole reign"
+    },
+    {"name": "Alexei I of Russia", "title": "Tsar", "years": [1645, 1676], "did": "expelled the Armenians in 1660", "src": ["s7", "s3"]},
+    {"name": "Feodor III of Russia", "title": "Tsar", "years": [1676, 1682], "did": null, "src": ["s7"]},
+    {"name": "Peter the Great", "title": "Tsar", "years": [1682, 1725], "did": null, "src": ["s7"]},
+    {"name": "Catherine I of Russia", "title": "Empress", "years": [1725, 1727], "did": null, "src": ["s7"]},
+    {"name": "Peter II of Russia", "title": "Emperor", "years": [1727, 1730], "did": null, "src": ["s7"]},
+    {"name": "Anna I of Russia", "title": "Empress", "years": [1730, 1740], "did": null, "src": ["s7"]},
+    {"name": "Ivan VI of Russia", "title": "Emperor", "years": [1740, 1741], "did": null, "src": ["s7"]},
+    {"name": "Elizabeth I of Russia", "title": "Empress", "years": [1741, 1762], "did": null, "src": ["s7"]},
+    {"name": "Catherine II of Russia", "title": "Empress", "years": [1762, 1796], "did": "ended the self-rule of Ukraine in 1775", "src": ["s7", "s3"]},
+    {"name": "Paul I of Russia", "title": "Emperor", "years": [1796, 1801], "did": null, "src": ["s7"]},
+    {"name": "Alexander I of Russia", "title": "Emperor", "years": [1801, 1825], "did": null, "src": ["s7"]}
+   ],
+   "known_people": [
+    {"name": "Ivan Hryhorovych-Barsky", "title": "architect", "years": [1713, 1791], "did": "builder of the Ukrainian baroque, born here", "src": ["s1"]},
+    {"name": "Theophan Prokopovich", "title": "theologian", "years": [1681, 1736], "did": "born in the city", "src": ["s1"]},
+    {"name": "Artemy Vedel", "title": "composer", "years": [1767, 1808], "did": "born in the city", "src": ["s1"]}
+   ],
+   "people": {
+    "count": [{"min": 10000, "max": 10000, "year": 1666}, {"min": 42000, "max": 42000, "year": 1763}, {"min": 19000, "max": 19000, "year": 1797}],
+    "language": null,
+    "religion": "Orthodox Christianity, a goal of pilgrims",
+    "food": null,
+    "clothes": null,
+    "work": "church, army, trade fairs, the academy",
+    "money": null,
+    "note": "Polish culture was dominant in the city until the middle of the 18th century",
+    "src": ["s1", "s3", "s4"]
+   },
+   "city": {
+    "look": "Baroque churches and bell towers, a new fortress around the cave monastery, a wooden trading town in Podil",
+    "has": ["fortress", "Podil", "academy", "Lavra bell tower", "palace", "St Andrew's Church"],
+    "area_km2": null
+   },
+   "standing": [
+    "saint-sophia-cathedral",
+    "st-michaels-golden-domed-monastery",
+    "st-cyrils-monastery",
+    "great-lavra-bell-tower",
+    "mariinskyi-palace",
+    "st-andrews-church",
+    "european-square"
+   ],
+   "events": [
+    {"year": 1649, "what": "Khmelnytsky enters the city", "src": ["s1", "s4"]},
+    {"year": 1651, "what": "Lithuanian forces take the city", "src": ["s4"]},
+    {"year": 1654, "what": "Treaty of Pereyaslav; the old castle is taken down and a fortress begun", "src": ["s1", "s3", "s4"]},
+    {"year": 1667, "what": "The Truce of Andrusovo gives the city to Russia", "src": ["s1", "s3"]},
+    {"year": 1686, "what": "The transfer becomes permanent", "src": ["s3", "s4"]},
+    {"year": 1797, "what": "The Contracts fair moves here", "src": ["s4"]}
+   ],
+   "src": ["s1", "s3"]
+  },
+  {
+   "years": [1811, 1900],
+   "title": "Imperial city of sugar, grain and rail",
+   "state": "Russian Empire",
+   "leaders": [
+    {"name": "Alexander I of Russia", "title": "Emperor", "years": [1801, 1825], "did": null, "src": ["s7"]},
+    {
+     "name": "Nicholas I of Russia",
+     "title": "Emperor",
+     "years": [1825, 1855],
+     "did": "ended the town rights and founded the university in 1834; expelled 700 Jews in 1827",
+     "src": ["s7", "s3"]
+    },
+    {"name": "Alexander II of Russia", "title": "Emperor", "years": [1855, 1881], "did": null, "src": ["s7"]},
+    {"name": "Alexander III of Russia", "title": "Emperor", "years": [1881, 1894], "did": null, "src": ["s7"]},
+    {"name": "Nicholas II of Russia", "title": "Emperor", "years": [1894, 1900], "did": null, "src": ["s7"]}
+   ],
+   "known_people": [
+    {"name": "Taras Shevchenko", "title": "poet", "years": [1814, 1861], "did": "worked for the university as researcher and editor", "src": ["s1"]},
+    {
+     "name": "Mykola Kostomarov",
+     "title": "historian",
+     "years": [1845, 1847],
+     "did": "founded a secret society for a federation of Slavic peoples",
+     "src": ["s3"],
+     "years_are": "seen in the source, not the whole life"
+    },
+    {
+     "name": "Józef Zawadzki",
+     "title": "mayor",
+     "years": [1890, 1899],
+     "did": "founder of the stock exchange, mayor in the 1890s",
+     "src": ["s3"],
+     "years_are": "seen in the source, not the whole life"
+    }
+   ],
+   "people": {
+    "count": [
+     {"min": 36500, "max": 36500, "year": 1835},
+     {"min": 50000, "max": 50000, "year": 1845},
+     {"min": 71300, "max": 71300, "year": 1865},
+     {"min": 127251, "max": 127251, "year": 1874},
+     {"min": 154500, "max": 154500, "year": 1884},
+     {"min": 247700, "max": 247700, "year": 1897},
+     {"min": 250000, "max": 250000, "year": 1900}
+    ],
+    "language": "In 1897: Russian 56 percent, Ukrainian 23, Yiddish 12.5, Polish 7",
+    "religion": "Orthodox, with Jews and Catholics; Jews were barred from parts of the city",
+    "food": null,
+    "clothes": null,
+    "work": "sugar and grain trade by rail and river, army, church, university",
+    "money": null,
+    "src": ["s1", "s3"]
+   },
+   "city": {
+    "look": "A rebuilt Podil, broad streets on the hills, bridges over the Dnieper, factories and, from 1892, electric trams",
+    "has": ["Podil", "university", "railway station", "bridges", "electric tram", "city hall"],
+    "area_km2": null
+   },
+   "standing": [
+    "saint-sophia-cathedral",
+    "st-michaels-golden-domed-monastery",
+    "st-cyrils-monastery",
+    "great-lavra-bell-tower",
+    "mariinskyi-palace",
+    "st-andrews-church",
+    "st-volodymyrs-cathedral",
+    "european-square"
+   ],
+   "events": [
+    {"year": 1811, "what": "The great fire of Podil", "src": ["s3", "s4"]},
+    {"year": 1834, "what": "The university opens and the old town rights end", "src": ["s3"]},
+    {"year": 1853, "what": "The Nicholas Chain Bridge is built", "src": ["s4"]},
+    {"year": 1870, "what": "A railway station and a rail bridge", "src": ["s4"]},
+    {"year": 1881, "what": "Pogrom against the Jews", "src": ["s3", "s4"]},
+    {"year": 1892, "what": "First electric tram of the Russian Empire", "src": ["s1", "s3"]}
+   ],
+   "src": ["s1", "s3"]
+  }
+ ],
+ "places": [
+  {
+   "id": "golden-gate",
+   "name": "Golden Gate",
+   "kind": "city gate",
+   "years": [1037, 1240],
+   "where": {"text": "In the walls of the old city", "near": null, "metres": null, "bearing": null},
+   "size": {"width": null, "depth": null, "height": null},
+   "made_of": null,
+   "look": null,
+   "sure": {"level": "estimated", "why": "The timeline gives the start; the end is set at the Mongol sack, and what stands today is a reconstruction"},
+   "src": ["s1", "s4"]
+  },
+  {
+   "id": "saint-sophia-cathedral",
+   "name": "Saint Sophia Cathedral",
+   "kind": "cathedral",
+   "years": [1037, 1900],
+   "where": {"text": "In the upper city", "near": null, "metres": null, "bearing": null},
+   "size": {"width": 54.6, "depth": 41.7, "height": null},
+   "made_of": null,
+   "look": "Great church of the time of Yaroslav, later dressed in Ukrainian Baroque.",
+   "changes": [{"year": 1240, "what": "Damaged and looted by the Mongols"}, {"year": 1633, "what": "Repaired under Petro Mohyla"}],
+   "sure": {"level": "partly", "why": "Some scholars give 1011 to 1018 for the building"},
+   "src": ["s8"]
+  },
+  {
+   "id": "st-michaels-golden-domed-monastery",
+   "name": "St. Michael's Golden-Domed Monastery",
+   "kind": "monastery",
+   "years": [1108, 1900],
+   "where": {"text": "In the upper city, a short way from Saint Sophia", "near": "center", "metres": 635, "bearing": 356},
+   "size": {"width": null, "depth": null, "height": null},
+   "made_of": ["stone"],
+   "look": "Walled monastery round a church with a gilded dome; the outside was remade in Ukrainian Baroque in the 18th century.",
+   "changes": [{"year": 1240, "what": "Damaged in the Mongol attack"}, {"year": 1713, "what": "New refectory church"}, {"year": 1760, "what": "The Economic Gate"}],
+   "sure": {"level": "documented", "why": "The page gives 1108 to 1113"},
+   "src": ["s9"]
+  },
+  {
+   "id": "st-cyrils-monastery",
+   "name": "St. Cyril's Monastery",
+   "kind": "monastery",
+   "years": [1140, 1900],
+   "where": {"text": "In Dorohozhychi, outside the old city", "near": "center", "metres": 5181, "bearing": 315},
+   "size": {"width": null, "depth": null, "height": null},
+   "made_of": ["stone", "masonry walls"],
+   "look": "A stone church of the 12th century behind a wall with a tower and a gate belfry.",
+   "changes": [{"year": 1734, "what": "A fire"}, {"year": 1760, "what": "Rebuilt with a free-standing belfry"}, {"year": 1787, "what": "Closed and turned into a hospital"}],
+   "sure": {"level": "documented", "why": "The page gives the year"},
+   "src": ["s10"]
+  },
+  {
+   "id": "great-lavra-bell-tower",
+   "name": "Great Lavra Bell Tower",
+   "kind": "bell tower",
+   "years": [1745, 1900],
+   "where": {"text": "In the Pechersk Lavra, the Monastery of the Caves", "near": null, "metres": null, "bearing": null},
+   "size": {"width": null, "depth": null, "height": null},
+   "made_of": null,
+   "look": null,
+   "sure": {"level": "documented", "why": "The timeline gives the year"},
+   "src": ["s4"]
+  },
+  {
+   "id": "mariinskyi-palace",
+   "name": "Mariinskyi Palace",
+   "kind": "palace",
+   "years": [1752, 1900],
+   "where": {"text": "In Pechersk, with a park on its south side", "near": "center", "metres": 1023, "bearing": 101},
+   "size": {"width": null, "depth": null, "height": null},
+   "made_of": null,
+   "look": "Baroque palace; burned early in the 19th century and long left empty.",
+   "changes": [{"year": 1870, "what": "Rebuilt from old drawings"}],
+   "sure": {"level": "documented", "why": "The page gives the years"},
+   "src": ["s11"]
+  },
+  {
+   "id": "st-andrews-church",
+   "name": "St Andrew's Church",
+   "kind": "church",
+   "years": [1754, 1900],
+   "where": {"text": "On the Andriyivska Hill", "near": "center", "metres": 1056, "bearing": 340},
+   "size": {"width": 20.4, "depth": 31.7, "height": 50},
+   "made_of": ["brick", "stone"],
+   "look": "Ukrainian Baroque church high on a steep hill.",
+   "sure": {"level": "documented", "why": "Built between 1747 and 1754; the page also gives 1767 for the end of the work"},
+   "src": ["s12"]
+  },
+  {
+   "id": "st-volodymyrs-cathedral",
+   "name": "St Volodymyr's Cathedral",
+   "kind": "cathedral",
+   "years": [1882, 1900],
+   "where": {"text": null, "near": "center", "metres": 1178, "bearing": 240},
+   "size": {"width": null, "depth": null, "height": 49, "text": "49 m to the top of the dome"},
+   "made_of": ["brick"],
+   "look": "Large church in new Byzantine style with painted walls and mosaics.",
+   "changes": [{"year": 1896, "what": "The paintings are finished"}],
+   "sure": {"level": "documented", "why": "The page gives the years"},
+   "src": ["s13"]
+  },
+  {
+   "id": "european-square",
+   "name": "European Square",
+   "kind": "square",
+   "years": [1806, 1900],
+   "where": {"text": null, "near": "center", "metres": 385, "bearing": 51},
+   "size": {"width": null, "depth": null, "height": null},
+   "made_of": null,
+   "look": "Square with the first theatre and later a hotel and an imperial monument.",
+   "changes": [{"year": 1851, "what": "Named after the new Hotel Europe"}, {"year": 1869, "what": "Renamed Tsar Square"}],
+   "sure": {"level": "documented", "why": "The page gives the names and years"},
+   "src": ["s14"]
+  }
+ ],
+ "open": [
+  "Was Saint Sophia begun in 1037, or in 1011 under Volodymyr?",
+  "How big was the city before the Mongol sack of 1240?",
+  "What did the Golden Gate look like above its arch?",
+  "Is the story of Askold and Dir history or legend?"
+ ],
+ "sources": {
+  "s1": {"title": "Kyiv (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Kyiv"},
+  "s2": {"title": "Rulers: Kievan Rus", "url": "https://www.wikidata.org/wiki/Q1108445"},
+  "s3": {"title": "History of Kyiv (Wikipedia)", "url": "https://en.wikipedia.org/wiki/History_of_Kyiv"},
+  "s4": {"title": "Timeline of Kyiv (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Timeline_of_Kyiv"},
+  "s5": {"title": "Rulers: Grand Duchy of Lithuania", "url": "https://www.wikidata.org/wiki/Q49683"},
+  "s6": {"title": "Rulers: Kingdom of Poland and Commonwealth", "url": "https://www.wikidata.org/wiki/Q172107"},
+  "s7": {"title": "Rulers: Tsardom of Russia and Russian Empire", "url": "https://www.wikidata.org/wiki/Q34266"},
+  "s8": {"title": "Saint Sophia Cathedral, Kyiv (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Saint_Sophia_Cathedral,_Kyiv"},
+  "s9": {"title": "St. Michael's Golden-Domed Monastery (Wikipedia)", "url": "https://en.wikipedia.org/wiki/St._Michael's_Golden-Domed_Monastery"},
+  "s10": {"title": "St. Cyril's Monastery, Kyiv (Wikipedia)", "url": "https://en.wikipedia.org/wiki/St._Cyril's_Monastery,_Kyiv"},
+  "s11": {"title": "Mariinskyi Palace (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Mariinskyi_Palace"},
+  "s12": {"title": "St Andrew's Church, Kyiv (Wikipedia)", "url": "https://en.wikipedia.org/wiki/St_Andrew's_Church,_Kyiv"},
+  "s13": {"title": "St Volodymyr's Cathedral (Wikipedia)", "url": "https://en.wikipedia.org/wiki/St_Volodymyr's_Cathedral"},
+  "s14": {"title": "European Square, Kyiv (Wikipedia)", "url": "https://en.wikipedia.org/wiki/European_Square,_Kyiv"}
+ }
+}

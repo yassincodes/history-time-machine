@@ -1,0 +1,204 @@
+{
+ "id": "ibadan",
+ "name": "Ibadan",
+ "at": [7.3964, 3.9167],
+ "years": [1829, 1900],
+ "about": "A Yoruba war camp on forest hills that grew into a walled city state run by warriors, not by a hereditary king. It came under British protection in 1893.",
+ "eras": [
+  {
+   "years": [1829, 1834],
+   "title": "War camp at the forest edge",
+   "state": "Independent war camp of the Yoruba",
+   "leaders": null,
+   "people": {"count": null, "language": "Yoruba", "religion": null, "food": null, "clothes": null, "work": "war; trade between forest and grassland", "money": null, "src": ["s1"]},
+   "city": {"look": "A camp on hills between forest and grassland, filling with fighters and refugees", "has": ["war camp"], "area_km2": null},
+   "standing": ["central-ridge", "ogunpa-river"],
+   "known_people": null,
+   "src": ["s1", "s2"],
+   "events": [{"year": 1829, "what": "Ibadan comes into being as a war camp", "src": ["s1"]}]
+  },
+  {
+   "years": [1835, 1852],
+   "title": "A city run by warriors",
+   "state": "Ibadan, a military republic",
+   "leaders": [{"name": "Oluyole", "title": "ruler of Ibadan", "years": [1835, 1835], "did": "takes office", "src": ["s2"], "years_are": "seen in the source, not the whole reign"}],
+   "people": {
+    "count": null,
+    "language": "Yoruba",
+    "religion": null,
+    "food": null,
+    "clothes": null,
+    "work": "war, trade; success in battle is the way to rise",
+    "money": null,
+    "src": ["s1"],
+    "note": "Four chiefs share the government: three posts open to freeborn men, one kept for women."
+   },
+   "city": {"look": "A fast growing hill town with protective walls and large compounds of war chiefs", "has": ["walls", "compounds"], "area_km2": null},
+   "standing": ["city-walls", "central-ridge", "ogunpa-river", "alli-iwo-compound"],
+   "known_people": null,
+   "src": ["s1", "s2"],
+   "events": [
+    {"year": 1835, "what": "Oluyole becomes ruler", "src": ["s2"]},
+    {"year": 1840, "what": "The army of Ibadan defeats the Sokoto Caliphate", "src": ["s1"]},
+    {"year": 1852, "what": "The Church Missionary Society sends David and Anna Hinderer", "src": ["s1"]}
+   ]
+  },
+  {
+   "years": [1853, 1892],
+   "title": "Capital of a warrior empire",
+   "state": "Ibadan, a military republic",
+   "leaders": null,
+   "people": {
+    "count": null,
+    "language": "Yoruba",
+    "religion": "Christian mission from 1853; the page does not name the older beliefs",
+    "food": null,
+    "clothes": null,
+    "work": "war and trade",
+    "money": null,
+    "src": ["s1"]
+   },
+   "city": {
+    "look": "A sprawling hill town within walls; a mission house of two storeys, the first in the city, and a church stand at Kudeti",
+    "has": ["walls", "compounds", "churches", "schools"],
+    "area_km2": null
+   },
+   "standing": ["city-walls", "central-ridge", "ogunpa-river", "hinderer-house", "mission-church", "alli-iwo-compound"],
+   "known_people": [
+    {
+     "name": "David Hinderer",
+     "title": "missionary",
+     "years": [1853, 1853],
+     "did": "builds the mission, church and school with his wife",
+     "src": ["s1", "s2"],
+     "years_are": "seen in the source, not the whole life"
+    },
+    {
+     "name": "Anna Hinderer",
+     "title": "teacher and missionary",
+     "years": [1853, 1853],
+     "did": "teaches at the first Western school of the city",
+     "src": ["s1"],
+     "years_are": "seen in the source, not the whole life"
+    }
+   ],
+   "src": ["s1", "s2"],
+   "events": [{"year": 1853, "what": "The Hinderers arrive and begin a mission, a church and a school. The timeline gives 1851 for the mission", "src": ["s1"]}]
+  },
+  {
+   "years": [1893, 1900],
+   "title": "British protectorate",
+   "state": "British Protectorate",
+   "leaders": [
+    {
+     "name": "Fijabi",
+     "title": "baale of Ibadan",
+     "years": [1893, 1893],
+     "did": "signs the treaty with the British on 15 August",
+     "src": ["s1"],
+     "years_are": "seen in the source, not the whole reign"
+    }
+   ],
+   "people": {"count": null, "language": "Yoruba", "religion": null, "food": null, "clothes": null, "work": "trade", "money": null, "src": ["s1"]},
+   "city": {"look": "The same walled hill town, reached by a railway from Lagos in 1900", "has": ["walls", "railway"], "area_km2": null},
+   "standing": ["city-walls", "central-ridge", "ogunpa-river", "hinderer-house", "mission-church", "alli-iwo-compound"],
+   "known_people": [
+    {
+     "name": "George Chardin Denton",
+     "title": "acting governor of Lagos Colony",
+     "years": [1893, 1893],
+     "did": "signs the treaty for the British",
+     "src": ["s1", "s2"],
+     "years_are": "seen in the source, not the whole life"
+    }
+   ],
+   "src": ["s1", "s2"],
+   "events": [{"year": 1893, "what": "Treaty with Britain, 15 August", "src": ["s1", "s2"]}, {"year": 1900, "what": "Trains begin to run between Lagos and Ibadan", "src": ["s2"]}]
+  }
+ ],
+ "places": [
+  {
+   "id": "city-walls",
+   "name": "City walls",
+   "kind": "wall",
+   "years": [1835, 1900],
+   "where": {"text": "around the old city", "near": null, "metres": null, "bearing": null},
+   "size": {"width": null, "depth": null, "height": null},
+   "made_of": null,
+   "look": "Protective walls, parts of which still stand",
+   "sure": {"level": "estimated", "why": "Real, but the page gives no year; the first year is an estimate"},
+   "src": ["s1"]
+  },
+  {
+   "id": "central-ridge",
+   "name": "Central ridge",
+   "kind": "hill",
+   "years": [1829, 1900],
+   "where": {"text": "north to south across the middle of the city", "near": null, "metres": null, "bearing": null},
+   "size": {"width": null, "depth": null, "height": 125, "text": "top 275 m above sea level, valleys 150 m, so about 125 m of rise"},
+   "made_of": null,
+   "look": "A long hill, up to 275 m above the sea, over valleys at about 150 m",
+   "sure": {"level": "documented", "why": "Natural ground"},
+   "src": ["s1"]
+  },
+  {
+   "id": "ogunpa-river",
+   "name": "Ogunpa River",
+   "kind": "river",
+   "years": [1829, 1900],
+   "where": {"text": "through the city", "near": null, "metres": null, "bearing": null},
+   "size": {"width": null, "depth": null, "height": null, "length": 12760, "text": "channel 12.76 km long"},
+   "made_of": null,
+   "look": "A small river with many side streams",
+   "sure": {"level": "documented", "why": "Natural stream, length as measured today"},
+   "src": ["s1"]
+  },
+  {
+   "id": "hinderer-house",
+   "name": "Hinderer mission house",
+   "kind": "house",
+   "years": [1853, 1900],
+   "where": {"text": "at Kudeti", "near": null, "metres": null, "bearing": null},
+   "size": {"width": null, "depth": null, "height": null, "storeys": 2, "text": "two storeys"},
+   "made_of": null,
+   "look": "The first house of two storeys in the city",
+   "sure": {"level": "partly", "why": "Still standing; begun after the missionaries came in 1853, the exact year is not given"},
+   "src": ["s1"]
+  },
+  {
+   "id": "mission-church",
+   "name": "Mission church",
+   "kind": "church",
+   "years": [1853, 1900],
+   "where": {"text": "beside the mission house", "near": "hinderer-house", "metres": null, "bearing": null},
+   "size": {"width": null, "depth": null, "height": null},
+   "made_of": null,
+   "look": "A small church shown with the mission house in a picture of the 1850s",
+   "sure": {"level": "partly", "why": "Built after 1853, exact year not given; how long this first building stood is not said"},
+   "src": ["s1"]
+  },
+  {
+   "id": "alli-iwo-compound",
+   "name": "Balogun Alli Iwo compound",
+   "kind": "compound",
+   "years": [1850, 1900],
+   "where": {"text": "in the old city", "near": null, "metres": null, "bearing": null},
+   "size": {"width": null, "depth": null, "height": null},
+   "made_of": null,
+   "look": "The family quarter of a war chief",
+   "sure": {"level": "estimated", "why": "Named as a historical military quarter; no date is given, the years are estimates"},
+   "src": ["s1"]
+  }
+ ],
+ "leaders_without_years": [{"name": "Lagelu", "title": "founder", "years": null, "did": "founds the war camp in the early 19th century, as local historians tell", "src": ["s1", "s2"]}],
+ "open": [
+  "Course, height, material and gates of the city walls",
+  "How many people lived here in the 19th century?",
+  "Who ruled between Oluyole and Fijabi?",
+  "Where were the market and the houses of the four chiefs?"
+ ],
+ "sources": {
+  "s1": {"title": "Ibadan (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Ibadan"},
+  "s2": {"title": "Timeline of Ibadan (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Timeline_of_Ibadan"}
+ }
+}

@@ -1,0 +1,448 @@
+{
+ "id": "boston",
+ "name": "Boston",
+ "at": [42.3603, -71.0578],
+ "years": [1616, 1900],
+ "about": "A Puritan town on a small hilly peninsula that became the port where the American Revolution began. In the 19th century it cut down its hills and filled its bays to make room.",
+ "eras": [
+  {
+   "years": [1616, 1629],
+   "title": "Shawmut before the town",
+   "state": "Massachusett people",
+   "leaders": null,
+   "known_people": [{"name": "William Blaxton", "title": "settler", "years": null, "did": "lives alone on the peninsula and in 1630 invites the Puritans over", "src": ["s1", "s2"]}],
+   "people": {"count": null, "language": null, "religion": null, "food": "fish, caught with weirs", "clothes": null, "work": "fishing", "money": null, "src": ["s2"]},
+   "city": {
+    "look": "A hilly, almost separate peninsula with a spring, joined to the land by a thin neck; small seasonal camps, then one English settler living alone",
+    "has": ["camps"],
+    "area_km2": null
+   },
+   "standing": [],
+   "events": [{"year": 1616, "what": "An epidemic begins that kills most of the native people of the region", "src": ["s3"]}],
+   "src": ["s1", "s2", "s3"]
+  },
+  {
+   "years": [1630, 1691],
+   "title": "Puritan town",
+   "state": "England, Massachusetts Bay Colony",
+   "leaders": [
+    {"name": "Charles I of England", "title": "King", "years": [1625, 1649], "did": null, "src": ["s6"]},
+    {"name": "Charles II of England", "title": "King", "years": [1660, 1685], "did": null, "src": ["s6"]},
+    {"name": "James II of England", "title": "King", "years": [1685, 1688], "did": null, "src": ["s6"]},
+    {"name": "Mary II of England", "title": "Queen", "years": [1689, 1694], "did": null, "src": ["s6"]}
+   ],
+   "known_people": [
+    {"name": "John Winthrop", "title": "first governor of the colony", "years": null, "did": "leads the Puritan colony", "src": ["s1"]},
+    {"name": "Isaac Johnson", "title": "Puritan leader", "years": null, "did": "brings the settlers over and names the town; dies in 1630", "src": ["s2"]}
+   ],
+   "people": {
+    "count": [{"min": 4500, "max": 4500, "year": 1680}, {"min": 7000, "max": 7000, "year": 1690}],
+    "language": "English",
+    "religion": "Puritan",
+    "food": null,
+    "clothes": null,
+    "work": "sea trade, fishing",
+    "money": "pine tree shillings made in the town",
+    "src": ["s1", "s2", "s3"]
+   },
+   "city": {
+    "look": "A small harbor town on a hilly peninsula with a common pasture, a town house and meeting houses; a neck about 30 m wide is the only way in by land",
+    "has": ["harbor", "common", "meeting houses", "school", "town house"],
+    "area_km2": null
+   },
+   "standing": ["boston-common", "boston-neck", "revere-house"],
+   "events": [
+    {"year": 1630, "what": "Puritans cross from Charlestown in September and name the place Boston", "src": ["s1", "s2"]},
+    {"year": 1634, "what": "The Common is set aside", "src": ["s1", "s3"]},
+    {"year": 1635, "what": "The Latin School, first public school, opens", "src": ["s1"]},
+    {"year": 1660, "what": "Mary Dyer, a Quaker, is hanged on the Common on 1 June", "src": ["s2"]},
+    {"year": 1689, "what": "A rising removes the royal governor Edmund Andros", "src": ["s2", "s3"]}
+   ],
+   "src": ["s1", "s2", "s3"]
+  },
+  {
+   "years": [1692, 1764],
+   "title": "Port of the Province",
+   "state": "Great Britain, Province of Massachusetts Bay",
+   "leaders": [
+    {"name": "Mary II of England", "title": "Queen", "years": [1689, 1694], "did": null, "src": ["s6"]},
+    {"name": "William III of England", "title": "King", "years": [1694, 1702], "did": null, "src": ["s6"]},
+    {"name": "Anne of Great Britain", "title": "Queen", "years": [1702, 1714], "did": null, "src": ["s6"]},
+    {"name": "George I of Great Britain", "title": "King", "years": [1714, 1727], "did": null, "src": ["s6"]},
+    {"name": "George II of Great Britain", "title": "King", "years": [1727, 1760], "did": null, "src": ["s6"]},
+    {"name": "George III of Great Britain", "title": "King", "years": [1760, 1776], "did": null, "src": ["s6"]}
+   ],
+   "known_people": null,
+   "people": {
+    "count": [
+     {"min": 6700, "max": 6700, "year": 1700},
+     {"min": 9000, "max": 9000, "year": 1710},
+     {"min": 10567, "max": 10567, "year": 1722},
+     {"min": 16382, "max": 16382, "year": 1742}
+    ],
+    "language": "English",
+    "religion": "Puritan; Anglican at Kings Chapel and Christ Church",
+    "food": "beans baked with molasses, fish",
+    "clothes": null,
+    "work": "sea trade with the Caribbean",
+    "money": null,
+    "src": ["s1", "s2", "s3"]
+   },
+   "city": {
+    "look": "A port with church towers, a market hall and a lighthouse in the harbor",
+    "has": ["harbor", "common", "churches", "market hall", "lighthouse", "school"],
+    "area_km2": null
+   },
+   "standing": ["boston-common", "boston-neck", "revere-house", "boston-light", "old-north-church", "old-south", "faneuil-hall"],
+   "events": [
+    {"year": 1721, "what": "Smallpox breaks out; inoculation is tried", "src": ["s3"]},
+    {"year": 1723, "what": "The Old North Church is built", "src": ["s1", "s3"]},
+    {"year": 1742, "what": "Faneuil Hall is built", "src": ["s3"]},
+    {"year": 1755, "what": "An earthquake", "src": ["s3"]},
+    {"year": 1760, "what": "A great fire on 20 March burns 349 buildings", "src": ["s2", "s3"]}
+   ],
+   "src": ["s1", "s2", "s3"]
+  },
+  {
+   "years": [1765, 1783],
+   "title": "Revolution and siege",
+   "state": "Great Britain, then the United States",
+   "leaders": [{"name": "George III of Great Britain", "title": "King", "years": [1760, 1776], "did": null, "src": ["s6"]}],
+   "known_people": [{"name": "George Washington", "title": "general", "years": null, "did": "takes command of the siege in July 1775 and forces the British out", "src": ["s1", "s2"]}],
+   "people": {
+    "count": [{"min": 15520, "max": 15520, "year": 1765}, {"min": 10000, "max": 10000, "year": 1780}],
+    "language": "English",
+    "religion": "Puritan churches; Anglican",
+    "food": null,
+    "clothes": null,
+    "work": "sea trade, closed at times",
+    "money": null,
+    "src": ["s1", "s3"]
+   },
+   "city": {
+    "look": "A port full of soldiers; many fewer people after the siege, guns on the hills around",
+    "has": ["harbor", "common", "churches", "market hall", "town house"],
+    "area_km2": null
+   },
+   "standing": ["boston-common", "boston-neck", "revere-house", "boston-light", "old-north-church", "old-south", "faneuil-hall"],
+   "events": [
+    {"year": 1770, "what": "British soldiers fire on a crowd on 5 March, the Boston Massacre", "src": ["s1", "s2", "s3"]},
+    {"year": 1773, "what": "Tea is thrown into the harbor on 16 December", "src": ["s1", "s2", "s3"]},
+    {"year": 1775, "what": "The siege begins in April; the battle of Bunker Hill follows on 17 June", "src": ["s1", "s2", "s3"]},
+    {"year": 1776, "what": "The British leave on 17 March", "src": ["s1", "s2", "s3"]}
+   ],
+   "src": ["s1", "s2", "s3"]
+  },
+  {
+   "years": [1784, 1821],
+   "title": "Merchant town of the new nation",
+   "state": "United States",
+   "leaders": [
+    {"name": "George Washington", "title": "President", "years": [1789, 1797], "did": null, "src": ["s7"]},
+    {"name": "John Adams", "title": "President", "years": [1797, 1801], "did": null, "src": ["s7"]},
+    {"name": "Thomas Jefferson", "title": "President", "years": [1801, 1809], "did": null, "src": ["s7"]},
+    {"name": "James Madison", "title": "President", "years": [1809, 1817], "did": null, "src": ["s7"]},
+    {"name": "James Monroe", "title": "President", "years": [1817, 1825], "did": null, "src": ["s7"]}
+   ],
+   "known_people": null,
+   "people": {
+    "count": [
+     {"min": 18320, "max": 18320, "year": 1790},
+     {"min": 24937, "max": 24937, "year": 1800},
+     {"min": 33787, "max": 33787, "year": 1810},
+     {"min": 43298, "max": 43298, "year": 1820}
+    ],
+    "language": "English",
+    "religion": "Protestant churches; some Catholics",
+    "food": null,
+    "clothes": null,
+    "work": "world sea trade; some factories after the embargo",
+    "money": null,
+    "src": ["s1", "s2", "s3"]
+   },
+   "city": {
+    "look": "New bridges and a State House on Beacon Hill, whose top is being cut down for fill",
+    "has": ["harbor", "common", "churches", "market hall", "state house", "bridges"],
+    "area_km2": null
+   },
+   "standing": ["boston-common", "boston-neck", "revere-house", "boston-light", "old-north-church", "old-south", "faneuil-hall", "state-house"],
+   "events": [
+    {"year": 1786, "what": "The bridge over the Charles River opens", "src": ["s3"]},
+    {"year": 1798, "what": "The State House is built on Beacon Hill", "src": ["s3"]},
+    {"year": 1807, "what": "The embargo stops the sea trade", "src": ["s1"]}
+   ],
+   "src": ["s1", "s2", "s3"]
+  },
+  {
+   "years": [1822, 1857],
+   "title": "City of reformers and mills",
+   "state": "United States",
+   "leaders": [
+    {"name": "James Monroe", "title": "President", "years": [1817, 1825], "did": null, "src": ["s7"]},
+    {"name": "John Quincy Adams", "title": "President", "years": [1825, 1829], "did": null, "src": ["s7"]},
+    {"name": "Andrew Jackson", "title": "President", "years": [1829, 1837], "did": null, "src": ["s7"]},
+    {"name": "Martin Van Buren", "title": "President", "years": [1837, 1841], "did": null, "src": ["s7"]},
+    {"name": "John Tyler", "title": "President", "years": [1841, 1845], "did": null, "src": ["s7"]},
+    {"name": "James K. Polk", "title": "President", "years": [1845, 1849], "did": null, "src": ["s7"]},
+    {"name": "Zachary Taylor", "title": "President", "years": [1849, 1850], "did": null, "src": ["s7"]},
+    {"name": "Millard Fillmore", "title": "President", "years": [1850, 1853], "did": null, "src": ["s7"]},
+    {"name": "Franklin Pierce", "title": "President", "years": [1853, 1857], "did": null, "src": ["s7"]},
+    {"name": "James Buchanan", "title": "President", "years": [1857, 1861], "did": null, "src": ["s7"]}
+   ],
+   "known_people": [
+    {"name": "Josiah Quincy III", "title": "second mayor", "years": null, "did": "improves streets, sewers and the docks around the new market", "src": ["s2"]},
+    {"name": "William Lloyd Garrison", "title": "newspaper editor", "years": null, "did": "publishes The Liberator against slavery", "src": ["s3"]}
+   ],
+   "people": {
+    "count": [{"min": 61392, "max": 61392, "year": 1830}, {"min": 93383, "max": 93383, "year": 1840}, {"min": 136881, "max": 136881, "year": 1850}],
+    "language": "English",
+    "religion": "Protestant; Roman Catholic among the Irish",
+    "food": null,
+    "clothes": null,
+    "work": "manufacturing, sea trade, clothing and leather goods",
+    "money": null,
+    "src": ["s1", "s2", "s3"]
+   },
+   "city": {
+    "look": "A crowded port with a new market, railways and Irish quarters",
+    "has": ["harbor", "common", "churches", "markets", "railways", "library", "state house"],
+    "area_km2": null
+   },
+   "standing": ["boston-common", "boston-neck", "revere-house", "boston-light", "old-north-church", "old-south", "faneuil-hall", "state-house", "quincy-market"],
+   "events": [
+    {"year": 1822, "what": "The town becomes a city", "src": ["s1", "s2", "s3"]},
+    {"year": 1826, "what": "Quincy Market is built", "src": ["s3"]},
+    {"year": 1831, "what": "William Lloyd Garrison starts The Liberator", "src": ["s3"]},
+    {"year": 1846, "what": "Ether is used in surgery", "src": ["s3"]},
+    {"year": 1854, "what": "The public library opens; a crowd protests the return of the fugitive Anthony Burns", "src": ["s3", "s4"]}
+   ],
+   "src": ["s1", "s2", "s3"]
+  },
+  {
+   "years": [1858, 1900],
+   "title": "Made land and first subway",
+   "state": "United States",
+   "leaders": [
+    {"name": "James Buchanan", "title": "President", "years": [1857, 1861], "did": null, "src": ["s7"]},
+    {"name": "Abraham Lincoln", "title": "President", "years": [1861, 1865], "did": null, "src": ["s7"]},
+    {"name": "Andrew Johnson", "title": "President", "years": [1865, 1869], "did": null, "src": ["s7"]},
+    {"name": "Ulysses S. Grant", "title": "President", "years": [1869, 1877], "did": null, "src": ["s7"]},
+    {"name": "Rutherford B. Hayes", "title": "President", "years": [1877, 1881], "did": null, "src": ["s7"]},
+    {"name": "Chester A. Arthur", "title": "President", "years": [1881, 1885], "did": null, "src": ["s7"]},
+    {"name": "Grover Cleveland", "title": "President", "years": [1885, 1889], "did": null, "src": ["s7"]},
+    {"name": "Benjamin Harrison", "title": "President", "years": [1889, 1893], "did": null, "src": ["s7"]},
+    {"name": "Grover Cleveland", "title": "President", "years": [1893, 1897], "did": null, "src": ["s7"]},
+    {"name": "William McKinley", "title": "President", "years": [1897, 1900], "did": null, "src": ["s7"]}
+   ],
+   "known_people": [
+    {"name": "Charles Follen McKim", "title": "architect", "years": null, "did": "designs the public library", "src": ["s4"]},
+    {"name": "Wallace Clement Sabine", "title": "physics teacher at Harvard", "years": null, "did": "plans the sound of Symphony Hall", "src": ["s5"]}
+   ],
+   "people": {
+    "count": [
+     {"min": 177840, "max": 177840, "year": 1860},
+     {"min": 250526, "max": 250526, "year": 1870},
+     {"min": 362839, "max": 362839, "year": 1880},
+     {"min": 448477, "max": 448477, "year": 1890},
+     {"min": 560892, "max": 560892, "year": 1900}
+    ],
+    "language": "English and the languages of many newcomers",
+    "religion": "Protestant; Roman Catholic; Jewish",
+    "food": null,
+    "clothes": null,
+    "work": "manufacturing, trade, offices",
+    "money": null,
+    "src": ["s1", "s2", "s3"]
+   },
+   "city": {
+    "look": "The bay to the west is filled with gravel and covered with straight streets, churches and a palace-like library; trams go under the ground in 1897",
+    "has": ["harbor", "parks", "churches", "markets", "railways", "library", "subway", "concert hall", "state house"],
+    "area_km2": null
+   },
+   "standing": [
+    "boston-common",
+    "boston-neck",
+    "revere-house",
+    "boston-light",
+    "old-north-church",
+    "old-south",
+    "faneuil-hall",
+    "state-house",
+    "quincy-market",
+    "trinity-church",
+    "public-library",
+    "symphony-hall"
+   ],
+   "events": [
+    {"year": 1863, "what": "A riot against the draft", "src": ["s3"]},
+    {"year": 1872, "what": "The great fire of 9 November burns 776 buildings", "src": ["s2", "s3"]},
+    {"year": 1877, "what": "Trinity Church is built", "src": ["s3"]},
+    {"year": 1895, "what": "The new library building is finished", "src": ["s4"]},
+    {"year": 1897, "what": "The Tremont Street subway opens on 1 September", "src": ["s1", "s2"]},
+    {"year": 1900, "what": "Symphony Hall opens on 15 October", "src": ["s5"]}
+   ],
+   "src": ["s1", "s2", "s3", "s4", "s5"]
+  }
+ ],
+ "places": [
+  {
+   "id": "boston-common",
+   "name": "Boston Common",
+   "kind": "park",
+   "years": [1634, 1900],
+   "where": {"text": "west of the old town, below Beacon Hill", "near": null, "metres": null, "bearing": null},
+   "size": {"width": null, "depth": null, "height": null},
+   "made_of": null,
+   "look": "An open green, first a shared pasture and also a place of hangings",
+   "sure": {"level": "documented", "why": "Set aside in 1634, still open"},
+   "src": ["s1", "s3", "s2"]
+  },
+  {
+   "id": "boston-neck",
+   "name": "Boston Neck",
+   "kind": "isthmus",
+   "years": [1630, 1900],
+   "where": {"text": "south of the old town", "near": null, "metres": null, "bearing": null},
+   "size": {"width": 30, "depth": null, "height": null, "text": "about 30 m (100 feet) wide in 1775"},
+   "made_of": ["earth"],
+   "look": "A thin strip of land, the only road into town",
+   "sure": {"level": "documented", "why": "Width given for the time of the siege; later widened by fill until it could no longer be seen as a neck"},
+   "src": ["s1", "s2"],
+   "changes": [{"year": 1775, "what": "closed off in the siege"}]
+  },
+  {
+   "id": "revere-house",
+   "name": "Paul Revere House",
+   "kind": "house",
+   "years": [1680, 1900],
+   "where": {"text": "in the North End", "near": null, "metres": null, "bearing": null},
+   "size": {"width": null, "depth": null, "height": null},
+   "made_of": null,
+   "look": "An old town house",
+   "sure": {"level": "partly", "why": "The timeline gives 1680 as an approximate date"},
+   "src": ["s3"]
+  },
+  {
+   "id": "boston-light",
+   "name": "Boston Light",
+   "kind": "lighthouse",
+   "years": [1716, 1900],
+   "where": {"text": "in the outer harbor", "near": null, "metres": null, "bearing": null},
+   "size": {"width": null, "depth": null, "height": null},
+   "made_of": null,
+   "look": "A lighthouse",
+   "sure": {"level": "partly", "why": "Year from the timeline; that it was damaged or rebuilt is not in the pages read"},
+   "src": ["s3"]
+  },
+  {
+   "id": "old-north-church",
+   "name": "Old North Church",
+   "kind": "church",
+   "years": [1723, 1900],
+   "where": {"text": "Salem Street, North End", "near": null, "metres": null, "bearing": null},
+   "size": {"width": null, "depth": null, "height": null},
+   "made_of": null,
+   "look": "An Anglican church, the oldest church building of the city",
+   "sure": {"level": "documented", "why": "Built 1723, still standing"},
+   "src": ["s1", "s3"]
+  },
+  {
+   "id": "old-south",
+   "name": "Old South Meeting House",
+   "kind": "church",
+   "years": [1729, 1900],
+   "where": {"text": "in the old town center", "near": null, "metres": null, "bearing": null},
+   "size": {"width": null, "depth": null, "height": null},
+   "made_of": null,
+   "look": "A Puritan meeting house",
+   "sure": {"level": "documented", "why": "Built 1729, still standing"},
+   "src": ["s3"]
+  },
+  {
+   "id": "faneuil-hall",
+   "name": "Faneuil Hall",
+   "kind": "market hall",
+   "years": [1742, 1900],
+   "where": {"text": "by the old waterfront", "near": null, "metres": null, "bearing": null},
+   "size": {"width": null, "depth": null, "height": null},
+   "made_of": null,
+   "look": "A hall for market and town meetings",
+   "sure": {"level": "documented", "why": "Built 1742, still standing"},
+   "src": ["s3", "s2"]
+  },
+  {
+   "id": "state-house",
+   "name": "Massachusetts State House",
+   "kind": "government building",
+   "years": [1798, 1900],
+   "where": {"text": "on Beacon Hill", "near": null, "metres": null, "bearing": null},
+   "size": {"width": null, "depth": null, "height": null},
+   "made_of": null,
+   "look": "The seat of the state government on a hill whose top was cut down",
+   "sure": {"level": "documented", "why": "Built 1798, still standing"},
+   "src": ["s3", "s2"]
+  },
+  {
+   "id": "quincy-market",
+   "name": "Quincy Market",
+   "kind": "market",
+   "years": [1826, 1900],
+   "where": {"text": "beside Faneuil Hall", "near": "faneuil-hall", "metres": null, "bearing": null},
+   "size": {"width": null, "depth": null, "height": null},
+   "made_of": null,
+   "look": "A new market by the docks",
+   "sure": {"level": "documented", "why": "Year from the timeline"},
+   "src": ["s3", "s2"]
+  },
+  {
+   "id": "trinity-church",
+   "name": "Trinity Church",
+   "kind": "church",
+   "years": [1877, 1900],
+   "where": {"text": "on Copley Square, Back Bay", "near": null, "metres": null, "bearing": null},
+   "size": {"width": null, "depth": null, "height": null},
+   "made_of": null,
+   "look": "A large church by the architect Richardson",
+   "sure": {"level": "documented", "why": "Built 1877; an older one of 1735 stood on Summer Street"},
+   "src": ["s3", "s4"]
+  },
+  {
+   "id": "public-library",
+   "name": "Boston Public Library",
+   "kind": "library",
+   "years": [1895, 1900],
+   "where": {"text": "on Copley Square, facing Trinity Church", "near": "center", "metres": 2082, "bearing": 234},
+   "size": {"width": null, "depth": null, "height": null},
+   "made_of": ["granite"],
+   "look": "A Renaissance style palace of pink granite, after a library in Paris",
+   "sure": {"level": "documented", "why": "Designed 1888, finished 1895"},
+   "src": ["s4"]
+  },
+  {
+   "id": "symphony-hall",
+   "name": "Symphony Hall",
+   "kind": "concert hall",
+   "years": [1900, 1900],
+   "where": {"text": "southwest of the old town", "near": "center", "metres": 3007, "bearing": 230},
+   "size": {"width": null, "depth": null, "height": null, "hall.width": 22.9, "hall.depth": 38.1, "hall.height": 18.6, "text": "inside: 18.6 m high, 22.9 m wide, 38.1 m long"},
+   "made_of": ["brick", "steel", "plaster"],
+   "look": "A plain long box of a hall with a wooden floor",
+   "sure": {"level": "documented", "why": "Measured; opened 15 October 1900"},
+   "src": ["s5"]
+  }
+ ],
+ "open": [
+  "Size and look of Faneuil Hall, the State House and the Old North Church",
+  "What did people wear in the Puritan town?",
+  "How many Massachusett people lived around the bay before the epidemic of 1616?"
+ ],
+ "sources": {
+  "s1": {"title": "Boston (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Boston"},
+  "s2": {"title": "History of Boston (Wikipedia)", "url": "https://en.wikipedia.org/wiki/History_of_Boston"},
+  "s3": {"title": "Timeline of Boston (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Timeline_of_Boston"},
+  "s4": {"title": "Boston Public Library (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Boston_Public_Library"},
+  "s5": {"title": "Symphony Hall (Boston) (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Symphony_Hall_(Boston)"},
+  "s6": {"title": "Rulers: British American colonies", "url": "https://www.wikidata.org/wiki/Q179997"},
+  "s7": {"title": "Rulers: United States", "url": "https://www.wikidata.org/wiki/Q30"}
+ }
+}

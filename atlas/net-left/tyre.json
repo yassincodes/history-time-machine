@@ -1,0 +1,171 @@
+{
+ "people": {
+  "alexander": {
+   "name": "Alexander the Great",
+   "life": [
+    null,
+    -323
+   ],
+   "page": "History of Tyre, Lebanon"
+  },
+  "azemilcus": {
+   "name": "Azemilcus",
+   "life": null,
+   "page": "History of Tyre, Lebanon"
+  },
+  "conrad": {
+   "name": "Conrad of Montferrat",
+   "life": [
+    null,
+    1192
+   ],
+   "page": "History of Tyre, Lebanon"
+  },
+  "saladin": {
+   "name": "Saladin",
+   "life": null,
+   "page": "History of Tyre, Lebanon"
+  },
+  "philip": {
+   "name": "Philip of Montfort",
+   "life": [
+    null,
+    1270
+   ],
+   "page": "History of Tyre, Lebanon"
+  },
+  "john": {
+   "name": "John of Montfort",
+   "life": [
+    null,
+    1283
+   ],
+   "page": "History of Tyre, Lebanon"
+  },
+  "amalric": {
+   "name": "Amalric of Lusignan",
+   "life": null,
+   "page": "History of Tyre, Lebanon"
+  },
+  "khalil": {
+   "name": "Al-Ashraf Khalil",
+   "life": [
+    null,
+    1293
+   ],
+   "page": "History of Tyre, Lebanon"
+  }
+ },
+ "groups": {
+  "assassins": {
+   "name": "Order of Assassins",
+   "kind": "sworn group",
+   "page": "History of Tyre, Lebanon"
+  },
+  "venice": {
+   "name": "Venetians of Tyre",
+   "kind": "merchant colony",
+   "page": "History of Tyre, Lebanon"
+  }
+ },
+ "power": [
+  {
+   "who": "venice",
+   "holds": [
+    "money",
+    "tax"
+   ],
+   "years": [
+    1124,
+    1257
+   ],
+   "what": "One third of the city as a trading colony",
+   "page": "History of Tyre, Lebanon"
+  }
+ ],
+ "ties": [
+  {
+   "from": "alexander",
+   "tie": "at war",
+   "to": "azemilcus",
+   "years": [
+    -332,
+    -332
+   ],
+   "what": "siege of the island; the king is pardoned",
+   "sure": "accepted",
+   "page": "History of Tyre, Lebanon"
+  },
+  {
+   "from": "assassins",
+   "tie": "killed",
+   "to": "conrad",
+   "years": [
+    1192,
+    1192
+   ],
+   "what": "on 27 April, days after he was chosen king",
+   "sure": "accepted",
+   "page": "History of Tyre, Lebanon"
+  },
+  {
+   "from": "saladin",
+   "tie": "at war",
+   "to": "conrad",
+   "years": [
+    1187,
+    1188
+   ],
+   "what": "two failed sieges",
+   "sure": "accepted",
+   "page": "History of Tyre, Lebanon"
+  },
+  {
+   "from": "philip",
+   "tie": "rival",
+   "to": "venice",
+   "years": [
+    1257,
+    1257
+   ],
+   "what": "drives them out of their third of the city",
+   "sure": "accepted",
+   "page": "History of Tyre, Lebanon"
+  },
+  {
+   "from": "philip",
+   "tie": "parent",
+   "to": "john",
+   "years": null,
+   "what": null,
+   "sure": "accepted",
+   "page": "History of Tyre, Lebanon"
+  }
+ ],
+ "turns": [
+  {
+   "year": -332,
+   "from": "azemilcus",
+   "to": "alexander",
+   "how": "conquest",
+   "what": "The island falls after the causeway is built",
+   "page": "History of Tyre, Lebanon"
+  },
+  {
+   "year": 1270,
+   "from": "philip",
+   "to": "john",
+   "how": "inheritance",
+   "what": "Philip is killed by an assassin, his eldest son follows",
+   "page": "History of Tyre, Lebanon"
+  },
+  {
+   "year": 1291,
+   "from": "amalric",
+   "to": "khalil",
+   "how": "conquest",
+   "what": "The people have left by ship; the Mamluks take an almost empty city",
+   "page": "History of Tyre, Lebanon"
+  }
+ ]
+}

@@ -1,0 +1,196 @@
+{
+ "people": {
+  "jinheung": {
+   "name": "Jinheung of Silla",
+   "life": null,
+   "page": "Seoul"
+  },
+  "kim-mu-ryeok": {
+   "name": "Kim Mu-ryeok",
+   "life": null,
+   "page": "History of Seoul"
+  },
+  "seong": {
+   "name": "Seong of Baekje",
+   "life": [
+    null,
+    554
+   ],
+   "page": "History of Seoul"
+  },
+  "sukjong-goryeo": {
+   "name": "Sukjong of Goryeo",
+   "life": null,
+   "page": "History of Seoul"
+  },
+  "yi-seong-gye": {
+   "name": "Yi Seong-gye, King Taejo of Joseon",
+   "life": null,
+   "page": "Seoul"
+  },
+  "gojong": {
+   "name": "Gojong",
+   "life": null,
+   "page": "Seoul"
+  }
+ },
+ "groups": {
+  "baekje": {
+   "name": "Baekje",
+   "kind": "state",
+   "page": "History of Seoul"
+  },
+  "goguryeo": {
+   "name": "Goguryeo",
+   "kind": "state",
+   "page": "Timeline of Seoul"
+  },
+  "silla": {
+   "name": "Silla",
+   "kind": "state",
+   "page": "History of Seoul"
+  },
+  "japanese-army": {
+   "name": "Japanese army in 1592",
+   "kind": "army",
+   "page": "Timeline of Seoul"
+  },
+  "joseon": {
+   "name": "Joseon",
+   "kind": "state",
+   "page": "Seoul"
+  },
+  "hanseongbu": {
+   "name": "Hanseongbu",
+   "kind": "office that governs the capital",
+   "page": "Seoul"
+  }
+ },
+ "power": [
+  {
+   "who": "hanseongbu",
+   "holds": [
+    "office"
+   ],
+   "years": null,
+   "what": "governs the capital and ten ri of land around the wall",
+   "page": "Seoul"
+  },
+  {
+   "who": "kim-mu-ryeok",
+   "holds": [
+    "army",
+    "office"
+   ],
+   "years": [
+    554,
+    554
+   ],
+   "what": "lord of the new province, leads the army of Silla",
+   "page": "History of Seoul"
+  }
+ ],
+ "ties": [
+  {
+   "from": "kim-mu-ryeok",
+   "tie": "serves",
+   "to": "jinheung",
+   "years": [
+    554,
+    554
+   ],
+   "what": "commands for Silla in the new province in the years of this king",
+   "sure": "accepted",
+   "page": "History of Seoul"
+  },
+  {
+   "from": "seong",
+   "tie": "member",
+   "to": "baekje",
+   "years": null,
+   "what": "its king",
+   "sure": "accepted",
+   "page": "History of Seoul"
+  },
+  {
+   "from": "jinheung",
+   "tie": "member",
+   "to": "silla",
+   "years": null,
+   "what": "its king",
+   "sure": "accepted",
+   "page": "Seoul"
+  },
+  {
+   "from": "kim-mu-ryeok",
+   "tie": "killed",
+   "to": "seong",
+   "years": [
+    554,
+    554
+   ],
+   "what": "the king falls when the army of Silla wins",
+   "sure": "accepted",
+   "page": "History of Seoul"
+  },
+  {
+   "from": "hanseongbu",
+   "tie": "serves",
+   "to": "joseon",
+   "years": null,
+   "what": null,
+   "sure": "accepted",
+   "page": "Seoul"
+  }
+ ],
+ "turns": [
+  {
+   "year": 475,
+   "from": "baekje",
+   "to": "goguryeo",
+   "how": "conquest",
+   "what": "the capital of Baekje is lost",
+   "page": "Timeline of Seoul"
+  },
+  {
+   "year": 553,
+   "from": "baekje",
+   "to": "silla",
+   "how": "conquest",
+   "what": null,
+   "page": "Seoul"
+  },
+  {
+   "year": 1104,
+   "from": null,
+   "to": "sukjong-goryeo",
+   "how": "settlement",
+   "what": "builds a palace and makes the town the Southern Capital",
+   "page": "History of Seoul"
+  },
+  {
+   "year": 1394,
+   "from": null,
+   "to": "yi-seong-gye",
+   "how": "move",
+   "what": "moves the capital of his new state here",
+   "page": "Seoul"
+  },
+  {
+   "year": 1592,
+   "from": "joseon",
+   "to": "japanese-army",
+   "how": "conquest",
+   "what": "the city is taken in April",
+   "page": "Timeline of Seoul"
+  },
+  {
+   "year": 1897,
+   "from": "joseon",
+   "to": "gojong",
+   "how": "settlement",
+   "what": "the king proclaims the Korean Empire",
+   "page": "Seoul"
+  }
+ ]
+}

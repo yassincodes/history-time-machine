@@ -1,0 +1,435 @@
+{
+ "id": "quito",
+ "name": "Quito",
+ "at": [-0.22, -78.5125],
+ "years": [-1500, 1900],
+ "about": "A high city under an active volcano, northern seat of the Inca, burned and founded again by the Spaniards in 1534. Its stone convents and carved church fronts are among the best kept in the Americas.",
+ "eras": [
+  {
+   "years": [-1500, 799],
+   "title": "Village at Cotocollao",
+   "state": null,
+   "leaders": null,
+   "known_people": null,
+   "people": {"count": null, "language": null, "religion": null, "food": null, "clothes": null, "work": "digging and trading obsidian to the coast", "money": null, "src": ["s1"]},
+   "city": {
+    "look": "A village of rectangular houses over more than 26 hectares, cut by many creeks, with graves holding pottery and stone",
+    "has": ["houses", "graves"],
+    "area_km2": null
+   },
+   "standing": [],
+   "events": [],
+   "src": ["s1"]
+  },
+  {
+   "years": [800, 1479],
+   "title": "The Quitu",
+   "state": "Quitu people",
+   "leaders": null,
+   "known_people": null,
+   "people": {
+    "count": null,
+    "language": null,
+    "religion": "elaborate burial rites",
+    "food": null,
+    "clothes": null,
+    "work": "fine craftwork",
+    "money": null,
+    "note": "An old tale of one Kingdom of Quito is doubted by most historians",
+    "src": ["s1"]
+   },
+   "city": {"look": "Settlements on a high plateau under the volcano; shaft tombs 20 m deep at La Florida", "has": ["tombs"], "area_km2": null},
+   "standing": [],
+   "events": [{"year": 890, "what": "By a priest's much later account, a people from the coast takes the region; most historians doubt it", "src": ["s1"]}],
+   "src": ["s1"]
+  },
+  {
+   "years": [1480, 1533],
+   "title": "Northern capital of the Inca",
+   "state": "Inca Empire",
+   "leaders": [
+    {"name": "Túpac Inca Yupanqui", "title": "Sapa Inca", "years": [1471, 1493], "did": null, "src": ["s6"]},
+    {
+     "name": "Huayna Capac",
+     "title": "Sapa Inca",
+     "years": [1493, 1527],
+     "did": "defeats the Quitu and makes the place the northern capital; has his palace here",
+     "src": ["s6", "s1", "s4"]
+    },
+    {"name": "Huascar", "title": "Sapa Inca", "years": [1527, 1532], "did": null, "src": ["s6"]},
+    {"name": "Atahualpa", "title": "Sapa Inca", "years": [1532, 1533], "did": null, "src": ["s6"]}
+   ],
+   "known_people": null,
+   "people": {"count": null, "language": null, "religion": null, "food": null, "clothes": null, "work": null, "money": null, "src": ["s1"]},
+   "city": {"look": "An Inca center with the palace of Huayna Capac, where San Francisco stands now", "has": ["palaces"], "area_km2": null},
+   "standing": [],
+   "events": [],
+   "src": ["s1", "s4"]
+  },
+  {
+   "years": [1534, 1562],
+   "title": "Spanish refoundation on the ashes",
+   "state": "Spain, Viceroyalty of Peru",
+   "leaders": [{"name": "Blasco Núñez Vela", "title": "Viceroy", "years": [1544, 1546], "did": null, "src": ["s7"]}],
+   "known_people": [
+    {"name": "Sebastián de Benalcázar", "title": "conqueror", "years": null, "did": "founds the city at its present place and captures Ruminahui", "src": ["s1"]},
+    {"name": "Jodoco Ricke", "title": "Franciscan friar from Ghent", "years": null, "did": "obtains the land and begins San Francisco", "src": ["s4"]},
+    {"name": "Rumiñahui", "title": "general of the Inca side", "years": null, "did": "orders the city destroyed before the Spaniards arrive", "src": ["s1", "s4"]}
+   ],
+   "people": {
+    "count": null,
+    "language": "Spanish",
+    "religion": "Roman Catholic",
+    "food": null,
+    "clothes": null,
+    "work": "building; native labor is used for the churches",
+    "money": null,
+    "src": ["s1", "s2"]
+   },
+   "city": {
+    "look": "A checkerboard of plots laid over burned Inca ruins, cut by ravines; a first church of mud brick with a thatched roof on the main square",
+    "has": ["squares", "churches", "convents"],
+    "area_km2": null
+   },
+   "standing": ["quito-cathedral", "san-francisco", "san-francisco-square"],
+   "events": [
+    {"year": 1534, "what": "Ruminahui has the Inca palace destroyed; Sebastian de Benalcazar founds the city here with 204 settlers on 6 December", "src": ["s1", "s4"]},
+    {"year": 1535, "what": "Ruminahui is executed on 10 January", "src": ["s1"]},
+    {"year": 1541, "what": "Quito is declared a city", "src": ["s1"]},
+    {"year": 1545, "what": "The diocese is founded", "src": ["s2"]}
+   ],
+   "src": ["s1", "s2", "s4"]
+  },
+  {
+   "years": [1563, 1716],
+   "title": "Seat of a royal court",
+   "state": "Spain, Viceroyalty of Peru",
+   "leaders": [
+    {"name": "Martín Enríquez de Almanza", "title": "Viceroy", "years": [1581, 1583], "did": null, "src": ["s7"]},
+    {"name": "Luis de Velasco, 1st Marquess of Salinas", "title": "Viceroy", "years": [1596, 1604], "did": null, "src": ["s7"]},
+    {"name": "Gaspar de Zúñiga, 5th Count of Monterrey", "title": "Viceroy", "years": [1604, 1606], "did": null, "src": ["s7"]},
+    {"name": "Diego Fernández de Córdoba, Marquis of Guadalcázar", "title": "Viceroy", "years": [1622, 1629], "did": null, "src": ["s7"]},
+    {"name": "Pedro de Toledo, 1st Marquis of Mancera", "title": "Viceroy", "years": [1639, 1648], "did": null, "src": ["s7"]},
+    {"name": "Luis Enríquez de Guzmán, 9th Count of Alba de Liste", "title": "Viceroy", "years": [1650, 1653], "did": null, "src": ["s7"]},
+    {"name": "Diego de Benavides", "title": "Viceroy", "years": [1661, 1666], "did": null, "src": ["s7"]},
+    {"name": "Melchor Liñán y Cisneros", "title": "Viceroy", "years": [1678, 1681], "did": null, "src": ["s7"]},
+    {"name": "Melchor de Navarra, Duke of Palata", "title": "Viceroy", "years": [1681, 1689], "did": null, "src": ["s7"]},
+    {"name": "Manuel de Oms, 1st Marquis of Castelldosrius", "title": "Viceroy", "years": [1707, 1710], "did": null, "src": ["s7"]}
+   ],
+   "known_people": [
+    {
+     "name": "Antonio Rodríguez",
+     "title": "friar and architect born in Quito",
+     "years": null,
+     "did": "builds much of San Francisco in the middle of the 17th century",
+     "src": ["s4"]
+    },
+    {"name": "Miguel de Santiago", "title": "painter", "years": null, "did": "paints for the cathedral after 1660", "src": ["s2"]},
+    {
+     "name": "Mariana de Jesús de Paredes",
+     "title": "religious woman, later a saint",
+     "years": [1618, 1645],
+     "did": "lives in Quito; her remains lie in La Compania",
+     "src": ["s1"]
+    }
+   ],
+   "people": {
+    "count": null,
+    "language": "Spanish",
+    "religion": "Roman Catholic",
+    "food": null,
+    "clothes": null,
+    "work": "crafts, painting and carving; market and barter on the square of San Francisco",
+    "money": null,
+    "src": ["s1", "s3", "s4"]
+   },
+   "city": {
+    "look": "Stone churches and cloisters around stepped squares, arches built over the ravine to carry new buildings, an artists town known for carving and painting",
+    "has": ["squares", "churches", "convents", "university", "market"],
+    "area_km2": null
+   },
+   "standing": ["quito-cathedral", "san-francisco", "san-francisco-square", "la-compania", "santo-domingo", "el-sagrario"],
+   "events": [
+    {"year": 1563, "what": "Quito becomes seat of a royal court and district", "src": ["s1"]},
+    {"year": 1572, "what": "The cathedral is consecrated", "src": ["s2"]},
+    {"year": 1586, "what": "The Jesuits arrive on 19 July", "src": ["s3"]},
+    {"year": 1622, "what": "The Jesuit university of San Gregorio opens", "src": ["s3"]},
+    {"year": 1660, "what": "The Pichincha volcano erupts and covers the city with more than 25 cm of ash", "src": ["s1", "s2"]}
+   ],
+   "src": ["s1", "s2", "s3", "s4"]
+  },
+  {
+   "years": [1717, 1808],
+   "title": "Under New Granada",
+   "state": "Spain, Viceroyalty of New Granada",
+   "leaders": [
+    {"name": "Diego Morcillo Rubio de Auñón", "title": "Viceroy", "years": [1720, 1724], "did": null, "src": ["s7"]},
+    {"name": "Sebastián de Eslava", "title": "Viceroy", "years": [1740, 1749], "did": null, "src": ["s8"]},
+    {"name": "José Alfonso Pizarro", "title": "Viceroy", "years": [1749, 1753], "did": null, "src": ["s8"]},
+    {"name": "Manuel Antonio Flórez", "title": "Viceroy", "years": [1776, 1781], "did": null, "src": ["s8"]},
+    {"name": "Francisco Gil de Taboada", "title": "Viceroy", "years": [1788, 1789], "did": null, "src": ["s8"]},
+    {"name": "José Manuel de Ezpeleta, 1st Count of Ezpeleta de Beire", "title": "Viceroy", "years": [1790, 1797], "did": null, "src": ["s8"]},
+    {"name": "Antonio José Amar y Borbón", "title": "Viceroy", "years": [1803, 1810], "did": null, "src": ["s8"]}
+   ],
+   "known_people": [
+    {"name": "Bernardo de Legarda", "title": "sculptor", "years": null, "did": "gilds the altar of El Sagrario and carves the winged Virgin in 1732", "src": ["s1"]},
+    {"name": "Caspicara", "title": "sculptor and painter, Manuel Chili", "years": null, "did": "works in the cathedral after 1797", "src": ["s2"]},
+    {"name": "Eugenio Espejo", "title": "scientist", "years": [1747, 1795], "did": "lives in Quito", "src": ["s1"]},
+    {"name": "Venancio Gandolfi", "title": "Jesuit builder", "years": null, "did": "finishes the front of La Compania from 1760 to 1765", "src": ["s3"]},
+    {"name": "Héctor de Carondelet", "title": "president of the royal court", "years": null, "did": "adds the arch to the cathedral side", "src": ["s1", "s2"]}
+   ],
+   "people": {
+    "count": [{"min": 10000, "max": 10000, "year": 1743}],
+    "language": "Spanish",
+    "religion": "Roman Catholic",
+    "food": null,
+    "clothes": null,
+    "work": "crafts, painting and carving",
+    "money": null,
+    "src": ["s1", "s2", "s3"]
+   },
+   "city": {
+    "look": "The carved gray stone front of La Compania is finished; earthquakes in 1755 and 1797 crack towers and ceilings",
+    "has": ["squares", "churches", "convents", "palace"],
+    "area_km2": null
+   },
+   "standing": ["quito-cathedral", "san-francisco", "san-francisco-square", "la-compania", "santo-domingo", "el-sagrario"],
+   "events": [
+    {"year": 1736, "what": "The scholars of the French Geodesic Mission admire the Jesuit library", "src": ["s3"]},
+    {"year": 1755, "what": "An earthquake damages the churches", "src": ["s2", "s4"]},
+    {"year": 1765, "what": "The Quito Revolt begins and lasts into 1766; the front of La Compania is finished", "src": ["s1", "s3"]},
+    {"year": 1767, "what": "The Jesuits are expelled", "src": ["s3"]},
+    {"year": 1797, "what": "A stronger earthquake", "src": ["s2"]}
+   ],
+   "src": ["s1", "s2", "s3", "s4"]
+  },
+  {
+   "years": [1809, 1821],
+   "title": "Rising and siege of independence",
+   "state": "Spain, contested",
+   "leaders": [
+    {"name": "Antonio José Amar y Borbón", "title": "Viceroy", "years": [1803, 1810], "did": null, "src": ["s8"]},
+    {"name": "Francisco Montalvo y Ambulodi", "title": "Viceroy", "years": [1816, 1818], "did": null, "src": ["s8"]}
+   ],
+   "known_people": [
+    {"name": "Juan Pío Montúfar", "title": "president of the junta", "years": null, "did": "named head of the first self-government in 1809", "src": ["s1"]},
+    {"name": "Manuela Sáenz", "title": "revolutionary", "years": [1797, 1856], "did": "a woman of Quito in the wars of independence", "src": ["s1"]}
+   ],
+   "people": {"count": null, "language": "Spanish", "religion": "Roman Catholic", "food": null, "clothes": null, "work": null, "money": null, "src": ["s1"]},
+   "city": {"look": "The same stone city, now with soldiers from Lima in it", "has": ["squares", "churches", "convents", "palace"], "area_km2": null},
+   "standing": ["quito-cathedral", "san-francisco", "san-francisco-square", "la-compania", "santo-domingo", "el-sagrario"],
+   "events": [
+    {"year": 1809, "what": "A junta under Juan Pio Montufar takes power on 10 August", "src": ["s1"]},
+    {"year": 1810, "what": "Troops from Lima kill the leaders and about 200 other settlers on 2 August", "src": ["s1"]}
+   ],
+   "src": ["s1"]
+  },
+  {
+   "years": [1822, 1874],
+   "title": "Independent capital",
+   "state": "Gran Colombia to 1830, then Ecuador",
+   "leaders": [
+    {"name": "Simón Bolívar", "title": "President", "years": [1819, 1830], "did": null, "src": ["s9"]},
+    {"name": "Juan José Flores", "title": "President", "years": [1830, 1834], "did": null, "src": ["s10"]},
+    {"name": "Vicente Rocafuerte", "title": "President", "years": [1834, 1839], "did": null, "src": ["s10"]},
+    {"name": "Juan José Flores", "title": "President", "years": [1839, 1845], "did": null, "src": ["s10"]},
+    {"name": "Francisco Robles", "title": "President", "years": [1856, 1859], "did": null, "src": ["s10"]},
+    {"name": "Gabriel García Moreno", "title": "President", "years": [1861, 1865], "did": "opens the observatory in 1873", "src": ["s10", "s1"]},
+    {"name": "Jerónimo Carrión", "title": "President", "years": [1865, 1867], "did": null, "src": ["s10"]},
+    {"name": "Javier Espinosa y Espinosa", "title": "President", "years": [1868, 1869], "did": null, "src": ["s10"]},
+    {"name": "Gabriel García Moreno", "title": "President", "years": [1869, 1875], "did": null, "src": ["s10"]}
+   ],
+   "known_people": [
+    {"name": "Antonio José de Sucre", "title": "general", "years": [1795, 1830], "did": "takes the city in 1822; buried in the cathedral", "src": ["s1", "s2"]},
+    {"name": "Manuela Sáenz", "title": "revolutionary", "years": [1797, 1856], "did": "a woman of Quito in the wars of independence", "src": ["s1"]}
+   ],
+   "people": {"count": null, "language": "Spanish", "religion": "Roman Catholic", "food": null, "clothes": null, "work": null, "money": null, "src": ["s1"]},
+   "city": {
+    "look": "Colonial churches with broken bell towers after the earthquakes of 1859 and 1868; an observatory rises in the Alameda park",
+    "has": ["squares", "churches", "convents", "palace", "observatory"],
+    "area_km2": null
+   },
+   "standing": ["quito-cathedral", "san-francisco", "san-francisco-square", "la-compania", "santo-domingo", "el-sagrario", "quito-observatory"],
+   "events": [
+    {"year": 1822, "what": "Sucre wins the battle of Pichincha on the slopes above the city on 24 May", "src": ["s1"]},
+    {"year": 1833, "what": "Members of the Society of Free Inhabitants are killed by the government", "src": ["s1"]},
+    {"year": 1845, "what": "The Marcist Revolution begins on 6 March", "src": ["s1"]},
+    {"year": 1859, "what": "An earthquake throws down the tower of La Compania", "src": ["s3"]},
+    {"year": 1873, "what": "The observatory opens", "src": ["s1"]}
+   ],
+   "src": ["s1", "s2", "s3"]
+  },
+  {
+   "years": [1875, 1900],
+   "title": "Assassins and a new basilica",
+   "state": "Ecuador",
+   "leaders": [
+    {"name": "Gabriel García Moreno", "title": "President", "years": [1869, 1875], "did": "assassinated in Quito in 1875", "src": ["s10", "s1"]},
+    {"name": "Antonio Flores Jijón", "title": "President", "years": [1888, 1892], "did": null, "src": ["s10"]},
+    {"name": "Luis Cordero Crespo", "title": "President", "years": [1892, 1895], "did": null, "src": ["s10"]},
+    {"name": "Eloy Alfaro", "title": "President", "years": [1895, 1900], "did": null, "src": ["s10"]}
+   ],
+   "known_people": [
+    {"name": "José Ignacio Checa y Barba", "title": "archbishop", "years": null, "did": "poisoned in 1877", "src": ["s1", "s2"]},
+    {"name": "Emilio Tarlier", "title": "architect", "years": null, "did": "designs the basilica after the cathedral of Bourges", "src": ["s5"]}
+   ],
+   "people": {"count": null, "language": "Spanish", "religion": "Roman Catholic", "food": null, "clothes": null, "work": null, "money": "pesos", "src": ["s1"]},
+   "city": {
+    "look": "Colonial streets and stone churches; on a rise the first walls of a huge neo-Gothic basilica",
+    "has": ["squares", "churches", "convents", "palace", "observatory"],
+    "area_km2": null
+   },
+   "standing": ["quito-cathedral", "san-francisco", "san-francisco-square", "la-compania", "santo-domingo", "el-sagrario", "quito-observatory", "basilica-voto-nacional"],
+   "events": [
+    {"year": 1875, "what": "President Garcia Moreno is assassinated", "src": ["s1"]},
+    {"year": 1877, "what": "Archbishop Checa y Barba is poisoned at the Good Friday mass on 30 March", "src": ["s1", "s2"]},
+    {"year": 1892, "what": "First stone of the basilica on 10 July", "src": ["s5"]},
+    {"year": 1895, "what": "Eloy Alfaro becomes president on 4 September", "src": ["s1"]}
+   ],
+   "src": ["s1", "s2", "s5"]
+  }
+ ],
+ "places": [
+  {
+   "id": "quito-cathedral",
+   "name": "Quito Metropolitan Cathedral",
+   "kind": "cathedral",
+   "years": [1535, 1900],
+   "where": {"text": "along the south side of the main square, beside a ravine", "near": null, "metres": null, "bearing": null},
+   "size": {"width": null, "depth": null, "height": null},
+   "made_of": ["stone", "wood"],
+   "look": "A long low church lying side-on to the square, with a carved wooden ceiling, an arch added at the end of the 18th century, and one bell tower",
+   "sure": {"level": "documented", "why": "Still standing. Begun 1535, stone building 1562 to 1565, consecrated 1572, finished 1799"},
+   "src": ["s2"],
+   "changes": [
+    {"year": 1565, "what": "stone building raised"},
+    {"year": 1660, "what": "damaged by the eruption, then lengthened"},
+    {"year": 1799, "what": "Carondelet arch added"},
+    {"year": 1859, "what": "bell tower damaged by an earthquake"}
+   ]
+  },
+  {
+   "id": "san-francisco",
+   "name": "Basilica and Convent of San Francisco",
+   "kind": "convent",
+   "years": [1537, 1900],
+   "where": {"text": "on the square of San Francisco, southwest of the main square", "near": "center", "metres": 346, "bearing": 264},
+   "size": {"width": null, "depth": null, "height": null, "area_m2": 35000, "text": "grounds of three and a half hectares, thirteen cloisters"},
+   "made_of": ["andesite"],
+   "look": "A severe stone front above a wide platform and a round stair, half hollow and half bulging, with cloisters behind and a market square with a fountain before it",
+   "sure": {"level": "documented", "why": "Still standing. Provisional church from about 1535 to 1537, present church from 1550, finished about 1680"},
+   "src": ["s4"],
+   "changes": [
+    {"year": 1550, "what": "present church begun"},
+    {"year": 1680, "what": "finished"},
+    {"year": 1755, "what": "earthquake breaks the ceiling of the nave"},
+    {"year": 1770, "what": "new Baroque ceiling"}
+   ]
+  },
+  {
+   "id": "san-francisco-square",
+   "name": "Plaza de San Francisco",
+   "kind": "square",
+   "years": [1538, 1900],
+   "where": {"text": "in front of the convent of San Francisco", "near": "san-francisco", "metres": null, "bearing": null},
+   "size": {"width": null, "depth": null, "height": null},
+   "made_of": null,
+   "look": "A sloping open square used as market, water place and meeting ground",
+   "sure": {"level": "partly", "why": "The square is as old as the plots of 1538; its size is not given"},
+   "src": ["s4", "s1"]
+  },
+  {
+   "id": "la-compania",
+   "name": "Church of La Compania",
+   "kind": "church",
+   "years": [1605, 1900],
+   "where": {"text": "one block south of the main square", "near": null, "metres": null, "bearing": null},
+   "size": {
+    "width": null,
+    "depth": null,
+    "height": null,
+    "nave.width": 26.5,
+    "nave.depth": 58,
+    "dome.height": 27.6,
+    "dome.diameter": 10.6,
+    "text": "nave 58 by 26.5 m, dome 27.6 m high and 10.6 m across"
+   },
+   "made_of": ["andesite"],
+   "look": "A front carved all over in gray volcanic stone with twisted columns and saints, domes behind; the inside is covered in gold leaf",
+   "sure": {"level": "documented", "why": "Measured, still standing. Built 1605 to 1765"},
+   "src": ["s3"],
+   "changes": [
+    {"year": 1722, "what": "stone front begun"},
+    {"year": 1765, "what": "front finished"},
+    {"year": 1859, "what": "bell tower falls"},
+    {"year": 1868, "what": "rebuilt tower cracked and taken down"}
+   ]
+  },
+  {
+   "id": "santo-domingo",
+   "name": "Church of Santo Domingo",
+   "kind": "church",
+   "years": [1580, 1900],
+   "where": {"text": "in the old town", "near": null, "metres": null, "bearing": null},
+   "size": {"width": null, "depth": null, "height": null},
+   "made_of": null,
+   "look": "A Dominican church with a Mudejar wooden roof and a chapel of the Rosary beside it",
+   "sure": {"level": "documented", "why": "Begun 1580 to plans of Francisco Becerra, finished in the first half of the 17th century"},
+   "src": ["s1"]
+  },
+  {
+   "id": "el-sagrario",
+   "name": "Church of El Sagrario",
+   "kind": "church",
+   "years": [1690, 1900],
+   "where": {"text": "beside the cathedral, built over the ravine", "near": "quito-cathedral", "metres": null, "bearing": null},
+   "size": {"width": null, "depth": null, "height": null},
+   "made_of": null,
+   "look": "A Renaissance style church with a painted dome",
+   "sure": {"level": "estimated", "why": "The page says only late 17th century; 1690 is a round guess inside that"},
+   "src": ["s1", "s2"]
+  },
+  {
+   "id": "quito-observatory",
+   "name": "Quito Observatory",
+   "kind": "observatory",
+   "years": [1873, 1900],
+   "where": {"text": "in the middle of La Alameda park, north of the old town", "near": null, "metres": null, "bearing": null},
+   "size": {"width": null, "depth": null, "height": null},
+   "made_of": null,
+   "look": "An observatory in a long three-cornered park",
+   "sure": {"level": "documented", "why": "Opened 1873, still standing"},
+   "src": ["s1"]
+  },
+  {
+   "id": "basilica-voto-nacional",
+   "name": "Basilica del Voto Nacional",
+   "kind": "church",
+   "years": [1892, 1900],
+   "where": {"text": "on a rise north of the main square", "near": null, "metres": null, "bearing": null},
+   "size": {"width": 35, "depth": 140, "height": null, "sanctuary.height": 30, "text": "planned 140 by 35 m, 30 m high; the tower of 83 m came later"},
+   "made_of": ["stone"],
+   "look": "A building site: the first stone walls of a neo-Gothic church, paid for by gifts and a tax on salt",
+   "sure": {"level": "partly", "why": "The size is that of the finished church; in 1900 it was only begun"},
+   "src": ["s5"]
+  }
+ ],
+ "open": [
+  "How large was the Inca town, and what did its palace look like?",
+  "What did people eat and wear? No page read so far says",
+  "Size of the cathedral and of the main square",
+  "Position and shape of the Carondelet palace before 1900"
+ ],
+ "sources": {
+  "s1": {"title": "Quito (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Quito"},
+  "s2": {"title": "Quito Metropolitan Cathedral (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Quito_Metropolitan_Cathedral"},
+  "s3": {"title": "Church of La Compañía, Quito (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Church_of_La_Compa%C3%B1%C3%ADa,_Quito"},
+  "s4": {"title": "Basilica and Convent of San Francisco, Quito (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Basilica_and_Convent_of_San_Francisco,_Quito"},
+  "s5": {"title": "Basílica del Voto Nacional (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Bas%C3%ADlica_del_Voto_Nacional"},
+  "s6": {"title": "Rulers: Inca Empire", "url": "https://www.wikidata.org/wiki/Q28573"},
+  "s7": {"title": "Rulers: Viceroyalty of Peru", "url": "https://www.wikidata.org/wiki/Q211435"},
+  "s8": {"title": "Rulers: Viceroyalty of New Granada", "url": "https://www.wikidata.org/wiki/Q8965"},
+  "s9": {"title": "Rulers: Gran Colombia", "url": "https://www.wikidata.org/wiki/Q199821"},
+  "s10": {"title": "Rulers: Ecuador", "url": "https://www.wikidata.org/wiki/Q736"}
+ }
+}

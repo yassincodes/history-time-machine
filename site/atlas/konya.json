@@ -1,0 +1,549 @@
+{
+ "id": "konya",
+ "name": "Konya",
+ "at": [37.8744, 32.4931],
+ "years": [-1600, 1900],
+ "about": "A city on the edge of the Anatolian plateau, Iconium in ancient times. Capital of the Seljuk sultans of Rum, final home of the poet Rumi and centre of the Mevlevi dervishes.",
+ "eras": [
+  {
+   "years": [-1600, -801],
+   "title": "Ikkuwaniya of the Hittites",
+   "state": "Hittite kingdom",
+   "leaders": null,
+   "known_people": null,
+   "people": {
+    "count": null,
+    "language": null,
+    "religion": null,
+    "food": null,
+    "clothes": null,
+    "work": null,
+    "money": null,
+    "note": "The link between Konya and the Hittite name is thought likely, not proven",
+    "src": ["s1"]
+   },
+   "city": {"look": "A settlement mound on the plain", "has": null, "area_km2": null},
+   "standing": ["alaeddin-hill"],
+   "events": [{"year": -1600, "what": "From about now the region belongs to the Hittites", "src": ["s1"]}],
+   "src": ["s1"]
+  },
+  {
+   "years": [-800, -548],
+   "title": "Last city of Phrygia",
+   "state": "Kingdom of Phrygia",
+   "leaders": null,
+   "known_people": null,
+   "people": {"count": null, "language": null, "religion": null, "food": null, "clothes": null, "work": null, "money": null},
+   "city": {"look": null, "has": null, "area_km2": null},
+   "standing": ["alaeddin-hill"],
+   "events": [{"year": -690, "what": "Cimmerian invaders overrun the region about now", "src": ["s1"]}],
+   "src": ["s1"]
+  },
+  {
+   "years": [-547, -18],
+   "title": "Iconium under Persians and Greek kings",
+   "state": "Achaemenid Empire, Empire of Alexander, Seleucid Empire, then Pergamon",
+   "leaders": [
+    {"name": "Alexander the Great", "title": "King", "years": [-336, -323], "did": null, "src": ["s10"]},
+    {"name": "Seleucus I Nicator", "title": "King", "years": [-301, -281], "did": null, "src": ["s11"]}
+   ],
+   "known_people": null,
+   "people": {"count": null, "language": "Greek in the later part", "religion": null, "food": null, "clothes": null, "work": null, "money": null, "src": ["s1"]},
+   "city": {"look": null, "has": null, "area_km2": null},
+   "standing": ["alaeddin-hill"],
+   "events": [{"year": -333, "what": "Alexander the Great beats Darius III and the land changes hands", "src": ["s1"]}],
+   "src": ["s1"]
+  },
+  {
+   "years": [-17, 394],
+   "title": "A Roman colony",
+   "state": "Roman Empire",
+   "leaders": [
+    {"name": "Augustus", "title": "Emperor", "years": [-27, 14], "did": null, "src": ["s12"]},
+    {"name": "Tiberius", "title": "Emperor", "years": [14, 37], "did": null, "src": ["s12"]},
+    {"name": "Caligula", "title": "Emperor", "years": [37, 41], "did": null, "src": ["s12"]},
+    {"name": "Claudius", "title": "Emperor", "years": [41, 54], "did": "the city took the name Claudiconium in his time", "src": ["s12", "s1"]},
+    {"name": "Nero", "title": "Emperor", "years": [54, 68], "did": null, "src": ["s12"]},
+    {"name": "Galba", "title": "Emperor", "years": [68, 69], "did": null, "src": ["s12"]},
+    {"name": "Vespasian", "title": "Emperor", "years": [69, 79], "did": null, "src": ["s12"]},
+    {"name": "Titus", "title": "Emperor", "years": [79, 81], "did": null, "src": ["s12"]},
+    {"name": "Domitian", "title": "Emperor", "years": [81, 96], "did": null, "src": ["s12"]},
+    {"name": "Nerva", "title": "Emperor", "years": [96, 98], "did": null, "src": ["s12"]},
+    {"name": "Trajan", "title": "Emperor", "years": [98, 117], "did": null, "src": ["s12"]},
+    {"name": "Hadrian", "title": "Emperor", "years": [117, 138], "did": "the city was called Colonia Aelia Hadriana in his time", "src": ["s12", "s1"]},
+    {"name": "Antoninus Pius", "title": "Emperor", "years": [138, 161], "did": null, "src": ["s12"]},
+    {"name": "Marcus Aurelius", "title": "Emperor", "years": [161, 180], "did": null, "src": ["s12"]},
+    {"name": "Commodus", "title": "Emperor", "years": [180, 192], "did": null, "src": ["s12"]},
+    {"name": "Pertinax", "title": "Emperor", "years": [192, 193], "did": null, "src": ["s12"]},
+    {"name": "Septimius Severus", "title": "Emperor", "years": [193, 211], "did": null, "src": ["s12"]},
+    {"name": "Caracalla", "title": "Emperor", "years": [211, 217], "did": null, "src": ["s12"]},
+    {"name": "Macrinus", "title": "Emperor", "years": [217, 218], "did": null, "src": ["s12"]},
+    {"name": "Elagabalus", "title": "Emperor", "years": [218, 222], "did": null, "src": ["s12"]},
+    {"name": "Severus Alexander", "title": "Emperor", "years": [222, 235], "did": null, "src": ["s12"]},
+    {"name": "Maximinus Thrax", "title": "Emperor", "years": [235, 238], "did": null, "src": ["s12"]},
+    {"name": "Gordian III", "title": "Emperor", "years": [238, 244], "did": null, "src": ["s12"]},
+    {"name": "Philip the Arab", "title": "Emperor", "years": [244, 249], "did": null, "src": ["s12"]},
+    {"name": "Decius", "title": "Emperor", "years": [249, 251], "did": null, "src": ["s12"]},
+    {"name": "Trebonianus Gallus", "title": "Emperor", "years": [251, 253], "did": null, "src": ["s12"]},
+    {"name": "Valerian", "title": "Emperor", "years": [253, 260], "did": null, "src": ["s12"]},
+    {"name": "Gallienus", "title": "Emperor", "years": [260, 268], "did": null, "src": ["s12"]},
+    {"name": "Claudius Gothicus", "title": "Emperor", "years": [268, 270], "did": null, "src": ["s12"]},
+    {"name": "Aurelian", "title": "Emperor", "years": [270, 275], "did": null, "src": ["s12"]},
+    {"name": "Tacitus", "title": "Emperor", "years": [275, 276], "did": null, "src": ["s12"]},
+    {"name": "Probus", "title": "Emperor", "years": [276, 282], "did": null, "src": ["s12"]},
+    {"name": "Carus", "title": "Emperor", "years": [282, 283], "did": null, "src": ["s12"]},
+    {"name": "Numerian", "title": "Emperor", "years": [283, 284], "did": null, "src": ["s12"]},
+    {"name": "Carinus", "title": "Emperor", "years": [284, 285], "did": null, "src": ["s12"]},
+    {"name": "Diocletian", "title": "Emperor", "years": [285, 305], "did": null, "src": ["s12"]},
+    {"name": "Constantius Chlorus", "title": "Emperor", "years": [305, 306], "did": null, "src": ["s12"]},
+    {"name": "Galerius", "title": "Emperor", "years": [306, 311], "did": null, "src": ["s12"]},
+    {"name": "Maxentius", "title": "Emperor", "years": [311, 312], "did": null, "src": ["s12"]},
+    {"name": "Constantine the Great", "title": "Emperor", "years": [312, 337], "did": null, "src": ["s12"]},
+    {"name": "Constantine II", "title": "Emperor", "years": [337, 340], "did": null, "src": ["s12"]},
+    {"name": "Constans", "title": "Emperor", "years": [340, 350], "did": null, "src": ["s12"]},
+    {"name": "Constantius II", "title": "Emperor", "years": [350, 361], "did": null, "src": ["s12"]},
+    {"name": "Julian", "title": "Emperor", "years": [361, 363], "did": null, "src": ["s12"]},
+    {"name": "Jovian", "title": "Emperor", "years": [363, 364], "did": null, "src": ["s12"]},
+    {"name": "Valentinian I", "title": "Emperor", "years": [364, 375], "did": null, "src": ["s12"]},
+    {"name": "Valens", "title": "Emperor", "years": [375, 378], "did": null, "src": ["s12"]},
+    {"name": "Gratian", "title": "Emperor", "years": [378, 383], "did": null, "src": ["s12"]},
+    {"name": "Valentinian II", "title": "Emperor", "years": [383, 392], "did": null, "src": ["s12"]},
+    {"name": "Theodosius I", "title": "Emperor", "years": [392, 395], "did": null, "src": ["s12"]}
+   ],
+   "known_people": [
+    {"name": "Paul of Tarsus", "title": "Christian missionary", "years": null, "did": "probably came in about AD 50 and again later", "src": ["s1"], "depict": false},
+    {"name": "Thecla", "title": "early Christian saint", "years": null, "did": "born in the city, in the telling of the Acts of Paul and Thecla", "src": ["s1"]},
+    {"name": "Amphilochius of Iconium", "title": "bishop", "years": null, "did": "first metropolitan bishop, 4th century", "src": ["s1"]}
+   ],
+   "people": {
+    "count": null,
+    "language": null,
+    "religion": "Greek and Roman gods, then Christian; seat of a bishop",
+    "food": null,
+    "clothes": null,
+    "work": null,
+    "money": null,
+    "src": ["s1"]
+   },
+   "city": {"look": "A Roman city; marble coffins and statues from it stand in the museum of today", "has": null, "area_km2": null},
+   "standing": ["alaeddin-hill"],
+   "events": [
+    {"year": 50, "what": "Paul and Silas probably visit, about this year", "src": ["s1"]},
+    {"year": 354, "what": "Isaurians attack the city", "src": ["s1"]},
+    {"year": 370, "what": "The city becomes the seat of a metropolitan bishop, about this year", "src": ["s1"]}
+   ],
+   "src": ["s1"]
+  },
+  {
+   "years": [395, 1083],
+   "title": "A Byzantine town on a frontier",
+   "state": "Eastern Roman (Byzantine) Empire",
+   "leaders": [
+    {"name": "Theodosius I", "title": "Emperor", "years": [392, 395], "did": null, "src": ["s12"]},
+    {"name": "Arcadius", "title": "Emperor", "years": [395, 408], "did": null, "src": ["s13"]},
+    {"name": "Theodosius II", "title": "Emperor", "years": [408, 450], "did": null, "src": ["s13"]},
+    {"name": "Marcian", "title": "Emperor", "years": [450, 457], "did": null, "src": ["s13"]},
+    {"name": "Leo I", "title": "Emperor", "years": [457, 474], "did": null, "src": ["s13"]},
+    {"name": "Zeno", "title": "Emperor", "years": [474, 475], "did": null, "src": ["s13"]},
+    {"name": "Basiliscus", "title": "Emperor", "years": [475, 476], "did": null, "src": ["s13"]},
+    {"name": "Zeno", "title": "Emperor", "years": [476, 491], "did": null, "src": ["s13"]},
+    {"name": "Anastasius I", "title": "Emperor", "years": [491, 518], "did": null, "src": ["s13"]},
+    {"name": "Justin I", "title": "Emperor", "years": [518, 527], "did": null, "src": ["s13"]},
+    {"name": "Justinian I", "title": "Emperor", "years": [527, 565], "did": null, "src": ["s13"]},
+    {"name": "Justin II", "title": "Emperor", "years": [565, 574], "did": null, "src": ["s13"]},
+    {"name": "Tiberius II Constantine", "title": "Emperor", "years": [574, 582], "did": null, "src": ["s13"]},
+    {"name": "Maurice", "title": "Emperor", "years": [582, 602], "did": null, "src": ["s13"]},
+    {"name": "Phocas", "title": "Emperor", "years": [602, 610], "did": null, "src": ["s13"]},
+    {"name": "Heraclius", "title": "Emperor", "years": [610, 641], "did": null, "src": ["s13"]},
+    {"name": "Constans II", "title": "Emperor", "years": [641, 668], "did": null, "src": ["s13"]},
+    {"name": "Constantine IV", "title": "Emperor", "years": [668, 685], "did": null, "src": ["s13"]},
+    {"name": "Justinian II", "title": "Emperor", "years": [685, 695], "did": null, "src": ["s13"]},
+    {"name": "Leontius", "title": "Emperor", "years": [695, 698], "did": null, "src": ["s13"]},
+    {"name": "Tiberios III", "title": "Emperor", "years": [698, 705], "did": null, "src": ["s13"]},
+    {"name": "Justinian II", "title": "Emperor", "years": [705, 711], "did": null, "src": ["s13"]},
+    {"name": "Philippikos Bardanes", "title": "Emperor", "years": [711, 713], "did": null, "src": ["s13"]},
+    {"name": "Anastasios II", "title": "Emperor", "years": [713, 715], "did": null, "src": ["s13"]},
+    {"name": "Theodosios III", "title": "Emperor", "years": [715, 717], "did": null, "src": ["s13"]},
+    {"name": "Leo III the Syrian", "title": "Emperor", "years": [717, 741], "did": null, "src": ["s13"]},
+    {"name": "Konstantinos V", "title": "Emperor", "years": [741, 775], "did": null, "src": ["s13"]},
+    {"name": "Leo IV the Khazar", "title": "Emperor", "years": [775, 780], "did": null, "src": ["s13"]},
+    {"name": "Konstantinos VI", "title": "Emperor", "years": [780, 797], "did": null, "src": ["s13"]},
+    {"name": "Irene of Athens", "title": "Empress", "years": [797, 802], "did": null, "src": ["s13"]},
+    {"name": "Nikephoros I", "title": "Emperor", "years": [802, 811], "did": null, "src": ["s13"]},
+    {"name": "Staurakios", "title": "Emperor", "years": [811, 813], "did": null, "src": ["s13"]},
+    {"name": "Leo V the Armenian", "title": "Emperor", "years": [813, 820], "did": null, "src": ["s13"]},
+    {"name": "Michael II", "title": "Emperor", "years": [820, 829], "did": null, "src": ["s13"]},
+    {"name": "Theophilos", "title": "Emperor", "years": [829, 842], "did": null, "src": ["s13"]},
+    {"name": "Michael III", "title": "Emperor", "years": [842, 867], "did": null, "src": ["s13"]},
+    {"name": "Basil I", "title": "Emperor", "years": [867, 886], "did": null, "src": ["s13"]},
+    {"name": "Leo VI the Wise", "title": "Emperor", "years": [886, 912], "did": null, "src": ["s13"]},
+    {"name": "Alexander", "title": "Emperor", "years": [912, 913], "did": null, "src": ["s13"]},
+    {"name": "Konstantinos VII", "title": "Emperor", "years": [913, 959], "did": null, "src": ["s13"]},
+    {"name": "Romanos II", "title": "Emperor", "years": [959, 963], "did": null, "src": ["s13"]},
+    {"name": "Nikephoros II Phokas", "title": "Emperor", "years": [963, 969], "did": null, "src": ["s13"]},
+    {"name": "John I Tzimiskes", "title": "Emperor", "years": [969, 976], "did": null, "src": ["s13"]},
+    {"name": "Basil II", "title": "Emperor", "years": [976, 1025], "did": null, "src": ["s13"]},
+    {"name": "Konstantinos VIII", "title": "Emperor", "years": [1025, 1028], "did": null, "src": ["s13"]},
+    {"name": "Romanos III Argyros", "title": "Emperor", "years": [1028, 1034], "did": null, "src": ["s13"]},
+    {"name": "Michael IV the Paphlagonian", "title": "Emperor", "years": [1034, 1041], "did": null, "src": ["s13"]},
+    {"name": "Michael V Kalaphates", "title": "Emperor", "years": [1041, 1042], "did": null, "src": ["s13"]},
+    {"name": "Konstantinos IX Monomachos", "title": "Emperor", "years": [1042, 1055], "did": null, "src": ["s13"]},
+    {"name": "Theodora Porphyrogenita", "title": "Empress", "years": [1055, 1056], "did": null, "src": ["s13"]},
+    {"name": "Michael VI Bringas", "title": "Emperor", "years": [1056, 1057], "did": null, "src": ["s13"]},
+    {"name": "Isaac I Komnenos", "title": "Emperor", "years": [1057, 1059], "did": null, "src": ["s13"]},
+    {"name": "Konstantinos X Doukas", "title": "Emperor", "years": [1059, 1067], "did": null, "src": ["s13"]},
+    {"name": "Michael VII Doukas", "title": "Emperor", "years": [1067, 1078], "did": null, "src": ["s13"]},
+    {"name": "Suleiman ibn Qutulmish", "title": "Sultan", "years": [1077, 1086], "did": null, "src": ["s14"]}
+   ],
+   "known_people": [
+    {"name": "Afshin", "title": "Seljuk commander", "years": null, "did": "sacked the city in 1069", "src": ["s1"]},
+    {"name": "Roussel de Bailleul", "title": "Norman mercenary leader", "years": null, "did": "rose in revolt here after 1071", "src": ["s1"]}
+   ],
+   "people": {"count": null, "language": "Greek", "religion": "Christian", "food": null, "clothes": null, "work": null, "money": null, "src": ["s1"]},
+   "city": {"look": "A church town with a citadel hill and the fortress of Kaballa in the hills nearby", "has": ["citadel hill", "churches"], "area_km2": null},
+   "standing": ["alaeddin-hill"],
+   "events": [
+    {"year": 723, "what": "Arab army takes the city, 723 or 724", "src": ["s1"]},
+    {"year": 1069, "what": "The Seljuk commander Afshin sacks the city", "src": ["s1"]},
+    {"year": 1071, "what": "Seljuk victory at Manzikert; a mercenary leader revolts here", "src": ["s1"]}
+   ],
+   "src": ["s1"]
+  },
+  {
+   "years": [1084, 1307],
+   "title": "Capital of the Seljuks of Rum",
+   "state": "Sultanate of Rum",
+   "leaders": [
+    {"name": "Suleiman ibn Qutulmish", "title": "Sultan", "years": [1077, 1086], "did": null, "src": ["s14"]},
+    {"name": "Kilij Arslan I", "title": "Sultan", "years": [1092, 1107], "did": null, "src": ["s14"]},
+    {"name": "Malik Shah", "title": "Sultan", "years": [1107, 1116], "did": null, "src": ["s14"]},
+    {"name": "Mesud", "title": "Sultan", "years": [1116, 1156], "did": "began the great mosque on the hill in 1155", "src": ["s14", "s3"]},
+    {
+     "name": "Kilij Arslan II",
+     "title": "Sultan",
+     "years": [1156, 1192],
+     "did": "went on with the mosque and built the ten-sided tomb of the sultans",
+     "src": ["s14", "s3"]
+    },
+    {"name": "Kaykhusraw I", "title": "Sultan", "years": [1192, 1196], "did": null, "src": ["s14"]},
+    {"name": "Suleiman II", "title": "Sultan", "years": [1196, 1204], "did": null, "src": ["s14"]},
+    {
+     "name": "Kaykaus I",
+     "title": "sultan",
+     "years": [1219, 1219],
+     "did": "began to rebuild the great mosque with a new front and gate; died the same year",
+     "src": ["s3"],
+     "years_are": "years when the source mentions them, not the whole reign"
+    },
+    {
+     "name": "Kayqubad I",
+     "title": "Sultan",
+     "years": [1225, 1237],
+     "did": "finished the mosque, built the citadel around it, invited the family of Rumi to the city",
+     "src": ["s14", "s2", "s3"]
+    },
+    {"name": "Kaykhusraw II", "title": "Sultan", "years": [1237, 1246], "did": null, "src": ["s14"]},
+    {"name": "Kaykaus II", "title": "Sultan", "years": [1246, 1262], "did": null, "src": ["s14"]},
+    {"name": "Kilij Arslan IV", "title": "Sultan", "years": [1262, 1266], "did": null, "src": ["s14"]},
+    {"name": "Kaykhusraw III", "title": "Sultan", "years": [1266, 1284], "did": null, "src": ["s14"]},
+    {"name": "Mesud II", "title": "Sultan", "years": [1284, 1297], "did": null, "src": ["s14"]},
+    {"name": "Kayqubad III", "title": "Sultan", "years": [1297, 1303], "did": null, "src": ["s14"]},
+    {"name": "Mesud II", "title": "Sultan", "years": [1303, 1306], "did": null, "src": ["s14"]},
+    {"name": "Mesud III", "title": "Sultan", "years": [1307, 1308], "did": null, "src": ["s14"]}
+   ],
+   "known_people": [
+    {"name": "Rumi", "title": "poet and mystic", "years": null, "did": "his last home; died here on 17 December 1273, buried beside his father", "src": ["s1", "s2"]},
+    {
+     "name": "Baha' ud-Din Walad",
+     "title": "theologian, father of Rumi",
+     "years": null,
+     "did": "died here in January 1231, buried in the rose garden of the sultan",
+     "src": ["s2"]
+    },
+    {"name": "Husam al-Din Chalabi", "title": "successor of Rumi", "years": null, "did": "had the mausoleum built", "src": ["s1", "s2"]},
+    {"name": "Badr al-Din Tabrizi", "title": "architect", "years": null, "did": "built the mausoleum of Rumi, finished in 1274", "src": ["s2"]},
+    {"name": "Gurju Khatun", "title": "wife of an emir", "years": null, "did": "helped pay for the mausoleum", "src": ["s2"]},
+    {"name": "Sahib 'Ata Fakhr al-Din 'Ali", "title": "vizier", "years": null, "did": "commissioned the Ince Minareli school in 1265, died in 1285", "src": ["s4"]},
+    {"name": "Muhammad bin Khawlan al-Dimashqi", "title": "architect", "years": null, "did": "came from Damascus, worked on the great mosque", "src": ["s3"]}
+   ],
+   "people": {
+    "count": null,
+    "language": "Persian and Turkish speakers came in; Greek stayed in use, as in nearby Sille",
+    "religion": "Islam, with Greek Christians nearby",
+    "food": null,
+    "clothes": null,
+    "work": "learning, building, trade through ports on two seas",
+    "money": null,
+    "src": ["s1", "s8"]
+   },
+   "city": {
+    "look": "A citadel hill with the great mosque and the palace, tombs with pointed roofs, schools with carved stone gates and brick minarets, and from 1274 the turquoise dome of Rumi",
+    "has": ["citadel hill", "sultans' palace", "great mosque", "schools", "mausoleum of Rumi"],
+    "area_km2": null
+   },
+   "standing": ["alaeddin-hill", "alaeddin-mosque", "mevlana-lodge", "ince-minareli", "st-chariton"],
+   "events": [
+    {"year": 1084, "what": "The Seljuks conquer the city", "src": ["s1"]},
+    {"year": 1097, "what": "It becomes the capital after Nicaea is lost; the First Crusade holds it for a short time", "src": ["s1"]},
+    {"year": 1190, "what": "Frederick Barbarossa occupies it on 18 May", "src": ["s1"]},
+    {"year": 1235, "what": "The great mosque gets its large eastern hall", "src": ["s3"]},
+    {"year": 1273, "what": "Rumi dies; his followers form the Mevlevi order", "src": ["s1"]}
+   ],
+   "src": ["s1", "s2", "s3", "s4"]
+  },
+  {
+   "years": [1308, 1466],
+   "title": "Beys of Eshref and Karaman",
+   "state": "Eshrefids until 1322, then the Karamanids",
+   "leaders": null,
+   "known_people": null,
+   "people": {"count": null, "language": null, "religion": "Islam, with Greek Christians nearby", "food": null, "clothes": null, "work": null, "money": null, "src": ["s1"]},
+   "city": {"look": "The Seljuk city under local beys", "has": null, "area_km2": null},
+   "standing": ["alaeddin-hill", "alaeddin-mosque", "mevlana-lodge", "ince-minareli", "st-chariton"],
+   "events": [
+    {"year": 1322, "what": "The Karamanids take the city", "src": ["s1"]},
+    {"year": 1420, "what": "The page says the Karamanid state falls to the Ottomans in this year; its own table gives 1467", "src": ["s1"]}
+   ],
+   "src": ["s1"]
+  },
+  {
+   "years": [1467, 1831],
+   "title": "Seat of Ottoman princes",
+   "state": "Ottoman Empire",
+   "leaders": [
+    {"name": "Mehmed II", "title": "Sultan", "years": [1451, 1481], "did": null, "src": ["s15"]},
+    {"name": "Bayezid II", "title": "Sultan", "years": [1481, 1512], "did": null, "src": ["s15"]},
+    {"name": "Selim I", "title": "Sultan", "years": [1512, 1520], "did": "the fountain of the dervish lodge was built in his time", "src": ["s15", "s2"]},
+    {
+     "name": "Suleiman the Magnificent",
+     "title": "Sultan",
+     "years": [1520, 1566],
+     "did": "the hall and small mosque of the dervish lodge were built in his time",
+     "src": ["s15", "s2"]
+    },
+    {
+     "name": "Selim II",
+     "title": "Sultan",
+     "years": [1566, 1574],
+     "did": "governor here as a prince; commissioned the Selimiye Mosque in 1558",
+     "src": ["s15", "s1", "s5"]
+    },
+    {"name": "Murad III", "title": "Sultan", "years": [1574, 1595], "did": "17 cells for dervishes were built in his time", "src": ["s15", "s2"]},
+    {"name": "Mehmed III", "title": "Sultan", "years": [1595, 1603], "did": null, "src": ["s15"]},
+    {"name": "Ahmed I", "title": "Sultan", "years": [1603, 1617], "did": null, "src": ["s15"]},
+    {"name": "Mustafa I", "title": "Sultan", "years": [1617, 1618], "did": null, "src": ["s15"]},
+    {"name": "Osman II", "title": "Sultan", "years": [1618, 1622], "did": null, "src": ["s15"]},
+    {"name": "Mustafa I", "title": "Sultan", "years": [1622, 1623], "did": null, "src": ["s15"]},
+    {"name": "Murad IV", "title": "Sultan", "years": [1623, 1640], "did": null, "src": ["s15"]},
+    {"name": "Ibrahim I", "title": "Sultan", "years": [1640, 1648], "did": null, "src": ["s15"]},
+    {"name": "Mehmed IV", "title": "Sultan", "years": [1648, 1687], "did": null, "src": ["s15"]},
+    {"name": "Suleiman II", "title": "Sultan", "years": [1687, 1691], "did": null, "src": ["s15"]},
+    {"name": "Ahmed II", "title": "Sultan", "years": [1691, 1695], "did": null, "src": ["s15"]},
+    {"name": "Mustafa II", "title": "Sultan", "years": [1695, 1703], "did": null, "src": ["s15"]},
+    {"name": "Ahmed III", "title": "Sultan", "years": [1703, 1730], "did": null, "src": ["s15"]},
+    {"name": "Mahmud I", "title": "Sultan", "years": [1730, 1754], "did": null, "src": ["s15"]},
+    {"name": "Osman III", "title": "Sultan", "years": [1754, 1757], "did": null, "src": ["s15"]},
+    {"name": "Mustafa III", "title": "Sultan", "years": [1757, 1774], "did": null, "src": ["s15"]},
+    {"name": "Abdul Hamid I", "title": "Sultan", "years": [1774, 1789], "did": null, "src": ["s15"]},
+    {"name": "Selim III", "title": "Sultan", "years": [1789, 1807], "did": null, "src": ["s15"]},
+    {"name": "Mustafa IV", "title": "Sultan", "years": [1807, 1808], "did": null, "src": ["s15"]},
+    {"name": "Mahmud II", "title": "Sultan", "years": [1808, 1839], "did": null, "src": ["s15"]}
+   ],
+   "known_people": [
+    {
+     "name": "Damat Mustafa Pasha",
+     "title": "builder of a mosque",
+     "years": null,
+     "did": "son-in-law of the sultan; built the first Aziziye Mosque between 1671 and 1676",
+     "src": ["s6"]
+    }
+   ],
+   "people": {
+    "count": null,
+    "language": null,
+    "religion": "Islam, with Greek Christians nearby",
+    "food": null,
+    "clothes": null,
+    "work": "carpets sold to Europe, textiles, mining",
+    "money": null,
+    "src": ["s1"]
+   },
+   "city": {
+    "look": "The dervish lodge of Rumi grows into a complex with small domes, beside it a big mosque with two minarets",
+    "has": ["dervish lodge", "Selimiye Mosque", "citadel hill"],
+    "area_km2": null
+   },
+   "standing": ["alaeddin-hill", "alaeddin-mosque", "mevlana-lodge", "ince-minareli", "selimiye-mosque", "aziziye-mosque", "st-chariton"],
+   "events": [
+    {"year": 1483, "what": "The city is capital of the province of Karaman", "src": ["s1"]},
+    {"year": 1570, "what": "The Selimiye Mosque is finished", "src": ["s5"]},
+    {"year": 1676, "what": "The first Aziziye Mosque is finished", "src": ["s6"]}
+   ],
+   "src": ["s1", "s2", "s5", "s6"]
+  },
+  {
+   "years": [1832, 1900],
+   "title": "War, decay and a new province",
+   "state": "Ottoman Empire",
+   "leaders": [
+    {"name": "Mahmud II", "title": "Sultan", "years": [1808, 1839], "did": null, "src": ["s15"]},
+    {
+     "name": "Ibrahim Pasha",
+     "title": "Egyptian commander",
+     "years": [1832, 1832],
+     "did": "occupied the city",
+     "src": ["s1"],
+     "years_are": "years when the source mentions them, not the whole reign"
+    },
+    {"name": "Abdülmecid I", "title": "Sultan", "years": [1839, 1861], "did": null, "src": ["s15"]},
+    {"name": "Abdülaziz", "title": "Sultan", "years": [1861, 1876], "did": null, "src": ["s15"]},
+    {"name": "Abdul Hamid II", "title": "Sultan", "years": [1876, 1900], "did": null, "src": ["s15"]}
+   ],
+   "known_people": [{"name": "William Hamilton", "title": "British traveller", "years": null, "did": "visited in 1837 and saw destruction and decay", "src": ["s1"]}],
+   "people": {
+    "count": null,
+    "language": "Turkish; some Christians of the city spoke Turkish too",
+    "religion": "Islam, with a Greek Christian minority",
+    "food": null,
+    "clothes": null,
+    "work": "textiles and mining",
+    "money": null,
+    "src": ["s1"]
+   },
+   "city": {
+    "look": "In 1837 a scene of destruction and decay; later a new mosque with columned minaret balconies",
+    "has": ["dervish lodge", "citadel hill", "Selimiye Mosque", "Aziziye Mosque"],
+    "area_km2": null
+   },
+   "standing": ["alaeddin-hill", "alaeddin-mosque", "mevlana-lodge", "ince-minareli", "selimiye-mosque", "aziziye-mosque", "st-chariton"],
+   "events": [
+    {"year": 1832, "what": "Ibrahim Pasha occupies the city", "src": ["s1"]},
+    {"year": 1864, "what": "The city becomes the seat of a larger province", "src": ["s1"]},
+    {"year": 1867, "what": "Fire ruins the old Aziziye Mosque", "src": ["s6"]},
+    {"year": 1874, "what": "The new Aziziye Mosque is finished", "src": ["s6"]},
+    {"year": 1876, "what": "The city gets a municipality", "src": ["s1"]}
+   ],
+   "src": ["s1", "s6"]
+  }
+ ],
+ "places": [
+  {
+   "id": "alaeddin-hill",
+   "name": "Alaeddin Hill",
+   "kind": "hill",
+   "years": [-1600, 1900],
+   "where": {"text": "in the centre of the city", "near": "center", "metres": 109, "bearing": 204},
+   "size": {"width": null, "depth": null, "height": null},
+   "made_of": null,
+   "look": "A settlement mound with the great mosque on top, once with the palace and citadel of the Seljuks",
+   "sure": {"level": "partly", "why": "The hill is real; that people lived on it in Hittite times is only an assumption for the start of this file"},
+   "src": ["s3"]
+  },
+  {
+   "id": "alaeddin-mosque",
+   "name": "Alaeddin Mosque",
+   "kind": "mosque",
+   "years": [1155, 1900],
+   "where": {"text": "on Alaeddin Hill", "near": "center", "metres": 109, "bearing": 204},
+   "size": {"width": 71, "depth": 56, "height": null, "text": "56 m long, 71 m wide"},
+   "made_of": ["stone", "reused columns", "marble"],
+   "look": "A wide low mosque with a facade to the north and one minaret, two tombs with pointed roofs in its yard, one with blue tiles",
+   "changes": [
+    {"year": 1219, "what": "new facade on the north side"},
+    {"year": 1235, "what": "large hall on 42 columns added in the east"},
+    {"year": 1891, "what": "new marble prayer niche"}
+   ],
+   "sure": {"level": "documented", "why": "Dated by inscriptions; built in stages"},
+   "src": ["s3"]
+  },
+  {
+   "id": "mevlana-lodge",
+   "name": "Mausoleum and dervish lodge of Rumi",
+   "kind": "tomb",
+   "years": [1274, 1900],
+   "where": {"text": "east of the hill", "near": "center", "metres": 1102, "bearing": 113},
+   "size": {"width": null, "depth": null, "height": null},
+   "made_of": ["turquoise tile", "marble"],
+   "look": "A dome on a round drum covered with turquoise tiles; around a marble yard a kitchen, a hall and 17 cells under small domes",
+   "changes": [{"year": 1854, "what": "last additions"}],
+   "sure": {"level": "documented", "why": "Dated on its page; added to until 1854"},
+   "src": ["s2"]
+  },
+  {
+   "id": "ince-minareli",
+   "name": "Ince Minareli Medrese",
+   "kind": "school",
+   "years": [1265, 1900],
+   "where": {"text": "at the foot of the citadel hill", "near": "center", "metres": 319, "bearing": 238},
+   "size": {"width": 23.6, "depth": 20.3, "height": null, "text": "about 23.60 by 20.30 m"},
+   "made_of": ["cut stone", "rubble", "brick"],
+   "look": "A school around a domed yard, a gate wrapped in bands of carved writing, a tall minaret of patterned brick with two balconies",
+   "changes": [{"year": 1279, "what": "finished"}],
+   "sure": {"level": "documented", "why": "Commissioned in 1265, finished in 1279, still standing. Its minaret was still whole in 1900"},
+   "src": ["s4"]
+  },
+  {
+   "id": "selimiye-mosque",
+   "name": "Selimiye Mosque",
+   "kind": "mosque",
+   "years": [1570, 1900],
+   "where": {"text": "beside the lodge of Rumi", "near": "center", "metres": 1071, "bearing": 115},
+   "size": {"width": null, "depth": null, "height": null},
+   "made_of": null,
+   "look": "A big dome, a porch of seven small domes and two minarets",
+   "changes": [{"year": 1685, "what": "repaired"}, {"year": 1816, "what": "repaired"}],
+   "sure": {"level": "documented", "why": "Begun in 1558, finished in 1570"},
+   "src": ["s5"]
+  },
+  {
+   "id": "aziziye-mosque",
+   "name": "Aziziye Mosque",
+   "kind": "mosque",
+   "years": [1676, 1900],
+   "where": {"text": "in the business centre, west of the Selimiye Mosque", "near": "selimiye-mosque", "metres": null, "bearing": 270},
+   "size": {"width": null, "depth": null, "height": null},
+   "made_of": ["cut stone", "marble"],
+   "look": "A raised square hall under one dome, very wide windows, two minarets with columned balconies and fountains at their feet",
+   "changes": [{"year": 1867, "what": "burned"}, {"year": 1874, "what": "new building finished"}],
+   "sure": {"level": "documented", "why": "First mosque 1671 to 1676, burned in 1867, the present one finished in 1874; the look is that of the new one"},
+   "src": ["s6", "s5"]
+  },
+  {
+   "id": "st-chariton",
+   "name": "Monastery of Saint Chariton",
+   "kind": "monastery",
+   "years": [1273, 1900],
+   "where": {"text": "near Sille, a village northwest of the city", "near": "center", "metres": 8854, "bearing": 311},
+   "size": {"width": null, "depth": null, "height": null},
+   "made_of": null,
+   "look": "A Christian monastery with three churches and a small mosque inside, in the 19th century",
+   "sure": {"level": "estimated", "why": "It stood in the time of Rumi; the first year is that of his death, its real age is not on the pages"},
+   "src": ["s1", "s8"]
+  }
+ ],
+ "leaders_without_years": [
+  {"name": "Sehzade Mustafa", "title": "Ottoman prince and governor", "years": null, "did": "son of Mehmed II", "src": ["s1"]},
+  {"name": "Sehzade Cem", "title": "Ottoman prince and governor", "years": null, "did": "son of Mehmed II", "src": ["s1"]}
+ ],
+ "open": [
+  "What did the Seljuk palace on the hill look like, and how large was it?",
+  "Course and gates of the Seljuk city walls",
+  "How many people lived here under the Seljuks and in 1837?",
+  "Which beys ruled the city between 1308 and 1467?"
+ ],
+ "sources": {
+  "s1": {"title": "Konya (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Konya"},
+  "s2": {"title": "Mevlâna Museum (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Mevlâna_Museum"},
+  "s3": {"title": "Alâeddin Mosque (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Alâeddin_Mosque"},
+  "s4": {"title": "İnce Minareli Medrese (Wikipedia)", "url": "https://en.wikipedia.org/wiki/İnce_Minareli_Medrese"},
+  "s5": {"title": "Selimiye Mosque, Konya (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Selimiye_Mosque,_Konya"},
+  "s6": {"title": "Aziziye Mosque, Konya (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Aziziye_Mosque,_Konya"},
+  "s8": {"title": "Sille, Konya (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Sille,_Konya"},
+  "s10": {"title": "Rulers: Kingdom of Macedon", "url": "https://www.wikidata.org/wiki/Q622602"},
+  "s11": {"title": "Rulers: Seleucid Empire", "url": "https://www.wikidata.org/wiki/Q93180"},
+  "s12": {"title": "Rulers: Roman Empire", "url": "https://www.wikidata.org/wiki/Q2277"},
+  "s13": {"title": "Rulers: Eastern Roman (Byzantine) Empire", "url": "https://www.wikidata.org/wiki/Q12544"},
+  "s14": {"title": "Rulers: Sultanate of Rum", "url": "https://www.wikidata.org/wiki/Q975405"},
+  "s15": {"title": "Rulers: Ottoman Empire", "url": "https://www.wikidata.org/wiki/Q12560"}
+ }
+}

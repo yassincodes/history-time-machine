@@ -1,0 +1,240 @@
+{
+ "people": {
+  "wenceslas": {
+   "name": "Wenceslas",
+   "life": null,
+   "page": "History of Prague"
+  },
+  "boleslav": {
+   "name": "Boleslav",
+   "life": null,
+   "page": "History of Prague"
+  },
+  "charles4": {
+   "name": "Charles IV",
+   "life": null,
+   "page": "History of Prague"
+  },
+  "wenceslas4": {
+   "name": "Wenceslas IV",
+   "life": null,
+   "page": "History of Prague"
+  },
+  "hus": {
+   "name": "Jan Hus",
+   "life": null,
+   "page": "History of Prague"
+  },
+  "zelivsky": {
+   "name": "Jan Želivský",
+   "life": null,
+   "page": "History of Prague"
+  },
+  "sigismund": {
+   "name": "Sigismund",
+   "life": null,
+   "page": "History of Prague"
+  },
+  "zizka": {
+   "name": "Jan Žižka",
+   "life": null,
+   "page": "History of Prague"
+  },
+  "ferdinand2": {
+   "name": "Ferdinand II",
+   "life": null,
+   "page": "History of Prague"
+  },
+  "frederick5": {
+   "name": "Frederick V of the Palatinate",
+   "life": null,
+   "page": "History of Prague"
+  }
+ },
+ "groups": {
+  "councillors": {
+   "name": "Councillors of the New Town",
+   "kind": "city council",
+   "page": "History of Prague"
+  },
+  "hussites": {
+   "name": "Hussites",
+   "kind": "religious movement",
+   "page": "History of Prague"
+  },
+  "estates": {
+   "name": "Protestant estates of Bohemia",
+   "kind": "nobles and towns",
+   "page": "History of Prague"
+  },
+  "governors": {
+   "name": "Catholic governors",
+   "kind": "office of the crown",
+   "page": "History of Prague"
+  }
+ },
+ "power": [
+  {
+   "who": "estates",
+   "holds": [
+    "people",
+    "tax"
+   ],
+   "years": [
+    1609,
+    1620
+   ],
+   "what": "win wide freedom of religion in 1609 and choose their own king in 1619",
+   "page": "History of Prague"
+  },
+  {
+   "who": "hus",
+   "holds": [
+    "people"
+   ],
+   "years": [
+    1402,
+    1415
+   ],
+   "what": "draws crowds with sermons in Czech",
+   "page": "History of Prague"
+  },
+  {
+   "who": "charles4",
+   "holds": [
+    "office",
+    "money"
+   ],
+   "years": [
+    1346,
+    1378
+   ],
+   "what": "king and emperor; builds the New Town, the bridge and the university",
+   "page": "History of Prague"
+  }
+ ],
+ "ties": [
+  {
+   "from": "wenceslas",
+   "tie": "sibling",
+   "to": "boleslav",
+   "years": null,
+   "what": "Boleslav was against the ties with the Saxons, the main reason given for the killing",
+   "sure": "accepted",
+   "page": "History of Prague"
+  },
+  {
+   "from": "charles4",
+   "tie": "parent",
+   "to": "wenceslas4",
+   "years": null,
+   "what": null,
+   "sure": "accepted",
+   "page": "History of Prague"
+  },
+  {
+   "from": "wenceslas4",
+   "tie": "sibling",
+   "to": "sigismund",
+   "years": null,
+   "what": "half-brothers",
+   "sure": "accepted",
+   "page": "History of Prague"
+  },
+  {
+   "from": "zizka",
+   "tie": "at war",
+   "to": "sigismund",
+   "years": [
+    1420,
+    1420
+   ],
+   "what": "beats his army at Vitkov",
+   "sure": "accepted",
+   "page": "History of Prague"
+  },
+  {
+   "from": "zizka",
+   "tie": "member",
+   "to": "hussites",
+   "years": null,
+   "what": null,
+   "sure": "accepted",
+   "page": "History of Prague"
+  },
+  {
+   "from": "zelivsky",
+   "tie": "overthrew",
+   "to": "councillors",
+   "years": [
+    1419,
+    1419
+   ],
+   "what": "leads the crowd that throws them from the town hall",
+   "sure": "accepted",
+   "page": "History of Prague"
+  },
+  {
+   "from": "estates",
+   "tie": "appoints",
+   "to": "frederick5",
+   "years": [
+    1619,
+    1619
+   ],
+   "what": "elected king",
+   "sure": "accepted",
+   "page": "History of Prague"
+  },
+  {
+   "from": "ferdinand2",
+   "tie": "overthrew",
+   "to": "frederick5",
+   "years": [
+    1620,
+    1620
+   ],
+   "what": "White Mountain; Frederick flees",
+   "sure": "accepted",
+   "page": "History of Prague"
+  },
+  {
+   "from": "hussites",
+   "tie": "rival",
+   "to": "sigismund",
+   "years": [
+    1419,
+    1434
+   ],
+   "what": "refuse him the crown",
+   "sure": "accepted",
+   "page": "History of Prague"
+  }
+ ],
+ "turns": [
+  {
+   "year": 1419,
+   "from": "councillors",
+   "to": "hussites",
+   "how": "revolt",
+   "what": "first defenestration; the king dies 16 days later",
+   "page": "History of Prague"
+  },
+  {
+   "year": 1618,
+   "from": "governors",
+   "to": "estates",
+   "how": "revolt",
+   "what": "the governors are thrown from a castle window and replaced",
+   "page": "History of Prague"
+  },
+  {
+   "year": 1620,
+   "from": "estates",
+   "to": "ferdinand2",
+   "how": "conquest",
+   "what": "defeat at White Mountain; 27 leaders are executed in 1621",
+   "page": "History of Prague"
+  }
+ ]
+}

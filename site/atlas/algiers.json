@@ -1,0 +1,557 @@
+{
+ "id": "algiers",
+ "name": "Algiers",
+ "at": [36.7325, 3.0872],
+ "years": [-250, 1900],
+ "about": "White city climbing a hill above its harbour, founded in 972 on the ruins of Roman Icosium. For three centuries capital of the corsairs of the Ottoman regency, then of French Algeria.",
+ "eras": [
+  {
+   "years": [-250, -203],
+   "title": "Ikosim, a small Punic port",
+   "state": "Carthage",
+   "leaders": null,
+   "known_people": null,
+   "people": {"count": null, "language": null, "religion": null, "food": null, "clothes": null, "work": "trade by sea", "money": null, "src": ["s1"]},
+   "city": {"look": "A small port on the shore behind four islets", "has": ["harbour"], "area_km2": null},
+   "standing": [],
+   "events": [{"year": -250, "what": "The older small settlement becomes the port town of Ikosim about this time", "src": ["s1"]}],
+   "src": ["s1"]
+  },
+  {
+   "years": [-202, 41],
+   "title": "Under the kings of Numidia and Mauretania",
+   "state": "Kingdom of Numidia, then Kingdom of Mauretania",
+   "leaders": [
+    {
+     "name": "Bocchus I",
+     "title": "king of Mauretania",
+     "years": [-104, -104],
+     "did": "receives the western half of Numidia, with the town",
+     "src": ["s1"],
+     "years_are": "seen in the source, not the whole reign"
+    }
+   ],
+   "known_people": null,
+   "people": {"count": null, "language": null, "religion": null, "food": null, "clothes": null, "work": null, "money": null},
+   "city": {"look": "Still a small port", "has": ["harbour"], "area_km2": null},
+   "standing": [],
+   "events": [
+    {"year": -202, "what": "Numidia takes the town about this time", "src": ["s1"]},
+    {"year": -104, "what": "After the death of Jugurtha the land goes to Mauretania", "src": ["s1"]}
+   ],
+   "src": ["s1"]
+  },
+  {
+   "years": [42, 434],
+   "title": "Roman Icosium",
+   "state": "Roman Empire",
+   "leaders": [
+    {"name": "Claudius", "title": "Emperor", "years": [41, 54], "did": "makes the province to which the town belongs", "src": ["s4", "s1"]},
+    {"name": "Nero", "title": "Emperor", "years": [54, 68], "did": null, "src": ["s4"]},
+    {"name": "Galba", "title": "Emperor", "years": [68, 69], "did": null, "src": ["s4"]},
+    {"name": "Vespasian", "title": "Emperor", "years": [69, 79], "did": "gives the town Latin rights", "src": ["s4", "s1"]},
+    {"name": "Titus", "title": "Emperor", "years": [79, 81], "did": null, "src": ["s4"]},
+    {"name": "Domitian", "title": "Emperor", "years": [81, 96], "did": null, "src": ["s4"]},
+    {"name": "Nerva", "title": "Emperor", "years": [96, 98], "did": null, "src": ["s4"]},
+    {"name": "Trajan", "title": "Emperor", "years": [98, 117], "did": null, "src": ["s4"]},
+    {"name": "Hadrian", "title": "Emperor", "years": [117, 138], "did": null, "src": ["s4"]},
+    {"name": "Antoninus Pius", "title": "Emperor", "years": [138, 161], "did": null, "src": ["s4"]},
+    {"name": "Marcus Aurelius", "title": "Emperor", "years": [161, 180], "did": null, "src": ["s4"]},
+    {"name": "Commodus", "title": "Emperor", "years": [180, 192], "did": null, "src": ["s4"]},
+    {"name": "Pertinax", "title": "Emperor", "years": [192, 193], "did": null, "src": ["s4"]},
+    {"name": "Septimius Severus", "title": "Emperor", "years": [193, 211], "did": null, "src": ["s4"]},
+    {"name": "Caracalla", "title": "Emperor", "years": [211, 217], "did": null, "src": ["s4"]},
+    {"name": "Macrinus", "title": "Emperor", "years": [217, 218], "did": null, "src": ["s4"]},
+    {"name": "Elagabalus", "title": "Emperor", "years": [218, 222], "did": null, "src": ["s4"]},
+    {"name": "Severus Alexander", "title": "Emperor", "years": [222, 235], "did": null, "src": ["s4"]},
+    {"name": "Maximinus Thrax", "title": "Emperor", "years": [235, 238], "did": null, "src": ["s4"]},
+    {"name": "Gordian III", "title": "Emperor", "years": [238, 244], "did": null, "src": ["s4"]},
+    {"name": "Philip the Arab", "title": "Emperor", "years": [244, 249], "did": null, "src": ["s4"]},
+    {"name": "Decius", "title": "Emperor", "years": [249, 251], "did": null, "src": ["s4"]},
+    {"name": "Trebonianus Gallus", "title": "Emperor", "years": [251, 253], "did": null, "src": ["s4"]},
+    {"name": "Valerian", "title": "Emperor", "years": [253, 260], "did": null, "src": ["s4"]},
+    {"name": "Gallienus", "title": "Emperor", "years": [260, 268], "did": null, "src": ["s4"]},
+    {"name": "Claudius Gothicus", "title": "Emperor", "years": [268, 270], "did": null, "src": ["s4"]},
+    {"name": "Aurelian", "title": "Emperor", "years": [270, 275], "did": null, "src": ["s4"]},
+    {"name": "Tacitus", "title": "Emperor", "years": [275, 276], "did": null, "src": ["s4"]},
+    {"name": "Probus", "title": "Emperor", "years": [276, 282], "did": null, "src": ["s4"]},
+    {"name": "Carus", "title": "Emperor", "years": [282, 283], "did": null, "src": ["s4"]},
+    {"name": "Numerian", "title": "Emperor", "years": [283, 284], "did": null, "src": ["s4"]},
+    {"name": "Carinus", "title": "Emperor", "years": [284, 285], "did": null, "src": ["s4"]},
+    {"name": "Diocletian", "title": "Emperor", "years": [285, 305], "did": null, "src": ["s4"]},
+    {"name": "Constantius Chlorus", "title": "Emperor", "years": [305, 306], "did": null, "src": ["s4"]},
+    {"name": "Galerius", "title": "Emperor", "years": [306, 311], "did": null, "src": ["s4"]},
+    {"name": "Maxentius", "title": "Emperor", "years": [311, 312], "did": null, "src": ["s4"]},
+    {"name": "Constantine the Great", "title": "Emperor", "years": [312, 337], "did": null, "src": ["s4"]},
+    {"name": "Constantine II", "title": "Emperor", "years": [337, 340], "did": null, "src": ["s4"]},
+    {"name": "Constans", "title": "Emperor", "years": [340, 350], "did": null, "src": ["s4"]},
+    {"name": "Constantius II", "title": "Emperor", "years": [350, 361], "did": null, "src": ["s4"]},
+    {"name": "Julian", "title": "Emperor", "years": [361, 363], "did": null, "src": ["s4"]},
+    {"name": "Jovian", "title": "Emperor", "years": [363, 364], "did": null, "src": ["s4"]},
+    {"name": "Valentinian I", "title": "Emperor", "years": [364, 375], "did": null, "src": ["s4"]},
+    {"name": "Valens", "title": "Emperor", "years": [375, 378], "did": null, "src": ["s4"]},
+    {"name": "Gratian", "title": "Emperor", "years": [378, 383], "did": null, "src": ["s4"]},
+    {"name": "Valentinian II", "title": "Emperor", "years": [383, 392], "did": null, "src": ["s4"]},
+    {"name": "Theodosius I", "title": "Emperor", "years": [392, 395], "did": null, "src": ["s4"]},
+    {"name": "Honorius", "title": "Emperor", "years": [395, 423], "did": null, "src": ["s4"]},
+    {"name": "Valentinian III", "title": "Emperor", "years": [424, 435], "did": null, "src": ["s4"]}
+   ],
+   "known_people": [{"name": "Firmus", "title": "rebel leader", "years": null, "did": "his revolt of 371 to 373 damages the town", "src": ["s1"]}],
+   "people": {
+    "count": null,
+    "language": null,
+    "religion": "Christianity in the later part; bishops are named",
+    "food": null,
+    "clothes": null,
+    "work": null,
+    "money": null,
+    "src": ["s1"]
+   },
+   "city": {"look": "A Roman town of the province Mauretania Caesariensis", "has": ["harbour"], "area_km2": null},
+   "standing": [],
+   "events": [
+    {"year": 42, "what": "Claudius divides Mauretania in two provinces about this time", "src": ["s1"]},
+    {"year": 371, "what": "Rebels under Firmus raid and damage the town in these years", "src": ["s1"]}
+   ],
+   "src": ["s1"]
+  },
+  {
+   "years": [435, 971],
+   "title": "Shrinking town, new peoples",
+   "state": "Vandal Kingdom, Byzantine Empire, caliphates, then Fatimids",
+   "leaders": [
+    {"name": "Valentinian III", "title": "Emperor", "years": [424, 435], "did": null, "src": ["s4"]},
+    {"name": "Abd al-Malik ibn Marwan", "title": "Caliph", "years": [685, 705], "did": null, "src": ["s5"]},
+    {"name": "Al-Walid I", "title": "Caliph", "years": [705, 715], "did": null, "src": ["s5"]},
+    {"name": "Sulayman ibn Abd al-Malik", "title": "Caliph", "years": [715, 717], "did": null, "src": ["s5"]},
+    {"name": "Umar II", "title": "Caliph", "years": [717, 720], "did": null, "src": ["s5"]},
+    {"name": "Yazid II", "title": "Caliph", "years": [720, 724], "did": null, "src": ["s5"]},
+    {"name": "Hisham ibn Abd al-Malik", "title": "Caliph", "years": [724, 743], "did": null, "src": ["s5"]},
+    {"name": "Al-Walid II", "title": "Caliph", "years": [743, 744], "did": null, "src": ["s5"]},
+    {"name": "Marwan II", "title": "Caliph", "years": [744, 750], "did": null, "src": ["s5"]},
+    {"name": "Abdullah al-Mahdi Billah", "title": "Caliph", "years": [909, 934], "did": null, "src": ["s6"]},
+    {"name": "Al-Qa'im Bi-Amrillah", "title": "Caliph", "years": [934, 946], "did": null, "src": ["s6"]},
+    {"name": "Al-Mansur Billah", "title": "Caliph", "years": [946, 953], "did": null, "src": ["s6"]},
+    {"name": "Al-Mu'izz li-Din Allah", "title": "Caliph", "years": [953, 975], "did": null, "src": ["s6"]}
+   ],
+   "known_people": null,
+   "people": {"count": null, "language": null, "religion": "Christianity, then Islam", "food": null, "clothes": null, "work": null, "money": null, "src": ["s1"]},
+   "city": {"look": "Damaged in war, later almost left. The Berber tribe Beni Mezghenna lives on the plain around it", "has": ["ruins"], "area_km2": null},
+   "standing": [],
+   "events": [
+    {"year": 435, "what": "The Vandals take the coast", "src": ["s1"]},
+    {"year": 534, "what": "Belisarius wins the town for the Eastern Roman Empire", "src": ["s1"]},
+    {"year": 909, "what": "The Fatimids overthrow the Aghlabids", "src": ["s1"]}
+   ],
+   "src": ["s1"]
+  },
+  {
+   "years": [972, 1081],
+   "title": "Founded again by Buluggin",
+   "state": "Zirids, then Hammadids",
+   "leaders": [
+    {"name": "Al-Mu'izz li-Din Allah", "title": "Caliph", "years": [953, 975], "did": null, "src": ["s6"]},
+    {
+     "name": "Buluggin ibn Ziri",
+     "title": "Zirid ruler",
+     "years": [972, 972],
+     "did": "founds the present city",
+     "src": ["s1"],
+     "years_are": "seen in the source, not the whole reign"
+    },
+    {"name": "Badis ibn Mansur", "title": "Emir", "years": [995, 1016], "did": null, "src": ["s7"]},
+    {"name": "Hammad ibn Buluggin", "title": "Emir", "years": [1014, 1028], "did": null, "src": ["s8"]},
+    {"name": "Qaid ibn Hammad", "title": "Emir", "years": [1028, 1054], "did": null, "src": ["s8"]},
+    {"name": "Muhsin ibn Qaid", "title": "Emir", "years": [1054, 1055], "did": null, "src": ["s8"]},
+    {"name": "Buluggin ibn Muhammad", "title": "Emir", "years": [1055, 1062], "did": null, "src": ["s8"]},
+    {"name": "Nasir ibn Alnas", "title": "Emir", "years": [1062, 1088], "did": null, "src": ["s8"]}
+   ],
+   "known_people": null,
+   "people": {"count": null, "language": null, "religion": "Islam", "food": null, "clothes": null, "work": "trade by sea", "money": null, "src": ["s1"]},
+   "city": {"look": "A new town on the ruins of Icosium, named after the islands of the Beni Mezghenna", "has": ["harbour"], "area_km2": null},
+   "standing": [],
+   "events": [
+    {"year": 972, "what": "Buluggin ibn Ziri founds the present city", "src": ["s1"]},
+    {"year": 1014, "what": "The town passes to the Hammadid branch of the family about this time", "src": ["s1"]}
+   ],
+   "src": ["s1"]
+  },
+  {
+   "years": [1082, 1234],
+   "title": "Under Marrakesh",
+   "state": "Almoravid Empire, then Almohad Caliphate",
+   "leaders": [
+    {"name": "Abu Bakr ibn Umar", "title": "Emir", "years": [1060, 1087], "did": null, "src": ["s9"]},
+    {"name": "Youssef ibn Tashfin", "title": "Emir", "years": [1087, 1106], "did": "takes the town and builds the Great Mosque", "src": ["s9", "s1"]},
+    {"name": "Ali ibn Yusuf", "title": "Emir", "years": [1106, 1143], "did": null, "src": ["s9"]},
+    {"name": "Tashfin ibn Ali", "title": "Emir", "years": [1143, 1145], "did": null, "src": ["s9"]},
+    {"name": "Ibrahim ibn Tashfin", "title": "Emir", "years": [1146, 1147], "did": null, "src": ["s9"]},
+    {"name": "Abd al-Mu'min", "title": "Caliph", "years": [1147, 1163], "did": "takes the town", "src": ["s10", "s1"]},
+    {"name": "Abu Yaqub Yusuf I", "title": "Caliph", "years": [1163, 1184], "did": null, "src": ["s10"]},
+    {"name": "Abu Yusuf Yaqub al-Mansur", "title": "Caliph", "years": [1184, 1199], "did": null, "src": ["s10"]},
+    {"name": "Muhammad al-Nasir", "title": "Caliph", "years": [1199, 1213], "did": null, "src": ["s10"]},
+    {"name": "Yusuf II al-Mustansir", "title": "Caliph", "years": [1213, 1224], "did": null, "src": ["s10"]},
+    {"name": "Abdallah al-Adil", "title": "Caliph", "years": [1224, 1227], "did": null, "src": ["s10"]},
+    {"name": "Yahya, Almohad Caliph", "title": "Caliph", "years": [1227, 1229], "did": null, "src": ["s10"]},
+    {"name": "Idris al-Ma'mun", "title": "Caliph", "years": [1229, 1232], "did": null, "src": ["s10"]},
+    {"name": "Abd al-Wahid II", "title": "Caliph", "years": [1232, 1242], "did": null, "src": ["s10"]}
+   ],
+   "known_people": null,
+   "people": {"count": null, "language": null, "religion": "Islam", "food": null, "clothes": null, "work": null, "money": null, "src": ["s1"]},
+   "city": {"look": "A harbour town with a large square mosque of many aisles", "has": ["mosque", "harbour"], "area_km2": null},
+   "standing": ["great-mosque"],
+   "events": [
+    {"year": 1082, "what": "Yusuf ibn Tashfin takes the town", "src": ["s1"]},
+    {"year": 1097, "what": "An inscription on the pulpit shows that the Great Mosque already stands", "src": ["s1"]},
+    {"year": 1152, "what": "Abd al-Mu'min brings the town under the Almohads on his march to the east", "src": ["s1"]}
+   ],
+   "src": ["s1"]
+  },
+  {
+   "years": [1235, 1515],
+   "title": "A town of its own under Tlemcen",
+   "state": "Zayyanid Kingdom of Tlemcen, in fact mostly Thaaliba emirs",
+   "leaders": [
+    {"name": "Abd al-Wahid II", "title": "Caliph", "years": [1232, 1242], "did": null, "src": ["s10"]},
+    {"name": "Yaghmurasan", "title": "Sultan", "years": [1236, 1283], "did": null, "src": ["s11"]},
+    {"name": "Abu Sa'id Uthman I, Abd al-Wadid", "title": "Sultan", "years": [1283, 1303], "did": null, "src": ["s11"]},
+    {"name": "Abu Zayyan Muhammad I", "title": "Sultan", "years": [1304, 1308], "did": null, "src": ["s11"]},
+    {"name": "Abu Hammu Musa I", "title": "Sultan", "years": [1308, 1318], "did": null, "src": ["s11"]},
+    {"name": "Abu Taschfin I", "title": "Sultan", "years": [1318, 1337], "did": "builds the minaret of the Great Mosque in 1324", "src": ["s11", "s1"]},
+    {"name": "Abu Said Uthman II", "title": "Sultan", "years": [1348, 1352], "did": null, "src": ["s11"]},
+    {"name": "Abu Hammu Musa II", "title": "Sultan", "years": [1359, 1370], "did": null, "src": ["s11"]},
+    {"name": "Abu Zayyan II ibn Uthman", "title": "Sultan", "years": [1370, 1372], "did": null, "src": ["s11"]},
+    {"name": "Abu Hammu Musa II", "title": "Sultan", "years": [1372, 1383], "did": null, "src": ["s11"]},
+    {"name": "Abu Zayyan II ibn Uthman", "title": "Sultan", "years": [1383, 1384], "did": null, "src": ["s11"]},
+    {"name": "Abu Tashufin II", "title": "Sultan", "years": [1389, 1393], "did": null, "src": ["s11"]},
+    {"name": "Abu Zayyan II ibn Musa", "title": "Sultan", "years": [1394, 1399], "did": null, "src": ["s11"]},
+    {"name": "Abu Muhammad Abdullah I", "title": "Sultan", "years": [1399, 1402], "did": null, "src": ["s11"]},
+    {"name": "Abu Abdallah I", "title": "Sultan", "years": [1402, 1411], "did": null, "src": ["s11"]},
+    {"name": "Said I bin Abu Tashufin", "title": "Sultan", "years": [1411, 1412], "did": null, "src": ["s11"]},
+    {"name": "Abu Malek I", "title": "Sultan", "years": [1412, 1424], "did": null, "src": ["s11"]},
+    {"name": "Abū ʿAbdallāh Muḥammad II", "title": "Sultan", "years": [1424, 1428], "did": null, "src": ["s11"]},
+    {"name": "Abu Malek I", "title": "Sultan", "years": [1428, 1430], "did": null, "src": ["s11"]},
+    {"name": "Abu Abbas Ahmad I", "title": "Sultan", "years": [1430, 1462], "did": null, "src": ["s11"]},
+    {"name": "Abu Abdallah III", "title": "Sultan", "years": [1462, 1468], "did": null, "src": ["s11"]},
+    {"name": "Abu Abdallah IV", "title": "Sultan", "years": [1468, 1504], "did": null, "src": ["s11"]},
+    {"name": "Abu Abdallah V", "title": "Sultan", "years": [1504, 1516], "did": null, "src": ["s11"]}
+   ],
+   "known_people": [{"name": "Pedro Navarro", "title": "Spanish commander", "years": null, "did": "builds the fort on the islet, the Penon", "src": ["s1"]}],
+   "people": {"count": null, "language": null, "religion": "Islam; Muslims from Spain settle at the end", "food": null, "clothes": null, "work": null, "money": null, "src": ["s1"]},
+   "city": {
+    "look": "A small harbour town; the Great Mosque gets a minaret. At the end a Spanish fort stands on an islet in front of it",
+    "has": ["mosque", "harbour", "fort"],
+    "area_km2": null
+   },
+   "standing": ["great-mosque"],
+   "events": [
+    {"year": 1324, "what": "The sultan of Tlemcen builds the minaret of the Great Mosque", "src": ["s1"]},
+    {"year": 1501, "what": "Spain and Portugal begin attacks on the coast of the kingdom", "src": ["s1"]}
+   ],
+   "src": ["s1"]
+  },
+  {
+   "years": [1516, 1600],
+   "title": "The Barbarossa brothers",
+   "state": "Regency of Algiers under the Ottoman sultan",
+   "leaders": [
+    {"name": "Abu Abdallah V", "title": "Sultan", "years": [1504, 1516], "did": null, "src": ["s11"]},
+    {
+     "name": "Salim al-Thumi",
+     "title": "emir",
+     "years": [1516, 1516],
+     "did": "calls in the Barbarossa brothers and is killed on their order",
+     "src": ["s1"],
+     "years_are": "seen in the source, not the whole reign"
+    },
+    {"name": "Oruc Reis", "title": "corsair and ruler", "years": [1516, 1518], "did": "takes the town; falls in battle against the Spanish", "src": ["s1"]},
+    {
+     "name": "Hayreddin Barbarossa",
+     "title": "corsair and pasha",
+     "years": [1518, 1529],
+     "did": "founds the regency, loses the town in 1524, wins it back in 1529, begins the harbour mole",
+     "src": ["s1"],
+     "years_are": "seen in the source, not the whole reign"
+    },
+    {"name": "Suleiman the Magnificent", "title": "Sultan", "years": [1520, 1566], "did": null, "src": ["s13"]},
+    {"name": "Hasan Agha", "title": "Beylerbey", "years": [1534, 1543], "did": "defends the city against Charles V in 1541", "src": ["s12", "s1"]},
+    {"name": "Salah Reis", "title": "Beylerbey", "years": [1552, 1556], "did": null, "src": ["s12"]},
+    {"name": "Muhammad I Pasha", "title": "Beylerbey", "years": [1556, 1557], "did": null, "src": ["s12"]},
+    {"name": "Selim II", "title": "Sultan", "years": [1566, 1574], "did": null, "src": ["s13"]},
+    {"name": "Kılıç Ali Paşa", "title": "Beylerbey", "years": [1568, 1571], "did": null, "src": ["s12"]},
+    {"name": "Arab ahmed pacha", "title": "Beylerbey", "years": [1572, 1574], "did": null, "src": ["s12"]},
+    {"name": "Murad III", "title": "Sultan", "years": [1574, 1595], "did": null, "src": ["s13"]},
+    {"name": "Hassan Veneziano", "title": "Beylerbey", "years": [1577, 1580], "did": null, "src": ["s12"]},
+    {"name": "Hassan Veneziano", "title": "Beylerbey", "years": [1582, 1587], "did": null, "src": ["s12"]},
+    {"name": "Mehmed III", "title": "Sultan", "years": [1595, 1603], "did": null, "src": ["s13"]}
+   ],
+   "known_people": [
+    {"name": "Miguel de Cervantes", "title": "writer", "years": null, "did": "held for ransom here for almost five years", "src": ["s1"]},
+    {"name": "Samson Rowlie", "title": "treasurer of Algiers, born in England", "years": null, "did": "a convert to Islam in high office", "src": ["s1"]},
+    {"name": "John Tipton", "title": "English consul", "years": null, "did": "first consul, in 1580", "src": ["s1"]}
+   ],
+   "people": {
+    "count": null,
+    "language": null,
+    "religion": "Islam; Jews; Christian captives",
+    "food": null,
+    "clothes": null,
+    "work": "corsair raids and ransom",
+    "money": null,
+    "src": ["s1"]
+   },
+   "city": {
+    "look": "White houses climb the hill inside a wall with five gates. A citadel crowns the top; a mole joins the islands to the shore and makes a harbour",
+    "has": ["walls", "citadel", "mosques", "harbour", "palaces"],
+    "area_km2": null
+   },
+   "standing": ["great-mosque", "citadel", "city-walls", "palace-of-the-rais", "harbour-mole"],
+   "events": [
+    {"year": 1516, "what": "Oruc Reis comes to help against Spain, has the emir Salim al-Thumi killed and takes the town", "src": ["s1"]},
+    {"year": 1529, "what": "Hayreddin Barbarossa takes the Spanish fort on the islet and asks the Ottoman sultan to be lord of the land", "src": ["s1"]},
+    {"year": 1541, "what": "The fleet of Charles V is broken by a storm and his army beaten", "src": ["s1"]},
+    {"year": 1556, "what": "The citadel is built at the highest point of the wall", "src": ["s1"]},
+    {"year": 1576, "what": "The palace now called Bastion 23 is built", "src": ["s1"]}
+   ],
+   "src": ["s1"]
+  },
+  {
+   "years": [1601, 1829],
+   "title": "Corsair capital",
+   "state": "Regency of Algiers under the Ottoman sultan",
+   "leaders": [
+    {"name": "Mehmed III", "title": "Sultan", "years": [1595, 1603], "did": null, "src": ["s13"]},
+    {"name": "Ahmed I", "title": "Sultan", "years": [1603, 1617], "did": null, "src": ["s13"]},
+    {"name": "Mustafa I", "title": "Sultan", "years": [1617, 1618], "did": null, "src": ["s13"]},
+    {"name": "Osman II", "title": "Sultan", "years": [1618, 1622], "did": null, "src": ["s13"]},
+    {"name": "Mustafa I", "title": "Sultan", "years": [1622, 1623], "did": null, "src": ["s13"]},
+    {"name": "Murad IV", "title": "Sultan", "years": [1623, 1640], "did": null, "src": ["s13"]},
+    {"name": "Ibrahim I", "title": "Sultan", "years": [1640, 1648], "did": null, "src": ["s13"]},
+    {"name": "Mehmed IV", "title": "Sultan", "years": [1648, 1687], "did": null, "src": ["s13"]},
+    {"name": "Mezzo Morto Hüseyin Pasha", "title": "Beylerbey", "years": [1683, 1688], "did": null, "src": ["s12"]},
+    {"name": "Suleiman II", "title": "Sultan", "years": [1687, 1691], "did": null, "src": ["s13"]},
+    {"name": "Ahmed II", "title": "Sultan", "years": [1691, 1695], "did": null, "src": ["s13"]},
+    {"name": "Mustafa II", "title": "Sultan", "years": [1695, 1703], "did": null, "src": ["s13"]},
+    {"name": "Ahmed III", "title": "Sultan", "years": [1703, 1730], "did": null, "src": ["s13"]},
+    {"name": "Mahmud I", "title": "Sultan", "years": [1730, 1754], "did": null, "src": ["s13"]},
+    {"name": "Osman III", "title": "Sultan", "years": [1754, 1757], "did": null, "src": ["s13"]},
+    {"name": "Mustafa III", "title": "Sultan", "years": [1757, 1774], "did": null, "src": ["s13"]},
+    {"name": "Abdul Hamid I", "title": "Sultan", "years": [1774, 1789], "did": null, "src": ["s13"]},
+    {"name": "Selim III", "title": "Sultan", "years": [1789, 1807], "did": null, "src": ["s13"]},
+    {"name": "Mustafa IV", "title": "Sultan", "years": [1807, 1808], "did": null, "src": ["s13"]},
+    {"name": "Mahmud II", "title": "Sultan", "years": [1808, 1839], "did": null, "src": ["s13"]},
+    {
+     "name": "Hussein Dey",
+     "title": "dey",
+     "years": [1827, 1830],
+     "did": "quarrels with France over unpaid debts and surrenders the city in 1830",
+     "src": ["s1"],
+     "years_are": "seen in the source, not the whole reign"
+    }
+   ],
+   "known_people": [{"name": "Lord Exmouth", "title": "British admiral", "years": null, "did": "bombards the city in 1816", "src": ["s1"]}],
+   "people": {
+    "count": [{"min": 100000, "max": 100000, "year": 1650}],
+    "language": null,
+    "religion": "Islam; Jews; many Christian captives",
+    "food": null,
+    "clothes": null,
+    "work": "corsair raids, ransom, slavery and trade",
+    "money": null,
+    "note": "100,000 in the 17th century, up to 40 in 100 of them enslaved Europeans",
+    "src": ["s1"]
+   },
+   "city": {
+    "look": "The upper city has some fifty small quarters of Andalusians, Jews, Moors and Kabyles; the lower city by the sea holds offices, barracks, trade and the houses of the Turkish upper class. Five roads from five gates meet before the Ketchaoua Mosque",
+    "has": ["walls", "citadel", "mosques", "harbour", "palaces", "markets"],
+    "area_km2": null
+   },
+   "standing": ["great-mosque", "ketchaoua-mosque", "new-mosque", "citadel", "city-walls", "palace-of-the-rais", "harbour-mole"],
+   "events": [
+    {"year": 1612, "what": "The Ketchaoua Mosque is built; a description of the city by Diego de Haedo is printed in the same year", "src": ["s1"]},
+    {"year": 1631, "what": "Ships from Algiers raid Baltimore in Ireland and carry off its people", "src": ["s1"]},
+    {"year": 1816, "what": "A British and Dutch fleet under Lord Exmouth bombards the city and destroys the corsair ships", "src": ["s1"]},
+    {"year": 1827, "what": "Hussein Dey strikes the French consul with a fly whisk; France begins a blockade", "src": ["s1"]}
+   ],
+   "src": ["s1"]
+  },
+  {
+   "years": [1830, 1900],
+   "title": "Capital of French Algeria",
+   "state": "French Algeria",
+   "leaders": [
+    {"name": "Hussein Dey", "title": "dey", "years": [1827, 1830], "did": "surrenders the city", "src": ["s1"], "years_are": "seen in the source, not the whole reign"},
+    {"name": "Louis-Philippe I", "title": "King of France", "years": [1830, 1848], "did": null, "src": ["s14"]},
+    {"name": "Napoleon III", "title": "President of France", "years": [1848, 1852], "did": null, "src": ["s14"]},
+    {"name": "Napoleon III", "title": "Emperor of the French", "years": [1852, 1870], "did": null, "src": ["s14"]},
+    {"name": "Louis Jules Trochu", "title": "President of France", "years": [1870, 1871], "did": null, "src": ["s14"]},
+    {"name": "Adolphe Thiers", "title": "President of France", "years": [1871, 1873], "did": null, "src": ["s14"]},
+    {"name": "Patrice de MacMahon", "title": "President of France", "years": [1873, 1879], "did": null, "src": ["s14"]},
+    {"name": "Jules Grévy", "title": "President of France", "years": [1879, 1887], "did": null, "src": ["s14"]},
+    {"name": "Sadi Carnot", "title": "President of France", "years": [1887, 1894], "did": null, "src": ["s14"]},
+    {"name": "Jean Casimir-Perier", "title": "President of France", "years": [1894, 1895], "did": null, "src": ["s14"]},
+    {"name": "Félix Faure", "title": "President of France", "years": [1895, 1899], "did": null, "src": ["s14"]},
+    {"name": "Émile Loubet", "title": "President of France", "years": [1899, 1900], "did": null, "src": ["s14"]}
+   ],
+   "known_people": [{"name": "General de Bourmont", "title": "French general", "years": null, "did": "takes the city in 1830", "src": ["s1"]}],
+   "people": {
+    "count": [{"min": 56000, "max": 56000, "year": 1888}],
+    "language": null,
+    "religion": "Islam; Christianity; Judaism",
+    "food": null,
+    "clothes": null,
+    "work": null,
+    "money": null,
+    "src": ["s1", "s3"]
+   },
+   "city": {
+    "look": "The lower half of the old city is torn down for a square, wide streets and sea front boulevards. The Casbah keeps to the hill; a French rampart with two forts goes around the city",
+    "has": ["walls", "squares", "boulevards", "churches", "mosques", "harbour", "gardens"],
+    "area_km2": null
+   },
+   "standing": ["great-mosque", "ketchaoua-mosque", "new-mosque", "citadel", "city-walls", "palace-of-the-rais", "harbour-mole", "notre-dame-d-afrique", "jardin-d-essai"],
+   "events": [
+    {"year": 1830, "what": "Hussein Dey surrenders the city to General de Bourmont on 5 July", "src": ["s1"]},
+    {"year": 1832, "what": "The Ketchaoua Mosque is made a cathedral; the garden Jardin d'Essai is laid out", "src": ["s1", "s2"]},
+    {"year": 1834, "what": "France declares Algeria part of its territory", "src": ["s1"]},
+    {"year": 1872, "what": "The church Notre Dame d'Afrique is finished, begun in 1858", "src": ["s1"]}
+   ],
+   "src": ["s1"]
+  }
+ ],
+ "places": [
+  {
+   "id": "great-mosque",
+   "name": "Great Mosque, Djamaa el Kebir",
+   "kind": "mosque",
+   "years": [1097, 1900],
+   "where": {"text": "in the lower city near the harbour, about 250 m from the Ketchaoua Mosque", "near": null, "metres": null, "bearing": null},
+   "size": {"width": null, "depth": null, "height": null},
+   "made_of": null,
+   "look": "The oldest mosque of the city, square, with many aisles under Moorish arches and a minaret of 1324",
+   "sure": {"level": "partly", "why": "Stands, rebuilt many times. An inscription shows it stood by 1097; built under Yusuf ibn Tashfin"},
+   "src": ["s1", "s2"],
+   "changes": [{"year": 1324, "what": "minaret built by the sultan of Tlemcen"}]
+  },
+  {
+   "id": "ketchaoua-mosque",
+   "name": "Ketchaoua Mosque",
+   "kind": "mosque",
+   "years": [1612, 1900],
+   "where": {"text": "at the foot of the Casbah", "near": "center", "metres": 6301, "bearing": 338},
+   "size": {"width": null, "depth": null, "height": null},
+   "made_of": ["stone", "marble"],
+   "look": "First a mosque where five roads met; from 1845 replaced by a cathedral in a mix of Moorish and Byzantine style, with a wide flight of 23 steps and a porch on four veined marble columns",
+   "sure": {"level": "documented", "why": "Stands in its later form. 1612 is the date the city page gives; an older mosque may have stood here"},
+   "src": ["s1", "s2"],
+   "changes": [{"year": 1832, "what": "made into a cathedral"}, {"year": 1845, "what": "the old building is replaced by a new one, until 1860"}]
+  },
+  {
+   "id": "new-mosque",
+   "name": "New Mosque, Jamaa el-Jedid",
+   "kind": "mosque",
+   "years": [1660, 1900],
+   "where": {"text": "by the harbour, at the later Place des Martyrs", "near": null, "metres": null, "bearing": null},
+   "size": {"width": null, "depth": null, "height": null, "minaret.height": 27, "text": "minaret 27 m high"},
+   "made_of": null,
+   "look": "A building in the form of a Greek cross under a large white dome, with four small domes at the corners",
+   "sure": {"level": "partly", "why": "Stands. The page says only 17th century; 1660 is an estimate inside it"},
+   "src": ["s1"]
+  },
+  {
+   "id": "citadel",
+   "name": "Citadel, Palace of the Dey",
+   "kind": "fort",
+   "years": [1556, 1900],
+   "where": {"text": "at the highest point of the city wall", "near": null, "metres": null, "bearing": null},
+   "size": {"width": null, "depth": null, "height": null},
+   "made_of": null,
+   "look": "Fortified palace of the rulers with a mosque, a hall of audience and vaults for the treasure; after 1830 a barracks cut by a road",
+   "sure": {"level": "partly", "why": "Stands in part. One passage says a palace was begun in 1516 on an older building, another gives 1556"},
+   "src": ["s1"]
+  },
+  {
+   "id": "city-walls",
+   "name": "City wall with five gates",
+   "kind": "wall",
+   "years": [1516, 1830],
+   "where": {"text": "around the old city, also along the sea", "near": null, "metres": null, "bearing": null},
+   "size": {"width": null, "depth": null, "height": null},
+   "made_of": null,
+   "look": "A wall on every side with five gates; from each a road leads to the Ketchaoua Mosque",
+   "sure": {"level": "partly", "why": "Described on the page, pulled down after the French conquest; when it was begun is not said"},
+   "src": ["s1"]
+  },
+  {
+   "id": "palace-of-the-rais",
+   "name": "Palace of the Rais, Bastion 23",
+   "kind": "palace",
+   "years": [1576, 1900],
+   "where": {"text": "in the lower Casbah toward Bab el-Oued", "near": null, "metres": null, "bearing": null},
+   "size": {"width": null, "depth": null, "height": null},
+   "made_of": null,
+   "look": null,
+   "sure": {"level": "documented", "why": "Dated on the page, still standing"},
+   "src": ["s1"]
+  },
+  {
+   "id": "harbour-mole",
+   "name": "Harbour and mole of Hayreddin",
+   "kind": "harbour",
+   "years": [1518, 1900],
+   "where": {"text": "between the shore and the islets", "near": null, "metres": null, "bearing": null},
+   "size": {"width": null, "depth": null, "height": null, "area_m2": 950000, "text": "the northern harbour covers 95 ha; that is the later size"},
+   "made_of": null,
+   "look": "A mole joins the islet of the Penon to the shore and shelters the corsair ships; a lighthouse stands on the islet from 1544",
+   "sure": {"level": "partly", "why": "The page dates the beginning to 1518 in one place and the joining of the islands to 1525 in another"},
+   "src": ["s1"],
+   "changes": [{"year": 1544, "what": "lighthouse built on the islet"}]
+  },
+  {
+   "id": "notre-dame-d-afrique",
+   "name": "Notre Dame d'Afrique",
+   "kind": "church",
+   "years": [1872, 1900],
+   "where": {"text": "on the shoulder of the Bouzareah hills, 3 km north of the city", "near": "center", "metres": 3000, "bearing": 0},
+   "size": {"width": null, "depth": null, "height": null},
+   "made_of": null,
+   "look": "A church in a mix of Roman and Byzantine style, high above the sea",
+   "sure": {"level": "documented", "why": "Dated 1858 to 1872, still standing"},
+   "src": ["s1"]
+  },
+  {
+   "id": "jardin-d-essai",
+   "name": "Jardin d'Essai",
+   "kind": "garden",
+   "years": [1832, 1900],
+   "where": {"text": "in the east of the city", "near": null, "metres": null, "bearing": null},
+   "size": {"width": null, "depth": null, "height": null, "area_m2": 800000, "text": "80 ha"},
+   "made_of": null,
+   "look": "A garden with plants from many lands",
+   "sure": {"level": "documented", "why": "Dated, still there; the size is that of today"},
+   "src": ["s1"]
+  }
+ ],
+ "open": [
+  "How many people lived here in 1516 and in 1830?",
+  "How long was the city wall and how high?",
+  "What did people eat and wear in the corsair city?",
+  "Which years do the deys and pashas have? The page names only a few"
+ ],
+ "sources": {
+  "s1": {"title": "Algiers (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Algiers"},
+  "s2": {"title": "Ketchaoua Mosque (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Ketchaoua_Mosque"},
+  "s3": {"title": "Timeline of Algiers (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Timeline_of_Algiers"},
+  "s4": {"title": "Rulers: Roman Empire", "url": "https://www.wikidata.org/wiki/Q2277"},
+  "s5": {"title": "Rulers: Umayyad Caliphate", "url": "https://www.wikidata.org/wiki/Q8575586"},
+  "s6": {"title": "Rulers: Fatimid Caliphate", "url": "https://www.wikidata.org/wiki/Q160307"},
+  "s7": {"title": "Rulers: Zirid Emirate of Ifriqiya", "url": "https://www.wikidata.org/wiki/Q205718"},
+  "s8": {"title": "Rulers: Hammadid Emirate", "url": "https://www.wikidata.org/wiki/Q588672"},
+  "s9": {"title": "Rulers: Almoravid Empire", "url": "https://www.wikidata.org/wiki/Q75613"},
+  "s10": {"title": "Rulers: Almohad Caliphate", "url": "https://www.wikidata.org/wiki/Q199688"},
+  "s11": {"title": "Rulers: Zayyanid Kingdom of Tlemcen", "url": "https://www.wikidata.org/wiki/Q307697"},
+  "s12": {"title": "Rulers: Regency of Algiers (Ottoman)", "url": "https://www.wikidata.org/wiki/Q3045696"},
+  "s13": {"title": "Rulers: Ottoman Empire", "url": "https://www.wikidata.org/wiki/Q12560"},
+  "s14": {"title": "Rulers: French Algeria", "url": "https://www.wikidata.org/wiki/Q218272"}
+ }
+}

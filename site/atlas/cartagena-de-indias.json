@@ -1,0 +1,444 @@
+{
+ "id": "cartagena-de-indias",
+ "name": "Cartagena de Indias",
+ "at": [10.4, -75.5],
+ "years": [1500, 1900],
+ "about": "A Caribbean treasure port of Spain behind walls that took two centuries to build. Raided by corsairs, besieged by an empire, starved in its fight for independence.",
+ "eras": [
+  {
+   "years": [1500, 1532],
+   "title": "Calamari village",
+   "state": "Kalamari people",
+   "leaders": null,
+   "known_people": null,
+   "people": {"count": null, "language": "a Carib language, Mocana", "religion": null, "food": null, "clothes": null, "work": null, "money": null, "src": ["s1"]},
+   "city": {"look": "Round huts with tall pointed roofs inside a ring of wooden stakes, on a sandy island by the bay", "has": ["village", "palisade"], "area_km2": null},
+   "standing": ["calamari"],
+   "events": [],
+   "src": ["s1"]
+  },
+  {
+   "years": [1533, 1585],
+   "title": "Spanish port without walls",
+   "state": "Spain",
+   "leaders": [
+    {
+     "name": "Pedro de Heredia",
+     "title": "founder and governor",
+     "years": [1533, 1544],
+     "did": "founds the city; the page gives his rule as 22 years but also his death as 1544",
+     "src": ["s1"],
+     "years_are": "seen in the source, not the whole reign"
+    },
+    {
+     "name": "Anton Davalos",
+     "title": "governor",
+     "years": [1566, 1566],
+     "did": "builds the Boqueron tower",
+     "src": ["s1"],
+     "years_are": "seen in the source, not the whole reign"
+    },
+    {
+     "name": "Martín de las Alas",
+     "title": "governor",
+     "years": [1568, 1568],
+     "did": "refuses to open the port to Hawkins",
+     "src": ["s1"],
+     "years_are": "seen in the source, not the whole reign"
+    }
+   ],
+   "known_people": [{"name": "India Catalina", "title": "guide and interpreter", "years": null, "did": "guides Heredia on his expedition", "src": ["s1"]}],
+   "people": {
+    "count": [{"min": 200, "max": 200, "year": 1533}, {"min": 2400, "max": 2400, "year": 1564}],
+    "language": "Spanish",
+    "religion": "Roman Catholic",
+    "food": null,
+    "clothes": null,
+    "work": "port trade, gold taken from old tombs; enslaved Africans clear the brush",
+    "money": null,
+    "src": ["s1"]
+   },
+   "city": {
+    "look": "A small open town of the treasure trade, raided again and again; one watch tower guards the inner bay from 1566",
+    "has": ["port", "cathedral", "tower"],
+    "area_km2": null
+   },
+   "standing": ["boqueron-tower"],
+   "events": [
+    {"year": 1533, "what": "Pedro de Heredia founds the city on 1 June on the site of the village", "src": ["s1"]},
+    {"year": 1544, "what": "The French nobleman Roberval pillages the city with 5 ships and 1,000 men", "src": ["s1"]},
+    {"year": 1568, "what": "John Hawkins shells the town for eight days", "src": ["s1"]},
+    {"year": 1574, "what": "The settlement is made a city", "src": ["s1"]}
+   ],
+   "src": ["s1"]
+  },
+  {
+   "years": [1586, 1696],
+   "title": "Walls, Inquisition and slave market",
+   "state": "Spain, Viceroyalty of Peru",
+   "leaders": [
+    {"name": "Luis de Velasco, 1st Marquess of Salinas", "title": "Viceroy", "years": [1596, 1604], "did": null, "src": ["s2"]},
+    {"name": "Gaspar de Zúñiga, 5th Count of Monterrey", "title": "Viceroy", "years": [1604, 1606], "did": null, "src": ["s2"]},
+    {"name": "Diego Fernández de Córdoba, Marquis of Guadalcázar", "title": "Viceroy", "years": [1622, 1629], "did": null, "src": ["s2"]},
+    {"name": "Pedro de Toledo, 1st Marquis of Mancera", "title": "Viceroy", "years": [1639, 1648], "did": null, "src": ["s2"]},
+    {"name": "Luis Enríquez de Guzmán, 9th Count of Alba de Liste", "title": "Viceroy", "years": [1650, 1653], "did": null, "src": ["s2"]},
+    {"name": "Diego de Benavides", "title": "Viceroy", "years": [1661, 1666], "did": null, "src": ["s2"]},
+    {"name": "Melchor Liñán y Cisneros", "title": "Viceroy", "years": [1678, 1681], "did": null, "src": ["s2"]},
+    {"name": "Melchor de Navarra, Duke of Palata", "title": "Viceroy", "years": [1681, 1689], "did": null, "src": ["s2"]}
+   ],
+   "known_people": [{"name": "Battista Antonelli", "title": "military engineer", "years": null, "did": "plans the defences after the raid of Drake", "src": ["s1"]}],
+   "people": {
+    "count": [
+     {"min": 3543, "max": 3543, "year": 1593},
+     {"min": 5302, "max": 5302, "year": 1612},
+     {"min": 8390, "max": 8390, "year": 1634},
+     {"min": 12302, "max": 12302, "year": 1643}
+    ],
+    "language": "Spanish",
+    "religion": "Roman Catholic",
+    "food": null,
+    "clothes": null,
+    "work": "silver from Potosi on its way to Spain; one of the main slave markets of the Americas",
+    "money": null,
+    "src": ["s1"]
+   },
+   "city": {
+    "look": "A city shut in step by step by stone walls and forts, with a wealthy quarter by the cathedral, a merchant quarter and the popular quarter of Getsemani",
+    "has": ["walls", "forts", "port", "cathedral", "slave market"],
+    "area_km2": null
+   },
+   "standing": ["city-walls", "san-felipe-de-barajas", "boqueron-tower", "cathedral"],
+   "events": [
+    {"year": 1586, "what": "Francis Drake takes the city, burns 200 houses and the cathedral and leaves for a ransom", "src": ["s1"]},
+    {"year": 1610, "what": "The court of the Inquisition is set up", "src": ["s1"]},
+    {"year": 1631, "what": "Getsemani is walled", "src": ["s1"]},
+    {"year": 1654, "what": "The castle of San Felipe de Barajas stands on the hill of San Lazaro", "src": ["s1"]}
+   ],
+   "src": ["s1"]
+  },
+  {
+   "years": [1697, 1740],
+   "title": "Raid of Pointis and slow recovery",
+   "state": "Spain",
+   "leaders": [
+    {
+     "name": "Diego de los Ríos",
+     "title": "governor",
+     "years": [1697, 1697],
+     "did": "gives up the city to the French",
+     "src": ["s1"],
+     "years_are": "seen in the source, not the whole reign"
+    },
+    {"name": "Manuel de Oms, 1st Marquis of Castelldosrius", "title": "Viceroy", "years": [1707, 1710], "did": null, "src": ["s2"]},
+    {"name": "Sebastián de Eslava", "title": "Viceroy", "years": [1740, 1749], "did": null, "src": ["s3"]}
+   ],
+   "known_people": [{"name": "Juan de Herrera y Sotomayor", "title": "military engineer", "years": null, "did": "repairs the walls and designs the main gate", "src": ["s1"]}],
+   "people": {
+    "count": [{"min": 14223, "max": 14223, "year": 1698}, {"min": 10230, "max": 10230, "year": 1701}, {"min": 12932, "max": 12932, "year": 1732}],
+    "language": "Spanish",
+    "religion": "Roman Catholic",
+    "food": null,
+    "clothes": null,
+    "work": "port trade and the slave trade",
+    "money": null,
+    "src": ["s1"]
+   },
+   "city": {
+    "look": "A plundered city that repairs its walls and gives its main gate a new form",
+    "has": ["walls", "forts", "port", "cathedral", "slave market"],
+    "area_km2": null
+   },
+   "standing": ["city-walls", "san-felipe-de-barajas", "boqueron-tower", "puerta-del-reloj", "cathedral"],
+   "events": [
+    {"year": 1697, "what": "The French under Pointis and Ducasse take the forts and the city gives up in the spring", "src": ["s1"]},
+    {"year": 1704, "what": "Work on the Puerta del Reloj, the main gate, begins", "src": ["s1"]},
+    {"year": 1717, "what": "The city passes to the new Viceroyalty of New Granada", "src": ["s1"]},
+    {"year": 1731, "what": "A military academy is founded", "src": ["s1"]}
+   ],
+   "src": ["s1"]
+  },
+  {
+   "years": [1741, 1809],
+   "title": "Siege of Vernon and the greatest walls",
+   "state": "Spain, Viceroyalty of New Granada",
+   "leaders": [
+    {"name": "Sebastián de Eslava", "title": "Viceroy", "years": [1740, 1749], "did": null, "src": ["s3"]},
+    {"name": "José Alfonso Pizarro", "title": "Viceroy", "years": [1749, 1753], "did": null, "src": ["s3"]},
+    {"name": "Manuel Antonio Flórez", "title": "Viceroy", "years": [1776, 1781], "did": null, "src": ["s3"]},
+    {"name": "Francisco Gil de Taboada", "title": "Viceroy", "years": [1788, 1789], "did": null, "src": ["s3"]},
+    {"name": "José Manuel de Ezpeleta, 1st Count of Ezpeleta de Beire", "title": "Viceroy", "years": [1790, 1797], "did": null, "src": ["s3"]},
+    {"name": "Antonio José Amar y Borbón", "title": "Viceroy", "years": [1803, 1810], "did": null, "src": ["s3"]}
+   ],
+   "known_people": [
+    {"name": "Sebastián de Eslava", "title": "commander of the defence, with Blas de Lezo", "years": null, "did": "holds the city in 1741", "src": ["s1"]},
+    {"name": "Blas de Lezo", "title": "naval officer", "years": null, "did": "holds the city in 1741", "src": ["s1"]},
+    {"name": "Antonio de Arévalo", "title": "military engineer", "years": null, "did": "builds the undersea barrier", "src": ["s1"]}
+   ],
+   "people": {
+    "count": [
+     {"min": 14203, "max": 14203, "year": 1762},
+     {"min": 16940, "max": 16940, "year": 1778},
+     {"min": 19380, "max": 19380, "year": 1792},
+     {"min": 23402, "max": 23402, "year": 1803}
+    ],
+    "language": "Spanish",
+    "religion": "Roman Catholic",
+    "food": null,
+    "clothes": null,
+    "work": "port trade, building of forts, the slave trade",
+    "money": null,
+    "src": ["s1"]
+   },
+   "city": {
+    "look": "A ring of ramparts, a hill castle with tunnels, forts at the narrow mouth of the bay and a long barrier under the sea; inside, houses with balconies",
+    "has": ["walls", "forts", "port", "cathedral", "palace", "slave market"],
+    "area_km2": null
+   },
+   "standing": ["city-walls", "san-felipe-de-barajas", "boqueron-tower", "escollera", "puerta-del-reloj", "inquisition-palace", "cathedral", "san-fernando"],
+   "events": [
+    {"year": 1741, "what": "A British fleet under Edward Vernon besieges the city and fails before San Felipe on 20 April", "src": ["s1"]},
+    {"year": 1759, "what": "The forts of San Fernando and San Jose guard the only deep channel", "src": ["s1"]},
+    {"year": 1770, "what": "The Palace of the Inquisition is finished", "src": ["s1"]},
+    {"year": 1778, "what": "The undersea barrier across the wide mouth of the bay is finished", "src": ["s1"]}
+   ],
+   "src": ["s1"]
+  },
+  {
+   "years": [1810, 1821],
+   "title": "Independence, siege and hunger",
+   "state": "Contested: independent city, then Spain, then Colombia",
+   "leaders": [
+    {"name": "Antonio José Amar y Borbón", "title": "Viceroy", "years": [1803, 1810], "did": null, "src": ["s3"]},
+    {"name": "Francisco Montalvo y Ambulodi", "title": "Viceroy", "years": [1816, 1818], "did": null, "src": ["s3"]},
+    {"name": "Simón Bolívar", "title": "President", "years": [1819, 1830], "did": null, "src": ["s4"]},
+    {
+     "name": "Gabriel de Torres",
+     "title": "last Spanish governor",
+     "years": [1821, 1821],
+     "did": "surrenders the city",
+     "src": ["s1"],
+     "years_are": "seen in the source, not the whole reign"
+    }
+   ],
+   "known_people": [
+    {"name": "Pedro Romero", "title": "artisan and leader of the people of Getsemani", "years": null, "did": "presses the junta to declare independence", "src": ["s1"]},
+    {"name": "José Prudencio Padilla", "title": "admiral", "years": null, "did": "destroys the royal ships in June 1821", "src": ["s1"]}
+   ],
+   "people": {
+    "count": [{"min": 29320, "max": 29320, "year": 1811}, {"min": 5392, "max": 5392, "year": 1821}],
+    "language": "Spanish",
+    "religion": "Roman Catholic",
+    "food": null,
+    "clothes": null,
+    "work": null,
+    "money": null,
+    "note": "About six thousand people die in the siege of 1815",
+    "src": ["s1"]
+   },
+   "city": {"look": "Walls intact, a starving town inside them", "has": ["walls", "forts", "port", "cathedral", "palace"], "area_km2": null},
+   "standing": ["city-walls", "san-felipe-de-barajas", "boqueron-tower", "escollera", "puerta-del-reloj", "inquisition-palace", "cathedral", "san-fernando"],
+   "events": [
+    {"year": 1810, "what": "The governor Francisco Montes is sent away on 4 June", "src": ["s1"]},
+    {"year": 1811, "what": "Independence is declared on 11 November; the Inquisition ends", "src": ["s1"]},
+    {"year": 1815, "what": "Pablo Morillo besieges the city from August to December and takes it", "src": ["s1"]},
+    {"year": 1816, "what": "Nine leaders are shot on 24 February", "src": ["s1"]},
+    {"year": 1821, "what": "After a siege of more than a year the Spanish garrison surrenders in October", "src": ["s1"]}
+   ],
+   "src": ["s1"]
+  },
+  {
+   "years": [1822, 1885],
+   "title": "Ruin behind the ramparts",
+   "state": "Republic of Colombia under several names",
+   "leaders": [
+    {"name": "Simón Bolívar", "title": "President", "years": [1819, 1830], "did": null, "src": ["s4"]},
+    {"name": "Francisco de Paula Santander", "title": "President", "years": [1832, 1837], "did": null, "src": ["s5"]},
+    {"name": "Pedro Alcántara Herrán", "title": "President", "years": [1841, 1845], "did": null, "src": ["s5"]},
+    {"name": "José María Obando", "title": "President", "years": [1853, 1854], "did": null, "src": ["s5"]},
+    {"name": "José de Obaldía", "title": "President", "years": [1854, 1855], "did": null, "src": ["s5"]},
+    {"name": "Mariano Ospina Rodríguez", "title": "President", "years": [1858, 1861], "did": null, "src": ["s5"]},
+    {"name": "Tomás Cipriano de Mosquera", "title": "President", "years": [1863, 1864], "did": null, "src": ["s5"]},
+    {"name": "Tomás Cipriano de Mosquera", "title": "President", "years": [1866, 1867], "did": null, "src": ["s5"]},
+    {"name": "Santos Acosta", "title": "President", "years": [1867, 1868], "did": null, "src": ["s5"]},
+    {"name": "Santos Gutiérrez", "title": "President", "years": [1868, 1870], "did": null, "src": ["s5"]},
+    {"name": "Eustorgio Salgar", "title": "President", "years": [1870, 1872], "did": null, "src": ["s5"]},
+    {"name": "Manuel Murillo Toro", "title": "President", "years": [1872, 1874], "did": null, "src": ["s5"]},
+    {"name": "Santiago Pérez de Manosalbas", "title": "President", "years": [1874, 1876], "did": null, "src": ["s5"]},
+    {"name": "Julián Trujillo Largacha", "title": "President", "years": [1878, 1880], "did": null, "src": ["s5"]},
+    {"name": "José Eusebio Otalora", "title": "President", "years": [1882, 1884], "did": null, "src": ["s5"]}
+   ],
+   "known_people": null,
+   "people": {
+    "count": [
+     {"min": 8001, "max": 8001, "year": 1832},
+     {"min": 4221, "max": 4221, "year": 1842},
+     {"min": 6403, "max": 6403, "year": 1853},
+     {"min": 8320, "max": 8320, "year": 1867},
+     {"min": 13994, "max": 13994, "year": 1882}
+    ],
+    "language": "Spanish",
+    "religion": "Roman Catholic",
+    "food": null,
+    "clothes": null,
+    "work": "little trade",
+    "money": null,
+    "src": ["s1"]
+   },
+   "city": {"look": "A half-empty walled town; its canal to the great river silts up", "has": ["walls", "forts", "port", "cathedral", "palace"], "area_km2": null},
+   "standing": ["city-walls", "san-felipe-de-barajas", "boqueron-tower", "escollera", "puerta-del-reloj", "inquisition-palace", "cathedral", "san-fernando"],
+   "events": [{"year": 1827, "what": "Simon Bolivar stays in the city in July", "src": ["s1"]}, {"year": 1849, "what": "Cholera kills many people", "src": ["s1"]}],
+   "src": ["s1"]
+  },
+  {
+   "years": [1886, 1900],
+   "title": "Slow return of trade",
+   "state": "Colombia",
+   "leaders": [
+    {"name": "Rafael Núñez", "title": "President", "years": [1886, 1894], "did": "born in the city; as president he gives money for a railway", "src": ["s5", "s1"]},
+    {"name": "Miguel Antonio Caro Tobar", "title": "President", "years": [1894, 1898], "did": null, "src": ["s5"]},
+    {"name": "Manuel Antonio Sanclemente", "title": "President", "years": [1898, 1900], "did": null, "src": ["s5"]}
+   ],
+   "known_people": null,
+   "people": {
+    "count": [{"min": 17392, "max": 17392, "year": 1890}, {"min": 21220, "max": 21220, "year": 1900}],
+    "language": "Spanish",
+    "religion": "Roman Catholic",
+    "food": null,
+    "clothes": null,
+    "work": "port trade",
+    "money": null,
+    "src": ["s1"]
+   },
+   "city": {"look": "An old walled town with a railway and port life again", "has": ["walls", "forts", "port", "railway", "cathedral", "palace"], "area_km2": null},
+   "standing": ["city-walls", "san-felipe-de-barajas", "boqueron-tower", "escollera", "puerta-del-reloj", "inquisition-palace", "cathedral", "san-fernando"],
+   "events": [],
+   "src": ["s1"]
+  }
+ ],
+ "places": [
+  {
+   "id": "calamari",
+   "name": "Calamari",
+   "kind": "village",
+   "years": [1500, 1532],
+   "where": {"text": "on the sandy island where the old town stands", "near": null, "metres": null, "bearing": null},
+   "size": {"width": null, "depth": null, "height": null},
+   "made_of": ["wood"],
+   "look": "Round huts with tall roofs inside a circle of wooden stakes",
+   "sure": {"level": "partly", "why": "Told by the Spaniards who came in 1533; 1500 is only a round start"},
+   "src": ["s1"]
+  },
+  {
+   "id": "city-walls",
+   "name": "Walls of Cartagena",
+   "kind": "wall",
+   "years": [1586, 1900],
+   "where": {"text": "around the old town and Getsemani", "near": null, "metres": null, "bearing": null},
+   "size": {"width": null, "depth": null, "height": null},
+   "made_of": null,
+   "look": "Long ramparts with bastions facing the sea",
+   "sure": {"level": "partly", "why": "Planned from 1586, built over two centuries, still standing"},
+   "src": ["s1"],
+   "changes": [{"year": 1631, "what": "Getsemani walled"}]
+  },
+  {
+   "id": "san-felipe-de-barajas",
+   "name": "Castillo San Felipe de Barajas",
+   "kind": "fort",
+   "years": [1654, 1900],
+   "where": {"text": "on the hill of San Lazaro, on the land side", "near": null, "metres": null, "bearing": null},
+   "size": {"width": null, "depth": null, "height": null},
+   "made_of": null,
+   "look": "A fortress covering a hill, with tunnels inside",
+   "sure": {"level": "documented", "why": "Dated in the page; still standing"},
+   "src": ["s1"],
+   "changes": [{"year": 1697, "what": "taken by the French"}, {"year": 1741, "what": "holds against the British"}]
+  },
+  {
+   "id": "boqueron-tower",
+   "name": "Tower of San Felipe del Boqueron",
+   "kind": "tower",
+   "years": [1566, 1900],
+   "where": {"text": "at the inner bay", "near": null, "metres": null, "bearing": null},
+   "size": {"width": null, "depth": null, "height": null},
+   "made_of": null,
+   "look": "A small defence tower at the anchorage, later the fort of San Sebastian del Pastelillo",
+   "sure": {"level": "partly", "why": "Built 1566, rebuilt later under another name"},
+   "src": ["s1"]
+  },
+  {
+   "id": "escollera",
+   "name": "Escollera",
+   "kind": "breakwater",
+   "years": [1771, 1900],
+   "where": {"text": "across the wide mouth of the bay", "near": null, "metres": null, "bearing": null},
+   "size": {"width": null, "depth": 3109, "height": null, "text": "length 3,109 m (3,400 yards)"},
+   "made_of": null,
+   "look": "A long jetty under the water that lets no ship in and forces all to use the narrow channel",
+   "sure": {"level": "documented", "why": "Length and years 1771 to 1778 from the page"},
+   "src": ["s1"],
+   "changes": [{"year": 1778, "what": "finished"}]
+  },
+  {
+   "id": "puerta-del-reloj",
+   "name": "Puerta del Reloj",
+   "kind": "gate",
+   "years": [1704, 1900],
+   "where": {"text": "the main entrance of the walled town, at the Plaza de los Coches", "near": null, "metres": null, "bearing": null},
+   "size": {"width": null, "depth": null, "height": null},
+   "made_of": null,
+   "look": "The main gate of the wall, opening on the square of the old slave market",
+   "sure": {"level": "documented", "why": "Design begun in 1704; still standing"},
+   "src": ["s1"]
+  },
+  {
+   "id": "inquisition-palace",
+   "name": "Palace of the Inquisition",
+   "kind": "palace",
+   "years": [1770, 1900],
+   "where": {"text": "on the Plaza de Bolivar", "near": null, "metres": null, "bearing": null},
+   "size": {"width": null, "depth": null, "height": null},
+   "made_of": null,
+   "look": "A palace across from the cathedral",
+   "sure": {"level": "documented", "why": "Finished 1770; still standing"},
+   "src": ["s1"]
+  },
+  {
+   "id": "cathedral",
+   "name": "Cathedral of Cartagena",
+   "kind": "cathedral",
+   "years": [1586, 1900],
+   "where": {"text": "by the Plaza de Bolivar", "near": null, "metres": null, "bearing": null},
+   "size": {"width": null, "depth": null, "height": null},
+   "made_of": null,
+   "look": "A cathedral with a bell tower in Italian style",
+   "sure": {"level": "estimated", "why": "The page says only 16th century and that Drake burned the cathedral in 1586; that year is used as the start of the rebuilt one"},
+   "src": ["s1"]
+  },
+  {
+   "id": "san-fernando",
+   "name": "Fort of San Fernando",
+   "kind": "fort",
+   "years": [1759, 1900],
+   "where": {"text": "at the Bocachica channel, the deep mouth of the bay", "near": null, "metres": null, "bearing": null},
+   "size": {"width": null, "depth": null, "height": null},
+   "made_of": null,
+   "look": "A sea fort that crosses its fire with the fort of San Jose",
+   "sure": {"level": "documented", "why": "Year from the page"},
+   "src": ["s1"]
+  }
+ ],
+ "open": [
+  "How high and how long are the city walls?",
+  "When was the present cathedral built?",
+  "Heredia is said to have ruled 22 years but to have died in 1544; both cannot be true",
+  "What did people in the colonial town eat and wear?"
+ ],
+ "sources": {
+  "s1": {"title": "Cartagena, Colombia (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Cartagena,_Colombia"},
+  "s2": {"title": "Rulers: Viceroyalty of Peru", "url": "https://www.wikidata.org/wiki/Q211435"},
+  "s3": {"title": "Rulers: Viceroyalty of New Granada", "url": "https://www.wikidata.org/wiki/Q8965"},
+  "s4": {"title": "Rulers: Gran Colombia", "url": "https://www.wikidata.org/wiki/Q199821"},
+  "s5": {"title": "Rulers: Colombia", "url": "https://www.wikidata.org/wiki/Q739"}
+ }
+}

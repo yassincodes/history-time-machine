@@ -14,3 +14,6 @@ The files in `data/` and the place and ruler files in `site/` are built from the
 Single facts looked up on other pages name the page next to the fact, in each file's `src`, `sources` or last column.
 
 `site/three.min.js` is three.js, MIT licence, Copyright 2010-2023 Three.js Authors.
+
+## Picture of the globe
+`site/img/earth.jpg`: NASA Blue Marble, public domain; the copy comes from the npm package three-globe (MIT). `site/img/earth-height.jpg`: the elevation picture from the same package, saved as JPEG. A modern view, whatever the year.

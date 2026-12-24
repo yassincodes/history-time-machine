@@ -1,0 +1,650 @@
+{
+ "id": "naples",
+ "name": "Naples",
+ "at": [40.85, 14.27],
+ "years": [-600, 1900],
+ "about": "Greek Neapolis on its bay under Vesuvius: a Roman town that kept its Greek speech, an independent duchy, then for six centuries the capital of a kingdom and one of the largest cities of Europe.",
+ "eras": [
+  {
+   "years": [-600, -328],
+   "title": "Greek new city",
+   "state": "Greek city-state of Neapolis",
+   "leaders": null,
+   "people": {"count": null, "language": "Greek", "religion": "Greek gods", "food": null, "clothes": null, "work": null, "money": null, "src": ["s2"]},
+   "city": {
+    "look": "A town on a grid of long streets inside tuff walls, with a high temple quarter and a market place",
+    "has": ["walls", "temples", "market", "port"],
+    "area_km2": null
+   },
+   "standing": [],
+   "known_people": null,
+   "events": [{"year": -421, "what": "Greeks driven out of Cumae settle here", "src": ["s2"]}],
+   "src": ["s1", "s2"]
+  },
+  {
+   "years": [-327, 475],
+   "title": "Roman ally that stayed Greek",
+   "state": "Roman Republic, then Roman Empire",
+   "leaders": [
+    {"name": "Augustus", "title": "Emperor", "years": [-27, 14], "did": "attends the games here in 14", "src": ["s9", "s2"]},
+    {"name": "Tiberius", "title": "Emperor", "years": [14, 37], "did": null, "src": ["s9"]},
+    {"name": "Caligula", "title": "Emperor", "years": [37, 41], "did": null, "src": ["s9"]},
+    {"name": "Claudius", "title": "Emperor", "years": [41, 54], "did": null, "src": ["s9"]},
+    {"name": "Nero", "title": "Emperor", "years": [54, 68], "did": null, "src": ["s9"]},
+    {"name": "Galba", "title": "Emperor", "years": [68, 69], "did": null, "src": ["s9"]},
+    {"name": "Vespasian", "title": "Emperor", "years": [69, 79], "did": null, "src": ["s9"]},
+    {"name": "Titus", "title": "Emperor", "years": [79, 81], "did": null, "src": ["s9"]},
+    {"name": "Domitian", "title": "Emperor", "years": [81, 96], "did": null, "src": ["s9"]},
+    {"name": "Nerva", "title": "Emperor", "years": [96, 98], "did": null, "src": ["s9"]},
+    {"name": "Trajan", "title": "Emperor", "years": [98, 117], "did": null, "src": ["s9"]},
+    {"name": "Hadrian", "title": "Emperor", "years": [117, 138], "did": null, "src": ["s9"]},
+    {"name": "Antoninus Pius", "title": "Emperor", "years": [138, 161], "did": null, "src": ["s9"]},
+    {"name": "Marcus Aurelius", "title": "Emperor", "years": [161, 180], "did": null, "src": ["s9"]},
+    {"name": "Commodus", "title": "Emperor", "years": [180, 192], "did": null, "src": ["s9"]},
+    {"name": "Pertinax", "title": "Emperor", "years": [192, 193], "did": null, "src": ["s9"]},
+    {"name": "Septimius Severus", "title": "Emperor", "years": [193, 211], "did": null, "src": ["s9"]},
+    {"name": "Caracalla", "title": "Emperor", "years": [211, 217], "did": null, "src": ["s9"]},
+    {"name": "Macrinus", "title": "Emperor", "years": [217, 218], "did": null, "src": ["s9"]},
+    {"name": "Elagabalus", "title": "Emperor", "years": [218, 222], "did": null, "src": ["s9"]},
+    {"name": "Severus Alexander", "title": "Emperor", "years": [222, 235], "did": null, "src": ["s9"]},
+    {"name": "Maximinus Thrax", "title": "Emperor", "years": [235, 238], "did": null, "src": ["s9"]},
+    {"name": "Gordian III", "title": "Emperor", "years": [238, 244], "did": null, "src": ["s9"]},
+    {"name": "Philip the Arab", "title": "Emperor", "years": [244, 249], "did": null, "src": ["s9"]},
+    {"name": "Decius", "title": "Emperor", "years": [249, 251], "did": null, "src": ["s9"]},
+    {"name": "Trebonianus Gallus", "title": "Emperor", "years": [251, 253], "did": null, "src": ["s9"]},
+    {"name": "Valerian", "title": "Emperor", "years": [253, 260], "did": null, "src": ["s9"]},
+    {"name": "Gallienus", "title": "Emperor", "years": [260, 268], "did": null, "src": ["s9"]},
+    {"name": "Claudius Gothicus", "title": "Emperor", "years": [268, 270], "did": null, "src": ["s9"]},
+    {"name": "Aurelian", "title": "Emperor", "years": [270, 275], "did": null, "src": ["s9"]},
+    {"name": "Tacitus", "title": "Emperor", "years": [275, 276], "did": null, "src": ["s9"]},
+    {"name": "Probus", "title": "Emperor", "years": [276, 282], "did": null, "src": ["s9"]},
+    {"name": "Carus", "title": "Emperor", "years": [282, 283], "did": null, "src": ["s9"]},
+    {"name": "Numerian", "title": "Emperor", "years": [283, 284], "did": null, "src": ["s9"]},
+    {"name": "Carinus", "title": "Emperor", "years": [284, 285], "did": null, "src": ["s9"]},
+    {"name": "Diocletian", "title": "Emperor", "years": [285, 305], "did": null, "src": ["s9"]},
+    {"name": "Constantius Chlorus", "title": "Emperor", "years": [305, 306], "did": null, "src": ["s9"]},
+    {"name": "Galerius", "title": "Emperor", "years": [306, 311], "did": null, "src": ["s9"]},
+    {"name": "Maxentius", "title": "Emperor", "years": [311, 312], "did": null, "src": ["s9"]},
+    {"name": "Constantine the Great", "title": "Emperor", "years": [312, 337], "did": null, "src": ["s9"]},
+    {"name": "Constantine II", "title": "Emperor", "years": [337, 340], "did": null, "src": ["s9"]},
+    {"name": "Constans", "title": "Emperor", "years": [340, 350], "did": null, "src": ["s9"]},
+    {"name": "Constantius II", "title": "Emperor", "years": [350, 361], "did": null, "src": ["s9"]},
+    {"name": "Julian", "title": "Emperor", "years": [361, 363], "did": null, "src": ["s9"]},
+    {"name": "Jovian", "title": "Emperor", "years": [363, 364], "did": null, "src": ["s9"]},
+    {"name": "Valentinian I", "title": "Emperor", "years": [364, 375], "did": null, "src": ["s9"]},
+    {"name": "Valens", "title": "Emperor", "years": [375, 378], "did": null, "src": ["s9"]},
+    {"name": "Gratian", "title": "Emperor", "years": [378, 383], "did": null, "src": ["s9"]},
+    {"name": "Valentinian II", "title": "Emperor", "years": [383, 392], "did": null, "src": ["s9"]},
+    {"name": "Theodosius I", "title": "Emperor", "years": [392, 395], "did": null, "src": ["s9"]},
+    {"name": "Honorius", "title": "Emperor", "years": [395, 423], "did": null, "src": ["s9"]},
+    {"name": "Valentinian III", "title": "Emperor", "years": [424, 455], "did": null, "src": ["s9"]},
+    {"name": "Avitus", "title": "Emperor", "years": [455, 456], "did": null, "src": ["s9"]},
+    {"name": "Majorian", "title": "Emperor", "years": [457, 461], "did": null, "src": ["s9"]},
+    {"name": "Libius Severus", "title": "Emperor", "years": [461, 465], "did": null, "src": ["s9"]},
+    {"name": "Anthemius", "title": "Emperor", "years": [467, 472], "did": null, "src": ["s9"]},
+    {"name": "Glycerius", "title": "Emperor", "years": [473, 474], "did": null, "src": ["s9"]},
+    {"name": "Julius Nepos", "title": "Emperor", "years": [474, 475], "did": null, "src": ["s9"]},
+    {"name": "Romulus Augustus", "title": "Emperor", "years": [475, 476], "did": null, "src": ["s9"]}
+   ],
+   "people": {
+    "count": null,
+    "language": "Greek, with Latin",
+    "religion": "Greek and Roman gods, later Christian",
+    "food": null,
+    "clothes": null,
+    "work": null,
+    "money": null,
+    "src": ["s1", "s2"]
+   },
+   "city": {"look": "A Greek-looking town of theatres and baths, with rich Roman villas along the bay", "has": ["walls", "theatre", "temples", "baths", "port"], "area_km2": null},
+   "standing": [],
+   "known_people": [
+    {
+     "name": "San Gennaro",
+     "title": "bishop",
+     "years": [305, 305],
+     "did": "killed for his faith at Pozzuoli; later the patron saint of the city",
+     "src": ["s1", "s2"],
+     "years_are": "seen in the source, not the whole reign"
+    }
+   ],
+   "events": [
+    {"year": -326, "what": "After a siege the city becomes an ally of Rome", "src": ["s2"]},
+    {"year": 2, "what": "Greek-style games begin", "src": ["s2"]},
+    {"year": 62, "what": "Earthquake", "src": ["s2"]}
+   ],
+   "src": ["s1", "s2"]
+  },
+  {
+   "years": [476, 762],
+   "title": "Goths and Byzantines",
+   "state": "Odoacer, Ostrogoths, then Byzantium",
+   "leaders": [
+    {"name": "Odoacer", "title": "King", "years": [476, 493], "did": null, "src": ["s10"]},
+    {"name": "Theodoric the Great", "title": "King", "years": [493, 526], "did": null, "src": ["s11"]},
+    {"name": "Athalaric", "title": "King", "years": [526, 534], "did": null, "src": ["s11"]},
+    {"name": "Theodahad", "title": "King", "years": [534, 536], "did": null, "src": ["s11"]},
+    {"name": "Vitiges", "title": "King", "years": [536, 540], "did": null, "src": ["s11"]},
+    {"name": "Justinian I", "title": "Emperor", "years": [536, 565], "did": null, "src": ["s12"]},
+    {"name": "Justin II", "title": "Emperor", "years": [565, 574], "did": null, "src": ["s12"]},
+    {"name": "Tiberius II Constantine", "title": "Emperor", "years": [574, 582], "did": null, "src": ["s12"]},
+    {"name": "Maurice", "title": "Emperor", "years": [582, 602], "did": null, "src": ["s12"]},
+    {"name": "Phocas", "title": "Emperor", "years": [602, 610], "did": null, "src": ["s12"]},
+    {"name": "Heraclius", "title": "Emperor", "years": [610, 641], "did": null, "src": ["s12"]},
+    {"name": "Constans II", "title": "Emperor", "years": [641, 668], "did": "names Basilius duke in 661", "src": ["s12", "s2"]},
+    {"name": "Constantine IV", "title": "Emperor", "years": [668, 685], "did": null, "src": ["s12"]},
+    {"name": "Justinian II", "title": "Emperor", "years": [685, 695], "did": null, "src": ["s12"]},
+    {"name": "Leontius", "title": "Emperor", "years": [695, 698], "did": null, "src": ["s12"]},
+    {"name": "Tiberios III", "title": "Emperor", "years": [698, 705], "did": null, "src": ["s12"]},
+    {"name": "Justinian II", "title": "Emperor", "years": [705, 711], "did": null, "src": ["s12"]},
+    {"name": "Philippikos Bardanes", "title": "Emperor", "years": [711, 713], "did": null, "src": ["s12"]},
+    {"name": "Anastasios II", "title": "Emperor", "years": [713, 715], "did": null, "src": ["s12"]},
+    {"name": "Theodosios III", "title": "Emperor", "years": [715, 717], "did": null, "src": ["s12"]},
+    {"name": "Leo III the Syrian", "title": "Emperor", "years": [717, 741], "did": null, "src": ["s12"]},
+    {"name": "Konstantinos V", "title": "Emperor", "years": [741, 775], "did": null, "src": ["s12"]}
+   ],
+   "people": {
+    "count": [{"min": 30000, "max": 35000, "year": 568}],
+    "language": "Greek and Latin",
+    "religion": "Christian",
+    "food": null,
+    "clothes": null,
+    "work": null,
+    "money": null,
+    "src": ["s2"],
+    "note": "30,000 to 35,000 at the time of the Lombard invasion of Italy"
+   },
+   "city": {"look": "The old walled town, smaller than before", "has": ["walls", "churches", "port"], "area_km2": null},
+   "standing": [],
+   "known_people": [
+    {
+     "name": "Romulus Augustulus",
+     "title": "last emperor of the West",
+     "years": [476, 476],
+     "did": "sent here into exile",
+     "src": ["s1", "s2"],
+     "years_are": "seen in the source, not the whole reign"
+    },
+    {
+     "name": "Belisarius",
+     "title": "general",
+     "years": [536, 536],
+     "did": "takes the city for Byzantium through an aqueduct",
+     "src": ["s2"],
+     "years_are": "seen in the source, not the whole reign"
+    },
+    {"name": "Basilius", "title": "duke", "years": [661, 661], "did": "first native duke", "src": ["s2"], "years_are": "seen in the source, not the whole reign"}
+   ],
+   "events": [{"year": 536, "what": "Belisarius takes the city", "src": ["s1", "s2"]}, {"year": 543, "what": "Totila the Goth takes it after a siege", "src": ["s2", "s3"]}],
+   "src": ["s1", "s2"]
+  },
+  {
+   "years": [763, 1136],
+   "title": "Independent duchy",
+   "state": "Duchy of Naples",
+   "leaders": [
+    {
+     "name": "Stephen II",
+     "title": "duke",
+     "years": [763, 763],
+     "did": "turns from Constantinople to the Pope",
+     "src": ["s1", "s2"],
+     "years_are": "seen in the source, not the whole reign"
+    },
+    {
+     "name": "Sergius I",
+     "title": "duke",
+     "years": [840, 840],
+     "did": "makes the office pass from father to son",
+     "src": ["s2"],
+     "years_are": "seen in the source, not the whole reign"
+    },
+    {
+     "name": "Sergius IV",
+     "title": "duke",
+     "years": [1027, 1027],
+     "did": "gives Aversa to the Norman Rainulf Drengot",
+     "src": ["s1", "s2"],
+     "years_are": "seen in the source, not the whole reign"
+    }
+   ],
+   "people": {
+    "count": [{"min": 50000, "max": 50000, "year": 800}, {"min": 30000, "max": 30000, "year": 1000}],
+    "language": null,
+    "religion": "Christian",
+    "food": null,
+    "clothes": null,
+    "work": null,
+    "money": null,
+    "src": ["s2"]
+   },
+   "city": {"look": "A walled port city that rules itself", "has": ["walls", "churches", "port"], "area_km2": null},
+   "standing": [],
+   "known_people": null,
+   "events": [
+    {"year": 836, "what": "The city calls in Saracens against the Lombards", "src": ["s2"]},
+    {"year": 849, "what": "Its ships help to win a sea battle off Ostia", "src": ["s2"]},
+    {"year": 1027, "what": "Pandulf IV of Capua takes the city; the dukes are back three years later", "src": ["s1", "s2"]}
+   ],
+   "src": ["s1", "s2"]
+  },
+  {
+   "years": [1137, 1265],
+   "title": "Under the kings of Sicily",
+   "state": "Kingdom of Sicily",
+   "leaders": [
+    {
+     "name": "Roger II",
+     "title": "king of Sicily",
+     "years": [1137, 1137],
+     "did": "receives the surrender of the last duke",
+     "src": ["s1", "s2"],
+     "years_are": "seen in the source, not the whole reign"
+    },
+    {"name": "Frederick II, Holy Roman Emperor", "title": "King", "years": [1220, 1250], "did": "founds the university in 1224", "src": ["s13", "s1", "s2"]}
+   ],
+   "people": {
+    "count": [{"min": 30000, "max": 30000, "year": 1137}],
+    "language": null,
+    "religion": "Christian",
+    "food": null,
+    "clothes": null,
+    "work": "trade in the hands of Pisans and Genoese",
+    "money": null,
+    "src": ["s2"]
+   },
+   "city": {"look": "A provincial port with a new castle", "has": ["walls", "castle", "port", "university"], "area_km2": null},
+   "standing": ["castel-dell-ovo", "castel-capuano"],
+   "known_people": [
+    {
+     "name": "Constance",
+     "title": "empress",
+     "years": [1191, 1192],
+     "did": "held prisoner in Castel dell'Ovo",
+     "src": ["s1", "s2"],
+     "years_are": "seen in the source, not the whole reign"
+    }
+   ],
+   "events": [
+    {"year": 1191, "what": "The city holds out against a siege by Emperor Henry VI", "src": ["s1", "s2"]},
+    {"year": 1224, "what": "University founded", "src": ["s1", "s2"]}
+   ],
+   "src": ["s1", "s2"]
+  },
+  {
+   "years": [1266, 1441],
+   "title": "Angevin capital",
+   "state": "Kingdom of Naples",
+   "leaders": [
+    {"name": "Charles I of Anjou", "title": "king", "years": [1266, 1285], "did": "makes the city his capital and builds Castel Nuovo", "src": ["s1", "s2", "s5"]},
+    {"name": "Charles II", "title": "king", "years": [1285, 1309], "did": "enlarges the cathedral and rebuilds San Domenico", "src": ["s6", "s7"]},
+    {"name": "Robert", "title": "king", "years": [1309, 1343], "did": "the cathedral is completed under him", "src": ["s5", "s6"]},
+    {"name": "Joanna I", "title": "queen", "years": [1343, 1382], "did": "driven out for a time by Louis of Hungary", "src": ["s5"]},
+    {"name": "Charles III", "title": "king", "years": [1382, 1386], "did": null, "src": ["s5"]},
+    {"name": "Ladislaus", "title": "king", "years": [1386, 1414], "did": null, "src": ["s5"]},
+    {"name": "Joanna II", "title": "queen", "years": [1414, 1435], "did": "last of the Anjou of Naples", "src": ["s5"]},
+    {"name": "Rene", "title": "king", "years": [1438, 1442], "did": "loses the city to Alfonso of Aragon", "src": ["s2", "s3"]}
+   ],
+   "people": {
+    "count": [{"min": 60000, "max": 60000, "year": 1300}],
+    "language": null,
+    "religion": "Christian",
+    "food": null,
+    "clothes": null,
+    "work": "court, port, foreign merchants and bankers",
+    "money": null,
+    "src": ["s2"]
+   },
+   "city": {
+    "look": "A capital with a new sea castle, a hilltop fort, French Gothic churches and a cathedral over two early churches",
+    "has": ["walls", "castles", "cathedral", "port", "university"],
+    "area_km2": null
+   },
+   "standing": ["castel-dell-ovo", "castel-capuano", "castel-nuovo", "cathedral", "santa-chiara", "san-domenico"],
+   "known_people": null,
+   "events": [
+    {"year": 1294, "what": "Pope Celestine V resigns in Castel Nuovo", "src": ["s1"]},
+    {"year": 1313, "what": "Cathedral built", "src": ["s3"]},
+    {"year": 1347, "what": "Louis of Hungary sets out to take the kingdom", "src": ["s5"]},
+    {"year": 1382, "what": "Charles III of Durazzo becomes king", "src": ["s5"]}
+   ],
+   "src": ["s1", "s2", "s3", "s6"]
+  },
+  {
+   "years": [1442, 1502],
+   "title": "Aragonese capital",
+   "state": "Kingdom of Naples",
+   "leaders": [
+    {"name": "Alfonso I (Alfonso V of Aragon)", "title": "king", "years": [1442, 1458], "did": "takes the city and joins it with Sicily", "src": ["s1", "s2"]},
+    {
+     "name": "Ferdinand I (Ferrante)",
+     "title": "king",
+     "years": [1485, 1485],
+     "did": "stops a revolt of the barons",
+     "src": ["s1", "s3"],
+     "years_are": "seen in the source, not the whole reign"
+    }
+   ],
+   "people": {
+    "count": [{"min": 150000, "max": 150000, "year": 1500}],
+    "language": "Neapolitan is made official in 1442",
+    "religion": "Christian",
+    "food": null,
+    "clothes": null,
+    "work": null,
+    "money": null,
+    "src": ["s1", "s2"]
+   },
+   "city": {"look": "A royal Renaissance court in Castel Nuovo, printing presses from 1471", "has": ["walls", "castles", "cathedral", "port"], "area_km2": null},
+   "standing": ["castel-dell-ovo", "castel-capuano", "castel-nuovo", "cathedral", "santa-chiara", "san-domenico"],
+   "known_people": null,
+   "events": [
+    {"year": 1443, "what": "Alfonso makes his entry in February", "src": ["s2"]},
+    {"year": 1471, "what": "First printing press", "src": ["s3"]},
+    {"year": 1495, "what": "Charles VIII of France holds the city for a short time", "src": ["s2", "s3"]}
+   ],
+   "src": ["s1", "s2"]
+  },
+  {
+   "years": [1503, 1706],
+   "title": "Spanish viceroys",
+   "state": "Kingdom of Naples, ruled by the kings of Spain",
+   "leaders": [
+    {"name": "Charles V, Holy Roman Emperor", "title": "King", "years": [1516, 1556], "did": null, "src": ["s14"]},
+    {"name": "Philip II of Spain", "title": "King", "years": [1556, 1598], "did": null, "src": ["s14"]},
+    {"name": "Philip III of Spain", "title": "King", "years": [1598, 1621], "did": null, "src": ["s14"]},
+    {"name": "Philip IV of Spain", "title": "King", "years": [1621, 1665], "did": null, "src": ["s14"]},
+    {"name": "Charles II of Spain", "title": "King", "years": [1665, 1700], "did": null, "src": ["s14"]}
+   ],
+   "people": {
+    "count": [{"min": 275000, "max": 275000, "year": 1600}, {"min": 207000, "max": 207000, "year": 1700}],
+    "language": "Neapolitan and Spanish",
+    "religion": "Catholic",
+    "food": null,
+    "clothes": null,
+    "work": "court, port, crafts; many poor",
+    "money": null,
+    "src": ["s2"],
+    "wider": ["language"]
+   },
+   "city": {
+    "look": "One of the most crowded cities of Europe: a long straight street laid out by the viceroy, strong new walls, a palace on the bay and many churches",
+    "has": ["walls", "castles", "palaces", "churches", "port"],
+    "area_km2": null
+   },
+   "standing": ["castel-dell-ovo", "castel-capuano", "castel-nuovo", "cathedral", "santa-chiara", "san-domenico", "royal-palace"],
+   "known_people": [
+    {
+     "name": "Pedro Alvarez de Toledo",
+     "title": "viceroy",
+     "years": [1532, 1532],
+     "did": "lays out the street that bears his name and the new walls",
+     "src": ["s1", "s2", "s3", "s8"],
+     "years_are": "seen in the source, not the whole reign"
+    },
+    {
+     "name": "Masaniello",
+     "title": "fisherman",
+     "years": [1647, 1647],
+     "did": "leads the revolt against the taxes",
+     "src": ["s1", "s2"],
+     "years_are": "seen in the source, not the whole reign"
+    },
+    {
+     "name": "Domenico Fontana",
+     "title": "architect",
+     "years": [1600, 1600],
+     "did": "designs the royal palace",
+     "src": ["s4"],
+     "years_are": "seen in the source, not the whole reign"
+    }
+   ],
+   "events": [
+    {"year": 1528, "what": "Siege of Naples", "src": ["s3"]},
+    {"year": 1600, "what": "Royal Palace begun", "src": ["s4"]},
+    {"year": 1647, "what": "Revolt of Masaniello; a republic lasts until April 1648", "src": ["s1", "s2"]},
+    {"year": 1656, "what": "Plague kills about half of the people", "src": ["s1", "s2"]}
+   ],
+   "src": ["s1", "s2", "s4", "s8"]
+  },
+  {
+   "years": [1707, 1798],
+   "title": "Austrians, then Bourbon capital",
+   "state": "Kingdom of Naples",
+   "leaders": [
+    {"name": "Charles VI", "title": "emperor", "years": [1714, 1734], "did": "rules from Vienna through viceroys", "src": ["s1"]},
+    {
+     "name": "Charles III of Spain",
+     "title": "King",
+     "years": [1734, 1759],
+     "did": "rules as Charles of Bourbon; builds San Carlo and Capodimonte",
+     "src": ["s14", "s1", "s3"]
+    },
+    {
+     "name": "Ferdinand IV",
+     "title": "king",
+     "years": [1759, 1798],
+     "did": "flees to Palermo from the French",
+     "src": ["s1", "s2", "s3"],
+     "years_are": "seen in the source, not the whole reign"
+    }
+   ],
+   "people": {
+    "count": null,
+    "language": null,
+    "religion": "Catholic",
+    "food": null,
+    "clothes": null,
+    "work": "court, porcelain at Capodimonte, port; the poor are called lazzaroni",
+    "money": null,
+    "src": ["s1", "s2"]
+   },
+   "city": {
+    "look": "A royal capital with a great opera house, a palace on the hill of Capodimonte and a huge poorhouse",
+    "has": ["palaces", "theatre", "churches", "castles", "port"],
+    "area_km2": null
+   },
+   "standing": ["castel-dell-ovo", "castel-capuano", "castel-nuovo", "cathedral", "santa-chiara", "san-domenico", "royal-palace", "san-carlo", "albergo"],
+   "known_people": [{"name": "Giambattista Vico", "title": "philosopher", "years": null, "did": "lives in the city", "src": ["s1"]}],
+   "events": [
+    {"year": 1734, "what": "Charles of Bourbon takes the kingdom", "src": ["s2", "s3"]},
+    {"year": 1737, "what": "San Carlo theatre opens", "src": ["s1", "s3"]},
+    {"year": 1755, "what": "Work on the great city map of the Duke of Noja", "src": ["s1"]}
+   ],
+   "src": ["s1", "s2", "s3"]
+  },
+  {
+   "years": [1799, 1900],
+   "title": "Republic, kingdom, then an Italian city",
+   "state": "Kingdom of Naples, Kingdom of the Two Sicilies, then Kingdom of Italy",
+   "leaders": [
+    {"name": "Joseph Bonaparte", "title": "King", "years": [1806, 1808], "did": null, "src": ["s14"]},
+    {"name": "Joachim Murat", "title": "king of Naples", "years": [1808, 1815], "did": "begins the great square before the palace", "src": ["s1", "s2"]},
+    {"name": "Ferdinand II of the Two Sicilies", "title": "King", "years": [1830, 1859], "did": null, "src": ["s15"]},
+    {"name": "Victor Emmanuel II of Italy", "title": "King", "years": [1861, 1878], "did": null, "src": ["s16"]},
+    {"name": "Umberto I of Italy", "title": "King", "years": [1878, 1900], "did": null, "src": ["s16"]}
+   ],
+   "people": {
+    "count": [
+     {"min": 484026, "max": 484026, "year": 1861},
+     {"min": 489008, "max": 489008, "year": 1871},
+     {"min": 535206, "max": 535206, "year": 1881},
+     {"min": 496499, "max": 496499, "year": 1884}
+    ],
+    "language": null,
+    "religion": "Catholic",
+    "food": null,
+    "clothes": null,
+    "work": null,
+    "money": null,
+    "src": ["s2"]
+   },
+   "city": {
+    "look": "A great curved square before the palace, the first railway of Italy, then broad new streets cut through the poorest quarters",
+    "has": ["palaces", "squares", "theatre", "railway", "port"],
+    "area_km2": null
+   },
+   "standing": ["castel-dell-ovo", "castel-capuano", "castel-nuovo", "cathedral", "santa-chiara", "san-domenico", "royal-palace", "san-carlo", "albergo", "galleria"],
+   "known_people": [
+    {
+     "name": "Giuseppe Garibaldi",
+     "title": "general",
+     "years": [1860, 1860],
+     "did": "enters the city",
+     "src": ["s1", "s2"],
+     "years_are": "seen in the source, not the whole reign"
+    }
+   ],
+   "events": [
+    {"year": 1799, "what": "The Neapolitan Republic lasts from January to June", "src": ["s1", "s2"]},
+    {"year": 1839, "what": "Railway to Portici opens", "src": ["s1", "s3"]},
+    {"year": 1861, "what": "Joined to the Kingdom of Italy", "src": ["s2"]},
+    {"year": 1884, "what": "Cholera", "src": ["s2", "s3"]}
+   ],
+   "src": ["s1", "s2", "s3", "s4"]
+  }
+ ],
+ "places": [
+  {
+   "id": "castel-dell-ovo",
+   "name": "Castel dell'Ovo",
+   "kind": "castle",
+   "years": [1191, 1900],
+   "where": {"text": "on a small island at the shore", "near": null, "metres": null, "bearing": null},
+   "size": {"width": null, "depth": null, "height": null},
+   "made_of": null,
+   "look": "A sea castle on a rock",
+   "sure": {"level": "partly", "why": "The page names it for the captivity of Constance in 1191; when it was begun is not given"},
+   "src": ["s1", "s2"]
+  },
+  {
+   "id": "castel-capuano",
+   "name": "Castel Capuano",
+   "kind": "castle",
+   "years": [1165, 1900],
+   "where": {"text": null, "near": null, "metres": null, "bearing": null},
+   "size": {"width": null, "depth": null, "height": null},
+   "made_of": null,
+   "look": null,
+   "sure": {"level": "partly", "why": "Built under William I"},
+   "src": ["s2", "s3"]
+  },
+  {
+   "id": "castel-nuovo",
+   "name": "Castel Nuovo",
+   "kind": "castle",
+   "years": [1282, 1900],
+   "where": {"text": "on the harbour", "near": null, "metres": null, "bearing": null},
+   "size": {"width": null, "depth": null, "height": null},
+   "made_of": null,
+   "look": "The royal castle by the sea",
+   "sure": {"level": "documented", "why": "Built under Charles I; the timeline gives 1282"},
+   "src": ["s1", "s3"]
+  },
+  {
+   "id": "cathedral",
+   "name": "Naples Cathedral",
+   "kind": "church",
+   "years": [1313, 1900],
+   "where": {"text": "in the old town", "near": "center", "metres": 918, "bearing": 288},
+   "size": {"width": null, "depth": null, "height": null},
+   "made_of": null,
+   "look": "A Gothic church over the remains of two early Christian churches",
+   "sure": {"level": "documented", "why": "Begun under Charles I, finished under Robert; 1313 in the timeline"},
+   "src": ["s3", "s6"]
+  },
+  {
+   "id": "santa-chiara",
+   "name": "Santa Chiara",
+   "kind": "church",
+   "years": [1340, 1900],
+   "where": {"text": "in the old town", "near": null, "metres": null, "bearing": null},
+   "size": {"width": null, "depth": null, "height": null},
+   "made_of": null,
+   "look": null,
+   "sure": {"level": "documented", "why": "Year from the timeline"},
+   "src": ["s3"]
+  },
+  {
+   "id": "san-domenico",
+   "name": "San Domenico Maggiore",
+   "kind": "church",
+   "years": [1324, 1900],
+   "where": {"text": "on the square of the same name in the old town", "near": "center", "metres": 1320, "bearing": 264},
+   "size": {"width": null, "depth": null, "height": null},
+   "made_of": null,
+   "look": "A Gothic church and friary, with a tall carved column on the square",
+   "changes": [{"year": 1737, "what": "the plague column on the square is finished"}],
+   "sure": {"level": "partly", "why": "Rebuilt from the reign of Charles II"},
+   "src": ["s7"]
+  },
+  {
+   "id": "royal-palace",
+   "name": "Royal Palace",
+   "kind": "palace",
+   "years": [1616, 1900],
+   "where": {"text": "on the shore side of the great square, near Castel Nuovo", "near": "center", "metres": 2302, "bearing": 228},
+   "size": {"width": 169, "depth": null, "height": null, "text": "main front 169 m long"},
+   "made_of": ["brick", "piperno stone"],
+   "look": "A long regular front in three orders, in red brick and dark stone",
+   "changes": [{"year": 1837, "what": "fire, then rebuilt by Gaetano Genovese"}, {"year": 1888, "what": "eight statues of kings set in the front"}],
+   "sure": {"level": "documented", "why": "Begun in 1600; the front was done by 1616"},
+   "src": ["s4"]
+  },
+  {
+   "id": "san-carlo",
+   "name": "San Carlo Theatre",
+   "kind": "theatre",
+   "years": [1737, 1900],
+   "where": {"text": "beside the Royal Palace", "near": null, "metres": null, "bearing": null},
+   "size": {"width": null, "depth": null, "height": null},
+   "made_of": null,
+   "look": "A large opera house",
+   "sure": {"level": "documented", "why": "Year of opening is given"},
+   "src": ["s1", "s3"]
+  },
+  {
+   "id": "albergo",
+   "name": "Albergo dei Poveri",
+   "kind": "poorhouse",
+   "years": [1751, 1900],
+   "where": {"text": null, "near": null, "metres": null, "bearing": null},
+   "size": {"width": null, "depth": null, "height": null},
+   "made_of": null,
+   "look": "A huge hospice for the poor",
+   "sure": {"level": "partly", "why": "1751 is the year in the timeline"},
+   "src": ["s1", "s3"]
+  },
+  {
+   "id": "galleria",
+   "name": "Galleria Umberto I",
+   "kind": "arcade",
+   "years": [1891, 1900],
+   "where": {"text": "opposite San Carlo", "near": null, "metres": null, "bearing": null},
+   "size": {"width": null, "depth": null, "height": null},
+   "made_of": null,
+   "look": "A large shopping arcade",
+   "sure": {"level": "documented", "why": "Year is given"},
+   "src": ["s3"]
+  }
+ ],
+ "open": ["Size and look of the Greek walls", "Names and years of all the dukes", "How many people died in the plague of 1656?", "Building years of Castel dell'Ovo"],
+ "sources": {
+  "s1": {"title": "Naples (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Naples"},
+  "s2": {"title": "History of Naples (Wikipedia)", "url": "https://en.wikipedia.org/wiki/History_of_Naples"},
+  "s3": {"title": "Timeline of Naples (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Timeline_of_Naples"},
+  "s4": {"title": "Royal Palace of Naples (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Royal_Palace_of_Naples"},
+  "s5": {"title": "Capetian House of Anjou (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Capetian_House_of_Anjou"},
+  "s6": {"title": "Naples Cathedral (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Naples_Cathedral"},
+  "s7": {"title": "San Domenico Maggiore (Wikipedia)", "url": "https://en.wikipedia.org/wiki/San_Domenico_Maggiore"},
+  "s8": {"title": "Carmine Castle (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Carmine_Castle"},
+  "s9": {"title": "Rulers: Roman Empire", "url": "https://www.wikidata.org/wiki/Q2277"},
+  "s10": {"title": "Rulers: Kingdom of Odoacer", "url": "https://www.wikidata.org/wiki/Q3755547"},
+  "s11": {"title": "Rulers: Ostrogothic Kingdom", "url": "https://www.wikidata.org/wiki/Q583038"},
+  "s12": {"title": "Rulers: Eastern Roman (Byzantine) Empire", "url": "https://www.wikidata.org/wiki/Q12544"},
+  "s13": {"title": "Rulers: Kingdom of Sicily", "url": "https://www.wikidata.org/wiki/Q188586"},
+  "s14": {"title": "Rulers: Kingdom of Naples", "url": "https://www.wikidata.org/wiki/Q173065"},
+  "s15": {"title": "Rulers: Kingdom of the Two Sicilies", "url": "https://www.wikidata.org/wiki/Q180393"},
+  "s16": {"title": "Rulers: Kingdom of Italy", "url": "https://www.wikidata.org/wiki/Q172579"}
+ }
+}

@@ -1,0 +1,248 @@
+{
+ "people": {
+  "floris5": {
+   "name": "Floris V",
+   "life": null,
+   "page": "History of Amsterdam"
+  },
+  "jan1": {
+   "name": "Jan I van Amstel",
+   "life": null,
+   "page": "History of Amsterdam"
+  },
+  "gwijde": {
+   "name": "Gwijde van Henegouwen",
+   "life": null,
+   "page": "History of Amsterdam"
+  },
+  "philip2": {
+   "name": "Philip II of Spain",
+   "life": null,
+   "page": "History of Amsterdam"
+  },
+  "william1": {
+   "name": "William I of Orange",
+   "life": null,
+   "page": "History of Amsterdam"
+  },
+  "cornelis": {
+   "name": "Cornelis de Graeff",
+   "life": null,
+   "page": "History of Amsterdam"
+  },
+  "andries": {
+   "name": "Andries de Graeff",
+   "life": null,
+   "page": "History of Amsterdam"
+  },
+  "napoleon": {
+   "name": "Napoleon",
+   "life": null,
+   "page": "History of Amsterdam"
+  },
+  "louis": {
+   "name": "Louis Bonaparte",
+   "life": null,
+   "page": "History of Amsterdam"
+  }
+ },
+ "groups": {
+  "amstel": {
+   "name": "Van Amstel family",
+   "kind": "lords of the land",
+   "page": "History of Amsterdam"
+  },
+  "regents": {
+   "name": "Regents of Amsterdam",
+   "kind": "closed circle of rich families",
+   "page": "History of Amsterdam"
+  },
+  "voc": {
+   "name": "Dutch East India Company",
+   "kind": "trading company",
+   "page": "History of Amsterdam"
+  },
+  "catholics": {
+   "name": "Catholic city government",
+   "kind": "city council",
+   "page": "Timeline of Amsterdam"
+  },
+  "protestants": {
+   "name": "Protestant party",
+   "kind": "religious party",
+   "page": "History of Amsterdam"
+  },
+  "citizens": {
+   "name": "Citizens of Amsterdam",
+   "kind": "crowd",
+   "page": "History of Amsterdam"
+  }
+ },
+ "power": [
+  {
+   "who": "regents",
+   "holds": [
+    "office",
+    "money",
+    "tax"
+   ],
+   "years": [
+    1578,
+    null
+   ],
+   "what": "run the city and pay the largest share of taxes in Holland",
+   "page": "History of Amsterdam"
+  },
+  {
+   "who": "voc",
+   "holds": [
+    "money"
+   ],
+   "years": [
+    1602,
+    null
+   ],
+   "what": "sells shares to the public and trades with Asia",
+   "page": "History of Amsterdam"
+  },
+  {
+   "who": "amstel",
+   "holds": [
+    "office"
+   ],
+   "years": [
+    1105,
+    1303
+   ],
+   "what": "hold the land for the bishop of Utrecht",
+   "page": "History of Amsterdam"
+  }
+ ],
+ "ties": [
+  {
+   "from": "jan1",
+   "tie": "member",
+   "to": "amstel",
+   "years": null,
+   "what": null,
+   "sure": "accepted",
+   "page": "History of Amsterdam"
+  },
+  {
+   "from": "cornelis",
+   "tie": "sibling",
+   "to": "andries",
+   "years": null,
+   "what": null,
+   "sure": "accepted",
+   "page": "History of Amsterdam"
+  },
+  {
+   "from": "cornelis",
+   "tie": "member",
+   "to": "regents",
+   "years": [
+    1650,
+    1672
+   ],
+   "what": null,
+   "sure": "accepted",
+   "page": "History of Amsterdam"
+  },
+  {
+   "from": "andries",
+   "tie": "member",
+   "to": "regents",
+   "years": [
+    1650,
+    1672
+   ],
+   "what": null,
+   "sure": "accepted",
+   "page": "History of Amsterdam"
+  },
+  {
+   "from": "napoleon",
+   "tie": "sibling",
+   "to": "louis",
+   "years": null,
+   "what": null,
+   "sure": "accepted",
+   "page": "History of Amsterdam"
+  },
+  {
+   "from": "napoleon",
+   "tie": "appoints",
+   "to": "louis",
+   "years": [
+    1806,
+    1806
+   ],
+   "what": "king of Holland",
+   "sure": "accepted",
+   "page": "History of Amsterdam"
+  },
+  {
+   "from": "william1",
+   "tie": "rival",
+   "to": "philip2",
+   "years": [
+    1572,
+    1578
+   ],
+   "what": "leads the revolt; his side blocks the port of the city",
+   "sure": "accepted",
+   "page": "History of Amsterdam"
+  },
+  {
+   "from": "floris5",
+   "tie": "patron",
+   "to": "citizens",
+   "years": [
+    1275,
+    1275
+   ],
+   "what": "frees them from tolls",
+   "sure": "accepted",
+   "page": "History of Amsterdam"
+  },
+  {
+   "from": "gwijde",
+   "tie": "patron",
+   "to": "citizens",
+   "years": [
+    1306,
+    1306
+   ],
+   "what": "gives city rights",
+   "sure": "accepted",
+   "page": "History of Amsterdam"
+  }
+ ],
+ "turns": [
+  {
+   "year": 1578,
+   "from": "catholics",
+   "to": "protestants",
+   "how": "revolt",
+   "what": "the Alteratie, without blood",
+   "page": "History of Amsterdam"
+  },
+  {
+   "year": 1810,
+   "from": "louis",
+   "to": "napoleon",
+   "how": "annexation",
+   "what": "Holland joins the French Empire",
+   "page": "History of Amsterdam"
+  },
+  {
+   "year": 1813,
+   "from": "napoleon",
+   "to": "citizens",
+   "how": "revolt",
+   "what": "the citizens rise on 16 November and drive out the last French",
+   "page": "History of Amsterdam"
+  }
+ ]
+}

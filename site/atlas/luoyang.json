@@ -1,0 +1,555 @@
+{
+ "id": "luoyang",
+ "name": "Luoyang",
+ "at": [34.6197, 112.4539],
+ "years": [-1036, 1900],
+ "about": "A city on the north bank of the Luo River in Henan, capital of one dynasty after another from the Eastern Zhou to the Tang. It was burned and moved so often that the capitals lie beside and on top of each other.",
+ "eras": [
+  {
+   "years": [-1036, -772],
+   "title": "Chengzhou and Wangcheng, the second seat of the Zhou",
+   "state": "Zhou",
+   "leaders": null,
+   "people": {"count": null, "language": null, "religion": null, "food": null, "clothes": null, "work": null, "money": null},
+   "city": {"look": "Two settlements 15 km apart: Chengzhou in the east, Wangcheng in the west, under the modern city", "has": ["royal seats"], "area_km2": null},
+   "standing": [],
+   "known_people": [{"name": "Duke of Zhou", "title": "duke", "years": null, "did": "builds Chengzhou and brings the Nine Tripod Cauldrons to it from Haojing", "src": ["s1"]}],
+   "events": [{"year": -1036, "what": "The Duke of Zhou builds Chengzhou for the captured nobles of the fallen Shang", "src": ["s1"]}],
+   "src": ["s1"]
+  },
+  {
+   "years": [-771, -222],
+   "title": "Capital of the Eastern Zhou",
+   "state": "Eastern Zhou",
+   "leaders": null,
+   "people": {"count": null, "language": null, "religion": null, "food": null, "clothes": null, "work": null, "money": null},
+   "city": {"look": "First Wangcheng is the royal city, from 510 BC Chengzhou", "has": ["royal seats"], "area_km2": null},
+   "standing": ["wangcheng"],
+   "known_people": null,
+   "events": [
+    {"year": -771, "what": "Wangcheng becomes the capital of the Eastern Zhou", "src": ["s1"]},
+    {"year": -510, "what": "The Zhou capital moves to Chengzhou", "src": ["s1"]}
+   ],
+   "src": ["s1"]
+  },
+  {
+   "years": [-221, 24],
+   "title": "No longer the first capital: Qin and Western Han",
+   "state": "Qin, then Han",
+   "leaders": [
+    {"name": "Qin Shi Huang", "title": "Emperor", "years": [-221, -210], "did": null, "src": ["s2"]},
+    {"name": "Qin Er Shi", "title": "Emperor", "years": [-210, -207], "did": null, "src": ["s2"]},
+    {
+     "name": "Emperor Gaozu of Han",
+     "title": "ruler",
+     "years": [-202, -195],
+     "did": "is said to have visited and thought of making it his capital, then chose Chang'an on the advice of his ministers",
+     "src": ["s3", "s1"]
+    },
+    {"name": "Emperor Wen of Han", "title": "ruler", "years": [-195, -157], "did": null, "src": ["s3"]},
+    {"name": "Emperor Jing of Han", "title": "ruler", "years": [-157, -141], "did": null, "src": ["s3"]},
+    {"name": "Emperor Wu of Han", "title": "ruler", "years": [-141, -87], "did": null, "src": ["s3"]},
+    {"name": "Emperor Zhao of Han", "title": "ruler", "years": [-87, -74], "did": null, "src": ["s3"]},
+    {"name": "Emperor Xuan of Han", "title": "ruler", "years": [-74, -48], "did": null, "src": ["s3"]},
+    {"name": "Emperor Yuan of Han", "title": "ruler", "years": [-48, -33], "did": null, "src": ["s3"]},
+    {"name": "Emperor Chengdy of Han", "title": "ruler", "years": [-33, -7], "did": null, "src": ["s3"]},
+    {"name": "Emperor Ai of Han", "title": "ruler", "years": [-7, -1], "did": null, "src": ["s3"]},
+    {"name": "Emperor Ping of Han", "title": "ruler", "years": [-1, 6], "did": null, "src": ["s3"]},
+    {"name": "Ruzi Ying", "title": "Emperor", "years": [6, 9], "did": null, "src": ["s3"]},
+    {"name": "Wang Mang", "title": "Emperor", "years": [9, 23], "did": null, "src": ["s3"]},
+    {"name": "Emperor Gengshi of Han", "title": "ruler", "years": [23, 25], "did": null, "src": ["s3"]}
+   ],
+   "people": {"count": null, "language": null, "religion": null, "food": null, "clothes": null, "work": null, "money": null},
+   "city": {"look": "Under Qin the chief minister Lu Buwei holds the place and has it built up and embellished", "has": null, "area_km2": null},
+   "standing": [],
+   "known_people": [{"name": "Lu Buwei", "title": "chief minister of Qin", "years": null, "did": "is given Luoyang and starts programs to develop and beautify it", "src": ["s1"]}],
+   "src": ["s1"]
+  },
+  {
+   "years": [25, 219],
+   "title": "Walled capital of the Eastern Han, burned in 189 and 190",
+   "state": "Eastern Han",
+   "leaders": [
+    {"name": "Emperor Gengshi of Han", "title": "ruler", "years": [23, 25], "did": null, "src": ["s3"]},
+    {
+     "name": "Emperor Guangwu of Han",
+     "title": "ruler",
+     "years": [25, 57],
+     "did": "makes Luoyang the capital on 27 November 25 and opens its great altars the next year",
+     "src": ["s3", "s1"]
+    },
+    {"name": "Emperor Ming of Han", "title": "ruler", "years": [57, 75], "did": null, "src": ["s3"]},
+    {"name": "Emperor Zhang of Han", "title": "ruler", "years": [75, 88], "did": null, "src": ["s3"]},
+    {"name": "Emperor He of Han", "title": "ruler", "years": [88, 106], "did": null, "src": ["s3"]},
+    {"name": "Emperor An of Han", "title": "ruler", "years": [106, 125], "did": null, "src": ["s3"]},
+    {"name": "Emperor Shun of Han", "title": "ruler", "years": [125, 144], "did": null, "src": ["s3"]},
+    {"name": "Emperor Chong of Han", "title": "ruler", "years": [144, 145], "did": null, "src": ["s3"]},
+    {"name": "Emperor Zhi of Han", "title": "ruler", "years": [145, 146], "did": null, "src": ["s3"]},
+    {"name": "Emperor Huan of Han", "title": "ruler", "years": [146, 168], "did": null, "src": ["s3"]},
+    {"name": "Emperor Ling of Han", "title": "ruler", "years": [168, 189], "did": null, "src": ["s3"]},
+    {
+     "name": "Emperor Xian of Han",
+     "title": "ruler",
+     "years": [189, 220],
+     "did": "loses his capital when the court is moved in 190, and is held in Xuchang by Cao Cao from 196",
+     "src": ["s3", "s1"]
+    }
+   ],
+   "people": {
+    "count": null,
+    "language": null,
+    "religion": null,
+    "food": null,
+    "clothes": null,
+    "work": "government, learning at the Imperial University, sky watching for the court; goods come up a canal from the Luo",
+    "money": null,
+    "src": ["s1"]
+   },
+   "city": {
+    "look": "A walled rectangle 4 km long and 2.5 km wide. A Southern and a Northern Palace are joined by a covered way, with altars, a university and an observatory beside them",
+    "has": ["walls", "palaces", "altars", "a university", "an observatory", "a canal"],
+    "area_km2": 10
+   },
+   "standing": ["walls-of-han-luoyang", "southern-palace", "northern-palace", "spiritual-terrace"],
+   "known_people": [
+    {
+     "name": "Dong Zhuo",
+     "title": "chancellor and warlord",
+     "years": [190, 190],
+     "did": "has his soldiers plunder and raze the city, and the court moves to Chang'an",
+     "src": ["s1"],
+     "years_are": "seen in the source, not the whole reign"
+    }
+   ],
+   "events": [
+    {"year": 25, "what": "Emperor Guangwu makes Luoyang the capital", "src": ["s1"]},
+    {"year": 29, "what": "The Imperial University is restored", "src": ["s1"]},
+    {"year": 48, "what": "The Yang Canal links the capital to the Luo River", "src": ["s1"]},
+    {"year": 166, "what": "A mission said to come from the Roman ruler Andun reaches the city, after landing in what is now Vietnam", "src": ["s1"]},
+    {"year": 189, "what": "The capital burns on 24 September", "src": ["s1"]},
+    {"year": 190, "what": "Dong Zhuo has the city plundered and razed; the court leaves for Chang'an", "src": ["s1"]}
+   ],
+   "src": ["s1"]
+  },
+  {
+   "years": [220, 310],
+   "title": "Capital again under Wei and Jin",
+   "state": "Wei, then Jin",
+   "leaders": [
+    {"name": "Emperor Xian of Han", "title": "ruler", "years": [189, 220], "did": null, "src": ["s3"]},
+    {"name": "Cao Pi", "title": "Emperor", "years": [220, 226], "did": "makes Luoyang the capital of Wei in 220", "src": ["s4", "s1"]},
+    {"name": "Cao Rui", "title": "Emperor", "years": [226, 239], "did": null, "src": ["s4"]},
+    {"name": "Cao Fang", "title": "Emperor", "years": [239, 254], "did": null, "src": ["s4"]},
+    {"name": "Cao Mao", "title": "Emperor", "years": [254, 260], "did": null, "src": ["s4"]},
+    {"name": "Cao Huan", "title": "Emperor", "years": [260, 265], "did": null, "src": ["s4"]},
+    {"name": "Emperor Wu of Jin", "title": "ruler", "years": [266, 290], "did": null, "src": ["s5"]},
+    {"name": "Emperor Hui of Jin", "title": "ruler", "years": [290, 307], "did": null, "src": ["s5"]},
+    {"name": "Emperor Huai of Jin", "title": "ruler", "years": [307, 311], "did": null, "src": ["s5"]}
+   ],
+   "people": {
+    "count": [{"min": 600000, "max": 600000, "year": 300}],
+    "language": null,
+    "religion": null,
+    "food": null,
+    "clothes": null,
+    "work": null,
+    "money": null,
+    "note": "600,000 at the height of Jin rule; the page gives no year, 300 stands for it",
+    "src": ["s1"]
+   },
+   "city": {"look": "The Han city is rebuilt as a capital, and at its height is perhaps the second largest city in the world", "has": null, "area_km2": null},
+   "standing": ["walls-of-han-luoyang"],
+   "known_people": null,
+   "events": [{"year": 220, "what": "Cao Pi declares Luoyang the capital of Wei", "src": ["s1"]}],
+   "src": ["s1"]
+  },
+  {
+   "years": [311, 492],
+   "title": "Sacked and fought over",
+   "state": "Han-Zhao, Later Zhao, Jin, Liu Song and Northern Wei in turn",
+   "leaders": [
+    {"name": "Emperor Huai of Jin", "title": "ruler", "years": [307, 311], "did": null, "src": ["s5"]},
+    {"name": "Emperor Taiwu of Northern Wei", "title": "ruler", "years": [423, 452], "did": null, "src": ["s6"]},
+    {"name": "Emperor Wencheng of Northern Wei", "title": "ruler", "years": [452, 465], "did": null, "src": ["s6"]},
+    {"name": "Emperor Xianwen of Northern Wei", "title": "ruler", "years": [465, 471], "did": null, "src": ["s6"]},
+    {"name": "Emperor Xiaowen of Northern Wei", "title": "ruler", "years": [471, 499], "did": null, "src": ["s6"]}
+   ],
+   "people": {"count": null, "language": null, "religion": null, "food": null, "clothes": null, "work": null, "money": null},
+   "city": {"look": "A razed capital between rival states", "has": ["ruins"], "area_km2": null},
+   "standing": ["walls-of-han-luoyang"],
+   "known_people": [
+    {
+     "name": "Tan Daoji",
+     "title": "general of the Jin",
+     "years": [416, 416],
+     "did": "takes Luoyang in the winter of 416",
+     "src": ["s1"],
+     "years_are": "seen in the source, not the whole reign"
+    }
+   ],
+   "events": [
+    {"year": 311, "what": "Forces of Han-Zhao sack and raze the city, the Disaster of Yongjia", "src": ["s1"]},
+    {"year": 328, "what": "Later Zhao beats Han-Zhao in battle here", "src": ["s1"]},
+    {"year": 416, "what": "The city falls to the Jin general Tan Daoji", "src": ["s1"]},
+    {"year": 422, "what": "Northern Wei captures the city", "src": ["s1"]},
+    {"year": 430, "what": "The Liu Song take it back for a time", "src": ["s1"]}
+   ],
+   "src": ["s1"]
+  },
+  {
+   "years": [493, 603],
+   "title": "Buddhist capital of Northern Wei, emptied in 534",
+   "state": "Northern Wei, later Northern Qi and Northern Zhou, Sui",
+   "leaders": [
+    {
+     "name": "Emperor Xiaowen of Northern Wei",
+     "title": "ruler",
+     "years": [471, 499],
+     "did": "moves his capital here from Datong in 493 and begins the Longmen caves",
+     "src": ["s6", "s1"]
+    },
+    {"name": "Emperor Xuanwu of Northern Wei", "title": "ruler", "years": [499, 515], "did": null, "src": ["s6"]},
+    {"name": "Emperor Xiaoming of Northern Wei", "title": "ruler", "years": [515, 528], "did": null, "src": ["s6"]},
+    {"name": "Emperor Xiaozhuang of Northern Wei", "title": "ruler", "years": [528, 531], "did": null, "src": ["s6"]},
+    {"name": "Emperor Jiemin of Northern Wei", "title": "ruler", "years": [531, 532], "did": null, "src": ["s6"]},
+    {"name": "Emperor Xiaowu of Northern Wei", "title": "ruler", "years": [532, 534], "did": null, "src": ["s6"]},
+    {"name": "Emperor Wenxuan of Northern Qi", "title": "ruler", "years": [550, 559], "did": null, "src": ["s7"]},
+    {"name": "Emperor Fei of Northern Qi", "title": "ruler", "years": [559, 560], "did": null, "src": ["s7"]},
+    {"name": "Emperor Xiaozhao of Northern Qi", "title": "ruler", "years": [560, 561], "did": null, "src": ["s7"]},
+    {"name": "Emperor Wu of Northern Zhou", "title": "ruler", "years": [560, 578], "did": null, "src": ["s8"]},
+    {"name": "Emperor Wucheng of Northern Qi", "title": "ruler", "years": [561, 565], "did": null, "src": ["s7"]},
+    {"name": "Gao Wei", "title": "Emperor", "years": [565, 577], "did": null, "src": ["s7"]},
+    {"name": "Emperor Xuan of Northern Zhou", "title": "ruler", "years": [578, 579], "did": null, "src": ["s8"]},
+    {"name": "Emperor Jing of Northern Zhou", "title": "ruler", "years": [579, 581], "did": null, "src": ["s8"]},
+    {"name": "Emperor Wen of Sui", "title": "ruler", "years": [581, 604], "did": null, "src": ["s9"]}
+   ],
+   "people": {
+    "count": [{"min": 150000, "max": null, "year": 495}, {"min": 600000, "max": 600000, "year": 530}],
+    "language": null,
+    "religion": "Buddhism, with a great new temple and caves cut as chapels",
+    "food": null,
+    "clothes": null,
+    "work": null,
+    "money": null,
+    "note": "More than 150,000 people were moved in by 495; 600,000 is the height under Northern Wei, without a year on the page",
+    "src": ["s1"]
+   },
+   "city": {
+    "look": "A new capital crowded with people moved from the north, with the very tall pagoda of the Yongning Temple. Cave chapels are cut into the cliffs at Longmen. After 534 the city is destroyed and empty",
+    "has": ["temples", "pagodas", "cave chapels"],
+    "area_km2": null
+   },
+   "standing": ["yongning-temple", "longmen-grottoes"],
+   "known_people": [
+    {
+     "name": "Gao Huan",
+     "title": "warlord",
+     "years": [534, 534],
+     "did": "takes the city, destroys it and drives its people to his capital Ye",
+     "src": ["s1"],
+     "years_are": "seen in the source, not the whole reign"
+    }
+   ],
+   "events": [
+    {"year": 493, "what": "Emperor Xiaowen moves the capital from Datong to Luoyang", "src": ["s1"]},
+    {"year": 495, "what": "More than 150,000 people have been moved to the city", "src": ["s1"]},
+    {"year": 534, "what": "Gao Huan destroys the city and forces its people to move to Ye", "src": ["s1"]}
+   ],
+   "src": ["s1"]
+  },
+  {
+   "years": [604, 906],
+   "title": "New city of the Sui and Eastern Capital of the Tang",
+   "state": "Sui, then Tang; Zhou of Wu Zetian from 690 to 705",
+   "leaders": [
+    {"name": "Emperor Wen of Sui", "title": "ruler", "years": [581, 604], "did": null, "src": ["s9"]},
+    {"name": "Emperor Yang of Sui", "title": "ruler", "years": [604, 618], "did": "founds the new Luoyang when he takes power in 604", "src": ["s9", "s1"]},
+    {"name": "Yang Tong", "title": "Emperor", "years": [618, 619], "did": null, "src": ["s10"]},
+    {"name": "Emperor Gaozu of Tang", "title": "ruler", "years": [619, 626], "did": null, "src": ["s10"]},
+    {"name": "Emperor Taizong of Tang", "title": "ruler", "years": [626, 649], "did": null, "src": ["s10"]},
+    {"name": "Emperor Gaozong of Tang", "title": "ruler", "years": [649, 683], "did": null, "src": ["s10"]},
+    {"name": "Emperor Ruizong of Tang", "title": "ruler", "years": [684, 690], "did": null, "src": ["s10"]},
+    {
+     "name": "Wu Zetian",
+     "title": "Empress",
+     "years": [690, 705],
+     "did": "makes it her capital under the name Shendu, Divine Capital, and raises a very tall palace",
+     "src": ["s10", "s1"]
+    },
+    {"name": "Emperor Zhongzong of Tang", "title": "ruler", "years": [705, 710], "did": null, "src": ["s10"]},
+    {"name": "Emperor Ruizong of Tang", "title": "ruler", "years": [710, 712], "did": null, "src": ["s10"]},
+    {"name": "Emperor Xuanzong of Tang", "title": "ruler", "years": [712, 756], "did": null, "src": ["s10"]},
+    {"name": "Emperor Suzong of Tang", "title": "ruler", "years": [756, 762], "did": null, "src": ["s10"]},
+    {"name": "Emperor Daizong of Tang", "title": "ruler", "years": [762, 779], "did": null, "src": ["s10"]},
+    {"name": "Emperor Dezong of Tang", "title": "ruler", "years": [779, 805], "did": null, "src": ["s10"]},
+    {"name": "Emperor Xianzong of Tang", "title": "ruler", "years": [805, 820], "did": null, "src": ["s10"]},
+    {"name": "Emperor Muzong of Tang", "title": "ruler", "years": [820, 824], "did": null, "src": ["s10"]},
+    {"name": "Emperor Jingzong of Tang", "title": "ruler", "years": [824, 827], "did": null, "src": ["s10"]},
+    {"name": "Emperor Wenzong of Tang", "title": "ruler", "years": [827, 840], "did": null, "src": ["s10"]},
+    {"name": "Emperor Wuzong of Tang", "title": "ruler", "years": [840, 846], "did": null, "src": ["s10"]},
+    {"name": "Emperor Xuánzong of Tang", "title": "ruler", "years": [846, 859], "did": null, "src": ["s10"]},
+    {"name": "Emperor Yizong of Tang", "title": "ruler", "years": [859, 873], "did": null, "src": ["s10"]},
+    {"name": "Emperor Xizong of Tang", "title": "ruler", "years": [873, 888], "did": null, "src": ["s10"]},
+    {"name": "Emperor Zhaozong of Tang", "title": "ruler", "years": [888, 900], "did": null, "src": ["s10"]},
+    {"name": "Emperor Zhaozong of Tang", "title": "ruler", "years": [901, 904], "did": null, "src": ["s10"]},
+    {"name": "Emperor Ai of Tang", "title": "ruler", "years": [904, 907], "did": null, "src": ["s10"]}
+   ],
+   "people": {
+    "count": [{"min": 1000000, "max": 1000000, "year": 750}],
+    "language": null,
+    "religion": "among others a community of Nestorian Christians, Sogdian women and their Han husbands",
+    "food": null,
+    "clothes": null,
+    "work": "civil and military service; Central Asians were often seen as tavern hosts and dancers",
+    "money": null,
+    "note": "Around one million at the height of the Tang; the page gives no year, 750 stands for it",
+    "src": ["s1"]
+   },
+   "city": {
+    "look": "A new city laid out after the model of Chang'an. Empress Wu adds a palace said to be the tallest in Chinese history",
+    "has": ["palaces", "granaries", "gates"],
+    "area_km2": null
+   },
+   "standing": ["longmen-grottoes", "palace-of-wu-zetian"],
+   "known_people": [
+    {
+     "name": "Lady An",
+     "title": "Sogdian Christian",
+     "years": [821, 821],
+     "did": "dies in 821; her epitaph and that of her husband Hua Xian were found here",
+     "src": ["s1"],
+     "years_are": "seen in the source, not the whole reign"
+    }
+   ],
+   "events": [
+    {"year": 604, "what": "Emperor Yang of Sui founds the new city", "src": ["s1"]},
+    {"year": 815, "what": "An officer buries his Sogdian Christian mother, her epitaph survives", "src": ["s1"]},
+    {"year": 821, "what": "Lady An, a Sogdian Christian, dies here", "src": ["s1"]}
+   ],
+   "src": ["s1"]
+  },
+  {
+   "years": [907, 1126],
+   "title": "Western Capital of the Song",
+   "state": "Later Tang and other short dynasties, then Song",
+   "leaders": [
+    {"name": "Emperor Ai of Tang", "title": "ruler", "years": [904, 907], "did": null, "src": ["s10"]},
+    {"name": "Emperor Zhuangzong of Later Tang", "title": "ruler", "years": [923, 926], "did": null, "src": ["s11"]},
+    {"name": "Li Siyuan", "title": "Emperor", "years": [926, 933], "did": null, "src": ["s11"]},
+    {"name": "Emperor Min of Later Tang", "title": "ruler", "years": [933, 934], "did": null, "src": ["s11"]},
+    {"name": "Li Congke", "title": "Emperor", "years": [934, 937], "did": null, "src": ["s11"]},
+    {"name": "Emperor Taizu of Song", "title": "ruler", "years": [960, 976], "did": "was born here, as Zhao Kuangyin, and founds the Song dynasty", "src": ["s12", "s1"]},
+    {"name": "Emperor Taizong of Song", "title": "ruler", "years": [976, 997], "did": null, "src": ["s12"]},
+    {"name": "Emperor Zhenzong of Song", "title": "ruler", "years": [997, 1022], "did": null, "src": ["s12"]},
+    {"name": "Emperor Renzong of Song", "title": "ruler", "years": [1022, 1063], "did": null, "src": ["s12"]},
+    {"name": "Emperor Yingzong of Song", "title": "ruler", "years": [1063, 1067], "did": null, "src": ["s12"]},
+    {"name": "Emperor Shenzong of Song", "title": "ruler", "years": [1067, 1085], "did": null, "src": ["s12"]},
+    {"name": "Emperor Zhezong of Song", "title": "ruler", "years": [1085, 1100], "did": null, "src": ["s12"]},
+    {"name": "Emperor Huizong of Song", "title": "ruler", "years": [1100, 1126], "did": null, "src": ["s12"]},
+    {"name": "Emperor Qinzong of Song", "title": "ruler", "years": [1126, 1127], "did": null, "src": ["s12"]}
+   ],
+   "people": {
+    "count": null,
+    "language": null,
+    "religion": null,
+    "food": "potstickers, which are said to begin in this time",
+    "clothes": null,
+    "work": "learning; some philosophers live here",
+    "money": null,
+    "src": ["s1"]
+   },
+   "city": {"look": "A city of learning with much new building", "has": null, "area_km2": null},
+   "standing": ["longmen-grottoes"],
+   "known_people": null,
+   "src": ["s1"]
+  },
+  {
+   "years": [1127, 1900],
+   "title": "Provincial city, called Henanfu",
+   "state": "Jin, Mongols, Yuan, Ming, Qing",
+   "leaders": [
+    {"name": "Emperor Taizong of Jin", "title": "ruler", "years": [1123, 1135], "did": null, "src": ["s13"]},
+    {"name": "Emperor Qinzong of Song", "title": "ruler", "years": [1126, 1127], "did": null, "src": ["s12"]},
+    {"name": "Emperor Gaozong of Song", "title": "ruler", "years": [1127, 1162], "did": null, "src": ["s12"]},
+    {"name": "Emperor Xizong of Jin", "title": "ruler", "years": [1135, 1150], "did": null, "src": ["s13"]},
+    {"name": "Emperor Hailingwang of Jin", "title": "ruler", "years": [1150, 1161], "did": null, "src": ["s13"]},
+    {"name": "Emperor Shizong of Jin", "title": "ruler", "years": [1161, 1189], "did": null, "src": ["s13"]},
+    {"name": "Emperor Zhangzong of Jin", "title": "ruler", "years": [1189, 1209], "did": null, "src": ["s13"]},
+    {"name": "Wanyan Yongji", "title": "Emperor", "years": [1209, 1213], "did": null, "src": ["s13"]},
+    {"name": "Emperor Xuanzong of Jin", "title": "ruler", "years": [1213, 1224], "did": null, "src": ["s13"]},
+    {"name": "Emperor Aizong of Jin", "title": "ruler", "years": [1224, 1234], "did": null, "src": ["s13"]},
+    {"name": "Ögedei Khan", "title": "Great Khan", "years": [1229, 1241], "did": null, "src": ["s14"]},
+    {"name": "Güyük Khan", "title": "Great Khan", "years": [1246, 1248], "did": null, "src": ["s14"]},
+    {"name": "Oghul Qaimish", "title": "Great Khan", "years": [1248, 1251], "did": null, "src": ["s14"]},
+    {"name": "Kublai Khan", "title": "Emperor", "years": [1271, 1294], "did": null, "src": ["s15"]},
+    {"name": "Temür Khan", "title": "Emperor", "years": [1294, 1307], "did": null, "src": ["s15"]},
+    {"name": "Külüg Khan", "title": "Emperor", "years": [1307, 1311], "did": null, "src": ["s15"]},
+    {"name": "Ayurbarwada Buyantu Khan", "title": "Emperor", "years": [1311, 1320], "did": null, "src": ["s15"]},
+    {"name": "Gegeen Khan", "title": "Emperor", "years": [1320, 1323], "did": null, "src": ["s15"]},
+    {"name": "Yesün Temür Khan", "title": "Emperor", "years": [1323, 1328], "did": null, "src": ["s15"]},
+    {"name": "Jayaatu Khan", "title": "Emperor", "years": [1328, 1332], "did": null, "src": ["s15"]},
+    {"name": "Toghon Temür", "title": "Emperor", "years": [1333, 1368], "did": null, "src": ["s15"]},
+    {"name": "Hongwu Emperor", "title": "ruler", "years": [1368, 1398], "did": null, "src": ["s16"]},
+    {"name": "Jianwen Emperor", "title": "ruler", "years": [1398, 1402], "did": null, "src": ["s16"]},
+    {"name": "Yongle Emperor", "title": "ruler", "years": [1402, 1424], "did": null, "src": ["s16"]},
+    {"name": "Hongxi Emperor", "title": "ruler", "years": [1424, 1425], "did": null, "src": ["s16"]},
+    {"name": "Xuande Emperor", "title": "ruler", "years": [1425, 1435], "did": null, "src": ["s16"]},
+    {"name": "Zhengtong Emperor", "title": "ruler", "years": [1435, 1449], "did": null, "src": ["s16"]},
+    {"name": "Jingtai Emperor", "title": "ruler", "years": [1449, 1457], "did": null, "src": ["s16"]},
+    {"name": "Zhengtong Emperor", "title": "ruler", "years": [1457, 1464], "did": null, "src": ["s16"]},
+    {"name": "Chenghua Emperor", "title": "ruler", "years": [1464, 1487], "did": null, "src": ["s16"]},
+    {"name": "Hongzhi Emperor", "title": "ruler", "years": [1487, 1505], "did": null, "src": ["s16"]},
+    {"name": "Zhengde Emperor", "title": "ruler", "years": [1505, 1521], "did": null, "src": ["s16"]},
+    {"name": "Jiajing Emperor of Ming", "title": "ruler", "years": [1521, 1567], "did": null, "src": ["s16"]},
+    {"name": "Longqing Emperor", "title": "ruler", "years": [1567, 1572], "did": null, "src": ["s16"]},
+    {"name": "Wanli", "title": "Emperor", "years": [1572, 1620], "did": null, "src": ["s16"]},
+    {"name": "Tianqi Emperor", "title": "ruler", "years": [1620, 1627], "did": null, "src": ["s16"]},
+    {"name": "Chongzhen Emperor", "title": "ruler", "years": [1627, 1644], "did": null, "src": ["s16"]},
+    {"name": "Shunzhi Emperor", "title": "ruler", "years": [1645, 1661], "did": null, "src": ["s17"]},
+    {"name": "Kangxi Emperor", "title": "ruler", "years": [1661, 1722], "did": null, "src": ["s17"]},
+    {"name": "Yongzheng Emperor", "title": "ruler", "years": [1722, 1735], "did": null, "src": ["s17"]},
+    {"name": "Qianlong Emperor", "title": "ruler", "years": [1735, 1796], "did": null, "src": ["s17"]},
+    {"name": "Jiaqing Emperor", "title": "ruler", "years": [1796, 1820], "did": null, "src": ["s17"]},
+    {"name": "Daoguang Emperor", "title": "ruler", "years": [1820, 1850], "did": null, "src": ["s17"]},
+    {"name": "Xianfeng Emperor", "title": "ruler", "years": [1850, 1861], "did": null, "src": ["s17"]},
+    {"name": "Tongzhi Emperor", "title": "ruler", "years": [1861, 1875], "did": null, "src": ["s17"]},
+    {"name": "Guangxu Emperor", "title": "ruler", "years": [1875, 1900], "did": null, "src": ["s17"]}
+   ],
+   "people": {"count": null, "language": null, "religion": null, "food": null, "clothes": null, "work": null, "money": null},
+   "city": {"look": "The pages say almost nothing about these centuries. The old town with its drum tower stands over the ruins of Wangcheng", "has": null, "area_km2": null},
+   "standing": ["longmen-grottoes"],
+   "known_people": null,
+   "src": ["s1"]
+  }
+ ],
+ "places": [
+  {
+   "id": "wangcheng",
+   "name": "Wangcheng",
+   "kind": "royal city",
+   "years": [-771, -256],
+   "where": {"text": "under the modern city, 15 km west of Chengzhou", "near": null, "metres": null, "bearing": null},
+   "size": {"width": null, "depth": null, "height": null},
+   "made_of": null,
+   "look": "Ruins under the modern city, some of them visible in a park",
+   "sure": {
+    "level": "partly",
+    "why": "The place is known from its ruins. The page gives no founding year, 771 BC is when it became the capital; 256 BC is only the end of the Zhou"
+   },
+   "src": ["s1"]
+  },
+  {
+   "id": "walls-of-han-luoyang",
+   "name": "City walls of Han Luoyang",
+   "kind": "walls",
+   "years": [25, 311],
+   "where": {"text": "around the Eastern Han capital, built over the older Chengzhou", "near": null, "metres": null, "bearing": null},
+   "size": {"width": 2500, "depth": 4000, "height": null, "text": "a rectangle 4 km from south to north and 2.5 km from west to east"},
+   "made_of": null,
+   "look": "A long walled rectangle with the Gu River just outside",
+   "changes": [{"year": 190, "what": "The city is razed by the soldiers of Dong Zhuo"}, {"year": 220, "what": "Capital again under Wei"}],
+   "sure": {"level": "partly", "why": "The size is on the page. The first year is that of the capital, the last that of the sack of 311"},
+   "src": ["s1"]
+  },
+  {
+   "id": "southern-palace",
+   "name": "Southern Palace",
+   "kind": "palace",
+   "years": [25, 190],
+   "where": {"text": "inside the Han walls, south part; about 3 km from the Northern Palace", "near": "northern-palace", "metres": 3000, "bearing": 180},
+   "size": {"width": null, "depth": null, "height": null},
+   "made_of": null,
+   "look": "A rectangular palace city, joined to the Northern Palace by a covered way",
+   "sure": {"level": "partly", "why": "Named and placed on the page, its own years are not given: they are those of the Han capital"},
+   "src": ["s1"]
+  },
+  {
+   "id": "northern-palace",
+   "name": "Northern Palace",
+   "kind": "palace",
+   "years": [25, 190],
+   "where": {"text": "inside the Han walls, north part; the covered way runs to the Southern Palace", "near": "walls-of-han-luoyang", "metres": null, "bearing": null},
+   "size": {"width": null, "depth": null, "height": null},
+   "made_of": null,
+   "look": "A rectangular palace city in the north of the walled town",
+   "sure": {"level": "partly", "why": "Named and placed on the page, its own years are not given: they are those of the Han capital"},
+   "src": ["s1"]
+  },
+  {
+   "id": "spiritual-terrace",
+   "name": "Spiritual Terrace",
+   "kind": "observatory",
+   "years": [56, 190],
+   "where": {"text": "at the Han capital", "near": null, "metres": null, "bearing": null},
+   "size": {"width": null, "depth": null, "height": null},
+   "made_of": null,
+   "look": "The main observatory of the emperors",
+   "sure": {"level": "partly", "why": "Built in 56. When it was lost is not on the page, 190 is the year the city was razed"},
+   "src": ["s1"]
+  },
+  {
+   "id": "yongning-temple",
+   "name": "Yongning Temple",
+   "kind": "temple",
+   "years": [493, 534],
+   "where": {"text": "in the Northern Wei capital", "near": null, "metres": null, "bearing": null},
+   "size": {"width": null, "depth": null, "height": null},
+   "made_of": null,
+   "look": "A Buddhist temple with the tallest pagoda in China",
+   "sure": {"level": "estimated", "why": "The page says only that it was built in the Northern Wei capital. The years are those of that capital"},
+   "src": ["s1"]
+  },
+  {
+   "id": "longmen-grottoes",
+   "name": "Longmen Grottoes",
+   "kind": "cave temples",
+   "years": [493, 1900],
+   "where": {"text": "in cliffs near the city", "near": null, "metres": null, "bearing": null},
+   "size": {"width": null, "depth": null, "height": null},
+   "made_of": ["rock"],
+   "look": "Chapels cut into the cliffs, with more than 30,000 Buddhist figures from the Northern Wei alone",
+   "sure": {"level": "documented", "why": "Still there. Begun when the capital moved in 493"},
+   "src": ["s1"]
+  },
+  {
+   "id": "palace-of-wu-zetian",
+   "name": "Palace of Empress Wu",
+   "kind": "palace",
+   "years": [690, 755],
+   "where": {"text": "on the site of the Sui and Tang city", "near": null, "metres": null, "bearing": null},
+   "size": {"width": null, "depth": null, "height": null},
+   "made_of": null,
+   "look": "Said to be the tallest palace in Chinese history",
+   "sure": {
+    "level": "estimated",
+    "why": "The page gives no years and no height. 690 is the start of her reign, 755 a guess for the rebellion of An Lushan, in which the city was damaged"
+   },
+   "src": ["s1"]
+  }
+ ],
+ "open": [
+  "How high were the pagoda of the Yongning Temple and the palace of Empress Wu?",
+  "What did the city look like from the Jin to the Qing? The pages say nothing about it",
+  "Where exactly did the Sui and Tang walls and the Dingding Gate stand?",
+  "How many people lived here between 1127 and 1900?"
+ ],
+ "sources": {
+  "s1": {"title": "Luoyang (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Luoyang"},
+  "s2": {"title": "Rulers: Qin Dynasty", "url": "https://www.wikidata.org/wiki/Q7183"},
+  "s3": {"title": "Rulers: Han Dynasty", "url": "https://www.wikidata.org/wiki/Q7209"},
+  "s4": {"title": "Rulers: Wei (Three Kingdoms)", "url": "https://www.wikidata.org/wiki/Q320930"},
+  "s5": {"title": "Rulers: Jin Dynasty (265 to 420)", "url": "https://www.wikidata.org/wiki/Q7352"},
+  "s6": {"title": "Rulers: Northern Wei", "url": "https://www.wikidata.org/wiki/Q875305"},
+  "s7": {"title": "Rulers: Northern Qi", "url": "https://www.wikidata.org/wiki/Q1143524"},
+  "s8": {"title": "Rulers: Northern Zhou", "url": "https://www.wikidata.org/wiki/Q551067"},
+  "s9": {"title": "Rulers: Sui Dynasty", "url": "https://www.wikidata.org/wiki/Q7405"},
+  "s10": {"title": "Rulers: Tang Dynasty", "url": "https://www.wikidata.org/wiki/Q9683"},
+  "s11": {"title": "Rulers: Five Dynasties and Ten Kingdoms", "url": "https://www.wikidata.org/wiki/Q268218"},
+  "s12": {"title": "Rulers: Song Dynasty", "url": "https://www.wikidata.org/wiki/Q7462"},
+  "s13": {"title": "Rulers: Jin Dynasty (1115 to 1234)", "url": "https://www.wikidata.org/wiki/Q5066"},
+  "s14": {"title": "Rulers: Mongol Empire", "url": "https://www.wikidata.org/wiki/Q12557"},
+  "s15": {"title": "Rulers: Yuan Dynasty", "url": "https://www.wikidata.org/wiki/Q7313"},
+  "s16": {"title": "Rulers: Ming Dynasty", "url": "https://www.wikidata.org/wiki/Q9903"},
+  "s17": {"title": "Rulers: Qing Dynasty", "url": "https://www.wikidata.org/wiki/Q8733"}
+ }
+}

@@ -1,0 +1,545 @@
+{
+ "id": "hanoi",
+ "name": "Hanoi",
+ "at": [21.0, 105.85],
+ "years": [-257, 1900],
+ "about": "A walled capital by the Red River, full of lakes, with an imperial citadel and a merchant quarter where each street had its own craft.",
+ "eras": [
+  {
+   "years": [-257, -112],
+   "title": "Snail citadel of Co Loa",
+   "state": "Au Lac, then Nanyue",
+   "leaders": [
+    {
+     "name": "Shu Pan",
+     "title": "king",
+     "years": [-257, -208],
+     "did": "builds the citadel of Co Loa as capital of Au Lac",
+     "src": ["s2"],
+     "years_are": "from the building of the citadel to his defeat"
+    },
+    {
+     "name": "Zhao Tuo",
+     "title": "king",
+     "years": [-208, -179],
+     "did": "beats Shu Pan and takes Co Loa; leaves local chiefs in charge",
+     "src": ["s1", "s2"],
+     "years_are": "seen in the source, not the whole reign"
+    }
+   ],
+   "people": {"count": null, "language": null, "religion": null, "food": null, "clothes": null, "work": null, "money": null},
+   "city": {"look": "A fortress of earth banks in the plain north of the Red River; the outer bank rings 600 hectares", "has": ["fort"], "area_km2": null},
+   "standing": ["co-loa"],
+   "known_people": null,
+   "events": [
+    {"year": -257, "what": "Co Loa is set up as the capital of Au Lac", "src": ["s2"]},
+    {"year": -208, "what": "Zhao Tuo takes it", "src": ["s2"]},
+    {"year": -179, "what": "The area is part of Nanyue", "src": ["s1", "s2"]}
+   ],
+   "src": ["s1", "s2"]
+  },
+  {
+   "years": [-111, 453],
+   "title": "Under the Han and after",
+   "state": "Han Empire, then the southern Chinese dynasties",
+   "leaders": [
+    {"name": "Emperor Wu of Han", "title": "ruler", "years": [-141, -87], "did": null, "src": ["s8"]},
+    {"name": "Zhao Jiande", "title": "King", "years": [-112, -111], "did": null, "src": ["s7"]},
+    {"name": "Emperor Zhao of Han", "title": "ruler", "years": [-87, -74], "did": null, "src": ["s8"]},
+    {"name": "Emperor Xuan of Han", "title": "ruler", "years": [-74, -48], "did": null, "src": ["s8"]},
+    {"name": "Emperor Yuan of Han", "title": "ruler", "years": [-48, -33], "did": null, "src": ["s8"]},
+    {"name": "Emperor Chengdy of Han", "title": "ruler", "years": [-33, -7], "did": null, "src": ["s8"]},
+    {"name": "Emperor Ai of Han", "title": "ruler", "years": [-7, -1], "did": null, "src": ["s8"]},
+    {"name": "Emperor Ping of Han", "title": "ruler", "years": [-1, 6], "did": null, "src": ["s8"]},
+    {"name": "Ruzi Ying", "title": "Emperor", "years": [6, 9], "did": null, "src": ["s8"]},
+    {"name": "Wang Mang", "title": "Emperor", "years": [9, 23], "did": null, "src": ["s8"]},
+    {"name": "Emperor Gengshi of Han", "title": "ruler", "years": [23, 25], "did": null, "src": ["s8"]},
+    {"name": "Emperor Guangwu of Han", "title": "ruler", "years": [25, 57], "did": null, "src": ["s8"]},
+    {"name": "Emperor Ming of Han", "title": "ruler", "years": [57, 75], "did": null, "src": ["s8"]},
+    {"name": "Emperor Zhang of Han", "title": "ruler", "years": [75, 88], "did": null, "src": ["s8"]},
+    {"name": "Emperor He of Han", "title": "ruler", "years": [88, 106], "did": null, "src": ["s8"]},
+    {"name": "Emperor An of Han", "title": "ruler", "years": [106, 125], "did": null, "src": ["s8"]},
+    {"name": "Emperor Shun of Han", "title": "ruler", "years": [125, 144], "did": null, "src": ["s8"]},
+    {"name": "Emperor Chong of Han", "title": "ruler", "years": [144, 145], "did": null, "src": ["s8"]},
+    {"name": "Emperor Zhi of Han", "title": "ruler", "years": [145, 146], "did": null, "src": ["s8"]},
+    {"name": "Emperor Huan of Han", "title": "ruler", "years": [146, 168], "did": null, "src": ["s8"]},
+    {"name": "Emperor Ling of Han", "title": "ruler", "years": [168, 189], "did": null, "src": ["s8"]},
+    {"name": "Emperor Xian of Han", "title": "ruler", "years": [189, 220], "did": null, "src": ["s8"]}
+   ],
+   "people": {"count": null, "language": null, "religion": null, "food": null, "clothes": null, "work": null, "money": null},
+   "city": {"look": "A river plain of chiefs and Chinese posts; Longbian is walled in 208", "has": ["fort"], "area_km2": null},
+   "standing": ["co-loa"],
+   "known_people": [
+    {"name": "Trung Trac and Trung Nhi", "title": "rebel queens", "years": null, "did": "rise against the Han in 40 and are beaten and killed", "src": ["s1"]},
+    {"name": "Ma Yuan", "title": "general", "years": null, "did": "puts down the rising with 32,000 men", "src": ["s1"]}
+   ],
+   "events": [
+    {"year": -111, "what": "The Han take Nanyue", "src": ["s1", "s2"]},
+    {"year": 40, "what": "The Trung sisters lead a rising and hold court upriver at Me Linh", "src": ["s1"]},
+    {"year": 208, "what": "Longbian is set up in its district", "src": ["s2"]},
+    {"year": 399, "what": "A Cham army besieges Longbian; Chinese troops break the siege", "src": ["s2"]}
+   ],
+   "src": ["s1", "s2"]
+  },
+  {
+   "years": [454, 865],
+   "title": "Songping",
+   "state": "Liu Song and later Chinese dynasties, Tang from 618",
+   "leaders": [
+    {"name": "Yang Tong", "title": "Emperor", "years": [618, 619], "did": null, "src": ["s9"]},
+    {"name": "Emperor Gaozu of Tang", "title": "ruler", "years": [619, 626], "did": null, "src": ["s9"]},
+    {"name": "Emperor Taizong of Tang", "title": "ruler", "years": [626, 649], "did": null, "src": ["s9"]},
+    {"name": "Emperor Gaozong of Tang", "title": "ruler", "years": [649, 683], "did": null, "src": ["s9"]},
+    {"name": "Emperor Ruizong of Tang", "title": "ruler", "years": [684, 690], "did": null, "src": ["s9"]},
+    {"name": "Wu Zetian", "title": "Empress", "years": [690, 705], "did": null, "src": ["s9"]},
+    {"name": "Emperor Zhongzong of Tang", "title": "ruler", "years": [705, 710], "did": null, "src": ["s9"]},
+    {"name": "Emperor Ruizong of Tang", "title": "ruler", "years": [710, 712], "did": null, "src": ["s9"]},
+    {"name": "Emperor Xuanzong of Tang", "title": "ruler", "years": [712, 756], "did": null, "src": ["s9"]},
+    {"name": "Emperor Suzong of Tang", "title": "ruler", "years": [756, 762], "did": null, "src": ["s9"]},
+    {"name": "Emperor Daizong of Tang", "title": "ruler", "years": [762, 779], "did": null, "src": ["s9"]},
+    {"name": "Emperor Dezong of Tang", "title": "ruler", "years": [779, 805], "did": null, "src": ["s9"]},
+    {"name": "Emperor Xianzong of Tang", "title": "ruler", "years": [805, 820], "did": null, "src": ["s9"]},
+    {"name": "Emperor Muzong of Tang", "title": "ruler", "years": [820, 824], "did": null, "src": ["s9"]},
+    {"name": "Emperor Jingzong of Tang", "title": "ruler", "years": [824, 827], "did": null, "src": ["s9"]},
+    {"name": "Emperor Wenzong of Tang", "title": "ruler", "years": [827, 840], "did": null, "src": ["s9"]},
+    {"name": "Emperor Wuzong of Tang", "title": "ruler", "years": [840, 846], "did": null, "src": ["s9"]},
+    {"name": "Emperor Xuánzong of Tang", "title": "ruler", "years": [846, 859], "did": null, "src": ["s9"]},
+    {"name": "Emperor Yizong of Tang", "title": "ruler", "years": [859, 873], "did": null, "src": ["s9"]}
+   ],
+   "people": {"count": null, "language": null, "religion": null, "food": null, "clothes": null, "work": null, "money": null},
+   "city": {"look": "A fortified seat of government on the south bank, rebuilt several times as a larger walled city", "has": ["fort", "walls"], "area_km2": null},
+   "standing": ["co-loa"],
+   "known_people": [{"name": "Zhang Boyi", "title": "governor", "years": null, "did": "rebuilds the citadel about 767", "src": ["s1", "s2"]}],
+   "events": [
+    {"year": 454, "what": "Songping becomes a commandery between this year and 464", "src": ["s1"]},
+    {"year": 544, "what": "Long Bien is the capital of Ly Bi's realm of Van Xuan", "src": ["s2"]},
+    {"year": 679, "what": "The Tang call the region Annan and Songping is its capital", "src": ["s1"]},
+    {"year": 767, "what": "Zhang Boyi rebuilds the citadel after a Javanese raid", "src": ["s1"]},
+    {"year": 863, "what": "Nanzhao and local rebels take the city", "src": ["s1", "s2"]}
+   ],
+   "src": ["s1", "s2"]
+  },
+  {
+   "years": [866, 1009],
+   "title": "Dai La, the big walled city",
+   "state": "Tang Empire, then local rulers",
+   "leaders": [
+    {
+     "name": "Gao Pian",
+     "title": "military governor",
+     "years": [866, 866],
+     "did": "retakes the city, walls it round and renames it",
+     "src": ["s1", "s2"],
+     "years_are": "seen in the source, not the whole reign"
+    },
+    {
+     "name": "Zeng Gun",
+     "title": "military governor",
+     "years": [880, 880],
+     "did": "driven out by his own troops",
+     "src": ["s1"],
+     "years_are": "seen in the source, not the whole reign"
+    }
+   ],
+   "people": {
+    "count": [{"min": 25000, "max": 25000, "year": 866}],
+    "language": null,
+    "religion": "local faiths and Buddhism, with some Nestorian Christians",
+    "food": null,
+    "clothes": null,
+    "work": "trade with Persians, Arabs, Indians, Chams and Javanese",
+    "money": null,
+    "src": ["s1"]
+   },
+   "city": {"look": "A wall 6,344 m around, in places more than 8 m high, with about 25,000 people and quarters of foreign traders", "has": ["walls", "fort"], "area_km2": null},
+   "standing": ["co-loa", "dai-la-wall"],
+   "known_people": null,
+   "events": [
+    {"year": 866, "what": "Gao Pian drives Nanzhao out and builds the great wall", "src": ["s1", "s2"]},
+    {"year": 880, "what": "The Tang army mutinies; Chinese control ends in practice", "src": ["s1"]}
+   ],
+   "src": ["s1", "s2"]
+  },
+  {
+   "years": [1010, 1406],
+   "title": "Thang Long, the ascending dragon",
+   "state": "Dai Viet: Ly dynasty, Tran dynasty from 1225",
+   "leaders": [
+    {
+     "name": "Lý Thái Tổ",
+     "title": "emperor",
+     "years": [1010, 1010],
+     "did": "moves the capital here and names it for a dragon he says he saw",
+     "src": ["s1"],
+     "years_are": "seen in the source, not the whole reign"
+    },
+    {"name": "Lý Thái Tông", "title": "emperor", "years": [1028, 1054], "did": "has the One Pillar Pagoda built after a dream", "src": ["s1"]},
+    {
+     "name": "Lý Thánh Tông",
+     "title": "emperor",
+     "years": [1070, 1070],
+     "did": "founds the Temple of Literature",
+     "src": ["s3"],
+     "years_are": "seen in the source, not the whole reign"
+    },
+    {
+     "name": "Lý Nhân Tông",
+     "title": "emperor",
+     "years": [1076, 1105],
+     "did": "opens the Imperial Academy and has the One Pillar Pagoda renewed",
+     "src": ["s3", "s4"],
+     "years_are": "seen in the source, not the whole reign"
+    }
+   ],
+   "people": {
+    "count": null,
+    "language": null,
+    "religion": "Buddhism, Confucian learning",
+    "food": null,
+    "clothes": null,
+    "work": "government, study, crafts",
+    "money": null,
+    "src": ["s1"]
+   },
+   "city": {
+    "look": "An imperial citadel of palaces on the site of Dai La, with pagodas and a walled temple of learning; burned by the Mongols three times and rebuilt",
+    "has": ["palaces", "walls", "pagodas", "temple"],
+    "area_km2": null
+   },
+   "standing": ["co-loa", "dai-la-wall", "citadel", "one-pillar-pagoda", "temple-of-literature"],
+   "known_people": null,
+   "events": [
+    {"year": 1010, "what": "The city becomes the capital, with its imperial citadel", "src": ["s1", "s2"]},
+    {"year": 1049, "what": "The One Pillar Pagoda is built", "src": ["s1", "s2"]},
+    {"year": 1070, "what": "The Temple of Literature is built", "src": ["s2"]},
+    {"year": 1076, "what": "The Imperial Academy opens in the Temple of Literature", "src": ["s2", "s3"]},
+    {"year": 1258, "what": "The Mongols sack and burn the city, and again in 1285 and 1288", "src": ["s2"]},
+    {"year": 1397, "what": "The capital is moved to Thanh Hoa", "src": ["s1"]}
+   ],
+   "src": ["s1", "s2", "s3", "s4"]
+  },
+  {
+   "years": [1407, 1427],
+   "title": "Ming occupation",
+   "state": "Ming Empire",
+   "leaders": [
+    {"name": "Yongle Emperor", "title": "ruler", "years": [1402, 1424], "did": null, "src": ["s10"]},
+    {"name": "Hongxi Emperor", "title": "ruler", "years": [1424, 1425], "did": null, "src": ["s10"]},
+    {"name": "Xuande Emperor", "title": "ruler", "years": [1425, 1435], "did": null, "src": ["s10"]}
+   ],
+   "people": {"count": null, "language": null, "religion": null, "food": null, "clothes": null, "work": null, "money": null},
+   "city": {"look": null, "has": ["walls"], "area_km2": null},
+   "standing": ["co-loa", "citadel", "one-pillar-pagoda", "temple-of-literature"],
+   "known_people": null,
+   "events": [{"year": 1408, "what": "The Ming rename the city Dongguan, the eastern gateway", "src": ["s1", "s2"]}],
+   "src": ["s1", "s2"]
+  },
+  {
+   "years": [1428, 1801],
+   "title": "Dong Kinh, capital of the Le",
+   "state": "Dai Viet: Le dynasty, Mac dynasty from 1527 to 1592",
+   "leaders": [
+    {"name": "Lê Thái Tổ", "title": "Emperor", "years": [1428, 1433], "did": "as Le Loi leads the rising against the Ming and renames the city", "src": ["s11", "s1"]},
+    {"name": "Lê Thái Tông", "title": "Emperor", "years": [1433, 1442], "did": null, "src": ["s11"]},
+    {"name": "Lê Nghi Dân", "title": "Emperor", "years": [1459, 1460], "did": null, "src": ["s11"]},
+    {"name": "Lê Thánh Tông", "title": "Emperor", "years": [1460, 1497], "did": "has the first stone tablets with the names of doctors set up", "src": ["s11", "s3"]},
+    {"name": "Lê Hiến Tông", "title": "Emperor", "years": [1497, 1504], "did": null, "src": ["s11"]},
+    {"name": "Lê Uy Mục", "title": "Emperor", "years": [1504, 1509], "did": null, "src": ["s11"]},
+    {"name": "Lê Tương Dực", "title": "Emperor", "years": [1509, 1516], "did": null, "src": ["s11"]},
+    {"name": "Le Chieu Tong", "title": "Emperor", "years": [1516, 1522], "did": null, "src": ["s11"]},
+    {"name": "Lê Cung Hoàng", "title": "Emperor", "years": [1522, 1527], "did": null, "src": ["s11"]},
+    {"name": "Mạc Thái Tổ", "title": "Emperor", "years": [1527, 1529], "did": null, "src": ["s12"]},
+    {"name": "Mạc Thái Tông", "title": "Emperor", "years": [1530, 1540], "did": null, "src": ["s12"]},
+    {"name": "Lê Trang Tông", "title": "Emperor", "years": [1533, 1548], "did": null, "src": ["s11"]},
+    {"name": "Mạc Hiến Tông", "title": "Emperor", "years": [1540, 1546], "did": null, "src": ["s12"]},
+    {"name": "Mạc Tuyên Tông", "title": "Emperor", "years": [1546, 1561], "did": null, "src": ["s12"]},
+    {"name": "Lê Trung Tông", "title": "Emperor", "years": [1548, 1556], "did": null, "src": ["s11"]},
+    {"name": "Lê Anh Tông", "title": "Emperor", "years": [1556, 1573], "did": null, "src": ["s11"]},
+    {"name": "Mạc Mậu Hợp", "title": "Emperor", "years": [1562, 1592], "did": null, "src": ["s12"]},
+    {"name": "Lê Thế Tông", "title": "Emperor", "years": [1573, 1599], "did": null, "src": ["s11"]},
+    {"name": "Lê Kính Tông", "title": "Emperor", "years": [1599, 1619], "did": null, "src": ["s11"]},
+    {"name": "Lê Thần Tông", "title": "Emperor", "years": [1619, 1643], "did": null, "src": ["s11"]},
+    {"name": "Lê Chân Tông", "title": "Emperor", "years": [1643, 1649], "did": null, "src": ["s11"]},
+    {"name": "Lê Thần Tông", "title": "Emperor", "years": [1649, 1662], "did": null, "src": ["s11"]},
+    {"name": "Lê Huyền Tông", "title": "Emperor", "years": [1662, 1671], "did": null, "src": ["s11"]},
+    {"name": "Lê Gia Tông", "title": "Emperor", "years": [1671, 1675], "did": null, "src": ["s11"]},
+    {"name": "Lê Hy Tông", "title": "Emperor", "years": [1675, 1705], "did": null, "src": ["s11"]},
+    {"name": "Lê Dụ Tông", "title": "Emperor", "years": [1705, 1729], "did": null, "src": ["s11"]},
+    {"name": "Lê Duy Phường", "title": "Emperor", "years": [1729, 1732], "did": null, "src": ["s11"]},
+    {"name": "Lê Thuần Tông", "title": "Emperor", "years": [1732, 1735], "did": null, "src": ["s11"]},
+    {"name": "Lê Ý Tông", "title": "Emperor", "years": [1735, 1740], "did": null, "src": ["s11"]},
+    {"name": "Lê Hiển Tông", "title": "Emperor", "years": [1740, 1786], "did": null, "src": ["s11"]},
+    {"name": "Lê Chiêu Thống", "title": "Emperor", "years": [1786, 1789], "did": null, "src": ["s11"]}
+   ],
+   "people": {
+    "count": [{"min": 100000, "max": 100000, "year": 1650}],
+    "language": null,
+    "religion": "Confucian rites, Buddhism, local temples",
+    "food": null,
+    "clothes": null,
+    "work": "whole streets of one craft or trade each: silk, jewels, bamboo",
+    "money": null,
+    "note": "100,000 is what Western envoys guessed in the 17th century; 1650 is only the middle of it",
+    "src": ["s1"]
+   },
+   "city": {
+    "look": "Palaces in the citadel, and outside it a packed merchant quarter in which each street sells one kind of goods; lakes with temples on the shore",
+    "has": ["palaces", "walls", "markets", "pagodas", "lakes"],
+    "area_km2": null
+   },
+   "standing": ["co-loa", "citadel", "one-pillar-pagoda", "temple-of-literature", "dong-ha-gate"],
+   "known_people": null,
+   "events": [
+    {"year": 1428, "what": "Le Loi ends Ming rule and founds the Le dynasty", "src": ["s1"]},
+    {"year": 1484, "what": "The first stone tablets with the names of graduates are set up in the Temple of Literature", "src": ["s3"]},
+    {"year": 1615, "what": "The Tran Quoc Pagoda is moved to West Lake", "src": ["s2"]},
+    {"year": 1749, "what": "The Dong Ha gate is built", "src": ["s1"]},
+    {"year": 1592, "what": "The armies of the restored Le dynasty take the city from the Mac", "src": ["s6"]}
+   ],
+   "src": ["s1", "s2"]
+  },
+  {
+   "years": [1802, 1872],
+   "title": "No longer the capital",
+   "state": "Nguyen dynasty of Vietnam",
+   "leaders": [
+    {
+     "name": "Gia Long",
+     "title": "emperor",
+     "years": [1802, 1802],
+     "did": "moves the capital to Hue",
+     "src": ["s1"],
+     "years_are": "seen in the source, not the whole reign"
+    },
+    {
+     "name": "Minh Mạng",
+     "title": "emperor",
+     "years": [1831, 1831],
+     "did": "gives the city the name Hanoi",
+     "src": ["s1", "s2"],
+     "years_are": "seen in the source, not the whole reign"
+    }
+   ],
+   "people": {
+    "count": null,
+    "language": null,
+    "religion": "Confucian rites, Buddhism, local temples",
+    "food": null,
+    "clothes": null,
+    "work": "trade and craft streets",
+    "money": null,
+    "src": ["s1"]
+   },
+   "city": {
+    "look": "Most royal palaces are gone after the wars; a flag tower stands in the citadel, narrow craft streets beside it",
+    "has": ["fort", "flag tower", "markets", "lakes", "temples"],
+    "area_km2": null
+   },
+   "standing": ["co-loa", "citadel", "one-pillar-pagoda", "temple-of-literature", "dong-ha-gate", "flag-tower"],
+   "known_people": null,
+   "events": [
+    {"year": 1802, "what": "The capital moves to Hue", "src": ["s1", "s2"]},
+    {"year": 1805, "what": "Gia Long has the old citadel cut down and rebuilt", "src": ["s6"]},
+    {"year": 1812, "what": "The Flag Tower is built", "src": ["s2"]},
+    {"year": 1831, "what": "The city is renamed Ha Noi", "src": ["s1", "s2"]}
+   ],
+   "src": ["s1", "s2"]
+  },
+  {
+   "years": [1873, 1900],
+   "title": "French rule",
+   "state": "Nguyen dynasty under French protection, French Indochina from 1887",
+   "leaders": [
+    {"name": "Jules Grévy", "title": "President of France", "years": [1879, 1887], "did": null, "src": ["s13"]},
+    {"name": "Sadi Carnot", "title": "President of France", "years": [1887, 1894], "did": null, "src": ["s13"]},
+    {"name": "Jean Casimir-Perier", "title": "President of France", "years": [1894, 1895], "did": null, "src": ["s13"]},
+    {"name": "Félix Faure", "title": "President of France", "years": [1895, 1899], "did": null, "src": ["s13"]},
+    {"name": "Émile Loubet", "title": "President of France", "years": [1899, 1900], "did": null, "src": ["s13"]}
+   ],
+   "people": {
+    "count": null,
+    "language": null,
+    "religion": "Confucian rites, Buddhism, local temples, Catholicism",
+    "food": null,
+    "clothes": null,
+    "work": "trade and craft streets; French offices, banks, port steamers",
+    "money": null,
+    "src": ["s1", "s2"]
+   },
+   "city": {
+    "look": "The 36 craft streets and the citadel, with new French streets lined by trees, villas and a cathedral south of Hoan Kiem lake. A tram runs in the streets in the 1890s",
+    "has": ["fort", "markets", "lakes", "cathedral", "boulevards", "prison"],
+    "area_km2": null
+   },
+   "standing": ["co-loa", "citadel", "one-pillar-pagoda", "temple-of-literature", "dong-ha-gate", "flag-tower", "turtle-tower", "st-josephs-cathedral"],
+   "known_people": [
+    {"name": "Francis Garnier", "title": "naval officer", "years": null, "did": "takes the citadel in 1873", "src": ["s2"]},
+    {"name": "Paul Doumer", "title": "governor-general", "years": null, "did": "in office from 1898, plays a part in the city's planning", "src": ["s1"]}
+   ],
+   "events": [
+    {"year": 1873, "what": "Francis Garnier takes the citadel on 20 November", "src": ["s1", "s2"]},
+    {"year": 1874, "what": "The French leave and are given a concession by treaty", "src": ["s2"]},
+    {"year": 1882, "what": "The French occupation begins", "src": ["s2"]},
+    {"year": 1888, "what": "The city becomes a French concession under direct rule; the cathedral is built", "src": ["s1", "s2"]},
+    {"year": 1898, "what": "The Hoa Lo prison is built", "src": ["s2"]}
+   ],
+   "src": ["s1", "s2"]
+  }
+ ],
+ "places": [
+  {
+   "id": "co-loa",
+   "name": "Co Loa citadel",
+   "kind": "fort",
+   "years": [-257, 1900],
+   "where": {"text": "in Dong Anh district, north of the Red River", "near": null, "metres": null, "bearing": null},
+   "size": {"width": null, "depth": null, "height": null, "area_m2": 6000000, "text": "outer embankment round 600 hectares"},
+   "made_of": ["earth"],
+   "look": "Great earth banks in the fields, the outermost ringing 600 hectares",
+   "sure": {"level": "partly", "why": "Dated by later chronicles; counted as a visible remain up to 1900"},
+   "src": ["s1", "s2"]
+  },
+  {
+   "id": "dai-la-wall",
+   "name": "Dai La wall",
+   "kind": "wall",
+   "years": [866, 1010],
+   "where": {"text": "around the Tang city", "near": null, "metres": null, "bearing": null},
+   "size": {"width": null, "depth": null, "height": 8, "length": 6344, "text": "6,344 m around, more than 8 m high in places"},
+   "made_of": null,
+   "look": null,
+   "sure": {"level": "partly", "why": "Length and height are given for 866; how long it stood is not on the page, the end is the year the new capital was built on its site"},
+   "src": ["s1"]
+  },
+  {
+   "id": "citadel",
+   "name": "Imperial Citadel of Thang Long",
+   "kind": "fort",
+   "years": [1010, 1900],
+   "where": {"text": "on the site of Dai La, now Ba Dinh district", "near": "center", "metres": 4578, "bearing": 343},
+   "size": {"width": null, "depth": null, "height": null, "area_m2": 1400000, "text": "140 hectares for the whole citadel; the listed core is 18 hectares"},
+   "made_of": ["brick", "stone"],
+   "look": "First a palace city; from 1805 a smaller fortress with an outer wall in the French style of Vauban, a brick and stone north gate and stone dragons on the stair of the throne hall",
+   "sure": {
+    "level": "partly",
+    "why": "Begun in 1010 and rebuilt many times; most of what stood in the 19th century is from 1805, and the French pulled down much of it. The size is that of the whole site as protected today"
+   },
+   "src": ["s1", "s2", "s6"],
+   "changes": [
+    {"year": 1029, "what": "the inner city is rebuilt after a revolt of three princes"},
+    {"year": 1467, "what": "stone dragons are carved at the throne hall"},
+    {"year": 1585, "what": "new building under Mac Mau Hop"},
+    {"year": 1805, "what": "cut down and rebuilt as a fortress under Gia Long"},
+    {"year": 1882, "what": "shelled by the French; the north gate keeps the marks"}
+   ]
+  },
+  {
+   "id": "one-pillar-pagoda",
+   "name": "One Pillar Pagoda",
+   "kind": "temple",
+   "years": [1049, 1900],
+   "where": {"text": "in the old imperial part of the city, Ba Dinh", "near": "center", "metres": 4330, "bearing": 337},
+   "size": {"width": null, "depth": null, "height": null, "pillar.diameter": 1.25, "pillar.height": 4, "text": "pillar 1.25 m thick and 4 m high, as rebuilt"},
+   "made_of": ["wood", "stone"],
+   "look": "A small wooden shrine on one stone pillar in a pond, shaped like a lotus flower",
+   "sure": {"level": "partly", "why": "Founded in 1049; what stands now was rebuilt in 1955, and the sizes are those of the new building"},
+   "src": ["s1", "s2", "s4"],
+   "changes": [{"year": 1105, "what": "enlarged and its pond dug"}, {"year": 1840, "what": "restored in the following ten years"}]
+  },
+  {
+   "id": "temple-of-literature",
+   "name": "Temple of Literature",
+   "kind": "temple",
+   "years": [1070, 1900],
+   "where": {"text": "in the old imperial part of the city", "near": "center", "metres": 3514, "bearing": 335},
+   "size": {"width": null, "depth": null, "height": null, "area_m2": 54000, "text": "54,000 square metres with its lake and garden"},
+   "made_of": ["brick", "wood"],
+   "look": "A walled row of five courts with gates, ponds, a small pavilion and rows of stone tablets on turtles",
+   "sure": {"level": "documented", "why": "Founded in 1070, rebuilt many times, still standing"},
+   "src": ["s1", "s2", "s3"],
+   "changes": [
+    {"year": 1076, "what": "the Imperial Academy opens here"},
+    {"year": 1484, "what": "first stone tablets of graduates"},
+    {"year": 1805, "what": "the Khue Van pavilion"}
+   ]
+  },
+  {
+   "id": "dong-ha-gate",
+   "name": "Dong Ha gate (O Quan Chuong)",
+   "kind": "gate",
+   "years": [1749, 1900],
+   "where": {"text": "in the old city", "near": null, "metres": null, "bearing": null},
+   "size": {"width": null, "depth": null, "height": null},
+   "made_of": null,
+   "look": "A city gate",
+   "sure": {"level": "documented", "why": "Dated by the city page"},
+   "src": ["s1"]
+  },
+  {
+   "id": "flag-tower",
+   "name": "Flag Tower of Hanoi",
+   "kind": "tower",
+   "years": [1812, 1900],
+   "where": {"text": "in the citadel", "near": "center", "metres": 3769, "bearing": 344},
+   "size": {
+    "width": 42.5,
+    "depth": 42.5,
+    "height": 33.4,
+    "tier1.height": 3.1,
+    "tier2.width": 25,
+    "tier2.height": 3.7,
+    "tier3.width": 12.8,
+    "tier3.height": 5.1,
+    "text": "33.4 m high, 41 m with the flag; steps 42.5, 25 and 12.8 m wide"
+   },
+   "made_of": null,
+   "look": "Three square steps one on another with a tall tower on top for the flag",
+   "sure": {"level": "documented", "why": "Built in 1805 or 1812, measured, still standing"},
+   "src": ["s1", "s2", "s5"]
+  },
+  {
+   "id": "turtle-tower",
+   "name": "Turtle Tower",
+   "kind": "tower",
+   "years": [1886, 1900],
+   "where": {"text": "in Hoan Kiem Lake", "near": null, "metres": null, "bearing": null},
+   "size": {"width": null, "depth": null, "height": null},
+   "made_of": null,
+   "look": "A tower in the middle of the lake",
+   "sure": {"level": "documented", "why": "Dated by the timeline"},
+   "src": ["s2"]
+  },
+  {
+   "id": "st-josephs-cathedral",
+   "name": "St Joseph's Cathedral",
+   "kind": "church",
+   "years": [1888, 1900],
+   "where": {"text": "in the French quarter, south of Hoan Kiem", "near": null, "metres": null, "bearing": null},
+   "size": {"width": null, "depth": null, "height": null},
+   "made_of": null,
+   "look": "A Catholic cathedral of the French time",
+   "sure": {"level": "documented", "why": "Dated by the timeline, still standing"},
+   "src": ["s1", "s2"]
+  }
+ ],
+ "open": [
+  "Plan and size of the palaces of Thang Long under the Ly, Tran and Le",
+  "Did anything of the Dai La wall stay in use after 1010?",
+  "How many people lived here before the 17th century and in 1900?"
+ ],
+ "sources": {
+  "s1": {"title": "Hanoi (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Hanoi"},
+  "s2": {"title": "Timeline of Hanoi (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Timeline_of_Hanoi"},
+  "s3": {"title": "Temple of Literature, Hanoi (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Temple_of_Literature,_Hanoi"},
+  "s4": {"title": "One Pillar Pagoda (Wikipedia)", "url": "https://en.wikipedia.org/wiki/One_Pillar_Pagoda"},
+  "s5": {"title": "Flag Tower of Hanoi (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Flag_Tower_of_Hanoi"},
+  "s6": {"title": "Imperial Citadel of Thăng Long (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Imperial_Citadel_of_Thăng_Long"},
+  "s7": {"title": "Rulers: Nanyue", "url": "https://www.wikidata.org/wiki/Q827040"},
+  "s8": {"title": "Rulers: Han Dynasty", "url": "https://www.wikidata.org/wiki/Q7209"},
+  "s9": {"title": "Rulers: Tang Dynasty", "url": "https://www.wikidata.org/wiki/Q9683"},
+  "s10": {"title": "Rulers: Ming Dynasty", "url": "https://www.wikidata.org/wiki/Q9903"},
+  "s11": {"title": "Rulers: Dai Viet (Le Dynasty)", "url": "https://www.wikidata.org/wiki/Q10800789"},
+  "s12": {"title": "Rulers: Dai Viet (Mac Dynasty)", "url": "https://www.wikidata.org/wiki/Q1317991"},
+  "s13": {"title": "Rulers: French Indochina", "url": "https://www.wikidata.org/wiki/Q185682"}
+ }
+}

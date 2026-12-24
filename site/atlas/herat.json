@@ -1,0 +1,527 @@
+{
+ "id": "herat",
+ "name": "Herat",
+ "at": [34.3419, 62.2031],
+ "years": [-330, 1900],
+ "about": "An old city of Khorasan in the green valley of the Hari River, on the road from Persia to India and Central Asia. Its greatest time was the 15th century, as the Timurid capital of painters, poets and builders.",
+ "eras": [
+  {
+   "years": [-330, 225],
+   "title": "Alexander takes and rebuilds the town of Aria",
+   "state": "Empire of Alexander, then Seleucid Empire; Parthian Empire from 167 BC",
+   "leaders": [
+    {"name": "Darius III", "title": "King of Kings", "years": [-336, -330], "did": null, "src": ["s2"]},
+    {
+     "name": "Alexander the Great",
+     "title": "King",
+     "years": [-331, -323],
+     "did": "took the capital of Aria late in 330 BC; the town was rebuilt and a citadel built",
+     "src": ["s3", "s1"]
+    },
+    {
+     "name": "Satibarzanes",
+     "title": "satrap of Aria",
+     "years": [-330, -330],
+     "did": "governed the district for the Persian king when Alexander came",
+     "src": ["s1"],
+     "years_are": "years when the source mentions them, not the whole reign"
+    },
+    {"name": "Philip III", "title": "King", "years": [-323, -317], "did": null, "src": ["s3"]},
+    {"name": "Alexander IV", "title": "King", "years": [-317, -305], "did": null, "src": ["s3"]},
+    {"name": "Seleucus I", "title": "King", "years": [-305, -281], "did": null, "src": ["s4"]},
+    {"name": "Antiochus I", "title": "King", "years": [-281, -261], "did": null, "src": ["s4"]},
+    {"name": "Antiochus II", "title": "King", "years": [-261, -246], "did": null, "src": ["s4"]}
+   ],
+   "known_people": null,
+   "people": {
+    "count": null,
+    "language": null,
+    "religion": "mostly Zoroastrian, by most sources",
+    "food": null,
+    "clothes": "tunic, trousers tucked into high boots, a twisted hood over head, chin and neck; so the people of the district are shown on older Persian royal tombs",
+    "work": null,
+    "money": null,
+    "src": ["s1"],
+    "wider": ["clothes"]
+   },
+   "city": {"look": "A rebuilt town with a new citadel in the valley of the Hari River", "has": ["citadel"], "area_km2": null},
+   "standing": ["herat-citadel"],
+   "events": [
+    {"year": -330, "what": "Alexander takes the capital of Aria, which the Greeks called Artacoana", "src": ["s1"]},
+    {"year": -167, "what": "The town passes to the Parthian Empire", "src": ["s1"]}
+   ],
+   "src": ["s1"]
+  },
+  {
+   "years": [226, 651],
+   "title": "A provincial capital and mint of the Sasanians",
+   "state": "Sasanian Empire",
+   "leaders": [
+    {"name": "Artaxerxes I (Ardashir I)", "title": "King of Kings", "years": [224, 240], "did": null, "src": ["s2"]},
+    {"name": "Shapur I", "title": "King of Kings", "years": [240, 270], "did": null, "src": ["s2"]},
+    {"name": "Hormizd I", "title": "King of Kings", "years": [270, 271], "did": null, "src": ["s2"]},
+    {"name": "Bahram I", "title": "King of Kings", "years": [271, 274], "did": null, "src": ["s2"]},
+    {"name": "Bahram II", "title": "King of Kings", "years": [274, 293], "did": null, "src": ["s2"]},
+    {"name": "Narseh", "title": "King of Kings", "years": [293, 303], "did": null, "src": ["s2"]},
+    {"name": "Hormizd II", "title": "King of Kings", "years": [303, 310], "did": null, "src": ["s2"]},
+    {"name": "Shapur II", "title": "King of Kings", "years": [310, 379], "did": null, "src": ["s2"]},
+    {"name": "Artaxerxes II (Ardashir II)", "title": "King of Kings", "years": [379, 383], "did": null, "src": ["s2"]},
+    {"name": "Shapur III", "title": "King of Kings", "years": [383, 388], "did": null, "src": ["s2"]},
+    {"name": "Bahram IV", "title": "King of Kings", "years": [388, 399], "did": null, "src": ["s2"]},
+    {"name": "Yazdegerd I", "title": "King of Kings", "years": [399, 420], "did": null, "src": ["s2"]},
+    {"name": "Bahram V", "title": "King of Kings", "years": [420, 438], "did": null, "src": ["s2"]},
+    {"name": "Yazdegerd II", "title": "King of Kings", "years": [438, 457], "did": null, "src": ["s2"]},
+    {"name": "Peroz I", "title": "King of Kings", "years": [457, 484], "did": null, "src": ["s2"]},
+    {"name": "Balash", "title": "King of Kings", "years": [484, 488], "did": null, "src": ["s2"]},
+    {"name": "Kavad I", "title": "King of Kings", "years": [488, 497], "did": null, "src": ["s2"]},
+    {"name": "Jamasp", "title": "King of Kings", "years": [497, 499], "did": null, "src": ["s2"]},
+    {"name": "Kavad I", "title": "King of Kings", "years": [499, 531], "did": null, "src": ["s2"]},
+    {"name": "Khosrow I Anushirvan", "title": "King of Kings", "years": [531, 579], "did": null, "src": ["s2"]},
+    {"name": "Hormizd IV", "title": "King of Kings", "years": [579, 590], "did": null, "src": ["s2"]},
+    {"name": "Khosrow II Parviz", "title": "King of Kings", "years": [590, 628], "did": null, "src": ["s2"]},
+    {"name": "Artaxerxes III (Ardashir III)", "title": "King of Kings", "years": [628, 630], "did": null, "src": ["s2"]},
+    {"name": "Boran", "title": "Queen", "years": [630, 631], "did": null, "src": ["s2"]},
+    {"name": "Hormizd VI", "title": "King of Kings", "years": [631, 633], "did": null, "src": ["s2"]},
+    {"name": "Yazdegerd III", "title": "King of Kings", "years": [633, 651], "did": null, "src": ["s2"]}
+   ],
+   "known_people": null,
+   "people": {
+    "count": null,
+    "language": null,
+    "religion": "Zoroastrian, with a Christian community under a bishop around 430",
+    "food": null,
+    "clothes": null,
+    "work": null,
+    "money": "one of the three Sasanian mints of the east, with Balkh and Merv",
+    "src": ["s1"]
+   },
+   "city": {"look": "The capital town of a frontier province, close to the lands of the Hephthalites", "has": ["mint"], "area_km2": null},
+   "standing": ["herat-citadel"],
+   "events": [
+    {"year": 430, "what": "The town is listed with a Christian community and a bishop of the Church of the East", "src": ["s1"]},
+    {"year": 651, "what": "Hephthalites from Herat and Turks fight the Arab army in Qohestan and lose", "src": ["s1"]}
+   ],
+   "src": ["s1"]
+  },
+  {
+   "years": [652, 866],
+   "title": "Under Arab governors",
+   "state": "Caliphate, later the Tahirids",
+   "leaders": [
+    {"name": "Mu'awiya I", "title": "Caliph", "years": [661, 680], "did": null, "src": ["s5"]},
+    {"name": "Yazid I", "title": "Caliph", "years": [680, 683], "did": null, "src": ["s5"]},
+    {"name": "Mu'awiya II", "title": "Caliph", "years": [683, 684], "did": null, "src": ["s5"]},
+    {"name": "Marwan I", "title": "Caliph", "years": [684, 685], "did": null, "src": ["s5"]},
+    {"name": "Abd al-Malik", "title": "Caliph", "years": [685, 705], "did": null, "src": ["s5"]},
+    {"name": "Al-Walid I", "title": "Caliph", "years": [705, 715], "did": null, "src": ["s5"]},
+    {"name": "Sulayman", "title": "Caliph", "years": [715, 717], "did": null, "src": ["s5"]},
+    {"name": "Umar II (Umar ibn Abd al-Aziz)", "title": "Caliph", "years": [717, 720], "did": null, "src": ["s5"]},
+    {"name": "Yazid II", "title": "Caliph", "years": [720, 724], "did": null, "src": ["s5"]},
+    {"name": "Hisham", "title": "Caliph", "years": [724, 743], "did": null, "src": ["s5"]},
+    {"name": "Al-Walid II", "title": "Caliph", "years": [743, 744], "did": null, "src": ["s5"]},
+    {"name": "Marwan II", "title": "Caliph", "years": [744, 750], "did": null, "src": ["s5"]},
+    {"name": "Al-Saffah", "title": "Caliph", "years": [750, 754], "did": null, "src": ["s5"]},
+    {"name": "Al-Mansur", "title": "Caliph", "years": [754, 775], "did": null, "src": ["s5"]},
+    {"name": "Al-Mahdi", "title": "Caliph", "years": [775, 785], "did": null, "src": ["s5"]},
+    {"name": "Al-Hadi", "title": "Caliph", "years": [785, 786], "did": null, "src": ["s5"]},
+    {"name": "Harun al-Rashid", "title": "Caliph", "years": [786, 809], "did": null, "src": ["s5"]},
+    {"name": "Al-Amin", "title": "Caliph", "years": [809, 813], "did": null, "src": ["s5"]},
+    {"name": "Al-Ma'mun", "title": "Caliph", "years": [813, 833], "did": null, "src": ["s5"]},
+    {"name": "Tahir ibn Husayn", "title": "Emir", "years": [821, 822], "did": "founder of the Tahirid house; Herat belonged to its land of Khorasan", "src": ["s2", "s1"]},
+    {"name": "Talha ibn Tahir", "title": "Emir", "years": [822, 828], "did": null, "src": ["s2"]},
+    {"name": "Abdallah ibn Tahir", "title": "Emir", "years": [828, 845], "did": null, "src": ["s2"]},
+    {"name": "Tahir II", "title": "Emir", "years": [845, 862], "did": null, "src": ["s2"]},
+    {"name": "Muhammad ibn Tahir", "title": "Emir", "years": [862, 873], "did": null, "src": ["s2"]}
+   ],
+   "known_people": null,
+   "people": {
+    "count": null,
+    "language": null,
+    "religion": "Islam arrives; the city rebels and is retaken several times",
+    "food": null,
+    "clothes": null,
+    "work": "textiles, known to the geographers of the time; trade",
+    "money": null,
+    "src": ["s1"]
+   },
+   "city": {"look": null, "has": null, "area_km2": null},
+   "standing": ["herat-citadel"],
+   "events": [
+    {"year": 652, "what": "The Arab army crosses Khorasan; the city submits soon after by treaty", "src": ["s1"]},
+    {"year": 702, "what": "Yazid ibn al-Muhallab drives Arab rebels out of Herat", "src": ["s1"]}
+   ],
+   "src": ["s1"]
+  },
+  {
+   "years": [867, 1174],
+   "title": "Strong walls, four gates, four markets",
+   "state": "Saffarids, Samanids, Ghaznavids and Seljuks in turn",
+   "leaders": [
+    {"name": "Muhammad ibn Tahir", "title": "Emir", "years": [862, 873], "did": null, "src": ["s2"]},
+    {"name": "Ya'qub ibn al-Layth", "title": "Emir", "years": [867, 879], "did": "besieged the city and took it on 16 August 867", "src": ["s2", "s1"]},
+    {"name": "Amr ibn al-Layth", "title": "Emir", "years": [879, 901], "did": null, "src": ["s2"]},
+    {"name": "Ismail Samani", "title": "Emir", "years": [892, 907], "did": null, "src": ["s2"]},
+    {"name": "Ahmad Samani", "title": "Emir", "years": [907, 914], "did": null, "src": ["s2"]},
+    {"name": "Nasr II", "title": "Emir", "years": [914, 943], "did": null, "src": ["s2"]},
+    {"name": "Nuh I", "title": "Emir", "years": [943, 954], "did": null, "src": ["s2"]},
+    {"name": "Abd al-Malik I", "title": "Emir", "years": [954, 961], "did": null, "src": ["s2"]},
+    {"name": "Mansur I", "title": "Emir", "years": [961, 976], "did": null, "src": ["s2"]},
+    {"name": "Nuh II", "title": "Emir", "years": [976, 997], "did": "the city was his while the governor Faik turned against the Samanids", "src": ["s2", "s1"]},
+    {"name": "Mansur II", "title": "Emir", "years": [997, 999], "did": null, "src": ["s2"]},
+    {"name": "Mahmud of Ghazni", "title": "Sultan", "years": [998, 1030], "did": "took control of Khorasan in 998 and struck coins in Herat", "src": ["s2", "s1"]},
+    {"name": "Mas'ud I", "title": "Sultan", "years": [1030, 1040], "did": null, "src": ["s2"]},
+    {"name": "Tughril Beg", "title": "Sultan", "years": [1038, 1063], "did": null, "src": ["s2"]},
+    {"name": "Alp Arslan", "title": "Sultan", "years": [1063, 1072], "did": null, "src": ["s2"]},
+    {"name": "Malik-Shah I", "title": "Sultan", "years": [1072, 1092], "did": null, "src": ["s2"]},
+    {"name": "Berkyaruq", "title": "Sultan", "years": [1092, 1105], "did": null, "src": ["s2"]},
+    {"name": "Muhammad I Tapar", "title": "Sultan", "years": [1105, 1118], "did": null, "src": ["s2"]},
+    {"name": "Ahmad Sanjar", "title": "Sultan", "years": [1118, 1157], "did": null, "src": ["s2"]}
+   ],
+   "known_people": [
+    {
+     "name": "Abdullah Ansari",
+     "title": "poet and mystic",
+     "years": null,
+     "did": "lived in the 11th century, died in 1088; his shrine is at Gazar Gah outside the city",
+     "src": ["s1"]
+    },
+    {"name": "Abu Uthman al-Sabuni", "title": "scholar of law and tradition", "years": null, "did": "a leading scholar of the 11th century", "src": ["s1"]}
+   ],
+   "people": {
+    "count": null,
+    "language": null,
+    "religion": "Islam; a church and a fire temple still stood in the countryside",
+    "food": null,
+    "clothes": null,
+    "work": "trade between the Mediterranean, India and China; textiles",
+    "money": "one of the six Ghaznavid mints of the region",
+    "src": ["s1"]
+   },
+   "city": {
+    "look": "Strong walls with four gates, a busy market inside each gate, a citadel, a great mosque, much water and wide suburbs. The government house stood about a mile outside; a fire temple stood on a hilltop further out",
+    "has": ["walls", "citadel", "four gates with markets", "congregational mosque", "suburbs"],
+    "area_km2": null
+   },
+   "standing": ["herat-citadel", "city-walls", "khorasanabad"],
+   "events": [
+    {"year": 867, "what": "Ya'qub the Saffarid takes the city from the Tahirids", "src": ["s1"]},
+    {"year": 994, "what": "Alptegin and Mahmud of Ghazni defeat the governor Faik and take Herat", "src": ["s1"]},
+    {"year": 999, "what": "Samanid power ends", "src": ["s1"]},
+    {"year": 1040, "what": "The Seljuks take the city", "src": ["s1"]}
+   ],
+   "src": ["s1"]
+  },
+  {
+   "years": [1175, 1221],
+   "title": "The Ghurids and the new great mosque",
+   "state": "Ghurid dynasty; Khwarazmian Empire from 1214",
+   "leaders": [
+    {"name": "Ghiyasuddin Muhammad", "title": "Ghurid emperor", "years": [1163, 1202], "did": "built the great mosque of the city in 1201", "src": ["s1"]},
+    {"name": "Ala al-Din Muhammad", "title": "Khwarazmshah", "years": [1200, 1220], "did": null, "src": ["s2"]}
+   ],
+   "known_people": [
+    {"name": "Fakhr ad-Din al-Razi", "title": "scholar of many fields", "years": null, "did": "counted among the great scholars of the city, 12th century", "src": ["s1"]},
+    {"name": "Ali ibn Abi Bakr al-Harawi", "title": "traveller", "years": null, "did": "12th and 13th century traveller whose family came from Herat", "src": ["s1"]}
+   ],
+   "people": {
+    "count": null,
+    "language": null,
+    "religion": "Sunni Islam",
+    "food": null,
+    "clothes": null,
+    "work": "metalwork, above all bronze inlaid with precious metals; shops, mills and caravanserais",
+    "money": null,
+    "note": "A later writer, Mustawfi, gives 444,000 houses, 12,000 shops, 6,000 bath-houses and 359 colleges. He says the men were warlike and carried arms. The numbers are his and look far too high",
+    "src": ["s1"]
+   },
+   "city": {
+    "look": "A crowded city of shops, baths, colleges, caravanserais and mills, with a new great mosque",
+    "has": ["great mosque", "colleges", "bath-houses", "caravanserais"],
+    "area_km2": null
+   },
+   "standing": ["herat-citadel", "city-walls", "great-mosque"],
+   "events": [
+    {"year": 1175, "what": "The Ghurids of Ghor take the city", "src": ["s1"]},
+    {"year": 1201, "what": "The great mosque is built", "src": ["s1"]},
+    {"year": 1214, "what": "The city passes to the Khwarazmian Empire", "src": ["s1"]}
+   ],
+   "src": ["s1"]
+  },
+  {
+   "years": [1222, 1379],
+   "title": "Mongol ruin, then the Kartid princes",
+   "state": "Mongol Empire and Ilkhanate, with the Kartid dynasty in the city",
+   "leaders": [
+    {
+     "name": "Shams al-Din Kart",
+     "title": "prince of Herat, founder of the Kartids",
+     "years": [1244, 1255],
+     "did": "named ruler in 1244 and confirmed by Hulagu in 1255",
+     "src": ["s1"],
+     "years_are": "years when the source mentions them, not the whole reign"
+    }
+   ],
+   "known_people": [{"name": "Taftazani", "title": "scholar of many fields", "years": null, "did": "a polymath of the 14th century", "src": ["s1"]}],
+   "people": {"count": null, "language": null, "religion": "Islam", "food": null, "clothes": null, "work": null, "money": null, "src": ["s1"]},
+   "city": {"look": "Ruins until about 1236; then new mosques and other buildings of the Kart princes", "has": null, "area_km2": null},
+   "standing": ["herat-citadel", "city-walls", "great-mosque"],
+   "events": [
+    {
+     "year": 1222,
+     "what": "After a siege of seven months the Mongols take the rebel city in June and kill its people. One account says 1,600,000 dead, which cannot be checked",
+     "src": ["s1"]
+    },
+    {"year": 1236, "what": "The first years of rebuilding begin about now", "src": ["s1"]},
+    {"year": 1244, "what": "Shams al-Din Kart is made ruler of the city", "src": ["s1"]}
+   ],
+   "src": ["s1"]
+  },
+  {
+   "years": [1380, 1506],
+   "title": "Capital of the Timurids",
+   "state": "Timurid Empire",
+   "leaders": [
+    {"name": "Timur (Tamerlane)", "title": "Emir", "years": [1370, 1405], "did": "took the city in 1380 and ended the Kartids a few years later", "src": ["s2", "s1"]},
+    {
+     "name": "Shah Rukh",
+     "title": "Emir",
+     "years": [1405, 1447],
+     "did": "governor from 1397, then emperor in Herat; restored and enlarged the bazaar, built gardens and madrasas, rebuilt the tomb of Ansari about 1425",
+     "src": ["s2", "s1"]
+    },
+    {"name": "Ulugh Beg", "title": "Emir", "years": [1447, 1449], "did": null, "src": ["s2"]},
+    {"name": "Abd al-Latif", "title": "Emir", "years": [1449, 1450], "did": null, "src": ["s2"]},
+    {"name": "Abdullah", "title": "Emir", "years": [1450, 1451], "did": null, "src": ["s2"]},
+    {"name": "Abu Sa'id", "title": "Emir", "years": [1451, 1469], "did": "ruler in the middle of the 15th century", "src": ["s2", "s1"]},
+    {
+     "name": "Husayn Bayqara",
+     "title": "Timurid sultan",
+     "years": [1469, 1506],
+     "did": "ruled the city until 4 May 1506; his court was the high point of its arts",
+     "src": ["s1"]
+    }
+   ],
+   "known_people": [
+    {
+     "name": "Mir Ali-Shir Nava'i",
+     "title": "minister and poet",
+     "years": null,
+     "did": "chief minister of Husayn Bayqara; wrote in Persian and Turkish, paid for buildings and artists",
+     "src": ["s1"]
+    },
+    {"name": "Gowhar Shad", "title": "queen, wife of Shah Rukh", "years": null, "did": "her madrasa and mausoleum stand in the Musalla", "src": ["s1"]},
+    {"name": "Jami", "title": "Sufi poet", "years": null, "did": "poet of the 15th century, buried here", "src": ["s1"]},
+    {"name": "Behzad", "title": "painter", "years": null, "did": "the most famous of the Persian miniature painters", "src": ["s1"]},
+    {"name": "Hussain Kashefi", "title": "writer and scholar", "years": null, "did": "prose writer of the 15th century", "src": ["s1"]}
+   ],
+   "people": {
+    "count": null,
+    "language": "Persian; Turkish was also written at court",
+    "religion": "Islam",
+    "food": null,
+    "clothes": null,
+    "work": "trade and manufacture in an enlarged bazaar, building, miniature painting, music at court",
+    "money": null,
+    "src": ["s1"]
+   },
+   "city": {
+    "look": "Many fine religious buildings, tall minarets, madrasas, gardens and a restored bazaar around the old walled town",
+    "has": ["Musalla complex", "bazaar", "gardens", "madrasas", "court"],
+    "area_km2": null
+   },
+   "standing": ["herat-citadel", "city-walls", "great-mosque", "musalla-complex", "gazar-gah"],
+   "events": [
+    {"year": 1380, "what": "Timur takes the city", "src": ["s1"]},
+    {"year": 1397, "what": "Shah Rukh becomes governor", "src": ["s1"]},
+    {"year": 1425, "what": "The tomb of Abdullah Ansari is rebuilt about this year", "src": ["s1"]},
+    {"year": 1458, "what": "Jahan Shah of the Qara Qoyunlu comes as far as Herat, then turns back", "src": ["s1"]},
+    {"year": 1469, "what": "Husayn Bayqara begins his long rule", "src": ["s1"]}
+   ],
+   "src": ["s1"]
+  },
+  {
+   "years": [1507, 1715],
+   "title": "A Safavid provincial capital",
+   "state": "Safavid Empire; Uzbeks in 1507 to 1510 and again before 1528",
+   "leaders": [
+    {"name": "Ismail I", "title": "Shah", "years": [1501, 1524], "did": "took the city from the Uzbeks in 1510", "src": ["s2", "s1"]},
+    {"name": "Tahmasp I", "title": "Shah", "years": [1524, 1576], "did": "governor here in his youth; took the city back from the Uzbeks in 1528", "src": ["s2", "s1"]},
+    {"name": "Ismail II", "title": "Shah", "years": [1576, 1578], "did": null, "src": ["s2"]},
+    {"name": "Mohammad Khodabanda", "title": "Shah", "years": [1578, 1587], "did": null, "src": ["s2"]},
+    {"name": "Abbas I", "title": "Shah", "years": [1587, 1629], "did": "born in Herat and governor here in his youth", "src": ["s2", "s1"]},
+    {"name": "Safi I", "title": "Shah", "years": [1629, 1642], "did": null, "src": ["s2"]},
+    {"name": "Abbas II", "title": "Shah", "years": [1642, 1667], "did": null, "src": ["s2"]},
+    {"name": "Suleiman I", "title": "Shah", "years": [1667, 1694], "did": null, "src": ["s2"]},
+    {"name": "Sultan Husayn", "title": "Shah", "years": [1694, 1722], "did": null, "src": ["s2"]}
+   ],
+   "known_people": [
+    {"name": "Mir Ali Heravi", "title": "calligrapher", "years": null, "did": "master of the nastaliq script in the 16th century", "src": ["s1"]},
+    {"name": "Hatefi", "title": "poet", "years": null, "did": "nephew of Jami, 16th century", "src": ["s1"]}
+   ],
+   "people": {"count": null, "language": null, "religion": "Islam", "food": null, "clothes": null, "work": null, "money": null, "src": ["s1"]},
+   "city": {"look": "Still called the greatest of the cities of Iran in Safavid texts, but no longer an imperial capital", "has": null, "area_km2": null},
+   "standing": ["herat-citadel", "city-walls", "great-mosque", "musalla-complex", "gazar-gah"],
+   "events": [
+    {"year": 1507, "what": "The Uzbeks occupy the city", "src": ["s1"]},
+    {"year": 1510, "what": "Shah Ismail takes it; the Shamlu Qizilbash govern", "src": ["s1"]},
+    {"year": 1528, "what": "Shah Tahmasp takes it back from the Uzbeks", "src": ["s1"]}
+   ],
+   "src": ["s1"]
+  },
+  {
+   "years": [1716, 1862],
+   "title": "Afghan rulers and an independent city",
+   "state": "Sadozai Sultanate of Herat; Afsharid Iran from 1732; Durrani Empire from 1747; own rulers from 1793",
+   "leaders": [
+    {"name": "Nader Shah", "title": "Shah", "years": [1736, 1747], "did": null, "src": ["s2"]},
+    {"name": "Ahmad Shah Durrani", "title": "Shah", "years": [1747, 1772], "did": "took the city after the death of Nader Shah", "src": ["s6", "s1"]},
+    {"name": "Timur Shah", "title": "Shah", "years": [1772, 1793], "did": null, "src": ["s6"]}
+   ],
+   "known_people": null,
+   "people": {"count": null, "language": null, "religion": "Islam", "food": null, "clothes": null, "work": null, "money": null, "src": ["s1"]},
+   "city": {"look": "A walled city that stood several sieges", "has": ["walls"], "area_km2": null},
+   "standing": ["herat-citadel", "city-walls", "great-mosque", "musalla-complex", "gazar-gah"],
+   "events": [
+    {"year": 1716, "what": "The Abdali Afghans of the city revolt and set up their own state", "src": ["s1"]},
+    {"year": 1732, "what": "Herat becomes part of Afsharid Iran", "src": ["s1"]},
+    {"year": 1793, "what": "Civil war among the sons of Timur Shah; Herat becomes independent", "src": ["s1"]},
+    {"year": 1837, "what": "Iranian army besieges the city; the British help the people of Herat to hold it", "src": ["s1"]},
+    {"year": 1856, "what": "Iran takes the city on 25 October, which leads to the Anglo-Persian War", "src": ["s1"]},
+    {"year": 1857, "what": "After the Treaty of Paris the Persian troops leave in September", "src": ["s1"]}
+   ],
+   "src": ["s1"]
+  },
+  {
+   "years": [1863, 1900],
+   "title": "Part of Afghanistan",
+   "state": "Emirate of Afghanistan",
+   "leaders": [
+    {
+     "name": "Dost Mohammad Khan",
+     "title": "Emir",
+     "years": [1843, 1863],
+     "did": "took the city on 26 May 1863, died two weeks later and was buried here",
+     "src": ["s6", "s1"]
+    },
+    {"name": "Sher Ali Khan", "title": "Emir", "years": [1863, 1866], "did": null, "src": ["s6"]},
+    {"name": "Mohammad Afzal Khan", "title": "Emir", "years": [1866, 1867], "did": null, "src": ["s6"]},
+    {"name": "Mohammad Azam Khan", "title": "Emir", "years": [1867, 1868], "did": null, "src": ["s6"]},
+    {"name": "Sher Ali Khan", "title": "Emir", "years": [1868, 1879], "did": null, "src": ["s6"]},
+    {"name": "Mohammad Yaqub Khan", "title": "Emir", "years": [1879, 1880], "did": null, "src": ["s6"]},
+    {"name": "Abdur Rahman Khan", "title": "Emir", "years": [1880, 1900], "did": null, "src": ["s6"]}
+   ],
+   "known_people": null,
+   "people": {"count": null, "language": null, "religion": "Islam, with a Jewish community", "food": null, "clothes": null, "work": null, "money": null, "src": ["s1"]},
+   "city": {
+    "look": "The old walled town with its citadel and great mosque; north of it the Musalla, largely blown up in the time of the Panjdeh incident, with some minarets left",
+    "has": ["walled town", "citadel", "minarets", "synagogues"],
+    "area_km2": null
+   },
+   "standing": ["herat-citadel", "city-walls", "great-mosque", "musalla-complex", "gazar-gah"],
+   "events": [{"year": 1863, "what": "Dost Mohammad Khan takes the city", "src": ["s1"]}],
+   "src": ["s1"]
+  }
+ ],
+ "places": [
+  {
+   "id": "herat-citadel",
+   "name": "Herat Citadel",
+   "kind": "fort",
+   "years": [-330, 1900],
+   "where": {"text": "in the old city", "near": null, "metres": null, "bearing": null},
+   "size": {"width": null, "depth": null, "height": null},
+   "made_of": null,
+   "look": "A fortress above the old town, also called Qala Ikhtyaruddin or the Arg",
+   "sure": {"level": "partly", "why": "The page says a citadel was built when Alexander had the town rebuilt; how much of it is in the present one is not said"},
+   "src": ["s1"]
+  },
+  {
+   "id": "city-walls",
+   "name": "City walls of Herat",
+   "kind": "wall",
+   "years": [950, 1900],
+   "where": {"text": "around the old city", "near": null, "metres": null, "bearing": null},
+   "size": {
+    "width": null,
+    "depth": null,
+    "height": null,
+    "perimeter.paces": 9000,
+    "text": "9000 paces around, says Mustawfi in the 14th century. The length of his pace is not given, so it is left in paces, not metres"
+   },
+   "made_of": null,
+   "look": "Strong walls with four gates, a market inside each gate",
+   "sure": {"level": "estimated", "why": "Described by geographers of the 10th century; first and last years are not given"},
+   "src": ["s1"]
+  },
+  {
+   "id": "great-mosque",
+   "name": "Great Mosque of Herat",
+   "kind": "mosque",
+   "years": [1201, 1900],
+   "where": {"text": "inside the old city", "near": null, "metres": null, "bearing": null},
+   "size": {"width": null, "depth": null, "height": null},
+   "made_of": null,
+   "look": "The Friday mosque of the city",
+   "sure": {"level": "documented", "why": "Dated by the page and still standing; an older mosque is mentioned in the 10th century"},
+   "src": ["s1"]
+  },
+  {
+   "id": "musalla-complex",
+   "name": "Musalla Complex",
+   "kind": "religious complex",
+   "years": [1405, 1900],
+   "where": {"text": "outside the old city", "near": null, "metres": null, "bearing": null},
+   "size": {"width": null, "depth": null, "height": null},
+   "made_of": null,
+   "look": "A mosque, madrasas and mausoleums among tall minarets; five minarets are left of more than a dozen",
+   "sure": {
+    "level": "partly",
+    "why": "Built in the time of Shah Rukh, first year not given, so the start of his rule is used. Most of it was blown up during the Panjdeh incident; ruins and minarets stayed"
+   },
+   "src": ["s1"]
+  },
+  {
+   "id": "gazar-gah",
+   "name": "Shrine of Abdullah Ansari at Gazar Gah",
+   "kind": "shrine",
+   "years": [1425, 1900],
+   "where": {"text": "in the village of Gazar Gah, a little over 2 km to the northeast", "near": "center", "metres": 2000, "bearing": 45},
+   "size": {"width": null, "depth": null, "height": null},
+   "made_of": null,
+   "look": "The tomb of the poet and mystic with a burial ground of famous people around it",
+   "sure": {"level": "partly", "why": "Tomb first rebuilt about 1425; the shrine is older"},
+   "src": ["s1"]
+  },
+  {
+   "id": "khorasanabad",
+   "name": "Government house of Khorasanabad",
+   "kind": "palace",
+   "years": [950, 950],
+   "where": {"text": "outside the city, about a mile away; the side is not given", "near": "center", "metres": 1609, "bearing": null},
+   "size": {"width": null, "depth": null, "height": null},
+   "made_of": null,
+   "look": "The seat of the governor, apart from the walled town",
+   "sure": {"level": "estimated", "why": "Known only from geographers of the 10th century"},
+   "src": ["s1"]
+  }
+ ],
+ "leaders_without_years": [
+  {"name": "Fakhruddin Kart", "title": "Kartid prince", "years": null, "did": "built mosques and other buildings", "src": ["s1"]},
+  {"name": "Ghiyasuddin Kart", "title": "Kartid prince", "years": null, "did": "built mosques and other buildings", "src": ["s1"]},
+  {"name": "Sultan Jan", "title": "ruler of Herat", "years": null, "did": "ruled in the 19th century", "src": ["s1"]}
+ ],
+ "open": [
+  "In which years were the Musalla buildings begun, and in which year were they blown up?",
+  "How long and how high were the city walls, and where did the four gates stand?",
+  "How many people lived here under the Timurids?",
+  "Who ruled the city between 1793 and 1863, year by year?"
+ ],
+ "sources": {
+  "s1": {"title": "Herat (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Herat"},
+  "s2": {"title": "Rulers: Achaemenid Empire", "url": "https://en.wikipedia.org/wiki/List_of_monarchs_of_Iran"},
+  "s3": {"title": "Rulers: Empire of Alexander and his first successors", "url": "https://en.wikipedia.org/wiki/List_of_kings_of_Babylon"},
+  "s4": {"title": "Rulers: Seleucid Empire", "url": "https://en.wikipedia.org/wiki/List_of_Seleucid_rulers"},
+  "s5": {"title": "Rulers: Umayyad Caliphate", "url": "https://en.wikipedia.org/wiki/List_of_caliphs"},
+  "s6": {"title": "Rulers: Durrani Empire", "url": "https://en.wikipedia.org/wiki/List_of_heads_of_state_of_Afghanistan"}
+ }
+}

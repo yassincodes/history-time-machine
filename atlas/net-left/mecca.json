@@ -1,0 +1,180 @@
+{
+ "people": {
+  "zubayr": {
+   "name": "Abd Allah ibn al-Zubayr",
+   "life": null,
+   "page": "Mecca"
+  },
+  "barakat": {
+   "name": "Barakat bin Muhammad",
+   "life": null,
+   "page": "Mecca"
+  },
+  "ali": {
+   "name": "Muhammad Ali Pasha",
+   "life": null,
+   "page": "Mecca"
+  },
+  "jannabi": {
+   "name": "Abu Tahir al-Jannabi",
+   "life": null,
+   "page": "Mecca"
+  }
+ },
+ "groups": {
+  "quraysh": {
+   "name": "Quraysh",
+   "kind": "ruling tribe",
+   "page": "Mecca"
+  },
+  "umayyads": {
+   "name": "Umayyad Caliphate",
+   "kind": "state",
+   "page": "Mecca"
+  },
+  "ottomans": {
+   "name": "Ottoman Empire",
+   "kind": "state",
+   "page": "Mecca"
+  },
+  "saudi": {
+   "name": "First Saudi state",
+   "kind": "state",
+   "page": "Mecca"
+  },
+  "qarmatians": {
+   "name": "Qarmatians",
+   "kind": "religious movement",
+   "page": "Mecca"
+  },
+  "meccans": {
+   "name": "People of Mecca",
+   "kind": "the people of the city",
+   "page": "Mecca"
+  }
+ },
+ "power": [
+  {
+   "who": "quraysh",
+   "holds": [
+    "money",
+    "office"
+   ],
+   "years": [
+    401,
+    630
+   ],
+   "what": "Rule the town from the 5th century and hold the caravan trade",
+   "page": "Mecca"
+  },
+  {
+   "who": "zubayr",
+   "holds": [
+    "office"
+   ],
+   "years": [
+    682,
+    692
+   ],
+   "what": "Rules from Mecca against the Umayyads",
+   "page": "Mecca"
+  },
+  {
+   "who": "barakat",
+   "holds": [
+    "office"
+   ],
+   "years": [
+    1517,
+    null
+   ],
+   "what": "Keeps wide local freedom under the sultan",
+   "page": "Mecca"
+  }
+ ],
+ "ties": [
+  {
+   "from": "umayyads",
+   "tie": "at war",
+   "to": "zubayr",
+   "years": [
+    683,
+    692
+   ],
+   "what": "two sieges of the city",
+   "sure": "accepted",
+   "page": "Mecca"
+  },
+  {
+   "from": "jannabi",
+   "tie": "member",
+   "to": "qarmatians",
+   "years": null,
+   "what": "their leader",
+   "sure": "accepted",
+   "page": "Mecca"
+  },
+  {
+   "from": "qarmatians",
+   "tie": "at war",
+   "to": "meccans",
+   "years": [
+    930,
+    930
+   ],
+   "what": "attack and sack the city",
+   "sure": "accepted",
+   "page": "Mecca"
+  },
+  {
+   "from": "barakat",
+   "tie": "serves",
+   "to": "ottomans",
+   "years": [
+    1517,
+    1517
+   ],
+   "what": "accepts them as overlords",
+   "sure": "accepted",
+   "page": "Mecca"
+  },
+  {
+   "from": "ali",
+   "tie": "serves",
+   "to": "ottomans",
+   "years": [
+    1813,
+    1813
+   ],
+   "what": "sent to win the city back",
+   "sure": "accepted",
+   "page": "Mecca"
+  }
+ ],
+ "turns": [
+  {
+   "year": 692,
+   "from": "zubayr",
+   "to": "umayyads",
+   "how": "conquest",
+   "what": "The second siege brings Mecca back to the Umayyads",
+   "page": "Masjid al-Haram"
+  },
+  {
+   "year": 1803,
+   "from": "ottomans",
+   "to": "saudi",
+   "how": "conquest",
+   "what": "The city is captured",
+   "page": "Mecca"
+  },
+  {
+   "year": 1813,
+   "from": "saudi",
+   "to": "ali",
+   "how": "conquest",
+   "what": "Muhammad Ali Pasha returns it to Ottoman rule",
+   "page": "Mecca"
+  }
+ ]
+}

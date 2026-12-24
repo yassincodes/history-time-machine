@@ -1,0 +1,267 @@
+{
+ "people": {
+  "turgut": {
+   "name": "Turgut Reis",
+   "life": [
+    null,
+    1565
+   ],
+   "page": "Tripoli, Libya"
+  },
+  "sinan": {
+   "name": "Sinan Pasha",
+   "life": null,
+   "page": "Tripoli, Libya"
+  },
+  "sulayman": {
+   "name": "Sulayman, dey",
+   "life": null,
+   "page": "Tripoli, Libya"
+  },
+  "uthman": {
+   "name": "Uthman Bey",
+   "life": null,
+   "page": "Tripoli, Libya"
+  },
+  "ahmed": {
+   "name": "Ahmed Karamanli",
+   "life": null,
+   "page": "Tripoli, Libya"
+  },
+  "yusuf": {
+   "name": "Yusuf Karamanli",
+   "life": null,
+   "page": "Tripoli, Libya"
+  },
+  "hamet": {
+   "name": "Hamet Karamanli",
+   "life": null,
+   "page": "Tripoli, Libya"
+  },
+  "eaton": {
+   "name": "William Eaton",
+   "life": null,
+   "page": "Tripoli, Libya"
+  },
+  "nedim": {
+   "name": "Mahmud Nedim Pasha",
+   "life": null,
+   "page": "Tripoli, Libya"
+  }
+ },
+ "groups": {
+  "janissaries": {
+   "name": "Janissaries of Tripoli",
+   "kind": "garrison",
+   "page": "Tripoli, Libya"
+  },
+  "sultan": {
+   "name": "Ottoman sultan and his governors",
+   "kind": "empire",
+   "page": "Tripoli, Libya"
+  },
+  "notables": {
+   "name": "Townspeople and notables",
+   "kind": "city group",
+   "page": "Tripoli, Libya"
+  },
+  "corsairs": {
+   "name": "Corsair captains",
+   "kind": "sea raiders",
+   "page": "Tripoli, Libya"
+  },
+  "karamanli": {
+   "name": "Karamanli family",
+   "kind": "ruling house",
+   "page": "Tripoli, Libya"
+  }
+ },
+ "power": [
+  {
+   "who": "janissaries",
+   "holds": [
+    "army",
+    "tax"
+   ],
+   "years": [
+    1587,
+    1609
+   ],
+   "what": "Take illegal taxes and seize goods, then choose the ruler",
+   "page": "Tripoli, Libya"
+  },
+  {
+   "who": "corsairs",
+   "holds": [
+    "money"
+   ],
+   "years": null,
+   "what": "Bring in booty and captives, on which the rulers live",
+   "page": "Tripoli, Libya"
+  },
+  {
+   "who": "sulayman",
+   "holds": [
+    "office"
+   ],
+   "years": [
+    1609,
+    null
+   ],
+   "what": "Rules as dey while the pasha of the sultan keeps the title",
+   "page": "Tripoli, Libya"
+  },
+  {
+   "who": "nedim",
+   "holds": [
+    "office",
+    "tax"
+   ],
+   "years": [
+    1860,
+    1869
+   ],
+   "what": "Governor in the 1860s; new courts, press, post and telegraph",
+   "page": "Tripoli, Libya"
+  }
+ ],
+ "ties": [
+  {
+   "from": "turgut",
+   "tie": "serves",
+   "to": "sultan",
+   "years": [
+    1551,
+    1565
+   ],
+   "what": "Takes the city and governs it",
+   "sure": "accepted",
+   "page": "Tripoli, Libya"
+  },
+  {
+   "from": "sinan",
+   "tie": "serves",
+   "to": "sultan",
+   "years": [
+    1551,
+    1551
+   ],
+   "what": "Leads the fleet that takes the city",
+   "sure": "accepted",
+   "page": "Tripoli, Libya"
+  },
+  {
+   "from": "nedim",
+   "tie": "serves",
+   "to": "sultan",
+   "years": [
+    1860,
+    1869
+   ],
+   "what": "Governor",
+   "sure": "accepted",
+   "page": "Tripoli, Libya"
+  },
+  {
+   "from": "notables",
+   "tie": "rival",
+   "to": "janissaries",
+   "years": [
+    1587,
+    1587
+   ],
+   "what": "Complain to Istanbul about taxes and seizures",
+   "sure": "accepted",
+   "page": "Tripoli, Libya"
+  },
+  {
+   "from": "yusuf",
+   "tie": "sibling",
+   "to": "hamet",
+   "years": null,
+   "what": null,
+   "sure": "accepted",
+   "page": "Tripoli, Libya"
+  },
+  {
+   "from": "hamet",
+   "tie": "at war",
+   "to": "yusuf",
+   "years": [
+    1805,
+    1805
+   ],
+   "what": "Marches from Egypt to take his place",
+   "sure": "accepted",
+   "page": "Tripoli, Libya"
+  },
+  {
+   "from": "eaton",
+   "tie": "allied",
+   "to": "hamet",
+   "years": [
+    1805,
+    1805
+   ],
+   "what": "Leads the march with American help",
+   "sure": "accepted",
+   "page": "Tripoli, Libya"
+  },
+  {
+   "from": "notables",
+   "tie": "overthrew",
+   "to": "uthman",
+   "years": [
+    1672,
+    1672
+   ],
+   "what": "With Janissaries and corsairs, angry at his taxes; the page names the groups that opposed him",
+   "sure": "doubted",
+   "page": "Tripoli, Libya"
+  },
+  {
+   "from": "ahmed",
+   "tie": "member",
+   "to": "karamanli",
+   "years": null,
+   "what": null,
+   "sure": "accepted",
+   "page": "Tripoli, Libya"
+  },
+  {
+   "from": "yusuf",
+   "tie": "member",
+   "to": "karamanli",
+   "years": null,
+   "what": null,
+   "sure": "accepted",
+   "page": "Tripoli, Libya"
+  }
+ ],
+ "turns": [
+  {
+   "year": 1609,
+   "from": "sultan",
+   "to": "sulayman",
+   "how": "revolt",
+   "what": "Janissaries make him dey; pashas from Istanbul keep little power",
+   "page": "Tripoli, Libya"
+  },
+  {
+   "year": 1711,
+   "from": "sultan",
+   "to": "ahmed",
+   "how": "seizure of power",
+   "what": "A cavalry officer kills Ottoman officials and founds a dynasty",
+   "page": "Tripoli, Libya"
+  },
+  {
+   "year": 1835,
+   "from": "karamanli",
+   "to": "sultan",
+   "how": "intervention",
+   "what": "An Ottoman fleet ends the rule of the family",
+   "page": "Tripoli, Libya"
+  }
+ ]
+}

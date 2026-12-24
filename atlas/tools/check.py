@@ -119,12 +119,14 @@ def check(i, o):
     return E, {'id': i, 'name': o['name'], 'years': [a, b], 'scene': o.get('scene'), 'eras': len(o['eras']), 'places': len(ids),
                'people': len({p['name'] for r in o['eras'] for k in ('leaders', 'known_people') for p in r[k] or []}), 'known': round(100 * full[0] / max(1, full[1])), 'loose': loose}
 
+dated = lambda p: bool(p['years']) and None not in p['years']
 def point(i, y):
     o = load(i); r = next((r for r in o['eras'] if r['years'][0] <= y <= r['years'][1]), None)
     if not r: sys.exit(f"{o['name']} is written from {o['years'][0]} to {o['years'][1]}")
     r = dict(r); r['standing'] = [p for p in o['places'] if p['years'][0] <= y <= p['years'][1]]
-    L = r['leaders'] or []; r['leaders'] = [p for p in L if p['years'][0] <= y <= p['years'][1]] or None
-    if not r['leaders'] and L: r['other_leaders_of_the_era'] = L
+    L = r['leaders'] or []; r['leaders'] = [p for p in L if dated(p) and p['years'][0] <= y <= p['years'][1]] or None
+    if any(not dated(p) for p in L): r['leaders_of_unknown_years'] = [p for p in L if not dated(p)]
+    if not r['leaders'] and any(map(dated, L)): r['other_leaders_of_the_era'] = [p for p in L if dated(p)]
     return {'city': o['name'], 'year': y, 'at': o['at'], 'era': r, 'open': o['open'], 'sources': o['sources']}
 
 def todo(o):
@@ -194,11 +196,11 @@ def power(i, y):
     line = lambda x: ' '.join([name(x['from']), x['tie'], name(x['to'])]) + (f" ({x['years'][0] or '?'} to {x['years'][1] or '?'})" if x['years'] else '') + (': ' + x['what'] if x['what'] else '') + (' [doubted]' if x['sure'] == 'doubted' else '')
     T = [x for x in o['ties'] if x['city'] == i]
     return {'city': c['name'], 'year': y,
-            'on_the_throne': [f"{p['name']}, {p['title']}, {p['years'][0]} to {p['years'][1]}" for p in (r or {}).get('leaders') or [] if p['years'][0] <= y <= p['years'][1]] or None,
+            'on_the_throne': [f"{p['name']}, {p['title']}, {p['years'][0]} to {p['years'][1]}" for p in (r or {}).get('leaders') or [] if dated(p) and p['years'][0] <= y <= p['years'][1]] or None,
             'who_holds_what': [f"{name(x['who'])}: {', '.join(x['holds'])}. {x['what']}" for x in o['power'] if x['city'] == i and now(x['years'], 20) and maybe(x['who'])] or None,
             'ties_of_this_year': [line(x) for x in T if x['years'] and now(x['years'], 20) and maybe(x['from']) and maybe(x['to'])] or None,
             'family_and_groups': [line(x) for x in T if not x['years'] and kin(x)] or None,
-            'how_power_moved': [f"{x['year']}, {x['how']}: from {name(x['from'])} to {name(x['to'])}. {x['what']}" for x in o['turns'] if x['city'] == i and abs(x['year'] - y) <= 30] or None}
+            'how_power_moved': [f"{x['year']}, {x['how']}: from {name(x['from'])} to {name(x['to'])}. {x['what'] or ''}".strip() for x in o['turns'] if x['city'] == i and abs(x['year'] - y) <= 30] or None}
 
 def main():
     A = sys.argv[1:]

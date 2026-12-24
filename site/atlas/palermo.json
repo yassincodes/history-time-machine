@@ -1,0 +1,671 @@
+{
+ "id": "palermo",
+ "name": "Palermo",
+ "at": [38.1111, 13.3517],
+ "years": [-734, 1900],
+ "about": "Phoenician port between two small rivers, later the Muslim and then the Norman capital of Sicily, with gardens, mosques and mosaics; for centuries after that the seat of viceroys.",
+ "eras": [
+  {
+   "years": [-734, -255],
+   "title": "Phoenician port",
+   "state": "Phoenicians, then Carthage",
+   "leaders": null,
+   "people": {
+    "count": null,
+    "language": null,
+    "religion": null,
+    "food": null,
+    "clothes": null,
+    "work": "trade",
+    "money": null,
+    "src": ["s1", "s2"],
+    "note": "Coins of the 5th century BC carry the Greek name Panormos"
+   },
+   "city": {"look": "A walled town on a tongue of land between two streams, with one main street and four gates", "has": ["walls", "port"], "area_km2": null},
+   "standing": [],
+   "known_people": [
+    {
+     "name": "Pyrrhus",
+     "title": "king of Epirus",
+     "years": [-276, -276],
+     "did": "takes the city for a short time",
+     "src": ["s3"],
+     "years_are": "seen in the source, not the whole reign"
+    }
+   ],
+   "events": [
+    {"year": -734, "what": "Founded by Phoenicians", "src": ["s1", "s3"]},
+    {"year": -480, "what": "A Carthaginian fleet gathers here before the battle of Himera", "src": ["s3"]},
+    {"year": -276, "what": "Pyrrhus takes the city", "src": ["s3"]}
+   ],
+   "src": ["s1", "s2", "s3"]
+  },
+  {
+   "years": [-254, 439],
+   "title": "Roman Panormus",
+   "state": "Roman Republic, then Roman Empire",
+   "leaders": [
+    {"name": "Augustus", "title": "Emperor", "years": [-27, 14], "did": null, "src": ["s9"]},
+    {"name": "Tiberius", "title": "Emperor", "years": [14, 37], "did": null, "src": ["s9"]},
+    {"name": "Caligula", "title": "Emperor", "years": [37, 41], "did": null, "src": ["s9"]},
+    {"name": "Claudius", "title": "Emperor", "years": [41, 54], "did": null, "src": ["s9"]},
+    {"name": "Nero", "title": "Emperor", "years": [54, 68], "did": null, "src": ["s9"]},
+    {"name": "Galba", "title": "Emperor", "years": [68, 69], "did": null, "src": ["s9"]},
+    {"name": "Vespasian", "title": "Emperor", "years": [69, 79], "did": null, "src": ["s9"]},
+    {"name": "Titus", "title": "Emperor", "years": [79, 81], "did": null, "src": ["s9"]},
+    {"name": "Domitian", "title": "Emperor", "years": [81, 96], "did": null, "src": ["s9"]},
+    {"name": "Nerva", "title": "Emperor", "years": [96, 98], "did": null, "src": ["s9"]},
+    {"name": "Trajan", "title": "Emperor", "years": [98, 117], "did": null, "src": ["s9"]},
+    {"name": "Hadrian", "title": "Emperor", "years": [117, 138], "did": null, "src": ["s9"]},
+    {"name": "Antoninus Pius", "title": "Emperor", "years": [138, 161], "did": null, "src": ["s9"]},
+    {"name": "Marcus Aurelius", "title": "Emperor", "years": [161, 180], "did": null, "src": ["s9"]},
+    {"name": "Commodus", "title": "Emperor", "years": [180, 192], "did": null, "src": ["s9"]},
+    {"name": "Pertinax", "title": "Emperor", "years": [192, 193], "did": null, "src": ["s9"]},
+    {"name": "Septimius Severus", "title": "Emperor", "years": [193, 211], "did": null, "src": ["s9"]},
+    {"name": "Caracalla", "title": "Emperor", "years": [211, 217], "did": null, "src": ["s9"]},
+    {"name": "Macrinus", "title": "Emperor", "years": [217, 218], "did": null, "src": ["s9"]},
+    {"name": "Elagabalus", "title": "Emperor", "years": [218, 222], "did": null, "src": ["s9"]},
+    {"name": "Severus Alexander", "title": "Emperor", "years": [222, 235], "did": null, "src": ["s9"]},
+    {"name": "Maximinus Thrax", "title": "Emperor", "years": [235, 238], "did": null, "src": ["s9"]},
+    {"name": "Gordian III", "title": "Emperor", "years": [238, 244], "did": null, "src": ["s9"]},
+    {"name": "Philip the Arab", "title": "Emperor", "years": [244, 249], "did": null, "src": ["s9"]},
+    {"name": "Decius", "title": "Emperor", "years": [249, 251], "did": null, "src": ["s9"]},
+    {"name": "Trebonianus Gallus", "title": "Emperor", "years": [251, 253], "did": null, "src": ["s9"]},
+    {"name": "Valerian", "title": "Emperor", "years": [253, 260], "did": null, "src": ["s9"]},
+    {"name": "Gallienus", "title": "Emperor", "years": [260, 268], "did": null, "src": ["s9"]},
+    {"name": "Claudius Gothicus", "title": "Emperor", "years": [268, 270], "did": null, "src": ["s9"]},
+    {"name": "Aurelian", "title": "Emperor", "years": [270, 275], "did": null, "src": ["s9"]},
+    {"name": "Tacitus", "title": "Emperor", "years": [275, 276], "did": null, "src": ["s9"]},
+    {"name": "Probus", "title": "Emperor", "years": [276, 282], "did": null, "src": ["s9"]},
+    {"name": "Carus", "title": "Emperor", "years": [282, 283], "did": null, "src": ["s9"]},
+    {"name": "Numerian", "title": "Emperor", "years": [283, 284], "did": null, "src": ["s9"]},
+    {"name": "Carinus", "title": "Emperor", "years": [284, 285], "did": null, "src": ["s9"]},
+    {"name": "Diocletian", "title": "Emperor", "years": [285, 305], "did": null, "src": ["s9"]},
+    {"name": "Constantius Chlorus", "title": "Emperor", "years": [305, 306], "did": null, "src": ["s9"]},
+    {"name": "Galerius", "title": "Emperor", "years": [306, 311], "did": null, "src": ["s9"]},
+    {"name": "Maxentius", "title": "Emperor", "years": [311, 312], "did": null, "src": ["s9"]},
+    {"name": "Constantine the Great", "title": "Emperor", "years": [312, 337], "did": null, "src": ["s9"]},
+    {"name": "Constantine II", "title": "Emperor", "years": [337, 340], "did": null, "src": ["s9"]},
+    {"name": "Constans", "title": "Emperor", "years": [340, 350], "did": null, "src": ["s9"]},
+    {"name": "Constantius II", "title": "Emperor", "years": [350, 361], "did": null, "src": ["s9"]},
+    {"name": "Julian", "title": "Emperor", "years": [361, 363], "did": null, "src": ["s9"]},
+    {"name": "Jovian", "title": "Emperor", "years": [363, 364], "did": null, "src": ["s9"]},
+    {"name": "Valentinian I", "title": "Emperor", "years": [364, 375], "did": null, "src": ["s9"]},
+    {"name": "Valens", "title": "Emperor", "years": [375, 378], "did": null, "src": ["s9"]},
+    {"name": "Gratian", "title": "Emperor", "years": [378, 383], "did": null, "src": ["s9"]},
+    {"name": "Valentinian II", "title": "Emperor", "years": [383, 392], "did": null, "src": ["s9"]},
+    {"name": "Theodosius I", "title": "Emperor", "years": [392, 395], "did": null, "src": ["s9"]},
+    {"name": "Honorius", "title": "Emperor", "years": [395, 423], "did": null, "src": ["s9"]},
+    {"name": "Valentinian III", "title": "Emperor", "years": [424, 455], "did": null, "src": ["s9"]}
+   ],
+   "people": {"count": null, "language": null, "religion": null, "food": null, "clothes": null, "work": null, "money": null},
+   "city": {"look": "A free Roman town inside the old walls", "has": ["walls", "port"], "area_km2": null},
+   "standing": [],
+   "known_people": null,
+   "events": [{"year": -254, "what": "Rome takes the city", "src": ["s1", "s3"]}, {"year": -251, "what": "Battle won by Rome before the walls", "src": ["s3"]}],
+   "src": ["s1", "s2"]
+  },
+  {
+   "years": [440, 830],
+   "title": "Vandals, Goths and Byzantines",
+   "state": "Vandals, Ostrogoths, then Byzantium",
+   "leaders": [
+    {"name": "Theodoric the Great", "title": "King", "years": [493, 526], "did": null, "src": ["s10"]},
+    {"name": "Athalaric", "title": "King", "years": [526, 534], "did": null, "src": ["s10"]},
+    {"name": "Theodahad", "title": "King", "years": [534, 536], "did": null, "src": ["s10"]},
+    {"name": "Vitiges", "title": "King", "years": [536, 540], "did": null, "src": ["s10"]},
+    {"name": "Justinian I", "title": "Emperor", "years": [536, 565], "did": null, "src": ["s11"]},
+    {"name": "Justin II", "title": "Emperor", "years": [565, 574], "did": null, "src": ["s11"]},
+    {"name": "Tiberius II Constantine", "title": "Emperor", "years": [574, 582], "did": null, "src": ["s11"]},
+    {"name": "Maurice", "title": "Emperor", "years": [582, 602], "did": null, "src": ["s11"]},
+    {"name": "Phocas", "title": "Emperor", "years": [602, 610], "did": null, "src": ["s11"]},
+    {"name": "Heraclius", "title": "Emperor", "years": [610, 641], "did": null, "src": ["s11"]},
+    {"name": "Constans II", "title": "Emperor", "years": [641, 668], "did": null, "src": ["s11"]},
+    {"name": "Constantine IV", "title": "Emperor", "years": [668, 685], "did": null, "src": ["s11"]},
+    {"name": "Justinian II", "title": "Emperor", "years": [685, 695], "did": null, "src": ["s11"]},
+    {"name": "Leontius", "title": "Emperor", "years": [695, 698], "did": null, "src": ["s11"]},
+    {"name": "Tiberios III", "title": "Emperor", "years": [698, 705], "did": null, "src": ["s11"]},
+    {"name": "Justinian II", "title": "Emperor", "years": [705, 711], "did": null, "src": ["s11"]},
+    {"name": "Philippikos Bardanes", "title": "Emperor", "years": [711, 713], "did": null, "src": ["s11"]},
+    {"name": "Anastasios II", "title": "Emperor", "years": [713, 715], "did": null, "src": ["s11"]},
+    {"name": "Theodosios III", "title": "Emperor", "years": [715, 717], "did": null, "src": ["s11"]},
+    {"name": "Leo III the Syrian", "title": "Emperor", "years": [717, 741], "did": null, "src": ["s11"]},
+    {"name": "Konstantinos V", "title": "Emperor", "years": [741, 775], "did": null, "src": ["s11"]},
+    {"name": "Leo IV the Khazar", "title": "Emperor", "years": [775, 780], "did": null, "src": ["s11"]},
+    {"name": "Konstantinos VI", "title": "Emperor", "years": [780, 797], "did": null, "src": ["s11"]},
+    {"name": "Irene of Athens", "title": "Empress", "years": [797, 802], "did": null, "src": ["s11"]},
+    {"name": "Nikephoros I", "title": "Emperor", "years": [802, 811], "did": null, "src": ["s11"]},
+    {"name": "Staurakios", "title": "Emperor", "years": [811, 813], "did": null, "src": ["s11"]},
+    {"name": "Leo V the Armenian", "title": "Emperor", "years": [813, 820], "did": null, "src": ["s11"]},
+    {"name": "Michael II", "title": "Emperor", "years": [820, 829], "did": null, "src": ["s11"]},
+    {"name": "Theophilos", "title": "Emperor", "years": [829, 842], "did": null, "src": ["s11"]}
+   ],
+   "people": {"count": null, "language": null, "religion": "Christian, with a Jewish community", "food": null, "clothes": null, "work": null, "money": null, "src": ["s3"]},
+   "city": {"look": "A walled Byzantine port with a cathedral", "has": ["walls", "cathedral", "port"], "area_km2": null},
+   "standing": [],
+   "known_people": [
+    {
+     "name": "Belisarius",
+     "title": "general",
+     "years": [535, 535],
+     "did": "takes the city for Byzantium",
+     "src": ["s1", "s3"],
+     "years_are": "seen in the source, not the whole reign"
+    }
+   ],
+   "events": [{"year": 440, "what": "The Vandals attack", "src": ["s3"]}, {"year": 535, "what": "Belisarius takes the city", "src": ["s1", "s3"]}],
+   "src": ["s1", "s2", "s3", "s4"]
+  },
+  {
+   "years": [831, 1071],
+   "title": "Capital of Muslim Sicily",
+   "state": "Aghlabids, Fatimids, then the Emirate of Sicily",
+   "leaders": [
+    {"name": "Al-Hasan ibn Ali al-Kalbi", "title": "Emir", "years": [948, 953], "did": null, "src": ["s12"]},
+    {"name": "Ahmad ibn al-Hasan al-Muizziyya", "title": "Emir", "years": [953, 970], "did": null, "src": ["s12"]},
+    {"name": "Abu al-Qasim", "title": "Emir", "years": [970, 982], "did": null, "src": ["s12"]},
+    {"name": "Jabir ibn 'Ali", "title": "Emir", "years": [982, 983], "did": null, "src": ["s12"]},
+    {"name": "Jaʿfar al-Kalbī", "title": "Emir", "years": [983, 985], "did": null, "src": ["s12"]},
+    {"name": "Abd Allah ibn Muhammad", "title": "Emir", "years": [985, 989], "did": null, "src": ["s12"]},
+    {"name": "Yusuf al-Kalbi", "title": "Emir", "years": [989, 998], "did": null, "src": ["s12"]},
+    {"name": "Jaʿfar II al-Kalbī", "title": "Emir", "years": [998, 1019], "did": null, "src": ["s12"]}
+   ],
+   "people": {
+    "count": null,
+    "language": "Arabic",
+    "religion": "Islam, with Christians and Jews",
+    "food": null,
+    "clothes": null,
+    "work": null,
+    "money": null,
+    "src": ["s2"],
+    "wider": ["language"],
+    "note": "Guesses for the 11th century run from 60,000 to 350,000"
+   },
+   "city": {
+    "look": "A great city of several quarters: the walled old town with its main mosque, the citadel of the emirs by the sea, and a palace with a park outside",
+    "has": ["walls", "mosques", "citadel", "palaces", "port"],
+    "area_km2": null
+   },
+   "standing": [],
+   "known_people": [
+    {
+     "name": "Ibn Hawqal",
+     "title": "traveller",
+     "years": [973, 973],
+     "did": "visits and describes the city",
+     "src": ["s3"],
+     "years_are": "seen in the source, not the whole reign"
+    }
+   ],
+   "events": [
+    {"year": 831, "what": "Taken by the Muslim army after a year of siege", "src": ["s1", "s2", "s3"]},
+    {"year": 937, "what": "Citadel of the Kalsa built by the sea", "src": ["s3"]},
+    {"year": 1063, "what": "A Pisan fleet raids the harbour", "src": ["s3"]}
+   ],
+   "src": ["s1", "s2", "s3"]
+  },
+  {
+   "years": [1072, 1193],
+   "title": "Norman capital",
+   "state": "County, then Kingdom of Sicily",
+   "leaders": [
+    {"name": "Robert Guiscard", "title": "duke", "years": [1072, 1085], "did": "takes the city with his brother Roger", "src": ["s1", "s2", "s3"]},
+    {
+     "name": "Roger II",
+     "title": "count, then king",
+     "years": [1105, 1154],
+     "did": "crowned king here on 25 December 1130; builds the Palatine Chapel",
+     "src": ["s1", "s2", "s3"]
+    },
+    {"name": "William I", "title": "king", "years": [1154, 1166], "did": "begins the Zisa", "src": ["s3"]},
+    {"name": "William II", "title": "king", "years": [1166, 1189], "did": "builds the Cuba", "src": ["s3"]},
+    {"name": "Tancred", "title": "king", "years": [1190, 1194], "did": null, "src": ["s3"]}
+   ],
+   "people": {
+    "count": [{"min": 150000, "max": 150000, "year": 1130}],
+    "language": null,
+    "religion": "Muslims and Christians side by side, and Jews",
+    "food": null,
+    "clothes": null,
+    "work": null,
+    "money": null,
+    "src": ["s1", "s2"],
+    "note": "150,000 in Norman times; the year is that of the first coronation"
+   },
+   "city": {
+    "look": "Norman palace on the old castle hill, churches with gold mosaics, royal garden palaces outside the walls, a stone bridge",
+    "has": ["walls", "palaces", "churches", "mosques", "gardens", "bridge", "port"],
+    "area_km2": null
+   },
+   "standing": ["norman-palace", "admirals-bridge", "san-giovanni", "san-cataldo", "zisa", "cathedral"],
+   "known_people": [
+    {
+     "name": "George of Antioch",
+     "title": "admiral",
+     "years": [1131, 1143],
+     "did": "builds the Admiral's Bridge and the Martorana church",
+     "src": ["s3"],
+     "years_are": "seen in the source, not the whole reign"
+    },
+    {
+     "name": "Muhammad al-Idrisi",
+     "title": "geographer",
+     "years": [1154, 1154],
+     "did": "finishes his world map and book for Roger II",
+     "src": ["s3"],
+     "years_are": "seen in the source, not the whole reign"
+    },
+    {
+     "name": "Maio of Bari",
+     "title": "chief minister",
+     "years": [1160, 1160],
+     "did": "killed by Matthew Bonellus",
+     "src": ["s3"],
+     "years_are": "seen in the source, not the whole reign"
+    },
+    {
+     "name": "Walter Ophamil",
+     "title": "archbishop",
+     "years": [1185, 1185],
+     "did": "builds the cathedral",
+     "src": ["s3", "s4"],
+     "years_are": "seen in the source, not the whole reign"
+    },
+    {"name": "Ibn Jubayr", "title": "traveller", "years": [1184, 1184], "did": "visits the city", "src": ["s3"], "years_are": "seen in the source, not the whole reign"}
+   ],
+   "events": [
+    {"year": 1072, "what": "The Normans enter in January after a long siege", "src": ["s1", "s2", "s3"]},
+    {"year": 1130, "what": "Roger II crowned King of Sicily", "src": ["s1", "s2", "s3"]},
+    {"year": 1140, "what": "Palatine Chapel consecrated", "src": ["s3"]},
+    {"year": 1185, "what": "Rebuilding of the cathedral begins", "src": ["s3", "s4"]}
+   ],
+   "src": ["s1", "s2", "s3", "s4"]
+  },
+  {
+   "years": [1194, 1281],
+   "title": "Emperors, then Anjou",
+   "state": "Kingdom of Sicily",
+   "leaders": [
+    {"name": "Henry VI", "title": "emperor and king", "years": [1194, 1197], "did": null, "src": ["s3"], "years_are": "seen in the source, not the whole reign"},
+    {
+     "name": "Frederick II, Holy Roman Emperor",
+     "title": "King",
+     "years": [1220, 1250],
+     "did": "crowned here as a child in 1198; keeps his court here for a time",
+     "src": ["s13", "s2", "s3"]
+    },
+    {"name": "Manfred", "title": "king", "years": [1258, 1266], "did": "crowned in the city", "src": ["s3"]},
+    {
+     "name": "Charles I of Anjou",
+     "title": "king",
+     "years": [1266, 1282],
+     "did": "moves the capital to Naples",
+     "src": ["s2", "s3"],
+     "years_are": "seen in the source, not the whole reign"
+    }
+   ],
+   "people": {
+    "count": null,
+    "language": null,
+    "religion": "Christian; the Muslims leave or are driven out",
+    "food": null,
+    "clothes": null,
+    "work": null,
+    "money": null,
+    "src": ["s2"]
+   },
+   "city": {"look": "The Norman city, no longer the only seat of the court", "has": ["walls", "palaces", "cathedral", "churches", "port"], "area_km2": null},
+   "standing": ["norman-palace", "admirals-bridge", "san-giovanni", "san-cataldo", "zisa", "cathedral", "san-francesco"],
+   "known_people": null,
+   "events": [{"year": 1194, "what": "Emperor Henry VI is crowned king", "src": ["s3"]}, {"year": 1266, "what": "Charles of Anjou moves the capital away", "src": ["s2", "s3"]}],
+   "src": ["s1", "s2", "s7"]
+  },
+  {
+   "years": [1282, 1408],
+   "title": "Kings of Aragon and great barons",
+   "state": "Kingdom of Sicily",
+   "leaders": [
+    {"name": "Peter III of Aragon", "title": "King", "years": [1282, 1285], "did": "accepts the crown after the revolt", "src": ["s13", "s2", "s3"]},
+    {"name": "Frederick III of Sicily", "title": "King", "years": [1295, 1337], "did": null, "src": ["s13"]},
+    {"name": "Martin I of Sicily", "title": "King", "years": [1401, 1409], "did": null, "src": ["s13"]}
+   ],
+   "people": {
+    "count": [{"min": 51000, "max": 51000, "year": 1330}],
+    "language": null,
+    "religion": "Christian, with a Jewish quarter",
+    "food": null,
+    "clothes": null,
+    "work": null,
+    "money": null,
+    "src": ["s2"]
+   },
+   "city": {"look": "Baronial palaces like fortresses, friars' churches, the old Norman walls", "has": ["walls", "palaces", "cathedral", "churches", "port"], "area_km2": null},
+   "standing": ["norman-palace", "admirals-bridge", "san-giovanni", "san-cataldo", "zisa", "cathedral", "san-francesco", "steri"],
+   "known_people": [
+    {
+     "name": "Andrea Chiaramonte",
+     "title": "baron",
+     "years": [1392, 1392],
+     "did": "executed before his own palace on 1 June",
+     "src": ["s3"],
+     "years_are": "seen in the source, not the whole reign"
+    }
+   ],
+   "events": [
+    {"year": 1282, "what": "Sicilian Vespers: the revolt against Anjou begins here", "src": ["s1", "s2", "s3"]},
+    {"year": 1307, "what": "Steri, the Chiaramonte palace, opened", "src": ["s3"]},
+    {"year": 1348, "what": "Plague", "src": ["s3"]}
+   ],
+   "src": ["s1", "s3", "s5", "s7"]
+  },
+  {
+   "years": [1409, 1712],
+   "title": "City of viceroys",
+   "state": "Kingdom of Sicily, ruled by the kings of Aragon and Spain",
+   "leaders": [
+    {"name": "Martin I of Sicily", "title": "King", "years": [1401, 1409], "did": null, "src": ["s13"]},
+    {"name": "Martin of Aragon", "title": "King", "years": [1409, 1410], "did": null, "src": ["s13"]},
+    {"name": "Ferdinand I of Aragon", "title": "King", "years": [1412, 1416], "did": null, "src": ["s13"]},
+    {"name": "Alfonso V of Aragon", "title": "King", "years": [1416, 1458], "did": null, "src": ["s13"]},
+    {"name": "John II of Aragon", "title": "King", "years": [1458, 1479], "did": null, "src": ["s13"]},
+    {"name": "Ferdinand II of Aragon", "title": "King", "years": [1479, 1516], "did": null, "src": ["s13"]},
+    {"name": "Charles V, Holy Roman Emperor", "title": "King", "years": [1516, 1556], "did": null, "src": ["s13"]},
+    {"name": "Philip II of Spain", "title": "King", "years": [1556, 1598], "did": null, "src": ["s13"]},
+    {"name": "Philip III of Spain", "title": "King", "years": [1598, 1621], "did": null, "src": ["s13"]},
+    {"name": "Philip IV of Spain", "title": "King", "years": [1621, 1665], "did": null, "src": ["s13"]},
+    {"name": "Charles II of Spain", "title": "King", "years": [1665, 1700], "did": null, "src": ["s13"]}
+   ],
+   "people": {
+    "count": null,
+    "language": null,
+    "religion": "Catholic; Jews expelled in 1492 and 1493; Inquisition",
+    "food": null,
+    "clothes": null,
+    "work": null,
+    "money": null,
+    "src": ["s3"]
+   },
+   "city": {
+    "look": "Two straight streets cross at an eight-sided square with fountains; Baroque churches and a sea gate",
+    "has": ["walls", "palaces", "cathedral", "churches", "squares", "port"],
+    "area_km2": null
+   },
+   "standing": ["norman-palace", "admirals-bridge", "san-giovanni", "san-cataldo", "zisa", "cathedral", "san-francesco", "steri", "fontana-pretoria", "gesu", "quattro-canti"],
+   "known_people": [
+    {
+     "name": "Anthony van Dyck",
+     "title": "painter",
+     "years": [1624, 1624],
+     "did": "caught here by the plague",
+     "src": ["s3"],
+     "years_are": "seen in the source, not the whole reign"
+    },
+    {
+     "name": "Giuseppe D'Alesi",
+     "title": "goldbeater",
+     "years": [1647, 1647],
+     "did": "leads a revolt",
+     "src": ["s3"],
+     "years_are": "seen in the source, not the whole reign"
+    }
+   ],
+   "events": [
+    {"year": 1535, "what": "Visit of Charles V", "src": ["s3"]},
+    {"year": 1600, "what": "Via Maqueda opened", "src": ["s3"]},
+    {"year": 1624, "what": "Plague; Saint Rosalia becomes patron of the city", "src": ["s1", "s3"]},
+    {"year": 1647, "what": "Bread revolt", "src": ["s3"]}
+   ],
+   "src": ["s1", "s2", "s3", "s6", "s8"]
+  },
+  {
+   "years": [1713, 1859],
+   "title": "Savoy, Austria and Bourbons",
+   "state": "Kingdom of Sicily, then Kingdom of the Two Sicilies",
+   "leaders": [
+    {"name": "Victor Amadeus II of Savoy", "title": "King", "years": [1713, 1720], "did": null, "src": ["s13"]},
+    {
+     "name": "Charles of Bourbon",
+     "title": "king",
+     "years": [1735, 1735],
+     "did": "crowned in the city",
+     "src": ["s2", "s3"],
+     "years_are": "seen in the source, not the whole reign"
+    },
+    {
+     "name": "Ferdinand",
+     "title": "king",
+     "years": [1798, 1815],
+     "did": "holds court here while the French have Naples",
+     "src": ["s2", "s3"],
+     "years_are": "seen in the source, not the whole reign"
+    },
+    {"name": "Ferdinand II of the Two Sicilies", "title": "King", "years": [1830, 1859], "did": null, "src": ["s14"]}
+   ],
+   "people": {"count": null, "language": null, "religion": "Catholic", "food": null, "clothes": null, "work": null, "money": null, "src": ["s2"]},
+   "city": {
+    "look": "Neoclassical changes to the cathedral with a new dome, a Chinese-style royal villa, an observatory and public gardens",
+    "has": ["walls", "palaces", "cathedral", "gardens", "port"],
+    "area_km2": null
+   },
+   "standing": ["norman-palace", "admirals-bridge", "san-giovanni", "san-cataldo", "zisa", "cathedral", "san-francesco", "steri", "fontana-pretoria", "gesu", "quattro-canti"],
+   "known_people": [
+    {
+     "name": "Giuseppe Piazzi",
+     "title": "astronomer",
+     "years": [1790, 1801],
+     "did": "finds Ceres, the first minor planet, in 1801",
+     "src": ["s3", "s4"],
+     "years_are": "seen in the source, not the whole reign"
+    }
+   ],
+   "events": [
+    {"year": 1735, "what": "Charles of Bourbon crowned", "src": ["s3"]},
+    {"year": 1801, "what": "Ceres discovered from the observatory", "src": ["s3"]},
+    {"year": 1812, "what": "Sicilian constitution", "src": ["s3"]},
+    {"year": 1820, "what": "Revolt", "src": ["s3"]},
+    {"year": 1837, "what": "Cholera", "src": ["s3"]},
+    {"year": 1848, "what": "Revolution begins here on 12 January", "src": ["s2", "s3"]}
+   ],
+   "src": ["s2", "s3", "s4"]
+  },
+  {
+   "years": [1860, 1900],
+   "title": "Italian city",
+   "state": "Kingdom of Italy",
+   "leaders": [
+    {"name": "Victor Emmanuel II of Italy", "title": "King", "years": [1861, 1878], "did": null, "src": ["s15"]},
+    {"name": "Umberto I of Italy", "title": "King", "years": [1878, 1900], "did": null, "src": ["s15"]}
+   ],
+   "people": {
+    "count": [{"min": 199911, "max": 199911, "year": 1861}, {"min": 223689, "max": 223689, "year": 1871}, {"min": 244898, "max": 244898, "year": 1881}],
+    "language": null,
+    "religion": "Catholic",
+    "food": null,
+    "clothes": null,
+    "work": "port, shops, industry of a few rich families",
+    "money": null,
+    "src": ["s1", "s3"]
+   },
+   "city": {"look": "New boulevards to the north, two great theatres, a railway station", "has": ["cathedral", "palaces", "theatres", "railway", "port"], "area_km2": null},
+   "standing": ["norman-palace", "admirals-bridge", "san-giovanni", "san-cataldo", "zisa", "cathedral", "san-francesco", "steri", "fontana-pretoria", "gesu", "quattro-canti"],
+   "known_people": [
+    {
+     "name": "Giuseppe Garibaldi",
+     "title": "general",
+     "years": [1860, 1860],
+     "did": "enters on 27 May",
+     "src": ["s1", "s2", "s3"],
+     "years_are": "seen in the source, not the whole reign"
+    },
+    {"name": "Giovan Battista Filippo Basile", "title": "architect", "years": null, "did": "designs the Teatro Massimo", "src": ["s1"]}
+   ],
+   "events": [
+    {"year": 1860, "what": "Garibaldi takes the city", "src": ["s2", "s3"]},
+    {"year": 1866, "what": "A revolt of a week in September", "src": ["s3"]},
+    {"year": 1886, "what": "Railway station opens", "src": ["s3"]},
+    {"year": 1897, "what": "Teatro Massimo opens on 16 May", "src": ["s1", "s3"]}
+   ],
+   "src": ["s1", "s2", "s3"]
+  }
+ ],
+ "places": [
+  {
+   "id": "norman-palace",
+   "name": "Norman Palace with the Palatine Chapel",
+   "kind": "palace",
+   "years": [1140, 1900],
+   "where": {"text": null, "near": null, "metres": null, "bearing": null},
+   "size": {"width": null, "depth": null, "height": null},
+   "made_of": null,
+   "look": "A palace-fortress; its chapel has gold mosaics and a carved roof by Muslim craftsmen",
+   "sure": {"level": "partly", "why": "1140 is the year of the chapel; the palace stands on the older Muslim castle"},
+   "src": ["s1", "s3"]
+  },
+  {
+   "id": "admirals-bridge",
+   "name": "Admiral's Bridge",
+   "kind": "bridge",
+   "years": [1131, 1900],
+   "where": {"text": null, "near": null, "metres": null, "bearing": null},
+   "size": {"width": null, "depth": null, "height": null},
+   "made_of": null,
+   "look": null,
+   "sure": {"level": "documented", "why": "Built by George of Antioch"},
+   "src": ["s3"]
+  },
+  {
+   "id": "san-giovanni",
+   "name": "San Giovanni degli Eremiti",
+   "kind": "church",
+   "years": [1132, 1900],
+   "where": {"text": "near the Norman Palace", "near": null, "metres": null, "bearing": null},
+   "size": {"width": null, "depth": null, "height": null},
+   "made_of": null,
+   "look": "A small church with bright red domes",
+   "sure": {"level": "partly", "why": "1132 is the year it was begun"},
+   "src": ["s1", "s3"]
+  },
+  {
+   "id": "san-cataldo",
+   "name": "San Cataldo",
+   "kind": "church",
+   "years": [1154, 1900],
+   "where": {"text": "beside the Martorana, in the old town", "near": null, "metres": null, "bearing": null},
+   "size": {"width": null, "depth": null, "height": null},
+   "made_of": null,
+   "look": null,
+   "sure": {"level": "documented", "why": "Year from the timeline"},
+   "src": ["s1", "s3"]
+  },
+  {
+   "id": "zisa",
+   "name": "Zisa",
+   "kind": "palace",
+   "years": [1165, 1900],
+   "where": {"text": null, "near": null, "metres": null, "bearing": null},
+   "size": {"width": null, "depth": null, "height": null},
+   "made_of": null,
+   "look": "A palace used by the kings for hunting",
+   "sure": {"level": "documented", "why": "Begun 1165 in the timeline, 1160 on the city page"},
+   "src": ["s1", "s3"]
+  },
+  {
+   "id": "cathedral",
+   "name": "Palermo Cathedral",
+   "kind": "church",
+   "years": [1185, 1900],
+   "where": {"text": "on the site of the main mosque", "near": "center", "metres": 532, "bearing": 46},
+   "size": {"width": null, "depth": null, "height": null},
+   "made_of": null,
+   "look": "A long fortress-like church with small towers at the corners, a wide southern porch and, since about 1800, a dome",
+   "changes": [{"year": 1465, "what": "southern porch added"}, {"year": 1781, "what": "rebuilding in Neoclassical style begins, dome added"}],
+   "sure": {"level": "documented", "why": "On the site of the main mosque; much changed"},
+   "src": ["s3", "s4"]
+  },
+  {
+   "id": "san-francesco",
+   "name": "San Francesco d'Assisi",
+   "kind": "church",
+   "years": [1277, 1900],
+   "where": {"text": "in the old market quarter", "near": "center", "metres": 1427, "bearing": 65},
+   "size": {"width": null, "depth": null, "height": null},
+   "made_of": null,
+   "look": "A Gothic church with a rich portal",
+   "changes": [{"year": 1302, "what": "main portal and front built"}],
+   "sure": {"level": "documented", "why": "Built 1255 to 1277; the main front is of 1302"},
+   "src": ["s1", "s7"]
+  },
+  {
+   "id": "steri",
+   "name": "Palazzo Chiaramonte (Steri)",
+   "kind": "palace",
+   "years": [1307, 1900],
+   "where": {"text": null, "near": null, "metres": null, "bearing": null},
+   "size": {"width": null, "depth": null, "height": null},
+   "made_of": null,
+   "look": null,
+   "sure": {"level": "documented", "why": "Inaugurated in 1307"},
+   "src": ["s3"]
+  },
+  {
+   "id": "fontana-pretoria",
+   "name": "Fontana Pretoria",
+   "kind": "fountain",
+   "years": [1573, 1900],
+   "where": {"text": "near the Quattro Canti", "near": null, "metres": null, "bearing": null},
+   "size": {"width": null, "depth": null, "height": null},
+   "made_of": ["marble"],
+   "look": null,
+   "sure": {"level": "documented", "why": "Set up in 1573"},
+   "src": ["s1", "s3"]
+  },
+  {
+   "id": "gesu",
+   "name": "Church of the Gesu",
+   "kind": "church",
+   "years": [1686, 1900],
+   "where": {"text": "in the old town", "near": "center", "metres": 898, "bearing": 77},
+   "size": {"width": 42.65, "depth": 72.1, "height": 70, "text": "nave 72.10 m long, 42.65 m wide, 70 m high"},
+   "made_of": ["marble"],
+   "look": "A domed Baroque church full of coloured marble and stucco",
+   "sure": {"level": "documented", "why": "Begun in the late 16th century, dome finished in 1686"},
+   "src": ["s6"]
+  },
+  {
+   "id": "quattro-canti",
+   "name": "Quattro Canti",
+   "kind": "square",
+   "years": [1609, 1900],
+   "where": {"text": "where the two main streets cross", "near": null, "metres": null, "bearing": null},
+   "size": {"width": null, "depth": null, "height": null},
+   "made_of": null,
+   "look": "A small square dividing the city into its quarters",
+   "sure": {"level": "documented", "why": "Year from the timeline"},
+   "src": ["s1", "s3"]
+  }
+ ],
+ "open": [
+  "How large was the Muslim city: 60,000 or 350,000 people?",
+  "Shape of the main mosque",
+  "Names of the governors between 831 and 948",
+  "What did the emirs' citadel by the sea look like?"
+ ],
+ "sources": {
+  "s1": {"title": "Palermo (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Palermo"},
+  "s2": {"title": "History of Palermo (Wikipedia)", "url": "https://en.wikipedia.org/wiki/History_of_Palermo"},
+  "s3": {"title": "Timeline of Palermo (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Timeline_of_Palermo"},
+  "s4": {"title": "Palermo Cathedral (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Palermo_Cathedral"},
+  "s5": {"title": "San Domenico, Palermo (Wikipedia)", "url": "https://en.wikipedia.org/wiki/San_Domenico,_Palermo"},
+  "s6": {"title": "Church of the Gesù, Palermo (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Church_of_the_Ges%C3%B9,_Palermo"},
+  "s7": {"title": "San Francesco d'Assisi, Palermo (Wikipedia)", "url": "https://en.wikipedia.org/wiki/San_Francesco_d'Assisi,_Palermo"},
+  "s8": {"title": "Charles V Monument (Palermo) (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Charles_V_Monument_(Palermo)"},
+  "s9": {"title": "Rulers: Roman Empire", "url": "https://www.wikidata.org/wiki/Q2277"},
+  "s10": {"title": "Rulers: Ostrogothic Kingdom", "url": "https://www.wikidata.org/wiki/Q583038"},
+  "s11": {"title": "Rulers: Eastern Roman (Byzantine) Empire", "url": "https://www.wikidata.org/wiki/Q12544"},
+  "s12": {"title": "Rulers: Emirate of Sicily", "url": "https://www.wikidata.org/wiki/Q51954429"},
+  "s13": {"title": "Rulers: Kingdom of Sicily", "url": "https://www.wikidata.org/wiki/Q188586"},
+  "s14": {"title": "Rulers: Kingdom of the Two Sicilies", "url": "https://www.wikidata.org/wiki/Q180393"},
+  "s15": {"title": "Rulers: Kingdom of Italy", "url": "https://www.wikidata.org/wiki/Q172579"}
+ }
+}

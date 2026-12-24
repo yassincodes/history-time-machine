@@ -1,0 +1,221 @@
+{
+ "people": {
+  "boleslaw2": {
+   "name": "Bolesław II the Generous",
+   "life": null,
+   "page": "History of Kraków"
+  },
+  "stanislaus": {
+   "name": "Stanislaus of Szczepanów",
+   "life": null,
+   "page": "History of Kraków"
+  },
+  "albert": {
+   "name": "Albert, wojt of the town",
+   "life": null,
+   "page": "History of Kraków"
+  },
+  "wladyslaw1": {
+   "name": "Władysław I",
+   "life": null,
+   "page": "History of Kraków"
+  },
+  "casimir4": {
+   "name": "Casimir IV Jagiellon",
+   "life": null,
+   "page": "History of Kraków"
+  },
+  "stoss": {
+   "name": "Veit Stoss",
+   "life": null,
+   "page": "History of Kraków"
+  },
+  "sigismund1": {
+   "name": "Sigismund I the Old",
+   "life": null,
+   "page": "History of Kraków"
+  },
+  "bona": {
+   "name": "Bona Sforza",
+   "life": null,
+   "page": "History of Kraków"
+  },
+  "kosciuszko": {
+   "name": "Tadeusz Kościuszko",
+   "life": null,
+   "page": "History of Kraków"
+  }
+ },
+ "groups": {
+  "burghers": {
+   "name": "German-speaking burghers",
+   "kind": "merchants and council",
+   "page": "History of Kraków"
+  },
+  "austria": {
+   "name": "Austrian government",
+   "kind": "foreign state",
+   "page": "History of Kraków"
+  },
+  "freecity": {
+   "name": "Free City of Cracow",
+   "kind": "city state",
+   "page": "History of Kraków"
+  },
+  "prussia": {
+   "name": "Prussian army",
+   "kind": "foreign army",
+   "page": "History of Kraków"
+  },
+  "commonwealth": {
+   "name": "Polish-Lithuanian Commonwealth",
+   "kind": "state",
+   "page": "History of Kraków"
+  },
+  "swedes": {
+   "name": "Swedish army",
+   "kind": "foreign army",
+   "page": "History of Kraków"
+  }
+ },
+ "power": [
+  {
+   "who": "burghers",
+   "holds": [
+    "money",
+    "office"
+   ],
+   "years": [
+    1257,
+    1311
+   ],
+   "what": "most of the council and the merchants by the end of the 13th century",
+   "page": "History of Kraków"
+  },
+  {
+   "who": "kosciuszko",
+   "holds": [
+    "army",
+    "people"
+   ],
+   "years": [
+    1794,
+    1794
+   ],
+   "what": "leads the uprising from the market square, with many peasants",
+   "page": "History of Kraków"
+  },
+  {
+   "who": "austria",
+   "holds": [
+    "office",
+    "tax"
+   ],
+   "years": [
+    1846,
+    1900
+   ],
+   "what": "rules the city, with self-rule for the region after 1866",
+   "page": "History of Kraków"
+  }
+ ],
+ "ties": [
+  {
+   "from": "boleslaw2",
+   "tie": "killed",
+   "to": "stanislaus",
+   "years": [
+    1079,
+    1079
+   ],
+   "what": "by his order",
+   "sure": "accepted",
+   "page": "History of Kraków"
+  },
+  {
+   "from": "albert",
+   "tie": "member",
+   "to": "burghers",
+   "years": null,
+   "what": null,
+   "sure": "accepted",
+   "page": "History of Kraków"
+  },
+  {
+   "from": "albert",
+   "tie": "rival",
+   "to": "wladyslaw1",
+   "years": [
+    1311,
+    1311
+   ],
+   "what": "leads a rebellion against him",
+   "sure": "accepted",
+   "page": "History of Kraków"
+  },
+  {
+   "from": "casimir4",
+   "tie": "patron",
+   "to": "stoss",
+   "years": null,
+   "what": "the sculptor makes his marble tomb",
+   "sure": "accepted",
+   "page": "History of Kraków"
+  },
+  {
+   "from": "sigismund1",
+   "tie": "spouse",
+   "to": "bona",
+   "years": null,
+   "what": null,
+   "sure": "accepted",
+   "page": "History of Kraków"
+  },
+  {
+   "from": "kosciuszko",
+   "tie": "at war",
+   "to": "prussia",
+   "years": [
+    1794,
+    1794
+   ],
+   "what": null,
+   "sure": "accepted",
+   "page": "History of Kraków"
+  }
+ ],
+ "turns": [
+  {
+   "year": 1311,
+   "from": "burghers",
+   "to": "wladyslaw1",
+   "how": "revolt put down",
+   "what": "the burghers are killed or flee and Poles take their place",
+   "page": "History of Kraków"
+  },
+  {
+   "year": 1655,
+   "from": "commonwealth",
+   "to": "swedes",
+   "how": "conquest",
+   "what": "siege and capture in the Swedish invasion",
+   "page": "History of Kraków"
+  },
+  {
+   "year": 1794,
+   "from": "kosciuszko",
+   "to": "prussia",
+   "how": "conquest",
+   "what": "the Prussians take the city on 15 June and loot the treasure",
+   "page": "History of Kraków"
+  },
+  {
+   "year": 1846,
+   "from": "freecity",
+   "to": "austria",
+   "how": "annexation",
+   "what": "after the failed uprising",
+   "page": "History of Kraków"
+  }
+ ]
+}

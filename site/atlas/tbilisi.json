@@ -1,0 +1,455 @@
+{
+ "id": "tbilisi",
+ "name": "Tbilisi",
+ "at": [41.7225, 44.7925],
+ "years": [364, 1900],
+ "about": "The capital of Georgia, on both banks of the Kura River, named for its warm sulphur springs. It was taken and burned many times, and most old houses date from the rebuilding after 1795.",
+ "eras": [
+  {
+   "years": [364, 457],
+   "title": "A fortress above the river",
+   "state": "Kingdom of Iberia; Persians from the late 4th century",
+   "leaders": [
+    {
+     "name": "Varaz-Bakur",
+     "title": "king of Iberia",
+     "years": [364, 364],
+     "did": "the fortress was built in his reign, about 364",
+     "src": ["s2"],
+     "years_are": "years when the source mentions them, not the whole reign"
+    }
+   ],
+   "known_people": null,
+   "people": {"count": null, "language": null, "religion": null, "food": null, "clothes": null, "work": null, "money": null},
+   "city": {"look": "A fortress above hot springs and woods", "has": ["fortress"], "area_km2": null},
+   "standing": ["narikala"],
+   "events": [{"year": 364, "what": "About now a fortress is built", "src": ["s2"]}],
+   "src": ["s2"]
+  },
+  {
+   "years": [458, 579],
+   "title": "King Vakhtang builds a city, Dachi moves the capital",
+   "state": "Kingdom of Iberia",
+   "leaders": [
+    {
+     "name": "Vakhtang I Gorgasali",
+     "title": "king of Iberia",
+     "years": [447, 502],
+     "did": "remembered as the founder; he rebuilt and enlarged an older place",
+     "src": ["s1", "s2"]
+    }
+   ],
+   "known_people": null,
+   "people": {"count": null, "language": null, "religion": null, "food": null, "clothes": null, "work": "trade between Europe and Asia", "money": null, "src": ["s2"]},
+   "city": {"look": "A growing town with a new wall, warm springs and woods around it", "has": ["city wall", "hot springs", "Metekhi palace"], "area_km2": null},
+   "standing": ["narikala", "old-town", "city-wall", "anchiskhati", "sulphur-baths"],
+   "events": [
+    {"year": 458, "what": "The year the chronicles give for the founding", "src": ["s1"]},
+    {"year": 517, "what": "About now a Persian governor takes his seat in the town", "src": ["s3"]},
+    {"year": 534, "what": "About now the Anchiskhati church is built", "src": ["s3"]},
+    {"year": 570, "what": "The Persians rule the city", "src": ["s1", "s3"]}
+   ],
+   "src": ["s1", "s2", "s3"]
+  },
+  {
+   "years": [580, 735],
+   "title": "Between Persia, Byzantium and the Khazars",
+   "state": "Sasanian Empire until 627, then contested; Arab occupation in 653",
+   "leaders": null,
+   "known_people": null,
+   "people": {"count": null, "language": null, "religion": "Christian", "food": null, "clothes": null, "work": null, "money": null, "src": ["s1"]},
+   "city": {"look": "A walled town with a fortress and churches", "has": ["fortress", "churches"], "area_km2": null},
+   "standing": ["narikala", "old-town", "city-wall", "anchiskhati", "sioni", "sulphur-baths"],
+   "events": [
+    {"year": 580, "what": "About now the kingdom of Iberia is abolished", "src": ["s2"]},
+    {"year": 627, "what": "Byzantine and Khazar armies sack the town", "src": ["s1", "s2"]},
+    {"year": 653, "what": "An Arab army occupies the town", "src": ["s3"]}
+   ],
+   "src": ["s1", "s2", "s3"]
+  },
+  {
+   "years": [736, 1121],
+   "title": "The Emirate of Tbilisi",
+   "state": "Emirate of Tbilisi, under the Umayyad then the Abbasid caliph, more and more on its own",
+   "leaders": null,
+   "known_people": null,
+   "people": {
+    "count": null,
+    "language": "Arabic and Georgian, both on the coins",
+    "religion": "mainly Muslim city; few Georgians changed their faith",
+    "food": null,
+    "clothes": null,
+    "work": "trade with the whole Middle East",
+    "money": "Arab dirhams; a mint in the city struck coins in Arabic and Georgian",
+    "src": ["s1", "s2"]
+   },
+   "city": {"look": "A trading town under emirs; later a council of elders, rich merchants, often ran it", "has": ["mint", "mosque"], "area_km2": null},
+   "standing": ["narikala", "old-town", "city-wall", "anchiskhati", "sioni", "sulphur-baths"],
+   "events": [
+    {"year": 736, "what": "The army of Marwan II enters the town and an emirate begins", "src": ["s1", "s3"]},
+    {"year": 764, "what": "The Khazars sack the town", "src": ["s1"]},
+    {"year": 853, "what": "Bugha the Turk brings the city back under the caliph by force; one page says 852", "src": ["s2"]},
+    {"year": 1068, "what": "The Seljuks under Alp Arslan sack the city; one page has him here in 1065", "src": ["s2"]}
+   ],
+   "src": ["s1", "s2", "s3"]
+  },
+  {
+   "years": [1122, 1235],
+   "title": "Capital of a united Georgia",
+   "state": "Kingdom of Georgia",
+   "leaders": [
+    {
+     "name": "David IV, the Builder",
+     "title": "king of Georgia",
+     "years": [1121, 1122],
+     "did": "took the city in 1122 and moved the capital here from Kutaisi",
+     "src": ["s1", "s2"],
+     "years_are": "years when the source mentions them, not the whole reign"
+    },
+    {"name": "Demetrius I of Georgia", "title": "King", "years": [1125, 1156], "did": null, "src": ["s4"]},
+    {"name": "George III of Georgia", "title": "King", "years": [1156, 1184], "did": null, "src": ["s4"]},
+    {"name": "Tamar of Georgia", "title": "Queen", "years": [1184, 1213], "did": "the golden age of the city; Rustaveli worked here in her reign", "src": ["s4", "s1"]}
+   ],
+   "known_people": [{"name": "Shota Rustaveli", "title": "poet", "years": null, "did": "wrote The Knight in the Panther's Skin while he worked in the city", "src": ["s1"]}],
+   "people": {
+    "count": [{"min": 100000, "max": 100000, "year": 1199}],
+    "language": null,
+    "religion": "Orthodox Christian, with Muslims",
+    "food": null,
+    "clothes": null,
+    "work": "trade, skilled crafts, books and poetry",
+    "money": null,
+    "note": "The number is given for the end of the 12th century",
+    "src": ["s1", "s2"]
+   },
+   "city": {"look": "A rich capital of about 100,000 people", "has": ["royal residence", "fortress", "churches"], "area_km2": null},
+   "standing": ["narikala", "old-town", "city-wall", "anchiskhati", "sioni", "sulphur-baths"],
+   "events": [
+    {"year": 1122, "what": "King David takes the city after a siege", "src": ["s1"]},
+    {"year": 1226, "what": "Jalal al-Din of Khwarazm takes the city and kills tens of thousands of Christians", "src": ["s1"]}
+   ],
+   "src": ["s1", "s2"]
+  },
+  {
+   "years": [1236, 1509],
+   "title": "Mongols, plague and repeated destruction",
+   "state": "Kingdom of Georgia, under Mongol power until the 1320s",
+   "leaders": [
+    {"name": "Vakhtang II of Georgia", "title": "King", "years": [1289, 1292], "did": null, "src": ["s4"]},
+    {"name": "George VI of Georgia", "title": "King", "years": [1307, 1318], "did": null, "src": ["s4"]},
+    {"name": "Constantine II of Georgia", "title": "King", "years": [1490, 1505], "did": null, "src": ["s5"]}
+   ],
+   "known_people": null,
+   "people": {"count": null, "language": null, "religion": null, "food": null, "clothes": null, "work": null, "money": null},
+   "city": {"look": "A town that lost its walls and was burned more than once, with new churches in between", "has": ["Metekhi church", "churches"], "area_km2": null},
+   "standing": ["narikala", "old-town", "city-wall", "anchiskhati", "sioni", "metekhi", "sulphur-baths"],
+   "events": [
+    {"year": 1236, "what": "Georgia submits to the Mongols", "src": ["s1"]},
+    {"year": 1284, "what": "The Metekhi church is built", "src": ["s3"]},
+    {"year": 1366, "what": "Plague", "src": ["s1"]},
+    {"year": 1386, "what": "Timur sacks the city on 22 November", "src": ["s1"]},
+    {"year": 1444, "what": "Jahan Shah destroys the city; one page says 1440", "src": ["s2"]},
+    {"year": 1477, "what": "Uzun Hassan holds the city until 1478", "src": ["s1"]}
+   ],
+   "src": ["s1", "s2", "s3"]
+  },
+  {
+   "years": [1510, 1613],
+   "title": "Between Safavids and Ottomans",
+   "state": "Kingdom of Kartli, vassal of Safavid Iran; Ottoman Empire from 1578",
+   "leaders": [
+    {
+     "name": "David X",
+     "title": "king of Kartli",
+     "years": [1522, 1524],
+     "did": "drove the Persian garrison out after the death of Shah Ismail",
+     "src": ["s1"],
+     "years_are": "years when the source mentions them, not the whole reign"
+    },
+    {"name": "George IX of Kartli", "title": "King", "years": [1526, 1534], "did": null, "src": ["s5"]},
+    {"name": "Luarsab I of Kartli", "title": "King", "years": [1534, 1556], "did": null, "src": ["s5"]},
+    {"name": "Simon I of Kartli", "title": "King", "years": [1556, 1569], "did": null, "src": ["s5"]},
+    {"name": "David XI of Kartli", "title": "King", "years": [1569, 1578], "did": "left the city in 1578 before the Ottoman army came", "src": ["s5", "s1"]},
+    {"name": "Simon I of Kartli", "title": "King", "years": [1579, 1599], "did": null, "src": ["s5"]},
+    {"name": "George X of Kartli", "title": "King", "years": [1600, 1605], "did": null, "src": ["s5"]},
+    {"name": "Luarsab II of Kartli", "title": "King", "years": [1605, 1615], "did": null, "src": ["s5"]}
+   ],
+   "known_people": null,
+   "people": {"count": null, "language": null, "religion": null, "food": null, "clothes": null, "work": null, "money": null},
+   "city": {"look": "A garrison town, partly rebuilt", "has": ["fortress with garrison"], "area_km2": null},
+   "standing": ["narikala", "old-town", "city-wall", "anchiskhati", "sioni", "metekhi", "sulphur-baths"],
+   "events": [
+    {"year": 1522, "what": "First large Safavid garrison", "src": ["s1"]},
+    {"year": 1551, "what": "A Safavid force stays for good", "src": ["s1"]},
+    {"year": 1578, "what": "The Ottomans take the city in August", "src": ["s1"]}
+   ],
+   "src": ["s1", "s2"]
+  },
+  {
+   "years": [1614, 1746],
+   "title": "Seat of the vassal kings",
+   "state": "Kingdom of Kartli under Safavid Iran",
+   "leaders": [
+    {"name": "Luarsab II of Kartli", "title": "King", "years": [1605, 1615], "did": null, "src": ["s5"]},
+    {"name": "Bagrat VII of Kartli", "title": "King", "years": [1615, 1619], "did": null, "src": ["s5"]},
+    {"name": "Simon II of Kartli", "title": "King", "years": [1619, 1629], "did": null, "src": ["s5"]},
+    {"name": "Teimuraz I of Kakheti", "title": "King", "years": [1629, 1633], "did": null, "src": ["s5"]},
+    {"name": "George XI of Kartli", "title": "King", "years": [1676, 1688], "did": null, "src": ["s5"]},
+    {"name": "Heraclius I of Kakheti", "title": "King", "years": [1688, 1692], "did": null, "src": ["s5"]},
+    {"name": "George XI of Kartli", "title": "King", "years": [1692, 1695], "did": null, "src": ["s5"]},
+    {"name": "Heraclius I of Kakheti", "title": "King", "years": [1695, 1703], "did": null, "src": ["s5"]},
+    {"name": "George XI of Kartli", "title": "King", "years": [1703, 1709], "did": null, "src": ["s5"]},
+    {"name": "Kaikhosro of Kartli", "title": "King", "years": [1709, 1711], "did": null, "src": ["s5"]},
+    {"name": "Vakhtang VI of Kartli", "title": "King", "years": [1711, 1714], "did": null, "src": ["s5"]},
+    {"name": "Jesse of Kartli", "title": "King", "years": [1714, 1716], "did": null, "src": ["s5"]},
+    {"name": "Vakhtang VI of Kartli", "title": "King", "years": [1719, 1723], "did": null, "src": ["s5"]},
+    {"name": "Jesse of Kartli", "title": "King", "years": [1724, 1727], "did": null, "src": ["s5"]},
+    {"name": "Isak I Jakeli", "title": "King", "years": [1727, 1736], "did": null, "src": ["s5"]},
+    {"name": "Abdullah Beg of Kartli", "title": "King", "years": [1736, 1737], "did": null, "src": ["s5"]},
+    {"name": "Tamar II of Kartli", "title": "Queen", "years": [1744, 1746], "did": null, "src": ["s5"]},
+    {"name": "Teimuraz II of Kakheti", "title": "King", "years": [1746, 1762], "did": null, "src": ["s5"]}
+   ],
+   "known_people": [{"name": "Joseph Pitton de Tournefort", "title": "author of a picture", "years": null, "did": "a picture of the city from 1717 is by him", "src": ["s1"]}],
+   "people": {
+    "count": null,
+    "language": null,
+    "religion": "Orthodox and Armenian Christians, some Catholics, Muslims",
+    "food": null,
+    "clothes": null,
+    "work": null,
+    "money": null,
+    "src": ["s1"]
+   },
+   "city": {
+    "look": "A town with a wall of 1675, a fortress on the hill, and the Metekhi church on its cliff above the river",
+    "has": ["city wall", "fortress", "churches"],
+    "area_km2": null
+   },
+   "standing": ["narikala", "old-town", "city-wall", "anchiskhati", "sioni", "metekhi", "sulphur-baths"],
+   "events": [
+    {"year": 1616, "what": "The campaigns of Abbas I leave the city devastated", "src": ["s3"]},
+    {"year": 1668, "what": "Earthquake", "src": ["s3"]},
+    {"year": 1675, "what": "A wall is built around the city", "src": ["s2"]}
+   ],
+   "src": ["s1", "s2", "s3"]
+  },
+  {
+   "years": [1747, 1800],
+   "title": "Free capital of Heraclius II, burned in 1795",
+   "state": "Kingdom of Kartli, then Kartli-Kakheti",
+   "leaders": [
+    {"name": "Teimuraz II of Kakheti", "title": "King", "years": [1746, 1762], "did": null, "src": ["s5"]},
+    {
+     "name": "Heraclius II",
+     "title": "king",
+     "years": [1783, 1795],
+     "did": "made the city a lively free capital, asked Russia for protection, lost the city to the Qajar army",
+     "src": ["s1", "s2"],
+     "years_are": "years when the source mentions him, not the whole reign"
+    }
+   ],
+   "known_people": null,
+   "people": {"count": null, "language": null, "religion": null, "food": null, "clothes": null, "work": null, "money": null},
+   "city": {"look": "A lively capital until 1795; after the sack very few buildings were left", "has": ["churches", "fortress"], "area_km2": null},
+   "standing": ["narikala", "old-town", "city-wall", "anchiskhati", "sioni", "metekhi", "sulphur-baths"],
+   "events": [
+    {"year": 1783, "what": "Treaty of Georgievsk: the king asks Russia for protection", "src": ["s1"]},
+    {"year": 1793, "what": "An Armenian school opens", "src": ["s3"]},
+    {"year": 1795, "what": "Agha Mohammad Khan Qajar takes and destroys the city", "src": ["s1"]},
+    {"year": 1799, "what": "Russian troops arrive", "src": ["s3"]}
+   ],
+   "src": ["s1", "s2", "s3"]
+  },
+  {
+   "years": [1801, 1900],
+   "title": "Tiflis, seat of the Russian viceroy",
+   "state": "Russian Empire",
+   "leaders": [
+    {"name": "Paul I of Russia", "title": "Emperor", "years": [1796, 1801], "did": null, "src": ["s6"]},
+    {"name": "Alexander I of Russia", "title": "Emperor", "years": [1801, 1825], "did": null, "src": ["s6"]},
+    {"name": "Nicholas I of Russia", "title": "Emperor", "years": [1825, 1855], "did": null, "src": ["s6"]},
+    {"name": "Alexander II of Russia", "title": "Emperor", "years": [1855, 1881], "did": null, "src": ["s6"]},
+    {"name": "Alexander III of Russia", "title": "Emperor", "years": [1881, 1894], "did": null, "src": ["s6"]},
+    {"name": "Nicholas II of Russia", "title": "Emperor", "years": [1894, 1900], "did": null, "src": ["s6"]}
+   ],
+   "known_people": [
+    {"name": "Ilia Chavchavadze", "title": "one of the statesmen, poets and artists of the city", "years": null, "did": "lived and worked in the city", "src": ["s1"]},
+    {"name": "Akaki Tsereteli", "title": "one of the statesmen, poets and artists of the city", "years": null, "did": "lived and worked in the city", "src": ["s1"]},
+    {
+     "name": "Mirza Fatali Akhundzade",
+     "title": "one of the statesmen, poets and artists of the city",
+     "years": null,
+     "did": "lived and worked in the city",
+     "src": ["s1"]
+    },
+    {"name": "Alexander Griboyedov", "title": "one of the statesmen, poets and artists of the city", "years": null, "did": "lived in the city", "src": ["s1"]},
+    {"name": "Alexander Pushkin", "title": "visitor", "years": null, "did": "visited", "src": ["s1"]},
+    {"name": "Leo Tolstoy", "title": "visitor", "years": null, "did": "visited", "src": ["s1"]}
+   ],
+   "people": {
+    "count": [{"min": 61000, "max": 61000, "year": 1868}, {"min": 104024, "max": 104024, "year": 1883}, {"min": 159590, "max": 159862, "year": 1897}],
+    "language": "Armenian, Georgian and Russian; in 1897 about 29, 26 and 28 percent",
+    "religion": "Christian, mostly Orthodox and Armenian; Muslims and Jews",
+    "food": null,
+    "clothes": null,
+    "work": "trade, offices of the empire, railways, foreign firms",
+    "money": null,
+    "note": "Sports before the Russian time: horse riding, polo, wrestling, boxing and shooting",
+    "src": ["s1", "s3"]
+   },
+   "city": {
+    "look": "Old lanes on the medieval plan below the fortress; beside them a new town of European streets, with Golovin Avenue and the palace of the viceroy. A German quarter in the north, Georgian Avlabar on the left bank, Armenian and Persian bazaars on the right bank",
+    "has": ["Golovin Avenue", "opera house", "railway station", "bazaars", "sulphur baths", "German quarter"],
+    "area_km2": null
+   },
+   "standing": ["narikala", "old-town", "city-wall", "anchiskhati", "sioni", "metekhi", "sulphur-baths", "opera-house", "railway-station"],
+   "events": [
+    {"year": 1801, "what": "Russia takes over the kingdom and the city", "src": ["s1"]},
+    {"year": 1818, "what": "German settlers from Wuerttemberg form their own quarter", "src": ["s1"]},
+    {"year": 1845, "what": "The botanical garden is set up", "src": ["s3"]},
+    {"year": 1851, "what": "The opera house and the Dry Bridge are built", "src": ["s3"]},
+    {"year": 1872, "what": "The railway station is built", "src": ["s3"]},
+    {"year": 1887, "what": "The later Rustaveli theatre is finished", "src": ["s3"]}
+   ],
+   "src": ["s1", "s2", "s3"]
+  }
+ ],
+ "places": [
+  {
+   "id": "narikala",
+   "name": "Narikala fortress",
+   "kind": "fort",
+   "years": [364, 1900],
+   "where": {"text": "on the hill above the old town", "near": null, "metres": null, "bearing": null},
+   "size": {"width": null, "depth": null, "height": null},
+   "made_of": null,
+   "look": "A hill fortress added to until the 17th century, in ruins in later times",
+   "sure": {"level": "partly", "why": "The pages say 4th to 17th century; the first year is that of the fortress of King Varaz-Bakur, about 364"},
+   "src": ["s1", "s2", "s3"]
+  },
+  {
+   "id": "old-town",
+   "name": "Old Town",
+   "kind": "quarter",
+   "years": [458, 1900],
+   "where": {"text": "inside the old city walls", "near": null, "metres": null, "bearing": null},
+   "size": {"width": null, "depth": null, "height": null, "between_the_houses_of_prayer.max": 500, "text": "mosque, synagogue and churches stand less than 500 m from each other"},
+   "made_of": null,
+   "look": "Houses on a medieval street plan. A mosque, a synagogue and churches of several kinds stand close together",
+   "changes": [{"year": 1795, "what": "almost all of it destroyed, then rebuilt"}],
+   "sure": {"level": "partly", "why": "The first year is that of the legend. Nearly all houses were rebuilt after 1795"},
+   "src": ["s1", "s2"]
+  },
+  {
+   "id": "city-wall",
+   "name": "City wall of Tbilisi",
+   "kind": "wall",
+   "years": [502, 1900],
+   "where": {"text": "around the old town", "near": null, "metres": null, "bearing": null},
+   "size": {"width": null, "depth": null, "height": null},
+   "made_of": null,
+   "look": "A wall lining the town, rebuilt in 1675; a stretch of the 18th century was found again behind houses in the 1970s",
+   "changes": [{"year": 1675, "what": "a wall is built around the city"}],
+   "sure": {
+    "level": "estimated",
+    "why": "Finished under King Dachi at the start of the 6th century; 502 is the end of the reign of his father. Height and course are not on the pages"
+   },
+   "src": ["s1", "s2"]
+  },
+  {
+   "id": "anchiskhati",
+   "name": "Anchiskhati Basilica",
+   "kind": "church",
+   "years": [534, 1900],
+   "where": {"text": "in the city, exact place not on the pages", "near": null, "metres": null, "bearing": null},
+   "size": {"width": null, "depth": null, "height": null},
+   "made_of": null,
+   "look": "A very old basilica, built up again in the 16th century",
+   "sure": {"level": "partly", "why": "6th century; the year 534 is approximate"},
+   "src": ["s1", "s3"]
+  },
+  {
+   "id": "sioni",
+   "name": "Sioni Cathedral",
+   "kind": "church",
+   "years": [639, 1900],
+   "where": {"text": "in the city, exact place not on the pages", "near": null, "metres": null, "bearing": null},
+   "size": {"width": null, "depth": null, "height": null},
+   "made_of": null,
+   "look": "A cathedral rebuilt several times",
+   "sure": {"level": "partly", "why": "The timeline says about 639, the city page says 8th century, later rebuilt"},
+   "src": ["s1", "s3"]
+  },
+  {
+   "id": "metekhi",
+   "name": "Metekhi Church",
+   "kind": "church",
+   "years": [1284, 1900],
+   "where": {"text": "on a cliff over the river", "near": null, "metres": null, "bearing": null},
+   "size": {"width": null, "depth": null, "height": null},
+   "made_of": null,
+   "look": "A church on the edge of a cliff above the Kura, facing the old town",
+   "sure": {"level": "documented", "why": "Dated by the timeline and still standing"},
+   "src": ["s1", "s3"]
+  },
+  {
+   "id": "sulphur-baths",
+   "name": "Abanotubani sulphur baths",
+   "kind": "baths",
+   "years": [458, 1900],
+   "where": {"text": "in the Abanotubani quarter, over the hot springs", "near": null, "metres": null, "bearing": null},
+   "size": {"width": null, "depth": null, "height": null},
+   "made_of": null,
+   "look": "Public baths on hot sulphur springs",
+   "sure": {"level": "estimated", "why": "The springs go back to the founding legend; the age of the bath houses is not on the pages"},
+   "src": ["s1", "s2"]
+  },
+  {
+   "id": "opera-house",
+   "name": "Opera house",
+   "kind": "theatre",
+   "years": [1851, 1900],
+   "where": {"text": "not given", "near": null, "metres": null, "bearing": null},
+   "size": {"width": null, "depth": null, "height": null},
+   "made_of": null,
+   "look": "The opera house of the 19th century city",
+   "sure": {"level": "partly", "why": "Year from the timeline; the building of today may be a later one"},
+   "src": ["s3"]
+  },
+  {
+   "id": "railway-station",
+   "name": "Railway station",
+   "kind": "station",
+   "years": [1872, 1900],
+   "where": {"text": "in the north, on the left bank", "near": null, "metres": null, "bearing": null},
+   "size": {"width": null, "depth": null, "height": null},
+   "made_of": null,
+   "look": "The station of the lines to the Black Sea and Baku",
+   "sure": {"level": "documented", "why": "Dated by the timeline"},
+   "src": ["s1", "s3"]
+  }
+ ],
+ "leaders_without_years": [
+  {
+   "name": "Dachi",
+   "title": "king of Iberia",
+   "years": null,
+   "did": "son of Vakhtang; moved the capital here and finished the wall, early 6th century",
+   "src": ["s1", "s2"]
+  }
+ ],
+ "open": [
+  "Size of the Narikala fortress and course of the wall of 1675",
+  "Which houses are older than 1795?",
+  "Who were the emirs of Tbilisi, with years?",
+  "How many people lived here before and after the sack of 1795?"
+ ],
+ "sources": {
+  "s1": {"title": "Tbilisi (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Tbilisi"},
+  "s2": {"title": "History of Tbilisi (Wikipedia)", "url": "https://en.wikipedia.org/wiki/History_of_Tbilisi"},
+  "s3": {"title": "Timeline of Tbilisi (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Timeline_of_Tbilisi"},
+  "s4": {"title": "Rulers: Kingdom of Georgia", "url": "https://www.wikidata.org/wiki/Q154667"},
+  "s5": {"title": "Rulers: Kingdom of Kartli", "url": "https://www.wikidata.org/wiki/Q195972"},
+  "s6": {"title": "Rulers: Tsardom of Russia and Russian Empire", "url": "https://www.wikidata.org/wiki/Q34266"}
+ }
+}

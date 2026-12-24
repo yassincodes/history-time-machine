@@ -1,0 +1,704 @@
+{
+ "id": "fez",
+ "name": "Fez",
+ "at": [34.0433, -5.0033],
+ "years": [789, 1900],
+ "about": "Two towns on two banks of a river that became one city, for centuries capital of Morocco and home of the Qarawiyyin. Old Fez lies in the valley, royal New Fez on the higher ground to the west.",
+ "eras": [
+  {
+   "years": [789, 926],
+   "title": "Two towns on two river banks",
+   "state": "Idrisids",
+   "leaders": [
+    {"name": "Idris Ibn Abdallah", "title": "Sultan", "years": [788, 791], "did": "founds the town on the southeast bank", "src": ["s7", "s1", "s2"]},
+    {
+     "name": "Idris II",
+     "title": "ruler",
+     "years": [809, 828],
+     "did": "builds Al-Aliya and makes it his capital; his tomb is in the city",
+     "src": ["s1", "s2"],
+     "years_are": "seen in the source, not the whole reign"
+    },
+    {"name": "Muhammad ibn Idris", "title": "Sultan", "years": [828, 836], "did": "receives Fez when the lands of his father are divided", "src": ["s7", "s1", "s2"]},
+    {"name": "Ali ibn Muhammad", "title": "Sultan", "years": [836, 848], "did": null, "src": ["s7"]},
+    {"name": "Yahya ibn Muhammad", "title": "Sultan", "years": [848, 864], "did": null, "src": ["s7"]},
+    {"name": "Yahya ibn Yahya", "title": "Sultan", "years": [864, 874], "did": null, "src": ["s7"]},
+    {"name": "Ali ibn Umar", "title": "Sultan", "years": [874, 883], "did": null, "src": ["s7"]},
+    {"name": "Yahya ibn Al-Qassim", "title": "Sultan", "years": [883, 904], "did": null, "src": ["s7"]},
+    {"name": "Yahya ibn Idris ibn Umar", "title": "Sultan", "years": [904, 917], "did": null, "src": ["s7"]}
+   ],
+   "known_people": [
+    {
+     "name": "Fatima al-Fihri",
+     "title": "founder",
+     "years": null,
+     "did": "daughter of a rich merchant from Kairouan, said to have founded the Qarawiyyin Mosque",
+     "src": ["s1", "s2"]
+    },
+    {"name": "Mariam al-Fihri", "title": "founder", "years": null, "did": "sister of Fatima, said to have founded the Andalusian Mosque", "src": ["s2"]}
+   ],
+   "people": {
+    "count": null,
+    "language": "Berber and Arabic",
+    "religion": "Islam; Jews, and a few Christians for a time",
+    "food": null,
+    "clothes": null,
+    "work": "crafts and tanning on the river",
+    "money": null,
+    "src": ["s1", "s2"]
+   },
+   "city": {
+    "look": "Madinat Fas on the southeast bank and Al-Aliya on the other, each with its own wall, mosque and market, often at odds. Families from Cordoba settle on one side, families from Kairouan on the other",
+    "has": ["walls", "mosques", "markets"],
+    "area_km2": null
+   },
+   "standing": ["qarawiyyin", "andalusian-mosque"],
+   "events": [
+    {"year": 789, "what": "Idris I founds Madinat Fas", "src": ["s1", "s2"]},
+    {"year": 809, "what": "Idris II builds Al-Aliya across the river and moves his capital there", "src": ["s1", "s2"]},
+    {"year": 818, "what": "Families driven out of Cordoba begin to settle here", "src": ["s2"]},
+    {"year": 859, "what": "By the old chronicles Fatima al-Fihri founds the Qarawiyyin Mosque and her sister Mariam the Andalusian Mosque", "src": ["s2"]}
+   ],
+   "src": ["s1", "s2"]
+  },
+  {
+   "years": [927, 1069],
+   "title": "Between Cordoba and the Fatimids",
+   "state": "Zenata rulers, allied with the Fatimids or with Cordoba",
+   "leaders": [
+    {
+     "name": "Ahmed ibn Abi Said",
+     "title": "governor",
+     "years": [956, 956],
+     "did": "enlarges the Qarawiyyin Mosque with money from Cordoba",
+     "src": ["s2"],
+     "years_are": "seen in the source, not the whole reign"
+    },
+    {
+     "name": "Dunas ibn Hamama",
+     "title": "Maghrawa ruler",
+     "years": [1037, 1049],
+     "did": "builds the water network, baths, mosques and the first bridges",
+     "src": ["s1", "s2"]
+    },
+    {"name": "Ajisa", "title": "emir of Al-Aliya", "years": [1059, 1061], "did": "fortifies his bank; Bab Guissa keeps his name", "src": ["s2"]},
+    {"name": "el-Ftouh", "title": "emir of Madinat Fas", "years": [1059, 1061], "did": "brother and rival of Ajisa; Bab Ftouh keeps his name", "src": ["s2"]},
+    {
+     "name": "Mu'ansir ibn Ziri",
+     "title": "last Maghrawa ruler",
+     "years": [1063, 1063],
+     "did": "holds out against the Almoravids and dies in a sortie",
+     "src": ["s2"],
+     "years_are": "seen in the source, not the whole reign"
+    }
+   ],
+   "known_people": [{"name": "Ziri ibn Atiyya", "title": "first Maghrawa ruler", "years": null, "did": "has a troubled reign as ally of Cordoba", "src": ["s1", "s2"]}],
+   "people": {
+    "count": [{"min": 100000, "max": 100000, "year": 990}],
+    "language": null,
+    "religion": "Islam; a large Jewish community",
+    "food": null,
+    "clothes": null,
+    "work": "tanning, pottery and other crafts, each in its own quarter, and trade; 300 mills turned by the river",
+    "money": null,
+    "note": "100,000 is given for the late 900s",
+    "src": ["s2"]
+   },
+   "city": {
+    "look": "Houses fill the space between the two towns and up to six bridges join them. Water runs to baths and mills and washes the market streets on summer nights",
+    "has": ["walls", "bridges", "baths", "mills", "mosques", "markets"],
+    "area_km2": null
+   },
+   "standing": ["qarawiyyin", "andalusian-mosque"],
+   "events": [
+    {"year": 927, "what": "The Fatimids take the city and drive out the Idrisids", "src": ["s1", "s2"]},
+    {"year": 956, "what": "The Qarawiyyin Mosque is enlarged; both great mosques get their minarets in these years", "src": ["s2"]},
+    {"year": 979, "what": "Buluggin ibn Ziri takes the city for the Fatimids for a short time", "src": ["s1", "s2"]},
+    {"year": 1062, "what": "A Hammadid army holds the city for some months", "src": ["s2"]},
+    {"year": 1063, "what": "First siege by the Almoravids", "src": ["s2"]}
+   ],
+   "src": ["s1", "s2"]
+  },
+  {
+   "years": [1070, 1144],
+   "title": "One city inside one wall",
+   "state": "Almoravid Empire",
+   "leaders": [
+    {"name": "Abu Bakr ibn Umar", "title": "Emir", "years": [1060, 1087], "did": null, "src": ["s8"]},
+    {
+     "name": "Youssef ibn Tashfin",
+     "title": "Emir",
+     "years": [1087, 1106],
+     "did": "joins the two towns, builds the wall, a citadel and more water channels",
+     "src": ["s8", "s1", "s2"]
+    },
+    {"name": "Ali ibn Yusuf", "title": "Emir", "years": [1106, 1143], "did": "pays for the largest extension of the Qarawiyyin Mosque", "src": ["s8", "s2"]},
+    {"name": "Tashfin ibn Ali", "title": "Emir", "years": [1143, 1145], "did": null, "src": ["s8"]}
+   ],
+   "known_people": null,
+   "people": {
+    "count": null,
+    "language": null,
+    "religion": "Islam; a large Jewish community",
+    "food": null,
+    "clothes": null,
+    "work": "tanning, pottery and other crafts, each in its own quarter, and trade",
+    "money": null,
+    "src": ["s1", "s2"]
+   },
+   "city": {
+    "look": "The walls between the two towns are gone, bridges are built or repaired, one new wall goes around both, and a citadel stands at the west end",
+    "has": ["walls", "citadel", "bridges", "mosques", "markets"],
+    "area_km2": null
+   },
+   "standing": ["qarawiyyin", "andalusian-mosque", "chouara-tannery"],
+   "events": [
+    {"year": 1070, "what": "Yusuf ibn Tashfin takes the city and joins the two towns; some historians date this later", "src": ["s1", "s2"]},
+    {"year": 1134, "what": "The Qarawiyyin Mosque gets its largest extension, until 1143", "src": ["s2"]}
+   ],
+   "src": ["s1", "s2"]
+  },
+  {
+   "years": [1145, 1247],
+   "title": "New ramparts and a very large city",
+   "state": "Almohad Caliphate",
+   "leaders": [
+    {"name": "Abd al-Mu'min", "title": "Caliph", "years": [1147, 1163], "did": "cuts off the water, takes the city and pulls down its walls", "src": ["s9", "s2"]},
+    {"name": "Abu Yaqub Yusuf I", "title": "Caliph", "years": [1163, 1184], "did": null, "src": ["s9"]},
+    {"name": "Abu Yusuf Yaqub al-Mansur", "title": "Caliph", "years": [1184, 1199], "did": "orders new walls and a citadel with a mosque", "src": ["s9", "s1", "s2"]},
+    {"name": "Muhammad al-Nasir", "title": "Caliph", "years": [1199, 1213], "did": "finishes the walls and rebuilds the Andalusian Mosque", "src": ["s9", "s1", "s2"]},
+    {"name": "Yusuf II al-Mustansir", "title": "Caliph", "years": [1213, 1224], "did": null, "src": ["s9"]},
+    {"name": "Abdallah al-Adil", "title": "Caliph", "years": [1224, 1227], "did": null, "src": ["s9"]},
+    {"name": "Yahya, Almohad Caliph", "title": "Caliph", "years": [1227, 1229], "did": null, "src": ["s9"]},
+    {"name": "Idris al-Ma'mun", "title": "Caliph", "years": [1229, 1232], "did": null, "src": ["s9"]},
+    {"name": "Abd al-Wahid II", "title": "Caliph", "years": [1232, 1242], "did": null, "src": ["s9"]},
+    {"name": "Abu al-Hasan as-Said al-Mutadid", "title": "Caliph", "years": [1242, 1248], "did": null, "src": ["s9"]}
+   ],
+   "known_people": [{"name": "Maimonides", "title": "Jewish scholar", "years": null, "did": "lives here from 1159 to 1165", "src": ["s1"]}],
+   "people": {
+    "count": [{"min": 200000, "max": 200000, "year": 1175}],
+    "language": null,
+    "religion": "Islam; a large Jewish community",
+    "food": null,
+    "clothes": null,
+    "work": "tanning, pottery and other crafts, each in its own quarter, and trade; goods come by boat up the Sebou River and by caravan across the Sahara",
+    "money": null,
+    "note": "200,000 is an estimate for 1170 to 1180",
+    "src": ["s1", "s2"]
+   },
+   "city": {
+    "look": "A long wall with gates takes in houses, gardens and fields. Tanneries by the river, potters at the edge, two citadels in the west",
+    "has": ["walls", "citadels", "mosques", "tanneries", "markets", "gardens"],
+    "area_km2": null
+   },
+   "standing": ["qarawiyyin", "andalusian-mosque", "bou-jeloud-mosque", "city-walls", "chouara-tannery"],
+   "events": [
+    {"year": 1145, "what": "Abd al-Mu'min takes the city after a hard siege and has its walls pulled down", "src": ["s1", "s2"]},
+    {"year": 1204, "what": "The new walls are finished; their line is still that of the old city", "src": ["s1", "s2"]},
+    {"year": 1207, "what": "The Andalusian Mosque has been rebuilt, begun in 1203", "src": ["s2"]}
+   ],
+   "src": ["s1", "s2"]
+  },
+  {
+   "years": [1248, 1357],
+   "title": "Capital of the Marinids",
+   "state": "Marinid Sultanate",
+   "leaders": [
+    {"name": "Abu Yahya ibn Abd al-Haqq", "title": "Sultan", "years": [1244, 1258], "did": "besieges and takes Fez", "src": ["s10", "s2"]},
+    {"name": "Abu Yusuf Yaqub ibn Abd Al-Haqq", "title": "Sultan", "years": [1259, 1286], "did": "founds New Fez and the first madrasa", "src": ["s10", "s1", "s2"]},
+    {"name": "Abu Yaqub Yusuf an-Nasr", "title": "Sultan", "years": [1286, 1307], "did": "lays out the Mosara garden", "src": ["s10", "s2"]},
+    {"name": "Abu Thabit Amir", "title": "Sultan", "years": [1307, 1308], "did": null, "src": ["s10"]},
+    {"name": "Abu al-Rabi Sulayman", "title": "Sultan", "years": [1308, 1310], "did": null, "src": ["s10"]},
+    {"name": "Abu Sa'id Uthman II", "title": "Sultan", "years": [1310, 1331], "did": null, "src": ["s10"]},
+    {"name": "Abu al-Hasan Ali ibn Uthman", "title": "Sultan", "years": [1331, 1348], "did": "builds several madrasas", "src": ["s10", "s1"]},
+    {"name": "Abu Inan Faris", "title": "Sultan", "years": [1348, 1358], "did": "builds the Bou Inania Madrasa", "src": ["s10", "s1", "s2"]}
+   ],
+   "known_people": [
+    {"name": "Ibn Khaldun", "title": "historian", "years": null, "did": "comes after 1354 as secretary of the sultan and is later jailed", "src": ["s2"]},
+    {"name": "Ibn Battuta", "title": "traveller", "years": null, "did": "passes through on the way to Sijilmasa", "src": ["s2"]}
+   ],
+   "people": {
+    "count": null,
+    "language": "Arabic and Berber",
+    "religion": "Islam; a large Jewish community",
+    "food": null,
+    "clothes": null,
+    "work": "tanning, pottery and other crafts, each in its own quarter, and trade; study in the madrasas; trade across the Sahara",
+    "money": null,
+    "src": ["s1", "s2"]
+   },
+   "city": {
+    "look": "Old Fez in its valley and, on higher ground to the west, New Fez with palace, barracks, a great mosque and double walls. Madrasas with rich carving and tiles stand by the great mosques; a water wheel about 26 m across lifts water to royal gardens",
+    "has": ["walls", "palace", "madrasas", "mosques", "gardens", "tanneries", "markets", "inns", "baths"],
+    "area_km2": null
+   },
+   "standing": [
+    "qarawiyyin",
+    "andalusian-mosque",
+    "great-mosque-of-new-fez",
+    "abu-al-hasan-mosque",
+    "bou-jeloud-mosque",
+    "bou-inania-madrasa",
+    "city-walls",
+    "royal-palace",
+    "chouara-tannery",
+    "noria-of-the-mosara"
+   ],
+   "events": [
+    {"year": 1248, "what": "The Marinid leader Abu Yahya takes Fez", "src": ["s2"]},
+    {"year": 1250, "what": "The townspeople rebel against the Marinids and fail", "src": ["s2"]},
+    {"year": 1271, "what": "The first madrasa, the Saffarin, is built", "src": ["s1", "s2"]},
+    {"year": 1276, "what": "Abu Yusuf Yaqub founds Fes el-Jdid, New Fez", "src": ["s1", "s2"]},
+    {"year": 1287, "what": "The Mosara garden is laid out north of New Fez", "src": ["s2"]},
+    {"year": 1355, "what": "The Bou Inania Madrasa is finished", "src": ["s2"]}
+   ],
+   "src": ["s1", "s2"]
+  },
+  {
+   "years": [1358, 1471],
+   "title": "Viziers, revolt and the Mellah",
+   "state": "Marinid Sultanate, overthrown in 1465",
+   "leaders": [
+    {"name": "Abu Inan Faris", "title": "Sultan", "years": [1348, 1358], "did": null, "src": ["s10"]},
+    {"name": "Abu Bakr ibn Faris", "title": "Sultan", "years": [1358, 1359], "did": null, "src": ["s10"]},
+    {"name": "Abu al-Salim al-Marini", "title": "Sultan", "years": [1359, 1361], "did": null, "src": ["s10"]},
+    {"name": "Tashfin ibn Ali", "title": "Sultan", "years": [1361, 1362], "did": null, "src": ["s10"]},
+    {"name": "Muhammad ben Yaqub", "title": "Sultan", "years": [1362, 1366], "did": null, "src": ["s10"]},
+    {"name": "Abu Faris Abdul Aziz I al-Marini", "title": "Sultan", "years": [1366, 1372], "did": null, "src": ["s10"]},
+    {"name": "Muhammad III ibn Abd al-Aziz", "title": "Sultan", "years": [1372, 1374], "did": null, "src": ["s10"]},
+    {"name": "Ahmad ibn Ibrahim, al-Mustansir", "title": "Sultan", "years": [1374, 1384], "did": null, "src": ["s10"]},
+    {"name": "Musa ibn Faris al-Mutawakkil", "title": "Sultan", "years": [1384, 1386], "did": null, "src": ["s10"]},
+    {"name": "Abu Zayyan Muhammad V ibn Ali", "title": "Sultan", "years": [1386, 1387], "did": null, "src": ["s10"]},
+    {"name": "Ahmad ibn Ibrahim, al-Mustansir", "title": "Sultan", "years": [1387, 1393], "did": null, "src": ["s10"]},
+    {"name": "Abu Faris Abd al-Aziz ben Ahmad", "title": "Sultan", "years": [1393, 1396], "did": null, "src": ["s10"]},
+    {"name": "Abdallah ibn Ahmad II", "title": "Sultan", "years": [1396, 1398], "did": null, "src": ["s10"]},
+    {"name": "Abu Said Uthman III", "title": "Sultan", "years": [1398, 1420], "did": null, "src": ["s10"]},
+    {
+     "name": "Abd al-Haqq II",
+     "title": "Sultan",
+     "years": [1420, 1465],
+     "did": "moves the Jewish merchants to the Mellah; overthrown by the revolt of 1465",
+     "src": ["s10", "s2"]
+    }
+   ],
+   "known_people": [{"name": "Ibn al-Khatib", "title": "poet and minister of Granada", "years": null, "did": "here in exile, tried and killed in prison in 1375", "src": ["s2"]}],
+   "people": {
+    "count": null,
+    "language": "Arabic and Berber",
+    "religion": "Islam; a large Jewish community, moved to a quarter of its own, the Mellah, in New Fez",
+    "food": null,
+    "clothes": null,
+    "work": "tanning, pottery and other crafts, each in its own quarter, and trade",
+    "money": null,
+    "src": ["s1", "s2"]
+   },
+   "city": {
+    "look": "The two cities stand as before; the Jewish quarter grows on the south side of New Fez",
+    "has": ["walls", "palace", "madrasas", "mosques", "Mellah", "markets"],
+    "area_km2": null
+   },
+   "standing": [
+    "qarawiyyin",
+    "andalusian-mosque",
+    "great-mosque-of-new-fez",
+    "abu-al-hasan-mosque",
+    "bou-jeloud-mosque",
+    "bou-inania-madrasa",
+    "city-walls",
+    "royal-palace",
+    "chouara-tannery",
+    "noria-of-the-mosara"
+   ],
+   "events": [
+    {"year": 1375, "what": "The poet and minister Ibn al-Khatib is tried here and killed in prison", "src": ["s2"]},
+    {"year": 1437, "what": "The body of Idris II is said to be found again; the area becomes holy ground", "src": ["s1", "s2"]},
+    {"year": 1438, "what": "Jewish merchants must leave the main market and move to the Mellah", "src": ["s2"]},
+    {"year": 1465, "what": "A revolt overthrows the last Marinid sultan", "src": ["s1", "s2"]}
+   ],
+   "src": ["s1", "s2"]
+  },
+  {
+   "years": [1472, 1548],
+   "title": "Wattasid Fez and the people from Spain",
+   "state": "Wattasid Sultanate",
+   "leaders": [
+    {"name": "Muhammad asch-Schaich al-Mahdi", "title": "Sultan", "years": [1472, 1504], "did": null, "src": ["s11"]},
+    {"name": "Abu Abd Allah al-Burtuqali Muhammad ibn Muhammad", "title": "Sultan", "years": [1504, 1526], "did": null, "src": ["s11"]},
+    {"name": "Abu al-Abbas Ahmad ibn Muhammad", "title": "Sultan", "years": [1526, 1545], "did": null, "src": ["s11"]},
+    {"name": "Nasir ad-Din al-Qasri Muhammad ibn Ahmad", "title": "Sultan", "years": [1545, 1547], "did": null, "src": ["s11"]},
+    {"name": "Abu al-Abbas Ahmad ibn Muhammad", "title": "Sultan", "years": [1547, 1549], "did": null, "src": ["s11"]}
+   ],
+   "known_people": [{"name": "Samuel ben Isaac Nedivot", "title": "printer", "years": null, "did": "prints a Hebrew book in 1516", "src": ["s1"]}],
+   "people": {
+    "count": null,
+    "language": "Arabic, Berber, and Spanish among Jews from Spain",
+    "religion": "Islam; two Jewish communities, the old one and the one from Spain",
+    "food": null,
+    "clothes": null,
+    "work": "tanning, pottery and other crafts, each in its own quarter, and trade; a first printing press",
+    "money": null,
+    "src": ["s1", "s2"]
+   },
+   "city": {"look": "Few new buildings. Refugees from Spain fill the Mellah", "has": ["walls", "palace", "madrasas", "mosques", "Mellah", "markets"], "area_km2": null},
+   "standing": [
+    "qarawiyyin",
+    "andalusian-mosque",
+    "great-mosque-of-new-fez",
+    "abu-al-hasan-mosque",
+    "bou-jeloud-mosque",
+    "bou-inania-madrasa",
+    "city-walls",
+    "royal-palace",
+    "chouara-tannery",
+    "noria-of-the-mosara"
+   ],
+   "events": [
+    {"year": 1492, "what": "Jews driven out of Spain begin to arrive", "src": ["s1", "s2"]},
+    {"year": 1516, "what": "The first book printed in Africa is made here, in Hebrew, by refugees from Lisbon", "src": ["s1"]}
+   ],
+   "src": ["s1", "s2"]
+  },
+  {
+   "years": [1549, 1665],
+   "title": "Forts above the city, then civil war",
+   "state": "Saadi Sultanate, then local rule",
+   "leaders": [
+    {"name": "Abu al-Abbas Ahmad ibn Muhammad", "title": "Sultan", "years": [1547, 1549], "did": null, "src": ["s11"]},
+    {"name": "Muhammad al-Shaykh", "title": "Sultan", "years": [1549, 1557], "did": "takes the city in 1549 and again in 1554", "src": ["s12", "s1", "s2"]},
+    {"name": "Abdallah al-Ghalib", "title": "Sultan", "years": [1557, 1574], "did": null, "src": ["s12"]},
+    {"name": "Abu Abdallah Mohammed II Saadi", "title": "Sultan", "years": [1574, 1576], "did": null, "src": ["s12"]},
+    {"name": "Abu Marwan Abd al-Malik I Saadi", "title": "Sultan", "years": [1576, 1578], "did": null, "src": ["s12"]},
+    {"name": "Ahmad al-Mansur", "title": "Sultan", "years": [1578, 1603], "did": "builds most of the forts around the city", "src": ["s12", "s2"]},
+    {"name": "Abu Faris Abdallah", "title": "Sultan", "years": [1603, 1608], "did": null, "src": ["s12"]},
+    {"name": "Zidan al-Nasir", "title": "Sultan", "years": [1608, 1627], "did": null, "src": ["s12"]},
+    {"name": "Abu Marwan Abd al-Malik II", "title": "Sultan", "years": [1627, 1631], "did": null, "src": ["s12"]},
+    {"name": "Al Walid ben Zidan", "title": "Sultan", "years": [1631, 1636], "did": null, "src": ["s12"]},
+    {"name": "Mohammed esh-Sheikh es-Seghir", "title": "Sultan", "years": [1636, 1655], "did": null, "src": ["s12"]},
+    {
+     "name": "Muhammad al-Haj",
+     "title": "leader of the Dila brotherhood",
+     "years": [1641, 1641],
+     "did": "occupies the city",
+     "src": ["s1", "s2"],
+     "years_are": "seen in the source, not the whole reign"
+    }
+   ],
+   "known_people": null,
+   "people": {
+    "count": null,
+    "language": null,
+    "religion": "Islam; a large Jewish community",
+    "food": null,
+    "clothes": null,
+    "work": "tanning, pottery and other crafts, each in its own quarter, and trade",
+    "money": null,
+    "src": ["s1", "s2"]
+   },
+   "city": {
+    "look": "Saadian forts for cannon look down on Old Fez from the hills north and south. In the 17th century quarters fight each other",
+    "has": ["walls", "forts", "palace", "madrasas", "mosques", "Mellah", "markets"],
+    "area_km2": null
+   },
+   "standing": [
+    "qarawiyyin",
+    "andalusian-mosque",
+    "great-mosque-of-new-fez",
+    "abu-al-hasan-mosque",
+    "bou-jeloud-mosque",
+    "bou-inania-madrasa",
+    "city-walls",
+    "royal-palace",
+    "chouara-tannery",
+    "noria-of-the-mosara"
+   ],
+   "events": [
+    {"year": 1549, "what": "The Saadian Mohammed ash-Sheikh takes Fez", "src": ["s1", "s2"]},
+    {"year": 1554, "what": "The Wattasids return with Ottoman help and lose the city again the same year", "src": ["s1", "s2"]},
+    {"year": 1611, "what": "The townspeople rise and kill many of the Chraga garrison tribe", "src": ["s2"]},
+    {"year": 1641, "what": "Muhammad al-Haj of the Dila brotherhood takes the city", "src": ["s1", "s2"]},
+    {"year": 1646, "what": "Synagogues are closed and damaged", "src": ["s2"]}
+   ],
+   "src": ["s1", "s2"]
+  },
+  {
+   "years": [1666, 1756],
+   "title": "Alaouite capital, then neglect",
+   "state": "Alaouite Sultanate",
+   "leaders": [
+    {
+     "name": "Al-Rashid of Morocco",
+     "title": "Sultan",
+     "years": [1666, 1672],
+     "did": "restores the city, builds the Kasbah Cherarda and the Cherratine Madrasa",
+     "src": ["s12", "s1", "s2"]
+    },
+    {
+     "name": "Ismail Ibn Sharif",
+     "title": "Sultan",
+     "years": [1672, 1727],
+     "did": "prefers Meknes, taxes Fez hard, rebuilds the shrine of Idris II",
+     "src": ["s12", "s1", "s2"]
+    },
+    {"name": "Abu'l Abbas Ahmad of Morocco", "title": "Sultan", "years": [1727, 1729], "did": null, "src": ["s12"]},
+    {"name": "Abdallah of Morocco", "title": "Sultan", "years": [1729, 1734], "did": "builds the palace of Dar Dbibegh outside the city", "src": ["s12", "s1", "s2"]},
+    {"name": "Ali of Morocco", "title": "Sultan", "years": [1734, 1736], "did": null, "src": ["s12"]},
+    {"name": "Mohammed II of Morocco", "title": "Sultan", "years": [1736, 1738], "did": null, "src": ["s12"]},
+    {"name": "Al-Mostadi of Morocco", "title": "Sultan", "years": [1738, 1740], "did": null, "src": ["s12"]},
+    {"name": "Abdallah of Morocco", "title": "Sultan", "years": [1740, 1742], "did": null, "src": ["s12"]},
+    {"name": "Al-Mostadi of Morocco", "title": "Sultan", "years": [1742, 1743], "did": null, "src": ["s12"]},
+    {"name": "Abdallah of Morocco", "title": "Sultan", "years": [1743, 1747], "did": null, "src": ["s12"]},
+    {"name": "Al-Mostadi of Morocco", "title": "Sultan", "years": [1747, 1748], "did": null, "src": ["s12"]},
+    {"name": "Abdallah of Morocco", "title": "Sultan", "years": [1748, 1757], "did": null, "src": ["s12"]}
+   ],
+   "known_people": null,
+   "people": {
+    "count": null,
+    "language": null,
+    "religion": "Islam; a large Jewish community",
+    "food": null,
+    "clothes": null,
+    "work": "tanning, pottery and other crafts, each in its own quarter, and trade",
+    "money": null,
+    "src": ["s1", "s2"]
+   },
+   "city": {
+    "look": "A new walled camp, the Kasbah Cherarda, north of New Fez, and the largest madrasa of the old city",
+    "has": ["walls", "kasbahs", "palace", "madrasas", "mosques", "Mellah", "markets"],
+    "area_km2": null
+   },
+   "standing": [
+    "qarawiyyin",
+    "andalusian-mosque",
+    "great-mosque-of-new-fez",
+    "abu-al-hasan-mosque",
+    "bou-jeloud-mosque",
+    "bou-inania-madrasa",
+    "city-walls",
+    "royal-palace",
+    "chouara-tannery"
+   ],
+   "events": [
+    {"year": 1666, "what": "Moulay Rashid takes Fez and makes it his capital", "src": ["s1", "s2"]},
+    {"year": 1670, "what": "The Cherratine Madrasa is built", "src": ["s1", "s2"]},
+    {"year": 1672, "what": "Moulay Ismail follows and chooses Meknes as capital", "src": ["s2"]},
+    {"year": 1728, "what": "Moulay Abdallah is welcomed in 1728 or 1729, but soon quarrels with the city", "src": ["s1", "s2"]}
+   ],
+   "src": ["s1", "s2"]
+  },
+  {
+   "years": [1757, 1900],
+   "title": "Peace, trade and the two cities joined",
+   "state": "Alaouite Sultanate",
+   "leaders": [
+    {"name": "Abdallah of Morocco", "title": "Sultan", "years": [1748, 1757], "did": null, "src": ["s12"]},
+    {"name": "Mohammed ben Abdallah", "title": "Sultan", "years": [1757, 1790], "did": "breaks the Udaya tribe and brings calm", "src": ["s12", "s1", "s2"]},
+    {
+     "name": "Yazid of Morocco",
+     "title": "Sultan",
+     "years": [1790, 1792],
+     "did": "gives the Mellah to his troops and has a mosque put in place of its main synagogue",
+     "src": ["s12", "s2"]
+    },
+    {"name": "Slimane of Morocco", "title": "Sultan", "years": [1792, 1822], "did": null, "src": ["s12"]},
+    {"name": "Abd al-Rahman of Morocco", "title": "Sultan", "years": [1822, 1859], "did": "expels the Udayas", "src": ["s12", "s2"]},
+    {"name": "Muhammad IV of Morocco", "title": "Sultan", "years": [1859, 1873], "did": null, "src": ["s12"]},
+    {
+     "name": "Hassan I of Morocco",
+     "title": "Sultan",
+     "years": [1873, 1894],
+     "did": "joins the two cities by a walled strip and enlarges the palace",
+     "src": ["s12", "s2"]
+    },
+    {"name": "Abdelaziz of Morocco", "title": "Sultan", "years": [1894, 1900], "did": null, "src": ["s12"]}
+   ],
+   "known_people": [
+    {"name": "Ahmad al-Tijani", "title": "Sufi teacher", "years": null, "did": "lives here from 1789 until his death in 1815", "src": ["s2"]},
+    {"name": "Muhammad at-Tayyib ar-Rudani", "title": "judge", "years": null, "did": "buys in Cairo the printing press that works in Fez from 1865", "src": ["s1"]}
+   ],
+   "people": {
+    "count": null,
+    "language": "Moroccan Arabic in the dialect of Fez",
+    "religion": "Islam; a large Jewish community",
+    "food": null,
+    "clothes": "the fez hat is made here, and until the 19th century only here",
+    "work": "tanning, pottery and other crafts, each in its own quarter, and trade; making fez hats; book printing from 1865",
+    "money": null,
+    "src": ["s1", "s2"]
+   },
+   "city": {
+    "look": "Late in the 19th century walls join New and Old Fez, with gardens and summer palaces between them. Rich families build mansions with gardens in the southwest",
+    "has": ["walls", "palaces", "gardens", "madrasas", "mosques", "Mellah", "tanneries", "markets", "inns"],
+    "area_km2": null
+   },
+   "standing": [
+    "qarawiyyin",
+    "andalusian-mosque",
+    "great-mosque-of-new-fez",
+    "abu-al-hasan-mosque",
+    "bou-jeloud-mosque",
+    "bou-inania-madrasa",
+    "city-walls",
+    "royal-palace",
+    "chouara-tannery"
+   ],
+   "events": [
+    {"year": 1760, "what": "Muhammad ibn Abdallah breaks the power of the Udaya garrison tribe", "src": ["s2"]},
+    {"year": 1789, "what": "Ahmad al-Tijani moves here from Algeria; Fez becomes the centre of his Sufi order", "src": ["s2"]},
+    {"year": 1790, "what": "Moulay Yazid drives the Jews out of the Mellah; they return after his death in 1792", "src": ["s2"]},
+    {"year": 1824, "what": "The Udayas are expelled for good", "src": ["s2"]},
+    {"year": 1865, "what": "The first Arabic printing press of Morocco comes to Fez", "src": ["s1"]},
+    {"year": 1873, "what": "The tanners lead a revolt against a market tax", "src": ["s2"]}
+   ],
+   "src": ["s1", "s2"]
+  }
+ ],
+ "places": [
+  {
+   "id": "qarawiyyin",
+   "name": "Qarawiyyin Mosque",
+   "kind": "mosque",
+   "years": [859, 1900],
+   "where": {"text": "in the middle of Old Fez, on the west bank", "near": null, "metres": null, "bearing": null},
+   "size": {"width": null, "depth": null, "height": null},
+   "made_of": null,
+   "look": "The great mosque and school of the city, with a court, washing pavilions added by the Saadians, and a minaret of 956",
+   "sure": {"level": "partly", "why": "Stands. Founded in 859 by the History page, in 857 by the city page; no measures on these pages"},
+   "src": ["s1", "s2"],
+   "changes": [
+    {"year": 956, "what": "enlarged and given its minaret"},
+    {"year": 1134, "what": "largest extension begins, until 1143"},
+    {"year": 1350, "what": "library founded about this time"}
+   ]
+  },
+  {
+   "id": "andalusian-mosque",
+   "name": "Mosque of the Andalusians",
+   "kind": "mosque",
+   "years": [859, 1900],
+   "where": {"text": "on the east bank of Old Fez", "near": "center", "metres": 3919, "bearing": 56},
+   "size": {"width": null, "depth": null, "height": null},
+   "made_of": null,
+   "look": "The main mosque of the Andalusian bank, with an old minaret of 956 and a big later gate",
+   "sure": {"level": "documented", "why": "Stands; no measures on the page"},
+   "src": ["s3"],
+   "changes": [{"year": 956, "what": "minaret added"}, {"year": 1203, "what": "rebuilt until 1207"}, {"year": 1295, "what": "repaired"}]
+  },
+  {
+   "id": "great-mosque-of-new-fez",
+   "name": "Great Mosque of Fes el-Jdid",
+   "kind": "mosque",
+   "years": [1276, 1900],
+   "where": {"text": "in New Fez, near the palace", "near": "center", "metres": 1912, "bearing": 34},
+   "size": {"width": 34, "depth": 54, "height": null, "minaret.height": 29, "minaret.width": 5.7, "text": "54 by 34 m; minaret about 29 m high and 5.7 m wide"},
+   "made_of": ["brick", "wood"],
+   "look": "Main mosque of the royal city with a court and a square decorated minaret of two parts",
+   "sure": {"level": "documented", "why": "Measured, still standing. Begun about 1276, finished in 1278"},
+   "src": ["s4"],
+   "changes": [{"year": 1278, "what": "finished"}, {"year": 1395, "what": "work recorded by an inscription"}]
+  },
+  {
+   "id": "abu-al-hasan-mosque",
+   "name": "Mosque of Abu al-Hasan",
+   "kind": "mosque",
+   "years": [1341, 1900],
+   "where": {"text": "on Tala'a Seghira street in the west of Old Fez", "near": "center", "metres": 2840, "bearing": 43},
+   "size": {"width": 17, "depth": 10.35, "height": null, "minaret.height": 18.85, "minaret.width": 3.1, "text": "17 by 10.35 m, minaret about 18.85 m high and 3.1 m wide"},
+   "made_of": null,
+   "look": "A small street mosque with a slim square minaret",
+   "sure": {"level": "documented", "why": "Measured, still standing"},
+   "src": ["s5"]
+  },
+  {
+   "id": "bou-jeloud-mosque",
+   "name": "Bou Jeloud Mosque",
+   "kind": "mosque",
+   "years": [1184, 1900],
+   "where": {"text": "in the old citadel at the west end of Old Fez", "near": "center", "metres": 2624, "bearing": 41},
+   "size": {"width": null, "depth": null, "height": null},
+   "made_of": ["brick"],
+   "look": "A plain whitewashed brick mosque with a minaret",
+   "sure": {"level": "partly", "why": "Stands. Built under Yaqub al-Mansur, 1184 to 1199, or a little later"},
+   "src": ["s6"]
+  },
+  {
+   "id": "bou-inania-madrasa",
+   "name": "Bou Inania Madrasa",
+   "kind": "madrasa",
+   "years": [1355, 1900],
+   "where": {"text": "in the western part of Old Fez", "near": null, "metres": null, "bearing": null},
+   "size": {"width": null, "depth": null, "height": null},
+   "made_of": null,
+   "look": "The largest of the Marinid schools, which served as a Friday mosque too, richly decorated",
+   "sure": {"level": "documented", "why": "Dated and still standing; no measures on the page"},
+   "src": ["s2"]
+  },
+  {
+   "id": "city-walls",
+   "name": "Walls of Old Fez",
+   "kind": "wall",
+   "years": [1204, 1900],
+   "where": {"text": "around Old Fez", "near": null, "metres": null, "bearing": null},
+   "size": {"width": null, "depth": null, "height": null},
+   "made_of": null,
+   "look": "Walls with battlements, towers and gates that were shut at night; the oldest gates are Bab Mahrouk in the west, Bab Guissa in the northeast and Bab Ftouh in the southeast",
+   "sure": {"level": "documented", "why": "The line and parts of the walls of 1204 still stand"},
+   "src": ["s1", "s2"]
+  },
+  {
+   "id": "royal-palace",
+   "name": "Royal palace, Dar al-Makhzen",
+   "kind": "palace",
+   "years": [1276, 1900],
+   "where": {"text": "in New Fez", "near": "great-mosque-of-new-fez", "metres": null, "bearing": null},
+   "size": {"width": null, "depth": null, "height": null, "area_m2": 800000, "text": "80 hectares today"},
+   "made_of": null,
+   "look": "Walled palace grounds with courts and gardens, enlarged many times",
+   "sure": {"level": "partly", "why": "Stands and is in use; the area is that of today, with the parts added in the late 19th century"},
+   "src": ["s1", "s2"]
+  },
+  {
+   "id": "chouara-tannery",
+   "name": "Chouara Tannery",
+   "kind": "workshop",
+   "years": [1070, 1900],
+   "where": {"text": "by the river, near the Saffarin Madrasa", "near": null, "metres": null, "bearing": null},
+   "size": {"width": null, "depth": null, "height": null},
+   "made_of": null,
+   "look": "Rows of round stone vats with dye or white liquid in which hides are softened",
+   "sure": {"level": "partly", "why": "Still working. The page says only that it is of the 11th century"},
+   "src": ["s1"]
+  },
+  {
+   "id": "noria-of-the-mosara",
+   "name": "Great water wheel of the Mosara garden",
+   "kind": "water",
+   "years": [1287, 1557],
+   "where": {"text": "on the west side of the gate Bab es-Sebaa, north of New Fez", "near": null, "metres": null, "bearing": null},
+   "size": {"width": null, "depth": null, "height": null, "diameter": 26, "text": "about 26 m across"},
+   "made_of": null,
+   "look": "A huge wheel lifts river water to an aqueduct that feeds the royal garden",
+   "sure": {"level": "partly", "why": "Known from texts and traces of the aqueduct. The garden fell out of use in Saadian times; the last year is an estimate"},
+   "src": ["s2"]
+  }
+ ],
+ "open": [
+  "How large are the Qarawiyyin Mosque and the Bou Inania Madrasa? The pages read here give no measures",
+  "How many people lived in Fez between 1200 and 1900?",
+  "What did people eat and wear in the Marinid city?",
+  "Exactly when was the Mellah founded?"
+ ],
+ "sources": {
+  "s1": {"title": "Fez, Morocco (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Fez,_Morocco"},
+  "s2": {"title": "History of Fez (Wikipedia)", "url": "https://en.wikipedia.org/wiki/History_of_Fez"},
+  "s3": {"title": "Mosque of the Andalusians (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Mosque_of_the_Andalusians"},
+  "s4": {"title": "Great Mosque of Fes el-Jdid (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Great_Mosque_of_Fes_el-Jdid"},
+  "s5": {"title": "Abu al-Hasan Mosque (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Abu_al-Hasan_Mosque"},
+  "s6": {"title": "Bou Jeloud Mosque (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Bou_Jeloud_Mosque"},
+  "s7": {"title": "Rulers: Idrisid Dynasty", "url": "https://www.wikidata.org/wiki/Q431575"},
+  "s8": {"title": "Rulers: Almoravid Empire", "url": "https://www.wikidata.org/wiki/Q75613"},
+  "s9": {"title": "Rulers: Almohad Caliphate", "url": "https://www.wikidata.org/wiki/Q199688"},
+  "s10": {"title": "Rulers: Marinid Sultanate", "url": "https://www.wikidata.org/wiki/Q582861"},
+  "s11": {"title": "Rulers: Wattasid Sultanate", "url": "https://www.wikidata.org/wiki/Q970799"},
+  "s12": {"title": "Rulers: Saadi Sultanate", "url": "https://www.wikidata.org/wiki/Q14566713"}
+ }
+}
