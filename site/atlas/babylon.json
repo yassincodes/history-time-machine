@@ -261,7 +261,7 @@
     "esagila",
     "euphrates-bridge"
    ],
-   "known_people": null,
+   "known_people": [{"name": "Nabonidus", "title": "king and collector of old inscriptions", "years": [-620, -522], "did": "digs up and repairs old temples", "src": ["s15"]}],
    "events": [
     {"year": -626, "what": "Nabopolassar breaks away from Assyria and becomes king of Babylon", "src": ["s5"]},
     {"year": -612, "what": "The Babylonians and Medes bring down Nineveh", "src": ["s5"]},
@@ -305,7 +305,7 @@
     "esagila",
     "euphrates-bridge"
    ],
-   "known_people": null,
+   "known_people": [{"name": "Nabonidus", "title": "king and collector of old inscriptions", "years": [-620, -522], "did": "digs up and repairs old temples", "src": ["s15"]}],
    "events": [{"year": -569, "what": "The blue Ishtar Gate is built; scholars also give other dates close to this one", "src": ["s10"], "about": true}],
    "src": null
   },
@@ -351,7 +351,7 @@
     "esagila",
     "euphrates-bridge"
    ],
-   "known_people": null,
+   "known_people": [{"name": "Nabonidus", "title": "king and collector of old inscriptions", "years": [-620, -522], "did": "digs up and repairs old temples", "src": ["s15"]}],
    "events": [
     {"year": -539, "what": "Cyrus II enters Babylon and the Babylonian kingdom ends", "src": ["s8"]},
     {"year": -522, "what": "A revolt in Babylon against Persian rule", "src": ["s2"]},
@@ -408,7 +408,16 @@
     "euphrates-bridge",
     "greek-theater"
    ],
-   "known_people": null,
+   "known_people": [
+    {
+     "name": "Berossus",
+     "title": "priest and historian",
+     "years": [-290, -278],
+     "years_are": "seen in the source, not the whole life",
+     "did": "writes the history of Babylonia in Greek",
+     "src": ["s14"]
+    }
+   ],
    "events": [
     {"year": -331, "what": "Alexander of Macedon enters Babylon after the Battle of Gaugamela", "src": ["s2"]},
     {"year": -323, "what": "Alexander dies in Babylon, after ordering the rubble of the ziggurat cleared so it could be rebuilt", "src": ["s6"]},
@@ -782,6 +791,8 @@
   "s10": {"title": "Ishtar Gate, Wikipedia", "url": "https://en.wikipedia.org/wiki/Ishtar_Gate"},
   "s11": {"title": "Etemenanki, Wikipedia", "url": "https://en.wikipedia.org/wiki/Etemenanki"},
   "s12": {"title": "R. Koldewey, The Excavations at Babylon", "url": "https://gutenberg.org/cache/epub/71398/pg71398.txt"},
-  "s13": {"title": "Babylon, Oracc (BTMAo)", "url": "https://oracc.museum.upenn.edu/btmao/babylon/"}
+  "s13": {"title": "Babylon, Oracc (BTMAo)", "url": "https://oracc.museum.upenn.edu/btmao/babylon/"},
+  "s14": {"title": "Berossus (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Berossus"},
+  "s15": {"title": "Nabonidus (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Nabonidus"}
  }
 }

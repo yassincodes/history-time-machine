@@ -88,7 +88,11 @@
    },
    "city": {"look": "A strict grid of roads, canals and moats, gilded temples, foreign traders and ambassadors", "has": ["grid", "moat", "canals", "temples"], "area_km2": null},
    "standing": ["wat-phra-si-sanphet", "wat-mahathat", "wat-ratchaburana", "wat-chaiwatthanaram"],
-   "known_people": null,
+   "known_people": [
+    {"name": "Yamada Nagamasa", "title": "Japanese adventurer", "years": [1590, 1630], "did": "leads the Japanese quarter", "src": ["s9"]},
+    {"name": "Constantine Phaulkon", "title": "minister", "years": [1647, 1688], "did": "Greek adviser of King Narai", "src": ["s10"]},
+    {"name": "Maria Guyomar de Pinha", "title": "cook", "years": [1664, 1728], "did": "makes sweets that Thai people still eat", "src": ["s11"]}
+   ],
    "src": ["s1", "s7"]
   },
   {
@@ -191,6 +195,9 @@
   "s5": {"title": "Wat Mahathat (Ayutthaya) (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Wat_Mahathat_(Ayutthaya)"},
   "s6": {"title": "Wat Ratchaburana, Ayutthaya (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Wat_Ratchaburana,_Ayutthaya"},
   "s7": {"title": "UNESCO World Heritage: Historic City of Ayutthaya", "url": "https://whc.unesco.org/en/list/576/"},
-  "s8": {"title": "Ayutthaya (city) (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Ayutthaya_(city)"}
+  "s8": {"title": "Ayutthaya (city) (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Ayutthaya_(city)"},
+  "s9": {"title": "Yamada Nagamasa (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Yamada_Nagamasa"},
+  "s10": {"title": "Constantine Phaulkon (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Constantine_Phaulkon"},
+  "s11": {"title": "Maria Guyomar de Pinha (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Maria_Guyomar_de_Pinha"}
  }
 }

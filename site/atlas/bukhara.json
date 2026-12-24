@@ -53,7 +53,7 @@
    },
    "city": {"look": "A first Friday mosque stands south of the Ark, burned and rebuilt more than once", "has": ["mosques"], "area_km2": null},
    "standing": ["the-ark"],
-   "known_people": null,
+   "known_people": [{"name": "Muhammad al-Bukhari", "title": "scholar", "years": [810, 870], "did": "collects sayings of the Prophet", "src": ["s11"]}],
    "src": ["s3", "s8"]
   },
   {
@@ -73,7 +73,11 @@
    },
    "city": {"look": "A palace with a portal on the Registan square west of the Ark, and a small brick tomb of the ruling family", "has": ["squares", "palaces"], "area_km2": null},
    "standing": ["samanid-mausoleum", "the-ark"],
-   "known_people": null,
+   "known_people": [
+    {"name": "Avicenna", "title": "physician", "years": [980, 1037], "did": "born near here, reads in the library of the Samanids", "src": ["s9"]},
+    {"name": "Narshakhi", "title": "historian", "years": [899, 959], "did": "writes the History of Bukhara", "src": ["s10"]},
+    {"name": "Muhammad al-Bukhari", "title": "scholar", "years": [810, 870], "did": "collects sayings of the Prophet", "src": ["s11"]}
+   ],
    "src": ["s1", "s4", "s5"]
   },
   {
@@ -102,7 +106,7 @@
    },
    "city": {"look": "A new Friday mosque with the great minaret of 1127, brick everywhere", "has": ["mosques"], "area_km2": null},
    "standing": ["kalyan-minaret", "samanid-mausoleum", "the-ark"],
-   "known_people": null,
+   "known_people": [{"name": "Avicenna", "title": "physician", "years": [980, 1037], "did": "born near here, reads in the library of the Samanids", "src": ["s9"]}],
    "src": ["s1", "s2", "s3"]
   },
   {
@@ -299,6 +303,9 @@
   "s5": {"title": "Ark of Bukhara (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Ark_of_Bukhara"},
   "s6": {"title": "Lab-i Hauz (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Lab-i_Hauz"},
   "s7": {"title": "Chor Minor (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Chor_Minor"},
-  "s8": {"title": "UNESCO World Heritage: Historic Centre of Bukhara", "url": "https://whc.unesco.org/en/list/602/"}
+  "s8": {"title": "UNESCO World Heritage: Historic Centre of Bukhara", "url": "https://whc.unesco.org/en/list/602/"},
+  "s9": {"title": "Avicenna (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Avicenna"},
+  "s10": {"title": "Narshakhi (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Narshakhi"},
+  "s11": {"title": "Muhammad al-Bukhari (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Muhammad_al-Bukhari"}
  }
 }

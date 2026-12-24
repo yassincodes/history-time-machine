@@ -68,7 +68,10 @@
    },
    "city": {"look": "The compound holds six groups of buildings. The Qusquam palace and church stand on a hill outside", "has": ["palaces", "churches"], "area_km2": null},
    "standing": ["castle-of-fasilides", "royal-compound-wall", "palace-of-iyasu-i", "hall-of-dawit", "bath-of-fasilides", "debre-berhan-selassie-church"],
-   "known_people": null,
+   "known_people": [
+    {"name": "Mentewab", "title": "empress", "years": [1706, 1773], "did": "rules for her son and builds in the city", "src": ["s4"]},
+    {"name": "James Bruce", "title": "traveler", "years": [1730, 1794], "did": "lives at the court around 1770", "src": ["s5"]}
+   ],
    "src": ["s1", "s2", "s3"]
   },
   {
@@ -88,7 +91,10 @@
    },
    "city": {"look": "The palaces age. The court has little money and unrest reaches the city", "has": ["palaces"], "area_km2": null},
    "standing": ["castle-of-fasilides", "royal-compound-wall", "palace-of-iyasu-i", "hall-of-dawit", "bath-of-fasilides", "debre-berhan-selassie-church"],
-   "known_people": null,
+   "known_people": [
+    {"name": "Mentewab", "title": "empress", "years": [1706, 1773], "did": "rules for her son and builds in the city", "src": ["s4"]},
+    {"name": "James Bruce", "title": "traveler", "years": [1730, 1794], "did": "lives at the court around 1770", "src": ["s5"]}
+   ],
    "src": ["s1", "s3"]
   },
   {
@@ -192,6 +198,8 @@
  "sources": {
   "s1": {"title": "Gondar (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Gondar"},
   "s2": {"title": "Fasil Ghebbi (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Fasil_Ghebbi"},
-  "s3": {"title": "UNESCO World Heritage: Fasil Ghebbi", "url": "https://whc.unesco.org/en/list/19/"}
+  "s3": {"title": "UNESCO World Heritage: Fasil Ghebbi", "url": "https://whc.unesco.org/en/list/19/"},
+  "s4": {"title": "Mentewab (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Mentewab"},
+  "s5": {"title": "James Bruce (Wikipedia)", "url": "https://en.wikipedia.org/wiki/James_Bruce"}
  }
 }

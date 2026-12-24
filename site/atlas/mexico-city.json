@@ -54,7 +54,7 @@
    },
    "city": {"look": null, "has": null, "area_km2": null},
    "standing": [],
-   "known_people": null,
+   "known_people": [{"name": "Moctezuma II", "title": "ruler", "years": [1466, 1520], "did": "meets Cortes in 1519", "src": ["s11"]}],
    "events": [
     {"year": 1428, "what": "The Aztec Empire was formed, with Tenochtitlan as its capital", "src": ["s1"]},
     {"year": 1453, "what": "A long levee was finished that kept fresh water around the city", "src": ["s1"], "about": true},
@@ -96,7 +96,10 @@
     "chapultepec-aqueduct",
     "the-great-square"
    ],
-   "known_people": null,
+   "known_people": [
+    {"name": "Moctezuma II", "title": "ruler", "years": [1466, 1520], "did": "meets Cortes in 1519", "src": ["s11"]},
+    {"name": "Bernardino de Sahagún", "title": "friar and writer", "years": [1499, 1590], "did": "collects what Aztec people know about their life", "src": ["s12"]}
+   ],
    "events": [
     {"year": 1500, "what": "The city was rebuilt under Ahuitzotl after a flood of the lake", "src": ["s1"], "about": true},
     {"year": 1519, "what": "Hernan Cortes arrived on November 8", "src": ["s1"]}
@@ -173,7 +176,10 @@
     "chapultepec-aqueduct",
     "the-great-square"
    ],
-   "known_people": null,
+   "known_people": [
+    {"name": "Sor Juana", "title": "poet and scholar", "years": [1648, 1695], "did": "writes and studies in her convent", "src": ["s10"]},
+    {"name": "Bernardino de Sahagún", "title": "friar and writer", "years": [1499, 1590], "did": "collects what Aztec people know about their life", "src": ["s12"]}
+   ],
    "events": [
     {"year": 1521, "what": "After a siege that began in May, Cortes captured the city on August 13", "src": ["s1"]},
     {"year": 1522, "what": "Work on the National Palace began", "src": ["s2"]},
@@ -386,6 +392,9 @@
   "s6": {"title": "Wikidata: President of Mexico", "url": "https://www.wikidata.org/wiki/Q628004"},
   "s7": {"title": "Templo Mayor (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Templo_Mayor"},
   "s8": {"title": "Matos Moctezuma, Ceremonial Center (Mesoweb)", "url": "https://www.mesoweb.com/es/articulos/sub/CeremonialCenter.pdf"},
-  "s9": {"title": "Cortés describes Tenochtitlan (AHA)", "url": "https://www.historians.org/resource/cortes-describes-tenochtitlan/"}
+  "s9": {"title": "Cortés describes Tenochtitlan (AHA)", "url": "https://www.historians.org/resource/cortes-describes-tenochtitlan/"},
+  "s10": {"title": "Sor Juana (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Juana_In%C3%A9s_de_la_Cruz"},
+  "s11": {"title": "Moctezuma II (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Moctezuma_II"},
+  "s12": {"title": "Bernardino de Sahagún (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Bernardino_de_Sahag%C3%BAn"}
  }
 }

@@ -112,7 +112,7 @@
    "people": {"count": [{"min": 91000, "max": 140000, "year": 1216}], "language": null, "religion": null, "food": null, "clothes": null, "work": null, "money": null},
    "city": {"look": "Yanjing after the Mongols destroyed Zhongdu", "has": null, "area_km2": null},
    "standing": ["guanghan-hall-on-the-island", "tianning-temple-pagoda", "niujie-mosque", "minzhong-pavilion", "jin-palace-in-zhongdu"],
-   "known_people": null,
+   "known_people": [{"name": "Guo Shoujing", "title": "astronomer and engineer", "years": [1231, 1314], "did": "builds canals and instruments for the Yuan capital", "src": ["s9"]}],
    "events": [
     {"year": 1215, "what": "The city surrendered to the Mongols after a harsh siege", "src": ["s1"]},
     {"year": 1260, "what": "The imperial mint set up in or near the city", "src": ["s2"]}
@@ -153,7 +153,7 @@
     "minzhong-pavilion",
     "hall-of-great-brightness-daming"
    ],
-   "known_people": null,
+   "known_people": [{"name": "Guo Shoujing", "title": "astronomer and engineer", "years": [1231, 1314], "did": "builds canals and instruments for the Yuan capital", "src": ["s9"]}],
    "events": [
     {"year": 1267, "what": "Work began on the earthen walls of Dadu, completed in 1285", "src": ["s1"]},
     {"year": 1271, "what": "Kublai Khan ordered the building of the White Dagoba", "src": ["s1"]},
@@ -193,7 +193,7 @@
     "minzhong-pavilion",
     "hall-of-great-brightness-daming"
    ],
-   "known_people": null,
+   "known_people": [{"name": "Kuai Xiang", "title": "architect", "years": [1377, 1451], "did": "works on the Forbidden City", "src": ["s10"]}],
    "events": [{"year": 1368, "what": "The Ming army entered the city, which was named Beiping, and the Yuan palaces were demolished", "src": ["s2"]}],
    "src": null
   },
@@ -229,7 +229,7 @@
     "minzhong-pavilion",
     "hall-of-great-brightness-daming"
    ],
-   "known_people": null,
+   "known_people": [{"name": "Kuai Xiang", "title": "architect", "years": [1377, 1451], "did": "works on the Forbidden City", "src": ["s10"]}],
    "events": [
     {"year": 1403, "what": "The Yongle Emperor named it Beijing, meaning northern capital", "src": ["s1"]},
     {"year": 1406, "what": "Construction of the Forbidden City began", "src": ["s1"]},
@@ -282,7 +282,10 @@
     "tianning-temple-pagoda",
     "niujie-mosque"
    ],
-   "known_people": null,
+   "known_people": [
+    {"name": "Kuai Xiang", "title": "architect", "years": [1377, 1451], "did": "works on the Forbidden City", "src": ["s10"]},
+    {"name": "Matteo Ricci", "title": "Jesuit scholar", "years": [1552, 1610], "did": "draws a world map in Chinese", "src": ["s12"]}
+   ],
    "events": [
     {"year": 1425, "what": "Beijing became the largest city in the world, by one estimate", "src": ["s1"], "about": true},
     {"year": 1449, "what": "The Oirat Mongols reached the city after capturing the emperor, and Yu Qian drove them back", "src": ["s1"]},
@@ -339,7 +342,7 @@
     "tianning-temple-pagoda",
     "niujie-mosque"
    ],
-   "known_people": null,
+   "known_people": [{"name": "Cao Xueqin", "title": "novelist", "years": [1710, 1765], "did": "writes Dream of the Red Chamber", "src": ["s11"]}],
    "events": [
     {"year": 1644, "what": "Li Zicheng entered the city, then the Manchus entered it on May 3", "src": ["s1"]},
     {"year": 1669, "what": "Tongrentang pharmacy founded", "src": ["s1"]},
@@ -614,6 +617,10 @@
   "s5": {"title": "Hall of Supreme Harmony (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Hall_of_Supreme_Harmony"},
   "s6": {"title": "Chandler's estimates of city populations, from a local copy of the Largest cities project data", "url": "https://maps.tristanhotham.com/largest-cities/"},
   "s7": {"title": "Wikidata: Emperor of China", "url": "https://www.wikidata.org/wiki/Q268218"},
-  "s8": {"title": "Wikidata: Khagan of the Mongol Empire", "url": "https://www.wikidata.org/wiki/Q60484572"}
+  "s8": {"title": "Wikidata: Khagan of the Mongol Empire", "url": "https://www.wikidata.org/wiki/Q60484572"},
+  "s9": {"title": "Guo Shoujing (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Guo_Shoujing"},
+  "s10": {"title": "Kuai Xiang (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Kuai_Xiang"},
+  "s11": {"title": "Cao Xueqin (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Cao_Xueqin"},
+  "s12": {"title": "Matteo Ricci (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Matteo_Ricci"}
  }
 }

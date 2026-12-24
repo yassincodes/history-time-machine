@@ -247,7 +247,7 @@
     "bab-tuma",
     "bab-al-jabiya"
    ],
-   "known_people": null,
+   "known_people": [{"name": "John of Damascus", "title": "scholar", "years": [675, 749], "did": "serves the caliph, writes on theology", "src": ["s12"]}],
    "events": [
     {"year": 661, "what": "Damascus became the capital of the Umayyad Caliphate", "src": ["s4"]},
     {"year": 706, "what": "Caliph al-Walid I ordered a great mosque on the site of the cathedral", "src": ["s2"]},
@@ -356,7 +356,7 @@
    },
    "city": {"look": "Seljuk and Burid Damascus with its first citadel", "has": null, "area_km2": null},
    "standing": ["umayyad-mosque", "western-gateway-of-the-temple", "bab-sharqi", "bab-tuma", "bab-al-jabiya", "citadel-of-damascus"],
-   "known_people": null,
+   "known_people": [{"name": "Ibn Asakir", "title": "historian", "years": [1105, 1176], "did": "writes the great history of Damascus", "src": ["s14"]}],
    "events": [
     {"year": 1076, "what": "Atsiz took power and began the first citadel", "src": ["s3"]},
     {"year": 1082, "what": "The mosque's dome was restored", "src": ["s2"]},
@@ -395,7 +395,10 @@
    },
    "city": {"look": "The city of Nur al-Din, Saladin and the Ayyubids", "has": null, "area_km2": null},
    "standing": ["umayyad-mosque", "western-gateway-of-the-temple", "bab-sharqi", "bab-tuma", "bab-al-jabiya", "citadel-of-damascus", "mausoleum-of-saladin", "hospital-of-nur-al-din"],
-   "known_people": null,
+   "known_people": [
+    {"name": "Ibn al-Nafis", "title": "physician", "years": [1213, 1288], "did": "describes how blood passes through the lungs", "src": ["s13"]},
+    {"name": "Ibn Asakir", "title": "historian", "years": [1105, 1176], "did": "writes the great history of Damascus", "src": ["s14"]}
+   ],
    "events": [
     {"year": 1154, "what": "Nur al-Din took Damascus, and a famous water clock was begun at the mosque's eastern gate", "src": ["s2"]},
     {"year": 1174, "what": "Saladin became ruler of Damascus. The upper part of the northern minaret was rebuilt", "src": ["s2"]},
@@ -476,7 +479,7 @@
     "hospital-of-nur-al-din",
     "zahiriyya"
    ],
-   "known_people": null,
+   "known_people": [{"name": "Ibn al-Nafis", "title": "physician", "years": [1213, 1288], "did": "describes how blood passes through the lungs", "src": ["s13"]}],
    "events": [
     {"year": 1260, "what": "The Mongols took the citadel after a heavy bombardment. The Mamluks ruled the city later that year", "src": ["s3"]},
     {"year": 1270, "what": "Sultan Baybars restored mosaics in the mosque", "src": ["s2"], "about": true},
@@ -881,6 +884,9 @@
   "s8": {"title": "List of Ayyubid rulers", "url": "https://en.wikipedia.org/wiki/List_of_Ayyubid_rulers"},
   "s9": {"title": "List of sultans of the Ottoman Empire", "url": "https://en.wikipedia.org/wiki/List_of_sultans_of_the_Ottoman_Empire"},
   "s10": {"title": "Mamluk Sultanate", "url": "https://en.wikipedia.org/wiki/Mamluk_Sultanate"},
-  "s11": {"title": "List of rulers of Islamic Egypt", "url": "https://en.wikipedia.org/wiki/List_of_rulers_of_Islamic_Egypt"}
+  "s11": {"title": "List of rulers of Islamic Egypt", "url": "https://en.wikipedia.org/wiki/List_of_rulers_of_Islamic_Egypt"},
+  "s12": {"title": "John of Damascus (Wikipedia)", "url": "https://en.wikipedia.org/wiki/John_of_Damascus"},
+  "s13": {"title": "Ibn al-Nafis (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Ibn_al-Nafis"},
+  "s14": {"title": "Ibn Asakir (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Ibn_Asakir"}
  }
 }

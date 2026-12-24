@@ -87,7 +87,10 @@
    },
    "city": {"look": "The city of Akbar and Jahangir, and the Red Fort", "has": null, "area_km2": null},
    "standing": ["lodi-palace", "agra-fort", "jahangiri-mahal", "musamman-burj-and-khas-mahal", "tomb-of-itimad-ud-daulah", "ram-bagh"],
-   "known_people": null,
+   "known_people": [
+    {"name": "Mumtaz Mahal", "title": "empress", "years": [1593, 1631], "did": "the Taj Mahal is built as her tomb", "src": ["s12"]},
+    {"name": "Abu'l-Fazl ibn Mubarak", "title": "writer and minister", "years": [1551, 1602], "did": "writes the history of Akbar's reign", "src": ["s14"]}
+   ],
    "events": [
     {"year": 1558, "what": "Akbar makes Agra his capital and builds the city on the right bank", "src": ["s1"]},
     {"year": 1565, "what": "Akbar begins building the Red Fort on the site of the old fort", "src": ["s2"]},
@@ -133,7 +136,7 @@
     "chini-ka-rauza",
     "ram-bagh"
    ],
-   "known_people": null,
+   "known_people": [{"name": "Mumtaz Mahal", "title": "empress", "years": [1593, 1631], "did": "the Taj Mahal is built as her tomb", "src": ["s12"]}],
    "events": [
     {"year": 1628, "what": "The Tomb of Itimad-ud-Daulah is completed, and Shah Jahan becomes emperor", "src": ["s7"]},
     {"year": 1631, "what": "Mumtaz Mahal, wife of Shah Jahan, dies", "src": ["s5"]},
@@ -229,7 +232,7 @@
     "chini-ka-rauza",
     "ram-bagh"
    ],
-   "known_people": null,
+   "known_people": [{"name": "Mirza Ghalib", "title": "poet", "years": [1797, 1869], "did": "born here, one of the great poets of Urdu", "src": ["s13"]}],
    "events": [
     {"year": 1803, "what": "East India Company forces take Agra", "src": ["s2"]},
     {"year": 1836, "what": "Agra is the capital of the North-Western Provinces", "src": ["s1"]},
@@ -268,7 +271,7 @@
     "ram-bagh",
     "railway-bridge"
    ],
-   "known_people": null,
+   "known_people": [{"name": "Mirza Ghalib", "title": "poet", "years": [1797, 1869], "did": "born here, one of the great poets of Urdu", "src": ["s13"]}],
    "events": [
     {"year": 1858, "what": "The seat of provincial government moves to Allahabad", "src": ["s1"]},
     {"year": 1862, "what": "The railway reaches the east bank opposite Agra", "src": ["s9"]},
@@ -484,6 +487,9 @@
   "s8": {"title": "Jama Mosque, Agra (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Jama_Mosque,_Agra"},
   "s9": {"title": "Agra Railways & Stations (FIBIS)", "url": "https://wiki.fibis.org/w/Agra_Railways_%26_Stations"},
   "s10": {"title": "Agra (Encyclopaedia Britannica 1911)", "url": "https://theodora.com/encyclopedia/a/agra.html"},
-  "s11": {"title": "The Mughal Gardens of Agra (WMF)", "url": "https://www.wmf.org/node/13670"}
+  "s11": {"title": "The Mughal Gardens of Agra (WMF)", "url": "https://www.wmf.org/node/13670"},
+  "s12": {"title": "Mumtaz Mahal (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Mumtaz_Mahal"},
+  "s13": {"title": "Mirza Ghalib (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Ghalib"},
+  "s14": {"title": "Abu'l-Fazl ibn Mubarak (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Abul_Fazl"}
  }
 }

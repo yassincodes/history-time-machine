@@ -112,7 +112,16 @@
     "temple-of-the-winged-lions",
     "the-monastery-ad-deir"
    ],
-   "known_people": null,
+   "known_people": [
+    {
+     "name": "Malichus II",
+     "title": "king",
+     "years": [40, 70],
+     "years_are": "seen in the source, not the whole life",
+     "did": "rules the Nabataeans while Rome draws trade away from Petra",
+     "src": ["s12"]
+    }
+   ],
    "events": [
     {"year": -9, "what": "Aretas IV became king. Many of Petra's best known monuments date from his long reign", "src": ["s2"]},
     {"year": 20, "what": "The Treasury was cut into the cliff at the end of the Siq in the first century", "src": ["s1"], "about": true},
@@ -403,7 +412,7 @@
     "byzantine-church",
     "the-monastery-ad-deir"
    ],
-   "known_people": null,
+   "known_people": [{"name": "Johann Ludwig Burckhardt", "title": "traveler", "years": [1784, 1817], "did": "brings news of Petra to Europe after 1812", "src": ["s13"]}],
    "events": [
     {"year": 1150, "what": "Crusaders held castles at al-Wu'ayra and el-Habis in the 12th century", "src": ["s1"], "about": true},
     {"year": 1189, "what": "Crusader control of the area ended", "src": ["s1"]},
@@ -437,7 +446,7 @@
     "byzantine-church",
     "the-monastery-ad-deir"
    ],
-   "known_people": null,
+   "known_people": [{"name": "Johann Ludwig Burckhardt", "title": "traveler", "years": [1784, 1817], "did": "brings news of Petra to Europe after 1812", "src": ["s13"]}],
    "events": [
     {"year": 1812, "what": "The Swiss traveler Johann Ludwig Burckhardt gave the first European description of the ruins", "src": ["s1"]},
     {"year": 1828, "what": "Leon de Laborde and Linant de Bellefonds made the first accurate drawings of Petra", "src": ["s1"]},
@@ -633,6 +642,8 @@
   "s8": {"title": "Bahri dynasty", "url": "https://wikiwand.com/en/Bahri_dynasty"},
   "s9": {"title": "Burji Mamluks", "url": "https://www.wikiwand.com/en/Burji_Dynasty"},
   "s10": {"title": "Ottoman Sultans (Ashmolean, Jameel Centre)", "url": "https://www.jameelcentre.ashmolean.org/Iznik/sultans.htm"},
-  "s11": {"title": "Hagia Sophia (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Hagia_Sophia"}
+  "s11": {"title": "Hagia Sophia (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Hagia_Sophia"},
+  "s12": {"title": "Malichus II (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Malichus_II"},
+  "s13": {"title": "Johann Ludwig Burckhardt (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Johann_Ludwig_Burckhardt"}
  }
 }

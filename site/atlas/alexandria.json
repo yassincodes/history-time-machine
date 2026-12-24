@@ -84,7 +84,17 @@
     "gymnasium",
     "paneium"
    ],
-   "known_people": null,
+   "known_people": [
+    {
+     "name": "Euclid",
+     "title": "mathematician",
+     "years": [-300, -300],
+     "years_are": "seen in the source, not the whole life",
+     "did": "writes the Elements, the book of geometry",
+     "src": ["s28"]
+    },
+    {"name": "Eratosthenes", "title": "scholar and librarian", "years": [-276, -194], "did": "measures the size of the Earth", "src": ["s30"]}
+   ],
    "events": [
     {"year": -283, "what": "The Library opened around this time", "src": ["s5"], "about": true},
     {"year": -280, "what": "The great lighthouse was finished under Ptolemy II after twelve years of work", "src": ["s6"], "about": true},
@@ -173,7 +183,10 @@
     "paneium",
     "theater-of-kom-el-dikka"
    ],
-   "known_people": null,
+   "known_people": [
+    {"name": "Hypatia", "title": "mathematician and philosopher", "years": [350, 415], "did": "teaches here, killed by a mob in 415", "src": ["s29"]},
+    {"name": "Ptolemy", "title": "astronomer", "years": [100, 160], "did": "writes the Almagest and the Geography", "src": ["s31"]}
+   ],
    "events": [
     {"year": -30, "what": "Antony and Cleopatra died, and Egypt came under Roman rule", "src": ["s5"]},
     {"year": -25, "what": "The geographer Strabo visited and described the city", "src": ["s5"], "about": true},
@@ -232,7 +245,7 @@
     "tomb-of-alexander-soma",
     "theater-of-kom-el-dikka"
    ],
-   "known_people": null,
+   "known_people": [{"name": "Hypatia", "title": "mathematician and philosopher", "years": [350, 415], "did": "teaches here, killed by a mob in 415", "src": ["s29"]}],
    "events": [
     {"year": 391, "what": "The Serapeum was destroyed after the emperor banned the old worship", "src": ["s13"]},
     {"year": 415, "what": "The philosopher Hypatia was killed by a Christian mob", "src": ["s14"]},
@@ -898,6 +911,10 @@
    "url": "https://websites.uta.edu/hunnicut/reading-list/readings-western-civilization/strabo-description-of-alexandria"
   },
   "s26": {"title": "Alexandria: A History and a Guide, E. M. Forster (Project Gutenberg text)", "url": "https://atlas.cs.brown.edu/data/gutenberg/5/7/0/1/57010/57010-0.txt"},
-  "s27": {"title": "Qaitbay Fort (Egypt, Ministry of Tourism and Antiquities)", "url": "https://egymonuments.gov.eg/monuments/qaitbay-fort/"}
+  "s27": {"title": "Qaitbay Fort (Egypt, Ministry of Tourism and Antiquities)", "url": "https://egymonuments.gov.eg/monuments/qaitbay-fort/"},
+  "s28": {"title": "Euclid (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Euclid"},
+  "s29": {"title": "Hypatia (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Hypatia"},
+  "s30": {"title": "Eratosthenes (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Eratosthenes"},
+  "s31": {"title": "Ptolemy (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Ptolemy"}
  }
 }

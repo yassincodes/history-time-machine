@@ -166,7 +166,7 @@
    },
    "city": {"look": "The white stone city of the grand princes", "has": null, "area_km2": null},
    "standing": ["white-stone-kremlin", "dormition-cathedral", "annunciation-cathedral", "palace-of-facets"],
-   "known_people": null,
+   "known_people": [{"name": "Aristotele Fioravanti", "title": "architect", "years": [1415, 1486], "did": "builds the Dormition Cathedral", "src": ["s11"]}],
    "events": [
     {"year": 1368, "what": "White limestone walls replace the oak ones under Dmitry Donskoy", "src": ["s3"]},
     {"year": 1380, "what": "Dmitry Donskoy defeats a Mongol army at Kulikovo", "src": ["s1"]},
@@ -204,7 +204,10 @@
     "ivan-the-great-bell-tower",
     "palace-of-facets"
    ],
-   "known_people": null,
+   "known_people": [
+    {"name": "Ivan Fyodorov", "title": "printer", "years": [1510, 1583], "did": "prints the first dated Russian book", "src": ["s9"]},
+    {"name": "Aristotele Fioravanti", "title": "architect", "years": [1415, 1486], "did": "builds the Dormition Cathedral", "src": ["s11"]}
+   ],
    "events": [
     {"year": 1485, "what": "Italian masters begin the brick walls of the Kremlin", "src": ["s3"]},
     {"year": 1491, "what": "The Palace of Facets and the Spasskaya Tower are built", "src": ["s3"]},
@@ -243,7 +246,7 @@
     "st-basil-s-cathedral",
     "lobnoye-mesto"
    ],
-   "known_people": null,
+   "known_people": [{"name": "Ivan Fyodorov", "title": "printer", "years": [1510, 1583], "did": "prints the first dated Russian book", "src": ["s9"]}],
    "events": [
     {"year": 1547, "what": "Two fires destroy much of the city in the year Ivan IV becomes the first tsar", "src": ["s1"]},
     {"year": 1561, "what": "St Basil's Cathedral is consecrated", "src": ["s5"]}
@@ -276,7 +279,7 @@
     "st-basil-s-cathedral",
     "lobnoye-mesto"
    ],
-   "known_people": null,
+   "known_people": [{"name": "Ivan Fyodorov", "title": "printer", "years": [1510, 1583], "did": "prints the first dated Russian book", "src": ["s9"]}],
    "events": [{"year": 1571, "what": "Crimean Tatars burn Moscow, and most of the wooden city is lost", "src": ["s1"]}],
    "src": null
   },
@@ -313,7 +316,7 @@
     "upper-trading-rows-gum",
     "lobnoye-mesto"
    ],
-   "known_people": null,
+   "known_people": [{"name": "Ivan Fyodorov", "title": "printer", "years": [1510, 1583], "did": "prints the first dated Russian book", "src": ["s9"]}],
    "events": [
     {"year": 1592, "what": "An earth rampart with 50 towers is raised around the outer city", "src": ["s1"]},
     {"year": 1600, "what": "The Ivan the Great Bell Tower is raised to 81 meters", "src": ["s3"]},
@@ -446,7 +449,7 @@
     "upper-trading-rows-gum",
     "lobnoye-mesto"
    ],
-   "known_people": null,
+   "known_people": [{"name": "Alexander Pushkin", "title": "poet", "years": [1799, 1837], "did": "born here", "src": ["s10"]}],
    "events": [{"year": 1812, "what": "Napoleon enters Moscow, a great fire breaks out, and the French blow up parts of the Kremlin as they leave", "src": ["s1"]}],
    "src": null
   },
@@ -484,7 +487,10 @@
     "cathedral-of-christ-the-saviour",
     "lobnoye-mesto"
    ],
-   "known_people": null,
+   "known_people": [
+    {"name": "Alexander Pushkin", "title": "poet", "years": [1799, 1837], "did": "born here", "src": ["s10"]},
+    {"name": "Leo Tolstoy", "title": "novelist", "years": [1828, 1910], "did": "spends long periods here", "src": ["s12"]}
+   ],
    "events": [
     {"year": 1818, "what": "The monument to Minin and Pozharsky is unveiled on Red Square", "src": ["s4"]},
     {"year": 1849, "what": "The Grand Kremlin Palace is finished", "src": ["s3"]},
@@ -527,7 +533,7 @@
     "cathedral-of-christ-the-saviour",
     "lobnoye-mesto"
    ],
-   "known_people": null,
+   "known_people": [{"name": "Leo Tolstoy", "title": "novelist", "years": [1828, 1910], "did": "spends long periods here", "src": ["s12"]}],
    "events": [
     {"year": 1867, "what": "Many streets are lit by gas", "src": ["s1"]},
     {"year": 1883, "what": "The Cathedral of Christ the Saviour is consecrated and the Historical Museum opens", "src": ["s6"]},
@@ -819,6 +825,10 @@
    "title": "Historical city populations, from a local copy of the Buringh and Reba datasets (Reba builds on Chandler and Modelski). The linked page itself could not be opened",
    "url": "https://doi.org/10.1038/sdata.2016.34"
   },
-  "s8": {"title": "List of Moscow Kremlin towers (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Senate_Tower"}
+  "s8": {"title": "List of Moscow Kremlin towers (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Senate_Tower"},
+  "s9": {"title": "Ivan Fyodorov (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Ivan_Fyodorov_(printer)"},
+  "s10": {"title": "Alexander Pushkin (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Alexander_Pushkin"},
+  "s11": {"title": "Aristotele Fioravanti (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Aristotele_Fioravanti"},
+  "s12": {"title": "Leo Tolstoy (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Leo_Tolstoy"}
  }
 }

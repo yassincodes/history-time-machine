@@ -388,7 +388,11 @@
     "southwark-church",
     "pool-of-london"
    ],
-   "known_people": null,
+   "known_people": [
+    {"name": "William Shakespeare", "title": "playwright", "years": [1564, 1616], "did": "writes and acts for the London stage", "src": ["s20"]},
+    {"name": "Christopher Wren", "title": "architect", "years": [1632, 1723], "did": "builds St Paul's after the fire of 1666", "src": ["s21"]},
+    {"name": "Samuel Pepys", "title": "diarist", "years": [1633, 1703], "did": "describes the plague and the great fire", "src": ["s22"]}
+   ],
    "events": [
     {"year": 1561, "what": "The spire of St Paul's Cathedral fell in a fire", "src": ["s5"]},
     {"year": 1599, "what": "The Globe Theatre opened", "src": ["s8"]},
@@ -426,7 +430,10 @@
     "pool-of-london",
     "the-great-fire"
    ],
-   "known_people": null,
+   "known_people": [
+    {"name": "Christopher Wren", "title": "architect", "years": [1632, 1723], "did": "builds St Paul's after the fire of 1666", "src": ["s21"]},
+    {"name": "Samuel Pepys", "title": "diarist", "years": [1633, 1703], "did": "describes the plague and the great fire", "src": ["s22"]}
+   ],
    "events": [{"year": 1666, "what": "The Great Fire consumed about 60 percent of the city, including 87 churches", "src": ["s3"]}],
    "src": null
   },
@@ -465,7 +472,10 @@
     "southwark-church",
     "pool-of-london"
    ],
-   "known_people": null,
+   "known_people": [
+    {"name": "Christopher Wren", "title": "architect", "years": [1632, 1723], "did": "builds St Paul's after the fire of 1666", "src": ["s21"]},
+    {"name": "Samuel Pepys", "title": "diarist", "years": [1633, 1703], "did": "describes the plague and the great fire", "src": ["s22"]}
+   ],
    "events": [{"year": 1697, "what": "The first service was held in the new St Paul's Cathedral", "src": ["s7"]}],
    "src": null
   },
@@ -503,7 +513,7 @@
     "southwark-church",
     "pool-of-london"
    ],
-   "known_people": null,
+   "known_people": [{"name": "Christopher Wren", "title": "architect", "years": [1632, 1723], "did": "builds St Paul's after the fire of 1666", "src": ["s21"]}],
    "events": [
     {"year": 1711, "what": "St Paul's Cathedral was declared complete", "src": ["s7"]},
     {"year": 1750, "what": "Westminster Bridge opened", "src": ["s3"]},
@@ -545,7 +555,7 @@
     "southwark-church",
     "pool-of-london"
    ],
-   "known_people": null,
+   "known_people": [{"name": "Mary Seacole", "title": "nurse", "years": [1805, 1881], "did": "cares for soldiers of the Crimean War", "src": ["s23"]}],
    "events": [
     {"year": 1829, "what": "The Metropolitan Police was founded", "src": ["s3"]},
     {"year": 1831, "what": "The new London Bridge opened", "src": ["s6"]},
@@ -589,7 +599,7 @@
     "pool-of-london",
     "trafalgar-square"
    ],
-   "known_people": null,
+   "known_people": [{"name": "Mary Seacole", "title": "nurse", "years": [1805, 1881], "did": "cares for soldiers of the Crimean War", "src": ["s23"]}],
    "events": [
     {"year": 1851, "what": "The Great Exhibition at the Crystal Palace, seen by six million visitors", "src": ["s3"]},
     {"year": 1858, "what": "The Great Stink: the smell of the river led to the building of a modern sewer system", "src": ["s3"]},
@@ -1014,6 +1024,10 @@
   "s16": {"title": "St Paul's Cathedral (Wikipedia)", "url": "https://en.wikipedia.org/wiki/St_Paul%27s_Cathedral"},
   "s17": {"title": "Tower of London (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Salt_Tower"},
   "s18": {"title": "London's Roman Basilica and Forum (Historic UK)", "url": "https://www.historic-uk.com/HistoryMagazine/DestinationsUK/Londons-Roman-Basilica-Forum/"},
-  "s19": {"title": "Tower Bridge (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Tower_Bridge"}
+  "s19": {"title": "Tower Bridge (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Tower_Bridge"},
+  "s20": {"title": "William Shakespeare (Wikipedia)", "url": "https://en.wikipedia.org/wiki/William_Shakespeare"},
+  "s21": {"title": "Christopher Wren (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Christopher_Wren"},
+  "s22": {"title": "Samuel Pepys (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Samuel_Pepys"},
+  "s23": {"title": "Mary Seacole (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Mary_Seacole"}
  }
 }

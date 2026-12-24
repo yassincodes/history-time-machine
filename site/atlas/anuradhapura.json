@@ -33,7 +33,7 @@
    "people": {"count": null, "language": null, "religion": null, "food": null, "clothes": null, "work": null, "money": null},
    "city": {"look": "A city with gates and separate quarters for traders", "has": ["gates"], "area_km2": null},
    "standing": [],
-   "known_people": null,
+   "known_people": [{"name": "Sanghamitta", "title": "nun", "years": [-282, -203], "did": "brings the sapling of the sacred fig tree", "src": ["s10"]}],
    "src": ["s1"]
   },
   {
@@ -53,7 +53,7 @@
    },
    "city": {"look": "A small first stupa, a sacred fig tree on a high terrace, then the great white dome of King Dutugemunu", "has": ["temples", "platforms"], "area_km2": null},
    "standing": ["ruwanwelisaya", "thuparamaya", "terrace-of-the-sacred-fig-tree"],
-   "known_people": null,
+   "known_people": [{"name": "Sanghamitta", "title": "nun", "years": [-282, -203], "did": "brings the sapling of the sacred fig tree", "src": ["s10"]}],
    "src": ["s1", "s2", "s5", "s6"]
   },
   {
@@ -100,7 +100,7 @@
    },
    "city": {"look": "The Jetavana dome, 122 m, rises over monasteries, ponds and streets", "has": ["churches", "ponds"], "area_km2": null},
    "standing": ["jetavanaramaya", "ruwanwelisaya", "abhayagiri-monastery", "thuparamaya", "terrace-of-the-sacred-fig-tree"],
-   "known_people": null,
+   "known_people": [{"name": "Buddhaghosa", "title": "scholar", "years": [370, 450], "did": "writes the great commentaries here", "src": ["s9"]}],
    "src": ["s1", "s3", "s4"]
   },
   {
@@ -208,6 +208,8 @@
   "s5": {"title": "Jaya Sri Maha Bodhi (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Jaya_Sri_Maha_Bodhi"},
   "s6": {"title": "Thuparamaya (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Thuparamaya"},
   "s7": {"title": "UNESCO World Heritage: Sacred City of Anuradhapura", "url": "https://whc.unesco.org/en/list/200/"},
-  "s8": {"title": "Abhayagiri vihāra (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Abhayagiri_vih%C4%81ra"}
+  "s8": {"title": "Abhayagiri vihāra (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Abhayagiri_vih%C4%81ra"},
+  "s9": {"title": "Buddhaghosa (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Buddhaghosa"},
+  "s10": {"title": "Sanghamitta (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Sanghamitta"}
  }
 }

@@ -45,7 +45,7 @@
    "people": {"count": null, "language": null, "religion": "Islam, with a Jewish quarter", "food": null, "clothes": null, "work": null, "money": null, "src": ["s1"]},
    "city": {"look": "A walled city that grew rich in the age of the Buyid princes", "has": ["walls"], "area_km2": null},
    "standing": ["friday-mosque"],
-   "known_people": null,
+   "known_people": [{"name": "Avicenna", "title": "physician", "years": [980, 1037], "did": "spends his last years here", "src": ["s7"]}],
    "events": [{"year": 935, "what": "The Buyid dynasty comes to rule, and the city grows rich. Its walls are thought to date from this century", "src": ["s1"], "about": true}],
    "src": null
   },
@@ -74,7 +74,7 @@
    "people": {"count": null, "language": null, "religion": "Islam, with a Jewish community", "food": null, "clothes": null, "work": null, "money": null, "src": ["s1"]},
    "city": {"look": "A Seljuk capital, then a city of the Khwarazm shahs", "has": null, "area_km2": null},
    "standing": ["friday-mosque", "chihil-dukhtaran-minaret"],
-   "known_people": null,
+   "known_people": [{"name": "Omar Khayyam", "title": "mathematician and poet", "years": [1048, 1131], "did": "works on the calendar here", "src": ["s8"]}],
    "events": [
     {"year": 1051, "what": "The Seljuk leader Tughril takes the city after a siege and makes it his capital", "src": ["s3"]},
     {"year": 1070, "what": "The Nizamiyya school is built about this time", "src": ["s3"], "about": true},
@@ -144,7 +144,10 @@
    "people": {"count": null, "language": null, "religion": "Islam, with a Jewish community", "food": null, "clothes": null, "work": null, "money": null, "src": ["s1"]},
    "city": {"look": "A city slowly healing after Timur's massacre", "has": null, "area_km2": null},
    "standing": ["friday-mosque", "chihil-dukhtaran-minaret", "imamzadeh-ja-far"],
-   "known_people": null,
+   "known_people": [
+    {"name": "Reza Abbasi", "title": "painter", "years": [1565, 1635], "did": "leading painter of Shah Abbas's court", "src": ["s9"]},
+    {"name": "Baha' al-din al-'Amili", "title": "scholar and architect", "years": [1547, 1621], "did": "takes part in planning the city", "src": ["s10"]}
+   ],
    "events": [
     {"year": 1387, "what": "Timur takes the city. After a revolt over taxes his soldiers are said to kill 70,000 people", "src": ["s1"]},
     {"year": 1503, "what": "The city belongs to the Safavid shah Ismail I", "src": ["s3"]}
@@ -182,7 +185,10 @@
     "chahar-bagh-avenue",
     "si-o-se-pol"
    ],
-   "known_people": null,
+   "known_people": [
+    {"name": "Reza Abbasi", "title": "painter", "years": [1565, 1635], "did": "leading painter of Shah Abbas's court", "src": ["s9"]},
+    {"name": "Baha' al-din al-'Amili", "title": "scholar and architect", "years": [1547, 1621], "did": "takes part in planning the city", "src": ["s10"]}
+   ],
    "events": [
     {"year": 1598, "what": "Shah Abbas I makes Isfahan his capital and begins the great square", "src": ["s1"]},
     {"year": 1602, "what": "The Si-o-se-pol bridge is built", "src": ["s3"]},
@@ -230,7 +236,7 @@
     "khaju-bridge",
     "vank-cathedral"
    ],
-   "known_people": null,
+   "known_people": [{"name": "Reza Abbasi", "title": "painter", "years": [1565, 1635], "did": "leading painter of Shah Abbas's court", "src": ["s9"]}],
    "events": [
     {"year": 1630, "what": "The Shah Mosque is finished about this time", "src": ["s3"], "about": true},
     {"year": 1647, "what": "The Chehel Sotoun palace is built", "src": ["s3"]},
@@ -547,6 +553,10 @@
   "s3": {"title": "Timeline of Isfahan (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Timeline_of_Isfahan"},
   "s4": {"title": "Isfahan, population (Encyclopaedia Iranica)", "url": "https://www.iranicaonline.org/articles/isfahan-iii-population"},
   "s5": {"title": "List of monarchs of Iran (Wikipedia)", "url": "https://en.wikipedia.org/wiki/List_of_monarchs_of_Iran"},
-  "s6": {"title": "List of Abbasid caliphs (Wikipedia)", "url": "https://en.wikipedia.org/wiki/List_of_Abbasid_caliphs"}
+  "s6": {"title": "List of Abbasid caliphs (Wikipedia)", "url": "https://en.wikipedia.org/wiki/List_of_Abbasid_caliphs"},
+  "s7": {"title": "Avicenna (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Avicenna"},
+  "s8": {"title": "Omar Khayyam (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Omar_Khayyam"},
+  "s9": {"title": "Reza Abbasi (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Reza_Abbasi"},
+  "s10": {"title": "Baha' al-din al-'Amili (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Baha_al-Din_al-Amili"}
  }
 }

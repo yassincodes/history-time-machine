@@ -53,7 +53,10 @@
     "kiyomizu-dera-temple",
     "fushimi-inari-shrine"
    ],
-   "known_people": null,
+   "known_people": [
+    {"name": "Murasaki Shikibu", "title": "novelist", "years": [973, 1014], "did": "writes The Tale of Genji", "src": ["s33"]},
+    {"name": "Sei Shōnagon", "title": "writer", "years": [966, 1017], "did": "writes The Pillow Book", "src": ["s34"]}
+   ],
    "events": [
     {"year": 794, "what": "Emperor Kanmu arrived in October, and Heian-kyo became the capital of Japan", "src": ["s4"]},
     {"year": 796, "what": "Toji temple was founded by the south gate", "src": ["s19"]},
@@ -114,7 +117,10 @@
     "hosshoji-pagoda",
     "fushimi-inari-shrine"
    ],
-   "known_people": null,
+   "known_people": [
+    {"name": "Murasaki Shikibu", "title": "novelist", "years": [973, 1014], "did": "writes The Tale of Genji", "src": ["s33"]},
+    {"name": "Sei Shōnagon", "title": "writer", "years": [966, 1017], "did": "writes The Pillow Book", "src": ["s34"]}
+   ],
    "events": [
     {"year": 1063, "what": "First recorded fire at Kiyomizu temple", "src": ["s10"]},
     {"year": 1075, "what": "Emperor Shirakawa founded Hosshoji temple and raised a nine-story pagoda there", "src": ["s14"]},
@@ -320,7 +326,7 @@
     "fushimi-inari-shrine",
     "ruins-of-the-onin-war"
    ],
-   "known_people": null,
+   "known_people": [{"name": "Sen no Rikyū", "title": "tea master", "years": [1522, 1591], "did": "gives the tea ceremony its form", "src": ["s35"]}],
    "events": [{"year": 1490, "what": "The Silver Pavilion was completed after Yoshimasa's death", "src": ["s9"]}],
    "src": null
   },
@@ -357,7 +363,7 @@
     "great-buddha-hall-of-hokoji",
     "jurakudai-palace"
    ],
-   "known_people": null,
+   "known_people": [{"name": "Sen no Rikyū", "title": "tea master", "years": [1522, 1591], "did": "gives the tea ceremony its form", "src": ["s35"]}],
    "events": [
     {"year": 1586, "what": "Jurakudai palace was built, and a severe earthquake struck the city", "src": ["s7"]},
     {"year": 1591, "what": "Hideyoshi ringed the city with an earthen wall about 22.5 kilometers long", "src": ["s24"]}
@@ -868,6 +874,9 @@
   "s29": {"title": "Rokuon-ji, World Heritage nomination", "url": "https://online.bunka.go.jp/suisensyo/kyoto/MAINTEXT/3b-M.html"},
   "s30": {"title": "Nijo Castle (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Nijo_Castle"},
   "s31": {"title": "Hossho-ji pagoda (historyatlas)", "url": "https://www.historyatlas.com/events/the-octagonal-nine-story-pagoda-of-the-great/"},
-  "s32": {"title": "Daigokuden, Heian Jingu", "url": "https://www.mlit.go.jp/tagengo-db/en/R1-01602.html"}
+  "s32": {"title": "Daigokuden, Heian Jingu", "url": "https://www.mlit.go.jp/tagengo-db/en/R1-01602.html"},
+  "s33": {"title": "Murasaki Shikibu (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Murasaki_Shikibu"},
+  "s34": {"title": "Sei Shōnagon (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Sei_Sh%C5%8Dnagon"},
+  "s35": {"title": "Sen no Rikyū (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Sen_no_Riky%C5%AB"}
  }
 }

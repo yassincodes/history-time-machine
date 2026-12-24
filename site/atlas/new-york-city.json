@@ -158,7 +158,7 @@
    },
    "city": {"look": "British New York, a growing port", "has": ["harbor"], "area_km2": null},
    "standing": ["fort-amsterdam", "dutch-houses", "trinity-church", "city-hall-on-wall-street", "st-paul-s-chapel", "statue-of-liberty", "east-river-docks"],
-   "known_people": null,
+   "known_people": [{"name": "Alexander Hamilton", "title": "statesman", "years": [1755, 1804], "did": "founds the first American bank system", "src": ["s6"]}],
    "events": [
     {"year": 1702, "what": "Yellow fever kills more than 500 people", "src": ["s2"]},
     {"year": 1703, "what": "A city hall is built on Wall Street", "src": ["s2"]},
@@ -177,7 +177,7 @@
    "people": {"count": null, "language": null, "religion": null, "food": null, "clothes": null, "work": null, "money": null},
    "city": {"look": "New York under British occupation, partly burned", "has": null, "area_km2": null},
    "standing": ["fort-amsterdam", "trinity-church", "city-hall-on-wall-street", "st-paul-s-chapel", "statue-of-liberty", "east-river-docks"],
-   "known_people": null,
+   "known_people": [{"name": "Alexander Hamilton", "title": "statesman", "years": [1755, 1804], "did": "founds the first American bank system", "src": ["s6"]}],
    "events": [
     {"year": 1776, "what": "British troops capture the city, and a great fire on September 21 destroys about 1,000 houses", "src": ["s2"]},
     {"year": 1783, "what": "British troops leave the city on November 25", "src": ["s2"]}
@@ -211,7 +211,7 @@
     "south-street",
     "hudson-river-landing"
    ],
-   "known_people": null,
+   "known_people": [{"name": "Alexander Hamilton", "title": "statesman", "years": [1755, 1804], "did": "founds the first American bank system", "src": ["s6"]}],
    "events": [{"year": 1790, "what": "New York is now the largest city in the country", "src": ["s2"]}, {"year": 1798, "what": "Yellow fever kills 2,086 people", "src": ["s2"]}],
    "src": null
   },
@@ -223,7 +223,10 @@
    "people": {"count": [{"min": 166136, "max": 166136, "year": 1825}], "language": null, "religion": null, "food": null, "clothes": null, "work": null, "money": null},
    "city": {"look": "A port of sailing ships grows into the largest American city", "has": ["harbor"], "area_km2": null},
    "standing": ["trinity-church", "city-hall-on-wall-street", "st-paul-s-chapel", "city-hall", "castle-clinton", "statue-of-liberty", "south-street", "hudson-river-landing"],
-   "known_people": null,
+   "known_people": [
+    {"name": "Walt Whitman", "title": "poet", "years": [1819, 1892], "did": "writes about the crowds and ferries of the city", "src": ["s7"]},
+    {"name": "Frederick Law Olmsted", "title": "landscape architect", "years": [1822, 1903], "did": "designs Central Park", "src": ["s9"]}
+   ],
    "events": [
     {"year": 1812, "what": "City Hall is built", "src": ["s2"]},
     {"year": 1832, "what": "Cholera kills more than 3,500 people", "src": ["s2"]},
@@ -261,7 +264,11 @@
     "south-street-1850-to-1900",
     "hudson-river-piers"
    ],
-   "known_people": null,
+   "known_people": [
+    {"name": "Walt Whitman", "title": "poet", "years": [1819, 1892], "did": "writes about the crowds and ferries of the city", "src": ["s7"]},
+    {"name": "Emily Warren Roebling", "title": "engineer", "years": [1843, 1903], "did": "leads the daily work on the Brooklyn Bridge", "src": ["s8"]},
+    {"name": "Frederick Law Olmsted", "title": "landscape architect", "years": [1822, 1903], "did": "designs Central Park", "src": ["s9"]}
+   ],
    "events": [
     {"year": 1851, "what": "The New-York Daily Times begins publication", "src": ["s2"]},
     {"year": 1863, "what": "Riots against the military draft kill more than 100 people", "src": ["s2"]},
@@ -302,7 +309,11 @@
     "south-street-1850-to-1900",
     "hudson-river-piers"
    ],
-   "known_people": null,
+   "known_people": [
+    {"name": "Walt Whitman", "title": "poet", "years": [1819, 1892], "did": "writes about the crowds and ferries of the city", "src": ["s7"]},
+    {"name": "Emily Warren Roebling", "title": "engineer", "years": [1843, 1903], "did": "leads the daily work on the Brooklyn Bridge", "src": ["s8"]},
+    {"name": "Frederick Law Olmsted", "title": "landscape architect", "years": [1822, 1903], "did": "designs Central Park", "src": ["s9"]}
+   ],
    "events": [
     {"year": 1883, "what": "The Brooklyn Bridge opens on May 24, and 150,300 people cross that day", "src": ["s3"]},
     {"year": 1884, "what": "Barnum leads 21 elephants across the Brooklyn Bridge", "src": ["s3"]},
@@ -649,6 +660,10 @@
   "s2": {"title": "Timeline of New York City (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Timeline_of_New_York_City"},
   "s3": {"title": "Brooklyn Bridge (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Brooklyn_Bridge"},
   "s4": {"title": "List of English monarchs (Wikipedia)", "url": "https://en.wikipedia.org/wiki/English_king"},
-  "s5": {"title": "Kings and queens of England (FIU)", "url": "https://faculty.fiu.edu/~casinesg/monarchs.htm"}
+  "s5": {"title": "Kings and queens of England (FIU)", "url": "https://faculty.fiu.edu/~casinesg/monarchs.htm"},
+  "s6": {"title": "Alexander Hamilton (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Alexander_Hamilton"},
+  "s7": {"title": "Walt Whitman (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Walt_Whitman"},
+  "s8": {"title": "Emily Warren Roebling (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Emily_Warren_Roebling"},
+  "s9": {"title": "Frederick Law Olmsted (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Frederick_Law_Olmsted"}
  }
 }

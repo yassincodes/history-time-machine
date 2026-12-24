@@ -124,7 +124,7 @@
    },
    "city": {"look": "Seat of the governors of Ifriqiya in the name of the caliphs", "has": null, "area_km2": null},
    "standing": ["mosque-of-kairouan", "governor-s-palace", "bir-barrouta"],
-   "known_people": null,
+   "known_people": [{"name": "Sahnun", "title": "jurist", "years": [776, 854], "did": "makes the city a center of Maliki law", "src": ["s29"]}],
    "events": [
     {"year": 703, "what": "Hassan ibn al-Nu'man rebuilt the mosque", "src": ["s1"]},
     {
@@ -171,7 +171,10 @@
    },
    "city": {"look": "Capital of the Aghlabids and the largest city in Ifriqiya", "has": null, "area_km2": null},
    "standing": ["mosque-of-kairouan", "great-mosque-mosque-of-uqba", "aghlabid-basins", "mosque-of-the-three-doors", "bir-barrouta"],
-   "known_people": null,
+   "known_people": [
+    {"name": "Fatima al-Fihri", "title": "founder", "years": [800, 880], "did": "by tradition born here, founds a great mosque in Fez", "src": ["s28"]},
+    {"name": "Sahnun", "title": "jurist", "years": [776, 854], "did": "makes the city a center of Maliki law", "src": ["s29"]}
+   ],
    "events": [
     {"year": 800, "what": "Ibrahim ibn al-Aghlab became emir of Ifriqiya, with Kairouan as his capital", "src": ["s8"]},
     {"year": 827, "what": "The Aghlabid expedition to Sicily set out from Ifriqiya", "src": ["s2"]},
@@ -210,7 +213,7 @@
    },
    "city": {"look": "A city of learning and trade under the Fatimids and Zirids", "has": null, "area_km2": null},
    "standing": ["great-mosque-mosque-of-uqba", "aghlabid-basins", "mosque-of-the-three-doors", "sabra-al-mansuriya", "bir-barrouta"],
-   "known_people": null,
+   "known_people": [{"name": "Ibn al-Jazzar", "title": "physician", "years": [895, 979], "did": "writes medicine for travelers", "src": ["s30"]}],
    "events": [
     {"year": 909, "what": "The Aghlabid dynasty fell and the Fatimid Caliphate began", "src": ["s8"]},
     {"year": 946, "what": "Caliph al-Mansur founded the city of Sabra al-Mansuriya near Kairouan", "src": ["s10"]},
@@ -742,6 +745,9 @@
   "s24": {"title": "Ottoman Tunisia (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Ottoman_Tunisia"},
   "s25": {"title": "Kairouan, UNESCO World Heritage", "url": "https://whc.unesco.org/en/list/0499/"},
   "s26": {"title": "Mosque of the Three Doors, position", "url": "https://trek.zone/en/tunisia/places/246775/mosque-of-the-three-gates-mosquee-des-trois-portes-kairouan"},
-  "s27": {"title": "Uqba mosque, position and direction", "url": "https://nabataea.net/explore/cities_and_sites/uqba-ibn-nafi-mosque"}
+  "s27": {"title": "Uqba mosque, position and direction", "url": "https://nabataea.net/explore/cities_and_sites/uqba-ibn-nafi-mosque"},
+  "s28": {"title": "Fatima al-Fihri (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Fatima_al-Fihriya"},
+  "s29": {"title": "Sahnun (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Sahnun"},
+  "s30": {"title": "Ibn al-Jazzar (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Ibn_al-Jazzar"}
  }
 }

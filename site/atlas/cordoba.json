@@ -110,7 +110,7 @@
    },
    "city": {"look": "Colonia Patricia, capital of the Roman province of Baetica", "has": null, "area_km2": null},
    "standing": ["roman-bridge", "bridge-gate", "temple-on-claudio-marcelo-street", "roman-circus", "roman-theater", "forum", "roman-amphitheater"],
-   "known_people": null,
+   "known_people": [{"name": "Seneca the Younger", "title": "philosopher", "years": [-4, 65], "did": "born here", "src": ["s28"]}],
    "events": [
     {"year": -45, "what": "Julius Caesar's army sacked the city in the civil war, and Augustus later settled veteran soldiers there", "src": ["s1"]},
     {"year": -27, "what": "The city became the capital of the Roman province of Baetica", "src": ["s15"], "about": true},
@@ -314,7 +314,10 @@
     "caliphal-baths",
     "alcaiceria"
    ],
-   "known_people": null,
+   "known_people": [
+    {"name": "Al-Zahrawi", "title": "surgeon", "years": [936, 1013], "did": "writes a great book of surgery", "src": ["s26"]},
+    {"name": "Wallada bint al-Mustakfi", "title": "poet", "years": [994, 1091], "did": "keeps a literary salon, as some scholars think", "src": ["s27"]}
+   ],
    "events": [
     {"year": 929, "what": "Abd al-Rahman III declared himself caliph", "src": ["s1"]},
     {"year": 936, "what": "Construction of Madinat al-Zahra began west of Cordoba", "src": ["s2"]},
@@ -361,7 +364,7 @@
     "caliphal-baths",
     "alcaiceria"
    ],
-   "known_people": null,
+   "known_people": [{"name": "Wallada bint al-Mustakfi", "title": "poet", "years": [994, 1091], "did": "keeps a literary salon, as some scholars think", "src": ["s27"]}],
    "events": [
     {"year": 1031, "what": "The caliphate ended and rule passed to a council of notables led by the Jahwarids", "src": ["s1"]},
     {"year": 1070, "what": "Al-Mu'tamid ibn Abbad of Seville annexed the city", "src": ["s8"]}
@@ -392,7 +395,10 @@
     "caliphal-baths",
     "alcaiceria"
    ],
-   "known_people": null,
+   "known_people": [
+    {"name": "Averroes", "title": "philosopher and judge", "years": [1126, 1198], "did": "explains Aristotle", "src": ["s25"]},
+    {"name": "Wallada bint al-Mustakfi", "title": "poet", "years": [994, 1091], "did": "keeps a literary salon, as some scholars think", "src": ["s27"]}
+   ],
    "events": [
     {"year": 1091, "what": "The Almoravids entered the city", "src": ["s1"]},
     {"year": 1121, "what": "The people rose against the Almoravid soldiers", "src": ["s1"]},
@@ -428,7 +434,7 @@
     "caliphal-baths",
     "alcaiceria"
    ],
-   "known_people": null,
+   "known_people": [{"name": "Averroes", "title": "philosopher and judge", "years": [1126, 1198], "did": "explains Aristotle", "src": ["s25"]}],
    "src": null
   },
   {
@@ -971,6 +977,10 @@
   "s21": {"title": "Visigothic Kings of Spain (balagan.info)", "url": "https://balagan.info/visigothic-kings-of-spain"},
   "s22": {"title": "City Walls of Córdoba", "url": "https://www.ancient-history-sites.com/sites/city-walls-of-cordoba/"},
   "s23": {"title": "The Alcázar of Córdoba, Arts 2023 (MDPI)", "url": "https://mdpi.com/2076-0752/12/5/202"},
-  "s24": {"title": "Córdoba Synagogue (Wikipedia)", "url": "https://en.wikipedia.org/wiki/C%C3%B3rdoba_Synagogue"}
+  "s24": {"title": "Córdoba Synagogue (Wikipedia)", "url": "https://en.wikipedia.org/wiki/C%C3%B3rdoba_Synagogue"},
+  "s25": {"title": "Averroes (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Averroes"},
+  "s26": {"title": "Al-Zahrawi (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Al-Zahrawi"},
+  "s27": {"title": "Wallada bint al-Mustakfi (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Wallada_bint_al-Mustakfi"},
+  "s28": {"title": "Seneca the Younger (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Seneca_the_Younger"}
  }
 }

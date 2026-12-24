@@ -242,7 +242,17 @@
     "aqueduct-of-valens",
     "theodosian-walls"
    ],
-   "known_people": null,
+   "known_people": [
+    {"name": "Anna Komnene", "title": "princess and historian", "years": [1083, 1153], "did": "writes the Alexiad", "src": ["s20"]},
+    {
+     "name": "Isidore of Miletus",
+     "title": "architect",
+     "years": [532, 537],
+     "years_are": "seen in the source, not the whole life",
+     "did": "one of the two builders of Hagia Sophia",
+     "src": ["s22"]
+    }
+   ],
    "events": [
     {"year": 532, "what": "About thirty thousand people were killed in the Nika riot, and many buildings burned", "src": ["s9"]},
     {"year": 537, "what": "The new Hagia Sophia opened", "src": ["s8"]},
@@ -342,7 +352,7 @@
     "grand-bazaar",
     "galata-tower"
    ],
-   "known_people": null,
+   "known_people": [{"name": "Mimar Sinan", "title": "architect", "years": [1490, 1588], "did": "builds the Suleymaniye and many bridges", "src": ["s19"]}],
    "events": [
     {"year": 1453, "what": "Sultan Mehmed II entered it on May 29 after a siege of about two months", "src": ["s7"]},
     {"year": 1460, "what": "The trading quarter that became the Grand Bazaar grew up", "src": ["s4"], "about": true},
@@ -407,7 +417,10 @@
     "sultan-ahmed-mosque",
     "galata-tower"
    ],
-   "known_people": null,
+   "known_people": [
+    {"name": "Mimar Sinan", "title": "architect", "years": [1490, 1588], "did": "builds the Suleymaniye and many bridges", "src": ["s19"]},
+    {"name": "Evliya Çelebi", "title": "traveler", "years": [1611, 1684], "did": "describes the city in his Book of Travels", "src": ["s21"]}
+   ],
    "events": [
     {"year": 1557, "what": "The Süleymaniye Mosque opened", "src": ["s15"]},
     {"year": 1616, "what": "The Sultan Ahmed Mosque, with its six minarets, was completed", "src": ["s16"], "about": true},
@@ -856,6 +869,10 @@
   "s15": {"title": "Süleymaniye Mosque (Wikipedia)", "url": "https://en.wikipedia.org/wiki/S%C3%BCleymaniye_Mosque"},
   "s16": {"title": "Sultan Ahmed Mosque (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Sultan_Ahmed_Mosque"},
   "s17": {"title": "Galata Tower (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Galata_Tower"},
-  "s18": {"title": "Great Palace of Constantinople (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Great_Palace_of_Constantinople"}
+  "s18": {"title": "Great Palace of Constantinople (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Great_Palace_of_Constantinople"},
+  "s19": {"title": "Mimar Sinan (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Mimar_Sinan"},
+  "s20": {"title": "Anna Komnene (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Anna_Komnene"},
+  "s21": {"title": "Evliya Çelebi (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Evliya_%C3%87elebi"},
+  "s22": {"title": "Isidore of Miletus (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Isidore_of_Miletus"}
  }
 }

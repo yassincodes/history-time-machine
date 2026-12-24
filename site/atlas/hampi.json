@@ -46,7 +46,10 @@
    },
    "city": {"look": "Walls, a royal centre and markets grow among the rocks, with channels and tanks for water", "has": ["walls", "canals", "markets", "ponds"], "area_km2": null},
    "standing": ["virupaksha-temple", "virupaksha-market-street", "hall-of-a-hundred-columns"],
-   "known_people": null,
+   "known_people": [
+    {"name": "Tenali Ramakrishna", "title": "poet", "years": [1480, 1528], "did": "court poet known for his wit", "src": ["s5"]},
+    {"name": "Purandara Dasa", "title": "composer", "years": [1470, 1564], "did": "shapes the music of South India", "src": ["s7"]}
+   ],
    "src": ["s1", "s2", "s4"]
   },
   {
@@ -71,7 +74,18 @@
     "area_km2": null
    },
    "standing": ["virupaksha-temple", "virupaksha-market-street", "vitthala-temple", "krishna-temple", "narasimha-statue", "hall-of-a-hundred-columns"],
-   "known_people": null,
+   "known_people": [
+    {"name": "Tenali Ramakrishna", "title": "poet", "years": [1480, 1528], "did": "court poet known for his wit", "src": ["s5"]},
+    {
+     "name": "Domingo Paes",
+     "title": "traveler",
+     "years": [1520, 1520],
+     "years_are": "seen in the source, not the whole life",
+     "did": "describes the city around 1520",
+     "src": ["s6"]
+    },
+    {"name": "Purandara Dasa", "title": "composer", "years": [1470, 1564], "did": "shapes the music of South India", "src": ["s7"]}
+   ],
    "src": ["s1", "s2", "s4"]
   },
   {
@@ -204,6 +218,9 @@
   "s1": {"title": "Hampi (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Hampi"},
   "s2": {"title": "Vijayanagara (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Vijayanagara"},
   "s3": {"title": "Virupaksha Temple, Hampi (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Virupaksha_Temple,_Hampi"},
-  "s4": {"title": "UNESCO World Heritage: Group of Monuments at Hampi", "url": "https://whc.unesco.org/en/list/241/"}
+  "s4": {"title": "UNESCO World Heritage: Group of Monuments at Hampi", "url": "https://whc.unesco.org/en/list/241/"},
+  "s5": {"title": "Tenali Ramakrishna (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Tenali_Rama"},
+  "s6": {"title": "Domingo Paes (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Domingo_Paes"},
+  "s7": {"title": "Purandara Dasa (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Purandara_Dasa"}
  }
 }

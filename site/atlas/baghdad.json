@@ -66,7 +66,7 @@
     "rusafa-palace",
     "karkh-markets"
    ],
-   "known_people": null,
+   "known_people": [{"name": "Al-Khwarizmi", "title": "mathematician", "years": [780, 850], "did": "writes the book that gave algebra its name", "src": ["s27"]}],
    "events": [
     {"year": 766, "what": "The Round City was completed, with its walls and four gates", "src": ["s3"]},
     {"year": 768, "what": "Construction of Rusafa began on the east bank for Prince al-Mahdi", "src": ["s4"]},
@@ -117,7 +117,11 @@
     "rusafa-palace",
     "karkh-markets"
    ],
-   "known_people": null,
+   "known_people": [
+    {"name": "Al-Khwarizmi", "title": "mathematician", "years": [780, 850], "did": "writes the book that gave algebra its name", "src": ["s27"]},
+    {"name": "Al-Kindi", "title": "philosopher", "years": [801, 873], "did": "brings Greek philosophy into Arabic", "src": ["s28"]},
+    {"name": "Hunayn ibn Ishaq", "title": "physician and translator", "years": [808, 873], "did": "translates Greek medicine", "src": ["s29"]}
+   ],
    "events": [
     {"year": 813, "what": "Al-Amin was killed, the Round City was damaged, and al-Ma'mun became caliph", "src": ["s2"]},
     {"year": 836, "what": "Al-Mu'tasim moved the capital to Samarra", "src": ["s8"]},
@@ -214,7 +218,7 @@
     "caliphal-palace",
     "mosque-of-the-caliphs"
    ],
-   "known_people": null,
+   "known_people": [{"name": "Ibn al-Haytham", "title": "scientist", "years": [965, 1040], "did": "studies light and sight", "src": ["s30"]}],
    "events": [
     {"year": 946, "what": "A battle was fought for Baghdad, and Buyid rule there was secured", "src": ["s8"]},
     {"year": 980, "what": "The ruins of the Khuld Palace were cleared to build the hospital of Adud al-Dawla", "src": ["s4"]},
@@ -905,6 +909,10 @@
   "s23": {"title": "Safavid dynasty", "url": "https://en.wikipedia.org/wiki/Safavid_dynasty"},
   "s24": {"title": "List of Ottoman sultans", "url": "https://en.wikipedia.org/wiki/Ottoman_Sultan"},
   "s25": {"title": "Madina al-Mansur (Archnet)", "url": "https://archnet.org/sites/3826"},
-  "s26": {"title": "Abbasid Palace (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Abbasid_Palace"}
+  "s26": {"title": "Abbasid Palace (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Abbasid_Palace"},
+  "s27": {"title": "Al-Khwarizmi (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Al-Khwarizmi"},
+  "s28": {"title": "Al-Kindi (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Al-Kindi"},
+  "s29": {"title": "Hunayn ibn Ishaq (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Hunayn_ibn_Ishaq"},
+  "s30": {"title": "Ibn al-Haytham (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Ibn_al-Haytham"}
  }
 }

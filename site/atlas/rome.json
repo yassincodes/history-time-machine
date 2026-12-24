@@ -75,7 +75,10 @@
    "people": {"count": null, "language": "Latin, with Etruscan and Greek influences", "religion": null, "food": null, "clothes": null, "work": null, "money": null, "src": ["s1"]},
    "city": {"look": "A crowded city that rules the Mediterranean", "has": null, "area_km2": null},
    "standing": ["temple-of-capitoline-jupiter", "roman-forum", "palatine-palaces", "circus-maximus"],
-   "known_people": null,
+   "known_people": [
+    {"name": "Cicero", "title": "speaker and statesman", "years": [-106, -43], "did": "speaks against Catiline", "src": ["s27"]},
+    {"name": "Virgil", "title": "poet", "years": [-70, -19], "did": "writes the Aeneid", "src": ["s28"]}
+   ],
    "events": [
     {"year": -264, "what": "The First Punic War against Carthage began", "src": ["s2"]},
     {"year": -218, "what": "The Second Punic War began", "src": ["s2"]},
@@ -123,7 +126,7 @@
     "theater-of-marcellus",
     "piazza-navona"
    ],
-   "known_people": null,
+   "known_people": [{"name": "Virgil", "title": "poet", "years": [-70, -19], "did": "writes the Aeneid", "src": ["s28"]}],
    "events": [
     {"year": -27, "what": "Augustus became the first emperor", "src": ["s2"]},
     {"year": 64, "what": "The Great Fire of Rome broke out", "src": ["s2"]},
@@ -561,7 +564,7 @@
     "st-peter-s-basilica",
     "capitoline-square"
    ],
-   "known_people": null,
+   "known_people": [{"name": "Michelangelo", "title": "artist", "years": [1475, 1564], "did": "paints the Sistine ceiling, plans the dome of St Peter's", "src": ["s29"]}],
    "events": [
     {"year": 1508, "what": "Michelangelo began to paint the ceiling of the Sistine Chapel", "src": ["s2"], "about": true},
     {"year": 1527, "what": "The soldiers of Charles V plundered the city", "src": ["s2"]}
@@ -620,7 +623,7 @@
     "capitoline-square",
     "trevi-fountain"
    ],
-   "known_people": null,
+   "known_people": [{"name": "Artemisia Gentileschi", "title": "painter", "years": [1593, 1654], "did": "born here, one of the great painters of her age", "src": ["s30"]}],
    "events": [{"year": 1600, "what": "Giordano Bruno was burned at the stake", "src": ["s2"]}],
    "src": null
   },
@@ -1004,6 +1007,10 @@
   "s23": {"title": "Palatine Hill (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Palatine_Hill"},
   "s24": {"title": "Capitoline Hill (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Capitoline_Hill"},
   "s25": {"title": "Aurelian Walls (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Aurelian_Walls"},
-  "s26": {"title": "Piazza Navona (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Piazza_Navona"}
+  "s26": {"title": "Piazza Navona (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Piazza_Navona"},
+  "s27": {"title": "Cicero (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Cicero"},
+  "s28": {"title": "Virgil (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Virgil"},
+  "s29": {"title": "Michelangelo (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Michelangelo"},
+  "s30": {"title": "Artemisia Gentileschi (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Artemisia_Gentileschi"}
  }
 }

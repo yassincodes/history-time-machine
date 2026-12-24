@@ -61,7 +61,17 @@
     "area_km2": null
    },
    "standing": ["great-stele", "obelisk-of-axum", "king-ezana-s-stele", "ezana-stone"],
-   "known_people": null,
+   "known_people": [
+    {
+     "name": "Frumentius",
+     "title": "bishop",
+     "years": [383, 383],
+     "years_are": "seen in the source, not the whole life",
+     "did": "brings Christianity to King Ezana's court",
+     "src": ["s8"]
+    },
+    {"name": "Yared", "title": "composer", "years": [505, 571], "did": "by tradition creates the church music of Ethiopia", "src": ["s9"]}
+   ],
    "src": ["s1", "s2", "s6", "s7"]
   },
   {
@@ -218,6 +228,8 @@
   "s4": {"title": "Ezana Stone (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Ezana_Stone"},
   "s5": {"title": "Church of Our Lady Mary of Zion (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Church_of_Our_Lady_Mary_of_Zion"},
   "s6": {"title": "Kingdom of Aksum (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Kingdom_of_Aksum"},
-  "s7": {"title": "UNESCO World Heritage: Aksum", "url": "https://whc.unesco.org/en/list/15/"}
+  "s7": {"title": "UNESCO World Heritage: Aksum", "url": "https://whc.unesco.org/en/list/15/"},
+  "s8": {"title": "Frumentius (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Frumentius"},
+  "s9": {"title": "Yared (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Yared"}
  }
 }

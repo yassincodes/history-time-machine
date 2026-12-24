@@ -182,7 +182,7 @@
    },
    "city": {"look": "A wide square paved with brick, and trade that reaches the East", "has": ["squares"], "area_km2": null},
    "standing": ["st-mark-s-basilica", "doge-s-palace", "bell-tower-campanile", "rialto-bridge", "san-giorgio-maggiore", "arsenal-and-its-great-gate"],
-   "known_people": null,
+   "known_people": [{"name": "Marco Polo", "title": "traveler", "years": [1254, 1324], "did": "tells of his years in China", "src": ["s25"]}],
    "events": [
     {"year": 1172, "what": "Doge Ziani filled in a canal and enlarged St. Mark's Square", "src": ["s12"], "about": true},
     {"year": 1204, "what": "Venice took part in the sack of Constantinople, from which the bronze horses and marble came", "src": ["s9"]},
@@ -244,7 +244,7 @@
     "arsenal-and-its-great-gate",
     "santi-giovanni-e-paolo"
    ],
-   "known_people": null,
+   "known_people": [{"name": "Titian", "title": "painter", "years": [1488, 1576], "did": "leads painting in Venice for decades", "src": ["s26"]}],
    "events": [
     {"year": 1340, "what": "Construction of the Gothic wing of the Doge's Palace began", "src": ["s14"], "about": true},
     {"year": 1348, "what": "Plague swept the city", "src": ["s9"]},
@@ -306,7 +306,7 @@
     "arsenal-and-its-great-gate",
     "santi-giovanni-e-paolo"
    ],
-   "known_people": null,
+   "known_people": [{"name": "Titian", "title": "painter", "years": [1488, 1576], "did": "leads painting in Venice for decades", "src": ["s26"]}],
    "events": [
     {"year": 1514, "what": "The bell tower was completed in its final form, and the Rialto area burned", "src": ["s16"]},
     {"year": 1516, "what": "The Ghetto was established, the quarter where Jews were required to live", "src": ["s9"]},
@@ -370,7 +370,10 @@
     "arsenal-and-its-great-gate",
     "santi-giovanni-e-paolo"
    ],
-   "known_people": null,
+   "known_people": [
+    {"name": "Antonio Vivaldi", "title": "composer", "years": [1678, 1741], "did": "teaches music to girls of an orphanage", "src": ["s27"]},
+    {"name": "Elena Cornaro Piscopia", "title": "philosopher", "years": [1646, 1684], "did": "first woman with a doctorate in philosophy", "src": ["s28"]}
+   ],
    "events": [
     {"year": 1637, "what": "The Teatro San Cassiano opera house opened", "src": ["s9"]},
     {"year": 1669, "what": "Venice lost the island of Crete", "src": ["s8"]},
@@ -670,6 +673,10 @@
   "s21": {"title": "Ca' d'Oro (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Ca%27_d%27Oro"},
   "s22": {"title": "Santa Maria della Salute (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Santa_Maria_della_Salute"},
   "s23": {"title": "San Giorgio Maggiore (Wikipedia)", "url": "https://en.wikipedia.org/wiki/San_Giorgio_Maggiore_(church),_Venice"},
-  "s24": {"title": "The Venice Insider: Piazza facts", "url": "https://theveniceinsider.com/?p=2347"}
+  "s24": {"title": "The Venice Insider: Piazza facts", "url": "https://theveniceinsider.com/?p=2347"},
+  "s25": {"title": "Marco Polo (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Marco_Polo"},
+  "s26": {"title": "Titian (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Titian"},
+  "s27": {"title": "Antonio Vivaldi (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Antonio_Vivaldi"},
+  "s28": {"title": "Elena Cornaro Piscopia (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Elena_Cornaro_Piscopia"}
  }
 }

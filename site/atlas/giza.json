@@ -19,7 +19,16 @@
    "people": {"count": null, "language": "Ancient Egyptian", "religion": "Ancient Egyptian religion", "food": null, "clothes": null, "work": null, "money": null, "src": ["s7"]},
    "city": {"look": "A quiet rocky plateau near a branch of the Nile, before the pyramids", "has": ["river"], "area_km2": null},
    "standing": ["tombs-of-the-first-dynasties"],
-   "known_people": null,
+   "known_people": [
+    {
+     "name": "Merer",
+     "title": "inspector of a boat crew",
+     "years": [-2589, -2566],
+     "years_are": "seen in the source, not the whole life",
+     "did": "his diary tells how stone was brought for the Great Pyramid",
+     "src": ["s21"]
+    }
+   ],
    "src": null
   },
   {
@@ -50,7 +59,24 @@
     "western-cemetery",
     "plateau-quarry"
    ],
-   "known_people": null,
+   "known_people": [
+    {
+     "name": "Hemiunu",
+     "title": "builder",
+     "years": [-2570, -2570],
+     "years_are": "seen in the source, not the whole life",
+     "did": "thought to have planned the Great Pyramid",
+     "src": ["s20"]
+    },
+    {
+     "name": "Merer",
+     "title": "inspector of a boat crew",
+     "years": [-2589, -2566],
+     "years_are": "seen in the source, not the whole life",
+     "did": "his diary tells how stone was brought for the Great Pyramid",
+     "src": ["s21"]
+    }
+   ],
    "events": [{"year": -2580, "what": "Workers began building King Khufu's pyramid, which took about twenty years", "src": ["s1"], "about": true}],
    "src": null
   },
@@ -1066,6 +1092,8 @@
   "s19": {
    "title": "Lehner, Heit el-Ghurab urbanism (Digital Giza)",
    "url": "https://gizamedia.rc.fas.harvard.edu/images/MFA-images/Giza/GizaImage/full/library/lehner_urbanism.pdf"
-  }
+  },
+  "s20": {"title": "Hemiunu (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Hemiunu"},
+  "s21": {"title": "Merer (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Diary_of_Merer"}
  }
 }

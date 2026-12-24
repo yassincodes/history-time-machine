@@ -191,7 +191,7 @@
     "bab-al-nasr",
     "bab-zuweila"
    ],
-   "known_people": null,
+   "known_people": [{"name": "Maimonides", "title": "physician and philosopher", "years": [1135, 1204], "did": "court doctor, writes the Guide for the Perplexed", "src": ["s32"]}],
    "events": [
     {"year": 969, "what": "Jawhar al-Siqilli entered Egypt and began building Cairo north of Fustat", "src": ["s7"]},
     {"year": 972, "what": "The first Friday prayer was held in al-Azhar Mosque", "src": ["s11"]},
@@ -241,7 +241,10 @@
     "bab-zuweila",
     "citadel-of-saladin"
    ],
-   "known_people": null,
+   "known_people": [
+    {"name": "Maimonides", "title": "physician and philosopher", "years": [1135, 1204], "did": "court doctor, writes the Guide for the Perplexed", "src": ["s32"]},
+    {"name": "Shajar al-Durr", "title": "sultana", "years": [1220, 1257], "did": "rules Egypt in 1250", "src": ["s35"]}
+   ],
    "events": [{"year": 1171, "what": "Saladin ended the Fatimid state", "src": ["s5"]}, {"year": 1176, "what": "Construction of the Citadel began", "src": ["s5"]}],
    "src": null
   },
@@ -320,7 +323,11 @@
     "citadel-of-saladin",
     "madrasa-of-sultan-hassan"
    ],
-   "known_people": null,
+   "known_people": [
+    {"name": "Al-Maqrizi", "title": "historian", "years": [1364, 1442], "did": "describes the streets and buildings of Cairo", "src": ["s33"]},
+    {"name": "Ibn Khaldun", "title": "historian", "years": [1332, 1406], "did": "teaches and judges here in his last years", "src": ["s34"]},
+    {"name": "Shajar al-Durr", "title": "sultana", "years": [1220, 1257], "did": "rules Egypt in 1250", "src": ["s35"]}
+   ],
    "events": [
     {"year": 1250, "what": "Mamluk rule began, and Shajar al-Durr ruled for a short time", "src": ["s6"]},
     {"year": 1260, "what": "The Mamluks defeated the Mongols at Ain Jalut", "src": ["s6"]},
@@ -831,6 +838,10 @@
   "s28": {"title": "Bab Zuweila", "url": "https://en.wikipedia.org/wiki/Bab_Zuweila"},
   "s29": {"title": "Fatimid Great Palaces", "url": "https://en.wikipedia.org/wiki/Fatimid_Great_Palaces"},
   "s30": {"title": "Qalawun complex", "url": "https://en.wikipedia.org/wiki/Qalawun_complex"},
-  "s31": {"title": "Mosque of Muhammad Ali", "url": "https://en.wikipedia.org/wiki/Mosque_of_Muhammad_Ali"}
+  "s31": {"title": "Mosque of Muhammad Ali", "url": "https://en.wikipedia.org/wiki/Mosque_of_Muhammad_Ali"},
+  "s32": {"title": "Maimonides (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Maimonides"},
+  "s33": {"title": "Al-Maqrizi (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Al-Maqrizi"},
+  "s34": {"title": "Ibn Khaldun (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Ibn_Khaldun"},
+  "s35": {"title": "Shajar al-Durr (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Shajar_al-Durr"}
  }
 }

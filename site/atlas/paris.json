@@ -239,7 +239,7 @@
     "notre-dame-cathedral",
     "grand-chatelet"
    ],
-   "known_people": null,
+   "known_people": [{"name": "Peter Abelard", "title": "philosopher", "years": [1079, 1142], "did": "teaches crowds of students", "src": ["s18"]}],
    "events": [
     {"year": 978, "what": "Otto II besieged Paris", "src": ["s1"]},
     {"year": 987, "what": "Hugh Capet became king and his dynasty's rule began", "src": ["s1"]},
@@ -444,7 +444,11 @@
     "luxor-obelisk",
     "july-column"
    ],
-   "known_people": null,
+   "known_people": [
+    {"name": "Victor Hugo", "title": "writer", "years": [1802, 1885], "did": "writes Notre-Dame de Paris", "src": ["s15"]},
+    {"name": "Marie-Thérèse Rodet Geoffrin", "title": "host of a salon", "years": [1699, 1777], "did": "gathers the thinkers of the Enlightenment", "src": ["s16"]},
+    {"name": "Georges-Eugène Haussmann", "title": "prefect", "years": [1809, 1891], "did": "cuts the wide boulevards", "src": ["s17"]}
+   ],
    "events": [
     {"year": 1671, "what": "The royal court moved to Versailles", "src": ["s1"]},
     {"year": 1672, "what": "The first café in Paris opened", "src": ["s1"]},
@@ -508,7 +512,10 @@
     "basilica-of-the-sacre-cur",
     "eiffel-tower"
    ],
-   "known_people": null,
+   "known_people": [
+    {"name": "Victor Hugo", "title": "writer", "years": [1802, 1885], "did": "writes Notre-Dame de Paris", "src": ["s15"]},
+    {"name": "Georges-Eugène Haussmann", "title": "prefect", "years": [1809, 1891], "did": "cuts the wide boulevards", "src": ["s17"]}
+   ],
    "events": [
     {"year": 1853, "what": "Haussmann began cutting the wide boulevards and laying water and sewer networks", "src": ["s1"]},
     {"year": 1860, "what": "Eight new districts were added and the city took its present limits", "src": ["s1"]},
@@ -934,6 +941,10 @@
   "s11": {"title": "Panthéon (Wikiwand)", "url": "https://www.wikiwand.com/en/articles/Panth%C3%A9on"},
   "s12": {"title": "List of Frankish kings (Wikipedia)", "url": "https://en.wikipedia.org/wiki/List_of_Frankish_kings"},
   "s13": {"title": "List of Roman emperors (Wikipedia)", "url": "https://en.wikipedia.org/wiki/List_of_Roman_emperors"},
-  "s14": {"title": "List of presidents of France (Wikipedia)", "url": "https://en.wikipedia.org/wiki/List_of_presidents_of_France"}
+  "s14": {"title": "List of presidents of France (Wikipedia)", "url": "https://en.wikipedia.org/wiki/List_of_presidents_of_France"},
+  "s15": {"title": "Victor Hugo (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Victor_Hugo"},
+  "s16": {"title": "Marie-Thérèse Rodet Geoffrin (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Marie_Th%C3%A9r%C3%A8se_Geoffrin"},
+  "s17": {"title": "Georges-Eugène Haussmann (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Georges-Eug%C3%A8ne_Haussmann"},
+  "s18": {"title": "Peter Abelard (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Peter_Abelard"}
  }
 }

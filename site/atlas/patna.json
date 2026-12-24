@@ -37,7 +37,7 @@
     "area_km2": null
    },
    "standing": ["timber-city-wall", "hall-of-eighty-pillars", "palace-with-stone-capitals"],
-   "known_people": null,
+   "known_people": [{"name": "Megasthenes", "title": "Greek envoy", "years": [-290, -290], "did": "describes the Maurya capital", "src": ["s7"]}],
    "src": ["s1", "s5"]
   },
   {
@@ -59,7 +59,7 @@
    "people": {"count": null, "language": null, "religion": null, "food": null, "clothes": null, "work": null, "money": null},
    "city": {"look": "A learned city with monasteries. A Chinese monk visits about 400", "has": ["churches"], "area_km2": null},
    "standing": [],
-   "known_people": null,
+   "known_people": [{"name": "Aryabhata", "title": "mathematician and astronomer", "years": [476, 550], "did": "writes his book here in 499", "src": ["s6"]}],
    "src": ["s1"]
   },
   {
@@ -90,7 +90,7 @@
    "people": {"count": null, "language": null, "religion": null, "food": null, "clothes": null, "work": null, "money": null},
    "city": {"look": "A trading town along the river", "has": ["river"], "area_km2": null},
    "standing": [],
-   "known_people": null,
+   "known_people": [{"name": "Guru Gobind Singh", "title": "Sikh Guru", "years": [1666, 1708], "did": "born here", "depict": false, "src": ["s8"]}],
    "src": ["s5"]
   },
   {
@@ -166,6 +166,9 @@
   "s2": {"title": "Kumhrar (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Kumhrar"},
   "s3": {"title": "Bulandi Bagh (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Bulandi_Bagh"},
   "s4": {"title": "Golghar (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Golghar"},
-  "s5": {"title": "Patna (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Patna"}
+  "s5": {"title": "Patna (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Patna"},
+  "s6": {"title": "Aryabhata (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Aryabhata"},
+  "s7": {"title": "Megasthenes (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Megasthenes"},
+  "s8": {"title": "Guru Gobind Singh (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Guru_Gobind_Singh"}
  }
 }

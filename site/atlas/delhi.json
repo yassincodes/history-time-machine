@@ -104,7 +104,10 @@
    },
    "city": {"look": "Capital of the first sultans of Delhi", "has": null, "area_km2": null},
    "standing": ["quwwat-ul-islam-mosque", "qutb-minar"],
-   "known_people": null,
+   "known_people": [
+    {"name": "Amir Khusrau", "title": "poet and musician", "years": [1253, 1325], "did": "writes at the court of the sultans", "src": ["s18"]},
+    {"name": "Razia Sultana", "title": "sultan", "years": [1205, 1240], "did": "the only woman to rule from Delhi in her time", "src": ["s19"]}
+   ],
    "events": [
     {"year": 1206, "what": "Qutbuddin Aibak becomes the first sultan of Delhi", "src": ["s1"]},
     {"year": 1220, "what": "Iltutmish adds three storeys to the Qutb Minar and enlarges the mosque", "src": ["s7"], "about": true},
@@ -134,7 +137,7 @@
    },
    "city": {"look": "The Khalji sultans, and a new fort at Siri", "has": null, "area_km2": null},
    "standing": ["quwwat-ul-islam-mosque", "qutb-minar", "alai-darwaza"],
-   "known_people": null,
+   "known_people": [{"name": "Amir Khusrau", "title": "poet and musician", "years": [1253, 1325], "did": "writes at the court of the sultans", "src": ["s18"]}],
    "events": [
     {"year": 1296, "what": "Alauddin Khalji takes the throne and enlarges the mosque", "src": ["s7"]},
     {"year": 1311, "what": "The Alai Darwaza, a new gate of the mosque, is built", "src": ["s7"]},
@@ -163,7 +166,7 @@
    },
    "city": {"look": "The Tughlaq sultans build one new city after another", "has": null, "area_km2": null},
    "standing": ["quwwat-ul-islam-mosque", "qutb-minar", "alai-darwaza", "tomb-of-ghiyasuddin-tughlaq"],
-   "known_people": null,
+   "known_people": [{"name": "Amir Khusrau", "title": "poet and musician", "years": [1253, 1325], "did": "writes at the court of the sultans", "src": ["s18"]}],
    "events": [
     {"year": 1321, "what": "Ghiyasuddin Tughlaq begins the fort city of Tughlaqabad", "src": ["s13"]},
     {"year": 1327, "what": "Tughlaqabad is abandoned, and the walls of Jahanpanah go up", "src": ["s13"]}
@@ -438,7 +441,7 @@
     "diwan-i-khas-and-the-river-palaces",
     "jama-masjid"
    ],
-   "known_people": null,
+   "known_people": [{"name": "Mirza Ghalib", "title": "poet", "years": [1797, 1869], "did": "lives through the fall of the city in 1857", "src": ["s20"]}],
    "events": [
     {"year": 1803, "what": "The army of the East India Company defeats the Marathas and takes Delhi", "src": ["s5"]},
     {"year": 1836, "what": "Colonel James Skinner builds St. James' Church", "src": ["s8"]},
@@ -478,7 +481,7 @@
     "town-hall-and-clock-tower",
     "railway-bridge"
    ],
-   "known_people": null,
+   "known_people": [{"name": "Mirza Ghalib", "title": "poet", "years": [1797, 1869], "did": "lives through the fall of the city in 1857", "src": ["s20"]}],
    "events": [
     {"year": 1858, "what": "The East India Company is abolished and India comes under the British crown", "src": ["s11"]},
     {"year": 1877, "what": "A great assembly in Delhi proclaims Victoria Empress of India", "src": ["s11"]},
@@ -731,6 +734,9 @@
   "s14": {"title": "Purana Qila (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Purana_Qila"},
   "s15": {"title": "Jama Masjid, Delhi (Wikiwand)", "url": "https://wikiwand.com/en/Jama_Masjid,_Delhi"},
   "s16": {"title": "Sen, Delhi and Its Monuments (excerpt)", "url": "https://www.cse.iitk.ac.in/users/amit/books/sen-1954-delhi-its-monuments.html"},
-  "s17": {"title": "Tughlaqabad (World Monuments Fund)", "url": "https://wmf.org/node/16201"}
+  "s17": {"title": "Tughlaqabad (World Monuments Fund)", "url": "https://wmf.org/node/16201"},
+  "s18": {"title": "Amir Khusrau (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Amir_Khusrau"},
+  "s19": {"title": "Razia Sultana (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Razia_Sultan"},
+  "s20": {"title": "Mirza Ghalib (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Ghalib"}
  }
 }

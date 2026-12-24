@@ -84,7 +84,7 @@
    },
    "city": {"look": "The birth of democracy and the time of the wars with the Persians", "has": null, "area_km2": null},
    "standing": ["rock-of-the-acropolis", "hekatompedon", "the-first-parthenon", "old-temple-of-athena", "propylaia", "agora", "theater-of-dionysus", "temple-of-olympian-zeus"],
-   "known_people": null,
+   "known_people": [{"name": "Sophocles", "title": "playwright", "years": [-497, -406], "did": "writes Antigone and Oedipus Rex", "src": ["s26"]}],
    "events": [
     {"year": -508, "what": "Cleisthenes set up the system of Athenian democracy", "src": ["s2"]},
     {"year": -480, "what": "The Persians entered Athens and burned the temples of the Acropolis", "src": ["s3"]}
@@ -123,7 +123,12 @@
     "theater-of-dionysus",
     "temple-of-olympian-zeus"
    ],
-   "known_people": null,
+   "known_people": [
+    {"name": "Socrates", "title": "philosopher", "years": [-470, -399], "did": "questions people in the streets, put to death in 399 BC", "src": ["s23"]},
+    {"name": "Plato", "title": "philosopher", "years": [-428, -348], "did": "founds the Academy", "src": ["s24"]},
+    {"name": "Phidias", "title": "sculptor", "years": [-480, -430], "did": "makes the great statue of Athena", "src": ["s25"]},
+    {"name": "Sophocles", "title": "playwright", "years": [-497, -406], "did": "writes Antigone and Oedipus Rex", "src": ["s26"]}
+   ],
    "events": [
     {"year": -479, "what": "The great wall around the city was built in the time of Themistocles", "src": ["s12"]},
     {"year": -447, "what": "Construction of the Parthenon began", "src": ["s4"]},
@@ -165,7 +170,10 @@
     "theater-of-dionysus",
     "temple-of-olympian-zeus"
    ],
-   "known_people": null,
+   "known_people": [
+    {"name": "Socrates", "title": "philosopher", "years": [-470, -399], "did": "questions people in the streets, put to death in 399 BC", "src": ["s23"]},
+    {"name": "Plato", "title": "philosopher", "years": [-428, -348], "did": "founds the Academy", "src": ["s24"]}
+   ],
    "events": [
     {"year": -403, "what": "Democracy returned after the rule of the Thirty Tyrants", "src": ["s1"]},
     {"year": -338, "what": "Athens was defeated at the Battle of Chaeronea, and Macedon became the leading power", "src": ["s1"]},
@@ -973,6 +981,10 @@
   "s19": {"title": "Odeon of Herodes Atticus (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Odeon_of_Herodes_Atticus"},
   "s20": {"title": "Hadrian's Library (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Hadrian%27s_Library"},
   "s21": {"title": "Arch of Hadrian (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Arch_of_Hadrian_(Athens)"},
-  "s22": {"title": "Church of Panagia Kapnikarea (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Church_of_Panagia_Kapnikarea"}
+  "s22": {"title": "Church of Panagia Kapnikarea (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Church_of_Panagia_Kapnikarea"},
+  "s23": {"title": "Socrates (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Socrates"},
+  "s24": {"title": "Plato (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Plato"},
+  "s25": {"title": "Phidias (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Phidias"},
+  "s26": {"title": "Sophocles (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Sophocles"}
  }
 }
