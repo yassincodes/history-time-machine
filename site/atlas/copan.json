@@ -93,7 +93,7 @@
    "people": {"count": null, "language": null, "religion": null, "food": null, "clothes": null, "work": null, "money": null},
    "city": {"look": "Trees over the ruins. The river cuts away a side of the acropolis", "has": ["river", "ruins"], "area_km2": null},
    "standing": ["hieroglyphic-stairway", "ball-court", "temple-11", "main-group"],
-   "known_people": null,
+   "known_people": [{"name": "John Lloyd Stephens", "title": "traveler", "years": [1805, 1852], "did": "describes the ruins in 1839 to 1841", "src": ["s3"]}],
    "src": ["s1", "s2"]
   }
  ],
@@ -167,6 +167,7 @@
  ],
  "sources": {
   "s1": {"title": "Copán (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Cop%C3%A1n"},
-  "s2": {"title": "UNESCO World Heritage: Maya Site of Copan", "url": "https://whc.unesco.org/en/list/129/"}
+  "s2": {"title": "UNESCO World Heritage: Maya Site of Copan", "url": "https://whc.unesco.org/en/list/129/"},
+  "s3": {"title": "John Lloyd Stephens (Wikipedia)", "url": "https://en.wikipedia.org/wiki/John_Lloyd_Stephens"}
  }
 }

@@ -52,7 +52,10 @@
    },
    "city": {"look": "Great temples, a wooden tower of nine floors, a stone tower for watching the stars", "has": ["temples", "towers"], "area_km2": null},
    "standing": ["pagoda-of-hwangnyongsa", "cheomseongdae", "brick-like-pagoda-of-bunhwangsa", "cheonmachong-and-the-royal-mounds"],
-   "known_people": null,
+   "known_people": [
+    {"name": "Kim Yu-sin", "title": "general", "years": [595, 673], "did": "leads the wars that unite Korea", "src": ["s10"]},
+    {"name": "Wonhyo", "title": "monk and writer", "years": [617, 686], "did": "brings Buddhism to ordinary people", "src": ["s11"]}
+   ],
    "src": ["s2", "s3", "s4", "s6"]
   },
   {
@@ -83,7 +86,11 @@
    },
    "city": {"look": "A rich city with palaces on a pond and temples on the hills", "has": ["palaces", "temples", "ponds"], "area_km2": null},
    "standing": ["pagoda-of-hwangnyongsa", "cheomseongdae", "donggung-palace-and-wolji-pond", "bulguksa", "brick-like-pagoda-of-bunhwangsa", "cheonmachong-and-the-royal-mounds"],
-   "known_people": null,
+   "known_people": [
+    {"name": "Kim Yu-sin", "title": "general", "years": [595, 673], "did": "leads the wars that unite Korea", "src": ["s10"]},
+    {"name": "Wonhyo", "title": "monk and writer", "years": [617, 686], "did": "brings Buddhism to ordinary people", "src": ["s11"]},
+    {"name": "Hyecho", "title": "monk and traveler", "years": [704, 787], "did": "walks through India and Central Asia", "src": ["s12"]}
+   ],
    "src": ["s1", "s5", "s8"]
   },
   {
@@ -197,6 +204,9 @@
   "s6": {"title": "Bunhwangsa (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Bunhwangsa"},
   "s7": {"title": "Cheonmachong (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Cheonmachong"},
   "s8": {"title": "UNESCO World Heritage: Gyeongju Historic Areas", "url": "https://whc.unesco.org/en/list/976/"},
-  "s9": {"title": "Donggung Palace and Wolji Pond in Gyeongju (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Donggung_Palace_and_Wolji_Pond_in_Gyeongju"}
+  "s9": {"title": "Donggung Palace and Wolji Pond in Gyeongju (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Donggung_Palace_and_Wolji_Pond_in_Gyeongju"},
+  "s10": {"title": "Kim Yu-sin (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Kim_Yu-sin"},
+  "s11": {"title": "Wonhyo (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Wonhyo"},
+  "s12": {"title": "Hyecho (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Hyech'o"}
  }
 }

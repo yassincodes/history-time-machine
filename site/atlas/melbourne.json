@@ -22,7 +22,7 @@
    },
    "city": {"look": "River, wetlands and camps. The first year is only where this text begins", "has": ["river"], "area_km2": null},
    "standing": [],
-   "known_people": null,
+   "known_people": [{"name": "John Batman", "title": "settler", "years": [1801, 1839], "did": "one of the founders of the town", "src": ["s12"]}],
    "src": ["s1"]
   },
   {
@@ -50,7 +50,11 @@
    "people": {"count": [{"min": 23000, "max": 23000, "year": 1851}], "language": null, "religion": null, "food": null, "clothes": null, "work": null, "money": null},
    "city": {"look": "A grid of wide streets, planned in 1837, with houses of wood. Almost nothing from this time is left", "has": ["grid"], "area_km2": null},
    "standing": ["old-princes-bridge"],
-   "known_people": null,
+   "known_people": [
+    {"name": "William Barak", "title": "leader and artist", "years": [1823, 1903], "did": "last great elder of the Wurundjeri clan in his time", "src": ["s10"]},
+    {"name": "Joseph Reed", "title": "architect", "years": [1823, 1890], "did": "designs the library, the town hall and the exhibition building", "src": ["s11"]},
+    {"name": "John Batman", "title": "settler", "years": [1801, 1839], "did": "one of the founders of the town", "src": ["s12"]}
+   ],
    "src": ["s1"]
   },
   {
@@ -70,7 +74,10 @@
    "people": {"count": [{"min": 280000, "max": 280000, "year": 1880}], "language": null, "religion": null, "food": null, "clothes": null, "work": null, "money": null},
    "city": {"look": "Stone and brick banks, a library, a parliament that is never finished, the first railway in Australia in 1854", "has": ["railway"], "area_km2": null},
    "standing": ["parliament-house", "state-library", "town-hall", "old-princes-bridge", "general-post-office"],
-   "known_people": null,
+   "known_people": [
+    {"name": "William Barak", "title": "leader and artist", "years": [1823, 1903], "did": "last great elder of the Wurundjeri clan in his time", "src": ["s10"]},
+    {"name": "Joseph Reed", "title": "architect", "years": [1823, 1890], "did": "designs the library, the town hall and the exhibition building", "src": ["s11"]}
+   ],
    "src": ["s1", "s3", "s4"]
   },
   {
@@ -81,7 +88,10 @@
    "people": {"count": [{"min": 445000, "max": 445000, "year": 1889}], "language": null, "religion": null, "food": null, "clothes": null, "work": null, "money": null},
    "city": {"look": "Exhibition domes and tall hotels, then building almost stops in the 1890s", "has": null, "area_km2": null},
    "standing": ["royal-exhibition-building", "parliament-house", "state-library", "town-hall", "old-princes-bridge", "princes-bridge", "general-post-office", "federal-coffee-palace"],
-   "known_people": null,
+   "known_people": [
+    {"name": "William Barak", "title": "leader and artist", "years": [1823, 1903], "did": "last great elder of the Wurundjeri clan in his time", "src": ["s10"]},
+    {"name": "Joseph Reed", "title": "architect", "years": [1823, 1890], "did": "designs the library, the town hall and the exhibition building", "src": ["s11"]}
+   ],
    "src": ["s1", "s2", "s8"]
   }
  ],
@@ -200,6 +210,9 @@
   "s6": {"title": "Princes Bridge (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Princes_Bridge"},
   "s7": {"title": "General Post Office, Melbourne (Wikipedia)", "url": "https://en.wikipedia.org/wiki/General_Post_Office,_Melbourne"},
   "s8": {"title": "Federal Coffee Palace (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Federal_Coffee_Palace"},
-  "s9": {"title": "UNESCO World Heritage: Royal Exhibition Building and Carlton Gardens", "url": "https://whc.unesco.org/en/list/1131/"}
+  "s9": {"title": "UNESCO World Heritage: Royal Exhibition Building and Carlton Gardens", "url": "https://whc.unesco.org/en/list/1131/"},
+  "s10": {"title": "William Barak (Wikipedia)", "url": "https://en.wikipedia.org/wiki/William_Barak"},
+  "s11": {"title": "Joseph Reed (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Joseph_Reed_(architect)"},
+  "s12": {"title": "John Batman (Wikipedia)", "url": "https://en.wikipedia.org/wiki/John_Batman"}
  }
 }

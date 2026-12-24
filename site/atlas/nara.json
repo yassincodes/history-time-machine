@@ -44,7 +44,10 @@
     "area_km2": 1.2
    },
    "standing": ["suzaku-gate", "daigokuden", "great-buddha-hall-of-todai-ji", "pagodas-of-todai-ji", "yakushi-ji", "toshodai-ji", "kofuku-ji"],
-   "known_people": null,
+   "known_people": [
+    {"name": "Jianzhen", "title": "monk", "years": [688, 763], "did": "founds Toshodai-ji", "src": ["s9"]},
+    {"name": "Gyōki", "title": "monk", "years": [668, 749], "did": "builds bridges and helps to raise the Great Buddha", "src": ["s10"]}
+   ],
    "src": ["s1", "s2", "s7", "s8"]
   },
   {
@@ -55,7 +58,7 @@
    "people": {"count": null, "language": null, "religion": null, "food": null, "clothes": null, "work": null, "money": null},
    "city": {"look": "The palace turns to fields. Life gathers near the temples in the east", "has": ["palaces", "temples", "fields"], "area_km2": null},
    "standing": ["great-buddha-hall-of-todai-ji", "pagodas-of-todai-ji", "yakushi-ji", "toshodai-ji", "kofuku-ji"],
-   "known_people": null,
+   "known_people": [{"name": "Unkei", "title": "sculptor", "years": [1150, 1223], "did": "carves the giant gate guards", "src": ["s11"]}],
    "src": ["s7", "s8"]
   },
   {
@@ -66,7 +69,7 @@
    "people": {"count": null, "language": null, "religion": null, "food": null, "clothes": null, "work": null, "money": null},
    "city": {"look": "Temples burn in the wars and are built again, some never", "has": ["temples"], "area_km2": null},
    "standing": ["great-buddha-hall-of-todai-ji", "pagodas-of-todai-ji", "great-south-gate-of-todai-ji", "yakushi-ji", "toshodai-ji", "kofuku-ji"],
-   "known_people": null,
+   "known_people": [{"name": "Unkei", "title": "sculptor", "years": [1150, 1223], "did": "carves the giant gate guards", "src": ["s11"]}],
    "src": ["s4", "s5"]
   },
   {
@@ -200,6 +203,9 @@
   "s5": {"title": "Yakushi-ji (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Yakushi-ji"},
   "s6": {"title": "Tōshōdai-ji (Wikipedia)", "url": "https://en.wikipedia.org/wiki/T%C5%8Dsh%C5%8Ddai-ji"},
   "s7": {"title": "Nara (city) (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Nara_(city)"},
-  "s8": {"title": "UNESCO World Heritage: Historic Monuments of Ancient Nara", "url": "https://whc.unesco.org/en/list/870/"}
+  "s8": {"title": "UNESCO World Heritage: Historic Monuments of Ancient Nara", "url": "https://whc.unesco.org/en/list/870/"},
+  "s9": {"title": "Jianzhen (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Jianzhen"},
+  "s10": {"title": "Gyōki (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Gy%C5%8Dki"},
+  "s11": {"title": "Unkei (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Unkei"}
  }
 }

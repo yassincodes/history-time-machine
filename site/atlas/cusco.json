@@ -57,7 +57,10 @@
    "people": {"count": null, "language": null, "religion": null, "food": null, "clothes": null, "work": null, "money": null},
    "city": {"look": "Palaces become churches and houses, arcades go around the main square", "has": ["squares", "palaces", "churches"], "area_km2": null},
    "standing": ["sacsayhuaman", "coricancha", "hatun-rumiyoc-street"],
-   "known_people": null,
+   "known_people": [
+    {"name": "Inca Garcilaso de la Vega", "title": "writer", "years": [1539, 1616], "did": "born here, writes the history of the Incas", "src": ["s9"]},
+    {"name": "Diego Quispe Tito", "title": "painter", "years": [1611, 1681], "did": "leads the Cusco school of painting", "src": ["s10"]}
+   ],
    "src": ["s1", "s4", "s5"]
   },
   {
@@ -68,7 +71,10 @@
    "people": {"count": null, "language": null, "religion": null, "food": null, "clothes": null, "work": null, "money": null},
    "city": {"look": "Almost every colonial building falls in 1650; the city is rebuilt in a rich local baroque", "has": null, "area_km2": null},
    "standing": ["sacsayhuaman", "church-of-santo-domingo", "cathedral", "church-of-the-company-of-jesus", "hatun-rumiyoc-street"],
-   "known_people": null,
+   "known_people": [
+    {"name": "Diego Quispe Tito", "title": "painter", "years": [1611, 1681], "did": "leads the Cusco school of painting", "src": ["s10"]},
+    {"name": "Túpac Amaru II", "title": "leader of a rising", "years": [1742, 1781], "did": "leads the revolt of 1780 to 1781, killed on the square", "src": ["s11"]}
+   ],
    "events": [{"year": 1650, "what": "An earthquake destroys almost all colonial buildings", "src": ["s1", "s4", "s5"]}],
    "src": ["s1", "s4", "s5"]
   },
@@ -169,6 +175,9 @@
   "s5": {"title": "Iglesia de la Compañía de Jesús, Cusco (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Iglesia_de_la_Compa%C3%B1%C3%ADa_de_Jes%C3%BAs,_Cusco"},
   "s6": {"title": "Hatun Rumiyoc (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Hatun_Rumiyoc"},
   "s7": {"title": "UNESCO World Heritage: City of Cuzco", "url": "https://whc.unesco.org/en/list/273/"},
-  "s8": {"title": "Neo-Inca State (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Neo-Inca_State"}
+  "s8": {"title": "Neo-Inca State (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Neo-Inca_State"},
+  "s9": {"title": "Inca Garcilaso de la Vega (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Inca_Garcilaso_de_la_Vega"},
+  "s10": {"title": "Diego Quispe Tito (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Diego_Quispe_Tito"},
+  "s11": {"title": "Túpac Amaru II (Wikipedia)", "url": "https://en.wikipedia.org/wiki/T%C3%BApac_Amaru_II"}
  }
 }

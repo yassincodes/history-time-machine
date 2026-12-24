@@ -103,7 +103,16 @@
     "area_km2": null
    },
    "standing": ["tomb-of-sultan-sanjar", "erk-kala", "walls-of-sultan-kala", "palace-in-shahriyar-ark", "corrugated-houses"],
-   "known_people": [{"name": "Al-Khazini", "title": "astronomer", "years": [1115, 1130], "did": "writes on balances and star tables", "src": ["s4"]}],
+   "known_people": [
+    {
+     "name": "Al-Khazini",
+     "title": "astronomer",
+     "years": [1115, 1130],
+     "years_are": "seen in the source, not the whole life",
+     "did": "writes on balances and star tables",
+     "src": ["s4"]
+    }
+   ],
    "src": ["s1", "s2", "s3"]
   },
   {

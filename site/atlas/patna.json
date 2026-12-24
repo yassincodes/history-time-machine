@@ -37,7 +37,16 @@
     "area_km2": null
    },
    "standing": ["timber-city-wall", "hall-of-eighty-pillars", "palace-with-stone-capitals"],
-   "known_people": [{"name": "Megasthenes", "title": "Greek envoy", "years": [-290, -290], "did": "describes the Maurya capital", "src": ["s7"]}],
+   "known_people": [
+    {
+     "name": "Megasthenes",
+     "title": "Greek envoy",
+     "years": [-290, -290],
+     "years_are": "seen in the source, not the whole life",
+     "did": "describes the Maurya capital",
+     "src": ["s7"]
+    }
+   ],
    "src": ["s1", "s5"]
   },
   {

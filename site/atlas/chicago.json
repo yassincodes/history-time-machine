@@ -82,7 +82,11 @@
    },
    "city": {"look": "Wide black ruins, then brick and stone by strict new fire rules", "has": ["ruins"], "area_km2": null},
    "standing": ["water-tower"],
-   "known_people": null,
+   "known_people": [
+    {"name": "Jane Addams", "title": "reformer", "years": [1860, 1935], "did": "opens Hull House for poor families in 1889", "src": ["s9"]},
+    {"name": "Louis Sullivan", "title": "architect", "years": [1856, 1924], "did": "designs the Auditorium with Adler", "src": ["s10"]},
+    {"name": "Ida B. Wells", "title": "journalist", "years": [1862, 1931], "did": "writes against lynching", "src": ["s11"]}
+   ],
    "events": [{"year": 1871, "what": "Great fire from 8 to 10 October, about 17,000 buildings lost and about 300 dead", "src": ["s1", "s7"]}],
    "src": ["s1", "s7"]
   },
@@ -94,7 +98,11 @@
    "people": {"count": null, "language": null, "religion": null, "food": null, "clothes": null, "work": null, "money": null},
    "city": {"look": "Office blocks of ten and more floors, and in 1893 a white fair on the lake", "has": null, "area_km2": null},
    "standing": ["water-tower", "home-insurance-building", "rookery-building", "auditorium-building", "white-city-of-the-world-s-fair", "first-ferris-wheel"],
-   "known_people": null,
+   "known_people": [
+    {"name": "Jane Addams", "title": "reformer", "years": [1860, 1935], "did": "opens Hull House for poor families in 1889", "src": ["s9"]},
+    {"name": "Louis Sullivan", "title": "architect", "years": [1856, 1924], "did": "designs the Auditorium with Adler", "src": ["s10"]},
+    {"name": "Ida B. Wells", "title": "journalist", "years": [1862, 1931], "did": "writes against lynching", "src": ["s11"]}
+   ],
    "src": ["s2", "s3", "s5", "s8"]
   }
  ],
@@ -206,6 +214,9 @@
   "s5": {"title": "Auditorium Building (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Auditorium_Building"},
   "s6": {"title": "Fort Dearborn (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Fort_Dearborn"},
   "s7": {"title": "Great Chicago Fire (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Great_Chicago_Fire"},
-  "s8": {"title": "Rookery Building (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Rookery_Building"}
+  "s8": {"title": "Rookery Building (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Rookery_Building"},
+  "s9": {"title": "Jane Addams (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Jane_Addams"},
+  "s10": {"title": "Louis Sullivan (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Louis_Sullivan"},
+  "s11": {"title": "Ida B. Wells (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Ida_B._Wells"}
  }
 }

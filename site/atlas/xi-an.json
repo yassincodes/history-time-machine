@@ -31,7 +31,7 @@
    },
    "city": {"look": "Palaces of wood on high platforms of beaten earth, then a wall of 25.7 km around 36 square km", "has": ["walls", "palaces", "platforms"], "area_km2": 36.0},
    "standing": ["weiyang-palace", "han-city-wall"],
-   "known_people": null,
+   "known_people": [{"name": "Sima Qian", "title": "historian", "years": [-145, -86], "did": "writes the Records of the Grand Historian", "src": ["s12"]}],
    "src": ["s1", "s4", "s6"]
   },
   {
@@ -62,7 +62,7 @@
    "people": {"count": null, "language": null, "religion": null, "food": null, "clothes": null, "work": null, "money": null},
    "city": {"look": "Daxing, a new capital planned southeast of the old one", "has": null, "area_km2": null},
    "standing": ["tang-city-wall-and-imperial-way"],
-   "known_people": null,
+   "known_people": [{"name": "Xuanzang", "title": "monk and traveler", "years": [602, 664], "did": "brings books from India and translates them here", "src": ["s11"]}],
    "src": ["s6"]
   },
   {
@@ -95,7 +95,11 @@
     "area_km2": null
    },
    "standing": ["tang-city-wall-and-imperial-way", "daming-palace", "giant-wild-goose-pagoda", "small-wild-goose-pagoda"],
-   "known_people": null,
+   "known_people": [
+    {"name": "Li Bai", "title": "poet", "years": [701, 762], "did": "drinks and writes at the Tang court", "src": ["s9"]},
+    {"name": "Du Fu", "title": "poet", "years": [712, 770], "did": "writes about war and hunger in the city", "src": ["s10"]},
+    {"name": "Xuanzang", "title": "monk and traveler", "years": [602, 664], "did": "brings books from India and translates them here", "src": ["s11"]}
+   ],
    "src": ["s1", "s2"]
   },
   {
@@ -258,6 +262,10 @@
   "s5": {"title": "Small Wild Goose Pagoda (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Small_Wild_Goose_Pagoda"},
   "s6": {"title": "Xi'an (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Xi%27an"},
   "s7": {"title": "Fortifications of Xi'an (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Fortifications_of_Xi%27an"},
-  "s8": {"title": "Drum Tower of Xi'an (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Drum_Tower_of_Xi%27an"}
+  "s8": {"title": "Drum Tower of Xi'an (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Drum_Tower_of_Xi%27an"},
+  "s9": {"title": "Li Bai (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Li_Bai"},
+  "s10": {"title": "Du Fu (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Du_Fu"},
+  "s11": {"title": "Xuanzang (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Xuanzang"},
+  "s12": {"title": "Sima Qian (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Sima_Qian"}
  }
 }

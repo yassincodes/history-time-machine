@@ -26,7 +26,7 @@
     "area_km2": null
    },
    "standing": [],
-   "known_people": null,
+   "known_people": [{"name": "Bennelong", "title": "go-between", "years": [1764, 1813], "did": "Wangal man who speaks for his people with the British", "src": ["s12"]}],
    "src": ["s1"]
   },
   {
@@ -46,7 +46,11 @@
    "people": {"count": null, "language": null, "religion": null, "food": null, "clothes": null, "work": null, "money": null},
    "city": {"look": "Tents, then huts around Sydney Cove. In 1789 smallpox kills about half of the Aboriginal people of the region", "has": null, "area_km2": null},
    "standing": [],
-   "known_people": null,
+   "known_people": [
+    {"name": "Francis Greenway", "title": "architect", "years": [1777, 1837], "did": "a convict who designs the barracks and the fort", "src": ["s11"]},
+    {"name": "Bennelong", "title": "go-between", "years": [1764, 1813], "did": "Wangal man who speaks for his people with the British", "src": ["s12"]},
+    {"name": "Mary Reibey", "title": "merchant", "years": [1777, 1855], "did": "comes as a convict, becomes a rich trader", "src": ["s13"]}
+   ],
    "src": ["s1", "s10"]
   },
   {
@@ -66,7 +70,11 @@
    "people": {"count": null, "language": null, "religion": null, "food": null, "clothes": null, "work": null, "money": null},
    "city": {"look": "The first planned public buildings of brick and sandstone, made by convicts", "has": null, "area_km2": null},
    "standing": ["hyde-park-barracks", "fort-macquarie"],
-   "known_people": null,
+   "known_people": [
+    {"name": "Francis Greenway", "title": "architect", "years": [1777, 1837], "did": "a convict who designs the barracks and the fort", "src": ["s11"]},
+    {"name": "Bennelong", "title": "go-between", "years": [1764, 1813], "did": "Wangal man who speaks for his people with the British", "src": ["s12"]},
+    {"name": "Mary Reibey", "title": "merchant", "years": [1777, 1855], "did": "comes as a convict, becomes a rich trader", "src": ["s13"]}
+   ],
    "src": ["s1", "s2", "s3"]
   },
   {
@@ -95,7 +103,7 @@
     "queen-victoria-building",
     "st-mary-s-cathedral"
    ],
-   "known_people": null,
+   "known_people": [{"name": "Mary Reibey", "title": "merchant", "years": [1777, 1855], "did": "comes as a convict, becomes a rich trader", "src": ["s13"]}],
    "events": [{"year": 1882, "what": "The Garden Palace burns down in the early morning of 22 September", "src": ["s7"]}],
    "src": ["s1", "s4", "s5", "s6", "s9"]
   }
@@ -209,6 +217,9 @@
   "s7": {"title": "Garden Palace (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Garden_Palace"},
   "s8": {"title": "Sydney Observatory (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Sydney_Observatory"},
   "s9": {"title": "St Mary's Cathedral, Sydney (Wikipedia)", "url": "https://en.wikipedia.org/wiki/St_Mary%27s_Cathedral,_Sydney"},
-  "s10": {"title": "UNESCO World Heritage: Australian Convict Sites", "url": "https://whc.unesco.org/en/list/1306/"}
+  "s10": {"title": "UNESCO World Heritage: Australian Convict Sites", "url": "https://whc.unesco.org/en/list/1306/"},
+  "s11": {"title": "Francis Greenway (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Francis_Greenway"},
+  "s12": {"title": "Bennelong (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Bennelong"},
+  "s13": {"title": "Mary Reibey (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Mary_Reibey"}
  }
 }
