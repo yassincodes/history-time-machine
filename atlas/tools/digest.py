@@ -13,6 +13,7 @@ WHO = re.compile(r'\b(?:born|died|poet|scholar|philosopher|writer|painter|archit
 NAME = re.compile(r'(?<![.\n] )(?<!^)\b[A-Z][a-z]+(?:[ -](?:al-|ibn |van |de |of |bin )?[A-Z][a-z]+)+')
 OLDIE = re.compile(r'histor|antiq|ancient|medieval|roman|greek|islamic|ottoman|colonial|period|dynast|empire|demograph|religio|econom|cuisine|culture|notable|people|architect', re.I)
 SIZE = re.compile(r'\d\s*(?:m|metres?|meters?|ft|feet|cm|km|hectares?|acres?)\b', re.I)
+SHORT = 10
 def cuts(b): return [x.strip() for l in b.split('\n') for x in re.split(d.ABB + r'(?<=[.;])\s+(?=[A-Z])', l) if x.strip()]
 def good(x, late_ok=False):
     a = LATE.sub('', x); n = 2 * len(AGE.findall(a)) + len(LIFE.findall(x)) + (2 if SIZE.search(x) else 0)
@@ -43,9 +44,9 @@ def digest(i):
     for f in sorted(main, key=lambda f: ('timeline' in f, 'history' not in f)):
         n, _, r = open(os.path.join(s.CACHE, f), encoding='utf8').read().partition('\n'); n = n.replace('_', ' ')
         if f == i + '.txt': at = d.where(r)
-        t = pick(s.text(r), 11000 if 'history' in f else 5000 if 'timeline' in f else 9000, seen)
+        t = pick(s.text(r), SHORT * (8500 if 'history' in f else 3000 if 'timeline' in f else 6500) // 10, seen)
         if t: print(f'\n=== PAGE "{n}"\n' + t)
-    for title, want, room in (('DAILY LIFE: language, religion, food, clothes, work, money, numbers', DAY, 4500), ('PEOPLE of the city (candidates for known_people; some sentences repeat)', WHO, 4000)):
+    for title, want, room in (('DAILY LIFE: language, religion, food, clothes, work, money, numbers', DAY, 2400 * SHORT // 10), ('PEOPLE of the city (candidates for known_people; some sentences repeat)', WHO, 2200 * SHORT // 10)):
         rows = []
         for f in main:
             n, _, r = open(os.path.join(s.CACHE, f), encoding='utf8').read().partition('\n'); head = ''
@@ -61,11 +62,12 @@ def digest(i):
             if used + len(q[3]) < room: used += len(q[3]); keep.append(q); seen.add(q[4])
         if keep: print(f'\n=== {title}'); [print(f'({q[2]}) {q[3]}') for q in sorted(keep, key=lambda q: q[1])]
     at = at or [float(d.ROSTER[i][k]) for k in ('lat', 'lon')]
+    shown = 0
     for f in F:
-        if '+b' not in f: continue
+        if '+b' not in f or shown >= 8: continue
         n, _, r = open(os.path.join(s.CACHE, f), encoding='utf8').read().partition('\n'); n = n.replace('_', ' '); w = d.where(r); m = s.way(at, w) if w else None
         if m and m[0] > 40000: continue
-        t = pick(s.text(r), 1300, seen, True)
+        t = pick(s.text(r), 700, seen, True)
         if not AGE.search(LATE.sub('', t + s.box(r))): continue   # nothing on it before 1900
-        print(f'\n=== PLACE "{n}"' + (f' {m[0]} m from the center' if m else '') + '\n' + '\n'.join(s.box(r).split('\n')[:14])[:700] + '\n' + t)
+        shown += 1; print(f'\n=== PLACE "{n}"' + (f' {m[0]} m from the center' if m else '') + '\n' + '\n'.join(s.box(r).split('\n')[:14])[:420] + '\n' + t)
 if __name__ == '__main__': digest(sys.argv[1])

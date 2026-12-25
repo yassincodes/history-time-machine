@@ -1,5 +1,5 @@
 {
- "about": "Who stood by whom, who held what, and how power moved. Written so far for 267 cities.",
+ "about": "Who stood by whom, who held what, and how power moved. Written so far for 271 cities.",
  "cities": [
   "baghdad",
   "rome",
@@ -267,7 +267,11 @@
   "harbin",
   "gaza-city",
   "baku",
-  "homs"
+  "homs",
+  "lubeck",
+  "stuttgart",
+  "ceuta",
+  "christchurch"
  ],
  "kinds_of_tie": {
   "parent": "from is the mother or father of to",
@@ -2412,7 +2416,32 @@
   "alex-homs": {"name": "Alexander of Emesa", "life": null, "city": ["homs"], "src": ["s639"], "ruled_or_lived_in": null},
   "nur-homs": {"name": "Nur al-Din", "life": null, "city": ["homs"], "src": ["s639"], "ruled_or_lived_in": null},
   "shirkuh": {"name": "Asad ad-Din Shirkuh", "life": null, "city": ["homs"], "src": ["s639"], "ruled_or_lived_in": null},
-  "ibr-homs": {"name": "Ibrahim Pasha", "life": null, "city": ["homs"], "src": ["s639"], "ruled_or_lived_in": null}
+  "ibr-homs": {"name": "Ibrahim Pasha", "life": null, "city": ["homs"], "src": ["s639"], "ruled_or_lived_in": null},
+  "henry-the-lion": {"name": "Henry the Lion", "life": null, "city": ["lubeck"], "src": ["s640"], "ruled_or_lived_in": null},
+  "gerold": {"name": "Gerold", "life": null, "city": ["lubeck"], "src": ["s641"], "ruled_or_lived_in": null},
+  "lubeck-cathedral": {"name": "Lübeck Cathedral", "life": null, "city": ["lubeck"], "src": ["s640"], "ruled_or_lived_in": null},
+  "lubeck-lubeck": {"name": "Lübeck", "life": null, "city": ["lubeck"], "src": ["s640"], "ruled_or_lived_in": null},
+  "adolf-ii-of-holstein": {"name": "Adolf II of Holstein", "life": null, "city": ["lubeck"], "src": ["s642"], "ruled_or_lived_in": null},
+  "france-lubeck": {"name": "France", "life": null, "city": ["lubeck"], "src": ["s640"], "ruled_or_lived_in": null},
+  "christoph": {"name": "Christoph", "life": null, "city": ["stuttgart"], "src": ["s643"], "ruled_or_lived_in": null},
+  "aberlin-tretsch": {"name": "Aberlin Tretsch", "life": null, "city": ["stuttgart"], "src": ["s643"], "ruled_or_lived_in": null},
+  "charles-eugene": {"name": "Charles Eugene", "life": null, "city": ["stuttgart"], "src": ["s643"], "ruled_or_lived_in": null},
+  "philippe-de-la-guepiere": {"name": "Philippe de La Guêpière", "life": null, "city": ["stuttgart"], "src": ["s644"], "ruled_or_lived_in": null},
+  "wilhelm-i": {"name": "Wilhelm I", "life": null, "city": ["stuttgart"], "src": ["s645"], "ruled_or_lived_in": null},
+  "giovanni-salucci": {"name": "Giovanni Salucci", "life": [1769, 1845], "city": ["stuttgart"], "src": ["s645"], "ruled_or_lived_in": null},
+  "eberhard-i": {"name": "Eberhard I", "life": null, "city": ["stuttgart"], "src": ["s643"], "ruled_or_lived_in": null},
+  "hermann-v": {"name": "Hermann V", "life": null, "city": ["stuttgart"], "src": ["s643"], "ruled_or_lived_in": null},
+  "stuttgart": {"name": "Stuttgart", "life": null, "city": ["stuttgart"], "src": ["s643"], "ruled_or_lived_in": null},
+  "moses-maimonides": {"name": "Moses Maimonides", "life": null, "city": ["ceuta"], "src": ["s646"], "ruled_or_lived_in": null},
+  "joseph-ben-judah-of-ceuta": {"name": "Joseph ben Judah of Ceuta", "life": [1160, 1226], "city": ["ceuta"], "src": ["s646"], "ruled_or_lived_in": null},
+  "abu-al-abbas-al-azafi": {"name": "Abu al-Abbas al-Azafi", "life": [1162, 1236], "city": ["ceuta"], "src": ["s646"], "ruled_or_lived_in": null},
+  "portugal-ceuta": {"name": "Portugal", "life": null, "city": ["ceuta"], "src": ["s646"], "ruled_or_lived_in": null},
+  "caliphate-of-cordoba": {"name": "Caliphate of Córdoba", "life": null, "city": ["ceuta"], "src": ["s646"], "ruled_or_lived_in": null},
+  "joseph-thomas": {"name": "Joseph Thomas", "life": null, "city": ["christchurch"], "src": ["s647"], "ruled_or_lived_in": null},
+  "edward-jollie": {"name": "Edward Jollie", "life": null, "city": ["christchurch"], "src": ["s648"], "ruled_or_lived_in": null},
+  "william-deans": {"name": "William Deans", "life": null, "city": ["christchurch"], "src": ["s647"], "ruled_or_lived_in": null},
+  "john-deans": {"name": "John Deans", "life": null, "city": ["christchurch"], "src": ["s647"], "ruled_or_lived_in": null},
+  "waitaha": {"name": "Waitaha", "life": null, "city": ["christchurch"], "src": ["s647"], "ruled_or_lived_in": null}
  },
  "groups": {
   "barmakids": {"name": "The Barmakids", "kind": "family of viziers", "city": ["baghdad"], "src": ["s48"]},
@@ -3159,7 +3188,14 @@
   "russia-baku": {"name": "Russian Empire", "kind": "state", "city": ["baku"], "src": ["s637"]},
   "iran-baku": {"name": "Qajar Iran", "kind": "state", "city": ["baku"], "src": ["s637"]},
   "emesa": {"name": "Emesene dynasty", "kind": "dynasty", "city": ["homs"], "src": ["s639"]},
-  "egypt-homs": {"name": "Muhammad Ali's Egypt", "kind": "state", "city": ["homs"], "src": ["s639"]}
+  "egypt-homs": {"name": "Muhammad Ali's Egypt", "kind": "state", "city": ["homs"], "src": ["s639"]},
+  "hanseatic-league": {"name": "Hanseatic League", "kind": "league", "city": ["lubeck"], "src": ["s640"]},
+  "free-imperial-city-of-esslingen": {"name": "Free imperial city of Esslingen", "kind": "state", "city": ["stuttgart"], "src": ["s643"]},
+  "banu-isam": {"name": "Banu Isam", "kind": "family", "city": ["ceuta"], "src": ["s646"]},
+  "banu-al-azafi": {"name": "Banu al-Azafi", "kind": "family", "city": ["ceuta"], "src": ["s646"]},
+  "marinid-sultanate": {"name": "Marinid Sultanate", "kind": "state", "city": ["ceuta"], "src": ["s646"]},
+  "canterbury-association": {"name": "Canterbury Association", "kind": "society", "city": ["christchurch"], "src": ["s647"]},
+  "kati-mamoe": {"name": "Kāti Māmoe", "kind": "people", "city": ["christchurch"], "src": ["s647"]}
  },
  "power": [
   {"who": "yahya-the-barmakid", "holds": ["office"], "city": "baghdad", "years": [786, 803], "what": "chief minister of Harun", "src": ["s7"]},
@@ -8546,7 +8582,92 @@
   {"from": "alex-homs", "tie": "sibling", "to": "iam", "city": "homs", "years": null, "what": null, "sure": "accepted", "src": ["s639"]},
   {"from": "alex-homs", "tie": "killed", "to": "iam", "city": "homs", "years": [-31, -31], "what": null, "sure": "accepted", "src": ["s639"]},
   {"from": "nur-homs", "tie": "appoints", "to": "shirkuh", "city": "homs", "years": [1164, 1164], "what": "gave him Homs as a fief", "sure": "accepted", "src": ["s639"]},
-  {"from": "ibr-homs", "tie": "serves", "to": "egypt-homs", "city": "homs", "years": null, "what": null, "sure": "accepted", "src": ["s639"]}
+  {"from": "ibr-homs", "tie": "serves", "to": "egypt-homs", "city": "homs", "years": null, "what": null, "sure": "accepted", "src": ["s639"]},
+  {
+   "from": "henry-the-lion",
+   "tie": "patron",
+   "to": "gerold",
+   "city": "lubeck",
+   "years": null,
+   "what": "moved the bishop's seat to Lübeck",
+   "sure": "accepted",
+   "src": ["s641"]
+  },
+  {
+   "from": "henry-the-lion",
+   "tie": "patron",
+   "to": "lubeck-cathedral",
+   "city": "lubeck",
+   "years": [1173, 1173],
+   "what": "founded it",
+   "sure": "accepted",
+   "src": ["s641"]
+  },
+  {"from": "lubeck-lubeck", "tie": "member", "to": "hanseatic-league", "city": "lubeck", "years": null, "what": "led its diets", "sure": "accepted", "src": ["s640"]},
+  {"from": "christoph", "tie": "appoints", "to": "aberlin-tretsch", "city": "stuttgart", "years": null, "what": "court architect", "sure": "accepted", "src": ["s643"]},
+  {
+   "from": "charles-eugene",
+   "tie": "patron",
+   "to": "philippe-de-la-guepiere",
+   "city": "stuttgart",
+   "years": null,
+   "what": "work on his palaces",
+   "sure": "accepted",
+   "src": ["s644"]
+  },
+  {
+   "from": "wilhelm-i",
+   "tie": "patron",
+   "to": "giovanni-salucci",
+   "city": "stuttgart",
+   "years": [1822, 1830],
+   "what": "Rosenstein Palace",
+   "sure": "accepted",
+   "src": ["s645"]
+  },
+  {
+   "from": "eberhard-i",
+   "tie": "at war",
+   "to": "free-imperial-city-of-esslingen",
+   "city": "stuttgart",
+   "years": [1311, 1311],
+   "what": "lost Stuttgart to it",
+   "sure": "accepted",
+   "src": ["s643"]
+  },
+  {"from": "moses-maimonides", "tie": "teaches", "to": "joseph-ben-judah-of-ceuta", "city": "ceuta", "years": null, "what": null, "sure": "accepted", "src": ["s646"]},
+  {"from": "abu-al-abbas-al-azafi", "tie": "member", "to": "banu-al-azafi", "city": "ceuta", "years": null, "what": null, "sure": "accepted", "src": ["s646"]},
+  {
+   "from": "marinid-sultanate",
+   "tie": "at war",
+   "to": "portugal-ceuta",
+   "city": "ceuta",
+   "years": [1419, 1419],
+   "what": "siege of Ceuta",
+   "sure": "accepted",
+   "src": ["s646"]
+  },
+  {
+   "from": "joseph-thomas",
+   "tie": "member",
+   "to": "canterbury-association",
+   "city": "christchurch",
+   "years": [1849, 1850],
+   "what": "its chief surveyor",
+   "sure": "accepted",
+   "src": ["s647"]
+  },
+  {
+   "from": "edward-jollie",
+   "tie": "serves",
+   "to": "joseph-thomas",
+   "city": "christchurch",
+   "years": [1849, 1850],
+   "what": "assistant in the survey",
+   "sure": "accepted",
+   "src": ["s648"]
+  },
+  {"from": "william-deans", "tie": "sibling", "to": "john-deans", "city": "christchurch", "years": null, "what": "farmed together", "sure": "accepted", "src": ["s647"]}
  ],
  "turns": [
   {
@@ -10283,7 +10404,30 @@
   {"year": 1115, "city": "harbin", "from": "wanyan", "to": "jin-harbin", "how": "founding", "what": "Aguda of the Wanyan founded the Jin capital here", "src": ["s634"]},
   {"year": 1501, "city": "baku", "from": "shirvan", "to": "ismail-baku", "how": "conquest", "what": "Ismail I captured Baku", "src": ["s637"]},
   {"year": 1813, "city": "baku", "from": "iran-baku", "to": "russia-baku", "how": "treaty", "what": "Treaty of Gulistan ceded Baku", "src": ["s637"]},
-  {"year": -31, "city": "homs", "from": "iam", "to": "alex-homs", "how": "coup", "what": "Alexander took the throne and put Iamblichus to death", "src": ["s639"]}
+  {"year": -31, "city": "homs", "from": "iam", "to": "alex-homs", "how": "coup", "what": "Alexander took the throne and put Iamblichus to death", "src": ["s639"]},
+  {"year": 1159, "city": "lubeck", "from": "henry-the-lion", "to": "adolf-ii-of-holstein", "how": "cession", "what": "The town site passes to the duke.", "src": ["s640"]},
+  {"year": 1806, "city": "lubeck", "from": "france-lubeck", "to": "lubeck-lubeck", "how": "conquest", "what": "French troops occupy the city.", "src": ["s640"]},
+  {
+   "year": 1219,
+   "city": "stuttgart",
+   "from": "hermann-v",
+   "to": "stuttgart",
+   "how": "acquisition",
+   "what": "The settlement becomes a possession of Baden.",
+   "src": ["s643"]
+  },
+  {
+   "year": 1311,
+   "city": "stuttgart",
+   "from": "free-imperial-city-of-esslingen",
+   "to": "eberhard-i",
+   "how": "conquest",
+   "what": "Stuttgart is taken from the count.",
+   "src": ["s643"]
+  },
+  {"year": 931, "city": "ceuta", "from": "caliphate-of-cordoba", "to": "banu-isam", "how": "cession", "what": "The last ruler abdicates to the caliph.", "src": ["s646"]},
+  {"year": 1415, "city": "ceuta", "from": "portugal-ceuta", "to": "marinid-sultanate", "how": "conquest", "what": "The city is taken.", "src": ["s646"]},
+  {"year": 1500, "city": "christchurch", "from": "kati-mamoe", "to": "waitaha", "how": "conquest", "what": "Control of much of Canterbury changes.", "src": ["s647"]}
  ],
  "sources": {
   "s1": {"title": "Al-Mansur (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Al-Mansur"},
@@ -10927,6 +11071,15 @@
   "s636": {"title": "Gaza City (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Gaza_City"},
   "s637": {"title": "Baku (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Baku"},
   "s638": {"title": "History of Baku (Wikipedia)", "url": "https://en.wikipedia.org/wiki/History_of_Baku"},
-  "s639": {"title": "Homs (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Homs"}
+  "s639": {"title": "Homs (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Homs"},
+  "s640": {"title": "Lübeck (Wikipedia)", "url": "https://en.wikipedia.org/wiki/L%C3%BCbeck"},
+  "s641": {"title": "Lübeck Cathedral (Wikipedia)", "url": "https://en.wikipedia.org/wiki/L%C3%BCbeck_Cathedral"},
+  "s642": {"title": "Timeline of Lübeck (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Timeline_of_L%C3%BCbeck"},
+  "s643": {"title": "Stuttgart (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Stuttgart"},
+  "s644": {"title": "New Palace, Stuttgart (Wikipedia)", "url": "https://en.wikipedia.org/wiki/New_Palace,_Stuttgart"},
+  "s645": {"title": "Rosenstein Palace (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Rosenstein_Palace"},
+  "s646": {"title": "Ceuta (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Ceuta"},
+  "s647": {"title": "Christchurch (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Christchurch"},
+  "s648": {"title": "History of Christchurch (Wikipedia)", "url": "https://en.wikipedia.org/wiki/History_of_Christchurch"}
  }
 }

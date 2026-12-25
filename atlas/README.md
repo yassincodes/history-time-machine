@@ -21,3 +21,6 @@ Tools for new cities, all working from a local cache of Wikipedia pages (`RESIM_
 - Every line names its page. A script looked for both names and every year in that page, and the killings and overthrows were looked at once more. That does not prove each sentence; most `what` texts are our own short wording.
 - Thin places: Baghdad 1258 to 1830, Rome 1100 to 1290 and 1530 to 1840, Istanbul before 527 and 1261 to 1450. Only the turning points are written, not every year. `faith`, `land`, `trade` and `water` are not used as kinds of power yet.
 - Sources are Wikipedia pages only.
+
+## Writing many cities cheaply
+`digest.py` picks the useful sentences of a city's Wikipedia pages; a writer turns them into short lines; `short.py` makes the full city file and its network from the lines, fills in rulers, sources, positions and what stood when, mends small slips and checks the result. The form of the lines is at the top of `short.py`. Most of the cost of a writer is reading its own conversation again at every step, so: few steps, a few cities each.
