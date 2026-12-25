@@ -1,0 +1,442 @@
+{
+ "id": "norwich",
+ "name": "Norwich",
+ "at": [52.6286, 1.2928],
+ "years": [650, 1900],
+ "about": "A cathedral city in East Anglia that grew on the wool and cloth trade, with a Norman castle, a Guildhall and many medieval halls.",
+ "eras": [
+  {
+   "years": [650, 926],
+   "title": "Anglo-Saxon settlements join into a town with a mint, and the Vikings settle",
+   "state": null,
+   "leaders": null,
+   "known_people": null,
+   "people": {
+    "count": null,
+    "language": null,
+    "religion": null,
+    "food": null,
+    "clothes": null,
+    "work": "Long-distance trade with the Rhineland, shown by 8th-century pottery sherds.",
+    "money": "Mercian coins of the 8th century show that trade reached the town.",
+    "src": ["s1"]
+   },
+   "city": {"look": "Houses on both banks of the river Wensum-Yare, with a Viking district near King Street.", "has": null, "area_km2": null},
+   "standing": [],
+   "events": [
+    {"year": 650, "what": "A single Anglo-Saxon settlement north of the river emerges in the mid-7th century.", "src": ["s1"]},
+    {"year": 880, "what": "In the late 9th century Vikings settle an Anglo-Scandinavian district near King Street for 40 to 50 years.", "src": ["s1"]},
+    {"year": 924, "what": "Between 924 and 939, under King Athelstan, Norwich becomes a fully established town with its own mint.", "src": ["s1"]}
+   ],
+   "src": ["s1"]
+  },
+  {
+   "years": [927, 1065],
+   "title": "An Anglo-Saxon trade town with a mint, raided by Danes",
+   "state": "Kingdom of England",
+   "leaders": [
+    {"name": "Æthelstan", "title": "King", "years": [927, 939], "did": null, "src": ["s11"]},
+    {"name": "Edmund I", "title": "King", "years": [939, 946], "did": null, "src": ["s11"]},
+    {"name": "Edred of England", "title": "King", "years": [946, 955], "did": null, "src": ["s11"]},
+    {"name": "Eadwig", "title": "King", "years": [955, 959], "did": null, "src": ["s11"]},
+    {"name": "Edgar of England", "title": "King", "years": [959, 975], "did": null, "src": ["s11"]},
+    {"name": "Edward the Martyr", "title": "King", "years": [975, 978], "did": null, "src": ["s11"]},
+    {"name": "Æthelred the Unready", "title": "King", "years": [978, 1013], "did": null, "src": ["s11"]},
+    {"name": "Swein Forkbeard", "title": "King", "years": [1013, 1014], "did": null, "src": ["s11"]},
+    {"name": "Æthelred the Unready", "title": "King", "years": [1014, 1016], "did": null, "src": ["s11"]},
+    {"name": "Cnut the Great", "title": "King", "years": [1016, 1035], "did": null, "src": ["s11"]},
+    {"name": "Harold Harefoot", "title": "King", "years": [1037, 1040], "did": null, "src": ["s11"]},
+    {"name": "Harthacanute", "title": "King", "years": [1040, 1042], "did": null, "src": ["s11"]},
+    {"name": "Edward the Confessor", "title": "King", "years": [1042, 1066], "did": null, "src": ["s11"]}
+   ],
+   "known_people": null,
+   "people": {
+    "count": [{"min": 8000, "max": 8000, "year": 1086}],
+    "language": null,
+    "religion": "23 to 30 churches and 43 chapels are recorded in 1086.",
+    "food": null,
+    "clothes": null,
+    "work": "A centre of trade and commerce in East Anglia, with its own mint.",
+    "money": null,
+    "src": ["s2", "s1"]
+   },
+   "city": {"look": null, "has": null, "area_km2": null},
+   "standing": [],
+   "events": [{"year": 1004, "what": "Sweyn Forkbeard, the Viking king of Denmark, raids and burns the trading town.", "src": ["s1"]}],
+   "src": ["s1"]
+  },
+  {
+   "years": [1066, 1189],
+   "title": "A Norman castle and a new French borough beside the old town",
+   "state": "Kingdom of England",
+   "leaders": [
+    {"name": "Edward the Confessor", "title": "King", "years": [1042, 1066], "did": null, "src": ["s11"]},
+    {"name": "William the Conqueror", "title": "King", "years": [1066, 1087], "did": null, "src": ["s11"]},
+    {"name": "William II of England", "title": "King", "years": [1087, 1100], "did": null, "src": ["s11"]},
+    {"name": "Henry I of England", "title": "King", "years": [1100, 1135], "did": null, "src": ["s11"]},
+    {"name": "Stephen, King of England", "title": "King", "years": [1135, 1154], "did": null, "src": ["s11"]},
+    {"name": "Henry II of England", "title": "King", "years": [1154, 1189], "did": null, "src": ["s11"]},
+    {"name": "Richard I of England", "title": "King", "years": [1189, 1199], "did": null, "src": ["s11"]}
+   ],
+   "known_people": [{"name": "William of Norwich", "title": "boy, found murdered", "years": null, "did": "His death brought accusations against the city's Jews.", "src": ["s1"]}],
+   "people": {
+    "count": null,
+    "language": null,
+    "religion": "Pilgrims make offerings at a shrine in the cathedral, but the records suggest few came.",
+    "food": null,
+    "clothes": null,
+    "work": "The Normans' market place is set up, which survives as Norwich Market.",
+    "money": null,
+    "src": ["s1", "s10"]
+   },
+   "city": {"look": "A stone keep on a mound above the river, and a new market square.", "has": null, "area_km2": null},
+   "standing": ["norwich-castle", "norwich-cathedral"],
+   "events": [
+    {"year": 1067, "what": "Norwich Castle construction begins.", "src": ["s2"]},
+    {"year": 1086, "what": "The Domesday Book records 23 to 30 churches, 43 chapels and 8,000 citizens.", "src": ["s2"]},
+    {"year": 1101, "what": "Norwich Cathedral is dedicated.", "src": ["s2"]},
+    {"year": 1144, "what": "William of Norwich is found murdered, and the Jews of the city are accused of ritual murder.", "src": ["s1"]},
+    {"year": 1158, "what": "Henry II grants the burgesses a charter.", "src": ["s2"]},
+    {"year": 1174, "what": "Bigod lands 318 Flemish soldiers and captures the castle.", "src": ["s3"]}
+   ],
+   "src": ["s1"]
+  },
+  {
+   "years": [1190, 1348],
+   "title": "A massacre of the Jews, sacks, and the first city walls",
+   "state": "Kingdom of England",
+   "leaders": [
+    {"name": "Richard I of England", "title": "King", "years": [1189, 1199], "did": null, "src": ["s11"]},
+    {"name": "John, King of England", "title": "King", "years": [1199, 1216], "did": null, "src": ["s11"]},
+    {"name": "Henry III of England", "title": "King", "years": [1216, 1272], "did": null, "src": ["s11"]},
+    {"name": "Edward I of England", "title": "King", "years": [1272, 1307], "did": null, "src": ["s11"]},
+    {"name": "Edward II of England", "title": "King", "years": [1307, 1327], "did": null, "src": ["s11"]},
+    {"name": "Edward III of England", "title": "King", "years": [1327, 1377], "did": null, "src": ["s11"]}
+   ],
+   "known_people": null,
+   "people": {
+    "count": null,
+    "language": null,
+    "religion": "The Great Hospital (1249) and the College of St Mary in the Field (1250) are founded.",
+    "food": null,
+    "clothes": null,
+    "work": null,
+    "money": null,
+    "src": ["s1"]
+   },
+   "city": {"look": "Stone walls with ditches, built around the city from 1280 to 1340.", "has": null, "area_km2": null},
+   "standing": ["norwich-castle", "norwich-cathedral", "st-andrew-s-and-blackfriars-hall", "strangers-hall", "norwich-market"],
+   "events": [
+    {"year": 1190, "what": "In February all the Jews of Norwich are massacred, except a few who reach the castle.", "src": ["s1"]},
+    {"year": 1216, "what": "The Dauphin Louis takes Norwich Castle.", "src": ["s2"]},
+    {"year": 1266, "what": "The Disinherited barons sack the city.", "src": ["s2"]},
+    {"year": 1272, "what": "Rioters damage the cathedral; repairs are completed in 1278.", "src": ["s4"]},
+    {"year": 1274, "what": "Norwich becomes the only English city ever excommunicated, after a riot between citizens and monks.", "src": ["s1"]},
+    {"year": 1294, "what": "Construction of the city walls begins.", "src": ["s2"]}
+   ],
+   "src": ["s1"]
+  },
+  {
+   "years": [1349, 1519],
+   "title": "A wool and cloth town with a Guildhall, a market cross and great fires",
+   "state": "Kingdom of England",
+   "leaders": [
+    {"name": "Edward III of England", "title": "King", "years": [1327, 1377], "did": null, "src": ["s11"]},
+    {"name": "Richard II of England", "title": "King", "years": [1377, 1399], "did": null, "src": ["s11"]},
+    {"name": "Henry IV of England", "title": "King", "years": [1399, 1413], "did": null, "src": ["s11"]},
+    {"name": "Henry V of England", "title": "King", "years": [1413, 1422], "did": null, "src": ["s11"]},
+    {"name": "Henry VI of England", "title": "King", "years": [1422, 1461], "did": null, "src": ["s11"]},
+    {"name": "Edward IV of England", "title": "King", "years": [1461, 1470], "did": null, "src": ["s11"]},
+    {"name": "Henry VI of England", "title": "King", "years": [1470, 1471], "did": null, "src": ["s11"]},
+    {"name": "Edward IV of England", "title": "King", "years": [1471, 1483], "did": null, "src": ["s11"]},
+    {"name": "Richard III of England", "title": "King", "years": [1483, 1485], "did": null, "src": ["s11"]},
+    {"name": "Henry VII of England", "title": "King", "years": [1485, 1509], "did": null, "src": ["s11"]},
+    {"name": "Henry VIII of England", "title": "King", "years": [1509, 1547], "did": null, "src": ["s11"]}
+   ],
+   "known_people": [
+    {"name": "William Appleyard", "title": "first Mayor", "years": null, "did": "gave a great tree for the Guildhall, built 1407 to 1413.", "src": ["s5"]},
+    {"name": "Robert Toppes", "title": "merchant", "years": null, "did": "1427", "src": ["s6"]},
+    {"name": "James Goldwell", "title": "bishop, 1472 to 1499", "years": null, "did": "ordered the new stone spire, finished in 1485.", "src": ["s4"]},
+    {"name": "John Skelton", "title": "poet", "years": [1460, 1529], "did": "wrote the Lament for the City of Norwich about the fires of 1507.", "src": ["s1"]}
+   ],
+   "people": {
+    "count": [{"min": 11000, "max": 11000, "year": 1520}],
+    "language": null,
+    "religion": "Parish churches fill the city, such as St Peter Mancroft, consecrated 1455.",
+    "food": null,
+    "clothes": null,
+    "work": "Wool made England rich, and the city's cloth trade grows.",
+    "money": null,
+    "src": ["s2", "s1"],
+    "wider": ["work"]
+   },
+   "city": {"look": "Walls, a Guildhall and a Market Cross, with the big church of St Peter Mancroft at the market's south end.", "has": null, "area_km2": null},
+   "standing": ["norwich-castle", "norwich-cathedral", "norwich-guildhall", "dragon-hall", "st-andrew-s-and-blackfriars-hall", "strangers-hall", "cow-tower", "norwich-market"],
+   "events": [
+    {"year": 1384, "what": "Cloth Seld, the cloth hall, is established.", "src": ["s2"]},
+    {"year": 1404, "what": "A charter defines the city and county of Norwich.", "src": ["s2"]},
+    {"year": 1407, "what": "William Appleyard, the first Mayor, gives a great tree for the Guildhall, built 1407 to 1413.", "src": ["s5"]},
+    {"year": 1411, "what": "The Market Cross is built.", "src": ["s2"]},
+    {"year": 1455, "what": "St Peter Mancroft church is consecrated.", "src": ["s2"]},
+    {"year": 1507, "what": "Two fires on 25 April and 4 June destroy about 40 percent of the housing, over 700 dwellings.", "src": ["s2"]}
+   ],
+   "src": ["s1"]
+  },
+  {
+   "years": [1520, 1699],
+   "title": "Reformation, Kett's rising, the Strangers' weaving, plague and civic libraries",
+   "state": "Kingdom of England",
+   "leaders": [
+    {"name": "Henry VIII of England", "title": "King", "years": [1509, 1547], "did": null, "src": ["s11"]},
+    {"name": "Edward VI of England", "title": "King", "years": [1547, 1553], "did": null, "src": ["s11"]},
+    {"name": "Mary I", "title": "Queen", "years": [1553, 1558], "did": null, "src": ["s11"]},
+    {"name": "Elizabeth I of England", "title": "Queen", "years": [1558, 1603], "did": null, "src": ["s11"]},
+    {"name": "James VI and I", "title": "King", "years": [1603, 1625], "did": null, "src": ["s11"]},
+    {"name": "Charles I of England", "title": "King", "years": [1625, 1649], "did": null, "src": ["s11"]},
+    {"name": "Charles II of England", "title": "King", "years": [1660, 1685], "did": null, "src": ["s11"]},
+    {"name": "James II of England", "title": "King", "years": [1685, 1688], "did": null, "src": ["s11"]},
+    {"name": "Mary II of England", "title": "Queen", "years": [1689, 1694], "did": null, "src": ["s11"]},
+    {"name": "William III of England", "title": "King", "years": [1694, 1702], "did": null, "src": ["s11"]}
+   ],
+   "known_people": [
+    {"name": "Robert Kett", "title": "rebel leader", "years": null, "did": "1549", "src": ["s1"]},
+    {"name": "Thomas Bilney", "title": "Protestant martyr", "years": null, "did": "1531", "src": ["s5"]},
+    {"name": "Anthony de Solempne", "title": "printer, one of the strangers", "years": null, "did": "1567", "src": ["s1"]},
+    {"name": "Augustine Steward", "title": "mayor", "years": null, "did": "1540 1544", "src": ["s7"]},
+    {"name": "Robert Greene", "title": "dramatist", "years": null, "did": "was born in Norwich.", "src": ["s1"]},
+    {"name": "Sir Thomas Browne", "title": "physician and philosopher", "years": null, "did": "lived in Norwich and wrote The Garden of Cyrus in 1658.", "src": ["s1"]},
+    {"name": "Celia Fiennes", "title": "traveller", "years": [1662, 1741], "did": "visited Norwich in 1698 and described it.", "src": ["s1"]},
+    {"name": "Francis Cock", "title": "grocer", "years": null, "did": "bought Strangers' Hall in 1612 and became mayor in 1627.", "src": ["s8"]},
+    {
+     "name": "Michael Metcalf",
+     "title": "weaver",
+     "years": null,
+     "did": "in the 17th century fled the city for his Puritan beliefs and settled in Dedham, Massachusetts.",
+     "src": ["s1"]
+    }
+   ],
+   "people": {
+    "count": [{"min": 28881, "max": 28881, "year": 1693}],
+    "language": null,
+    "religion": "A Protestant martyr, Thomas Bilney, is burnt at the stake in August 1531.",
+    "food": "Grain is sold at Norwich Market, with prices set by the city.",
+    "clothes": null,
+    "work": "Weaving of wool and cloth, by strangers and townsmen alike.",
+    "money": "Compulsory payments for civic poor relief begin, the first in a provincial city.",
+    "src": ["s2", "s1", "s5"]
+   },
+   "city": {"look": "Walled town of timber houses and weavers' yards, with the Guildhall at the market's north end.", "has": null, "area_km2": null},
+   "standing": ["norwich-castle", "norwich-cathedral", "norwich-guildhall", "dragon-hall", "st-andrew-s-and-blackfriars-hall", "strangers-hall", "cow-tower", "norwich-market"],
+   "events": [
+    {"year": 1532, "what": "Women are punished for selling grain below the set rate at the market.", "src": ["s2"]},
+    {"year": 1534, "what": "Norwich is the first English city to get a Rebuilding Statute from Parliament.", "src": ["s2"]},
+    {"year": 1549, "what": "Robert Kett's rebels take control of the city on 29 July, with the support of its poorer people.", "src": ["s1"]},
+    {"year": 1567, "what": "Flemish and Walloon Protestant weavers, the strangers, arrive in numbers.", "src": ["s1"]},
+    {"year": 1579, "what": "Bubonic plague kills over 5,000 people, possibly 40 percent of the population.", "src": ["s2"]},
+    {
+     "year": 1608,
+     "what": "The Norwich City Library, the first independent civic library after the Reformation, is founded over the north porch of St Andrew's Hall.",
+     "src": ["s7"]
+    }
+   ],
+   "src": ["s1"]
+  },
+  {
+   "years": [1700, 1800],
+   "title": "Cloth trade declines, clubs and booksellers, Assembly Rooms, and the Norwich Union",
+   "state": "Great Britain",
+   "leaders": [
+    {"name": "William III of England", "title": "King", "years": [1694, 1702], "did": null, "src": ["s11"]},
+    {"name": "Anne of Great Britain", "title": "Queen", "years": [1702, 1707], "did": null, "src": ["s11"]},
+    {"name": "Anne of Great Britain", "title": "Queen", "years": [1707, 1714], "did": null, "src": ["s12"]},
+    {"name": "George I of Great Britain", "title": "King", "years": [1714, 1727], "did": null, "src": ["s12"]},
+    {"name": "George II of Great Britain", "title": "King", "years": [1727, 1760], "did": null, "src": ["s12"]},
+    {"name": "George III of Great Britain", "title": "King", "years": [1760, 1801], "did": null, "src": ["s12"]}
+   ],
+   "known_people": [
+    {
+     "name": "Thomas Ivory",
+     "title": "architect",
+     "years": null,
+     "did": "built the Assembly Rooms (1776), the Octagon Chapel (1756), St Helen's House (1752) and Surrey Street houses (about 1761).",
+     "src": ["s1"]
+    },
+    {"name": "Thomas Bignold", "title": "wine merchant and banker", "years": null, "did": "founded the first Norwich Union Society in 1797.", "src": ["s1"]},
+    {"name": "James Woodforde", "title": "clergyman", "years": [1740, 1803], "did": "on his first visit, in 1775, wrote about the city in his diary.", "src": ["s1"]}
+   ],
+   "people": {
+    "count": null,
+    "language": null,
+    "religion": "The Swedenborgians, followers of Emanuel Swedenborg, worship at St Mary the Less from 1787.",
+    "food": null,
+    "clothes": "The city's worsted cloth industry reaches its golden age after 1660.",
+    "work": "By the 1790s the wool trade faces Yorkshire woollens, then Lancashire cotton.",
+    "money": "The first Norwich Union Society is founded in 1797.",
+    "src": ["s1"]
+   },
+   "city": {"look": "Assembly Rooms, Octagon Chapel, St Helen's House and speculative houses in Surrey Street, all by Thomas Ivory.", "has": null, "area_km2": null},
+   "standing": ["norwich-castle", "norwich-cathedral", "norwich-guildhall", "dragon-hall", "st-andrew-s-and-blackfriars-hall", "strangers-hall", "cow-tower", "norwich-market"],
+   "events": [
+    {"year": 1716, "what": "A mayoral election ends in a riot, with both sides throwing paving stones.", "src": ["s1"]},
+    {"year": 1775, "what": "The Scots' Society is founded on Saint Andrew's Day by Scottish expatriates.", "src": ["s2"]},
+    {"year": 1776, "what": "Thomas Ivory builds the Assembly Rooms.", "src": ["s1"]},
+    {"year": 1790, "what": "In the 1790s the Blue Bell Inn is the meeting place of the Norwich Revolution Society.", "src": ["s1"]},
+    {"year": 1797, "what": "Thomas Bignold, a 36-year-old wine merchant and banker, founds the first Norwich Union Society.", "src": ["s1"]}
+   ],
+   "src": ["s1"]
+  },
+  {
+   "years": [1801, 1900],
+   "title": "A United Kingdom city: canal, growing population, Swedenborgians and an Art Nouveau arcade",
+   "state": "United Kingdom",
+   "leaders": [
+    {"name": "George III of Great Britain", "title": "King", "years": [1760, 1801], "did": null, "src": ["s12"]},
+    {"name": "George III of Great Britain", "title": "King", "years": [1801, 1820], "did": null, "src": ["s13"]},
+    {"name": "George IV of the United Kingdom", "title": "King", "years": [1820, 1830], "did": null, "src": ["s13"]},
+    {"name": "William IV", "title": "King", "years": [1830, 1837], "did": null, "src": ["s13"]},
+    {"name": "Victoria", "title": "Queen", "years": [1837, 1900], "did": null, "src": ["s13"]}
+   ],
+   "known_people": null,
+   "people": {
+    "count": [{"min": 50288, "max": 50288, "year": 1821}, {"min": 75025, "max": 75025, "year": 1861}],
+    "language": null,
+    "religion": null,
+    "food": null,
+    "clothes": null,
+    "work": "Historic industries include weaving and shoemaking.",
+    "money": null,
+    "src": ["s2", "s1"]
+   },
+   "city": {"look": "Cobbled streets, timber houses, and the Art Nouveau Royal Arcade of 1899.", "has": null, "area_km2": null},
+   "standing": ["norwich-castle", "norwich-cathedral", "norwich-guildhall", "dragon-hall", "st-andrew-s-and-blackfriars-hall", "strangers-hall", "cow-tower", "norwich-market"],
+   "events": [
+    {"year": 1831, "what": "The canal and harbour open.", "src": ["s2"]},
+    {"year": 1852, "what": "The Swedenborgian congregation moves to Park Lane to establish its chapel.", "src": ["s1"]},
+    {"year": 1899, "what": "The Art Nouveau Royal Arcade is built.", "src": ["s1"]}
+   ],
+   "src": ["s1"]
+  }
+ ],
+ "places": [
+  {
+   "id": "norwich-castle",
+   "name": "Norwich Castle",
+   "kind": "motte-and-bailey castle",
+   "years": [1067, 1900],
+   "where": {"text": "on a motte in the city centre", "near": "center", "metres": 243, "bearing": 90},
+   "size": {"width": null, "depth": null, "height": 27, "text": null},
+   "made_of": ["stone"],
+   "look": "a stone keep on a mound, in Norman style",
+   "changes": [{"year": 1793, "what": "John Soane's rebuilt prison is finished.", "src": ["s3"]}],
+   "sure": {"level": "documented", "why": "the page gives the building years and the 27 m height"},
+   "src": ["s3"]
+  },
+  {
+   "id": "norwich-cathedral",
+   "name": "Norwich Cathedral",
+   "kind": "cathedral",
+   "years": [1096, 1900],
+   "where": {"text": "670 m from the centre", "near": "center", "metres": 670, "bearing": 57},
+   "size": {"width": 124, "depth": null, "height": 96, "text": null},
+   "made_of": ["stone"],
+   "look": "Norman and Gothic, with a stone spire",
+   "changes": [{"year": 1485, "what": "The new stone spire is finished.", "src": ["s4"]}],
+   "sure": {"level": "documented", "why": "the page gives the building years and the consecration of 1101"},
+   "src": ["s4"]
+  },
+  {
+   "id": "norwich-guildhall",
+   "name": "Norwich Guildhall",
+   "kind": "civic hall",
+   "years": [1407, 1900],
+   "where": {"text": "52 m from the centre", "near": "center", "metres": 52, "bearing": 329},
+   "size": {"width": null, "depth": null, "height": null, "text": null},
+   "made_of": null,
+   "look": "a south porch of 1861 and a clock of 1850",
+   "changes": [{"year": 1850, "what": "A clock is given by Mayor Henry Woodcock.", "src": ["s5"]}],
+   "sure": {"level": "documented", "why": "the page gives the building years"},
+   "src": ["s5"]
+  },
+  {
+   "id": "dragon-hall",
+   "name": "Dragon Hall",
+   "kind": "merchant's trading hall",
+   "years": [1427, 1900],
+   "where": {"text": "King Street, by the River Wensum", "near": "center", "metres": 687, "bearing": 122},
+   "size": {"width": null, "depth": null, "height": null, "text": null},
+   "made_of": null,
+   "look": "a first-floor trading hall on a 14th-century house",
+   "changes": [],
+   "sure": {"level": "partly", "why": "the page gives the rebuilding of about 1427 only"},
+   "src": ["s6"]
+  },
+  {
+   "id": "st-andrew-s-and-blackfriars-hall",
+   "name": "St Andrew's and Blackfriars' Hall",
+   "kind": "former friary church and convent",
+   "years": [1258, 1900],
+   "where": {"text": "340 m from the centre", "near": "center", "metres": 340, "bearing": 35},
+   "size": {"width": null, "depth": null, "height": null, "text": null},
+   "made_of": null,
+   "look": "a church split into a chapel and a common hall",
+   "changes": [],
+   "sure": {"level": "partly", "why": "the page gives the start date of 1258 and later purchases, not the end"},
+   "src": ["s7"]
+  },
+  {
+   "id": "strangers-hall",
+   "name": "Strangers' Hall",
+   "kind": "courtyard house, now a museum",
+   "years": [1300, 1900],
+   "where": {"text": "215 m from the centre", "near": "center", "metres": 215, "bearing": 349},
+   "size": {"width": null, "depth": null, "height": null, "text": null},
+   "made_of": null,
+   "look": "a courtyard house with a 14th-century undercroft",
+   "changes": [],
+   "sure": {"level": "partly", "why": "the page gives the 14th-century undercroft and additions up to the 17th century"},
+   "src": ["s8"]
+  },
+  {
+   "id": "cow-tower",
+   "name": "Cow Tower",
+   "kind": "artillery tower",
+   "years": [1398, 1900],
+   "where": {"text": "1217 m from the centre", "near": "center", "metres": 1217, "bearing": 59},
+   "size": {"width": null, "depth": null, "height": null, "text": null},
+   "made_of": ["flint", "brick"],
+   "look": "an artillery tower of flint and brick",
+   "changes": [],
+   "sure": {"level": "documented", "why": "the page gives the building years 1398 and 1399"},
+   "src": ["s9"]
+  },
+  {
+   "id": "norwich-market",
+   "name": "Norwich Market",
+   "kind": "market place",
+   "years": [1341, 1900],
+   "where": {"text": "13 m from the centre", "near": "center", "metres": 13, "bearing": 149},
+   "size": {"width": null, "depth": null, "height": null, "text": null},
+   "made_of": null,
+   "look": "a long open place north to south, with the Guildhall at one end and St Peter Mancroft at the other",
+   "changes": [],
+   "sure": {"level": "partly", "why": "the page gives the 1341 date and the layout only"},
+   "src": ["s10"]
+  }
+ ],
+ "open": ["Where did the first Anglo-Saxon settlement stand before its parts joined?", "Who kept the early town mint, and where did it stand?"],
+ "sources": {
+  "s1": {"title": "Norwich (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Norwich"},
+  "s2": {"title": "Timeline of Norwich (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Timeline_of_Norwich"},
+  "s3": {"title": "Norwich Castle (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Norwich_Castle"},
+  "s4": {"title": "Norwich Cathedral (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Norwich_Cathedral"},
+  "s5": {"title": "Norwich Guildhall (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Norwich_Guildhall"},
+  "s6": {"title": "Dragon Hall, Norwich (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Dragon_Hall,_Norwich"},
+  "s7": {"title": "St Andrew's and Blackfriars' Hall (Wikipedia)", "url": "https://en.wikipedia.org/wiki/St_Andrew%27s_and_Blackfriars%27_Hall"},
+  "s8": {"title": "Strangers' Hall (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Strangers%27_Hall"},
+  "s9": {"title": "Cow Tower, Norwich (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Cow_Tower,_Norwich"},
+  "s10": {"title": "Norwich Market (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Norwich_Market"},
+  "s11": {"title": "Rulers: Kingdom of England", "url": "https://www.wikidata.org/wiki/Q179876"},
+  "s12": {"title": "Rulers: Great Britain", "url": "https://www.wikidata.org/wiki/Q161885"},
+  "s13": {"title": "Rulers: United Kingdom", "url": "https://www.wikidata.org/wiki/Q174193"}
+ }
+}

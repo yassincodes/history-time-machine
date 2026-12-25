@@ -72,7 +72,7 @@ def expand(i, text, T):
                 z = [float(x) if re.fullmatch(r'[\d.]+', x.strip()) else None for x in re.split(r'[x×]', g(4) or '')]; z = [int(x) if x and x == int(x) else x for x in (z + [None] * 3)[:3]]; v = (g(7) or 'partly: from the page named').split(':', 1)
                 k = slug(f[0]); 
                 while k in [p['id'] for p in o['places']]: k += '-2'
-                place = {'id': k, 'name': f[0], 'kind': g(1), 'years': ys(g(2) or ''), 'where': {'text': g(3) or 'in the city', 'near': None, 'metres': None, 'bearing': None}, 'size': dict(zip(('width', 'depth', 'height'), z), text=None if re.fullmatch(r'[\s\d.x×?]*', g(4) or '') else g(4)), 'made_of': [x.strip() for x in (g(5) or '').split(',') if x.strip()] or None, 'look': g(6), 'changes': [], 'sure': {'level': v[0].strip().lower(), 'why': (v[1] if len(v) > 1 else '').strip() or 'from the page named'}, 'src': c}
+                place = {'id': k, 'name': f[0], 'kind': g(1), 'years': (lambda y: y and ([y[0], 1900] if y[0] == y[1] else y))(ys(g(2) or '')), 'where': {'text': g(3) or 'in the city', 'near': None, 'metres': None, 'bearing': None}, 'size': dict(zip(('width', 'depth', 'height'), z), text=None if re.fullmatch(r'[\s\d.x×?]*', g(4) or '') else g(4)), 'made_of': [x.strip() for x in (g(5) or '').split(',') if x.strip(' ?-')] or None, 'look': g(6), 'changes': [], 'sure': {'level': v[0].strip().lower(), 'why': (v[1] if len(v) > 1 else '').strip() or 'from the page named'}, 'src': c}
                 if g(8): place['page'] = g(8)
                 o['places'].append(place)
             elif w == 'C': place['changes'].append({'year': ys(f[0])[0], 'what': g(1), 'src': c})
@@ -102,6 +102,7 @@ def expand(i, text, T):
     for e in L: e['events'].sort(key=lambda v: v['year'])
     for p in o['places'][:]:
         if not p['years'] or p['years'][0] > hi or p['years'][1] < lo: bad.append('place without years in the city\'s time, left out: ' + p['name']); o['places'].remove(p); continue
+        if p['years'][1] < hi and not re.search(r'destroy|demolish|ruin|lost|burn|pulled|razed|abandon|replaced|until|gone|remains', json.dumps(p), re.I): bad.append(f"{p['name']} ends in {p['years'][1]}: is that when building ended? The second year is when it was gone, {hi} if it still stood")
         p['years'] = [max(lo, p['years'][0]), min(hi, max(p['years']))]
     if not any(v for p in o['places'] for k, v in p['size'].items() if k != 'text') and not any('size' in q.lower() for q in o['open']): o['open'].append('What was the size of the main buildings? The pages read give none.')
     # rulers: the state's list, plus what the writer adds

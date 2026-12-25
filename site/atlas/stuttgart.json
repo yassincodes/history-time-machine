@@ -110,7 +110,7 @@
     "wider": ["work"]
    },
    "city": {"look": "A riverside settlement at a meeting of routes.", "has": null, "area_km2": null},
-   "standing": [],
+   "standing": ["cannstatt-castrum"],
    "events": [{"year": 708, "what": "Cannstatt on the Neckar appears in the archive of Saint Gall.", "src": ["s1"]}],
    "src": ["s1"]
   },
@@ -138,7 +138,7 @@
    "known_people": [{"name": "Hugo de Stuokarten", "title": "landholder", "years": null, "did": "Named in a gift register of Hirsau Abbey around 1160.", "src": ["s1"]}],
    "people": {"count": null, "language": null, "religion": null, "food": null, "clothes": null, "work": "horse breeding, wine growing", "money": null, "src": ["s1"]},
    "city": {"look": "Paddocks and vine slopes, overshadowed by Cannstatt.", "has": ["stud farm", "castle"], "area_km2": null},
-   "standing": ["old-castle"],
+   "standing": ["old-castle", "cannstatt-castrum"],
    "events": [
     {"year": 950, "what": "The stud farm that gave the city its name is founded.", "src": ["s1"]},
     {"year": 1108, "what": "Vineyards at Stuttgart are given to Blaubeuren Abbey.", "src": ["s1"]}
@@ -161,7 +161,7 @@
    "known_people": null,
    "people": {"count": null, "language": null, "religion": null, "food": null, "clothes": null, "work": "wine growing", "money": null, "src": ["s1"]},
    "city": {"look": "A small walled seat of the counts, with a collegiate church.", "has": ["church", "castle"], "area_km2": null},
-   "standing": ["old-castle", "stiftskirche"],
+   "standing": ["old-castle", "cannstatt-castrum", "stiftskirche"],
    "events": [
     {"year": 1220, "what": "The town of Stuttgart is founded about this year.", "src": ["s1"]},
     {"year": 1311, "what": "Eberhard I is defeated; his castle is razed and Stuttgart passes to Esslingen.", "src": ["s1"]}
@@ -193,7 +193,7 @@
     "src": ["s3", "s1"]
    },
    "city": {"look": "Castle, late Gothic church and new defences among vineyards.", "has": ["castle", "church", "walls", "printing press"], "area_km2": null},
-   "standing": ["old-castle", "stiftskirche"],
+   "standing": ["old-castle", "cannstatt-castrum", "stiftskirche"],
    "events": [
     {"year": 1321, "what": "Stuttgart is granted city status.", "src": ["s2"]},
     {"year": 1371, "what": "The seat of the county and the collegiate chapter move to Stuttgart.", "src": ["s1"]},
@@ -240,7 +240,7 @@
     "wider": ["language"]
    },
    "city": {"look": "A court city with vineyards all around.", "has": ["palace", "square", "vineyards", "school"], "area_km2": null},
-   "standing": ["old-castle", "stiftskirche"],
+   "standing": ["old-castle", "cannstatt-castrum", "stiftskirche"],
    "events": [
     {"year": 1495, "what": "Stuttgart becomes the capital of Württemberg.", "src": ["s2"]},
     {"year": 1534, "what": "The collegiate church becomes Protestant.", "src": ["s1"]},
@@ -280,7 +280,7 @@
     "src": ["s2", "s1"]
    },
    "city": {"look": "Baroque wings of a new palace beside the old castle.", "has": ["palaces", "gardens", "school", "vineyards"], "area_km2": null},
-   "standing": ["old-castle", "stiftskirche", "new-palace", "solitude-palace", "ludwigsburg-palace"],
+   "standing": ["old-castle", "cannstatt-castrum", "stiftskirche", "new-palace", "solitude-palace", "ludwigsburg-palace"],
    "events": [
     {"year": 1746, "what": "Building of the New Palace begins.", "src": ["s1"]},
     {"year": 1769, "what": "Solitude Palace is finished.", "src": ["s6"]},
@@ -326,7 +326,7 @@
     "wider": ["money"]
    },
    "city": {"look": "Vineyards giving way to streets, stairways and factories.", "has": ["station", "university", "palaces", "theatre", "factories"], "area_km2": null},
-   "standing": ["old-castle", "stiftskirche", "new-palace", "solitude-palace", "rosenstein-palace", "ludwigsburg-palace", "konigsbau"],
+   "standing": ["old-castle", "cannstatt-castrum", "stiftskirche", "new-palace", "solitude-palace", "rosenstein-palace", "ludwigsburg-palace", "konigsbau"],
    "events": [
     {"year": 1829, "what": "The university is founded.", "src": ["s2"]},
     {"year": 1846, "what": "The main railway station opens.", "src": ["s1"]},
@@ -355,7 +355,7 @@
    "id": "cannstatt-castrum",
    "name": "Cannstatt Castrum",
    "kind": "fort",
-   "years": [90, 90],
+   "years": [90, 1900],
    "where": {"text": "Bad Cannstatt on a ridge", "near": "center", "metres": 0, "bearing": 0},
    "size": {"width": null, "depth": null, "height": null, "text": null},
    "made_of": null,

@@ -145,7 +145,7 @@
     "src": ["s2", "s1"]
    },
    "city": {"look": "Gothic stone buildings beside timber houses and muddy low ground.", "has": ["railway", "museum", "college", "park", "market"], "area_km2": null},
-   "standing": ["hagley-park", "christchurch-botanic-gardens", "market-place", "latimer-square", "cranmer-square"],
+   "standing": ["hagley-park", "christchurch-botanic-gardens", "market-place", "latimer-square", "cranmer-square", "land-office"],
    "events": [
     {"year": 1862, "what": "The city council is formed.", "src": ["s2"]},
     {"year": 1863, "what": "New Zealand's first public railway runs from Ferrymead.", "src": ["s2"]},
@@ -179,7 +179,7 @@
     "wider": ["food"]
    },
    "city": {"look": "Steam and horse trams among stone buildings, with a spire over the square.", "has": ["trams", "park", "theatre", "sewers"], "area_km2": null},
-   "standing": ["christ-church-cathedral", "hagley-park", "christchurch-botanic-gardens", "market-place", "latimer-square", "cranmer-square", "theatre-royal"],
+   "standing": ["christ-church-cathedral", "hagley-park", "christchurch-botanic-gardens", "market-place", "latimer-square", "cranmer-square", "land-office", "theatre-royal"],
    "events": [
     {"year": 1881, "what": "The first telephone exchange in the country opens.", "src": ["s1"]},
     {"year": 1882, "what": "An international industrial exhibition is held in Hagley Park.", "src": ["s5"]},
@@ -272,7 +272,7 @@
    "id": "land-office",
    "name": "Land Office",
    "kind": "office",
-   "years": [1851, 1851],
+   "years": [1851, 1900],
    "where": {"text": "central city", "near": "center", "metres": 695, "bearing": 254},
    "size": {"width": null, "depth": null, "height": null, "text": null},
    "made_of": null,

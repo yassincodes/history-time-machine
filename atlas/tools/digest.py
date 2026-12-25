@@ -40,14 +40,15 @@ def digest(i):
     F = s.mine(i); seen = set(); at = None; T = s.files(); far = []
     o, _ = d.draft(i, s.CACHE)
     print('STATES (rulers are filled in by "leaders": "auto")'); [print(' ', x['years'], x['state']) for x in (o or {}).get('states') or []]
-    main = [f for f in F if '+b' not in f]; room = 21000
+    top = lambda f: open(os.path.join(s.CACHE, f), encoding='utf8').readline().strip().replace('_', ' ')
+    main = list({top(f): f for f in F if '+b' not in f and f != i + '.txt'}.values()); first = top(i + '.txt'); main = [i + '.txt'] + [f for f in main if top(f) != first]
     for f in sorted(main, key=lambda f: ('timeline' in f, 'history' not in f)):
         n, _, r = open(os.path.join(s.CACHE, f), encoding='utf8').read().partition('\n'); n = n.replace('_', ' ')
         if f == i + '.txt': at = d.where(r)
         t = pick(s.text(r), SHORT * (8500 if 'history' in f else 3000 if 'timeline' in f else 6500) // 10, seen)
         if t: print(f'\n=== PAGE "{n}"\n' + t)
     for title, want, room in (('DAILY LIFE: language, religion, food, clothes, work, money, numbers', DAY, 2400 * SHORT // 10), ('PEOPLE of the city (candidates for known_people; some sentences repeat)', WHO, 2200 * SHORT // 10)):
-        rows = []
+        rows = []; had = set()
         for f in main:
             n, _, r = open(os.path.join(s.CACHE, f), encoding='utf8').read().partition('\n'); head = ''
             for l in s.text(r).split('\n'):
@@ -56,7 +57,7 @@ def digest(i):
                     k = s.fold(x)[:90]; old = AGE.search(LATE.sub('', x))
                     if k in seen and want is not WHO or LATE.search(x) or len(x) < 30 or not (old or OLDIE.search(head)) or re.search(r'20th|21st|contemporary|modern|sport|\b(?:is|are) (?:a|the|home|one|located|currently)\b', head + x) or want is WHO and not (old and NAME.search(x)): continue
                     v = len(set(m.lower() for m in want.findall(x))) + (1 if old else 0)
-                    if want.search(x): rows.append((v, len(rows), n.replace('_', ' '), x[:380], k))
+                    if want.search(x) and k not in had: had.add(k); rows.append((v, len(rows), n.replace('_', ' '), x[:380], k))
         used = 0; keep = []
         for q in sorted(rows, key=lambda q: (-q[0], q[1])):
             if used + len(q[3]) < room: used += len(q[3]); keep.append(q); seen.add(q[4])

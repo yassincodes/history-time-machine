@@ -1,5 +1,5 @@
 {
- "about": "Who stood by whom, who held what, and how power moved. Written so far for 271 cities.",
+ "about": "Who stood by whom, who held what, and how power moved. Written so far for 275 cities.",
  "cities": [
   "baghdad",
   "rome",
@@ -271,7 +271,11 @@
   "lubeck",
   "stuttgart",
   "ceuta",
-  "christchurch"
+  "christchurch",
+  "norwich",
+  "catania",
+  "rimini",
+  "kuala-lumpur"
  ],
  "kinds_of_tie": {
   "parent": "from is the mother or father of to",
@@ -2441,7 +2445,24 @@
   "edward-jollie": {"name": "Edward Jollie", "life": null, "city": ["christchurch"], "src": ["s648"], "ruled_or_lived_in": null},
   "william-deans": {"name": "William Deans", "life": null, "city": ["christchurch"], "src": ["s647"], "ruled_or_lived_in": null},
   "john-deans": {"name": "John Deans", "life": null, "city": ["christchurch"], "src": ["s647"], "ruled_or_lived_in": null},
-  "waitaha": {"name": "Waitaha", "life": null, "city": ["christchurch"], "src": ["s647"], "ruled_or_lived_in": null}
+  "waitaha": {"name": "Waitaha", "life": null, "city": ["christchurch"], "src": ["s647"], "ruled_or_lived_in": null},
+  "anthony-de-solempne": {"name": "Anthony de Solempne", "life": null, "city": ["norwich"], "src": ["s649"], "ruled_or_lived_in": null},
+  "thomas-bignold": {"name": "Thomas Bignold", "life": null, "city": ["norwich"], "src": ["s649"], "ruled_or_lived_in": null},
+  "augustine-steward": {"name": "Augustine Steward", "life": null, "city": ["norwich"], "src": ["s650"], "ruled_or_lived_in": null},
+  "william-appleyard": {"name": "William Appleyard", "life": null, "city": ["norwich"], "src": ["s651"], "ruled_or_lived_in": null},
+  "francis-cock": {"name": "Francis Cock", "life": null, "city": ["norwich"], "src": ["s652"], "ruled_or_lived_in": null},
+  "alfonso-v": {"name": "Alfonso V", "life": null, "city": ["catania"], "src": ["s653"], "ruled_or_lived_in": null},
+  "giuseppe-garibaldi": {"name": "Giuseppe Garibaldi", "life": null, "city": ["catania"], "src": ["s653"], "ruled_or_lived_in": null},
+  "frederick-ii": {"name": "Frederick II", "life": null, "city": ["catania"], "src": ["s654"], "ruled_or_lived_in": null},
+  "roberto-malatesta": {"name": "Roberto Malatesta", "life": null, "city": ["rimini"], "src": ["s655"], "ruled_or_lived_in": null},
+  "pandolfo-iv-malatesta": {"name": "Pandolfo IV Malatesta", "life": null, "city": ["rimini"], "src": ["s655"], "ruled_or_lived_in": null},
+  "cesare-borgia-rimini": {"name": "Cesare Borgia", "life": null, "city": ["rimini"], "src": ["s655"], "ruled_or_lived_in": null},
+  "malatesta-da-verucchio": {"name": "Malatesta da Verucchio", "life": null, "city": ["rimini"], "src": ["s655"], "ruled_or_lived_in": null},
+  "raja-asal": {"name": "Raja Asal", "life": null, "city": ["kuala-lumpur"], "src": ["s657"], "ruled_or_lived_in": null},
+  "raja-mahdi": {"name": "Raja Mahdi", "life": null, "city": ["kuala-lumpur"], "src": ["s657"], "ruled_or_lived_in": null},
+  "yap-ah-loy": {"name": "Yap Ah Loy", "life": null, "city": ["kuala-lumpur"], "src": ["s657"], "ruled_or_lived_in": null},
+  "frank-swettenham": {"name": "Frank Swettenham", "life": null, "city": ["kuala-lumpur"], "src": ["s657"], "ruled_or_lived_in": null},
+  "tengku-kudin": {"name": "Tengku Kudin", "life": null, "city": ["kuala-lumpur"], "src": ["s657"], "ruled_or_lived_in": null}
  },
  "groups": {
   "barmakids": {"name": "The Barmakids", "kind": "family of viziers", "city": ["baghdad"], "src": ["s48"]},
@@ -3195,7 +3216,20 @@
   "banu-al-azafi": {"name": "Banu al-Azafi", "kind": "family", "city": ["ceuta"], "src": ["s646"]},
   "marinid-sultanate": {"name": "Marinid Sultanate", "kind": "state", "city": ["ceuta"], "src": ["s646"]},
   "canterbury-association": {"name": "Canterbury Association", "kind": "society", "city": ["christchurch"], "src": ["s647"]},
-  "kati-mamoe": {"name": "Kāti Māmoe", "kind": "people", "city": ["christchurch"], "src": ["s647"]}
+  "kati-mamoe": {"name": "Kāti Māmoe", "kind": "people", "city": ["christchurch"], "src": ["s647"]},
+  "robert-kett-s-rebels": {"name": "Robert Kett's rebels", "kind": "rebel army", "city": ["norwich"], "src": ["s649"]},
+  "norwich-city-corporation": {"name": "Norwich City Corporation", "kind": "city council", "city": ["norwich"], "src": ["s649"]},
+  "norwich-union-society": {"name": "Norwich Union Society", "kind": "society", "city": ["norwich"], "src": ["s649"]},
+  "flemish-and-walloon-strangers": {"name": "Flemish and Walloon strangers", "kind": "immigrant community", "city": ["norwich"], "src": ["s649"]},
+  "angevins": {"name": "Angevins", "kind": "dynasty", "city": ["catania"], "src": ["s653"]},
+  "kingdom-of-sicily": {"name": "Kingdom of Sicily", "kind": "kingdom", "city": ["catania"], "src": ["s653"]},
+  "kingdom-of-the-two-sicilies": {"name": "Kingdom of the Two Sicilies", "kind": "kingdom", "city": ["catania"], "src": ["s653"]},
+  "bishops-of-catania": {"name": "Bishops of Catania", "kind": "bishopric", "city": ["catania"], "src": ["s653"]},
+  "siciliae-studium-generale": {"name": "Siciliae Studium Generale", "kind": "university", "city": ["catania"], "src": ["s653"]},
+  "house-of-malatesta": {"name": "House of Malatesta", "kind": "noble house", "city": ["rimini"], "src": ["s655"]},
+  "papal-states": {"name": "Papal States", "kind": "state", "city": ["rimini"], "src": ["s655"]},
+  "republic-of-venice": {"name": "Republic of Venice", "kind": "state", "city": ["rimini"], "src": ["s655"]},
+  "british-straits-settlements": {"name": "British Straits Settlements", "kind": "colony", "city": ["kuala-lumpur"], "src": ["s657"]}
  },
  "power": [
   {"who": "yahya-the-barmakid", "holds": ["office"], "city": "baghdad", "years": [786, 803], "what": "chief minister of Harun", "src": ["s7"]},
@@ -8667,7 +8701,157 @@
    "sure": "accepted",
    "src": ["s648"]
   },
-  {"from": "william-deans", "tie": "sibling", "to": "john-deans", "city": "christchurch", "years": null, "what": "farmed together", "sure": "accepted", "src": ["s647"]}
+  {"from": "william-deans", "tie": "sibling", "to": "john-deans", "city": "christchurch", "years": null, "what": "farmed together", "sure": "accepted", "src": ["s647"]},
+  {
+   "from": "anthony-de-solempne",
+   "tie": "member",
+   "to": "flemish-and-walloon-strangers",
+   "city": "norwich",
+   "years": [1567, 1567],
+   "what": "came with the strangers and brought printing",
+   "sure": "accepted",
+   "src": ["s649"]
+  },
+  {
+   "from": "thomas-bignold",
+   "tie": "member",
+   "to": "norwich-union-society",
+   "city": "norwich",
+   "years": [1797, 1797],
+   "what": "founded the first society",
+   "sure": "accepted",
+   "src": ["s649"]
+  },
+  {
+   "from": "augustine-steward",
+   "tie": "serves",
+   "to": "norwich-city-corporation",
+   "city": "norwich",
+   "years": [1540, 1544],
+   "what": "as mayor bought the Blackfriars site",
+   "sure": "accepted",
+   "src": ["s650"]
+  },
+  {
+   "from": "william-appleyard",
+   "tie": "serves",
+   "to": "norwich-city-corporation",
+   "city": "norwich",
+   "years": [1407, 1413],
+   "what": "as the first Mayor gave the tree for the Guildhall",
+   "sure": "accepted",
+   "src": ["s651"]
+  },
+  {
+   "from": "francis-cock",
+   "tie": "serves",
+   "to": "norwich-city-corporation",
+   "city": "norwich",
+   "years": [1627, 1627],
+   "what": "became mayor",
+   "sure": "accepted",
+   "src": ["s652"]
+  },
+  {
+   "from": "alfonso-v",
+   "tie": "patron",
+   "to": "siciliae-studium-generale",
+   "city": "catania",
+   "years": [1434, 1434],
+   "what": "founded the university",
+   "sure": "accepted",
+   "src": ["s653"]
+  },
+  {
+   "from": "giuseppe-garibaldi",
+   "tie": "overthrew",
+   "to": "kingdom-of-the-two-sicilies",
+   "city": "catania",
+   "years": [1860, 1860],
+   "what": "conquered Sicily",
+   "sure": "accepted",
+   "src": ["s653"]
+  },
+  {
+   "from": "frederick-ii",
+   "tie": "dismissed",
+   "to": "bishops-of-catania",
+   "city": "catania",
+   "years": [1232, 1232],
+   "what": "made Catania a royal city, ending the bishops' dominance",
+   "sure": "accepted",
+   "src": ["s653"]
+  },
+  {
+   "from": "roberto-malatesta",
+   "tie": "parent",
+   "to": "pandolfo-iv-malatesta",
+   "city": "rimini",
+   "years": [1482, 1500],
+   "what": "Pandolfo IV is his son",
+   "sure": "accepted",
+   "src": ["s655"]
+  },
+  {
+   "from": "pandolfo-iv-malatesta",
+   "tie": "rival",
+   "to": "cesare-borgia-rimini",
+   "city": "rimini",
+   "years": [1500, 1500],
+   "what": "Borgia ousts him from the city",
+   "sure": "accepted",
+   "src": ["s655"]
+  },
+  {
+   "from": "malatesta-da-verucchio",
+   "tie": "member",
+   "to": "house-of-malatesta",
+   "city": "rimini",
+   "years": [1239, 1239],
+   "what": "named podesta in 1239",
+   "sure": "accepted",
+   "src": ["s656"]
+  },
+  {
+   "from": "roberto-malatesta",
+   "tie": "serves",
+   "to": "papal-states",
+   "city": "rimini",
+   "years": [1482, 1482],
+   "what": "commands the pontifical army under Sixtus IV",
+   "sure": "accepted",
+   "src": ["s655"]
+  },
+  {
+   "from": "raja-asal",
+   "tie": "allied",
+   "to": "raja-mahdi",
+   "city": "kuala-lumpur",
+   "years": [1872, 1872],
+   "what": "switched sides to Raja Mahdi",
+   "sure": "accepted",
+   "src": ["s657"]
+  },
+  {
+   "from": "frank-swettenham",
+   "tie": "serves",
+   "to": "british-straits-settlements",
+   "city": "kuala-lumpur",
+   "years": [1884, 1884],
+   "what": "British Resident who improves the town",
+   "sure": "accepted",
+   "src": ["s657"]
+  },
+  {
+   "from": "tengku-kudin",
+   "tie": "allied",
+   "to": "yap-ah-loy",
+   "city": "kuala-lumpur",
+   "years": [1873, 1873],
+   "what": "regained the town together",
+   "sure": "accepted",
+   "src": ["s657"]
+  }
  ],
  "turns": [
   {
@@ -10427,7 +10611,61 @@
   },
   {"year": 931, "city": "ceuta", "from": "caliphate-of-cordoba", "to": "banu-isam", "how": "cession", "what": "The last ruler abdicates to the caliph.", "src": ["s646"]},
   {"year": 1415, "city": "ceuta", "from": "portugal-ceuta", "to": "marinid-sultanate", "how": "conquest", "what": "The city is taken.", "src": ["s646"]},
-  {"year": 1500, "city": "christchurch", "from": "kati-mamoe", "to": "waitaha", "how": "conquest", "what": "Control of much of Canterbury changes.", "src": ["s647"]}
+  {"year": 1500, "city": "christchurch", "from": "kati-mamoe", "to": "waitaha", "how": "conquest", "what": "Control of much of Canterbury changes.", "src": ["s647"]},
+  {
+   "year": 1549,
+   "city": "norwich",
+   "from": "robert-kett-s-rebels",
+   "to": "norwich-city-corporation",
+   "how": "conquest",
+   "what": "Kett's rebels take control of the city on 29 July 1549.",
+   "src": ["s649"]
+  },
+  {
+   "year": 1299,
+   "city": "catania",
+   "from": "angevins",
+   "to": "kingdom-of-sicily",
+   "how": "conquest",
+   "what": "an Angevin army captures the city after the civil revolt",
+   "src": ["s653"]
+  },
+  {
+   "year": 1860,
+   "city": "catania",
+   "from": "giuseppe-garibaldi",
+   "to": "kingdom-of-the-two-sicilies",
+   "how": "conquest",
+   "what": "conquers Sicily for Piedmont",
+   "src": ["s653"]
+  },
+  {
+   "year": 1500,
+   "city": "rimini",
+   "from": "cesare-borgia-rimini",
+   "to": "house-of-malatesta",
+   "how": "conquest",
+   "what": "ousts Pandolfo IV and takes Rimini",
+   "src": ["s655"]
+  },
+  {
+   "year": 1503,
+   "city": "rimini",
+   "from": "republic-of-venice",
+   "to": "papal-states",
+   "how": "conquest",
+   "what": "Venice holds the city 1503 to 1509, then Pope Julius II retakes it",
+   "src": ["s655"]
+  },
+  {
+   "year": 1873,
+   "city": "kuala-lumpur",
+   "from": "yap-ah-loy",
+   "to": "raja-mahdi",
+   "how": "conquest",
+   "what": "with Tengku Kudin and Pahang Malays, regains the town",
+   "src": ["s657"]
+  }
  ],
  "sources": {
   "s1": {"title": "Al-Mansur (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Al-Mansur"},
@@ -11080,6 +11318,15 @@
   "s645": {"title": "Rosenstein Palace (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Rosenstein_Palace"},
   "s646": {"title": "Ceuta (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Ceuta"},
   "s647": {"title": "Christchurch (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Christchurch"},
-  "s648": {"title": "History of Christchurch (Wikipedia)", "url": "https://en.wikipedia.org/wiki/History_of_Christchurch"}
+  "s648": {"title": "History of Christchurch (Wikipedia)", "url": "https://en.wikipedia.org/wiki/History_of_Christchurch"},
+  "s649": {"title": "Norwich (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Norwich"},
+  "s650": {"title": "St Andrew's and Blackfriars' Hall (Wikipedia)", "url": "https://en.wikipedia.org/wiki/St_Andrew%27s_and_Blackfriars%27_Hall"},
+  "s651": {"title": "Norwich Guildhall (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Norwich_Guildhall"},
+  "s652": {"title": "Strangers' Hall (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Strangers%27_Hall"},
+  "s653": {"title": "Catania (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Catania"},
+  "s654": {"title": "Timeline of Catania (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Timeline_of_Catania"},
+  "s655": {"title": "Rimini (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Rimini"},
+  "s656": {"title": "House of Malatesta (Wikipedia)", "url": "https://en.wikipedia.org/wiki/House_of_Malatesta"},
+  "s657": {"title": "Kuala Lumpur (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Kuala_Lumpur"}
  }
 }
