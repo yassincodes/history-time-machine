@@ -1,0 +1,295 @@
+{
+ "id": "dundee",
+ "name": "Dundee",
+ "at": [56.4606, -2.97],
+ "years": [1179, 1900],
+ "about": "A port on the Tay, a burgh from the late 12th century, that became the world centre of the jute industry.",
+ "eras": [
+  {
+   "years": [1179, 1295],
+   "title": "A new burgh and trading port",
+   "state": "Kingdom of Scotland",
+   "leaders": [
+    {"name": "William the Lion", "title": "King", "years": [1165, 1214], "did": null, "src": ["s5"]},
+    {"name": "Alexander", "title": "King", "years": [1214, 1249], "did": null, "src": ["s5"]},
+    {"name": "Alexander III of Scotland", "title": "King", "years": [1249, 1286], "did": null, "src": ["s5"]},
+    {"name": "Margaret, Maid of Norway", "title": "Queen", "years": [1286, 1290], "did": null, "src": ["s5"]},
+    {"name": "John of Scotland", "title": "King", "years": [1292, 1296], "did": null, "src": ["s5"]}
+   ],
+   "known_people": [
+    {
+     "name": "David, Earl of Huntingdon",
+     "title": "lord of the burgh",
+     "years": null,
+     "did": "Received Dundee from his brother King William and founded St Mary's church.",
+     "src": ["s1"]
+    },
+    {"name": "Dervorguilla", "title": "heiress", "years": null, "did": "Held a share of the burgh and passed it to her son John Balliol.", "src": ["s2"]}
+   ],
+   "people": {"count": null, "language": null, "religion": null, "food": null, "clothes": null, "work": "export of raw wool, sea trade", "money": null, "src": ["s1"]},
+   "city": {"look": "A small port with a castle and a parish church.", "has": ["harbour"], "area_km2": null},
+   "standing": ["dundee-parish-church-st-mary-s"],
+   "events": [
+    {"year": 1180, "what": "King William grants Dundee to his brother David (1179 to 1182).", "src": ["s2"]},
+    {"year": 1237, "what": "The burgh is divided among three sisters.", "src": ["s2"]},
+    {"year": 1292, "what": "Dundee becomes a royal burgh at John Balliol's coronation.", "src": ["s1"]}
+   ],
+   "src": ["s1"]
+  },
+  {
+   "years": [1296, 1326],
+   "title": "War with England, occupation and destruction of the castle",
+   "state": "contested",
+   "leaders": [
+    {"name": "John of Scotland", "title": "King", "years": [1292, 1296], "did": null, "src": ["s5"]},
+    {"name": "Robert I of Scotland", "title": "King", "years": [1306, 1329], "did": null, "src": ["s5"]}
+   ],
+   "known_people": [
+    {"name": "William Wallace", "title": "Scottish leader", "years": null, "did": "His forces retook the castle by siege in 1297.", "src": ["s2"]},
+    {
+     "name": "Robert the Bruce",
+     "title": "king of Scots",
+     "years": null,
+     "did": "Won back the town in 1312, destroyed the castle and renewed its charters.",
+     "src": ["s1"]
+    }
+   ],
+   "people": {"count": null, "language": null, "religion": null, "food": null, "clothes": null, "work": null, "money": null},
+   "city": {"look": "A war-worn town.", "has": ["harbour"], "area_km2": null},
+   "standing": ["dundee-parish-church-st-mary-s"],
+   "events": [{"year": 1296, "what": "Edward I occupies the castle.", "src": ["s2"]}, {"year": 1312, "what": "Bruce recaptures the town.", "src": ["s1"]}],
+   "src": ["s1"]
+  },
+  {
+   "years": [1327, 1546],
+   "title": "A wool port that turns to making cloth",
+   "state": "Kingdom of Scotland",
+   "leaders": [
+    {"name": "Robert I of Scotland", "title": "King", "years": [1306, 1329], "did": null, "src": ["s5"]},
+    {"name": "David II of Scotland", "title": "King", "years": [1329, 1371], "did": null, "src": ["s5"]},
+    {"name": "Robert II of Scotland", "title": "King", "years": [1371, 1390], "did": null, "src": ["s5"]},
+    {"name": "Robert III of Scotland", "title": "King", "years": [1390, 1406], "did": null, "src": ["s5"]},
+    {"name": "James I of Scotland", "title": "King", "years": [1406, 1437], "did": null, "src": ["s5"]},
+    {"name": "James II of Scotland", "title": "King", "years": [1437, 1460], "did": null, "src": ["s5"]},
+    {"name": "James III of Scotland", "title": "King", "years": [1460, 1488], "did": null, "src": ["s5"]},
+    {"name": "James IV of Scotland", "title": "King", "years": [1488, 1513], "did": null, "src": ["s5"]},
+    {"name": "James V of Scotland", "title": "King", "years": [1513, 1542], "did": null, "src": ["s5"]},
+    {"name": "Mary, Queen of Scots", "title": "Queen", "years": [1542, 1567], "did": null, "src": ["s5"]}
+   ],
+   "known_people": [
+    {"name": "James Wedderburn", "title": "poet and playwright", "years": [1495, 1553], "did": "A writer of Dundee.", "src": ["s2"]},
+    {"name": "John Wedderburn", "title": "poet and theologian", "years": [1505, 1553], "did": "A reforming writer of Dundee.", "src": ["s2"]},
+    {"name": "Robert Wedderburn", "title": "poet and vicar", "years": [1510, 1555], "did": "A writer of Dundee.", "src": ["s2"]}
+   ],
+   "people": {
+    "count": null,
+    "language": null,
+    "religion": "Catholic church with St Mary's",
+    "food": null,
+    "clothes": null,
+    "work": "raw wool export, then finished textiles",
+    "money": null,
+    "src": ["s1"]
+   },
+   "city": {"look": "A walled church tower over a busy port.", "has": ["harbour"], "area_km2": null},
+   "standing": ["dundee-parish-church-st-mary-s", "old-steeple"],
+   "events": [
+    {"year": 1327, "what": "Bruce renews the lost charters.", "src": ["s1"]},
+    {"year": 1475, "what": "By the late 15th century the Old Steeple stands at St Mary's.", "src": ["s1"]},
+    {"year": 1543, "what": "The Rough Wooing brings war to the burgh.", "src": ["s1"]}
+   ],
+   "src": ["s1"]
+  },
+  {
+   "years": [1547, 1659],
+   "title": "English occupation, Reformation and sack",
+   "state": "Kingdom of Scotland",
+   "leaders": [
+    {"name": "Mary, Queen of Scots", "title": "Queen", "years": [1542, 1567], "did": null, "src": ["s5"]},
+    {"name": "James VI and I", "title": "King", "years": [1587, 1625], "did": null, "src": ["s5"]},
+    {"name": "Charles I of England", "title": "King", "years": [1625, 1649], "did": null, "src": ["s5"]}
+   ],
+   "known_people": [
+    {"name": "William Christison", "title": "minister", "years": null, "did": "Minister of Dundee from 1560.", "src": ["s3"]},
+    {"name": "David Ferguson", "title": "reformer", "years": null, "did": "A reformer connected with the town.", "src": ["s2"]}
+   ],
+   "people": {"count": null, "language": null, "religion": "Protestant, Presbyterian", "food": null, "clothes": null, "work": null, "money": null, "src": ["s1"]},
+   "city": {"look": "Friary grounds turned to graveyards and tower houses and castles nearby.", "has": ["harbour"], "area_km2": null},
+   "standing": ["dundee-parish-church-st-mary-s", "old-steeple", "claypotts-castle"],
+   "events": [
+    {"year": 1547, "what": "English forces under Andrew Dudley occupy the town.", "src": ["s1"]},
+    {"year": 1560, "what": "In the Reformation the friaries are sacked and become burial grounds, such as the Howff.", "src": ["s1"]},
+    {"year": 1651, "what": "George Monck's army storms and destroys the town.", "src": ["s1"]}
+   ],
+   "src": ["s1"]
+  },
+  {
+   "years": [1660, 1792],
+   "title": "Recovery, Jacobite risings and the start of bounty-fed linen and whaling",
+   "state": "Kingdom of Scotland, then Great Britain",
+   "leaders": [
+    {"name": "Charles II of England", "title": "King", "years": [1660, 1685], "did": null, "src": ["s5"]},
+    {"name": "James II of England", "title": "King", "years": [1685, 1688], "did": null, "src": ["s5"]},
+    {"name": "Mary II of England", "title": "Queen", "years": [1689, 1694], "did": null, "src": ["s5"]},
+    {"name": "William III of England", "title": "King", "years": [1694, 1702], "did": null, "src": ["s5"]},
+    {"name": "Anne of Great Britain", "title": "Queen", "years": [1702, 1707], "did": null, "src": ["s5"]},
+    {"name": "Anne of Great Britain", "title": "Queen", "years": [1707, 1714], "did": null, "src": ["s6"]},
+    {"name": "George I of Great Britain", "title": "King", "years": [1714, 1727], "did": null, "src": ["s6"]},
+    {"name": "George II of Great Britain", "title": "King", "years": [1727, 1760], "did": null, "src": ["s6"]},
+    {"name": "George III of Great Britain", "title": "King", "years": [1760, 1801], "did": null, "src": ["s6"]}
+   ],
+   "known_people": [
+    {"name": "John Graham of Claverhouse", "title": "Jacobite commander", "years": null, "did": "Raised the Stuart standard on Dundee Law in 1689.", "src": ["s1"]},
+    {"name": "Adam Duncan", "title": "admiral", "years": [1731, 1804], "did": "A notable son of the town who beat the Dutch at Camperdown.", "src": ["s1"]},
+    {"name": "James Francis Edward Stuart", "title": "Jacobite claimant", "years": null, "did": "Made a public entry into the town in 1716.", "src": ["s1"]}
+   ],
+   "people": {
+    "count": [{"min": 12400, "max": 12400, "year": 1751}],
+    "language": null,
+    "religion": null,
+    "food": "marmalade later becomes a famous product",
+    "clothes": null,
+    "work": "linen (Osnaburg), whaling",
+    "money": "government bounties on linen export",
+    "src": ["s1"]
+   },
+   "city": {"look": "A port with whalers and weaving.", "has": ["harbour"], "area_km2": null},
+   "standing": ["dundee-parish-church-st-mary-s", "old-steeple", "claypotts-castle"],
+   "events": [
+    {"year": 1689, "what": "The Stuart standard is raised on Dundee Law.", "src": ["s1"]},
+    {"year": 1716, "what": "The Old Pretender enters the town.", "src": ["s1"]},
+    {"year": 1753, "what": "Whaling from the port begins.", "src": ["s1"]}
+   ],
+   "src": ["s1"]
+  },
+  {
+   "years": [1793, 1900],
+   "title": "The world's jute capital",
+   "state": "Great Britain, then United Kingdom",
+   "leaders": [
+    {"name": "George III of Great Britain", "title": "King", "years": [1760, 1801], "did": null, "src": ["s6"]},
+    {"name": "George III of Great Britain", "title": "King", "years": [1801, 1820], "did": null, "src": ["s7"]},
+    {"name": "George IV of the United Kingdom", "title": "King", "years": [1820, 1830], "did": null, "src": ["s7"]},
+    {"name": "William IV", "title": "King", "years": [1830, 1837], "did": null, "src": ["s7"]},
+    {"name": "Victoria", "title": "Queen", "years": [1837, 1900], "did": null, "src": ["s7"]}
+   ],
+   "known_people": [
+    {"name": "Janet Keiller", "title": "maker of marmalade", "years": null, "did": "Said to have invented Dundee marmalade in 1797.", "src": ["s2"]},
+    {"name": "George Mealmaker", "title": "weaver, radical organiser and writer", "years": [1768, 1808], "did": "Organised radicals.", "src": ["s2"]},
+    {"name": "Mary Ann Baxter", "title": "benefactor", "years": null, "did": "Co-founded University College in 1881.", "src": ["s1"]},
+    {"name": "George Gilfillan", "title": "author, poet and pastor", "years": [1813, 1878], "did": "Preached to a Secession congregation here.", "src": ["s2"]},
+    {"name": "Robert Murray M'Cheyne", "title": "minister", "years": [1813, 1843], "did": "Served St Peter's Church from 1838.", "src": ["s2"]},
+    {"name": "George Gilbert Scott", "title": "architect", "years": null, "did": "Built St Paul's church from 1853.", "src": ["s1"]}
+   ],
+   "people": {
+    "count": [{"min": 30500, "max": 30500, "year": 1821}, {"min": 60551, "max": 60551, "year": 1841}],
+    "language": "English",
+    "religion": "Presbyterian churches, Catholics, Episcopalians and a Jewish congregation from 1878",
+    "food": "marmalade",
+    "clothes": null,
+    "work": "jute and linen mills, whaling, shipbuilding",
+    "money": null,
+    "src": ["s1"]
+   },
+   "city": {"look": "Great mills and chimneys, docks full of ships, crowded housing.", "has": ["harbour"], "area_km2": null},
+   "standing": ["dundee-parish-church-st-mary-s", "old-steeple", "st-paul-s-cathedral-dundee", "st-andrew-s-cathedral-dundee", "claypotts-castle", "camperdown-works"],
+   "events": [
+    {"year": 1793, "what": "The first flax mills appear.", "src": ["s2"]},
+    {"year": 1844, "what": "Queen Victoria lands at the harbour.", "src": ["s2"]},
+    {"year": 1878, "what": "The first Tay Rail Bridge is opened.", "src": ["s1"]},
+    {"year": 1883, "what": "University College begins teaching.", "src": ["s1"]}
+   ],
+   "src": ["s1"]
+  }
+ ],
+ "places": [
+  {
+   "id": "dundee-parish-church-st-mary-s",
+   "name": "Dundee Parish Church (St Mary's)",
+   "kind": "church",
+   "years": [1190, 1900],
+   "where": {"text": "in the centre", "near": "center", "metres": 158, "bearing": 231},
+   "size": {"width": null, "depth": null, "height": null, "text": null},
+   "made_of": null,
+   "look": "church with old steeple",
+   "changes": [{"year": 1844, "what": "Rebuilt after a fire by William Burn.", "src": ["s1"]}],
+   "sure": {"level": "documented", "why": "founded 1190"},
+   "src": ["s3"]
+  },
+  {
+   "id": "old-steeple",
+   "name": "Old Steeple",
+   "kind": "tower",
+   "years": [1475, 1900],
+   "where": {"text": "at St Mary's", "near": "center", "metres": 228, "bearing": 234},
+   "size": {"width": null, "depth": null, "height": 50, "text": null},
+   "made_of": null,
+   "look": "medieval tower",
+   "changes": [],
+   "sure": {"level": "documented", "why": "completed in the 1470s"},
+   "src": ["s1"]
+  },
+  {
+   "id": "st-paul-s-cathedral-dundee",
+   "name": "St Paul's Cathedral, Dundee",
+   "kind": "cathedral",
+   "years": [1855, 1900],
+   "where": {"text": "High Street, on the castle site", "near": "center", "metres": 129, "bearing": 65},
+   "size": {"width": null, "depth": null, "height": null, "text": null},
+   "made_of": null,
+   "look": "Gothic Revival",
+   "changes": [],
+   "sure": {"level": "documented", "why": "built 1853 to 1855"},
+   "src": ["s4"]
+  },
+  {
+   "id": "st-andrew-s-cathedral-dundee",
+   "name": "St Andrew's Cathedral, Dundee",
+   "kind": "cathedral",
+   "years": [1836, 1900],
+   "where": {"text": "Nethergate", "near": "center", "metres": 462, "bearing": 220},
+   "size": {"width": null, "depth": null, "height": null, "text": null},
+   "made_of": null,
+   "look": null,
+   "changes": [],
+   "sure": {"level": "documented", "why": "built 1835 to 1836"},
+   "src": ["s1"]
+  },
+  {
+   "id": "claypotts-castle",
+   "name": "Claypotts Castle",
+   "kind": "castle",
+   "years": [1588, 1900],
+   "where": {"text": "West Ferry", "near": "center", "metres": 0, "bearing": 0},
+   "size": {"width": null, "depth": null, "height": null, "text": null},
+   "made_of": ["stone"],
+   "look": "Z-plan castle",
+   "changes": [],
+   "sure": {"level": "documented", "why": "built 1569 to 1588"},
+   "src": ["s1"]
+  },
+  {
+   "id": "camperdown-works",
+   "name": "Camperdown Works",
+   "kind": "jute works",
+   "years": [1850, 1900],
+   "where": {"text": "Lochee", "near": "center", "metres": 0, "bearing": 0},
+   "size": {"width": null, "depth": null, "height": null, "text": null},
+   "made_of": null,
+   "look": "one of Europe's largest jute works",
+   "changes": [],
+   "sure": {"level": "documented", "why": "begun about 1850"},
+   "src": ["s1"]
+  }
+ ],
+ "open": ["Where did the reported battle of 834 near Pitalpin really take place?", "What was the settlement called before it was Dundee?"],
+ "sources": {
+  "s1": {"title": "Dundee (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Dundee"},
+  "s2": {"title": "History of Dundee (Wikipedia)", "url": "https://en.wikipedia.org/wiki/History_of_Dundee"},
+  "s3": {"title": "Dundee Parish Church (St Mary's) (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Dundee_Parish_Church_(St_Mary%27s)"},
+  "s4": {"title": "St Paul's Cathedral, Dundee (Wikipedia)", "url": "https://en.wikipedia.org/wiki/St_Paul%27s_Cathedral,_Dundee"},
+  "s5": {"title": "Rulers: Kingdom of Scotland", "url": "https://www.wikidata.org/wiki/Q230791"},
+  "s6": {"title": "Rulers: Great Britain", "url": "https://www.wikidata.org/wiki/Q161885"},
+  "s7": {"title": "Rulers: United Kingdom", "url": "https://www.wikidata.org/wiki/Q174193"}
+ }
+}

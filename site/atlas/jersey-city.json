@@ -1,0 +1,257 @@
+{
+ "id": "jersey-city",
+ "name": "Jersey City",
+ "at": [40.71, -74.06],
+ "years": [1630, 1900],
+ "about": "A city on the west bank of the Hudson, begun as Dutch farms and ferry landing, that grew with canal, railway and industry.",
+ "eras": [
+  {
+   "years": [1630, 1663],
+   "title": "Dutch patroonship, farms and the village of Bergen",
+   "state": "New Netherland",
+   "leaders": [
+    {"name": "Peter Minuit", "title": "Director", "years": [1626, 1631], "did": null, "src": ["s4"]},
+    {"name": "Sebastiaen Jansen Krol", "title": "Director", "years": [1631, 1633], "did": null, "src": ["s4"]},
+    {"name": "Wouter van Twiller", "title": "Director", "years": [1633, 1637], "did": null, "src": ["s4"]},
+    {"name": "Willem Kieft", "title": "Director", "years": [1637, 1646], "did": null, "src": ["s4"]},
+    {"name": "Peter Stuyvesant", "title": "Director", "years": [1647, 1664], "did": null, "src": ["s4"]}
+   ],
+   "known_people": [
+    {"name": "Michael Pauw", "title": "patroon", "years": null, "did": "Bought the land from the Lenape, neglected to settle it and sold it back in 1633.", "src": ["s1"]},
+    {"name": "Cornelius Henrick Van Vorst", "title": "superintendent", "years": null, "did": "Settled at Harsimus Cove in 1634.", "src": ["s1"]},
+    {"name": "Willem Kieft", "title": "director-general", "years": null, "did": "Pressed the Lenape and ordered the massacre at Pavonia.", "src": ["s1"]},
+    {"name": "Peter Stuyvesant", "title": "director-general", "years": null, "did": "Chartered Bergen in 1660.", "src": ["s1"]}
+   ],
+   "people": {"count": null, "language": "Dutch and Lenape", "religion": null, "food": null, "clothes": null, "work": "farming", "money": "wampum", "src": ["s1"]},
+   "city": {"look": "A few farmhouses and a small village above the river.", "has": null, "area_km2": null},
+   "standing": [],
+   "events": [
+    {"year": 1633, "what": "The patroon sells his holdings back to the company.", "src": ["s1"]},
+    {"year": 1643, "what": "On Kieft's order Lenape, women and children among them, are massacred at Pavonia.", "src": ["s1"]},
+    {"year": 1660, "what": "Stuyvesant grants a charter to Bergen.", "src": ["s1"]}
+   ],
+   "src": ["s1"]
+  },
+  {
+   "years": [1664, 1775],
+   "title": "English rule, Bergen town and the Paulus Hook ferry",
+   "state": "British colonies",
+   "leaders": [
+    {"name": "Peter Stuyvesant", "title": "Director", "years": [1647, 1664], "did": null, "src": ["s4"]},
+    {"name": "Charles II of England", "title": "King", "years": [1660, 1685], "did": null, "src": ["s5"]},
+    {"name": "James II of England", "title": "King", "years": [1685, 1688], "did": null, "src": ["s5"]},
+    {"name": "Mary II of England", "title": "Queen", "years": [1689, 1694], "did": null, "src": ["s5"]},
+    {"name": "William III of England", "title": "King", "years": [1694, 1702], "did": null, "src": ["s5"]},
+    {"name": "Anne of Great Britain", "title": "Queen", "years": [1702, 1714], "did": null, "src": ["s5"]},
+    {"name": "George I of Great Britain", "title": "King", "years": [1714, 1727], "did": null, "src": ["s5"]},
+    {"name": "George II of Great Britain", "title": "King", "years": [1727, 1760], "did": null, "src": ["s5"]},
+    {"name": "George III of Great Britain", "title": "King", "years": [1760, 1776], "did": null, "src": ["s5"]}
+   ],
+   "known_people": [{"name": "Cornelius Van Vorst", "title": "ferry founder", "years": [1728, 1818], "did": "Started the Paulus Hook ferry in 1764.", "src": ["s1"]}],
+   "people": {
+    "count": null,
+    "language": "Dutch and English",
+    "religion": null,
+    "food": null,
+    "clothes": null,
+    "work": "farming, ferry and stage travel",
+    "money": null,
+    "src": ["s1"]
+   },
+   "city": {"look": "Dutch stone farmhouses and a ferry landing.", "has": null, "area_km2": null},
+   "standing": ["newkirk-house", "van-wagenen-house", "van-vorst-farmhouse"],
+   "events": [
+    {"year": 1683, "what": "Bergen becomes a town in Bergen County.", "src": ["s1"]},
+    {"year": 1714, "what": "Bergen is chartered again.", "src": ["s1"]},
+    {"year": 1764, "what": "A regular ferry runs from Paulus Hook to New York.", "src": ["s1"]}
+   ],
+   "src": ["s1"]
+  },
+  {
+   "years": [1776, 1837],
+   "title": "War, then a planned town and canal terminus",
+   "state": "United States",
+   "leaders": [
+    {"name": "George III of Great Britain", "title": "King", "years": [1760, 1776], "did": null, "src": ["s5"]},
+    {"name": "George Washington", "title": "President", "years": [1789, 1797], "did": null, "src": ["s6"]},
+    {"name": "John Adams", "title": "President", "years": [1797, 1801], "did": null, "src": ["s6"]},
+    {"name": "Thomas Jefferson", "title": "President", "years": [1801, 1809], "did": null, "src": ["s6"]},
+    {"name": "James Madison", "title": "President", "years": [1809, 1817], "did": null, "src": ["s6"]},
+    {"name": "James Monroe", "title": "President", "years": [1817, 1825], "did": null, "src": ["s6"]},
+    {"name": "John Quincy Adams", "title": "President", "years": [1825, 1829], "did": null, "src": ["s6"]},
+    {"name": "Andrew Jackson", "title": "President", "years": [1829, 1837], "did": null, "src": ["s6"]},
+    {"name": "Martin Van Buren", "title": "President", "years": [1837, 1841], "did": null, "src": ["s6"]}
+   ],
+   "known_people": [
+    {"name": "Anthony Dey", "title": "landowner and developer", "years": null, "did": "Held title to land bought at Paulus Hook with his cousins.", "src": ["s1"]},
+    {"name": "Richard Varick", "title": "former mayor of New York", "years": null, "did": "Joined in developing Paulus Hook.", "src": ["s1"]},
+    {"name": "John B. Coles", "title": "former state senator", "years": null, "did": "Laid out a grid at Harsimus around a park.", "src": ["s1"]},
+    {"name": "Isaac Edge", "title": "miller", "years": null, "did": "Opened a windmill grist mill on the waterfront in 1815.", "src": ["s1"]},
+    {"name": "Lafayette", "title": "French general", "years": null, "did": "Visited the Bergen area in 1824.", "src": ["s1"]}
+   ],
+   "people": {"count": null, "language": null, "religion": null, "food": null, "clothes": null, "work": "milling, ferry and canal trade", "money": null, "src": ["s1"]},
+   "city": {"look": "A gridded waterfront town with a windmill.", "has": ["harbour"], "area_km2": null},
+   "standing": ["newkirk-house", "van-wagenen-house", "van-vorst-farmhouse"],
+   "events": [
+    {"year": 1776, "what": "The British turn their ships towards Paulus Hook.", "src": ["s1"]},
+    {"year": 1808, "what": "A pest house opens as the first medical facility.", "src": ["s1"]},
+    {"year": 1834, "what": "The Morris Canal is extended to the town, 1834 to 1836.", "src": ["s1"]}
+   ],
+   "src": ["s1"]
+  },
+  {
+   "years": [1838, 1869],
+   "title": "An incorporated city of canal and rail",
+   "state": "United States",
+   "leaders": [
+    {"name": "Martin Van Buren", "title": "President", "years": [1837, 1841], "did": null, "src": ["s6"]},
+    {"name": "John Tyler", "title": "President", "years": [1841, 1845], "did": null, "src": ["s6"]},
+    {"name": "James K. Polk", "title": "President", "years": [1845, 1849], "did": null, "src": ["s6"]},
+    {"name": "Zachary Taylor", "title": "President", "years": [1849, 1850], "did": null, "src": ["s6"]},
+    {"name": "Millard Fillmore", "title": "President", "years": [1850, 1853], "did": null, "src": ["s6"]},
+    {"name": "Franklin Pierce", "title": "President", "years": [1853, 1857], "did": null, "src": ["s6"]},
+    {"name": "James Buchanan", "title": "President", "years": [1857, 1861], "did": null, "src": ["s6"]},
+    {"name": "Abraham Lincoln", "title": "President", "years": [1861, 1865], "did": null, "src": ["s6"]},
+    {"name": "Andrew Johnson", "title": "President", "years": [1865, 1869], "did": null, "src": ["s6"]},
+    {"name": "Ulysses S. Grant", "title": "President", "years": [1869, 1877], "did": null, "src": ["s6"]}
+   ],
+   "known_people": [{"name": "Dudley S. Gregory", "title": "first mayor", "years": null, "did": "Led the new city and co-founded a savings bank.", "src": ["s1"]}],
+   "people": {
+    "count": null,
+    "language": null,
+    "religion": "Christian churches and Catholic sisters",
+    "food": null,
+    "clothes": null,
+    "work": "shipping, banking",
+    "money": null,
+    "src": ["s1"]
+   },
+   "city": {"look": "A busy railway and canal port; a route for people escaping slavery.", "has": ["harbour"], "area_km2": null},
+   "standing": ["newkirk-house", "van-wagenen-house", "van-vorst-farmhouse"],
+   "events": [
+    {"year": 1838, "what": "Jersey City is incorporated.", "src": ["s1"]},
+    {"year": 1851, "what": "Van Vorst Township is annexed.", "src": ["s1"]},
+    {"year": 1864, "what": "The Sisters of St. Francis found a hospital.", "src": ["s1"]}
+   ],
+   "src": ["s1"]
+  },
+  {
+   "years": [1870, 1900],
+   "title": "Greater Jersey City",
+   "state": "United States",
+   "leaders": [
+    {"name": "Ulysses S. Grant", "title": "President", "years": [1869, 1877], "did": null, "src": ["s6"]},
+    {"name": "Rutherford B. Hayes", "title": "President", "years": [1877, 1881], "did": null, "src": ["s6"]},
+    {"name": "Chester A. Arthur", "title": "President", "years": [1881, 1885], "did": null, "src": ["s6"]},
+    {"name": "Grover Cleveland", "title": "President", "years": [1885, 1889], "did": null, "src": ["s6"]},
+    {"name": "Benjamin Harrison", "title": "President", "years": [1889, 1893], "did": null, "src": ["s6"]},
+    {"name": "Grover Cleveland", "title": "President", "years": [1893, 1897], "did": null, "src": ["s6"]},
+    {"name": "William McKinley", "title": "President", "years": [1897, 1900], "did": null, "src": ["s6"]}
+   ],
+   "known_people": [
+    {"name": "John Culver", "title": "engineer", "years": null, "did": "Directed the building of the city reservoirs.", "src": ["s1"]},
+    {"name": "Leonard J. Gordon", "title": "doctor and library trustee", "years": [1844, 1905], "did": "Drove the founding of the public library.", "src": ["s1"]},
+    {"name": "Orestes Cleveland", "title": "mayor", "years": null, "did": "Appointed the first library board.", "src": ["s1"]}
+   ],
+   "people": {
+    "count": null,
+    "language": "English, with Polish and other immigrant tongues",
+    "religion": "Catholic and Protestant",
+    "food": null,
+    "clothes": null,
+    "work": "port, railways, banking",
+    "money": null,
+    "src": ["s1"]
+   },
+   "city": {"look": "Dense streets, rail yards and wharves, with the statue across the water.", "has": ["harbour"], "area_km2": null},
+   "standing": ["newkirk-house", "van-wagenen-house", "van-vorst-farmhouse", "reservoir-no-3", "statue-of-liberty"],
+   "events": [
+    {"year": 1870, "what": "Bergen City and Hudson City are annexed.", "src": ["s1"]},
+    {"year": 1872, "what": "Saint Peter's College is chartered by the Jesuits.", "src": ["s1"]},
+    {"year": 1886, "what": "The Statue of Liberty is set up in the harbour nearby.", "src": ["s1"]},
+    {"year": 1891, "what": "The first public library opens.", "src": ["s1"]}
+   ],
+   "src": ["s1"]
+  }
+ ],
+ "places": [
+  {
+   "id": "newkirk-house",
+   "name": "Newkirk House",
+   "kind": "house",
+   "years": [1690, 1900],
+   "where": {"text": "in Bergen", "near": "center", "metres": 0, "bearing": 0},
+   "size": {"width": null, "depth": null, "height": null, "text": null},
+   "made_of": null,
+   "look": "Dutch house",
+   "changes": [],
+   "sure": {"level": "documented", "why": "dated 1690"},
+   "src": ["s1"]
+  },
+  {
+   "id": "van-wagenen-house",
+   "name": "Van Wagenen House",
+   "kind": "house",
+   "years": [1740, 1900],
+   "where": {"text": "298 Academy Street", "near": "center", "metres": 2288, "bearing": 346},
+   "size": {"width": null, "depth": null, "height": null, "text": null},
+   "made_of": null,
+   "look": null,
+   "changes": [{"year": 1825, "what": "An addition of the 1820s.", "src": ["s2"]}],
+   "sure": {"level": "documented", "why": "built 1740"},
+   "src": ["s2"]
+  },
+  {
+   "id": "van-vorst-farmhouse",
+   "name": "Van Vorst Farmhouse",
+   "kind": "house",
+   "years": [1740, 1900],
+   "where": {"text": "in the city", "near": "center", "metres": 0, "bearing": 0},
+   "size": {"width": null, "depth": null, "height": null, "text": null},
+   "made_of": null,
+   "look": "Dutch farmhouse",
+   "changes": [],
+   "sure": {"level": "partly", "why": "date given"},
+   "src": ["s1"]
+  },
+  {
+   "id": "reservoir-no-3",
+   "name": "Reservoir No. 3",
+   "kind": "reservoir",
+   "years": [1874, 1900],
+   "where": {"text": "in the city", "near": "center", "metres": 0, "bearing": 0},
+   "size": {"width": null, "depth": null, "height": null, "text": null},
+   "made_of": null,
+   "look": null,
+   "changes": [],
+   "sure": {"level": "documented", "why": "built 1871 to 1874"},
+   "src": ["s1"]
+  },
+  {
+   "id": "statue-of-liberty",
+   "name": "Statue of Liberty",
+   "kind": "monument",
+   "years": [1886, 1900],
+   "where": {"text": "on Liberty Island in the harbour", "near": "center", "metres": 2262, "bearing": 141},
+   "size": {"width": null, "depth": null, "height": null, "text": null},
+   "made_of": null,
+   "look": "colossal statue",
+   "changes": [],
+   "sure": {"level": "documented", "why": "given by France in 1886"},
+   "src": ["s3"]
+  }
+ ],
+ "open": [
+  "How did the Lenape use this shore before the purchase?",
+  "Which houses on the Underground Railroad sheltered people here?",
+  "What was the size of the main buildings? The pages read give none."
+ ],
+ "sources": {
+  "s1": {"title": "Jersey City, New Jersey (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Jersey_City,_New_Jersey"},
+  "s2": {"title": "Van Wagenen House (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Van_Wagenen_House"},
+  "s3": {"title": "Statue of Liberty National Monument (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Statue_of_Liberty_National_Monument"},
+  "s4": {"title": "Rulers: New Netherland", "url": "https://www.wikidata.org/wiki/Q382593"},
+  "s5": {"title": "Rulers: British American colonies", "url": "https://www.wikidata.org/wiki/Q179997"},
+  "s6": {"title": "Rulers: United States", "url": "https://www.wikidata.org/wiki/Q30"}
+ }
+}

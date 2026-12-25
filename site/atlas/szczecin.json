@@ -1,0 +1,308 @@
+{
+ "id": "szczecin",
+ "name": "Szczecin",
+ "at": [53.4325, 14.5481],
+ "years": [750, 1900],
+ "about": "A Pomeranian stronghold on the lower Oder that grew into a Baltic trading port, ducal seat and then a Swedish and Prussian city.",
+ "eras": [
+  {
+   "years": [750, 1120],
+   "title": "A Slavic stronghold with a riverside suburb",
+   "state": "Pomeranians, with disputed Piast overlordship",
+   "leaders": null,
+   "known_people": null,
+   "people": {
+    "count": null,
+    "language": "Slavic (Pomeranian)",
+    "religion": "the traditional Slavic religion",
+    "food": null,
+    "clothes": null,
+    "work": null,
+    "money": null,
+    "src": ["s2", "s1"]
+   },
+   "city": {"look": null, "has": ["walls", "harbour"], "area_km2": null},
+   "standing": [],
+   "events": [
+    {"year": 850, "what": "About the middle of the 9th century earthen ramparts are raised.", "src": ["s2"]},
+    {"year": 967, "what": "A Polish conquest in this year has been proposed but is uncertain.", "src": ["s2"]}
+   ],
+   "src": ["s1"]
+  },
+  {
+   "years": [1121, 1242],
+   "title": "Christianised Pomeranian centre under changing overlords",
+   "state": "Duchy of Pomerania",
+   "leaders": null,
+   "known_people": [
+    {"name": "Bolesław III Wrymouth", "title": "Duke of Poland", "years": null, "did": "Conquered the town and sponsored the first mission.", "src": ["s1"]},
+    {"name": "Otto of Bamberg", "title": "bishop and missionary", "years": null, "did": "Preached Christianity in 1124 and returned in 1128.", "src": ["s2"]},
+    {"name": "Wartislaw I", "title": "Pomeranian duke", "years": null, "did": "Backed Otto's mission.", "src": ["s2"]},
+    {"name": "Beringer", "title": "trader from Bamberg", "years": null, "did": "Founded St James's church for the German settlers.", "src": ["s2"]}
+   ],
+   "people": {
+    "count": [{"min": 3000, "max": 9000, "year": 1124}],
+    "language": "Slavic; German among settlers",
+    "religion": "Slavic religion giving way to Christianity",
+    "food": null,
+    "clothes": null,
+    "work": "seaport trade",
+    "money": "Polish coins common in trade; a ducal mint from about 1185",
+    "src": ["s2", "s1"]
+   },
+   "city": {"look": null, "has": null, "area_km2": null},
+   "standing": ["st-james-s-church", "saints-peter-and-paul-church"],
+   "events": [
+    {"year": 1121, "what": "Bolesław III takes the town in the winter campaign.", "src": ["s2"]},
+    {"year": 1124, "what": "Otto's mission wins over much of the population.", "src": ["s2"]},
+    {"year": 1187, "what": "St James's church is consecrated.", "src": ["s2"]},
+    {"year": 1189, "what": "The settlement is destroyed in conflict with Canute VI of Denmark.", "src": ["s1"]},
+    {"year": 1227, "what": "After Bornhöved the empire's position is restored, though Danes hold the town to 1235.", "src": ["s1"]}
+   ],
+   "src": ["s1"]
+  },
+  {
+   "years": [1243, 1477],
+   "title": "A German-law trading town and ducal residence",
+   "state": "Griffin dukes of Pomerania",
+   "leaders": null,
+   "known_people": [
+    {"name": "Barnim I", "title": "Duke of Pomerania", "years": null, "did": "Granted Magdeburg rights and allowed Jewish settlement.", "src": ["s2"]},
+    {"name": "Barnim III", "title": "Duke of Pomerania", "years": null, "did": "Built a castle in the town in 1346 against the burghers' will.", "src": ["s4"]},
+    {"name": "Otto Jageteufel", "title": "mayor", "years": null, "did": "Became mayor in 1384.", "src": ["s3"]}
+   ],
+   "people": {
+    "count": null,
+    "language": "German and Slavic",
+    "religion": "Catholic; a Jewish community allowed from 1261",
+    "food": "herring, grain",
+    "clothes": null,
+    "work": "Baltic trade in herring, grain and timber; more than forty guilds",
+    "money": null,
+    "src": ["s1"]
+   },
+   "city": {"look": null, "has": null, "area_km2": null},
+   "standing": ["st-james-s-church", "ducal-castle", "saints-peter-and-paul-church"],
+   "events": [
+    {"year": 1243, "what": "Barnim I grants Magdeburg rights.", "src": ["s2"]},
+    {"year": 1283, "what": "The town is in the league of Wendish towns, forerunner of the Hansa.", "src": ["s1"]},
+    {"year": 1346, "what": "The duke builds a castle within the walls.", "src": ["s4"]},
+    {"year": 1456, "what": "A tower of St James's collapses in a storm.", "src": ["s5"]}
+   ],
+   "src": ["s1"]
+  },
+  {
+   "years": [1478, 1636],
+   "title": "Capital of the dukes, turned Protestant",
+   "state": "Griffin dukes of Pomerania",
+   "leaders": null,
+   "known_people": [
+    {"name": "John Frederick", "title": "duke", "years": null, "did": "Had the castle rebuilt and the mint restarted.", "src": ["s4"]},
+    {"name": "Wilhelm Zachariasz Italus", "title": "architect", "years": null, "did": "Designed the mannerist rebuilding of the castle.", "src": ["s4"]},
+    {"name": "Philip II", "title": "duke and patron of the arts", "years": null, "did": "Resided here from 1606 to 1618.", "src": ["s2"]},
+    {"name": "Bogislaw XIV", "title": "last Griffin duke", "years": null, "did": "Ruled a reunited Pomerania from the town.", "src": ["s2"]}
+   ],
+   "people": {
+    "count": null,
+    "language": "German",
+    "religion": "Protestant from the 1530s; Jews excluded after 1492",
+    "food": null,
+    "clothes": null,
+    "work": "export of grain, wood, ash, tar and hemp; decline of the herring market",
+    "money": "ducal coins, halted about 1532 and resumed in 1580",
+    "src": ["s1", "s2"]
+   },
+   "city": {"look": null, "has": null, "area_km2": null},
+   "standing": ["st-james-s-church", "ducal-castle", "saints-peter-and-paul-church"],
+   "events": [
+    {"year": 1534, "what": "The Protestant Reformation comes with social and religious riots.", "src": ["s2"]},
+    {"year": 1570, "what": "A peace ending the Northern Seven Years' War is made in the town.", "src": ["s2"]},
+    {"year": 1577, "what": "A printing press is at work.", "src": ["s3"]},
+    {"year": 1630, "what": "Sweden occupies the town and fortifies it.", "src": ["s2"]}
+   ],
+   "src": ["s1"]
+  },
+  {
+   "years": [1637, 1719],
+   "title": "Capital of Swedish Pomerania",
+   "state": "Sweden",
+   "leaders": null,
+   "known_people": [
+    {"name": "Catherine Opalińska", "title": "Queen of Poland", "years": null, "did": "Lived in the castle with her daughters between 1705 and 1711.", "src": ["s4"]},
+    {"name": "Marie Leszczyńska", "title": "princess, later Queen of France", "years": null, "did": "Lived in the castle as a child with her mother.", "src": ["s4"]},
+    {"name": "Stanisław Leszczyński", "title": "King of Poland", "years": null, "did": "Stayed in the town in 1711.", "src": ["s3"]}
+   ],
+   "people": {
+    "count": [{"min": 6000, "max": 6000, "year": 1709}, {"min": 4000, "max": 4000, "year": 1711}],
+    "language": "German",
+    "religion": "Protestant",
+    "food": null,
+    "clothes": null,
+    "work": null,
+    "money": null,
+    "src": ["s1"]
+   },
+   "city": {"look": null, "has": null, "area_km2": null},
+   "standing": ["st-james-s-church", "ducal-castle", "saints-peter-and-paul-church"],
+   "events": [
+    {"year": 1648, "what": "The town is assigned to Sweden.", "src": ["s2"]},
+    {"year": 1677, "what": "Brandenburg besieges and takes the town; the church is destroyed.", "src": ["s5"]},
+    {"year": 1679, "what": "The Swedes return by the Treaty of Saint-Germain.", "src": ["s1"]},
+    {"year": 1713, "what": "A Russian siege destroys houses.", "src": ["s6"]}
+   ],
+   "src": ["s1"]
+  },
+  {
+   "years": [1720, 1870],
+   "title": "A Prussian provincial capital and port",
+   "state": "Prussia",
+   "leaders": [
+    {"name": "Augustus II the Strong", "title": "King", "years": [1709, 1733], "did": null, "src": ["s8"]},
+    {"name": "Friedrich Wilhelm I of Prussia", "title": "King", "years": [1713, 1740], "did": null, "src": ["s9"]},
+    {"name": "Stanisław Leszczyński", "title": "King", "years": [1733, 1736], "did": null, "src": ["s8"]},
+    {"name": "Augustus III of Poland", "title": "King", "years": [1736, 1763], "did": null, "src": ["s8"]},
+    {"name": "Frederick II of Prussia", "title": "King", "years": [1740, 1786], "did": null, "src": ["s9"]},
+    {"name": "Stanisław August Poniatowski", "title": "King", "years": [1764, 1795], "did": null, "src": ["s8"]},
+    {"name": "Friedrich Wilhelm II of Prussia", "title": "King", "years": [1786, 1797], "did": null, "src": ["s9"]},
+    {"name": "Frederick William III of Prussia", "title": "King", "years": [1797, 1840], "did": null, "src": ["s9"]},
+    {"name": "Frederick William IV of Prussia", "title": "King", "years": [1840, 1861], "did": null, "src": ["s9"]},
+    {"name": "Wilhelm I", "title": "King", "years": [1861, 1871], "did": null, "src": ["s9"]}
+   ],
+   "known_people": [{"name": "Velthusen", "title": "wine merchant", "years": null, "did": "Sold wine from his cellar to Pomerania, northern Poland and the Netherlands.", "src": ["s6"]}],
+   "people": {
+    "count": [{"min": 6081, "max": 6081, "year": 1720}, {"min": 26000, "max": 26000, "year": 1816}, {"min": 58487, "max": 58487, "year": 1861}],
+    "language": "German; a French colony with its own court until 1809",
+    "religion": "mostly Protestant, with some Catholics and Jews",
+    "food": null,
+    "clothes": null,
+    "work": "port trade, wine dealing",
+    "money": null,
+    "src": ["s1", "s2", "s6"]
+   },
+   "city": {"look": null, "has": null, "area_km2": null},
+   "standing": ["st-james-s-church", "ducal-castle", "saints-peter-and-paul-church", "velthusen-palace"],
+   "events": [
+    {"year": 1720, "what": "Sweden hands the town to Prussia.", "src": ["s1"]},
+    {"year": 1806, "what": "The town surrenders to the French without resistance.", "src": ["s2"]},
+    {"year": 1813, "what": "A siege ends with the French retreating.", "src": ["s2"]},
+    {"year": 1843, "what": "The railway to Berlin opens.", "src": ["s2"]}
+   ],
+   "src": ["s1"]
+  },
+  {
+   "years": [1871, 1900],
+   "title": "An industrial and shipbuilding city of the German Empire",
+   "state": "German Empire",
+   "leaders": [
+    {"name": "Wilhelm I", "title": "King", "years": [1861, 1871], "did": null, "src": ["s9"]},
+    {"name": "Wilhelm I", "title": "Emperor", "years": [1871, 1888], "did": null, "src": ["s10"]},
+    {"name": "Wilhelm II", "title": "Emperor", "years": [1888, 1900], "did": null, "src": ["s10"]}
+   ],
+   "known_people": [
+    {"name": "Hermann Haken", "title": "mayor", "years": null, "did": "Became mayor in 1878.", "src": ["s3"]},
+    {"name": "Emil Drews", "title": "architect", "years": null, "did": "Designed the Pomeranian Landowners Palace.", "src": ["s7"]}
+   ],
+   "people": {
+    "count": [{"min": 99475, "max": 99475, "year": 1885}, {"min": 140724, "max": 140724, "year": 1895}],
+    "language": "German, with a small Polish population",
+    "religion": "93 percent Protestant in 1890",
+    "food": null,
+    "clothes": null,
+    "work": "industry and shipbuilding",
+    "money": null,
+    "src": ["s3", "s1"]
+   },
+   "city": {"look": null, "has": null, "area_km2": null},
+   "standing": ["st-james-s-church", "ducal-castle", "saints-peter-and-paul-church", "velthusen-palace", "pomeranian-landowners-palace"],
+   "events": [
+    {"year": 1873, "what": "The old fortress is abolished and the city spreads.", "src": ["s2"]},
+    {"year": 1894, "what": "The west tower of St James's falls in a storm.", "src": ["s5"]}
+   ],
+   "src": ["s1"]
+  }
+ ],
+ "places": [
+  {
+   "id": "st-james-s-church",
+   "name": "St James's Church",
+   "kind": "church",
+   "years": [1187, 1900],
+   "where": {"text": "old town", "near": "center", "metres": 951, "bearing": 151},
+   "size": {"width": null, "depth": null, "height": null, "text": null},
+   "made_of": null,
+   "look": "great brick-age church, later with a single tower",
+   "changes": [{"year": 1456, "what": "A tower collapses.", "src": ["s5"]}, {"year": 1677, "what": "Destroyed in war, rebuilt 1690 to 1693.", "src": ["s5"]}],
+   "sure": {"level": "documented", "why": "consecrated 1187"},
+   "src": ["s5"]
+  },
+  {
+   "id": "ducal-castle",
+   "name": "Ducal Castle",
+   "kind": "castle",
+   "years": [1346, 1900],
+   "where": {"text": "Castle Hill", "near": "center", "metres": 1077, "bearing": 131},
+   "size": {"width": null, "depth": null, "height": null, "text": null},
+   "made_of": null,
+   "look": "ducal residence, rebuilt in mannerist style 1573 to 1582",
+   "changes": [{"year": 1582, "what": "Rebuilding in mannerist style finished.", "src": ["s4"]}],
+   "sure": {"level": "documented", "why": "the page gives the years"},
+   "src": ["s4"]
+  },
+  {
+   "id": "saints-peter-and-paul-church",
+   "name": "Saints Peter and Paul Church",
+   "kind": "church",
+   "years": [1124, 1900],
+   "where": {"text": "near the castle", "near": "center", "metres": 0, "bearing": 0},
+   "size": {"width": null, "depth": null, "height": null, "text": null},
+   "made_of": null,
+   "look": "the town's first church, founded on Otto's mission",
+   "changes": [],
+   "sure": {"level": "estimated", "why": "founding is given, later history not"},
+   "src": ["s1"]
+  },
+  {
+   "id": "velthusen-palace",
+   "name": "Velthusen Palace",
+   "kind": "house",
+   "years": [1779, 1900],
+   "where": {"text": "Staromłyńska Street", "near": null, "metres": null, "bearing": null},
+   "size": {"width": null, "depth": null, "height": null, "text": null},
+   "made_of": null,
+   "look": "baroque and neoclassical town palace",
+   "changes": [],
+   "sure": {"level": "documented", "why": "built 1778 to 1779"},
+   "src": ["s6"]
+  },
+  {
+   "id": "pomeranian-landowners-palace",
+   "name": "Pomeranian Landowners Palace",
+   "kind": "office",
+   "years": [1895, 1900],
+   "where": {"text": "on the former Royal Bastion", "near": "center", "metres": 641, "bearing": 163},
+   "size": {"width": null, "depth": null, "height": null, "text": null},
+   "made_of": null,
+   "look": "Baroque Revival bank building with a griffin",
+   "changes": [],
+   "sure": {"level": "documented", "why": "completed 1895"},
+   "src": ["s7"]
+  }
+ ],
+ "open": [
+  "How far did early Piast rule reach into the Oder mouth?",
+  "What did the Triglav temples near the town look like?",
+  "What was the size of the main buildings? The pages read give none."
+ ],
+ "sources": {
+  "s1": {"title": "Szczecin (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Szczecin"},
+  "s2": {"title": "History of Szczecin (Wikipedia)", "url": "https://en.wikipedia.org/wiki/History_of_Szczecin"},
+  "s3": {"title": "Timeline of Szczecin (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Timeline_of_Szczecin"},
+  "s4": {"title": "Ducal Castle, Szczecin (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Ducal_Castle,_Szczecin"},
+  "s5": {"title": "Szczecin Cathedral (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Szczecin_Cathedral"},
+  "s6": {"title": "Velthusen Palace (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Velthusen_Palace"},
+  "s7": {"title": "Pomeranian Landowners Palace (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Pomeranian_Landowners_Palace"},
+  "s8": {"title": "Rulers: Kingdom of Poland and Commonwealth", "url": "https://www.wikidata.org/wiki/Q172107"},
+  "s9": {"title": "Rulers: Brandenburg and Prussia", "url": "https://www.wikidata.org/wiki/Q38872"},
+  "s10": {"title": "Rulers: German Empire", "url": "https://www.wikidata.org/wiki/Q43287"}
+ }
+}
