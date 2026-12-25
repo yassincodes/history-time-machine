@@ -1,0 +1,339 @@
+{
+ "id": "joao-pessoa",
+ "name": "João Pessoa",
+ "at": [-7.12, -34.88],
+ "years": [1585, 1900],
+ "about": "A Portuguese town founded in 1585 on a river hill in Paraíba, with churches and convents, capital of the captaincy and later province.",
+ "eras": [
+  {
+   "years": [1585, 1634],
+   "title": "A new town on the hill, settled by religious orders",
+   "state": "Portugal under the Iberian Union",
+   "leaders": null,
+   "known_people": [
+    {"name": "João Vas Sallem", "title": "priest", "years": null, "did": "First vicar of the parish, appointed in 1586.", "src": ["s1"]},
+    {"name": "Francisco dos Santos", "title": "friar", "years": null, "did": "Designed the Franciscan convent.", "src": ["s1"]},
+    {"name": "Damião da Fonseca", "title": "Benedictine friar", "years": null, "did": "Asked in 1595 for land to build a monastery.", "src": ["s1"]},
+    {"name": "Feliciano Coelho de Carvalho", "title": "governor of the captaincy", "years": null, "did": "Received the Benedictine request for land.", "src": ["s1"]}
+   ],
+   "people": {
+    "count": null,
+    "language": null,
+    "religion": "Catholic, with Franciscans, Carmelites and Benedictines",
+    "food": null,
+    "clothes": null,
+    "work": "sugar mills",
+    "money": null,
+    "src": ["s1"],
+    "wider": ["work"]
+   },
+   "city": {"look": "A hill chapel and rising convents above the river.", "has": null, "area_km2": null},
+   "standing": ["cathedral-of-our-lady-of-the-snows", "franciscan-convent-of-sao-francisco", "monastery-of-st-benedict"],
+   "events": [
+    {"year": 1585, "what": "A fort is burnt in June amid attacks by French corsairs and the Potiguara; the town takes root.", "src": ["s1"]},
+    {"year": 1586, "what": "A chapel to Our Lady of the Snows is begun on a hill and soon serves as parish church.", "src": ["s1"]},
+    {"year": 1588, "what": "The town is renamed Filipeia de Nossa Senhora das Neves.", "src": ["s1"]},
+    {"year": 1608, "what": "The Franciscan convent work is completed.", "src": ["s1"]}
+   ],
+   "src": ["s1"]
+  },
+  {
+   "years": [1635, 1653],
+   "title": "Dutch occupation",
+   "state": "Dutch West India Company",
+   "leaders": null,
+   "known_people": [
+    {"name": "Elias Herckmans", "title": "governor", "years": null, "did": "Governed the captaincy 1636-1639 and described the city.", "src": ["s1"]},
+    {
+     "name": "André Vidal de Negreiros",
+     "title": "leader of the revolt",
+     "years": null,
+     "did": "Born in the captaincy; fought the Dutch, also at Guararapes.",
+     "src": ["s1"]
+    }
+   ],
+   "people": {
+    "count": [{"min": 1500, "max": 1500, "year": 1635}],
+    "language": null,
+    "religion": null,
+    "food": null,
+    "clothes": null,
+    "work": "sugar: nineteen mills, most seized by the invaders",
+    "money": "sugar wealth",
+    "src": ["s1"]
+   },
+   "city": {"look": "A fortified convent over a small town.", "has": ["walls"], "area_km2": null},
+   "standing": ["cathedral-of-our-lady-of-the-snows", "franciscan-convent-of-sao-francisco", "monastery-of-st-benedict"],
+   "events": [{"year": 1636, "what": "The Franciscans are expelled and their convent becomes a fort.", "src": ["s1"]}],
+   "src": ["s1"]
+  },
+  {
+   "years": [1654, 1755],
+   "title": "Rebuilding under Portugal",
+   "state": "Colonial Brazil",
+   "leaders": [
+    {"name": "John IV of Portugal", "title": "King of Portugal", "years": [1640, 1656], "did": null, "src": ["s7"]},
+    {"name": "Afonso VI of Portugal", "title": "King of Portugal", "years": [1656, 1683], "did": null, "src": ["s7"]},
+    {"name": "Peter II of Portugal", "title": "King of Portugal", "years": [1683, 1706], "did": null, "src": ["s7"]},
+    {"name": "John V of Portugal", "title": "King of Portugal", "years": [1706, 1750], "did": null, "src": ["s7"]},
+    {"name": "José I of Portugal", "title": "King of Portugal", "years": [1750, 1777], "did": null, "src": ["s7"]}
+   ],
+   "known_people": [
+    {"name": "Duarte Gomes da Silveira", "title": "benefactor", "years": null, "did": "Associated with the founding of the Mercy church.", "src": ["s6"]},
+    {"name": "Fernando de Barros e Vasconcelos", "title": "captain-major", "years": null, "did": "Ordered the Powder House in 1704.", "src": ["s1"]},
+    {"name": "Manuel de Santa Teresa", "title": "friar", "years": null, "did": "Finished the Carmelite buildings with his own money.", "src": ["s3"]}
+   ],
+   "people": {"count": null, "language": null, "religion": "Catholic", "food": null, "clothes": null, "work": null, "money": null, "src": ["s1"]},
+   "city": {"look": "Baroque convents and churches being raised.", "has": null, "area_km2": null},
+   "standing": [
+    "cathedral-of-our-lady-of-the-snows",
+    "franciscan-convent-of-sao-francisco",
+    "monastery-of-st-benedict",
+    "carmo-church-and-convent",
+    "powder-house",
+    "church-of-our-lady-of-mercy"
+   ],
+   "events": [
+    {"year": 1654, "what": "The Dutch surrender on 26 January, leaving the captaincy in ruins.", "src": ["s1"]},
+    {"year": 1704, "what": "The Powder House is ordered; work lasts until 1710.", "src": ["s1"]},
+    {"year": 1729, "what": "The cornerstone of the Mercy church is laid.", "src": ["s1"]},
+    {"year": 1741, "what": "The Mercy church is consecrated.", "src": ["s1"]}
+   ],
+   "src": ["s1"]
+  },
+  {
+   "years": [1756, 1821],
+   "title": "A declining town joined to Pernambuco",
+   "state": "Colonial Brazil",
+   "leaders": [
+    {"name": "José I of Portugal", "title": "King of Portugal", "years": [1750, 1777], "did": null, "src": ["s7"]},
+    {"name": "Maria I of Portugal", "title": "Queen of Portugal", "years": [1777, 1816], "did": null, "src": ["s7"]},
+    {"name": "John VI of Portugal", "title": "King of Portugal", "years": [1816, 1822], "did": null, "src": ["s7"]}
+   ],
+   "known_people": null,
+   "people": {
+    "count": [{"min": 3000, "max": 3000, "year": 1800}],
+    "language": null,
+    "religion": "Catholic",
+    "food": null,
+    "clothes": null,
+    "work": null,
+    "money": null,
+    "src": ["s1"]
+   },
+   "city": {"look": "A small town of about three thousand with large churches.", "has": null, "area_km2": null},
+   "standing": [
+    "cathedral-of-our-lady-of-the-snows",
+    "franciscan-convent-of-sao-francisco",
+    "monastery-of-st-benedict",
+    "carmo-church-and-convent",
+    "powder-house",
+    "church-of-our-lady-of-mercy"
+   ],
+   "events": [
+    {"year": 1756, "what": "The captaincy of Paraíba is abolished and annexed to Pernambuco.", "src": ["s1"]},
+    {"year": 1790, "what": "Late in the century the long rebuilding of the main church is finished.", "src": ["s1"]}
+   ],
+   "src": ["s1"]
+  },
+  {
+   "years": [1822, 1888],
+   "title": "Provincial capital of the Empire",
+   "state": "Empire of Brazil",
+   "leaders": [
+    {"name": "John VI of Portugal", "title": "King of Portugal", "years": [1816, 1822], "did": null, "src": ["s7"]},
+    {"name": "Pedro I of Brazil", "title": "Emperor", "years": [1822, 1831], "did": null, "src": ["s8"]},
+    {"name": "Pedro II of Brazil", "title": "Emperor", "years": [1831, 1889], "did": null, "src": ["s8"]}
+   ],
+   "known_people": null,
+   "people": {
+    "count": [{"min": 5816, "max": 5816, "year": 1828}, {"min": 24714, "max": 24714, "year": 1872}],
+    "language": null,
+    "religion": "Catholic",
+    "food": null,
+    "clothes": null,
+    "work": "merchants and fishermen",
+    "money": null,
+    "src": ["s1", "s5"]
+   },
+   "city": {"look": "Most houses of thatch or mud walls.", "has": null, "area_km2": null},
+   "standing": [
+    "cathedral-of-our-lady-of-the-snows",
+    "franciscan-convent-of-sao-francisco",
+    "monastery-of-st-benedict",
+    "carmo-church-and-convent",
+    "powder-house",
+    "church-of-our-lady-of-mercy",
+    "church-of-saint-peter-gonzalez"
+   ],
+   "events": [
+    {"year": 1836, "what": "The Lyceu Paraibano is founded.", "src": ["s1"]},
+    {"year": 1843, "what": "Merchants and fishermen pay for the church of São Pedro Gonçalves.", "src": ["s5"]},
+    {"year": 1859, "what": "The Colégio Nossa Senhora das Neves opens.", "src": ["s1"]}
+   ],
+   "src": ["s1"]
+  },
+  {
+   "years": [1889, 1900],
+   "title": "Republic and a new diocese",
+   "state": "Republic of Brazil",
+   "leaders": [
+    {"name": "Pedro II of Brazil", "title": "Emperor", "years": [1831, 1889], "did": null, "src": ["s8"]},
+    {"name": "Deodoro da Fonseca", "title": "President", "years": [1889, 1891], "did": null, "src": ["s9"]},
+    {"name": "Floriano Peixoto", "title": "President", "years": [1891, 1894], "did": null, "src": ["s9"]},
+    {"name": "Prudente de Morais", "title": "President", "years": [1894, 1898], "did": null, "src": ["s9"]},
+    {"name": "Manuel Ferraz de Campos Sales", "title": "President", "years": [1898, 1900], "did": null, "src": ["s9"]}
+   ],
+   "known_people": [
+    {"name": "Venâncio Neiva", "title": "state president", "years": null, "did": "The first state president; renamed the theatre.", "src": ["s1"]},
+    {"name": "Jovino Limeira Dinoá", "title": "former provincial deputy", "years": null, "did": "First holder of the new city office, until 1900.", "src": ["s1"]}
+   ],
+   "people": {"count": null, "language": null, "religion": "Catholic, a bishop's seat", "food": null, "clothes": null, "work": null, "money": null, "src": ["s1"]},
+   "city": {"look": null, "has": ["harbour"], "area_km2": null},
+   "standing": [
+    "cathedral-of-our-lady-of-the-snows",
+    "franciscan-convent-of-sao-francisco",
+    "monastery-of-st-benedict",
+    "carmo-church-and-convent",
+    "powder-house",
+    "church-of-our-lady-of-mercy",
+    "church-of-saint-peter-gonzalez",
+    "santa-roza-theatre"
+   ],
+   "events": [
+    {"year": 1889, "what": "The Santa Roza Theatre opens on 3 November.", "src": ["s1"]},
+    {"year": 1892, "what": "The parish church becomes a cathedral with the new Diocese of Paraíba.", "src": ["s1"]},
+    {"year": 1895, "what": "The Colégio das Neves reopens.", "src": ["s1"]}
+   ],
+   "src": ["s1"]
+  }
+ ],
+ "places": [
+  {
+   "id": "cathedral-of-our-lady-of-the-snows",
+   "name": "Cathedral of Our Lady of the Snows",
+   "kind": "church",
+   "years": [1586, 1900],
+   "where": {"text": "on the hill", "near": "center", "metres": 705, "bearing": 316},
+   "size": {"width": null, "depth": null, "height": null, "text": null},
+   "made_of": null,
+   "look": "parish church rebuilt several times, later cathedral",
+   "changes": [],
+   "sure": {"level": "documented", "why": "the pages give its history"},
+   "src": ["s2"]
+  },
+  {
+   "id": "franciscan-convent-of-sao-francisco",
+   "name": "Franciscan convent of São Francisco",
+   "kind": "convent",
+   "years": [1608, 1900],
+   "where": {"text": "upper town", "near": "center", "metres": 0, "bearing": 0},
+   "size": {"width": null, "depth": null, "height": null, "text": null},
+   "made_of": null,
+   "look": "Baroque convent and church",
+   "changes": [],
+   "sure": {"level": "documented", "why": "built 1590 to 1608"},
+   "src": ["s1"]
+  },
+  {
+   "id": "monastery-of-st-benedict",
+   "name": "Monastery of St. Benedict",
+   "kind": "monastery",
+   "years": [1600, 1900],
+   "where": {"text": "historic centre", "near": "center", "metres": 6573, "bearing": 52},
+   "size": {"width": null, "depth": null, "height": null, "text": null},
+   "made_of": null,
+   "look": "Baroque church; tower dome with a lion weathervane",
+   "changes": [],
+   "sure": {"level": "partly", "why": "built over a long span"},
+   "src": ["s4"]
+  },
+  {
+   "id": "carmo-church-and-convent",
+   "name": "Carmo church and convent",
+   "kind": "convent",
+   "years": [1700, 1900],
+   "where": {"text": "Dom Adauto Square", "near": "center", "metres": 6573, "bearing": 52},
+   "size": {"width": null, "depth": null, "height": null, "text": null},
+   "made_of": null,
+   "look": "Baroque and rococo Carmelite group",
+   "changes": [],
+   "sure": {"level": "estimated", "why": "ready in the 18th century"},
+   "src": ["s3"]
+  },
+  {
+   "id": "powder-house",
+   "name": "Powder House",
+   "kind": "storehouse",
+   "years": [1710, 1900],
+   "where": {"text": "Ladeira de São Francisco", "near": "center", "metres": 0, "bearing": 0},
+   "size": {"width": null, "depth": null, "height": null, "text": null},
+   "made_of": null,
+   "look": "a gunpowder store",
+   "changes": [],
+   "sure": {"level": "documented", "why": "built 1704 to 1710"},
+   "src": ["s1"]
+  },
+  {
+   "id": "church-of-our-lady-of-mercy",
+   "name": "Church of Our Lady of Mercy",
+   "kind": "church",
+   "years": [1741, 1900],
+   "where": {"text": "historic centre", "near": "center", "metres": 0, "bearing": 0},
+   "size": {"width": null, "depth": null, "height": null, "text": null},
+   "made_of": null,
+   "look": "church with a foundling wheel in its front",
+   "changes": [],
+   "sure": {"level": "documented", "why": "consecrated 1741"},
+   "src": ["s1"]
+  },
+  {
+   "id": "church-of-saint-peter-gonzalez",
+   "name": "Church of Saint Peter Gonzalez",
+   "kind": "church",
+   "years": [1843, 1900],
+   "where": {"text": "Varadouro quarter", "near": "center", "metres": 705, "bearing": 316},
+   "size": {"width": null, "depth": null, "height": null, "text": null},
+   "made_of": null,
+   "look": "neoclassical church",
+   "changes": [],
+   "sure": {"level": "documented", "why": "built 1843"},
+   "src": ["s5"]
+  },
+  {
+   "id": "santa-roza-theatre",
+   "name": "Santa Roza Theatre",
+   "kind": "theatre",
+   "years": [1889, 1900],
+   "where": {"text": "city centre", "near": "center", "metres": 0, "bearing": 0},
+   "size": {"width": null, "depth": null, "height": null, "text": null},
+   "made_of": null,
+   "look": "the chief theatre of the province",
+   "changes": [],
+   "sure": {"level": "documented", "why": "opened 1889"},
+   "src": ["s1"]
+  }
+ ],
+ "open": [
+  "What did the fortification found under the church of São Pedro Gonçalves belong to?",
+  "When exactly did work on the Franciscan convent stop in the 1590s?",
+  "What was the size of the main buildings? The pages read give none."
+ ],
+ "sources": {
+  "s1": {"title": "João Pessoa, Paraíba (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Jo%C3%A3o_Pessoa,_Para%C3%ADba"},
+  "s2": {
+   "title": "Cathedral Basilica of Our Lady of the Snows, João Pessoa (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Cathedral_Basilica_of_Our_Lady_of_the_Snows,_Jo%C3%A3o_Pessoa"
+  },
+  "s3": {
+   "title": "Church and Convent of the Third Order of Our Lady of Carmo (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Church_and_Convent_of_the_Third_Order_of_Our_Lady_of_Carmo"
+  },
+  "s4": {"title": "Monastery of St. Benedict (João Pessoa) (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Monastery_of_St._Benedict_(Jo%C3%A3o_Pessoa)"},
+  "s5": {"title": "Church of Saint Peter Gonzalez (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Church_of_Saint_Peter_Gonzalez"},
+  "s6": {"title": "Church of Our Lady of Mercy (João Pessoa) (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Church_of_Our_Lady_of_Mercy_(Jo%C3%A3o_Pessoa)"},
+  "s7": {"title": "Rulers: Colonial Brazil (Portugal)", "url": "https://www.wikidata.org/wiki/Q2088324"},
+  "s8": {"title": "Rulers: Empire of Brazil", "url": "https://www.wikidata.org/wiki/Q217230"},
+  "s9": {"title": "Rulers: Republic of Brazil", "url": "https://www.wikidata.org/wiki/Q2414171"}
+ }
+}

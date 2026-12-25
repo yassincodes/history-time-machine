@@ -16,7 +16,7 @@ Places, anywhere after the eras:
   C 1759 | what changed (of the place above)
 Network, last:
   G name | kind                                   a group or state
-  T name > rival > name | from to | what          H name | army, court | from to | what          W 1187 | name > name | conquest | what"""
+  T name > rival > name | from to | what          H name | army, court | from to | what          W 1187 | loser > winner | conquest | what"""
 import json, os, re, sys, unicodedata, urllib.parse
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__))); import draft as d, source, check, net, finish, tidy
 slug = lambda n: re.sub(r'[^a-z0-9]+', '-', unicodedata.normalize('NFKD', n).encode('ascii', 'ignore').decode().lower()).strip('-') or 'x'
@@ -64,7 +64,7 @@ def expand(i, text, T):
             elif w in LIFE:
                 t = rest.strip()
                 if t in ('', '?', '-', 'null'): continue
-                if t[0] == '~': t = t[1:].strip(); era['people'].setdefault('wider', []).append(LIFE[w])
+                if '~' in t: t = ' '.join(t.replace('~', ' ').split()); era['people'].setdefault('wider', []).append(LIFE[w])
                 era['people'][LIFE[w]] = t; era['people']['src'] += c
             elif w == 'LOOK': era['city']['look'] = rest
             elif w == 'HAS': era['city']['has'] = [x.strip() for x in rest.split(',') if x.strip()] or None

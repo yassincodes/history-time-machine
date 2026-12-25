@@ -67,7 +67,7 @@ In the project folder: `python3 atlas/tools/check.py power istanbul 1651`
     groups         id -> name, kind, city, src. Power that is not in one hand: a guard, a family, the crowd
     power          who, holds [], city, years, what, src
     ties           from, tie, to, city, years, what, sure (accepted or doubted), src
-    turns          year, city, from, to, how, what, src. The moments when power changed hands
+    turns          year, city, from, to, how, what, src. The moments when power changed hands: from = who had it before, to = who has it after
     sources        id -> title, url
 
 `null` is unknown, also inside `years` and `life`. A missing end is not "for ever". A tie without years is family or membership.
