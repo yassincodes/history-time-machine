@@ -35,7 +35,7 @@ def finish(i):
             if len(h) >= 1: h[0]['did'] = w; h[0]['src'] = list(dict.fromkeys(h[0]['src'] + c))
             else: note.append(f'era {a} to {b}: no ruler called {n}; there are: ' + ', '.join(p['name'] for p in e['leaders'] or []))
         e['standing'] = [p['id'] for p in o['places'] if p['years'][0] <= b and p['years'][1] >= a]
-    c = source.raw(o['sources'].get('s1', {}).get('title', '').replace(' (Wikipedia)', '')); c = c and d.where(c) or [float(r['lat']), float(r['lon'])]; o['at'] = [round(v, 4) for v in c]
+    c = source.raw(o['sources'].get('s1', {}).get('title', '').replace(' (Wikipedia)', '')); c = c and d.where(c); c = c if c and all(abs(c[k] - float(r[q])) < .3 for k, q in ((0, 'lat'), (1, 'lon'))) else [float(r['lat']), float(r['lon'])]; o['at'] = [round(v, 4) for v in c]
     for p in o['places']:
         g = p.pop('page', None); t = g and source.raw(g); w = t and d.where(t)
         if w:

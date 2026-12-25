@@ -1,0 +1,403 @@
+{
+ "id": "grodno",
+ "name": "Grodno",
+ "at": [53.6667, 23.8333],
+ "years": [1005, 1900],
+ "about": "A town on the Neman River in what is now Belarus, held in turn by Ruthenian princes, Lithuania, the Polish-Lithuanian Commonwealth and Russia.",
+ "eras": [
+  {
+   "years": [1005, 1199],
+   "title": "A Black Ruthenian town",
+   "state": "Kievan Rus and local Ruthenian rulers",
+   "leaders": null,
+   "known_people": null,
+   "people": {"count": null, "language": null, "religion": "Christian; stone churches stood in the town", "food": null, "clothes": null, "work": null, "money": null, "src": ["s1"]},
+   "city": {"look": "A wooden castle where the Neman and Gorodnichanka meet, and stone churches set with coloured stones", "has": ["castle", "church"], "area_km2": null},
+   "standing": ["old-castle", "kalozha"],
+   "events": [
+    {"year": 1005, "what": "The first known mention of Grodno", "src": ["s1"]},
+    {"year": 1128, "what": "The official year of foundation", "src": ["s1"]},
+    {"year": 1183, "what": "All of the town burned, stone churches included, after lightning, according to a chronicle", "src": ["s1"]}
+   ],
+   "src": ["s1"]
+  },
+  {
+   "years": [1200, 1375],
+   "title": "A Lithuanian stronghold",
+   "state": "Grand Duchy of Lithuania",
+   "leaders": [
+    {"name": "Vytenis", "title": "Grand Duke", "years": [1296, 1316], "did": null, "src": ["s6"]},
+    {"name": "Jaunutis", "title": "Grand Duke", "years": [1341, 1345], "did": null, "src": ["s6"]},
+    {"name": "Algirdas", "title": "Grand Duke", "years": [1345, 1377], "did": null, "src": ["s6"]}
+   ],
+   "known_people": [{"name": "David of Grodno", "title": "military commander", "years": null, "did": "Commander of Gediminas; died 1326", "src": ["s1"]}],
+   "people": {"count": null, "language": null, "religion": null, "food": null, "clothes": null, "work": null, "money": null, "src": ["s1"]},
+   "city": {"look": "A rebuilt stronghold often attacked", "has": ["castle"], "area_km2": null},
+   "standing": ["old-castle", "kalozha"],
+   "events": [
+    {"year": 1253, "what": "Prince Daniel of Galicia briefly took the city", "src": ["s1"]},
+    {"year": 1283, "what": "One of many attacks by the Teutonic Knights", "src": ["s1"]},
+    {"year": 1358, "what": "A meeting in Grodno dealt with border disputes between Lithuania and Masovia", "src": ["s1"]}
+   ],
+   "src": ["s1"]
+  },
+  {
+   "years": [1376, 1440],
+   "title": "The town of Vytautas",
+   "state": "Grand Duchy of Lithuania",
+   "leaders": [
+    {"name": "Algirdas", "title": "Grand Duke", "years": [1345, 1377], "did": null, "src": ["s6"]},
+    {"name": "Kęstutis", "title": "Grand Duke", "years": [1381, 1382], "did": null, "src": ["s6"]},
+    {"name": "Vytautas", "title": "Grand Duke", "years": [1392, 1430], "did": null, "src": ["s6"]},
+    {"name": "Švitrigaila / Svidrigiello", "title": "Grand Duke", "years": [1430, 1432], "did": null, "src": ["s6"]},
+    {"name": "Sigismund Kęstutaitis", "title": "Grand Duke", "years": [1432, 1440], "did": null, "src": ["s6"]},
+    {"name": "Casimir IV Jagiellon", "title": "Grand Duke", "years": [1440, 1492], "did": null, "src": ["s6"]}
+   ],
+   "known_people": [
+    {
+     "name": "Vytautas",
+     "title": "prince of Grodno and Grand Duke",
+     "years": null,
+     "did": "Prince of the town from 1376 to 1392; rebuilt the castle in stone and stayed here before Grunwald",
+     "src": ["s1", "s2"]
+    },
+    {"name": "Wladyslaw II Jagiello", "title": "King of Poland", "years": null, "did": "Often stopped in Grodno, in 1414, 1416, 1418 and 1425", "src": ["s1"]}
+   ],
+   "people": {
+    "count": null,
+    "language": null,
+    "religion": "Christian; a Jewish community began",
+    "food": null,
+    "clothes": null,
+    "work": "trade and commerce",
+    "money": null,
+    "src": ["s1"]
+   },
+   "city": {"look": "A stone castle with five brick Gothic towers over the river", "has": ["castle", "walls"], "area_km2": null},
+   "standing": ["old-castle", "kalozha"],
+   "events": [
+    {"year": 1389, "what": "A Jewish commune was allowed", "src": ["s1"]},
+    {"year": 1390, "what": "Wladyslaw II Jagiello took the city", "src": ["s1"]},
+    {"year": 1391, "what": "Vytautas took it back", "src": ["s1"]},
+    {"year": 1402, "what": "The Teutonic Knights attacked once more", "src": ["s1"]}
+   ],
+   "src": ["s1"]
+  },
+  {
+   "years": [1441, 1568],
+   "title": "A chartered town",
+   "state": "Grand Duchy of Lithuania",
+   "leaders": [{"name": "Casimir IV Jagiellon", "title": "Grand Duke", "years": [1440, 1492], "did": null, "src": ["s6"]}],
+   "known_people": [
+    {
+     "name": "Saint Casimir",
+     "title": "prince and Catholic saint",
+     "years": [1458, 1484],
+     "did": "Patron saint of Lithuania counted among the people of Grodno",
+     "src": ["s1"]
+    }
+   ],
+   "people": {"count": null, "language": null, "religion": "Christian and Jewish", "food": null, "clothes": null, "work": "trade and commerce", "money": null, "src": ["s1"]},
+   "city": {"look": "A chartered town with a town hall and a castle", "has": ["castle", "town hall"], "area_km2": null},
+   "standing": ["old-castle", "kalozha", "town-hall"],
+   "events": [
+    {"year": 1441, "what": "The city received a charter under Magdeburg law", "src": ["s1"]},
+    {"year": 1495, "what": "The Jews were expelled from the city", "src": ["s1"]},
+    {"year": 1503, "what": "The ban on Jews was lifted", "src": ["s1"]},
+    {"year": 1513, "what": "The town hall was built", "src": ["s1"]},
+    {"year": 1560, "what": "There were 60 Jewish families", "src": ["s1"]}
+   ],
+   "src": ["s1"]
+  },
+  {
+   "years": [1569, 1654],
+   "title": "A royal residence of the Commonwealth",
+   "state": "Polish-Lithuanian Commonwealth",
+   "leaders": [
+    {"name": "Sigismund II Augustus", "title": "King", "years": [1548, 1572], "did": null, "src": ["s7"]},
+    {"name": "Henry III of France", "title": "King", "years": [1573, 1574], "did": null, "src": ["s7"]},
+    {"name": "Stephen Báthory", "title": "King", "years": [1576, 1586], "did": "Made the castle his principal residence", "src": ["s7", "s1"]},
+    {"name": "Sigismund III Vasa", "title": "King", "years": [1587, 1632], "did": null, "src": ["s7"]},
+    {"name": "Władysław IV Vasa", "title": "King", "years": [1632, 1648], "did": null, "src": ["s7"]},
+    {"name": "John II Casimir Vasa", "title": "King", "years": [1648, 1668], "did": null, "src": ["s7"]}
+   ],
+   "known_people": [
+    {
+     "name": "Stephen Bathory",
+     "title": "King of Poland",
+     "years": null,
+     "did": "Moved his main residence and headquarters here and had the castle rebuilt",
+     "src": ["s1"]
+    },
+    {"name": "Mordehai Yaffe", "title": "rabbi", "years": null, "did": "Built the great synagogue in 1578", "src": ["s1"]},
+    {"name": "Scotto of Parma", "title": "architect", "years": null, "did": "Rebuilt the castle in Renaissance style for Bathory", "src": ["s1"]}
+   ],
+   "people": {
+    "count": null,
+    "language": null,
+    "religion": "Catholic and other Christians, and Jews with their own synagogue",
+    "food": null,
+    "clothes": null,
+    "work": "trade and commerce",
+    "money": null,
+    "src": ["s1"]
+   },
+   "city": {
+    "look": "A royal town with a Renaissance castle, Baroque monasteries and a Jewish street",
+    "has": ["castle", "synagogue", "monasteries", "hospital"],
+    "area_km2": null
+   },
+   "standing": ["old-castle", "kalozha", "great-synagogue", "town-hall", "bernardine"],
+   "events": [
+    {"year": 1578, "what": "Rabbi Mordehai Yaffe built the great synagogue", "src": ["s1"]},
+    {"year": 1586, "what": "King Stephen Bathory died in the castle", "src": ["s1"]},
+    {"year": 1599, "what": "A fire badly damaged the synagogue", "src": ["s1"]},
+    {"year": 1642, "what": "The church of the Bridgettine cloister was built", "src": ["s1"]}
+   ],
+   "src": ["s1"]
+  },
+  {
+   "years": [1655, 1729],
+   "title": "War and rebuilding",
+   "state": "Polish-Lithuanian Commonwealth",
+   "leaders": [
+    {"name": "John II Casimir Vasa", "title": "King", "years": [1648, 1668], "did": null, "src": ["s7"]},
+    {"name": "Michał Korybut Wiśniowiecki", "title": "King", "years": [1669, 1673], "did": null, "src": ["s7"]},
+    {"name": "John III Sobieski", "title": "King", "years": [1674, 1696], "did": null, "src": ["s7"]},
+    {"name": "Augustus II the Strong", "title": "King", "years": [1697, 1706], "did": null, "src": ["s7"]},
+    {"name": "Stanisław Leszczyński", "title": "King", "years": [1706, 1709], "did": null, "src": ["s7"]},
+    {"name": "Augustus II the Strong", "title": "King", "years": [1709, 1733], "did": null, "src": ["s7"]}
+   ],
+   "known_people": [
+    {"name": "Krzysztof Zygmunt Pac", "title": "magnate", "years": null, "did": "Paid for the castle to be refurbished in 1673 to 1678", "src": ["s2"]},
+    {"name": "Teodor Potocki", "title": "bishop", "years": null, "did": "Consecrated the Jesuit church in 1705", "src": ["s4"]}
+   ],
+   "people": {
+    "count": null,
+    "language": null,
+    "religion": "Catholic, with Jesuits and other orders, and Jews",
+    "food": null,
+    "clothes": null,
+    "work": null,
+    "money": null,
+    "src": ["s1"]
+   },
+   "city": {"look": "A battered town where a tall Baroque Jesuit church rose", "has": ["church", "monasteries", "synagogue", "bridge"], "area_km2": null},
+   "standing": ["old-castle", "kalozha", "arch-bridge", "jesuit-church", "great-synagogue", "town-hall", "bernardine"],
+   "events": [
+    {"year": 1655, "what": "Russian forces devastated the citadel", "src": ["s2"]},
+    {"year": 1678, "what": "Work began on the Jesuit church, now the cathedral", "src": ["s1"]},
+    {"year": 1706, "what": "A battle of the Great Northern War was fought here", "src": ["s1"]},
+    {"year": 1708, "what": "A second battle was fought", "src": ["s1"]}
+   ],
+   "src": ["s1"]
+  },
+  {
+   "years": [1730, 1794],
+   "title": "Factories and the last Sejms",
+   "state": "Polish-Lithuanian Commonwealth",
+   "leaders": [
+    {"name": "Augustus II the Strong", "title": "King", "years": [1709, 1733], "did": null, "src": ["s7"]},
+    {"name": "Stanisław Leszczyński", "title": "King", "years": [1733, 1736], "did": null, "src": ["s7"]},
+    {"name": "Augustus III of Poland", "title": "King", "years": [1736, 1763], "did": null, "src": ["s7"]},
+    {"name": "Stanisław August Poniatowski", "title": "King", "years": [1764, 1795], "did": null, "src": ["s7"]}
+   ],
+   "known_people": [
+    {"name": "Antoni Tyzenhaus", "title": "starost of Grodno", "years": [1733, 1785], "did": "Founded numerous factories in the area", "src": ["s1"]},
+    {"name": "Stanislaw August Poniatowski", "title": "King of Poland", "years": null, "did": "The New Castle was his home", "src": ["s3"]},
+    {"name": "Giuseppe de Sacco", "title": "architect", "years": null, "did": "Completed the New Castle palace in 1789", "src": ["s3"]},
+    {"name": "Tadeusz Kosciuszko", "title": "commander", "years": null, "did": "Held a council of war in the palace on 30 October 1794", "src": ["s3"]}
+   ],
+   "people": {
+    "count": null,
+    "language": null,
+    "religion": "Catholic and Jewish among others",
+    "food": null,
+    "clothes": null,
+    "work": "factories and industry from the late 18th century; trade",
+    "money": null,
+    "src": ["s1"]
+   },
+   "city": {
+    "look": "A royal town with a new Saxon palace joined to the old castle by an arched bridge",
+    "has": ["palace", "bridge", "botanical garden", "factories"],
+    "area_km2": null
+   },
+   "standing": ["old-castle", "kalozha", "new-castle", "arch-bridge", "jesuit-church", "great-synagogue", "town-hall", "bernardine"],
+   "events": [
+    {"year": 1734, "what": "Work began on the New Castle", "src": ["s3"]},
+    {"year": 1774, "what": "A botanical garden, the first in the Commonwealth, was founded", "src": ["s1"]},
+    {"year": 1793, "what": "The last Sejm of the Commonwealth met in the city", "src": ["s1"]},
+    {"year": 1794, "what": "Kosciuszko held a council of war in the royal palace", "src": ["s3"]}
+   ],
+   "src": ["s1"]
+  },
+  {
+   "years": [1795, 1900],
+   "title": "In the Russian Empire",
+   "state": "Russian Empire",
+   "leaders": [
+    {"name": "Catherine II of Russia", "title": "Empress", "years": [1762, 1796], "did": null, "src": ["s8"]},
+    {"name": "Stanisław August Poniatowski", "title": "King", "years": [1764, 1795], "did": null, "src": ["s7"]},
+    {"name": "Paul I of Russia", "title": "Emperor", "years": [1796, 1801], "did": null, "src": ["s8"]},
+    {"name": "Alexander I of Russia", "title": "Emperor", "years": [1801, 1825], "did": null, "src": ["s8"]},
+    {"name": "Nicholas I of Russia", "title": "Emperor", "years": [1825, 1855], "did": null, "src": ["s8"]},
+    {"name": "Alexander II of Russia", "title": "Emperor", "years": [1855, 1881], "did": null, "src": ["s8"]},
+    {"name": "Alexander III of Russia", "title": "Emperor", "years": [1881, 1894], "did": null, "src": ["s8"]},
+    {"name": "Nicholas II of Russia", "title": "Emperor", "years": [1894, 1900], "did": null, "src": ["s8"]}
+   ],
+   "known_people": [
+    {"name": "January Suchodolski", "title": "painter and officer", "years": [1797, 1875], "did": "Polish painter counted among the people of Grodno", "src": ["s1"]},
+    {"name": "Aleksander Bisping", "title": "count", "years": null, "did": "Was held prisoner here during the 1863 to 1864 rising", "src": ["s1"]},
+    {"name": "Michal Kulesza", "title": "artist", "years": null, "did": "Drew the Kalozha church in the 1840s", "src": ["s5"]}
+   ],
+   "people": {
+    "count": [{"min": 46900, "max": 46900, "year": 1897}],
+    "language": null,
+    "religion": "Orthodox, Catholic and Jewish",
+    "food": null,
+    "clothes": null,
+    "work": "industry",
+    "money": null,
+    "src": ["s1"]
+   },
+   "city": {"look": "A garrison and provincial town; the New Castle served as hospital and barracks", "has": ["church", "synagogue", "barracks", "hospital"], "area_km2": null},
+   "standing": ["old-castle", "kalozha", "new-castle", "arch-bridge", "jesuit-church", "great-synagogue", "town-hall", "bernardine"],
+   "events": [
+    {"year": 1801, "what": "The city was the seat of Grodno Governorate from this time", "src": ["s1"]},
+    {"year": 1853, "what": "The south wall of the Kalozha church collapsed", "src": ["s1"]},
+    {"year": 1865, "what": "Polish was banned in public places", "src": ["s1"]},
+    {"year": 1897, "what": "A census counted 46,900 people, 22,700 of them Jews", "src": ["s1"]}
+   ],
+   "src": ["s1"]
+  }
+ ],
+ "places": [
+  {
+   "id": "old-castle",
+   "name": "Old Grodno Castle",
+   "kind": "castle",
+   "years": [1050, 1900],
+   "where": {"text": "Where the Neman and the Gorodnichanka meet", "near": "center", "metres": 1331, "bearing": 329},
+   "size": {"width": null, "depth": null, "height": null, "text": null},
+   "made_of": ["wood", "stone", "brick"],
+   "look": "First a wooden castle, later stone with Gothic towers, then a Renaissance palace",
+   "changes": [
+    {"year": 1391, "what": "Vytautas began rebuilding it in stone with five towers", "src": ["s2"]},
+    {"year": 1655, "what": "Devastated in war", "src": ["s2"]},
+    {"year": 1673, "what": "Refurbishing began", "src": ["s2"]}
+   ],
+   "sure": {"level": "documented", "why": "The page traces its building phases"},
+   "src": ["s2"]
+  },
+  {
+   "id": "kalozha",
+   "name": "Kalozha Church",
+   "kind": "church",
+   "years": [1183, 1900],
+   "where": {"text": "On the high bank of the Neman", "near": "center", "metres": 1579, "bearing": 323},
+   "size": {"width": null, "depth": null, "height": null, "text": null},
+   "made_of": ["stone", "brick"],
+   "look": "Orthodox church with coloured polished stones forming crosses on its walls",
+   "changes": [{"year": 1853, "what": "The south wall collapsed", "src": ["s5"]}],
+   "sure": {"level": "documented", "why": "Built before 1183 and drawn in the 1840s"},
+   "src": ["s5"]
+  },
+  {
+   "id": "new-castle",
+   "name": "New Grodno Castle",
+   "kind": "palace",
+   "years": [1751, 1900],
+   "where": {"text": "On the Neman bank a little way from the Old Castle", "near": "center", "metres": 1197, "bearing": 343},
+   "size": {"width": null, "depth": null, "height": null, "text": null},
+   "made_of": null,
+   "look": "Royal palace of the Saxon kings and Stanislaw August",
+   "changes": [{"year": 1789, "what": "Completed under Giuseppe de Sacco", "src": ["s3"]}],
+   "sure": {"level": "documented", "why": "Building years are given"},
+   "src": ["s3"]
+  },
+  {
+   "id": "arch-bridge",
+   "name": "Castle arch bridge",
+   "kind": "bridge",
+   "years": [1700, 1900],
+   "where": {"text": "Between the Old Castle and the town", "near": null, "metres": null, "bearing": null},
+   "size": {"width": null, "depth": null, "height": null, "text": null},
+   "made_of": ["stone"],
+   "look": "A stone arch bridge",
+   "changes": [],
+   "sure": {"level": "partly", "why": "Dated to the 17th century; exact year not given"},
+   "src": ["s1"]
+  },
+  {
+   "id": "jesuit-church",
+   "name": "Jesuit church (St Francis Xavier)",
+   "kind": "church",
+   "years": [1705, 1900],
+   "where": {"text": "In the centre of the town", "near": "center", "metres": 1274, "bearing": 354},
+   "size": {"width": 30, "depth": 60, "height": 50, "text": "Over 50 metres high; 60 metres long and 30 wide"},
+   "made_of": null,
+   "look": "Tall high Baroque church with frescoes",
+   "changes": [
+    {"year": 1752, "what": "Late Baroque frescoes were painted", "src": ["s1"]},
+    {"year": 1773, "what": "The monastery was dissolved and the church became a parish church", "src": ["s4"]}
+   ],
+   "sure": {"level": "documented", "why": "Start and consecration years are given"},
+   "src": ["s1", "s4"]
+  },
+  {
+   "id": "great-synagogue",
+   "name": "Great Synagogue of Grodno",
+   "kind": "synagogue",
+   "years": [1578, 1900],
+   "where": {"text": "In the town", "near": null, "metres": null, "bearing": null},
+   "size": {"width": null, "depth": null, "height": null, "text": null},
+   "made_of": null,
+   "look": "Main synagogue of the Jewish community",
+   "changes": [{"year": 1599, "what": "Badly damaged by fire", "src": ["s1"]}],
+   "sure": {"level": "partly", "why": "Founding year given; later rebuilding not described"},
+   "src": ["s1"]
+  },
+  {
+   "id": "town-hall",
+   "name": "Grodno Town Hall",
+   "kind": "town hall",
+   "years": [1513, 1900],
+   "where": {"text": "At what became Savieckaja Square", "near": null, "metres": null, "bearing": null},
+   "size": {"width": null, "depth": null, "height": null, "text": null},
+   "made_of": null,
+   "look": "The town hall",
+   "changes": [],
+   "sure": {"level": "partly", "why": "Only the year of building and later demolition are given"},
+   "src": ["s1"]
+  },
+  {
+   "id": "bernardine",
+   "name": "Bernardine monastery",
+   "kind": "monastery",
+   "years": [1602, 1900],
+   "where": {"text": "In the town", "near": null, "metres": null, "bearing": null},
+   "size": {"width": null, "depth": null, "height": null, "text": null},
+   "made_of": null,
+   "look": "Monastery with large grounds in styles from Gothic to Baroque",
+   "changes": [{"year": 1680, "what": "Renovated", "src": ["s1"]}],
+   "sure": {"level": "documented", "why": "Years are given"},
+   "src": ["s1"]
+  }
+ ],
+ "open": [
+  "What did the Great Synagogue of 1578 look like and how large was it?",
+  "What did people in Grodno eat and wear?",
+  "Which factories did Tyzenhaus set up in the town itself?"
+ ],
+ "sources": {
+  "s1": {"title": "Grodno (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Grodno"},
+  "s2": {"title": "Old Grodno Castle (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Old_Grodno_Castle"},
+  "s3": {"title": "New Grodno Castle (Wikipedia)", "url": "https://en.wikipedia.org/wiki/New_Grodno_Castle"},
+  "s4": {"title": "St. Francis Xavier Cathedral, Grodno (Wikipedia)", "url": "https://en.wikipedia.org/wiki/St._Francis_Xavier_Cathedral,_Grodno"},
+  "s5": {"title": "Kalozha Church (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Kalozha_Church"},
+  "s6": {"title": "Rulers: Grand Duchy of Lithuania", "url": "https://www.wikidata.org/wiki/Q49683"},
+  "s7": {"title": "Rulers: Kingdom of Poland and Commonwealth", "url": "https://www.wikidata.org/wiki/Q172107"},
+  "s8": {"title": "Rulers: Tsardom of Russia and Russian Empire", "url": "https://www.wikidata.org/wiki/Q34266"}
+ }
+}

@@ -1,0 +1,422 @@
+{
+ "id": "gaziantep",
+ "name": "Gaziantep",
+ "at": [37.0658, 37.3781],
+ "years": [1200, 1900],
+ "about": "Aintab, today Gaziantep, grew from a fortress into a district capital and trading city, held in turn by Mamluks, Dulkadirids and Ottomans.",
+ "eras": [
+  {
+   "years": [1200, 1259],
+   "title": "A fortress town in the shadow of Duluk",
+   "state": "Ayyubids, then the Sultanate of Rum; briefly the Armenian Kingdom of Cilicia",
+   "leaders": null,
+   "known_people": [
+    {"name": "Yaqut al-Hamawi", "title": "geographer", "years": null, "did": "Wrote that Duluk had become a dependency of Aintab.", "src": ["s1"]},
+    {"name": "Kadi Kemalettin Bey", "title": "judge and builder", "years": null, "did": "Ordered the building of the Boyaci Mosque, begun in 1211.", "src": ["s3"]}
+   ],
+   "people": {
+    "count": null,
+    "language": "Armenian among the Armenians, who lived here from at least the 10th century",
+    "religion": "Muslims and Armenian Christians",
+    "food": null,
+    "clothes": null,
+    "work": null,
+    "money": null,
+    "src": ["s1"]
+   },
+   "city": {"look": "A fortress with a settlement, smaller than the city of Duluk 12 km to the north.", "has": ["fortress"], "area_km2": null},
+   "standing": ["castle"],
+   "events": [
+    {"year": 1204, "what": "The Armenian Kingdom of Cilicia held the town until 1206.", "src": ["s1"]},
+    {"year": 1218, "what": "The Seljuk Sultanate of Rum took the town back.", "src": ["s1"]}
+   ],
+   "src": ["s1"]
+  },
+  {
+   "years": [1260, 1394],
+   "title": "Contested by Ilkhans, Mamluks and Dulkadirids",
+   "state": "Changing between the Ilkhanate, the Mamluk Sultanate and the Dulkadir emirate",
+   "leaders": null,
+   "known_people": [
+    {
+     "name": "Abulfeda",
+     "title": "geographer",
+     "years": null,
+     "did": "Described Aintab as capital of its district with fine markets, and Duluk as ruined.",
+     "src": ["s1"]
+    },
+    {"name": "Dimashki", "title": "Arab geographer", "years": null, "did": "Noted in the early 14th century that the people of Aintab were Turkomans.", "src": ["s1"]},
+    {"name": "Eyuboglu Ahmet", "title": "local Muslim saint", "years": null, "did": "Built the Eyupoglu Mosque during the 14th century.", "src": ["s1"]},
+    {"name": "Sevli Beg", "title": "Dulkadir leader", "years": null, "did": "Besieged the town in 1390 and failed to take it.", "src": ["s1"]},
+    {
+     "name": "Badr al-Din al-Ayni",
+     "title": "diplomat, judge and historian",
+     "years": null,
+     "did": "A native of Aintab who served the Mamluks; wrote that the city was called little Bukhara for the scholars who came to study, and left an eyewitness account of the 1390 siege.",
+     "src": ["s1"]
+    }
+   ],
+   "people": {
+    "count": null,
+    "language": "Turkomans noted as the people in the early 14th century; Armenians also lived here",
+    "religion": "Muslims and Armenian Christians",
+    "food": null,
+    "clothes": null,
+    "work": "Trade: fine markets frequented by merchants and travellers",
+    "money": null,
+    "src": ["s1"]
+   },
+   "city": {
+    "look": "After an earthquake ruined Duluk the fortress settlement grew into the district capital, with busy markets.",
+    "has": ["fortress", "markets", "mosques"],
+    "area_km2": null
+   },
+   "standing": ["castle", "boyaci-mosque", "pisirici-kastel"],
+   "events": [
+    {"year": 1270, "what": "The Mongols besieged the town.", "src": ["s1"]},
+    {"year": 1282, "what": "The Pisirici Kastel, an underground fountain, is thought to have been built.", "src": ["s1"]},
+    {"year": 1357, "what": "The Boyaci Mosque was completed.", "src": ["s3"]},
+    {"year": 1390, "what": "The Dulkadir leader Sevli Beg besieged the town without success.", "src": ["s1"]}
+   ],
+   "src": ["s1"]
+  },
+  {
+   "years": [1395, 1515],
+   "title": "Between Mamluks and Dulkadirids",
+   "state": "Mostly under the Dulkadir emirate, a vassal of the Mamluk Sultanate",
+   "leaders": [
+    {
+     "name": "Alauddevle",
+     "title": "Dulkadir ruler",
+     "years": null,
+     "did": "Last Dulkadir ruler before the Ottoman takeover; refused to join the Ottomans at Chaldiran and was executed in June 1515.",
+     "src": ["s1"]
+    },
+    {"name": "Qaitbay", "title": "Mamluk sultan", "years": null, "did": "Probably ordered the repair of the fortress; his name is above the entrance.", "src": ["s1"]}
+   ],
+   "known_people": [
+    {
+     "name": "Badr al-Din al-Ayni",
+     "title": "diplomat, judge and historian",
+     "years": null,
+     "did": "A native of Aintab who served the Mamluks; wrote that the city was called little Bukhara for the scholars who came to study, and left an eyewitness account of the 1390 siege.",
+     "src": ["s1"]
+    },
+    {"name": "Sehsuvar", "title": "Dulkadir prince", "years": null, "did": "His revolt against the Mamluks brought hard times in the late 1460s.", "src": ["s1"]},
+    {"name": "Timur", "title": "conqueror", "years": null, "did": "Besieged the city in 1400.", "src": ["s1"]}
+   ],
+   "people": {"count": null, "language": null, "religion": null, "food": null, "clothes": null, "work": null, "money": null, "src": ["s1"]},
+   "city": {"look": "A fortress town repeatedly attacked, its fortress renovated by 1481.", "has": ["fortress", "mosques"], "area_km2": null},
+   "standing": ["castle", "boyaci-mosque", "pisirici-kastel", "alauddevle-mosque"],
+   "events": [
+    {"year": 1400, "what": "Timur besieged the city.", "src": ["s1"]},
+    {"year": 1420, "what": "Qara Yusuf of the Qara Qoyunlu besieged it.", "src": ["s1"]},
+    {"year": 1481, "what": "Renovation of the fortress was completed.", "src": ["s1"]},
+    {"year": 1515, "what": "The Alauddevle Mosque was completed about this year, as the Dulkadir principality ended.", "src": ["s4"]}
+   ],
+   "src": ["s1"]
+  },
+  {
+   "years": [1516, 1599],
+   "title": "Ottoman conquest and recovery",
+   "state": "Ottoman Empire, sanjak in the Dulkadir Eyalet",
+   "leaders": [
+    {"name": "Selim I", "title": "Sultan", "years": [1512, 1520], "did": "Took the city for the Ottomans in 1516.", "src": ["s7", "s1"]},
+    {
+     "name": "Suleiman the Magnificent",
+     "title": "Sultan",
+     "years": [1520, 1566],
+     "did": "His campaign of 1534-36 against Safavid Iran made trade routes near the city safer.",
+     "src": ["s7", "s1"]
+    },
+    {"name": "Selim II", "title": "Sultan", "years": [1566, 1574], "did": null, "src": ["s7"]},
+    {"name": "Murad III", "title": "Sultan", "years": [1574, 1595], "did": null, "src": ["s7"]},
+    {"name": "Mehmed III", "title": "Sultan", "years": [1595, 1603], "did": null, "src": ["s7"]}
+   ],
+   "known_people": null,
+   "people": {
+    "count": null,
+    "language": "Turkish and Arabic, many bilingual; Armenians mostly spoke Turkish",
+    "religion": "Muslims, a large Armenian Christian community and a smaller Jewish one",
+    "food": null,
+    "clothes": null,
+    "work": "Trade on routes through the region; an economic slump early in the century, prosperity again from the 1530s",
+    "money": null,
+    "src": ["s1"]
+   },
+   "city": {
+    "look": "A town that lost people in the early 1540s according to court records, after renewed prosperity in the 1530s.",
+    "has": ["fortress", "mosques"],
+    "area_km2": null
+   },
+   "standing": ["castle", "boyaci-mosque", "pisirici-kastel", "alauddevle-mosque", "tahtani-mosque"],
+   "events": [
+    {"year": 1516, "what": "The Ottomans under Selim I took the city shortly before the Battle of Marj Dabiq.", "src": ["s1"]},
+    {"year": 1536, "what": "Tax rates recorded this year were far lower than those of 1520.", "src": ["s1"]},
+    {"year": 1557, "what": "The wooden Tahtani Mosque was built.", "src": ["s1"]},
+    {"year": 1563, "what": "The Seyh Fethullah Mosque was built.", "src": ["s1"]}
+   ],
+   "src": ["s1"]
+  },
+  {
+   "years": [1600, 1799],
+   "title": "A city of shops and bedestens",
+   "state": "Ottoman Empire, sanjak in the Dulkadir Eyalet",
+   "leaders": [
+    {"name": "Mehmed III", "title": "Sultan", "years": [1595, 1603], "did": null, "src": ["s7"]},
+    {"name": "Ahmed I", "title": "Sultan", "years": [1603, 1617], "did": null, "src": ["s7"]},
+    {"name": "Mustafa I", "title": "Sultan", "years": [1617, 1618], "did": null, "src": ["s7"]},
+    {"name": "Osman II", "title": "Sultan", "years": [1618, 1622], "did": null, "src": ["s7"]},
+    {"name": "Mustafa I", "title": "Sultan", "years": [1622, 1623], "did": null, "src": ["s7"]},
+    {"name": "Murad IV", "title": "Sultan", "years": [1623, 1640], "did": null, "src": ["s7"]},
+    {"name": "Ibrahim I", "title": "Sultan", "years": [1640, 1648], "did": null, "src": ["s7"]},
+    {"name": "Mehmed IV", "title": "Sultan", "years": [1648, 1687], "did": null, "src": ["s7"]},
+    {"name": "Suleiman II", "title": "Sultan", "years": [1687, 1691], "did": null, "src": ["s7"]},
+    {"name": "Ahmed II", "title": "Sultan", "years": [1691, 1695], "did": null, "src": ["s7"]},
+    {"name": "Mustafa II", "title": "Sultan", "years": [1695, 1703], "did": null, "src": ["s7"]},
+    {"name": "Ahmed III", "title": "Sultan", "years": [1703, 1730], "did": null, "src": ["s7"]},
+    {"name": "Mahmud I", "title": "Sultan", "years": [1730, 1754], "did": null, "src": ["s7"]},
+    {"name": "Osman III", "title": "Sultan", "years": [1754, 1757], "did": null, "src": ["s7"]},
+    {"name": "Mustafa III", "title": "Sultan", "years": [1757, 1774], "did": null, "src": ["s7"]},
+    {"name": "Abdul Hamid I", "title": "Sultan", "years": [1774, 1789], "did": null, "src": ["s7"]},
+    {"name": "Selim III", "title": "Sultan", "years": [1789, 1807], "did": null, "src": ["s7"]}
+   ],
+   "known_people": [
+    {"name": "Evliya Celebi", "title": "Turkish traveller", "years": null, "did": "Counted 3,900 shops and two bedestens.", "src": ["s1"]},
+    {
+     "name": "Mustafa Aga bin Yusuf",
+     "title": "Turkmen aga and flag officer",
+     "years": null,
+     "did": "Built the Tahmis Coffee House in 1635-1638 to fund the dervish lodge.",
+     "src": ["s1"]
+    },
+    {"name": "Huseyin Pasha of Darende", "title": "builder", "years": null, "did": "Built the Zincirli Bedesten in 1781.", "src": ["s1"]},
+    {"name": "Nuri Mehmet Pasha", "title": "nobleman", "years": null, "did": "Built a mosque in Cukur in 1786.", "src": ["s1"]}
+   ],
+   "people": {
+    "count": null,
+    "language": "Turkish; Arabic also widely known",
+    "religion": "Muslims, a large Armenian Christian community and a smaller Jewish one",
+    "food": "Meat, fruit and vegetables were sold wholesale in the Zincirli Bedesten",
+    "clothes": null,
+    "work": "Shopkeeping and trade; 3,900 shops in the 17th century",
+    "money": null,
+    "src": ["s1"]
+   },
+   "city": {
+    "look": "Covered bazaars, thousands of shops, inns, a dervish lodge and a coffee house below the castle.",
+    "has": ["castle", "bedestens", "mosques", "inns", "coffee house"],
+    "area_km2": null
+   },
+   "standing": ["castle", "boyaci-mosque", "pisirici-kastel", "alauddevle-mosque", "tahtani-mosque", "tahmis-coffee-house", "mevlevi-lodge", "zincirli-bedesten"],
+   "events": [
+    {"year": 1638, "what": "A lodge of the Mevlevi dervishes was founded.", "src": ["s5"]},
+    {"year": 1672, "what": "Haci Osman built the Ahmet Celebi Mosque.", "src": ["s1"]},
+    {"year": 1781, "what": "Huseyin Pasha of Darende built the Zincirli Bedesten.", "src": ["s1"]},
+    {"year": 1786, "what": "Nuri Mehmet Pasha built his mosque.", "src": ["s1"]}
+   ],
+   "src": ["s1"]
+  },
+  {
+   "years": [1800, 1900],
+   "title": "Missions, a college and the massacres of 1895",
+   "state": "Ottoman Empire, from 1818 a district of the Aleppo vilayet",
+   "leaders": [
+    {"name": "Selim III", "title": "Sultan", "years": [1789, 1807], "did": null, "src": ["s7"]},
+    {"name": "Mustafa IV", "title": "Sultan", "years": [1807, 1808], "did": null, "src": ["s7"]},
+    {"name": "Mahmud II", "title": "Sultan", "years": [1808, 1839], "did": null, "src": ["s7"]},
+    {"name": "Abdülmecid I", "title": "Sultan", "years": [1839, 1861], "did": null, "src": ["s7"]},
+    {"name": "Abdülaziz", "title": "Sultan", "years": [1861, 1876], "did": null, "src": ["s7"]},
+    {"name": "Abdul Hamid II", "title": "Sultan", "years": [1876, 1900], "did": null, "src": ["s7"]}
+   ],
+   "known_people": [
+    {"name": "Sarkis Tascıyan", "title": "stonemason", "years": null, "did": "Undertook the building of the church that is now the Kurtulus Mosque.", "src": ["s6"]},
+    {"name": "Muhsinzade Hadji Mehmet Bey", "title": "builder", "years": null, "did": "Said to have built one of the city inns in 1892.", "src": ["s1"]}
+   ],
+   "people": {
+    "count": [{"min": 45000, "max": 45000, "year": 1900}],
+    "language": "Mostly Turkish, also Arabic; use of Armenian grew after 1850",
+    "religion": "About two-thirds Muslim; Armenian Christians, including Protestant missions, and a small Jewish community",
+    "food": null,
+    "clothes": null,
+    "work": null,
+    "money": null,
+    "src": ["s1"]
+   },
+   "city": {
+    "look": "A town of about 45,000 by the end of the century, with mosques, churches, inns, bazaars and a mission college.",
+    "has": ["castle", "bazaars", "mosques", "churches", "inns", "college"],
+    "area_km2": null
+   },
+   "standing": [
+    "castle",
+    "boyaci-mosque",
+    "pisirici-kastel",
+    "alauddevle-mosque",
+    "tahtani-mosque",
+    "tahmis-coffee-house",
+    "mevlevi-lodge",
+    "zincirli-bedesten",
+    "kendirli-church",
+    "kurtulus-church"
+   ],
+   "events": [
+    {"year": 1818, "what": "The town became a kaza of the Aleppo vilayet.", "src": ["s1"]},
+    {"year": 1860, "what": "Kendirli Church was built with French help.", "src": ["s1"]},
+    {"year": 1874, "what": "The American Mission Board founded Central Turkey College.", "src": ["s1"]},
+    {"year": 1893, "what": "A church was completed that is today the Kurtulus Mosque.", "src": ["s6"]},
+    {"year": 1895, "what": "Armenians were killed in the Hamidian massacres.", "src": ["s1"]}
+   ],
+   "src": ["s1"]
+  }
+ ],
+ "places": [
+  {
+   "id": "castle",
+   "name": "Gaziantep Castle",
+   "kind": "castle",
+   "years": [1200, 1900],
+   "where": {"text": "", "near": "center", "metres": 466, "bearing": 82},
+   "size": {"width": null, "depth": null, "height": null, "text": "circumference 1200 m, 12 bastions"},
+   "made_of": ["stone"],
+   "look": "A round stone castle with 12 bastions.",
+   "changes": [],
+   "sure": {"level": "documented", "why": "Dates and measures given on its page."},
+   "src": ["s2"]
+  },
+  {
+   "id": "boyaci-mosque",
+   "name": "Boyaci Mosque",
+   "kind": "mosque",
+   "years": [1357, 1900],
+   "where": {"text": "", "near": "center", "metres": 1004, "bearing": 116},
+   "size": {"width": null, "depth": null, "height": null, "text": "one minaret"},
+   "made_of": ["cut stone"],
+   "look": "A cut-stone mosque with one minaret.",
+   "changes": [],
+   "sure": {"level": "documented", "why": "Its page gives the dates."},
+   "src": ["s3"]
+  },
+  {
+   "id": "pisirici-kastel",
+   "name": "Pisirici Kastel",
+   "kind": "fountain",
+   "years": [1282, 1900],
+   "where": {"text": "", "near": null, "metres": null, "bearing": null},
+   "size": {"width": null, "depth": null, "height": null, "text": "no size given"},
+   "made_of": null,
+   "look": "A water fountain built below ground, part of a larger group of buildings.",
+   "changes": [],
+   "sure": {"level": "partly", "why": "Date is only thought to be so."},
+   "src": ["s1"]
+  },
+  {
+   "id": "alauddevle-mosque",
+   "name": "Alauddevle Mosque",
+   "kind": "mosque",
+   "years": [1515, 1900],
+   "where": {"text": "", "near": "center", "metres": 660, "bearing": 114},
+   "size": {"width": null, "depth": null, "height": null, "text": "no size given"},
+   "made_of": null,
+   "look": "A mosque mixing Ottoman and local styles.",
+   "changes": [],
+   "sure": {"level": "partly", "why": "Completion date is approximate."},
+   "src": ["s4"]
+  },
+  {
+   "id": "tahtani-mosque",
+   "name": "Tahtani Mosque",
+   "kind": "mosque",
+   "years": [1557, 1900],
+   "where": {"text": "", "near": null, "metres": null, "bearing": null},
+   "size": {"width": null, "depth": null, "height": null, "text": "no size given"},
+   "made_of": ["wood"],
+   "look": "A wooden mosque in Sahinbey.",
+   "changes": [],
+   "sure": {"level": "documented", "why": "Date listed on the city page."},
+   "src": ["s1"]
+  },
+  {
+   "id": "tahmis-coffee-house",
+   "name": "Tahmis Coffee House",
+   "kind": "coffee house",
+   "years": [1638, 1900],
+   "where": {"text": "", "near": null, "metres": null, "bearing": null},
+   "size": {"width": null, "depth": null, "height": null, "text": "no size given"},
+   "made_of": null,
+   "look": "A coffee house whose income supported the dervish lodge.",
+   "changes": [],
+   "sure": {"level": "documented", "why": "Date listed on the city page."},
+   "src": ["s1"]
+  },
+  {
+   "id": "mevlevi-lodge",
+   "name": "Antep Mevlevi Lodge",
+   "kind": "dervish lodge",
+   "years": [1638, 1900],
+   "where": {"text": "", "near": "center", "metres": 1014, "bearing": 121},
+   "size": {"width": null, "depth": null, "height": null, "text": "no size given"},
+   "made_of": null,
+   "look": "A lodge of the Mevlevi dervishes.",
+   "changes": [],
+   "sure": {"level": "documented", "why": "Founding year on its page."},
+   "src": ["s5"]
+  },
+  {
+   "id": "zincirli-bedesten",
+   "name": "Zincirli Bedesten",
+   "kind": "market",
+   "years": [1781, 1900],
+   "where": {"text": "", "near": null, "metres": null, "bearing": null},
+   "size": {"width": null, "depth": null, "height": null, "text": "no size given"},
+   "made_of": null,
+   "look": "A covered bazaar used as a wholesale hall for meat, fruit and vegetables.",
+   "changes": [],
+   "sure": {"level": "documented", "why": "Date and builder listed on the city page."},
+   "src": ["s1"]
+  },
+  {
+   "id": "kendirli-church",
+   "name": "Kendirli Church",
+   "kind": "church",
+   "years": [1860, 1900],
+   "where": {"text": "", "near": null, "metres": null, "bearing": null},
+   "size": {"width": null, "depth": null, "height": null, "text": "no size given"},
+   "made_of": ["white cut stone", "black cut stone"],
+   "look": "A rectangular church of white cut stone on a black stone base, in a large garden.",
+   "changes": [],
+   "sure": {"level": "documented", "why": "Described on the city page."},
+   "src": ["s1"]
+  },
+  {
+   "id": "kurtulus-church",
+   "name": "Liberation Mosque, built as a church",
+   "kind": "church",
+   "years": [1893, 1900],
+   "where": {"text": "", "near": "center", "metres": 651, "bearing": 200},
+   "size": {"width": null, "depth": null, "height": null, "text": "no size given"},
+   "made_of": null,
+   "look": "A church by the architect Sarkis Balyan, later turned into a mosque.",
+   "changes": [],
+   "sure": {"level": "documented", "why": "Building years on its page."},
+   "src": ["s6"]
+  }
+ ],
+ "open": [
+  "How large was the town before the 19th century?",
+  "Where exactly did the old markets named by Abulfeda and Evliya Celebi stand?",
+  "What were the dimensions of the city mosques and bazaars?"
+ ],
+ "sources": {
+  "s1": {"title": "Gaziantep (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Gaziantep"},
+  "s2": {"title": "Gaziantep Castle (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Gaziantep_Castle"},
+  "s3": {"title": "Boyacı Mosque (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Boyacı_Mosque"},
+  "s4": {"title": "Alaüddevle Mosque (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Alaüddevle_Mosque"},
+  "s5": {
+   "title": "Gaziantep Mevlevi Culture and Foundation Works Museums (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Gaziantep_Mevlevi_Culture_and_Foundation_Works_Museums"
+  },
+  "s6": {"title": "Liberation Mosque (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Liberation_Mosque"},
+  "s7": {"title": "Rulers: Ottoman Empire", "url": "https://www.wikidata.org/wiki/Q12560"}
+ }
+}

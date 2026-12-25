@@ -1,0 +1,387 @@
+{
+ "id": "goa",
+ "name": "Goa",
+ "at": [15.3, 74.12],
+ "years": [1000, 1900],
+ "about": "A port on the west coast of India, ruled from Kadamba times to Bijapur and then for centuries by Portugal. The old city faded and government moved to Panaji.",
+ "eras": [
+  {
+   "years": [1000, 1345],
+   "title": "Kadamba port of Gopakapattana",
+   "state": "Kadamba kings, under larger Deccan powers",
+   "leaders": [
+    {
+     "name": "Shashthadeva",
+     "title": "Kadamba king",
+     "years": null,
+     "did": "Conquered the island of Goa with the port of Gopakapattana and made it his second capital.",
+     "src": ["s1"]
+    },
+    {"name": "Suriya Deva", "title": "Goa Kadamba king", "years": null, "did": "Assassinated by invaders on 16 October 1345.", "src": ["s1"]}
+   ],
+   "known_people": [
+    {
+     "name": "Tribhuvanamalla",
+     "title": "Kadamba ruler",
+     "years": null,
+     "did": "Recorded in an inscription of 1106 that he set up a Brahmin settlement at Gopaka.",
+     "src": ["s1"]
+    },
+    {
+     "name": "Jayakeshi III",
+     "title": "Kadamba king",
+     "years": null,
+     "did": "One of the kings who dominated Goa in the 12th century, when trade and arts flourished.",
+     "src": ["s1"]
+    }
+   ],
+   "people": {
+    "count": null,
+    "language": "Sanskrit and Kannada for government; Konkani and Marathi also spoken",
+    "religion": "Vedic and Shaiva Hindu practice among rulers, many Shiva temples; Arab traders in the port",
+    "food": null,
+    "clothes": null,
+    "work": "Sea trade from Africa to Malaya, with links to Zanzibar, Bengal, Gujarat and Sri Lanka",
+    "money": null,
+    "src": ["s1"]
+   },
+   "city": {"look": "A trading port on the river, with decoration showing many outside influences", "has": ["port"], "area_km2": null},
+   "standing": [],
+   "events": [
+    {"year": 1106, "what": "An inscription records a Brahmin settlement set up at Gopaka.", "src": ["s1"]},
+    {"year": 1345, "what": "The Kadamba king Suriya Deva was assassinated on 16 October.", "src": ["s1"]}
+   ],
+   "src": ["s1"]
+  },
+  {
+   "years": [1346, 1509],
+   "title": "Sultans and Vijayanagara; a new town is founded",
+   "state": "Bahmani Sultanate, Vijayanagara, then Bijapur",
+   "leaders": [
+    {"name": "Yusuf Adil Shah", "title": "Sultan of Bijapur", "years": null, "did": "Held Goa when the Portuguese arrived.", "src": ["s1"]},
+    {"name": "Ismail Adil Shah", "title": "Sultan of Bijapur", "years": null, "did": "Ruled Bijapur when the city was taken in 1510.", "src": ["s1"]}
+   ],
+   "known_people": null,
+   "people": {
+    "count": null,
+    "language": "Persian under Muslim rule; Kannada and Telugu under Vijayanagara",
+    "religion": "Hindu majority with Muslim rulers in several periods",
+    "food": null,
+    "clothes": null,
+    "work": "Port trade, including Arabian horses bound for the Vijayanagara cavalry",
+    "money": null,
+    "src": ["s1"]
+   },
+   "city": {"look": "Old Goa rising on the river island; Goa Velha served as a second capital of Bijapur", "has": ["port"], "area_km2": null},
+   "standing": [],
+   "events": [
+    {"year": 1440, "what": "The Bahmani sultanate founded Old Goa on the island.", "src": ["s1"]},
+    {"year": 1469, "what": "The Bahmani sultans conquered Goa again.", "src": ["s1"]},
+    {"year": 1492, "what": "Goa passed to the Bijapur Sultanate of Adil Shah.", "src": ["s1"]}
+   ],
+   "src": ["s1"]
+  },
+  {
+   "years": [1510, 1574],
+   "title": "Portuguese conquest and a capital in Asia",
+   "state": "Portuguese India; attacked by Bijapur",
+   "leaders": [
+    {
+     "name": "Afonso de Albuquerque",
+     "title": "Portuguese viceroy",
+     "years": null,
+     "did": "Took the city in 1510, halved taxes, opened a mint and banned widow burning.",
+     "src": ["s1"]
+    }
+   ],
+   "known_people": [
+    {
+     "name": "Timoji",
+     "title": "Ally and Hindu representative",
+     "years": null,
+     "did": "Asked the Portuguese to take Goa, helped capture it and was made chief aguazil.",
+     "src": ["s1"]
+    },
+    {
+     "name": "Francis Xavier",
+     "title": "Jesuit missionary",
+     "years": null,
+     "did": "Worked from Goa, set up Saint Paul College as a seminary; his body was brought to the city.",
+     "src": ["s1"]
+    },
+    {
+     "name": "Garcia da Orta",
+     "title": "Physician and writer",
+     "years": [1501, 1568],
+     "did": "Wrote in Goa a treatise on the medicinal plants of India, printed there in 1563.",
+     "src": ["s1"]
+    }
+   ],
+   "people": {
+    "count": null,
+    "language": "Konkani among most people; Portuguese for government",
+    "religion": "Konkani-speaking Hindus the majority at the conquest; Catholic missions, then the Inquisition from 1560",
+    "food": "Rice brought from the Kanara coast",
+    "clothes": null,
+    "work": "Spice trade, shipping, village farming communities, printing",
+    "money": "Portuguese coins struck at a mint in Goa",
+    "src": ["s1"]
+   },
+   "city": {
+    "look": "A walled port capital growing with churches; streets set apart for pearls, porcelain, silk, velvet and spices",
+    "has": ["port", "markets", "mint", "college", "printing press"],
+    "area_km2": null
+   },
+   "standing": ["adil-shah-palace"],
+   "events": [
+    {"year": 1510, "what": "Albuquerque took the city, lost it, and returned to take it on 25 November.", "src": ["s1"]},
+    {"year": 1543, "what": "A cholera epidemic killed very many, by Portuguese records.", "src": ["s1"]},
+    {"year": 1556, "what": "A printing press was set up at Saint Paul College.", "src": ["s1"]},
+    {"year": 1560, "what": "The Goa Inquisition was established.", "src": ["s1"]},
+    {"year": 1571, "what": "Bijapur and allied sultanates attacked Goa and failed.", "src": ["s1"]}
+   ],
+   "src": ["s1"]
+  },
+  {
+   "years": [1575, 1634],
+   "title": "The height of prosperity",
+   "state": "Portuguese India",
+   "leaders": [
+    {"name": "Sebastian of Portugal", "title": "King of Portugal", "years": [1557, 1578], "did": null, "src": ["s6"]},
+    {"name": "Ali Adil Shah", "title": "Sultan", "years": [1558, 1579], "did": null, "src": ["s7"]},
+    {"name": "Henry I of Portugal", "title": "King of Portugal", "years": [1578, 1580], "did": null, "src": ["s6"]},
+    {"name": "Ibrahim Adil Shah II", "title": "Sultan", "years": [1580, 1627], "did": null, "src": ["s7"]},
+    {"name": "Mohammed Adil Shah", "title": "Sultan", "years": [1627, 1656], "did": null, "src": ["s7"]}
+   ],
+   "known_people": [
+    {
+     "name": "Jan Huygen van Linschoten",
+     "title": "Dutch worker in Goa",
+     "years": null,
+     "did": "Worked in Goa and left by 1592 with sailing knowledge later used by the Dutch.",
+     "src": ["s1"]
+    },
+    {"name": "Aleixo de Menezes", "title": "Archbishop", "years": null, "did": "Consecrated the church of Bom Jesus in 1605.", "src": ["s2"]},
+    {"name": "Antonio de Andrade", "title": "Jesuit priest", "years": null, "did": "Studied at Saint Paul College from 1600 and was ordained.", "src": ["s1"]}
+   ],
+   "people": {
+    "count": null,
+    "language": "Konkani; Portuguese for government",
+    "religion": "Catholic churches and convents; Hindus under pressure to convert",
+    "food": "Rice from the Kanara coast",
+    "clothes": "The rich dressed fashionably; poor noblemen shared silk cloaks and umbrellas",
+    "work": "Trade in spices and timber; soldiers, church and court; enslaved people sold in the main street",
+    "money": null,
+    "src": ["s1"]
+   },
+   "city": {
+    "look": "Rich stone houses painted red or white among gardens and palm groves; a showy viceregal court",
+    "has": ["port", "markets", "college", "churches"],
+    "area_km2": null
+   },
+   "standing": ["se-cathedral", "bom-jesus", "fort-aguada", "adil-shah-palace"],
+   "events": [
+    {"year": 1594, "what": "Work began on the church of Bom Jesus.", "src": ["s2"]},
+    {"year": 1605, "what": "The church of Bom Jesus was consecrated.", "src": ["s2"]},
+    {"year": 1612, "what": "Fort Aguada was built against the Dutch.", "src": ["s3"]}
+   ],
+   "src": ["s1"]
+  },
+  {
+   "years": [1635, 1758],
+   "title": "Disease, rivals and decline",
+   "state": "Portuguese India, pressed by the Dutch and Marathas",
+   "leaders": [
+    {"name": "Mohammed Adil Shah", "title": "Sultan", "years": [1627, 1656], "did": null, "src": ["s7"]},
+    {"name": "John IV of Portugal", "title": "King of Portugal", "years": [1640, 1656], "did": null, "src": ["s6"]},
+    {"name": "Ali Adil Shah II", "title": "Sultan", "years": [1656, 1672], "did": null, "src": ["s7"]},
+    {"name": "Afonso VI of Portugal", "title": "King of Portugal", "years": [1656, 1683], "did": null, "src": ["s6"]},
+    {"name": "Aurangzeb", "title": "Emperor", "years": [1658, 1707], "did": null, "src": ["s8"]},
+    {"name": "Sikandar Adil Shah", "title": "Sultan", "years": [1672, 1686], "did": null, "src": ["s7"]},
+    {"name": "Peter II of Portugal", "title": "King of Portugal", "years": [1683, 1706], "did": null, "src": ["s6"]},
+    {"name": "John V of Portugal", "title": "King of Portugal", "years": [1706, 1750], "did": null, "src": ["s6"]},
+    {"name": "Bahadur Shah I", "title": "Emperor", "years": [1707, 1712], "did": null, "src": ["s8"]},
+    {"name": "Jahandar Shah", "title": "Emperor", "years": [1712, 1713], "did": null, "src": ["s8"]},
+    {"name": "Farrukhsiyar", "title": "Emperor", "years": [1713, 1719], "did": null, "src": ["s8"]},
+    {"name": "Muhammad Shah", "title": "Emperor", "years": [1719, 1748], "did": null, "src": ["s8"]},
+    {"name": "José I of Portugal", "title": "King of Portugal", "years": [1750, 1777], "did": null, "src": ["s6"]}
+   ],
+   "known_people": null,
+   "people": {
+    "count": null,
+    "language": "Konkani; Portuguese for government",
+    "religion": "By the 1700s over 90 percent of Goans in the old conquests were Catholic",
+    "food": null,
+    "clothes": null,
+    "work": "Port trade, shrinking; village farming",
+    "money": null,
+    "src": ["s1"],
+    "wider": ["religion"]
+   },
+   "city": {"look": "Old city losing people in the 18th century as Europeans moved toward the river mouth", "has": ["port", "churches"], "area_km2": null},
+   "standing": ["se-cathedral", "bom-jesus", "fort-aguada", "adil-shah-palace"],
+   "events": [
+    {"year": 1635, "what": "An epidemic ravaged Goa.", "src": ["s1"]},
+    {"year": 1683, "what": "The Marathas, trying to end Portuguese rule, made Chapora their base.", "src": ["s4"]},
+    {"year": 1739, "what": "Chapora fort, on the north coast, fell to the Bhonsle.", "src": ["s4"]}
+   ],
+   "src": ["s1"]
+  },
+  {
+   "years": [1759, 1842],
+   "title": "The old city empties",
+   "state": "Portuguese India; British troops present 1812 to 1815",
+   "leaders": [
+    {"name": "José I of Portugal", "title": "King of Portugal", "years": [1750, 1777], "did": null, "src": ["s6"]},
+    {"name": "Maria I of Portugal", "title": "Queen of Portugal", "years": [1777, 1816], "did": null, "src": ["s6"]},
+    {"name": "Francis Rawdon-Hastings, 1st Marquess of Hastings", "title": "Governor-General", "years": [1813, 1823], "did": null, "src": ["s9"]},
+    {"name": "John VI of Portugal", "title": "King of Portugal", "years": [1816, 1826], "did": null, "src": ["s6"]},
+    {"name": "William Amherst, 1st Earl Amherst", "title": "Governor-General", "years": [1823, 1828], "did": null, "src": ["s9"]},
+    {"name": "Maria II of Portugal", "title": "Queen of Portugal", "years": [1826, 1828], "did": null, "src": ["s6"]},
+    {"name": "Miguel I of Portugal", "title": "King of Portugal", "years": [1828, 1834], "did": null, "src": ["s6"]},
+    {"name": "Lord William Bentinck", "title": "Governor-General", "years": [1828, 1835], "did": null, "src": ["s9"]},
+    {"name": "Maria II of Portugal", "title": "Queen of Portugal", "years": [1834, 1853], "did": null, "src": ["s6"]},
+    {"name": "Charles Metcalfe, 1st Baron Metcalfe", "title": "Governor-General", "years": [1835, 1836], "did": null, "src": ["s9"]},
+    {"name": "George Eden, 1st Earl of Auckland", "title": "Governor-General", "years": [1836, 1842], "did": null, "src": ["s9"]},
+    {"name": "Edward Law, 1st Earl of Ellenborough", "title": "Governor-General", "years": [1842, 1844], "did": null, "src": ["s9"]}
+   ],
+   "known_people": [{"name": "Bernardo Peres da Silva", "title": "First Goan-born viceroy", "years": null, "did": "Led an 1825 uprising from Fort Tiracol, by its page.", "src": ["s5"]}],
+   "people": {
+    "count": null,
+    "language": "Konkani; Portuguese for government",
+    "religion": "Catholic and Hindu; the Inquisition ended in 1812",
+    "food": null,
+    "clothes": null,
+    "work": null,
+    "money": null,
+    "src": ["s1"]
+   },
+   "city": {"look": "Scattered churches and convents among emptying quarters; the viceroy lived near the river at Panaji", "has": ["churches", "port"], "area_km2": null},
+   "standing": ["se-cathedral", "bom-jesus", "fort-aguada", "adil-shah-palace"],
+   "events": [
+    {"year": 1762, "what": "The Marquis of Pombal expelled the Jesuits from Portuguese lands.", "src": ["s1"]},
+    {"year": 1787, "what": "Some discontented priests attempted a rising, the Conspiracy of the Pintos.", "src": ["s1"]},
+    {"year": 1812, "what": "The Goa Inquisition was abolished.", "src": ["s1"]},
+    {"year": 1822, "what": "The first election was held in Goa.", "src": ["s1"]}
+   ],
+   "src": ["s1"]
+  },
+  {
+   "years": [1843, 1900],
+   "title": "Panaji made the seat of government",
+   "state": "Portuguese India",
+   "leaders": [
+    {"name": "Maria II of Portugal", "title": "Queen of Portugal", "years": [1834, 1853], "did": null, "src": ["s6"]},
+    {"name": "Edward Law, 1st Earl of Ellenborough", "title": "Governor-General", "years": [1842, 1844], "did": null, "src": ["s9"]},
+    {"name": "Henry Hardinge, 1st Viscount Hardinge", "title": "Governor-General", "years": [1844, 1848], "did": null, "src": ["s9"]},
+    {"name": "James Broun-Ramsay, 1st Marquess of Dalhousie", "title": "Governor-General", "years": [1848, 1856], "did": null, "src": ["s9"]},
+    {"name": "Pedro V of Portugal", "title": "King of Portugal", "years": [1853, 1861], "did": null, "src": ["s6"]},
+    {"name": "Charles Canning, 1st Earl Canning", "title": "Governor-General", "years": [1856, 1858], "did": null, "src": ["s9"]},
+    {"name": "Charles Canning, 1st Earl Canning", "title": "Viceroy and Governor-General", "years": [1858, 1862], "did": null, "src": ["s10"]},
+    {"name": "Luís I of Portugal", "title": "King of Portugal", "years": [1861, 1889], "did": null, "src": ["s6"]},
+    {"name": "James Bruce, 8th Earl of Elgin", "title": "Viceroy and Governor-General", "years": [1862, 1863], "did": null, "src": ["s10"]},
+    {"name": "Richard Bourke, 6th Earl of Mayo", "title": "Viceroy and Governor-General", "years": [1869, 1872], "did": null, "src": ["s10"]},
+    {"name": "Thomas Baring, 1st Earl of Northbrook", "title": "Viceroy and Governor-General", "years": [1872, 1876], "did": null, "src": ["s10"]},
+    {"name": "Robert Bulwer-Lytton, 1st Earl of Lytton", "title": "Viceroy and Governor-General", "years": [1876, 1880], "did": null, "src": ["s10"]},
+    {"name": "George Robinson, 1st Marquess of Ripon", "title": "Viceroy and Governor-General", "years": [1880, 1884], "did": null, "src": ["s10"]},
+    {
+     "name": "Frederick Hamilton-Temple-Blackwood, 1st Marquess of Dufferin and Ava",
+     "title": "Viceroy and Governor-General",
+     "years": [1884, 1888],
+     "did": null,
+     "src": ["s10"]
+    },
+    {"name": "Henry Petty-Fitzmaurice, 5th Marquess of Lansdowne", "title": "Viceroy and Governor-General", "years": [1888, 1894], "did": null, "src": ["s10"]},
+    {"name": "Carlos I of Portugal", "title": "King of Portugal", "years": [1889, 1900], "did": null, "src": ["s6"]},
+    {"name": "Victor Bruce, 9th Earl of Elgin", "title": "Viceroy and Governor-General", "years": [1894, 1899], "did": null, "src": ["s10"]},
+    {"name": "George Curzon, 1st Marquess Curzon of Kedleston", "title": "Viceroy and Governor-General", "years": [1899, 1900], "did": null, "src": ["s10"]}
+   ],
+   "known_people": null,
+   "people": {
+    "count": null,
+    "language": "Konkani spoken; Portuguese the official language",
+    "religion": "Catholic and Hindu",
+    "food": null,
+    "clothes": null,
+    "work": null,
+    "money": null,
+    "src": ["s1"]
+   },
+   "city": {"look": "Government in New Goa, today Panaji; the old city largely ruins and churches", "has": ["churches", "lighthouse"], "area_km2": null},
+   "standing": ["se-cathedral", "bom-jesus", "fort-aguada", "adil-shah-palace"],
+   "events": [
+    {"year": 1843, "what": "Panaji was made the official seat of government.", "src": ["s1"]},
+    {"year": 1864, "what": "The Aguada lighthouse was built.", "src": ["s3"]},
+    {"year": 1869, "what": "The Goa civil code was introduced.", "src": ["s1"]}
+   ],
+   "src": ["s1"]
+  }
+ ],
+ "places": [
+  {
+   "id": "se-cathedral",
+   "name": "Se Cathedral",
+   "kind": "cathedral",
+   "years": [1600, 1900],
+   "where": {"text": "Old Goa", "near": null, "metres": null, "bearing": null},
+   "size": {"width": 55.2, "depth": 76.2, "height": 35.1, "text": null},
+   "made_of": null,
+   "look": "Large Catholic cathedral dedicated to Saint Catherine",
+   "changes": [],
+   "sure": {"level": "partly", "why": "called a 16th century monument, no finishing year"},
+   "src": ["s1"]
+  },
+  {
+   "id": "bom-jesus",
+   "name": "Basilica of Bom Jesus",
+   "kind": "church",
+   "years": [1605, 1900],
+   "where": {"text": "Old Goa", "near": null, "metres": null, "bearing": null},
+   "size": {"width": null, "depth": null, "height": null, "text": null},
+   "made_of": null,
+   "look": "Baroque Portuguese colonial church",
+   "changes": [{"year": 1605, "what": "Consecrated by the archbishop.", "src": ["s2"]}],
+   "sure": {"level": "documented", "why": "stated on the page cited"},
+   "src": ["s2"]
+  },
+  {
+   "id": "fort-aguada",
+   "name": "Fort Aguada",
+   "kind": "fort",
+   "years": [1612, 1900],
+   "where": {"text": "At the river mouth on the coast", "near": null, "metres": null, "bearing": null},
+   "size": {"width": null, "depth": null, "height": null, "text": null},
+   "made_of": null,
+   "look": "Sea fort guarding the approach, with a lighthouse from 1864",
+   "changes": [{"year": 1864, "what": "Lighthouse built on a hill to the west.", "src": ["s3"]}],
+   "sure": {"level": "documented", "why": "stated on the page cited"},
+   "src": ["s3"]
+  },
+  {
+   "id": "adil-shah-palace",
+   "name": "Adil Shahi palace",
+   "kind": "palace",
+   "years": [1510, 1900],
+   "where": {"text": "Panaji", "near": null, "metres": null, "bearing": null},
+   "size": {"width": null, "depth": null, "height": null, "text": null},
+   "made_of": null,
+   "look": "Palace of the Bijapur rulers, later the Secretariat",
+   "changes": [],
+   "sure": {"level": "partly", "why": "called a former Adil Shahi palace, no building date"},
+   "src": ["s1"]
+  }
+ ],
+ "open": ["How large was the city at its height?", "Where exactly did Gopakapattana stand?", "When was the Se Cathedral finished?"],
+ "sources": {
+  "s1": {"title": "History of Goa (Wikipedia)", "url": "https://en.wikipedia.org/wiki/History_of_Goa"},
+  "s2": {"title": "Basilica of Bom Jesus (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Basilica_of_Bom_Jesus"},
+  "s3": {"title": "Fort Aguada (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Fort_Aguada"},
+  "s4": {"title": "Chapora Fort (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Chapora_Fort"},
+  "s5": {"title": "Fort Tiracol (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Fort_Tiracol"},
+  "s6": {"title": "Rulers: Portuguese India", "url": "https://www.wikidata.org/wiki/Q323904"},
+  "s7": {"title": "Rulers: Sultanate of Bijapur", "url": "https://www.wikidata.org/wiki/Q83821"},
+  "s8": {"title": "Rulers: Mughal Empire", "url": "https://www.wikidata.org/wiki/Q33296"},
+  "s9": {"title": "Rulers: British India (East India Company)", "url": "https://www.wikidata.org/wiki/Q641589"},
+  "s10": {"title": "Rulers: British Raj", "url": "https://www.wikidata.org/wiki/Q129286"}
+ }
+}

@@ -1,0 +1,332 @@
+{
+ "id": "delft",
+ "name": "Delft",
+ "at": [52.0117, 4.3592],
+ "years": [1075, 1900],
+ "about": "A canal city in Holland that grew from a manor into a market city, seat of William of Orange and maker of blue and white pottery.",
+ "eras": [
+  {
+   "years": [1075, 1245],
+   "title": "A count's manor by the canal",
+   "state": "County of Holland",
+   "leaders": null,
+   "known_people": null,
+   "people": {"count": null, "language": null, "religion": null, "food": null, "clothes": null, "work": "Market trade.", "money": null, "src": ["s1"]},
+   "city": {"look": "A manor and growing market settlement beside a dug canal.", "has": ["canal", "market"], "area_km2": null},
+   "standing": [],
+   "events": [
+    {"year": 1075, "what": "Around this time a count set up a manor where the Delf canal crossed the old creek wall.", "src": ["s1"]},
+    {"year": 1075, "what": "A timeline credits Godfrey III, Duke of Lower Lorraine, with founding the town, though he had died in 1069.", "src": ["s2"]}
+   ],
+   "src": ["s1", "s2"]
+  },
+  {
+   "years": [1246, 1388],
+   "title": "Chartered market city",
+   "state": "County of Holland",
+   "leaders": [{"name": "William II of Holland", "title": "count of Holland", "years": null, "did": "Granted Delft city rights.", "src": ["s1"]}],
+   "known_people": null,
+   "people": {"count": null, "language": null, "religion": "Churches in use.", "food": null, "clothes": null, "work": "Market trade.", "money": null, "src": ["s1"]},
+   "city": {"look": "A market city of canals and bridges with a large square, a church and a stone tower.", "has": ["canal", "market", "church"], "area_km2": null},
+   "standing": ["oude-kerk", "nieuwe-kerk", "city-hall"],
+   "events": [
+    {"year": 1246, "what": "Count William II of Holland gave Delft city rights.", "src": ["s2"]},
+    {"year": 1246, "what": "Building of the Old Church began, lasting until 1350.", "src": ["s1"]},
+    {"year": 1300, "what": "The stone tower called De Steen was built around this time.", "src": ["s3"]},
+    {"year": 1383, "what": "Construction of the New Church was under way by this time.", "src": ["s2"]}
+   ],
+   "src": ["s1", "s2", "s3"]
+  },
+  {
+   "years": [1389, 1535],
+   "title": "Linked to the sea",
+   "state": "County of Holland, later under Burgundian rule",
+   "leaders": null,
+   "known_people": null,
+   "people": {
+    "count": [{"min": 6500, "max": 6500, "year": 1400}],
+    "language": null,
+    "religion": "Churches, convents and a Carthusian monastery.",
+    "food": null,
+    "clothes": null,
+    "work": "Trade through the canal to the Maas; printing.",
+    "money": null,
+    "src": ["s1", "s2"]
+   },
+   "city": {"look": "A walled canal city with two great churches, gates and convents.", "has": ["walls", "canal", "churches", "convents", "port"], "area_km2": null},
+   "standing": ["oude-kerk", "nieuwe-kerk", "oostpoort", "city-hall", "prinsenhof", "gemeenlandshuis"],
+   "events": [
+    {"year": 1389, "what": "A canal was dug to the Maas, where the port of Delfshaven was built.", "src": ["s1"]},
+    {"year": 1400, "what": "Delft had 6,500 inhabitants, third largest city of Holland; the Eastern Gate was built around then.", "src": ["s1"]},
+    {"year": 1477, "what": "A printing press was working.", "src": ["s2"]},
+    {"year": 1505, "what": "The house of the Delfland water authority was built.", "src": ["s1"]}
+   ],
+   "src": ["s1", "s2"]
+  },
+  {
+   "years": [1536, 1571],
+   "title": "Rebuilding after the great fire",
+   "state": "auto",
+   "leaders": [
+    {"name": "Charles V, Holy Roman Emperor", "title": "King", "years": [1516, 1556], "did": null, "src": ["s5"]},
+    {"name": "Philip II of Spain", "title": "King", "years": [1556, 1598], "did": null, "src": ["s5"]}
+   ],
+   "known_people": [
+    {"name": "Christian van Adrichem", "title": "Catholic priest and theological writer", "years": [1533, 1585], "did": "Born in Delft.", "src": ["s1"]},
+    {"name": "Michiel van Mierevelt", "title": "portrait painter", "years": [1567, 1641], "did": "One of the earliest Dutch portrait painters.", "src": ["s3"]}
+   ],
+   "people": {"count": [{"min": 14000, "max": 14000, "year": 1560}], "language": null, "religion": null, "food": null, "clothes": null, "work": null, "money": null, "src": ["s1"]},
+   "city": {"look": "A large walled city of Holland rebuilding after fire.", "has": ["walls", "canal"], "area_km2": null},
+   "standing": ["oude-kerk", "nieuwe-kerk", "oostpoort", "city-hall", "prinsenhof", "gemeenlandshuis"],
+   "events": [
+    {"year": 1536, "what": "A great fire destroyed a large part of the city.", "src": ["s1"]},
+    {"year": 1560, "what": "Delft had about 14,000 inhabitants.", "src": ["s1"]}
+   ],
+   "src": ["s1", "s3"]
+  },
+  {
+   "years": [1572, 1601],
+   "title": "Headquarters of William of Orange",
+   "state": "Dutch Revolt against Spain; then the Dutch Republic",
+   "leaders": [{"name": "William of Orange", "title": "Prince of Orange", "years": null, "did": "Lived in Delft from 1572 and was killed there in 1584.", "src": ["s1"]}],
+   "known_people": [
+    {
+     "name": "Hugo Grotius",
+     "title": "jurist, diplomat and theologian",
+     "years": [1583, 1645],
+     "did": "Born in Delft; laid foundations of international law.",
+     "src": ["s1"]
+    },
+    {"name": "Simon Stevin", "title": "scientist", "years": null, "did": "Ran a gravity experiment from the New Church.", "src": ["s2"]},
+    {"name": "Jacob Willemsz Delff the Elder", "title": "portrait painter", "years": [1550, 1601], "did": "Painter of Delft.", "src": ["s1"]}
+   ],
+   "people": {"count": null, "language": null, "religion": null, "food": null, "clothes": null, "work": null, "money": null, "src": ["s1", "s2"]},
+   "city": {"look": "A walled city with the prince's court in an old convent.", "has": ["walls", "court"], "area_km2": null},
+   "standing": ["oude-kerk", "nieuwe-kerk", "oostpoort", "city-walls", "city-hall", "prinsenhof", "gemeenlandshuis"],
+   "events": [
+    {"year": 1572, "what": "William of Orange took up residence in the former Saint Agatha convent, later the Prinsenhof.", "src": ["s1"]},
+    {"year": 1584, "what": "William was shot dead in the Prinsenhof by Balthazar Gerards.", "src": ["s1"]},
+    {"year": 1586, "what": "Simon Stevin and Jan Cornets de Groot tested how bodies fall from the New Church.", "src": ["s2"]}
+   ],
+   "src": ["s1", "s2"]
+  },
+  {
+   "years": [1602, 1653],
+   "title": "East India trade and blue pottery",
+   "state": "auto",
+   "leaders": [
+    {"name": "Maurice of Nassau", "title": "Stadtholder", "years": [1585, 1625], "did": null, "src": ["s6"]},
+    {"name": "William II, Prince of Orange", "title": "Stadtholder", "years": [1647, 1650], "did": null, "src": ["s6"]}
+   ],
+   "known_people": [
+    {"name": "Johannes Vermeer", "title": "painter", "years": [1632, 1675], "did": "Born in Delft; used its streets and interiors in paintings.", "src": ["s1"]},
+    {"name": "Antonie van Leeuwenhoek", "title": "scientist", "years": [1632, 1723], "did": "Born in Delft; pioneer of microbiology.", "src": ["s1"]},
+    {"name": "Hendrick de Keyser", "title": "architect", "years": null, "did": "Designed the city hall.", "src": ["s3"]},
+    {"name": "Carel Fabritius", "title": "painter", "years": null, "did": "Was one of the artists based in Delft; painted A View of Delft.", "src": ["s1"]}
+   ],
+   "people": {
+    "count": null,
+    "language": null,
+    "religion": "Religious tensions among Christians.",
+    "food": null,
+    "clothes": null,
+    "work": "Blue and white pottery and East India trade.",
+    "money": null,
+    "src": ["s1"]
+   },
+   "city": {"look": "Canals, pottery works, a Renaissance town hall and a city wall with cannon.", "has": ["walls", "canal", "pottery works", "bank"], "area_km2": null},
+   "standing": ["oude-kerk", "nieuwe-kerk", "oostpoort", "city-walls", "city-hall", "prinsenhof", "gemeenlandshuis"],
+   "events": [
+    {"year": 1602, "what": "The Dutch East India Company opened an office in Delft.", "src": ["s1"]},
+    {"year": 1621, "what": "The Bank of Delft was set up.", "src": ["s2"]},
+    {"year": 1632, "what": "Johannes Vermeer and Antonie van Leeuwenhoek were born.", "src": ["s2"]},
+    {"year": 1653, "what": "The Royal Delft pottery began working.", "src": ["s2"]}
+   ],
+   "src": ["s1", "s2", "s3"]
+  },
+  {
+   "years": [1654, 1794],
+   "title": "After the gunpowder explosion",
+   "state": "auto",
+   "leaders": [{"name": "William III of England", "title": "Stadtholder", "years": [1672, 1702], "did": null, "src": ["s6"]}],
+   "known_people": [
+    {"name": "Martin van Marum", "title": "physician, inventor and teacher", "years": [1750, 1837], "did": "Born in Delft.", "src": ["s1"]},
+    {"name": "Nicolaas Kruik", "title": "land surveyor and weatherman", "years": [1678, 1754], "did": "Born in Delft.", "src": ["s1"]},
+    {"name": "Gerrit Paape", "title": "pottery painter, poet and journalist", "years": [1752, 1803], "did": "Painted earthenware and wrote.", "src": ["s1"]},
+    {"name": "Diederik Durven", "title": "governor-general of the Dutch East Indies", "years": [1676, 1740], "did": "Born in Delft.", "src": ["s1"]}
+   ],
+   "people": {
+    "count": null,
+    "language": null,
+    "religion": "Religious tensions after the explosion.",
+    "food": null,
+    "clothes": null,
+    "work": "Pottery making.",
+    "money": null,
+    "src": ["s1"]
+   },
+   "city": {"look": "A rebuilt canal city with a horse market where the blast was, and tower mills.", "has": ["walls", "canal", "horse market", "windmill"], "area_km2": null},
+   "standing": ["oude-kerk", "nieuwe-kerk", "oostpoort", "city-walls", "city-hall", "prinsenhof", "gemeenlandshuis", "de-roos"],
+   "events": [
+    {"year": 1654, "what": "On 12 October a gunpowder store exploded, destroying much of the city; most accounts say over 100 died.", "src": ["s1"]},
+    {"year": 1661, "what": "Vermeer painted View of Delft.", "src": ["s2"]},
+    {"year": 1721, "what": "The Delftsche Courant newspaper began.", "src": ["s2"]},
+    {"year": 1760, "what": "The windmill De Roos was built about this time.", "src": ["s1"]}
+   ],
+   "src": ["s1", "s2"]
+  },
+  {
+   "years": [1795, 1900],
+   "title": "Engineering school and industry town",
+   "state": "auto",
+   "leaders": [
+    {"name": "Napoleon", "title": "Emperor", "years": [1804, 1814], "did": null, "src": ["s7"]},
+    {"name": "William I of the Netherlands", "title": "King", "years": [1815, 1840], "did": null, "src": ["s8"]},
+    {"name": "William II of the Netherlands", "title": "King", "years": [1840, 1849], "did": null, "src": ["s8"]},
+    {"name": "William III of the Netherlands", "title": "King", "years": [1849, 1890], "did": null, "src": ["s8"]},
+    {"name": "Wilhelmina of the Netherlands", "title": "Queen", "years": [1890, 1900], "did": null, "src": ["s8"]}
+   ],
+   "known_people": null,
+   "people": {
+    "count": [{"min": 15000, "max": 15000, "year": 1848}, {"min": 31582, "max": 31582, "year": 1900}],
+    "language": null,
+    "religion": "Churches and a synagogue.",
+    "food": null,
+    "clothes": null,
+    "work": null,
+    "money": null,
+    "src": ["s1", "s2"]
+   },
+   "city": {
+    "look": "An old canal town with its gates gone, a school of engineering and new workers' housing.",
+    "has": ["canal", "school", "synagogue", "water tower"],
+    "area_km2": null
+   },
+   "standing": ["oude-kerk", "nieuwe-kerk", "oostpoort", "city-walls", "city-hall", "prinsenhof", "gemeenlandshuis", "de-roos"],
+   "events": [
+    {"year": 1842, "what": "The Royal Academy of engineering was founded.", "src": ["s2"]},
+    {"year": 1845, "what": "In the 1840s the old city gates were demolished except the Eastern Gate.", "src": ["s4"]},
+    {"year": 1862, "what": "A synagogue was built on the Koornmarkt.", "src": ["s2"]},
+    {"year": 1884, "what": "Agnetapark workers' housing was developed.", "src": ["s2"]}
+   ],
+   "src": ["s1", "s2", "s4"]
+  }
+ ],
+ "places": [
+  {
+   "id": "oude-kerk",
+   "name": "Oude Kerk (Old Church)",
+   "kind": "church",
+   "years": [1246, 1900],
+   "where": {"text": "In the city centre.", "near": null, "metres": null, "bearing": null},
+   "size": {"width": null, "depth": null, "height": null, "text": "No size given."},
+   "made_of": null,
+   "look": "A large old church.",
+   "changes": [],
+   "sure": {"level": "documented", "why": "Dates given on the city page."},
+   "src": ["s1"]
+  },
+  {
+   "id": "nieuwe-kerk",
+   "name": "Nieuwe Kerk (New Church)",
+   "kind": "church",
+   "years": [1381, 1900],
+   "where": {"text": "On the city centre.", "near": null, "metres": null, "bearing": null},
+   "size": {"width": null, "depth": null, "height": null, "text": "Vault sealed by a 5000 kg cover stone."},
+   "made_of": null,
+   "look": "A great church holding the burial vault of the royal family.",
+   "changes": [],
+   "sure": {"level": "documented", "why": "Built 1381 to 1496 according to the city page."},
+   "src": ["s1"]
+  },
+  {
+   "id": "oostpoort",
+   "name": "Eastern Gate",
+   "kind": "gate",
+   "years": [1400, 1900],
+   "where": {"text": "On the east side of the old walls.", "near": "center", "metres": 613, "bearing": 96},
+   "size": {"width": null, "depth": null, "height": null, "text": "No size given."},
+   "made_of": ["brick"],
+   "look": "A Brick Gothic gate.",
+   "changes": [],
+   "sure": {"level": "documented", "why": "Built around 1400."},
+   "src": ["s4"]
+  },
+  {
+   "id": "city-walls",
+   "name": "City walls",
+   "kind": "wall",
+   "years": [1572, 1850],
+   "where": {"text": "Around the city.", "near": null, "metres": null, "bearing": null},
+   "size": {"width": null, "depth": null, "height": null, "text": "Some 26 cannon emplacements in 1654."},
+   "made_of": null,
+   "look": "A ring of walls with cannon positions.",
+   "changes": [],
+   "sure": {"level": "partly", "why": "Stated for 1572 and 1654; the start is earlier and not dated."},
+   "src": ["s1"]
+  },
+  {
+   "id": "city-hall",
+   "name": "City Hall and De Steen tower",
+   "kind": "town hall",
+   "years": [1300, 1900],
+   "where": {"text": "On the central square.", "near": "center", "metres": 101, "bearing": 251},
+   "size": {"width": null, "depth": null, "height": null, "text": "No size given."},
+   "made_of": ["limestone"],
+   "look": "A Renaissance town hall around an older limestone belfry.",
+   "changes": [{"year": 1618, "what": "Rebuilt as the city hall.", "src": ["s3"]}],
+   "sure": {"level": "documented", "why": "Tower about 1300, hall rebuilt 1618."},
+   "src": ["s3"]
+  },
+  {
+   "id": "prinsenhof",
+   "name": "Prinsenhof",
+   "kind": "palace",
+   "years": [1403, 1900],
+   "where": {"text": "In the old town.", "near": null, "metres": null, "bearing": null},
+   "size": {"width": null, "depth": null, "height": null, "text": "No size given."},
+   "made_of": null,
+   "look": "A former convent used as the residence of the Prince of Orange.",
+   "changes": [],
+   "sure": {"level": "documented", "why": "The convent is dated 1403 in the timeline."},
+   "src": ["s1", "s2"]
+  },
+  {
+   "id": "gemeenlandshuis",
+   "name": "Gemeenlandshuis Delfland",
+   "kind": "hall",
+   "years": [1505, 1900],
+   "where": {"text": "In the city centre.", "near": null, "metres": null, "bearing": null},
+   "size": {"width": null, "depth": null, "height": null, "text": "No size given."},
+   "made_of": null,
+   "look": "The house of the regional water authority.",
+   "changes": [],
+   "sure": {"level": "documented", "why": "Built 1505."},
+   "src": ["s1"]
+  },
+  {
+   "id": "de-roos",
+   "name": "Windmill De Roos",
+   "kind": "windmill",
+   "years": [1760, 1900],
+   "where": {"text": "In Delft.", "near": null, "metres": null, "bearing": null},
+   "size": {"width": null, "depth": null, "height": null, "text": "No size given."},
+   "made_of": null,
+   "look": "A tower mill.",
+   "changes": [],
+   "sure": {"level": "documented", "why": "Built about 1760."},
+   "src": ["s1"]
+  }
+ ],
+ "open": ["What was the size of the Old Church, the New Church and the walls?", "Who founded the manor around 1075?", "When were the city walls first built?"],
+ "sources": {
+  "s1": {"title": "Delft (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Delft"},
+  "s2": {"title": "Timeline of Delft (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Timeline_of_Delft"},
+  "s3": {"title": "Delft City Hall (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Delft_City_Hall"},
+  "s4": {"title": "Eastern Gate (Delft) (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Eastern_Gate_(Delft)"},
+  "s5": {"title": "Rulers: Spanish Monarchy", "url": "https://www.wikidata.org/wiki/Q80702"},
+  "s6": {"title": "Rulers: Dutch Republic", "url": "https://www.wikidata.org/wiki/Q170072"},
+  "s7": {"title": "Rulers: France", "url": "https://www.wikidata.org/wiki/Q5373953"},
+  "s8": {"title": "Rulers: Kingdom of the Netherlands", "url": "https://www.wikidata.org/wiki/Q2045066"}
+ }
+}

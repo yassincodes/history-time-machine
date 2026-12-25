@@ -1,0 +1,309 @@
+{
+ "id": "stralsund",
+ "name": "Stralsund",
+ "at": [54.3092, 13.0819],
+ "years": [1200, 1900],
+ "about": "Baltic port in Pomerania, a leading Hanseatic city known for its brick Gothic buildings, later a Swedish stronghold and then Prussian.",
+ "eras": [
+  {
+   "years": [1200, 1292],
+   "title": "Settlement becomes a town and builds its walls",
+   "state": "Principality of Rügen",
+   "leaders": null,
+   "known_people": [
+    {"name": "Wizlaw I", "title": "prince of Rügen", "years": null, "did": "Gave the town its rights and also founded the nearby stronghold of Schadegard", "src": ["s1"]}
+   ],
+   "people": {
+    "count": null,
+    "language": null,
+    "religion": "Catholic Christianity",
+    "food": null,
+    "clothes": null,
+    "work": "trade by German settlers, gentry and merchants and locals",
+    "money": null,
+    "src": ["s1", "s2"]
+   },
+   "city": {
+    "look": "a new town of German and local merchants, rebuilt after the fire with a massive wall, 11 gates and 30 watchtowers",
+    "has": ["walls", "market", "town hall", "church", "monastery", "harbor"],
+    "area_km2": null
+   },
+   "standing": ["town-wall", "town-hall", "st-nicholas", "st-john-monastery"],
+   "events": [
+    {"year": 1234, "what": "Prince Wizlaw I of Rügen grants the settlement Lübeck law", "src": ["s1"]},
+    {"year": 1249, "what": "Lübeck burns the town down", "src": ["s1"]},
+    {"year": 1254, "what": "A Franciscan monastery is built", "src": ["s1"]},
+    {"year": 1278, "what": "A Gothic town hall of brick stands on the Old Market", "src": ["s1"]},
+    {"year": 1279, "what": "The church of St. Nicholas is dedicated", "src": ["s2"]}
+   ],
+   "src": ["s1", "s2"]
+  },
+  {
+   "years": [1293, 1523],
+   "title": "Rich Hanseatic port",
+   "state": "member of the Hanseatic League; from 1325 under Pomerania with much independence",
+   "leaders": null,
+   "known_people": null,
+   "people": {
+    "count": null,
+    "language": null,
+    "religion": "Catholic Christianity; St. Nicholas was honoured as patron of sailors",
+    "food": null,
+    "clothes": null,
+    "work": "seaborne trade, with about 300 ships sailing under the city's flag in the 14th century; crafts such as basket and saddle making",
+    "money": null,
+    "src": ["s1", "s2", "s3"]
+   },
+   "city": {
+    "look": "a brick Gothic merchant city with tall church towers and gabled houses around the Old Market",
+    "has": ["walls", "market", "town hall", "church", "monastery", "harbor"],
+    "area_km2": null
+   },
+   "standing": ["town-wall", "town-hall", "st-nicholas", "st-marys", "st-james", "st-john-monastery", "st-catherine-monastery", "wulflamhaus"],
+   "events": [
+    {"year": 1293, "what": "Stralsund joins the Hanseatic League", "src": ["s1"]},
+    {"year": 1325, "what": "Rügen passes to Pomerania; the town keeps much independence", "src": ["s1"]},
+    {"year": 1382, "what": "The bell tower of St. Mary's collapses", "src": ["s3"]},
+    {"year": 1473, "what": "St. Mary's Church is completed", "src": ["s1"]},
+    {"year": 1478, "what": "The tower of St. Mary's is rebuilt", "src": ["s3"]}
+   ],
+   "src": ["s1", "s2", "s3"]
+  },
+  {
+   "years": [1524, 1627],
+   "title": "Lutheran city",
+   "state": "Duchy of Pomerania within the Holy Roman Empire",
+   "leaders": [
+    {"name": "Charles V, Holy Roman Emperor", "title": "ruler", "years": [1519, 1556], "did": null, "src": ["s4"]},
+    {"name": "Ferdinand I, Holy Roman Emperor", "title": "ruler", "years": [1556, 1564], "did": null, "src": ["s4"]},
+    {"name": "Maximilian II, Holy Roman Emperor", "title": "ruler", "years": [1564, 1576], "did": null, "src": ["s4"]},
+    {"name": "Emperor Rudolf II", "title": "ruler", "years": [1576, 1612], "did": null, "src": ["s4"]},
+    {"name": "Matthias, Holy Roman Emperor", "title": "ruler", "years": [1612, 1619], "did": null, "src": ["s4"]},
+    {"name": "Ferdinand II, Holy Roman Emperor", "title": "ruler", "years": [1619, 1637], "did": null, "src": ["s4"]}
+   ],
+   "known_people": null,
+   "people": {"count": null, "language": null, "religion": "Lutheran Christianity", "food": null, "clothes": null, "work": null, "money": null, "src": ["s1", "s2", "s3"]},
+   "city": {"look": "a walled port crowned by very tall brick church spires", "has": ["walls", "market", "town hall", "church", "harbor"], "area_km2": null},
+   "standing": ["town-wall", "town-hall", "st-nicholas", "st-marys", "st-james", "st-john-monastery", "st-catherine-monastery", "wulflamhaus"],
+   "events": [
+    {"year": 1524, "what": "St. Nicholas becomes Lutheran", "src": ["s2"]},
+    {"year": 1525, "what": "Images are attacked and most altars leave St. Nicholas", "src": ["s2"]},
+    {"year": 1549, "what": "St. Mary's becomes the tallest church in the world", "src": ["s1"]},
+    {"year": 1627, "what": "The council refuses the Capitulation of Franzburg", "src": ["s1"]}
+   ],
+   "src": ["s1", "s2", "s3"]
+  },
+  {
+   "years": [1628, 1719],
+   "title": "Siege, war and Swedish fortress",
+   "state": "allied to and then ruled by Sweden",
+   "leaders": [
+    {"name": "Ferdinand II, Holy Roman Emperor", "title": "ruler", "years": [1619, 1637], "did": null, "src": ["s4"]},
+    {"name": "Christina of Sweden", "title": "Queen", "years": [1632, 1654], "did": null, "src": ["s5"]},
+    {"name": "Ferdinand III, Holy Roman Emperor", "title": "ruler", "years": [1637, 1657], "did": null, "src": ["s4"]},
+    {"name": "Charles X Gustav of Sweden", "title": "King", "years": [1654, 1660], "did": null, "src": ["s5"]},
+    {"name": "Leopold I, Holy Roman Emperor", "title": "ruler", "years": [1658, 1705], "did": null, "src": ["s4"]},
+    {"name": "Charles XI of Sweden", "title": "King", "years": [1660, 1697], "did": null, "src": ["s5"]},
+    {"name": "Carl XII of Sweden", "title": "King", "years": [1697, 1718], "did": null, "src": ["s5"]},
+    {"name": "Joseph I, Holy Roman Emperor", "title": "ruler", "years": [1705, 1711], "did": null, "src": ["s4"]},
+    {"name": "Charles VI, Holy Roman Emperor", "title": "ruler", "years": [1711, 1740], "did": null, "src": ["s4"]},
+    {"name": "Ulrika Eleonora I of Sweden", "title": "Queen", "years": [1718, 1720], "did": null, "src": ["s5"]}
+   ],
+   "known_people": [
+    {"name": "Albrecht von Wallenstein", "title": "Imperial commander", "years": null, "did": "Besieged the city in 1628", "src": ["s1"]},
+    {"name": "Friedrich Stellwagen", "title": "organ builder", "years": null, "did": "Built the main organ of St. Mary's between 1653 and 1659", "src": ["s3"]},
+    {"name": "Charles XII", "title": "king of Sweden", "years": null, "did": "Led the defence of the city in 1715", "src": ["s1"]},
+    {"name": "Nicodemus Tessin the Elder", "title": "Swedish architect", "years": [1615, 1681], "did": "Born in Stralsund", "src": ["s1"]},
+    {"name": "Philip Johan von Strahlenberg", "title": "officer and geographer", "years": [1676, 1747], "did": "Born in Stralsund", "src": ["s1"]}
+   ],
+   "people": {"count": null, "language": null, "religion": "Lutheran Christianity", "food": null, "clothes": null, "work": null, "money": null, "src": ["s1", "s2", "s3"]},
+   "city": {"look": "a heavily fortified Swedish stronghold on the Baltic", "has": ["walls", "fortress", "church", "harbor"], "area_km2": null},
+   "standing": ["town-wall", "town-hall", "st-nicholas", "st-marys", "st-james", "st-john-monastery", "st-catherine-monastery", "wulflamhaus"],
+   "events": [
+    {"year": 1628, "what": "Wallenstein besieges the city", "src": ["s1"]},
+    {"year": 1648, "what": "The Peace of Westphalia assigns it to Swedish Pomerania", "src": ["s1"]},
+    {"year": 1662, "what": "Fire destroys the spires of St. Nicholas", "src": ["s2"]},
+    {"year": 1678, "what": "Brandenburg takes the city; Sweden regains it in 1679", "src": ["s1"]},
+    {"year": 1715, "what": "Charles XII leads its defence against united armies", "src": ["s1"]}
+   ],
+   "src": ["s1", "s2", "s3"]
+  },
+  {
+   "years": [1720, 1814],
+   "title": "Capital of Swedish Pomerania",
+   "state": "Sweden; French occupation from 1807",
+   "leaders": [
+    {"name": "Charles VI, Holy Roman Emperor", "title": "ruler", "years": [1711, 1740], "did": null, "src": ["s4"]},
+    {"name": "Ulrika Eleonora I of Sweden", "title": "Queen", "years": [1718, 1720], "did": null, "src": ["s5"]},
+    {"name": "Frederick I of Sweden", "title": "King", "years": [1720, 1751], "did": null, "src": ["s5"]},
+    {"name": "Charles VII, Holy Roman Emperor", "title": "ruler", "years": [1742, 1745], "did": null, "src": ["s4"]},
+    {"name": "Francis I, Holy Roman Emperor", "title": "ruler", "years": [1745, 1765], "did": null, "src": ["s4"]},
+    {"name": "Adolf Fredrik of Sweden", "title": "King", "years": [1751, 1771], "did": null, "src": ["s5"]},
+    {"name": "Joseph II, Holy Roman Emperor", "title": "ruler", "years": [1765, 1790], "did": null, "src": ["s4"]},
+    {"name": "Gustav III of Sweden", "title": "King", "years": [1771, 1792], "did": null, "src": ["s5"]},
+    {"name": "Leopold II, Holy Roman Emperor", "title": "ruler", "years": [1790, 1792], "did": null, "src": ["s4"]},
+    {"name": "Francis II, Holy Roman Emperor", "title": "ruler", "years": [1792, 1806], "did": null, "src": ["s4"]},
+    {"name": "Gustav IV Adolf of Sweden", "title": "King", "years": [1792, 1809], "did": null, "src": ["s5"]},
+    {"name": "Charles XIII of Sweden", "title": "King", "years": [1809, 1818], "did": null, "src": ["s5"]}
+   ],
+   "known_people": [
+    {"name": "Carl Wilhelm Scheele", "title": "pharmaceutical chemist", "years": [1742, 1786], "did": "Born in Stralsund", "src": ["s1"]},
+    {"name": "Christian Ehrenfried Weigel", "title": "scientist", "years": [1748, 1831], "did": "A scientist from Stralsund", "src": ["s1"]},
+    {"name": "Ernst Moritz Arndt", "title": "author and poet", "years": [1769, 1860], "did": "Wrote and fought against serfdom", "src": ["s1"]},
+    {"name": "Carl Georg Schwing", "title": "jurist and mayor", "years": [1778, 1858], "did": "Served as mayor of Stralsund", "src": ["s1"]}
+   ],
+   "people": {"count": null, "language": null, "religion": "Lutheran Christianity", "food": null, "clothes": null, "work": null, "money": null, "src": ["s1", "s2"]},
+   "city": {
+    "look": "a Swedish garrison and government town with baroque buildings among the Gothic ones",
+    "has": ["walls", "church", "market", "town hall", "harbor"],
+    "area_km2": null
+   },
+   "standing": ["town-wall", "town-hall", "st-nicholas", "st-marys", "st-james", "st-john-monastery", "st-catherine-monastery", "wulflamhaus"],
+   "events": [
+    {"year": 1733, "what": "Painting of the new high altar of St. Nicholas is finished", "src": ["s2"]},
+    {"year": 1751, "what": "The Commandant's house is built as headquarters of the Swedish military commander", "src": ["s1"]},
+    {"year": 1807, "what": "Napoleon's army occupies the city", "src": ["s1"]}
+   ],
+   "src": ["s1", "s2"]
+  },
+  {
+   "years": [1815, 1900],
+   "title": "Prussian district town",
+   "state": "Kingdom of Prussia, then the German Empire",
+   "leaders": [
+    {"name": "Charles XIII of Sweden", "title": "King", "years": [1809, 1818], "did": null, "src": ["s5"]},
+    {"name": "Wilhelm I", "title": "Emperor", "years": [1871, 1888], "did": null, "src": ["s6"]},
+    {"name": "Wilhelm II", "title": "Emperor", "years": [1888, 1900], "did": null, "src": ["s6"]}
+   ],
+   "known_people": [
+    {"name": "Georg Friedrich Schömann", "title": "classical scholar", "years": [1793, 1879], "did": "From Stralsund", "src": ["s1"]},
+    {"name": "Arnold Ruge", "title": "philosopher and political writer", "years": [1802, 1880], "did": "Listed among the notable people of the city", "src": ["s1"]},
+    {"name": "Otto Gottlieb Mohnike", "title": "physician and naturalist", "years": [1814, 1887], "did": "From Stralsund", "src": ["s1"]},
+    {"name": "Joachim Daniel Andreas Müller", "title": "gardener and writer", "years": [1812, 1857], "did": "From Stralsund", "src": ["s1"]}
+   ],
+   "people": {"count": null, "language": null, "religion": "Lutheran Christianity", "food": null, "clothes": null, "work": null, "money": null, "src": ["s1"]},
+   "city": {"look": "an old brick port town serving as a regional seat", "has": ["church", "market", "town hall", "harbor", "almshouse"], "area_km2": null},
+   "standing": ["town-wall", "town-hall", "st-nicholas", "st-marys", "st-james", "st-john-monastery", "st-catherine-monastery", "wulflamhaus"],
+   "events": [
+    {"year": 1815, "what": "The Congress of Vienna gives the city to Prussia, as seat of a government region", "src": ["s1"]},
+    {"year": 1841, "what": "The St. Jürgen almshouse is extended with flats for widows", "src": ["s1"]}
+   ],
+   "src": ["s1"]
+  }
+ ],
+ "places": [
+  {
+   "id": "town-wall",
+   "name": "Town wall",
+   "kind": "wall",
+   "years": [1249, 1900],
+   "where": {"text": "around the old town", "near": null, "metres": null, "bearing": null},
+   "size": {"width": null, "depth": null, "height": null, "text": null},
+   "made_of": null,
+   "look": "a massive wall with 11 gates and 30 watchtowers, built after the fire of 1249",
+   "changes": [],
+   "sure": {"level": "partly", "why": "stated on the city page; how long it stood complete is not said"},
+   "src": ["s1"]
+  },
+  {
+   "id": "town-hall",
+   "name": "Stralsund Town Hall",
+   "kind": "town hall",
+   "years": [1278, 1900],
+   "where": {"text": "on the Old Market", "near": null, "metres": null, "bearing": null},
+   "size": {"width": null, "depth": null, "height": null, "text": null},
+   "made_of": ["brick"],
+   "look": "a brick Gothic hall with a tall show front displaying the city's wealth",
+   "changes": [],
+   "sure": {"level": "documented", "why": "still standing"},
+   "src": ["s1"]
+  },
+  {
+   "id": "st-nicholas",
+   "name": "St. Nicholas Church",
+   "kind": "church",
+   "years": [1270, 1900],
+   "where": {"text": "behind the town hall", "near": "center", "metres": 912, "bearing": 42},
+   "size": {"width": null, "depth": null, "height": null, "text": "the western tower had reached 13 m by 1314"},
+   "made_of": ["brick"],
+   "look": "a brick Gothic church with two towers",
+   "changes": [{"year": 1525, "what": "Most altars removed", "src": ["s2"]}, {"year": 1662, "what": "Fire destroys the wooden spires", "src": ["s2"]}],
+   "sure": {"level": "documented", "why": "still standing"},
+   "src": ["s2"]
+  },
+  {
+   "id": "st-marys",
+   "name": "St. Mary's Church",
+   "kind": "church",
+   "years": [1298, 1900],
+   "where": {"text": "in the old town", "near": "center", "metres": 399, "bearing": 74},
+   "size": {"width": null, "depth": null, "height": 151, "text": "tower 151 m when tallest (1548 to 1647); 104 m today"},
+   "made_of": ["brick"],
+   "look": "a great brick Gothic church with an octagonal tower",
+   "changes": [{"year": 1382, "what": "Bell tower collapses", "src": ["s3"]}, {"year": 1478, "what": "Tower rebuilt", "src": ["s3"]}],
+   "sure": {"level": "documented", "why": "still standing"},
+   "src": ["s3", "s1"]
+  },
+  {
+   "id": "st-james",
+   "name": "St. James' Church",
+   "kind": "church",
+   "years": [1350, 1900],
+   "where": {"text": "in the old town", "near": null, "metres": null, "bearing": null},
+   "size": {"width": null, "depth": null, "height": null, "text": null},
+   "made_of": ["brick"],
+   "look": "one of the three large brick Gothic churches",
+   "changes": [],
+   "sure": {"level": "partly", "why": "built in the mid 14th century; damaged several times"},
+   "src": ["s1"]
+  },
+  {
+   "id": "st-john-monastery",
+   "name": "St. John's Monastery",
+   "kind": "monastery",
+   "years": [1254, 1900],
+   "where": {"text": "in the old town", "near": null, "metres": null, "bearing": null},
+   "size": {"width": null, "depth": null, "height": null, "text": null},
+   "made_of": null,
+   "look": "a Franciscan monastery, among the oldest buildings of the city",
+   "changes": [],
+   "sure": {"level": "documented", "why": "still standing"},
+   "src": ["s1"]
+  },
+  {
+   "id": "st-catherine-monastery",
+   "name": "Monastery of Saint Catherine",
+   "kind": "monastery",
+   "years": [1401, 1900],
+   "where": {"text": "in the old town", "near": null, "metres": null, "bearing": null},
+   "size": {"width": null, "depth": null, "height": null, "text": null},
+   "made_of": null,
+   "look": "a large monastery complex, mainly of the 15th century",
+   "changes": [],
+   "sure": {"level": "partly", "why": "year estimated from '15th century'"},
+   "src": ["s1"]
+  },
+  {
+   "id": "wulflamhaus",
+   "name": "Wulflamhaus",
+   "kind": "house",
+   "years": [1301, 1900],
+   "where": {"text": "on the Old Market", "near": null, "metres": null, "bearing": null},
+   "size": {"width": null, "depth": null, "height": null, "text": null},
+   "made_of": null,
+   "look": "a Gothic patrician house",
+   "changes": [],
+   "sure": {"level": "partly", "why": "year estimated from '14th century'"},
+   "src": ["s1"]
+  }
+ ],
+ "open": ["What did people in Stralsund eat and wear?", "What money did the city use?", "How many people lived there in each period?"],
+ "sources": {
+  "s1": {"title": "Stralsund (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Stralsund"},
+  "s2": {"title": "St. Nicholas Church, Stralsund (Wikipedia)", "url": "https://en.wikipedia.org/wiki/St._Nicholas_Church,_Stralsund"},
+  "s3": {"title": "St. Mary's Church, Stralsund (Wikipedia)", "url": "https://en.wikipedia.org/wiki/St._Mary's_Church,_Stralsund"},
+  "s4": {"title": "Rulers: Holy Roman Empire", "url": "https://www.wikidata.org/wiki/Q12548"},
+  "s5": {"title": "Rulers: Kingdom of Sweden", "url": "https://www.wikidata.org/wiki/Q34"},
+  "s6": {"title": "Rulers: German Empire", "url": "https://www.wikidata.org/wiki/Q43287"}
+ }
+}

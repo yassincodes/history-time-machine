@@ -2,7 +2,7 @@
 
 The files are in `../site/atlas/`, one JSON file for each city. The format and the rules are in `../site/atlas/README.md`; the page serves the same files.
 
-- `roster.tsv`: the 1,306 places the percentage counts. Every place that was at least an important regional city before 1900, plus the most important place of every country that would otherwise have none. Made by `tools/roster.py`. Do not make it again without need: it changes the percentage.
+- `roster.tsv`: the 2,552 places the percentage counts, with the Wikipedia page of each. 1,306 come from the project's data (`roster.py`), the rest from Wikipedia's own list of cities (`wiki-list.tsv`, `widen.py`).
 - `tools/check.py`: accepts or refuses, counts, and writes `../site/atlas/index.json`.
 
       python3 atlas/tools/check.py                    everything, and the percentage
