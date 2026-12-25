@@ -87,7 +87,7 @@
    ],
    "known_people": [{"name": "Saint Clement", "title": "first bishop by tradition", "years": null, "did": "Said to have brought Christianity and tamed a dragon.", "src": ["s2"]}],
    "people": {
-    "count": [{"min": 40000, "max": 40000, "year": 27}],
+    "count": [{"min": 40000, "max": 40000, "year": 450}],
     "language": "Latin",
     "religion": "Roman cults, then Christianity",
     "food": "Moselle wine",
@@ -101,11 +101,9 @@
    "standing": ["saint-pierre-aux-nonnains", "gorze-aqueduct"],
    "events": [
     {"year": -52, "what": "Caesar's conquest brings Roman rule.", "src": ["s2"]},
-    {"year": 3, "what": "Amphitheatre and a long aqueduct serve the town.", "src": ["s1"]},
-    {"year": 4, "what": "Alemanni and Franks begin raiding.", "src": ["s1"]},
-    {"year": 10, "what": "Gregorian chant is created in Metz.", "src": ["s1"]},
-    {"year": 36, "what": "The Graoully dragon becomes the city's emblem.", "src": ["s1"]},
-    {"year": 94, "what": "The building later called Saint-Pierre-aux-Nonnains rises.", "src": ["s1"]}
+    {"year": 150, "what": "In the 2nd century: Amphitheatre and a long aqueduct serve the town.", "src": ["s2"]},
+    {"year": 250, "what": "In the 3rd century: Alemanni and Franks begin raiding.", "src": ["s2"]},
+    {"year": 350, "what": "In the 4th century: The building later called Saint-Pierre-aux-Nonnains rises.", "src": ["s7"]}
    ],
    "src": ["s1"]
   },
@@ -155,7 +153,9 @@
    "events": [
     {"year": 451, "what": "Attila's Huns sack the city.", "src": ["s2"]},
     {"year": 535, "what": "Sperus is bishop.", "src": ["s2"]},
-    {"year": 863, "what": "A church council meets.", "src": ["s3"]}
+    {"year": 750, "what": "In the 8th century: Gregorian chant is created in Metz.", "src": ["s2"]},
+    {"year": 863, "what": "A church council meets.", "src": ["s3"]},
+    {"year": 950, "what": "In the 10th century: The Graoully dragon becomes the city's emblem.", "src": ["s1"]}
    ],
    "src": ["s1"]
   },
@@ -191,7 +191,7 @@
     "wider": ["language"]
    },
    "city": {"look": "A Romanesque cathedral and collegiate church.", "has": ["walls"], "area_km2": null},
-   "standing": ["saint-pierre-aux-nonnains"],
+   "standing": ["saint-pierre-aux-nonnains", "gorze-aqueduct"],
    "events": [
     {"year": 959, "what": "Metz is capital of Upper Lotharingia.", "src": ["s2"]},
     {"year": 965, "what": "A new cathedral is begun.", "src": ["s8"]},
@@ -237,7 +237,7 @@
     "src": ["s1", "s2"]
    },
    "city": {"look": "Gothic cathedral, bridge castle of the German Gate, a public clock.", "has": ["walls", "market"], "area_km2": null},
-   "standing": ["saint-pierre-aux-nonnains", "metz-cathedral", "germans-gate", "templars-chapel"],
+   "standing": ["saint-pierre-aux-nonnains", "metz-cathedral", "germans-gate", "gorze-aqueduct", "templars-chapel"],
    "events": [
     {"year": 1324, "what": "War of Metz against dukes, with early cannon.", "src": ["s2"]},
     {"year": 1356, "what": "A diet promulgates the Golden Bull.", "src": ["s2"]},
@@ -281,7 +281,7 @@
     "src": ["s1", "s3", "s2"]
    },
    "city": {"look": "Neoclassical squares, opera house and palaces inside fortifications.", "has": ["walls", "market"], "area_km2": null},
-   "standing": ["saint-pierre-aux-nonnains", "metz-cathedral", "germans-gate", "templars-chapel", "opera-house"],
+   "standing": ["saint-pierre-aux-nonnains", "metz-cathedral", "germans-gate", "gorze-aqueduct", "templars-chapel", "opera-house"],
    "events": [
     {"year": 1552, "what": "Metz withstands Charles V.", "src": ["s1"]},
     {"year": 1564, "what": "A citadel is built.", "src": ["s3"]},
@@ -331,7 +331,7 @@
     "wider": ["religion"]
    },
    "city": {"look": "Fortress town with covered market and new forts.", "has": ["walls", "market", "railway"], "area_km2": null},
-   "standing": ["saint-pierre-aux-nonnains", "metz-cathedral", "germans-gate", "templars-chapel", "opera-house", "covered-market"],
+   "standing": ["saint-pierre-aux-nonnains", "metz-cathedral", "germans-gate", "gorze-aqueduct", "templars-chapel", "opera-house", "covered-market"],
    "events": [
     {"year": 1814, "what": "Metz holds out against the Allies.", "src": ["s3"]},
     {"year": 1831, "what": "The covered market opens.", "src": ["s3"]},
@@ -385,13 +385,13 @@
    "id": "gorze-aqueduct",
    "name": "Gorze aqueduct",
    "kind": "aqueduct",
-   "years": [150, 450],
+   "years": [150, 1900],
    "where": {"text": "from Gorze to Metz", "near": null, "metres": null, "bearing": null},
    "size": {"width": 23000, "depth": null, "height": null, "text": null},
    "made_of": ["stone"],
    "look": "Aqueduct on 118 arches feeding the baths.",
    "changes": [],
-   "sure": {"level": "estimated", "why": "end of use not given"},
+   "sure": {"level": "partly", "why": "built 2nd century, remains survive"},
    "src": ["s2"]
   },
   {

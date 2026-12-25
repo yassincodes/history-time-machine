@@ -129,7 +129,7 @@
     "src": ["s2"]
    },
    "city": {"look": "Nurseries ringing a mill city with a brick courthouse.", "has": ["market"], "area_km2": null},
-   "standing": ["erie-canal-aqueduct", "monroe-county-courthouse", "st-joseph-s-church"],
+   "standing": ["erie-canal-aqueduct", "county-courthouse", "st-joseph-s-church"],
    "events": [
     {"year": 1840, "what": "A great nursery business starts under Ellwanger and Barry.", "src": ["s1"]},
     {"year": 1847, "what": "Frederick Douglass starts The North Star.", "src": ["s2"]},
@@ -170,7 +170,7 @@
     "src": ["s2", "s6"]
    },
    "city": {"look": "Factories, city hall, parks and railway stations.", "has": ["market"], "area_km2": null},
-   "standing": ["monroe-county-courthouse", "rochester-city-hall", "naval-armory-convention-hall", "st-joseph-s-church"],
+   "standing": ["county-courthouse", "rochester-city-hall", "geva-theatre-building", "st-joseph-s-church"],
    "events": [
     {"year": 1860, "what": "Population begins its rise from 48,000.", "src": ["s2"]},
     {"year": 1875, "what": "The first city hall opens.", "src": ["s2"]},
@@ -191,12 +191,12 @@
    "made_of": null,
    "look": "stone crossing built by convicts",
    "changes": [],
-   "sure": {"level": "documented", "why": "finished 1823, replaced 1842"},
+   "sure": {"level": "estimated", "why": "year as given in the pages read; finished 1823, replaced 1842"},
    "src": ["s1"]
   },
   {
-   "id": "monroe-county-courthouse",
-   "name": "Monroe County Courthouse",
+   "id": "county-courthouse",
+   "name": "County Courthouse",
    "kind": "courthouse",
    "years": [1851, 1900],
    "where": {"text": "city centre", "near": null, "metres": null, "bearing": null},
@@ -217,12 +217,12 @@
    "made_of": null,
    "look": "first city hall",
    "changes": [],
-   "sure": {"level": "documented", "why": "opened 1875"},
+   "sure": {"level": "estimated", "why": "year as given in the pages read; opened 1875"},
    "src": ["s1"]
   },
   {
-   "id": "naval-armory-convention-hall",
-   "name": "Naval Armory-Convention Hall",
+   "id": "geva-theatre-building",
+   "name": "Geva Theatre building",
    "kind": "armory",
    "years": [1868, 1900],
    "where": {"text": "Woodbury Boulevard near High Falls", "near": "center", "metres": 1733, "bearing": 149},
@@ -230,7 +230,7 @@
    "made_of": null,
    "look": "Classical Revival armory",
    "changes": [],
-   "sure": {"level": "documented", "why": "designed 1868"},
+   "sure": {"level": "estimated", "why": "year as given in the pages read; designed 1868"},
    "src": ["s1"]
   },
   {
@@ -243,7 +243,7 @@
    "made_of": ["stone"],
    "look": "grey Greek Revival church with a steeple",
    "changes": [{"year": 1849, "what": "Enlarged to seat a thousand.", "src": ["s6"]}, {"year": 1859, "what": "The first steeple is added.", "src": ["s6"]}],
-   "sure": {"level": "documented", "why": "built 1843-1846"},
+   "sure": {"level": "estimated", "why": "year as given in the pages read; built 1843-1846"},
    "src": ["s1"]
   }
  ],

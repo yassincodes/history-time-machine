@@ -1,5 +1,5 @@
 {
- "about": "Who stood by whom, who held what, and how power moved. Written so far for 481 cities.",
+ "about": "Who stood by whom, who held what, and how power moved. Written so far for 485 cities.",
  "cities": [
   "baghdad",
   "rome",
@@ -481,7 +481,11 @@
   "mannheim",
   "reggio-emilia",
   "pistoia",
-  "vicenza"
+  "vicenza",
+  "plymouth",
+  "portsmouth",
+  "strasbourg",
+  "rochester"
  ],
  "kinds_of_tie": {
   "parent": "from is the mother or father of to",
@@ -3543,7 +3547,23 @@
   "visconti-of-milan": {"name": "Visconti of Milan", "life": null, "city": ["vicenza"], "src": ["s1060"], "ruled_or_lived_in": null},
   "republic-of-venice-vicenza": {"name": "Republic of Venice", "life": null, "city": ["vicenza"], "src": ["s1060"], "ruled_or_lived_in": null},
   "austria-under-the-habsburgs": {"name": "Austria under the Habsburgs", "life": null, "city": ["vicenza"], "src": ["s1060"], "ruled_or_lived_in": null},
-  "kingdom-of-italy-vicenza": {"name": "Kingdom of Italy", "life": null, "city": ["vicenza"], "src": ["s1060"], "ruled_or_lived_in": null}
+  "kingdom-of-italy-vicenza": {"name": "Kingdom of Italy", "life": null, "city": ["vicenza"], "src": ["s1060"], "ruled_or_lived_in": null},
+  "sir-francis-drake": {"name": "Sir Francis Drake", "life": null, "city": ["plymouth"], "src": ["s1063"], "ruled_or_lived_in": null},
+  "spain-plymouth": {"name": "Spain", "life": null, "city": ["plymouth"], "src": ["s1064"], "ruled_or_lived_in": null},
+  "sutton-market": {"name": "Sutton market", "life": null, "city": ["plymouth"], "src": ["s1064"], "ruled_or_lived_in": null},
+  "jean-de-gisors": {"name": "Jean de Gisors", "life": null, "city": ["portsmouth"], "src": ["s1065"], "ruled_or_lived_in": null},
+  "france-portsmouth": {"name": "France", "life": null, "city": ["portsmouth"], "src": ["s1065"], "ruled_or_lived_in": null},
+  "portsmouth": {"name": "Portsmouth", "life": null, "city": ["portsmouth"], "src": ["s1065"], "ruled_or_lived_in": null},
+  "kingdom-of-england-portsmouth": {"name": "Kingdom of England", "life": null, "city": ["portsmouth"], "src": ["s1065"], "ruled_or_lived_in": null},
+  "jacob-sturm-von-sturmeck": {"name": "Jacob Sturm von Sturmeck", "life": null, "city": ["strasbourg"], "src": ["s1067"], "ruled_or_lived_in": null},
+  "martin-bucer": {"name": "Martin Bucer", "life": null, "city": ["strasbourg"], "src": ["s1067"], "ruled_or_lived_in": null},
+  "free-city-of-strasbourg": {"name": "Free City of Strasbourg", "life": null, "city": ["strasbourg"], "src": ["s1068"], "ruled_or_lived_in": null},
+  "france-strasbourg": {"name": "France", "life": null, "city": ["strasbourg"], "src": ["s1068"], "ruled_or_lived_in": null},
+  "german-empire-strasbourg": {"name": "German Empire", "life": null, "city": ["strasbourg"], "src": ["s1068"], "ruled_or_lived_in": null},
+  "charles-williamson": {"name": "Charles Williamson", "life": null, "city": ["rochester"], "src": ["s1069"], "ruled_or_lived_in": null},
+  "frederick-douglass": {"name": "Frederick Douglass", "life": null, "city": ["rochester"], "src": ["s1069"], "ruled_or_lived_in": null},
+  "seneca-rochester": {"name": "Seneca", "life": null, "city": ["rochester"], "src": ["s1070"], "ruled_or_lived_in": null},
+  "phelps-and-gorham": {"name": "Phelps and Gorham", "life": null, "city": ["rochester"], "src": ["s1070"], "ruled_or_lived_in": null}
  },
  "groups": {
   "barmakids": {"name": "The Barmakids", "kind": "family of viziers", "city": ["baghdad"], "src": ["s48"]},
@@ -4694,7 +4714,15 @@
   "commune-of-pistoia": {"name": "Commune of Pistoia", "kind": "state", "city": ["pistoia"], "src": ["s1058"]},
   "rospigliosi-family": {"name": "Rospigliosi family", "kind": "family", "city": ["pistoia"], "src": ["s1058"]},
   "lombard-league-vicenza": {"name": "Lombard League", "kind": "league", "city": ["vicenza"], "src": ["s1060"]},
-  "guelphs-vicenza": {"name": "Guelphs", "kind": "party", "city": ["vicenza"], "src": ["s1060"]}
+  "guelphs-vicenza": {"name": "Guelphs", "kind": "party", "city": ["vicenza"], "src": ["s1060"]},
+  "plympton-priory": {"name": "Plympton Priory", "kind": "religious house", "city": ["plymouth"], "src": ["s1064"]},
+  "southwick-priory": {"name": "Southwick Priory", "kind": "religious house", "city": ["portsmouth"], "src": ["s1065"]},
+  "parliament-portsmouth": {"name": "Parliament", "kind": "state", "city": ["portsmouth"], "src": ["s1065"]},
+  "guilds-of-strasbourg": {"name": "Guilds of Strasbourg", "kind": "guild", "city": ["strasbourg"], "src": ["s1068"]},
+  "bishopric-of-strasbourg": {"name": "Bishopric of Strasbourg", "kind": "church", "city": ["strasbourg"], "src": ["s1068"]},
+  "kingdom-of-france-strasbourg": {"name": "Kingdom of France", "kind": "state", "city": ["strasbourg"], "src": ["s1068"]},
+  "pulteney-association": {"name": "Pulteney Association", "kind": "company", "city": ["rochester"], "src": ["s1070"]},
+  "rochester-ladies-antislavery-association": {"name": "Rochester Ladies Antislavery Association", "kind": "association", "city": ["rochester"], "src": ["s1070"]}
  },
  "power": [
   {"who": "yahya-the-barmakid", "holds": ["office"], "city": "baghdad", "years": [786, 803], "what": "chief minister of Harun", "src": ["s7"]},
@@ -5483,7 +5511,8 @@
    "src": ["s934"]
   },
   {"who": "al-mansur-madinat-al-zahra", "holds": ["office"], "city": "madinat-al-zahra", "years": null, "what": "Held the real power.", "src": ["s964"]},
-  {"who": "bengal-sultanate", "holds": ["office", "court"], "city": "gauda", "years": [1453, 1565], "what": "had its capital here", "src": ["s972"]}
+  {"who": "bengal-sultanate", "holds": ["office", "court"], "city": "gauda", "years": [1453, 1565], "what": "had its capital here", "src": ["s972"]},
+  {"who": "guilds-of-strasbourg", "holds": ["office"], "city": "strasbourg", "years": null, "what": "seats in city government", "src": ["s1068"]}
  ],
  "ties": [
   {
@@ -14042,6 +14071,86 @@
    "what": "drove them from the city",
    "sure": "accepted",
    "src": ["s1060"]
+  },
+  {
+   "from": "sir-francis-drake",
+   "tie": "rival",
+   "to": "spain-plymouth",
+   "city": "plymouth",
+   "years": null,
+   "what": "Led the fleet against the Armada.",
+   "sure": "accepted",
+   "src": ["s1064"]
+  },
+  {
+   "from": "plympton-priory",
+   "tie": "patron",
+   "to": "sutton-market",
+   "city": "plymouth",
+   "years": [1254, 1254],
+   "what": "Secured the market charter.",
+   "sure": "accepted",
+   "src": ["s1064"]
+  },
+  {
+   "from": "jean-de-gisors",
+   "tie": "patron",
+   "to": "southwick-priory",
+   "city": "portsmouth",
+   "years": null,
+   "what": "Granted an acre for a chapel.",
+   "sure": "accepted",
+   "src": ["s1065"]
+  },
+  {
+   "from": "france-portsmouth",
+   "tie": "at war",
+   "to": "portsmouth",
+   "city": "portsmouth",
+   "years": null,
+   "what": "French forces sacked the town repeatedly.",
+   "sure": "accepted",
+   "src": ["s1065"]
+  },
+  {
+   "from": "jacob-sturm-von-sturmeck",
+   "tie": "allied",
+   "to": "martin-bucer",
+   "city": "strasbourg",
+   "years": null,
+   "what": "Together led the Reformation.",
+   "sure": "accepted",
+   "src": ["s1068"]
+  },
+  {
+   "from": "guilds-of-strasbourg",
+   "tie": "rival",
+   "to": "bishopric-of-strasbourg",
+   "city": "strasbourg",
+   "years": null,
+   "what": "Guilds took a share of government.",
+   "sure": "accepted",
+   "src": ["s1068"]
+  },
+  {
+   "from": "charles-williamson",
+   "tie": "serves",
+   "to": "pulteney-association",
+   "city": "rochester",
+   "years": null,
+   "what": "Acted as its agent.",
+   "sure": "accepted",
+   "src": ["s1070"]
+  },
+  {
+   "from": "rochester-ladies-antislavery-association",
+   "tie": "allied",
+   "to": "frederick-douglass",
+   "city": "rochester",
+   "years": null,
+   "what": "Organised the meeting where he spoke.",
+   "sure": "accepted",
+   "src": ["s1070"]
   }
  ],
  "turns": [
@@ -17182,7 +17291,44 @@
    "how": "annexation",
    "what": "Vicenza joins Italy.",
    "src": ["s1062"]
-  }
+  },
+  {
+   "year": 1642,
+   "city": "portsmouth",
+   "from": "kingdom-of-england-portsmouth",
+   "to": "parliament-portsmouth",
+   "how": "siege",
+   "what": "Parliament takes the town from the royalists.",
+   "src": ["s1066"]
+  },
+  {
+   "year": 1262,
+   "city": "strasbourg",
+   "from": "bishopric-of-strasbourg",
+   "to": "free-city-of-strasbourg",
+   "how": "war",
+   "what": "The bishops' rule ends.",
+   "src": ["s1068"]
+  },
+  {
+   "year": 1681,
+   "city": "strasbourg",
+   "from": "free-city-of-strasbourg",
+   "to": "kingdom-of-france-strasbourg",
+   "how": "conquest",
+   "what": "Louis XIV takes the city.",
+   "src": ["s1067"]
+  },
+  {
+   "year": 1870,
+   "city": "strasbourg",
+   "from": "france-strasbourg",
+   "to": "german-empire-strasbourg",
+   "how": "conquest",
+   "what": "Germany takes the city.",
+   "src": ["s1067"]
+  },
+  {"year": 1788, "city": "rochester", "from": "seneca-rochester", "to": "phelps-and-gorham", "how": "sale", "what": "The land is ceded to buyers.", "src": ["s1070"]}
  ],
  "sources": {
   "s1": {"title": "Al-Mansur (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Al-Mansur"},
@@ -18252,6 +18398,14 @@
   "s1059": {"title": "Madonna dell'Umiltà, Pistoia (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Madonna_dell%27Umilt%C3%A0,_Pistoia"},
   "s1060": {"title": "Vicenza (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Vicenza"},
   "s1061": {"title": "History of Vicenza (Wikipedia)", "url": "https://en.wikipedia.org/wiki/History_of_Vicenza"},
-  "s1062": {"title": "Timeline of Vicenza (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Timeline_of_Vicenza"}
+  "s1062": {"title": "Timeline of Vicenza (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Timeline_of_Vicenza"},
+  "s1063": {"title": "History of Plymouth (Wikipedia)", "url": "https://en.wikipedia.org/wiki/History_of_Plymouth"},
+  "s1064": {"title": "Plymouth (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Plymouth"},
+  "s1065": {"title": "Portsmouth (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Portsmouth"},
+  "s1066": {"title": "History of Portsmouth (Wikipedia)", "url": "https://en.wikipedia.org/wiki/History_of_Portsmouth"},
+  "s1067": {"title": "History of Strasbourg (Wikipedia)", "url": "https://en.wikipedia.org/wiki/History_of_Strasbourg"},
+  "s1068": {"title": "Strasbourg (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Strasbourg"},
+  "s1069": {"title": "History of Rochester, New York (Wikipedia)", "url": "https://en.wikipedia.org/wiki/History_of_Rochester,_New_York"},
+  "s1070": {"title": "Rochester, New York (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Rochester,_New_York"}
  }
 }

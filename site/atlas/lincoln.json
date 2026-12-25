@@ -73,7 +73,11 @@
    },
    "city": {"look": "Walled colony running from hilltop to waterside.", "has": ["walls", "harbour"], "area_km2": null},
    "standing": ["newport-arch"],
-   "events": [{"year": 48, "what": "Romans build a legionary fortress on the hill.", "src": ["s1"]}, {"year": 71, "what": "The legion leaves; a colony is founded.", "src": ["s1"]}],
+   "events": [
+    {"year": 48, "what": "Romans build a legionary fortress on the hill.", "src": ["s1"]},
+    {"year": 71, "what": "The legion leaves; a colony is founded.", "src": ["s1"]},
+    {"year": 120, "what": "About 120: The Foss Dyke waterway is probably cut.", "src": ["s2"]}
+   ],
    "src": ["s1"]
   },
   {
@@ -95,7 +99,11 @@
    },
    "city": {"look": "Roman walls round largely empty ground.", "has": ["walls"], "area_km2": null},
    "standing": ["newport-arch"],
-   "events": [{"year": 629, "what": "Paulinus visits Lincoln.", "src": ["s1"]}],
+   "events": [
+    {"year": 500, "what": "About 500: Roman rule is over; the Kingdom of Lindsey arises.", "src": ["s2"]},
+    {"year": 600, "what": "About 600: Pagan Anglo-Saxons press the Christians.", "src": ["s2"]},
+    {"year": 629, "what": "Paulinus visits Lincoln.", "src": ["s1"]}
+   ],
    "src": ["s1"]
   },
   {
@@ -135,7 +143,11 @@
    },
    "city": {"look": "Timber-framed buildings on new streets below the walls.", "has": ["walls", "market"], "area_km2": null},
    "standing": ["newport-arch", "st-mary-le-wigford", "st-peter-at-gowts"],
-   "events": [{"year": 877, "what": "The Danes settle at Lincoln.", "src": ["s2"]}, {"year": 942, "what": "King Edmund takes the Five Boroughs.", "src": ["s2"]}],
+   "events": [
+    {"year": 877, "what": "The Danes settle at Lincoln.", "src": ["s2"]},
+    {"year": 900, "what": "About 900: New timber streets rise at Flaxengate.", "src": ["s1"]},
+    {"year": 942, "what": "King Edmund takes the Five Boroughs.", "src": ["s2"]}
+   ],
    "src": ["s1"]
   },
   {
@@ -281,7 +293,11 @@
     "st-benedict-s-church",
     "lincoln-unitarian-chapel"
    ],
-   "events": [{"year": 1745, "what": "The reopened Foss Dyke brings coal.", "src": ["s1"]}, {"year": 1798, "what": "Ellis Mill is built.", "src": ["s1"]}],
+   "events": [
+    {"year": 1745, "what": "The reopened Foss Dyke brings coal.", "src": ["s1"]},
+    {"year": 1750, "what": "In the 18th century: Travellers find a one-street town.", "src": ["s1"]},
+    {"year": 1798, "what": "Ellis Mill is built.", "src": ["s1"]}
+   ],
    "src": ["s1"]
   },
   {

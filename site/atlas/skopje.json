@@ -87,7 +87,6 @@
    "city": {"look": "A walled town of 40 hectares with theatre, baths and basilica.", "has": ["walls", "theatre", "baths"], "area_km2": null},
    "standing": [],
    "events": [
-    {"year": 51, "what": "War brings a long recession.", "src": ["s1"]},
     {"year": 81, "what": "About this time: Scupi is a colony of legionary veterans under Domitian.", "src": ["s1"]},
     {"year": 343, "what": "Its first known bishop attends the Council of Sardica.", "src": ["s2"]}
    ],
@@ -284,7 +283,7 @@
    ],
    "known_people": [
     {"name": "Mustafa Pasha", "title": "official, later vizier", "years": null, "did": "Built his mosque in 1492.", "src": ["s10"]},
-    {"name": "Daud Pasha", "title": "grand vizier", "years": null, "did": "Built a great bath in the bazaar.", "src": ["s9"]},
+    {"name": "Daut Pasha", "title": "grand vizier", "years": null, "did": "Built a great bath in the bazaar.", "src": ["s9"]},
     {"name": "Isa Beg", "title": "Ottoman lord", "years": null, "did": "His will paid for a mosque.", "src": ["s9"]},
     {"name": "Pjeter Mazreku", "title": "Catholic prelate", "years": null, "did": "Reported on the townspeople.", "src": ["s1"]}
    ],
@@ -304,7 +303,8 @@
    "events": [
     {"year": 1392, "what": "The Ottomans conquer the city.", "src": ["s2"]},
     {"year": 1451, "what": "The Stone Bridge is built under Mehmed II.", "src": ["s1"]},
-    {"year": 1555, "what": "An earthquake damages the bridge.", "src": ["s8"]}
+    {"year": 1555, "what": "An earthquake damages the bridge.", "src": ["s8"]},
+    {"year": 1650, "what": "In the 17th century: War brings a long recession.", "src": ["s1"]}
    ],
    "src": ["s1"]
   },
@@ -378,7 +378,7 @@
    "size": {"width": 6, "depth": 214, "height": null, "text": null},
    "made_of": ["stone"],
    "look": "arched bridge on Roman footings",
-   "changes": [],
+   "changes": [{"year": 1555, "what": "An earthquake damages four piers of the Stone Bridge.", "src": ["s8"]}],
    "sure": {"level": "documented", "why": "built 1451-1469"},
    "src": ["s8"]
   },
@@ -417,7 +417,7 @@
    "size": {"width": null, "depth": null, "height": null, "text": null},
    "made_of": null,
    "look": "great Ottoman bath",
-   "changes": [{"year": 1555, "what": "An earthquake damages four piers of the Stone Bridge.", "src": ["s8"]}],
+   "changes": [],
    "sure": {"level": "estimated", "why": "built 1489 to 1497"},
    "src": ["s9"]
   }

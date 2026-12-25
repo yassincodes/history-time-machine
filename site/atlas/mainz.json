@@ -80,6 +80,7 @@
    "city": {"look": null, "has": ["walls", "harbour", "theatre", "aqueduct", "bridge"], "area_km2": null},
    "standing": [],
    "events": [
+    {"year": -13, "what": "Drusus founds the camp of Mogontiacum.", "src": ["s9"]},
     {"year": 89, "what": "It becomes capital of Germania superior.", "src": ["s2"]},
     {"year": 235, "what": "Emperor Severus Alexander is assassinated here.", "src": ["s1"]},
     {"year": 368, "what": "Alemanni under Rando sack the city.", "src": ["s1"]}
@@ -251,7 +252,7 @@
    "known_people": [
     {"name": "Anton Heinrich Friedrich von Stadion", "title": "privy minister", "years": null, "did": "Leading Enlightenment figure in Mainz.", "src": ["s2"]},
     {"name": "Wolfgang Amadeus Mozart", "title": "composer", "years": null, "did": "Visited the city three times.", "src": ["s2"]},
-    {"name": "Emmerich Joseph von Breidbach-Buerresheim", "title": "elector archbishop", "years": null, "did": "Let Enlightenment ideas gain a foothold.", "src": ["s2"]}
+    {"name": "Emmerich Joseph", "title": "elector archbishop", "years": null, "did": "Let Enlightenment ideas gain a foothold.", "src": ["s2"]}
    ],
    "people": {
     "count": null,
@@ -352,7 +353,7 @@
    "size": {"width": null, "depth": null, "height": null, "text": null},
    "made_of": ["stone"],
    "look": "Romanesque with Gothic chapels and towers",
-   "changes": [],
+   "changes": [{"year": 1870, "what": "The heavy cupola of the cathedral is removed.", "src": ["s5"]}],
    "sure": {"level": "documented", "why": "begun 975"},
    "src": ["s5"]
   },
@@ -417,7 +418,7 @@
    "size": {"width": null, "depth": null, "height": null, "text": null},
    "made_of": null,
    "look": "Rococo church",
-   "changes": [{"year": 1870, "what": "The heavy cupola of the cathedral is removed.", "src": ["s5"]}],
+   "changes": [],
    "sure": {"level": "documented", "why": "built from 1749"},
    "src": ["s8"]
   }
@@ -436,6 +437,7 @@
   "s6": {"title": "St. John's Church, Mainz (Wikipedia)", "url": "https://en.wikipedia.org/wiki/St._John%27s_Church,_Mainz"},
   "s7": {"title": "Staatstheater Mainz (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Staatstheater_Mainz"},
   "s8": {"title": "St. Peter's Church, Mainz (Wikipedia)", "url": "https://en.wikipedia.org/wiki/St._Peter%27s_Church,_Mainz"},
+  "s9": {"title": "Roman Theatre (Mainz) (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Roman_Theatre_(Mainz)"},
   "s11": {"title": "Rulers: Roman Empire", "url": "https://www.wikidata.org/wiki/Q2277"},
   "s12": {"title": "Rulers: Frankish Kingdom", "url": "https://www.wikidata.org/wiki/Q146246"},
   "s13": {"title": "Rulers: East Francia", "url": "https://www.wikidata.org/wiki/Q153080"},

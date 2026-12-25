@@ -25,12 +25,9 @@
    "city": {"look": null, "has": null, "area_km2": null},
    "standing": [],
    "events": [
-    {"year": 8, "what": "Corn, sunflowers and tobacco arrive from the south.", "src": ["s1"]},
-    {"year": 9, "what": "The earliest known semi-permanent Iroquoian village dates from about now.", "src": ["s1"]},
-    {"year": 10, "what": "Burial mounds known as Taber Hill are made.", "src": ["s1"]},
-    {"year": 11, "what": "European goods begin to reach the region.", "src": ["s1"]},
-    {"year": 13, "what": "Catholic missionaries visit the villages.", "src": ["s1"]},
-    {"year": 500, "what": "Up to 500 people live along each of three rivers.", "src": ["s2"]}
+    {"year": 500, "what": "Up to 500 people live along each of three rivers.", "src": ["s2"]},
+    {"year": 600, "what": "About 600: Corn, sunflowers and tobacco arrive from the south.", "src": ["s2"]},
+    {"year": 900, "what": "The earliest known semi-permanent Iroquoian village dates from about now.", "src": ["s2"]}
    ],
    "src": ["s1"]
   },
@@ -52,7 +49,12 @@
    },
    "city": {"look": "Fortified villages on high ground near water.", "has": null, "area_km2": null},
    "standing": [],
-   "events": [{"year": 1615, "what": "Etienne Brule may pass through.", "src": ["s2"]}, {"year": 1648, "what": "The Haudenosaunee invade and drive out the Wendat.", "src": ["s1"]}],
+   "events": [
+    {"year": 1350, "what": "In the 14th century: Burial mounds known as Taber Hill are made.", "src": ["s2"]},
+    {"year": 1550, "what": "In the 16th century: European goods begin to reach the region.", "src": ["s2"]},
+    {"year": 1615, "what": "Etienne Brule may pass through.", "src": ["s2"]},
+    {"year": 1648, "what": "The Haudenosaunee invade and drive out the Wendat.", "src": ["s1"]}
+   ],
    "src": ["s1"]
   },
   {
@@ -74,7 +76,11 @@
    },
    "city": {"look": null, "has": null, "area_km2": null},
    "standing": [],
-   "events": [{"year": 1687, "what": "The two Seneca villages are abandoned.", "src": ["s2"]}, {"year": 1726, "what": "The French leave their first trading post.", "src": ["s2"]}],
+   "events": [
+    {"year": 1670, "what": "Catholic missionaries visit the villages.", "src": ["s2"]},
+    {"year": 1687, "what": "The two Seneca villages are abandoned.", "src": ["s2"]},
+    {"year": 1726, "what": "The French leave their first trading post.", "src": ["s2"]}
+   ],
    "src": ["s1"]
   },
   {
@@ -165,7 +171,7 @@
     "src": ["s2", "s1"]
    },
    "city": {"look": null, "has": null, "area_km2": null},
-   "standing": ["fort-york", "first-st-lawrence-market", "first-st-james-cathedral", "gooderham-and-worts-distillery"],
+   "standing": ["fort-york", "first-st-lawrence-market", "gooderham-and-worts-distillery"],
    "events": [
     {"year": 1834, "what": "York becomes the City of Toronto.", "src": ["s1"]},
     {"year": 1837, "what": "Mackenzie leads an unsuccessful rebellion.", "src": ["s1"]},
@@ -247,21 +253,8 @@
    "size": {"width": null, "depth": null, "height": null, "text": null},
    "made_of": null,
    "look": "town market",
-   "changes": [],
+   "changes": [{"year": 1849, "what": "The Cathedral Fire destroys the market block and the cathedral.", "src": ["s2"]}],
    "sure": {"level": "partly", "why": "the page gives building and the fire"},
-   "src": ["s2"]
-  },
-  {
-   "id": "first-st-james-cathedral",
-   "name": "First St. James' Cathedral",
-   "kind": "church",
-   "years": [1834, 1849],
-   "where": {"text": "north of Market Square", "near": null, "metres": null, "bearing": null},
-   "size": {"width": null, "depth": null, "height": null, "text": null},
-   "made_of": null,
-   "look": "cathedral lost to fire",
-   "changes": [],
-   "sure": {"level": "estimated", "why": "standing by city days"},
    "src": ["s2"]
   },
   {
@@ -273,7 +266,7 @@
    "size": {"width": null, "depth": null, "height": null, "text": null},
    "made_of": null,
    "look": "large whisky factory",
-   "changes": [{"year": 1849, "what": "The Cathedral Fire destroys the market block and the cathedral.", "src": ["s2"]}],
+   "changes": [],
    "sure": {"level": "documented", "why": "built 1859 to 1861"},
    "src": ["s1"]
   }
