@@ -1,0 +1,246 @@
+{
+ "id": "accra",
+ "name": "Accra",
+ "at": [5.55, -0.2],
+ "years": [1450, 1900],
+ "about": "A Ga coast town grown around European forts, capital of the Gold Coast from 1877.",
+ "eras": [
+  {
+   "years": [1450, 1575],
+   "title": "The Accra kingdom and a Portuguese lodge",
+   "state": "Kingdom of Accra",
+   "leaders": null,
+   "known_people": null,
+   "people": {
+    "count": null,
+    "language": "Ga.",
+    "religion": "Ga religion",
+    "food": null,
+    "clothes": null,
+    "work": "Trade with Europeans.",
+    "money": null,
+    "src": ["s1"],
+    "wider": ["religion"]
+   },
+   "city": {"look": null, "has": null, "area_km2": null},
+   "standing": [],
+   "events": [
+    {"year": 1450, "what": "In the 15th century: The kingdom of Accra rules the area from Ayawaso.", "src": ["s1"]},
+    {"year": 1570, "what": "The Portuguese build a trading lodge.", "src": ["s2"]}
+   ],
+   "src": ["s1"]
+  },
+  {
+   "years": [1576, 1676],
+   "title": "A regional power trading on the beaches and at three forts",
+   "state": "Kingdom of Accra",
+   "leaders": null,
+   "known_people": [{"name": "Henry Caerlof", "title": "trader", "years": null, "did": "Gained leave to build at Osu and built Christiansborg.", "src": ["s6"]}],
+   "people": {
+    "count": null,
+    "language": "Ga.",
+    "religion": "Ga religion",
+    "food": null,
+    "clothes": null,
+    "work": "Trade in gold and slaves at the forts.",
+    "money": null,
+    "src": ["s1", "s5"],
+    "wider": ["religion"]
+   },
+   "city": {"look": null, "has": ["harbour", "market"], "area_km2": null},
+   "standing": ["ussher-fort", "osu-castle", "fort-james"],
+   "events": [
+    {"year": 1576, "what": "The inhabitants destroy the Portuguese fort.", "src": ["s1"]},
+    {"year": 1646, "what": "The kingdom is a regional power through European trade.", "src": ["s1"]},
+    {"year": 1646, "what": "Accra goes to war with Larteh.", "src": ["s1"]},
+    {"year": 1649, "what": "The Dutch build Fort Crevecoeur.", "src": ["s2"]},
+    {"year": 1661, "what": "Christiansborg is built at Osu.", "src": ["s2"]},
+    {"year": 1673, "what": "The English build James Fort.", "src": ["s2"]}
+   ],
+   "src": ["s1"]
+  },
+  {
+   "years": [1677, 1741],
+   "title": "Akwamu, then Akyem overlords",
+   "state": "Akwamu, then Akyem",
+   "leaders": [{"name": "Ansa Sasraku", "title": "Akwamuhene", "years": null, "did": ["Attacked Accra and sacked its capital."], "src": ["s1"]}],
+   "known_people": [{"name": "Ofori", "title": "son of the king of Accra", "years": null, "did": "Retreated to Small Accra under the Dutch fort.", "src": ["s1"]}],
+   "people": {
+    "count": null,
+    "language": "Ga.",
+    "religion": "Ga religion",
+    "food": null,
+    "clothes": null,
+    "work": "Trade routes to the coast.",
+    "money": null,
+    "src": ["s1", "s2"],
+    "wider": ["religion"]
+   },
+   "city": {"look": null, "has": null, "area_km2": null},
+   "standing": ["ussher-fort", "osu-castle", "fort-james"],
+   "events": [
+    {"year": 1677, "what": "Akwamu attacks Accra.", "src": ["s1"]},
+    {"year": 1693, "what": "Akwamu take Christiansborg by a ruse.", "src": ["s2"]},
+    {"year": 1731, "what": "The Akyem defeat Akwamu and control the trade routes.", "src": ["s2"]}
+   ],
+   "src": ["s1"]
+  },
+  {
+   "years": [1742, 1850],
+   "title": "Under Asante, with Dutch, Danish and British forts",
+   "state": "Asante Empire",
+   "leaders": null,
+   "known_people": [{"name": "Thomas Shirley", "title": "British naval captain", "years": null, "did": "Sailed with a squadron against the Dutch coast.", "src": ["s6"]}],
+   "people": {
+    "count": null,
+    "language": "Ga.",
+    "religion": "Ga religion; some Christianity",
+    "food": null,
+    "clothes": null,
+    "work": "Coast trade at the forts.",
+    "money": null,
+    "src": ["s1", "s5"],
+    "wider": ["religion"]
+   },
+   "city": {"look": null, "has": null, "area_km2": null},
+   "standing": ["ussher-fort", "osu-castle", "fort-james"],
+   "events": [
+    {"year": 1742, "what": "The Asante defeat Akyem and take control of Accra.", "src": ["s2"]},
+    {"year": 1807, "what": "The slave trade is abolished.", "src": ["s2"]},
+    {"year": 1850, "what": "The Dutch fort is ceded to the British.", "src": ["s2"]}
+   ],
+   "src": ["s1"]
+  },
+  {
+   "years": [1851, 1876],
+   "title": "The British gather the forts into their hands",
+   "state": "British, with Dutch until 1871",
+   "leaders": [{"name": "Victoria", "title": "Queen", "years": [1837, 1900], "did": null, "src": ["s8"]}],
+   "known_people": null,
+   "people": {
+    "count": null,
+    "language": "Ga.",
+    "religion": "Ga religion and Christianity",
+    "food": null,
+    "clothes": null,
+    "work": "Coastal trade.",
+    "money": null,
+    "src": ["s1"],
+    "wider": ["religion"]
+   },
+   "city": {"look": null, "has": null, "area_km2": null},
+   "standing": ["ussher-fort", "osu-castle", "fort-james", "jamestown-light"],
+   "events": [
+    {"year": 1851, "what": "Denmark sells Christiansborg to Britain.", "src": ["s1"]},
+    {"year": 1871, "what": "The Netherlands sells its forts to Britain.", "src": ["s2"]},
+    {"year": 1871, "what": "Jamestown Light is built.", "src": ["s2"]},
+    {"year": 1874, "what": "The British capture Accra.", "src": ["s2"]},
+    {"year": 1876, "what": "The capital moves from Cape Coast to Accra.", "src": ["s2"]}
+   ],
+   "src": ["s1"]
+  },
+  {
+   "years": [1877, 1900],
+   "title": "Capital of the Gold Coast, growing with new quarters",
+   "state": "British Gold Coast",
+   "leaders": [{"name": "Victoria", "title": "Queen", "years": [1837, 1900], "did": null, "src": ["s8"]}],
+   "known_people": [{"name": "N. Walwin Holm", "title": "photographer", "years": null, "did": "Set up a photography studio.", "src": ["s2"]}],
+   "people": {
+    "count": null,
+    "language": "Ga; English for the government.",
+    "religion": "Christianity and Ga religion.",
+    "food": null,
+    "clothes": null,
+    "work": "Government, trade, banking and photography.",
+    "money": null,
+    "src": ["s1", "s2"],
+    "wider": ["language", "religion"]
+   },
+   "city": {"look": "Old fort quarters and new European suburbs.", "has": ["harbour"], "area_km2": null},
+   "standing": ["ussher-fort", "osu-castle", "fort-james", "holy-trinity-cathedral", "jamestown-light"],
+   "events": [
+    {"year": 1894, "what": "Building of Holy Trinity Cathedral begins.", "src": ["s2"]},
+    {"year": 1896, "what": "A branch of the Bank of British West Africa opens.", "src": ["s2"]},
+    {"year": 1898, "what": "Accra Town Council is established.", "src": ["s2"]}
+   ],
+   "src": ["s1"]
+  }
+ ],
+ "places": [
+  {
+   "id": "ussher-fort",
+   "name": "Ussher Fort",
+   "kind": "fort",
+   "years": [1642, 1900],
+   "where": {"text": "on the shore", "near": "center", "metres": 1568, "bearing": 215},
+   "size": {"width": null, "depth": null, "height": null, "text": null},
+   "made_of": null,
+   "look": "a Dutch trading fort",
+   "changes": [{"year": 1867, "what": "It passes to the British.", "src": ["s6"]}],
+   "sure": {"level": "documented", "why": "the page gives the years"},
+   "src": ["s6"]
+  },
+  {
+   "id": "osu-castle",
+   "name": "Osu Castle",
+   "kind": "castle",
+   "years": [1652, 1900],
+   "where": {"text": "Osu shore", "near": "center", "metres": 1967, "bearing": 100},
+   "size": {"width": null, "depth": null, "height": null, "text": null},
+   "made_of": null,
+   "look": "a fortified trading castle",
+   "changes": [{"year": 1722, "what": "It is reported in disrepair.", "src": ["s7"]}],
+   "sure": {"level": "documented", "why": "the page gives the years"},
+   "src": ["s7"]
+  },
+  {
+   "id": "fort-james",
+   "name": "Fort James",
+   "kind": "fort",
+   "years": [1673, 1900],
+   "where": {"text": "Jamestown shore", "near": "center", "metres": 2190, "bearing": 214},
+   "size": {"width": null, "depth": null, "height": null, "text": null},
+   "made_of": null,
+   "look": "a trading fort",
+   "changes": [],
+   "sure": {"level": "documented", "why": "the page gives the year"},
+   "src": ["s5"]
+  },
+  {
+   "id": "holy-trinity-cathedral",
+   "name": "Holy Trinity Cathedral",
+   "kind": "church",
+   "years": [1894, 1900],
+   "where": {"text": "High Street", "near": "center", "metres": 1162, "bearing": 216},
+   "size": {"width": null, "depth": null, "height": null, "text": null},
+   "made_of": ["brick"],
+   "look": "a Romanesque cathedral",
+   "changes": [],
+   "sure": {"level": "documented", "why": "the page gives the year"},
+   "src": ["s4"]
+  },
+  {
+   "id": "jamestown-light",
+   "name": "Jamestown Light",
+   "kind": "lighthouse",
+   "years": [1871, 1900],
+   "where": {"text": "at Fort James", "near": null, "metres": null, "bearing": null},
+   "size": {"width": null, "depth": null, "height": null, "text": null},
+   "made_of": null,
+   "look": "a light by the fort",
+   "changes": [],
+   "sure": {"level": "documented", "why": "the page gives the year"},
+   "src": ["s2"]
+  }
+ ],
+ "open": ["Where did the Portuguese lodge stand?", "How many people lived at the old capital of Ayawaso?", "What was the size of the main buildings? The pages read give none."],
+ "sources": {
+  "s1": {"title": "Accra (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Accra"},
+  "s2": {"title": "Timeline of Accra (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Timeline_of_Accra"},
+  "s4": {"title": "Holy Trinity Cathedral (Accra) (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Holy_Trinity_Cathedral_(Accra)"},
+  "s5": {"title": "Fort James, Ghana (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Fort_James,_Ghana"},
+  "s6": {"title": "Ussher Fort (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Ussher_Fort"},
+  "s7": {"title": "Osu Castle (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Osu_Castle"},
+  "s8": {"title": "Rulers: British Gold Coast", "url": "https://www.wikidata.org/wiki/Q503623"}
+ }
+}

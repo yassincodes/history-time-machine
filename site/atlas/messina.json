@@ -1,0 +1,476 @@
+{
+ "id": "messina",
+ "name": "Messina",
+ "at": [38.1936, 15.5542],
+ "years": [-757, 1900],
+ "about": "A port on the strait between Sicily and Italy, founded as Zancle. It rivalled Palermo until a revolt and earthquakes broke its strength.",
+ "eras": [
+  {
+   "years": [-757, -265],
+   "title": "Zancle, then Messana, on the sickle harbour",
+   "state": "Greek cities of Sicily; Mamertines from the 3rd century BC",
+   "leaders": [
+    {"name": "Anaxilas of Rhegium", "title": "ruler of Rhegium", "years": null, "did": "renamed the city Messene and settled refugees from Messenia there", "src": ["s1"]},
+    {"name": "Dionysius I", "title": "ruler of Syracuse", "years": null, "did": "took the city back after the Carthaginian sack of 397 BC", "src": ["s1"]},
+    {"name": "Timoleon", "title": "Greek commander", "years": null, "did": "his forces drove the Carthaginians out in 343 BC", "src": ["s2"]}
+   ],
+   "known_people": [{"name": "Zanclus", "title": "legendary king", "years": null, "did": "a legend gives the city its name Zancle from him", "src": ["s1"]}],
+   "people": {
+    "count": null,
+    "language": "the Siculian word for sickle gave the first name; later Greek",
+    "religion": null,
+    "food": null,
+    "clothes": null,
+    "work": null,
+    "money": null,
+    "src": ["s1", "s2"]
+   },
+   "city": {"look": "A town beside a natural harbour curved like a sickle.", "has": ["harbour"], "area_km2": null},
+   "standing": [],
+   "events": [
+    {"year": -730, "what": "Chalcidians take the settlement from the Siculi and it is named Zancle", "src": ["s2"]},
+    {"year": -397, "what": "The Carthaginians sack the city", "src": ["s1"]},
+    {"year": -343, "what": "Carthaginians are ousted by the forces of Timoleon", "src": ["s2"]},
+    {"year": -288, "what": "The Mamertines seize the city by treachery and kill the men", "src": ["s1"]}
+   ],
+   "src": ["s1", "s2"]
+  },
+  {
+   "years": [-264, 534],
+   "title": "Rome, then Vandals and Goths",
+   "state": "Roman Republic and Empire; after 476 Vandals and Ostrogoths",
+   "leaders": [
+    {"name": "Augustus", "title": "Emperor", "years": [-27, 14], "did": null, "src": ["s7"]},
+    {"name": "Tiberius", "title": "Emperor", "years": [14, 37], "did": null, "src": ["s7"]},
+    {"name": "Caligula", "title": "Emperor", "years": [37, 41], "did": null, "src": ["s7"]},
+    {"name": "Claudius", "title": "Emperor", "years": [41, 54], "did": null, "src": ["s7"]},
+    {"name": "Nero", "title": "Emperor", "years": [54, 68], "did": null, "src": ["s7"]},
+    {"name": "Galba", "title": "Emperor", "years": [68, 69], "did": null, "src": ["s7"]},
+    {"name": "Vespasian", "title": "Emperor", "years": [69, 79], "did": null, "src": ["s7"]},
+    {"name": "Titus", "title": "Emperor", "years": [79, 81], "did": null, "src": ["s7"]},
+    {"name": "Domitian", "title": "Emperor", "years": [81, 96], "did": null, "src": ["s7"]},
+    {"name": "Nerva", "title": "Emperor", "years": [96, 98], "did": null, "src": ["s7"]},
+    {"name": "Trajan", "title": "Emperor", "years": [98, 117], "did": null, "src": ["s7"]},
+    {"name": "Hadrian", "title": "Emperor", "years": [117, 138], "did": null, "src": ["s7"]},
+    {"name": "Antoninus Pius", "title": "Emperor", "years": [138, 161], "did": null, "src": ["s7"]},
+    {"name": "Marcus Aurelius", "title": "Emperor", "years": [161, 180], "did": null, "src": ["s7"]},
+    {"name": "Commodus", "title": "Emperor", "years": [180, 192], "did": null, "src": ["s7"]},
+    {"name": "Pertinax", "title": "Emperor", "years": [192, 193], "did": null, "src": ["s7"]},
+    {"name": "Septimius Severus", "title": "Emperor", "years": [193, 211], "did": null, "src": ["s7"]},
+    {"name": "Caracalla", "title": "Emperor", "years": [211, 217], "did": null, "src": ["s7"]},
+    {"name": "Macrinus", "title": "Emperor", "years": [217, 218], "did": null, "src": ["s7"]},
+    {"name": "Elagabalus", "title": "Emperor", "years": [218, 222], "did": null, "src": ["s7"]},
+    {"name": "Severus Alexander", "title": "Emperor", "years": [222, 235], "did": null, "src": ["s7"]},
+    {"name": "Maximinus Thrax", "title": "Emperor", "years": [235, 238], "did": null, "src": ["s7"]},
+    {"name": "Gordian III", "title": "Emperor", "years": [238, 244], "did": null, "src": ["s7"]},
+    {"name": "Philip the Arab", "title": "Emperor", "years": [244, 249], "did": null, "src": ["s7"]},
+    {"name": "Decius", "title": "Emperor", "years": [249, 251], "did": null, "src": ["s7"]},
+    {"name": "Trebonianus Gallus", "title": "Emperor", "years": [251, 253], "did": null, "src": ["s7"]},
+    {"name": "Valerian", "title": "Emperor", "years": [253, 260], "did": null, "src": ["s7"]},
+    {"name": "Gallienus", "title": "Emperor", "years": [260, 268], "did": null, "src": ["s7"]},
+    {"name": "Claudius Gothicus", "title": "Emperor", "years": [268, 270], "did": null, "src": ["s7"]},
+    {"name": "Aurelian", "title": "Emperor", "years": [270, 275], "did": null, "src": ["s7"]},
+    {"name": "Tacitus", "title": "Emperor", "years": [275, 276], "did": null, "src": ["s7"]},
+    {"name": "Probus", "title": "Emperor", "years": [276, 282], "did": null, "src": ["s7"]},
+    {"name": "Carus", "title": "Emperor", "years": [282, 283], "did": null, "src": ["s7"]},
+    {"name": "Numerian", "title": "Emperor", "years": [283, 284], "did": null, "src": ["s7"]},
+    {"name": "Carinus", "title": "Emperor", "years": [284, 285], "did": null, "src": ["s7"]},
+    {"name": "Diocletian", "title": "Emperor", "years": [285, 305], "did": null, "src": ["s7"]},
+    {"name": "Constantius Chlorus", "title": "Emperor", "years": [305, 306], "did": null, "src": ["s7"]},
+    {"name": "Galerius", "title": "Emperor", "years": [306, 311], "did": null, "src": ["s7"]},
+    {"name": "Maxentius", "title": "Emperor", "years": [311, 312], "did": null, "src": ["s7"]},
+    {"name": "Constantine the Great", "title": "Emperor", "years": [312, 337], "did": null, "src": ["s7"]},
+    {"name": "Constantine II", "title": "Emperor", "years": [337, 340], "did": null, "src": ["s7"]},
+    {"name": "Constans", "title": "Emperor", "years": [340, 350], "did": null, "src": ["s7"]},
+    {"name": "Constantius II", "title": "Emperor", "years": [350, 361], "did": null, "src": ["s7"]},
+    {"name": "Julian", "title": "Emperor", "years": [361, 363], "did": null, "src": ["s7"]},
+    {"name": "Jovian", "title": "Emperor", "years": [363, 364], "did": null, "src": ["s7"]},
+    {"name": "Valentinian I", "title": "Emperor", "years": [364, 375], "did": null, "src": ["s7"]},
+    {"name": "Valens", "title": "Emperor", "years": [375, 378], "did": null, "src": ["s7"]},
+    {"name": "Gratian", "title": "Emperor", "years": [378, 383], "did": null, "src": ["s7"]},
+    {"name": "Valentinian II", "title": "Emperor", "years": [383, 392], "did": null, "src": ["s7"]},
+    {"name": "Theodosius I", "title": "Emperor", "years": [392, 395], "did": null, "src": ["s7"]},
+    {"name": "Honorius", "title": "Emperor", "years": [395, 423], "did": null, "src": ["s7"]},
+    {"name": "Valentinian III", "title": "Emperor", "years": [424, 455], "did": null, "src": ["s7"]},
+    {"name": "Avitus", "title": "Emperor", "years": [455, 456], "did": null, "src": ["s7"]},
+    {"name": "Majorian", "title": "Emperor", "years": [457, 461], "did": null, "src": ["s7"]},
+    {"name": "Libius Severus", "title": "Emperor", "years": [461, 465], "did": null, "src": ["s7"]},
+    {"name": "Anthemius", "title": "Emperor", "years": [467, 472], "did": null, "src": ["s7"]},
+    {"name": "Glycerius", "title": "Emperor", "years": [473, 474], "did": null, "src": ["s7"]},
+    {"name": "Julius Nepos", "title": "Emperor", "years": [474, 475], "did": null, "src": ["s7"]},
+    {"name": "Romulus Augustus", "title": "Emperor", "years": [475, 476], "did": null, "src": ["s7"]},
+    {"name": "Odoacer", "title": "King", "years": [476, 493], "did": null, "src": ["s8"]},
+    {"name": "Theodoric the Great", "title": "King", "years": [493, 526], "did": null, "src": ["s9"]},
+    {"name": "Athalaric", "title": "King", "years": [526, 534], "did": null, "src": ["s9"]},
+    {"name": "Theodahad", "title": "King", "years": [534, 536], "did": null, "src": ["s9"]}
+   ],
+   "known_people": [{"name": "Aristocles of Messene", "title": "philosopher", "years": null, "did": "peripatetic philosopher of the 1st century AD", "src": ["s1"]}],
+   "people": {
+    "count": null,
+    "language": null,
+    "religion": "a Roman Catholic diocese is active by about 520",
+    "food": null,
+    "clothes": null,
+    "work": null,
+    "money": null,
+    "src": ["s1", "s2"]
+   },
+   "city": {"look": "A harbour town where Roman troops crossed to Sicily.", "has": ["harbour"], "area_km2": null},
+   "standing": [],
+   "events": [
+    {"year": -264, "what": "The Mamertines ask Rome for an alliance and Roman troops are sent to Sicily", "src": ["s1"]},
+    {"year": -241, "what": "Messina becomes an allied city (civitas foederata)", "src": ["s2"]},
+    {"year": -35, "what": "Forces of Octavian attack Messina", "src": ["s2"]}
+   ],
+   "src": ["s1", "s2"]
+  },
+  {
+   "years": [535, 842],
+   "title": "Eastern Roman rule",
+   "state": "Eastern Roman (Byzantine) Empire",
+   "leaders": [
+    {"name": "Theodahad", "title": "King", "years": [534, 536], "did": null, "src": ["s9"]},
+    {"name": "Vitiges", "title": "King", "years": [536, 540], "did": null, "src": ["s9"]},
+    {"name": "Justinian I", "title": "Emperor", "years": [536, 565], "did": null, "src": ["s10"]},
+    {"name": "Justin II", "title": "Emperor", "years": [565, 574], "did": null, "src": ["s10"]},
+    {"name": "Tiberius II Constantine", "title": "Emperor", "years": [574, 582], "did": null, "src": ["s10"]},
+    {"name": "Maurice", "title": "Emperor", "years": [582, 602], "did": null, "src": ["s10"]},
+    {"name": "Phocas", "title": "Emperor", "years": [602, 610], "did": null, "src": ["s10"]},
+    {"name": "Heraclius", "title": "Emperor", "years": [610, 641], "did": null, "src": ["s10"]},
+    {"name": "Constans II", "title": "Emperor", "years": [641, 668], "did": null, "src": ["s10"]},
+    {"name": "Constantine IV", "title": "Emperor", "years": [668, 685], "did": null, "src": ["s10"]},
+    {"name": "Justinian II", "title": "Emperor", "years": [685, 695], "did": null, "src": ["s10"]},
+    {"name": "Leontius", "title": "Emperor", "years": [695, 698], "did": null, "src": ["s10"]},
+    {"name": "Tiberios III", "title": "Emperor", "years": [698, 705], "did": null, "src": ["s10"]},
+    {"name": "Justinian II", "title": "Emperor", "years": [705, 711], "did": null, "src": ["s10"]},
+    {"name": "Philippikos Bardanes", "title": "Emperor", "years": [711, 713], "did": null, "src": ["s10"]},
+    {"name": "Anastasios II", "title": "Emperor", "years": [713, 715], "did": null, "src": ["s10"]},
+    {"name": "Theodosios III", "title": "Emperor", "years": [715, 717], "did": null, "src": ["s10"]},
+    {"name": "Leo III the Syrian", "title": "Emperor", "years": [717, 741], "did": null, "src": ["s10"]},
+    {"name": "Konstantinos V", "title": "Emperor", "years": [741, 775], "did": null, "src": ["s10"]},
+    {"name": "Leo IV the Khazar", "title": "Emperor", "years": [775, 780], "did": null, "src": ["s10"]},
+    {"name": "Konstantinos VI", "title": "Emperor", "years": [780, 797], "did": null, "src": ["s10"]},
+    {"name": "Irene of Athens", "title": "Empress", "years": [797, 802], "did": null, "src": ["s10"]},
+    {"name": "Nikephoros I", "title": "Emperor", "years": [802, 811], "did": null, "src": ["s10"]},
+    {"name": "Staurakios", "title": "Emperor", "years": [811, 813], "did": null, "src": ["s10"]},
+    {"name": "Leo V the Armenian", "title": "Emperor", "years": [813, 820], "did": null, "src": ["s10"]},
+    {"name": "Michael II", "title": "Emperor", "years": [820, 829], "did": null, "src": ["s10"]},
+    {"name": "Theophilos", "title": "Emperor", "years": [829, 842], "did": null, "src": ["s10"]},
+    {"name": "Michael III", "title": "Emperor", "years": [842, 867], "did": null, "src": ["s10"]}
+   ],
+   "known_people": [{"name": "Pope Leo II", "title": "bishop of Rome", "years": [611, 683], "did": "counted among the people of Messina", "src": ["s1"]}],
+   "people": {
+    "count": null,
+    "language": null,
+    "religion": "Christian; Eastern monasticism spread after the church passed to Constantinople around 737",
+    "food": null,
+    "clothes": null,
+    "work": null,
+    "money": null,
+    "src": ["s1", "s2"]
+   },
+   "city": {"look": "A Byzantine port town.", "has": ["harbour"], "area_km2": null},
+   "standing": [],
+   "events": [
+    {"year": 535, "what": "Belisarius takes Sicily for the Byzantine Empire", "src": ["s2"]},
+    {"year": 548, "what": "The Ostrogoth king Totila besieges the city", "src": ["s1"]}
+   ],
+   "src": ["s1", "s2"]
+  },
+  {
+   "years": [843, 1060],
+   "title": "Under Arab rule, with Byzantine returns",
+   "state": "Aghlabids, then Fatimids; Byzantines again from 1038",
+   "leaders": [{"name": "George Maniakes", "title": "Byzantine general", "years": null, "did": "freed Messina and the eastern third of the Val Demone in 1038", "src": ["s2"]}],
+   "known_people": null,
+   "people": {"count": null, "language": null, "religion": null, "food": null, "clothes": null, "work": null, "money": null, "src": ["s1", "s2"]},
+   "city": {"look": "A port across the strait from Byzantine Calabria.", "has": ["harbour"], "area_km2": null},
+   "standing": [],
+   "events": [
+    {"year": 843, "what": "The Aghlabids take the city", "src": ["s1"]},
+    {"year": 909, "what": "The city passes to the Fatimids", "src": ["s1"]},
+    {"year": 1038, "what": "The Byzantines take Messina back", "src": ["s1"]},
+    {"year": 1041, "what": "The city is defended against the Arabs", "src": ["s1"]}
+   ],
+   "src": ["s1", "s2"]
+  },
+  {
+   "years": [1061, 1281],
+   "title": "Normans, Germans and Angevins",
+   "state": "Kingdom of Sicily",
+   "leaders": [
+    {
+     "name": "Frederick II, Holy Roman Emperor",
+     "title": "King",
+     "years": [1220, 1250],
+     "did": "rebuilt the castle Mategriffon in stone and set up the mint",
+     "src": ["s11", "s1"]
+    }
+   ],
+   "known_people": [
+    {"name": "Adelaide del Vasto", "title": "regent", "years": null, "did": "the royal government sat here during her regency, 1101 to 1111", "src": ["s1"]},
+    {
+     "name": "Richard I of England",
+     "title": "king and crusader",
+     "years": null,
+     "did": "stopped on the way to the Holy Land in 1189, occupied the city and built the castle Mategriffon",
+     "src": ["s1"]
+    },
+    {"name": "Archbishop Berardo", "title": "archbishop", "years": null, "did": "consecrated the cathedral in 1197", "src": ["s3"]}
+   ],
+   "people": {
+    "count": [{"min": 30000, "max": null, "year": 1277}],
+    "language": null,
+    "religion": "Latin and Greek Christians; a metropolitan see from 1131",
+    "food": null,
+    "clothes": null,
+    "work": "port and shipyard; Randazzo supplied timber from 1199",
+    "money": "the mint for Sicily and Calabria was set up here; gold coin issued in 1197",
+    "src": ["s1", "s2", "s4"]
+   },
+   "city": {
+    "look": "A walled port with a shipyard, a harbour fortress and a new Norman cathedral.",
+    "has": ["harbour", "shipyard", "cathedral", "castle", "mint"],
+    "area_km2": null
+   },
+   "standing": ["cathedral", "annunziata-catalani"],
+   "events": [
+    {"year": 1098, "what": "Building of the cathedral begins", "src": ["s2"]},
+    {"year": 1168, "what": "Greek and Latin citizens kill a governor", "src": ["s1"]},
+    {"year": 1169, "what": "A major earthquake hits the city", "src": ["s1"]},
+    {"year": 1190, "what": "The forces of Richard of England sack and burn Messina", "src": ["s2"]},
+    {"year": 1197, "what": "The cathedral is consecrated", "src": ["s3"]}
+   ],
+   "src": ["s1", "s2", "s3", "s4"]
+  },
+  {
+   "years": [1282, 1547],
+   "title": "From the Vespers to a capital of the island",
+   "state": "Kingdom of Sicily under Aragon and Spain",
+   "leaders": [
+    {"name": "Alaimo da Lentini", "title": "captain of the commune", "years": null, "did": "elected to lead the city when it joined the Vespers in 1282", "src": ["s1"]},
+    {"name": "Frederick III", "title": "king of Sicily", "years": null, "did": "lived in the city, which from 1321 was in fact his capital", "src": ["s1"]},
+    {"name": "Orlando d'Aragona", "title": "strategos of Messina", "years": null, "did": "governed the city in 1345", "src": ["s1"]},
+    {"name": "Charles V", "title": "emperor", "years": null, "did": "made a formal entry into Messina in 1535", "src": ["s2"]}
+   ],
+   "known_people": [
+    {"name": "Roger de Lauria", "title": "admiral", "years": null, "did": "had his residence in the city after 1283", "src": ["s1"]},
+    {"name": "Eustochia Smeralda Calafato", "title": "saint", "years": [1434, 1485], "did": "saint of Messina", "src": ["s1"]},
+    {"name": "Antonello da Messina", "title": "painter", "years": [1430, 1479], "did": "major painter of the Renaissance", "src": ["s1"]},
+    {"name": "Girolamo Alibrandi", "title": "painter", "years": [1470, 1524], "did": "painter from Messina", "src": ["s1"]},
+    {"name": "Francesco Maurolico", "title": "astronomer and mathematician", "years": [1494, 1575], "did": "scholar and humanist of Messina", "src": ["s1"]}
+   ],
+   "people": {
+    "count": null,
+    "language": null,
+    "religion": "Christian",
+    "food": null,
+    "clothes": null,
+    "work": "naval base and port; grain from the plain of Milazzo from 1302",
+    "money": null,
+    "src": ["s1", "s2", "s5"]
+   },
+   "city": {"look": "A great naval port with the royal court, and new forts built against the Ottomans.", "has": ["harbour", "cathedral", "forts", "walls"], "area_km2": null},
+   "standing": ["cathedral", "annunziata-catalani", "forte-san-salvatore", "forte-gonzaga"],
+   "events": [
+    {"year": 1282, "what": "The city joins the Sicilian Vespers and is besieged by Charles of Anjou", "src": ["s1"]},
+    {"year": 1296, "what": "The international fair of Messina begins", "src": ["s2"]},
+    {"year": 1347, "what": "Plague arrives by sea, one of its first ways into western Europe", "src": ["s1"]},
+    {"year": 1473, "what": "A printing press is at work", "src": ["s2"]},
+    {"year": 1546, "what": "The fort of the Most Holy Saviour is completed", "src": ["s5"]}
+   ],
+   "src": ["s1", "s2", "s5"]
+  },
+  {
+   "years": [1548, 1677],
+   "title": "Splendour and revolt under Spain",
+   "state": "Kingdom of Sicily under Spain",
+   "leaders": [{"name": "Louis XIV", "title": "king of France", "years": null, "did": "helped the rebel city stay free of Spain for a time", "src": ["s1"]}],
+   "known_people": [
+    {"name": "Ignatius", "title": "founder of the Jesuits", "years": null, "did": "founded the first Jesuit college in the world here in 1548", "src": ["s1"]},
+    {
+     "name": "Miguel de Cervantes",
+     "title": "Spanish author and soldier",
+     "years": null,
+     "did": "recovered for some time in the Grand Hospital after Lepanto",
+     "src": ["s1"]
+    },
+    {"name": "Anna Maria Arduino", "title": "painter and writer", "years": [1672, 1700], "did": "born in Messina, later Princess of Piombino", "src": ["s1"]},
+    {"name": "Alonzo Rodriguez", "title": "painter", "years": [1578, 1648], "did": "painter from Messina", "src": ["s1"]},
+    {"name": "Agostino Scilla", "title": "painter and early student of fossils", "years": [1629, 1700], "did": "from Messina", "src": ["s1"]},
+    {"name": "Ferramolino", "title": "military engineer", "years": null, "did": "designed the fort of the Most Holy Saviour", "src": ["s5"]}
+   ],
+   "people": {
+    "count": null,
+    "language": null,
+    "religion": "Roman Catholic, with an archbishop; a small Greek-speaking group from the Peloponnese arrived in 1533 to 1534",
+    "food": null,
+    "clothes": null,
+    "work": "port trade",
+    "money": null,
+    "src": ["s1", "s2", "s5"]
+   },
+   "city": {
+    "look": "One of the great cities of Europe in the early 1600s, with a university, forts and a large hospital.",
+    "has": ["harbour", "university", "hospital", "cathedral", "forts", "botanic garden"],
+    "area_km2": null
+   },
+   "standing": ["cathedral", "annunziata-catalani", "forte-san-salvatore", "forte-gonzaga"],
+   "events": [
+    {"year": 1571, "what": "The Christian fleet that won at Lepanto sails from Messina", "src": ["s1"]},
+    {"year": 1616, "what": "The palace of the Monte di Pieta is built", "src": ["s2"]},
+    {"year": 1638, "what": "The botanic garden of Pietro Castelli is founded", "src": ["s2"]},
+    {"year": 1674, "what": "The city revolts against Spanish rule", "src": ["s1"]}
+   ],
+   "src": ["s1", "s2", "s5"]
+  },
+  {
+   "years": [1678, 1846],
+   "title": "Stripped of its liberties, then shaken down",
+   "state": "Spanish rule to 1713; later the Bourbon kingdoms",
+   "leaders": null,
+   "known_people": [
+    {"name": "Filippo Juvarra", "title": "architect", "years": [1678, 1736], "did": "Baroque architect born in Messina", "src": ["s1"]},
+    {"name": "Caio Domenico Gallo", "title": "historian", "years": [1697, 1780], "did": "historian of Messina", "src": ["s1"]},
+    {"name": "Giovanni Tuccari", "title": "painter", "years": [1667, 1743], "did": "painter from Messina", "src": ["s1"]}
+   ],
+   "people": {"count": null, "language": null, "religion": "Roman Catholic", "food": null, "clothes": null, "work": null, "money": null, "src": ["s1", "s2", "s3"]},
+   "city": {
+    "look": "A punished city under a new citadel; much of it was thrown down in 1783 and slowly rebuilt.",
+    "has": ["harbour", "citadel", "forts", "cathedral"],
+    "area_km2": null
+   },
+   "standing": ["cathedral", "annunziata-catalani", "forte-san-salvatore", "forte-gonzaga", "real-cittadella"],
+   "events": [
+    {"year": 1678, "what": "Spain retakes and sacks the city and abolishes its senate, university and privileges", "src": ["s1"]},
+    {"year": 1693, "what": "An earthquake badly damages the cathedral tower", "src": ["s3"]},
+    {"year": 1743, "what": "Plague kills 48,000 in the city", "src": ["s1"]},
+    {"year": 1783, "what": "A great earthquake devastates much of the city", "src": ["s1"]},
+    {"year": 1838, "what": "The University of Messina is established", "src": ["s2"]}
+   ],
+   "src": ["s1", "s2", "s3"]
+  },
+  {
+   "years": [1847, 1900],
+   "title": "Risings and union with Italy",
+   "state": "Kingdom of the Two Sicilies; Kingdom of Italy from 1861",
+   "leaders": [
+    {"name": "Ferdinand II of the Two Sicilies", "title": "King", "years": [1830, 1859], "did": null, "src": ["s12"]},
+    {"name": "Victor Emmanuel II of Italy", "title": "King", "years": [1861, 1878], "did": null, "src": ["s13"]},
+    {"name": "Umberto I of Italy", "title": "King", "years": [1878, 1900], "did": null, "src": ["s13"]}
+   ],
+   "known_people": [
+    {"name": "Giuseppe Mazzini", "title": "leader of Italian unity", "years": null, "did": "elected deputy for Messina in 1866", "src": ["s1"]},
+    {"name": "Giuseppe Garibaldi", "title": "general", "years": null, "did": "entered the city in July 1860", "src": ["s2"]},
+    {"name": "Friedrich Nietzsche", "title": "German writer", "years": null, "did": "wrote Idylls from Messina, published 1882", "src": ["s1"]}
+   ],
+   "people": {
+    "count": [{"min": 97074, "max": null, "year": 1850}, {"min": 126497, "max": null, "year": 1881}],
+    "language": null,
+    "religion": "Roman Catholic",
+    "food": null,
+    "clothes": null,
+    "work": "port exporting wine, silk and above all citrus fruit; grain milling",
+    "money": null,
+    "src": ["s1", "s2"]
+   },
+   "city": {"look": "A port city with a railway station, tramways and a strait ferry.", "has": ["harbour", "railway", "tramway", "university", "citadel"], "area_km2": null},
+   "standing": ["cathedral", "annunziata-catalani", "forte-san-salvatore", "forte-gonzaga", "real-cittadella"],
+   "events": [
+    {"year": 1848, "what": "The city rises openly against the Bourbons and is put down hard", "src": ["s1"]},
+    {"year": 1860, "what": "Garibaldi enters the city", "src": ["s2"]},
+    {"year": 1866, "what": "The railway station opens", "src": ["s2"]},
+    {"year": 1894, "what": "An earthquake damages the city", "src": ["s1"]},
+    {"year": 1896, "what": "A ferry across the strait begins", "src": ["s2"]}
+   ],
+   "src": ["s1", "s2"]
+  }
+ ],
+ "places": [
+  {
+   "id": "cathedral",
+   "name": "Messina Cathedral",
+   "kind": "cathedral",
+   "years": [1098, 1900],
+   "where": {"text": "in the old centre", "near": "center", "metres": 188, "bearing": 146},
+   "size": {"width": null, "depth": null, "height": null, "text": null},
+   "made_of": null,
+   "look": "A Norman cathedral with a bell tower; from 1863 two neo-Gothic towers over the side apses.",
+   "changes": [
+    {"year": 1559, "what": "Lightning sets the bell tower on fire", "src": ["s3"]},
+    {"year": 1783, "what": "The upper levels of the tower collapse in the earthquake", "src": ["s3"]},
+    {"year": 1863, "what": "The squat bell tower is replaced by two neo-Gothic towers", "src": ["s3"]}
+   ],
+   "sure": {"level": "documented", "why": "built by the Normans; the timeline dates the start to 1098"},
+   "src": ["s3", "s2"]
+  },
+  {
+   "id": "annunziata-catalani",
+   "name": "Church of the Santissima Annunziata dei Catalani",
+   "kind": "church",
+   "years": [1150, 1900],
+   "where": {"text": "near the harbour", "near": "center", "metres": 324, "bearing": 145},
+   "size": {"width": null, "depth": null, "height": null, "text": null},
+   "made_of": null,
+   "look": "A Norman church with Arab, Byzantine and Roman elements and a well kept apse.",
+   "changes": [],
+   "sure": {"level": "estimated", "why": "12th century according to the source; the year is an estimate"},
+   "src": ["s4"]
+  },
+  {
+   "id": "forte-san-salvatore",
+   "name": "Forte del Santissimo Salvatore",
+   "kind": "fort",
+   "years": [1546, 1900],
+   "where": {"text": "on the San Raineri peninsula at the harbour", "near": "center", "metres": 838, "bearing": 67},
+   "size": {"width": null, "depth": null, "height": null, "text": null},
+   "made_of": ["limestone", "brick"],
+   "look": "A fort with two bastions on the land side and a semicircular bastion with gun batteries.",
+   "changes": [{"year": 1674, "what": "Rebels capture the fort", "src": ["s5"]}],
+   "sure": {"level": "documented", "why": "named and dated by the source"},
+   "src": ["s5"]
+  },
+  {
+   "id": "forte-gonzaga",
+   "name": "Forte Gonzaga",
+   "kind": "fort",
+   "years": [1545, 1900],
+   "where": {"text": "on the hill of Montepiselli, outside the walls", "near": "center", "metres": 1321, "bearing": 242},
+   "size": {"width": null, "depth": null, "height": null, "text": null},
+   "made_of": ["limestone"],
+   "look": "A hill fort named after the viceroy Ferrante Gonzaga.",
+   "changes": [],
+   "sure": {"level": "documented", "why": "named and dated by the source"},
+   "src": ["s6"]
+  },
+  {
+   "id": "real-cittadella",
+   "name": "Real Cittadella",
+   "kind": "fort",
+   "years": [1686, 1900],
+   "where": {"text": "by the harbour", "near": null, "metres": null, "bearing": null},
+   "size": {"width": null, "depth": null, "height": null, "text": null},
+   "made_of": null,
+   "look": "A large royal fort built after the revolt.",
+   "changes": [],
+   "sure": {"level": "partly", "why": "the timeline gives only the name and year"},
+   "src": ["s2"]
+  }
+ ],
+ "open": ["What was the size of the city walls and the main forts?", "What did ordinary people eat and wear in each period?", "How did the city live under Arab rule?"],
+ "sources": {
+  "s1": {"title": "Messina (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Messina"},
+  "s2": {"title": "Timeline of Messina (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Timeline_of_Messina"},
+  "s3": {"title": "Messina Cathedral (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Messina_Cathedral"},
+  "s4": {"title": "Church of the Santissima Annunziata dei Catalani (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Church_of_the_Santissima_Annunziata_dei_Catalani"},
+  "s5": {"title": "Forte del Santissimo Salvatore (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Forte_del_Santissimo_Salvatore"},
+  "s6": {"title": "Forte Gonzaga (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Forte_Gonzaga"},
+  "s7": {"title": "Rulers: Roman Empire", "url": "https://www.wikidata.org/wiki/Q2277"},
+  "s8": {"title": "Rulers: Kingdom of Odoacer", "url": "https://www.wikidata.org/wiki/Q3755547"},
+  "s9": {"title": "Rulers: Ostrogothic Kingdom", "url": "https://www.wikidata.org/wiki/Q583038"},
+  "s10": {"title": "Rulers: Eastern Roman (Byzantine) Empire", "url": "https://www.wikidata.org/wiki/Q12544"},
+  "s11": {"title": "Rulers: Kingdom of Sicily", "url": "https://www.wikidata.org/wiki/Q188586"},
+  "s12": {"title": "Rulers: Kingdom of the Two Sicilies", "url": "https://www.wikidata.org/wiki/Q180393"},
+  "s13": {"title": "Rulers: Kingdom of Italy", "url": "https://www.wikidata.org/wiki/Q172579"}
+ }
+}

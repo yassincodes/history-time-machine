@@ -1,0 +1,363 @@
+{
+ "id": "tainan",
+ "name": "Tainan",
+ "at": [22.99, 120.185],
+ "years": [1624, 1900],
+ "about": "Taiwan's oldest city, begun as a Dutch trading base, then capital under the Zheng family and the Qing until 1887.",
+ "eras": [
+  {
+   "years": [1624, 1661],
+   "title": "A Dutch trading base",
+   "state": "Dutch East India Company",
+   "leaders": [
+    {"name": "Pieter Nuyts", "title": "Dutch Governor", "years": [1627, 1629], "did": "governed during a sharp quarrel with Japanese merchants", "src": ["s1"]},
+    {"name": "Frederik Coyett", "title": "Dutch Governor", "years": null, "did": "surrendered Fort Zeelandia after a nine-month siege", "src": ["s1"]}
+   ],
+   "known_people": [
+    {"name": "Cornelis Reyersz", "title": "Dutch company merchant", "years": null, "did": "sailed to Taiwan in 1622 to find a place for a trading post", "src": ["s1"]},
+    {"name": "Hamada Yahee", "title": "Japanese trader", "years": null, "did": "in the time of Governor Nuyts held him hostage in a trade quarrel", "src": ["s1"]},
+    {"name": "Guo Huaiyi", "title": "rebel", "years": null, "did": "gave his name to a short, bloody rising against the Dutch in 1652", "src": ["s1"]}
+   ],
+   "people": {
+    "count": null,
+    "language": "Siraya among the native people; Chinese spoken by settlers",
+    "religion": null,
+    "food": "rice, sugar cane, salt, deer meat",
+    "clothes": null,
+    "work": "farming rice and sugar, fishing, deer hunting, trade and crafts; deer hides traded",
+    "money": null,
+    "src": ["s1"]
+   },
+   "city": {
+    "look": "A Dutch fort on a sandy peninsula at Tayouan (Anping), and across the water a new settlement of Chinese farmers, hunters, traders and craftsmen around a wide cross street and Fort Provintia.",
+    "has": ["fortress", "market", "port"],
+    "area_km2": null
+   },
+   "standing": ["fort-zeelandia", "fort-provintia"],
+   "events": [
+    {"year": 1624, "what": "The Dutch build a small fort named Orange at Tayouan, today's Anping.", "src": ["s1"]},
+    {"year": 1652, "what": "The Guo Huaiyi Rebellion rises against heavy Dutch taxes and is bloodily ended.", "src": ["s1"]},
+    {"year": 1653, "what": "The Dutch build Fort Provintia.", "src": ["s2"]}
+   ],
+   "src": ["s1", "s2"]
+  },
+  {
+   "years": [1662, 1683],
+   "title": "Capital of the Zheng family",
+   "state": "Kingdom of Tungning",
+   "leaders": [
+    {
+     "name": "Koxinga (Zheng Chenggong)",
+     "title": "Ming loyalist commander",
+     "years": [1662, 1662],
+     "did": "took the town from the Dutch and made it a base for the Ming cause",
+     "src": ["s1"]
+    },
+    {
+     "name": "Zheng Jing",
+     "title": "Ruler of Tungning",
+     "years": [1665, 1681],
+     "did": "approved the Confucian temple and built a palace for Prince Ningjing",
+     "src": ["s3", "s5", "s1"]
+    },
+    {"name": "Zheng Keshuang", "title": "Ruler of Tungning", "years": null, "did": "had to surrender to the Qing", "src": ["s5"]}
+   ],
+   "known_people": [
+    {
+     "name": "Chen Yonghua",
+     "title": "chief minister",
+     "years": null,
+     "did": "brought in Chinese government offices, built the first Confucian temple and taught salt making",
+     "src": ["s1", "s3"]
+    },
+    {
+     "name": "Zhu Shugui (Prince Ningjing)",
+     "title": "Southern Ming prince",
+     "years": null,
+     "did": "lived in a palace built for him here and helped clear farmland",
+     "src": ["s5"]
+    }
+   ],
+   "people": {
+    "count": null,
+    "language": "Chinese",
+    "religion": "Confucian, Taoist and Buddhist temples",
+    "food": "rice, sugar, salt",
+    "clothes": null,
+    "work": "farming by military colonies, salt making, sugar",
+    "money": null,
+    "wider": ["language"],
+    "src": ["s1", "s3", "s4"]
+   },
+   "city": {
+    "look": "A capital town with a new Confucian temple and academy, temples along the streets and farm colonies on the plains around.",
+    "has": ["temple", "school", "market"],
+    "area_km2": null
+   },
+   "standing": ["fort-zeelandia", "fort-provintia", "confucian-temple", "grand-matsu-temple"],
+   "events": [
+    {"year": 1662, "what": "Koxinga takes Fort Zeelandia from the Dutch and dies the same year.", "src": ["s1"]},
+    {"year": 1665, "what": "The Confucian temple and academy are built on Chen Yonghua's proposal.", "src": ["s3"]},
+    {"year": 1683, "what": "Qing forces under Shi Lang win at Penghu and the Zheng rulers submit.", "src": ["s1"]}
+   ],
+   "src": ["s1", "s3", "s5"]
+  },
+  {
+   "years": [1684, 1785],
+   "title": "Prefecture seat behind a bamboo hedge",
+   "state": "Qing Dynasty, part of Fujian",
+   "leaders": [
+    {"name": "Kangxi Emperor", "title": "ruler", "years": [1661, 1722], "did": null, "src": ["s6"]},
+    {"name": "Yongzheng Emperor", "title": "ruler", "years": [1722, 1735], "did": null, "src": ["s6"]},
+    {"name": "Qianlong Emperor", "title": "ruler", "years": [1735, 1796], "did": null, "src": ["s6"]}
+   ],
+   "known_people": [
+    {
+     "name": "Shi Lang",
+     "title": "Qing naval commander",
+     "years": null,
+     "did": "beat the Tungning fleet in 1683 and set up a stone tablet at the Matsu temple in 1685",
+     "src": ["s1", "s5"]
+    },
+    {"name": "Zhu Yigui", "title": "rebel leader", "years": null, "did": "took the city without a fight in 1721; later caught and executed", "src": ["s1"]},
+    {"name": "Jiang Yuanshu", "title": "renovator", "years": null, "did": "renovated Kaiyuan Temple in 1777, giving the layout it keeps", "src": ["s4"]}
+   ],
+   "people": {
+    "count": null,
+    "language": "Chinese",
+    "religion": "Taoist, Buddhist and Confucian temples",
+    "food": "rice and sugar",
+    "clothes": null,
+    "work": "farming and trade, sugar making",
+    "money": null,
+    "wider": ["language"],
+    "src": ["s1", "s5"]
+   },
+   "city": {
+    "look": "The prefecture town of Taiwan, full of temples, ringed by planted bamboo because city walls were not allowed.",
+    "has": ["temple", "market", "port"],
+    "area_km2": null
+   },
+   "standing": ["fort-zeelandia", "fort-provintia", "confucian-temple", "grand-matsu-temple", "kaiyuan-temple"],
+   "events": [
+    {"year": 1684, "what": "The city becomes the seat of Taiwan Prefecture, called Taiwanfu.", "src": ["s1"]},
+    {"year": 1721, "what": "Rebels led by Zhu Yigui capture the city; a Qing army restores order.", "src": ["s1"]},
+    {"year": 1765, "what": "The Grand Matsu Temple is renovated, and again in 1775.", "src": ["s5"]}
+   ],
+   "src": ["s1", "s4", "s5"]
+  },
+  {
+   "years": [1786, 1857],
+   "title": "A walled city and a silting bay",
+   "state": "Qing Dynasty",
+   "leaders": [
+    {"name": "Qianlong Emperor", "title": "ruler", "years": [1735, 1796], "did": null, "src": ["s6"]},
+    {"name": "Jiaqing Emperor", "title": "ruler", "years": [1796, 1820], "did": null, "src": ["s6"]},
+    {"name": "Daoguang Emperor", "title": "ruler", "years": [1820, 1850], "did": null, "src": ["s6"]},
+    {"name": "Xianfeng Emperor", "title": "ruler", "years": [1850, 1861], "did": null, "src": ["s6"]}
+   ],
+   "known_people": null,
+   "people": {
+    "count": null,
+    "language": null,
+    "religion": "temples of many gods",
+    "food": null,
+    "clothes": null,
+    "work": "canal port trade, building navy ships, farming the new plain",
+    "money": null,
+    "src": ["s1"]
+   },
+   "city": {
+    "look": "A city with a new wall and gates; silt has filled much of the bay, and boats reach the town by canals.",
+    "has": ["walls", "gate", "canal", "port", "temple"],
+    "area_km2": null
+   },
+   "standing": ["fort-zeelandia", "fort-provintia", "confucian-temple", "grand-matsu-temple", "kaiyuan-temple", "city-wall"],
+   "events": [
+    {"year": 1788, "what": "In the late 1780s work starts on a city wall.", "src": ["s1"]},
+    {"year": 1823, "what": "A flood fills much of the Taijiang bay with silt, making new land.", "src": ["s1"]},
+    {"year": 1825, "what": "A shipyard begins to build warships for the Qing navy and works until 1866.", "src": ["s1"]}
+   ],
+   "src": ["s1"]
+  },
+  {
+   "years": [1858, 1894],
+   "title": "Open port and largest city",
+   "state": "Qing Dynasty",
+   "leaders": [
+    {"name": "Xianfeng Emperor", "title": "ruler", "years": [1850, 1861], "did": null, "src": ["s6"]},
+    {"name": "Tongzhi Emperor", "title": "ruler", "years": [1861, 1875], "did": null, "src": ["s6"]},
+    {"name": "Guangxu Emperor", "title": "ruler", "years": [1875, 1900], "did": null, "src": ["s6"]}
+   ],
+   "known_people": [
+    {
+     "name": "William Campbell",
+     "title": "Scottish missionary",
+     "years": null,
+     "did": "arrived in 1871 and described the brick wall, gate towers and narrow winding streets",
+     "src": ["s1"]
+    },
+    {
+     "name": "Robert Swinhoe",
+     "title": "British consul and naturalist",
+     "years": [1836, 1877],
+     "did": "first British consul sent to Tainan, in 1861; wrote on the wildlife of Taiwan",
+     "src": ["s1"]
+    },
+    {
+     "name": "Shen Baozhen",
+     "title": "imperial commissioner",
+     "years": null,
+     "did": "strengthened the defences with a new fort and proposed a telegraph cable to Amoy",
+     "src": ["s1"]
+    }
+   ],
+   "people": {
+    "count": null,
+    "language": null,
+    "religion": null,
+    "food": "rice, sugar; coffee plants brought in 1884",
+    "clothes": null,
+    "work": "sugar, port trade with Western merchants",
+    "money": null,
+    "src": ["s1"]
+   },
+   "city": {
+    "look": "A brick-walled city with tall towers over four main gates, big temples and government offices, attractive shops and narrow, winding, ill-paved streets.",
+    "has": ["walls", "gate", "temple", "market", "port"],
+    "area_km2": null
+   },
+   "standing": ["fort-zeelandia", "fort-provintia", "confucian-temple", "grand-matsu-temple", "kaiyuan-temple", "city-wall"],
+   "events": [
+    {"year": 1858, "what": "The Tianjin treaty reopens Anping port to Europeans.", "src": ["s1"]},
+    {"year": 1864, "what": "The Anping customs house is set up.", "src": ["s1"]},
+    {"year": 1887, "what": "The provincial capital moves away from Tainan.", "src": ["s1"]}
+   ],
+   "src": ["s1"]
+  },
+  {
+   "years": [1895, 1900],
+   "title": "A short republic, then Japan",
+   "state": "Republic of Formosa, then Japan",
+   "leaders": [
+    {"name": "Emperor Meiji", "title": "ruler", "years": [1868, 1900], "did": null, "src": ["s7"]},
+    {"name": "Guangxu Emperor", "title": "ruler", "years": [1875, 1900], "did": null, "src": ["s6"]}
+   ],
+   "known_people": [
+    {
+     "name": "Thomas Barclay",
+     "title": "Scottish missionary",
+     "years": null,
+     "did": "chosen by local leaders and foreign merchants to arrange the Japanese entry",
+     "src": ["s1"]
+    }
+   ],
+   "people": {"count": null, "language": null, "religion": null, "food": "rice and sugar", "clothes": null, "work": null, "money": null, "src": ["s1"]},
+   "city": {"look": "The old walled city of temples and narrow streets under new rulers.", "has": ["walls", "gate", "temple"], "area_km2": null},
+   "standing": ["fort-zeelandia", "fort-provintia", "confucian-temple", "grand-matsu-temple", "kaiyuan-temple", "city-wall"],
+   "events": [
+    {"year": 1895, "what": "Tainan is for some months the second capital of the Republic of Formosa.", "src": ["s1"]},
+    {"year": 1895, "what": "A Japanese army arrives in October and the city gives way.", "src": ["s1"]}
+   ],
+   "src": ["s1"]
+  }
+ ],
+ "places": [
+  {
+   "id": "fort-zeelandia",
+   "name": "Fort Zeelandia",
+   "kind": "fort",
+   "years": [1624, 1900],
+   "where": {"text": "Anping, on what was the Tayouan peninsula", "near": null, "metres": null, "bearing": null},
+   "size": {"width": null, "depth": null, "height": null, "text": null},
+   "made_of": ["brick"],
+   "look": "A Dutch brick fort by the sea, later a ruin from which bricks were taken.",
+   "changes": [],
+   "sure": {"level": "partly", "why": "Begun as Fort Orange in 1624; remains stood when Western traders came."},
+   "src": ["s1"]
+  },
+  {
+   "id": "fort-provintia",
+   "name": "Fort Provintia (Chikan Tower)",
+   "kind": "fort",
+   "years": [1653, 1900],
+   "where": {"text": "West Central district", "near": "center", "metres": 2004, "bearing": 65},
+   "size": {"width": null, "depth": null, "height": null, "text": null},
+   "made_of": ["brick"],
+   "look": "A Dutch fort with high brick walls, ruined in the 18th century and rebuilt under the Qing.",
+   "changes": [{"year": 1662, "what": "Surrendered to Koxinga.", "src": ["s2"]}],
+   "sure": {"level": "documented", "why": "Building year and later fate given."},
+   "src": ["s2"]
+  },
+  {
+   "id": "confucian-temple",
+   "name": "Tainan Confucian Temple",
+   "kind": "temple",
+   "years": [1665, 1900],
+   "where": {"text": "West Central district, facing south", "near": "center", "metres": 1966, "bearing": 89},
+   "size": {"width": null, "depth": null, "height": null, "text": null},
+   "made_of": null,
+   "look": "Southern Chinese halls and gates: the temple on one side and the academy with its Ming-Lun Hall on the other.",
+   "changes": [],
+   "sure": {"level": "documented", "why": "Built 1665."},
+   "src": ["s3"]
+  },
+  {
+   "id": "grand-matsu-temple",
+   "name": "Grand Matsu Temple",
+   "kind": "temple",
+   "years": [1664, 1900],
+   "where": {"text": "near Chikan Tower", "near": "center", "metres": 1818, "bearing": 65},
+   "size": {"width": null, "depth": null, "height": null, "text": null},
+   "made_of": null,
+   "look": "First a prince's palace, then a temple to the sea goddess Mazu.",
+   "changes": [
+    {"year": 1684, "what": "Made a temple of Mazu.", "src": ["s5"]},
+    {"year": 1775, "what": "Renovated to its present look.", "src": ["s5"]},
+    {"year": 1818, "what": "A fire brings another rebuilding.", "src": ["s5"]}
+   ],
+   "sure": {"level": "documented", "why": "Palace of 1664, temple from 1684."},
+   "src": ["s5"]
+  },
+  {
+   "id": "kaiyuan-temple",
+   "name": "Kaiyuan Temple",
+   "kind": "monastery",
+   "years": [1690, 1900],
+   "where": {"text": "North district", "near": "center", "metres": 4473, "bearing": 58},
+   "size": {"width": null, "depth": null, "height": null, "text": null},
+   "made_of": null,
+   "look": "A rectangular Buddhist compound with four central halls and two side halls; first a royal villa garden of the Zheng.",
+   "changes": [{"year": 1695, "what": "A bronze bell is cast, the oldest in Taiwan.", "src": ["s4"]}, {"year": 1777, "what": "Renovated by Jiang Yuanshu.", "src": ["s4"]}],
+   "sure": {"level": "documented", "why": "Temple from 1690."},
+   "src": ["s4", "s1"]
+  },
+  {
+   "id": "city-wall",
+   "name": "Tainan city wall and gates",
+   "kind": "wall",
+   "years": [1788, 1900],
+   "where": {"text": "around the old city", "near": null, "metres": null, "bearing": null},
+   "size": {"width": 4.6, "depth": null, "height": 7.6, "text": "about 15 ft thick, 25 ft high and some 5 miles round (Campbell, 1871)", "length": 8000},
+   "made_of": ["brick"],
+   "look": "A brick wall with lofty watch towers over four main gates.",
+   "changes": [],
+   "sure": {"level": "partly", "why": "Start year is an estimate from the late 1780s; sizes are William Campbell's of 1871."},
+   "src": ["s1"]
+  }
+ ],
+ "open": [
+  "What did townspeople wear and what money passed in the markets?",
+  "How many people lived in the city under the Qing?",
+  "When were Fort Zeelandia's walls taken down, and how large were they?"
+ ],
+ "sources": {
+  "s1": {"title": "Tainan (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Tainan"},
+  "s2": {"title": "Fort Provintia (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Fort_Provintia"},
+  "s3": {"title": "Tainan Confucian Temple (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Tainan_Confucian_Temple"},
+  "s4": {"title": "Kaiyuan Temple (Taiwan) (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Kaiyuan_Temple_(Taiwan)"},
+  "s5": {"title": "Grand Matsu Temple (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Grand_Matsu_Temple"},
+  "s6": {"title": "Rulers: Qing Dynasty", "url": "https://www.wikidata.org/wiki/Q8733"},
+  "s7": {"title": "Rulers: Empire of Japan", "url": "https://www.wikidata.org/wiki/Q188712"}
+ }
+}

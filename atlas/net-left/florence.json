@@ -1,0 +1,238 @@
+{
+ "people": {
+  "cosimo": {
+   "name": "Cosimo de' Medici",
+   "life": [
+    null,
+    1464
+   ],
+   "page": "Florence"
+  },
+  "lorenzo": {
+   "name": "Lorenzo de' Medici",
+   "life": [
+    null,
+    1492
+   ],
+   "page": "Florence"
+  },
+  "piero-ii": {
+   "name": "Piero II de' Medici",
+   "life": null,
+   "page": "Florence"
+  },
+  "savonarola": {
+   "name": "Girolamo Savonarola",
+   "life": [
+    null,
+    1498
+   ],
+   "page": "Florence"
+  },
+  "machiavelli": {
+   "name": "Niccolo Machiavelli",
+   "life": null,
+   "page": "Florence"
+  },
+  "alessandro": {
+   "name": "Alessandro de' Medici",
+   "life": [
+    null,
+    1537
+   ],
+   "page": "Florence"
+  },
+  "cosimo-i": {
+   "name": "Cosimo I de' Medici",
+   "life": null,
+   "page": "Florence"
+  },
+  "michelangelo": {
+   "name": "Michelangelo",
+   "life": null,
+   "page": "Florence"
+  }
+ },
+ "groups": {
+  "medici": {
+   "name": "Medici",
+   "kind": "banking family",
+   "page": "Florence"
+  },
+  "albizzi": {
+   "name": "Albizzi",
+   "kind": "noble family",
+   "page": "Florence"
+  },
+  "pazzi": {
+   "name": "Pazzi",
+   "kind": "banking family",
+   "page": "Florence"
+  },
+  "ciompi": {
+   "name": "Wool workers (Ciompi)",
+   "kind": "trade",
+   "page": "Florence"
+  },
+  "republic": {
+   "name": "Government of the Republic",
+   "kind": "government",
+   "page": "Florence"
+  }
+ },
+ "power": [
+  {
+   "who": "medici",
+   "holds": [
+    "money",
+    "people"
+   ],
+   "years": [
+    1434,
+    1494
+   ],
+   "what": "rule through patronage and wealth without a title",
+   "page": "Florence"
+  },
+  {
+   "who": "savonarola",
+   "holds": [
+    "people"
+   ],
+   "years": [
+    1494,
+    1498
+   ],
+   "what": "the crowd follows his sermons",
+   "page": "Florence"
+  }
+ ],
+ "ties": [
+  {
+   "from": "cosimo",
+   "tie": "member",
+   "to": "medici",
+   "years": null,
+   "what": null,
+   "sure": "accepted",
+   "page": "Florence"
+  },
+  {
+   "from": "lorenzo",
+   "tie": "member",
+   "to": "medici",
+   "years": null,
+   "what": null,
+   "sure": "accepted",
+   "page": "Florence"
+  },
+  {
+   "from": "albizzi",
+   "tie": "rival",
+   "to": "medici",
+   "years": [
+    null,
+    1434
+   ],
+   "what": null,
+   "sure": "accepted",
+   "page": "Florence"
+  },
+  {
+   "from": "pazzi",
+   "tie": "rival",
+   "to": "lorenzo",
+   "years": [
+    1478,
+    1478
+   ],
+   "what": "their plot wounds him and kills his brother Giuliano",
+   "sure": "accepted",
+   "page": "Florence"
+  },
+  {
+   "from": "lorenzo",
+   "tie": "parent",
+   "to": "piero-ii",
+   "years": null,
+   "what": null,
+   "sure": "accepted",
+   "page": "Florence"
+  },
+  {
+   "from": "lorenzo",
+   "tie": "patron",
+   "to": "michelangelo",
+   "years": null,
+   "what": null,
+   "sure": "accepted",
+   "page": "Florence"
+  },
+  {
+   "from": "republic",
+   "tie": "killed",
+   "to": "savonarola",
+   "years": [
+    1498,
+    1498
+   ],
+   "what": "he is hanged and burned as a heretic",
+   "sure": "accepted",
+   "page": "Florence"
+  },
+  {
+   "from": "medici",
+   "tie": "dismissed",
+   "to": "machiavelli",
+   "years": [
+    1513,
+    1513
+   ],
+   "what": "exiled after their return",
+   "sure": "accepted",
+   "page": "Florence"
+  }
+ ],
+ "turns": [
+  {
+   "year": 1378,
+   "from": "republic",
+   "to": "ciompi",
+   "how": "revolt",
+   "what": "A short rising of the wool workers",
+   "page": "Florence"
+  },
+  {
+   "year": 1434,
+   "from": "albizzi",
+   "to": "medici",
+   "how": "party struggle",
+   "what": "Cosimo takes the lead",
+   "page": "Florence"
+  },
+  {
+   "year": 1494,
+   "from": "piero-ii",
+   "to": "republic",
+   "how": "revolt",
+   "what": "He is driven out after giving in to the French king",
+   "page": "Florence"
+  },
+  {
+   "year": 1532,
+   "from": "republic",
+   "to": "alessandro",
+   "how": "imposed ruler",
+   "what": "He becomes the first duke",
+   "page": "Florence"
+  },
+  {
+   "year": 1537,
+   "from": "alessandro",
+   "to": "cosimo-i",
+   "how": "succession",
+   "what": "Cosimo I is chosen after Alessandro",
+   "page": "Florence"
+  }
+ ]
+}

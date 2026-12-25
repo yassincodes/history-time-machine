@@ -1,0 +1,251 @@
+{
+ "id": "yokohama",
+ "name": "Yokohama",
+ "at": [35.4442, 139.6381],
+ "years": [1603, 1900],
+ "about": "A fishing village that became Japan's great treaty port.",
+ "eras": [
+  {
+   "years": [1603, 1852],
+   "title": "A small fishing village in seclusion",
+   "state": "Tokugawa Shogunate",
+   "leaders": [
+    {"name": "Go-Yōzei", "title": "Emperor", "years": [1586, 1603], "did": null, "src": ["s7"]},
+    {"name": "Tokugawa Ieyasu", "title": "Shogun", "years": [1603, 1605], "did": null, "src": ["s8"]},
+    {"name": "Tokugawa Hidetada", "title": "Shogun", "years": [1605, 1623], "did": null, "src": ["s8"]},
+    {"name": "Tokugawa Iemitsu", "title": "Shogun", "years": [1623, 1651], "did": null, "src": ["s8"]},
+    {"name": "Tokugawa Ietsuna", "title": "Shogun", "years": [1651, 1680], "did": null, "src": ["s8"]},
+    {"name": "Tokugawa Tsunayoshi", "title": "Shogun", "years": [1680, 1709], "did": null, "src": ["s8"]},
+    {"name": "Tokugawa Ienobu", "title": "Shogun", "years": [1709, 1712], "did": null, "src": ["s8"]},
+    {"name": "Tokugawa Ietsugu", "title": "Shogun", "years": [1713, 1716], "did": null, "src": ["s8"]},
+    {"name": "Tokugawa Yoshimune", "title": "Shogun", "years": [1716, 1745], "did": null, "src": ["s8"]},
+    {"name": "Tokugawa Ieshige", "title": "Shogun", "years": [1745, 1760], "did": null, "src": ["s8"]},
+    {"name": "Tokugawa Ieharu", "title": "Shogun", "years": [1760, 1786], "did": null, "src": ["s8"]},
+    {"name": "Tokugawa Ienari", "title": "Shogun", "years": [1787, 1837], "did": null, "src": ["s8"]},
+    {"name": "Tokugawa Ieyoshi", "title": "Shogun", "years": [1837, 1853], "did": null, "src": ["s8"]}
+   ],
+   "known_people": null,
+   "people": {
+    "count": null,
+    "language": "Japanese",
+    "religion": "Buddhist temple at Gumyo-ji",
+    "food": null,
+    "clothes": null,
+    "work": "fishing",
+    "money": null,
+    "src": ["s1"],
+    "wider": ["language", "religion"]
+   },
+   "city": {"look": null, "has": null, "area_km2": null},
+   "standing": ["gumyo-ji"],
+   "events": [],
+   "src": ["s1"]
+  },
+  {
+   "years": [1853, 1858],
+   "title": "Perry's fleet and the treaty",
+   "state": "Tokugawa Shogunate",
+   "leaders": [
+    {"name": "Tokugawa Ieyoshi", "title": "Shogun", "years": [1837, 1853], "did": null, "src": ["s8"]},
+    {"name": "Tokugawa Iesada", "title": "Shogun", "years": [1853, 1858], "did": null, "src": ["s8"]},
+    {"name": "Tokugawa Iemochi", "title": "Shogun", "years": [1858, 1866], "did": null, "src": ["s8"]}
+   ],
+   "known_people": [{"name": "Matthew Perry", "title": "American commodore", "years": null, "did": "Arrived nearby with warships demanding open ports.", "src": ["s1"]}],
+   "people": {
+    "count": null,
+    "language": "Japanese",
+    "religion": null,
+    "food": null,
+    "clothes": null,
+    "work": "fishing; port facilities built away from the Tokaido",
+    "money": null,
+    "src": ["s1"],
+    "wider": ["language"]
+   },
+   "city": {"look": null, "has": ["harbour"], "area_km2": null},
+   "standing": ["gumyo-ji"],
+   "events": [{"year": 1853, "what": "Perry's fleet arrives and a treaty of peace follows.", "src": ["s1"]}],
+   "src": ["s1"]
+  },
+  {
+   "years": [1859, 1867],
+   "title": "Treaty port with a foreign settlement",
+   "state": "Tokugawa Shogunate",
+   "leaders": [
+    {"name": "Tokugawa Iemochi", "title": "Shogun", "years": [1858, 1866], "did": null, "src": ["s8"]},
+    {"name": "Tokugawa Yoshinobu", "title": "Shogun", "years": [1866, 1868], "did": null, "src": ["s8"]}
+   ],
+   "known_people": [
+    {"name": "Felice Beato", "title": "photographer", "years": null, "did": "A pioneer of photography here.", "src": ["s1"]},
+    {"name": "Charles Alford", "title": "bishop", "years": null, "did": "Dedicated the foreign cemetery.", "src": ["s4"]}
+   ],
+   "people": {
+    "count": null,
+    "language": "Japanese and English",
+    "religion": "Japanese religions and foreign Christians",
+    "food": "beer and ice cream first made in Japan",
+    "clothes": "western fashion gaining acceptance",
+    "work": "foreign trade",
+    "money": null,
+    "src": ["s1", "s4"],
+    "wider": ["religion"]
+   },
+   "city": {"look": null, "has": ["harbour", "market"], "area_km2": null},
+   "standing": ["gumyo-ji", "port-of-yokohama", "commercial-pleasure-quarter", "british-garrison-camp"],
+   "events": [
+    {"year": 1859, "what": "The port is officially opened.", "src": ["s1"]},
+    {"year": 1861, "what": "The first English-language newspaper is published.", "src": ["s1"]},
+    {"year": 1862, "what": "A British military garrison is established.", "src": ["s1"]},
+    {"year": 1862, "what": "A clash in what is now Tsurumi leads toward war.", "src": ["s1"]}
+   ],
+   "src": ["s1"]
+  },
+  {
+   "years": [1868, 1888],
+   "title": "Silk port with Japan's first railway",
+   "state": "Empire of Japan",
+   "leaders": [
+    {"name": "Tokugawa Yoshinobu", "title": "Shogun", "years": [1866, 1868], "did": null, "src": ["s8"]},
+    {"name": "Emperor Meiji", "title": "ruler", "years": [1868, 1900], "did": null, "src": ["s9"]}
+   ],
+   "known_people": [
+    {"name": "Samuel Cocking", "title": "British merchant", "years": null, "did": "Built the first official power plant.", "src": ["s1"]},
+    {"name": "Jules Verne", "title": "novelist", "years": null, "did": "Portrayed the city without ever visiting.", "src": ["s1"]}
+   ],
+   "people": {
+    "count": null,
+    "language": "Japanese and English",
+    "religion": "Japanese religions and Christianity",
+    "food": null,
+    "clothes": null,
+    "work": "silk trade, mainly with Britain",
+    "money": null,
+    "src": ["s1", "s4"],
+    "wider": ["religion"]
+   },
+   "city": {"look": null, "has": ["harbour", "market"], "area_km2": null},
+   "standing": ["gumyo-ji", "port-of-yokohama", "commercial-pleasure-quarter", "british-garrison-camp", "yokohama-foreign-general-cemetery", "cocking-s-power-plant"],
+   "events": [
+    {"year": 1868, "what": "The port develops for the silk trade.", "src": ["s1"]},
+    {"year": 1870, "what": "A first daily newspaper appears, then gas lamps and a railway.", "src": ["s1"]},
+    {"year": 1887, "what": "Cocking builds a power plant.", "src": ["s1"]}
+   ],
+   "src": ["s1"]
+  },
+  {
+   "years": [1889, 1900],
+   "title": "A city by charter",
+   "state": "Empire of Japan",
+   "leaders": [{"name": "Emperor Meiji", "title": "ruler", "years": [1868, 1900], "did": null, "src": ["s9"]}],
+   "known_people": null,
+   "people": {
+    "count": null,
+    "language": "Japanese",
+    "religion": "Japanese religions and Christianity",
+    "food": null,
+    "clothes": null,
+    "work": "port and silk trade",
+    "money": null,
+    "src": ["s1", "s4"],
+    "wider": ["language", "religion"]
+   },
+   "city": {"look": null, "has": ["harbour"], "area_km2": null},
+   "standing": ["gumyo-ji", "port-of-yokohama", "commercial-pleasure-quarter", "yokohama-foreign-general-cemetery", "cocking-s-power-plant"],
+   "events": [{"year": 1889, "what": "Yokohama is officially incorporated as a city.", "src": ["s1"]}],
+   "src": ["s1"]
+  }
+ ],
+ "places": [
+  {
+   "id": "gumyo-ji",
+   "name": "Gumyo-ji",
+   "kind": "temple",
+   "years": [1603, 1900],
+   "where": {"text": "Yokohama", "near": "center", "metres": 0, "bearing": 0},
+   "size": {"width": null, "depth": null, "height": null, "text": null},
+   "made_of": null,
+   "look": "the city's oldest temple",
+   "changes": [],
+   "sure": {"level": "estimated", "why": "founding year not given"},
+   "src": ["s1"]
+  },
+  {
+   "id": "port-of-yokohama",
+   "name": "Port of Yokohama",
+   "kind": "harbour",
+   "years": [1859, 1900],
+   "where": {"text": "waterfront", "near": "center", "metres": 0, "bearing": 0},
+   "size": {"width": null, "depth": null, "height": null, "text": null},
+   "made_of": null,
+   "look": "treaty port",
+   "changes": [],
+   "sure": {"level": "documented", "why": "opening date"},
+   "src": ["s1"]
+  },
+  {
+   "id": "commercial-pleasure-quarter",
+   "name": "Commercial pleasure quarter",
+   "kind": "district",
+   "years": [1859, 1900],
+   "where": {"text": "Yokohama", "near": "center", "metres": 0, "bearing": 0},
+   "size": {"width": null, "depth": null, "height": null, "text": null},
+   "made_of": null,
+   "look": "government-built brothel district",
+   "changes": [],
+   "sure": {"level": "estimated", "why": "end unknown"},
+   "src": ["s1"]
+  },
+  {
+   "id": "british-garrison-camp",
+   "name": "British garrison camp",
+   "kind": "barracks",
+   "years": [1862, 1875],
+   "where": {"text": "hill now Harbor View Park", "near": "center", "metres": 1604, "bearing": 107},
+   "size": {"width": null, "depth": null, "height": null, "text": null},
+   "made_of": null,
+   "look": "military camp",
+   "changes": [],
+   "sure": {"level": "documented", "why": "1862 to 1875"},
+   "src": ["s2"]
+  },
+  {
+   "id": "yokohama-foreign-general-cemetery",
+   "name": "Yokohama Foreign General Cemetery",
+   "kind": "cemetery",
+   "years": [1868, 1900],
+   "where": {"text": "Yokohama", "near": null, "metres": null, "bearing": null},
+   "size": {"width": null, "depth": null, "height": null, "text": null},
+   "made_of": null,
+   "look": "cemetery for foreigners",
+   "changes": [],
+   "sure": {"level": "documented", "why": "dedication"},
+   "src": ["s4"]
+  },
+  {
+   "id": "cocking-s-power-plant",
+   "name": "Cocking's power plant",
+   "kind": "power plant",
+   "years": [1887, 1900],
+   "where": {"text": "Yokohama", "near": "center", "metres": 0, "bearing": 0},
+   "size": {"width": null, "depth": null, "height": null, "text": null},
+   "made_of": null,
+   "look": "first official power plant of the city",
+   "changes": [],
+   "sure": {"level": "estimated", "why": "end unknown"},
+   "src": ["s1"]
+  }
+ ],
+ "open": [
+  "How many people lived in the village before the port opened?",
+  "When was Gumyo-ji temple founded?",
+  "What was the size of the main buildings? The pages read give none."
+ ],
+ "sources": {
+  "s1": {"title": "Yokohama (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Yokohama"},
+  "s2": {"title": "Harbor View Park (Yokohama) (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Harbor_View_Park_(Yokohama)"},
+  "s4": {"title": "Foreign cemeteries in Japan (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Foreign_cemeteries_in_Japan"},
+  "s7": {"title": "Rulers: Japan in the Azuchi-Momoyama period", "url": "https://www.wikidata.org/wiki/Q319531"},
+  "s8": {"title": "Rulers: Tokugawa Shogunate", "url": "https://www.wikidata.org/wiki/Q205662"},
+  "s9": {"title": "Rulers: Empire of Japan", "url": "https://www.wikidata.org/wiki/Q188712"}
+ }
+}

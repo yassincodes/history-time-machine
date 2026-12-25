@@ -1,0 +1,179 @@
+{
+ "people": {
+  "joao": {
+   "name": "João I of Kongo",
+   "life": null,
+   "page": "M'banza-Kongo"
+  },
+  "afonso": {
+   "name": "Afonso I of Kongo",
+   "life": null,
+   "page": "M'banza-Kongo"
+  },
+  "diogo": {
+   "name": "Diogo I Nkumbi a Mpudi",
+   "life": null,
+   "page": "M'banza-Kongo"
+  },
+  "alvaro1": {
+   "name": "Álvaro I of Kongo",
+   "life": null,
+   "page": "M'banza-Kongo"
+  },
+  "pedro3": {
+   "name": "Pedro III, pretender",
+   "life": null,
+   "page": "M'banza-Kongo"
+  },
+  "beatriz": {
+   "name": "Beatriz Kimpa Vita",
+   "life": null,
+   "page": "M'banza-Kongo"
+  },
+  "pedro4": {
+   "name": "Pedro IV of Kongo",
+   "life": null,
+   "page": "M'banza-Kongo"
+  }
+ },
+ "groups": {
+  "clans": {
+   "name": "Clan leaders of Kongo",
+   "kind": "electors",
+   "page": "M'banza-Kongo"
+  },
+  "plot": {
+   "name": "Portuguese traders and Jesuits",
+   "kind": "foreign community",
+   "page": "M'banza-Kongo"
+  },
+  "jagas": {
+   "name": "Jagas",
+   "kind": "invaders",
+   "page": "M'banza-Kongo"
+  },
+  "portugal": {
+   "name": "Portuguese crown and army",
+   "kind": "kingdom",
+   "page": "M'banza-Kongo"
+  },
+  "city": {
+   "name": "People of São Salvador",
+   "kind": "city",
+   "page": "M'banza-Kongo"
+  }
+ },
+ "power": [
+  {
+   "who": "clans",
+   "holds": [
+    "office",
+    "birth"
+   ],
+   "years": null,
+   "what": "They choose the manikongo",
+   "page": "M'banza-Kongo"
+  },
+  {
+   "who": "joao",
+   "holds": [
+    "office"
+   ],
+   "years": [
+    1491,
+    1491
+   ],
+   "what": "The first church is begun under him",
+   "page": "Cathedral of the Holy Saviour of Congo"
+  },
+  {
+   "who": "afonso",
+   "holds": [
+    "office"
+   ],
+   "years": [
+    1534,
+    1534
+   ],
+   "what": "Has the church extended",
+   "page": "Cathedral of the Holy Saviour of Congo"
+  },
+  {
+   "who": "beatriz",
+   "holds": [
+    "people"
+   ],
+   "years": [
+    1705,
+    1705
+   ],
+   "what": "Her followers settle the empty city",
+   "page": "M'banza-Kongo"
+  }
+ ],
+ "ties": [
+  {
+   "from": "plot",
+   "tie": "rival",
+   "to": "diogo",
+   "years": [
+    1550,
+    1559
+   ],
+   "what": "They plot to overthrow him in the 1550s",
+   "sure": "accepted",
+   "page": "M'banza-Kongo"
+  },
+  {
+   "from": "jagas",
+   "tie": "at war",
+   "to": "alvaro1",
+   "years": [
+    1568,
+    1568
+   ],
+   "what": "They drive him out and sack the city",
+   "sure": "accepted",
+   "page": "M'banza-Kongo"
+  },
+  {
+   "from": "portugal",
+   "tie": "allied",
+   "to": "alvaro1",
+   "years": null,
+   "what": "Helps him back and receives Luanda",
+   "sure": "accepted",
+   "page": "M'banza-Kongo"
+  },
+  {
+   "from": "pedro3",
+   "tie": "at war",
+   "to": "city",
+   "years": [
+    1678,
+    1678
+   ],
+   "what": "His troops destroy the city",
+   "sure": "accepted",
+   "page": "Cathedral of the Holy Saviour of Congo"
+  }
+ ],
+ "turns": [
+  {
+   "year": 1568,
+   "from": "alvaro1",
+   "to": "jagas",
+   "how": "conquest",
+   "what": "The city is sacked; he later wins it back with Portuguese help",
+   "page": "M'banza-Kongo"
+  },
+  {
+   "year": 1709,
+   "from": "beatriz",
+   "to": "pedro4",
+   "how": "restoration",
+   "what": "The king makes the resettled city his capital again",
+   "page": "M'banza-Kongo"
+  }
+ ]
+}

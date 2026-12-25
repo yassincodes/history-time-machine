@@ -1,0 +1,220 @@
+{
+ "id": "maputo",
+ "name": "Maputo",
+ "at": [-25.9689, 32.5733],
+ "years": [1500, 1900],
+ "about": "A fishing village on Delagoa Bay where Dutch, Austrians and Portuguese built trading posts; a Portuguese fort grew into the town of Lourenço Marques.",
+ "eras": [
+  {
+   "years": [1500, 1720],
+   "title": "A small fishing village and early Portuguese trade",
+   "state": "Ronga communities",
+   "leaders": null,
+   "known_people": [
+    {"name": "António de Campo", "title": "navigator", "years": null, "did": "First European captain to reach the bay.", "src": ["s2"]},
+    {"name": "Lourenço Marques", "title": "merchant and explorer", "years": null, "did": "Explored the bay in 1544; the town bears his name.", "src": ["s1"]},
+    {"name": "António Caldeira", "title": "explorer", "years": null, "did": "Sent with Lourenço Marques.", "src": ["s1"]}
+   ],
+   "people": {"count": null, "language": "Ronga", "religion": null, "food": null, "clothes": null, "work": "fishing", "money": null, "src": ["s2"], "wider": ["language"]},
+   "city": {"look": "A small fishing village on the bay.", "has": null, "area_km2": null},
+   "standing": [],
+   "events": [
+    {"year": 1502, "what": "Portuguese under António de Campo reach the bay.", "src": ["s2"]},
+    {"year": 1544, "what": "Lourenço Marques explores the bay.", "src": ["s1"]}
+   ],
+   "src": ["s1"]
+  },
+  {
+   "years": [1721, 1781],
+   "title": "Rival European posts on the bay",
+   "state": "disputed bay",
+   "leaders": null,
+   "known_people": [
+    {"name": "Klaas Nieuhof", "title": "Dutch commander", "years": null, "did": "Led the Dutch expedition.", "src": ["s3"]},
+    {"name": "Johannes Monna", "title": "expedition leader", "years": null, "did": "Led a trading journey inland from the Dutch fort.", "src": ["s2"]},
+    {"name": "William Bolts", "title": "leader of the Austrian venture", "years": null, "did": "Forced out with the Austrians.", "src": ["s2"]}
+   ],
+   "people": {
+    "count": null,
+    "language": null,
+    "religion": null,
+    "food": null,
+    "clothes": null,
+    "work": "ivory and slave trade, Indian textiles",
+    "money": "cloth and beads as trade goods",
+    "src": ["s2"]
+   },
+   "city": {"look": "Small forts and huts, fever-ridden shores.", "has": ["harbour"], "area_km2": null},
+   "standing": ["dutch-fort"],
+   "events": [
+    {"year": 1721, "what": "The Dutch build a fort.", "src": ["s3"]},
+    {"year": 1730, "what": "The last Dutch leave in December.", "src": ["s2"]},
+    {"year": 1755, "what": "The Portuguese crown reasserts itself.", "src": ["s2"]},
+    {"year": 1781, "what": "Portuguese ships from Goa force the Austrians out.", "src": ["s2"]}
+   ],
+   "src": ["s1"]
+  },
+  {
+   "years": [1782, 1849],
+   "title": "A small Portuguese fort amid whalers and African powers",
+   "state": "Portugal",
+   "leaders": null,
+   "known_people": [
+    {"name": "António José Teixeira Tigre", "title": "captain", "years": null, "did": "Commanded the islands and built the fortress in 1791.", "src": ["s3"]},
+    {"name": "Ribeiro", "title": "governor", "years": null, "did": "Executed by the Zulu at Lourenço Marques.", "src": ["s2"]},
+    {"name": "Soshangane", "title": "ruler of the Gaza Empire", "years": null, "did": "Held the lands north of the town.", "src": ["s2"]}
+   ],
+   "people": {
+    "count": null,
+    "language": "Portuguese and local African languages",
+    "religion": "Catholic, a friar at the earlier post",
+    "food": null,
+    "clothes": null,
+    "work": "ivory trade, supplying whaling ships, some slave trade",
+    "money": "Indian and European textiles, beads and coral traded",
+    "src": ["s1", "s2"]
+   },
+   "city": {"look": "A stone fort with a few stone houses and African dwellings within.", "has": ["walls", "harbour"], "area_km2": null},
+   "standing": ["fort-nossa-senhora-da-conceicao", "casa-amarela"],
+   "events": [
+    {"year": 1785, "what": "Tembe warriors attack the fort and are repulsed with the Matola chief's aid.", "src": ["s3"]},
+    {"year": 1796, "what": "A French attack leads the Portuguese to leave until 1799.", "src": ["s2"]},
+    {"year": 1833, "what": "Governor Ribeiro is captured by the Zulu and executed.", "src": ["s2"]}
+   ],
+   "src": ["s1"]
+  },
+  {
+   "years": [1850, 1886],
+   "title": "A poor walled town becomes a town by law",
+   "state": "Portugal",
+   "leaders": null,
+   "known_people": [
+    {"name": "Umzila", "title": "Matshangana chief", "years": null, "did": "Ceded land south of the river.", "src": ["s2"]},
+    {"name": "Patrice de MacMahon", "title": "French president", "years": null, "did": "Judged the dispute for Portugal.", "src": ["s1"]},
+    {"name": "Thomas Honney", "title": "British gardener", "years": null, "did": "Designed the Tunduru garden in 1885.", "src": ["s4"]}
+   ],
+   "people": {"count": null, "language": "Portuguese, Ronga", "religion": null, "food": null, "clothes": null, "work": "port trade", "money": null, "src": ["s1"]},
+   "city": {"look": "Narrow streets, flat-roofed houses and grass huts inside a six-foot wall with bastions.", "has": ["walls", "harbour"], "area_km2": null},
+   "standing": ["fort-nossa-senhora-da-conceicao", "casa-amarela", "town-wall-of-1871", "tunduru-gardens"],
+   "events": [
+    {"year": 1861, "what": "The Matshangana chief Umzila nominally cedes the land south of the Manhissa river.", "src": ["s2"]},
+    {"year": 1875, "what": "The French president rules for Portugal against Britain.", "src": ["s1"]},
+    {"year": 1876, "what": "The place is raised to a town and a commission is sent to drain marshes and build a hospital and church.", "src": ["s2"]},
+    {"year": 1885, "what": "Thomas Honney lays out a garden.", "src": ["s4"]}
+   ],
+   "src": ["s1"]
+  },
+  {
+   "years": [1887, 1900],
+   "title": "A railway port and the new capital",
+   "state": "Portuguese Mozambique",
+   "leaders": [{"name": "Carlos I of Portugal", "title": "King of Portugal", "years": [1889, 1900], "did": null, "src": ["s5"]}],
+   "known_people": [
+    {
+     "name": "Joaquim Augusto Mouzinho de Albuquerque",
+     "title": "Portuguese officer",
+     "years": null,
+     "did": "Helped organise the campaign against the Gaza Empire.",
+     "src": ["s2"]
+    }
+   ],
+   "people": {
+    "count": null,
+    "language": "Portuguese, Xitsonga",
+    "religion": null,
+    "food": "sugar and copra among exports",
+    "clothes": null,
+    "work": "port and railway trade",
+    "money": null,
+    "src": ["s1"],
+    "wider": ["food"]
+   },
+   "city": {"look": "A growing port with railway and gardens.", "has": ["harbour"], "area_km2": null},
+   "standing": ["fort-nossa-senhora-da-conceicao", "casa-amarela", "town-wall-of-1871", "tunduru-gardens"],
+   "events": [
+    {"year": 1887, "what": "Lourenço Marques becomes a city on 10 November.", "src": ["s1"]},
+    {"year": 1895, "what": "The railway to Pretoria opens and the population grows; the Gaza Empire is defeated.", "src": ["s1"]},
+    {"year": 1898, "what": "The city replaces the Island of Mozambique as capital.", "src": ["s1"]}
+   ],
+   "src": ["s1"]
+  }
+ ],
+ "places": [
+  {
+   "id": "dutch-fort",
+   "name": "Dutch fort",
+   "kind": "fort",
+   "years": [1721, 1730],
+   "where": {"text": "by the bay", "near": null, "metres": null, "bearing": null},
+   "size": {"width": null, "depth": null, "height": null, "text": null},
+   "made_of": null,
+   "look": null,
+   "changes": [],
+   "sure": {"level": "documented", "why": "the page gives the years"},
+   "src": ["s2"]
+  },
+  {
+   "id": "fort-nossa-senhora-da-conceicao",
+   "name": "Fort Nossa Senhora da Conceição",
+   "kind": "fort",
+   "years": [1787, 1900],
+   "where": {"text": "on the estuary", "near": "center", "metres": 0, "bearing": 0},
+   "size": {"width": null, "depth": null, "height": null, "text": null},
+   "made_of": ["stone and lime"],
+   "look": null,
+   "changes": [{"year": 1796, "what": "Attacked by the French.", "src": ["s2"]}],
+   "sure": {"level": "documented", "why": "the fortress was completed in 1787"},
+   "src": ["s1"]
+  },
+  {
+   "id": "casa-amarela",
+   "name": "Casa Amarela",
+   "kind": "house",
+   "years": [1790, 1900],
+   "where": {"text": "next to the fort", "near": "center", "metres": 730, "bearing": 202},
+   "size": {"width": null, "depth": null, "height": null, "text": null},
+   "made_of": ["stone and lime"],
+   "look": null,
+   "changes": [],
+   "sure": {"level": "estimated", "why": "among the first stone houses a few years after the fort"},
+   "src": ["s3"]
+  },
+  {
+   "id": "town-wall-of-1871",
+   "name": "Town wall of 1871",
+   "kind": "city wall",
+   "years": [1871, 1900],
+   "where": {"text": "around the town", "near": null, "metres": null, "bearing": null},
+   "size": {"width": null, "depth": null, "height": 1.8, "text": null},
+   "made_of": null,
+   "look": "low wall with bastions",
+   "changes": [],
+   "sure": {"level": "partly", "why": "recently erected in 1871"},
+   "src": ["s2"]
+  },
+  {
+   "id": "tunduru-gardens",
+   "name": "Tunduru Gardens",
+   "kind": "garden",
+   "years": [1885, 1900],
+   "where": {"text": "city centre", "near": "center", "metres": 306, "bearing": 169},
+   "size": {"width": null, "depth": null, "height": null, "text": null},
+   "made_of": ["planting"],
+   "look": null,
+   "changes": [],
+   "sure": {"level": "documented", "why": "designed 1885"},
+   "src": ["s4"]
+  }
+ ],
+ "open": ["Where exactly did the first Portuguese post of La Goa stand?", "What did the Ronga call the village on the bay?"],
+ "sources": {
+  "s1": {"title": "Maputo (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Maputo"},
+  "s2": {"title": "History of Maputo (Wikipedia)", "url": "https://en.wikipedia.org/wiki/History_of_Maputo"},
+  "s3": {
+   "title": "Fort Nossa Senhora da Conceição de Lourenço Marques (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Fort_Nossa_Senhora_da_Concei%C3%A7%C3%A3o_de_Louren%C3%A7o_Marques"
+  },
+  "s4": {"title": "Tunduru Gardens (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Tunduru_Gardens"},
+  "s5": {"title": "Rulers: Portuguese Mozambique", "url": "https://www.wikidata.org/wiki/Q889394"}
+ }
+}

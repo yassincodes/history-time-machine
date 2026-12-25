@@ -1,0 +1,293 @@
+{
+ "id": "turpan",
+ "name": "Turpan",
+ "at": [42.9512, 89.1895],
+ "years": [-200, 1900],
+ "about": "An oasis trading centre watered by karez canals, long home of Jushi, Gaochang and Uyghur kingdoms.",
+ "eras": [
+  {
+   "years": [-200, -61],
+   "title": "The Jushi kingdom, fought over by Han and Xiongnu",
+   "state": "Jushi Kingdom",
+   "leaders": null,
+   "known_people": [
+    {"name": "Zhao Ponu", "title": "Han general", "years": null, "did": "Led cavalry to occupy Gu Shi.", "src": ["s2"]},
+    {"name": "Zheng Ji", "title": "Han commander", "years": null, "did": "Took Jiaohe and camped troops there.", "src": ["s2"]}
+   ],
+   "people": {
+    "count": null,
+    "language": "Tocharian",
+    "religion": "local beliefs, not described",
+    "food": null,
+    "clothes": null,
+    "work": "oasis farming and trade; soldier farms [1]",
+    "money": null,
+    "src": ["s1", "s2"],
+    "wider": ["language", "religion", "work"]
+   },
+   "city": {"look": null, "has": ["city of Jiaohe"], "area_km2": null},
+   "standing": ["jiaohe"],
+   "events": [
+    {"year": -108, "what": "Han generals occupy Loulan and Gu Shi.", "src": ["s2"]},
+    {"year": -89, "what": "The king of Che Shi surrenders to the Han.", "src": ["s2"]},
+    {"year": -68, "what": "Zheng Ji seizes Jiaohe.", "src": ["s2"]}
+   ],
+   "src": ["s1"]
+  },
+  {
+   "years": [-60, 459],
+   "title": "Split between Han and Xiongnu; Han, later Liang rule",
+   "state": "Jushi kingdoms, Han, Northern Liang",
+   "leaders": null,
+   "known_people": [
+    {"name": "Shi Banyong", "title": "Han commander", "years": null, "did": "Conquered the Che Shi division.", "src": ["s2"]},
+    {"name": "Juqu Wuhui", "title": "Northern Liang leader", "years": null, "did": "Fled to Gaochang and held power there.", "src": ["s1"]}
+   ],
+   "people": {
+    "count": null,
+    "language": "Tocharian; Chinese writing in documents",
+    "religion": "Buddhism in the region",
+    "food": null,
+    "clothes": null,
+    "work": "oasis agriculture and Silk Road trade",
+    "money": null,
+    "src": ["s1"],
+    "wider": ["religion"]
+   },
+   "city": {"look": "Jiaohe, the capital until the 5th century.", "has": null, "area_km2": null},
+   "standing": ["jiaohe"],
+   "events": [
+    {"year": -60, "what": "The kingdom is split between Han and Xiongnu.", "src": ["s1"]},
+    {"year": 25, "what": "Jiaohe becomes the political and cultural centre.", "src": ["s2"]},
+    {"year": 273, "what": "A dated document shows Chinese writing in use.", "src": ["s1"]},
+    {"year": 439, "what": "Northern Liang remnants flee to Gaochang.", "src": ["s1"]}
+   ],
+   "src": ["s1"]
+  },
+  {
+   "years": [460, 639],
+   "title": "The kingdom of Gaochang under Chinese-descended kings",
+   "state": "Kingdom of Gaochang",
+   "leaders": [
+    {"name": "Kan Bozhou", "title": "king of Gaochang", "years": null, "did": ["Set up as king with Gaochang as capital."], "src": ["s2"]},
+    {"name": "Qu Jia", "title": "king of Gaochang", "years": null, "did": ["Established as king."], "src": ["s2"]},
+    {"name": "Ma Ru", "title": "king of Gaochang", "years": [496, 501], "did": ["Made king, later killed by the people."], "src": ["s2"]}
+   ],
+   "known_people": null,
+   "people": {
+    "count": null,
+    "language": "Tocharian, Chinese and Sogdian",
+    "religion": "Buddhism",
+    "food": null,
+    "clothes": null,
+    "work": "trade; many inns for merchants; slaves sold",
+    "money": null,
+    "src": ["s1"],
+    "wider": ["religion"]
+   },
+   "city": {"look": null, "has": null, "area_km2": null},
+   "standing": ["jiaohe", "gaochang"],
+   "events": [
+    {"year": 460, "what": "Kan Bozhou becomes king, with Gaochang as capital.", "src": ["s2"]},
+    {"year": 501, "what": "Ma Ru is killed and Qu Jia made king.", "src": ["s2"]},
+    {"year": 639, "what": "A Sogdian contract records the sale of a girl.", "src": ["s1"]}
+   ],
+   "src": ["s1"]
+  },
+  {
+   "years": [640, 839],
+   "title": "Tang conquest, then Tibetan rule",
+   "state": "Tang, then Tibetans",
+   "leaders": [
+    {"name": "Emperor Taizong of Tang", "title": "ruler", "years": [626, 649], "did": null, "src": ["s3"]},
+    {"name": "Tibetan Empire", "title": "ruler", "years": null, "did": ["Took control of Turfan."], "src": ["s1"]},
+    {"name": "Emperor Gaozong of Tang", "title": "ruler", "years": [649, 683], "did": null, "src": ["s3"]},
+    {"name": "Emperor Ruizong of Tang", "title": "ruler", "years": [684, 690], "did": null, "src": ["s3"]},
+    {"name": "Wu Zetian", "title": "Empress", "years": [690, 705], "did": null, "src": ["s3"]},
+    {"name": "Emperor Zhongzong of Tang", "title": "ruler", "years": [705, 710], "did": null, "src": ["s3"]},
+    {"name": "Emperor Ruizong of Tang", "title": "ruler", "years": [710, 712], "did": null, "src": ["s3"]},
+    {"name": "Emperor Xuanzong of Tang", "title": "ruler", "years": [712, 756], "did": null, "src": ["s3"]}
+   ],
+   "known_people": null,
+   "people": {
+    "count": null,
+    "language": "Tocharian, Chinese, Sogdian",
+    "religion": "Buddhism, with Sogdian and Chinese texts",
+    "food": "dumplings and wontons",
+    "clothes": null,
+    "work": "Silk Road trade",
+    "money": "bolts of silk",
+    "src": ["s1"]
+   },
+   "city": {"look": null, "has": null, "area_km2": null},
+   "standing": ["jiaohe", "gaochang"],
+   "events": [
+    {"year": 640, "what": "The Tang conquer Turpan and name it Xi Prefecture.", "src": ["s1"]},
+    {"year": 673, "what": "A camel is sold for 14 bolts of silk.", "src": ["s1"]},
+    {"year": 792, "what": "The Tibetans take control.", "src": ["s1"]}
+   ],
+   "src": ["s1"]
+  },
+  {
+   "years": [840, 1388],
+   "title": "The Uyghur Idikut kingdom of Qocho",
+   "state": "Uyghuria Idikut state",
+   "leaders": [{"name": "Idikuts", "title": "Uyghur kings", "years": [856, 1284], "did": ["Ruled until the last left for Hami."], "src": ["s1"]}],
+   "known_people": null,
+   "people": {
+    "count": null,
+    "language": "Uyghur, with Sanskrit and Chinese texts",
+    "religion": "Buddhist and Manichaean, with Christians",
+    "food": null,
+    "clothes": null,
+    "work": "oasis farming and trade",
+    "money": null,
+    "src": ["s1"]
+   },
+   "city": {"look": "Cave temples at Bezeklik and Christian monastery.", "has": null, "area_km2": null},
+   "standing": ["jiaohe", "gaochang", "bezeklik-caves"],
+   "events": [
+    {"year": 856, "what": "The Uyghur Idikut kingdom begins.", "src": ["s1"]},
+    {"year": 1284, "what": "The last Idikut leaves; local Buddhist rulers remain.", "src": ["s1"]}
+   ],
+   "src": ["s1"]
+  },
+  {
+   "years": [1389, 1758],
+   "title": "Moghul conquest; the people turn to Islam",
+   "state": "Moghulistan, Turpan Khanate",
+   "leaders": [
+    {"name": "Khizr Khoja", "title": "Moghul ruler", "years": null, "did": ["Invaded and ended local Buddhist rule."], "src": ["s1"]},
+    {"name": "Ahmad Alaq", "title": "khan", "years": null, "did": ["Recaptured Hami."], "src": ["s1"]},
+    {"name": "Mansur", "title": "khan", "years": null, "did": ["Took Hami and attacked China."], "src": ["s1"]},
+    {"name": "Yunus Khan", "title": "khan", "years": [1462, 1478], "did": ["United Moghulistan and warred with Ming over trade."], "src": ["s1"]}
+   ],
+   "known_people": [
+    {"name": "Chen Cheng", "title": "Ming envoy", "years": null, "did": "Described Turpan's Buddha statues and temples.", "src": ["s1"]},
+    {"name": "Gyat al-Din Naqash", "title": "Timurid envoy", "years": null, "did": "Reported a large Buddhist temple here.", "src": ["s2"]}
+   ],
+   "people": {
+    "count": null,
+    "language": "Turkic Uyghur",
+    "religion": "Buddhism giving way to Islam by the late 15th century",
+    "food": null,
+    "clothes": null,
+    "work": "tribute trade with China",
+    "money": null,
+    "src": ["s1"],
+    "wider": ["language"]
+   },
+   "city": {"look": null, "has": null, "area_km2": null},
+   "standing": ["jiaohe", "gaochang", "bezeklik-caves"],
+   "events": [
+    {"year": 1414, "what": "Chen Cheng describes Buddhist temples and images.", "src": ["s1"]},
+    {"year": 1420, "what": "A Timurid envoy finds many non-Muslims and a great temple.", "src": ["s2"]},
+    {"year": 1450, "what": "In the 15th century: Conversion to Islam is completed.", "src": ["s1"]},
+    {"year": 1473, "what": "Yunus Khan goes to war with China and takes Hami.", "src": ["s1"]}
+   ],
+   "src": ["s1"]
+  },
+  {
+   "years": [1759, 1900],
+   "title": "Qing rule; a Chinese and a Turkic walled town",
+   "state": "Qing Dynasty",
+   "leaders": [
+    {"name": "Qianlong Emperor", "title": "ruler", "years": [1735, 1796], "did": null, "src": ["s4"]},
+    {"name": "Jiaqing Emperor", "title": "ruler", "years": [1796, 1820], "did": null, "src": ["s4"]},
+    {"name": "Daoguang Emperor", "title": "ruler", "years": [1820, 1850], "did": null, "src": ["s4"]},
+    {"name": "Xianfeng Emperor", "title": "ruler", "years": [1850, 1861], "did": null, "src": ["s4"]},
+    {"name": "Tongzhi Emperor", "title": "ruler", "years": [1861, 1875], "did": null, "src": ["s4"]},
+    {"name": "Guangxu Emperor", "title": "ruler", "years": [1875, 1900], "did": null, "src": ["s4"]}
+   ],
+   "known_people": [{"name": "Francis Younghusband", "title": "British traveller", "years": null, "did": "Passed through and described two walled towns.", "src": ["s1"]}],
+   "people": {
+    "count": null,
+    "language": "Uyghur and Chinese",
+    "religion": "Islam",
+    "food": null,
+    "clothes": null,
+    "work": "oasis farming with karez water; trade",
+    "money": null,
+    "src": ["s1"]
+   },
+   "city": {"look": "Two walled towns: a Turk town of perhaps 12,000 to 15,000, a Chinese one of at most 5,000.", "has": ["walls", "gates", "mosque"], "area_km2": null},
+   "standing": ["jiaohe", "gaochang", "bezeklik-caves", "imin-mosque", "turk-town-walls"],
+   "events": [{"year": 1779, "what": "The Imin mosque is built.", "src": ["s1"]}, {"year": 1887, "what": "Younghusband visits.", "src": ["s1"]}],
+   "src": ["s1"]
+  }
+ ],
+ "places": [
+  {
+   "id": "jiaohe",
+   "name": "Jiaohe",
+   "kind": "city",
+   "years": [-68, 1900],
+   "where": {"text": "Yarghul, 16 km west", "near": "center", "metres": 0, "bearing": 0},
+   "size": {"width": null, "depth": null, "height": null, "text": null},
+   "made_of": null,
+   "look": "Early capital city of the Jushi kingdom.",
+   "changes": [],
+   "sure": {"level": "partly", "why": "page gives its early use, not its end"},
+   "src": ["s1"]
+  },
+  {
+   "id": "gaochang",
+   "name": "Gaochang",
+   "kind": "city",
+   "years": [460, 1900],
+   "where": {"text": "Gaochang old city", "near": null, "metres": null, "bearing": null},
+   "size": {"width": null, "depth": null, "height": null, "text": null},
+   "made_of": null,
+   "look": "Capital city of the Gaochang and Uyghur kingdoms.",
+   "changes": [],
+   "sure": {"level": "partly", "why": "dated by its use as capital"},
+   "src": ["s1"]
+  },
+  {
+   "id": "bezeklik-caves",
+   "name": "Bezeklik Caves",
+   "kind": "cave temples",
+   "years": [840, 1900],
+   "where": {"text": "near Turpan", "near": "center", "metres": 0, "bearing": 0},
+   "size": {"width": null, "depth": null, "height": null, "text": null},
+   "made_of": ["rock"],
+   "look": "Cave temples funded by Buddhist Uyghurs.",
+   "changes": [],
+   "sure": {"level": "estimated", "why": "Uyghur period"},
+   "src": ["s1"]
+  },
+  {
+   "id": "imin-mosque",
+   "name": "Imin Mosque",
+   "kind": "mosque",
+   "years": [1779, 1900],
+   "where": {"text": "Turpan", "near": "center", "metres": 0, "bearing": 0},
+   "size": {"width": null, "depth": null, "height": null, "text": null},
+   "made_of": null,
+   "look": "Mosque.",
+   "changes": [],
+   "sure": {"level": "documented", "why": "year given"},
+   "src": ["s1"]
+  },
+  {
+   "id": "turk-town-walls",
+   "name": "Turk town walls",
+   "kind": "walls",
+   "years": [1887, 1900],
+   "where": {"text": "western town", "near": "center", "metres": 0, "bearing": 0},
+   "size": {"width": null, "depth": null, "height": 10.7, "text": null},
+   "made_of": ["mud", "brick gateways"],
+   "look": "Walls 6 to 9 m thick, four gates, ditch.",
+   "changes": [],
+   "sure": {"level": "documented", "why": "seen in 1887"},
+   "src": ["s1"]
+  }
+ ],
+ "open": ["When were the first karez canals dug here?", "How did ordinary townspeople change faith?"],
+ "sources": {
+  "s1": {"title": "Turpan (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Turpan"},
+  "s2": {"title": "History of Turpan (Wikipedia)", "url": "https://en.wikipedia.org/wiki/History_of_Turpan"},
+  "s3": {"title": "Rulers: Tang Dynasty", "url": "https://www.wikidata.org/wiki/Q9683"},
+  "s4": {"title": "Rulers: Qing Dynasty", "url": "https://www.wikidata.org/wiki/Q8733"}
+ }
+}

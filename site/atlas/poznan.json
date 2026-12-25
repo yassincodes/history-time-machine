@@ -1,0 +1,325 @@
+{
+ "id": "poznan",
+ "name": "Poznań",
+ "at": [52.4083, 16.9336],
+ "years": [800, 1900],
+ "about": "A stronghold on an island of the Warta that became the chief city of Greater Poland, later heavily fortified under Prussia.",
+ "eras": [
+  {
+   "years": [800, 1137],
+   "title": "A stronghold and early bishop's seat of the Polans",
+   "state": "Kingdom of Poland",
+   "leaders": [{"name": "Mieszko I", "title": "duke", "years": null, "did": ["His baptism of 966 may have taken place in Poznań."], "src": ["s1"]}],
+   "known_people": [
+    {"name": "Jordan", "title": "first missionary bishop", "years": null, "did": "Came to Poland in 968 and is thought to have sat at Poznań.", "src": ["s2"]},
+    {"name": "Dobrawa", "title": "Christian wife of Mieszko", "years": null, "did": "A palace chapel was possibly built for her.", "src": ["s2"]},
+    {"name": "Thietmar of Merseburg", "title": "chronicler", "years": null, "did": "His chronicle gives the earliest references to Poznań.", "src": ["s1"]}
+   ],
+   "people": {
+    "count": null,
+    "language": "The Polans, the tribe of the region, ruled here.",
+    "religion": "Christianity from the late 10th century; a pagan reaction followed 1034.",
+    "food": null,
+    "clothes": null,
+    "work": "A centre of power and church life within a fortified settlement.",
+    "money": null,
+    "src": ["s2", "s1"],
+    "wider": ["language", "work"]
+   },
+   "city": {"look": "A fortified island settlement with a ducal palace, chapel and cathedral.", "has": ["stronghold", "palace", "cathedral"], "area_km2": null},
+   "standing": ["poznan-cathedral", "church-of-saint-john-of-jerusalem"],
+   "events": [
+    {"year": 850, "what": "In the 9th century: A stronghold is built between branches of the Warta and Cybina.", "src": ["s2"]},
+    {"year": 968, "what": "Jordan becomes missionary bishop, believed seated at Poznań.", "src": ["s2"]},
+    {"year": 1038, "what": "Bretislaus of Bohemia sacks and destroys the town.", "src": ["s2"]}
+   ],
+   "src": ["s1"]
+  },
+  {
+   "years": [1138, 1319],
+   "title": "A town is chartered on the left bank",
+   "state": "Polish duchies",
+   "leaders": [
+    {"name": "Mieszko III", "title": "duke", "years": null, "did": ["Made Poznań a centre of power in Greater Poland."], "src": ["s2"]},
+    {"name": "Przemysł I", "title": "duke", "years": null, "did": ["Chartered the town with his brother in 1253."], "src": ["s2"]},
+    {"name": "Bolesław the Pious", "title": "duke", "years": null, "did": ["Joined the town charter of 1253."], "src": ["s2"]}
+   ],
+   "known_people": null,
+   "people": {
+    "count": null,
+    "language": "Polish duchy; German town law was adopted in 1253.",
+    "religion": "Catholic parishes and churches; a Jewish community from the 13th century.",
+    "food": null,
+    "clothes": null,
+    "work": "Trade and craft settlements around the stronghold.",
+    "money": null,
+    "src": ["s2", "s1"],
+    "wider": ["language"]
+   },
+   "city": {"look": "Walled town with a castle; craft settlements on islands and both banks.", "has": ["walls", "castle", "churches"], "area_km2": null},
+   "standing": ["poznan-cathedral", "poznan-town-hall", "church-of-saint-john-of-jerusalem", "church-of-st-adalbert", "church-of-st-margaret"],
+   "events": [
+    {"year": 1138, "what": "Poland is split into duchies among Bolesław III's sons.", "src": ["s2"]},
+    {"year": 1187, "what": "The church of St John is granted to the Knights Hospitaller.", "src": ["s2"]},
+    {"year": 1253, "what": "Przemysł and Bolesław charter a town under Magdeburg law.", "src": ["s2"]},
+    {"year": 1314, "what": "Władysław the Elbow-high gains control of Poznań.", "src": ["s2"]}
+   ],
+   "src": ["s1"]
+  },
+  {
+   "years": [1320, 1570],
+   "title": "A walled royal city and market of Greater Poland",
+   "state": "Kingdom of Poland",
+   "leaders": [
+    {"name": "Władysław I the Elbow-high", "title": "King", "years": [1320, 1333], "did": null, "src": ["s10"]},
+    {"name": "Casimir III the Great", "title": "King", "years": [1333, 1370], "did": null, "src": ["s10"]},
+    {"name": "Louis I of Hungary", "title": "King", "years": [1370, 1382], "did": null, "src": ["s10"]},
+    {"name": "Jadwiga I of Poland", "title": "Queen", "years": [1384, 1399], "did": null, "src": ["s10"]},
+    {"name": "Władysław II Jagiełło", "title": "King", "years": [1399, 1434], "did": null, "src": ["s10"]},
+    {"name": "Władysław III of Poland", "title": "King", "years": [1434, 1444], "did": null, "src": ["s10"]},
+    {"name": "Casimir IV Jagiellon", "title": "King", "years": [1447, 1492], "did": null, "src": ["s10"]},
+    {"name": "John I Albert", "title": "King", "years": [1492, 1501], "did": null, "src": ["s10"]},
+    {"name": "Alexander Jagiellon", "title": "King", "years": [1501, 1506], "did": null, "src": ["s10"]},
+    {"name": "Sigismund I the Old", "title": "King", "years": [1507, 1548], "did": null, "src": ["s10"]},
+    {"name": "Sigismund II Augustus", "title": "King", "years": [1548, 1572], "did": null, "src": ["s10"]}
+   ],
+   "known_people": [
+    {"name": "Josephus Struthius", "title": "professor of medicine, mayor", "years": null, "did": "Known for work on the pulse; became mayor in 1557.", "src": ["s3"]},
+    {"name": "Giovanni Battista di Quadro", "title": "architect", "years": null, "did": "Rebuilt the town hall from 1550 to 1560.", "src": ["s8"]},
+    {"name": "Andrzej Górka", "title": "Starost General of Greater Poland", "years": null, "did": "Had a palace made from Gothic townhouses in 1545-1549.", "src": ["s1"]},
+    {"name": "Adelaide of Hesse", "title": "queen", "years": null, "did": "Was crowned in Poznań Cathedral in 1341.", "src": ["s3"]}
+   ],
+   "people": {
+    "count": null,
+    "language": "Polish, with German-speaking Lutherans and a Jewish community.",
+    "religion": "Mostly Roman Catholic, with a Jewish quarter; Lutherans from the later 16th century.",
+    "food": null,
+    "clothes": null,
+    "work": "Trade, especially furs and leather from Lithuania and Russia; weaving.",
+    "money": null,
+    "src": ["s2"]
+   },
+   "city": {"look": "Double walls with towers and a moat around a brick old town.", "has": ["walls", "moat", "market", "town hall", "castle"], "area_km2": null},
+   "standing": ["poznan-cathedral", "poznan-town-hall", "church-of-saint-john-of-jerusalem", "church-of-st-adalbert", "church-of-st-margaret"],
+   "events": [
+    {"year": 1331, "what": "The city withstands a siege by John of Bohemia.", "src": ["s2"]},
+    {"year": 1431, "what": "Fortifications are strengthened with towers, a second wall and a moat.", "src": ["s2"]},
+    {"year": 1518, "what": "The Lubrański Academy is founded.", "src": ["s3"]},
+    {"year": 1536, "what": "Fire destroys 175 buildings, including castle and town hall.", "src": ["s1"]}
+   ],
+   "src": ["s1"]
+  },
+  {
+   "years": [1571, 1792],
+   "title": "Jesuit schooling, then wars, occupations and plague",
+   "state": "Polish-Lithuanian Commonwealth",
+   "leaders": [
+    {"name": "Sigismund II Augustus", "title": "King", "years": [1548, 1572], "did": null, "src": ["s10"]},
+    {"name": "Henry III of France", "title": "King", "years": [1573, 1574], "did": null, "src": ["s10"]},
+    {"name": "Stephen Báthory", "title": "King", "years": [1576, 1586], "did": null, "src": ["s10"]},
+    {"name": "Sigismund III Vasa", "title": "King", "years": [1587, 1632], "did": null, "src": ["s10"]},
+    {"name": "Władysław IV Vasa", "title": "King", "years": [1632, 1648], "did": null, "src": ["s10"]},
+    {"name": "John II Casimir Vasa", "title": "King", "years": [1648, 1668], "did": null, "src": ["s10"]},
+    {"name": "Michał Korybut Wiśniowiecki", "title": "King", "years": [1669, 1673], "did": null, "src": ["s10"]},
+    {"name": "John III Sobieski", "title": "King", "years": [1674, 1696], "did": null, "src": ["s10"]},
+    {"name": "Augustus II the Strong", "title": "King", "years": [1697, 1706], "did": null, "src": ["s10"]},
+    {"name": "Stanisław Leszczyński", "title": "King", "years": [1706, 1709], "did": null, "src": ["s10"]},
+    {"name": "Augustus II the Strong", "title": "King", "years": [1709, 1733], "did": null, "src": ["s10"]},
+    {"name": "Stanisław Leszczyński", "title": "King", "years": [1733, 1736], "did": null, "src": ["s10"]},
+    {"name": "Augustus III of Poland", "title": "King", "years": [1736, 1763], "did": null, "src": ["s10"]},
+    {"name": "Stanisław August Poniatowski", "title": "King", "years": [1764, 1795], "did": null, "src": ["s10"]}
+   ],
+   "known_people": [
+    {"name": "Jerzy Catenazzi", "title": "architect", "years": null, "did": "Designed the church of St Anthony of Padua from 1674.", "src": ["s1"]},
+    {"name": "Antoni Höhne", "title": "architect", "years": null, "did": "Designed the Działyński Palace, built 1773-1776.", "src": ["s1"]},
+    {"name": "Adam Swach", "title": "painter and decorator", "years": null, "did": "With his brother decorated St Anthony's between 1702 and 1735.", "src": ["s1"]}
+   ],
+   "people": {
+    "count": [{"min": 20000, "max": 20000, "year": 1600}, {"min": 4000, "max": 4000, "year": 1732}],
+    "language": "Polish, German-speaking settlers and Jews.",
+    "religion": "Roman Catholic majority, Jews and some Protestants; a Jesuit college.",
+    "food": null,
+    "clothes": null,
+    "work": "Trade and crafts, much damaged by war; printing by the Jesuits.",
+    "money": null,
+    "src": ["s1", "s2", "s3"]
+   },
+   "city": {"look": "In 1778, mostly brick houses inside walls with some 30 towers.", "has": ["walls", "gates", "market", "churches"], "area_km2": null},
+   "standing": ["poznan-cathedral", "poznan-town-hall", "church-of-saint-john-of-jerusalem", "church-of-st-adalbert", "church-of-st-margaret", "dziaynski-palace"],
+   "events": [
+    {"year": 1571, "what": "The Jesuits found a college.", "src": ["s1"]},
+    {"year": 1655, "what": "A Swedish army occupies the city.", "src": ["s2"]},
+    {"year": 1719, "what": "Settlers from Bamberg are invited to rebuild the suburbs.", "src": ["s2"]},
+    {"year": 1778, "what": "A Committee of Good Order is set up to restore the city.", "src": ["s2"]}
+   ],
+   "src": ["s1"]
+  },
+  {
+   "years": [1793, 1870],
+   "title": "Prussian rule, new upper town, railway",
+   "state": "Prussia and the Duchy of Warsaw",
+   "leaders": [
+    {"name": "Stanisław August Poniatowski", "title": "King", "years": [1764, 1795], "did": null, "src": ["s10"]},
+    {"name": "Friedrich Wilhelm II of Prussia", "title": "King", "years": [1786, 1797], "did": null, "src": ["s11"]},
+    {"name": "Frederick William III of Prussia", "title": "King", "years": [1797, 1840], "did": null, "src": ["s11"]},
+    {"name": "Frederick William IV of Prussia", "title": "King", "years": [1840, 1861], "did": null, "src": ["s11"]},
+    {"name": "Wilhelm I", "title": "King", "years": [1861, 1871], "did": null, "src": ["s11"]}
+   ],
+   "known_people": [
+    {"name": "Edward Raczyński", "title": "founder of a library", "years": null, "did": "Founded a Polish public library in 1829.", "src": ["s2"]},
+    {"name": "Heinrich Heine", "title": "German poet", "years": null, "did": "Visited the library's building site in 1822.", "src": ["s2"]},
+    {"name": "Cyprian Norwid", "title": "poet", "years": null, "did": "Published Chopin's first obituary here in 1849.", "src": ["s3"]}
+   ],
+   "people": {
+    "count": [{"min": 23854, "max": 23854, "year": 1815}, {"min": 53000, "max": 53000, "year": 1867}],
+    "language": "Polish and German; Germans were 38% in 1867.",
+    "religion": "Catholics, Protestants and Jews.",
+    "food": null,
+    "clothes": null,
+    "work": "Trade, crafts and gas works; societies promoted modern farming.",
+    "money": null,
+    "src": ["s2"]
+   },
+   "city": {"look": "Old walls coming down, new streets to the west, forts around.", "has": ["forts", "market", "railway station", "library"], "area_km2": null},
+   "standing": ["poznan-cathedral", "poznan-town-hall", "church-of-saint-john-of-jerusalem", "church-of-st-adalbert", "church-of-st-margaret", "dziaynski-palace"],
+   "events": [
+    {"year": 1793, "what": "Prussia annexes the city in the Second Partition.", "src": ["s2"]},
+    {"year": 1803, "what": "A fire damages the old town; wider streets are marked out.", "src": ["s2"]},
+    {"year": 1848, "what": "The Greater Poland Uprising fails.", "src": ["s1"]},
+    {"year": 1848, "what": "The first railway, to Stargard, opens.", "src": ["s1"]},
+    {"year": 1853, "what": "A gasworks is built.", "src": ["s2"]}
+   ],
+   "src": ["s1"]
+  },
+  {
+   "years": [1871, 1900],
+   "title": "A German provincial capital ringed with forts",
+   "state": "German Empire",
+   "leaders": [
+    {"name": "Wilhelm I", "title": "King", "years": [1861, 1871], "did": null, "src": ["s11"]},
+    {"name": "Wilhelm I", "title": "Emperor", "years": [1871, 1888], "did": null, "src": ["s12"]},
+    {"name": "Wilhelm II", "title": "Emperor", "years": [1888, 1900], "did": null, "src": ["s12"]}
+   ],
+   "known_people": [
+    {"name": "Richard Witting", "title": "mayor", "years": null, "did": "Became mayor in 1891.", "src": ["s3"]},
+    {"name": "Wilhelm II", "title": "German emperor", "years": null, "did": "Inspected flood damage in 1889.", "src": ["s2"]},
+    {"name": "Marceli Szulc", "title": "biographer", "years": null, "did": "Published the first biography of Chopin here in 1873.", "src": ["s2"]}
+   ],
+   "people": {
+    "count": null,
+    "language": "Polish and German; about half spoke Polish in 1890.",
+    "religion": "Mostly Catholic and Protestant, with a Jewish minority.",
+    "food": null,
+    "clothes": null,
+    "work": "Societies for farming and learning, publishing, rail trade.",
+    "money": null,
+    "src": ["s1", "s2"]
+   },
+   "city": {"look": "A fortress city with a citadel, forts and electric trams.", "has": ["forts", "citadel", "theatre", "station", "trams"], "area_km2": null},
+   "standing": ["poznan-cathedral", "poznan-town-hall", "church-of-saint-john-of-jerusalem", "church-of-st-adalbert", "church-of-st-margaret", "dziaynski-palace"],
+   "events": [
+    {"year": 1873, "what": "A Polish theatre is built by public subscription.", "src": ["s2"]},
+    {"year": 1876, "what": "Building of a ring of forts begins.", "src": ["s1"]},
+    {"year": 1886, "what": "The Prussian Settlement Commission is founded to Germanize the region.", "src": ["s1"]},
+    {"year": 1898, "what": "The first electric trams run.", "src": ["s2"]}
+   ],
+   "src": ["s1"]
+  }
+ ],
+ "places": [
+  {
+   "id": "poznan-cathedral",
+   "name": "Poznań Cathedral",
+   "kind": "cathedral",
+   "years": [950, 1900],
+   "where": {"text": "Ostrów Tumski", "near": "center", "metres": 1023, "bearing": 70},
+   "size": {"width": null, "depth": 48, "height": null, "text": null},
+   "made_of": ["stone"],
+   "look": "Gothic, later Baroque; the first church was about 48 m long",
+   "changes": [
+    {"year": 1034, "what": "The first church is lost in the pagan reaction and Bohemian raid.", "src": ["s4"]},
+    {"year": 1622, "what": "Fire; the cathedral is renovated in Baroque style.", "src": ["s4"]}
+   ],
+   "sure": {"level": "estimated", "why": "built in the second half of the 10th century"},
+   "src": ["s4"]
+  },
+  {
+   "id": "poznan-town-hall",
+   "name": "Poznań Town Hall",
+   "kind": "town hall",
+   "years": [1253, 1900],
+   "where": {"text": "Old Market Square", "near": "center", "metres": 53, "bearing": 51},
+   "size": {"width": null, "depth": null, "height": 90, "text": null},
+   "made_of": ["brick"],
+   "look": "Mannerist with an ornate loggia; tower 90 m in 1690",
+   "changes": [{"year": 1536, "what": "Fire damages the town hall.", "src": ["s1"]}, {"year": 1690, "what": "The tower is rebuilt to 90 m.", "src": ["s8"]}],
+   "sure": {"level": "documented", "why": "the page gives the years"},
+   "src": ["s8"]
+  },
+  {
+   "id": "church-of-saint-john-of-jerusalem",
+   "name": "Church of Saint John of Jerusalem",
+   "kind": "church",
+   "years": [1050, 1900],
+   "where": {"text": "east of the old town", "near": "center", "metres": 1721, "bearing": 86},
+   "size": {"width": null, "depth": null, "height": null, "text": null},
+   "made_of": ["brick", "stone"],
+   "look": "Romanesque and brick Gothic with a Baroque chapel",
+   "changes": [{"year": 1512, "what": "An aisle, tower and timber ceiling are added.", "src": ["s5"]}],
+   "sure": {"level": "estimated", "why": "a church stood there at the end of the 11th century"},
+   "src": ["s5"]
+  },
+  {
+   "id": "church-of-st-adalbert",
+   "name": "Church of St. Adalbert",
+   "kind": "church",
+   "years": [1244, 1900],
+   "where": {"text": "outside the old walls", "near": "center", "metres": 594, "bearing": 353},
+   "size": {"width": null, "depth": null, "height": null, "text": null},
+   "made_of": ["brick"],
+   "look": "parish church with a 1480s tower",
+   "changes": [],
+   "sure": {"level": "partly", "why": "first reference 1244"},
+   "src": ["s7"]
+  },
+  {
+   "id": "church-of-st-margaret",
+   "name": "Church of St. Margaret",
+   "kind": "church",
+   "years": [1190, 1900],
+   "where": {"text": "Śródka", "near": "center", "metres": 0, "bearing": 0},
+   "size": {"width": null, "depth": null, "height": null, "text": null},
+   "made_of": null,
+   "look": "late 12th century parish church",
+   "changes": [],
+   "sure": {"level": "estimated", "why": "page says late 12th century"},
+   "src": ["s1"]
+  },
+  {
+   "id": "dziaynski-palace",
+   "name": "Działyński Palace",
+   "kind": "palace",
+   "years": [1773, 1900],
+   "where": {"text": "in the old town", "near": "center", "metres": 0, "bearing": 0},
+   "size": {"width": null, "depth": null, "height": null, "text": null},
+   "made_of": null,
+   "look": "late Baroque palace",
+   "changes": [],
+   "sure": {"level": "documented", "why": "built 1773-1776"},
+   "src": ["s1"]
+  }
+ ],
+ "open": ["Was Mieszko's baptism in 966 really held in Poznań?", "Was the palace chapel built for Dobrawa?"],
+ "sources": {
+  "s1": {"title": "Poznań (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Pozna%C5%84"},
+  "s2": {"title": "History of Poznań (Wikipedia)", "url": "https://en.wikipedia.org/wiki/History_of_Pozna%C5%84"},
+  "s3": {"title": "Timeline of Poznań (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Timeline_of_Pozna%C5%84"},
+  "s4": {"title": "Poznań Cathedral (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Pozna%C5%84_Cathedral"},
+  "s5": {"title": "Church of Saint John of Jerusalem outside the walls (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Church_of_Saint_John_of_Jerusalem_outside_the_walls"},
+  "s7": {"title": "Church of St. Adalbert, Poznań (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Church_of_St._Adalbert,_Pozna%C5%84"},
+  "s8": {"title": "Poznań Town Hall (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Pozna%C5%84_Town_Hall"},
+  "s10": {"title": "Rulers: Kingdom of Poland and Commonwealth", "url": "https://www.wikidata.org/wiki/Q172107"},
+  "s11": {"title": "Rulers: Brandenburg and Prussia", "url": "https://www.wikidata.org/wiki/Q38872"},
+  "s12": {"title": "Rulers: German Empire", "url": "https://www.wikidata.org/wiki/Q43287"}
+ }
+}

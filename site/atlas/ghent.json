@@ -1,0 +1,311 @@
+{
+ "id": "ghent",
+ "name": "Ghent",
+ "at": [51.0536, 3.7253],
+ "years": [630, 1900],
+ "about": "A city where Scheldt and Leie meet, a great medieval cloth town and later an industrial one.",
+ "eras": [
+  {
+   "years": [630, 999],
+   "title": "Abbeys at the meeting of two rivers",
+   "state": "Franks, then Counts of Flanders",
+   "leaders": [
+    {"name": "Childeric II", "title": "King", "years": [662, 675], "did": null, "src": ["s9"]},
+    {"name": "Theuderic III", "title": "King", "years": [675, 691], "did": null, "src": ["s9"]},
+    {"name": "Clovis IV", "title": "King", "years": [691, 695], "did": null, "src": ["s9"]},
+    {"name": "Childebert III", "title": "King", "years": [695, 711], "did": null, "src": ["s9"]},
+    {"name": "Dagobert III", "title": "King", "years": [711, 715], "did": null, "src": ["s9"]},
+    {"name": "Chilperic II", "title": "King", "years": [715, 721], "did": null, "src": ["s9"]},
+    {"name": "Theuderic IV", "title": "King", "years": [721, 737], "did": null, "src": ["s9"]},
+    {"name": "Childeric III", "title": "King", "years": [743, 751], "did": null, "src": ["s9"]},
+    {"name": "Pepin the Short", "title": "King", "years": [751, 768], "did": null, "src": ["s9"]},
+    {"name": "Louis the Pious", "title": "King", "years": [814, 840], "did": null, "src": ["s9"]}
+   ],
+   "known_people": [
+    {"name": "Saint Amand", "title": "missionary and founder", "years": null, "did": "Founded the abbeys of Saint Bavo and Saint Peter.", "src": ["s8"]},
+    {"name": "Saint Bavo", "title": "patron saint", "years": [589, 654], "did": "Patron saint of the city.", "src": ["s1"]},
+    {"name": "Saint Livinus", "title": "saint and martyr", "years": [580, 657], "did": "Honoured as Livinus of Ghent.", "src": ["s1"]}
+   ],
+   "people": {
+    "count": null,
+    "language": "Old Dutch",
+    "religion": "Christian",
+    "food": null,
+    "clothes": null,
+    "work": "sheep grazing on the water meadows",
+    "money": null,
+    "src": ["s1", "s8"],
+    "wider": ["work"]
+   },
+   "city": {"look": "Two abbeys by the rivers.", "has": ["abbey"], "area_km2": null},
+   "standing": ["saint-bavo-s-abbey", "saint-peter-s-abbey"],
+   "events": [
+    {"year": 650, "what": "In the 7th century: Saint Amand founds abbeys near the river meeting.", "src": ["s1"]},
+    {"year": 851, "what": "Vikings plunder the city.", "src": ["s1"]}
+   ],
+   "src": ["s1"]
+  },
+  {
+   "years": [1000, 1383],
+   "title": "The great cloth city of Flanders",
+   "state": "Counts of Flanders",
+   "leaders": null,
+   "known_people": [
+    {"name": "Philip of Alsace", "title": "count", "years": [1143, 1191], "did": "Built the present Gravensteen castle.", "src": ["s4"]},
+    {"name": "Henry of Ghent", "title": "scholastic philosopher", "years": null, "did": "A philosopher bearing the city's name.", "src": ["s1"]},
+    {"name": "John of Gaunt", "title": "English prince", "years": null, "did": "Born in Saint Bavo's Abbey.", "src": ["s8"]}
+   ],
+   "people": {
+    "count": [{"min": 50000, "max": 50000, "year": 1300}],
+    "language": "Dutch",
+    "religion": "Christian",
+    "food": null,
+    "clothes": null,
+    "work": "woollen cloth, weaving and fulling with imported wool",
+    "money": "coins struck at the Gravensteen from 1353",
+    "src": ["s1", "s4"],
+    "wider": ["language"]
+   },
+   "city": {"look": "A walled cloth city with stone castle and churches.", "has": ["walls", "castle", "abbey", "market"], "area_km2": null},
+   "standing": ["saint-bavo-s-abbey", "saint-peter-s-abbey", "gravensteen", "saint-bavo-s-cathedral", "saint-nicholas-church", "saint-michael-s-church"],
+   "events": [
+    {"year": 1180, "what": "The present Gravensteen is built.", "src": ["s4"]},
+    {"year": 1250, "what": "In the 13th century: Ghent leads Europe in woollen cloth.", "src": ["s1"]},
+    {"year": 1353, "what": "The counts' castle becomes the mint.", "src": ["s4"]}
+   ],
+   "src": ["s1"]
+  },
+  {
+   "years": [1384, 1538],
+   "title": "Burgundian Flanders",
+   "state": "Dukes of Burgundy",
+   "leaders": null,
+   "known_people": [{"name": "Jan van Eyck", "title": "painter", "years": null, "did": "Painted an altarpiece for Saint John's Church.", "src": ["s2"]}],
+   "people": {
+    "count": null,
+    "language": null,
+    "religion": "Catholic Christian",
+    "food": null,
+    "clothes": null,
+    "work": "tapestry weaving, cloth, printing",
+    "money": null,
+    "src": ["s2"]
+   },
+   "city": {"look": "Churches and guild houses in a rich city.", "has": ["churches", "castle"], "area_km2": null},
+   "standing": ["saint-bavo-s-abbey", "saint-peter-s-abbey", "gravensteen", "saint-bavo-s-cathedral", "saint-nicholas-church", "saint-michael-s-church"],
+   "events": [
+    {"year": 1432, "what": "Van Eyck paints the altarpiece.", "src": ["s2"]},
+    {"year": 1448, "what": "A chamber of rhetoric is formed.", "src": ["s2"]},
+    {"year": 1450, "what": "In the 15th century: The city recovers as the Burgundian dukes unite the provinces.", "src": ["s1"]},
+    {"year": 1483, "what": "A printing press is at work.", "src": ["s2"]}
+   ],
+   "src": ["s1"]
+  },
+  {
+   "years": [1539, 1713],
+   "title": "Revolt, punishment and religious strife",
+   "state": "Spanish Monarchy",
+   "leaders": [
+    {"name": "Charles V, Holy Roman Emperor", "title": "King", "years": [1516, 1556], "did": null, "src": ["s10"]},
+    {"name": "Philip II of Spain", "title": "King", "years": [1556, 1598], "did": null, "src": ["s10"]},
+    {"name": "Philip III of Spain", "title": "King", "years": [1598, 1621], "did": null, "src": ["s10"]},
+    {"name": "Philip IV of Spain", "title": "King", "years": [1621, 1665], "did": null, "src": ["s10"]},
+    {"name": "Charles II of Spain", "title": "King", "years": [1665, 1700], "did": null, "src": ["s10"]},
+    {"name": "Philip V of Spain", "title": "King", "years": [1700, 1746], "did": null, "src": ["s10"]}
+   ],
+   "known_people": [
+    {"name": "Cornelius Jansen", "title": "first bishop", "years": [1510, 1576], "did": "First Bishop of Ghent.", "src": ["s3"]},
+    {"name": "Caspar de Crayer", "title": "painter", "years": [1582, 1669], "did": "A painter of the city.", "src": ["s1"]},
+    {"name": "Daniel Heinsius", "title": "scholar", "years": [1580, 1655], "did": "A Renaissance scholar from the city.", "src": ["s1"]},
+    {"name": "Lieven Cruyl", "title": "architect", "years": null, "did": "Designed a tall tower for Saint Michael's.", "src": ["s6"]}
+   ],
+   "people": {
+    "count": null,
+    "language": null,
+    "religion": "Catholic, with a Calvinist upheaval",
+    "food": null,
+    "clothes": null,
+    "work": "a lesser city after the late 16th century",
+    "money": null,
+    "src": ["s6", "s1"],
+    "wider": ["work"]
+   },
+   "city": {"look": "A walled city with a new cathedral and damaged churches.", "has": ["churches", "cathedral"], "area_km2": null},
+   "standing": ["saint-bavo-s-abbey", "saint-peter-s-abbey", "gravensteen", "saint-bavo-s-cathedral", "saint-nicholas-church", "saint-michael-s-church"],
+   "events": [
+    {"year": 1539, "what": "Revolt against the emperor begins the abbey's decline.", "src": ["s7"]},
+    {"year": 1559, "what": "A bishopric is established.", "src": ["s2"]},
+    {"year": 1576, "what": "The Pacification of Ghent is signed.", "src": ["s2"]},
+    {"year": 1578, "what": "Calvinists destroy part of Saint Michael's.", "src": ["s6"]}
+   ],
+   "src": ["s1"]
+  },
+  {
+   "years": [1714, 1814],
+   "title": "Austrian then French rule; first machines",
+   "state": "Austria, then France",
+   "leaders": [
+    {"name": "Philip V of Spain", "title": "King", "years": [1700, 1746], "did": null, "src": ["s10"]},
+    {"name": "Charles VI, Holy Roman Emperor", "title": "ruler", "years": [1711, 1740], "did": null, "src": ["s11"]},
+    {"name": "Maria Theresa of Austria", "title": "Archduchess", "years": [1740, 1780], "did": null, "src": ["s11"]},
+    {"name": "Joseph II, Holy Roman Emperor", "title": "ruler", "years": [1780, 1790], "did": null, "src": ["s11"]},
+    {"name": "Leopold II, Holy Roman Emperor", "title": "ruler", "years": [1790, 1792], "did": null, "src": ["s11"]},
+    {"name": "Francis II, Holy Roman Emperor", "title": "ruler", "years": [1792, 1835], "did": null, "src": ["s11"]},
+    {"name": "Napoleon", "title": "Emperor", "years": [1804, 1814], "did": null, "src": ["s12"]},
+    {"name": "Louis XVIII of France", "title": "King", "years": [1814, 1824], "did": null, "src": ["s12"]}
+   ],
+   "known_people": [
+    {"name": "Lieven Bauwens", "title": "industrialist", "years": null, "did": "Smuggled machine plans and brought mechanical weaving.", "src": ["s1"]},
+    {"name": "Prince de Lobkowitz", "title": "bishop", "years": [1726, 1795], "did": "Bishop of Ghent from 1779.", "src": ["s3"]}
+   ],
+   "people": {"count": null, "language": null, "religion": "Catholic", "food": null, "clothes": null, "work": "textiles", "money": null, "src": ["s7", "s1"]},
+   "city": {"look": "Old churches with little houses and shops against their walls.", "has": ["cathedral", "castle"], "area_km2": null},
+   "standing": ["saint-bavo-s-abbey", "saint-peter-s-abbey", "gravensteen", "saint-bavo-s-cathedral", "saint-nicholas-church", "saint-michael-s-church"],
+   "events": [
+    {"year": 1745, "what": "French forces take the city during a succession war.", "src": ["s1"]},
+    {"year": 1794, "what": "It becomes capital of the Scheldt department.", "src": ["s2"]},
+    {"year": 1800, "what": "Bauwens brings in the first mechanical weaving machine.", "src": ["s1"]},
+    {"year": 1812, "what": "The treaty ending the War of 1812 is made here.", "src": ["s1"]}
+   ],
+   "src": ["s1"]
+  },
+  {
+   "years": [1815, 1900],
+   "title": "Industry, university and labour movement",
+   "state": "Netherlands, then Belgium",
+   "leaders": [
+    {"name": "William I of the Netherlands", "title": "King", "years": [1815, 1840], "did": null, "src": ["s13"]},
+    {"name": "Leopold I of Belgium", "title": "King", "years": [1831, 1865], "did": null, "src": ["s14"]},
+    {"name": "Leopold II of Belgium", "title": "King", "years": [1865, 1900], "did": null, "src": ["s14"]}
+   ],
+   "known_people": [
+    {"name": "Louis Roelandt", "title": "architect", "years": null, "did": "Built the university hall, opera house and courthouse.", "src": ["s1"]},
+    {"name": "Joseph Guislain", "title": "physician", "years": [1797, 1860], "did": "A physician of the city.", "src": ["s1"]},
+    {"name": "Adolphe Quetelet", "title": "mathematician", "years": [1796, 1874], "did": "Astronomer and statistician from Ghent.", "src": ["s1"]},
+    {"name": "Jan Frans Willems", "title": "writer", "years": [1793, 1846], "did": "A writer linked with the city.", "src": ["s1"]},
+    {"name": "Emma De Vigne", "title": "painter", "years": [1850, 1898], "did": "A painter from the city.", "src": ["s1"]}
+   ],
+   "people": {
+    "count": [{"min": 105711, "max": 105711, "year": 1845}],
+    "language": "Dutch",
+    "religion": "Catholic",
+    "food": "mastel buns, blessed on Saint Hubert's day",
+    "clothes": null,
+    "work": "textile mills, port",
+    "money": null,
+    "src": ["s2", "s1", "s5", "s4"],
+    "wider": ["language"]
+   },
+   "city": {"look": "Cotton mills, one inside the old castle.", "has": ["mills", "canal", "university", "railway", "opera"], "area_km2": null},
+   "standing": ["saint-bavo-s-abbey", "saint-peter-s-abbey", "gravensteen", "saint-bavo-s-cathedral", "saint-nicholas-church", "saint-michael-s-church"],
+   "events": [
+    {"year": 1816, "what": "A university and a new sea link are set up.", "src": ["s1"]},
+    {"year": 1827, "what": "The Ghent-Terneuzen Canal is built.", "src": ["s2"]},
+    {"year": 1830, "what": "About this time: After the revolution the economy collapses; a trade union arises.", "src": ["s1"]},
+    {"year": 1874, "what": "Horse trams start.", "src": ["s2"]}
+   ],
+   "src": ["s1"]
+  }
+ ],
+ "places": [
+  {
+   "id": "saint-bavo-s-abbey",
+   "name": "Saint Bavo's Abbey",
+   "kind": "abbey",
+   "years": [650, 1900],
+   "where": {"text": "where Leie meets Scheldt", "near": "center", "metres": 756, "bearing": 87},
+   "size": {"width": null, "depth": null, "height": null, "text": null},
+   "made_of": null,
+   "look": "old abbey",
+   "changes": [],
+   "sure": {"level": "estimated", "why": "how long it stood is not told"},
+   "src": ["s8"]
+  },
+  {
+   "id": "saint-peter-s-abbey",
+   "name": "Saint Peter's Abbey",
+   "kind": "abbey",
+   "years": [650, 1900],
+   "where": {"text": "Sint-Pietersplein", "near": "center", "metres": 1282, "bearing": 176},
+   "size": {"width": null, "depth": null, "height": null, "text": null},
+   "made_of": null,
+   "look": "abbey, medieval and baroque",
+   "changes": [{"year": 1539, "what": "The abbey begins to decline; iconoclasts later wreck its church.", "src": ["s7"]}],
+   "sure": {"level": "estimated", "why": "founding in the 7th century"},
+   "src": ["s7"]
+  },
+  {
+   "id": "gravensteen",
+   "name": "Gravensteen",
+   "kind": "castle",
+   "years": [1180, 1900],
+   "where": {"text": "city centre", "near": "center", "metres": 518, "bearing": 321},
+   "size": {"width": null, "depth": null, "height": null, "text": null},
+   "made_of": ["sandstone", "Tournai limestone"],
+   "look": "stone castle of the counts",
+   "changes": [{"year": 1850, "what": "In the 19th century: The castle becomes a cotton mill.", "src": ["s4"]}],
+   "sure": {"level": "documented", "why": "building year given"},
+   "src": ["s4"]
+  },
+  {
+   "id": "saint-bavo-s-cathedral",
+   "name": "Saint Bavo's Cathedral",
+   "kind": "cathedral",
+   "years": [1274, 1900],
+   "where": {"text": "city centre", "near": "center", "metres": 136, "bearing": 119},
+   "size": {"width": null, "depth": null, "height": null, "text": null},
+   "made_of": null,
+   "look": "Gothic church, built over centuries",
+   "changes": [],
+   "sure": {"level": "partly", "why": "groundbreaking approximate"},
+   "src": ["s3"]
+  },
+  {
+   "id": "saint-nicholas-church",
+   "name": "Saint Nicholas Church",
+   "kind": "church",
+   "years": [1250, 1900],
+   "where": {"text": "city centre", "near": "center", "metres": 174, "bearing": 285},
+   "size": {"width": null, "depth": null, "height": null, "text": null},
+   "made_of": null,
+   "look": "Scheldt Gothic church",
+   "changes": [],
+   "sure": {"level": "estimated", "why": "begun in the 13th century"},
+   "src": ["s5"]
+  },
+  {
+   "id": "saint-michael-s-church",
+   "name": "Saint Michael's Church",
+   "kind": "church",
+   "years": [1105, 1900],
+   "where": {"text": "by the Leie", "near": "center", "metres": 426, "bearing": 270},
+   "size": {"width": null, "depth": null, "height": null, "text": null},
+   "made_of": null,
+   "look": "church with unfinished flat-roofed tower",
+   "changes": [{"year": 1578, "what": "Calvinists destroy part of the church.", "src": ["s6"]}],
+   "sure": {"level": "partly", "why": "first as a chapel"},
+   "src": ["s6"]
+  }
+ ],
+ "open": [
+  "What did the settlement look like before the abbeys?",
+  "How many people lived here at the medieval height?",
+  "What was the size of the main buildings? The pages read give none."
+ ],
+ "sources": {
+  "s1": {"title": "Ghent (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Ghent"},
+  "s2": {"title": "Timeline of Ghent (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Timeline_of_Ghent"},
+  "s3": {"title": "Saint Bavo's Cathedral, Ghent (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Saint_Bavo%27s_Cathedral,_Ghent"},
+  "s4": {"title": "Gravensteen (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Gravensteen"},
+  "s5": {"title": "Saint Nicholas Church, Ghent (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Saint_Nicholas_Church,_Ghent"},
+  "s6": {"title": "Saint Michael's Church, Ghent (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Saint_Michael%27s_Church,_Ghent"},
+  "s7": {"title": "Saint Peter's Abbey, Ghent (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Saint_Peter%27s_Abbey,_Ghent"},
+  "s8": {"title": "Saint Bavo's Abbey (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Saint_Bavo%27s_Abbey"},
+  "s9": {"title": "Rulers: Frankish Kingdom", "url": "https://www.wikidata.org/wiki/Q146246"},
+  "s10": {"title": "Rulers: Spanish Monarchy", "url": "https://www.wikidata.org/wiki/Q80702"},
+  "s11": {"title": "Rulers: Austria under the Habsburgs", "url": "https://www.wikidata.org/wiki/Q699964"},
+  "s12": {"title": "Rulers: France", "url": "https://www.wikidata.org/wiki/Q5373953"},
+  "s13": {"title": "Rulers: Kingdom of the Netherlands", "url": "https://www.wikidata.org/wiki/Q2045066"},
+  "s14": {"title": "Rulers: Kingdom of Belgium", "url": "https://www.wikidata.org/wiki/Q13592862"}
+ }
+}

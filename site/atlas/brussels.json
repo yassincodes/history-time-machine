@@ -1,0 +1,374 @@
+{
+ "id": "brussels",
+ "name": "Brussels",
+ "at": [50.8467, 4.3525],
+ "years": [500, 1900],
+ "about": "A river port on the Senne that became the seat of Brabant, of the Low Countries' governors and of Belgium.",
+ "eras": [
+  {
+   "years": [500, 976],
+   "title": "Frankish farms and a river landing",
+   "state": "Frankish Kingdom and successors",
+   "leaders": [
+    {"name": "Clovis I", "title": "King", "years": [481, 511], "did": null, "src": ["s11"]},
+    {"name": "Childeric II", "title": "King", "years": [662, 675], "did": null, "src": ["s11"]},
+    {"name": "Theuderic III", "title": "King", "years": [675, 691], "did": null, "src": ["s11"]},
+    {"name": "Clovis IV", "title": "King", "years": [691, 695], "did": null, "src": ["s11"]},
+    {"name": "Childebert III", "title": "King", "years": [695, 711], "did": null, "src": ["s11"]},
+    {"name": "Dagobert III", "title": "King", "years": [711, 715], "did": null, "src": ["s11"]},
+    {"name": "Chilperic II", "title": "King", "years": [715, 721], "did": null, "src": ["s11"]},
+    {"name": "Theuderic IV", "title": "King", "years": [721, 737], "did": null, "src": ["s11"]},
+    {"name": "Childeric III", "title": "King", "years": [743, 751], "did": null, "src": ["s11"]},
+    {"name": "Pepin the Short", "title": "King", "years": [751, 768], "did": null, "src": ["s11"]},
+    {"name": "Louis the Pious", "title": "King", "years": [814, 840], "did": null, "src": ["s11"]},
+    {"name": "Otto I the Great", "title": "Emperor", "years": [962, 973], "did": null, "src": ["s12"]},
+    {"name": "Otto II", "title": "Emperor", "years": [973, 983], "did": null, "src": ["s12"]}
+   ],
+   "known_people": [
+    {"name": "Saint Gaugericus", "title": "bishop-saint", "years": null, "did": "Legend says he built a chapel on a Senne island. [1]", "src": ["s3"]},
+    {"name": "Saint Alena", "title": "saint", "years": null, "did": "Died in Forest.", "src": ["s3"]}
+   ],
+   "people": {
+    "count": null,
+    "language": "Frankish speech",
+    "religion": "Christian; a chapel by legend",
+    "food": null,
+    "clothes": null,
+    "work": "Farming",
+    "money": null,
+    "src": ["s1", "s2"],
+    "wider": ["language", "religion"]
+   },
+   "city": {"look": "Scattered farms in the Senne valley.", "has": null, "area_km2": null},
+   "standing": [],
+   "events": [
+    {"year": 500, "what": "Merovingian graves are in use in Anderlecht.", "src": ["s2"]},
+    {"year": 580, "what": "About 580: Legend places a chapel on an island in the Senne.", "src": ["s1"]},
+    {"year": 750, "what": "In the 8th century: The farming community begins to grow fast.", "src": ["s2"]}
+   ],
+   "src": ["s1"]
+  },
+  {
+   "years": [977, 1199],
+   "title": "A castrum, a port and first churches",
+   "state": "Lower Lorraine and Louvain counts",
+   "leaders": [
+    {"name": "Otto II", "title": "Emperor", "years": [973, 983], "did": null, "src": ["s12"]},
+    {"name": "Otto III", "title": "Emperor", "years": [996, 1002], "did": null, "src": ["s12"]},
+    {"name": "Henry II, Holy Roman Emperor", "title": "ruler", "years": [1014, 1024], "did": null, "src": ["s12"]},
+    {"name": "Conrad II", "title": "Emperor", "years": [1027, 1039], "did": null, "src": ["s12"]},
+    {"name": "Henry III", "title": "Emperor", "years": [1046, 1056], "did": null, "src": ["s12"]},
+    {"name": "Henry IV", "title": "Emperor", "years": [1084, 1106], "did": null, "src": ["s12"]},
+    {"name": "Henry V", "title": "Emperor", "years": [1106, 1125], "did": null, "src": ["s12"]},
+    {"name": "Lothair III", "title": "Emperor", "years": [1133, 1137], "did": null, "src": ["s12"]},
+    {"name": "Conrad III of Germany", "title": "Emperor", "years": [1138, 1152], "did": null, "src": ["s12"]},
+    {"name": "Frederick Barbarossa", "title": "Emperor", "years": [1152, 1190], "did": null, "src": ["s12"]},
+    {"name": "Henry VI", "title": "Emperor", "years": [1191, 1197], "did": null, "src": ["s12"]}
+   ],
+   "known_people": [
+    {"name": "Charles, Duke of Lower Lorraine", "title": "duke", "years": null, "did": "Brought Saint Gudula's relics, marking the founding.", "src": ["s2"]},
+    {"name": "Lambert I", "title": "count of Louvain", "years": null, "did": "Gained the County of Brussels by marriage.", "src": ["s1"]},
+    {"name": "Saint Guy", "title": "pilgrim saint", "years": null, "did": "Died in Anderlecht after a Jerusalem pilgrimage.", "src": ["s3"]},
+    {"name": "Lady Renilde", "title": "widow of the lord of Anderlecht", "years": null, "did": "Founded a chapter at Anderlecht.", "src": ["s3"]}
+   ],
+   "people": {
+    "count": null,
+    "language": "Dutch of Brabant",
+    "religion": "Catholic, canons at Saint Michael's",
+    "food": "Grain carried to the port for shipment",
+    "clothes": null,
+    "work": "Grain shipping, textiles",
+    "money": null,
+    "src": ["s1", "s2"],
+    "wider": ["language"]
+   },
+   "city": {"look": "A port, island fort and lordly seat on the Coudenberg.", "has": ["fort", "port", "church"], "area_km2": null},
+   "standing": ["coudenberg-palace", "saint-gaugericus-castrum"],
+   "events": [
+    {"year": 977, "what": "A fort is built on Saint Gaugericus Island.", "src": ["s2"]},
+    {"year": 1015, "what": "About 1015: The first reliable mention calls it a river port.", "src": ["s2"]},
+    {"year": 1150, "what": "In the 12th century: A textile quarter is planned around the Chapel Church.", "src": ["s2"]}
+   ],
+   "src": ["s1"]
+  },
+  {
+   "years": [1200, 1405],
+   "title": "Walled capital of Brabant",
+   "state": "Duchy of Brabant",
+   "leaders": [
+    {"name": "Otto IV, Holy Roman Emperor", "title": "ruler", "years": [1209, 1215], "did": null, "src": ["s12"]},
+    {"name": "Frederick II, Holy Roman Emperor", "title": "ruler", "years": [1220, 1250], "did": null, "src": ["s12"]},
+    {"name": "William II of Holland", "title": "Emperor", "years": [1250, 1256], "did": null, "src": ["s12"]},
+    {"name": "Rudolph I of Germany", "title": "Emperor", "years": [1273, 1291], "did": null, "src": ["s12"]},
+    {"name": "Albert I of Germany", "title": "Emperor", "years": [1298, 1308], "did": null, "src": ["s12"]},
+    {"name": "Henry VII, Holy Roman Emperor", "title": "ruler", "years": [1312, 1313], "did": null, "src": ["s12"]},
+    {"name": "Louis IV of Bavaria", "title": "Emperor", "years": [1328, 1347], "did": null, "src": ["s12"]},
+    {"name": "Charles IV", "title": "Emperor", "years": [1355, 1378], "did": null, "src": ["s12"]}
+   ],
+   "known_people": [
+    {"name": "John of Ruusbroec", "title": "priest and mystic", "years": null, "did": "Parish priest at St. Michael and St. Gudula.", "src": ["s2"]},
+    {"name": "Gerard of Brussels", "title": "geometer", "years": null, "did": "Wrote Liber de motu.", "src": ["s3"]},
+    {"name": "Geert Pipenpoy", "title": "mayor", "years": null, "did": "First mayor of the city.", "src": ["s2"]}
+   ],
+   "people": {
+    "count": [{"min": 20000, "max": 20000, "year": 1400}],
+    "language": "Dutch, Brabantian dialect",
+    "religion": "Catholic with convents and beguinages",
+    "food": "Beer brewed and taxed",
+    "clothes": "Cloth from a recognised cloth guild",
+    "work": "Cloth, brewing, crafts",
+    "money": "Brabant coin",
+    "src": ["s2", "s1"],
+    "wider": ["money"]
+   },
+   "city": {"look": "Two walls, the Halle Gate and a town hall under construction.", "has": ["walls", "market", "church"], "area_km2": null},
+   "standing": ["cathedral-of-st-michael-and-st-gudula", "coudenberg-palace", "halle-gate", "saint-gaugericus-castrum"],
+   "events": [
+    {"year": 1225, "what": "Work begins on the church of St. Michael and Gudula.", "src": ["s1"]},
+    {"year": 1303, "what": "Craftsmen revolt.", "src": ["s3"]},
+    {"year": 1356, "what": "A second ring of walls is built.", "src": ["s1"]},
+    {"year": 1360, "what": "Craftsmen rise again and are put down.", "src": ["s3"]}
+   ],
+   "src": ["s1"]
+  },
+  {
+   "years": [1406, 1555],
+   "title": "Burgundian and early Habsburg seat",
+   "state": "Burgundian Netherlands",
+   "leaders": null,
+   "known_people": [
+    {"name": "Erasmus", "title": "scholar", "years": null, "did": "Among notable figures of the city then.", "src": ["s2"]},
+    {"name": "Andreas Vesalius", "title": "anatomist", "years": null, "did": "Among notable figures of the city then.", "src": ["s2"]},
+    {"name": "Margaretha von Waldeck", "title": "noblewoman", "years": null, "did": "Among notable figures of the city then.", "src": ["s2"]}
+   ],
+   "people": {
+    "count": null,
+    "language": "Dutch",
+    "religion": "Catholic; Lutherans and Anabaptists persecuted",
+    "food": "beer",
+    "clothes": "cloth",
+    "work": "Tapestry weaving, printing, crafts [1]",
+    "money": "Burgundian coin",
+    "src": ["s1", "s2"],
+    "wider": ["food", "clothes", "money"]
+   },
+   "city": {"look": "Palace on the hill, new canal and King's House.", "has": ["walls", "palace", "canal"], "area_km2": null},
+   "standing": ["cathedral-of-st-michael-and-st-gudula", "coudenberg-palace", "halle-gate"],
+   "events": [
+    {"year": 1421, "what": "The guilds join the city government.", "src": ["s2"]},
+    {"year": 1476, "what": "The first printing press starts.", "src": ["s3"]},
+    {"year": 1502, "what": "Two preachers are burned.", "src": ["s3"]},
+    {"year": 1515, "what": "Charles V is declared of age at Coudenberg.", "src": ["s1"]}
+   ],
+   "src": ["s1"]
+  },
+  {
+   "years": [1556, 1713],
+   "title": "Spanish rule, bombardment and rebuilding",
+   "state": "Spanish Monarchy",
+   "leaders": [
+    {"name": "Charles V, Holy Roman Emperor", "title": "King", "years": [1516, 1556], "did": null, "src": ["s13"]},
+    {"name": "Philip II of Spain", "title": "King", "years": [1556, 1598], "did": null, "src": ["s13"]},
+    {"name": "Philip III of Spain", "title": "King", "years": [1598, 1621], "did": null, "src": ["s13"]},
+    {"name": "Philip IV of Spain", "title": "King", "years": [1621, 1665], "did": null, "src": ["s13"]},
+    {"name": "Charles II of Spain", "title": "King", "years": [1665, 1700], "did": null, "src": ["s13"]},
+    {"name": "Philip V of Spain", "title": "King", "years": [1700, 1746], "did": null, "src": ["s13"]}
+   ],
+   "known_people": [{"name": "Josyne van Beethoven", "title": "accused woman", "years": null, "did": "Tried as a witch here.", "src": ["s2"]}],
+   "people": {
+    "count": null,
+    "language": "Dutch",
+    "religion": "Catholic; heresy and witch trials",
+    "food": null,
+    "clothes": null,
+    "work": "Tapestry famous across Europe",
+    "money": null,
+    "src": ["s1", "s2"]
+   },
+   "city": {"look": "Rebuilt guild houses on the Grand-Place.", "has": ["walls", "market", "theatre"], "area_km2": null},
+   "standing": ["cathedral-of-st-michael-and-st-gudula", "coudenberg-palace", "halle-gate"],
+   "events": [
+    {"year": 1575, "what": "Plague strikes.", "src": ["s2"]},
+    {"year": 1585, "what": "The Army of Flanders besieges the city.", "src": ["s3"]},
+    {"year": 1695, "what": "French bombardment; the Grand-Place is rebuilt after.", "src": ["s2"]},
+    {"year": 1706, "what": "Anglo-Dutch forces take the city.", "src": ["s1"]}
+   ],
+   "src": ["s1"]
+  },
+  {
+   "years": [1714, 1814],
+   "title": "Austrian, then French rule",
+   "state": "Austria, then France",
+   "leaders": [
+    {"name": "Philip V of Spain", "title": "King", "years": [1700, 1746], "did": null, "src": ["s13"]},
+    {"name": "Charles VI, Holy Roman Emperor", "title": "ruler", "years": [1711, 1740], "did": null, "src": ["s14"]},
+    {"name": "Maria Theresa of Austria", "title": "Archduchess", "years": [1740, 1780], "did": null, "src": ["s14"]},
+    {"name": "Joseph II, Holy Roman Emperor", "title": "ruler", "years": [1780, 1790], "did": null, "src": ["s14"]},
+    {"name": "Leopold II, Holy Roman Emperor", "title": "ruler", "years": [1790, 1792], "did": null, "src": ["s14"]},
+    {"name": "Francis II, Holy Roman Emperor", "title": "ruler", "years": [1792, 1835], "did": null, "src": ["s14"]},
+    {"name": "Napoleon", "title": "Emperor", "years": [1804, 1814], "did": null, "src": ["s15"]},
+    {"name": "Louis XVIII of France", "title": "King", "years": [1814, 1824], "did": null, "src": ["s15"]}
+   ],
+   "known_people": [
+    {"name": "Francois Anneessens", "title": "guild leader", "years": null, "did": "Executed on the Grand-Place.", "src": ["s2"]},
+    {"name": "Charles Alexander of Lorraine", "title": "governor", "years": null, "did": "Proposed a royal square on the palace ruins.", "src": ["s9"]}
+   ],
+   "people": {
+    "count": [{"min": 66000, "max": 66000, "year": 1800}],
+    "language": "Dutch, French among elites",
+    "religion": "Catholic; French suppress abbeys",
+    "food": null,
+    "clothes": null,
+    "work": "crafts until guilds were abolished",
+    "money": "Austrian coin, then francs",
+    "src": ["s2", "s1"],
+    "wider": ["language", "work", "money"]
+   },
+   "city": {"look": "Palace ruins, then a new royal square; churches pulled down. [2]", "has": ["theatre", "academy"], "area_km2": null},
+   "standing": ["cathedral-of-st-michael-and-st-gudula", "coudenberg-palace", "halle-gate"],
+   "events": [
+    {"year": 1731, "what": "The Coudenberg Palace burns.", "src": ["s2"]},
+    {"year": 1746, "what": "French forces besiege and take the city.", "src": ["s2"]},
+    {"year": 1787, "what": "Riots help start the Brabant Revolution.", "src": ["s2"]}
+   ],
+   "src": ["s1"]
+  },
+  {
+   "years": [1815, 1900],
+   "title": "Capital of Belgium, industry and great rebuilding",
+   "state": "Netherlands, then Belgium",
+   "leaders": [
+    {"name": "William I of the Netherlands", "title": "King", "years": [1815, 1840], "did": null, "src": ["s16"]},
+    {"name": "Leopold I of Belgium", "title": "King", "years": [1831, 1865], "did": null, "src": ["s17"]},
+    {"name": "Leopold II of Belgium", "title": "King", "years": [1865, 1900], "did": null, "src": ["s17"]}
+   ],
+   "known_people": [
+    {"name": "Jules Anspach", "title": "mayor", "years": null, "did": "Had the Senne covered over.", "src": ["s1"]},
+    {"name": "Alphonse Balat", "title": "architect", "years": null, "did": "Designed the palace's grand staircase.", "src": ["s8"]},
+    {"name": "Leon-Pierre Suys", "title": "architect", "years": null, "did": "Designed the Bourse Palace.", "src": ["s10"]}
+   ],
+   "people": {
+    "count": [{"min": 80000, "max": 625000, "year": 1850}],
+    "language": "Dutch giving way to French",
+    "religion": "Catholic",
+    "food": "Endives grown at the botanical garden; lambic beer",
+    "clothes": null,
+    "work": "Commerce and manufacturing",
+    "money": "francs",
+    "src": ["s1", "s7"],
+    "wider": ["money"]
+   },
+   "city": {"look": "Boulevards where walls and river were, Art Nouveau at the century's end.", "has": ["boulevards", "canal", "university", "exchange"], "area_km2": null},
+   "standing": ["cathedral-of-st-michael-and-st-gudula", "bourse-palace", "church-of-our-lady-of-laeken", "halle-gate"],
+   "events": [
+    {"year": 1831, "what": "Leopold I takes the throne; city walls are taken down.", "src": ["s1"]},
+    {"year": 1832, "what": "The Charleroi canal brings commerce and industry.", "src": ["s1"]},
+    {"year": 1834, "what": "The Free University is founded.", "src": ["s1"]},
+    {"year": 1867, "what": "The Senne is covered over.", "src": ["s1"]}
+   ],
+   "src": ["s1"]
+  }
+ ],
+ "places": [
+  {
+   "id": "cathedral-of-st-michael-and-st-gudula",
+   "name": "Cathedral of St. Michael and St. Gudula",
+   "kind": "church",
+   "years": [1226, 1900],
+   "where": {"text": "city centre", "near": "center", "metres": 561, "bearing": 77},
+   "size": {"width": null, "depth": null, "height": null, "text": null},
+   "made_of": ["stone"],
+   "look": "Gothic church with added chapels",
+   "changes": [{"year": 1534, "what": "Chapels are added.", "src": ["s5"]}],
+   "sure": {"level": "documented", "why": "years of building the choir"},
+   "src": ["s5"]
+  },
+  {
+   "id": "coudenberg-palace",
+   "name": "Coudenberg Palace",
+   "kind": "palace",
+   "years": [1150, 1731],
+   "where": {"text": "Coudenberg hill", "near": "center", "metres": 879, "bearing": 129},
+   "size": {"width": null, "depth": null, "height": null, "text": null},
+   "made_of": null,
+   "look": "seat of dukes and governors",
+   "changes": [{"year": 1450, "what": "In the 15th century: The great hall Aula Magna is built.", "src": ["s8"]}],
+   "sure": {"level": "estimated", "why": "first building known only by century"},
+   "src": ["s8"]
+  },
+  {
+   "id": "bourse-palace",
+   "name": "Bourse Palace",
+   "kind": "market",
+   "years": [1868, 1900],
+   "where": {"text": "Boulevard Anspach", "near": "center", "metres": 219, "bearing": 315},
+   "size": {"width": null, "depth": null, "height": null, "text": null},
+   "made_of": null,
+   "look": "eclectic exchange building",
+   "changes": [],
+   "sure": {"level": "documented", "why": "years of building"},
+   "src": ["s10"]
+  },
+  {
+   "id": "church-of-our-lady-of-laeken",
+   "name": "Church of Our Lady of Laeken",
+   "kind": "church",
+   "years": [1854, 1900],
+   "where": {"text": "Laeken", "near": "center", "metres": 3600, "bearing": 4},
+   "size": {"width": null, "depth": null, "height": null, "text": null},
+   "made_of": ["brick", "stone"],
+   "look": "royal burial church",
+   "changes": [],
+   "sure": {"level": "partly", "why": "first stone year"},
+   "src": ["s7"]
+  },
+  {
+   "id": "halle-gate",
+   "name": "Halle Gate",
+   "kind": "gate",
+   "years": [1380, 1900],
+   "where": {"text": "south of the old town", "near": null, "metres": null, "bearing": null},
+   "size": {"width": null, "depth": null, "height": null, "text": null},
+   "made_of": ["stone"],
+   "look": "surviving gate of the second walls",
+   "changes": [],
+   "sure": {"level": "partly", "why": "built about 1380"},
+   "src": ["s2"]
+  },
+  {
+   "id": "saint-gaugericus-castrum",
+   "name": "Saint Gaugericus castrum",
+   "kind": "fort",
+   "years": [977, 1200],
+   "where": {"text": "island in the Senne", "near": null, "metres": null, "bearing": null},
+   "size": {"width": null, "depth": null, "height": null, "text": null},
+   "made_of": null,
+   "look": "island fort",
+   "changes": [],
+   "sure": {"level": "estimated", "why": "end not known"},
+   "src": ["s2"]
+  }
+ ],
+ "open": [
+  "Did Saint Gaugericus really build the first chapel around 580?",
+  "Where did the people who used the early river port live?",
+  "What was the size of the main buildings? The pages read give none."
+ ],
+ "sources": {
+  "s1": {"title": "Brussels (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Brussels"},
+  "s2": {"title": "History of Brussels (Wikipedia)", "url": "https://en.wikipedia.org/wiki/History_of_Brussels"},
+  "s3": {"title": "Timeline of Brussels (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Timeline_of_Brussels"},
+  "s5": {"title": "Cathedral of St. Michael and St. Gudula (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Cathedral_of_St._Michael_and_St._Gudula"},
+  "s7": {"title": "Church of Our Lady of Laeken (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Church_of_Our_Lady_of_Laeken"},
+  "s8": {"title": "Royal Palace of Brussels (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Royal_Palace_of_Brussels"},
+  "s9": {"title": "Palace of Coudenberg (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Palace_of_Coudenberg"},
+  "s10": {"title": "Bourse Palace (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Bourse_Palace"},
+  "s11": {"title": "Rulers: Frankish Kingdom", "url": "https://www.wikidata.org/wiki/Q146246"},
+  "s12": {"title": "Rulers: Holy Roman Empire", "url": "https://www.wikidata.org/wiki/Q12548"},
+  "s13": {"title": "Rulers: Spanish Monarchy", "url": "https://www.wikidata.org/wiki/Q80702"},
+  "s14": {"title": "Rulers: Austria under the Habsburgs", "url": "https://www.wikidata.org/wiki/Q699964"},
+  "s15": {"title": "Rulers: France", "url": "https://www.wikidata.org/wiki/Q5373953"},
+  "s16": {"title": "Rulers: Kingdom of the Netherlands", "url": "https://www.wikidata.org/wiki/Q2045066"},
+  "s17": {"title": "Rulers: Kingdom of Belgium", "url": "https://www.wikidata.org/wiki/Q13592862"}
+ }
+}

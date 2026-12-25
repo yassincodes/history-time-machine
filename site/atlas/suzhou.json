@@ -1,0 +1,631 @@
+{
+ "id": "suzhou",
+ "name": "Suzhou",
+ "at": [31.3, 120.6194],
+ "years": [-514, 1900],
+ "about": "A city of canals, stone bridges and walled gardens on the Grand Canal, near Lake Tai. For centuries it was one of the richest towns of China, known above all for its silk.",
+ "eras": [
+  {
+   "years": [-514, -474],
+   "title": "Helü City, capital of Wu",
+   "state": "Wu",
+   "leaders": [
+    {
+     "name": "King Helü of Wu",
+     "title": "king",
+     "years": [-514, -496],
+     "did": "moves his court here in 514 BC and names the city after himself; buried at Tiger Hill in 496 BC",
+     "src": ["s1"],
+     "years_are": "seen in the source, not the whole reign"
+    }
+   ],
+   "people": {"count": null, "language": null, "religion": null, "food": null, "clothes": null, "work": null, "money": null},
+   "city": {
+    "look": "A new royal city laid out in a grid of three by three squares, with the palace in the middle, and a wall with gates",
+    "has": ["walls", "gates", "a palace"],
+    "area_km2": null
+   },
+   "standing": ["pan-gate", "tiger-hill", "city-walls-of-suzhou"],
+   "known_people": [{"name": "Wu Zixu", "title": "minister", "years": null, "did": "has a large part in the planning of the city", "src": ["s1"]}],
+   "events": [{"year": -514, "what": "King Helü founds the city", "src": ["s1"]}, {"year": -496, "what": "He is buried at Tiger Hill", "src": ["s1"]}],
+   "src": ["s1"]
+  },
+  {
+   "years": [-473, -222],
+   "title": "Under Yue and Chu",
+   "state": "Yue, from 306 BC Chu",
+   "leaders": null,
+   "people": {"count": null, "language": null, "religion": null, "food": null, "clothes": null, "work": null, "money": null},
+   "city": {"look": "The old capital goes on as a seat of local government", "has": ["walls"], "area_km2": null},
+   "standing": ["pan-gate", "tiger-hill", "city-walls-of-suzhou"],
+   "known_people": null,
+   "events": [{"year": -473, "what": "Yue defeats Wu and takes the city", "src": ["s1"]}, {"year": -306, "what": "Chu takes over Yue", "src": ["s1"]}],
+   "src": ["s1"]
+  },
+  {
+   "years": [-221, 588],
+   "title": "Seat of a commandery",
+   "state": "Qin, Han, Wu, Jin and the southern dynasties",
+   "leaders": [
+    {"name": "Qin Shi Huang", "title": "Emperor", "years": [-221, -210], "did": null, "src": ["s6"]},
+    {"name": "Qin Er Shi", "title": "Emperor", "years": [-210, -207], "did": null, "src": ["s6"]},
+    {"name": "Emperor Gaozu of Han", "title": "ruler", "years": [-202, -195], "did": null, "src": ["s7"]},
+    {"name": "Emperor Wen of Han", "title": "ruler", "years": [-195, -157], "did": null, "src": ["s7"]},
+    {"name": "Emperor Jing of Han", "title": "ruler", "years": [-157, -141], "did": null, "src": ["s7"]},
+    {"name": "Emperor Wu of Han", "title": "ruler", "years": [-141, -87], "did": null, "src": ["s7"]},
+    {"name": "Emperor Zhao of Han", "title": "ruler", "years": [-87, -74], "did": null, "src": ["s7"]},
+    {"name": "Emperor Xuan of Han", "title": "ruler", "years": [-74, -48], "did": null, "src": ["s7"]},
+    {"name": "Emperor Yuan of Han", "title": "ruler", "years": [-48, -33], "did": null, "src": ["s7"]},
+    {"name": "Emperor Chengdy of Han", "title": "ruler", "years": [-33, -7], "did": null, "src": ["s7"]},
+    {"name": "Emperor Ai of Han", "title": "ruler", "years": [-7, -1], "did": null, "src": ["s7"]},
+    {"name": "Emperor Ping of Han", "title": "ruler", "years": [-1, 6], "did": null, "src": ["s7"]},
+    {"name": "Ruzi Ying", "title": "Emperor", "years": [6, 9], "did": null, "src": ["s7"]},
+    {"name": "Wang Mang", "title": "Emperor", "years": [9, 23], "did": null, "src": ["s7"]},
+    {"name": "Emperor Gengshi of Han", "title": "ruler", "years": [23, 25], "did": null, "src": ["s7"]},
+    {"name": "Emperor Guangwu of Han", "title": "ruler", "years": [25, 57], "did": null, "src": ["s7"]},
+    {"name": "Emperor Ming of Han", "title": "ruler", "years": [57, 75], "did": null, "src": ["s7"]},
+    {"name": "Emperor Zhang of Han", "title": "ruler", "years": [75, 88], "did": null, "src": ["s7"]},
+    {"name": "Emperor He of Han", "title": "ruler", "years": [88, 106], "did": null, "src": ["s7"]},
+    {"name": "Emperor An of Han", "title": "ruler", "years": [106, 125], "did": null, "src": ["s7"]},
+    {"name": "Emperor Shun of Han", "title": "ruler", "years": [125, 144], "did": null, "src": ["s7"]},
+    {"name": "Emperor Chong of Han", "title": "ruler", "years": [144, 145], "did": null, "src": ["s7"]},
+    {"name": "Emperor Zhi of Han", "title": "ruler", "years": [145, 146], "did": null, "src": ["s7"]},
+    {"name": "Emperor Huan of Han", "title": "ruler", "years": [146, 168], "did": null, "src": ["s7"]},
+    {"name": "Emperor Ling of Han", "title": "ruler", "years": [168, 189], "did": null, "src": ["s7"]},
+    {"name": "Emperor Xian of Han", "title": "ruler", "years": [189, 220], "did": null, "src": ["s7"]},
+    {"name": "Sun Quan", "title": "Emperor", "years": [222, 252], "did": null, "src": ["s8"]},
+    {"name": "Sun Xiu", "title": "Emperor", "years": [257, 264], "did": null, "src": ["s8"]},
+    {"name": "Sun Hao", "title": "Emperor", "years": [264, 280], "did": null, "src": ["s8"]},
+    {"name": "Emperor Wu of Jin", "title": "ruler", "years": [266, 290], "did": null, "src": ["s9"]},
+    {"name": "Emperor Hui of Jin", "title": "ruler", "years": [290, 307], "did": null, "src": ["s9"]},
+    {"name": "Emperor Huai of Jin", "title": "ruler", "years": [307, 311], "did": null, "src": ["s9"]},
+    {"name": "Emperor Min of Jin", "title": "ruler", "years": [313, 316], "did": null, "src": ["s9"]},
+    {"name": "Emperor Yuan of Jin", "title": "ruler", "years": [317, 323], "did": null, "src": ["s9"]},
+    {"name": "Emperor Ming of Jin", "title": "ruler", "years": [323, 325], "did": null, "src": ["s9"]},
+    {"name": "Emperor Cheng of Jin", "title": "ruler", "years": [325, 342], "did": null, "src": ["s9"]},
+    {"name": "Emperor Kang of Jin", "title": "ruler", "years": [342, 344], "did": null, "src": ["s9"]},
+    {"name": "Emperor Mu of Jin", "title": "ruler", "years": [344, 361], "did": null, "src": ["s9"]},
+    {"name": "Emperor Ai of Jin", "title": "ruler", "years": [361, 365], "did": null, "src": ["s9"]},
+    {"name": "Emperor Fei of Jin", "title": "ruler", "years": [365, 372], "did": null, "src": ["s9"]},
+    {"name": "Emperor Xiaowu of Jin", "title": "ruler", "years": [372, 396], "did": null, "src": ["s9"]},
+    {"name": "Emperor An of Jin", "title": "ruler", "years": [396, 419], "did": null, "src": ["s9"]},
+    {"name": "Emperor Gong of Jin", "title": "ruler", "years": [419, 420], "did": null, "src": ["s9"]},
+    {"name": "Emperor Wu of Liu Song", "title": "ruler", "years": [420, 422], "did": null, "src": ["s10"]},
+    {"name": "Emperor Wen of Liu Song", "title": "ruler", "years": [424, 453], "did": null, "src": ["s10"]},
+    {"name": "Emperor Xiaowu of Liu Song", "title": "ruler", "years": [453, 464], "did": null, "src": ["s10"]},
+    {"name": "Emperor Ming of Liu Song", "title": "ruler", "years": [466, 472], "did": null, "src": ["s10"]},
+    {"name": "Emperor Shun of Liu Song", "title": "ruler", "years": [477, 479], "did": null, "src": ["s10"]},
+    {"name": "Emperor Gao of Southern Qi", "title": "ruler", "years": [479, 482], "did": null, "src": ["s11"]},
+    {"name": "Emperor Wu of Southern Qi", "title": "ruler", "years": [482, 493], "did": null, "src": ["s11"]},
+    {"name": "Xiao Baojuan", "title": "Emperor", "years": [493, 502], "did": null, "src": ["s11"]},
+    {"name": "Emperor Wu of Liang", "title": "ruler", "years": [502, 549], "did": null, "src": ["s12"]},
+    {"name": "Emperor Jianwen of Liang", "title": "ruler", "years": [549, 551], "did": null, "src": ["s12"]},
+    {"name": "Emperor Yuan of Liang", "title": "ruler", "years": [552, 555], "did": null, "src": ["s12"]},
+    {"name": "Emperor Jing of Liang", "title": "ruler", "years": [555, 557], "did": null, "src": ["s12"]},
+    {"name": "Emperor Wu of Chen", "title": "ruler", "years": [557, 559], "did": null, "src": ["s13"]},
+    {"name": "Emperor Wen of Chen", "title": "ruler", "years": [559, 566], "did": null, "src": ["s13"]},
+    {"name": "Emperor Fei of Chen", "title": "ruler", "years": [567, 568], "did": null, "src": ["s13"]},
+    {"name": "Emperor Xuan of Chen", "title": "ruler", "years": [568, 582], "did": null, "src": ["s13"]},
+    {"name": "Chen Shubao", "title": "Emperor", "years": [582, 589], "did": null, "src": ["s13"]}
+   ],
+   "people": {"count": null, "language": null, "religion": null, "food": null, "clothes": null, "work": null, "money": null},
+   "city": {"look": "Seat of Kuaiji, later of Wu Commandery and Wu County. It grows under the Eastern Han with people from the north", "has": ["walls"], "area_km2": null},
+   "standing": ["pan-gate", "tiger-hill", "city-walls-of-suzhou"],
+   "known_people": [
+    {"name": "Lu Xun", "title": "general and politician of Eastern Wu", "years": [183, 245], "did": "one of the known people of the city", "src": ["s1"]},
+    {
+     "name": "Yin Tong",
+     "title": "governor of Kuaiji",
+     "years": null,
+     "did": "plans a revolt of his own when Qin breaks down and is killed by Xiang Liang and Xiang Yu",
+     "src": ["s1"]
+    }
+   ],
+   "src": ["s1"]
+  },
+  {
+   "years": [589, 906],
+   "title": "Suzhou on the Grand Canal",
+   "state": "Sui, then Tang",
+   "leaders": [
+    {"name": "Emperor Wen of Sui", "title": "ruler", "years": [581, 604], "did": null, "src": ["s14"]},
+    {"name": "Chen Shubao", "title": "Emperor", "years": [582, 589], "did": null, "src": ["s13"]},
+    {"name": "Emperor Yang of Sui", "title": "ruler", "years": [604, 618], "did": "links Suzhou with Yangzhou and Hangzhou by the Jiangnan Canal", "src": ["s14", "s2"]},
+    {"name": "Yang Tong", "title": "Emperor", "years": [618, 619], "did": null, "src": ["s15"]},
+    {"name": "Emperor Gaozu of Tang", "title": "ruler", "years": [619, 626], "did": null, "src": ["s15"]},
+    {"name": "Emperor Taizong of Tang", "title": "ruler", "years": [626, 649], "did": null, "src": ["s15"]},
+    {"name": "Emperor Gaozong of Tang", "title": "ruler", "years": [649, 683], "did": null, "src": ["s15"]},
+    {"name": "Emperor Ruizong of Tang", "title": "ruler", "years": [684, 690], "did": null, "src": ["s15"]},
+    {"name": "Wu Zetian", "title": "Empress", "years": [690, 705], "did": null, "src": ["s15"]},
+    {"name": "Emperor Zhongzong of Tang", "title": "ruler", "years": [705, 710], "did": null, "src": ["s15"]},
+    {"name": "Emperor Ruizong of Tang", "title": "ruler", "years": [710, 712], "did": null, "src": ["s15"]},
+    {"name": "Emperor Xuanzong of Tang", "title": "ruler", "years": [712, 756], "did": null, "src": ["s15"]},
+    {"name": "Emperor Suzong of Tang", "title": "ruler", "years": [756, 762], "did": null, "src": ["s15"]},
+    {"name": "Emperor Daizong of Tang", "title": "ruler", "years": [762, 779], "did": null, "src": ["s15"]},
+    {"name": "Emperor Dezong of Tang", "title": "ruler", "years": [779, 805], "did": null, "src": ["s15"]},
+    {"name": "Emperor Xianzong of Tang", "title": "ruler", "years": [805, 820], "did": null, "src": ["s15"]},
+    {"name": "Emperor Muzong of Tang", "title": "ruler", "years": [820, 824], "did": null, "src": ["s15"]},
+    {"name": "Emperor Jingzong of Tang", "title": "ruler", "years": [824, 827], "did": null, "src": ["s15"]},
+    {"name": "Emperor Wenzong of Tang", "title": "ruler", "years": [827, 840], "did": null, "src": ["s15"]},
+    {"name": "Emperor Wuzong of Tang", "title": "ruler", "years": [840, 846], "did": null, "src": ["s15"]},
+    {"name": "Emperor Xuánzong of Tang", "title": "ruler", "years": [846, 859], "did": null, "src": ["s15"]},
+    {"name": "Emperor Yizong of Tang", "title": "ruler", "years": [859, 873], "did": null, "src": ["s15"]},
+    {"name": "Emperor Xizong of Tang", "title": "ruler", "years": [873, 888], "did": null, "src": ["s15"]},
+    {"name": "Emperor Zhaozong of Tang", "title": "ruler", "years": [888, 900], "did": null, "src": ["s15"]},
+    {"name": "Emperor Zhaozong of Tang", "title": "ruler", "years": [901, 904], "did": null, "src": ["s15"]},
+    {"name": "Emperor Ai of Tang", "title": "ruler", "years": [904, 907], "did": null, "src": ["s15"]}
+   ],
+   "people": {"count": null, "language": null, "religion": null, "food": null, "clothes": null, "work": "industry and trade on the canal", "money": null, "src": ["s1", "s2"]},
+   "city": {
+    "look": "A trade town on the new canal. A canal street leads out to Tiger Hill, a long stone bridge crosses the lake to the south",
+    "has": ["canals", "bridges", "walls"],
+    "area_km2": null
+   },
+   "standing": ["pan-gate", "tiger-hill", "baodai-bridge", "shantang-street", "city-walls-of-suzhou"],
+   "known_people": [{"name": "Bai Juyi", "title": "poet", "years": null, "did": "has the Shantang Canal built, which ties the city to Tiger Hill", "src": ["s1"]}],
+   "events": [
+    {"year": 589, "what": "The name Suzhou is first used for the city", "src": ["s1"]},
+    {"year": 609, "what": "The Grand Canal is complete and passes the city", "src": ["s2"]},
+    {"year": 806, "what": "The Baodai Bridge is first built", "src": ["s1"]}
+   ],
+   "src": ["s1", "s2"]
+  },
+  {
+   "years": [907, 977],
+   "title": "Between Tang and Song",
+   "state": null,
+   "leaders": null,
+   "people": {
+    "count": null,
+    "language": null,
+    "religion": null,
+    "food": null,
+    "clothes": null,
+    "work": "silk; brocade weaving goes back to this time",
+    "money": null,
+    "src": ["s1"]
+   },
+   "city": {"look": "A pagoda of blue brick rises on Tiger Hill, and brocade weaving begins", "has": ["canals", "pagodas", "walls"], "area_km2": null},
+   "standing": ["pan-gate", "tiger-hill", "baodai-bridge", "shantang-street", "yunyan-pagoda", "city-walls-of-suzhou"],
+   "known_people": null,
+   "events": [{"year": 961, "what": "The Yunyan Pagoda is built on Tiger Hill", "src": ["s1"]}],
+   "src": ["s1"]
+  },
+  {
+   "years": [978, 1355],
+   "title": "Silk town of the Song and Yuan",
+   "state": "Song, then Yuan",
+   "leaders": [
+    {"name": "Emperor Taizong of Song", "title": "ruler", "years": [976, 997], "did": null, "src": ["s16"]},
+    {"name": "Emperor Zhenzong of Song", "title": "ruler", "years": [997, 1022], "did": null, "src": ["s16"]},
+    {"name": "Emperor Renzong of Song", "title": "ruler", "years": [1022, 1063], "did": null, "src": ["s16"]},
+    {"name": "Emperor Yingzong of Song", "title": "ruler", "years": [1063, 1067], "did": null, "src": ["s16"]},
+    {"name": "Emperor Shenzong of Song", "title": "ruler", "years": [1067, 1085], "did": null, "src": ["s16"]},
+    {"name": "Emperor Zhezong of Song", "title": "ruler", "years": [1085, 1100], "did": null, "src": ["s16"]},
+    {"name": "Emperor Huizong of Song", "title": "ruler", "years": [1100, 1126], "did": null, "src": ["s16"]},
+    {"name": "Emperor Qinzong of Song", "title": "ruler", "years": [1126, 1127], "did": null, "src": ["s16"]},
+    {"name": "Emperor Gaozong of Song", "title": "ruler", "years": [1127, 1162], "did": null, "src": ["s16"]},
+    {"name": "Emperor Xiaozong of Song", "title": "ruler", "years": [1162, 1189], "did": null, "src": ["s16"]},
+    {"name": "Emperor Guangzong of Song", "title": "ruler", "years": [1189, 1194], "did": null, "src": ["s16"]},
+    {"name": "Emperor Ningzong of Song", "title": "ruler", "years": [1194, 1224], "did": null, "src": ["s16"]},
+    {"name": "Emperor Lizong of Song", "title": "ruler", "years": [1224, 1264], "did": null, "src": ["s16"]},
+    {"name": "Emperor Duzong of Song", "title": "ruler", "years": [1264, 1274], "did": null, "src": ["s16"]},
+    {"name": "Kublai Khan", "title": "Emperor", "years": [1271, 1294], "did": null, "src": ["s17"]},
+    {"name": "Emperor Gong of Song", "title": "ruler", "years": [1274, 1276], "did": null, "src": ["s16"]},
+    {"name": "Temür Khan", "title": "Emperor", "years": [1294, 1307], "did": null, "src": ["s17"]},
+    {"name": "Külüg Khan", "title": "Emperor", "years": [1307, 1311], "did": null, "src": ["s17"]},
+    {"name": "Ayurbarwada Buyantu Khan", "title": "Emperor", "years": [1311, 1320], "did": null, "src": ["s17"]},
+    {"name": "Gegeen Khan", "title": "Emperor", "years": [1320, 1323], "did": null, "src": ["s17"]},
+    {"name": "Yesün Temür Khan", "title": "Emperor", "years": [1323, 1328], "did": null, "src": ["s17"]},
+    {"name": "Jayaatu Khan", "title": "Emperor", "years": [1328, 1332], "did": null, "src": ["s17"]},
+    {"name": "Toghon Temür", "title": "Emperor", "years": [1333, 1368], "did": null, "src": ["s17"]}
+   ],
+   "people": {
+    "count": null,
+    "language": null,
+    "religion": "Buddhism; the Confucian temple is also the examination place",
+    "food": null,
+    "clothes": null,
+    "work": "silk weaving and dyeing, trade",
+    "money": null,
+    "src": ["s1", "s3"]
+   },
+   "city": {
+    "look": "Canals and bridges, a Confucian temple with a school, gardens of scholars and monks",
+    "has": ["canals", "bridges", "pagodas", "temples", "gardens", "walls"],
+    "area_km2": null
+   },
+   "standing": ["pan-gate", "tiger-hill", "baodai-bridge", "shantang-street", "yunyan-pagoda", "confucian-temple", "lion-grove-garden", "city-walls-of-suzhou"],
+   "known_people": [
+    {
+     "name": "Fan Zhongyan",
+     "title": "poet and writer",
+     "years": [1035, 1035],
+     "did": "founds the Confucian Temple",
+     "src": ["s1"],
+     "years_are": "seen in the source, not the whole reign"
+    },
+    {
+     "name": "Wen Tianru",
+     "title": "monk",
+     "years": [1342, 1342],
+     "did": "builds the Lion Grove Garden in memory of his teacher",
+     "src": ["s3"],
+     "years_are": "seen in the source, not the whole reign"
+    }
+   ],
+   "events": [
+    {"year": 1035, "what": "The Confucian Temple is founded", "src": ["s1"]},
+    {"year": 1130, "what": "Riots and unrest", "src": ["s1"]},
+    {"year": 1342, "what": "The Lion Grove Garden is built", "src": ["s3"]}
+   ],
+   "src": ["s1", "s3"]
+  },
+  {
+   "years": [1356, 1367],
+   "title": "Capital of Zhang Shicheng",
+   "state": "Wu of Zhang Shicheng",
+   "leaders": [{"name": "Zhang Shicheng", "title": "King of Wu", "years": [1356, 1367], "did": "makes the city a capital, loses it after a siege of 10 months", "src": ["s1"]}],
+   "people": {"count": null, "language": null, "religion": null, "food": null, "clothes": null, "work": null, "money": null},
+   "city": {"look": "A walled inner city in the center, pulled down after the siege", "has": ["walls", "canals"], "area_km2": null},
+   "standing": ["pan-gate", "tiger-hill", "baodai-bridge", "shantang-street", "yunyan-pagoda", "confucian-temple", "lion-grove-garden", "city-walls-of-suzhou"],
+   "known_people": null,
+   "events": [
+    {"year": 1356, "what": "The city becomes a capital of Zhang Shicheng", "src": ["s1"]},
+    {"year": 1367, "what": "Zhu Yuanzhang takes the city after a siege of 10 months", "src": ["s1"]}
+   ],
+   "src": ["s1"]
+  },
+  {
+   "years": [1368, 1643],
+   "title": "Garden city of the Ming",
+   "state": "Ming",
+   "leaders": [
+    {"name": "Toghon Temür", "title": "Emperor", "years": [1333, 1368], "did": null, "src": ["s17"]},
+    {
+     "name": "Hongwu Emperor",
+     "title": "ruler",
+     "years": [1368, 1398],
+     "did": "has the inner walls pulled down, taxes the city very heavily and exiles some of its great families",
+     "src": ["s18", "s1"]
+    },
+    {"name": "Jianwen Emperor", "title": "ruler", "years": [1398, 1402], "did": null, "src": ["s18"]},
+    {"name": "Yongle Emperor", "title": "ruler", "years": [1402, 1424], "did": null, "src": ["s18"]},
+    {"name": "Hongxi Emperor", "title": "ruler", "years": [1424, 1425], "did": null, "src": ["s18"]},
+    {"name": "Xuande Emperor", "title": "ruler", "years": [1425, 1435], "did": null, "src": ["s18"]},
+    {"name": "Zhengtong Emperor", "title": "ruler", "years": [1435, 1449], "did": null, "src": ["s18"]},
+    {"name": "Jingtai Emperor", "title": "ruler", "years": [1449, 1457], "did": null, "src": ["s18"]},
+    {"name": "Zhengtong Emperor", "title": "ruler", "years": [1457, 1464], "did": null, "src": ["s18"]},
+    {"name": "Chenghua Emperor", "title": "ruler", "years": [1464, 1487], "did": null, "src": ["s18"]},
+    {"name": "Hongzhi Emperor", "title": "ruler", "years": [1487, 1505], "did": null, "src": ["s18"]},
+    {"name": "Zhengde Emperor", "title": "ruler", "years": [1505, 1521], "did": null, "src": ["s18"]},
+    {"name": "Jiajing Emperor of Ming", "title": "ruler", "years": [1521, 1567], "did": null, "src": ["s18"]},
+    {"name": "Longqing Emperor", "title": "ruler", "years": [1567, 1572], "did": null, "src": ["s18"]},
+    {"name": "Wanli", "title": "Emperor", "years": [1572, 1620], "did": null, "src": ["s18"]},
+    {"name": "Tianqi Emperor", "title": "ruler", "years": [1620, 1627], "did": null, "src": ["s18"]},
+    {"name": "Chongzhen Emperor", "title": "ruler", "years": [1627, 1644], "did": null, "src": ["s18"]}
+   ],
+   "people": {
+    "count": null,
+    "language": null,
+    "religion": null,
+    "food": "crab from Yangcheng Lake and fried fish in sauce are the known dishes; the page does not say how old they are",
+    "clothes": null,
+    "work": "silk weaving, trade, painting; very heavy taxes",
+    "money": null,
+    "src": ["s1", "s2"]
+   },
+   "city": {
+    "look": "Private gardens of officials and scholars behind plain walls, canals, busy workshops. A Korean visitor of 1488 puts it above every other city",
+    "has": ["gardens", "canals", "bridges", "workshops", "walls"],
+    "area_km2": null
+   },
+   "standing": [
+    "pan-gate",
+    "tiger-hill",
+    "baodai-bridge",
+    "shantang-street",
+    "yunyan-pagoda",
+    "confucian-temple",
+    "lion-grove-garden",
+    "humble-administrators-garden",
+    "lingering-garden",
+    "city-walls-of-suzhou"
+   ],
+   "known_people": [
+    {"name": "Tang Yin", "title": "painter and poet", "years": [1470, 1524], "did": "one of the most famous painters of the Ming", "src": ["s1"]},
+    {
+     "name": "Wen Zhengming",
+     "title": "painter",
+     "years": [1470, 1559],
+     "did": "founds the Wu school of painting; writes about and paints the garden of his friend Wang Xianchen",
+     "src": ["s1", "s4"]
+    },
+    {
+     "name": "Wang Xianchen",
+     "title": "retired official",
+     "years": [1510, 1526],
+     "did": "lays out the Humble Administrator's Garden",
+     "src": ["s4"],
+     "years_are": "seen in the source, not the whole reign"
+    },
+    {"name": "Feng Menglong", "title": "writer", "years": [1574, 1645], "did": "writes stories in the spoken language", "src": ["s1"]},
+    {"name": "Choe Bu", "title": "Korean official", "years": [1454, 1504], "did": "shipwrecked, sees the city in 1488 and praises it", "src": ["s1", "s2"]}
+   ],
+   "events": [
+    {"year": 1488, "what": "Choe Bu visits the city", "src": ["s1"]},
+    {"year": 1513, "what": "Wang Xianchen begins the Humble Administrator's Garden", "src": ["s4"]},
+    {"year": 1593, "what": "The Lingering Garden is laid out", "src": ["s5"]}
+   ],
+   "src": ["s1", "s4", "s5"]
+  },
+  {
+   "years": [1644, 1859],
+   "title": "Largest city that was not a capital",
+   "state": "Qing",
+   "leaders": [
+    {"name": "Chongzhen Emperor", "title": "ruler", "years": [1627, 1644], "did": null, "src": ["s18"]},
+    {"name": "Shunzhi Emperor", "title": "ruler", "years": [1645, 1661], "did": null, "src": ["s19"]},
+    {"name": "Kangxi Emperor", "title": "ruler", "years": [1661, 1722], "did": "visits the Lion Grove Garden in 1703", "src": ["s19", "s3"]},
+    {"name": "Yongzheng Emperor", "title": "ruler", "years": [1722, 1735], "did": null, "src": ["s19"]},
+    {"name": "Qianlong Emperor", "title": "ruler", "years": [1735, 1796], "did": "visits the Lion Grove Garden in 1765 and leaves an inscription", "src": ["s19", "s3"]},
+    {"name": "Jiaqing Emperor", "title": "ruler", "years": [1796, 1820], "did": null, "src": ["s19"]},
+    {"name": "Daoguang Emperor", "title": "ruler", "years": [1820, 1850], "did": null, "src": ["s19"]},
+    {"name": "Xianfeng Emperor", "title": "ruler", "years": [1850, 1861], "did": null, "src": ["s19"]}
+   ],
+   "people": {
+    "count": null,
+    "language": null,
+    "religion": null,
+    "food": "crab from Yangcheng Lake and fried fish in sauce are the known dishes; the page does not say how old they are",
+    "clothes": null,
+    "work": "silk, embroidery, fans, wood-block prints, trade; Kunqu opera and sung stories",
+    "money": null,
+    "src": ["s1"]
+   },
+   "city": {
+    "look": "More than 200 gardens in its best time, canals full of boats, workshops for silk, fans and prints",
+    "has": ["gardens", "canals", "bridges", "workshops", "walls"],
+    "area_km2": null
+   },
+   "standing": [
+    "pan-gate",
+    "tiger-hill",
+    "baodai-bridge",
+    "shantang-street",
+    "yunyan-pagoda",
+    "confucian-temple",
+    "lion-grove-garden",
+    "humble-administrators-garden",
+    "lingering-garden",
+    "city-walls-of-suzhou"
+   ],
+   "known_people": null,
+   "events": [
+    {"year": 1703, "what": "The Kangxi Emperor visits the Lion Grove Garden", "src": ["s3"]},
+    {"year": 1765, "what": "The Qianlong Emperor visits it", "src": ["s3"]},
+    {"year": 1823, "what": "The Lingering Garden is opened to visitors", "src": ["s5"]}
+   ],
+   "src": ["s1", "s3", "s5"]
+  },
+  {
+   "years": [1860, 1900],
+   "title": "Taken by the Taiping, retaken, rebuilt",
+   "state": "Taiping until 1863, then Qing",
+   "leaders": [
+    {"name": "Xianfeng Emperor", "title": "ruler", "years": [1850, 1861], "did": null, "src": ["s19"]},
+    {"name": "Tongzhi Emperor", "title": "ruler", "years": [1861, 1875], "did": null, "src": ["s19"]},
+    {"name": "Guangxu Emperor", "title": "ruler", "years": [1875, 1900], "did": null, "src": ["s19"]}
+   ],
+   "people": {
+    "count": [{"min": 500000, "max": 500000, "year": 1880}],
+    "language": null,
+    "religion": null,
+    "food": "crab from Yangcheng Lake and fried fish in sauce are the known dishes; the page does not say how old they are",
+    "clothes": null,
+    "work": "silk of many kinds, book printing",
+    "money": null,
+    "src": ["s1"]
+   },
+   "city": {
+    "look": "In 1863 many houses and gardens are almost a heap of ruins. Then the city recovers; walls about 10 miles around and four large suburbs",
+    "has": ["walls", "canals", "gardens", "suburbs"],
+    "area_km2": null
+   },
+   "standing": [
+    "pan-gate",
+    "tiger-hill",
+    "baodai-bridge",
+    "shantang-street",
+    "yunyan-pagoda",
+    "confucian-temple",
+    "lion-grove-garden",
+    "humble-administrators-garden",
+    "lingering-garden",
+    "city-walls-of-suzhou"
+   ],
+   "known_people": [
+    {
+     "name": "Li Xiucheng",
+     "title": "Taiping prince",
+     "years": [1860, 1860],
+     "did": "lives in the Humble Administrator's Garden and has it changed",
+     "src": ["s4"],
+     "years_are": "seen in the source, not the whole reign"
+    },
+    {
+     "name": "Charles Gordon",
+     "title": "commander of the Ever-Victorious Army",
+     "years": [1863, 1863],
+     "did": "his army takes the city back",
+     "src": ["s1"],
+     "years_are": "seen in the source, not the whole reign"
+    },
+    {"name": "Weng Tonghe", "title": "scholar, teacher of two emperors", "years": [1830, 1904], "did": "one of the known people of the city", "src": ["s1"]}
+   ],
+   "events": [
+    {"year": 1860, "what": "The Taiping take the city", "src": ["s1"]},
+    {"year": 1863, "what": "It is retaken in November, much of it in ruins", "src": ["s1"]},
+    {"year": 1876, "what": "The Lingering Garden is restored", "src": ["s5"]},
+    {"year": 1880, "what": "The population is back at about 500,000", "src": ["s1"]}
+   ],
+   "src": ["s1", "s4", "s5"]
+  }
+ ],
+ "places": [
+  {
+   "id": "pan-gate",
+   "name": "Pan Gate",
+   "kind": "gate",
+   "years": [-514, 1900],
+   "where": {"text": "at the southwest corner of the old city, on the canal around it", "near": null, "metres": null, "bearing": null},
+   "size": {"width": null, "depth": null, "height": null},
+   "made_of": null,
+   "look": "A land gate and a water passage in the old city wall, beside a high arched bridge",
+   "sure": {"level": "partly", "why": "Pieces of the first wall and this gate are said to remain; the page speaks of about 2,500 years. What stands now has been rebuilt"},
+   "src": ["s1"]
+  },
+  {
+   "id": "tiger-hill",
+   "name": "Tiger Hill",
+   "kind": "hill",
+   "years": [-496, 1900],
+   "where": {"text": "outside the city, joined to it by the Shantang canal", "near": null, "metres": null, "bearing": null},
+   "size": {"width": null, "depth": null, "height": null},
+   "made_of": ["rock"],
+   "look": "A hill said to look like a crouching tiger, with poems cut into its rocks and a leaning pagoda on top",
+   "sure": {"level": "documented", "why": "King Helü was buried here in 496 BC; the hill is still visited"},
+   "src": ["s1"]
+  },
+  {
+   "id": "baodai-bridge",
+   "name": "Baodai Bridge",
+   "kind": "bridge",
+   "years": [806, 1900],
+   "where": {"text": "across Tantai Lake in the suburbs", "near": null, "metres": null, "bearing": null},
+   "size": {"width": null, "depth": null, "height": null, "length": 317, "text": "317 m long, 53 arches"},
+   "made_of": ["stone"],
+   "look": "A very long low stone bridge of 53 arches",
+   "sure": {"level": "documented", "why": "Measured, still standing. First built in 806"},
+   "src": ["s1"]
+  },
+  {
+   "id": "shantang-street",
+   "name": "Shantang Street and canal",
+   "kind": "street",
+   "years": [825, 1900],
+   "where": {"text": "from the city to Tiger Hill", "near": null, "metres": null, "bearing": null},
+   "size": {"width": null, "depth": null, "height": null, "length": 3800, "text": "3.8 km long"},
+   "made_of": null,
+   "look": "A canal with a street beside it, whitewashed houses along the bank",
+   "sure": {"level": "partly", "why": "Laid out by Bai Juyi in the Tang dynasty. The page gives no year, only about 1,200 years; 825 stands for that"},
+   "src": ["s1"]
+  },
+  {
+   "id": "yunyan-pagoda",
+   "name": "Yunyan Pagoda",
+   "kind": "pagoda",
+   "years": [961, 1900],
+   "where": {"text": "on Tiger Hill", "near": "tiger-hill", "metres": null, "bearing": null},
+   "size": {"width": null, "depth": null, "height": 47, "text": "47 m high; the top stands 2.32 m out of line with the foot"},
+   "made_of": ["blue brick"],
+   "look": "An eight-sided tower of seven stories that leans about 3 degrees",
+   "sure": {"level": "documented", "why": "Measured, still standing"},
+   "src": ["s1"]
+  },
+  {
+   "id": "confucian-temple",
+   "name": "Suzhou Confucian Temple",
+   "kind": "temple",
+   "years": [1035, 1900],
+   "where": {"text": "in the city", "near": null, "metres": null, "bearing": null},
+   "size": {"width": null, "depth": null, "height": null},
+   "made_of": null,
+   "look": "A temple with a school, also the place of the state examinations",
+   "sure": {"level": "documented", "why": "Dated on the page; later it became a high school"},
+   "src": ["s1"]
+  },
+  {
+   "id": "lion-grove-garden",
+   "name": "Lion Grove Garden",
+   "kind": "garden",
+   "years": [1342, 1900],
+   "where": {"text": "in the northeast of the old city", "near": "center", "metres": 2636, "bearing": 12},
+   "size": {"width": null, "depth": null, "height": null, "area_m2": 6670, "text": "6,670 square m in the Yuan dynasty, about 1.1 ha today"},
+   "made_of": ["taihu rock"],
+   "look": "A garden with a maze of strange rocks, some like lions, beside a pond; at first with thousands of bamboos",
+   "changes": [{"year": 1589, "what": "Rebuilt by the monk Mingxing"}, {"year": 1850, "what": "Falls into disrepair again"}],
+   "sure": {"level": "documented", "why": "Still there. In disrepair for long times, rebuilt in 1589"},
+   "src": ["s3"]
+  },
+  {
+   "id": "humble-administrators-garden",
+   "name": "Humble Administrator's Garden",
+   "kind": "garden",
+   "years": [1513, 1900],
+   "where": {"text": "in the northeast of the old city", "near": "center", "metres": 3027, "bearing": 11},
+   "size": {"width": null, "depth": null, "height": null, "area_m2": 52000, "text": "5.2 ha"},
+   "made_of": null,
+   "look": "The largest garden of the city: ponds with islands, linked by bridges, with many pavilions, the house in the south",
+   "changes": [
+    {"year": 1631, "what": "The eastern part is split off"},
+    {"year": 1738, "what": "The other parts are sold and rebuilt"},
+    {"year": 1860, "what": "Changed for a Taiping prince"}
+   ],
+   "sure": {"level": "documented", "why": "Still there, changed often"},
+   "src": ["s4"]
+  },
+  {
+   "id": "lingering-garden",
+   "name": "Lingering Garden",
+   "kind": "garden",
+   "years": [1593, 1900],
+   "where": {"text": "outside the Changmen gate", "near": "center", "metres": 3554, "bearing": 303},
+   "size": {"width": null, "depth": null, "height": null, "area_m2": 23310, "covered_walk.length": 700, "text": "23,310 square m, 700 m of covered walks"},
+   "made_of": ["yellow stone"],
+   "look": "Four parts joined by covered walks: a pond with a grotto of yellow stone in the middle, tall scholar stones in the east",
+   "changes": [{"year": 1798, "what": "New owner, large rebuilding"}, {"year": 1876, "what": "Restored after the Taiping war"}],
+   "sure": {"level": "documented", "why": "Still there. Rebuilt after 1798 and again from 1873 to 1876"},
+   "src": ["s5"]
+  },
+  {
+   "id": "city-walls-of-suzhou",
+   "name": "City walls",
+   "kind": "walls",
+   "years": [-514, 1900],
+   "where": {"text": "around the old city", "near": null, "metres": null, "bearing": null},
+   "size": {"width": null, "depth": null, "height": null, "perimeter": 16093, "text": "about 10 miles around, before they were pulled down"},
+   "made_of": null,
+   "look": "A long circuit with canals outside and in",
+   "sure": {"level": "partly", "why": "The first wall is of the 6th century BC; the length is that of the last walls. How much was rebuilt between is not on the page"},
+   "src": ["s1"]
+  }
+ ],
+ "open": [
+  "When was the North Temple Pagoda, 76 m high, built? The page gives no year",
+  "Who ruled the city between 907 and 977?",
+  "What did the royal palace in the middle of the nine squares look like?",
+  "How many people lived here under the Song, Ming and early Qing?"
+ ],
+ "sources": {
+  "s1": {"title": "Suzhou (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Suzhou"},
+  "s2": {"title": "Grand Canal (China) (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Grand_Canal_(China)"},
+  "s3": {"title": "Lion Grove Garden (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Lion_Grove_Garden"},
+  "s4": {"title": "Humble Administrator's Garden (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Humble_Administrator's_Garden"},
+  "s5": {"title": "Lingering Garden (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Lingering_Garden"},
+  "s6": {"title": "Rulers: Qin Dynasty", "url": "https://www.wikidata.org/wiki/Q7183"},
+  "s7": {"title": "Rulers: Han Dynasty", "url": "https://www.wikidata.org/wiki/Q7209"},
+  "s8": {"title": "Rulers: Eastern Wu", "url": "https://www.wikidata.org/wiki/Q274488"},
+  "s9": {"title": "Rulers: Jin Dynasty (265 to 420)", "url": "https://www.wikidata.org/wiki/Q7352"},
+  "s10": {"title": "Rulers: Liu Song", "url": "https://www.wikidata.org/wiki/Q49697"},
+  "s11": {"title": "Rulers: Southern Qi", "url": "https://www.wikidata.org/wiki/Q62456"},
+  "s12": {"title": "Rulers: Liang Dynasty", "url": "https://www.wikidata.org/wiki/Q1069868"},
+  "s13": {"title": "Rulers: Chen Dynasty", "url": "https://www.wikidata.org/wiki/Q62454"},
+  "s14": {"title": "Rulers: Sui Dynasty", "url": "https://www.wikidata.org/wiki/Q7405"},
+  "s15": {"title": "Rulers: Tang Dynasty", "url": "https://www.wikidata.org/wiki/Q9683"},
+  "s16": {"title": "Rulers: Song Dynasty", "url": "https://www.wikidata.org/wiki/Q7462"},
+  "s17": {"title": "Rulers: Yuan Dynasty", "url": "https://www.wikidata.org/wiki/Q7313"},
+  "s18": {"title": "Rulers: Ming Dynasty", "url": "https://www.wikidata.org/wiki/Q9903"},
+  "s19": {"title": "Rulers: Qing Dynasty", "url": "https://www.wikidata.org/wiki/Q8733"}
+ }
+}

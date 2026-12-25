@@ -1,0 +1,386 @@
+{
+ "id": "philadelphia",
+ "name": "Philadelphia",
+ "at": [39.95, -75.16],
+ "years": [1682, 1900],
+ "about": "William Penn's Quaker port on the Delaware, for a time capital of the United States and then a great industrial city.",
+ "eras": [
+  {
+   "years": [1682, 1700],
+   "title": "Penn lays out a Quaker town",
+   "state": "English Crown Province of Pennsylvania",
+   "leaders": null,
+   "known_people": [
+    {
+     "name": "William Penn",
+     "title": "founder",
+     "years": [1644, 1718],
+     "did": "Founded the city, offered religious freedom and laid out a grid with open squares.",
+     "src": ["s1", "s4"]
+    },
+    {"name": "Tammany", "title": "Lenape chief", "years": null, "did": "Made a treaty of friendship with Penn under an elm at Shackamaxon.", "src": ["s1"]},
+    {"name": "Thomas Holme", "title": "surveyor and architect", "years": null, "did": "Named as maker of the squares of the city plan.", "src": ["s5"]},
+    {"name": "Humphrey Morrey", "title": "first mayor", "years": null, "did": "Appointed mayor by Penn in 1691.", "src": ["s3"]}
+   ],
+   "people": {
+    "count": null,
+    "language": "English; Lenape, Swedish and others around",
+    "religion": "Quakers, with freedom for other faiths; Swedish Lutherans nearby",
+    "food": null,
+    "clothes": null,
+    "work": null,
+    "money": null,
+    "src": ["s1", "s2", "s3", "s5"]
+   },
+   "city": {"look": "A new grid between two rivers with scattered houses, gardens and orchards.", "has": ["grid streets", "squares", "port"], "area_km2": null},
+   "standing": ["franklin-square", "gloria-dei"],
+   "events": [
+    {"year": 1682, "what": "William Penn founded the city.", "src": ["s1"]},
+    {"year": 1683, "what": "Franklin Square was among five open squares planned with the city.", "src": ["s5"]},
+    {"year": 1684, "what": "East to west streets were renamed after trees.", "src": ["s2"]},
+    {"year": 1691, "what": "Penn appointed Humphrey Morrey first mayor.", "src": ["s3"]}
+   ],
+   "src": ["s1", "s2", "s3", "s5"]
+  },
+  {
+   "years": [1701, 1749],
+   "title": "A chartered port with many faiths",
+   "state": "Province of Pennsylvania",
+   "leaders": null,
+   "known_people": [
+    {
+     "name": "James Logan",
+     "title": "secretary and mayor",
+     "years": null,
+     "did": "Came as Penn's secretary, served as mayor and built one of the largest libraries in the colonies.",
+     "src": ["s2", "s3"]
+    },
+    {
+     "name": "Benjamin Franklin",
+     "title": "printer and civic leader",
+     "years": null,
+     "did": "Arrived in 1723, started the library and a fire company.",
+     "src": ["s1", "s2"]
+    },
+    {"name": "Andrew Bradford", "title": "printer", "years": null, "did": "Published the first newspaper.", "src": ["s2"]},
+    {"name": "Jonas Aaron", "title": "German Jewish settler", "years": null, "did": "First known Jewish resident, who moved here in 1703.", "src": ["s2"]}
+   ],
+   "people": {
+    "count": [{"min": 2500, "max": 2500, "year": 1701}],
+    "language": "English; German among newcomers",
+    "religion": "Quakers, Anglicans, Lutherans, Catholics, Mennonites and Jews",
+    "food": "Bread, whose price caused riots",
+    "clothes": null,
+    "work": "Sea trade and crafts",
+    "money": null,
+    "src": ["s1", "s2", "s3", "s5"]
+   },
+   "city": {"look": "A dirty, busy river port with a new state house and churches.", "has": ["port", "state house", "churches", "market", "library"], "area_km2": null},
+   "standing": ["franklin-square", "christ-church", "gloria-dei"],
+   "events": [
+    {"year": 1701, "what": "Penn issued the charter that made Philadelphia a city.", "src": ["s1"]},
+    {"year": 1719, "what": "The first newspaper, the American Weekly Mercury, began.", "src": ["s2"]},
+    {"year": 1731, "what": "Franklin set up the Library Company.", "src": ["s1"]},
+    {"year": 1741, "what": "Riots broke out over high bread prices and drunken sailors.", "src": ["s2"]},
+    {"year": 1744, "what": "Christ Church was built.", "src": ["s3"]}
+   ],
+   "src": ["s1", "s2", "s3", "s5"]
+  },
+  {
+   "years": [1750, 1774],
+   "title": "A leading city of British America",
+   "state": "British Province of Pennsylvania",
+   "leaders": null,
+   "known_people": [
+    {
+     "name": "Benjamin Franklin",
+     "title": "postmaster and organiser",
+     "years": null,
+     "did": "Set up postal routes, helped fund the hospital and recruited militia.",
+     "src": ["s2"]
+    },
+    {
+     "name": "Andrew Hamilton",
+     "title": "lawyer and state house trustee",
+     "years": null,
+     "did": "Chose the site and pushed the plans for the State House.",
+     "src": ["s6"]
+    },
+    {"name": "John Kearsley", "title": "doctor and designer", "years": null, "did": "Designed Christ Church and disputed the State House plans.", "src": ["s6"]}
+   ],
+   "people": {
+    "count": null,
+    "language": "English; German among many",
+    "religion": "Many Christian churches and a Jewish community",
+    "food": null,
+    "clothes": null,
+    "work": "Shipping and trade; artisans and craftsmen",
+    "money": null,
+    "src": ["s1", "s2", "s3", "s6"]
+   },
+   "city": {
+    "look": "The largest and busiest port of British America, with brick public buildings and street lamps.",
+    "has": ["port", "state house", "hospital", "college", "churches", "street lights"],
+    "area_km2": null
+   },
+   "standing": ["franklin-square", "state-house", "christ-church", "gloria-dei"],
+   "events": [
+    {"year": 1751, "what": "The first hospital in the colonies was begun, opening in 1752.", "src": ["s1"]},
+    {"year": 1753, "what": "The State House was completed.", "src": ["s6"]},
+    {"year": 1755, "what": "The College of Philadelphia was chartered.", "src": ["s3"]},
+    {"year": 1773, "what": "City Tavern opened.", "src": ["s1"]},
+    {"year": 1774, "what": "The First Continental Congress met here.", "src": ["s1"]}
+   ],
+   "src": ["s1", "s2", "s3", "s6"]
+  },
+  {
+   "years": [1775, 1783],
+   "title": "Revolution and occupation",
+   "state": "Continental Congress, British occupation in 1777 and 1778",
+   "leaders": null,
+   "known_people": [
+    {"name": "Thomas Jefferson", "title": "delegate", "years": null, "did": "Wrote most of the Declaration in rooms on Market Street.", "src": ["s1"]},
+    {"name": "George Washington", "title": "general", "years": null, "did": "Chosen here as commander; his defeat at Brandywine left the city open.", "src": ["s1", "s2"]},
+    {"name": "Benjamin Rush", "title": "physician", "years": null, "did": "A doctor of the city who later identified the 1793 fever.", "src": ["s2"]}
+   ],
+   "people": {
+    "count": null,
+    "language": "English",
+    "religion": "Protestant churches, Catholics and Jews; Jews took a prominent part in the war",
+    "food": null,
+    "clothes": null,
+    "work": "Artisans and skilled craftsmen were a radical force in politics",
+    "money": null,
+    "src": ["s1", "s2"]
+   },
+   "city": {"look": "A crowded capital of the revolution, for nine months held by British troops.", "has": ["port", "state house"], "area_km2": null},
+   "standing": ["franklin-square", "state-house", "christ-church", "gloria-dei"],
+   "events": [
+    {"year": 1775, "what": "The Second Continental Congress met at the State House.", "src": ["s2"]},
+    {"year": 1776, "what": "The Declaration of Independence was adopted on 4 July.", "src": ["s1"]},
+    {"year": 1777, "what": "The British army took the city in September.", "src": ["s1"]},
+    {"year": 1778, "what": "The British left in June.", "src": ["s1"]},
+    {"year": 1780, "what": "Pennsylvania passed an end to slavery.", "src": ["s2"]}
+   ],
+   "src": ["s1", "s2"]
+  },
+  {
+   "years": [1784, 1800],
+   "title": "National capital and yellow fever",
+   "state": "United States",
+   "leaders": null,
+   "known_people": [
+    {"name": "George Washington", "title": "president", "years": null, "did": "Lived in the President's House on High Street.", "src": ["s2", "s3"]},
+    {"name": "Robert Morris", "title": "financier", "years": null, "did": "Gave his house on Market Street to be the president's residence.", "src": ["s2"]},
+    {"name": "Benjamin Rush", "title": "physician", "years": null, "did": "Identified the 1793 outbreak as yellow fever.", "src": ["s2"]}
+   ],
+   "people": {
+    "count": null,
+    "language": "English; French refugees from Saint-Domingue also arrived",
+    "religion": "Many churches",
+    "food": null,
+    "clothes": null,
+    "work": "Finance, shipping and government",
+    "money": "Banks of the city, with the first United States Mint",
+    "src": ["s1", "s2", "s3"]
+   },
+   "city": {"look": "A capital and financial centre with banks and public offices, emptied at times by fever.", "has": ["port", "banks", "mint", "state house"], "area_km2": null},
+   "standing": ["franklin-square", "state-house", "christ-church", "gloria-dei"],
+   "events": [
+    {"year": 1787, "what": "A society for manufactures and useful arts was founded.", "src": ["s1"]},
+    {"year": 1790, "what": "The city became temporary capital of the United States.", "src": ["s2"]},
+    {"year": 1793, "what": "Yellow fever struck for four months.", "src": ["s2"]},
+    {"year": 1798, "what": "Another epidemic killed about 1,292.", "src": ["s2"]},
+    {"year": 1800, "what": "The federal government moved to Washington.", "src": ["s3"]}
+   ],
+   "src": ["s1", "s2", "s3"]
+  },
+  {
+   "years": [1801, 1853],
+   "title": "Industry, immigrants and riots",
+   "state": "United States",
+   "leaders": null,
+   "known_people": [
+    {"name": "Joseph Sturge", "title": "visitor", "years": null, "did": "Wrote in 1841 of the strong hatred of Black residents he found here.", "src": ["s2"]},
+    {"name": "William Rush", "title": "designer", "years": null, "did": "Redesigned Franklin Square with Thomas Birch in the 1820s.", "src": ["s5"]}
+   ],
+   "people": {
+    "count": [{"min": 80462, "max": 80462, "year": 1830}, {"min": 121376, "max": 121376, "year": 1850}],
+    "language": "English; Irish and German newcomers",
+    "religion": "Protestant churches, Catholic Irish, Jews, and new Black churches",
+    "food": null,
+    "clothes": null,
+    "work": "Textiles above all, leather and many crafts",
+    "money": "Banks; savings fund from 1816",
+    "src": ["s1", "s2", "s3"]
+   },
+   "city": {"look": "Brick row houses, mills and docks, with trains from 1834.", "has": ["port", "theatre", "railway", "row houses", "mills"], "area_km2": null},
+   "standing": ["franklin-square", "state-house", "christ-church", "gloria-dei", "walnut-theatre"],
+   "events": [
+    {"year": 1809, "what": "The Walnut Street Theatre was founded.", "src": ["s1"]},
+    {"year": 1812, "what": "The state capital finally moved to Harrisburg.", "src": ["s1"]},
+    {"year": 1835, "what": "A general strike took place.", "src": ["s3"]},
+    {"year": 1844, "what": "Riots against Irish Catholics broke out.", "src": ["s1"]}
+   ],
+   "src": ["s1", "s2", "s3"]
+  },
+  {
+   "years": [1854, 1875],
+   "title": "The city takes in the county",
+   "state": "United States",
+   "leaders": null,
+   "known_people": [
+    {"name": "John McArthur Jr.", "title": "architect", "years": [1823, 1890], "did": "Designed City Hall.", "src": ["s4"]},
+    {"name": "Thomas Ustick Walter", "title": "architect", "years": [1804, 1887], "did": "Worked with McArthur on City Hall.", "src": ["s4"]},
+    {"name": "Philip Borbeck", "title": "German merchant", "years": [1814, 1897], "did": "An immigrant who traded in paper, books, shoes and hardware.", "src": ["s2"]}
+   ],
+   "people": {
+    "count": [{"min": 565529, "max": 565529, "year": 1860}, {"min": 674022, "max": 674022, "year": 1870}],
+    "language": "English; German and Irish newcomers",
+    "religion": "Protestant, Catholic and Jewish",
+    "food": null,
+    "clothes": null,
+    "work": "Textiles, leather, locomotives and ships",
+    "money": null,
+    "src": ["s1", "s2", "s3", "s4"]
+   },
+   "city": {
+    "look": "A great industrial city of row houses and factories, with City Hall rising at the centre.",
+    "has": ["port", "railway", "factories", "bridges", "zoo"],
+    "area_km2": null
+   },
+   "standing": ["franklin-square", "state-house", "christ-church", "gloria-dei", "walnut-theatre"],
+   "events": [
+    {"year": 1854, "what": "Consolidation spread the city over all of Philadelphia County.", "src": ["s1"]},
+    {"year": 1855, "what": "The Girard Avenue Bridge was built.", "src": ["s3"]},
+    {"year": 1871, "what": "Work on City Hall began.", "src": ["s4"]},
+    {"year": 1874, "what": "The zoo opened.", "src": ["s1"]}
+   ],
+   "src": ["s1", "s2", "s3", "s4"]
+  },
+  {
+   "years": [1876, 1900],
+   "title": "Centennial and the workshop city",
+   "state": "United States",
+   "leaders": null,
+   "known_people": [{"name": "Alexander Milne Calder", "title": "sculptor", "years": [1846, 1923], "did": "Made the statue of Penn and many sculptures for City Hall.", "src": ["s4"]}],
+   "people": {
+    "count": [{"min": 817000, "max": 817000, "year": 1876}],
+    "language": "English; Italian and other tongues among newcomers",
+    "religion": "Protestant, Catholic and Jewish",
+    "food": "Markets sold meat, cheese and groceries, with Pennsylvania Dutch specialties",
+    "clothes": null,
+    "work": "Textiles, leather, locomotives, shipbuilding, railways and department stores",
+    "money": null,
+    "src": ["s1", "s2", "s3", "s4"]
+   },
+   "city": {
+    "look": "Smoking factories, long blocks of row houses, department stores on Market Street and the City Hall tower.",
+    "has": ["city hall", "department stores", "market", "railway", "museums"],
+    "area_km2": null
+   },
+   "standing": ["franklin-square", "state-house", "christ-church", "gloria-dei", "walnut-theatre", "city-hall"],
+   "events": [
+    {"year": 1876, "what": "The Centennial Exposition drew over nine million visits.", "src": ["s2"]},
+    {"year": 1877, "what": "A museum and school of industrial art opened.", "src": ["s3"]},
+    {"year": 1893, "what": "Reading Terminal Market was founded.", "src": ["s1"]},
+    {"year": 1894, "what": "City Hall was topped out as the tallest habitable building.", "src": ["s4"]},
+    {"year": 1899, "what": "The Penn Museum building was built.", "src": ["s3"]}
+   ],
+   "src": ["s1", "s2", "s3", "s4"]
+  }
+ ],
+ "places": [
+  {
+   "id": "franklin-square",
+   "name": "Franklin Square",
+   "kind": "square",
+   "years": [1683, 1900],
+   "where": {"text": "Between 6th, 7th, Race and Vine streets", "near": "center", "metres": 995, "bearing": 52},
+   "size": {"width": null, "depth": null, "height": null, "text": "7.5 acres (3.0 ha)"},
+   "made_of": null,
+   "look": "Open common that became a landscaped park with a fountain.",
+   "changes": [{"year": 1825, "what": "Renamed for Franklin.", "src": ["s5"]}, {"year": 1838, "what": "Fountain built.", "src": ["s5"]}],
+   "sure": {"level": "documented", "why": "Named and dated on the page"},
+   "src": ["s5"]
+  },
+  {
+   "id": "state-house",
+   "name": "Pennsylvania State House (Independence Hall)",
+   "kind": "assembly house",
+   "years": [1753, 1900],
+   "where": {"text": "On Chestnut Street", "near": null, "metres": null, "bearing": null},
+   "size": {"width": null, "depth": null, "height": null, "text": "No size given"},
+   "made_of": ["brick", "stone"],
+   "look": "Georgian brick building with a bell tower.",
+   "changes": [{"year": 1776, "what": "The Declaration of Independence was adopted here.", "src": ["s1"]}],
+   "sure": {"level": "documented", "why": "Named and dated on the page"},
+   "src": ["s6", "s1"]
+  },
+  {
+   "id": "christ-church",
+   "name": "Christ Church",
+   "kind": "church",
+   "years": [1744, 1900],
+   "where": {"text": "Old city", "near": null, "metres": null, "bearing": null},
+   "size": {"width": null, "depth": null, "height": null, "text": "No size given"},
+   "made_of": null,
+   "look": "Anglican church designed by John Kearsley.",
+   "changes": [],
+   "sure": {"level": "documented", "why": "Named and dated on the page"},
+   "src": ["s3", "s6"]
+  },
+  {
+   "id": "gloria-dei",
+   "name": "Gloria Dei (Old Swedes') Church",
+   "kind": "church",
+   "years": [1700, 1900],
+   "where": {"text": "By the river", "near": null, "metres": null, "bearing": null},
+   "size": {"width": null, "depth": null, "height": null, "text": "No size given"},
+   "made_of": null,
+   "look": "Church of the Swedish Lutherans.",
+   "changes": [],
+   "sure": {"level": "documented", "why": "Named and dated on the page"},
+   "src": ["s3", "s1"]
+  },
+  {
+   "id": "walnut-theatre",
+   "name": "Walnut Street Theatre",
+   "kind": "theatre",
+   "years": [1809, 1900],
+   "where": {"text": "Walnut Street", "near": null, "metres": null, "bearing": null},
+   "size": {"width": null, "depth": null, "height": null, "text": "No size given"},
+   "made_of": null,
+   "look": null,
+   "changes": [],
+   "sure": {"level": "documented", "why": "Named and dated on the page"},
+   "src": ["s1"]
+  },
+  {
+   "id": "city-hall",
+   "name": "Philadelphia City Hall",
+   "kind": "city hall",
+   "years": [1894, 1900],
+   "where": {"text": "The central square at Broad and Market", "near": "center", "metres": 407, "bearing": 311},
+   "size": {"width": null, "depth": null, "height": 167, "text": "167 m with the statue; walls up to 6.7 m thick"},
+   "made_of": ["brick", "marble", "limestone", "granite"],
+   "look": "Huge Second Empire block with a tall tower crowned by Penn's statue.",
+   "changes": [{"year": 1871, "what": "Construction began.", "src": ["s4"]}, {"year": 1901, "what": "Completed.", "src": ["s4"]}],
+   "sure": {"level": "documented", "why": "Figures given on its page; built 1871 to 1901, topped out 1894"},
+   "src": ["s4", "s2"]
+  }
+ ],
+ "open": [
+  "What became of the Lenape of Shackamaxon inside the growing city?",
+  "What did ordinary households eat and wear in each era?",
+  "Where did the city's enslaved and free Black residents live before the 1800s?"
+ ],
+ "sources": {
+  "s1": {"title": "Philadelphia (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Philadelphia"},
+  "s2": {"title": "History of Philadelphia (Wikipedia)", "url": "https://en.wikipedia.org/wiki/History_of_Philadelphia"},
+  "s3": {"title": "Timeline of Philadelphia (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Timeline_of_Philadelphia"},
+  "s4": {"title": "Philadelphia City Hall (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Philadelphia_City_Hall"},
+  "s5": {"title": "Franklin Square (Philadelphia) (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Franklin_Square_(Philadelphia)"},
+  "s6": {"title": "Independence Hall (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Independence_Hall"}
+ }
+}

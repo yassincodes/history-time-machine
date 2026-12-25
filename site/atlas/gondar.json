@@ -1,0 +1,222 @@
+{
+ "id": "gondar",
+ "name": "Gondar",
+ "at": [12.6, 37.47],
+ "years": [1636, 1900],
+ "about": "The first lasting capital of the Ethiopian emperors after centuries of moving camps. A walled group of stone castles stood at its heart.",
+ "eras": [
+  {
+   "years": [1636, 1666],
+   "title": "Founded by Fasilides",
+   "state": "Emperor Fasilides",
+   "leaders": null,
+   "people": {
+    "count": null,
+    "language": null,
+    "religion": null,
+    "food": "flat sourdough bread of teff with spiced stews of meat, lentils or beans; many fasts without meat or milk",
+    "clothes": "white cotton cloth woven in strips: a long dress for women, trousers and a knee-length shirt for men, a shawl for both",
+    "work": null,
+    "money": null,
+    "src": ["s6", "s7"],
+    "wider": ["clothes", "food"]
+   },
+   "city": {
+    "look": "A new capital where the caravans from Sudan and the Red Sea meet. A great castle of stone and lime rises in the royal compound",
+    "has": null,
+    "area_km2": null
+   },
+   "standing": ["castle-of-fasilides", "royal-compound-wall", "bath-of-fasilides"],
+   "known_people": null,
+   "events": [{"year": 1648, "what": "The Yemeni envoy Hassan ibn Ahmad al-Haymi admires the new palace", "src": ["s1", "s2"]}],
+   "src": ["s1", "s2", "s3"]
+  },
+  {
+   "years": [1667, 1705],
+   "title": "Growing capital",
+   "state": "Emperors Yohannes I and Iyasu I",
+   "leaders": [
+    {
+     "name": "Fasilides",
+     "title": "emperor",
+     "years": [1667, 1667],
+     "years_are": "seen in the source, not the whole reign",
+     "did": "builds the first castle; the city grows around it",
+     "src": ["s1", "s2"]
+    }
+   ],
+   "people": {
+    "count": [{"min": 60000, "max": null, "year": null}],
+    "language": null,
+    "religion": "Christians, Muslims and Jews in separate quarters by order of 1669 to 1670",
+    "food": "cattle, honey",
+    "clothes": "white cotton cloth woven in strips: a long dress for women, trousers and a knee-length shirt for men, a shawl for both",
+    "work": "cotton, cloth, salt, saddles, shoes, ornaments",
+    "money": null,
+    "note": "more than 60,000 under Iyasu I",
+    "src": ["s1", "s6"],
+    "wider": ["clothes"]
+   },
+   "city": {"look": "New palaces, a library and a chancellery join the compound, and churches spread over the hills", "has": ["palaces", "churches"], "area_km2": null},
+   "standing": ["castle-of-fasilides", "royal-compound-wall", "palace-of-iyasu-i", "bath-of-fasilides", "debre-berhan-selassie-church"],
+   "known_people": null,
+   "src": ["s1", "s2", "s3"]
+  },
+  {
+   "years": [1706, 1769],
+   "title": "City of palaces and churches",
+   "state": "Emperors of Ethiopia, among them Dawit III and Bakaffa, and Empress Mentewab",
+   "leaders": null,
+   "people": {
+    "count": [{"min": 60000, "max": 60000, "year": null}],
+    "language": null,
+    "religion": "Christians, Muslims and Jews in separate quarters by order of 1669 to 1670",
+    "food": "cattle, honey",
+    "clothes": "white cotton cloth woven in strips: a long dress for women, trousers and a knee-length shirt for men, a shawl for both",
+    "work": "cotton, cloth, salt, saddles, shoes, ornaments",
+    "money": null,
+    "src": ["s1", "s6"],
+    "wider": ["clothes"]
+   },
+   "city": {"look": "The compound holds six groups of buildings. The Qusquam palace and church stand on a hill outside", "has": ["palaces", "churches"], "area_km2": null},
+   "standing": ["castle-of-fasilides", "royal-compound-wall", "palace-of-iyasu-i", "hall-of-dawit", "bath-of-fasilides", "debre-berhan-selassie-church"],
+   "known_people": [
+    {"name": "Mentewab", "title": "empress", "years": [1706, 1773], "did": "rules for her son and builds in the city", "src": ["s4"]},
+    {"name": "James Bruce", "title": "traveler", "years": [1730, 1794], "did": "lives at the court around 1770", "src": ["s5"]}
+   ],
+   "src": ["s1", "s2", "s3"]
+  },
+  {
+   "years": [1770, 1863],
+   "title": "Weak emperors",
+   "state": "Emperors with little power, regional lords rule",
+   "leaders": [{"name": "Gigar", "title": "emperor", "years": [1821, 1830], "did": "years of unrest and violence", "src": ["s1"]}],
+   "people": {
+    "count": null,
+    "language": null,
+    "religion": "Christians, Muslims and Jews in separate quarters by order of 1669 to 1670",
+    "food": "cattle, honey",
+    "clothes": "white cotton cloth woven in strips: a long dress for women, trousers and a knee-length shirt for men, a shawl for both",
+    "work": "cotton, cloth, salt, saddles, shoes, ornaments",
+    "money": null,
+    "src": ["s1", "s6"],
+    "wider": ["clothes"]
+   },
+   "city": {"look": "The palaces age. The court has little money and unrest reaches the city", "has": ["palaces"], "area_km2": null},
+   "standing": ["castle-of-fasilides", "royal-compound-wall", "palace-of-iyasu-i", "hall-of-dawit", "bath-of-fasilides", "debre-berhan-selassie-church"],
+   "known_people": [
+    {"name": "Mentewab", "title": "empress", "years": [1706, 1773], "did": "rules for her son and builds in the city", "src": ["s4"]},
+    {"name": "James Bruce", "title": "traveler", "years": [1730, 1794], "did": "lives at the court around 1770", "src": ["s5"]}
+   ],
+   "src": ["s1", "s3"]
+  },
+  {
+   "years": [1864, 1900],
+   "title": "Burned city",
+   "state": "Emperors of Ethiopia",
+   "leaders": null,
+   "people": {
+    "count": [{"min": 8000, "max": 8000, "year": null}],
+    "language": null,
+    "religion": null,
+    "food": "flat sourdough bread of teff with spiced stews of meat, lentils or beans; many fasts without meat or milk",
+    "clothes": "white cotton cloth woven in strips: a long dress for women, trousers and a knee-length shirt for men, a shawl for both",
+    "work": null,
+    "money": null,
+    "note": "about 8,000 in the 1870s",
+    "src": ["s6", "s7"],
+    "wider": ["clothes", "food"]
+   },
+   "city": {"look": "Sacked in 1864, its churches burned in 1888. Late in the century it is close to an empty town among ruins", "has": ["churches", "ruins"], "area_km2": null},
+   "standing": ["castle-of-fasilides", "royal-compound-wall", "palace-of-iyasu-i", "hall-of-dawit", "bath-of-fasilides", "debre-berhan-selassie-church"],
+   "known_people": null,
+   "events": [{"year": 1864, "what": "Emperor Tewodros has the city sacked", "src": ["s1"]}, {"year": 1888, "what": "Mahdist troops burn the churches", "src": ["s1"]}],
+   "src": ["s1"]
+  }
+ ],
+ "places": [
+  {
+   "id": "castle-of-fasilides",
+   "name": "Castle of Fasilides",
+   "kind": "fort",
+   "years": [1645, 1900],
+   "where": {"text": "in the royal compound, Fasil Ghebbi", "near": null, "metres": null, "bearing": null},
+   "size": {"width": null, "depth": null, "height": null},
+   "made_of": ["stone"],
+   "look": "A stone and lime castle with huge round corner towers and battlements",
+   "sure": {"level": "documented", "why": "It stands. A Yemeni envoy saw it in 1648. The head mason was an Indian, Abdal Kerim"},
+   "src": ["s1", "s2", "s3"]
+  },
+  {
+   "id": "royal-compound-wall",
+   "name": "Royal compound wall",
+   "kind": "wall",
+   "years": [1640, 1900],
+   "where": {"text": "around all the palaces in the middle of the city", "near": null, "metres": null, "bearing": null},
+   "size": {"width": null, "depth": null, "height": null, "length": 900, "text": "900 m long"},
+   "made_of": ["stone"],
+   "look": "Stone wall with twelve gates and three bridges",
+   "sure": {"level": "documented", "why": "Length and gates are given; the year is an estimate"},
+   "src": ["s2", "s3"]
+  },
+  {
+   "id": "palace-of-iyasu-i",
+   "name": "Palace of Iyasu I",
+   "kind": "palace",
+   "years": [1690, 1900],
+   "where": {"text": "in the royal compound", "near": null, "metres": null, "bearing": null},
+   "size": {"width": null, "depth": null, "height": null},
+   "made_of": null,
+   "look": "A tall palace whose roof line looks like a saddle",
+   "sure": {"level": "partly", "why": "The form is described; the year is an estimate inside his reign, 1682 to 1706"},
+   "src": ["s1", "s3"]
+  },
+  {
+   "id": "hall-of-dawit",
+   "name": "Hall of Dawit",
+   "kind": "hall",
+   "years": [1716, 1900],
+   "where": {"text": "in the royal compound", "near": null, "metres": null, "bearing": null},
+   "size": {"width": null, "depth": null, "height": null},
+   "made_of": null,
+   "look": "One long hall on one floor, a round tower at the southeast corner, traces of a smaller round tower and of a square one, arched windows and doors",
+   "sure": {"level": "partly", "why": "The ruin has no roof; the year is an estimate"},
+   "src": ["s2", "s3"]
+  },
+  {
+   "id": "bath-of-fasilides",
+   "name": "Bath of Fasilides",
+   "kind": "bath",
+   "years": [1650, 1900],
+   "where": {"text": "outside the city to the northwest, by the Qaha river", "near": null, "metres": null, "bearing": null},
+   "size": {"width": null, "depth": null, "height": null},
+   "made_of": ["stone"],
+   "look": "A two-storey pavilion with battlements on pier arches inside a rectangular pool fed by a canal, reached by a stone bridge",
+   "sure": {"level": "partly", "why": "The building stands and is linked to Fasilides; the year is an estimate"},
+   "src": ["s1", "s3"]
+  },
+  {
+   "id": "debre-berhan-selassie-church",
+   "name": "Debre Berhan Selassie church",
+   "kind": "church",
+   "years": [1700, 1900],
+   "where": {"text": "near the city", "near": null, "metres": null, "bearing": null},
+   "size": {"width": null, "depth": null, "height": null},
+   "made_of": null,
+   "look": "A church inside a walled monastery. Only the outside is to be built",
+   "sure": {"level": "estimated", "why": "Listed by UNESCO; form and year still have to be looked up"},
+   "src": ["s1", "s3"]
+  }
+ ],
+ "leaders_without_years": [{"name": "Iyasu I", "title": "emperor", "did": "the city has more than 60,000 people in this reign", "src": ["s1"]}],
+ "open": ["Ground plans in metres of every castle in the compound", "What did the houses of the town look like, and how far did it reach in 1700?"],
+ "sources": {
+  "s1": {"title": "Gondar (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Gondar"},
+  "s2": {"title": "Fasil Ghebbi (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Fasil_Ghebbi"},
+  "s3": {"title": "UNESCO World Heritage: Fasil Ghebbi", "url": "https://whc.unesco.org/en/list/19/"},
+  "s4": {"title": "Mentewab (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Mentewab"},
+  "s5": {"title": "James Bruce (Wikipedia)", "url": "https://en.wikipedia.org/wiki/James_Bruce"},
+  "s6": {"title": "Culture of Ethiopia (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Culture_of_Ethiopia"},
+  "s7": {"title": "Ethiopian cuisine (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Ethiopian_cuisine"}
+ }
+}

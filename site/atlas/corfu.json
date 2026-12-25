@@ -1,0 +1,490 @@
+{
+ "id": "corfu",
+ "name": "Corfu",
+ "at": [39.6, 19.87],
+ "years": [-730, 1900],
+ "about": "Ancient Korkyra, a Greek sea power, later a great Venetian fortress town, British-ruled from 1815 and Greek from 1864.",
+ "eras": [
+  {
+   "years": [-730, -230],
+   "title": "Korkyra, a Greek sea power",
+   "state": "Independent city, later allied with Athens and then Epirus",
+   "leaders": null,
+   "known_people": [
+    {
+     "name": "Thucydides",
+     "title": "Athenian historian",
+     "years": null,
+     "did": "wrote that Korkyra was one of the three great naval powers of Greece in the 5th century BC",
+     "src": ["s1"]
+    },
+    {"name": "Strabo", "title": "geographer", "years": null, "did": "wrote that the island was Homer's Scheria, home of the Phaeacians", "src": ["s1"]},
+    {"name": "Cleonymus", "title": "Spartan general", "years": null, "did": "held the island for a short time after 303 BC", "src": ["s1"]}
+   ],
+   "people": {
+    "count": null,
+    "language": null,
+    "religion": "Greek gods, with temples of Hera and Artemis",
+    "food": null,
+    "clothes": null,
+    "work": "seafaring, farming the countryside",
+    "money": null,
+    "src": ["s1"]
+   },
+   "city": {"look": "A walled Greek port city with stone temples, harbours full of warships and a flourishing countryside.", "has": ["port", "temple", "walls"], "area_km2": null},
+   "standing": ["temple-of-artemis"],
+   "events": [
+    {"year": -730, "what": "Settlers from Corinth come, probably about this year.", "src": ["s1"]},
+    {"year": -665, "what": "Corcyra and Corinth fight the first sea battle recorded in Greek history, according to Thucydides.", "src": ["s1"]},
+    {"year": -427, "what": "In a bloody civil struggle the popular party beats the oligarchs.", "src": ["s1"]},
+    {"year": -375, "what": "The city joins Athens again and later holds out against a Spartan siege.", "src": ["s1"]}
+   ],
+   "src": ["s1", "s2"]
+  },
+  {
+   "years": [-229, 395],
+   "title": "A Roman naval station",
+   "state": "Illyrians briefly, then Rome",
+   "leaders": [
+    {"name": "Demetrius II Aetolicus", "title": "King", "years": [-239, -229], "did": null, "src": ["s10"]},
+    {"name": "Antigonus III Doson", "title": "King", "years": [-229, -221], "did": null, "src": ["s10"]},
+    {"name": "Philip V of Macedon", "title": "King", "years": [-221, -179], "did": null, "src": ["s10"]},
+    {"name": "Augustus", "title": "Emperor", "years": [-27, 14], "did": null, "src": ["s11"]},
+    {"name": "Tiberius", "title": "Emperor", "years": [14, 37], "did": null, "src": ["s11"]},
+    {"name": "Caligula", "title": "Emperor", "years": [37, 41], "did": null, "src": ["s11"]},
+    {"name": "Claudius", "title": "Emperor", "years": [41, 54], "did": null, "src": ["s11"]},
+    {"name": "Nero", "title": "Emperor", "years": [54, 68], "did": null, "src": ["s11"]},
+    {"name": "Galba", "title": "Emperor", "years": [68, 69], "did": null, "src": ["s11"]},
+    {"name": "Vespasian", "title": "Emperor", "years": [69, 79], "did": null, "src": ["s11"]},
+    {"name": "Titus", "title": "Emperor", "years": [79, 81], "did": null, "src": ["s11"]},
+    {"name": "Domitian", "title": "Emperor", "years": [81, 96], "did": null, "src": ["s11"]},
+    {"name": "Nerva", "title": "Emperor", "years": [96, 98], "did": null, "src": ["s11"]},
+    {"name": "Trajan", "title": "Emperor", "years": [98, 117], "did": null, "src": ["s11"]},
+    {"name": "Hadrian", "title": "Emperor", "years": [117, 138], "did": null, "src": ["s11"]},
+    {"name": "Antoninus Pius", "title": "Emperor", "years": [138, 161], "did": null, "src": ["s11"]},
+    {"name": "Marcus Aurelius", "title": "Emperor", "years": [161, 180], "did": null, "src": ["s11"]},
+    {"name": "Commodus", "title": "Emperor", "years": [180, 192], "did": null, "src": ["s11"]},
+    {"name": "Pertinax", "title": "Emperor", "years": [192, 193], "did": null, "src": ["s11"]},
+    {"name": "Septimius Severus", "title": "Emperor", "years": [193, 211], "did": null, "src": ["s11"]},
+    {"name": "Caracalla", "title": "Emperor", "years": [211, 217], "did": null, "src": ["s11"]},
+    {"name": "Macrinus", "title": "Emperor", "years": [217, 218], "did": null, "src": ["s11"]},
+    {"name": "Elagabalus", "title": "Emperor", "years": [218, 222], "did": null, "src": ["s11"]},
+    {"name": "Severus Alexander", "title": "Emperor", "years": [222, 235], "did": null, "src": ["s11"]},
+    {"name": "Maximinus Thrax", "title": "Emperor", "years": [235, 238], "did": null, "src": ["s11"]},
+    {"name": "Gordian III", "title": "Emperor", "years": [238, 244], "did": null, "src": ["s11"]},
+    {"name": "Philip the Arab", "title": "Emperor", "years": [244, 249], "did": null, "src": ["s11"]},
+    {"name": "Decius", "title": "Emperor", "years": [249, 251], "did": null, "src": ["s11"]},
+    {"name": "Trebonianus Gallus", "title": "Emperor", "years": [251, 253], "did": null, "src": ["s11"]},
+    {"name": "Valerian", "title": "Emperor", "years": [253, 260], "did": null, "src": ["s11"]},
+    {"name": "Gallienus", "title": "Emperor", "years": [260, 268], "did": null, "src": ["s11"]},
+    {"name": "Claudius Gothicus", "title": "Emperor", "years": [268, 270], "did": null, "src": ["s11"]},
+    {"name": "Aurelian", "title": "Emperor", "years": [270, 275], "did": null, "src": ["s11"]},
+    {"name": "Tacitus", "title": "Emperor", "years": [275, 276], "did": null, "src": ["s11"]},
+    {"name": "Probus", "title": "Emperor", "years": [276, 282], "did": null, "src": ["s11"]},
+    {"name": "Carus", "title": "Emperor", "years": [282, 283], "did": null, "src": ["s11"]},
+    {"name": "Numerian", "title": "Emperor", "years": [283, 284], "did": null, "src": ["s11"]},
+    {"name": "Carinus", "title": "Emperor", "years": [284, 285], "did": null, "src": ["s11"]},
+    {"name": "Diocletian", "title": "Emperor", "years": [285, 305], "did": null, "src": ["s11"]},
+    {"name": "Constantius Chlorus", "title": "Emperor", "years": [305, 306], "did": null, "src": ["s11"]},
+    {"name": "Galerius", "title": "Emperor", "years": [306, 311], "did": null, "src": ["s11"]},
+    {"name": "Maxentius", "title": "Emperor", "years": [311, 312], "did": null, "src": ["s11"]},
+    {"name": "Constantine the Great", "title": "Emperor", "years": [312, 337], "did": null, "src": ["s11"]},
+    {"name": "Constantine II", "title": "Emperor", "years": [337, 340], "did": null, "src": ["s11"]},
+    {"name": "Constans", "title": "Emperor", "years": [340, 350], "did": null, "src": ["s11"]},
+    {"name": "Constantius II", "title": "Emperor", "years": [350, 361], "did": null, "src": ["s11"]},
+    {"name": "Julian", "title": "Emperor", "years": [361, 363], "did": null, "src": ["s11"]},
+    {"name": "Jovian", "title": "Emperor", "years": [363, 364], "did": null, "src": ["s11"]},
+    {"name": "Valentinian I", "title": "Emperor", "years": [364, 375], "did": null, "src": ["s11"]},
+    {"name": "Valens", "title": "Emperor", "years": [375, 378], "did": null, "src": ["s11"]},
+    {"name": "Gratian", "title": "Emperor", "years": [378, 383], "did": null, "src": ["s11"]},
+    {"name": "Valentinian II", "title": "Emperor", "years": [383, 392], "did": null, "src": ["s11"]},
+    {"name": "Theodosius I", "title": "Emperor", "years": [392, 395], "did": null, "src": ["s11"]},
+    {"name": "Arcadius", "title": "Emperor", "years": [395, 408], "did": null, "src": ["s12"]}
+   ],
+   "known_people": [
+    {"name": "Octavian (Augustus)", "title": "Roman leader", "years": null, "did": "used Corfu as a base against Mark Antony in 31 BC", "src": ["s1"]},
+    {
+     "name": "Jason of Tarsus and Sosipatrus",
+     "title": "preachers",
+     "years": null,
+     "did": "taught the Gospel here; tradition says much of the island became Christian",
+     "src": ["s1"]
+    }
+   ],
+   "people": {"count": null, "language": null, "religion": "Christianity arrived early", "food": null, "clothes": null, "work": null, "money": null, "src": ["s1"]},
+   "city": {"look": "A Roman harbour town, with a first cathedral on the peninsula where the Old Fortress now stands.", "has": ["port", "church", "temple"], "area_km2": null},
+   "standing": ["temple-of-artemis"],
+   "events": [
+    {"year": -229, "what": "The Illyrians capture the island after the sea battle of Paxos; a Roman fleet soon frees it.", "src": ["s1"]},
+    {"year": -148, "what": "The island is attached to the province of Macedonia.", "src": ["s1"]},
+    {"year": -31, "what": "Octavian uses Corfu as a base against Mark Antony.", "src": ["s1"]}
+   ],
+   "src": ["s1"]
+  },
+  {
+   "years": [396, 1196],
+   "title": "Byzantine town on the fortified peninsula",
+   "state": "Eastern Roman Empire",
+   "leaders": [
+    {"name": "Arcadius", "title": "Emperor", "years": [395, 408], "did": null, "src": ["s12"]},
+    {"name": "Theodosius II", "title": "Emperor", "years": [408, 450], "did": null, "src": ["s12"]},
+    {"name": "Marcian", "title": "Emperor", "years": [450, 457], "did": null, "src": ["s12"]},
+    {"name": "Leo I", "title": "Emperor", "years": [457, 474], "did": null, "src": ["s12"]},
+    {"name": "Zeno", "title": "Emperor", "years": [474, 475], "did": null, "src": ["s12"]},
+    {"name": "Basiliscus", "title": "Emperor", "years": [475, 476], "did": null, "src": ["s12"]},
+    {"name": "Zeno", "title": "Emperor", "years": [476, 491], "did": null, "src": ["s12"]},
+    {"name": "Anastasius I", "title": "Emperor", "years": [491, 518], "did": null, "src": ["s12"]},
+    {"name": "Justin I", "title": "Emperor", "years": [518, 527], "did": null, "src": ["s12"]},
+    {"name": "Justinian I", "title": "Emperor", "years": [527, 565], "did": null, "src": ["s12"]},
+    {"name": "Justin II", "title": "Emperor", "years": [565, 574], "did": null, "src": ["s12"]},
+    {"name": "Tiberius II Constantine", "title": "Emperor", "years": [574, 582], "did": null, "src": ["s12"]},
+    {"name": "Maurice", "title": "Emperor", "years": [582, 602], "did": null, "src": ["s12"]},
+    {"name": "Phocas", "title": "Emperor", "years": [602, 610], "did": null, "src": ["s12"]},
+    {"name": "Heraclius", "title": "Emperor", "years": [610, 641], "did": null, "src": ["s12"]},
+    {"name": "Constans II", "title": "Emperor", "years": [641, 668], "did": null, "src": ["s12"]},
+    {"name": "Constantine IV", "title": "Emperor", "years": [668, 685], "did": null, "src": ["s12"]},
+    {"name": "Justinian II", "title": "Emperor", "years": [685, 695], "did": null, "src": ["s12"]},
+    {"name": "Leontius", "title": "Emperor", "years": [695, 698], "did": null, "src": ["s12"]},
+    {"name": "Tiberios III", "title": "Emperor", "years": [698, 705], "did": null, "src": ["s12"]},
+    {"name": "Justinian II", "title": "Emperor", "years": [705, 711], "did": null, "src": ["s12"]},
+    {"name": "Philippikos Bardanes", "title": "Emperor", "years": [711, 713], "did": null, "src": ["s12"]},
+    {"name": "Anastasios II", "title": "Emperor", "years": [713, 715], "did": null, "src": ["s12"]},
+    {"name": "Theodosios III", "title": "Emperor", "years": [715, 717], "did": null, "src": ["s12"]},
+    {"name": "Leo III the Syrian", "title": "Emperor", "years": [717, 741], "did": null, "src": ["s12"]},
+    {"name": "Konstantinos V", "title": "Emperor", "years": [741, 775], "did": null, "src": ["s12"]},
+    {"name": "Leo IV the Khazar", "title": "Emperor", "years": [775, 780], "did": null, "src": ["s12"]},
+    {"name": "Konstantinos VI", "title": "Emperor", "years": [780, 797], "did": null, "src": ["s12"]},
+    {"name": "Irene of Athens", "title": "Empress", "years": [797, 802], "did": null, "src": ["s12"]},
+    {"name": "Nikephoros I", "title": "Emperor", "years": [802, 811], "did": null, "src": ["s12"]},
+    {"name": "Staurakios", "title": "Emperor", "years": [811, 813], "did": null, "src": ["s12"]},
+    {"name": "Leo V the Armenian", "title": "Emperor", "years": [813, 820], "did": null, "src": ["s12"]},
+    {"name": "Michael II", "title": "Emperor", "years": [820, 829], "did": null, "src": ["s12"]},
+    {"name": "Theophilos", "title": "Emperor", "years": [829, 842], "did": null, "src": ["s12"]},
+    {"name": "Michael III", "title": "Emperor", "years": [842, 867], "did": null, "src": ["s12"]},
+    {"name": "Basil I", "title": "Emperor", "years": [867, 886], "did": null, "src": ["s12"]},
+    {"name": "Leo VI the Wise", "title": "Emperor", "years": [886, 912], "did": null, "src": ["s12"]},
+    {"name": "Alexander", "title": "Emperor", "years": [912, 913], "did": null, "src": ["s12"]},
+    {"name": "Konstantinos VII", "title": "Emperor", "years": [913, 959], "did": null, "src": ["s12"]},
+    {"name": "Romanos II", "title": "Emperor", "years": [959, 963], "did": null, "src": ["s12"]},
+    {"name": "Nikephoros II Phokas", "title": "Emperor", "years": [963, 969], "did": null, "src": ["s12"]},
+    {"name": "John I Tzimiskes", "title": "Emperor", "years": [969, 976], "did": null, "src": ["s12"]},
+    {"name": "Basil II", "title": "Emperor", "years": [976, 1025], "did": null, "src": ["s12"]},
+    {"name": "Konstantinos VIII", "title": "Emperor", "years": [1025, 1028], "did": null, "src": ["s12"]},
+    {"name": "Romanos III Argyros", "title": "Emperor", "years": [1028, 1034], "did": null, "src": ["s12"]},
+    {"name": "Michael IV the Paphlagonian", "title": "Emperor", "years": [1034, 1041], "did": null, "src": ["s12"]},
+    {"name": "Michael V Kalaphates", "title": "Emperor", "years": [1041, 1042], "did": null, "src": ["s12"]},
+    {"name": "Konstantinos IX Monomachos", "title": "Emperor", "years": [1042, 1055], "did": null, "src": ["s12"]},
+    {"name": "Theodora Porphyrogenita", "title": "Empress", "years": [1055, 1056], "did": null, "src": ["s12"]},
+    {"name": "Michael VI Bringas", "title": "Emperor", "years": [1056, 1057], "did": null, "src": ["s12"]},
+    {"name": "Isaac I Komnenos", "title": "Emperor", "years": [1057, 1059], "did": null, "src": ["s12"]},
+    {"name": "Konstantinos X Doukas", "title": "Emperor", "years": [1059, 1067], "did": null, "src": ["s12"]},
+    {"name": "Michael VII Doukas", "title": "Emperor", "years": [1067, 1078], "did": null, "src": ["s12"]},
+    {"name": "Nikephoros III Botaneiates", "title": "Emperor", "years": [1078, 1081], "did": null, "src": ["s12"]},
+    {"name": "Alexios I Komnenos", "title": "Emperor", "years": [1081, 1118], "did": null, "src": ["s12"]},
+    {"name": "John II Komnenos", "title": "Emperor", "years": [1118, 1143], "did": null, "src": ["s12"]},
+    {"name": "Manuel I Komnenos", "title": "Emperor", "years": [1143, 1180], "did": null, "src": ["s12"]},
+    {"name": "Alexios II Komnenos", "title": "Emperor", "years": [1180, 1183], "did": null, "src": ["s12"]},
+    {"name": "Andronikos I Komnenos", "title": "Emperor", "years": [1183, 1185], "did": null, "src": ["s12"]},
+    {"name": "Isaac II Angelos", "title": "Emperor", "years": [1185, 1195], "did": null, "src": ["s12"]},
+    {"name": "Alexios III Angelos", "title": "Emperor", "years": [1195, 1203], "did": null, "src": ["s12"]}
+   ],
+   "known_people": [
+    {
+     "name": "Liutprand of Cremona",
+     "title": "envoy and historian",
+     "years": null,
+     "did": "told of the place under the name Coryphus in the account of his embassy of 968",
+     "src": ["s1"]
+    },
+    {"name": "Anna Komnene", "title": "princess and historian", "years": null, "did": "called it a very strongly fortified city of Corfu", "src": ["s1"]},
+    {"name": "George of Antioch", "title": "admiral", "years": null, "did": "captured Corfu in 1147", "src": ["s1"]},
+    {"name": "Bohemund of Taranto", "title": "Norman count", "years": null, "did": "took Kassiopi castle in 1081", "src": ["s7"]}
+   ],
+   "people": {
+    "count": null,
+    "language": null,
+    "religion": "Christian",
+    "food": null,
+    "clothes": null,
+    "work": null,
+    "money": "Byzantine bronze coins",
+    "wider": ["money"],
+    "src": ["s1", "s3", "s7"]
+   },
+   "city": {
+    "look": "After the old city was destroyed, a small town packed inside walls on the rocky peninsula by the sea.",
+    "has": ["walls", "fortress", "church"],
+    "area_km2": null
+   },
+   "standing": ["temple-of-artemis", "old-fortress"],
+   "events": [
+    {"year": 550, "what": "About the 6th century the ancient city is destroyed by Ostrogoths and the peninsula is fortified.", "src": ["s3"]},
+    {"year": 1081, "what": "Normans occupy the island until 1084.", "src": ["s1"]},
+    {"year": 1149, "what": "Manuel I recovers the island after a ten-month siege.", "src": ["s1"]}
+   ],
+   "src": ["s1", "s3", "s7"]
+  },
+  {
+   "years": [1197, 1385],
+   "title": "Genoese, Epirus, Sicily and Anjou",
+   "state": "Changing lords: Genoese, Despotate of Epirus, Manfred, Anjou",
+   "leaders": null,
+   "known_people": [
+    {"name": "Manfred of Sicily", "title": "king", "years": null, "did": "received Corfu as a dowry in 1259", "src": ["s1"]},
+    {"name": "Richard Orsini", "title": "governor", "years": null, "did": "governed for the Angevin kingdom from 1286", "src": ["s1"]},
+    {"name": "Florent of Hainaut", "title": "governor", "years": null, "did": "governed after Orsini for the kingdom", "src": ["s1"]}
+   ],
+   "people": {"count": null, "language": null, "religion": null, "food": null, "clothes": null, "work": null, "money": null, "src": ["s1"]},
+   "city": {"look": "A walled medieval town on the peninsula with castles around the island.", "has": ["walls", "fortress"], "area_km2": null},
+   "standing": ["temple-of-artemis", "old-fortress", "gardiki"],
+   "events": [
+    {"year": 1197, "what": "Genoese privateers occupy the island until 1207.", "src": ["s1"]},
+    {"year": 1214, "what": "It passes to the Greek despots of Epirus.", "src": ["s1"]},
+    {"year": 1267, "what": "The island passes to the House of Anjou.", "src": ["s1"]}
+   ],
+   "src": ["s1"]
+  },
+  {
+   "years": [1386, 1536],
+   "title": "Venice takes over",
+   "state": "Republic of Venice",
+   "leaders": null,
+   "known_people": null,
+   "people": {
+    "count": null,
+    "language": "Greek; Venetian among settled families",
+    "religion": "Orthodox and Catholic Christians; Jews",
+    "food": null,
+    "clothes": null,
+    "work": "citron growing and export",
+    "money": null,
+    "wider": ["work"],
+    "src": ["s1", "s3"]
+   },
+   "city": {"look": "A town under Venetian rule, its old Byzantine walls being replaced by new works on the peninsula.", "has": ["walls", "fortress"], "area_km2": null},
+   "standing": ["temple-of-artemis", "old-fortress", "gardiki"],
+   "events": [
+    {"year": 1386, "what": "Venice begins to control Corfu and gets formal rule in 1401.", "src": ["s1"]},
+    {"year": 1431, "what": "Ottoman troops under Ali Bey land on the island.", "src": ["s1"]}
+   ],
+   "src": ["s1", "s3"]
+  },
+  {
+   "years": [1537, 1796],
+   "title": "Europe's bulwark, star of bastions",
+   "state": "Republic of Venice",
+   "leaders": null,
+   "known_people": [
+    {"name": "Andrea Marmora", "title": "noble and historian", "years": null, "did": "wrote the first history of Corfu, printed in 1672", "src": ["s8"]},
+    {"name": "Panagiotis Doxaras", "title": "painter", "years": null, "did": "painted the ceiling of Saint Spyridon church in 1727", "src": ["s5"]},
+    {
+     "name": "Andrea Pisani",
+     "title": "commander of the Venetian fleets",
+     "years": null,
+     "did": "led the fleets in the siege years; an offering to Saint Spyridon was made for their safety",
+     "src": ["s5"]
+    },
+    {"name": "Markos Antonios Katsaitis", "title": "scholar, geographer and lawyer", "years": [1717, 1787], "did": "born in Corfu", "src": ["s1"]},
+    {
+     "name": "Nikephoros Theotokis",
+     "title": "cleric, scholar and educator",
+     "years": [1732, 1800],
+     "did": "born in Corfu, became a renowned teacher and later an archbishop in Russia",
+     "src": ["s1"]
+    },
+    {
+     "name": "Thomas Flanginis",
+     "title": "lawyer and merchant",
+     "years": null,
+     "did": "founded a Greek college in Venice where many teachers were trained",
+     "src": ["s1"]
+    }
+   ],
+   "people": {
+    "count": null,
+    "language": "Greek and Venetian; the Jews spoke a mix of Hebrew and Italian",
+    "religion": "Orthodox and Catholic Christians; Jews",
+    "food": "Venetian-style dishes such as pastitsada and sofrito",
+    "clothes": null,
+    "work": "garrison and port; citron export",
+    "money": null,
+    "src": ["s1", "s5"]
+   },
+   "city": {
+    "look": "One of the most fortified places in Europe, with tall houses lining narrow lanes inside great walls and two fortresses.",
+    "has": ["walls", "fortress", "port", "theatre", "church"],
+    "area_km2": null
+   },
+   "standing": ["temple-of-artemis", "old-fortress", "new-fortress", "saint-spyridon", "gardiki"],
+   "events": [
+    {"year": 1537, "what": "The first great Ottoman siege is beaten off.", "src": ["s1", "s3"]},
+    {"year": 1577, "what": "About this time Venice builds the New Fortress to guard the outer town.", "src": ["s4"]},
+    {"year": 1716, "what": "The second great siege fails.", "src": ["s1", "s3"]},
+    {"year": 1733, "what": "The first opera is performed at the San Giacomo theatre.", "src": ["s1"]}
+   ],
+   "src": ["s1", "s3", "s4", "s5", "s8"]
+  },
+  {
+   "years": [1797, 1814],
+   "title": "French, Russian and French again",
+   "state": "France, then the Septinsular Republic, then France",
+   "leaders": null,
+   "known_people": [{"name": "Admiral Ushakov", "title": "Russian admiral", "years": null, "did": "led a Russian and Ottoman squadron that drove out the French", "src": ["s1"]}],
+   "people": {
+    "count": null,
+    "language": null,
+    "religion": "Orthodox and Catholic Christians; Jews",
+    "food": null,
+    "clothes": null,
+    "work": null,
+    "money": null,
+    "src": ["s1", "s3"]
+   },
+   "city": {"look": "The fortified town changing garrisons between French and Russian fleets.", "has": ["walls", "fortress", "port", "theatre"], "area_km2": null},
+   "standing": ["temple-of-artemis", "old-fortress", "new-fortress", "saint-spyridon", "gardiki"],
+   "events": [
+    {"year": 1797, "what": "The Treaty of Campo Formio gives Corfu to France.", "src": ["s1"]},
+    {"year": 1799, "what": "A Russian and Ottoman force ends the first French occupation.", "src": ["s1", "s3"]},
+    {"year": 1807, "what": "The French return and stay until 1814.", "src": ["s3"]}
+   ],
+   "src": ["s1", "s3"]
+  },
+  {
+   "years": [1815, 1900],
+   "title": "British protectorate, then Greece",
+   "state": "Britain over the Ionian Islands, Greece from 1864",
+   "leaders": [
+    {"name": "Sir Thomas Maitland", "title": "Lord High Commissioner", "years": [1815, 1823], "did": null, "src": ["s1"]},
+    {"name": "Sir Frederick Adam", "title": "Lord High Commissioner", "years": [1823, 1832], "did": null, "src": ["s1"]},
+    {"name": "Howard Douglas", "title": "Lord High Commissioner", "years": [1835, 1840], "did": null, "src": ["s1"]},
+    {"name": "John Colborne, Lord Seaton", "title": "Lord High Commissioner", "years": [1843, 1849], "did": null, "src": ["s1"]},
+    {"name": "Sir Henry Knight Storks", "title": "Lord High Commissioner", "years": [1859, 1863], "did": null, "src": ["s1"]}
+   ],
+   "known_people": [
+    {"name": "George Whitmore", "title": "colonel and architect", "years": null, "did": "designed the Palace of Saint Michael and Saint George", "src": ["s6"]},
+    {"name": "Ioannis Chronis", "title": "architect", "years": null, "did": "designed the Ionian Bank building about 1840", "src": ["s9"]},
+    {"name": "Margarita Miniati", "title": "scholar and writer", "years": [1821, 1897], "did": "born in Corfu", "src": ["s1"]},
+    {"name": "Spyridon Xyndas", "title": "composer", "years": [1812, 1896], "did": "born in Corfu", "src": ["s1"]},
+    {"name": "Felice Beato", "title": "photographer", "years": [1832, 1909], "did": "thought to have spent much of his childhood in Corfu", "src": ["s1"]},
+    {"name": "William Ewart Gladstone", "title": "British High Commissioner", "years": [1809, 1898], "did": "held the office in 1859", "src": ["s1"]}
+   ],
+   "people": {
+    "count": null,
+    "language": "Greek made the official language",
+    "religion": "Orthodox and Catholic Christians; Jews",
+    "food": "Venetian-influenced cooking",
+    "clothes": null,
+    "work": null,
+    "money": null,
+    "src": ["s1"]
+   },
+   "city": {
+    "look": "An old Venetian town with arcaded Liston, a neoclassical limestone palace, gardens and British barracks in the fortresses.",
+    "has": ["walls", "fortress", "palace", "theatre", "port"],
+    "area_km2": null
+   },
+   "standing": ["temple-of-artemis", "old-fortress", "new-fortress", "saint-spyridon", "palace", "gardiki"],
+   "events": [
+    {"year": 1815, "what": "The Ionian Islands become a British protectorate.", "src": ["s1"]},
+    {"year": 1824, "what": "The Palace of Saint Michael and Saint George is finished.", "src": ["s6"]},
+    {"year": 1864, "what": "Britain cedes Corfu to Greece.", "src": ["s1"]}
+   ],
+   "src": ["s1", "s6", "s9"]
+  }
+ ],
+ "places": [
+  {
+   "id": "temple-of-artemis",
+   "name": "Temple of Artemis",
+   "kind": "temple",
+   "years": [-580, 1900],
+   "where": {"text": "Garitsa suburb, in the ancient city", "near": "center", "metres": 4215, "bearing": 79},
+   "size": {"width": 23.46, "depth": 49, "height": null, "text": "23.46 m by 49 m"},
+   "made_of": ["stone"],
+   "look": "A large early Doric stone temple facing east, with a huge Medusa in the gable; now only remains.",
+   "changes": [],
+   "sure": {"level": "documented", "why": "Date and sizes given; only remains stood in later times."},
+   "src": ["s2", "s1"]
+  },
+  {
+   "id": "old-fortress",
+   "name": "Old Fortress",
+   "kind": "fortress",
+   "years": [550, 1900],
+   "where": {"text": "rocky peninsula east of the old town", "near": "center", "metres": 5742, "bearing": 64},
+   "size": {"width": null, "depth": null, "height": null, "text": null},
+   "made_of": ["stone"],
+   "look": "A twin-peaked rock walled by Byzantines and then remade by Venice with great bastions.",
+   "changes": [{"year": 1545, "what": "Venetian rebuilding of 1545-55.", "src": ["s3"]}],
+   "sure": {"level": "documented", "why": "Start year 550 is an estimate for about the 6th century; rebuilt from the early 15th."},
+   "src": ["s3"]
+  },
+  {
+   "id": "new-fortress",
+   "name": "New Fortress",
+   "kind": "fortress",
+   "years": [1577, 1900],
+   "where": {"text": "above the port on the west of the old town", "near": "center", "metres": 4905, "bearing": 55},
+   "size": {"width": null, "depth": null, "height": null, "text": null},
+   "made_of": ["stone", "brick"],
+   "look": "Stone ramparts with two baroque gates, with British buildings inside later.",
+   "changes": [],
+   "sure": {"level": "partly", "why": "Accounts of its dates vary."},
+   "src": ["s4"]
+  },
+  {
+   "id": "saint-spyridon",
+   "name": "Saint Spyridon Church",
+   "kind": "church",
+   "years": [1580, 1900],
+   "where": {"text": "Campiello district of the old town", "near": "center", "metres": 5308, "bearing": 58},
+   "size": {"width": null, "depth": null, "height": null, "text": null},
+   "made_of": null,
+   "look": "An Orthodox church with a painted ceiling, keeping the saint's remains.",
+   "changes": [{"year": 1727, "what": "Doxaras paints the ceiling.", "src": ["s5"]}],
+   "sure": {"level": "partly", "why": "Built in the 1580s; 1580 stands for that decade."},
+   "src": ["s5"]
+  },
+  {
+   "id": "palace",
+   "name": "Palace of Saint Michael and Saint George",
+   "kind": "palace",
+   "years": [1824, 1900],
+   "where": {"text": "in the town, by the bay", "near": null, "metres": null, "bearing": null},
+   "size": {"width": null, "depth": null, "height": null, "text": null},
+   "made_of": ["limestone"],
+   "look": "A neoclassical limestone palace with a gate at each side and gardens over the water.",
+   "changes": [],
+   "sure": {"level": "documented", "why": "Built 1819-1824."},
+   "src": ["s6"]
+  },
+  {
+   "id": "gardiki",
+   "name": "Gardiki Castle",
+   "kind": "castle",
+   "years": [1250, 1900],
+   "where": {"text": "southwest coast of the island", "near": null, "metres": null, "bearing": null},
+   "size": {"width": null, "depth": null, "height": null, "text": null},
+   "made_of": null,
+   "look": "An eight-sided walled castle with eight towers.",
+   "changes": [],
+   "sure": {"level": "estimated", "why": "A 13th century castle; the exact year is not given."},
+   "src": ["s1"]
+  }
+ ],
+ "open": ["How many people lived in the town itself under Venice?", "What did townspeople wear and what money did they use?", "When did the ancient temples fall out of use?"],
+ "sources": {
+  "s1": {"title": "Corfu (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Corfu"},
+  "s2": {"title": "Temple of Artemis, Corfu (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Temple_of_Artemis,_Corfu"},
+  "s3": {"title": "Old Fortress, Corfu (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Old_Fortress,_Corfu"},
+  "s4": {"title": "New Fortress (Wikipedia)", "url": "https://en.wikipedia.org/wiki/New_Fortress"},
+  "s5": {"title": "Saint Spyridon Church (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Saint_Spyridon_Church"},
+  "s6": {"title": "Palace of St. Michael and St. George (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Palace_of_St._Michael_and_St._George"},
+  "s7": {"title": "Kassiopi Castle (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Kassiopi_Castle"},
+  "s8": {"title": "Gardiki Castle, Corfu (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Gardiki_Castle,_Corfu"},
+  "s9": {"title": "Banknote Museum of Alpha Bank (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Banknote_Museum_of_Alpha_Bank"},
+  "s10": {"title": "Rulers: Kingdom of Macedon", "url": "https://www.wikidata.org/wiki/Q622602"},
+  "s11": {"title": "Rulers: Roman Empire", "url": "https://www.wikidata.org/wiki/Q2277"},
+  "s12": {"title": "Rulers: Eastern Roman (Byzantine) Empire", "url": "https://www.wikidata.org/wiki/Q12544"}
+ }
+}

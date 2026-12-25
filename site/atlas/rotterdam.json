@@ -1,0 +1,265 @@
+{
+ "id": "rotterdam",
+ "name": "Rotterdam",
+ "at": [51.92, 4.48],
+ "years": [950, 1900],
+ "about": "A dam town on the Rotte that grew into a great port on the Maas.",
+ "eras": [
+  {
+   "years": [950, 1339],
+   "title": "Fen settlement and dam",
+   "state": "Counts of Holland",
+   "leaders": null,
+   "known_people": [{"name": "John I", "title": "count of Holland", "years": null, "did": "Granted rights to the people.", "src": ["s2"]}],
+   "people": {
+    "count": null,
+    "language": "Dutch",
+    "religion": "Christian",
+    "food": null,
+    "clothes": null,
+    "work": null,
+    "money": null,
+    "src": ["s1", "s2"],
+    "wider": ["language", "religion"]
+   },
+   "city": {"look": "A dam across a muddy fen stream.", "has": null, "area_km2": null},
+   "standing": ["dam-on-the-rotte"],
+   "events": [
+    {"year": 950, "what": "A settlement exists on the Rotte.", "src": ["s1"]},
+    {"year": 1270, "what": "The Rotte is dammed.", "src": ["s2"]},
+    {"year": 1299, "what": "Count John I grants rights.", "src": ["s2"]},
+    {"year": 1328, "what": "A Latin school is set up.", "src": ["s2"]}
+   ],
+   "src": ["s1"]
+  },
+  {
+   "years": [1340, 1571],
+   "title": "Small city of Holland with a shipping canal",
+   "state": "Holland, Burgundian and Spanish Netherlands",
+   "leaders": [
+    {"name": "Louis IV of Bavaria", "title": "Emperor", "years": [1328, 1347], "did": null, "src": ["s11"]},
+    {"name": "Charles IV", "title": "Emperor", "years": [1355, 1378], "did": null, "src": ["s11"]},
+    {"name": "Charles V, Holy Roman Emperor", "title": "King", "years": [1516, 1556], "did": null, "src": ["s12"]},
+    {"name": "Philip II of Spain", "title": "King", "years": [1556, 1598], "did": null, "src": ["s12"]}
+   ],
+   "known_people": [
+    {"name": "Willem IV", "title": "count of Holland", "years": null, "did": "Granted city rights.", "src": ["s1"]},
+    {"name": "Erasmus", "title": "humanist", "years": [1466, 1536], "did": "Born in the city.", "src": ["s1"]},
+    {"name": "Frans van Brederode", "title": "rebel commander", "years": null, "did": "Besieged Rotterdam.", "src": ["s2"]}
+   ],
+   "people": {
+    "count": null,
+    "language": "Dutch",
+    "religion": "Catholic",
+    "food": null,
+    "clothes": null,
+    "work": "transshipment trade with England and Germany",
+    "money": null,
+    "src": ["s1", "s2"]
+   },
+   "city": {"look": "A town by a canal with the church of Saint Lawrence.", "has": ["harbour"], "area_km2": null},
+   "standing": ["saint-lawrence-church", "dam-on-the-rotte"],
+   "events": [
+    {"year": 1340, "what": "City rights are granted.", "src": ["s1"]},
+    {"year": 1350, "what": "The Schie canal opens trade northward.", "src": ["s1"]},
+    {"year": 1477, "what": "Saint Lawrence church is consecrated.", "src": ["s2"]},
+    {"year": 1489, "what": "Brederode besieges the town.", "src": ["s2"]}
+   ],
+   "src": ["s1"]
+  },
+  {
+   "years": [1572, 1794],
+   "title": "Port of the Dutch Republic",
+   "state": "Dutch Republic",
+   "leaders": [
+    {"name": "Philip II of Spain", "title": "King", "years": [1556, 1598], "did": null, "src": ["s12"]},
+    {"name": "William the Silent", "title": "Stadtholder", "years": [1581, 1584], "did": null, "src": ["s13"]},
+    {"name": "Maurice of Nassau", "title": "Stadtholder", "years": [1585, 1625], "did": null, "src": ["s13"]},
+    {"name": "William II, Prince of Orange", "title": "Stadtholder", "years": [1647, 1650], "did": null, "src": ["s13"]},
+    {"name": "William III of England", "title": "Stadtholder", "years": [1672, 1702], "did": null, "src": ["s13"]}
+   ],
+   "known_people": [
+    {"name": "Alexander Petrie", "title": "minister", "years": null, "did": "First minister of the Scots church.", "src": ["s9"]},
+    {"name": "Pierre Bayle", "title": "philosopher", "years": [1647, 1706], "did": "Enlightenment thinker linked with the city.", "src": ["s1"]},
+    {"name": "Bernard Mandeville", "title": "satirist", "years": [1670, 1733], "did": "Philosopher and political economist of the city.", "src": ["s1"]},
+    {"name": "Hendrick de Keyser", "title": "sculptor", "years": null, "did": "Made the statue of Erasmus.", "src": ["s2"]}
+   ],
+   "people": {
+    "count": [{"min": 20000, "max": 20000, "year": 1632}, {"min": 30000, "max": 30000, "year": 1650}],
+    "language": "Dutch; Scots among residents",
+    "religion": "Reformed, with a Scots Presbyterian church",
+    "food": null,
+    "clothes": null,
+    "work": "shipping, the slave trade, gunpowder sales",
+    "money": null,
+    "src": ["s2", "s1", "s9"]
+   },
+   "city": {"look": "Harbours spilling beyond the old defences.", "has": ["harbour", "walls"], "area_km2": null},
+   "standing": ["saint-lawrence-church", "scots-church", "dam-on-the-rotte", "statue-of-erasmus"],
+   "events": [
+    {"year": 1574, "what": "The Admiralty of Rotterdam is organised.", "src": ["s2"]},
+    {"year": 1604, "what": "A city library is founded.", "src": ["s1"]},
+    {"year": 1643, "what": "A church is built for the Scots.", "src": ["s9"]},
+    {"year": 1650, "what": "In the 17th century: The city grows past its fortifications.", "src": ["s1"]}
+   ],
+   "src": ["s1"]
+  },
+  {
+   "years": [1795, 1871],
+   "title": "Batavian, French and royal rule",
+   "state": "Batavian Republic, France, Netherlands",
+   "leaders": [
+    {"name": "Napoleon", "title": "Emperor", "years": [1804, 1814], "did": null, "src": ["s14"]},
+    {"name": "William I of the Netherlands", "title": "King", "years": [1815, 1840], "did": null, "src": ["s15"]},
+    {"name": "William II of the Netherlands", "title": "King", "years": [1840, 1849], "did": null, "src": ["s15"]},
+    {"name": "William III of the Netherlands", "title": "King", "years": [1849, 1890], "did": null, "src": ["s15"]}
+   ],
+   "known_people": [
+    {"name": "Johan van Hogendorp", "title": "mayor", "years": null, "did": "Became mayor.", "src": ["s2"]},
+    {"name": "Frans Boijmans", "title": "collector", "years": [1767, 1847], "did": "His collection began the museum.", "src": ["s4"]},
+    {"name": "Hendrik Tollens", "title": "poet", "years": null, "did": "Born in the city.", "src": ["s2"]}
+   ],
+   "people": {
+    "count": [{"min": 53212, "max": 53212, "year": 1796}, {"min": 72000, "max": 72000, "year": 1838}],
+    "language": "Dutch",
+    "religion": "Protestant, including Remonstrants",
+    "food": null,
+    "clothes": null,
+    "work": "port, newspapers, banking",
+    "money": null,
+    "src": ["s2", "s1"]
+   },
+   "city": {"look": "A rebuilt town hall and new railway station.", "has": ["harbour", "railway"], "area_km2": null},
+   "standing": ["saint-lawrence-church", "scots-church", "dam-on-the-rotte", "statue-of-erasmus"],
+   "events": [
+    {"year": 1797, "what": "A missionary society is founded.", "src": ["s2"]},
+    {"year": 1814, "what": "The slave trade involvement is abolished.", "src": ["s1"]},
+    {"year": 1849, "what": "The Boijmans museum opens.", "src": ["s4"]},
+    {"year": 1869, "what": "Feijenoord joins the city.", "src": ["s2"]}
+   ],
+   "src": ["s1"]
+  },
+  {
+   "years": [1872, 1900],
+   "title": "Great port boom",
+   "state": "Kingdom of the Netherlands",
+   "leaders": [
+    {"name": "William III of the Netherlands", "title": "King", "years": [1849, 1890], "did": null, "src": ["s15"]},
+    {"name": "Wilhelmina of the Netherlands", "title": "Queen", "years": [1890, 1900], "did": null, "src": ["s15"]}
+   ],
+   "known_people": [{"name": "Prince Henry", "title": "prince", "years": null, "did": "Founded the maritime museum.", "src": ["s6"]}],
+   "people": {
+    "count": [{"min": 115277, "max": 115277, "year": 1866}, {"min": 203500, "max": 203500, "year": 1891}],
+    "language": "Dutch",
+    "religion": "Protestant and others",
+    "food": "fish sold at the market",
+    "clothes": null,
+    "work": "port, shipping company, banking, fish market",
+    "money": null,
+    "src": ["s2", "s1"]
+   },
+   "city": {"look": "Bridges over the Maas and a 45 m white office tower.", "has": ["harbour", "railway", "market"], "area_km2": null},
+   "standing": ["saint-lawrence-church", "scots-church", "witte-huis", "dam-on-the-rotte", "willemsbrug", "statue-of-erasmus"],
+   "events": [
+    {"year": 1872, "what": "The New Waterway opens fast growth.", "src": ["s1"]},
+    {"year": 1878, "what": "The Willemsbrug opens.", "src": ["s2"]},
+    {"year": 1886, "what": "Delfshaven joins the city.", "src": ["s2"]},
+    {"year": 1898, "what": "The White House office tower is built.", "src": ["s2"]}
+   ],
+   "src": ["s1"]
+  }
+ ],
+ "places": [
+  {
+   "id": "saint-lawrence-church",
+   "name": "Saint Lawrence Church",
+   "kind": "church",
+   "years": [1477, 1900],
+   "where": {"text": "old centre", "near": null, "metres": null, "bearing": null},
+   "size": {"width": null, "depth": null, "height": null, "text": null},
+   "made_of": null,
+   "look": "Chief church of the old town.",
+   "changes": [],
+   "sure": {"level": "documented", "why": "consecrated 1477"},
+   "src": ["s2"]
+  },
+  {
+   "id": "scots-church",
+   "name": "Scots Church",
+   "kind": "church",
+   "years": [1643, 1900],
+   "where": {"text": "city centre", "near": "center", "metres": 590, "bearing": 183},
+   "size": {"width": null, "depth": null, "height": null, "text": null},
+   "made_of": null,
+   "look": "Church for Scottish merchants and soldiers.",
+   "changes": [],
+   "sure": {"level": "documented", "why": "built 1643"},
+   "src": ["s9"]
+  },
+  {
+   "id": "witte-huis",
+   "name": "Witte Huis",
+   "kind": "office tower",
+   "years": [1898, 1900],
+   "where": {"text": "by the old harbour", "near": "center", "metres": 0, "bearing": 0},
+   "size": {"width": null, "depth": null, "height": 43, "text": null},
+   "made_of": null,
+   "look": "White Art Nouveau tower.",
+   "changes": [],
+   "sure": {"level": "documented", "why": "built 1898"},
+   "src": ["s1"]
+  },
+  {
+   "id": "dam-on-the-rotte",
+   "name": "Dam on the Rotte",
+   "kind": "dam",
+   "years": [1270, 1900],
+   "where": {"text": "present Hoogstraat", "near": "center", "metres": 0, "bearing": 0},
+   "size": {"width": null, "depth": null, "height": null, "text": null},
+   "made_of": null,
+   "look": "The dam the city is named for.",
+   "changes": [],
+   "sure": {"level": "estimated", "why": "end of the dam not given"},
+   "src": ["s1"]
+  },
+  {
+   "id": "willemsbrug",
+   "name": "Willemsbrug",
+   "kind": "bridge",
+   "years": [1878, 1900],
+   "where": {"text": "over the Maas", "near": null, "metres": null, "bearing": null},
+   "size": {"width": null, "depth": null, "height": null, "text": null},
+   "made_of": null,
+   "look": "Road bridge.",
+   "changes": [],
+   "sure": {"level": "documented", "why": "opens 1878"},
+   "src": ["s2"]
+  },
+  {
+   "id": "statue-of-erasmus",
+   "name": "Statue of Erasmus",
+   "kind": "statue",
+   "years": [1622, 1900],
+   "where": {"text": "city centre", "near": null, "metres": null, "bearing": null},
+   "size": {"width": null, "depth": null, "height": null, "text": null},
+   "made_of": null,
+   "look": "Statue by Hendrick de Keyser.",
+   "changes": [],
+   "sure": {"level": "documented", "why": "erected 1622"},
+   "src": ["s2"]
+  }
+ ],
+ "open": ["Who built the first houses at the mouth of the Rotte?", "How many people did Rotterdam's slave ships carry?"],
+ "sources": {
+  "s1": {"title": "Rotterdam (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Rotterdam"},
+  "s2": {"title": "Timeline of Rotterdam (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Timeline_of_Rotterdam"},
+  "s4": {"title": "Museum Boijmans Van Beuningen (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Museum_Boijmans_Van_Beuningen"},
+  "s6": {"title": "Maritime Museum Rotterdam (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Maritime_Museum_Rotterdam"},
+  "s9": {"title": "Scots International Church (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Scots_International_Church"},
+  "s11": {"title": "Rulers: Holy Roman Empire", "url": "https://www.wikidata.org/wiki/Q12548"},
+  "s12": {"title": "Rulers: Spanish Monarchy", "url": "https://www.wikidata.org/wiki/Q80702"},
+  "s13": {"title": "Rulers: Dutch Republic", "url": "https://www.wikidata.org/wiki/Q170072"},
+  "s14": {"title": "Rulers: France", "url": "https://www.wikidata.org/wiki/Q5373953"},
+  "s15": {"title": "Rulers: Kingdom of the Netherlands", "url": "https://www.wikidata.org/wiki/Q2045066"}
+ }
+}

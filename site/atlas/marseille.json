@@ -1,0 +1,435 @@
+{
+ "id": "marseille",
+ "name": "Marseille",
+ "at": [43.2964, 5.37],
+ "years": [-600, 1900],
+ "about": "A Mediterranean port founded by Greeks, later part of Provence and France.",
+ "eras": [
+  {
+   "years": [-600, -50],
+   "title": "Greek colony of Massalia, a trading city-state",
+   "state": "Massalia, governed by its wealthy citizens",
+   "leaders": null,
+   "known_people": [{"name": "Pytheas", "title": "Greek merchant and explorer", "years": null, "did": "Led a voyage into the Atlantic and far north.", "src": ["s1"]}],
+   "people": {
+    "count": [{"min": 50000, "max": 50000, "year": -350}],
+    "language": null,
+    "religion": "Greek cults, with temples of Apollo and of Artemis",
+    "food": null,
+    "clothes": null,
+    "work": "seaborne trade, wine export to inland Gaul, slaves for Rome",
+    "money": "silver drachmas stamped with the city's name",
+    "src": ["s2", "s1"]
+   },
+   "city": {"look": "A walled Greek town of about fifty hectares above its harbour.", "has": ["walls", "harbour", "temples"], "area_km2": null},
+   "standing": [],
+   "events": [
+    {"year": -600, "what": "About 600 BC: Colonists from Phocaea found Massalia.", "src": ["s2"]},
+    {"year": -218, "what": "About 218 BC: Massalia allies with Rome against Carthage and keeps its independence.", "src": ["s2"]},
+    {"year": -123, "what": "Threatened by Gallic tribes, the city takes Roman protection.", "src": ["s2"]}
+   ],
+   "src": ["s1"]
+  },
+  {
+   "years": [-49, 449],
+   "title": "A Greek-speaking city under Roman rule",
+   "state": "Roman Republic and Empire",
+   "leaders": [
+    {"name": "Augustus", "title": "Emperor", "years": [-27, 14], "did": null, "src": ["s11"]},
+    {"name": "Tiberius", "title": "Emperor", "years": [14, 37], "did": null, "src": ["s11"]},
+    {"name": "Caligula", "title": "Emperor", "years": [37, 41], "did": null, "src": ["s11"]},
+    {"name": "Claudius", "title": "Emperor", "years": [41, 54], "did": null, "src": ["s11"]},
+    {"name": "Nero", "title": "Emperor", "years": [54, 68], "did": null, "src": ["s11"]},
+    {"name": "Galba", "title": "Emperor", "years": [68, 69], "did": null, "src": ["s11"]},
+    {"name": "Vespasian", "title": "Emperor", "years": [69, 79], "did": null, "src": ["s11"]},
+    {"name": "Titus", "title": "Emperor", "years": [79, 81], "did": null, "src": ["s11"]},
+    {"name": "Domitian", "title": "Emperor", "years": [81, 96], "did": null, "src": ["s11"]},
+    {"name": "Nerva", "title": "Emperor", "years": [96, 98], "did": null, "src": ["s11"]},
+    {"name": "Trajan", "title": "Emperor", "years": [98, 117], "did": null, "src": ["s11"]},
+    {"name": "Hadrian", "title": "Emperor", "years": [117, 138], "did": null, "src": ["s11"]},
+    {"name": "Antoninus Pius", "title": "Emperor", "years": [138, 161], "did": null, "src": ["s11"]},
+    {"name": "Marcus Aurelius", "title": "Emperor", "years": [161, 180], "did": null, "src": ["s11"]},
+    {"name": "Commodus", "title": "Emperor", "years": [180, 192], "did": null, "src": ["s11"]},
+    {"name": "Pertinax", "title": "Emperor", "years": [192, 193], "did": null, "src": ["s11"]},
+    {"name": "Septimius Severus", "title": "Emperor", "years": [193, 211], "did": null, "src": ["s11"]},
+    {"name": "Caracalla", "title": "Emperor", "years": [211, 217], "did": null, "src": ["s11"]},
+    {"name": "Macrinus", "title": "Emperor", "years": [217, 218], "did": null, "src": ["s11"]},
+    {"name": "Elagabalus", "title": "Emperor", "years": [218, 222], "did": null, "src": ["s11"]},
+    {"name": "Severus Alexander", "title": "Emperor", "years": [222, 235], "did": null, "src": ["s11"]},
+    {"name": "Maximinus Thrax", "title": "Emperor", "years": [235, 238], "did": null, "src": ["s11"]},
+    {"name": "Gordian III", "title": "Emperor", "years": [238, 244], "did": null, "src": ["s11"]},
+    {"name": "Philip the Arab", "title": "Emperor", "years": [244, 249], "did": null, "src": ["s11"]},
+    {"name": "Decius", "title": "Emperor", "years": [249, 251], "did": null, "src": ["s11"]},
+    {"name": "Trebonianus Gallus", "title": "Emperor", "years": [251, 253], "did": null, "src": ["s11"]},
+    {"name": "Valerian", "title": "Emperor", "years": [253, 260], "did": null, "src": ["s11"]},
+    {"name": "Gallienus", "title": "Emperor", "years": [260, 268], "did": null, "src": ["s11"]},
+    {"name": "Claudius Gothicus", "title": "Emperor", "years": [268, 270], "did": null, "src": ["s11"]},
+    {"name": "Aurelian", "title": "Emperor", "years": [270, 275], "did": null, "src": ["s11"]},
+    {"name": "Tacitus", "title": "Emperor", "years": [275, 276], "did": null, "src": ["s11"]},
+    {"name": "Probus", "title": "Emperor", "years": [276, 282], "did": null, "src": ["s11"]},
+    {"name": "Carus", "title": "Emperor", "years": [282, 283], "did": null, "src": ["s11"]},
+    {"name": "Numerian", "title": "Emperor", "years": [283, 284], "did": null, "src": ["s11"]},
+    {"name": "Carinus", "title": "Emperor", "years": [284, 285], "did": null, "src": ["s11"]},
+    {"name": "Diocletian", "title": "Emperor", "years": [285, 305], "did": null, "src": ["s11"]},
+    {"name": "Constantius Chlorus", "title": "Emperor", "years": [305, 306], "did": null, "src": ["s11"]},
+    {"name": "Galerius", "title": "Emperor", "years": [306, 311], "did": null, "src": ["s11"]},
+    {"name": "Maxentius", "title": "Emperor", "years": [311, 312], "did": null, "src": ["s11"]},
+    {"name": "Constantine the Great", "title": "Emperor", "years": [312, 337], "did": null, "src": ["s11"]},
+    {"name": "Constantine II", "title": "Emperor", "years": [337, 340], "did": null, "src": ["s11"]},
+    {"name": "Constans", "title": "Emperor", "years": [340, 350], "did": null, "src": ["s11"]},
+    {"name": "Constantius II", "title": "Emperor", "years": [350, 361], "did": null, "src": ["s11"]},
+    {"name": "Julian", "title": "Emperor", "years": [361, 363], "did": null, "src": ["s11"]},
+    {"name": "Jovian", "title": "Emperor", "years": [363, 364], "did": null, "src": ["s11"]},
+    {"name": "Valentinian I", "title": "Emperor", "years": [364, 375], "did": null, "src": ["s11"]},
+    {"name": "Valens", "title": "Emperor", "years": [375, 378], "did": null, "src": ["s11"]},
+    {"name": "Gratian", "title": "Emperor", "years": [378, 383], "did": null, "src": ["s11"]},
+    {"name": "Valentinian II", "title": "Emperor", "years": [383, 392], "did": null, "src": ["s11"]},
+    {"name": "Theodosius I", "title": "Emperor", "years": [392, 395], "did": null, "src": ["s11"]},
+    {"name": "Honorius", "title": "Emperor", "years": [395, 423], "did": null, "src": ["s11"]},
+    {"name": "Valentinian III", "title": "Emperor", "years": [424, 455], "did": null, "src": ["s11"]}
+   ],
+   "known_people": null,
+   "people": {
+    "count": null,
+    "language": "Greek for a long time, even under Rome",
+    "religion": "Old cults, then Christianity, with catacombs and Roman martyrs",
+    "food": null,
+    "clothes": null,
+    "work": "maritime trade",
+    "money": null,
+    "src": ["s1", "s2"]
+   },
+   "city": {"look": "Forums and baths inside the old Greek walls.", "has": ["walls", "harbour", "forum", "baths"], "area_km2": null},
+   "standing": ["abbey-of-saint-victor"],
+   "events": [
+    {"year": -49, "what": "The city loses its independence to Caesar.", "src": ["s2"]},
+    {"year": -49, "what": "Caesar besieges the city after it closes its gates to him.", "src": ["s2"]}
+   ],
+   "src": ["s1"]
+  },
+  {
+   "years": [450, 949],
+   "title": "Visigoths, Franks and raids",
+   "state": "Visigoths, then Franks",
+   "leaders": [
+    {"name": "Valentinian III", "title": "Emperor", "years": [424, 455], "did": null, "src": ["s11"]},
+    {"name": "Avitus", "title": "Emperor", "years": [455, 456], "did": null, "src": ["s11"]},
+    {"name": "Majorian", "title": "Emperor", "years": [457, 461], "did": null, "src": ["s11"]},
+    {"name": "Libius Severus", "title": "Emperor", "years": [461, 465], "did": null, "src": ["s11"]},
+    {"name": "Anthemius", "title": "Emperor", "years": [467, 472], "did": null, "src": ["s11"]},
+    {"name": "Glycerius", "title": "Emperor", "years": [473, 474], "did": null, "src": ["s11"]},
+    {"name": "Julius Nepos", "title": "Emperor", "years": [474, 475], "did": null, "src": ["s11"]},
+    {"name": "Romulus Augustus", "title": "Emperor", "years": [475, 476], "did": null, "src": ["s11"]},
+    {"name": "Clovis I", "title": "King", "years": [481, 511], "did": null, "src": ["s12"]},
+    {"name": "Childeric II", "title": "King", "years": [662, 675], "did": null, "src": ["s12"]},
+    {"name": "Theuderic III", "title": "King", "years": [675, 691], "did": null, "src": ["s12"]},
+    {"name": "Clovis IV", "title": "King", "years": [691, 695], "did": null, "src": ["s12"]},
+    {"name": "Childebert III", "title": "King", "years": [695, 711], "did": null, "src": ["s12"]},
+    {"name": "Dagobert III", "title": "King", "years": [711, 715], "did": null, "src": ["s12"]},
+    {"name": "Chilperic II", "title": "King", "years": [715, 721], "did": null, "src": ["s12"]},
+    {"name": "Theuderic IV", "title": "King", "years": [721, 737], "did": null, "src": ["s12"]},
+    {"name": "Childeric III", "title": "King", "years": [743, 751], "did": null, "src": ["s12"]},
+    {"name": "Pepin the Short", "title": "King", "years": [751, 768], "did": null, "src": ["s12"]},
+    {"name": "Louis the Pious", "title": "King", "years": [814, 840], "did": null, "src": ["s12"]}
+   ],
+   "known_people": [
+    {"name": "John Cassian", "title": "Christian writer", "years": null, "did": "Part of the city's Christian intellectual life.", "src": ["s2"]},
+    {"name": "Salvian", "title": "Christian writer", "years": null, "did": "Part of the city's Christian intellectual life.", "src": ["s2"]},
+    {"name": "Maurontus", "title": "local duke", "years": null, "did": "Invited Arab forces in as allies against Charles Martel.", "src": ["s2"]}
+   ],
+   "people": {
+    "count": null,
+    "language": null,
+    "religion": "Christian",
+    "food": null,
+    "clothes": null,
+    "work": "maritime trade, much reduced after 739",
+    "money": null,
+    "src": ["s2"]
+   },
+   "city": {"look": "Ancient forums and baths still in use into the 7th century.", "has": ["walls", "harbour"], "area_km2": null},
+   "standing": ["abbey-of-saint-victor"],
+   "events": [
+    {"year": 450, "what": "In the 5th century: The city is an important Christian intellectual centre.", "src": ["s2"]},
+    {"year": 470, "what": "Euric's Visigoths take the town.", "src": ["s3"]},
+    {"year": 550, "what": "In the 6th century: A golden age as a major Mediterranean trading centre.", "src": ["s2"]},
+    {"year": 736, "what": "Umayyad Arab forces occupy the city as allies of duke Maurontus.", "src": ["s2"]},
+    {"year": 739, "what": "Charles Martel's armies punish the city and end its prosperity.", "src": ["s2"]},
+    {"year": 839, "what": "The town is sacked by Saracens.", "src": ["s3"]}
+   ],
+   "src": ["s1"]
+  },
+  {
+   "years": [950, 1480],
+   "title": "Recovery under Provence, self-rule, then Angevin control",
+   "state": "Counts of Provence",
+   "leaders": [
+    {"name": "René of Anjou", "title": "Count of Provence", "years": null, "did": ["Strengthened the fortifications in the mid-15th century."], "src": ["s2"]},
+    {"name": "Charles of Anjou", "title": "Count of Provence", "years": [1252, 1263], "did": ["Forced the city to surrender and quelled its revolt."], "src": ["s2"]}
+   ],
+   "known_people": null,
+   "people": {
+    "count": null,
+    "language": null,
+    "religion": "Christian, with the abbey of Saint Victor",
+    "food": null,
+    "clothes": null,
+    "work": "port trade",
+    "money": null,
+    "src": ["s8", "s2"]
+   },
+   "city": {"look": "A harbour town with rebuilt defences and a great abbey across the water.", "has": ["walls", "harbour", "abbey"], "area_km2": null},
+   "standing": ["abbey-of-saint-victor", "old-cathedral-of-la-major"],
+   "events": [
+    {"year": 950, "what": "In the 10th century: The city regains wealth and trade under the counts of Provence.", "src": ["s2"]},
+    {"year": 1212, "what": "The Confraternity of the Holy Spirit governs the city until 1218.", "src": ["s2"]},
+    {"year": 1250, "what": "Charles of Anjou returns and forces the city to surrender by 1252.", "src": ["s2"]},
+    {"year": 1348, "what": "Bubonic plague strikes, returning until 1361.", "src": ["s2"]},
+    {"year": 1423, "what": "The Aragonese sack and pillage the city.", "src": ["s2"]},
+    {"year": 1447, "what": "New city defences are built until 1453.", "src": ["s2"]}
+   ],
+   "src": ["s1"]
+  },
+  {
+   "years": [1481, 1659],
+   "title": "United with France, a rebellious port",
+   "state": "Kingdom of France",
+   "leaders": [
+    {"name": "Charles VIII of France", "title": "King", "years": [1483, 1498], "did": null, "src": ["s13"]},
+    {"name": "Louis XII of France", "title": "King", "years": [1498, 1515], "did": null, "src": ["s13"]},
+    {"name": "Francis I of France", "title": "King", "years": [1515, 1547], "did": null, "src": ["s13"]},
+    {"name": "Henry II of France", "title": "King", "years": [1547, 1559], "did": null, "src": ["s13"]},
+    {"name": "Francis II of France", "title": "King", "years": [1559, 1560], "did": null, "src": ["s13"]},
+    {"name": "Charles IX of France", "title": "King", "years": [1560, 1574], "did": null, "src": ["s13"]},
+    {"name": "Henry III of France", "title": "King", "years": [1574, 1589], "did": null, "src": ["s13"]},
+    {"name": "Henry IV of France", "title": "King", "years": [1589, 1610], "did": null, "src": ["s13"]},
+    {"name": "Louis XIII of France", "title": "King", "years": [1610, 1643], "did": null, "src": ["s13"]},
+    {"name": "Louis XIV of France", "title": "King", "years": [1643, 1715], "did": null, "src": ["s13"]}
+   ],
+   "known_people": [{"name": "Thomas le Fournier", "title": "monk of Saint Victor", "years": null, "did": "Studied at the abbey and left many manuscripts.", "src": ["s8"]}],
+   "people": {
+    "count": null,
+    "language": null,
+    "religion": "Christian",
+    "food": null,
+    "clothes": null,
+    "work": "port trade, naval fleet, Iranian silk trade of Armenian merchants",
+    "money": null,
+    "src": ["s3", "s1"]
+   },
+   "city": {"look": "A walled port with island fort and new churches.", "has": ["walls", "harbour", "hospital"], "area_km2": null},
+   "standing": ["abbey-of-saint-victor", "old-cathedral-of-la-major"],
+   "events": [
+    {"year": 1481, "what": "The city is united with Provence, soon joining France.", "src": ["s2"]},
+    {"year": 1524, "what": "Francis I's forces besiege the town.", "src": ["s3"]},
+    {"year": 1550, "what": "In the 16th century: Armenian merchants greatly increase the Iranian silk trade.", "src": ["s1"]},
+    {"year": 1593, "what": "The Hôtel-Dieu hospital is founded.", "src": ["s3"]}
+   ],
+   "src": ["s1"]
+  },
+  {
+   "years": [1660, 1788],
+   "title": "Royal forts, free port, plague and growth",
+   "state": "Kingdom of France",
+   "leaders": [
+    {"name": "Louis XIV of France", "title": "King", "years": [1643, 1715], "did": null, "src": ["s13"]},
+    {"name": "Louis XV of France", "title": "King", "years": [1715, 1774], "did": null, "src": ["s13"]},
+    {"name": "Louis XVI of France", "title": "King", "years": [1774, 1792], "did": null, "src": ["s13"]}
+   ],
+   "known_people": [
+    {"name": "Jean-Baptiste Grosson", "title": "royal notary", "years": null, "did": "Wrote the city's historical almanac from 1770 to 1791.", "src": ["s2"]},
+    {"name": "Pierre Demours", "title": "physician", "years": [1702, 1795], "did": "A physician from the city.", "src": ["s1"]}
+   ],
+   "people": {
+    "count": null,
+    "language": null,
+    "religion": "Christian",
+    "food": "navette biscuits, baked at one shop from 1781",
+    "clothes": null,
+    "work": "port trade, leading military port, card making",
+    "money": null,
+    "src": ["s3", "s1", "s2"]
+   },
+   "city": {"look": "Two royal forts at the mouth of the Old Port.", "has": ["harbour", "forts", "theatre", "observatory"], "area_km2": null},
+   "standing": ["abbey-of-saint-victor", "old-cathedral-of-la-major", "fort-saint-jean", "hotel-de-ville"],
+   "events": [
+    {"year": 1660, "what": "Louis XIV builds Forts Saint-Jean and Saint-Nicolas.", "src": ["s3"]},
+    {"year": 1660, "what": "Louis XIV takes the city after a rebellion.", "src": ["s3"]},
+    {"year": 1669, "what": "Marseille becomes a free port.", "src": ["s1"]},
+    {"year": 1673, "what": "The Hôtel de Ville is completed.", "src": ["s2"]},
+    {"year": 1720, "what": "The Great Plague takes a large part of the population.", "src": ["s2"]},
+    {"year": 1726, "what": "An Academy of Science is established.", "src": ["s3"]}
+   ],
+   "src": ["s1"]
+  },
+  {
+   "years": [1789, 1900],
+   "title": "Revolution, then an industrial and colonial port",
+   "state": "France",
+   "leaders": [
+    {"name": "Louis XVI of France", "title": "King", "years": [1774, 1792], "did": null, "src": ["s13"]},
+    {"name": "Napoleon", "title": "Emperor", "years": [1804, 1814], "did": null, "src": ["s14"]},
+    {"name": "Louis XVIII of France", "title": "King", "years": [1814, 1824], "did": null, "src": ["s14"]},
+    {"name": "Charles X of France", "title": "King", "years": [1824, 1830], "did": null, "src": ["s14"]},
+    {"name": "Louis-Philippe I", "title": "King", "years": [1830, 1848], "did": null, "src": ["s14"]},
+    {"name": "Napoleon III", "title": "President", "years": [1848, 1852], "did": null, "src": ["s14"]},
+    {"name": "Napoleon III", "title": "Emperor", "years": [1852, 1870], "did": null, "src": ["s14"]},
+    {"name": "Louis Jules Trochu", "title": "President", "years": [1870, 1871], "did": null, "src": ["s14"]},
+    {"name": "Adolphe Thiers", "title": "President", "years": [1871, 1873], "did": null, "src": ["s14"]},
+    {"name": "Patrice de MacMahon", "title": "President", "years": [1873, 1879], "did": null, "src": ["s14"]},
+    {"name": "Jules Grévy", "title": "President", "years": [1879, 1887], "did": null, "src": ["s14"]},
+    {"name": "Sadi Carnot", "title": "President", "years": [1887, 1894], "did": null, "src": ["s14"]},
+    {"name": "Jean Casimir-Perier", "title": "President", "years": [1894, 1895], "did": null, "src": ["s14"]},
+    {"name": "Félix Faure", "title": "President", "years": [1895, 1899], "did": null, "src": ["s14"]},
+    {"name": "Émile Loubet", "title": "President", "years": [1899, 1900], "did": null, "src": ["s14"]}
+   ],
+   "known_people": [
+    {"name": "Charles de Mazenod", "title": "bishop of Marseille", "years": [1782, 1861], "did": "Founded the Missionary Oblates of Mary Immaculate.", "src": ["s1"]},
+    {"name": "Joseph Autran", "title": "poet", "years": [1813, 1877], "did": "A poet from the city.", "src": ["s1"]},
+    {
+     "name": "Jean-Baptiste Jaubert",
+     "title": "physician and ornithologist",
+     "years": [1826, 1884],
+     "did": "Physician and student of birds from the city.",
+     "src": ["s1"]
+    },
+    {"name": "Jean-Baptiste Eyriès", "title": "geographer and translator", "years": [1767, 1846], "did": "A geographer and author from the city.", "src": ["s1"]},
+    {"name": "Honoré Daumier", "title": "born in the city", "years": null, "did": "Born here in 1808.", "src": ["s3"]},
+    {
+     "name": "Henri-Jacques Espérandieu",
+     "title": "architect",
+     "years": [1829, 1874],
+     "did": "Built the new cathedral, Notre-Dame de la Garde and Palais Longchamp.",
+     "src": ["s7"]
+    }
+   ],
+   "people": {
+    "count": [{"min": 96413, "max": 96413, "year": 1800}, {"min": 148597, "max": 148597, "year": 1836}, {"min": 300131, "max": 300131, "year": 1866}],
+    "language": null,
+    "religion": "Catholic, with a Great Synagogue from 1863",
+    "food": "fish from the local catch",
+    "clothes": null,
+    "work": "port trade, manufacturing, trade with Algeria",
+    "money": null,
+    "src": ["s3", "s1", "s2"]
+   },
+   "city": {"look": "A large industrial port with docks and new domed churches.", "has": ["harbour", "docks", "theatre", "courthouse", "synagogue"], "area_km2": null},
+   "standing": ["abbey-of-saint-victor", "old-cathedral-of-la-major", "new-cathedral-of-la-major", "fort-saint-jean", "hotel-de-ville", "alcazar", "palais-longchamp"],
+   "events": [
+    {"year": 1792, "what": "Volunteers march to Paris singing what became La Marseillaise.", "src": ["s2"]},
+    {"year": 1849, "what": "The Canal de Marseille opens.", "src": ["s3"]},
+    {"year": 1853, "what": "The Joliette dock is built.", "src": ["s3"]},
+    {"year": 1869, "what": "The Suez Canal opens and boosts maritime trade.", "src": ["s2"]},
+    {"year": 1900, "what": "Marseille is one of Europe's busiest ports.", "src": ["s1"]}
+   ],
+   "src": ["s1"]
+  }
+ ],
+ "places": [
+  {
+   "id": "abbey-of-saint-victor",
+   "name": "Abbey of Saint Victor",
+   "kind": "abbey",
+   "years": [415, 1900],
+   "where": {"text": "near the Old Port", "near": "center", "metres": 766, "bearing": 208},
+   "size": {"width": null, "depth": null, "height": null, "text": null},
+   "made_of": null,
+   "look": "an old abbey, rebuilt in the 14th century",
+   "changes": [{"year": 1365, "what": "The abbey building is constructed anew.", "src": ["s3"]}],
+   "sure": {"level": "partly", "why": "founding year approximate"},
+   "src": ["s3"]
+  },
+  {
+   "id": "old-cathedral-of-la-major",
+   "name": "Old Cathedral of La Major",
+   "kind": "church",
+   "years": [1150, 1900],
+   "where": {"text": "by the harbour", "near": "center", "metres": 546, "bearing": 312},
+   "size": {"width": null, "depth": null, "height": null, "text": null},
+   "made_of": null,
+   "look": "simple Romanesque church",
+   "changes": [],
+   "sure": {"level": "partly", "why": "two bays demolished in the 1850s"},
+   "src": ["s7"]
+  },
+  {
+   "id": "new-cathedral-of-la-major",
+   "name": "New Cathedral of La Major",
+   "kind": "cathedral",
+   "years": [1852, 1900],
+   "where": {"text": "beside the old cathedral", "near": "center", "metres": 546, "bearing": 312},
+   "size": {"width": null, "depth": 142, "height": 70, "text": null},
+   "made_of": null,
+   "look": "large Romanesque-Byzantine church with domes",
+   "changes": [{"year": 1896, "what": "The new cathedral is completed.", "src": ["s7"]}],
+   "sure": {"level": "documented", "why": "foundation and completion years given"},
+   "src": ["s7"]
+  },
+  {
+   "id": "fort-saint-jean",
+   "name": "Fort Saint-Jean",
+   "kind": "fort",
+   "years": [1660, 1900],
+   "where": {"text": "entrance of the Old Port", "near": "center", "metres": 667, "bearing": 259},
+   "size": {"width": null, "depth": null, "height": null, "text": null},
+   "made_of": null,
+   "look": "royal fort guarding the harbour mouth",
+   "changes": [],
+   "sure": {"level": "documented", "why": "built by Louis XIV"},
+   "src": ["s6"]
+  },
+  {
+   "id": "hotel-de-ville",
+   "name": "Hôtel de Ville",
+   "kind": "town hall",
+   "years": [1673, 1900],
+   "where": {"text": "by the Old Port", "near": "center", "metres": 0, "bearing": 0},
+   "size": {"width": null, "depth": null, "height": null, "text": null},
+   "made_of": null,
+   "look": "baroque city hall",
+   "changes": [],
+   "sure": {"level": "documented", "why": "completion year given"},
+   "src": ["s2"]
+  },
+  {
+   "id": "alcazar",
+   "name": "Alcazar",
+   "kind": "theatre",
+   "years": [1857, 1900],
+   "where": {"text": "Cours Belsunce", "near": "center", "metres": 609, "bearing": 63},
+   "size": {"width": null, "depth": null, "height": null, "text": null},
+   "made_of": null,
+   "look": "popular music hall",
+   "changes": [],
+   "sure": {"level": "partly", "why": "end year assumed"},
+   "src": ["s5"]
+  },
+  {
+   "id": "palais-longchamp",
+   "name": "Palais Longchamp",
+   "kind": "palace",
+   "years": [1869, 1900],
+   "where": {"text": "Parc Longchamp", "near": null, "metres": null, "bearing": null},
+   "size": {"width": null, "depth": null, "height": null, "text": null},
+   "made_of": null,
+   "look": "monumental 19th-century palace",
+   "changes": [],
+   "sure": {"level": "documented", "why": "completion year given"},
+   "src": ["s3"]
+  }
+ ],
+ "open": ["How many people lived in the city during the early medieval centuries?", "Where exactly did the Greek temples of Apollo and Artemis stand?"],
+ "sources": {
+  "s1": {"title": "Marseille (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Marseille"},
+  "s2": {"title": "History of Marseille (Wikipedia)", "url": "https://en.wikipedia.org/wiki/History_of_Marseille"},
+  "s3": {"title": "Timeline of Marseille (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Timeline_of_Marseille"},
+  "s5": {"title": "Alcazar (Marseille) (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Alcazar_(Marseille)"},
+  "s6": {"title": "Fort Saint-Jean (Marseille) (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Fort_Saint-Jean_(Marseille)"},
+  "s7": {"title": "Marseille Cathedral (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Marseille_Cathedral"},
+  "s8": {"title": "Abbey of St Victor, Marseille (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Abbey_of_St_Victor,_Marseille"},
+  "s11": {"title": "Rulers: Roman Empire", "url": "https://www.wikidata.org/wiki/Q2277"},
+  "s12": {"title": "Rulers: Frankish Kingdom", "url": "https://www.wikidata.org/wiki/Q146246"},
+  "s13": {"title": "Rulers: Kingdom of France", "url": "https://www.wikidata.org/wiki/Q70972"},
+  "s14": {"title": "Rulers: France", "url": "https://www.wikidata.org/wiki/Q5373953"}
+ }
+}

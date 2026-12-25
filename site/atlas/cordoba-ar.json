@@ -1,0 +1,252 @@
+{
+ "id": "cordoba-ar",
+ "name": "Córdoba",
+ "at": [-31.4167, -64.1833],
+ "years": [1573, 1900],
+ "about": "City on the Suquia River founded by the Spanish in 1573, known for its old university.",
+ "eras": [
+  {
+   "years": [1573, 1598],
+   "title": "Founded and moved across the river",
+   "state": "Spanish Viceroyalty of Peru",
+   "leaders": null,
+   "known_people": [
+    {
+     "name": "Jeronimo Luis de Cabrera",
+     "title": "Spanish conquistador",
+     "years": null,
+     "did": "Founded the city in 1573 and named it after Cordoba in Spain.",
+     "src": ["s1"]
+    },
+    {"name": "Francisco de Toledo", "title": "Viceroy of Peru", "years": null, "did": "Charged Cabrera in 1570 with founding a settlement in the region.", "src": ["s1"]}
+   ],
+   "people": {
+    "count": [{"min": 100, "max": 100, "year": 1573}],
+    "language": null,
+    "religion": "Catholic.",
+    "food": null,
+    "clothes": null,
+    "work": null,
+    "money": null,
+    "src": ["s1", "s2"]
+   },
+   "city": {"look": "A small new settlement by the river.", "has": ["river", "church"], "area_km2": null},
+   "standing": ["cathedral"],
+   "events": [
+    {"year": 1573, "what": "Jeronimo Luis de Cabrera founds the settlement with an expedition of one hundred men.", "src": ["s1"]},
+    {"year": 1577, "what": "After attacks by the native people the settlement moves to the other bank of the Suquia River.", "src": ["s1"]},
+    {"year": 1582, "what": "The church of Our Lady of the Assumption is begun.", "src": ["s2"]}
+   ],
+   "src": ["s1", "s2"]
+  },
+  {
+   "years": [1599, 1766],
+   "title": "Jesuit college town",
+   "state": "Spanish Viceroyalty of Peru",
+   "leaders": null,
+   "known_people": [
+    {
+     "name": "Gregorio Ferreira",
+     "title": "master builder",
+     "years": null,
+     "did": "With the stonemason Juan Rodriguez took on the cathedral in 1598 and after.",
+     "src": ["s2"]
+    },
+    {"name": "Andrea Bianchi", "title": "architect", "years": null, "did": "Designed and completed the cathedral facade in 1729.", "src": ["s2"]},
+    {"name": "Vicente Munoz", "title": "Franciscan friar", "years": null, "did": "Designed and directed the dome of the cathedral in 1758.", "src": ["s2"]},
+    {"name": "Mateo Dominguez", "title": "carpenter", "years": null, "did": "Made the roof framework of the cathedral from 1601.", "src": ["s2"]}
+   ],
+   "people": {
+    "count": [{"min": 22000, "max": 22000, "year": 1760}],
+    "language": null,
+    "religion": "Catholic; Jesuit college, church and university.",
+    "food": null,
+    "clothes": null,
+    "work": "Teaching, church building and farming on Jesuit estates.",
+    "money": null,
+    "src": ["s1", "s2"]
+   },
+   "city": {"look": "A colonial town of churches, cloisters and a university.", "has": ["cathedral", "university", "college", "jesuit church"], "area_km2": null},
+   "standing": ["cathedral", "jesuit-church", "university", "monserrat"],
+   "events": [
+    {"year": 1599, "what": "The Jesuits arrive.", "src": ["s1"]},
+    {"year": 1613, "what": "The Jesuit college becomes the University of Cordoba.", "src": ["s1"]},
+    {"year": 1640, "what": "Building of the Jesuit church begins; it lasts until 1671.", "src": ["s1"]},
+    {"year": 1706, "what": "The cathedral is consecrated.", "src": ["s2"]},
+    {"year": 1758, "what": "The cathedral is practically finished, with its great dome and portico.", "src": ["s2"]}
+   ],
+   "src": ["s1", "s2"]
+  },
+  {
+   "years": [1767, 1809],
+   "title": "Jesuits expelled; seat of an intendancy",
+   "state": "Spanish Empire",
+   "leaders": null,
+   "known_people": null,
+   "people": {"count": null, "language": null, "religion": "Catholic.", "food": null, "clothes": null, "work": null, "money": null, "src": ["s1", "s2"]},
+   "city": {"look": "A provincial capital round its cathedral and university.", "has": ["cathedral", "university", "college"], "area_km2": null},
+   "standing": ["cathedral", "jesuit-church", "university", "monserrat"],
+   "events": [
+    {"year": 1767, "what": "A royal decree expels the Jesuits.", "src": ["s1"]},
+    {"year": 1776, "what": "Cordoba passes to the new Viceroyalty of the Rio de la Plata.", "src": ["s1"]},
+    {"year": 1785, "what": "The city heads the Government Intendancy of Cordoba.", "src": ["s1"]},
+    {"year": 1787, "what": "The two large bell towers of the cathedral are finished.", "src": ["s2"]}
+   ],
+   "src": ["s1", "s2"]
+  },
+  {
+   "years": [1810, 1851],
+   "title": "Independence and the age of caudillos",
+   "state": "Argentina",
+   "leaders": [{"name": "Juan Bautista Bustos", "title": "governor", "years": null, "did": "Led the province in the 1820s.", "src": ["s1"]}],
+   "known_people": [
+    {"name": "Juan Bautista Bustos", "title": "governor", "years": null, "did": "Governed in the 1820s and repelled an invasion in 1821.", "src": ["s1"]},
+    {"name": "Jose Maria Paz", "title": "general", "years": null, "did": "First the ally and later the enemy of Bustos.", "src": ["s1"]}
+   ],
+   "people": {
+    "count": [{"min": 11552, "max": 11552, "year": 1822}],
+    "language": null,
+    "religion": "Catholic.",
+    "food": null,
+    "clothes": null,
+    "work": null,
+    "money": null,
+    "src": ["s1"]
+   },
+   "city": {"look": "A provincial capital in a time of civil strife.", "has": ["cathedral", "university"], "area_km2": null},
+   "standing": ["cathedral", "jesuit-church", "university", "monserrat"],
+   "events": [
+    {"year": 1820, "what": "Juan Bautista Bustos, an officer of the Army of the North, takes a leading part as governor.", "src": ["s1"]},
+    {"year": 1821, "what": "Bustos repels an invasion by Francisco Ramirez and Jose Miguel Carrera.", "src": ["s1"]},
+    {"year": 1822, "what": "A census counts 11,552 people.", "src": ["s1"]}
+   ],
+   "src": ["s1"]
+  },
+  {
+   "years": [1852, 1900],
+   "title": "Railways, exports and new buildings",
+   "state": "Argentina",
+   "leaders": [
+    {"name": "Justo José de Urquiza", "title": "President", "years": [1854, 1860], "did": null, "src": ["s4"]},
+    {"name": "Santiago Derqui", "title": "President", "years": [1860, 1861], "did": null, "src": ["s4"]},
+    {"name": "Bartolomé Mitre", "title": "President", "years": [1862, 1868], "did": null, "src": ["s4"]},
+    {"name": "Domingo Faustino Sarmiento", "title": "President", "years": [1868, 1874], "did": null, "src": ["s4"]},
+    {"name": "Nicolás Avellaneda", "title": "President", "years": [1874, 1880], "did": null, "src": ["s4"]},
+    {"name": "Julio Argentino Roca", "title": "President", "years": [1880, 1886], "did": null, "src": ["s4"]},
+    {"name": "Miguel Ángel Juárez Celman", "title": "President", "years": [1886, 1890], "did": null, "src": ["s4"]},
+    {"name": "Carlos Pellegrini", "title": "President", "years": [1890, 1892], "did": null, "src": ["s4"]},
+    {"name": "Luis Sáenz-Peña", "title": "President", "years": [1892, 1895], "did": null, "src": ["s4"]},
+    {"name": "José Evaristo Uriburu", "title": "President", "years": [1895, 1898], "did": null, "src": ["s4"]},
+    {"name": "Julio Argentino Roca", "title": "President", "years": [1898, 1900], "did": null, "src": ["s4"]}
+   ],
+   "known_people": [
+    {"name": "Ramon J. Carcano", "title": "provincial justice minister", "years": null, "did": "Proposed the city concert hall and chose its architect.", "src": ["s3"]},
+    {"name": "Ambrosio Olmos", "title": "governor", "years": null, "did": "Received the proposal for the theatre in 1887.", "src": ["s3"]},
+    {"name": "Francesco Tamburini", "title": "architect", "years": null, "did": "Designed the theatre.", "src": ["s3"]}
+   ],
+   "people": {
+    "count": null,
+    "language": null,
+    "religion": "Catholic.",
+    "food": "Meat and cereals were the main products of the export economy.",
+    "clothes": null,
+    "work": "Processing leather, meat and wool; railway work.",
+    "money": null,
+    "src": ["s1", "s2", "s3"],
+    "wider": ["food"]
+   },
+   "city": {"look": "A growing city with railways, a new theatre and a clock on the cathedral tower.", "has": ["cathedral", "university", "theatre", "railway"], "area_km2": null},
+   "standing": ["cathedral", "jesuit-church", "university", "monserrat", "theatre"],
+   "events": [
+    {"year": 1853, "what": "The Jesuits return to the Americas and their Cordoba foundations.", "src": ["s1"]},
+    {"year": 1887, "what": "Carcano proposes a concert hall to Governor Olmos.", "src": ["s3"]},
+    {"year": 1891, "what": "The theatre opens as the Rivera Indarte Theatre.", "src": ["s3"]},
+    {"year": 1893, "what": "A provincial law fixes the limits of the city.", "src": ["s1"]}
+   ],
+   "src": ["s1", "s2", "s3"]
+  }
+ ],
+ "places": [
+  {
+   "id": "cathedral",
+   "name": "Our Lady of the Assumption Cathedral",
+   "kind": "cathedral",
+   "years": [1582, 1900],
+   "where": {"text": "Beside the main square", "near": "center", "metres": 133, "bearing": 270},
+   "size": {"width": null, "depth": null, "height": null, "text": "The source gives no size."},
+   "made_of": ["stone", "brick", "lime"],
+   "look": "A stone, brick and lime church with a great dome, a portico with a wide stair and two bell towers.",
+   "changes": [
+    {"year": 1706, "what": "Consecrated.", "src": ["s2"]},
+    {"year": 1729, "what": "Facade completed.", "src": ["s2"]},
+    {"year": 1758, "what": "Dome and naves practically finished.", "src": ["s2"]},
+    {"year": 1787, "what": "Bell towers finished.", "src": ["s2"]}
+   ],
+   "sure": {"level": "documented", "why": "named and dated in the source"},
+   "src": ["s2"]
+  },
+  {
+   "id": "jesuit-church",
+   "name": "Church of the Society of Jesus",
+   "kind": "church",
+   "years": [1671, 1900],
+   "where": {"text": "Jesuit Block", "near": null, "metres": null, "bearing": null},
+   "size": {"width": null, "depth": null, "height": null, "text": "The source gives no size."},
+   "made_of": ["adobe", "stone", "wood"],
+   "look": "A church of adobe and stone with a wooden ceiling made with indigenous techniques.",
+   "changes": [],
+   "sure": {"level": "documented", "why": "built 1640 to 1671 according to the city page"},
+   "src": ["s1"]
+  },
+  {
+   "id": "university",
+   "name": "University of Cordoba",
+   "kind": "university",
+   "years": [1613, 1900],
+   "where": {"text": "Jesuit Block", "near": null, "metres": null, "bearing": null},
+   "size": {"width": null, "depth": null, "height": null, "text": "The source gives no size."},
+   "made_of": null,
+   "look": "Colonial university campus with cloisters in the Jesuit Block.",
+   "changes": [],
+   "sure": {"level": "documented", "why": "founded in 1613; the present buildings date from the 17th century"},
+   "src": ["s1"]
+  },
+  {
+   "id": "monserrat",
+   "name": "Colegio Nacional de Monserrat",
+   "kind": "school",
+   "years": [1699, 1900],
+   "where": {"text": "Jesuit Block", "near": null, "metres": null, "bearing": null},
+   "size": {"width": null, "depth": null, "height": null, "text": "The source gives no size."},
+   "made_of": null,
+   "look": "A college with cloisters and residences in the Jesuit Block.",
+   "changes": [],
+   "sure": {"level": "estimated", "why": "the source dates the block to the 17th century; the start year is that century's end"},
+   "src": ["s1"]
+  },
+  {
+   "id": "theatre",
+   "name": "Rivera Indarte Theatre (Teatro del Libertador)",
+   "kind": "theatre",
+   "years": [1891, 1900],
+   "where": {"text": "On the Broad Street", "near": "center", "metres": 510, "bearing": 237},
+   "size": {"width": null, "depth": null, "height": null, "text": "Designed for 1,000 spectators."},
+   "made_of": null,
+   "look": "An Italianate theatre with facade reliefs and a quadriga, for 1,000 spectators.",
+   "changes": [],
+   "sure": {"level": "documented", "why": "named and dated in the source"},
+   "src": ["s3"]
+  }
+ ],
+ "open": [
+  "What was the size of the cathedral, the Jesuit church and the college?",
+  "How did ordinary people dress and what money did they use?",
+  "What did the cabildo building look like before 1900?"
+ ],
+ "sources": {
+  "s1": {"title": "Córdoba, Argentina (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Córdoba,_Argentina"},
+  "s2": {"title": "Cathedral of Córdoba, Argentina (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Cathedral_of_Córdoba,_Argentina"},
+  "s3": {"title": "Teatro del Libertador General San Martín (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Teatro_del_Libertador_General_San_Martín"},
+  "s4": {"title": "Rulers: Argentina", "url": "https://www.wikidata.org/wiki/Q414"}
+ }
+}

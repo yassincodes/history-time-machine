@@ -1,0 +1,490 @@
+{
+ "id": "jaffa",
+ "name": "Jaffa",
+ "at": [32.0522, 34.7531],
+ "years": [-1800, 1900],
+ "about": "Old port on a sandstone ridge of the eastern Mediterranean coast, used for thousands of years as a landing place. In the 19th century it grew again and exported oranges.",
+ "eras": [
+  {
+   "years": [-1800, -1151],
+   "title": "Canaanite harbour and Egyptian stronghold",
+   "state": "Local rulers, then New Kingdom Egypt",
+   "leaders": null,
+   "known_people": [
+    {"name": "Thutmose III", "title": "pharaoh", "years": null, "did": "Lists Jaffa among the cities he conquered.", "src": ["s1"]},
+    {"name": "Djehuty", "title": "Egyptian general", "years": null, "did": "In a folk-like tale, took the city with soldiers hidden in sacks.", "src": ["s1"]}
+   ],
+   "people": {
+    "count": null,
+    "language": null,
+    "religion": null,
+    "food": "Wheat was supplied to the city from the royal estate at Aphek.",
+    "clothes": null,
+    "work": "Sea trade, shown by Cypriot pottery and Egyptian scarabs.",
+    "money": null,
+    "src": ["s1"]
+   },
+   "city": {"look": "A fortified town with a great gate on a sandstone ridge 40 m high above the sea.", "has": ["walls", "gate", "temple", "harbour"], "area_km2": null},
+   "standing": ["ramesses-gate", "lion-temple"],
+   "events": [
+    {"year": -1800, "what": "The earliest remains of an actual settlement date to about the 18th century BC.", "src": ["s1"]},
+    {"year": -1450, "what": "About the 15th century BC Jaffa comes under Egyptian control.", "src": ["s1"]},
+    {"year": -1350, "what": "The Amarna letters show the city was strategically important.", "src": ["s1"]}
+   ],
+   "src": ["s1"]
+  },
+  {
+   "years": [-1150, -539],
+   "title": "Philistine, Assyrian and Babylonian times",
+   "state": "Philistine Ashkelon, then Assyria and Babylon",
+   "leaders": null,
+   "known_people": [
+    {"name": "Sennacherib", "title": "king of Assyria", "years": null, "did": "Recorded that he conquered the city.", "src": ["s1"]},
+    {"name": "Sidqa", "title": "Philistine king of Ashkelon", "years": null, "did": "Held Jaffa until the Assyrians took it.", "src": ["s1"]}
+   ],
+   "people": {"count": null, "language": null, "religion": null, "food": null, "clothes": null, "work": null, "money": null, "src": ["s1"]},
+   "city": {"look": "Finds are thin; a farmstead stood on the mound in the 8th century BC.", "has": null, "area_km2": null},
+   "standing": [],
+   "events": [{"year": -700, "what": "In the late 8th century BC Sennacherib records taking Jaffa from the king of Ashkelon.", "src": ["s1"]}],
+   "src": ["s1"]
+  },
+  {
+   "years": [-538, -40],
+   "title": "Port under Persians, Greeks and Hasmoneans",
+   "state": "Persians and Sidon, then Ptolemies, Seleucids and Hasmoneans",
+   "leaders": [
+    {"name": "Cyrus the Great", "title": "King of Kings", "years": [-559, -530], "did": null, "src": ["s7"]},
+    {"name": "Cambyses II", "title": "King of Kings", "years": [-530, -522], "did": null, "src": ["s7"]},
+    {"name": "Darius I", "title": "King of Kings", "years": [-522, -486], "did": null, "src": ["s7"]},
+    {"name": "Xerxes I", "title": "King of Kings", "years": [-486, -465], "did": null, "src": ["s7"]},
+    {"name": "Artaxerxes I (Ardashir I)", "title": "King of Kings", "years": [-465, -424], "did": null, "src": ["s7"]},
+    {"name": "Darius II", "title": "King of Kings", "years": [-424, -404], "did": null, "src": ["s7"]},
+    {"name": "Artaxerxes II (Ardashir II)", "title": "King of Kings", "years": [-404, -358], "did": null, "src": ["s7"]},
+    {"name": "Artaxerxes III (Ardashir III)", "title": "King of Kings", "years": [-358, -338], "did": null, "src": ["s7"]},
+    {"name": "Artaxerxes IV", "title": "King of Kings", "years": [-338, -336], "did": null, "src": ["s7"]},
+    {"name": "Darius III", "title": "King of Kings", "years": [-336, -330], "did": null, "src": ["s7"]},
+    {"name": "Alexander the Great", "title": "King", "years": [-331, -323], "did": null, "src": ["s8"]},
+    {"name": "Philip III", "title": "King", "years": [-323, -317], "did": null, "src": ["s8"]},
+    {"name": "Alexander IV", "title": "King", "years": [-317, -305], "did": null, "src": ["s8"]},
+    {"name": "Antiochus III", "title": "King", "years": [-223, -187], "did": null, "src": ["s9"]},
+    {"name": "Seleucus IV", "title": "King", "years": [-187, -175], "did": null, "src": ["s9"]},
+    {"name": "Antiochus IV", "title": "King", "years": [-175, -164], "did": null, "src": ["s9"]},
+    {"name": "Antiochus V", "title": "King", "years": [-164, -162], "did": null, "src": ["s9"]},
+    {"name": "Demetrius I", "title": "King", "years": [-162, -150], "did": null, "src": ["s9"]},
+    {"name": "Alexander Balas", "title": "King", "years": [-150, -145], "did": null, "src": ["s9"]},
+    {"name": "Demetrius II", "title": "King", "years": [-145, -138], "did": null, "src": ["s9"]},
+    {"name": "Aristobulus I", "title": "King", "years": [-104, -103], "did": null, "src": ["s10"]},
+    {"name": "Alexander Jannaeus", "title": "King", "years": [-103, -76], "did": null, "src": ["s10"]},
+    {"name": "Salome Alexandra", "title": "Queen", "years": [-76, -67], "did": null, "src": ["s10"]},
+    {"name": "Aristobulus II", "title": "King", "years": [-67, -63], "did": null, "src": ["s10"]},
+    {"name": "Hyrcanus II", "title": "King", "years": [-63, -40], "did": null, "src": ["s10"]},
+    {"name": "Antigonus II", "title": "King", "years": [-40, -37], "did": null, "src": ["s10"]}
+   ],
+   "known_people": [
+    {"name": "Eshmunazar II", "title": "king of Sidon", "years": null, "did": "His sarcophagus records that Jaffa was awarded to Sidon.", "src": ["s1"]},
+    {"name": "Jonathan Apphus", "title": "Hasmonean leader", "years": null, "did": "Drove the Seleucid garrison out.", "src": ["s1"]},
+    {"name": "Simon Thassi", "title": "Hasmonean leader", "years": null, "did": "Garrisoned and fortified the city.", "src": ["s1"]},
+    {"name": "Alexander Jannaeus", "title": "Hasmonean king", "years": null, "did": "Ruled it as one of the coastal cities under Jewish control.", "src": ["s1"]}
+   ],
+   "people": {
+    "count": null,
+    "language": null,
+    "religion": "Jews and non-Jews lived in the city.",
+    "food": null,
+    "clothes": null,
+    "work": "The main port of Judaea under the Hasmoneans.",
+    "money": "A Ptolemaic mint worked here in the 3rd century BC; coin hoards are found.",
+    "src": ["s1"]
+   },
+   "city": {"look": "A fortified, hellenised port town.", "has": ["walls", "harbour", "mint", "tombs"], "area_km2": null},
+   "standing": [],
+   "events": [
+    {"year": -315, "what": "Antigonus captures Jaffa.", "src": ["s1"]},
+    {"year": -312, "what": "Ptolemy I destroys it; it is later resettled.", "src": ["s1"]},
+    {"year": -143, "what": "Simon Thassi garrisons and fortifies the city and expels non-Jews.", "src": ["s1"]}
+   ],
+   "src": ["s1"]
+  },
+  {
+   "years": [-39, 635],
+   "title": "Roman and Byzantine Joppa",
+   "state": "Herod, then Rome and Byzantium",
+   "leaders": null,
+   "known_people": [
+    {"name": "Herod", "title": "king of Judaea", "years": null, "did": "Took the city and had it confirmed to him.", "src": ["s1"]},
+    {"name": "Strabo", "title": "Greek geographer", "years": null, "did": "Wrote that Jerusalem could be seen from Jaffa.", "src": ["s1"]},
+    {"name": "Peter", "title": "apostle", "years": null, "did": "The New Testament places a miracle and a vision of his in the city.", "src": ["s1"], "depict": false},
+    {"name": "Dorcas", "title": "widow of the city", "years": null, "did": "Said in the New Testament to have been brought back to life by Peter.", "src": ["s1"]},
+    {"name": "Vespasian", "title": "Roman commander", "years": null, "did": "Destroyed the city again and placed troops there.", "src": ["s1"]}
+   ],
+   "people": {
+    "count": null,
+    "language": null,
+    "religion": "Jewish scholars in the 4th and 5th centuries; a Christian bishopric from the 5th century.",
+    "food": "A stamp for bread or cheese was found.",
+    "clothes": null,
+    "work": "A harbour town, at first also a base for sea raiders.",
+    "money": null,
+    "src": ["s1"]
+   },
+   "city": {"look": "A modest settlement by its harbour.", "has": ["harbour"], "area_km2": null},
+   "standing": [],
+   "events": [
+    {"year": -39, "what": "Herod takes Jaffa from Antigonus.", "src": ["s1"]},
+    {"year": 66, "what": "Cestius Gallus has the city destroyed and its people killed.", "src": ["s1"]},
+    {"year": 431, "what": "A bishop of the city appears at the Council of Ephesus.", "src": ["s1"]}
+   ],
+   "src": ["s1"]
+  },
+  {
+   "years": [636, 1098],
+   "title": "Port of Ramla",
+   "state": "Caliphates and their successors",
+   "leaders": null,
+   "known_people": [{"name": "al-Muqaddasi", "title": "geographer", "years": [945, 991], "did": "Described the town, its wall, gates and harbour.", "src": ["s1"]}],
+   "people": {
+    "count": null,
+    "language": null,
+    "religion": null,
+    "food": null,
+    "clothes": null,
+    "work": "The harbour served Ramla, the provincial capital, as a trading place.",
+    "money": null,
+    "src": ["s1"]
+   },
+   "city": {"look": "A small town with a strong wall, iron gates and a sea gate.", "has": ["walls", "gates", "harbour"], "area_km2": null},
+   "standing": ["st-nicholas"],
+   "events": [{"year": 991, "what": "By this year, that of his death, al-Muqaddasi has described a small walled town with iron gates, the port of Ramla.", "src": ["s1"]}],
+   "src": ["s1"]
+  },
+  {
+   "years": [1099, 1268],
+   "title": "Crusader port",
+   "state": "Crusader states, at times Ayyubids",
+   "leaders": null,
+   "known_people": [
+    {"name": "Richard the Lionheart", "title": "king of England", "years": null, "did": "Took the city and agreed a truce with Saladin.", "src": ["s1"]},
+    {"name": "Saladin", "title": "sultan", "years": null, "did": "Fought for the city and made the truce of 1192.", "src": ["s1"]},
+    {"name": "Frederick II", "title": "emperor", "years": null, "did": "Made a treaty at Jaffa in 1229.", "src": ["s1"]},
+    {"name": "Louis IX", "title": "king of France", "years": null, "did": "Restored the citadel.", "src": ["s2"]},
+    {"name": "Baybars", "title": "Mamluk sultan", "years": null, "did": "Conquered the city and ordered work on its mosque.", "src": ["s1"]}
+   ],
+   "people": {"count": null, "language": null, "religion": "Christians and Muslims.", "food": null, "clothes": null, "work": null, "money": null, "src": ["s1"]},
+   "city": {"look": "A walled port with a citadel.", "has": ["walls", "citadel", "harbour"], "area_km2": null},
+   "standing": ["st-nicholas", "citadel"],
+   "events": [
+    {"year": 1191, "what": "The city surrenders to Richard the Lionheart.", "src": ["s1"]},
+    {"year": 1192, "what": "Battle of Jaffa and a truce between Richard and Saladin.", "src": ["s1"]},
+    {"year": 1229, "what": "Frederick II signs a ten year truce here.", "src": ["s1"]},
+    {"year": 1268, "what": "The Mamluk sultan Baybars conquers the city.", "src": ["s1"]}
+   ],
+   "src": ["s1", "s2"]
+  },
+  {
+   "years": [1269, 1649],
+   "title": "Ruined landing place",
+   "state": "Mamluks, then the Ottomans from 1516",
+   "leaders": [
+    {"name": "Al-Zahir Baybars", "title": "Sultan", "years": [1260, 1277], "did": null, "src": ["s12"]},
+    {"name": "Hugh I", "title": "King", "years": [1268, 1284], "did": null, "src": ["s11"]},
+    {"name": "Al-Sa'id Baraka", "title": "Sultan", "years": [1277, 1279], "did": null, "src": ["s12"]},
+    {"name": "Al-Mansur Qalawun", "title": "Sultan", "years": [1279, 1290], "did": null, "src": ["s12"]},
+    {"name": "John II", "title": "King", "years": [1284, 1285], "did": null, "src": ["s11"]},
+    {"name": "Henry II", "title": "King", "years": [1285, 1291], "did": null, "src": ["s11"]},
+    {"name": "Al-Ashraf Khalil", "title": "Sultan", "years": [1290, 1293], "did": null, "src": ["s12"]},
+    {"name": "Al-Nasir Muhammad ibn Qalawun", "title": "Sultan", "years": [1293, 1294], "did": null, "src": ["s12"]},
+    {"name": "Al-Adil Kitbugha", "title": "Sultan", "years": [1294, 1296], "did": null, "src": ["s12"]},
+    {"name": "Al-Mansur Lajin", "title": "Sultan", "years": [1296, 1298], "did": null, "src": ["s12"]},
+    {"name": "Al-Nasir Muhammad ibn Qalawun", "title": "Sultan", "years": [1298, 1309], "did": null, "src": ["s12"]},
+    {"name": "Baybars al-Jashnakir", "title": "Sultan", "years": [1309, 1310], "did": null, "src": ["s12"]},
+    {"name": "Al-Nasir Muhammad ibn Qalawun", "title": "Sultan", "years": [1310, 1341], "did": null, "src": ["s12"]},
+    {"name": "Al-Ashraf Kujuk", "title": "Sultan", "years": [1341, 1342], "did": null, "src": ["s12"]},
+    {"name": "Al-Salih Isma'il", "title": "Sultan", "years": [1342, 1345], "did": null, "src": ["s12"]},
+    {"name": "Al-Kamil Sha'ban", "title": "Sultan", "years": [1345, 1346], "did": null, "src": ["s12"]},
+    {"name": "Al-Muzaffar Hajji", "title": "Sultan", "years": [1346, 1347], "did": null, "src": ["s12"]},
+    {"name": "Al-Nasir Hasan", "title": "Sultan", "years": [1347, 1351], "did": null, "src": ["s12"]},
+    {"name": "Al-Salih Salih", "title": "Sultan", "years": [1351, 1354], "did": null, "src": ["s12"]},
+    {"name": "Al-Nasir Hasan", "title": "Sultan", "years": [1354, 1361], "did": null, "src": ["s12"]},
+    {"name": "Al-Mansur Muhammad", "title": "Sultan", "years": [1361, 1363], "did": null, "src": ["s12"]},
+    {"name": "Al-Ashraf Sha'ban", "title": "Sultan", "years": [1363, 1377], "did": null, "src": ["s12"]},
+    {"name": "Al-Mansur Ali II", "title": "Sultan", "years": [1377, 1381], "did": null, "src": ["s12"]},
+    {"name": "Al-Salih Hajji", "title": "Sultan", "years": [1381, 1382], "did": null, "src": ["s12"]},
+    {"name": "Al-Zahir Barquq", "title": "Sultan", "years": [1382, 1389], "did": null, "src": ["s12"]},
+    {"name": "Al-Salih Hajji", "title": "Sultan", "years": [1389, 1390], "did": null, "src": ["s12"]},
+    {"name": "Al-Zahir Barquq", "title": "Sultan", "years": [1390, 1399], "did": null, "src": ["s12"]},
+    {"name": "Al-Nasir Faraj", "title": "Sultan", "years": [1399, 1412], "did": null, "src": ["s12"]},
+    {"name": "Al-Mu'ayyad Shaykh", "title": "Sultan", "years": [1412, 1421], "did": null, "src": ["s12"]},
+    {"name": "Al-Zahir Tatar", "title": "Sultan", "years": [1421, 1422], "did": null, "src": ["s12"]},
+    {"name": "Al-Ashraf Barsbay", "title": "Sultan", "years": [1422, 1438], "did": null, "src": ["s12"]},
+    {"name": "Al-Zahir Jaqmaq", "title": "Sultan", "years": [1438, 1453], "did": null, "src": ["s12"]},
+    {"name": "Al-Ashraf Inal", "title": "Sultan", "years": [1453, 1461], "did": null, "src": ["s12"]},
+    {"name": "Al-Zahir Khushqadam", "title": "Sultan", "years": [1461, 1467], "did": null, "src": ["s12"]},
+    {"name": "Al-Zahir Timurbugha", "title": "Sultan", "years": [1467, 1468], "did": null, "src": ["s12"]},
+    {"name": "Al-Ashraf Qaytbay", "title": "Sultan", "years": [1468, 1496], "did": null, "src": ["s12"]},
+    {"name": "Al-Nasir Muhammad ibn Qaytbay", "title": "Sultan", "years": [1496, 1498], "did": null, "src": ["s12"]},
+    {"name": "Al-Zahir Qansuh", "title": "Sultan", "years": [1498, 1500], "did": null, "src": ["s12"]},
+    {"name": "Al-Ashraf Janbalat", "title": "Sultan", "years": [1500, 1501], "did": null, "src": ["s12"]},
+    {"name": "Qansuh al-Ghuri", "title": "Sultan", "years": [1501, 1516], "did": null, "src": ["s12"]},
+    {"name": "Selim I", "title": "Sultan", "years": [1512, 1520], "did": null, "src": ["s13"]},
+    {"name": "Tuman Bay", "title": "Sultan", "years": [1516, 1517], "did": null, "src": ["s12"]},
+    {"name": "Suleiman the Magnificent", "title": "Sultan", "years": [1520, 1566], "did": null, "src": ["s13"]},
+    {"name": "Selim II", "title": "Sultan", "years": [1566, 1574], "did": null, "src": ["s13"]},
+    {"name": "Murad III", "title": "Sultan", "years": [1574, 1595], "did": null, "src": ["s13"]},
+    {"name": "Mehmed III", "title": "Sultan", "years": [1595, 1603], "did": null, "src": ["s13"]},
+    {"name": "Ahmed I", "title": "Sultan", "years": [1603, 1617], "did": null, "src": ["s13"]},
+    {"name": "Mustafa I", "title": "Sultan", "years": [1617, 1618], "did": null, "src": ["s13"]},
+    {"name": "Osman II", "title": "Sultan", "years": [1618, 1622], "did": null, "src": ["s13"]},
+    {"name": "Mustafa I", "title": "Sultan", "years": [1622, 1623], "did": null, "src": ["s13"]},
+    {"name": "Murad IV", "title": "Sultan", "years": [1623, 1640], "did": null, "src": ["s13"]},
+    {"name": "Ibrahim I", "title": "Sultan", "years": [1640, 1648], "did": null, "src": ["s13"]},
+    {"name": "Mehmed IV", "title": "Sultan", "years": [1648, 1687], "did": null, "src": ["s13"]}
+   ],
+   "known_people": [
+    {"name": "Abu al-Fida", "title": "writer and ruler", "years": [1273, 1331], "did": "Described Jaffa in 1321.", "src": ["s1"]},
+    {"name": "Leonhard Rauwolf", "title": "botanist and traveller", "years": null, "did": "Landed near the ruined site in 1575.", "src": ["s1"]},
+    {"name": "Jean Cotwyk", "title": "traveller", "years": null, "did": "Visited the ruins in 1598.", "src": ["s1"]}
+   ],
+   "people": {"count": null, "language": null, "religion": "Pilgrims to the Holy Land landed here.", "food": null, "clothes": null, "work": null, "money": null, "src": ["s1"]},
+   "city": {"look": "Ruins on a rocky shore, at times with only a few reed shelters.", "has": null, "area_km2": null},
+   "standing": ["st-nicholas", "citadel"],
+   "events": [
+    {"year": 1321, "what": "Abu al-Fida describes a small, very pleasant town by the sea.", "src": ["s1"]},
+    {"year": 1575, "what": "Leonhard Rauwolf finds not one house standing.", "src": ["s1"]},
+    {"year": 1598, "what": "Jean Cotwyk sees a heap of ruins.", "src": ["s1"]}
+   ],
+   "src": ["s1"]
+  },
+  {
+   "years": [1650, 1799],
+   "title": "Ottoman revival and the French sack",
+   "state": "Ottoman Empire",
+   "leaders": [
+    {"name": "Mehmed IV", "title": "Sultan", "years": [1648, 1687], "did": null, "src": ["s13"]},
+    {"name": "Suleiman II", "title": "Sultan", "years": [1687, 1691], "did": null, "src": ["s13"]},
+    {"name": "Ahmed II", "title": "Sultan", "years": [1691, 1695], "did": null, "src": ["s13"]},
+    {"name": "Mustafa II", "title": "Sultan", "years": [1695, 1703], "did": null, "src": ["s13"]},
+    {"name": "Ahmed III", "title": "Sultan", "years": [1703, 1730], "did": null, "src": ["s13"]},
+    {"name": "Mahmud I", "title": "Sultan", "years": [1730, 1754], "did": null, "src": ["s13"]},
+    {"name": "Osman III", "title": "Sultan", "years": [1754, 1757], "did": null, "src": ["s13"]},
+    {"name": "Mustafa III", "title": "Sultan", "years": [1757, 1774], "did": null, "src": ["s13"]},
+    {"name": "Abdulhamid I", "title": "Sultan", "years": [1774, 1789], "did": null, "src": ["s13"]},
+    {"name": "Selim III", "title": "Sultan", "years": [1789, 1807], "did": null, "src": ["s13"]}
+   ],
+   "known_people": [
+    {"name": "Cornelis de Bruijn", "title": "Dutch painter", "years": null, "did": "Painted the city, showing the sea mosque.", "src": ["s1"]},
+    {"name": "Zunana", "title": "Jewish landlord", "years": null, "did": "Is credited with building the Libyan synagogue.", "src": ["s1"]},
+    {"name": "Chaim Joseph David Azoulay", "title": "rabbi", "years": null, "did": "Stayed at the hostel in 1757 and described it.", "src": ["s5"]},
+    {"name": "Napoleon", "title": "French commander", "years": null, "did": "Captured the city, let it be sacked and had prisoners killed.", "src": ["s1"]}
+   ],
+   "people": {
+    "count": null,
+    "language": null,
+    "religion": "Muslims, Christians and Jews, with mosque, church, monastery and synagogue.",
+    "food": null,
+    "clothes": null,
+    "work": "A port; pirates at times drove people inland.",
+    "money": null,
+    "src": ["s1", "s2", "s3", "s4", "s5"]
+   },
+   "city": {"look": "A rebuilt walled port with mosques, monasteries and hostels.", "has": ["walls", "mosque", "church", "monastery", "harbour"], "area_km2": null},
+   "standing": ["st-nicholas", "citadel", "libyan-synagogue", "al-bahr", "city-walls", "st-peter"],
+   "events": [
+    {"year": 1654, "what": "A church dedicated to Saint Peter is built over the old citadel.", "src": ["s2"]},
+    {"year": 1675, "what": "The Al-Bahr Mosque by the harbour is dated to this year.", "src": ["s3"]},
+    {"year": 1740, "what": "A travellers hostel, later a synagogue, is built near the port.", "src": ["s5"]},
+    {"year": 1799, "what": "French troops under Napoleon take and sack the city.", "src": ["s1"]}
+   ],
+   "src": ["s1", "s2", "s3", "s4", "s5"]
+  },
+  {
+   "years": [1800, 1900],
+   "title": "Walled port that outgrows its walls, orange gardens",
+   "state": "Ottoman Empire, with Egyptian rule in the 1830s",
+   "leaders": [
+    {"name": "Selim III", "title": "Sultan", "years": [1789, 1807], "did": null, "src": ["s13"]},
+    {"name": "Mustafa IV", "title": "Sultan", "years": [1807, 1808], "did": null, "src": ["s13"]},
+    {"name": "Mahmud II", "title": "Sultan", "years": [1808, 1839], "did": null, "src": ["s13"]},
+    {"name": "Abdulmejid I", "title": "Sultan", "years": [1839, 1861], "did": null, "src": ["s13"]},
+    {"name": "Abdulaziz", "title": "Sultan", "years": [1861, 1876], "did": null, "src": ["s13"]},
+    {"name": "Abdulhamid II", "title": "Sultan", "years": [1876, 1900], "did": null, "src": ["s13"]}
+   ],
+   "known_people": [
+    {
+     "name": "Muhammad Abu Nabbut",
+     "title": "governor of Jaffa",
+     "years": null,
+     "did": "Rebuilt the city, with the Mahmoudiya Mosque and a public fountain.",
+     "src": ["s1"]
+    },
+    {"name": "Ibrahim Pasha", "title": "Egyptian ruler of the region", "years": null, "did": "Held the city when rebels besieged it.", "src": ["s1"]},
+    {"name": "Yehuda HaLevi miRagusa", "title": "rabbi", "years": null, "did": "Served the Jewish community for fifty years.", "src": ["s1"]},
+    {"name": "Clorinda S. Minor", "title": "founder of a Christian community", "years": null, "did": "Ran a farm project to teach manual trades.", "src": ["s1"]},
+    {"name": "Moses Montefiore", "title": "British Jewish philanthropist", "years": null, "did": "Bought an orchard here in 1855.", "src": ["s1"]},
+    {"name": "Ellen Clare Miller", "title": "American missionary", "years": null, "did": "Visited in 1867 and reported on the population.", "src": ["s1"]}
+   ],
+   "people": {
+    "count": [{"min": 5000, "max": 5000, "year": 1867}],
+    "language": null,
+    "religion": "Mostly Muslims, with Christians and Jews.",
+    "food": "Oranges and other fruit from large orchards.",
+    "clothes": null,
+    "work": "Orchards and orange export through the port.",
+    "money": null,
+    "src": ["s1", "s6"]
+   },
+   "city": {
+    "look": "A port town ringed by orange groves, spreading beyond its old site after the 1870s.",
+    "has": ["mosques", "churches", "synagogues", "harbour", "orchards"],
+    "area_km2": null
+   },
+   "standing": ["st-nicholas", "citadel", "libyan-synagogue", "al-bahr", "city-walls", "mahmoudiya", "st-peter"],
+   "events": [
+    {"year": 1812, "what": "Governor Abu Nabbut builds the Mahmoudiya Mosque.", "src": ["s1"]},
+    {"year": 1820, "what": "Isaiah Ajiman builds a synagogue and hostel for Jewish pilgrims.", "src": ["s1"]},
+    {"year": 1834, "what": "Rebels besiege the city for forty days against Ibrahim Pasha.", "src": ["s1"]},
+    {"year": 1869, "what": "German Temple Society settlers arrive.", "src": ["s6"]},
+    {"year": 1875, "what": "In the 1870s the city walls are torn down.", "src": ["s1"]}
+   ],
+   "src": ["s1", "s6"]
+  }
+ ],
+ "places": [
+  {
+   "id": "ramesses-gate",
+   "name": "Ramesses Gate",
+   "kind": "gate",
+   "years": [-1300, -1151],
+   "where": {"text": null, "near": null, "metres": null, "bearing": null},
+   "size": {"width": null, "depth": null, "height": null, "text": null},
+   "made_of": null,
+   "look": "Monumental gateway of the Egyptian fortress.",
+   "changes": [],
+   "sure": {"level": "estimated", "why": "Excavated; its years are estimated."},
+   "src": ["s1"]
+  },
+  {
+   "id": "lion-temple",
+   "name": "Lion Temple",
+   "kind": "temple",
+   "years": [-1300, -1151],
+   "where": {"text": null, "near": null, "metres": null, "bearing": null},
+   "size": {"width": null, "depth": null, "height": null, "text": null},
+   "made_of": null,
+   "look": "Temple found by excavators.",
+   "changes": [],
+   "sure": {"level": "estimated", "why": "Excavated; its years are estimated."},
+   "src": ["s1"]
+  },
+  {
+   "id": "st-nicholas",
+   "name": "Saint Nicholas Monastery",
+   "kind": "monastery",
+   "years": [1000, 1900],
+   "where": {"text": "Old Jaffa", "near": null, "metres": null, "bearing": null},
+   "size": {"width": null, "depth": null, "height": null, "text": null},
+   "made_of": null,
+   "look": "Armenian monastery near the sea.",
+   "changes": [],
+   "sure": {"level": "partly", "why": "Founded before 1000, expanded in the 18th century; continuity is not told."},
+   "src": ["s4"]
+  },
+  {
+   "id": "citadel",
+   "name": "Medieval citadel",
+   "kind": "citadel",
+   "years": [1190, 1900],
+   "where": {"text": null, "near": null, "metres": null, "bearing": null},
+   "size": {"width": null, "depth": null, "height": null, "text": null},
+   "made_of": null,
+   "look": "Citadel with a large round tower.",
+   "changes": [{"year": 1250, "what": "Restored by Louis IX in the 13th century.", "src": ["s2"]}],
+   "sure": {"level": "estimated", "why": "A tower survives in the monastery; the start year is an estimate."},
+   "src": ["s2"]
+  },
+  {
+   "id": "libyan-synagogue",
+   "name": "Libyan Synagogue (Beit Zunana)",
+   "kind": "synagogue",
+   "years": [1740, 1900],
+   "where": {"text": null, "near": "center", "metres": 223, "bearing": 307},
+   "size": {"width": null, "depth": null, "height": null, "text": null},
+   "made_of": null,
+   "look": "Plain stone house with a hall inside, first built as a hostel.",
+   "changes": [],
+   "sure": {"level": "partly", "why": "Built 1740; later used for other things, among them a soap works."},
+   "src": ["s5"]
+  },
+  {
+   "id": "al-bahr",
+   "name": "Al-Bahr (Sea) Mosque",
+   "kind": "mosque",
+   "years": [1675, 1900],
+   "where": {"text": null, "near": "center", "metres": 379, "bearing": 356},
+   "size": {"width": null, "depth": null, "height": null, "text": null},
+   "made_of": null,
+   "look": "Small mosque with one minaret by the harbour.",
+   "changes": [],
+   "sure": {"level": "documented", "why": "Dated 1675."},
+   "src": ["s3"]
+  },
+  {
+   "id": "city-walls",
+   "name": "City walls of Jaffa",
+   "kind": "wall",
+   "years": [1650, 1875],
+   "where": {"text": null, "near": null, "metres": null, "bearing": null},
+   "size": {"width": null, "depth": null, "height": null, "text": null},
+   "made_of": null,
+   "look": "Walls around the port town.",
+   "changes": [],
+   "sure": {"level": "estimated", "why": "Torn down in the 1870s; the start year is an estimate."},
+   "src": ["s1"]
+  },
+  {
+   "id": "mahmoudiya",
+   "name": "Mahmoudiya Mosque",
+   "kind": "mosque",
+   "years": [1812, 1900],
+   "where": {"text": null, "near": null, "metres": null, "bearing": null},
+   "size": {"width": null, "depth": null, "height": null, "text": null},
+   "made_of": null,
+   "look": "Large mosque built by the governor.",
+   "changes": [],
+   "sure": {"level": "documented", "why": "Built 1812."},
+   "src": ["s1"]
+  },
+  {
+   "id": "st-peter",
+   "name": "St. Peter Church",
+   "kind": "church",
+   "years": [1654, 1900],
+   "where": {"text": null, "near": "center", "metres": 304, "bearing": 342},
+   "size": {"width": null, "depth": null, "height": null, "text": null},
+   "made_of": ["brick"],
+   "look": "Tall brick church with a bell tower, over the old citadel.",
+   "changes": [{"year": 1894, "what": "The present building is finished.", "src": ["s2"]}],
+   "sure": {"level": "documented", "why": "First built 1654; present building 1888-1894."},
+   "src": ["s2"]
+  }
+ ],
+ "open": [
+  "What was the size of the city walls and the main buildings?",
+  "Was the site lived in without break between the 8th and 6th centuries BC?",
+  "What language did most people speak in each period?"
+ ],
+ "sources": {
+  "s1": {"title": "Jaffa (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Jaffa"},
+  "s2": {"title": "St. Peter's Church, Jaffa (Wikipedia)", "url": "https://en.wikipedia.org/wiki/St._Peter's_Church,_Jaffa"},
+  "s3": {"title": "Al-Bahr Mosque (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Al-Bahr_Mosque"},
+  "s4": {"title": "Saint Nicholas Monastery, Jaffa (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Saint_Nicholas_Monastery,_Jaffa"},
+  "s5": {"title": "Libyan Synagogue, Jaffa (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Libyan_Synagogue,_Jaffa"},
+  "s6": {"title": "Immanuel Church (Tel Aviv) (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Immanuel_Church_(Tel_Aviv)"},
+  "s7": {"title": "Rulers: Achaemenid Empire", "url": "https://en.wikipedia.org/wiki/List_of_monarchs_of_Iran"},
+  "s8": {"title": "Rulers: Empire of Alexander and his first successors", "url": "https://en.wikipedia.org/wiki/List_of_kings_of_Babylon"},
+  "s9": {"title": "Rulers: Seleucid Empire", "url": "https://en.wikipedia.org/wiki/List_of_Seleucid_rulers"},
+  "s10": {"title": "Rulers: Hasmonean dynasty", "url": "https://en.wikipedia.org/wiki/Kings_of_Israel_and_Judah"},
+  "s11": {"title": "Rulers: Crusader Kingdom of Jerusalem", "url": "https://en.wikipedia.org/wiki/Kings_of_Jerusalem"},
+  "s12": {"title": "Rulers: Mamluk Sultanate", "url": "https://en.wikipedia.org/wiki/Mamluk_Sultanate"},
+  "s13": {"title": "Rulers: Ottoman Empire", "url": "https://en.wikipedia.org/wiki/List_of_sultans_of_the_Ottoman_Empire"}
+ }
+}

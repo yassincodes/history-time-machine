@@ -1,0 +1,335 @@
+{
+ "id": "harran",
+ "name": "Harran",
+ "at": [36.8708, 39.025],
+ "years": [-2300, 1900],
+ "about": "An ancient caravan town of upper Mesopotamia famous for the temple of the moon god Sin, later a centre of learning under Muslim rule. It was largely abandoned after 1271.",
+ "eras": [
+  {
+   "years": [-2300, -1501],
+   "title": "Merchant town of the moon god",
+   "state": "a city-state at times, among Amorite kingdoms",
+   "leaders": null,
+   "known_people": [
+    {"name": "Asdi-Takim", "title": "king of Harran", "years": null, "did": "ruled the city in the time of Zimri-Lim of Mari", "src": ["s1"]},
+    {"name": "Shamshi-Adad I", "title": "Amorite king", "years": null, "did": "campaigned to secure the trade routes around Harran", "src": ["s1"]}
+   ],
+   "people": {
+    "count": null,
+    "language": null,
+    "religion": "the moon god Sin in the temple Ehulhul",
+    "food": null,
+    "clothes": null,
+    "work": "trade on merchant routes",
+    "money": null,
+    "src": ["s1"]
+   },
+   "city": {"look": "a town of round buildings with a great moon temple", "has": ["temple"], "area_km2": null},
+   "standing": ["moon-temple"],
+   "events": [
+    {"year": -2000, "what": "A treaty was sealed in the moon temple between Mari and an Amorite tribe.", "src": ["s1"]},
+    {"year": -1800, "what": "In this period Harran stood for a time as an independent city-state.", "src": ["s1"]}
+   ],
+   "src": ["s1"]
+  },
+  {
+   "years": [-1500, -610],
+   "title": "Under Mitanni and Assyria",
+   "state": "Mitanni, then Assyria",
+   "leaders": null,
+   "known_people": [
+    {"name": "Shalmaneser III", "title": "Assyrian king", "years": null, "did": "renovated the moon temple", "src": ["s1"]},
+    {"name": "Ashurbanipal", "title": "Assyrian king", "years": null, "did": "renovated the moon temple", "src": ["s1"]},
+    {
+     "name": "Ashur-uballit II",
+     "title": "Assyrian crown prince and last king",
+     "years": null,
+     "did": "rallied the remaining army here and made it the last capital",
+     "src": ["s1"]
+    },
+    {"name": "Adad-guppi", "title": "priestess of Sin", "years": [-648, -544], "did": "a priestess from the city", "src": ["s1"]}
+   ],
+   "people": {
+    "count": null,
+    "language": null,
+    "religion": "Sin, with oracles that were held in high regard; a temple of Shamash perhaps",
+    "food": null,
+    "clothes": null,
+    "work": null,
+    "money": null,
+    "src": ["s1"]
+   },
+   "city": {"look": "a favoured city, seat of the Assyrian commander-in-chief, with domed houses", "has": ["temple", "walls"], "area_km2": null},
+   "standing": ["moon-temple"],
+   "events": [
+    {"year": -1100, "what": "Harran was firmly part of the Middle Assyrian state about now.", "src": ["s1"]},
+    {"year": -612, "what": "After Nineveh fell, the Assyrians rallied at Harran.", "src": ["s1"]},
+    {"year": -610, "what": "A siege by Babylonians and Medes began, ending in capture in 609.", "src": ["s1"]}
+   ],
+   "src": ["s1"]
+  },
+  {
+   "years": [-609, -133],
+   "title": "Babylonians, Persians and Greeks",
+   "state": "Neo-Babylonian, Achaemenid, Macedonian and Seleucid empires",
+   "leaders": [
+    {"name": "Alexander the Great", "title": "King", "years": [-336, -323], "did": null, "src": ["s4"]},
+    {"name": "Philip III of Macedon", "title": "King", "years": [-323, -317], "did": null, "src": ["s4"]},
+    {"name": "Alexander IV of Macedon", "title": "King", "years": [-317, -309], "did": null, "src": ["s4"]},
+    {"name": "Cassander", "title": "King", "years": [-305, -297], "did": null, "src": ["s4"]},
+    {"name": "Seleucus I Nicator", "title": "King", "years": [-301, -281], "did": null, "src": ["s5"]},
+    {"name": "Antiochus I Soter", "title": "King", "years": [-281, -261], "did": null, "src": ["s5"]},
+    {"name": "Antiochus II Theos", "title": "King", "years": [-261, -246], "did": null, "src": ["s5"]},
+    {"name": "Seleucus II Callinicus", "title": "King", "years": [-246, -225], "did": null, "src": ["s5"]},
+    {"name": "Seleucus III Ceraunus", "title": "King", "years": [-225, -223], "did": null, "src": ["s5"]},
+    {"name": "Antiochus III the Great", "title": "King", "years": [-223, -187], "did": null, "src": ["s5"]},
+    {"name": "Seleucus IV Philopator", "title": "King", "years": [-187, -175], "did": null, "src": ["s5"]},
+    {"name": "Antiochus IV Epiphanes", "title": "King", "years": [-175, -164], "did": null, "src": ["s5"]},
+    {"name": "Antiochus V", "title": "King", "years": [-163, -161], "did": null, "src": ["s5"]},
+    {"name": "Demetrius I Soter", "title": "King", "years": [-161, -150], "did": null, "src": ["s5"]},
+    {"name": "Alexander Balas", "title": "King", "years": [-150, -146], "did": null, "src": ["s5"]}
+   ],
+   "known_people": [{"name": "Nabonidus", "title": "last Neo-Babylonian king, born in Harran", "years": null, "did": "restored the moon temple and revived the city", "src": ["s1"]}],
+   "people": {"count": null, "language": null, "religion": "the cult of Sin", "food": null, "clothes": null, "work": null, "money": null, "src": ["s1"]},
+   "city": {"look": "a town with its moon temple rebuilt", "has": ["temple"], "area_km2": null},
+   "standing": ["moon-temple", "tell-mound"],
+   "events": [
+    {"year": -609, "what": "The Babylonians and Medes took the city and the temple was destroyed.", "src": ["s1"]},
+    {"year": -539, "what": "Harran passed to the Persians.", "src": ["s1"]}
+   ],
+   "src": ["s1"]
+  },
+  {
+   "years": [-132, 638],
+   "title": "Pagan Carrhae between empires",
+   "state": "Osrhoene, then Roman and Byzantine Empire",
+   "leaders": null,
+   "known_people": [
+    {"name": "Surena", "title": "Parthian general", "years": null, "did": "defeated Crassus near the city in 53 BC", "src": ["s1"]},
+    {"name": "Marcus Licinius Crassus", "title": "Roman triumvir", "years": null, "did": "was defeated and killed in the battle of Carrhae", "src": ["s1"]},
+    {"name": "Caracalla", "title": "Roman emperor", "years": null, "did": "was murdered in 217 while visiting the temple of Sin", "src": ["s1"]},
+    {
+     "name": "Stephen",
+     "title": "bishop of Harran",
+     "years": null,
+     "did": "was accused in 449 of taking bribes from pagans and in 590 was ordered to persecute them",
+     "src": ["s1"]
+    }
+   ],
+   "people": {
+    "count": null,
+    "language": null,
+    "religion": "mostly pagan, worshipping Sin and other gods, with a Christian minority in separate quarters",
+    "food": null,
+    "clothes": null,
+    "work": null,
+    "money": null,
+    "src": ["s1"]
+   },
+   "city": {"look": "a walled, largely pagan city", "has": ["walls", "temple"], "area_km2": null},
+   "standing": ["moon-temple", "harran-walls", "tell-mound"],
+   "events": [
+    {"year": -53, "what": "Romans lost the battle of Carrhae to the Parthians.", "src": ["s1"]},
+    {"year": 359, "what": "Ammianus noted the walls were in poor condition.", "src": ["s1"]},
+    {"year": 590, "what": "Emperor Maurice ordered a persecution of the pagans.", "src": ["s1"]}
+   ],
+   "src": ["s1"]
+  },
+  {
+   "years": [639, 989],
+   "title": "City of scholars under the caliphs",
+   "state": "Muslim caliphates",
+   "leaders": null,
+   "known_people": [
+    {"name": "Iyad ibn Ghanm", "title": "Rashidun general", "years": null, "did": "accepted the city's surrender and gave its pagans a new moon temple", "src": ["s1"]},
+    {"name": "Marwan II", "title": "Umayyad caliph", "years": null, "did": "made Harran his capital and built the Great Mosque", "src": ["s1"]},
+    {"name": "Umar II", "title": "caliph", "years": null, "did": "founded a school of higher learning here in 717", "src": ["s1"]},
+    {"name": "Al-Ma'mun", "title": "Abbasid ruler", "years": null, "did": "threatened the city's pagans, who then called themselves Sabians", "src": ["s1"]},
+    {"name": "Thabit ibn Qurra", "title": "scholar", "years": null, "did": "may have brought Neoplatonism to the city's school", "src": ["s1"]},
+    {"name": "Al-Battani", "title": "mathematician and astronomer", "years": [858, 929], "did": "a noted scholar of Harran", "src": ["s1"]},
+    {"name": "Al-Khasibi", "title": "Shia missionary", "years": null, "did": "set up the first Nusayri cells outside Baghdad here", "src": ["s1"]}
+   ],
+   "people": {
+    "count": null,
+    "language": null,
+    "religion": "Muslims, pagans called Sabians, Christians, Jews, Samaritans, Zoroastrians and Manichaeans",
+    "food": null,
+    "clothes": null,
+    "work": "scholarship and translation at the school",
+    "money": null,
+    "src": ["s1"]
+   },
+   "city": {"look": "a prosperous renovated city with a great mosque, school and castle", "has": ["walls", "mosque", "school", "castle"], "area_km2": null},
+   "standing": ["harran-great-mosque", "harran-castle", "harran-walls", "harran-school", "tell-mound"],
+   "events": [
+    {"year": 640, "what": "The city surrendered peacefully.", "src": ["s1"]},
+    {"year": 744, "what": "Harran became the Umayyad capital until 750.", "src": ["s1"]},
+    {"year": 830, "what": "Al-Ma'mun came with an army and threatened the pagans.", "src": ["s1"]}
+   ],
+   "src": ["s1"]
+  },
+  {
+   "years": [990, 1126],
+   "title": "Numayrid capital and Turkish princes",
+   "state": "Numayrids, then Uqaylids and Turkish princes",
+   "leaders": null,
+   "known_people": [
+    {"name": "Mani ibn Shabib", "title": "Numayrid ruler", "years": null, "did": "rebuilt and strengthened the castle in 1059", "src": ["s1"]},
+    {"name": "Yahya ibn as-Shatir", "title": "Uqaylid governor", "years": null, "did": "took the city in 1081; a Sabian temple was destroyed", "src": ["s1"]},
+    {"name": "Hammad al-Harrani", "title": "scholar, poet and traveller", "years": null, "did": "a writer of the city", "src": ["s1"]}
+   ],
+   "people": {
+    "count": null,
+    "language": null,
+    "religion": "Muslims, many of them Shia, and the remaining Sabians",
+    "food": null,
+    "clothes": null,
+    "work": null,
+    "money": null,
+    "src": ["s1"]
+   },
+   "city": {"look": "a fortified capital with castle and great mosque", "has": ["walls", "mosque", "castle"], "area_km2": null},
+   "standing": ["harran-great-mosque", "harran-castle", "harran-walls", "harran-school", "tell-mound"],
+   "events": [
+    {"year": 990, "what": "Harran became capital of the Numayrid emirate.", "src": ["s1"]},
+    {"year": 1081, "what": "The Uqaylids captured the city.", "src": ["s1"]},
+    {"year": 1114, "what": "An earthquake brought down half the castle.", "src": ["s3"]}
+   ],
+   "src": ["s1"]
+  },
+  {
+   "years": [1127, 1271],
+   "title": "Zengid and Ayyubid strength, then ruin",
+   "state": "Zengids, Ayyubids, then Mongols",
+   "leaders": null,
+   "known_people": [
+    {"name": "Imad al-Din Zengi", "title": "Zengid ruler", "years": null, "did": "captured Harran in 1127", "src": ["s1"]},
+    {"name": "Saladin", "title": "sultan", "years": null, "did": "enlarged the Great Mosque", "src": ["s1"]},
+    {"name": "Al-Adil I", "title": "Ayyubid ruler", "years": null, "did": "renovated the castle", "src": ["s1"]},
+    {"name": "Ibn Jubayr", "title": "traveller", "years": null, "did": "recorded the beehive houses in the 12th century", "src": ["s1"]},
+    {"name": "Ibn Taymiyyah", "title": "jurist and theologian", "years": [1263, 1328], "did": "was born in the city's age of decline", "src": ["s1"]}
+   ],
+   "people": {"count": null, "language": null, "religion": "Islam", "food": null, "clothes": null, "work": null, "money": null, "src": ["s1"]},
+   "city": {"look": "a walled city with castle, mosque and domed beehive houses", "has": ["walls", "mosque", "castle", "school"], "area_km2": null},
+   "standing": ["harran-great-mosque", "harran-castle", "harran-walls", "harran-school", "tell-mound"],
+   "events": [
+    {"year": 1127, "what": "Zengi captured the city.", "src": ["s1"]},
+    {"year": 1260, "what": "The city surrendered to the Mongols.", "src": ["s1"]},
+    {"year": 1271, "what": "The Mongols largely destroyed and abandoned it.", "src": ["s1"]}
+   ],
+   "src": ["s1"]
+  },
+  {
+   "years": [1272, 1900],
+   "title": "Castle post, ruins and village",
+   "state": "Mamluk, then Ottoman rule",
+   "leaders": null,
+   "known_people": [
+    {"name": "Evliya Celebi", "title": "Ottoman traveller", "years": null, "did": "described the castle as if just made", "src": ["s1"]},
+    {"name": "George Percy Badger", "title": "missionary", "years": null, "did": "visited the ruins in 1852", "src": ["s1"]},
+    {"name": "Eduard Sachau", "title": "scholar", "years": null, "did": "visited in 1879 and sketched ruins", "src": ["s1"]}
+   ],
+   "people": {"count": null, "language": null, "religion": null, "food": null, "clothes": null, "work": null, "money": null, "src": ["s1"]},
+   "city": {"look": "ruins inside old walls, later a seasonal village of beehive houses", "has": ["ruins", "castle", "village"], "area_km2": null},
+   "standing": ["harran-great-mosque", "harran-castle", "harran-walls"],
+   "events": [
+    {"year": 1330, "what": "The Mamluks repaired the castle and set a military governor there, about the 1330s.", "src": ["s1"]},
+    {"year": 1840, "what": "By the 1840s a semi-permanent village had formed.", "src": ["s1"]},
+    {"year": 1850, "what": "Members of Chesney's Euphrates Expedition visited.", "src": ["s1"]}
+   ],
+   "src": ["s1"]
+  }
+ ],
+ "places": [
+  {
+   "id": "moon-temple",
+   "name": "Temple of Sin (Ehulhul)",
+   "kind": "temple",
+   "years": [-2000, 638],
+   "where": {"text": "probably under the later castle or great mosque", "near": null, "metres": null, "bearing": null},
+   "size": {"width": null, "depth": null, "height": null, "text": "no size given"},
+   "made_of": null,
+   "look": "the great temple of the moon god",
+   "changes": [{"year": -609, "what": "Destroyed by the Medes.", "src": ["s1"]}],
+   "sure": {"level": "partly", "why": "its site and its last years are uncertain"},
+   "src": ["s1"]
+  },
+  {
+   "id": "harran-great-mosque",
+   "name": "Great Mosque of Harran",
+   "kind": "mosque",
+   "years": [744, 1900],
+   "where": {"text": "in the old city", "near": null, "metres": null, "bearing": null},
+   "size": {"width": 104, "depth": 107, "height": 33.3, "text": "104 by 107 m; minaret 33.3 m tall"},
+   "made_of": null,
+   "look": "a large courtyard mosque, later ruined, with a tall square-built minaret still standing",
+   "changes": [{"year": 750, "what": "Built under Marwan II between 744 and 750.", "src": ["s1"]}, {"year": 1271, "what": "The city was largely destroyed.", "src": ["s1"]}],
+   "sure": {"level": "documented", "why": "described in the source"},
+   "src": ["s1"]
+  },
+  {
+   "id": "harran-castle",
+   "name": "Harran Castle",
+   "kind": "castle",
+   "years": [801, 1900],
+   "where": {"text": "in the old city", "near": "center", "metres": 1546, "bearing": 144},
+   "size": {"width": 90, "depth": 130, "height": null, "text": "90 by 130 m; three storeys and 150 rooms"},
+   "made_of": ["basalt", "limestone"],
+   "look": "a large stone castle of three storeys",
+   "changes": [
+    {"year": 1059, "what": "Rebuilt and strengthened.", "src": ["s1", "s3"]},
+    {"year": 1114, "what": "Half collapsed in an earthquake.", "src": ["s1", "s3"]},
+    {"year": 1196, "what": "Restored.", "src": ["s1", "s3"]}
+   ],
+   "sure": {"level": "partly", "why": "older than the 9th century enlargement"},
+   "src": ["s1", "s3"]
+  },
+  {
+   "id": "harran-walls",
+   "name": "City walls",
+   "kind": "wall",
+   "years": [359, 1900],
+   "where": {"text": "around the old town", "near": null, "metres": null, "bearing": null},
+   "size": {"width": null, "depth": null, "height": null, "text": "187 bastions and 6 to 8 gates"},
+   "made_of": null,
+   "look": "a long circuit with bastions and gates, one of which, the Aleppo Gate, still stands",
+   "changes": [],
+   "sure": {"level": "partly", "why": "first noted in 359"},
+   "src": ["s1"]
+  },
+  {
+   "id": "harran-school",
+   "name": "School of Harran",
+   "kind": "school",
+   "years": [717, 1200],
+   "where": {"text": "not stated", "near": null, "metres": null, "bearing": null},
+   "size": {"width": null, "depth": null, "height": null, "text": "no size given"},
+   "made_of": null,
+   "look": "an institution of higher learning",
+   "changes": [],
+   "sure": {"level": "partly", "why": "active from the 8th to at least the 12th century"},
+   "src": ["s1", "s2"]
+  },
+  {
+   "id": "tell-mound",
+   "name": "Harran mound",
+   "kind": "mound",
+   "years": [-300, 1271],
+   "where": {"text": "inside the old town", "near": null, "metres": null, "bearing": null},
+   "size": {"width": null, "depth": null, "height": null, "text": "no size given"},
+   "made_of": ["earth"],
+   "look": "a settlement mound with remains of several cultures",
+   "changes": [],
+   "sure": {"level": "partly", "why": "used from the 3rd century BC to the 13th century"},
+   "src": ["s1"]
+  }
+ ],
+ "open": ["Where exactly did the temple of Sin stand?", "How high were the city walls and the old mound?", "Who lived at the site in the Ottoman centuries?"],
+ "sources": {
+  "s1": {"title": "Harran (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Harran"},
+  "s2": {"title": "Madrasa of Harran (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Madrasa_of_Harran"},
+  "s3": {"title": "Harran Castle (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Harran_Castle"},
+  "s4": {"title": "Rulers: Kingdom of Macedon", "url": "https://www.wikidata.org/wiki/Q622602"},
+  "s5": {"title": "Rulers: Seleucid Empire", "url": "https://www.wikidata.org/wiki/Q93180"}
+ }
+}

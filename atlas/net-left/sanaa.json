@@ -1,0 +1,163 @@
+{
+ "people": {
+  "alis": {
+   "name": "Ali al-Sulayhi",
+   "life": null,
+   "page": "Sanaa"
+  },
+  "asma": {
+   "name": "Asma",
+   "life": null,
+   "page": "Sanaa"
+  },
+  "arwa": {
+   "name": "Arwa al-Sulayhi",
+   "life": null,
+   "page": "Sanaa"
+  },
+  "turan": {
+   "name": "Turan-Shah",
+   "life": null,
+   "page": "Sanaa"
+  },
+  "muayyad": {
+   "name": "Al-Mu'ayyad",
+   "life": null,
+   "page": "Sanaa"
+  },
+  "muhtar": {
+   "name": "Ahmed Muhtar Pasha",
+   "life": null,
+   "page": "Sanaa"
+  }
+ },
+ "groups": {
+  "najahids": {
+   "name": "Najahids of Zabid",
+   "kind": "rival dynasty",
+   "page": "Sanaa"
+  },
+  "hamdanids": {
+   "name": "Hamdanids of Sanaa",
+   "kind": "ruling family",
+   "page": "Sanaa"
+  },
+  "ottomans": {
+   "name": "Ottoman Empire",
+   "kind": "state",
+   "page": "Sanaa"
+  },
+  "imams": {
+   "name": "Zaydi imams",
+   "kind": "line of religious rulers",
+   "page": "Sanaa"
+  }
+ },
+ "power": [
+  {
+   "who": "imams",
+   "holds": [
+    "office",
+    "people"
+   ],
+   "years": [
+    1629,
+    1871
+   ],
+   "what": "Rule Sanaa until Ottoman troops return",
+   "page": "Sanaa"
+  }
+ ],
+ "ties": [
+  {
+   "from": "alis",
+   "tie": "spouse",
+   "to": "asma",
+   "years": null,
+   "what": null,
+   "sure": "accepted",
+   "page": "Sanaa"
+  },
+  {
+   "from": "alis",
+   "tie": "parent",
+   "to": "arwa",
+   "years": null,
+   "what": "the page calls her his daughter",
+   "sure": "doubted",
+   "page": "Sanaa"
+  },
+  {
+   "from": "najahids",
+   "tie": "killed",
+   "to": "alis",
+   "years": null,
+   "what": "his main rivals have him murdered",
+   "sure": "accepted",
+   "page": "Sanaa"
+  },
+  {
+   "from": "muhtar",
+   "tie": "serves",
+   "to": "ottomans",
+   "years": [
+    1872,
+    1872
+   ],
+   "what": "enters Sanaa with his troops",
+   "sure": "accepted",
+   "page": "Sanaa"
+  },
+  {
+   "from": "muayyad",
+   "tie": "member",
+   "to": "imams",
+   "years": null,
+   "what": null,
+   "sure": "accepted",
+   "page": "Sanaa"
+  }
+ ],
+ "turns": [
+  {
+   "year": 1067,
+   "from": "alis",
+   "to": "arwa",
+   "how": "inheritance",
+   "what": "She inherits the throne and moves the capital to Jibla",
+   "page": "Sanaa"
+  },
+  {
+   "year": 1067,
+   "from": "arwa",
+   "to": "hamdanids",
+   "how": "departure",
+   "what": "The Sulayhids leave and the Hamdanids take the city",
+   "page": "Sanaa"
+  },
+  {
+   "year": 1175,
+   "from": "hamdanids",
+   "to": "turan",
+   "how": "conquest",
+   "what": "The Ayyubids gain control of Sanaa",
+   "page": "Sanaa"
+  },
+  {
+   "year": 1629,
+   "from": "ottomans",
+   "to": "muayyad",
+   "how": "conquest",
+   "what": "The Ottoman troops are forced out",
+   "page": "Sanaa"
+  },
+  {
+   "year": 1872,
+   "from": "imams",
+   "to": "muhtar",
+   "how": "conquest",
+   "what": "Ottoman troops enter the city",
+   "page": "Sanaa"
+  }
+ ]
+}

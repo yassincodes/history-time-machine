@@ -1,0 +1,753 @@
+{
+ "id": "nanjing",
+ "name": "Nanjing",
+ "at": [32.0608, 118.7789],
+ "years": [-472, 1900],
+ "about": "A capital on the south bank of the Yangtze, known through time as Jinling, Jianye, Jiankang, Jiangning and Nanjing. Every few centuries it was the first city of China, and several times it was leveled.",
+ "eras": [
+  {
+   "years": [-472, 210],
+   "title": "Small forts: Yuecheng, Jinling, Moling",
+   "state": "Yue, then Chu, Qin, Han",
+   "leaders": [
+    {"name": "Qin Shi Huang", "title": "Emperor", "years": [-221, -210], "did": null, "src": ["s5"]},
+    {"name": "Qin Er Shi", "title": "Emperor", "years": [-210, -207], "did": null, "src": ["s5"]},
+    {"name": "Emperor Gaozu of Han", "title": "ruler", "years": [-202, -195], "did": null, "src": ["s6"]},
+    {"name": "Emperor Wen of Han", "title": "ruler", "years": [-195, -157], "did": null, "src": ["s6"]},
+    {"name": "Emperor Jing of Han", "title": "ruler", "years": [-157, -141], "did": null, "src": ["s6"]},
+    {"name": "Emperor Wu of Han", "title": "ruler", "years": [-141, -87], "did": null, "src": ["s6"]},
+    {"name": "Emperor Zhao of Han", "title": "ruler", "years": [-87, -74], "did": null, "src": ["s6"]},
+    {"name": "Emperor Xuan of Han", "title": "ruler", "years": [-74, -48], "did": null, "src": ["s6"]},
+    {"name": "Emperor Yuan of Han", "title": "ruler", "years": [-48, -33], "did": null, "src": ["s6"]},
+    {"name": "Emperor Chengdy of Han", "title": "ruler", "years": [-33, -7], "did": null, "src": ["s6"]},
+    {"name": "Emperor Ai of Han", "title": "ruler", "years": [-7, -1], "did": null, "src": ["s6"]},
+    {"name": "Emperor Ping of Han", "title": "ruler", "years": [-1, 6], "did": null, "src": ["s6"]},
+    {"name": "Ruzi Ying", "title": "Emperor", "years": [6, 9], "did": null, "src": ["s6"]},
+    {"name": "Wang Mang", "title": "Emperor", "years": [9, 23], "did": null, "src": ["s6"]},
+    {"name": "Emperor Gengshi of Han", "title": "ruler", "years": [23, 25], "did": null, "src": ["s6"]},
+    {"name": "Emperor Guangwu of Han", "title": "ruler", "years": [25, 57], "did": null, "src": ["s6"]},
+    {"name": "Emperor Ming of Han", "title": "ruler", "years": [57, 75], "did": null, "src": ["s6"]},
+    {"name": "Emperor Zhang of Han", "title": "ruler", "years": [75, 88], "did": null, "src": ["s6"]},
+    {"name": "Emperor He of Han", "title": "ruler", "years": [88, 106], "did": null, "src": ["s6"]},
+    {"name": "Emperor An of Han", "title": "ruler", "years": [106, 125], "did": null, "src": ["s6"]},
+    {"name": "Emperor Shun of Han", "title": "ruler", "years": [125, 144], "did": null, "src": ["s6"]},
+    {"name": "Emperor Chong of Han", "title": "ruler", "years": [144, 145], "did": null, "src": ["s6"]},
+    {"name": "Emperor Zhi of Han", "title": "ruler", "years": [145, 146], "did": null, "src": ["s6"]},
+    {"name": "Emperor Huan of Han", "title": "ruler", "years": [146, 168], "did": null, "src": ["s6"]},
+    {"name": "Emperor Ling of Han", "title": "ruler", "years": [168, 189], "did": null, "src": ["s6"]},
+    {"name": "Emperor Xian of Han", "title": "ruler", "years": [189, 220], "did": null, "src": ["s6"]}
+   ],
+   "people": {"count": null, "language": null, "religion": null, "food": null, "clothes": null, "work": null, "money": null},
+   "city": {"look": "Castles on the hills and a small settlement by the Qinhuai River", "has": ["forts"], "area_km2": null},
+   "standing": [],
+   "known_people": null,
+   "events": [{"year": -472, "what": "The state of Yue builds a castle near Yuhuatai", "src": ["s2"]}],
+   "src": ["s1", "s2"]
+  },
+  {
+   "years": [211, 316],
+   "title": "Jianye, capital of Eastern Wu",
+   "state": "Eastern Wu, then Jin",
+   "leaders": [
+    {"name": "Emperor Xian of Han", "title": "ruler", "years": [189, 220], "did": null, "src": ["s6"]},
+    {
+     "name": "Sun Quan",
+     "title": "Emperor",
+     "years": [222, 252],
+     "did": "moves his seat here in 211, builds the Stone City in 212, makes it his capital in 229",
+     "src": ["s7", "s1"]
+    },
+    {"name": "Sun Xiu", "title": "Emperor", "years": [257, 264], "did": null, "src": ["s7"]},
+    {"name": "Sun Hao", "title": "Emperor", "years": [264, 280], "did": null, "src": ["s7"]},
+    {"name": "Emperor Wu of Jin", "title": "ruler", "years": [266, 290], "did": null, "src": ["s8"]},
+    {"name": "Emperor Hui of Jin", "title": "ruler", "years": [290, 307], "did": null, "src": ["s8"]},
+    {"name": "Emperor Huai of Jin", "title": "ruler", "years": [307, 311], "did": null, "src": ["s8"]},
+    {"name": "Emperor Min of Jin", "title": "ruler", "years": [313, 316], "did": null, "src": ["s8"]}
+   ],
+   "people": {"count": null, "language": null, "religion": null, "food": null, "clothes": null, "work": null, "money": null},
+   "city": {
+    "look": "Sun Quan fortifies Shitou Hill as the Stone City and builds the Taichu Palace; the larger Zhaoming Palace follows in 267",
+    "has": ["a fortress", "palaces"],
+    "area_km2": null
+   },
+   "standing": ["stone-city", "taichu-palace"],
+   "known_people": [
+    {
+     "name": "Chen Min",
+     "title": "warlord",
+     "years": [305, 307],
+     "did": "seizes the city and repairs the ruined Taichu Palace, and is driven out two years later",
+     "src": ["s1"],
+     "years_are": "seen in the source, not the whole reign"
+    }
+   ],
+   "events": [
+    {"year": 211, "what": "Sun Quan moves his seat to Moling", "src": ["s1"]},
+    {"year": 212, "what": "He fortifies Shitou Hill and calls the place Jianye", "src": ["s1"]},
+    {"year": 229, "what": "Sun Quan is emperor, the city is his capital", "src": ["s1"]},
+    {"year": 267, "what": "The Zhaoming Palace is built", "src": ["s1"]},
+    {"year": 305, "what": "The warlord Chen Min seizes the city", "src": ["s1"]},
+    {"year": 313, "what": "The city is renamed Jiankang", "src": ["s1"]}
+   ],
+   "src": ["s1"]
+  },
+  {
+   "years": [317, 588],
+   "title": "Jiankang, capital of the south",
+   "state": "Eastern Jin, Liu Song, Southern Qi, Liang, Chen",
+   "leaders": [
+    {
+     "name": "Emperor Yuan of Jin",
+     "title": "ruler",
+     "years": [317, 323],
+     "did": "as Sima Rui drives out Chen Min and makes the city his capital in 317",
+     "src": ["s8", "s1"]
+    },
+    {"name": "Emperor Ming of Jin", "title": "ruler", "years": [323, 325], "did": null, "src": ["s8"]},
+    {"name": "Emperor Cheng of Jin", "title": "ruler", "years": [325, 342], "did": null, "src": ["s8"]},
+    {"name": "Emperor Kang of Jin", "title": "ruler", "years": [342, 344], "did": null, "src": ["s8"]},
+    {"name": "Emperor Mu of Jin", "title": "ruler", "years": [344, 361], "did": null, "src": ["s8"]},
+    {"name": "Emperor Ai of Jin", "title": "ruler", "years": [361, 365], "did": "pays for the Waguan Temple", "src": ["s8", "s3"]},
+    {"name": "Emperor Fei of Jin", "title": "ruler", "years": [365, 372], "did": null, "src": ["s8"]},
+    {"name": "Emperor Xiaowu of Jin", "title": "ruler", "years": [372, 396], "did": null, "src": ["s8"]},
+    {"name": "Emperor An of Jin", "title": "ruler", "years": [396, 419], "did": null, "src": ["s8"]},
+    {"name": "Emperor Gong of Jin", "title": "ruler", "years": [419, 420], "did": null, "src": ["s8"]},
+    {"name": "Emperor Wu of Liu Song", "title": "ruler", "years": [420, 422], "did": null, "src": ["s9"]},
+    {"name": "Emperor Wen of Liu Song", "title": "ruler", "years": [424, 453], "did": null, "src": ["s9"]},
+    {
+     "name": "Emperor Xiaowu of Liu Song",
+     "title": "ruler",
+     "years": [453, 464],
+     "did": "has the altar moved so that it stands on the main axis of the city",
+     "src": ["s9", "s1"]
+    },
+    {"name": "Emperor Ming of Liu Song", "title": "ruler", "years": [466, 472], "did": null, "src": ["s9"]},
+    {"name": "Emperor Shun of Liu Song", "title": "ruler", "years": [477, 479], "did": null, "src": ["s9"]},
+    {"name": "Emperor Gao of Southern Qi", "title": "ruler", "years": [479, 482], "did": null, "src": ["s10"]},
+    {"name": "Emperor Wu of Southern Qi", "title": "ruler", "years": [482, 493], "did": null, "src": ["s10"]},
+    {"name": "Xiao Baojuan", "title": "Emperor", "years": [493, 502], "did": null, "src": ["s10"]},
+    {
+     "name": "Emperor Wu of Liang",
+     "title": "ruler",
+     "years": [502, 549],
+     "did": "opens a gate in the palace wall to reach the Tongtai Temple, and takes part in its assemblies as a lay believer",
+     "src": ["s11", "s1"]
+    },
+    {"name": "Emperor Jianwen of Liang", "title": "ruler", "years": [549, 551], "did": null, "src": ["s11"]},
+    {"name": "Emperor Yuan of Liang", "title": "ruler", "years": [552, 555], "did": null, "src": ["s11"]},
+    {"name": "Emperor Jing of Liang", "title": "ruler", "years": [555, 557], "did": null, "src": ["s11"]},
+    {"name": "Emperor Wu of Chen", "title": "ruler", "years": [557, 559], "did": null, "src": ["s19"]},
+    {"name": "Emperor Wen of Chen", "title": "ruler", "years": [559, 566], "did": null, "src": ["s19"]},
+    {"name": "Emperor Fei of Chen", "title": "ruler", "years": [567, 568], "did": null, "src": ["s19"]},
+    {"name": "Emperor Xuan of Chen", "title": "ruler", "years": [568, 582], "did": null, "src": ["s19"]},
+    {"name": "Chen Shubao", "title": "Emperor", "years": [582, 589], "did": null, "src": ["s19"]}
+   ],
+   "people": {
+    "count": [{"min": 300000, "max": null, "year": 530}],
+    "language": null,
+    "religion": "Buddhism, with more than 500 monasteries under the Liang; Taoist scholars too",
+    "food": null,
+    "clothes": null,
+    "work": "trade along the canals, centered on four large walled markets; poetry, song, painting",
+    "money": null,
+    "note": "The number is for the first half of the 6th century",
+    "src": ["s1"]
+   },
+   "city": {
+    "look": "A large open city with canals. Only the palace city, Taicheng, is fully walled at first, the rest is guarded by hills, water and bamboo stockades; brick walls come around 480. Mansions, markets and over 500 monasteries spread out around it",
+    "has": ["palaces", "temples", "walled markets", "canals", "stockades"],
+    "area_km2": null
+   },
+   "standing": ["stone-city", "taicheng", "waguan-temple", "tongtai-temple"],
+   "known_people": [
+    {"name": "Gu Kaizhi", "title": "painter", "years": null, "did": "paints in the city, with a famous wall painting in the Waguan Temple", "src": ["s3"]},
+    {"name": "Tao Hongjing", "title": "Taoist scholar and alchemist", "years": [456, 536], "did": "one of the known people of the city", "src": ["s1"]},
+    {
+     "name": "Hou Jing",
+     "title": "general and rebel",
+     "years": [548, 552],
+     "did": "besieges the palace city for five months",
+     "src": ["s1"],
+     "years_are": "seen in the source, not the whole reign"
+    }
+   ],
+   "events": [
+    {"year": 317, "what": "Sima Rui makes Jiankang his capital", "src": ["s1"]},
+    {"year": 327, "what": "The revolt of Su Jun begins, which destroys the palaces", "src": ["s1"]},
+    {"year": 364, "what": "The Waguan Temple is founded", "src": ["s3"]},
+    {"year": 396, "what": "The tall pagoda of the Waguan Temple burns", "src": ["s3"]},
+    {"year": 527, "what": "The Tongtai Temple is built near the palace", "src": ["s1"]},
+    {"year": 548, "what": "Hou Jing besieges the palace city", "src": ["s1"]}
+   ],
+   "src": ["s1", "s3"]
+  },
+  {
+   "years": [589, 936],
+   "title": "Leveled and plowed over",
+   "state": "Sui, then Tang and Yang Wu",
+   "leaders": [
+    {"name": "Emperor Wen of Sui", "title": "ruler", "years": [581, 604], "did": "orders the city demolished in 589 and its court taken away", "src": ["s12", "s1"]},
+    {"name": "Emperor Yang of Sui", "title": "ruler", "years": [604, 618], "did": null, "src": ["s12"]},
+    {"name": "Yang Tong", "title": "Emperor", "years": [618, 619], "did": null, "src": ["s13"]},
+    {"name": "Emperor Gaozu of Tang", "title": "ruler", "years": [619, 626], "did": null, "src": ["s13"]},
+    {"name": "Emperor Taizong of Tang", "title": "ruler", "years": [626, 649], "did": null, "src": ["s13"]},
+    {"name": "Emperor Gaozong of Tang", "title": "ruler", "years": [649, 683], "did": null, "src": ["s13"]},
+    {"name": "Emperor Ruizong of Tang", "title": "ruler", "years": [684, 690], "did": null, "src": ["s13"]},
+    {"name": "Wu Zetian", "title": "Empress", "years": [690, 705], "did": null, "src": ["s13"]},
+    {"name": "Emperor Zhongzong of Tang", "title": "ruler", "years": [705, 710], "did": null, "src": ["s13"]},
+    {"name": "Emperor Ruizong of Tang", "title": "ruler", "years": [710, 712], "did": null, "src": ["s13"]},
+    {"name": "Emperor Xuanzong of Tang", "title": "ruler", "years": [712, 756], "did": null, "src": ["s13"]},
+    {"name": "Emperor Suzong of Tang", "title": "ruler", "years": [756, 762], "did": null, "src": ["s13"]},
+    {"name": "Emperor Daizong of Tang", "title": "ruler", "years": [762, 779], "did": null, "src": ["s13"]},
+    {"name": "Emperor Dezong of Tang", "title": "ruler", "years": [779, 805], "did": null, "src": ["s13"]},
+    {"name": "Emperor Xianzong of Tang", "title": "ruler", "years": [805, 820], "did": null, "src": ["s13"]},
+    {"name": "Emperor Muzong of Tang", "title": "ruler", "years": [820, 824], "did": null, "src": ["s13"]},
+    {"name": "Emperor Jingzong of Tang", "title": "ruler", "years": [824, 827], "did": null, "src": ["s13"]},
+    {"name": "Emperor Wenzong of Tang", "title": "ruler", "years": [827, 840], "did": null, "src": ["s13"]},
+    {"name": "Emperor Wuzong of Tang", "title": "ruler", "years": [840, 846], "did": null, "src": ["s13"]},
+    {"name": "Emperor Xuánzong of Tang", "title": "ruler", "years": [846, 859], "did": null, "src": ["s13"]},
+    {"name": "Emperor Yizong of Tang", "title": "ruler", "years": [859, 873], "did": null, "src": ["s13"]},
+    {"name": "Emperor Xizong of Tang", "title": "ruler", "years": [873, 888], "did": null, "src": ["s13"]},
+    {"name": "Emperor Zhaozong of Tang", "title": "ruler", "years": [888, 900], "did": null, "src": ["s13"]},
+    {"name": "Emperor Zhaozong of Tang", "title": "ruler", "years": [901, 904], "did": null, "src": ["s13"]},
+    {"name": "Emperor Ai of Tang", "title": "ruler", "years": [904, 907], "did": null, "src": ["s13"]}
+   ],
+   "people": {"count": null, "language": null, "religion": null, "food": null, "clothes": null, "work": null, "money": null},
+   "city": {
+    "look": "Walls, palaces and houses are pulled down and the ground is given back to the farmers. A lesser town remains, and poets write about the ruins",
+    "has": ["ruins"],
+    "area_km2": null
+   },
+   "standing": ["stone-city", "taicheng", "waguan-temple", "tongtai-temple"],
+   "known_people": [
+    {
+     "name": "Fu Gongshi",
+     "title": "rebel",
+     "years": [624, 624],
+     "did": "sets up a short-lived rule in the city, put down by the Tang",
+     "src": ["s1"],
+     "years_are": "seen in the source, not the whole reign"
+    },
+    {"name": "Xu Wen", "title": "warlord", "years": null, "did": "makes the city his base against the court of Yang Wu", "src": ["s1"]}
+   ],
+   "events": [
+    {"year": 589, "what": "The Sui take the city and level it", "src": ["s1"]},
+    {"year": 624, "what": "The Tang army puts down Fu Gongshi", "src": ["s1"]},
+    {"year": 761, "what": "The place is renamed Shangyuan", "src": ["s1"]},
+    {"year": 932, "what": "Xu Zhigao founds a house of scholars and books", "src": ["s1"]}
+   ],
+   "src": ["s1"]
+  },
+  {
+   "years": [937, 975],
+   "title": "Capital of the Southern Tang",
+   "state": "Southern Tang",
+   "leaders": [
+    {
+     "name": "Li Bian",
+     "title": "emperor of the Southern Tang",
+     "years": [937, 937],
+     "did": "as Xu Zhigao he enlarges the city, then takes the throne here on 11 November 937",
+     "src": ["s1"],
+     "years_are": "seen in the source, not the whole reign"
+    },
+    {
+     "name": "Li Jing",
+     "title": "ruler of the Southern Tang",
+     "years": [959, 959],
+     "did": "decides to move the capital to Hongzhou and leaves the crown prince in charge here",
+     "src": ["s1"],
+     "years_are": "seen in the source, not the whole reign"
+    },
+    {
+     "name": "Li Yu",
+     "title": "last ruler of the Southern Tang",
+     "years": [975, 976],
+     "did": "surrenders the city to the Song after a siege",
+     "src": ["s1"],
+     "years_are": "seen in the source, not the whole reign"
+    }
+   ],
+   "people": {"count": null, "language": null, "religion": null, "food": null, "clothes": null, "work": "painting and learning under the court", "money": null, "src": ["s1"]},
+   "city": {"look": "A refined court city, home of a new style of landscape painting", "has": ["palaces"], "area_km2": null},
+   "standing": ["waguan-temple"],
+   "known_people": [{"name": "Dong Yuan", "title": "painter", "years": null, "did": "one of the founders of the southern landscape style", "src": ["s1"]}],
+   "events": [
+    {"year": 937, "what": "Li Bian takes the throne and makes the city his capital", "src": ["s1"]},
+    {"year": 975, "what": "Song troops, later joined by Wuyue, besiege the city", "src": ["s1"]}
+   ],
+   "src": ["s1"]
+  },
+  {
+   "years": [976, 1355],
+   "title": "Second city of the Song, then under the Yuan",
+   "state": "Song, then Yuan",
+   "leaders": [
+    {"name": "Emperor Taizu of Song", "title": "ruler", "years": [960, 976], "did": null, "src": ["s15"]},
+    {"name": "Emperor Taizong of Song", "title": "ruler", "years": [976, 997], "did": null, "src": ["s15"]},
+    {"name": "Emperor Zhenzong of Song", "title": "ruler", "years": [997, 1022], "did": null, "src": ["s15"]},
+    {"name": "Emperor Renzong of Song", "title": "ruler", "years": [1022, 1063], "did": null, "src": ["s15"]},
+    {"name": "Emperor Yingzong of Song", "title": "ruler", "years": [1063, 1067], "did": null, "src": ["s15"]},
+    {"name": "Emperor Shenzong of Song", "title": "ruler", "years": [1067, 1085], "did": null, "src": ["s15"]},
+    {"name": "Emperor Zhezong of Song", "title": "ruler", "years": [1085, 1100], "did": null, "src": ["s15"]},
+    {"name": "Emperor Huizong of Song", "title": "ruler", "years": [1100, 1126], "did": null, "src": ["s15"]},
+    {"name": "Emperor Qinzong of Song", "title": "ruler", "years": [1126, 1127], "did": null, "src": ["s15"]},
+    {
+     "name": "Emperor Gaozong of Song",
+     "title": "ruler",
+     "years": [1127, 1162],
+     "did": "holds court here from May 1129 for three months, then prefers Lin'an",
+     "src": ["s15", "s1"]
+    },
+    {"name": "Emperor Xiaozong of Song", "title": "ruler", "years": [1162, 1189], "did": null, "src": ["s15"]},
+    {"name": "Emperor Guangzong of Song", "title": "ruler", "years": [1189, 1194], "did": null, "src": ["s15"]},
+    {"name": "Emperor Ningzong of Song", "title": "ruler", "years": [1194, 1224], "did": null, "src": ["s15"]},
+    {"name": "Emperor Lizong of Song", "title": "ruler", "years": [1224, 1264], "did": null, "src": ["s15"]},
+    {"name": "Emperor Duzong of Song", "title": "ruler", "years": [1264, 1274], "did": null, "src": ["s15"]},
+    {"name": "Kublai Khan", "title": "Emperor", "years": [1271, 1294], "did": null, "src": ["s16"]},
+    {"name": "Emperor Gong of Song", "title": "ruler", "years": [1274, 1276], "did": null, "src": ["s15"]},
+    {"name": "Temür Khan", "title": "Emperor", "years": [1294, 1307], "did": null, "src": ["s16"]},
+    {"name": "Külüg Khan", "title": "Emperor", "years": [1307, 1311], "did": null, "src": ["s16"]},
+    {"name": "Ayurbarwada Buyantu Khan", "title": "Emperor", "years": [1311, 1320], "did": null, "src": ["s16"]},
+    {"name": "Gegeen Khan", "title": "Emperor", "years": [1320, 1323], "did": null, "src": ["s16"]},
+    {"name": "Yesün Temür Khan", "title": "Emperor", "years": [1323, 1328], "did": null, "src": ["s16"]},
+    {
+     "name": "Jayaatu Khan",
+     "title": "Emperor",
+     "years": [1328, 1332],
+     "did": "lived here as prince Tugh Temur, and turns his old manor into a temple after 1329",
+     "src": ["s16", "s1"]
+    },
+    {"name": "Toghon Temür", "title": "Emperor", "years": [1333, 1368], "did": null, "src": ["s16"]}
+   ],
+   "people": {"count": null, "language": null, "religion": null, "food": null, "clothes": null, "work": null, "money": null},
+   "city": {
+    "look": "A provincial city that is almost chosen as capital in the 1130s. The emperor has a temporary palace here for some months",
+    "has": ["an examination hall", "a temporary palace"],
+    "area_km2": null
+   },
+   "standing": ["waguan-temple", "jiangnan-examination-hall"],
+   "known_people": [
+    {
+     "name": "Wanyan Wushu",
+     "title": "Jin general",
+     "years": [1129, 1129],
+     "did": "crosses the Yangtze and takes the city for a short time",
+     "src": ["s1"],
+     "years_are": "seen in the source, not the whole reign"
+    },
+    {
+     "name": "Cao Bin",
+     "title": "Song commander",
+     "years": [976, 976],
+     "did": "takes the city and tries to hold back his soldiers from plunder",
+     "src": ["s1"],
+     "years_are": "seen in the source, not the whole reign"
+    }
+   ],
+   "events": [
+    {"year": 976, "what": "The city falls to the Song on 4 January and is plundered", "src": ["s1"]},
+    {"year": 1129, "what": "The fleeing Song court stays here, later the Jin army takes the city briefly", "src": ["s1"]},
+    {"year": 1168, "what": "The Jiangnan Examination Hall is built", "src": ["s2"]},
+    {"year": 1275, "what": "The city falls to the Mongols", "src": ["s1"]},
+    {"year": 1329, "what": "The city is renamed Jiqing", "src": ["s1"]}
+   ],
+   "src": ["s1"]
+  },
+  {
+   "years": [1356, 1420],
+   "title": "First capital of the Ming",
+   "state": "Ming",
+   "leaders": [
+    {"name": "Toghon Temür", "title": "Emperor", "years": [1333, 1368], "did": null, "src": ["s16"]},
+    {
+     "name": "Hongwu Emperor",
+     "title": "ruler",
+     "years": [1368, 1398],
+     "did": "takes the city in 1356 as Zhu Yuanzhang, plans it anew from 1366 and founds the Ming here in 1368",
+     "src": ["s17", "s1"]
+    },
+    {"name": "Jianwen Emperor", "title": "ruler", "years": [1398, 1402], "did": null, "src": ["s17"]},
+    {
+     "name": "Yongle Emperor",
+     "title": "ruler",
+     "years": [1402, 1424],
+     "did": "takes the city by force in 1402 and moves the capital to Beijing in 1421",
+     "src": ["s17", "s1"]
+    }
+   ],
+   "people": {
+    "count": [{"min": 900000, "max": 1000000, "year": 1391}],
+    "language": null,
+    "religion": null,
+    "food": null,
+    "clothes": null,
+    "work": "court and army, crafts, shipbuilding; 3,000 laborers bring firewood",
+    "money": null,
+    "note": "The number is for everything inside the outer ring, about 230 square km",
+    "src": ["s1"]
+   },
+   "city": {
+    "look": "Four cities one inside the other: Forbidden City, Imperial City, the Capital City with a wall of more than 30 km, and an outer ring of earthworks. A shipyard on the river builds the Treasure Fleet",
+    "has": ["walls", "palaces", "shipyards", "temples", "a drum tower"],
+    "area_km2": 230
+   },
+   "standing": ["waguan-temple", "jiangnan-examination-hall", "ming-palace", "drum-tower", "city-wall-of-nanjing"],
+   "known_people": [
+    {
+     "name": "Sultan of Boni",
+     "title": "foreign ruler",
+     "years": [1408, 1408],
+     "did": "dies on a state visit and is buried in the city",
+     "src": ["s1"],
+     "years_are": "seen in the source, not the whole reign"
+    }
+   ],
+   "events": [
+    {"year": 1356, "what": "Zhu Yuanzhang captures the city", "src": ["s1"]},
+    {"year": 1368, "what": "He is proclaimed emperor here, the city is called Nanjing", "src": ["s1"]},
+    {"year": 1386, "what": "The city wall and the Jubao Gate are built", "src": ["s2"]},
+    {"year": 1402, "what": "Zhu Di seizes the city and the throne", "src": ["s1"]},
+    {"year": 1408, "what": "The Sultan of Boni dies on a state visit", "src": ["s1"]}
+   ],
+   "src": ["s1", "s2"]
+  },
+  {
+   "years": [1421, 1644],
+   "title": "Southern capital",
+   "state": "Ming",
+   "leaders": [
+    {"name": "Yongle Emperor", "title": "ruler", "years": [1402, 1424], "did": null, "src": ["s17"]},
+    {
+     "name": "Hongxi Emperor",
+     "title": "ruler",
+     "years": [1424, 1425],
+     "did": "tries in 1425 to make Nanjing the first capital again, but dies before it is done",
+     "src": ["s17", "s1"]
+    },
+    {"name": "Xuande Emperor", "title": "ruler", "years": [1425, 1435], "did": null, "src": ["s17"]},
+    {"name": "Zhengtong Emperor", "title": "ruler", "years": [1435, 1449], "did": null, "src": ["s17"]},
+    {"name": "Jingtai Emperor", "title": "ruler", "years": [1449, 1457], "did": null, "src": ["s17"]},
+    {"name": "Zhengtong Emperor", "title": "ruler", "years": [1457, 1464], "did": null, "src": ["s17"]},
+    {"name": "Chenghua Emperor", "title": "ruler", "years": [1464, 1487], "did": null, "src": ["s17"]},
+    {"name": "Hongzhi Emperor", "title": "ruler", "years": [1487, 1505], "did": null, "src": ["s17"]},
+    {"name": "Zhengde Emperor", "title": "ruler", "years": [1505, 1521], "did": null, "src": ["s17"]},
+    {"name": "Jiajing Emperor of Ming", "title": "ruler", "years": [1521, 1567], "did": null, "src": ["s17"]},
+    {"name": "Longqing Emperor", "title": "ruler", "years": [1567, 1572], "did": null, "src": ["s17"]},
+    {"name": "Wanli", "title": "Emperor", "years": [1572, 1620], "did": null, "src": ["s17"]},
+    {"name": "Tianqi Emperor", "title": "ruler", "years": [1620, 1627], "did": null, "src": ["s17"]},
+    {"name": "Chongzhen Emperor", "title": "ruler", "years": [1627, 1644], "did": null, "src": ["s17"]},
+    {
+     "name": "Hongguang Emperor",
+     "title": "emperor of the Southern Ming",
+     "years": [1644, 1645],
+     "did": "the Prince of Fu, enthroned here in June 1644, leaves the city the next year",
+     "src": ["s1"]
+    }
+   ],
+   "people": {
+    "count": [{"min": 200000, "max": 300000, "year": 1421}],
+    "language": null,
+    "religion": "Buddhism, Taoism, Islam; a small Christian group after the Jesuits came",
+    "food": "rice; soldiers mutiny when its price jumps in 1561",
+    "clothes": null,
+    "work": "silk weaving, fan making, book printing, salt trade; a garrison that shrinks from about 120,000 to about 20,000",
+    "money": null,
+    "note": "Registered people after the court had left",
+    "src": ["s1"]
+   },
+   "city": {
+    "look": "A second capital with its own ministries. Later a rich town of silk, fans and books, with an entertainment quarter on the Qinhuai River",
+    "has": ["walls", "palaces", "a porcelain pagoda", "workshops"],
+    "area_km2": null
+   },
+   "standing": ["waguan-temple", "jiangnan-examination-hall", "ming-palace", "drum-tower", "city-wall-of-nanjing", "porcelain-tower"],
+   "known_people": [{"name": "Matteo Ricci", "title": "Jesuit missionary", "years": null, "did": "sets up a mission in the city in the late 16th century", "src": ["s1"]}],
+   "events": [
+    {"year": 1421, "what": "The capital moves to Beijing", "src": ["s1"]},
+    {"year": 1430, "what": "The Porcelain Tower is built", "src": ["s2"]},
+    {"year": 1561, "what": "Soldiers mutiny over pay and rice, and kill a vice minister", "src": ["s1"]},
+    {"year": 1616, "what": "A quarrel with the authorities begins that drives out several Jesuits", "src": ["s1"]},
+    {"year": 1644, "what": "The Prince of Fu is enthroned as emperor", "src": ["s1"]}
+   ],
+   "src": ["s1", "s2"]
+  },
+  {
+   "years": [1645, 1852],
+   "title": "Jiangning under the Qing",
+   "state": "Qing",
+   "leaders": [
+    {"name": "Li Zicheng", "title": "Emperor", "years": [1644, 1645], "did": null, "src": ["s18"]},
+    {"name": "Shunzhi Emperor", "title": "ruler", "years": [1645, 1661], "did": null, "src": ["s18"]},
+    {"name": "Kangxi Emperor", "title": "ruler", "years": [1661, 1722], "did": null, "src": ["s18"]},
+    {"name": "Yongzheng Emperor", "title": "ruler", "years": [1722, 1735], "did": null, "src": ["s18"]},
+    {"name": "Qianlong Emperor", "title": "ruler", "years": [1735, 1796], "did": null, "src": ["s18"]},
+    {"name": "Jiaqing Emperor", "title": "ruler", "years": [1796, 1820], "did": null, "src": ["s18"]},
+    {"name": "Daoguang Emperor", "title": "ruler", "years": [1820, 1850], "did": null, "src": ["s18"]},
+    {"name": "Xianfeng Emperor", "title": "ruler", "years": [1850, 1861], "did": null, "src": ["s18"]}
+   ],
+   "people": {
+    "count": null,
+    "language": null,
+    "religion": null,
+    "food": null,
+    "clothes": null,
+    "work": "satin weaving on more than 30,000 private looms at the peak, timber trade, schools and examinations",
+    "money": null,
+    "src": ["s1"]
+   },
+   "city": {
+    "look": "Seat of the governor-general. In the east a walled Manchu City stands on the grounds of the Ming palace",
+    "has": ["walls", "a garrison city", "silk workshops", "an examination hall"],
+    "area_km2": null
+   },
+   "standing": ["jiangnan-examination-hall", "ming-palace", "drum-tower", "city-wall-of-nanjing", "porcelain-tower"],
+   "known_people": [
+    {"name": "Yuan Mei", "title": "writer", "years": null, "did": "lives in his Garden of Contentment in the northwest and teaches women of good families", "src": ["s1"]},
+    {"name": "Yao Nai", "title": "teacher", "years": null, "did": "heads the Zhongshan Academy for a long time", "src": ["s1"]},
+    {"name": "Cao Xueqin", "title": "writer of Dream of the Red Chamber", "years": null, "did": "one of the known people of the city", "src": ["s1"]},
+    {
+     "name": "Zheng Chenggong",
+     "title": "Ming loyalist commander",
+     "years": [1659, 1659],
+     "did": "besieges the city in the summer of 1659 without success",
+     "src": ["s1"],
+     "years_are": "seen in the source, not the whole reign"
+    }
+   ],
+   "events": [
+    {"year": 1645, "what": "The Qing army under Dodo enters the city on 6 June", "src": ["s1"]},
+    {"year": 1649, "what": "The walled Manchu City is set up", "src": ["s1"]},
+    {"year": 1659, "what": "A great siege by Zheng Chenggong fails", "src": ["s1"]},
+    {"year": 1842, "what": "The Treaty of Nanking is signed on a British warship off the city", "src": ["s1"]}
+   ],
+   "src": ["s1"]
+  },
+  {
+   "years": [1853, 1900],
+   "title": "Capital of the Taiping, then ruins and rebuilding",
+   "state": "Taiping Heavenly Kingdom until 1864, then Qing",
+   "leaders": [
+    {"name": "Xianfeng Emperor", "title": "ruler", "years": [1850, 1861], "did": null, "src": ["s18"]},
+    {
+     "name": "Hong Xiuquan",
+     "title": "ruler of the Taiping Heavenly Kingdom",
+     "years": [1853, 1864],
+     "did": "turns the governor-general's seat into his palace; the years are those of his capital",
+     "src": ["s1"],
+     "years_are": "seen in the source, not the whole reign"
+    },
+    {"name": "Tongzhi Emperor", "title": "ruler", "years": [1861, 1875], "did": null, "src": ["s18"]},
+    {"name": "Guangxu Emperor", "title": "ruler", "years": [1875, 1900], "did": null, "src": ["s18"]}
+   ],
+   "people": {
+    "count": null,
+    "language": null,
+    "religion": "under the Taiping their own Christian faith, with Bible printing on a large scale; many temples are destroyed",
+    "food": null,
+    "clothes": null,
+    "work": null,
+    "money": null,
+    "src": ["s1"]
+   },
+   "city": {
+    "look": "For eleven years the Heavenly Capital, with men and women housed apart and temples stripped. In 1864 much of the city burns. Later an arsenal, mission schools and a hospital are built",
+    "has": ["walls", "ruins", "an arsenal", "schools"],
+    "area_km2": null
+   },
+   "standing": ["jiangnan-examination-hall", "drum-tower", "city-wall-of-nanjing", "porcelain-tower"],
+   "known_people": [
+    {
+     "name": "Zeng Guoquan",
+     "title": "commander of the Xiang Army",
+     "years": [1862, 1864],
+     "did": "besieges the city for two years",
+     "src": ["s1"],
+     "years_are": "seen in the source, not the whole reign"
+    },
+    {
+     "name": "Zeng Guofan",
+     "title": "governor-general",
+     "years": [1864, 1866],
+     "did": "puts his seat on the site of the ruined Taiping palace",
+     "src": ["s1"],
+     "years_are": "seen in the source, not the whole reign"
+    },
+    {
+     "name": "William E. Macklin",
+     "title": "missionary doctor",
+     "years": [1892, 1892],
+     "did": "founds the Drum Tower Hospital",
+     "src": ["s1"],
+     "years_are": "seen in the source, not the whole reign"
+    }
+   ],
+   "events": [
+    {"year": 1853, "what": "The Taiping capture the city in March and make it their capital", "src": ["s1"]},
+    {"year": 1856, "what": "Bloodshed among the Taiping leaders empties the city further", "src": ["s1"]},
+    {"year": 1864, "what": "Qing troops take the city in July; looting, fire and killing", "src": ["s1"]},
+    {"year": 1865, "what": "An arsenal is moved to the city", "src": ["s1"]},
+    {"year": 1899, "what": "Foreign trade begins", "src": ["s2"]}
+   ],
+   "src": ["s1", "s2"]
+  }
+ ],
+ "places": [
+  {
+   "id": "stone-city",
+   "name": "Stone City",
+   "kind": "fort",
+   "years": [212, 589],
+   "where": {"text": "on Shitou Hill", "near": null, "metres": null, "bearing": null},
+   "size": {"width": null, "depth": null, "height": null},
+   "made_of": null,
+   "look": "A fortress on a hill",
+   "sure": {"level": "partly", "why": "Built in 212. When it was given up is not on the page, 589 is the leveling of the city"},
+   "src": ["s1"]
+  },
+  {
+   "id": "taichu-palace",
+   "name": "Taichu Palace",
+   "kind": "palace",
+   "years": [229, 307],
+   "where": {"text": "in Jianye, the exact place is not on the page", "near": null, "metres": null, "bearing": null},
+   "size": {"width": null, "depth": null, "height": null},
+   "made_of": null,
+   "look": null,
+   "sure": {"level": "partly", "why": "Built after 229; largely destroyed in the Jin conquest and the wars of the early 4th century, repaired after 305. The end is estimated"},
+   "src": ["s1"]
+  },
+  {
+   "id": "taicheng",
+   "name": "Taicheng",
+   "kind": "palace city",
+   "years": [332, 589],
+   "where": {"text": "in the center of Jiankang, in former parkland", "near": null, "metres": null, "bearing": null},
+   "size": {"width": null, "depth": null, "height": null},
+   "made_of": null,
+   "look": "The Terrace City, the walled palace of the emperors, with a gate opened toward the Tongtai Temple",
+   "changes": [{"year": 527, "what": "The Datong Gate is opened toward the Tongtai Temple, about this year"}],
+   "sure": {"level": "partly", "why": "Rebuilt between 330 and 332, demolished by the Sui in 589. A site has been excavated"},
+   "src": ["s1"]
+  },
+  {
+   "id": "waguan-temple",
+   "name": "Waguan Temple",
+   "kind": "temple",
+   "years": [364, 1600],
+   "where": {"text": "on the south bank of the Qinhuai River, on the site of an old kiln", "near": null, "metres": null, "bearing": null},
+   "size": {"width": null, "depth": null, "height": null, "pagoda.height": 107, "text": "its pagoda, burned in 396, is said to have been 350 feet high"},
+   "made_of": null,
+   "look": "Halls and monks' quarters with a raised terrace that looked over the Yangtze",
+   "changes": [{"year": 396, "what": "The pagoda burns down"}],
+   "sure": {
+    "level": "partly",
+    "why": "Founded in 364 and rebuilt many times; a ruin in a story of the 17th century, 1600 stands for that. The height of the pagoda comes from an old text and seems too great"
+   },
+   "src": ["s3"]
+  },
+  {
+   "id": "tongtai-temple",
+   "name": "Tongtai Temple",
+   "kind": "temple",
+   "years": [527, 589],
+   "where": {"text": "near the palace, where the Jiming Temple stands today", "near": null, "metres": null, "bearing": null},
+   "size": {"width": null, "depth": null, "height": null},
+   "made_of": null,
+   "look": null,
+   "sure": {"level": "partly", "why": "Built in 527. Its end is not on the page, 589 is the leveling of the city"},
+   "src": ["s1"]
+  },
+  {
+   "id": "jiangnan-examination-hall",
+   "name": "Jiangnan Examination Hall",
+   "kind": "examination hall",
+   "years": [1168, 1900],
+   "where": {"text": "in the southern part of the city, near the Confucius Temple", "near": "center", "metres": 4459, "bearing": 166},
+   "size": {"width": null, "depth": null, "height": null, "area_m2": 300000, "text": "about 300,000 square m at its largest; one cell about 1.5 square m"},
+   "made_of": null,
+   "look": "Long rows of tiny cells, one for each candidate, on both sides of a main axis with halls and a three-story watch tower. 20,644 cells in the 1860s and 1870s",
+   "changes": [{"year": 1630, "what": "Room for 7,500 candidates"}, {"year": 1850, "what": "Room for 17,000 candidates"}],
+   "sure": {"level": "documented", "why": "Dated in the timeline, still partly there"},
+   "src": ["s4", "s2", "s1"]
+  },
+  {
+   "id": "ming-palace",
+   "name": "Ming Palace",
+   "kind": "palace",
+   "years": [1368, 1649],
+   "where": {"text": "in the east of the walled city", "near": null, "metres": null, "bearing": null},
+   "size": {"width": null, "depth": null, "height": null},
+   "made_of": null,
+   "look": "The Forbidden City of the first Ming capital, inside the Imperial City",
+   "changes": [{"year": 1375, "what": "A large enlargement is finished"}],
+   "sure": {
+    "level": "documented",
+    "why": "Built in 1367 and 1368, enlarged 1373 to 1375. Looted in 1645; from 1649 the Manchu City took its grounds, what still stood then is not on the page"
+   },
+   "src": ["s2", "s1"]
+  },
+  {
+   "id": "drum-tower",
+   "name": "Drum Tower",
+   "kind": "tower",
+   "years": [1382, 1900],
+   "where": {"text": "inside the city wall", "near": null, "metres": null, "bearing": null},
+   "size": {"width": null, "depth": null, "height": null},
+   "made_of": null,
+   "look": null,
+   "sure": {"level": "documented", "why": "Dated in the timeline, still standing"},
+   "src": ["s2", "s1"]
+  },
+  {
+   "id": "city-wall-of-nanjing",
+   "name": "City Wall of Nanjing",
+   "kind": "walls",
+   "years": [1386, 1900],
+   "where": {"text": "around the Ming capital", "near": null, "metres": null, "bearing": null},
+   "size": {"width": null, "depth": null, "height": null, "length": 30000, "text": "more than 30 km long"},
+   "made_of": null,
+   "look": "A very long wall around the Capital City, with the Jubao Gate in the south",
+   "sure": {"level": "documented", "why": "Dated in the timeline, long parts still stand; the length is a lower bound"},
+   "src": ["s2", "s1"]
+  },
+  {
+   "id": "porcelain-tower",
+   "name": "Porcelain Tower",
+   "kind": "pagoda",
+   "years": [1430, 1864],
+   "where": {"text": "at the Great Bao'en Temple", "near": null, "metres": null, "bearing": null},
+   "size": {"width": null, "depth": null, "height": null},
+   "made_of": ["glazed tiles"],
+   "look": "A pagoda faced with glazed tiles",
+   "sure": {"level": "partly", "why": "Built in 1430. When it was destroyed is not on the pages; 1864, the end of the Taiping war, is an estimate"},
+   "src": ["s2", "s1"]
+  }
+ ],
+ "open": [
+  "How high was the Porcelain Tower and when exactly did it fall?",
+  "Where did the four walled markets of Jiankang stand?",
+  "How much of the Ming palace still stood when the Manchu City was laid out in 1649?",
+  "How many people lived here under the Qing and after 1864?"
+ ],
+ "sources": {
+  "s1": {"title": "Nanjing (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Nanjing"},
+  "s2": {"title": "Timeline of Nanjing (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Timeline_of_Nanjing"},
+  "s3": {"title": "Waguan Temple (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Waguan_Temple"},
+  "s4": {"title": "Jiangnan Examination Hall (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Jiangnan_Examination_Hall"},
+  "s5": {"title": "Rulers: Qin Dynasty", "url": "https://www.wikidata.org/wiki/Q7183"},
+  "s6": {"title": "Rulers: Han Dynasty", "url": "https://www.wikidata.org/wiki/Q7209"},
+  "s7": {"title": "Rulers: Eastern Wu", "url": "https://www.wikidata.org/wiki/Q274488"},
+  "s8": {"title": "Rulers: Jin Dynasty (265 to 420)", "url": "https://www.wikidata.org/wiki/Q7352"},
+  "s9": {"title": "Rulers: Liu Song", "url": "https://www.wikidata.org/wiki/Q49697"},
+  "s10": {"title": "Rulers: Southern Qi", "url": "https://www.wikidata.org/wiki/Q62456"},
+  "s11": {"title": "Rulers: Liang Dynasty", "url": "https://www.wikidata.org/wiki/Q1069868"},
+  "s12": {"title": "Rulers: Sui Dynasty", "url": "https://www.wikidata.org/wiki/Q7405"},
+  "s13": {"title": "Rulers: Tang Dynasty", "url": "https://www.wikidata.org/wiki/Q9683"},
+  "s15": {"title": "Rulers: Song Dynasty", "url": "https://www.wikidata.org/wiki/Q7462"},
+  "s16": {"title": "Rulers: Yuan Dynasty", "url": "https://www.wikidata.org/wiki/Q7313"},
+  "s17": {"title": "Rulers: Ming Dynasty", "url": "https://www.wikidata.org/wiki/Q9903"},
+  "s18": {"title": "Rulers: Qing Dynasty", "url": "https://www.wikidata.org/wiki/Q8733"},
+  "s19": {"title": "Rulers: Chen Dynasty", "url": "https://www.wikidata.org/wiki/Q62454"}
+ }
+}

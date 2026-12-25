@@ -1,0 +1,232 @@
+{
+ "id": "selinunte",
+ "name": "Selinunte",
+ "at": [37.5836, 12.8247],
+ "years": [-650, -250],
+ "about": "A rich Greek city of great temples in western Sicily, sacked by Carthage and finally abandoned.",
+ "eras": [
+  {
+   "years": [-650, -511],
+   "title": "A Greek colony rises",
+   "state": "Greek city of Selinus",
+   "leaders": null,
+   "known_people": [{"name": "Pammilus", "title": "founder", "years": null, "did": "Led the colonists from Megara Hyblaea.", "src": ["s1"]}],
+   "people": {
+    "count": null,
+    "language": "Greek settlers from Megara.",
+    "religion": "Greek temples and a small shrine for offerings.",
+    "food": null,
+    "clothes": null,
+    "work": "Building great stone temples.",
+    "money": null,
+    "src": ["s1"],
+    "wider": ["work"]
+   },
+   "city": {"look": "First temples on the acropolis above the sea.", "has": ["temples"], "area_km2": null},
+   "standing": ["temple-c", "temple-f", "temple-g", "shrine-south-of-temple-c"],
+   "events": [
+    {"year": -628, "what": "Settlers from Megara Hyblaea found the city about now.", "src": ["s1"]},
+    {"year": -580, "what": "War with the Elymians of Segesta begins.", "src": ["s1"]},
+    {"year": -550, "what": "Temple C is built.", "src": ["s1"]},
+    {"year": -550, "what": "Temple F is built.", "src": ["s1"]},
+    {"year": -530, "what": "Work starts on the great temple G.", "src": ["s1"]}
+   ],
+   "src": ["s1"]
+  },
+  {
+   "years": [-510, -467],
+   "title": "Tyrants and Carthage",
+   "state": "Greek city of Selinus",
+   "leaders": [{"name": "Peithagoras", "title": "tyrant", "years": null, "did": ["Ruled about 510 BC until overthrown."], "src": ["s1"]}],
+   "known_people": [
+    {"name": "Euryleon", "title": "Spartan", "years": null, "did": "Helped overthrow Peithagoras.", "src": ["s1"]},
+    {"name": "Hamilcar", "title": "Carthaginian general", "years": null, "did": "Selinus backed his expedition; he fell at Himera.", "src": ["s1"]}
+   ],
+   "people": {
+    "count": null,
+    "language": null,
+    "religion": "Temples on the acropolis and east hill.",
+    "food": null,
+    "clothes": null,
+    "work": "Temple building and war.",
+    "money": null,
+    "src": ["s1"],
+    "wider": ["work"]
+   },
+   "city": {"look": "Temple columns and a vast unfinished temple rising.", "has": ["temples"], "area_km2": null},
+   "standing": ["temple-c", "temple-f", "temple-g", "temple-a", "shrine-south-of-temple-c"],
+   "events": [
+    {"year": -510, "what": "About 510 BC: The tyrant Peithagoras is overthrown with Spartan help.", "src": ["s1"]},
+    {"year": -480, "what": "Selinus sides with Carthage before Himera.", "src": ["s1"]}
+   ],
+   "src": ["s1"]
+  },
+  {
+   "years": [-466, -410],
+   "title": "A powerful and wealthy city",
+   "state": "Greek city of Selinus",
+   "leaders": null,
+   "known_people": [
+    {"name": "Nicias", "title": "Athenian general", "years": null, "did": "Proposed forcing the city to surrender; overruled.", "src": ["s1"]},
+    {"name": "Gylippus", "title": "Spartan commander", "years": null, "did": "His reinforcements landed at Selinus.", "src": ["s1"]}
+   ],
+   "people": {
+    "count": [{"min": 30000, "max": 30000, "year": -409}],
+    "language": null,
+    "religion": "Temples rich with stored treasure.",
+    "food": null,
+    "clothes": null,
+    "work": "War resources by land and sea; large wealth.",
+    "money": "The city struck its own coins.",
+    "src": ["s1"],
+    "wider": ["work"]
+   },
+   "city": {"look": "Walls round about 100 hectares, temples on three hills.", "has": ["walls", "temples", "harbour"], "area_km2": null},
+   "standing": ["temple-c", "temple-e", "temple-f", "temple-g", "temple-a", "shrine-south-of-temple-c"],
+   "events": [
+    {"year": -466, "what": "Selinus helps Syracuse expel Thrasybulus.", "src": ["s1"]},
+    {"year": -460, "what": "Temple E is built.", "src": ["s1"]},
+    {"year": -416, "what": "Its quarrel with Segesta brings Athens to Sicily.", "src": ["s1"]},
+    {"year": -413, "what": "A Peloponnesian force lands here.", "src": ["s1"]}
+   ],
+   "src": ["s1"]
+  },
+  {
+   "years": [-409, -398],
+   "title": "Sacked and partly rebuilt",
+   "state": "Carthage",
+   "leaders": null,
+   "known_people": [
+    {"name": "Hannibal Mago", "title": "Carthaginian general", "years": null, "did": "Led the army that took the city.", "src": ["s1"]},
+    {"name": "Hermocrates", "title": "Syracusan leader", "years": null, "did": "Rebuilt and walled the acropolis.", "src": ["s1"]},
+    {"name": "Dionysius", "title": "tyrant of Syracuse", "years": null, "did": "Agreed the treaty on the returning citizens.", "src": ["s1"]}
+   ],
+   "people": {"count": null, "language": null, "religion": null, "food": null, "clothes": null, "work": "Rebuilding among ruins.", "money": null, "src": ["s1"], "wider": ["work"]},
+   "city": {"look": "Broken temples, a walled acropolis with reused metopes.", "has": ["walls"], "area_km2": null},
+   "standing": ["temple-c", "temple-e", "temple-f", "temple-g", "temple-a", "shrine-south-of-temple-c", "hermocrates-wall"],
+   "events": [
+    {"year": -409, "what": "Carthage under Hannibal Mago attacks with a vast army.", "src": ["s1"]},
+    {"year": -409, "what": "Hermocrates rebuilds two quarters of the acropolis.", "src": ["s1"]},
+    {"year": -405, "what": "A treaty lets citizens return under Carthage.", "src": ["s1"]}
+   ],
+   "src": ["s1"]
+  },
+  {
+   "years": [-397, -250],
+   "title": "Under Carthage to the end",
+   "state": "Carthage",
+   "leaders": null,
+   "known_people": [{"name": "Pyrrhus", "title": "king", "years": null, "did": "The city joined him in 276 BC.", "src": ["s1"]}],
+   "people": {"count": null, "language": null, "religion": "A modest religious revival.", "food": null, "clothes": null, "work": null, "money": null, "src": ["s1"]},
+   "city": {"look": "A grid of streets 9 m wide on the acropolis.", "has": ["walls"], "area_km2": null},
+   "standing": ["temple-c", "temple-e", "temple-f", "temple-g", "temple-a", "shrine-south-of-temple-c", "hermocrates-wall"],
+   "events": [
+    {"year": -397, "what": "Peace returns the city to Carthage.", "src": ["s1"]},
+    {"year": -276, "what": "The townsmen join Pyrrhus.", "src": ["s1"]},
+    {"year": -250, "what": "About 250 BC: Carthage moves the people to Lilybaeum and destroys the city.", "src": ["s1"]},
+    {"year": -250, "what": "About 250 BC: A last small religious building goes up.", "src": ["s1"]}
+   ],
+   "src": ["s1"]
+  }
+ ],
+ "places": [
+  {
+   "id": "temple-c",
+   "name": "Temple C",
+   "kind": "temple",
+   "years": [-550, -250],
+   "where": {"text": "acropolis", "near": "center", "metres": 69, "bearing": 130},
+   "size": {"width": null, "depth": null, "height": 8.65, "text": null},
+   "made_of": ["stone", "terracotta"],
+   "look": "oldest temple there, slender columns",
+   "changes": [],
+   "sure": {"level": "estimated", "why": "dating disputed; height is of the columns"},
+   "src": ["s2"]
+  },
+  {
+   "id": "temple-e",
+   "name": "Temple E",
+   "kind": "temple",
+   "years": [-460, -250],
+   "where": {"text": "East Hill", "near": "center", "metres": 950, "bearing": 69},
+   "size": {"width": 25.33, "depth": 67.82, "height": 10.19, "text": null},
+   "made_of": ["stone", "stucco"],
+   "look": "six columns by fifteen",
+   "changes": [],
+   "sure": {"level": "estimated", "why": "dated about 460-450 BC; height is of the columns"},
+   "src": ["s3"]
+  },
+  {
+   "id": "temple-f",
+   "name": "Temple F",
+   "kind": "temple",
+   "years": [-550, -250],
+   "where": {"text": "East Hill", "near": "center", "metres": 988, "bearing": 65},
+   "size": {"width": null, "depth": null, "height": null, "text": null},
+   "made_of": ["stone"],
+   "look": "oldest and smallest on the hill",
+   "changes": [],
+   "sure": {"level": "partly", "why": "middle of 6th century BC"},
+   "src": ["s4"]
+  },
+  {
+   "id": "temple-g",
+   "name": "Temple G",
+   "kind": "temple",
+   "years": [-530, -250],
+   "where": {"text": "East Hill", "near": "center", "metres": 0, "bearing": 0},
+   "size": {"width": null, "depth": null, "height": null, "text": null},
+   "made_of": ["stone"],
+   "look": "huge temple never finished",
+   "changes": [],
+   "sure": {"level": "partly", "why": "built 530-409, incomplete"},
+   "src": ["s1"]
+  },
+  {
+   "id": "temple-a",
+   "name": "Temple A",
+   "kind": "temple",
+   "years": [-490, -250],
+   "where": {"text": "acropolis", "near": "center", "metres": 0, "bearing": 0},
+   "size": {"width": null, "depth": null, "height": null, "text": null},
+   "made_of": ["stone"],
+   "look": "temple with altar",
+   "changes": [],
+   "sure": {"level": "partly", "why": "490-460 BC"},
+   "src": ["s1"]
+  },
+  {
+   "id": "shrine-south-of-temple-c",
+   "name": "Shrine south of Temple C",
+   "kind": "shrine",
+   "years": [-580, -250],
+   "where": {"text": "acropolis", "near": "center", "metres": 0, "bearing": 0},
+   "size": {"width": 5.5, "depth": 17.65, "height": null, "text": null},
+   "made_of": ["stone"],
+   "look": "archaic megaron for offerings",
+   "changes": [],
+   "sure": {"level": "documented", "why": "dated 580-570 BC"},
+   "src": ["s1"]
+  },
+  {
+   "id": "hermocrates-wall",
+   "name": "Hermocrates Wall",
+   "kind": "walls",
+   "years": [-409, -250],
+   "where": {"text": "acropolis", "near": "center", "metres": 0, "bearing": 0},
+   "size": {"width": null, "depth": null, "height": null, "text": null},
+   "made_of": ["stone"],
+   "look": "wall reusing old metopes",
+   "changes": [],
+   "sure": {"level": "partly", "why": "after 409 BC"},
+   "src": ["s1"]
+  }
+ ],
+ "open": ["When exactly was it founded?", "Was the great temple G ever roofed or finished?"],
+ "sources": {
+  "s1": {"title": "Selinunte (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Selinunte"},
+  "s2": {"title": "Temple C (Selinus) (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Temple_C_(Selinus)"},
+  "s3": {"title": "Temple E (Selinus) (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Temple_E_(Selinus)"},
+  "s4": {"title": "Temple F (Selinus) (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Temple_F_(Selinus)"}
+ }
+}

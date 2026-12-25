@@ -1,0 +1,240 @@
+{
+ "id": "lagos",
+ "name": "Lagos",
+ "at": [6.4561, 3.3936],
+ "years": [1450, 1900],
+ "about": "A lagoon island farm settlement of the Awori that grew into a great slaving port and then a British colony.",
+ "eras": [
+  {
+   "years": [1450, 1599],
+   "title": "Awori farmers and fishers settle; Benin gains sway",
+   "state": "Awori, then Benin influence",
+   "leaders": null,
+   "known_people": null,
+   "people": {
+    "count": null,
+    "language": "Yoruba",
+    "religion": "Yoruba religion",
+    "food": "farm crops and fish",
+    "clothes": null,
+    "work": "farming, fishing, trade [1]",
+    "money": null,
+    "src": ["s1", "s2"],
+    "wider": ["religion", "food"]
+   },
+   "city": {"look": "Farmsteads on an island beside the lagoon.", "has": null, "area_km2": null},
+   "standing": [],
+   "events": [
+    {"year": 1450, "what": "In the 15th century: The Awori arrive down the Ogun river, fleeing war.", "src": ["s2"]},
+    {"year": 1472, "what": "About 1472: The Portuguese begin trading in the lagoon.", "src": ["s2"]},
+    {"year": 1550, "what": "In the 16th century: Benin takes a growing role in trade and coastal control.", "src": ["s2"]}
+   ],
+   "src": ["s1"]
+  },
+  {
+   "years": [1600, 1759],
+   "title": "A Benin military post whose obas trade with Europeans",
+   "state": "Obas of Lagos, tributary to Benin",
+   "leaders": [
+    {"name": "Ashipa", "title": "oba", "years": null, "did": ["became oba and began tribute to Benin [2]"], "src": ["s3"]},
+    {"name": "Gabaro", "title": "oba", "years": null, "did": ["was in power in 1669"], "src": ["s3"]},
+    {"name": "Akinsemoyin", "title": "oba", "years": null, "did": ["later opened the kingdom to the slave trade"], "src": ["s2"]}
+   ],
+   "known_people": [{"name": "Asheru", "title": "Benin commander", "years": null, "did": "Held great influence among merchants on the island.", "src": ["s2"]}],
+   "people": {
+    "count": null,
+    "language": "Yoruba",
+    "religion": "Yoruba religion",
+    "food": null,
+    "clothes": null,
+    "work": "cloth trade and the Atlantic slave trade",
+    "money": null,
+    "src": ["s1", "s2"],
+    "wider": ["religion"]
+   },
+   "city": {"look": null, "has": ["fort"], "area_km2": null},
+   "standing": ["iga-idunganran"],
+   "events": [
+    {"year": 1600, "what": "A dispute breaks out between Beninese, foreign merchants and Awori.", "src": ["s2"]},
+    {"year": 1650, "what": "In the 17th century: Portuguese trade grows and Onim becomes a slaving centre.", "src": ["s2"]},
+    {"year": 1704, "what": "Akinsemoyin is king.", "src": ["s3"]}
+   ],
+   "src": ["s1"]
+  },
+  {
+   "years": [1760, 1850],
+   "title": "A leading Atlantic slave port torn by succession disputes",
+   "state": "Obas of Lagos",
+   "leaders": [
+    {"name": "Adele Ajosun", "title": "oba", "years": null, "did": ["disputed the throne and raided Lagos"], "src": ["s2"]},
+    {"name": "Idewu Ojulari", "title": "oba", "years": null, "did": ["in power in 1829"], "src": ["s3"]},
+    {"name": "Oluwole", "title": "oba", "years": null, "did": ["in power in 1837"], "src": ["s3"]},
+    {"name": "Akitoye", "title": "oba", "years": [1841, 1845], "did": ["took the throne, later restored with British help [2]"], "src": ["s3"]},
+    {"name": "Kosoko", "title": "oba", "years": [1845, 1851], "did": ["held the throne until the British ousted him [2]"], "src": ["s3"]}
+   ],
+   "known_people": [
+    {"name": "Osinlokun", "title": "prince", "years": null, "did": "Disputed the succession with his brother Adele.", "src": ["s2"]},
+    {"name": "John Beecroft", "title": "British consul", "years": null, "did": "Appointed consul for the Bights of Benin and Biafra.", "src": ["s2"]}
+   ],
+   "people": {
+    "count": null,
+    "language": "Yoruba",
+    "religion": "Yoruba religion",
+    "food": null,
+    "clothes": null,
+    "work": "slave exporting and trade with Portuguese and Brazilian merchants",
+    "money": null,
+    "src": ["s1", "s2"],
+    "wider": ["religion"]
+   },
+   "city": {"look": null, "has": null, "area_km2": null},
+   "standing": ["iga-idunganran"],
+   "events": [
+    {"year": 1823, "what": "Lagos recognises the independence of Brazil.", "src": ["s2"]},
+    {"year": 1830, "what": "The tribute to Benin is abolished.", "src": ["s2"]},
+    {"year": 1841, "what": "Akitoye becomes oba.", "src": ["s3"]}
+   ],
+   "src": ["s1"]
+  },
+  {
+   "years": [1851, 1860],
+   "title": "British bombardment ends the slave port; consular period",
+   "state": "Obas under British protection",
+   "leaders": [
+    {"name": "Akitoye", "title": "oba", "years": [1851, 1853], "did": ["restored by the British; signed the anti-slavery treaty [2]"], "src": ["s3"]},
+    {"name": "Dosunmu", "title": "oba", "years": null, "did": ["reigned until Britain forced the cession [2]"], "src": ["s3"]}
+   ],
+   "known_people": [{"name": "William McCoskry", "title": "acting consul", "years": null, "did": "Pressed Dosunmu to cede Lagos.", "src": ["s2"]}],
+   "people": {
+    "count": null,
+    "language": "Yoruba",
+    "religion": "Yoruba religion, with Christian missions arriving",
+    "food": null,
+    "clothes": null,
+    "work": "trade, shifting from slaving",
+    "money": null,
+    "src": ["s1", "s2"],
+    "wider": ["religion"]
+   },
+   "city": {"look": null, "has": null, "area_km2": null},
+   "standing": ["iga-idunganran"],
+   "events": [
+    {"year": 1851, "what": "Britain bombards Lagos, ousts Kosoko and installs Akitoye.", "src": ["s2"]},
+    {"year": 1852, "what": "A British consulate is established.", "src": ["s3"]},
+    {"year": 1859, "what": "The CMS Grammar School is founded.", "src": ["s3"]},
+    {"year": 1860, "what": "A Catholic church is established.", "src": ["s3"]}
+   ],
+   "src": ["s1"]
+  },
+  {
+   "years": [1861, 1900],
+   "title": "British colony with returnees, churches, mosques and new technology",
+   "state": "Britain",
+   "leaders": [{"name": "Victoria", "title": "Queen", "years": [1861, 1900], "did": null, "src": ["s8"]}],
+   "known_people": [
+    {"name": "Jacob Kehinde Coker", "title": "cocoa farmer", "years": null, "did": "Led the founding of the African Church.", "src": ["s1"]},
+    {"name": "Alli Balogun", "title": "shipowner", "years": null, "did": "Built a mosque after disliking the Central Mosque.", "src": ["s1"]}
+   ],
+   "people": {
+    "count": [{"min": 25083, "max": 25083, "year": 1866}, {"min": 37452, "max": 37452, "year": 1881}],
+    "language": "Yoruba; English",
+    "religion": "Christians, Muslims and Yoruba religion",
+    "food": null,
+    "clothes": null,
+    "work": "merchant shipping and trade",
+    "money": null,
+    "src": ["s3", "s1"],
+    "wider": ["language", "religion"]
+   },
+   "city": {"look": "Returnees from Brazil bring Portuguese-style architecture to Lagos Island.", "has": ["harbour", "market"], "area_km2": null},
+   "standing": ["iga-idunganran", "christ-church-cathedral-first-building", "shitta-bey-mosque", "glover-memorial-hall", "court-house"],
+   "events": [
+    {"year": 1861, "what": "Dosunmu signs the Treaty of Cession under threat.", "src": ["s2"]},
+    {"year": 1862, "what": "Lagos is declared a colony.", "src": ["s2"]},
+    {"year": 1886, "what": "Telegraph cables link Lagos to London.", "src": ["s2"]},
+    {"year": 1900, "what": "The Ibadan to Lagos railway begins running.", "src": ["s3"]}
+   ],
+   "src": ["s1"]
+  }
+ ],
+ "places": [
+  {
+   "id": "iga-idunganran",
+   "name": "Iga Idunganran",
+   "kind": "palace",
+   "years": [1600, 1900],
+   "where": {"text": "Lagos Island", "near": null, "metres": null, "bearing": null},
+   "size": {"width": null, "depth": null, "height": null, "text": null},
+   "made_of": null,
+   "look": "palace of the oba on a former pepper farm",
+   "changes": [],
+   "sure": {"level": "estimated", "why": "the page gives no building year"},
+   "src": ["s2"]
+  },
+  {
+   "id": "christ-church-cathedral-first-building",
+   "name": "Christ Church Cathedral (first building)",
+   "kind": "church",
+   "years": [1867, 1900],
+   "where": {"text": "Marina", "near": "center", "metres": 699, "bearing": 213},
+   "size": {"width": null, "depth": null, "height": null, "text": null},
+   "made_of": null,
+   "look": "Anglican cathedral",
+   "changes": [],
+   "sure": {"level": "documented", "why": "foundation stone and establishment years"},
+   "src": ["s5"]
+  },
+  {
+   "id": "shitta-bey-mosque",
+   "name": "Shitta Bey Mosque",
+   "kind": "mosque",
+   "years": [1894, 1900],
+   "where": {"text": "Martins Street", "near": "center", "metres": 0, "bearing": 0},
+   "size": {"width": null, "depth": null, "height": null, "text": null},
+   "made_of": null,
+   "look": "Brazilian Baroque style",
+   "changes": [],
+   "sure": {"level": "documented", "why": "the page gives its opening"},
+   "src": ["s1"]
+  },
+  {
+   "id": "glover-memorial-hall",
+   "name": "Glover Memorial Hall",
+   "kind": "hall",
+   "years": [1887, 1900],
+   "where": {"text": "Custom Street", "near": null, "metres": null, "bearing": null},
+   "size": {"width": null, "depth": null, "height": null, "text": null},
+   "made_of": null,
+   "look": "colonial-era hall",
+   "changes": [],
+   "sure": {"level": "documented", "why": "completion year"},
+   "src": ["s6"]
+  },
+  {
+   "id": "court-house",
+   "name": "Court House",
+   "kind": "court",
+   "years": [1889, 1900],
+   "where": {"text": "Lagos", "near": "center", "metres": 413, "bearing": 144},
+   "size": {"width": null, "depth": null, "height": null, "text": null},
+   "made_of": null,
+   "look": "colonial court house",
+   "changes": [],
+   "sure": {"level": "documented", "why": "the timeline gives the year"},
+   "src": ["s3"]
+  }
+ ],
+ "open": [
+  "Who first farmed Lagos Island, and in which year?",
+  "How many people lived on the island before 1866?",
+  "What was the size of the main buildings? The pages read give none."
+ ],
+ "sources": {
+  "s1": {"title": "Lagos (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Lagos"},
+  "s2": {"title": "History of Lagos (Wikipedia)", "url": "https://en.wikipedia.org/wiki/History_of_Lagos"},
+  "s3": {"title": "Timeline of Lagos (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Timeline_of_Lagos"},
+  "s5": {"title": "Cathedral Church of Christ, Lagos (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Cathedral_Church_of_Christ,_Lagos"},
+  "s6": {"title": "Glover Memorial Hall (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Glover_Memorial_Hall"},
+  "s8": {"title": "Rulers: British Lagos", "url": "https://www.wikidata.org/wiki/Q472146"}
+ }
+}

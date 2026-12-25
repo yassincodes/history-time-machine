@@ -1,0 +1,325 @@
+{
+ "id": "ashgabat",
+ "name": "Ashgabat",
+ "at": [37.9375, 58.38],
+ "years": [-200, 1900],
+ "about": "A town at the foot of the Kopet Dag that grew on the ruins of the Silk Road town of Konjikala and was founded anew as a Russian garrison in 1881.",
+ "eras": [
+  {
+   "years": [-200, -1],
+   "title": "Konjikala, a wine-making village",
+   "state": "Parthian rule",
+   "leaders": null,
+   "known_people": null,
+   "people": {"count": null, "language": null, "religion": null, "food": null, "clothes": null, "work": "Wine making", "money": null, "src": ["s1"]},
+   "city": {"look": null, "has": ["houses"], "area_km2": null},
+   "standing": ["konjikala"],
+   "events": [
+    {"year": -100, "what": "Konjikala is first mentioned as a wine-producing village in the 2nd or 1st century BC; the year is approximate", "src": ["s1"]},
+    {"year": -50, "what": "An earthquake levelled Konjikala in the 1st century BC; the year is approximate", "src": ["s1"]}
+   ],
+   "src": ["s1"]
+  },
+  {
+   "years": [1, 1199],
+   "title": "Rebuilt on the Silk Road",
+   "state": "Parthian, Sasanian, Caliphate and later rulers",
+   "leaders": [
+    {"name": "Phraates V", "title": "King of Kings", "years": [-2, 4], "did": null, "src": ["s3"]},
+    {"name": "Orodes III", "title": "King of Kings", "years": [4, 6], "did": null, "src": ["s3"]},
+    {"name": "Vonones I", "title": "King of Kings", "years": [6, 12], "did": null, "src": ["s3"]},
+    {"name": "Artabanus II", "title": "King of Kings", "years": [12, 38], "did": null, "src": ["s3"]},
+    {"name": "Gotarzes II", "title": "King of Kings", "years": [38, 51], "did": null, "src": ["s3"]},
+    {"name": "Vologases I", "title": "King of Kings", "years": [51, 78], "did": null, "src": ["s3"]},
+    {"name": "Pacorus II", "title": "King of Kings", "years": [78, 115], "did": null, "src": ["s3"]},
+    {"name": "Vologases II", "title": "King of Kings", "years": [115, 117], "did": null, "src": ["s3"]},
+    {"name": "Osroes I", "title": "King of Kings", "years": [117, 128], "did": null, "src": ["s3"]},
+    {"name": "Mithridates IV", "title": "King of Kings", "years": [128, 148], "did": null, "src": ["s3"]},
+    {"name": "Vologases III", "title": "King of Kings", "years": [148, 191], "did": null, "src": ["s3"]},
+    {"name": "Vologases IV", "title": "King of Kings", "years": [191, 207], "did": null, "src": ["s3"]},
+    {"name": "Vologases V", "title": "King of Kings", "years": [207, 213], "did": null, "src": ["s3"]},
+    {"name": "Artabanus IV", "title": "King of Kings", "years": [213, 224], "did": null, "src": ["s3"]},
+    {"name": "Artaxerxes I (Ardashir I)", "title": "King of Kings", "years": [224, 240], "did": null, "src": ["s3"]},
+    {"name": "Shapur I", "title": "King of Kings", "years": [240, 270], "did": null, "src": ["s3"]},
+    {"name": "Hormizd I", "title": "King of Kings", "years": [270, 271], "did": null, "src": ["s3"]},
+    {"name": "Bahram I", "title": "King of Kings", "years": [271, 274], "did": null, "src": ["s3"]},
+    {"name": "Bahram II", "title": "King of Kings", "years": [274, 293], "did": null, "src": ["s3"]},
+    {"name": "Narseh", "title": "King of Kings", "years": [293, 303], "did": null, "src": ["s3"]},
+    {"name": "Hormizd II", "title": "King of Kings", "years": [303, 310], "did": null, "src": ["s3"]},
+    {"name": "Shapur II", "title": "King of Kings", "years": [310, 379], "did": null, "src": ["s3"]},
+    {"name": "Artaxerxes II (Ardashir II)", "title": "King of Kings", "years": [379, 383], "did": null, "src": ["s3"]},
+    {"name": "Shapur III", "title": "King of Kings", "years": [383, 388], "did": null, "src": ["s3"]},
+    {"name": "Bahram IV", "title": "King of Kings", "years": [388, 399], "did": null, "src": ["s3"]},
+    {"name": "Yazdegerd I", "title": "King of Kings", "years": [399, 420], "did": null, "src": ["s3"]},
+    {"name": "Bahram V", "title": "King of Kings", "years": [420, 438], "did": null, "src": ["s3"]},
+    {"name": "Yazdegerd II", "title": "King of Kings", "years": [438, 457], "did": null, "src": ["s3"]},
+    {"name": "Peroz I", "title": "King of Kings", "years": [457, 484], "did": null, "src": ["s3"]},
+    {"name": "Balash", "title": "King of Kings", "years": [484, 488], "did": null, "src": ["s3"]},
+    {"name": "Kavad I", "title": "King of Kings", "years": [488, 497], "did": null, "src": ["s3"]},
+    {"name": "Jamasp", "title": "King of Kings", "years": [497, 499], "did": null, "src": ["s3"]},
+    {"name": "Kavad I", "title": "King of Kings", "years": [499, 531], "did": null, "src": ["s3"]},
+    {"name": "Khosrow I Anushirvan", "title": "King of Kings", "years": [531, 579], "did": null, "src": ["s3"]},
+    {"name": "Hormizd IV", "title": "King of Kings", "years": [579, 590], "did": null, "src": ["s3"]},
+    {"name": "Khosrow II Parviz", "title": "King of Kings", "years": [590, 628], "did": null, "src": ["s3"]},
+    {"name": "Artaxerxes III (Ardashir III)", "title": "King of Kings", "years": [628, 630], "did": null, "src": ["s3"]},
+    {"name": "Boran", "title": "Queen", "years": [630, 631], "did": null, "src": ["s3"]},
+    {"name": "Hormizd VI", "title": "King of Kings", "years": [631, 633], "did": null, "src": ["s3"]},
+    {"name": "Yazdegerd III", "title": "King of Kings", "years": [633, 651], "did": null, "src": ["s3"]},
+    {"name": "Mu'awiya I", "title": "Caliph", "years": [661, 680], "did": null, "src": ["s4"]},
+    {"name": "Yazid I", "title": "Caliph", "years": [680, 683], "did": null, "src": ["s4"]},
+    {"name": "Mu'awiya II", "title": "Caliph", "years": [683, 684], "did": null, "src": ["s4"]},
+    {"name": "Marwan I", "title": "Caliph", "years": [684, 685], "did": null, "src": ["s4"]},
+    {"name": "Abd al-Malik", "title": "Caliph", "years": [685, 705], "did": null, "src": ["s4"]},
+    {"name": "Al-Walid I", "title": "Caliph", "years": [705, 715], "did": null, "src": ["s4"]},
+    {"name": "Sulayman", "title": "Caliph", "years": [715, 717], "did": null, "src": ["s4"]},
+    {"name": "Umar II (Umar ibn Abd al-Aziz)", "title": "Caliph", "years": [717, 720], "did": null, "src": ["s4"]},
+    {"name": "Yazid II", "title": "Caliph", "years": [720, 724], "did": null, "src": ["s4"]},
+    {"name": "Hisham", "title": "Caliph", "years": [724, 743], "did": null, "src": ["s4"]},
+    {"name": "Al-Walid II", "title": "Caliph", "years": [743, 744], "did": null, "src": ["s4"]},
+    {"name": "Marwan II", "title": "Caliph", "years": [744, 750], "did": null, "src": ["s4"]},
+    {"name": "Al-Saffah", "title": "Caliph", "years": [750, 754], "did": null, "src": ["s4"]},
+    {"name": "Al-Mansur", "title": "Caliph", "years": [754, 775], "did": null, "src": ["s4"]},
+    {"name": "Al-Mahdi", "title": "Caliph", "years": [775, 785], "did": null, "src": ["s4"]},
+    {"name": "Al-Hadi", "title": "Caliph", "years": [785, 786], "did": null, "src": ["s4"]},
+    {"name": "Harun al-Rashid", "title": "Caliph", "years": [786, 809], "did": null, "src": ["s4"]},
+    {"name": "Al-Amin", "title": "Caliph", "years": [809, 813], "did": null, "src": ["s4"]},
+    {"name": "Al-Ma'mun", "title": "Caliph", "years": [813, 833], "did": null, "src": ["s4"]},
+    {"name": "Tahir ibn Husayn", "title": "Emir", "years": [821, 822], "did": null, "src": ["s3"]},
+    {"name": "Talha ibn Tahir", "title": "Emir", "years": [822, 828], "did": null, "src": ["s3"]},
+    {"name": "Abdallah ibn Tahir", "title": "Emir", "years": [828, 845], "did": null, "src": ["s3"]},
+    {"name": "Tahir II", "title": "Emir", "years": [845, 862], "did": null, "src": ["s3"]},
+    {"name": "Muhammad ibn Tahir", "title": "Emir", "years": [862, 873], "did": null, "src": ["s3"]},
+    {"name": "Ismail Samani", "title": "Emir", "years": [892, 907], "did": null, "src": ["s3"]},
+    {"name": "Ahmad Samani", "title": "Emir", "years": [907, 914], "did": null, "src": ["s3"]},
+    {"name": "Nasr II", "title": "Emir", "years": [914, 943], "did": null, "src": ["s3"]},
+    {"name": "Nuh I", "title": "Emir", "years": [943, 954], "did": null, "src": ["s3"]},
+    {"name": "Abd al-Malik I", "title": "Emir", "years": [954, 961], "did": null, "src": ["s3"]},
+    {"name": "Mansur I", "title": "Emir", "years": [961, 976], "did": null, "src": ["s3"]},
+    {"name": "Nuh II", "title": "Emir", "years": [976, 997], "did": null, "src": ["s3"]},
+    {"name": "Mansur II", "title": "Emir", "years": [997, 999], "did": null, "src": ["s3"]},
+    {"name": "Mahmud of Ghazni", "title": "Sultan", "years": [998, 1030], "did": null, "src": ["s3"]},
+    {"name": "Mas'ud I", "title": "Sultan", "years": [1030, 1040], "did": null, "src": ["s3"]},
+    {"name": "Tughril Beg", "title": "Sultan", "years": [1038, 1063], "did": null, "src": ["s3"]},
+    {"name": "Alp Arslan", "title": "Sultan", "years": [1063, 1072], "did": null, "src": ["s3"]},
+    {"name": "Malik-Shah I", "title": "Sultan", "years": [1072, 1092], "did": null, "src": ["s3"]},
+    {"name": "Berkyaruq", "title": "Sultan", "years": [1092, 1105], "did": null, "src": ["s3"]},
+    {"name": "Muhammad I Tapar", "title": "Sultan", "years": [1105, 1118], "did": null, "src": ["s3"]},
+    {"name": "Ahmad Sanjar", "title": "Sultan", "years": [1118, 1157], "did": null, "src": ["s3"]},
+    {"name": "Il-Arslan", "title": "Khwarazmshah", "years": [1156, 1172], "did": null, "src": ["s3"]},
+    {"name": "Tekish", "title": "Khwarazmshah", "years": [1172, 1200], "did": null, "src": ["s3"]}
+   ],
+   "known_people": null,
+   "people": {"count": null, "language": null, "religion": null, "food": null, "clothes": null, "work": "Trade along the Silk Road", "money": null, "src": ["s1"]},
+   "city": {"look": "A Silk Road town", "has": null, "area_km2": null},
+   "standing": ["konjikala"],
+   "events": [
+    {"year": 1, "what": "Konjikala was rebuilt because it stood well placed on the Silk Road; the year is approximate", "src": ["s1"]},
+    {"year": 900, "what": "It flourished through the following centuries; the year is approximate", "src": ["s1"]}
+   ],
+   "src": ["s1"]
+  },
+  {
+   "years": [1200, 1829],
+   "title": "Mongol destruction and a small village",
+   "state": "Various rulers",
+   "leaders": null,
+   "known_people": null,
+   "people": {"count": null, "language": null, "religion": null, "food": null, "clothes": null, "work": null, "money": null, "src": ["s1"]},
+   "city": {"look": "A small village on the ruins", "has": ["houses"], "area_km2": null},
+   "standing": ["konjikala"],
+   "events": [
+    {"year": 1200, "what": "In the 13th century the Mongols destroyed Konjikala; the year is approximate", "src": ["s1"]},
+    {"year": 1811, "what": "Chronicles of Khiva mention the settlement", "src": ["s1"]}
+   ],
+   "src": ["s1"]
+  },
+  {
+   "years": [1830, 1880],
+   "title": "Teke Turkmen villages",
+   "state": "Teke Turkmen, formally within Persia",
+   "leaders": null,
+   "known_people": [
+    {"name": "Strebnitskiy", "title": "Russian visitor", "years": null, "did": "Counted the nomad tents in 1871", "src": ["s1"]},
+    {"name": "H. C. Stuart", "title": "British lieutenant colonel", "years": null, "did": "Reported in 1881 on the arrival of the Teke in the area", "src": ["s1"]}
+   ],
+   "people": {
+    "count": [{"min": 16000, "max": 20000, "year": 1871}],
+    "language": null,
+    "religion": null,
+    "food": null,
+    "clothes": null,
+    "work": null,
+    "money": null,
+    "src": ["s1"],
+    "wider": ["count"]
+   },
+   "city": {"look": "Yurts and buildings of adobe one storey high", "has": ["houses", "fortress"], "area_km2": null},
+   "standing": [],
+   "events": [
+    {"year": 1830, "what": "About this year the Ahal Teke arrived and set up half-nomadic villages in the area", "src": ["s1"]},
+    {"year": 1850, "what": "A Russian document listed Ishkhabad among 43 Ahal fortresses", "src": ["s1"]},
+    {"year": 1871, "what": "A Russian visitor counted over four thousand nomad tents", "src": ["s1"]}
+   ],
+   "src": ["s1"]
+  },
+  {
+   "years": [1881, 1884],
+   "title": "A Russian garrison town is founded",
+   "state": "Russian Empire",
+   "leaders": null,
+   "known_people": [
+    {
+     "name": "Mikhail Skobelev",
+     "title": "Russian general",
+     "years": null,
+     "did": "Commanded the campaign of 1880 to 1881; the main square was named for him",
+     "src": ["s1"]
+    }
+   ],
+   "people": {
+    "count": [{"min": 2500, "max": 2500, "year": 1881}],
+    "language": null,
+    "religion": "Russian Orthodox Christians in the garrison",
+    "food": null,
+    "clothes": null,
+    "work": "Trade with Iran",
+    "money": null,
+    "src": ["s1", "s2"]
+   },
+   "city": {"look": "A fortress on a hill with a citadel, and below it houses inside walls and a moat", "has": ["fort", "walls", "moat", "market"], "area_km2": null},
+   "standing": ["fortress", "market", "nevsky"],
+   "events": [
+    {"year": 1881, "what": "Russian forces beat the Teke at Geok Tepe and founded a fortified garrison named after the village", "src": ["s1"]},
+    {"year": 1881, "what": "Persia ceded the place to Russia by treaty in September", "src": ["s1"]},
+    {"year": 1882, "what": "A wagon road to Quchan in Iran opened and drew Persian and Armenian merchants", "src": ["s1"]},
+    {"year": 1882, "what": "The church of St Alexander Nevsky was begun", "src": ["s2"]}
+   ],
+   "src": ["s1", "s2"]
+  },
+  {
+   "years": [1885, 1900],
+   "title": "The railway town",
+   "state": "Russian Empire, seat of the Transcaspian Region",
+   "leaders": null,
+   "known_people": [
+    {
+     "name": "Aleksey Kuropatkin",
+     "title": "general and governor-general of Transcaspia",
+     "years": null,
+     "did": "Ordered the brick church of the garrison; a school and the central avenue were named for him",
+     "src": ["s1", "s2"]
+    },
+    {
+     "name": "Nikolai Grodekov",
+     "title": "Russian general",
+     "years": null,
+     "did": "Served in the Trans-Caspian campaign; the western avenue was named for him",
+     "src": ["s1"]
+    },
+    {"name": "A. I. Kuklin", "title": "craftsman of Torzhok", "years": null, "did": "Made the carved lime-wood icon screen of the garrison church", "src": ["s2"]}
+   ],
+   "people": {
+    "count": [{"min": 10000, "max": 10000, "year": 1886}, {"min": 19428, "max": 19428, "year": 1897}],
+    "language": null,
+    "religion": "Russian Orthodox Christians",
+    "food": null,
+    "clothes": null,
+    "work": "The railway, garrison and trade; schooling in gardening and vine growing from 1890",
+    "money": null,
+    "src": ["s1", "s2"]
+   },
+   "city": {
+    "look": "A garrison town with a fortress, a market, a railway station and streets named for Russian officers",
+    "has": ["fort", "market", "station", "church", "library", "school"],
+    "area_km2": null
+   },
+   "standing": ["fortress", "market", "nevsky", "museum"],
+   "events": [
+    {"year": 1885, "what": "The Trans-Caspian railway reached the town", "src": ["s1"]},
+    {"year": 1885, "what": "The Transcaspian public library was set up", "src": ["s1"]},
+    {"year": 1886, "what": "High schools for boys and girls were founded", "src": ["s1"]},
+    {"year": 1897, "what": "The people numbered 19,428, a third of them Persian", "src": ["s1"]},
+    {"year": 1899, "what": "The first museum opened", "src": ["s1"]}
+   ],
+   "src": ["s1", "s2"]
+  }
+ ],
+ "places": [
+  {
+   "id": "konjikala",
+   "name": "Konjikala",
+   "kind": "town",
+   "years": [-200, 1200],
+   "where": {"text": "Under the present city", "near": null, "metres": null, "bearing": null},
+   "size": {"width": null, "depth": null, "height": null, "text": null},
+   "made_of": null,
+   "look": "A village, later a town on the Silk Road",
+   "changes": [{"year": 1200, "what": "Destroyed by the Mongols in the 13th century", "src": ["s1"]}],
+   "sure": {"level": "partly", "why": "Named on the city's page; the years come from centuries"},
+   "src": ["s1"]
+  },
+  {
+   "id": "fortress",
+   "name": "Russian fortress",
+   "kind": "fort",
+   "years": [1881, 1900],
+   "where": {"text": "On a hill, at the centre of official life", "near": null, "metres": null, "bearing": null},
+   "size": {"width": null, "depth": null, "height": 12, "text": "The hill was 12 m high"},
+   "made_of": null,
+   "look": "A citadel on a hill with the residential quarter below, surrounded by walls and a moat",
+   "changes": [],
+   "sure": {"level": "documented", "why": "Described on the city's page"},
+   "src": ["s1"]
+  },
+  {
+   "id": "market",
+   "name": "Town marketplace",
+   "kind": "market",
+   "years": [1881, 1900],
+   "where": {"text": "About halfway between the railway station and the fortress", "near": null, "metres": null, "bearing": null},
+   "size": {"width": null, "depth": null, "height": null, "text": null},
+   "made_of": null,
+   "look": "Stores and stalls, with merchants living round them",
+   "changes": [],
+   "sure": {"level": "partly", "why": "Described for the town laid out from 1881; the year is approximate"},
+   "src": ["s1"]
+  },
+  {
+   "id": "nevsky",
+   "name": "St Alexander Nevsky Church",
+   "kind": "church",
+   "years": [1882, 1900],
+   "where": {"text": "In the garrison", "near": "center", "metres": 4008, "bearing": 308},
+   "size": {"width": null, "depth": null, "height": null, "text": "Room for 350 worshippers"},
+   "made_of": ["brick", "wood", "tin"],
+   "look": "A cross-shaped church of fired brick with a wooden dome under a tin roof",
+   "changes": [],
+   "sure": {"level": "documented", "why": "Dated on its page: begun 1882, consecrated 1900"},
+   "src": ["s2"]
+  },
+  {
+   "id": "museum",
+   "name": "Trans-Caspian Regional Museum",
+   "kind": "museum",
+   "years": [1899, 1900],
+   "where": {"text": "In Askhabad", "near": null, "metres": null, "bearing": null},
+   "size": {"width": null, "depth": null, "height": null, "text": null},
+   "made_of": null,
+   "look": "The town's first museum",
+   "changes": [],
+   "sure": {"level": "documented", "why": "Opening date given on the page"},
+   "src": ["s1"]
+  }
+ ],
+ "open": [
+  "What did the Silk Road town of Konjikala look like?",
+  "What did the people of the Teke villages and the Russian town eat and wear?",
+  "Which of the fortress walls still stood in 1900?"
+ ],
+ "sources": {
+  "s1": {"title": "Ashgabat (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Ashgabat"},
+  "s2": {"title": "St. Alexander Nevsky Church, Ashgabat (Wikipedia)", "url": "https://en.wikipedia.org/wiki/St._Alexander_Nevsky_Church,_Ashgabat"},
+  "s3": {"title": "Rulers: Parthian (Arsacid) Empire", "url": "https://en.wikipedia.org/wiki/List_of_monarchs_of_Iran"},
+  "s4": {"title": "Rulers: Umayyad Caliphate", "url": "https://en.wikipedia.org/wiki/List_of_caliphs"}
+ }
+}

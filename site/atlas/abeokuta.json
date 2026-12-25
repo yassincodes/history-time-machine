@@ -1,0 +1,262 @@
+{
+ "id": "abeokuta",
+ "name": "Abeokuta",
+ "at": [7.1608, 3.3483],
+ "years": [1830, 1900],
+ "about": "A Yoruba town founded about 1830 by Egba refugees beside Olumo Rock on the Ogun River. It held off Dahomey and became the capital of the Egba government.",
+ "eras": [
+  {
+   "years": [1830, 1842],
+   "title": "Refugees gather under Olumo Rock",
+   "state": "Egba towns in a loose federation",
+   "leaders": [
+    {"name": "Sodeke", "title": "leader of the Egba", "years": null, "did": "leads the refugees to Olumo Rock and founds the town", "src": ["s1", "s3"]},
+    {"name": "Okukenu Sagbua", "title": "first Alake after the Egba move to Abeokuta", "years": null, "did": null, "src": ["s3"]}
+   ],
+   "known_people": null,
+   "people": {
+    "count": null,
+    "language": null,
+    "religion": "Yoruba religion, including the spirit of Olumo Rock",
+    "food": null,
+    "clothes": null,
+    "work": "farming; the site had been a small farming village",
+    "money": "cowries and barter",
+    "src": ["s1", "s3", "s4"]
+   },
+   "city": {"look": "Groups of Egba townspeople camp by rocky outcrops on the Ogun River, each keeping its own identity", "has": ["river", "refuge rock"], "area_km2": null},
+   "standing": ["town-walls", "olumo-rock"],
+   "events": [
+    {"year": 1830, "what": "The Egba found Abeokuta about this year after the collapse of Oyo", "src": ["s1"]},
+    {"year": 1832, "what": "War with the people of Ijebu Remo", "src": ["s5"]},
+    {"year": 1834, "what": "War with the people of Ibadan", "src": ["s5"]}
+   ],
+   "src": ["s1", "s2"]
+  },
+  {
+   "years": [1843, 1851],
+   "title": "Missionaries arrive and Dahomey attacks",
+   "state": "Egba towns in a loose federation",
+   "leaders": [{"name": "Sodeke", "title": "leader of the Egba", "years": null, "did": "leads the refugees to Olumo Rock and founds the town", "src": ["s1", "s3"]}],
+   "known_people": [
+    {
+     "name": "Samuel Ajayi Crowther",
+     "title": "Yoruba linguist and clergyman",
+     "years": [1809, 1891],
+     "did": "opens a mission in the town with Henry Townsend in 1843",
+     "src": ["s6"]
+    },
+    {"name": "Henry Townsend", "title": "missionary of the Church Missionary Society", "years": null, "did": "opens the mission in Abeokuta", "src": ["s6"]},
+    {"name": "Gezo", "title": "King of Dahomey", "years": null, "did": "attacks the town and is beaten in 1851", "src": ["s1"]}
+   ],
+   "people": {
+    "count": null,
+    "language": "Yoruba",
+    "religion": "Yoruba religion; Christianity arrives with the mission",
+    "food": null,
+    "clothes": null,
+    "work": "farming and war defence",
+    "money": "cowries and barter",
+    "src": ["s1", "s4", "s6"]
+   },
+   "city": {"look": "A growing walled town of many Egba communities, with a mission station", "has": ["walls", "mission", "river"], "area_km2": null},
+   "standing": ["town-walls", "olumo-rock", "cms-mission"],
+   "events": [{"year": 1843, "what": "Crowther and Townsend open a mission", "src": ["s6"]}, {"year": 1851, "what": "The Egba defeat King Gezo of Dahomey", "src": ["s1", "s3"]}],
+   "src": ["s1", "s3", "s6"]
+  },
+  {
+   "years": [1852, 1866],
+   "title": "Cotton, rice and the merchant Tinubu",
+   "state": "Egba towns in a loose federation",
+   "leaders": null,
+   "known_people": [
+    {
+     "name": "Efunroye Tinubu",
+     "title": "merchant, slave trader and Iyalode of the Egba",
+     "years": [1810, 1887],
+     "did": "settles here after exile from Lagos, supplies munitions against Dahomey and is made Iyalode",
+     "src": ["s7"]
+    },
+    {"name": "Samuel Ajayi Crowther", "title": "Yoruba linguist and clergyman", "years": [1809, 1891], "did": "works on the Yoruba language and Bible", "src": ["s6"]}
+   ],
+   "people": {
+    "count": null,
+    "language": "Yoruba",
+    "religion": "Yoruba religion and Christianity",
+    "food": "rice, introduced by missionaries in the 1850s",
+    "clothes": "cotton cloth and the indigo dye become part of the economy; the ipele is a cloth worn on the shoulder or waist",
+    "work": "farming of rice, cotton and indigo; trade including arms",
+    "money": "cowries and barter",
+    "src": ["s1", "s3", "s4", "s7"]
+   },
+   "city": {"look": "A walled federation of townships with farms, traders' shops and missions", "has": ["walls", "mission", "shops"], "area_km2": null},
+   "standing": ["town-walls", "olumo-rock", "cms-mission"],
+   "events": [
+    {"year": 1856, "what": "Tinubu is banished from Lagos to Abeokuta", "src": ["s7"]},
+    {"year": 1864, "what": "The Egba beat back Dahomey again", "src": ["s1"]},
+    {"year": 1865, "what": "A fire burns traders' shops, including some of Tinubu's", "src": ["s7"]}
+   ],
+   "src": ["s1", "s7"]
+  },
+  {
+   "years": [1867, 1876],
+   "title": "Missionaries and traders expelled",
+   "state": "Egba towns in a loose federation",
+   "leaders": null,
+   "known_people": [{"name": "Efunroye Tinubu", "title": "Iyalode of the Egba", "years": [1810, 1887], "did": "trades in the town and takes part in its politics", "src": ["s7"]}],
+   "people": {
+    "count": null,
+    "language": "Yoruba",
+    "religion": "Yoruba religion; Christians remain a presence",
+    "food": "rice among other crops",
+    "clothes": null,
+    "work": "farming and trade, disturbed by closed routes to Lagos",
+    "money": "cowries and barter",
+    "src": ["s1", "s4"],
+    "wider": ["money"]
+   },
+   "city": {"look": "A walled town that has shut its trade routes to Lagos", "has": ["walls"], "area_km2": null},
+   "standing": ["town-walls", "olumo-rock", "cms-mission"],
+   "events": [
+    {"year": 1867, "what": "Missionaries and traders are expelled after disputes with British Lagos", "src": ["s1"]},
+    {"year": 1867, "what": "Trade routes to Lagos have already been closed by the Egba", "src": ["s1"]}
+   ],
+   "src": ["s1", "s7"]
+  },
+  {
+   "years": [1877, 1892],
+   "title": "The Yoruba civil wars",
+   "state": "Egba towns in a loose federation",
+   "leaders": null,
+   "known_people": [{"name": "Efunroye Tinubu", "title": "Iyalode of the Egba", "years": [1810, 1887], "did": "backs Prince Oyekan for Alake in 1879; dies here in 1887", "src": ["s7"]}],
+   "people": {
+    "count": null,
+    "language": "Yoruba",
+    "religion": "Yoruba religion, Christianity, Islam",
+    "food": null,
+    "clothes": null,
+    "work": "farming and trade in wartime",
+    "money": "cowries and barter",
+    "src": ["s1", "s4"]
+   },
+   "city": {"look": "A town at war with Ibadan inside its mud walls", "has": ["walls"], "area_km2": null},
+   "standing": ["town-walls", "olumo-rock", "cms-mission", "tinubu-grave"],
+   "events": [
+    {"year": 1877, "what": "The Yoruba civil wars begin, with Abeokuta against Ibadan", "src": ["s1"]},
+    {"year": 1879, "what": "Tinubu supports Oyekan over Ademola for the title of Alake", "src": ["s7"]},
+    {"year": 1887, "what": "Tinubu dies and is buried in the Ojokodo quarter", "src": ["s7"]}
+   ],
+   "src": ["s1", "s7"]
+  },
+  {
+   "years": [1893, 1900],
+   "title": "The Egba United Government",
+   "state": "Egba United Government",
+   "leaders": [{"name": "Tegumada Ademola (Gbadebo I)", "title": "Alake of Egbaland", "years": [1892, 1920], "did": "heads the united government of the Egba", "src": ["s4", "s3"]}],
+   "known_people": [
+    {"name": "Sir Gilbert Carter", "title": "British governor of Lagos", "years": null, "did": "signs an alliance with the Alake", "src": ["s1"]},
+    {
+     "name": "William Alfred Allen",
+     "title": "teacher and colonial agent, an Egba man",
+     "years": null,
+     "did": "becomes the first secretary of the Egba government in 1898",
+     "src": ["s3"]
+    }
+   ],
+   "people": {
+    "count": null,
+    "language": "Yoruba and English",
+    "religion": "Yoruba religion, Christianity, Islam",
+    "food": "rice among other crops",
+    "clothes": null,
+    "work": "farming including cotton and indigo",
+    "money": "cowries and barter",
+    "src": ["s4", "s1"]
+   },
+   "city": {"look": "A walled town that is the capital of a self-governing Egba state with a representative assembly", "has": ["walls", "palace"], "area_km2": null},
+   "standing": ["town-walls", "olumo-rock", "cms-mission", "ake-residence", "tinubu-grave"],
+   "events": [
+    {"year": 1893, "what": "The Egba United Government is formed and the town signs an alliance with the British", "src": ["s3", "s1"]},
+    {"year": 1898, "what": "The Lagos governor formally recognises the government", "src": ["s3"]}
+   ],
+   "src": ["s1", "s4"]
+  }
+ ],
+ "places": [
+  {
+   "id": "town-walls",
+   "name": "Town walls",
+   "kind": "wall",
+   "years": [1830, 1900],
+   "where": {"text": "Around the whole town", "near": null, "metres": null, "bearing": null},
+   "size": {"width": 29000, "depth": null, "height": null, "text": "29 km long"},
+   "made_of": ["mud"],
+   "look": "Mud walls enclosing the many Egba communities",
+   "changes": [],
+   "sure": {"level": "partly", "why": "The length is given but not the date of building"},
+   "src": ["s1"]
+  },
+  {
+   "id": "olumo-rock",
+   "name": "Olumo Rock",
+   "kind": "hill",
+   "years": [1830, 1900],
+   "where": {"text": "Inside the city", "near": null, "metres": null, "bearing": null},
+   "size": {"width": null, "depth": null, "height": null, "text": "137 m above sea level"},
+   "made_of": ["stone"],
+   "look": "A great rock used as a natural fortress and held sacred",
+   "changes": [],
+   "sure": {"level": "documented", "why": "The rock is there; the city was founded beside it"},
+   "src": ["s2", "s1"]
+  },
+  {
+   "id": "cms-mission",
+   "name": "Church Missionary Society mission",
+   "kind": "mission",
+   "years": [1843, 1900],
+   "where": {"text": "In Abeokuta, spot not given", "near": null, "metres": null, "bearing": null},
+   "size": {"width": null, "depth": null, "height": null, "text": null},
+   "made_of": null,
+   "look": "The mission opened by Townsend and Crowther",
+   "changes": [{"year": 1867, "what": "Missionaries are expelled", "src": ["s1"]}],
+   "sure": {"level": "partly", "why": "Founding given; the building is not described and missionaries were expelled in 1867"},
+   "src": ["s6", "s1"]
+  },
+  {
+   "id": "ake-residence",
+   "name": "Ake, residence of the Alake",
+   "kind": "palace",
+   "years": [1893, 1900],
+   "where": {"text": "In the Egba Alake territory", "near": null, "metres": null, "bearing": null},
+   "size": {"width": null, "depth": null, "height": null, "text": null},
+   "made_of": null,
+   "look": "The traditional residence of the Alake",
+   "changes": [],
+   "sure": {"level": "estimated", "why": "The source names it as the residence but gives no date"},
+   "src": ["s1"]
+  },
+  {
+   "id": "tinubu-grave",
+   "name": "Efunroye Tinubu burial place",
+   "kind": "tomb",
+   "years": [1887, 1900],
+   "where": {"text": "In the Ojokodo quarter", "near": null, "metres": null, "bearing": null},
+   "size": {"width": null, "depth": null, "height": null, "text": null},
+   "made_of": null,
+   "look": "The burial place of the Iyalode",
+   "changes": [],
+   "sure": {"level": "partly", "why": "Burial is recorded, the tomb is not described"},
+   "src": ["s7"]
+  }
+ ],
+ "open": ["When were the mud walls built?", "Who held the title of Alake between the founding and 1892?", "What did the early houses and markets look like?"],
+ "sources": {
+  "s1": {"title": "Abeokuta (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Abeokuta"},
+  "s2": {"title": "Olumo Rock (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Olumo_Rock"},
+  "s3": {"title": "Egba United Government (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Egba_United_Government"},
+  "s4": {"title": "Egba people (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Egba_people"},
+  "s5": {"title": "Egba Ake (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Egba_Ake"},
+  "s6": {"title": "Samuel Ajayi Crowther (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Samuel_Ajayi_Crowther"},
+  "s7": {"title": "Efunroye Tinubu (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Efunroye_Tinubu"}
+ }
+}

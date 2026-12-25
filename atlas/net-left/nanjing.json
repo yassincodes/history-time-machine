@@ -1,0 +1,225 @@
+{
+ "people": {
+  "sun-quan": {
+   "name": "Sun Quan",
+   "life": null,
+   "page": "Nanjing"
+  },
+  "sima-rui": {
+   "name": "Sima Rui, Emperor Yuan of Jin",
+   "life": null,
+   "page": "Nanjing"
+  },
+  "chen-min": {
+   "name": "Chen Min",
+   "life": null,
+   "page": "Nanjing"
+  },
+  "hou-jing": {
+   "name": "Hou Jing",
+   "life": null,
+   "page": "Nanjing"
+  },
+  "chen-baxian": {
+   "name": "Chen Baxian",
+   "life": null,
+   "page": "Nanjing"
+  },
+  "xu-wen": {
+   "name": "Xu Wen",
+   "life": null,
+   "page": "Nanjing"
+  },
+  "li-bian": {
+   "name": "Li Bian, born Xu Zhigao",
+   "life": null,
+   "page": "Nanjing"
+  },
+  "li-yu": {
+   "name": "Li Yu",
+   "life": null,
+   "page": "Nanjing"
+  },
+  "hongwu": {
+   "name": "Zhu Yuanzhang, Hongwu Emperor",
+   "life": null,
+   "page": "Nanjing"
+  },
+  "yongle": {
+   "name": "Zhu Di, Yongle Emperor",
+   "life": null,
+   "page": "Nanjing"
+  }
+ },
+ "groups": {
+  "yang-wu": {
+   "name": "Court of Yang Wu",
+   "kind": "throne",
+   "page": "Nanjing"
+  },
+  "song": {
+   "name": "Song dynasty",
+   "kind": "throne",
+   "page": "Nanjing"
+  },
+  "taiping": {
+   "name": "Taiping Heavenly Kingdom",
+   "kind": "state",
+   "page": "Nanjing"
+  },
+  "xiang-army": {
+   "name": "Xiang Army",
+   "kind": "army",
+   "page": "Nanjing"
+  },
+  "liang": {
+   "name": "Liang dynasty",
+   "kind": "throne",
+   "page": "Nanjing"
+  }
+ },
+ "power": [
+  {
+   "who": "hou-jing",
+   "holds": [
+    "army"
+   ],
+   "years": [
+    548,
+    552
+   ],
+   "what": "besieges the palace city",
+   "page": "Nanjing"
+  },
+  {
+   "who": "xu-wen",
+   "holds": [
+    "army"
+   ],
+   "years": null,
+   "what": "uses the city as his base against the court",
+   "page": "Nanjing"
+  },
+  {
+   "who": "li-bian",
+   "holds": [
+    "office"
+   ],
+   "years": [
+    936,
+    936
+   ],
+   "what": "sets up the Office of the Grand Marshal",
+   "page": "Nanjing"
+  }
+ ],
+ "ties": [
+  {
+   "from": "sima-rui",
+   "tie": "overthrew",
+   "to": "chen-min",
+   "years": [
+    307,
+    307
+   ],
+   "what": "drives him out of the city",
+   "sure": "accepted",
+   "page": "Nanjing"
+  },
+  {
+   "from": "xu-wen",
+   "tie": "adopts",
+   "to": "li-bian",
+   "years": null,
+   "what": null,
+   "sure": "accepted",
+   "page": "Nanjing"
+  },
+  {
+   "from": "li-bian",
+   "tie": "overthrew",
+   "to": "yang-wu",
+   "years": [
+    937,
+    937
+   ],
+   "what": "makes its ruler give up the throne",
+   "sure": "accepted",
+   "page": "Nanjing"
+  },
+  {
+   "from": "hou-jing",
+   "tie": "at war",
+   "to": "liang",
+   "years": [
+    548,
+    552
+   ],
+   "what": null,
+   "sure": "accepted",
+   "page": "Nanjing"
+  },
+  {
+   "from": "xiang-army",
+   "tie": "at war",
+   "to": "taiping",
+   "years": [
+    1862,
+    1864
+   ],
+   "what": "the last siege",
+   "sure": "accepted",
+   "page": "Nanjing"
+  }
+ ],
+ "turns": [
+  {
+   "year": 229,
+   "from": null,
+   "to": "sun-quan",
+   "how": "settlement",
+   "what": "is proclaimed emperor and makes the city his capital",
+   "page": "Nanjing"
+  },
+  {
+   "year": 552,
+   "from": "hou-jing",
+   "to": "chen-baxian",
+   "how": "civil war",
+   "what": "Hou Jing is beaten; one of the victorious generals later takes the throne by a coup, the page gives no year for that",
+   "page": "Nanjing"
+  },
+  {
+   "year": 976,
+   "from": "li-yu",
+   "to": "song",
+   "how": "conquest",
+   "what": "Li Yu surrenders after a siege",
+   "page": "Nanjing"
+  },
+  {
+   "year": 1356,
+   "from": null,
+   "to": "hongwu",
+   "how": "conquest",
+   "what": "Zhu Yuanzhang captures the city, and is proclaimed emperor there in 1368",
+   "page": "Nanjing"
+  },
+  {
+   "year": 1402,
+   "from": null,
+   "to": "yongle",
+   "how": "civil war",
+   "what": "Zhu Di seizes the city and the throne; the page does not name the ruler he drove out",
+   "page": "Nanjing"
+  },
+  {
+   "year": 1864,
+   "from": "taiping",
+   "to": "xiang-army",
+   "how": "conquest",
+   "what": "the capital of the Taiping falls",
+   "page": "Nanjing"
+  }
+ ]
+}

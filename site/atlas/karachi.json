@@ -1,0 +1,384 @@
+{
+ "id": "karachi",
+ "name": "Karachi",
+ "at": [24.86, 67.01],
+ "years": [-326, 1900],
+ "about": "A harbour on the Sindh coast that grew from the fortified village of Kolachi, founded in 1729, into a great British-era port. Older ports nearby are linked to it with some doubt.",
+ "eras": [
+  {
+   "years": [-326, 710],
+   "title": "Ancient harbour coast and the Debal port",
+   "state": "local rulers; Hindu and Buddhist kingdoms",
+   "leaders": null,
+   "known_people": [
+    {
+     "name": "Alexander the Great",
+     "title": "Macedonian king",
+     "years": null,
+     "did": "Is said to have camped at Krokola, identified with Karachi, in 326 BC to prepare a fleet",
+     "src": ["s2"]
+    },
+    {
+     "name": "Strabo",
+     "title": "Greek geographer",
+     "years": null,
+     "did": "Wrote in the 1st century that rice was shipped from near present-day Karachi to Arabia",
+     "src": ["s2"]
+    }
+   ],
+   "people": {
+    "count": null,
+    "language": null,
+    "religion": "Hinduism and Buddhism under the kingdoms that held Debal",
+    "food": "rice, grown or shipped from the area",
+    "clothes": null,
+    "work": "sea trade in rice",
+    "money": null,
+    "src": ["s2"],
+    "wider": ["religion", "food", "work"]
+   },
+   "city": {"look": "A coast with a port; the ancient sites are identified with Karachi only with some doubt", "has": ["harbour"], "area_km2": null},
+   "standing": ["panchmukhi-hanuman"],
+   "events": [
+    {"year": -326, "what": "Alexander's camp at Krokola, identified with Karachi, where a fleet was made ready", "src": ["s2"]},
+    {"year": 500, "what": "About this time the Panchmukhi Hanuman temple is estimated to have been built", "src": ["s8"]}
+   ],
+   "src": ["s2", "s8"]
+  },
+  {
+   "years": [711, 1520],
+   "title": "Arab conquest, Debal, then abandonment",
+   "state": "Umayyad caliphate, later rulers of Sindh",
+   "leaders": null,
+   "known_people": [
+    {
+     "name": "Muhammad bin Qasim",
+     "title": "Umayyad commander",
+     "years": null,
+     "did": "Conquered Sindh and the port of Debal in 711 and marched on up the Indus in 712",
+     "src": ["s2", "s1"]
+    },
+    {
+     "name": "Abdullah Shah Ghazi",
+     "title": "Muslim mystic",
+     "years": null,
+     "did": "An 8th-century mystic whose shrine is in Clifton; regarded as patron saint of the city",
+     "src": ["s9"]
+    }
+   ],
+   "people": {
+    "count": null,
+    "language": null,
+    "religion": "Islam arrived with the conquest; a mosque of 727 has remains preserved",
+    "food": null,
+    "clothes": null,
+    "work": "port trade",
+    "money": null,
+    "src": ["s2"]
+   },
+   "city": {
+    "look": "The port of Debal, which was left abandoned in the 13th century; its link to the present city is through the wider area",
+    "has": ["port", "mosque"],
+    "area_km2": null
+   },
+   "standing": ["panchmukhi-hanuman"],
+   "events": [
+    {"year": 711, "what": "Muhammad bin Qasim takes Sindh and the port of Debal", "src": ["s2"]},
+    {"year": 727, "what": "An early mosque of the region dates from this year", "src": ["s2"]},
+    {"year": 1058, "what": "The Soomra dynasty begins to rule Sindh", "src": ["s3"]},
+    {"year": 1351, "what": "The Samma dynasty takes over Sindh", "src": ["s3"]}
+   ],
+   "src": ["s2", "s3", "s1", "s9"]
+  },
+  {
+   "years": [1521, 1728],
+   "title": "A small port on the Sindh coast",
+   "state": "Arghun and Tarkhan rulers of Sindh, then nominal Mughal rule",
+   "leaders": null,
+   "known_people": [
+    {
+     "name": "Seydi Ali Reis",
+     "title": "Ottoman admiral",
+     "years": null,
+     "did": "Mentioned in 1553-54 a small coastal port called Kaurashi, which may have been Karachi",
+     "src": ["s1"]
+    }
+   ],
+   "people": {"count": null, "language": null, "religion": null, "food": null, "clothes": null, "work": "seafaring and port trade", "money": null, "src": ["s1"]},
+   "city": {"look": "A small landing place with hamlets; Baloch settlers joined it in 1725", "has": ["port"], "area_km2": null},
+   "standing": ["panchmukhi-hanuman"],
+   "events": [
+    {"year": 1553, "what": "A port called Kaurashi is mentioned, possibly Karachi", "src": ["s1"]},
+    {"year": 1568, "what": "A Portuguese force attacks Debal, where Ottoman ships lay", "src": ["s3"]},
+    {"year": 1725, "what": "Baloch families fleeing drought and feuds settle in the hamlet", "src": ["s1"]}
+   ],
+   "src": ["s1", "s3"]
+  },
+  {
+   "years": [1729, 1794],
+   "title": "Kolachi, a fortified village",
+   "state": "Kalhora rulers of Sindh; the Khan of Kalat from the 1770s",
+   "leaders": null,
+   "known_people": null,
+   "people": {
+    "count": null,
+    "language": "Sindhi and Balochi speakers",
+    "religion": null,
+    "food": "fish from the coast",
+    "clothes": null,
+    "work": "trading by Sindhi merchants, fishing",
+    "money": null,
+    "src": ["s1"]
+   },
+   "city": {"look": "A walled village of about 40 hectares with small fishing villages around it", "has": ["walls", "port"], "area_km2": 0.4},
+   "standing": ["panchmukhi-hanuman"],
+   "events": [
+    {"year": 1729, "what": "Sindhi merchants from the silted port of Kharak Bandar found Kolachi-jo-Goth", "src": ["s1"]},
+    {"year": 1742, "what": "A Dutch report of a shipwreck first uses the name Karachee", "src": ["s1"]},
+    {"year": 1770, "what": "In the 1770s the Khan of Kalat takes control, and more Baloch settle", "src": ["s1"]}
+   ],
+   "src": ["s1"]
+  },
+  {
+   "years": [1795, 1838],
+   "title": "Under the Talpur Mirs",
+   "state": "Talpur Mirs of Hyderabad",
+   "leaders": [
+    {
+     "name": "Mir Fateh Ali Khan",
+     "title": "Talpur ruler",
+     "years": null,
+     "did": "Let the East India Company set up a trading post in Karachi in 1799 or 1800",
+     "src": ["s1"]
+    }
+   ],
+   "known_people": [
+    {
+     "name": "Nathan Crow",
+     "title": "East India Company agent",
+     "years": null,
+     "did": "Opened the Company's trading post and built a house, but was ordered to leave by 1802",
+     "src": ["s1"]
+    }
+   ],
+   "people": {
+    "count": [{"min": 8000, "max": 15000, "year": 1838}],
+    "language": "Sindhi and Balochi; Konkani-area Goan traders arrive from the 1820s",
+    "religion": "Muslims, with Hindu merchants and Goan Catholics",
+    "food": "fish",
+    "clothes": null,
+    "work": "harbour trade with Oman and Bahrain, fishing",
+    "money": null,
+    "src": ["s1", "s5", "s3"]
+   },
+   "city": {
+    "look": "A walled town at Mithadar with suburbs in the later Serai Quarter, guarded by a mud fort on the cliffs of Manora",
+    "has": ["walls", "fort", "port"],
+    "area_km2": null
+   },
+   "standing": ["panchmukhi-hanuman", "manora-fort"],
+   "events": [
+    {"year": 1795, "what": "The Talpur Mirs take the city", "src": ["s2"]},
+    {"year": 1797, "what": "Manora Fort is built to protect the harbour", "src": ["s5"]},
+    {"year": 1799, "what": "The East India Company is allowed a trading post", "src": ["s1"]}
+   ],
+   "src": ["s1", "s2", "s5"]
+  },
+  {
+   "years": [1839, 1868],
+   "title": "British capture and a new provincial capital",
+   "state": "British East India Company, then the British Raj",
+   "leaders": [
+    {
+     "name": "Charles James Napier",
+     "title": "British major general",
+     "years": null,
+     "did": "Conquered the rest of Sindh in 1843, after which Sindh was run from Karachi",
+     "src": ["s1", "s2"]
+    },
+    {
+     "name": "Henry Bartle Edward Frere",
+     "title": "Commissioner of Sindh",
+     "years": null,
+     "did": "Developed the city in the 1850s and made Sindhi the language of administration",
+     "src": ["s1", "s4"]
+    }
+   ],
+   "known_people": [
+    {"name": "John Keane", "title": "British army commander", "years": null, "did": "His forces occupied Karachi in February 1839", "src": ["s1"]},
+    {"name": "Henry Saint Clair Wilkins", "title": "architect", "years": null, "did": "Designed Frere Hall, built 1863 to 1865", "src": ["s4"]}
+   ],
+   "people": {
+    "count": [{"min": 57000, "max": 57000, "year": 1856}],
+    "language": "Sindhi, the language of administration under Frere; many others",
+    "religion": "Muslims and Hindus, with Parsis, Christians and others",
+    "food": null,
+    "clothes": null,
+    "work": "port trade, cotton export, military supply contracts, merchant houses",
+    "money": ["rupee", "pound sterling in trade accounts"],
+    "src": ["s1", "s2", "s4", "s7"]
+   },
+   "city": {
+    "look": "The old walled town with a growing native quarter in the north-west and a British cantonment and civil lines in the south-east",
+    "has": ["port", "cantonment", "market", "library"],
+    "area_km2": null
+   },
+   "standing": ["panchmukhi-hanuman", "manora-fort", "frere-hall"],
+   "events": [
+    {"year": 1839, "what": "The British bombard Manora Fort and take Karachi", "src": ["s1"]},
+    {"year": 1843, "what": "Sindh is annexed and Karachi serves as its capital", "src": ["s2"]},
+    {"year": 1854, "what": "The Port of Karachi is established and the Napier Mole joins Keamari", "src": ["s3"]},
+    {"year": 1857, "what": "The 21st Native Infantry at Karachi declares for the rebels", "src": ["s2"]},
+    {"year": 1865, "what": "Frere Hall opens as town hall and library", "src": ["s4"]}
+   ],
+   "src": ["s1", "s2", "s3", "s4"]
+  },
+  {
+   "years": [1869, 1900],
+   "title": "Great port of the Suez age",
+   "state": "British Raj, in the Bombay Presidency",
+   "leaders": [
+    {"name": "Richard Bourke, 6th Earl of Mayo", "title": "Viceroy and Governor-General", "years": [1869, 1872], "did": null, "src": ["s10"]},
+    {"name": "Thomas Baring, 1st Earl of Northbrook", "title": "Viceroy and Governor-General", "years": [1872, 1876], "did": null, "src": ["s10"]},
+    {"name": "Robert Bulwer-Lytton, 1st Earl of Lytton", "title": "Viceroy and Governor-General", "years": [1876, 1880], "did": null, "src": ["s10"]},
+    {"name": "George Robinson, 1st Marquess of Ripon", "title": "Viceroy and Governor-General", "years": [1880, 1884], "did": null, "src": ["s10"]},
+    {
+     "name": "Frederick Hamilton-Temple-Blackwood, 1st Marquess of Dufferin and Ava",
+     "title": "Viceroy and Governor-General",
+     "years": [1884, 1888],
+     "did": null,
+     "src": ["s10"]
+    },
+    {"name": "Henry Petty-Fitzmaurice, 5th Marquess of Lansdowne", "title": "Viceroy and Governor-General", "years": [1888, 1894], "did": null, "src": ["s10"]},
+    {"name": "Victor Bruce, 9th Earl of Elgin", "title": "Viceroy and Governor-General", "years": [1894, 1899], "did": null, "src": ["s10"]},
+    {"name": "George Curzon, 1st Marquess Curzon of Kedleston", "title": "Viceroy and Governor-General", "years": [1899, 1900], "did": null, "src": ["s10"]}
+   ],
+   "known_people": [
+    {"name": "Muhammad Ali Jinnah", "title": "founder of Pakistan", "years": null, "did": "Born in Wazir Mansion in 1876 to migrants from Gujarat", "src": ["s1"]},
+    {"name": "James Strachan", "title": "municipal engineer", "years": null, "did": "Designed the Merewether Clock Tower", "src": ["s7"]},
+    {
+     "name": "William L. Merewether",
+     "title": "Commissioner of Sindh",
+     "years": null,
+     "did": "Governed Sindh from 1867 to 1877; the clock tower is his memorial",
+     "src": ["s7"]
+    },
+    {
+     "name": "James Fergusson",
+     "title": "Governor of Bombay",
+     "years": null,
+     "did": "Laid the foundation stones of the Empress Market and the clock tower in 1884",
+     "src": ["s6", "s7"]
+    }
+   ],
+   "people": {
+    "count": [{"min": 105199, "max": 105199, "year": 1891}],
+    "language": "Sindhi, Balochi and the tongues of many migrants",
+    "religion": "Muslims, Hindus, Christians, Parsis and Jews, with mosques, temples, churches and a synagogue",
+    "food": "wheat passed through the port in great quantity",
+    "clothes": null,
+    "work": "wheat and cotton export, shops and stalls, stone carving by Silawat masons",
+    "money": "rupee",
+    "src": ["s1", "s2", "s7"]
+   },
+   "city": {
+    "look": "Paved and drained streets, Gothic and Indo-Saracenic public buildings, a tall market clock tower, trams and a busy harbour",
+    "has": ["port", "market", "tramway", "churches", "mosques", "temples", "synagogue"],
+    "area_km2": null
+   },
+   "standing": ["panchmukhi-hanuman", "manora-fort", "frere-hall", "empress-market", "merewether-tower"],
+   "events": [
+    {"year": 1869, "what": "The Suez Canal opens and raises the port's importance", "src": ["s1"]},
+    {"year": 1885, "what": "A tramway begins to run", "src": ["s3"]},
+    {"year": 1889, "what": "The Empress Market is completed", "src": ["s6"]},
+    {"year": 1893, "what": "The first synagogue is established", "src": ["s1"]},
+    {"year": 1899, "what": "A great cholera epidemic; the port now leads the East in wheat export", "src": ["s2"]}
+   ],
+   "src": ["s1", "s2", "s3", "s6", "s7"]
+  }
+ ],
+ "places": [
+  {
+   "id": "panchmukhi-hanuman",
+   "name": "Panchmukhi Hanuman Temple",
+   "kind": "temple",
+   "years": [500, 1900],
+   "where": {"text": "Soldier Bazaar", "near": "center", "metres": 1072, "bearing": 86},
+   "size": {"width": null, "depth": null, "height": null, "text": "no size given"},
+   "made_of": null,
+   "look": "A Hindu temple to the five-faced Hanuman",
+   "changes": [],
+   "sure": {"level": "estimated", "why": "Its date of about 500 is an estimate; images found there are thought at least 300 years old"},
+   "src": ["s8"]
+  },
+  {
+   "id": "manora-fort",
+   "name": "Manora Fort",
+   "kind": "fort",
+   "years": [1797, 1900],
+   "where": {"text": "On the cliffs of Manora at the harbour mouth", "near": "center", "metres": 8374, "bearing": 202},
+   "size": {"width": null, "depth": null, "height": null, "text": "Set on cliffs about 27 to 30 m high"},
+   "made_of": ["mud"],
+   "look": "A mud fort on cliffs with a small mosque and a round tower",
+   "changes": [{"year": 1839, "what": "Fired on and taken by the British", "src": ["s1"]}, {"year": 1889, "what": "A lighthouse is built at Manora by the British", "src": ["s5"]}],
+   "sure": {"level": "documented", "why": "Its building and capture are recorded"},
+   "src": ["s5", "s1"]
+  },
+  {
+   "id": "frere-hall",
+   "name": "Frere Hall",
+   "kind": "town hall",
+   "years": [1865, 1900],
+   "where": {"text": "Civil Lines", "near": null, "metres": null, "bearing": null},
+   "size": {"width": null, "depth": null, "height": null, "text": "no size given"},
+   "made_of": ["yellow limestone", "white oolite stone"],
+   "look": "A stone hall with carved walls and mosaic work, used as town hall and library",
+   "changes": [],
+   "sure": {"level": "documented", "why": "Dates and architect are recorded"},
+   "src": ["s4"]
+  },
+  {
+   "id": "empress-market",
+   "name": "Empress Market",
+   "kind": "market",
+   "years": [1889, 1900],
+   "where": {"text": "Saddar", "near": "center", "metres": 1977, "bearing": 82},
+   "size": {"width": 30.4, "depth": 39.6, "height": 42.6, "text": "Courtyard 39.6 by 30.4 m; four galleries 14 m wide; clock tower 42.6 m"},
+   "made_of": null,
+   "look": "An Indo-Gothic market with vaulted roofs, cusped arches and a clock tower with leopard heads",
+   "changes": [],
+   "sure": {"level": "documented", "why": "Built 1884 to 1889"},
+   "src": ["s6"]
+  },
+  {
+   "id": "merewether-tower",
+   "name": "Merewether Clock Tower",
+   "kind": "clock tower",
+   "years": [1892, 1900],
+   "where": {"text": "Serai Quarter", "near": "center", "metres": 1772, "bearing": 226},
+   "size": {"width": null, "depth": null, "height": 31, "text": "31 m high; clocks at 21.3 m"},
+   "made_of": ["stone"],
+   "look": "A Gothic Revival tower with four clock faces and fine stone carving",
+   "changes": [],
+   "sure": {"level": "documented", "why": "Cost, designer and opening are recorded"},
+   "src": ["s7"]
+  }
+ ],
+ "open": [
+  "Is Alexander's Krokola or the port of Debal really on the site of Karachi?",
+  "How old is the Panchmukhi Hanuman temple building?",
+  "What did the walled town of Mithadar look like before 1839?"
+ ],
+ "sources": {
+  "s1": {"title": "Karachi (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Karachi"},
+  "s2": {"title": "History of Karachi (Wikipedia)", "url": "https://en.wikipedia.org/wiki/History_of_Karachi"},
+  "s3": {"title": "Timeline of Karachi (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Timeline_of_Karachi"},
+  "s4": {"title": "Frere Hall (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Frere_Hall"},
+  "s5": {"title": "Manora Fort, Karachi (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Manora_Fort,_Karachi"},
+  "s6": {"title": "Empress Market (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Empress_Market"},
+  "s7": {"title": "Merewether Clock Tower (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Merewether_Clock_Tower"},
+  "s8": {"title": "Panchmukhi Hanuman Temple (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Panchmukhi_Hanuman_Temple"},
+  "s9": {"title": "Bahria Icon Tower (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Bahria_Icon_Tower"},
+  "s10": {"title": "Rulers: British Raj", "url": "https://www.wikidata.org/wiki/Q129286"}
+ }
+}

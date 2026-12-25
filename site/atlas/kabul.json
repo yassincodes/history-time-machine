@@ -1,0 +1,503 @@
+{
+ "id": "kabul",
+ "name": "Kabul",
+ "at": [34.5253, 69.1783],
+ "years": [-549, 1900],
+ "about": "A high city in a narrow valley of the Hindu Kush, on the roads between Central Asia, Persia and India. A garden city of the Mughals and capital of Afghanistan since the 1770s.",
+ "eras": [
+  {
+   "years": [-549, -331],
+   "title": "A valley of the Persian Empire",
+   "state": "Achaemenid Empire",
+   "leaders": [
+    {"name": "Cyrus the Great", "title": "King of Kings", "years": [-559, -530], "did": null, "src": ["s7"]},
+    {"name": "Cambyses II", "title": "King of Kings", "years": [-530, -522], "did": null, "src": ["s7"]},
+    {"name": "Darius I", "title": "King of Kings", "years": [-522, -486], "did": null, "src": ["s7"]},
+    {"name": "Xerxes I", "title": "King of Kings", "years": [-486, -465], "did": null, "src": ["s7"]},
+    {"name": "Artaxerxes I (Ardashir I)", "title": "King of Kings", "years": [-465, -424], "did": null, "src": ["s7"]},
+    {"name": "Darius II", "title": "King of Kings", "years": [-424, -404], "did": null, "src": ["s7"]},
+    {"name": "Artaxerxes II (Ardashir II)", "title": "King of Kings", "years": [-404, -358], "did": null, "src": ["s7"]},
+    {"name": "Artaxerxes III (Ardashir III)", "title": "King of Kings", "years": [-358, -338], "did": null, "src": ["s7"]},
+    {"name": "Artaxerxes IV", "title": "King of Kings", "years": [-338, -336], "did": null, "src": ["s7"]},
+    {"name": "Darius III", "title": "King of Kings", "years": [-336, -330], "did": null, "src": ["s7"]}
+   ],
+   "known_people": null,
+   "people": {
+    "count": null,
+    "language": null,
+    "religion": "Zoroastrian learning, later also Buddhist and Hindu",
+    "food": null,
+    "clothes": null,
+    "work": null,
+    "money": null,
+    "src": ["s1"]
+   },
+   "city": {"look": null, "has": null, "area_km2": null},
+   "standing": [],
+   "events": [{"year": -549, "what": "Cyrus takes over the lands of the Medes, the Kabul valley among them", "src": ["s1"]}],
+   "src": ["s1", "s2"]
+  },
+  {
+   "years": [-330, 44],
+   "title": "Greeks, Mauryas and Greek kings again",
+   "state": "Empire of Alexander, Seleucid Empire, Maurya Empire, Greco-Bactrian and Indo-Greek kingdoms, Indo-Scythians",
+   "leaders": [
+    {"name": "Darius III", "title": "King of Kings", "years": [-336, -330], "did": null, "src": ["s7"]},
+    {"name": "Alexander the Great", "title": "King", "years": [-331, -323], "did": null, "src": ["s8"]},
+    {"name": "Philip III", "title": "King", "years": [-323, -317], "did": null, "src": ["s8"]},
+    {"name": "Alexander IV", "title": "King", "years": [-317, -305], "did": null, "src": ["s8"]},
+    {"name": "Seleucus I", "title": "King", "years": [-305, -281], "did": null, "src": ["s9"]}
+   ],
+   "known_people": null,
+   "people": {
+    "count": null,
+    "language": null,
+    "religion": "mostly Buddhist by the 2nd century BC",
+    "food": null,
+    "clothes": null,
+    "work": "farming with public irrigation, trade with fixed weights, crafts: jewellers and carpenters",
+    "money": null,
+    "src": ["s1"]
+   },
+   "city": {"look": null, "has": null, "area_km2": null},
+   "standing": [],
+   "events": [
+    {"year": -330, "what": "Alexander takes over the Persian Empire", "src": ["s2"]},
+    {"year": -305, "what": "The Seleucids give the valley to the Mauryas", "src": ["s1"]}
+   ],
+   "src": ["s1", "s2"]
+  },
+  {
+   "years": [45, 229],
+   "title": "A Kushan city",
+   "state": "Kushan Empire",
+   "leaders": [
+    {
+     "name": "Kujula Kadphises",
+     "title": "Kushan emperor",
+     "years": [45, 45],
+     "did": "conquered the city about AD 45",
+     "src": ["s1"],
+     "years_are": "years when the source mentions them, not the whole reign"
+    }
+   ],
+   "known_people": null,
+   "people": {"count": null, "language": null, "religion": "Buddhist", "food": null, "clothes": null, "work": null, "money": null, "src": ["s1"], "wider": ["religion"]},
+   "city": {"look": "Buddhist buildings around the valley; the Chakari pillar outside the city is likely from this time", "has": null, "area_km2": null},
+   "standing": [],
+   "events": [{"year": 45, "what": "The Kushans take the city about this year", "src": ["s1"]}],
+   "src": ["s1"]
+  },
+  {
+   "years": [230, 869],
+   "title": "The kings called Kabul Shahis",
+   "state": "Kushano-Sasanians, Kidarites, Hephthalites, then the Kabul Shahis",
+   "leaders": null,
+   "known_people": [
+    {"name": "Xuanzang", "title": "Chinese monk and traveller", "years": null, "did": "wrote the name of the city in the 7th century", "src": ["s1"]},
+    {"name": "Abdur Rahman bin Samara", "title": "Arab commander", "years": null, "did": "came in the later 600s, made 12,000 people Muslim and left", "src": ["s1"]}
+   ],
+   "people": {
+    "count": null,
+    "language": null,
+    "religion": "Buddhist and Hindu; first Muslims in the 7th century",
+    "food": null,
+    "clothes": null,
+    "work": null,
+    "money": null,
+    "src": ["s1"]
+   },
+   "city": {"look": "A town below the fortress of Bala Hissar, part of the Indian world", "has": ["Bala Hissar"], "area_km2": null},
+   "standing": ["bala-hissar"],
+   "events": [
+    {"year": 420, "what": "The Kidarites drive out the Kushano-Sasanians", "src": ["s1"]},
+    {"year": 565, "what": "The Kabul Shahis are in power", "src": ["s2"]},
+    {"year": 794, "what": "The Shahis move their capital here from Kapisa", "src": ["s2"]}
+   ],
+   "src": ["s1", "s2"]
+  },
+  {
+   "years": [870, 1220],
+   "title": "Islam and the kings of Ghazni",
+   "state": "Saffarids, Hindu Shahis again until about 977, Ghaznavids, Ghurids and Khwarazmians",
+   "leaders": [
+    {"name": "Ya'qub ibn al-Layth", "title": "Emir", "years": [867, 879], "did": "took the city from the Hindu Shahis in 870", "src": ["s7", "s1"]},
+    {"name": "Sabuktigin", "title": "Sultan", "years": [977, 998], "did": "took it for good from the Shahi king about 977", "src": ["s7", "s1"]},
+    {"name": "Mahmud of Ghazni", "title": "Sultan", "years": [998, 1030], "did": null, "src": ["s7"]},
+    {"name": "Mas'ud I", "title": "Sultan", "years": [1030, 1040], "did": null, "src": ["s7"]},
+    {"name": "Ala al-Din Muhammad", "title": "Khwarazmshah", "years": [1200, 1220], "did": null, "src": ["s7"]},
+    {"name": "Jalal al-Din Mangburni", "title": "Khwarazmshah", "years": [1220, 1231], "did": null, "src": ["s7"]}
+   ],
+   "known_people": [
+    {"name": "Istakhri", "title": "Persian traveller", "years": null, "did": "described the strong castle of the city in 921", "src": ["s1"]},
+    {"name": "Muhammad al-Idrisi", "title": "geographer", "years": null, "did": "noted a Jewish quarter in the 12th century", "src": ["s1"]}
+   ],
+   "people": {
+    "count": null,
+    "language": null,
+    "religion": "Muslims in the castle, Hindus in the town, by a report of 921; a Jewish quarter in the 12th century",
+    "food": null,
+    "clothes": null,
+    "work": null,
+    "money": null,
+    "src": ["s1"]
+   },
+   "city": {"look": "A castle famous for its strength, with only one road up to it, and a town below", "has": ["castle", "town", "Jewish quarter"], "area_km2": null},
+   "standing": ["bala-hissar"],
+   "events": [
+    {"year": 870, "what": "Ya'qub the Saffarid takes the city", "src": ["s1"]},
+    {"year": 900, "what": "The Shahis are back about this year", "src": ["s1"]},
+    {"year": 977, "what": "Sabuktigin takes the city for good, about this year", "src": ["s1"]}
+   ],
+   "src": ["s1"]
+  },
+  {
+   "years": [1221, 1503],
+   "title": "From a village to a Timurid market",
+   "state": "Mongol Empire and its successors, then the Timurid Empire",
+   "leaders": [
+    {"name": "Timur (Tamerlane)", "title": "Emir", "years": [1370, 1405], "did": null, "src": ["s7"]},
+    {"name": "Shah Rukh", "title": "Emir", "years": [1405, 1447], "did": null, "src": ["s7"]},
+    {"name": "Ulugh Beg", "title": "Emir", "years": [1447, 1449], "did": null, "src": ["s7"]},
+    {"name": "Abd al-Latif", "title": "Emir", "years": [1449, 1450], "did": null, "src": ["s7"]},
+    {"name": "Abdullah", "title": "Emir", "years": [1450, 1451], "did": null, "src": ["s7"]},
+    {"name": "Abu Sa'id", "title": "Emir", "years": [1451, 1469], "did": null, "src": ["s7"]},
+    {
+     "name": "Wali Khan Beg",
+     "title": "ruler",
+     "years": [1461, 1461],
+     "did": "held power in this year",
+     "src": ["s2"],
+     "years_are": "years when the source mentions them, not the whole reign"
+    },
+    {
+     "name": "Ulugh Beg II",
+     "title": "Timurid ruler of Kabul",
+     "years": [1501, 1501],
+     "did": "uncle of Babur; ruled the city until he died in 1501",
+     "src": ["s1"],
+     "years_are": "years when the source mentions them, not the whole reign"
+    },
+    {
+     "name": "Muqim",
+     "title": "Arghun ruler",
+     "years": [1502, 1502],
+     "did": "took power after Ulugh Beg II",
+     "src": ["s1", "s2"],
+     "years_are": "years when the source mentions them, not the whole reign"
+    }
+   ],
+   "known_people": [{"name": "Ibn Battuta", "title": "traveller", "years": null, "did": "came in 1333 and found a village where a vast town had been", "src": ["s1"]}],
+   "people": {"count": null, "language": null, "religion": "Islam", "food": null, "clothes": null, "work": "trade from the late 14th century on", "money": null, "src": ["s1"]},
+   "city": {"look": "In 1333 a village on the site of a once vast town; later a trading town again", "has": null, "area_km2": null},
+   "standing": ["bala-hissar"],
+   "events": [
+    {"year": 1333, "what": "Ibn Battuta visits", "src": ["s1"]},
+    {"year": 1501, "what": "Ulugh Beg II dies", "src": ["s1"]},
+    {"year": 1502, "what": "The Arghun Muqim takes power", "src": ["s2"]}
+   ],
+   "src": ["s1", "s2"]
+  },
+  {
+   "years": [1504, 1737],
+   "title": "Garden city of the Mughals",
+   "state": "Mughal Empire",
+   "leaders": [
+    {
+     "name": "Babur",
+     "title": "founder of the Mughal Empire",
+     "years": [1504, 1526],
+     "did": "took the city in 1504, laid out gardens, set out for India in 1526; buried here",
+     "src": ["s1", "s3"],
+     "years_are": "years when the source mentions them, not the whole reign"
+    },
+    {
+     "name": "Humayun",
+     "title": "Mughal emperor",
+     "years": [1545, 1545],
+     "did": "in power here in this year",
+     "src": ["s2"],
+     "years_are": "years when the source mentions them, not the whole reign"
+    },
+    {
+     "name": "Jahangir",
+     "title": "Mughal emperor",
+     "years": [1607, 1607],
+     "did": "on a visit had the gardens walled",
+     "src": ["s3"],
+     "years_are": "years when the source mentions them, not the whole reign"
+    },
+    {
+     "name": "Shah Jahan",
+     "title": "Mughal emperor",
+     "years": [1638, 1646],
+     "did": "put a marble screen round the tomb of Babur and built a mosque below it; used the city as army base",
+     "src": ["s1", "s3"],
+     "years_are": "years when the source mentions them, not the whole reign"
+    }
+   ],
+   "known_people": [
+    {"name": "Saib Tabrizi", "title": "Persian poet", "years": null, "did": "lived some years here under the patronage of the governor", "src": ["s1"]},
+    {"name": "Zafar Khan", "title": "governor", "years": null, "did": "patron of the poet Saib", "src": ["s1"]},
+    {"name": "Mir Zahid Harawi", "title": "scholar and historian", "years": null, "did": "worked and died in the city, 17th century", "src": ["s1"]}
+   ],
+   "people": {
+    "count": [{"min": 60000, "max": 60000, "year": 1638}],
+    "language": "eleven or twelve languages in and around the city, says Babur: Arabic, Persian, Turkic, Mongol, Hindi, Pashto, Pashai and others",
+    "religion": "Islam",
+    "food": null,
+    "clothes": null,
+    "work": "trade between India and Central Asia, army base, gardens for the court",
+    "money": "gold and silver Mughal coins struck here",
+    "note": "About 60,000 people under the Mughals; the page gives no exact year, 1638 only places it. In 1700 only about 10,000",
+    "src": ["s1"]
+   },
+   "city": {
+    "look": "Walled gardens on terraces with water channels, a fortress on the hill, the covered bazaar Char Chatta",
+    "has": ["gardens", "Bala Hissar", "Char Chatta bazaar", "mint"],
+    "area_km2": null
+   },
+   "standing": ["bala-hissar", "city-walls", "gardens-of-babur", "char-chatta"],
+   "events": [
+    {"year": 1504, "what": "Babur takes the city from the Arghuns", "src": ["s1"]},
+    {"year": 1526, "what": "He leaves from here to conquer northern India", "src": ["s1"]},
+    {"year": 1607, "what": "Jahangir visits the gardens", "src": ["s3"]},
+    {"year": 1637, "what": "The covered bazaar Char Chatta is built", "src": ["s2"]},
+    {"year": 1638, "what": "Shah Jahan adds a marble screen and a mosque in the gardens", "src": ["s3"]}
+   ],
+   "src": ["s1", "s2", "s3"]
+  },
+  {
+   "years": [1738, 1775],
+   "title": "Nader Shah and the first Durrani king",
+   "state": "Afsharid Iran, then the Durrani Empire from 1747",
+   "leaders": [
+    {"name": "Nader Shah", "title": "Shah", "years": [1736, 1747], "did": "took the city in 1738 on his way to India", "src": ["s7", "s1", "s2"]},
+    {"name": "Ahmad Shah Durrani", "title": "Shah", "years": [1747, 1772], "did": "took power in 1747; his capital was Kandahar", "src": ["s10", "s1"]},
+    {"name": "Timur Shah", "title": "Shah", "years": [1772, 1793], "did": null, "src": ["s10"]}
+   ],
+   "known_people": null,
+   "people": {
+    "count": [{"min": 10000, "max": 10000, "year": 1747}],
+    "language": null,
+    "religion": "Islam",
+    "food": null,
+    "clothes": null,
+    "work": null,
+    "money": null,
+    "src": ["s1"]
+   },
+   "city": {"look": "A shrunken city of about 10,000 people", "has": null, "area_km2": null},
+   "standing": ["bala-hissar", "city-walls", "gardens-of-babur", "char-chatta"],
+   "events": [{"year": 1738, "what": "Nader Shah takes the city", "src": ["s1"]}, {"year": 1747, "what": "Ahmad Shah founds the Durrani Empire", "src": ["s1"]}],
+   "src": ["s1", "s2"]
+  },
+  {
+   "years": [1776, 1838],
+   "title": "Capital of the Durrani kings",
+   "state": "Durrani Empire, then the Emirate of Dost Mohammad Khan",
+   "leaders": [
+    {"name": "Timur Shah", "title": "Shah", "years": [1772, 1793], "did": "moved the capital here from Kandahar in 1776", "src": ["s10", "s1", "s4"]},
+    {
+     "name": "Zaman Shah",
+     "title": "Shah",
+     "years": [1793, 1801],
+     "did": "built the tomb of his father Timur Shah and other public buildings",
+     "src": ["s10", "s1", "s4"]
+    },
+    {"name": "Mahmud Shah", "title": "Shah", "years": [1801, 1803], "did": null, "src": ["s10"]},
+    {"name": "Shah Shuja", "title": "Shah", "years": [1803, 1809], "did": null, "src": ["s10"]},
+    {"name": "Mahmud Shah", "title": "Shah", "years": [1809, 1818], "did": null, "src": ["s10"]},
+    {"name": "Ali Shah", "title": "Shah", "years": [1818, 1819], "did": null, "src": ["s10"]},
+    {"name": "Ayub Shah", "title": "Shah", "years": [1819, 1823], "did": null, "src": ["s10"]},
+    {"name": "Dost Mohammad Khan", "title": "Emir", "years": [1826, 1839], "did": "claimed the kingdom in 1826", "src": ["s10", "s1"]}
+   ],
+   "known_people": [
+    {"name": "George Forster", "title": "English traveller", "years": null, "did": "called it the best and cleanest city in Asia", "src": ["s1"]},
+    {"name": "Charles Masson", "title": "British soldier and traveller", "years": null, "did": "drew the tomb of Babur in 1832", "src": ["s3"]}
+   ],
+   "people": {
+    "count": null,
+    "language": null,
+    "religion": "Islam, with Jews who fled from Iran in the early 19th century",
+    "food": null,
+    "clothes": null,
+    "work": null,
+    "money": null,
+    "src": ["s1"]
+   },
+   "city": {
+    "look": "A clean and lively capital, new public buildings, houses behind plain walls that look inward, rich or poor",
+    "has": ["Bala Hissar", "bazaars", "tomb of Timur Shah", "gardens"],
+    "area_km2": null
+   },
+   "standing": ["bala-hissar", "city-walls", "gardens-of-babur", "char-chatta", "tomb-of-timur-shah"],
+   "events": [
+    {"year": 1776, "what": "The capital moves here from Kandahar; the timeline says about 1773", "src": ["s1"]},
+    {"year": 1793, "what": "The tomb of Timur Shah is built, by the timeline", "src": ["s2"]},
+    {"year": 1826, "what": "Dost Mohammad Khan claims the kingdom", "src": ["s1"]}
+   ],
+   "src": ["s1", "s2", "s3", "s4"]
+  },
+  {
+   "years": [1839, 1900],
+   "title": "Two wars with Britain, then Abdur Rahman Khan",
+   "state": "Emirate of Afghanistan",
+   "leaders": [
+    {"name": "Dost Mohammad Khan", "title": "Emir", "years": [1826, 1839], "did": null, "src": ["s10"]},
+    {"name": "Shah Shuja", "title": "Emir", "years": [1839, 1842], "did": "put back on the throne by the British in 1839", "src": ["s10", "s1"]},
+    {"name": "Mohammad Akbar Khan", "title": "Emir", "years": [1842, 1843], "did": "took the throne after the rising", "src": ["s10", "s1"]},
+    {"name": "Dost Mohammad Khan", "title": "Emir", "years": [1843, 1863], "did": null, "src": ["s10"]},
+    {"name": "Sher Ali Khan", "title": "Emir", "years": [1863, 1866], "did": "refused British envoys, which led to the second war", "src": ["s10", "s1"]},
+    {"name": "Mohammad Afzal Khan", "title": "Emir", "years": [1866, 1867], "did": null, "src": ["s10"]},
+    {"name": "Mohammad Azam Khan", "title": "Emir", "years": [1867, 1868], "did": null, "src": ["s10"]},
+    {"name": "Sher Ali Khan", "title": "Emir", "years": [1868, 1879], "did": null, "src": ["s10"]},
+    {"name": "Mohammad Yaqub Khan", "title": "Emir", "years": [1879, 1880], "did": null, "src": ["s10"]},
+    {"name": "Abdur Rahman Khan", "title": "Emir", "years": [1880, 1900], "did": "built Bagh-e Bala Palace and began the Eidgah Mosque", "src": ["s10", "s1", "s5", "s6"]}
+   ],
+   "known_people": null,
+   "people": {
+    "count": [{"min": 65000, "max": 65000, "year": 1878}],
+    "language": "Persian and Pashto",
+    "religion": "Islam, with small Jewish and Hindu groups",
+    "food": null,
+    "clothes": null,
+    "work": "bazaars, crafts, trade",
+    "money": null,
+    "src": ["s1"]
+   },
+   "city": {
+    "look": "Walled house yards along narrow winding lanes, a busy bazaar, the half-ruined Bala Hissar on its hill, and new palaces with a touch of Europe",
+    "has": ["narrow lanes", "bazaars", "Bala Hissar, partly in ruins", "palaces", "gardens"],
+    "area_km2": null
+   },
+   "standing": ["bala-hissar", "city-walls", "gardens-of-babur", "char-chatta", "tomb-of-timur-shah", "bagh-e-bala", "eidgah-mosque"],
+   "events": [
+    {"year": 1839, "what": "The British bring back Shah Shuja", "src": ["s1"]},
+    {"year": 1841, "what": "A rising in the city; the British resident is killed", "src": ["s1"]},
+    {
+     "year": 1842,
+     "what": "The British army is destroyed on its retreat; a second army returns and pulls down the main bazaar. An earthquake also strikes",
+     "src": ["s1", "s2"]
+    },
+    {"year": 1850, "what": "The Char Chatta bazaar is restored", "src": ["s2"]},
+    {"year": 1879, "what": "War again; fire and an explosion ruin part of the Bala Hissar", "src": ["s1"]},
+    {"year": 1893, "what": "Bagh-e Bala Palace is built", "src": ["s5"]}
+   ],
+   "src": ["s1", "s2", "s5", "s6"]
+  }
+ ],
+ "places": [
+  {
+   "id": "bala-hissar",
+   "name": "Bala Hissar",
+   "kind": "fort",
+   "years": [450, 1900],
+   "where": {"text": "southeast of the old city, a bit east of the old walls, with a lake behind it", "near": null, "metres": null, "bearing": null},
+   "size": {"width": null, "depth": null, "height": null},
+   "made_of": null,
+   "look": "A great fortress on a hill, tied to the old city walls",
+   "changes": [{"year": 1879, "what": "partly destroyed by fire and an explosion"}],
+   "sure": {"level": "partly", "why": "The timeline says about the 5th century, so 450 is an estimate"},
+   "src": ["s1", "s2"]
+  },
+  {
+   "id": "city-walls",
+   "name": "Old city walls",
+   "kind": "wall",
+   "years": [1504, 1900],
+   "where": {"text": "just south of the old city, on the Sher Darwaza mountain", "near": null, "metres": null, "bearing": null},
+   "size": {"width": null, "depth": null, "height": null},
+   "made_of": null,
+   "look": "Old walls between the town and the mountain",
+   "sure": {"level": "estimated", "why": "Called ancient by the page without a year; the year Babur took the city is used as the latest start"},
+   "src": ["s1"]
+  },
+  {
+   "id": "gardens-of-babur",
+   "name": "Gardens of Babur",
+   "kind": "garden",
+   "years": [1504, 1900],
+   "where": {"text": "west of the Sher Darwaza mountain", "near": "center", "metres": 3100, "bearing": 217},
+   "size": {"width": null, "depth": null, "height": null, "area_m2": 115000, "text": "11.5 hectares today"},
+   "made_of": ["stone", "marble"],
+   "look": "Terraces with rows of trees, a stone water channel and pools, a small mosque, and the tomb of Babur; the marble screen fell in 1842",
+   "changes": [
+    {"year": 1607, "what": "walls ordered"},
+    {"year": 1638, "what": "marble screen and mosque"},
+    {"year": 1842, "what": "tomb destroyed by an earthquake"},
+    {"year": 1880, "what": "pavilion and a house for the queen, by about this year"}
+   ],
+   "sure": {"level": "documented", "why": "Laid out about 1504, the timeline says 1528; still there"},
+   "src": ["s2", "s3"]
+  },
+  {
+   "id": "char-chatta",
+   "name": "Char Chatta bazaar",
+   "kind": "market",
+   "years": [1637, 1900],
+   "where": {"text": "in the old city", "near": null, "metres": null, "bearing": null},
+   "size": {"width": null, "depth": null, "height": null},
+   "made_of": null,
+   "look": "The great covered bazaar of the city, now gone",
+   "changes": [{"year": 1842, "what": "the main bazaar of the city is pulled down by British troops"}, {"year": 1850, "what": "restored"}],
+   "sure": {"level": "partly", "why": "Built in 1637, pulled down in 1842, restored in 1850; its end is not on the pages"},
+   "src": ["s1", "s2"]
+  },
+  {
+   "id": "tomb-of-timur-shah",
+   "name": "Mausoleum of Timur Shah Durrani",
+   "kind": "tomb",
+   "years": [1793, 1900],
+   "where": {"text": "beside the Kabul River", "near": null, "metres": null, "bearing": null},
+   "size": {"width": null, "depth": null, "height": null, "garden.area_m2": 10000, "text": "a park of 1 hectare around it"},
+   "made_of": ["brick"],
+   "look": "An eight-sided brick tomb without coloured decoration, in a garden",
+   "sure": {"level": "partly", "why": "Built by his son after his death in 1793; the timeline puts it in the same year"},
+   "src": ["s1", "s2", "s4"]
+  },
+  {
+   "id": "bagh-e-bala",
+   "name": "Bagh-e Bala Palace",
+   "kind": "palace",
+   "years": [1893, 1900],
+   "where": {"text": "on a hilltop northwest of the old city", "near": "center", "metres": 4717, "bearing": 290},
+   "size": {"width": null, "depth": null, "height": null},
+   "made_of": null,
+   "look": "A royal house on a hill in a mixed Mughal and British Indian style, in an old Mughal garden",
+   "sure": {"level": "documented", "why": "Dated on its page and still standing"},
+   "src": ["s1", "s5"]
+  },
+  {
+   "id": "eidgah-mosque",
+   "name": "Eidgah Mosque",
+   "kind": "mosque",
+   "years": [1893, 1900],
+   "where": {"text": "east of the old city", "near": "center", "metres": 1358, "bearing": 128},
+   "size": {"width": null, "depth": null, "height": null},
+   "made_of": null,
+   "look": "A large mosque for the crowds of the two feasts, still unfinished in 1900",
+   "sure": {"level": "partly", "why": "The city page says founded in 1893; its own page says finished in the early 20th century"},
+   "src": ["s1", "s6"]
+  }
+ ],
+ "leaders_without_years": [{"name": "Akbar", "title": "Mughal emperor", "years": null, "did": "made the city capital of a province", "src": ["s1"]}],
+ "open": [
+  "How large was the Bala Hissar, and what stood inside it before 1879?",
+  "What did the Char Chatta bazaar look like?",
+  "Names and years of the Kabul Shahi kings",
+  "Which gates did the old city have?"
+ ],
+ "sources": {
+  "s1": {"title": "Kabul (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Kabul"},
+  "s2": {"title": "Timeline of Kabul (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Timeline_of_Kabul"},
+  "s3": {"title": "Gardens of Babur (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Gardens_of_Babur"},
+  "s4": {"title": "Mausoleum of Timur Shah Durrani (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Mausoleum_of_Timur_Shah_Durrani"},
+  "s5": {"title": "Bagh-e Bala Palace (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Bagh-e_Bala_Palace"},
+  "s6": {"title": "Eidgah Mosque (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Eidgah_Mosque"},
+  "s7": {"title": "Rulers: Achaemenid Empire", "url": "https://en.wikipedia.org/wiki/List_of_monarchs_of_Iran"},
+  "s8": {"title": "Rulers: Empire of Alexander and his first successors", "url": "https://en.wikipedia.org/wiki/List_of_kings_of_Babylon"},
+  "s9": {"title": "Rulers: Seleucid Empire", "url": "https://en.wikipedia.org/wiki/List_of_Seleucid_rulers"},
+  "s10": {"title": "Rulers: Durrani Empire", "url": "https://en.wikipedia.org/wiki/List_of_heads_of_state_of_Afghanistan"}
+ }
+}

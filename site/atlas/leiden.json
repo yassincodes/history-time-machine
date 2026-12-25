@@ -1,0 +1,387 @@
+{
+ "id": "leiden",
+ "name": "Leiden",
+ "at": [52.16, 4.49],
+ "years": [1000, 1900],
+ "about": "A Dutch city where the two arms of the Old Rhine meet. It grew rich on cloth, held out against a Spanish siege in 1574 and has the oldest university in the Netherlands.",
+ "eras": [
+  {
+   "years": [1000, 1313],
+   "title": "Mound, wooden fort and early town",
+   "state": "Holy Roman Empire",
+   "leaders": null,
+   "known_people": null,
+   "people": {"count": null, "language": null, "religion": null, "food": null, "clothes": null, "work": null, "money": null, "src": ["s1"]},
+   "city": {"look": "An artificial mound with a small fort where two river arms meet.", "has": ["mound", "fort"], "area_km2": null},
+   "standing": ["burcht"],
+   "events": [{"year": 1000, "what": "A small wooden fortress was built on the mound in the 11th century.", "src": ["s1"]}],
+   "src": ["s1"]
+  },
+  {
+   "years": [1314, 1419],
+   "title": "A growing town with great churches",
+   "state": "Holy Roman Empire",
+   "leaders": null,
+   "known_people": null,
+   "people": {"count": null, "language": null, "religion": "Catholic", "food": null, "clothes": null, "work": null, "money": null, "src": ["s1"]},
+   "city": {"look": "A walled river town with churches and brick houses.", "has": ["walls", "churches"], "area_km2": null},
+   "standing": ["burcht", "pieterskerk", "hooglandse", "boerhaave-house"],
+   "events": [
+    {"year": 1315, "what": "The Pieterskerk, church of St Peter, is dated to this year.", "src": ["s1"]},
+    {"year": 1365, "what": "A house beside the Hooglandse Kerk dates to about 1365 to 1370.", "src": ["s2"]}
+   ],
+   "src": ["s1", "s2"]
+  },
+  {
+   "years": [1420, 1571],
+   "title": "Siege of 1420 and the broadcloth town",
+   "state": "Counts of Holland, then Burgundian and Spanish rule",
+   "leaders": null,
+   "known_people": [
+    {"name": "John of Bavaria", "title": "duke", "years": null, "did": "Besieged and took the city in 1420.", "src": ["s1"]},
+    {"name": "Cornelis Engebrechtsz", "title": "painter", "years": [1462, 1527], "did": "An early painter listed among the city's notable people.", "src": ["s1"]},
+    {
+     "name": "Lucas van Leyden",
+     "title": "painter and engraver",
+     "years": [1494, 1533],
+     "did": "Made paintings and prints; listed among the city's notable people.",
+     "src": ["s1"]
+    }
+   ],
+   "people": {
+    "count": null,
+    "language": null,
+    "religion": "Catholic",
+    "food": null,
+    "clothes": null,
+    "work": "Weaving, mainly broadcloth, very important by the end of the 15th century",
+    "money": null,
+    "src": ["s1"]
+   },
+   "city": {"look": "A walled weaving town with a large new church of St Pancras and canals.", "has": ["walls", "churches", "weavers' workshops"], "area_km2": null},
+   "standing": ["burcht", "pieterskerk", "hooglandse", "boerhaave-house", "stadhuis"],
+   "events": [{"year": 1420, "what": "John of Bavaria took the city after a two month siege, breaking walls and gates with iron balls.", "src": ["s1"]}],
+   "src": ["s1"]
+  },
+  {
+   "years": [1572, 1649],
+   "title": "Revolt, siege and university",
+   "state": "Dutch Republic",
+   "leaders": null,
+   "known_people": [
+    {"name": "William of Orange", "title": "prince", "years": null, "did": "Founded the university in 1575 to reward the city's defence.", "src": ["s1"]},
+    {"name": "Pieter Adriaansz van der Werff", "title": "mayor", "years": null, "did": "Led the defence of the city in 1574.", "src": ["s1"]},
+    {"name": "Lodewijk Elzevir", "title": "bookseller and printer", "years": [1547, 1617], "did": "Set up the city's largest bookshop and printing works.", "src": ["s1"]},
+    {"name": "Lieven de Key", "title": "builder", "years": [1560, 1627], "did": "Designed the town hall front and built the carpenter's yard.", "src": ["s1"]},
+    {
+     "name": "Willebrord Snellius",
+     "title": "astronomer and mathematician",
+     "years": [1580, 1626],
+     "did": "A mathematician listed among the city's notable people.",
+     "src": ["s1"]
+    },
+    {"name": "Daniel Heinsius", "title": "scholar", "years": [1580, 1655], "did": "A scholar listed among the city's notable people.", "src": ["s1"]}
+   ],
+   "people": {
+    "count": [{"min": 45000, "max": 45000, "year": 1622}],
+    "language": null,
+    "religion": "Protestant church established; Catholic worship banned",
+    "food": "Food ran out in the 1574 siege, remembered as a black famine",
+    "clothes": null,
+    "work": "Cloth making boosted by refugees from Flanders; printing",
+    "money": "Paper money was stamped with coin dies during the siege when silver ran out",
+    "src": ["s1", "s3"]
+   },
+   "city": {
+    "look": "A recovering and crowded cloth town with a university, printing shops, orphanage and new public buildings.",
+    "has": ["walls", "university", "cloth hall", "churches", "observatory", "windmill"],
+    "area_km2": null
+   },
+   "standing": ["burcht", "pieterskerk", "hooglandse", "boerhaave-house", "stadhuis", "lakenhal", "observatory"],
+   "events": [
+    {"year": 1572, "what": "The city sided with the revolt against Spanish rule.", "src": ["s1"]},
+    {"year": 1574, "what": "The Spanish siege was broken when dikes were cut and ships brought food.", "src": ["s1"]},
+    {"year": 1575, "what": "William of Orange founded the university.", "src": ["s1"]},
+    {"year": 1609, "what": "English religious refugees, the Pilgrims, moved here.", "src": ["s2"]},
+    {"year": 1640, "what": "A cloth hall was built by Arent van 's Gravesande.", "src": ["s3"]}
+   ],
+   "src": ["s1", "s3", "s2"]
+  },
+  {
+   "years": [1650, 1699],
+   "title": "Height and first decline",
+   "state": "Dutch Republic",
+   "leaders": null,
+   "known_people": [
+    {"name": "Rembrandt van Rijn", "title": "painter", "years": [1606, 1669], "did": "A painter listed among the city's notable people.", "src": ["s1"]},
+    {"name": "Jan Steen", "title": "painter", "years": [1626, 1679], "did": "A painter listed among the city's notable people.", "src": ["s1"]},
+    {"name": "Gerard Dou", "title": "painter", "years": [1613, 1675], "did": "A painter listed among the city's notable people.", "src": ["s1"]},
+    {"name": "Isaac Vossius", "title": "scholar", "years": [1618, 1689], "did": "A scholar listed among the city's notable people.", "src": ["s1"]},
+    {"name": "Pieter Post", "title": "architect", "years": null, "did": "Designed the weigh house.", "src": ["s4"]}
+   ],
+   "people": {
+    "count": [{"min": null, "max": 70000, "year": 1670}],
+    "language": null,
+    "religion": "Protestant",
+    "food": null,
+    "clothes": null,
+    "work": "Textiles, which began to fail late in the century; trade weighed at the weigh house",
+    "money": null,
+    "src": ["s1", "s4"]
+   },
+   "city": {"look": "A large canal city with a weigh house, cloth hall and new gates.", "has": ["gates", "weigh house", "university", "cloth hall"], "area_km2": null},
+   "standing": ["burcht", "pieterskerk", "hooglandse", "boerhaave-house", "stadhuis", "lakenhal", "pesthuis", "weigh-house", "morspoort", "observatory"],
+   "events": [
+    {"year": 1657, "what": "A plague house was begun outside the city, finished in 1661.", "src": ["s1"]},
+    {"year": 1659, "what": "The weigh house designed by Pieter Post opened.", "src": ["s4"]},
+    {"year": 1667, "what": "A new wooden post mill replaced the older De Valk mill.", "src": ["s5"]}
+   ],
+   "src": ["s1", "s4", "s5"]
+  },
+  {
+   "years": [1700, 1794],
+   "title": "Learned city in industrial decline",
+   "state": "Dutch Republic",
+   "leaders": null,
+   "known_people": [
+    {
+     "name": "Herman Boerhaave",
+     "title": "physician and chemist",
+     "years": [1668, 1738],
+     "did": "His teaching made the city central to modern medicine and chemistry.",
+     "src": ["s1"]
+    },
+    {"name": "Pieter van Musschenbroek", "title": "scientist", "years": null, "did": "Invented the Leyden jar.", "src": ["s1"]},
+    {"name": "Bernhard Siegfried Albinus", "title": "anatomist", "years": [1697, 1770], "did": "Collected hundreds of anatomical specimens.", "src": ["s1", "s8"]},
+    {"name": "Gerard van Swieten", "title": "physician", "years": [1700, 1772], "did": "A physician later personal doctor to Maria Theresa.", "src": ["s1"]},
+    {"name": "Adriaan van Royen", "title": "botanist", "years": [1704, 1779], "did": "Born, lived and died in the city.", "src": ["s1"]}
+   ],
+   "people": {
+    "count": null,
+    "language": null,
+    "religion": "Protestant",
+    "food": null,
+    "clothes": null,
+    "work": "Declining textile trades; corn milling; university teaching",
+    "money": null,
+    "src": ["s1", "s5"]
+   },
+   "city": {"look": "A quiet brick canal city of learning, with windmills and a university.", "has": ["university", "observatory", "windmills", "gates"], "area_km2": null},
+   "standing": ["burcht", "pieterskerk", "hooglandse", "boerhaave-house", "stadhuis", "lakenhal", "pesthuis", "weigh-house", "morspoort", "de-valk", "observatory"],
+   "events": [
+    {"year": 1743, "what": "The De Valk tower mill was built.", "src": ["s5"]},
+    {"year": 1746, "what": "Pieter van Musschenbroek invented the Leyden jar here.", "src": ["s1"]},
+    {"year": 1759, "what": "Johan Lulofs observed Halley's Comet from the observatory.", "src": ["s7"]}
+   ],
+   "src": ["s1", "s5", "s7", "s8"]
+  },
+  {
+   "years": [1795, 1900],
+   "title": "Disaster, museums and slow recovery",
+   "state": "Batavian Republic, French rule, then Kingdom of the Netherlands",
+   "leaders": null,
+   "known_people": [
+    {
+     "name": "Philipp Franz von Siebold",
+     "title": "physician and botanist",
+     "years": [1796, 1866],
+     "did": "Brought Japanese collections to the city and opened his house to the public.",
+     "src": ["s9", "s1"]
+    },
+    {"name": "Reinhart Dozy", "title": "scholar of Arabic", "years": [1820, 1883], "did": "A scholar of Arabic listed among the city's notable people.", "src": ["s1"]},
+    {
+     "name": "Jan Gaykema Jacobsz",
+     "title": "painter and botanical illustrator",
+     "years": [1798, 1875],
+     "did": "A painter and botanical illustrator listed among the city's notable people.",
+     "src": ["s1"]
+    },
+    {"name": "Leemans", "title": "museum director", "years": null, "did": "Bought vases and published the collections of the antiquities museum.", "src": ["s10"]}
+   ],
+   "people": {
+    "count": [{"min": 30000, "max": 30000, "year": 1800}],
+    "language": null,
+    "religion": "Protestant and Catholic",
+    "food": null,
+    "clothes": null,
+    "work": "Industry stayed central; baize making ended early in the century",
+    "money": null,
+    "src": ["s1"]
+   },
+   "city": {
+    "look": "A canal city with much of its 17th century centre intact, new museums and a park on the blasted ground.",
+    "has": ["museums", "university", "observatory", "park"],
+    "area_km2": null
+   },
+   "standing": ["burcht", "pieterskerk", "hooglandse", "boerhaave-house", "stadhuis", "lakenhal", "pesthuis", "weigh-house", "morspoort", "de-valk", "observatory"],
+   "events": [
+    {"year": 1807, "what": "A gunpowder explosion killed 150 people and wrecked much of the centre.", "src": ["s1"]},
+    {"year": 1837, "what": "The museum of ethnology was established.", "src": ["s9"]},
+    {"year": 1860, "what": "A new observatory building was completed.", "src": ["s7"]},
+    {"year": 1874, "what": "The city museum opened in the old cloth hall.", "src": ["s3"]}
+   ],
+   "src": ["s1", "s3", "s7", "s9", "s10"]
+  }
+ ],
+ "places": [
+  {
+   "id": "burcht",
+   "name": "Burcht van Leiden",
+   "kind": "fortress",
+   "years": [1000, 1900],
+   "where": {"text": "On a mound where the two arms of the Old Rhine meet.", "near": null, "metres": null, "bearing": null},
+   "size": {"width": null, "depth": null, "height": null, "text": null},
+   "made_of": null,
+   "look": "A round tower on an earthen mound.",
+   "changes": [],
+   "sure": {"level": "partly", "why": "A wooden fort stood from the 11th century; the present tower's date is not given."},
+   "src": ["s1"]
+  },
+  {
+   "id": "pieterskerk",
+   "name": "Pieterskerk",
+   "kind": "church",
+   "years": [1315, 1900],
+   "where": {"text": "In the old town.", "near": null, "metres": null, "bearing": null},
+   "size": {"width": null, "depth": null, "height": null, "text": null},
+   "made_of": null,
+   "look": "A great church with monuments to scholars.",
+   "changes": [],
+   "sure": {"level": "documented", "why": "Dated on the city page."},
+   "src": ["s1"]
+  },
+  {
+   "id": "hooglandse",
+   "name": "Hooglandse Kerk",
+   "kind": "church",
+   "years": [1400, 1900],
+   "where": {"text": "In the old town.", "near": null, "metres": null, "bearing": null},
+   "size": {"width": null, "depth": null, "height": null, "text": null},
+   "made_of": null,
+   "look": "A large church of St Pancras with a monument to the mayor of the siege.",
+   "changes": [],
+   "sure": {"level": "estimated", "why": "Dated only to the 15th century."},
+   "src": ["s1"]
+  },
+  {
+   "id": "boerhaave-house",
+   "name": "Building of Museum Boerhaave",
+   "kind": "hospital",
+   "years": [1400, 1900],
+   "where": {"text": "On Lange Sint Agnietenstraat.", "near": "center", "metres": 173, "bearing": 334},
+   "size": {"width": null, "depth": null, "height": null, "text": null},
+   "made_of": null,
+   "look": "A 15th century building that later held the academic hospital.",
+   "changes": [{"year": 1636, "what": "The academic hospital was founded here between 1636 and 1639.", "src": ["s8"]}],
+   "sure": {"level": "estimated", "why": "Dated only to the early 15th century."},
+   "src": ["s8"]
+  },
+  {
+   "id": "stadhuis",
+   "name": "Town Hall",
+   "kind": "town hall",
+   "years": [1550, 1900],
+   "where": {"text": "In the centre.", "near": null, "metres": null, "bearing": null},
+   "size": {"width": null, "depth": null, "height": null, "text": null},
+   "made_of": null,
+   "look": "A town hall with a renaissance front by Lieven de Key.",
+   "changes": [],
+   "sure": {"level": "estimated", "why": "Dated only to the 16th century."},
+   "src": ["s1"]
+  },
+  {
+   "id": "lakenhal",
+   "name": "Lakenhal cloth hall",
+   "kind": "guild hall",
+   "years": [1640, 1900],
+   "where": {"text": "In the old town.", "near": "center", "metres": 385, "bearing": 334},
+   "size": {"width": null, "depth": null, "height": null, "text": null},
+   "made_of": null,
+   "look": "A guild hall where cloth was inspected.",
+   "changes": [{"year": 1874, "what": "Became the city museum.", "src": ["s3"]}],
+   "sure": {"level": "documented", "why": "Dated on its page."},
+   "src": ["s3"]
+  },
+  {
+   "id": "pesthuis",
+   "name": "Pesthuis",
+   "kind": "hospital",
+   "years": [1661, 1900],
+   "where": {"text": "Then just outside the city.", "near": null, "metres": null, "bearing": null},
+   "size": {"width": null, "depth": null, "height": null, "text": null},
+   "made_of": null,
+   "look": "A house for curing plague patients.",
+   "changes": [],
+   "sure": {"level": "documented", "why": "Built 1657 to 1661."},
+   "src": ["s1"]
+  },
+  {
+   "id": "weigh-house",
+   "name": "Weigh House",
+   "kind": "weigh house",
+   "years": [1659, 1900],
+   "where": {"text": "On Aalmarkt.", "near": "center", "metres": 72, "bearing": 158},
+   "size": {"width": null, "depth": null, "height": null, "text": null},
+   "made_of": null,
+   "look": "A house where merchants weighed goods.",
+   "changes": [],
+   "sure": {"level": "documented", "why": "Opened 1659."},
+   "src": ["s4"]
+  },
+  {
+   "id": "morspoort",
+   "name": "Morspoort",
+   "kind": "gate",
+   "years": [1690, 1900],
+   "where": {"text": "On the edge of the old town.", "near": null, "metres": null, "bearing": null},
+   "size": {"width": null, "depth": null, "height": null, "text": null},
+   "made_of": null,
+   "look": "A city gate.",
+   "changes": [],
+   "sure": {"level": "estimated", "why": "Dated only to the end of the 17th century."},
+   "src": ["s1"]
+  },
+  {
+   "id": "de-valk",
+   "name": "De Valk windmill",
+   "kind": "windmill",
+   "years": [1743, 1900],
+   "where": {"text": "In the city.", "near": "center", "metres": 557, "bearing": 334},
+   "size": {"width": null, "depth": null, "height": null, "text": "a tower mill with six mill stones"},
+   "made_of": null,
+   "look": "A high tower corn mill.",
+   "changes": [],
+   "sure": {"level": "documented", "why": "Built 1743."},
+   "src": ["s5", "s1"]
+  },
+  {
+   "id": "observatory",
+   "name": "Leiden Observatory",
+   "kind": "observatory",
+   "years": [1633, 1900],
+   "where": {"text": "At the university.", "near": null, "metres": null, "bearing": null},
+   "size": {"width": null, "depth": null, "height": null, "text": null},
+   "made_of": null,
+   "look": "Observatory towers, replaced by a new domed building.",
+   "changes": [{"year": 1817, "what": "The towers were pulled down and rebuilt.", "src": ["s7"]}, {"year": 1860, "what": "A new observatory building was completed.", "src": ["s7"]}],
+   "sure": {"level": "documented", "why": "Dated on its page."},
+   "src": ["s7"]
+  }
+ ],
+ "open": [
+  "What was the size of the Burcht and the great churches?",
+  "What did townspeople eat and wear outside times of siege?",
+  "What happened between the Roman settlement of Matilo and the 11th century fort?"
+ ],
+ "sources": {
+  "s1": {"title": "Leiden (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Leiden"},
+  "s2": {"title": "Pilgrim Museum Leiden (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Pilgrim_Museum_Leiden"},
+  "s3": {"title": "Museum De Lakenhal (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Museum_De_Lakenhal"},
+  "s4": {"title": "Weigh House (Leiden) (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Weigh_House_(Leiden)"},
+  "s5": {"title": "Museum De Valk (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Museum_De_Valk"},
+  "s7": {"title": "Leiden Observatory (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Leiden_Observatory"},
+  "s8": {"title": "Museum Boerhaave (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Museum_Boerhaave"},
+  "s9": {"title": "Wereldmuseum Leiden (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Wereldmuseum_Leiden"},
+  "s10": {"title": "Rijksmuseum van Oudheden (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Rijksmuseum_van_Oudheden"}
+ }
+}

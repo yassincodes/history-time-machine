@@ -1,0 +1,215 @@
+{
+ "id": "prambanan",
+ "name": "Prambanan",
+ "at": [-7.75, 110.49],
+ "years": [780, 1900],
+ "about": "A plain in Java with Hindu and Buddhist temples side by side, built within about a century. The tower of Shiva, 47 metres high, is the tallest of them.",
+ "eras": [
+  {
+   "years": [780, 855],
+   "title": "Buddhist temples",
+   "state": "Sailendra and Mataram kings",
+   "leaders": [{"name": "Rakai Panangkaran", "title": "king", "years": [780, 780], "did": "Buddhist king, Sewu is begun", "src": ["s2"]}],
+   "people": {
+    "count": null,
+    "language": null,
+    "religion": "Hindu and Buddhist side by side",
+    "food": "rice, boiled spiced vegetables, yams with palm sugar, and minced buffalo meat on sticks",
+    "clothes": null,
+    "work": "stone cutting",
+    "money": null,
+    "src": ["s1", "s4", "s7"],
+    "wider": ["food"]
+   },
+   "city": {"look": "Kalasan and the many small temples of Sewu rise among the fields", "has": ["temples", "fields"], "area_km2": null},
+   "standing": ["sewu", "plaosan", "kalasan", "ratu-boko"],
+   "known_people": null,
+   "src": ["s2", "s5", "s6"]
+  },
+  {
+   "years": [856, 930],
+   "title": "Great temple of Shiva",
+   "state": "Kingdom of Mataram",
+   "leaders": null,
+   "people": {
+    "count": null,
+    "language": null,
+    "religion": "Hindu and Buddhist side by side",
+    "food": "rice, boiled spiced vegetables, yams with palm sugar, and minced buffalo meat on sticks",
+    "clothes": null,
+    "work": "stone cutting",
+    "money": null,
+    "src": ["s1", "s4", "s7"],
+    "wider": ["food"]
+   },
+   "city": {"look": "240 stone temples inside three square yards, a fortified place on the hill to the south", "has": ["squares", "temples"], "area_km2": null},
+   "standing": ["temple-of-shiva", "temples-of-brahma-and-vishnu", "224-small-temples", "outer-yard-and-walls", "sewu", "plaosan", "kalasan", "ratu-boko"],
+   "known_people": null,
+   "src": ["s1", "s4"]
+  },
+  {
+   "years": [931, 1549],
+   "title": "Left alone",
+   "state": "later Javanese kingdoms",
+   "leaders": null,
+   "people": {
+    "count": null,
+    "language": null,
+    "religion": null,
+    "food": "steamed rice at every meal, vegetables and spices",
+    "clothes": "a long cloth wrapped around the waist or under the arms",
+    "work": null,
+    "money": null,
+    "src": ["s7", "s8"],
+    "wider": ["food", "clothes"]
+   },
+   "city": {"look": "The temples are abandoned about the middle of the 10th century but still stand", "has": ["temples"], "area_km2": null},
+   "standing": ["temple-of-shiva", "temples-of-brahma-and-vishnu", "224-small-temples", "outer-yard-and-walls", "sewu", "plaosan", "kalasan", "ratu-boko"],
+   "known_people": null,
+   "src": ["s1"]
+  },
+  {
+   "years": [1550, 1900],
+   "title": "Fallen stones",
+   "state": "Sultanate of Mataram, then the Dutch",
+   "leaders": null,
+   "people": {
+    "count": null,
+    "language": null,
+    "religion": null,
+    "food": "steamed rice at every meal, vegetables and spices",
+    "clothes": "a long cloth wrapped around the waist or under the arms",
+    "work": null,
+    "money": null,
+    "src": ["s7", "s8"],
+    "wider": ["food", "clothes"]
+   },
+   "city": {"look": "A 16th century earthquake brings the towers down. In 1867 another brings down the dome of Sewu", "has": ["towers"], "area_km2": null},
+   "standing": ["temple-of-shiva", "temples-of-brahma-and-vishnu", "224-small-temples", "outer-yard-and-walls", "sewu", "plaosan", "kalasan"],
+   "known_people": null,
+   "src": ["s1", "s2"]
+  }
+ ],
+ "places": [
+  {
+   "id": "temple-of-shiva",
+   "name": "Temple of Shiva",
+   "kind": "temple",
+   "years": [856, 1550],
+   "where": {"text": "middle of the inner yard", "near": null, "metres": null, "bearing": null},
+   "size": {"width": 34, "depth": null, "height": 47, "text": "47 m high, 34 m wide"},
+   "made_of": ["stone"],
+   "look": "A tall pointed tower of carved grey stone in many steps, with scenes of the Ramayana along the gallery",
+   "sure": {"level": "documented", "why": "Opened on 12 November 856 by an inscription. The end year is an estimate inside the 16th century"},
+   "src": ["s1", "s6"]
+  },
+  {
+   "id": "temples-of-brahma-and-vishnu",
+   "name": "Temples of Brahma and Vishnu",
+   "kind": "temple",
+   "years": [856, 1550],
+   "where": {"text": "one on each side of the temple of Shiva", "near": "temple-of-shiva", "metres": null, "bearing": null},
+   "size": {"width": 20, "depth": null, "height": 33, "text": "each 33 m high, 20 m wide"},
+   "made_of": null,
+   "look": "Two smaller copies of the great tower",
+   "sure": {"level": "documented", "why": "Measured after rebuilding"},
+   "src": ["s1"]
+  },
+  {
+   "id": "224-small-temples",
+   "name": "224 small temples",
+   "kind": "temple",
+   "years": [856, 1550],
+   "where": {"text": "on terraces in the middle yard", "near": null, "metres": null, "bearing": null},
+   "size": {"width": 6, "depth": 6, "height": 14, "text": "each 14 m high, 6 by 6 m; yard 225 m a side"},
+   "made_of": null,
+   "look": "Four square rows of 44, 52, 60 and 68 equal temples",
+   "sure": {"level": "documented", "why": "Only a few are rebuilt today"},
+   "src": ["s1"]
+  },
+  {
+   "id": "outer-yard-and-walls",
+   "name": "Outer yard and walls",
+   "kind": "wall",
+   "years": [856, 1550],
+   "where": {"text": "around the whole temple", "near": null, "metres": null, "bearing": null},
+   "size": {"width": 390, "depth": 390, "height": null, "text": "about 390 m a side"},
+   "made_of": ["stone"],
+   "look": "A square stone wall with a gate on each side, turned a little from the north",
+   "sure": {"level": "partly", "why": "Only footings are left; the height is unknown"},
+   "src": ["s1"]
+  },
+  {
+   "id": "sewu",
+   "name": "Sewu",
+   "kind": "temple",
+   "years": [792, 1867],
+   "where": {"text": "800 m north of Prambanan", "near": "temple-of-shiva", "metres": 800, "bearing": 0},
+   "size": {
+    "width": null,
+    "depth": null,
+    "height": null,
+    "ground.width": 185,
+    "ground.depth": 165,
+    "temple.width": 29,
+    "temple.height": 30,
+    "text": "grounds 185 by 165 m; main temple 29 m wide and 30 m high"
+   },
+   "made_of": ["stone"],
+   "look": "A main temple in the form of a cross, rows of small temples around it, giant stone guards at the gates",
+   "sure": {"level": "partly", "why": "From the end of the 8th century; the exact year is an estimate"},
+   "src": ["s2", "s6"]
+  },
+  {
+   "id": "plaosan",
+   "name": "Plaosan",
+   "kind": "temple",
+   "years": [850, 1550],
+   "where": {"text": "about 1 km northeast of Prambanan", "near": "temple-of-shiva", "metres": 1000, "bearing": 45},
+   "size": {"width": null, "depth": null, "height": null},
+   "made_of": ["stone", "wood"],
+   "look": "Two-storey stone temples; marks in the walls show wooden floors and stairs",
+   "sure": {"level": "partly", "why": "The ruins stand; the end year is an estimate"},
+   "src": ["s3"]
+  },
+  {
+   "id": "kalasan",
+   "name": "Kalasan",
+   "kind": "temple",
+   "years": [780, 1900],
+   "where": {"text": "on the road to the west of Prambanan", "near": null, "metres": null, "bearing": null},
+   "size": {"width": null, "depth": null, "height": null, "base.width": 14.2, "base.depth": 14.2, "text": "base 14.2 m a side"},
+   "made_of": ["stone", "plaster"],
+   "look": "A carved stone temple once covered with a pale yellow plaster",
+   "sure": {"level": "partly", "why": "No height in the page read"},
+   "src": ["s5"]
+  },
+  {
+   "id": "ratu-boko",
+   "name": "Ratu Boko",
+   "kind": "palace",
+   "years": [800, 950],
+   "where": {"text": "on a hill, 196 m above the sea", "near": null, "metres": null, "bearing": null},
+   "size": {"width": null, "depth": null, "height": null, "area_m2": 160000, "text": "16 hectares"},
+   "made_of": ["stone", "wood"],
+   "look": "Terraces, gates and stone walls, with floors that carried wooden halls",
+   "sure": {"level": "partly", "why": "Terraces and gates are excavated; wooden halls and years are estimates"},
+   "src": ["s4"]
+  }
+ ],
+ "leaders_without_years": [
+  {"name": "Rakai Pikatan", "title": "king", "did": "husband of Pramodhawardhani, tied to the temple of Shiva", "src": ["s1", "s3"]},
+  {"name": "Pramodhawardhani", "title": "queen", "did": "builds Plaosan", "src": ["s3"]}
+ ],
+ "open": ["Where did the kings and the builders live?", "Did the towers carry plaster or color?", "What was in the wide empty outer yard?"],
+ "sources": {
+  "s1": {"title": "Prambanan (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Prambanan"},
+  "s2": {"title": "Sewu (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Sewu"},
+  "s3": {"title": "Plaosan (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Plaosan"},
+  "s4": {"title": "Ratu Boko (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Ratu_Boko"},
+  "s5": {"title": "Kalasan (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Kalasan"},
+  "s6": {"title": "UNESCO World Heritage: Prambanan Temple Compounds", "url": "https://whc.unesco.org/en/list/642/"},
+  "s7": {"title": "Javanese cuisine (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Javanese_cuisine"},
+  "s8": {"title": "Kemben (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Kemben"}
+ }
+}

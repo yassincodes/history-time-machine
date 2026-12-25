@@ -1,0 +1,240 @@
+{
+ "id": "palembang",
+ "name": "Palembang",
+ "at": [-2.9861, 104.7556],
+ "years": [650, 1900],
+ "about": "A river port on the Musi, seat of Srivijaya and later of a sultanate.",
+ "eras": [
+  {
+   "years": [650, 849],
+   "title": "Srivijaya's trading and Buddhist centre",
+   "state": "Srivijaya",
+   "leaders": null,
+   "known_people": [{"name": "Yijing", "title": "Chinese Buddhist pilgrim", "years": null, "did": "Stayed here and recorded a thousand monks.", "src": ["s2"]}],
+   "people": {
+    "count": null,
+    "language": "Old Malay",
+    "religion": "Buddhism, with many monks sponsored by the kingdom",
+    "food": null,
+    "clothes": null,
+    "work": "international trade, with lodging for traders",
+    "money": null,
+    "src": ["s2"],
+    "wider": ["language"]
+   },
+   "city": {"look": null, "has": ["market", "harbour"], "area_km2": null},
+   "standing": [],
+   "events": [
+    {"year": 671, "what": "Yijing records over a thousand monks studying here.", "src": ["s2"]},
+    {"year": 682, "what": "The Kedukan Bukit inscription, the city's oldest, is dated.", "src": ["s2"]}
+   ],
+   "src": ["s1"]
+  },
+  {
+   "years": [850, 1399],
+   "title": "Srivijaya and after",
+   "state": "Srivijaya",
+   "leaders": null,
+   "known_people": null,
+   "people": {
+    "count": null,
+    "language": "Malay",
+    "religion": "Buddhism",
+    "food": null,
+    "clothes": null,
+    "work": "sea trade",
+    "money": null,
+    "src": ["s2"],
+    "wider": ["language", "religion", "work"]
+   },
+   "city": {"look": null, "has": null, "area_km2": null},
+   "standing": [],
+   "events": [{"year": 850, "what": "In the 9th century: A Sailendra ruler's centre is placed here, per Coedes.", "src": ["s2"]}],
+   "src": ["s1"]
+  },
+  {
+   "years": [1400, 1618],
+   "title": "Chinese adventurers and Zheng He's visits",
+   "state": "Local and Chinese powers",
+   "leaders": null,
+   "known_people": [
+    {"name": "Chen", "title": "Chinese local leader", "years": null, "did": "Captured and executed in Nanjing.", "src": ["s2"]},
+    {"name": "Zheng He", "title": "Chinese admiral", "years": null, "did": "Visited Palembang four times.", "src": ["s5"]}
+   ],
+   "people": {
+    "count": null,
+    "language": "Malay, with Chinese spoken by traders",
+    "religion": "Islam spreading with Chinese and Arab merchants",
+    "food": null,
+    "clothes": null,
+    "work": "sea trade with China and Arabia",
+    "money": null,
+    "src": ["s5"],
+    "wider": ["language", "work"]
+   },
+   "city": {"look": null, "has": null, "area_km2": null},
+   "standing": [],
+   "events": [{"year": 1405, "what": "Zheng He's voyages begin to call here.", "src": ["s5"]}, {"year": 1407, "what": "Chen is captured and executed in Nanjing.", "src": ["s2"]}],
+   "src": ["s1"]
+  },
+  {
+   "years": [1619, 1737],
+   "title": "Dutch trade post and a sultanate",
+   "state": "Sultanate of Palembang",
+   "leaders": null,
+   "known_people": [{"name": "Johan van der Laen", "title": "Dutch admiral", "years": null, "did": "Destroyed the mosque in 1659.", "src": ["s3"]}],
+   "people": {
+    "count": null,
+    "language": "Palembang Malay",
+    "religion": "Islam becomes dominant",
+    "food": null,
+    "clothes": null,
+    "work": "river and sea trade",
+    "money": null,
+    "src": ["s1"],
+    "wider": ["language"]
+   },
+   "city": {"look": "Settlement along the Musi, some houses on rafts.", "has": ["harbour", "market"], "area_km2": null},
+   "standing": ["old-mosque-of-palembang", "dutch-trade-post"],
+   "events": [
+    {"year": 1619, "what": "The Dutch East India Company opens a trade post.", "src": ["s1"]},
+    {"year": 1657, "what": "A Dutch ship is attacked in the city.", "src": ["s1"]},
+    {"year": 1659, "what": "A Dutch punitive expedition burns the city.", "src": ["s2"]},
+    {"year": 1659, "what": "The Sultanate of Palembang is proclaimed.", "src": ["s1"]}
+   ],
+   "src": ["s1"]
+  },
+  {
+   "years": [1738, 1824],
+   "title": "The sultans' city and the Great Mosque",
+   "state": "Sultanate of Palembang",
+   "leaders": [
+    {"name": "Mahmud Badaruddin I Jaya Wikrama", "title": "sultan", "years": null, "did": ["Built the Grand Mosque."], "src": ["s1"]},
+    {"name": "Najamudin", "title": "sultan", "years": null, "did": ["Captured by the Dutch and exiled to Batavia."], "src": ["s1"]}
+   ],
+   "known_people": null,
+   "people": {
+    "count": null,
+    "language": "Palembang Malay",
+    "religion": "Sunni Islam",
+    "food": null,
+    "clothes": null,
+    "work": "river trade",
+    "money": null,
+    "src": ["s1", "s3"],
+    "wider": ["language", "work"]
+   },
+   "city": {"look": "Houses on rafts and along the river, a mosque beside the palace.", "has": null, "area_km2": null},
+   "standing": ["great-mosque-of-palembang", "kraton-tengkuruk"],
+   "events": [
+    {"year": 1738, "what": "Work on the Grand Mosque begins.", "src": ["s1"]},
+    {"year": 1748, "what": "The Grand Mosque is completed.", "src": ["s3"]},
+    {"year": 1818, "what": "A Dutch expedition exiles Sultan Najamudin.", "src": ["s1"]}
+   ],
+   "src": ["s1"]
+  },
+  {
+   "years": [1825, 1900],
+   "title": "A Dutch residency capital",
+   "state": "Dutch East Indies",
+   "leaders": [
+    {"name": "Leonard du Bus de Gisignies", "title": "Governor-General", "years": [1826, 1830], "did": null, "src": ["s6"]},
+    {"name": "Johannes van den Bosch", "title": "Governor-General", "years": [1830, 1833], "did": null, "src": ["s6"]},
+    {"name": "Carel Sirardus Willem van Hogendorp", "title": "Governor-General", "years": [1840, 1841], "did": null, "src": ["s6"]},
+    {"name": "Pieter Merkus", "title": "Governor-General", "years": [1841, 1844], "did": null, "src": ["s6"]},
+    {"name": "Albertus Jacobus Duymaer van Twist", "title": "Governor-General", "years": [1851, 1856], "did": null, "src": ["s6"]},
+    {"name": "James Loudon", "title": "Governor-General", "years": [1872, 1874], "did": null, "src": ["s6"]},
+    {"name": "Frederik s'Jacob", "title": "Governor-General", "years": [1881, 1884], "did": null, "src": ["s6"]},
+    {"name": "Otto van Rees", "title": "Governor-General", "years": [1884, 1888], "did": null, "src": ["s6"]},
+    {"name": "Carel Herman Aart van der Wijck", "title": "Governor-General", "years": [1893, 1899], "did": null, "src": ["s6"]},
+    {"name": "Jo van Heutsz", "title": "Governor-General", "years": [1899, 1900], "did": null, "src": ["s6"]}
+   ],
+   "known_people": [{"name": "Jan Izaak van Sevenhoven", "title": "first Dutch resident", "years": null, "did": "Led the new Residency of Palembang.", "src": ["s2"]}],
+   "people": {
+    "count": null,
+    "language": "Palembang Malay, Chinese among communities",
+    "religion": "Islam",
+    "food": null,
+    "clothes": null,
+    "work": "rubber and petroleum trade",
+    "money": null,
+    "src": ["s1", "s2"],
+    "wider": ["language", "religion", "work"]
+   },
+   "city": {"look": null, "has": null, "area_km2": null},
+   "standing": ["great-mosque-of-palembang", "kraton-tengkuruk"],
+   "events": [
+    {"year": 1825, "what": "The sultanate is abolished; the city heads a residency.", "src": ["s2"]},
+    {"year": 1850, "what": "In the 19th century: Rubber growing begins in South Sumatra.", "src": ["s2"]},
+    {"year": 1900, "what": "Three petroleum companies are at work.", "src": ["s2"]}
+   ],
+   "src": ["s1"]
+  }
+ ],
+ "places": [
+  {
+   "id": "great-mosque-of-palembang",
+   "name": "Great Mosque of Palembang",
+   "kind": "mosque",
+   "years": [1738, 1900],
+   "where": {"text": "beside Kraton Tengkuruk", "near": "center", "metres": 559, "bearing": 111},
+   "size": {"width": null, "depth": null, "height": null, "text": null},
+   "made_of": null,
+   "look": "Sunni mosque facing east, with a minaret",
+   "changes": [{"year": 1748, "what": "The first minaret is begun.", "src": ["s3"]}],
+   "sure": {"level": "documented", "why": "page gives building years"},
+   "src": ["s3"]
+  },
+  {
+   "id": "old-mosque-of-palembang",
+   "name": "Old mosque of Palembang",
+   "kind": "mosque",
+   "years": [1650, 1659],
+   "where": {"text": "at the later mosque's site", "near": "center", "metres": 559, "bearing": 111},
+   "size": {"width": null, "depth": null, "height": null, "text": null},
+   "made_of": null,
+   "look": "mosque destroyed by the Dutch",
+   "changes": [],
+   "sure": {"level": "estimated", "why": "start guessed, destroyed 1659"},
+   "src": ["s3"]
+  },
+  {
+   "id": "kraton-tengkuruk",
+   "name": "Kraton Tengkuruk",
+   "kind": "palace",
+   "years": [1738, 1825],
+   "where": {"text": "beside the Great Mosque", "near": "center", "metres": 559, "bearing": 111},
+   "size": {"width": null, "depth": null, "height": null, "text": null},
+   "made_of": null,
+   "look": "sultan's palace, also called Kuto Kecik",
+   "changes": [],
+   "sure": {"level": "estimated", "why": "named in 1738, end guessed"},
+   "src": ["s3"]
+  },
+  {
+   "id": "dutch-trade-post",
+   "name": "Dutch trade post",
+   "kind": "trade post",
+   "years": [1619, 1659],
+   "where": {"text": "in Palembang", "near": "center", "metres": 0, "bearing": 0},
+   "size": {"width": null, "depth": null, "height": null, "text": null},
+   "made_of": null,
+   "look": "Company trading station",
+   "changes": [],
+   "sure": {"level": "estimated", "why": "end guessed from the 1659 burning"},
+   "src": ["s1"]
+  }
+ ],
+ "open": [
+  "Where in the city did the Srivijayan court and monasteries stand?",
+  "How many people lived on the river's rafts and banks?",
+  "What was the size of the main buildings? The pages read give none."
+ ],
+ "sources": {
+  "s1": {"title": "Palembang (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Palembang"},
+  "s2": {"title": "History of Palembang (Wikipedia)", "url": "https://en.wikipedia.org/wiki/History_of_Palembang"},
+  "s3": {"title": "Great Mosque of Palembang (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Great_Mosque_of_Palembang"},
+  "s5": {"title": "Cheng Ho Mosque (Palembang) (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Cheng_Ho_Mosque_(Palembang)"},
+  "s6": {"title": "Rulers: Dutch East Indies", "url": "https://www.wikidata.org/wiki/Q188161"}
+ }
+}

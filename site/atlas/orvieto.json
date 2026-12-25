@@ -1,0 +1,382 @@
+{
+ "id": "orvieto",
+ "name": "Orvieto",
+ "at": [42.72, 12.11],
+ "years": [-750, 1900],
+ "about": "A hill town in Umbria on steep tuff cliffs, identified with Etruscan Volsinii. It became a self-governing commune and then a town of the papal state before joining Italy in 1860.",
+ "eras": [
+  {
+   "years": [-750, -281],
+   "title": "Etruscan city on the rock",
+   "state": "Etruscan cities",
+   "leaders": null,
+   "known_people": null,
+   "people": {
+    "count": null,
+    "language": "Etruscan, seen in tomb inscriptions nearby",
+    "religion": "Frescoed tombs near the town show the dead welcomed to an afterlife banquet; temples stood in the city.",
+    "food": null,
+    "clothes": null,
+    "work": null,
+    "money": "Ancient coins bearing the name velsu are known.",
+    "src": ["s1", "s3"]
+   },
+   "city": {
+    "look": "A town on a tuff hill with a cemetery of cube-shaped tombs laid out in blocks along straight streets below.",
+    "has": ["necropolis", "temple"],
+    "area_km2": null
+   },
+   "standing": ["tombs-crocifisso", "belvedere-temple"],
+   "events": [{"year": -391, "what": "The Volsinians, allied with the Salpinates, raided Roman land, were defeated and got a 20-year truce.", "src": ["s1"]}],
+   "src": ["s1", "s3"]
+  },
+  {
+   "years": [-280, 605],
+   "title": "Roman conquest and the centuries of invasions",
+   "state": "Rome, then Odoacer and the Goths",
+   "leaders": null,
+   "known_people": null,
+   "people": {"count": null, "language": null, "religion": null, "food": null, "clothes": null, "work": null, "money": null, "src": ["s1"]},
+   "city": {"look": "A hill site; the Romans set up a new Volsinii at another place, now Bolsena.", "has": null, "area_km2": null},
+   "standing": ["tombs-crocifisso"],
+   "events": [
+    {"year": -280, "what": "The Volsinians were finally subdued by Rome.", "src": ["s1"]},
+    {"year": 474, "what": "Successive invasions and barbarian settlements began, lasting to 774.", "src": ["s1"]}
+   ],
+   "src": ["s1"]
+  },
+  {
+   "years": [606, 1000],
+   "title": "Lombard and early papal town",
+   "state": "Lombards, then the papacy",
+   "leaders": [{"name": "Agilulf", "title": "Lombard king", "years": null, "did": "Took the city in 606.", "src": ["s1"]}],
+   "known_people": [{"name": "Agilulf", "title": "Lombard king", "years": null, "did": "Took the city for the Lombards in 606.", "src": ["s1"]}],
+   "people": {
+    "count": null,
+    "language": null,
+    "religion": "Christian, with its own bishops by the 7th century",
+    "food": null,
+    "clothes": null,
+    "work": null,
+    "money": null,
+    "src": ["s1"]
+   },
+   "city": {"look": "A walled hill town with its own bishop and churches.", "has": ["churches"], "area_km2": null},
+   "standing": ["tombs-crocifisso"],
+   "events": [
+    {"year": 606, "what": "The city passed to the Lombards under Agilulf.", "src": ["s1"]},
+    {"year": 774, "what": "Lombard rule ended with Charlemagne's defeat of Desiderius; the city then formed part of the donation to the papacy.", "src": ["s1"]},
+    {"year": 977, "what": "Pope Benedict VII had a mosaic pavement laid in the church of Sant'Andrea.", "src": ["s1"]}
+   ],
+   "src": ["s1"]
+  },
+  {
+   "years": [1001, 1198],
+   "title": "The commune forms",
+   "state": "Self-governing commune under papal influence",
+   "leaders": [{"name": "Noble consuls", "title": "governors of the commune", "years": null, "did": "Governed the city until 1199.", "src": ["s1"]}],
+   "known_people": [
+    {
+     "name": "Pietro Farnese",
+     "title": "leader of a family holding offices in Orvieto",
+     "years": null,
+     "did": "Defeated the Tuscan Ghibellines in 1110, according to the account of his family.",
+     "src": ["s4"]
+    },
+    {"name": "Pope Adrian IV", "title": "pope", "years": null, "did": "Made a treaty with the city in 1157.", "src": ["s1"]}
+   ],
+   "people": {"count": null, "language": null, "religion": "Christian", "food": null, "clothes": null, "work": null, "money": null, "src": ["s1"]},
+   "city": {"look": "A self-governing town of churches on the rock.", "has": ["churches"], "area_km2": null},
+   "standing": ["tombs-crocifisso", "san-giovenale"],
+   "events": [
+    {"year": 1004, "what": "The church of San Giovenale was first built.", "src": ["s1"]},
+    {"year": 1157, "what": "The city made a treaty with Pope Adrian IV, which strengthened papal influence and began Guelph and Ghibelline strife.", "src": ["s1"]}
+   ],
+   "src": ["s1", "s4"]
+  },
+  {
+   "years": [1199, 1333],
+   "title": "Large and busy commune of factions",
+   "state": "Commune of Orvieto under papal influence",
+   "leaders": [
+    {"name": "Riccardo", "title": "bishop and podesta", "years": null, "did": "Elected podesta in 1200.", "src": ["s1"]},
+    {"name": "Gualfredo Bovacciano", "title": "captain of the people, bishop of Chiusi", "years": null, "did": "Became captain of the people in 1200.", "src": ["s1"]}
+   ],
+   "known_people": [
+    {"name": "Thomas Aquinas", "title": "theologian", "years": null, "did": "Lived and taught at San Domenico from 1263 to 1264.", "src": ["s1", "s2"]},
+    {"name": "Pope Martin IV", "title": "pope", "years": null, "did": "Resided in the city between 1281 and 1284.", "src": ["s1"]},
+    {"name": "Arnolfo di Cambio", "title": "sculptor", "years": null, "did": "Carved the monument to Cardinal de Braye around 1282.", "src": ["s2"]},
+    {"name": "Lorenzo Maitani", "title": "architect", "years": null, "did": "Directed the cathedral works from 1310.", "src": ["s1"]},
+    {
+     "name": "Guy de Montfort",
+     "title": "nobleman",
+     "years": [1244, 1291],
+     "did": "Killed Henry, cousin of Edward I, at Viterbo in 1271; Henry's funeral was held in Orvieto.",
+     "src": ["s1", "s5"]
+    }
+   ],
+   "people": {
+    "count": [{"min": 30000, "max": 30000, "year": 1300}],
+    "language": null,
+    "religion": "Christian; the feast of Corpus Domini was instituted in 1264",
+    "food": "White and red wines of the district",
+    "clothes": null,
+    "work": "Potters making tin-glazed maiolica; a studium with teachers and students",
+    "money": null,
+    "src": ["s1"]
+   },
+   "city": {
+    "look": "A crowded hill town with new palaces, friaries, a great cathedral going up and family towers, some burnt or pulled down in feuds.",
+    "has": ["walls", "cathedral", "palaces", "towers", "studium"],
+    "area_km2": null
+   },
+   "standing": ["tombs-crocifisso", "san-giovenale", "san-domenico", "san-francesco", "cathedral", "palazzo-capitano"],
+   "events": [
+    {"year": 1199, "what": "The rector Pietro di Parenzo was killed, and a podesta replaced the consuls.", "src": ["s1"]},
+    {"year": 1215, "what": "The General Council of the Four Hundred was set up.", "src": ["s1"]},
+    {"year": 1290, "what": "The foundation stone of the cathedral was laid.", "src": ["s1"]},
+    {"year": 1292, "what": "The magistracy of the Seven Lords was created.", "src": ["s1"]},
+    {"year": 1313, "what": "The Filippeschi were defeated and expelled.", "src": ["s1"]}
+   ],
+   "src": ["s1", "s2", "s5"]
+  },
+  {
+   "years": [1334, 1449],
+   "title": "Lordships and papal reconquest",
+   "state": "Local lords and the papacy",
+   "leaders": [
+    {"name": "Ermanno Monaldeschi della Cervara", "title": "first lord", "years": null, "did": "Ruled from 1334 to 1337.", "src": ["s1"]},
+    {"name": "Rinaldo Orsini", "title": "lord", "years": null, "did": "Held the lordship from 1378 to 1390.", "src": ["s1"]},
+    {"name": "Giovanni Tomacello", "title": "lord", "years": null, "did": "Held the city from 1398 into the early 15th century.", "src": ["s1"]},
+    {"name": "Braccio Fortebraccio", "title": "lord", "years": null, "did": "Held the city from 1416 to 1420.", "src": ["s1"]}
+   ],
+   "known_people": [
+    {"name": "Cardinal Albornoz", "title": "papal commander", "years": null, "did": "Occupied the city for the papacy in 1354.", "src": ["s1"]},
+    {"name": "Ladislaus of Naples", "title": "king", "years": null, "did": "Took control in the early 15th century.", "src": ["s1"]},
+    {"name": "Gentile da Fabriano", "title": "painter", "years": null, "did": "Painted a fresco of the Madonna and Child in the cathedral in 1425.", "src": ["s1"]}
+   ],
+   "people": {
+    "count": null,
+    "language": null,
+    "religion": "Christian",
+    "food": null,
+    "clothes": null,
+    "work": "Potters; decorated maiolica was at its height up to the mid-14th century",
+    "money": null,
+    "src": ["s1"]
+   },
+   "city": {"look": "A walled town with a rising cathedral, damaged by faction fights and siege.", "has": ["walls", "cathedral", "kilns"], "area_km2": null},
+   "standing": ["tombs-crocifisso", "san-giovenale", "san-domenico", "san-francesco", "cathedral", "palazzo-capitano"],
+   "events": [
+    {"year": 1334, "what": "Ermanno Monaldeschi della Cervara became the first lord, ruling to 1337.", "src": ["s1"]},
+    {"year": 1354, "what": "Cardinal Albornoz occupied the city, which submitted to the Papal State.", "src": ["s1"]},
+    {"year": 1387, "what": "A siege ordered by Urban VI destroyed bridges, roads, mills and the aqueduct.", "src": ["s1"]},
+    {"year": 1425, "what": "Gentile da Fabriano painted a Madonna in the cathedral.", "src": ["s1"]}
+   ],
+   "src": ["s1"]
+  },
+  {
+   "years": [1450, 1797],
+   "title": "Papal town",
+   "state": "Papal States",
+   "leaders": null,
+   "known_people": [
+    {"name": "Pope Clement VII", "title": "pope", "years": null, "did": "Took refuge in 1527 and ordered the digging of wells.", "src": ["s1"]},
+    {"name": "Michele Sanmicheli", "title": "architect", "years": null, "did": "Designed the Petrucci Chapel at San Domenico, 1516 to 1523.", "src": ["s2"]},
+    {"name": "Luca Signorelli", "title": "painter", "years": null, "did": "Frescoed the chapel of San Brizio in the cathedral with the Last Judgment.", "src": ["s1"]},
+    {
+     "name": "Ippolito Scalza",
+     "title": "designer",
+     "years": null,
+     "did": "Designed the cloister of the San Francesco convent, renewed in the 17th century.",
+     "src": ["s1"]
+    },
+    {"name": "Monaldo Monaldeschi", "title": "canon and historian", "years": null, "did": "Wrote the Historical Commentaries of the City of Orvieto.", "src": ["s1"]}
+   ],
+   "people": {
+    "count": null,
+    "language": null,
+    "religion": "Christian",
+    "food": null,
+    "clothes": null,
+    "work": "Master potters; a workshop near the Pozzo della Cava worked until the mid-16th century",
+    "money": "Clement VII granted 100 gold ducats in 1524 for the town hall.",
+    "src": ["s1"]
+   },
+   "city": {"look": "A walled cliff town with a great cathedral and deep wells sunk in the rock.", "has": ["walls", "cathedral", "wells", "town hall"], "area_km2": null},
+   "standing": ["tombs-crocifisso", "san-giovenale", "san-domenico", "san-francesco", "cathedral", "palazzo-capitano", "san-patrizio"],
+   "events": [
+    {"year": 1465, "what": "Peace between the Monaldeschi branches was sealed by a marriage.", "src": ["s1"]},
+    {"year": 1527, "what": "Pope Clement VII took refuge here and had a well dug against siege.", "src": ["s1"]},
+    {"year": 1584, "what": "Monaldo Monaldeschi's Historical Commentaries on the city appeared.", "src": ["s1"]}
+   ],
+   "src": ["s1", "s2"]
+  },
+  {
+   "years": [1798, 1900],
+   "title": "Revolution, restoration and Italy",
+   "state": "Roman Republic, French Empire, Papal States, then Kingdom of Italy",
+   "leaders": [
+    {"name": "Pius VI", "title": "Pope", "years": [1775, 1799], "did": null, "src": ["s6"]},
+    {"name": "Pius VII", "title": "Pope", "years": [1800, 1823], "did": null, "src": ["s6"]},
+    {"name": "Leo XII", "title": "Pope", "years": [1823, 1829], "did": null, "src": ["s6"]},
+    {"name": "Pius VIII", "title": "Pope", "years": [1829, 1830], "did": null, "src": ["s6"]},
+    {"name": "Gregory XVI", "title": "Pope", "years": [1831, 1846], "did": null, "src": ["s6"]},
+    {"name": "Pius IX", "title": "Pope", "years": [1846, 1870], "did": null, "src": ["s6"]},
+    {"name": "Victor Emmanuel II of Italy", "title": "King", "years": [1861, 1878], "did": null, "src": ["s7"]},
+    {"name": "Umberto I of Italy", "title": "King", "years": [1878, 1900], "did": null, "src": ["s7"]}
+   ],
+   "known_people": [
+    {"name": "Luigi Masi", "title": "colonel of volunteers", "years": null, "did": "Led the Cacciatori del Tevere who took the city in 1860.", "src": ["s1"]},
+    {"name": "Domenico Golini", "title": "finder of tombs", "years": null, "did": "Discovered two painted Etruscan tombs near the town in 1863.", "src": ["s3"]}
+   ],
+   "people": {
+    "count": [{"min": 14318, "max": 14318, "year": 1861}],
+    "language": null,
+    "religion": null,
+    "food": "Wines of the district",
+    "clothes": null,
+    "work": "Felt hats, earthenware, tiles, bricks and spirits; weaving of hemp, linen, cotton and wool",
+    "money": null,
+    "src": ["s1"]
+   },
+   "city": {
+    "look": "A small cliff town with old walls and churches, a new aqueduct and local workshops.",
+    "has": ["walls", "cathedral", "aqueduct", "workshops"],
+    "area_km2": null
+   },
+   "standing": ["tombs-crocifisso", "san-giovenale", "san-domenico", "san-francesco", "cathedral", "palazzo-capitano", "san-patrizio"],
+   "events": [
+    {"year": 1798, "what": "The city became part of the Roman Republic as a canton.", "src": ["s1"]},
+    {"year": 1816, "what": "It returned to the Papal State.", "src": ["s1"]},
+    {"year": 1831, "what": "A separate Delegation of Orvieto was created.", "src": ["s1"]},
+    {"year": 1860, "what": "Volunteers under Colonel Luigi Masi forced out the papal garrison, and the city joined Italy.", "src": ["s1"]},
+    {"year": 1865, "what": "A tank of the new aqueduct was placed in the Torre del Moro.", "src": ["s1"]}
+   ],
+   "src": ["s1", "s3"]
+  }
+ ],
+ "places": [
+  {
+   "id": "tombs-crocifisso",
+   "name": "Necropolis of Crocifisso del Tufo",
+   "kind": "cemetery",
+   "years": [-750, 1900],
+   "where": {"text": "Below the cliff of the town.", "near": null, "metres": null, "bearing": null},
+   "size": {"width": null, "depth": null, "height": null, "text": null},
+   "made_of": ["tuff"],
+   "look": "Cube-shaped tombs in blocks along straight streets.",
+   "changes": [],
+   "sure": {"level": "documented", "why": "Excavated tombs; used from the 8th to the 3rd century BC."},
+   "src": ["s1"]
+  },
+  {
+   "id": "belvedere-temple",
+   "name": "Belvedere Temple",
+   "kind": "temple",
+   "years": [-550, -400],
+   "where": {"text": "In the Etruscan city.", "near": null, "metres": null, "bearing": null},
+   "size": {"width": null, "depth": null, "height": null, "text": null},
+   "made_of": ["terracotta"],
+   "look": "A temple with high-relief scenes on its rear pediment.",
+   "changes": [{"year": -400, "what": "A later phase of decoration belongs to the late 5th century BC.", "src": ["s1"]}],
+   "sure": {"level": "partly", "why": "Known from fragments; end date is that of the last documented phase."},
+   "src": ["s1"]
+  },
+  {
+   "id": "san-giovenale",
+   "name": "Church of San Giovenale",
+   "kind": "church",
+   "years": [1004, 1900],
+   "where": {"text": "In the old town.", "near": null, "metres": null, "bearing": null},
+   "size": {"width": null, "depth": null, "height": null, "text": null},
+   "made_of": null,
+   "look": "A church with side aisles once covered in frescoes.",
+   "changes": [{"year": 1290, "what": "Renewed toward the end of the 13th century.", "src": ["s1"]}],
+   "sure": {"level": "documented", "why": "Dated on the city page."},
+   "src": ["s1"]
+  },
+  {
+   "id": "san-domenico",
+   "name": "San Domenico",
+   "kind": "church",
+   "years": [1233, 1900],
+   "where": {"text": "About 300 m from the town centre.", "near": "center", "metres": 303, "bearing": 66},
+   "size": {"width": null, "depth": null, "height": null, "text": null},
+   "made_of": null,
+   "look": "A friary church with a convent, holding the monument of Cardinal de Braye.",
+   "changes": [
+    {"year": 1245, "what": "Enlarged and given a convent by Cardinal Annibaldi.", "src": ["s1"]},
+    {"year": 1650, "what": "Rebuilt smaller in the 17th century.", "src": ["s1", "s2"]}
+   ],
+   "sure": {"level": "documented", "why": "Dated by its own page; most of it was pulled down in 1932."},
+   "src": ["s1", "s2"]
+  },
+  {
+   "id": "san-francesco",
+   "name": "San Francesco",
+   "kind": "church",
+   "years": [1240, 1900],
+   "where": {"text": "At the highest point of the city.", "near": null, "metres": null, "bearing": null},
+   "size": {"width": null, "depth": null, "height": null, "text": null},
+   "made_of": null,
+   "look": "A large church with a convent and cloister.",
+   "changes": [{"year": 1773, "what": "Remodelled into a modern three-nave form.", "src": ["s1"]}],
+   "sure": {"level": "documented", "why": "Dated on the city page."},
+   "src": ["s1"]
+  },
+  {
+   "id": "cathedral",
+   "name": "Orvieto Cathedral",
+   "kind": "cathedral",
+   "years": [1290, 1900],
+   "where": {"text": "Piazza Duomo.", "near": null, "metres": null, "bearing": null},
+   "size": {"width": null, "depth": null, "height": null, "text": null},
+   "made_of": ["marble"],
+   "look": "A cathedral with two-coloured marble inside.",
+   "changes": [{"year": 1310, "what": "Lorenzo Maitani took over the works.", "src": ["s1"]}],
+   "sure": {"level": "documented", "why": "Foundation stone dated 1290."},
+   "src": ["s1"]
+  },
+  {
+   "id": "palazzo-capitano",
+   "name": "Palazzo del Capitano del Popolo",
+   "kind": "palace",
+   "years": [1280, 1900],
+   "where": {"text": "In the old town.", "near": null, "metres": null, "bearing": null},
+   "size": {"width": null, "depth": null, "height": null, "text": null},
+   "made_of": ["tuff"],
+   "look": "A medieval public palace.",
+   "changes": [],
+   "sure": {"level": "partly", "why": "Style points to the 12th century; records only reach the late 13th."},
+   "src": ["s1"]
+  },
+  {
+   "id": "san-patrizio",
+   "name": "Saint Patrick's Well",
+   "kind": "well",
+   "years": [1532, 1900],
+   "where": {"text": "In the town, sunk into the rock.", "near": null, "metres": null, "bearing": null},
+   "size": {"width": 13, "depth": null, "height": null, "text": "62 m deep and 13 m wide; each stair has 248 steps"},
+   "made_of": null,
+   "look": "A round shaft with two stairways lit by 72 arched windows.",
+   "changes": [],
+   "sure": {"level": "estimated", "why": "Dated only to the 16th century; a tomb was met at depth in 1532, used as the start year."},
+   "src": ["s1"]
+  }
+ ],
+ "open": [
+  "How large was the Roman-age settlement on the hill after the Volsinians moved?",
+  "What did the townspeople wear in the commune's great years?",
+  "How many people lived in the city under papal rule between 1450 and 1797?"
+ ],
+ "sources": {
+  "s1": {"title": "Orvieto (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Orvieto"},
+  "s2": {"title": "San Domenico, Orvieto (Wikipedia)", "url": "https://en.wikipedia.org/wiki/San_Domenico,_Orvieto"},
+  "s3": {"title": "Golini tombs (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Golini_tombs"},
+  "s4": {"title": "House of Farnese (Wikipedia)", "url": "https://en.wikipedia.org/wiki/House_of_Farnese"},
+  "s5": {"title": "Guy de Montfort, Count of Nola (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Guy_de_Montfort,_Count_of_Nola"},
+  "s6": {"title": "Rulers: Papal States", "url": "https://www.wikidata.org/wiki/Q170174"},
+  "s7": {"title": "Rulers: Kingdom of Italy", "url": "https://www.wikidata.org/wiki/Q172579"}
+ }
+}

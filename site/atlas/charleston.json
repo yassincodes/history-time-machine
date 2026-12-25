@@ -1,0 +1,349 @@
+{
+ "id": "charleston",
+ "name": "Charleston",
+ "at": [32.8139, -79.9319],
+ "years": [1670, 1900],
+ "about": "Port city of South Carolina, grown rich on rice and cotton raised and handled by enslaved people.",
+ "eras": [
+  {
+   "years": [1670, 1719],
+   "title": "A new English port",
+   "state": "British colony of Carolina",
+   "leaders": [
+    {"name": "William Sayle", "title": "governor", "years": null, "did": ["Led the first colonists who founded the settlement."], "src": ["s2"]},
+    {"name": "Nathaniel Johnson", "title": "governor", "years": null, "did": ["Had the town fortified on a plan of 1704."], "src": ["s1"]},
+    {"name": "Robert Johnson", "title": "governor", "years": null, "did": ["Dealt with Blackbeard's blockade by sending medicine."], "src": ["s1"]}
+   ],
+   "known_people": [
+    {"name": "Blackbeard", "title": "pirate", "years": null, "did": "Besieged the port for nearly a week.", "src": ["s2"]},
+    {"name": "Joseph Wragg", "title": "slave trader", "years": null, "did": "Pioneered the town's part in the slave trade in the early 1700s.", "src": ["s1"]}
+   ],
+   "people": {
+    "count": null,
+    "language": null,
+    "religion": "English settlers with a mixture of other religious groups",
+    "food": null,
+    "clothes": null,
+    "work": "port trade, including the sale of captured Native Americans and of enslaved Africans; raids by pirates",
+    "money": null,
+    "src": ["s1", "s2"]
+   },
+   "city": {"look": "A small walled settlement between two rivers", "has": ["fortification wall", "powder magazine", "port"], "area_km2": null},
+   "standing": ["powder-magazine"],
+   "events": [
+    {"year": 1670, "what": "English colonists from Bermuda under William Sayle settled on the west bank of the Ashley River.", "src": ["s2"]},
+    {"year": 1680, "what": "The settlement was moved to its present site on the peninsula.", "src": ["s1"]},
+    {"year": 1698, "what": "A smallpox outbreak struck, followed by an earthquake in February 1699.", "src": ["s1"]},
+    {"year": 1704, "what": "A plan to fortify the town was drawn up under Governor Nathaniel Johnson.", "src": ["s1"]},
+    {"year": 1718, "what": "The pirate Blackbeard blockaded the town until he was given a chest of medicine.", "src": ["s1"]}
+   ],
+   "src": ["s1", "s2"]
+  },
+  {
+   "years": [1720, 1775],
+   "title": "Rice, indigo and the slave port",
+   "state": "British colonies",
+   "leaders": [
+    {"name": "George I of Great Britain", "title": "King", "years": [1714, 1727], "did": null, "src": ["s10"]},
+    {"name": "George II of Great Britain", "title": "King", "years": [1727, 1760], "did": null, "src": ["s10"]},
+    {"name": "George III of Great Britain", "title": "King", "years": [1760, 1776], "did": null, "src": ["s10"]}
+   ],
+   "known_people": [
+    {
+     "name": "Eliza Lucas",
+     "title": "planter's daughter",
+     "years": null,
+     "did": "Learned from enslaved people from the Caribbean how to raise indigo, in 1747.",
+     "src": ["s1"]
+    }
+   ],
+   "people": {
+    "count": [{"min": 11000, "max": 11000, "year": 1770}],
+    "language": "English; a creole Gullah language among enslaved people",
+    "religion": "Anglicans, Huguenots, Jews and others; enslaved people active in religious life",
+    "food": null,
+    "clothes": null,
+    "work": "export of rice, indigo, cotton and naval stores; enslaved labour; 11,000 people by 1770, over half enslaved",
+    "money": null,
+    "src": ["s1", "s2"]
+   },
+   "city": {
+    "look": "One of the largest ports of the British colonies, with wharves and churches",
+    "has": ["port", "wharves", "churches", "theatre", "library society"],
+    "area_km2": null
+   },
+   "standing": ["powder-magazine", "st-michaels", "st-philips", "gadsdens-wharf"],
+   "events": [
+    {"year": 1736, "what": "The Dock Street Theatre opened, the first building in America made only for plays.", "src": ["s6"]},
+    {"year": 1740, "what": "A great fire destroyed many buildings; the Negro Act tightened controls on enslaved people.", "src": ["s6", "s1"]},
+    {"year": 1752, "what": "St. Philip's Episcopal Church was built.", "src": ["s2"]},
+    {"year": 1774, "what": "Delegates to the Continental Congress were chosen at the Exchange.", "src": ["s2"]}
+   ],
+   "src": ["s1", "s2", "s6"]
+  },
+  {
+   "years": [1776, 1782],
+   "title": "War of Independence",
+   "state": "United States, then British occupation",
+   "leaders": [{"name": "George III of Great Britain", "title": "King", "years": [1760, 1776], "did": null, "src": ["s10"]}],
+   "known_people": [
+    {"name": "William Moultrie", "title": "militia commander", "years": null, "did": "Led the defence in 1776.", "src": ["s2"]},
+    {"name": "Clinton", "title": "British general", "years": null, "did": "Returned in 1780 with a large army.", "src": ["s2"]},
+    {"name": "Alexander Leslie", "title": "British officer", "years": null, "did": "Commanded the occupied town and asked for a truce in 1782.", "src": ["s1"]}
+   ],
+   "people": {
+    "count": null,
+    "language": null,
+    "religion": null,
+    "food": null,
+    "clothes": null,
+    "work": "planting and port trade with enslaved labour",
+    "money": null,
+    "src": ["s1", "s2"]
+   },
+   "city": {"look": null, "has": ["port", "Exchange"], "area_km2": null},
+   "standing": ["powder-magazine", "st-michaels", "st-philips", "gadsdens-wharf"],
+   "events": [
+    {"year": 1776, "what": "William Moultrie's militia regiment fought off a British attack on June 28.", "src": ["s2"]},
+    {"year": 1780, "what": "General Clinton returned with 14,000 soldiers to take the city.", "src": ["s2"]},
+    {"year": 1782, "what": "The British left late in the year, after their commander had asked for a truce to buy food.", "src": ["s1", "s2"]}
+   ],
+   "src": ["s1", "s2"]
+  },
+  {
+   "years": [1783, 1860],
+   "title": "Cotton city",
+   "state": "United States",
+   "leaders": [
+    {"name": "George Washington", "title": "President", "years": [1789, 1797], "did": null, "src": ["s11"]},
+    {"name": "John Adams", "title": "President", "years": [1797, 1801], "did": null, "src": ["s11"]},
+    {"name": "Thomas Jefferson", "title": "President", "years": [1801, 1809], "did": null, "src": ["s11"]},
+    {"name": "James Madison", "title": "President", "years": [1809, 1817], "did": null, "src": ["s11"]},
+    {"name": "James Monroe", "title": "President", "years": [1817, 1825], "did": null, "src": ["s11"]},
+    {"name": "John Quincy Adams", "title": "President", "years": [1825, 1829], "did": null, "src": ["s11"]},
+    {"name": "Andrew Jackson", "title": "President", "years": [1829, 1837], "did": null, "src": ["s11"]},
+    {"name": "Martin Van Buren", "title": "President", "years": [1837, 1841], "did": null, "src": ["s11"]},
+    {"name": "John Tyler", "title": "President", "years": [1841, 1845], "did": null, "src": ["s11"]},
+    {"name": "James K. Polk", "title": "President", "years": [1845, 1849], "did": null, "src": ["s11"]},
+    {"name": "Zachary Taylor", "title": "President", "years": [1849, 1850], "did": null, "src": ["s11"]},
+    {"name": "Millard Fillmore", "title": "President", "years": [1850, 1853], "did": null, "src": ["s11"]},
+    {"name": "Franklin Pierce", "title": "President", "years": [1853, 1857], "did": null, "src": ["s11"]},
+    {"name": "James Buchanan", "title": "President", "years": [1857, 1861], "did": null, "src": ["s11"]}
+   ],
+   "known_people": [
+    {"name": "Morris Brown", "title": "minister", "years": null, "did": "Led black Methodists who left white-run churches to found an AME church.", "src": ["s4"]},
+    {"name": "Denmark Vesey", "title": "co-founder of the AME church", "years": null, "did": "Is named for the slave revolt of 1822.", "src": ["s4", "s2"]},
+    {"name": "Sarah Moore Grimke", "title": "abolitionist", "years": null, "did": "Spent her childhood here.", "src": ["s2"]},
+    {"name": "Angelina Emily Grimke", "title": "abolitionist", "years": null, "did": "Spent her childhood here.", "src": ["s2"]},
+    {"name": "Hirsch Zvi Levine", "title": "rabbi", "years": null, "did": "Led German and Polish Jews in founding a new Orthodox congregation.", "src": ["s7"]}
+   ],
+   "people": {
+    "count": null,
+    "language": "English; Gullah spoken by many black residents",
+    "religion": "Protestant churches, Catholics, a large Jewish community and black Methodist congregations",
+    "food": null,
+    "clothes": null,
+    "work": "cotton export; enslaved people worked as domestics, artisans, market workers and labourers",
+    "money": null,
+    "src": ["s1", "s2"]
+   },
+   "city": {
+    "look": "A wealthy port of planters and merchants with slave markets near Chalmers and State streets",
+    "has": ["port", "slave markets", "churches", "synagogue", "market hall", "banks"],
+    "area_km2": null
+   },
+   "standing": ["powder-magazine", "dock-street", "st-michaels", "st-philips", "st-mary", "gadsdens-wharf"],
+   "events": [
+    {"year": 1783, "what": "The city's name was officially changed to Charleston.", "src": ["s2"]},
+    {"year": 1788, "what": "The state capital moved to Columbia.", "src": ["s1"]},
+    {"year": 1818, "what": "Officials arrested 140 black church members and fined and whipped eight leaders.", "src": ["s4"]},
+    {"year": 1822, "what": "The revolt plan linked to Denmark Vesey was a turning point for the city's black community.", "src": ["s2"]},
+    {"year": 1838, "what": "A great fire burned the Catholic church, rebuilt the next year.", "src": ["s5"]}
+   ],
+   "src": ["s1", "s2", "s4", "s5"]
+  },
+  {
+   "years": [1861, 1865],
+   "title": "Civil War",
+   "state": "Confederate States",
+   "leaders": [
+    {"name": "James Buchanan", "title": "President", "years": [1857, 1861], "did": null, "src": ["s11"]},
+    {"name": "Abraham Lincoln", "title": "President", "years": [1861, 1865], "did": null, "src": ["s11"]},
+    {"name": "Jefferson Davis", "title": "President", "years": [1861, 1865], "did": null, "src": ["s12"]},
+    {"name": "Andrew Johnson", "title": "President", "years": [1865, 1869], "did": null, "src": ["s11"]}
+   ],
+   "known_people": [
+    {
+     "name": "Robert Anderson",
+     "title": "US Army officer",
+     "years": null,
+     "did": "Surrendered Fort Sumter after a long bombardment and raised its flag again in 1865.",
+     "src": ["s1", "s2"]
+    },
+    {"name": "Robert Smalls", "title": "escaped slave", "years": null, "did": "Escaped slavery by taking a Confederate ship.", "src": ["s2"]}
+   ],
+   "people": {"count": null, "language": null, "religion": null, "food": null, "clothes": null, "work": "blockade running; warehouses of cotton", "money": null, "src": ["s1"]},
+   "city": {"look": "A blockaded city scarred by fire", "has": ["harbour forts", "warehouses"], "area_km2": null},
+   "standing": ["powder-magazine", "dock-street", "st-michaels", "st-philips", "st-mary", "gadsdens-wharf"],
+   "events": [
+    {"year": 1861, "what": "Fighting began in the harbour; in December a great fire burned much of the city.", "src": ["s1"]},
+    {"year": 1863, "what": "From August a blockade let no runner in or out of the harbour until March 1864.", "src": ["s1"]},
+    {"year": 1865, "what": "Confederates evacuated the town on February 17, burning public buildings and warehouses.", "src": ["s1"]}
+   ],
+   "src": ["s1"]
+  },
+  {
+   "years": [1866, 1900],
+   "title": "Freedom and rebuilding",
+   "state": "United States",
+   "leaders": [
+    {"name": "Andrew Johnson", "title": "President", "years": [1865, 1869], "did": null, "src": ["s11"]},
+    {"name": "Ulysses S. Grant", "title": "President", "years": [1869, 1877], "did": null, "src": ["s11"]},
+    {"name": "Rutherford B. Hayes", "title": "President", "years": [1877, 1881], "did": null, "src": ["s11"]},
+    {"name": "Chester A. Arthur", "title": "President", "years": [1881, 1885], "did": null, "src": ["s11"]},
+    {"name": "Grover Cleveland", "title": "President", "years": [1885, 1889], "did": null, "src": ["s11"]},
+    {"name": "Benjamin Harrison", "title": "President", "years": [1889, 1893], "did": null, "src": ["s11"]},
+    {"name": "Grover Cleveland", "title": "President", "years": [1893, 1897], "did": null, "src": ["s11"]},
+    {"name": "William McKinley", "title": "President", "years": [1897, 1900], "did": null, "src": ["s11"]}
+   ],
+   "known_people": [
+    {"name": "Francis Cardozo", "title": "educator", "years": null, "did": "Was principal of the Avery school for black students from 1866 to 1868.", "src": ["s9"]},
+    {"name": "Robert Vesey", "title": "architect", "years": null, "did": "Led the rebuilding of the AME church.", "src": ["s4"]},
+    {"name": "John Henry Devereux", "title": "architect", "years": null, "did": "Designed the brick Emanuel church.", "src": ["s4"]},
+    {"name": "Lucy Hughes Brown", "title": "physician", "years": null, "did": "The first African American woman physician in South Carolina.", "src": ["s2"]},
+    {"name": "Wade Hampton", "title": "governor", "years": null, "did": "Was narrowly elected governor in 1876.", "src": ["s1"]}
+   ],
+   "people": {
+    "count": null,
+    "language": "English; Gullah; Yiddish among some newer Jewish immigrants",
+    "religion": "Protestant, Catholic, Jewish and black churches",
+    "food": null,
+    "clothes": null,
+    "work": "new industry from the late 1870s",
+    "money": null,
+    "src": ["s1", "s2", "s4"]
+   },
+   "city": {"look": "A rebuilding port where many freed people from the countryside now lived", "has": ["churches", "synagogue", "school", "industry"], "area_km2": null},
+   "standing": ["powder-magazine", "dock-street", "st-michaels", "st-philips", "st-mary", "emanuel", "gadsdens-wharf"],
+   "events": [
+    {"year": 1872, "what": "The black AME congregation finished rebuilding its church in wood.", "src": ["s4"]},
+    {"year": 1876, "what": "Political violence broke out on King Street before the election.", "src": ["s1"]},
+    {"year": 1886, "what": "An earthquake damaged 2,000 buildings.", "src": ["s2"]},
+    {"year": 1891, "what": "Work began on the present brick Emanuel church on Calhoun Street.", "src": ["s4"]}
+   ],
+   "src": ["s1", "s2", "s4"]
+  }
+ ],
+ "places": [
+  {
+   "id": "powder-magazine",
+   "name": "Powder Magazine",
+   "kind": "magazine",
+   "years": [1704, 1900],
+   "where": {"text": "old walled city", "near": null, "metres": null, "bearing": null},
+   "size": {"width": null, "depth": null, "height": null, "text": null},
+   "made_of": null,
+   "look": "The town's gunpowder store",
+   "changes": [],
+   "sure": {"level": "partly", "why": "one of two buildings left from the walled town"},
+   "src": ["s2"]
+  },
+  {
+   "id": "dock-street",
+   "name": "Planter's Hotel (site of the Dock Street Theatre)",
+   "kind": "hotel",
+   "years": [1809, 1900],
+   "where": {"text": "Church and Queen streets", "near": "center", "metres": 3929, "bearing": 177},
+   "size": {"width": null, "depth": null, "height": null, "text": null},
+   "made_of": null,
+   "look": "Hotel with a wrought iron balcony and sandstone columns",
+   "changes": [{"year": 1835, "what": "balcony and columns added", "src": ["s6"]}],
+   "sure": {"level": "documented", "why": "built 1809"},
+   "src": ["s6"]
+  },
+  {
+   "id": "st-michaels",
+   "name": "St. Michael's Church",
+   "kind": "church",
+   "years": [1753, 1900],
+   "where": {"text": "Meeting and Broad streets", "near": null, "metres": null, "bearing": null},
+   "size": {"width": null, "depth": null, "height": null, "text": null},
+   "made_of": null,
+   "look": "A colonial church",
+   "changes": [],
+   "sure": {"level": "documented", "why": "erected 1753"},
+   "src": ["s1"]
+  },
+  {
+   "id": "st-philips",
+   "name": "St. Philip's Episcopal Church",
+   "kind": "church",
+   "years": [1752, 1900],
+   "where": {"text": "old town", "near": null, "metres": null, "bearing": null},
+   "size": {"width": null, "depth": null, "height": null, "text": null},
+   "made_of": null,
+   "look": "The city's oldest and most noted church",
+   "changes": [],
+   "sure": {"level": "partly", "why": "built 1752"},
+   "src": ["s2"]
+  },
+  {
+   "id": "st-mary",
+   "name": "St. Mary of the Annunciation",
+   "kind": "church",
+   "years": [1839, 1900],
+   "where": {"text": "Hasell Street", "near": "center", "metres": 3570, "bearing": 181},
+   "size": {"width": 15.2, "depth": 25.6, "height": null, "text": "84 ft by 50 ft"},
+   "made_of": ["brick", "stucco"],
+   "look": "Rectangular stuccoed brick church",
+   "changes": [],
+   "sure": {"level": "documented", "why": "rebuilt and opened 1839"},
+   "src": ["s5"]
+  },
+  {
+   "id": "emanuel",
+   "name": "Emanuel AME Church",
+   "kind": "church",
+   "years": [1892, 1900],
+   "where": {"text": "Calhoun Street", "near": "center", "metres": 2971, "bearing": 182},
+   "size": {"width": null, "depth": null, "height": null, "text": null},
+   "made_of": ["brick", "stucco"],
+   "look": "Gothic Revival church of brick and stucco",
+   "changes": [],
+   "sure": {"level": "documented", "why": "completed 1892"},
+   "src": ["s4"]
+  },
+  {
+   "id": "gadsdens-wharf",
+   "name": "Gadsden's Wharf",
+   "kind": "wharf",
+   "years": [1767, 1900],
+   "where": {"text": "Cooper River", "near": null, "metres": null, "bearing": null},
+   "size": {"width": null, "depth": null, "height": null, "text": "840 feet (256 m) long"},
+   "made_of": null,
+   "look": "Long wharf taking six ships at once",
+   "changes": [],
+   "sure": {"level": "estimated", "why": "built from 1767; later fate not stated"},
+   "src": ["s1"]
+  }
+ ],
+ "open": ["How did the Cusabo and other native peoples live on the site before 1670?", "What happened to Gadsden's Wharf later?"],
+ "sources": {
+  "s1": {"title": "Charleston, South Carolina (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Charleston,_South_Carolina"},
+  "s2": {"title": "History of Charleston, South Carolina (Wikipedia)", "url": "https://en.wikipedia.org/wiki/History_of_Charleston,_South_Carolina"},
+  "s4": {"title": "Emanuel African Methodist Episcopal Church (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Emanuel_African_Methodist_Episcopal_Church"},
+  "s5": {
+   "title": "St. Mary of the Annunciation Catholic Church (Charleston, South Carolina) (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/St._Mary_of_the_Annunciation_Catholic_Church_(Charleston,_South_Carolina)"
+  },
+  "s6": {"title": "Dock Street Theatre (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Dock_Street_Theatre"},
+  "s7": {"title": "Brith Sholom Beth Israel Synagogue (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Brith_Sholom_Beth_Israel_Synagogue"},
+  "s9": {
+   "title": "Avery Research Center for African American History and Culture (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Avery_Research_Center_for_African_American_History_and_Culture"
+  },
+  "s10": {"title": "Rulers: British American colonies", "url": "https://www.wikidata.org/wiki/Q179997"},
+  "s11": {"title": "Rulers: United States", "url": "https://www.wikidata.org/wiki/Q30"},
+  "s12": {"title": "Rulers: Confederate States", "url": "https://www.wikidata.org/wiki/Q81931"}
+ }
+}

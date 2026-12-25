@@ -1,0 +1,345 @@
+{
+ "id": "ferrara",
+ "name": "Ferrara",
+ "at": [44.84, 11.62],
+ "years": [600, 1900],
+ "about": "A city on the Po, seat of the Este dukes, then a papal and Italian town.",
+ "eras": [
+  {
+   "years": [600, 1114],
+   "title": "Bishopric and contested town",
+   "state": "Exarchate, Lombards, Franks and Canossa",
+   "leaders": null,
+   "known_people": [
+    {"name": "Desiderius", "title": "Lombard king", "years": null, "did": "Captured the town in 753.", "src": ["s1"]},
+    {"name": "Matilda of Tuscany", "title": "countess", "years": null, "did": "Held the city until it became a commune.", "src": ["s1"]}
+   ],
+   "people": {
+    "count": null,
+    "language": "Latin and Romance speech",
+    "religion": "Christian, with a diocese",
+    "food": null,
+    "clothes": null,
+    "work": "river town life on the Po",
+    "money": null,
+    "src": ["s1", "s2"],
+    "wider": ["language", "work"]
+   },
+   "city": {"look": null, "has": null, "area_km2": null},
+   "standing": [],
+   "events": [
+    {"year": 753, "what": "The Lombard king Desiderius takes the town from the Exarchate.", "src": ["s1"]},
+    {"year": 754, "what": "The Franks give Ferrara to the Papacy.", "src": ["s1"]},
+    {"year": 988, "what": "The Church cedes it to the House of Canossa.", "src": ["s1"]},
+    {"year": 1101, "what": "Matilda of Tuscany besieges the city.", "src": ["s2"]}
+   ],
+   "src": ["s1"]
+  },
+  {
+   "years": [1115, 1263],
+   "title": "A free commune torn by factions",
+   "state": "Commune",
+   "leaders": null,
+   "known_people": [
+    {"name": "Azzo VI of Este", "title": "podesta", "years": null, "did": "First Este to govern the city.", "src": ["s2"]},
+    {"name": "Salinguerra", "title": "Ghibelline family head", "years": null, "did": "Led one side in the fight for power.", "src": ["s1"]}
+   ],
+   "people": {
+    "count": null,
+    "language": "local Italian speech",
+    "religion": "Roman Catholic",
+    "food": null,
+    "clothes": null,
+    "work": "town life of the commune",
+    "money": null,
+    "src": ["s1", "s2"],
+    "wider": ["language", "work"]
+   },
+   "city": {"look": "A Romanesque cathedral rising by the Po.", "has": null, "area_km2": null},
+   "standing": ["ferrara-cathedral"],
+   "events": [
+    {"year": 1115, "what": "Ferrara becomes a free commune.", "src": ["s2"]},
+    {"year": 1135, "what": "Work starts on the new cathedral.", "src": ["s3"]},
+    {"year": 1196, "what": "Azzo VI of Este becomes podesta.", "src": ["s2"]},
+    {"year": 1243, "what": "The Palazzo Ducale is built.", "src": ["s2"]}
+   ],
+   "src": ["s1"]
+  },
+  {
+   "years": [1264, 1470],
+   "title": "Este lordship begins",
+   "state": "House of Este",
+   "leaders": [
+    {"name": "Obizzo II d'Este", "title": "lord for life", "years": null, "did": ["Proclaimed lifelong ruler of the city."], "src": ["s1"]},
+    {"name": "Niccolo III d'Este", "title": "marquis", "years": [1393, 1441], "did": ["Held the city from 1393."], "src": ["s2"]},
+    {"name": "Leonello d'Este", "title": "marquis", "years": [1441, 1450], "did": ["A great patron of the arts."], "src": ["s1", "s2"]}
+   ],
+   "known_people": [
+    {"name": "Bartolino da Novara", "title": "architect", "years": null, "did": "Designed the castle.", "src": ["s1"]},
+    {"name": "Leon Battista Alberti", "title": "architect", "years": null, "did": "Credited with the marble bell tower.", "src": ["s1"]},
+    {"name": "Riccobaldo da Ferrara", "title": "chronicler", "years": null, "did": "Wrote a short chronicle of the city.", "src": ["s2"]},
+    {"name": "Cosimo Tura", "title": "painter", "years": null, "did": "Led the Ferrara school of painting.", "src": ["s1"]}
+   ],
+   "people": {
+    "count": null,
+    "language": "local Italian speech",
+    "religion": "Roman Catholic, with a Jewish community",
+    "food": null,
+    "clothes": null,
+    "work": "court arts and building",
+    "money": null,
+    "src": ["s1"],
+    "wider": ["language"]
+   },
+   "city": {"look": "A moated castle with four bastions.", "has": ["walls"], "area_km2": null},
+   "standing": ["ferrara-cathedral", "estense-castle", "palazzo-schifanoia"],
+   "events": [
+    {"year": 1264, "what": "Obizzo II d'Este is made lifelong ruler.", "src": ["s1"]},
+    {"year": 1385, "what": "Palazzo Schifanoia is built for Albert V.", "src": ["s1"]},
+    {"year": 1385, "what": "The Estense castle is raised.", "src": ["s1"]},
+    {"year": 1438, "what": "A church Council meets in the city.", "src": ["s2"]}
+   ],
+   "src": ["s1"]
+  },
+  {
+   "years": [1471, 1597],
+   "title": "The Renaissance duchy",
+   "state": "House of Este, dukes",
+   "leaders": [
+    {"name": "Borso d'Este", "title": "duke", "years": [1450, 1471], "did": ["Made duke of Ferrara by the Pope."], "src": ["s1", "s2"]},
+    {"name": "Ercole I d'Este", "title": "duke", "years": [1471, 1505], "did": ["Ordered the city's great extension."], "src": ["s1"]},
+    {"name": "Ercole II d'Este", "title": "duke", "years": null, "did": ["Held a brilliant court."], "src": ["s1"]},
+    {"name": "Alfonso I d'Este", "title": "duke", "years": [1505, 1534], "did": ["Married Lucrezia Borgia."], "src": ["s1"]}
+   ],
+   "known_people": [
+    {"name": "Biagio Rossetti", "title": "architect and planner", "years": null, "did": "Planned the Addizione Erculea.", "src": ["s1"]},
+    {"name": "Ludovico Ariosto", "title": "poet", "years": null, "did": "Wrote at the court; Orlando Furioso.", "src": ["s1"]},
+    {"name": "Torquato Tasso", "title": "poet", "years": null, "did": "Lived and worked at the court.", "src": ["s1"]},
+    {"name": "Matteo Maria Boiardo", "title": "poet", "years": null, "did": "Wrote Orlando Innamorato at court.", "src": ["s1"]},
+    {"name": "Lucrezia Borgia", "title": "duchess", "years": null, "did": "Married Alfonso I.", "src": ["s1"]},
+    {"name": "Renee of France", "title": "duchess", "years": null, "did": "Married Ercole II and brought prestige.", "src": ["s1"]},
+    {"name": "Girolamo Savonarola", "title": "Dominican friar", "years": [1452, 1498], "did": "Born here; later led Florence.", "src": ["s1"]}
+   ],
+   "people": {
+    "count": null,
+    "language": "Italian; Ladino among Sephardi Jews",
+    "religion": "Catholic; a flourishing Jewish community",
+    "food": "river and lagoon fisheries",
+    "clothes": null,
+    "work": "court arts, printing, painting",
+    "money": "ducats",
+    "src": ["s1"],
+    "wider": ["food"]
+   },
+   "city": {"look": "Broad planned streets with Renaissance palaces and city walls.", "has": ["walls"], "area_km2": null},
+   "standing": ["ferrara-cathedral", "estense-castle", "palazzo-schifanoia", "palazzo-dei-diamanti", "ferrara-synagogue", "certosa-church-of-san-cristoforo"],
+   "events": [
+    {"year": 1482, "what": "War with Venice badly hurts the city.", "src": ["s1"]},
+    {"year": 1484, "what": "Ercole I asks Rossetti to plan the town's expansion.", "src": ["s1"]},
+    {"year": 1509, "what": "Pope Julius II excommunicates the duke.", "src": ["s1"]},
+    {"year": 1570, "what": "An earthquake strikes.", "src": ["s2"]}
+   ],
+   "src": ["s1"]
+  },
+  {
+   "years": [1598, 1795],
+   "title": "Papal city",
+   "state": "Papal States",
+   "leaders": [
+    {"name": "Clement VIII", "title": "Pope", "years": [1592, 1605], "did": null, "src": ["s9"]},
+    {"name": "Paul V", "title": "Pope", "years": [1605, 1621], "did": null, "src": ["s9"]},
+    {"name": "Gregory XV", "title": "Pope", "years": [1621, 1623], "did": null, "src": ["s9"]},
+    {"name": "Urban VIII", "title": "Pope", "years": [1623, 1644], "did": null, "src": ["s9"]},
+    {"name": "Innocent X", "title": "Pope", "years": [1644, 1655], "did": null, "src": ["s9"]},
+    {"name": "Alexander VII", "title": "Pope", "years": [1655, 1667], "did": null, "src": ["s9"]},
+    {"name": "Clement IX", "title": "Pope", "years": [1667, 1669], "did": null, "src": ["s9"]},
+    {"name": "Clement X", "title": "Pope", "years": [1670, 1676], "did": null, "src": ["s9"]},
+    {"name": "Innocent XI", "title": "Pope", "years": [1676, 1689], "did": null, "src": ["s9"]},
+    {"name": "Alexander VIII", "title": "Pope", "years": [1689, 1691], "did": null, "src": ["s9"]},
+    {"name": "Innocent XII", "title": "Pope", "years": [1691, 1700], "did": null, "src": ["s9"]},
+    {"name": "Clement XI", "title": "Pope", "years": [1700, 1721], "did": null, "src": ["s9"]},
+    {"name": "Innocent XIII", "title": "Pope", "years": [1721, 1724], "did": null, "src": ["s9"]},
+    {"name": "Benedict XIII", "title": "Pope", "years": [1724, 1730], "did": null, "src": ["s9"]},
+    {"name": "Clement XII", "title": "Pope", "years": [1730, 1740], "did": null, "src": ["s9"]},
+    {"name": "Benedict XIV", "title": "Pope", "years": [1740, 1758], "did": null, "src": ["s9"]},
+    {"name": "Clement XIII", "title": "Pope", "years": [1758, 1769], "did": null, "src": ["s9"]},
+    {"name": "Clement XIV", "title": "Pope", "years": [1769, 1774], "did": null, "src": ["s9"]},
+    {"name": "Pius VI", "title": "Pope", "years": [1775, 1799], "did": null, "src": ["s9"]}
+   ],
+   "known_people": null,
+   "people": {
+    "count": null,
+    "language": "Italian",
+    "religion": "Catholic; Jews confined to a ghetto",
+    "food": null,
+    "clothes": null,
+    "work": "learning and theatre",
+    "money": null,
+    "src": ["s1", "s2"],
+    "wider": ["work"]
+   },
+   "city": {"look": "Ghetto streets near the cathedral.", "has": ["walls"], "area_km2": null},
+   "standing": ["ferrara-cathedral", "estense-castle", "palazzo-schifanoia", "palazzo-dei-diamanti", "ferrara-synagogue", "certosa-church-of-san-cristoforo"],
+   "events": [
+    {"year": 1598, "what": "The Este leave for Modena and the Pope takes over.", "src": ["s1"]},
+    {"year": 1602, "what": "A theatre is built.", "src": ["s2"]},
+    {"year": 1627, "what": "A ghetto is closed off for the Jews.", "src": ["s1"]},
+    {"year": 1753, "what": "A public library opens.", "src": ["s2"]}
+   ],
+   "src": ["s1"]
+  },
+  {
+   "years": [1796, 1858],
+   "title": "French, then papal and Austrian",
+   "state": "France, Papal States, Austrians",
+   "leaders": [
+    {"name": "Pius VI", "title": "Pope", "years": [1775, 1799], "did": null, "src": ["s9"]},
+    {"name": "Pius VII", "title": "Pope", "years": [1800, 1823], "did": null, "src": ["s9"]},
+    {"name": "Leo XII", "title": "Pope", "years": [1823, 1829], "did": null, "src": ["s9"]},
+    {"name": "Pius VIII", "title": "Pope", "years": [1829, 1830], "did": null, "src": ["s9"]},
+    {"name": "Gregory XVI", "title": "Pope", "years": [1831, 1846], "did": null, "src": ["s9"]},
+    {"name": "Pius IX", "title": "Pope", "years": [1846, 1870], "did": null, "src": ["s9"]}
+   ],
+   "known_people": [{"name": "Gaetano Davia", "title": "interior designer", "years": null, "did": "Designed the synagogue plaster work.", "src": ["s7"]}],
+   "people": {
+    "count": null,
+    "language": "Italian",
+    "religion": "Catholic; Jewish community",
+    "food": null,
+    "clothes": null,
+    "work": "theatre, learning",
+    "money": "ducats",
+    "src": ["s1", "s2"]
+   },
+   "city": {"look": "Theatres and libraries in old palaces.", "has": null, "area_km2": null},
+   "standing": ["ferrara-cathedral", "estense-castle", "palazzo-schifanoia", "palazzo-dei-diamanti", "ferrara-synagogue", "certosa-church-of-san-cristoforo"],
+   "events": [
+    {"year": 1796, "what": "French troops occupy the city.", "src": ["s2"]},
+    {"year": 1798, "what": "The municipal theatre opens.", "src": ["s2"]},
+    {"year": 1799, "what": "The Jewish community saves the city from sacking.", "src": ["s1"]},
+    {"year": 1847, "what": "The Austrians take the city.", "src": ["s2"]}
+   ],
+   "src": ["s1"]
+  },
+  {
+   "years": [1859, 1900],
+   "title": "City of united Italy",
+   "state": "Kingdom of Italy",
+   "leaders": [
+    {"name": "Pius IX", "title": "Pope", "years": [1846, 1870], "did": null, "src": ["s9"]},
+    {"name": "Victor Emmanuel II of Italy", "title": "King", "years": [1861, 1878], "did": null, "src": ["s10"]},
+    {"name": "Umberto I of Italy", "title": "King", "years": [1878, 1900], "did": null, "src": ["s10"]}
+   ],
+   "known_people": null,
+   "people": {
+    "count": [{"min": 64204, "max": 64204, "year": 1861}, {"min": 89310, "max": 89310, "year": 1897}],
+    "language": "Italian",
+    "religion": "Catholic, Jews emancipated",
+    "food": null,
+    "clothes": null,
+    "work": "museums and learning",
+    "money": null,
+    "src": ["s2", "s1"],
+    "wider": ["work"]
+   },
+   "city": {"look": null, "has": null, "area_km2": null},
+   "standing": ["ferrara-cathedral", "estense-castle", "palazzo-schifanoia", "palazzo-dei-diamanti", "ferrara-synagogue", "certosa-church-of-san-cristoforo"],
+   "events": [
+    {"year": 1859, "what": "The ghetto ends with unification.", "src": ["s1"]},
+    {"year": 1861, "what": "The population is 64,204.", "src": ["s2"]},
+    {"year": 1868, "what": "A theatre opens.", "src": ["s2"]},
+    {"year": 1897, "what": "The population reaches 89,310.", "src": ["s2"]}
+   ],
+   "src": ["s1"]
+  }
+ ],
+ "places": [
+  {
+   "id": "ferrara-cathedral",
+   "name": "Ferrara Cathedral",
+   "kind": "cathedral",
+   "years": [1135, 1900],
+   "where": {"text": "central square", "near": "center", "metres": 500, "bearing": 179},
+   "size": {"width": null, "depth": null, "height": null, "text": null},
+   "made_of": ["marble"],
+   "look": "Romanesque and Gothic front with unfinished bell tower",
+   "changes": [{"year": 1451, "what": "A Renaissance bell tower is begun.", "src": ["s3"]}],
+   "sure": {"level": "documented", "why": "begun 1135"},
+   "src": ["s1"]
+  },
+  {
+   "id": "estense-castle",
+   "name": "Estense Castle",
+   "kind": "castle",
+   "years": [1385, 1900],
+   "where": {"text": "city centre", "near": null, "metres": null, "bearing": null},
+   "size": {"width": null, "depth": null, "height": null, "text": null},
+   "made_of": ["brick"],
+   "look": "moated castle with four bastions",
+   "changes": [],
+   "sure": {"level": "documented", "why": "erected 1385"},
+   "src": ["s1"]
+  },
+  {
+   "id": "palazzo-schifanoia",
+   "name": "Palazzo Schifanoia",
+   "kind": "palace",
+   "years": [1385, 1900],
+   "where": {"text": "city", "near": null, "metres": null, "bearing": null},
+   "size": {"width": null, "depth": null, "height": null, "text": null},
+   "made_of": null,
+   "look": "Este pleasure palace",
+   "changes": [],
+   "sure": {"level": "documented", "why": "built 1385"},
+   "src": ["s1"]
+  },
+  {
+   "id": "palazzo-dei-diamanti",
+   "name": "Palazzo dei Diamanti",
+   "kind": "palace",
+   "years": [1493, 1900],
+   "where": {"text": "Addizione Erculea", "near": null, "metres": null, "bearing": null},
+   "size": {"width": null, "depth": null, "height": null, "text": null},
+   "made_of": ["marble"],
+   "look": "palace of diamond-cut blocks",
+   "changes": [],
+   "sure": {"level": "estimated", "why": "construction begins 1493"},
+   "src": ["s1"]
+  },
+  {
+   "id": "ferrara-synagogue",
+   "name": "Ferrara Synagogue",
+   "kind": "synagogue",
+   "years": [1485, 1900],
+   "where": {"text": "Via Mazzini", "near": "center", "metres": 660, "bearing": 168},
+   "size": {"width": null, "depth": null, "height": null, "text": null},
+   "made_of": null,
+   "look": "three Jewish schools in one building",
+   "changes": [],
+   "sure": {"level": "documented", "why": "Italian school 1485"},
+   "src": ["s1"]
+  },
+  {
+   "id": "certosa-church-of-san-cristoforo",
+   "name": "Certosa Church of San Cristoforo",
+   "kind": "church",
+   "years": [1498, 1900],
+   "where": {"text": "city", "near": null, "metres": null, "bearing": null},
+   "size": {"width": null, "depth": null, "height": null, "text": null},
+   "made_of": null,
+   "look": "former charterhouse church",
+   "changes": [],
+   "sure": {"level": "documented", "why": "dates from 1498"},
+   "src": ["s1"]
+  }
+ ],
+ "open": ["What did the first town on the site look like?", "How did ordinary people fare under the Este?", "What was the size of the main buildings? The pages read give none."],
+ "sources": {
+  "s1": {"title": "Ferrara (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Ferrara"},
+  "s2": {"title": "Timeline of Ferrara (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Timeline_of_Ferrara"},
+  "s3": {"title": "Ferrara Cathedral (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Ferrara_Cathedral"},
+  "s7": {"title": "Ferrara Synagogue (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Ferrara_Synagogue"},
+  "s9": {"title": "Rulers: Papal States", "url": "https://www.wikidata.org/wiki/Q170174"},
+  "s10": {"title": "Rulers: Kingdom of Italy", "url": "https://www.wikidata.org/wiki/Q172579"}
+ }
+}

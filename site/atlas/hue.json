@@ -1,0 +1,209 @@
+{
+ "id": "hue",
+ "name": "Huế",
+ "at": [16.46, 107.6],
+ "years": [1601, 1900],
+ "about": "Capital of Vietnam under the last emperors, on the Perfume River. A walled palace city stands inside a larger citadel, facing a hill that shields it.",
+ "eras": [
+  {
+   "years": [1601, 1686],
+   "title": "Temple by the river",
+   "state": "Nguyen lords",
+   "leaders": [{"name": "Nguyen Hoang", "title": "lord", "years": [1601, 1613], "did": "founds the temple by the river", "src": ["s1", "s3"]}],
+   "people": {
+    "count": null,
+    "language": null,
+    "religion": null,
+    "food": "rice, noodles and fish with vegetables; chilies and maize since they came from the Americas",
+    "clothes": "a cross-collared robe, and later a five-piece long shirt buttoned at the side, with trousers",
+    "work": null,
+    "money": null,
+    "src": ["s8", "s9"],
+    "wider": ["clothes", "food"]
+   },
+   "city": {"look": "A temple is founded on the north bank, long before there is a capital", "has": ["temples"], "area_km2": null},
+   "standing": [],
+   "known_people": null,
+   "src": ["s1", "s3"]
+  },
+  {
+   "years": [1687, 1801],
+   "title": "Seat of the lords",
+   "state": "Nguyen lords, then the Tay Son",
+   "leaders": null,
+   "people": {
+    "count": null,
+    "language": null,
+    "religion": null,
+    "food": "rice, noodles and fish with vegetables; chilies and maize since they came from the Americas",
+    "clothes": "a cross-collared robe, and later a five-piece long shirt buttoned at the side, with trousers",
+    "work": null,
+    "money": null,
+    "src": ["s8", "s9"],
+    "wider": ["clothes", "food"]
+   },
+   "city": {"look": "The town of Phu Xuan, capital of the south from 1738 to 1775", "has": null, "area_km2": null},
+   "standing": [],
+   "known_people": [{"name": "Nguyễn Du", "title": "poet", "years": [1766, 1820], "did": "writes The Tale of Kieu, serves the court", "src": ["s7"]}],
+   "src": ["s1"]
+  },
+  {
+   "years": [1802, 1884],
+   "title": "Imperial capital",
+   "state": "Nguyen emperors",
+   "leaders": [
+    {"name": "Gia Long", "title": "emperor", "years": [1802, 1820], "did": "builds the citadel and the palace", "src": ["s1", "s2"]},
+    {
+     "name": "Minh Mang",
+     "title": "emperor",
+     "years": [1833, 1833],
+     "years_are": "seen in the source, not the whole reign",
+     "did": "orders the Meridian Gate and the plan of the palace city",
+     "src": ["s2", "s5"]
+    },
+    {
+     "name": "Tu Duc",
+     "title": "emperor",
+     "years": [1864, 1883],
+     "years_are": "seen in the source, not the whole reign",
+     "did": "builds his own tomb with lake and pavilions",
+     "src": ["s4"]
+    }
+   ],
+   "people": {
+    "count": null,
+    "language": null,
+    "religion": null,
+    "food": "rice, noodles and fish with vegetables; chilies and maize since they came from the Americas",
+    "clothes": "a cross-collared robe, and later a five-piece long shirt buttoned at the side, with trousers",
+    "work": null,
+    "money": null,
+    "src": ["s8", "s9"],
+    "wider": ["clothes", "food"]
+   },
+   "city": {
+    "look": "A great citadel with a moat, the Imperial City inside it, and the emperor's own Purple City inside that. Tombs with lakes lie in the hills",
+    "has": ["moat"],
+    "area_km2": null
+   },
+   "standing": ["citadel", "imperial-city-wall", "meridian-gate", "flag-tower", "thien-mu-pagoda", "tomb-of-tu-duc"],
+   "known_people": [{"name": "Nguyễn Du", "title": "poet", "years": [1766, 1820], "did": "writes The Tale of Kieu, serves the court", "src": ["s7"]}],
+   "src": ["s1", "s2", "s4", "s6"]
+  },
+  {
+   "years": [1885, 1900],
+   "title": "Under the French",
+   "state": "Nguyen emperors under France",
+   "leaders": null,
+   "people": {
+    "count": null,
+    "language": null,
+    "religion": null,
+    "food": "rice, noodles and fish with vegetables; chilies and maize since they came from the Americas",
+    "clothes": "a cross-collared robe, and later a five-piece long shirt buttoned at the side, with trousers",
+    "work": null,
+    "money": null,
+    "src": ["s8", "s9"],
+    "wider": ["clothes", "food"]
+   },
+   "city": {"look": "The court lives on in the palace, but France holds the power", "has": ["palaces"], "area_km2": null},
+   "standing": ["citadel", "imperial-city-wall", "meridian-gate", "flag-tower", "thien-mu-pagoda", "tomb-of-tu-duc"],
+   "known_people": null,
+   "src": ["s1"]
+  }
+ ],
+ "places": [
+  {
+   "id": "citadel",
+   "name": "Citadel",
+   "kind": "fort",
+   "years": [1805, 1900],
+   "where": {"text": "on the north bank of the Perfume River", "near": null, "metres": null, "bearing": null},
+   "size": {
+    "width": null,
+    "depth": null,
+    "height": null,
+    "perimeter": 10000,
+    "wall.height": 6.6,
+    "wall.thickness": 21,
+    "text": "almost 10 km around, wall 6.6 m high and 21 m thick"
+   },
+   "made_of": ["brick"],
+   "look": "A brick wall with a zigzag edge, forts at even distances and a moat",
+   "sure": {"level": "documented", "why": "It stands; the first year is an estimate from the start of the century"},
+   "src": ["s2", "s6"]
+  },
+  {
+   "id": "imperial-city-wall",
+   "name": "Imperial City wall",
+   "kind": "wall",
+   "years": [1804, 1900],
+   "where": {"text": "inside the citadel", "near": "citadel", "metres": null, "bearing": null},
+   "size": {"width": null, "depth": null, "height": 4, "thickness": 1, "text": "4 m high, 1 m thick"},
+   "made_of": ["brick"],
+   "look": "A brick wall with a moat and four gates, one on each side",
+   "sure": {"level": "documented", "why": "It stands; the first year is an estimate"},
+   "src": ["s2"]
+  },
+  {
+   "id": "meridian-gate",
+   "name": "Meridian Gate",
+   "kind": "gate",
+   "years": [1833, 1900],
+   "where": {"text": "in the south wall of the Imperial City", "near": null, "metres": null, "bearing": null},
+   "size": {"width": null, "depth": null, "height": null},
+   "made_of": ["brick", "stone"],
+   "look": "A heavy base of stone and brick with two wings, and a light pavilion with tiled roofs on top",
+   "sure": {"level": "documented", "why": "Built in 1833 under Minh Mang"},
+   "src": ["s5"]
+  },
+  {
+   "id": "flag-tower",
+   "name": "Flag tower",
+   "kind": "tower",
+   "years": [1807, 1900],
+   "where": {"text": "in front of the Imperial City, on the citadel wall", "near": "citadel", "metres": null, "bearing": null},
+   "size": {"width": null, "depth": null, "height": 17.5, "text": "17.5 m high, three terraces, with a wooden pole of about 30 m on top"},
+   "made_of": ["brick"],
+   "look": "Three stepped brick terraces with a flagpole",
+   "sure": {"level": "documented", "why": "Built in 1807, height measured"},
+   "src": ["s2"]
+  },
+  {
+   "id": "thien-mu-pagoda",
+   "name": "Thien Mu Pagoda",
+   "kind": "stupa",
+   "years": [1844, 1900],
+   "where": {"text": "on the north bank, about 5 km from the citadel", "near": "citadel", "metres": null, "bearing": null},
+   "size": {"width": null, "depth": null, "height": 21, "storeys": 7, "text": "21 m high, seven storeys"},
+   "made_of": ["brick"],
+   "look": "A brick tower with eight sides, each floor for a different Buddha",
+   "sure": {"level": "partly", "why": "The temple is from 1601. The tower's year is an estimate from the 1840s"},
+   "src": ["s3"]
+  },
+  {
+   "id": "tomb-of-tu-duc",
+   "name": "Tomb of Tu Duc",
+   "kind": "tomb",
+   "years": [1867, 1900],
+   "where": {"text": "in the hills outside the city", "near": null, "metres": null, "bearing": null},
+   "size": {"width": null, "depth": null, "height": null},
+   "made_of": ["stone"],
+   "look": "Lake, pavilions, courtyards and a pavilion for a giant inscribed stone, used as a second palace while the emperor lived",
+   "sure": {"level": "documented", "why": "Built from 1864 to 1867"},
+   "src": ["s4"]
+  }
+ ],
+ "open": ["Plan and size of the halls of the Purple City in 1850", "What did Phu Xuan look like before 1802?", "Houses and markets of ordinary people outside the palace walls"],
+ "sources": {
+  "s1": {"title": "Huế (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Hu%E1%BA%BF"},
+  "s2": {"title": "Imperial City of Huế (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Imperial_City_of_Hu%E1%BA%BF"},
+  "s3": {"title": "Thiên Mụ Temple (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Thi%C3%AAn_M%E1%BB%A5_Temple"},
+  "s4": {"title": "Tomb of Tự Đức (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Tomb_of_T%E1%BB%B1_%C4%90%E1%BB%A9c"},
+  "s5": {"title": "Meridian Gate (Huế) (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Meridian_Gate_(Hu%E1%BA%BF)"},
+  "s6": {"title": "UNESCO World Heritage: Complex of Hué Monuments", "url": "https://whc.unesco.org/en/list/678/"},
+  "s7": {"title": "Nguyễn Du (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Nguy%E1%BB%85n_Du"},
+  "s8": {"title": "Áo dài (Wikipedia)", "url": "https://en.wikipedia.org/wiki/%C3%81o_d%C3%A0i"},
+  "s9": {"title": "Vietnamese cuisine (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Vietnamese_cuisine"}
+ }
+}

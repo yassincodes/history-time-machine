@@ -1,0 +1,253 @@
+{
+ "id": "kochi",
+ "name": "Kochi",
+ "at": [9.9312, 76.2673],
+ "years": [1102, 1900],
+ "about": "A Malabar Coast port that rose after the flood that ruined Kodungallur.",
+ "eras": [
+  {
+   "years": [1102, 1340],
+   "title": "The Perumpadappu line arises after the Kulasekhara empire breaks up",
+   "state": "Perumpadappu Swaroopam",
+   "leaders": null,
+   "known_people": null,
+   "people": {
+    "count": null,
+    "language": "Malayalam",
+    "religion": "Hindus, Christians, Muslims and Jews on this coast",
+    "food": null,
+    "clothes": null,
+    "work": "spice trade through ports of this coast",
+    "money": null,
+    "src": ["s1"],
+    "wider": ["language", "religion", "work"]
+   },
+   "city": {"look": null, "has": null, "area_km2": null},
+   "standing": [],
+   "events": [
+    {"year": 1102, "what": "The Perumpadappu Swaroopam comes into being.", "src": ["s2"]},
+    {"year": 1150, "what": "In the 12th century: A forerunner of the Kingdom of Kochi exists.", "src": ["s1"]}
+   ],
+   "src": ["s1"]
+  },
+  {
+   "years": [1341, 1499],
+   "title": "Flood ruins Kodungallur and Kochi grows into a trading port",
+   "state": "Kochi rulers",
+   "leaders": null,
+   "known_people": [
+    {"name": "Ma Huan", "title": "Chinese voyager", "years": null, "did": "Wrote of Kochi after visiting with Zheng He's fleet.", "src": ["s1"]},
+    {"name": "Zheng He", "title": "Chinese admiral", "years": null, "did": "Delivered an imperial stone tablet to Kochi.", "src": ["s2"]},
+    {"name": "Niccolò Da Conti", "title": "Italian traveller", "years": null, "did": "Visited Kochi and wrote of it.", "src": ["s2"]}
+   ],
+   "people": {
+    "count": null,
+    "language": "Malayalam",
+    "religion": "Hindu, with Arab merchants, Christians and Jews on the coast",
+    "food": null,
+    "clothes": null,
+    "work": "port trade, lift-net fishing [1]",
+    "money": null,
+    "src": ["s1", "s2"],
+    "wider": ["language", "religion"]
+   },
+   "city": {"look": "Chinese lift nets along the shore.", "has": ["harbour"], "area_km2": null},
+   "standing": ["chinese-fishing-nets"],
+   "events": [
+    {"year": 1341, "what": "Kochi grows as a port after Kodungallur collapses.", "src": ["s2"]},
+    {"year": 1440, "what": "Niccolò da Conti visits.", "src": ["s2"]},
+    {"year": 1450, "what": "In the 15th century: Ming China grants special status to Kochi and its ruler.", "src": ["s2"]},
+    {"year": 1450, "what": "In the 15th century: The Zamorin of Calicut occupies Kochi and installs a king.", "src": ["s2"]}
+   ],
+   "src": ["s1"]
+  },
+  {
+   "years": [1500, 1662],
+   "title": "Portuguese fort, churches and port control",
+   "state": "Kochi Raja with Portugal",
+   "leaders": null,
+   "known_people": [
+    {"name": "Pedro Álvares Cabral", "title": "Portuguese navigator", "years": null, "did": "Founded a European settlement at Kochi.", "src": ["s1"]},
+    {"name": "Francisco de Almeida", "title": "viceroy", "years": null, "did": "Won leave to fortify and build churches.", "src": ["s10"]},
+    {"name": "Francis Xavier", "title": "missionary saint", "years": null, "did": "Arrived and founded a Christian mission.", "src": ["s2"]},
+    {"name": "Vasco da Gama", "title": "viceroy and navigator", "years": null, "did": "Was buried in St. Francis Church.", "src": ["s1"]}
+   ],
+   "people": {
+    "count": null,
+    "language": "Malayalam; Portuguese among the newcomers",
+    "religion": "Hindus, Catholics, Saint Thomas Christians, Muslim Mappilas and Jews",
+    "food": null,
+    "clothes": null,
+    "work": "port trade under Portuguese control",
+    "money": null,
+    "src": ["s1", "s2"],
+    "wider": ["language"]
+   },
+   "city": {"look": null, "has": ["harbour", "fort", "churches"], "area_km2": null},
+   "standing": ["fort-emmanuel", "st-francis-church", "santa-cruz-church", "chinese-fishing-nets"],
+   "events": [
+    {"year": 1500, "what": "Cabral founds a Portuguese settlement.", "src": ["s1"]},
+    {"year": 1503, "what": "War opens between Calicut and Kochi.", "src": ["s2"]},
+    {"year": 1505, "what": "The king allows further fortifications and two churches.", "src": ["s10"]},
+    {"year": 1530, "what": "Francis Xavier founds a mission.", "src": ["s2"]},
+    {"year": 1560, "what": "The Inquisition begins in Portuguese India; hard years for Jews.", "src": ["s2"]}
+   ],
+   "src": ["s1"]
+  },
+  {
+   "years": [1663, 1813],
+   "title": "The Dutch take the fort and set up a municipality",
+   "state": "Dutch",
+   "leaders": null,
+   "known_people": null,
+   "people": {
+    "count": null,
+    "language": "Malayalam",
+    "religion": "Hindus, Christians, Muslims and Jews",
+    "food": null,
+    "clothes": null,
+    "work": "port and merchant trade",
+    "money": null,
+    "src": ["s1"],
+    "wider": ["language"]
+   },
+   "city": {"look": null, "has": null, "area_km2": null},
+   "standing": ["fort-emmanuel", "st-francis-church", "santa-cruz-church", "chinese-fishing-nets"],
+   "events": [
+    {"year": 1663, "what": "The Dutch take over the Portuguese fort.", "src": ["s1"]},
+    {"year": 1664, "what": "The Dutch set up a Fort Kochi municipality.", "src": ["s1"]},
+    {"year": 1752, "what": "A reported miracle makes Vallarpadam a pilgrimage site.", "src": ["s7"]}
+   ],
+   "src": ["s1"]
+  },
+  {
+   "years": [1814, 1865],
+   "title": "Fort Kochi is ceded to Britain; the Maharaja builds at Tripunithura",
+   "state": "Britain, with the Kingdom of Cochin",
+   "leaders": null,
+   "known_people": null,
+   "people": {
+    "count": null,
+    "language": "Malayalam, with English among officials",
+    "religion": "Hindus, Christians, Muslims and Jews",
+    "food": null,
+    "clothes": null,
+    "work": "port trade",
+    "money": null,
+    "src": ["s1"],
+    "wider": ["language"]
+   },
+   "city": {"look": null, "has": null, "area_km2": null},
+   "standing": ["fort-emmanuel", "st-francis-church", "santa-cruz-church", "hill-palace", "chinese-fishing-nets"],
+   "events": [
+    {"year": 1814, "what": "Fort Kochi is ceded to the United Kingdom.", "src": ["s2"]},
+    {"year": 1865, "what": "The Maharaja builds the Hill Palace at Tripunithura.", "src": ["s9"]}
+   ],
+   "src": ["s1"]
+  },
+  {
+   "years": [1866, 1900],
+   "title": "Municipal and town councils; churches reorganised",
+   "state": "British India and Kingdom of Cochin",
+   "leaders": null,
+   "known_people": [{"name": "João Gomes Ferreira", "title": "bishop of Cochin", "years": null, "did": "Led the plan to rebuild Santa Cruz Cathedral.", "src": ["s10"]}],
+   "people": {
+    "count": null,
+    "language": "Malayalam, with English among officials",
+    "religion": "Hindus, Christians, Muslims and Jews",
+    "food": null,
+    "clothes": null,
+    "work": "port trade, fishing",
+    "money": null,
+    "src": ["s1"],
+    "wider": ["language"]
+   },
+   "city": {"look": null, "has": null, "area_km2": null},
+   "standing": ["fort-emmanuel", "st-francis-church", "santa-cruz-church", "hill-palace", "chinese-fishing-nets"],
+   "events": [
+    {"year": 1866, "what": "Fort Kochi is made a municipality.", "src": ["s2"]},
+    {"year": 1876, "what": "Kochi becomes a Syrian Orthodox diocese.", "src": ["s1"]},
+    {"year": 1883, "what": "The first municipal council election is held.", "src": ["s2"]},
+    {"year": 1896, "what": "The Maharaja forms town councils in Mattancherry and Ernakulam.", "src": ["s2"]},
+    {"year": 1896, "what": "The Syro-Malabar Church is freed from Latin administration.", "src": ["s4"]}
+   ],
+   "src": ["s1"]
+  }
+ ],
+ "places": [
+  {
+   "id": "fort-emmanuel",
+   "name": "Fort Emmanuel",
+   "kind": "fort",
+   "years": [1503, 1900],
+   "where": {"text": "Fort Kochi", "near": "center", "metres": 0, "bearing": 0},
+   "size": {"width": null, "depth": null, "height": null, "text": null},
+   "made_of": ["stone", "mortar"],
+   "look": "Portuguese fort on the shore.",
+   "changes": [],
+   "sure": {"level": "partly", "why": "start of Portuguese building given"},
+   "src": ["s1"]
+  },
+  {
+   "id": "st-francis-church",
+   "name": "St. Francis Church",
+   "kind": "church",
+   "years": [1505, 1900],
+   "where": {"text": "Fort Kochi", "near": "center", "metres": 4605, "bearing": 325},
+   "size": {"width": null, "depth": null, "height": null, "text": null},
+   "made_of": ["stone", "mortar"],
+   "look": "Church where Vasco da Gama was first buried.",
+   "changes": [],
+   "sure": {"level": "partly", "why": "approval and year given"},
+   "src": ["s1"]
+  },
+  {
+   "id": "santa-cruz-church",
+   "name": "Santa Cruz Church",
+   "kind": "church",
+   "years": [1505, 1900],
+   "where": {"text": "Fort Kochi", "near": "center", "metres": 4605, "bearing": 325},
+   "size": {"width": null, "depth": null, "height": null, "text": null},
+   "made_of": ["stone", "mortar"],
+   "look": "Portuguese church, later cathedral, demolished by the British.",
+   "changes": [{"year": 1887, "what": "About 1887: A new bishop plans its reconstruction.", "src": ["s10"]}],
+   "sure": {"level": "partly", "why": "demolition year not given"},
+   "src": ["s1"]
+  },
+  {
+   "id": "hill-palace",
+   "name": "Hill Palace",
+   "kind": "palace",
+   "years": [1865, 1900],
+   "where": {"text": "Tripunithura, about 10 km out", "near": "center", "metres": 10877, "bearing": 77},
+   "size": {"width": null, "depth": null, "height": null, "text": null},
+   "made_of": null,
+   "look": "Complex of 49 buildings in traditional style.",
+   "changes": [],
+   "sure": {"level": "documented", "why": "year of building given"},
+   "src": ["s1"]
+  },
+  {
+   "id": "chinese-fishing-nets",
+   "name": "Chinese fishing nets",
+   "kind": "fishing works",
+   "years": [1350, 1900],
+   "where": {"text": "Fort Kochi shore", "near": "center", "metres": 4823, "bearing": 328},
+   "size": {"width": null, "depth": null, "height": 10, "text": null},
+   "made_of": ["wood", "stone weights"],
+   "look": "Shore lift nets on cantilevers, counterweighted.",
+   "changes": [],
+   "sure": {"level": "partly", "why": "introduced in the 14th century"},
+   "src": ["s1"]
+  }
+ ],
+ "open": ["What stood on the site before the great flood?", "How large was the town under the Portuguese?"],
+ "sources": {
+  "s1": {"title": "Kochi (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Kochi"},
+  "s2": {"title": "History of Kochi (Wikipedia)", "url": "https://en.wikipedia.org/wiki/History_of_Kochi"},
+  "s4": {"title": "Syro-Malabar Church (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Syro-Malabar_Church"},
+  "s7": {"title": "National Shrine Basilica of Our Lady of Ransom (Wikipedia)", "url": "https://en.wikipedia.org/wiki/National_Shrine_Basilica_of_Our_Lady_of_Ransom"},
+  "s9": {"title": "Hill Palace, Kochi (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Hill_Palace,_Kochi"},
+  "s10": {"title": "Santa Cruz Cathedral Basilica, Kochi (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Santa_Cruz_Cathedral_Basilica,_Kochi"}
+ }
+}

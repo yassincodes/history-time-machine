@@ -1,0 +1,529 @@
+{
+ "id": "tangier",
+ "name": "Tangier",
+ "at": [35.7767, -5.8039],
+ "years": [-800, 1900],
+ "about": "A port on the Strait of Gibraltar, founded as a Phoenician colony and held in turn by many powers. In the 19th century it was Morocco's city of foreign legations.",
+ "eras": [
+  {
+   "years": [-800, -111],
+   "title": "A Phoenician and Carthaginian port",
+   "state": "Phoenician colony, later Carthage",
+   "leaders": null,
+   "known_people": [
+    {
+     "name": "Hanno the Navigator",
+     "title": "Carthaginian explorer",
+     "years": null,
+     "did": "Tangier was probably involved in his voyages along the West African coast.",
+     "src": ["s1"]
+    }
+   ],
+   "people": {
+    "count": null,
+    "language": "Phoenician and Punic traditions",
+    "religion": null,
+    "food": null,
+    "clothes": null,
+    "work": "Seaport trade; Punic jewellery in Berber tombs points to plentiful trade",
+    "money": null,
+    "src": ["s1"]
+   },
+   "city": {"look": "A trading town on the strait with Berber tombs around it", "has": ["port", "tombs"], "area_km2": null},
+   "standing": [],
+   "events": [{"year": -500, "what": "By the 5th century BC the Carthaginians have made it an important port.", "src": ["s1"]}],
+   "src": ["s1"]
+  },
+  {
+   "years": [-110, 39],
+   "title": "Mauretanian and early Roman town",
+   "state": "Kingdom of Mauretania and Rome",
+   "leaders": null,
+   "known_people": [
+    {"name": "Quintus Sertorius", "title": "Roman commander", "years": null, "did": "Took and held Tingis during his war against Sulla's regime.", "src": ["s1"]},
+    {"name": "Bocchus II", "title": "Mauretanian king", "years": null, "did": "Tingis became a republican free city in his reign.", "src": ["s1"]}
+   ],
+   "people": {
+    "count": null,
+    "language": "Punic script on local coins",
+    "religion": "Canaanite gods such as Baal appear on coins",
+    "food": null,
+    "clothes": null,
+    "work": null,
+    "money": "Bronze coins with Punic script; later coins with heads of Augustus and Agrippa",
+    "src": ["s1"]
+   },
+   "city": {"look": null, "has": ["port"], "area_km2": null},
+   "standing": [],
+   "events": [
+    {"year": -75, "what": "Quintus Sertorius takes Tingis and holds it for several years in the 70s BC.", "src": ["s1"]},
+    {"year": -38, "what": "Tingis is made a free city under Bocchus II.", "src": ["s1"]}
+   ],
+   "src": ["s1"]
+  },
+  {
+   "years": [40, 428],
+   "title": "Roman Tingis, a provincial seat",
+   "state": "Roman Empire",
+   "leaders": [
+    {"name": "Caligula", "title": "Emperor", "years": [37, 41], "did": null, "src": ["s11"]},
+    {"name": "Claudius", "title": "Emperor", "years": [41, 54], "did": null, "src": ["s11"]},
+    {"name": "Nero", "title": "Emperor", "years": [54, 68], "did": null, "src": ["s11"]},
+    {"name": "Galba", "title": "Emperor", "years": [68, 69], "did": null, "src": ["s11"]},
+    {"name": "Vespasian", "title": "Emperor", "years": [69, 79], "did": null, "src": ["s11"]},
+    {"name": "Titus", "title": "Emperor", "years": [79, 81], "did": null, "src": ["s11"]},
+    {"name": "Domitian", "title": "Emperor", "years": [81, 96], "did": null, "src": ["s11"]},
+    {"name": "Nerva", "title": "Emperor", "years": [96, 98], "did": null, "src": ["s11"]},
+    {"name": "Trajan", "title": "Emperor", "years": [98, 117], "did": null, "src": ["s11"]},
+    {"name": "Hadrian", "title": "Emperor", "years": [117, 138], "did": null, "src": ["s11"]},
+    {"name": "Antoninus Pius", "title": "Emperor", "years": [138, 161], "did": null, "src": ["s11"]},
+    {"name": "Marcus Aurelius", "title": "Emperor", "years": [161, 180], "did": null, "src": ["s11"]},
+    {"name": "Commodus", "title": "Emperor", "years": [180, 192], "did": null, "src": ["s11"]},
+    {"name": "Pertinax", "title": "Emperor", "years": [192, 193], "did": null, "src": ["s11"]},
+    {"name": "Septimius Severus", "title": "Emperor", "years": [193, 211], "did": null, "src": ["s11"]},
+    {"name": "Caracalla", "title": "Emperor", "years": [211, 217], "did": null, "src": ["s11"]},
+    {"name": "Macrinus", "title": "Emperor", "years": [217, 218], "did": null, "src": ["s11"]},
+    {"name": "Elagabalus", "title": "Emperor", "years": [218, 222], "did": null, "src": ["s11"]},
+    {"name": "Severus Alexander", "title": "Emperor", "years": [222, 235], "did": null, "src": ["s11"]},
+    {"name": "Maximinus Thrax", "title": "Emperor", "years": [235, 238], "did": null, "src": ["s11"]},
+    {"name": "Gordian III", "title": "Emperor", "years": [238, 244], "did": null, "src": ["s11"]},
+    {"name": "Philip the Arab", "title": "Emperor", "years": [244, 249], "did": null, "src": ["s11"]},
+    {"name": "Decius", "title": "Emperor", "years": [249, 251], "did": null, "src": ["s11"]},
+    {"name": "Trebonianus Gallus", "title": "Emperor", "years": [251, 253], "did": null, "src": ["s11"]},
+    {"name": "Valerian", "title": "Emperor", "years": [253, 260], "did": null, "src": ["s11"]},
+    {"name": "Gallienus", "title": "Emperor", "years": [260, 268], "did": null, "src": ["s11"]},
+    {"name": "Claudius Gothicus", "title": "Emperor", "years": [268, 270], "did": null, "src": ["s11"]},
+    {"name": "Aurelian", "title": "Emperor", "years": [270, 275], "did": null, "src": ["s11"]},
+    {"name": "Tacitus", "title": "Emperor", "years": [275, 276], "did": null, "src": ["s11"]},
+    {"name": "Probus", "title": "Emperor", "years": [276, 282], "did": null, "src": ["s11"]},
+    {"name": "Carus", "title": "Emperor", "years": [282, 283], "did": null, "src": ["s11"]},
+    {"name": "Numerian", "title": "Emperor", "years": [283, 284], "did": null, "src": ["s11"]},
+    {"name": "Carinus", "title": "Emperor", "years": [284, 285], "did": null, "src": ["s11"]},
+    {"name": "Diocletian", "title": "Emperor", "years": [285, 305], "did": null, "src": ["s11"]},
+    {"name": "Constantius Chlorus", "title": "Emperor", "years": [305, 306], "did": null, "src": ["s11"]},
+    {"name": "Galerius", "title": "Emperor", "years": [306, 311], "did": null, "src": ["s11"]},
+    {"name": "Maxentius", "title": "Emperor", "years": [311, 312], "did": null, "src": ["s11"]},
+    {"name": "Constantine the Great", "title": "Emperor", "years": [312, 337], "did": null, "src": ["s11"]},
+    {"name": "Constantine II", "title": "Emperor", "years": [337, 340], "did": null, "src": ["s11"]},
+    {"name": "Constans", "title": "Emperor", "years": [340, 350], "did": null, "src": ["s11"]},
+    {"name": "Constantius II", "title": "Emperor", "years": [350, 361], "did": null, "src": ["s11"]},
+    {"name": "Julian", "title": "Emperor", "years": [361, 363], "did": null, "src": ["s11"]},
+    {"name": "Jovian", "title": "Emperor", "years": [363, 364], "did": null, "src": ["s11"]},
+    {"name": "Valentinian I", "title": "Emperor", "years": [364, 375], "did": null, "src": ["s11"]},
+    {"name": "Valens", "title": "Emperor", "years": [375, 378], "did": null, "src": ["s11"]},
+    {"name": "Gratian", "title": "Emperor", "years": [378, 383], "did": null, "src": ["s11"]},
+    {"name": "Valentinian II", "title": "Emperor", "years": [383, 392], "did": null, "src": ["s11"]},
+    {"name": "Theodosius I", "title": "Emperor", "years": [392, 395], "did": null, "src": ["s11"]},
+    {"name": "Honorius", "title": "Emperor", "years": [395, 423], "did": null, "src": ["s11"]},
+    {"name": "Valentinian III", "title": "Emperor", "years": [424, 435], "did": null, "src": ["s11"]}
+   ],
+   "known_people": [
+    {"name": "Saint Marcellus", "title": "martyr", "years": null, "did": "Executed at Tingis in 298.", "src": ["s1"]},
+    {"name": "Saint Cassian", "title": "martyr", "years": null, "did": "Executed at Tingis in 298.", "src": ["s1"]}
+   ],
+   "people": {
+    "count": null,
+    "language": null,
+    "religion": "Roman cults and Christianity; Christians were persecuted about 298",
+    "food": null,
+    "clothes": null,
+    "work": null,
+    "money": "Roman coins with Latin legends and an image of Baal",
+    "src": ["s1"]
+   },
+   "city": {"look": "The largest town of its province, much developed in the 4th century", "has": ["port", "church", "temple"], "area_km2": null},
+   "standing": [],
+   "events": [
+    {"year": 291, "what": "Under Diocletian's reforms Tingis becomes the seat of a count and of the governor of Tingitana.", "src": ["s1"]},
+    {"year": 298, "what": "Marcellus and Cassian are beheaded here as Christians.", "src": ["s1"]}
+   ],
+   "src": ["s1"]
+  },
+  {
+   "years": [429, 706],
+   "title": "Vandals, Byzantines and Visigoths",
+   "state": "Vandals, Byzantine Empire, then Visigothic pressure",
+   "leaders": null,
+   "known_people": [
+    {"name": "Gaiseric", "title": "Vandal king", "years": null, "did": "Led the Vandals who occupied Tingis in 429.", "src": ["s1"]},
+    {"name": "Belisarius", "title": "Byzantine general", "years": null, "did": "Reconquered Tingis in 533.", "src": ["s1"]},
+    {"name": "Count Boniface", "title": "Roman commander", "years": null, "did": "Probably invited the Vandals into North Africa.", "src": ["s1"]}
+   ],
+   "people": {"count": null, "language": null, "religion": "Christianity", "food": null, "clothes": null, "work": null, "money": null, "src": ["s1"]},
+   "city": {"look": null, "has": ["port"], "area_km2": null},
+   "standing": [],
+   "events": [
+    {"year": 429, "what": "Gaiseric's Vandals cross into North Africa and occupy Tingis.", "src": ["s1"]},
+    {"year": 533, "what": "Belisarius retakes Tingis for Justinian.", "src": ["s1"]},
+    {"year": 618, "what": "Byzantine control probably yields to Visigothic Spain about this time.", "src": ["s1"]}
+   ],
+   "src": ["s1"]
+  },
+  {
+   "years": [707, 1076],
+   "title": "Conquest, revolt and rival dynasties",
+   "state": "Umayyads, Berber rebels, Idrisids and Cordoba",
+   "leaders": [
+    {"name": "Al-Walid I", "title": "Caliph", "years": [705, 715], "did": null, "src": ["s12"]},
+    {"name": "Sulayman ibn Abd al-Malik", "title": "Caliph", "years": [715, 717], "did": null, "src": ["s12"]},
+    {"name": "Umar II", "title": "Caliph", "years": [717, 720], "did": null, "src": ["s12"]},
+    {"name": "Yazid II", "title": "Caliph", "years": [720, 724], "did": null, "src": ["s12"]},
+    {"name": "Hisham ibn Abd al-Malik", "title": "Caliph", "years": [724, 743], "did": null, "src": ["s12"]},
+    {"name": "Idris Ibn Abdallah", "title": "Sultan", "years": [788, 791], "did": null, "src": ["s13"]},
+    {"name": "Muhammad ibn Idris", "title": "Sultan", "years": [828, 836], "did": null, "src": ["s13"]},
+    {"name": "Ali ibn Muhammad", "title": "Sultan", "years": [836, 848], "did": null, "src": ["s13"]},
+    {"name": "Yahya ibn Muhammad", "title": "Sultan", "years": [848, 864], "did": null, "src": ["s13"]},
+    {"name": "Yahya ibn Yahya", "title": "Sultan", "years": [864, 874], "did": null, "src": ["s13"]},
+    {"name": "Ali ibn Umar", "title": "Sultan", "years": [874, 883], "did": null, "src": ["s13"]},
+    {"name": "Yahya ibn Al-Qassim", "title": "Sultan", "years": [883, 904], "did": null, "src": ["s13"]},
+    {"name": "Yahya ibn Idris ibn Umar", "title": "Sultan", "years": [904, 917], "did": null, "src": ["s13"]},
+    {"name": "Al Qasim Guennoun", "title": "Sultan", "years": [938, 948], "did": null, "src": ["s13"]},
+    {"name": "Abu l-Aish Ahmad", "title": "Sultan", "years": [948, 954], "did": null, "src": ["s13"]},
+    {"name": "Al-Hasan ibn Kannun", "title": "Sultan", "years": [954, 974], "did": null, "src": ["s13"]},
+    {"name": "Abu Bakr ibn Umar", "title": "Emir", "years": [1060, 1087], "did": null, "src": ["s14"]}
+   ],
+   "known_people": [
+    {"name": "Musa bin Nusayr", "title": "Umayyad general and governor", "years": null, "did": "His forces besieged and took Tangier between 707 and 711.", "src": ["s1"]},
+    {"name": "Maysara al-Matghari", "title": "Berber rebel leader", "years": null, "did": "Led the seizure of Tangier in 740.", "src": ["s1"]},
+    {"name": "Idris", "title": "refugee and founder of the Idrisid line", "years": null, "did": "Arrived at Tangier and later took it.", "src": ["s1"]},
+    {"name": "Ali ibn Hammud", "title": "Cordoba's governor of Ceuta", "years": null, "did": "Took Tangier and then claimed the caliphate in 1016.", "src": ["s1"]}
+   ],
+   "people": {
+    "count": null,
+    "language": null,
+    "religion": "Islam spread widely among Berbers; a Kharijite movement inspired the revolt of 740",
+    "food": null,
+    "clothes": null,
+    "work": "Slaving and lambskins were levied as tax in the early period",
+    "money": "Taxes around Tangier were paid largely in slaves or lambskins",
+    "src": ["s1"]
+   },
+   "city": {"look": null, "has": ["port", "walls"], "area_km2": null},
+   "standing": [],
+   "events": [
+    {"year": 711, "what": "Tangier falls to Musa bin Nusayr's forces between 707 and 711.", "src": ["s1"]},
+    {"year": 740, "what": "Berbers under Maysara al-Matghari seize Tangier.", "src": ["s1"]},
+    {"year": 790, "what": "Idris takes Tangier about this time.", "src": ["s1"]},
+    {"year": 949, "what": "Maghrawa Berbers backed by Cordoba take Tangier.", "src": ["s1"]}
+   ],
+   "src": ["s1"]
+  },
+  {
+   "years": [1077, 1470],
+   "title": "Under the great Moroccan dynasties",
+   "state": "Almoravids, Almohads, a local chief and Marinids",
+   "leaders": [
+    {"name": "Abu Bakr ibn Umar", "title": "Emir", "years": [1060, 1087], "did": null, "src": ["s14"]},
+    {"name": "Youssef ibn Tashfin", "title": "Emir", "years": [1087, 1106], "did": null, "src": ["s14"]},
+    {"name": "Ali ibn Yusuf", "title": "Emir", "years": [1106, 1143], "did": null, "src": ["s14"]},
+    {"name": "Tashfin ibn Ali", "title": "Emir", "years": [1143, 1145], "did": null, "src": ["s14"]},
+    {"name": "Ibrahim ibn Tashfin", "title": "Emir", "years": [1146, 1147], "did": null, "src": ["s14"]},
+    {"name": "Abd al-Mu'min", "title": "Caliph", "years": [1147, 1163], "did": null, "src": ["s15"]},
+    {"name": "Abu Yaqub Yusuf I", "title": "Caliph", "years": [1163, 1184], "did": null, "src": ["s15"]},
+    {"name": "Abu Yusuf Yaqub al-Mansur", "title": "Caliph", "years": [1184, 1199], "did": null, "src": ["s15"]},
+    {"name": "Muhammad al-Nasir", "title": "Caliph", "years": [1199, 1213], "did": null, "src": ["s15"]},
+    {"name": "Yusuf II al-Mustansir", "title": "Caliph", "years": [1213, 1224], "did": null, "src": ["s15"]},
+    {"name": "Abdallah al-Adil", "title": "Caliph", "years": [1224, 1227], "did": null, "src": ["s15"]},
+    {"name": "Yahya, Almohad Caliph", "title": "Caliph", "years": [1227, 1229], "did": null, "src": ["s15"]},
+    {"name": "Idris al-Ma'mun", "title": "Caliph", "years": [1229, 1232], "did": null, "src": ["s15"]},
+    {"name": "Abd al-Wahid II", "title": "Caliph", "years": [1232, 1242], "did": null, "src": ["s15"]},
+    {"name": "Abu al-Hasan as-Said al-Mutadid", "title": "Caliph", "years": [1242, 1248], "did": null, "src": ["s15"]},
+    {"name": "Abu Yahya ibn Abd al-Haqq", "title": "Sultan", "years": [1244, 1258], "did": null, "src": ["s16"]},
+    {"name": "Abu Hafs Umar al-Murtada", "title": "Caliph", "years": [1248, 1266], "did": null, "src": ["s15"]},
+    {"name": "Abu Yusuf Yaqub ibn Abd Al-Haqq", "title": "Sultan", "years": [1259, 1286], "did": null, "src": ["s16"]},
+    {"name": "Idris II", "title": "Caliph", "years": [1266, 1269], "did": null, "src": ["s15"]},
+    {"name": "Abu Yaqub Yusuf an-Nasr", "title": "Sultan", "years": [1286, 1307], "did": null, "src": ["s16"]},
+    {"name": "Abu Thabit Amir", "title": "Sultan", "years": [1307, 1308], "did": null, "src": ["s16"]},
+    {"name": "Abu al-Rabi Sulayman", "title": "Sultan", "years": [1308, 1310], "did": null, "src": ["s16"]},
+    {"name": "Abu Sa'id Uthman II", "title": "Sultan", "years": [1310, 1331], "did": null, "src": ["s16"]},
+    {"name": "Abu al-Hasan Ali ibn Uthman", "title": "Sultan", "years": [1331, 1348], "did": null, "src": ["s16"]},
+    {"name": "Abu Inan Faris", "title": "Sultan", "years": [1348, 1358], "did": null, "src": ["s16"]},
+    {"name": "Abu Bakr ibn Faris", "title": "Sultan", "years": [1358, 1359], "did": null, "src": ["s16"]},
+    {"name": "Abu al-Salim al-Marini", "title": "Sultan", "years": [1359, 1361], "did": null, "src": ["s16"]},
+    {"name": "Tashfin ibn Ali", "title": "Sultan", "years": [1361, 1362], "did": null, "src": ["s16"]},
+    {"name": "Muhammad ben Yaqub", "title": "Sultan", "years": [1362, 1366], "did": null, "src": ["s16"]},
+    {"name": "Abu Faris Abdul Aziz I al-Marini", "title": "Sultan", "years": [1366, 1372], "did": null, "src": ["s16"]},
+    {"name": "Muhammad III ibn Abd al-Aziz", "title": "Sultan", "years": [1372, 1374], "did": null, "src": ["s16"]},
+    {"name": "Ahmad ibn Ibrahim, al-Mustansir", "title": "Sultan", "years": [1374, 1384], "did": null, "src": ["s16"]},
+    {"name": "Musa ibn Faris al-Mutawakkil", "title": "Sultan", "years": [1384, 1386], "did": null, "src": ["s16"]},
+    {"name": "Abu Zayyan Muhammad V ibn Ali", "title": "Sultan", "years": [1386, 1387], "did": null, "src": ["s16"]},
+    {"name": "Ahmad ibn Ibrahim, al-Mustansir", "title": "Sultan", "years": [1387, 1393], "did": null, "src": ["s16"]},
+    {"name": "Abu Faris Abd al-Aziz ben Ahmad", "title": "Sultan", "years": [1393, 1396], "did": null, "src": ["s16"]},
+    {"name": "Abdallah ibn Ahmad II", "title": "Sultan", "years": [1396, 1398], "did": null, "src": ["s16"]},
+    {"name": "Abu Said Uthman III", "title": "Sultan", "years": [1398, 1420], "did": null, "src": ["s16"]},
+    {"name": "Abd al-Haqq II", "title": "Sultan", "years": [1420, 1465], "did": null, "src": ["s16"]}
+   ],
+   "known_people": [
+    {
+     "name": "Ibn Battuta",
+     "title": "scholar and traveller",
+     "years": [1304, 1378],
+     "did": "Born in Tangier; left at 20 for the pilgrimage and travelled widely.",
+     "src": ["s1"]
+    },
+    {"name": "Yusuf ibn Tashfin", "title": "Almoravid ruler", "years": null, "did": "Captured Tangier in 1077.", "src": ["s1"]},
+    {
+     "name": "Yusuf ibn Muhammad",
+     "title": "local chief",
+     "years": null,
+     "did": "Gave the city's allegiance to the Hafsids and then the Abbasids before being killed.",
+     "src": ["s1"]
+    },
+    {"name": "Abu Yusuf Yaqub", "title": "Marinid sultan", "years": null, "did": "Besieged the city and won its allegiance in 1274.", "src": ["s1"]}
+   ],
+   "people": {"count": null, "language": null, "religion": "Islam", "food": null, "clothes": null, "work": null, "money": null, "src": ["s1", "s2"]},
+   "city": {"look": "A walled port with a citadel on the strait", "has": ["port", "walls", "citadel"], "area_km2": null},
+   "standing": [],
+   "events": [
+    {"year": 1077, "what": "Yusuf ibn Tashfin captures Tangier for the Almoravids.", "src": ["s1"]},
+    {"year": 1274, "what": "Abu Yusuf Yaqub forces the city's allegiance after a three-month siege.", "src": ["s1"]},
+    {"year": 1304, "what": "The traveller Ibn Battuta is born in the city.", "src": ["s2", "s1"]},
+    {"year": 1437, "what": "A Portuguese attack on the citadel is defeated.", "src": ["s2", "s1"]}
+   ],
+   "src": ["s1", "s2"]
+  },
+  {
+   "years": [1471, 1660],
+   "title": "Portuguese Tangier",
+   "state": "Portugal (under the Spanish crown part of the time)",
+   "leaders": null,
+   "known_people": null,
+   "people": {
+    "count": null,
+    "language": null,
+    "religion": "Catholic Christianity, with a cathedral and Franciscan and Dominican houses",
+    "food": null,
+    "clothes": null,
+    "work": null,
+    "money": null,
+    "src": ["s1", "s2"]
+   },
+   "city": {"look": "European-style houses, chapels, monasteries and a cathedral inside the walls", "has": ["walls", "church", "monastery", "port"], "area_km2": null},
+   "standing": [],
+   "events": [
+    {"year": 1471, "what": "The Portuguese occupy the city after its garrison flees.", "src": ["s1"]},
+    {"year": 1508, "what": "The first of several unsuccessful Wattasid attacks.", "src": ["s1"]},
+    {"year": 1580, "what": "The city passes under Spanish control with the rest of Portugal's lands.", "src": ["s2"]}
+   ],
+   "src": ["s1", "s2"]
+  },
+  {
+   "years": [1661, 1683],
+   "title": "English Tangier",
+   "state": "Kingdom of England",
+   "leaders": null,
+   "known_people": [
+    {
+     "name": "Khadir Ghailan",
+     "title": "Moroccan war leader",
+     "years": null,
+     "did": "Fought the English garrison and was later bound by a treaty until 1673.",
+     "src": ["s1"]
+    },
+    {
+     "name": "Samuel Pepys",
+     "title": "English official and diarist",
+     "years": null,
+     "did": "Gained from the mole works and came with the force that destroyed the town.",
+     "src": ["s1"]
+    },
+    {"name": "Governor Kirke", "title": "English governor", "years": null, "did": "Governed the garrison town near its end.", "src": ["s1"]},
+    {"name": "Lord Dartmouth", "title": "English commander", "years": null, "did": "Led the demolition of town and port.", "src": ["s1"]},
+    {"name": "Roger Elliott", "title": "later first British governor of Gibraltar", "years": [1665, 1714], "did": "Born in English Tangier.", "src": ["s1"]},
+    {"name": "Alexander Spotswood", "title": "later lieutenant governor of Virginia", "years": [1676, 1740], "did": "Born in English Tangier.", "src": ["s1"]}
+   ],
+   "people": {
+    "count": null,
+    "language": "English among the garrison",
+    "religion": "Protestant English rule; religious orders were expropriated and Jews driven out",
+    "food": null,
+    "clothes": null,
+    "work": "Soldiering and harbour works; in 1680 about 700 townspeople besides a thousand-man garrison",
+    "money": "The garrison's pay ran two years late in 1677",
+    "src": ["s1", "s2"]
+   },
+   "city": {"look": "A garrison town with forts and a long stone mole under construction", "has": ["walls", "port", "mole", "forts"], "area_km2": null},
+   "standing": ["english-mole"],
+   "events": [
+    {"year": 1661, "what": "Tangier passes to England with Catherine of Braganza's dowry.", "src": ["s2", "s1"]},
+    {"year": 1664, "what": "The Earl of Teviot and about 470 soldiers are killed in an ambush.", "src": ["s1"]},
+    {"year": 1680, "what": "A long siege by Moulay Ismail fails, but Parliament gives up on the colony.", "src": ["s1"]},
+    {"year": 1683, "what": "The English start wrecking the town and harbour before leaving.", "src": ["s1"]}
+   ],
+   "src": ["s1", "s2"]
+  },
+  {
+   "years": [1684, 1900],
+   "title": "Back under Moroccan rule; a city of consuls",
+   "state": "Alaouite Morocco",
+   "leaders": [
+    {"name": "Ismail Ibn Sharif", "title": "Sultan", "years": [1672, 1727], "did": null, "src": ["s17"]},
+    {"name": "Abu'l Abbas Ahmad of Morocco", "title": "Sultan", "years": [1727, 1729], "did": null, "src": ["s17"]},
+    {"name": "Abdallah of Morocco", "title": "Sultan", "years": [1729, 1734], "did": null, "src": ["s17"]},
+    {"name": "Ali of Morocco", "title": "Sultan", "years": [1734, 1736], "did": null, "src": ["s17"]},
+    {"name": "Mohammed II of Morocco", "title": "Sultan", "years": [1736, 1738], "did": null, "src": ["s17"]},
+    {"name": "Al-Mostadi of Morocco", "title": "Sultan", "years": [1738, 1740], "did": null, "src": ["s17"]},
+    {"name": "Abdallah of Morocco", "title": "Sultan", "years": [1740, 1742], "did": null, "src": ["s17"]},
+    {"name": "Al-Mostadi of Morocco", "title": "Sultan", "years": [1742, 1743], "did": null, "src": ["s17"]},
+    {"name": "Abdallah of Morocco", "title": "Sultan", "years": [1743, 1747], "did": null, "src": ["s17"]},
+    {"name": "Al-Mostadi of Morocco", "title": "Sultan", "years": [1747, 1748], "did": null, "src": ["s17"]},
+    {"name": "Abdallah of Morocco", "title": "Sultan", "years": [1748, 1757], "did": null, "src": ["s17"]},
+    {"name": "Mohammed ben Abdallah", "title": "Sultan", "years": [1757, 1790], "did": null, "src": ["s17"]},
+    {"name": "Yazid of Morocco", "title": "Sultan", "years": [1790, 1792], "did": null, "src": ["s17"]},
+    {"name": "Slimane of Morocco", "title": "Sultan", "years": [1792, 1822], "did": null, "src": ["s17"]},
+    {"name": "Abd al-Rahman of Morocco", "title": "Sultan", "years": [1822, 1859], "did": null, "src": ["s17"]},
+    {"name": "Muhammad IV of Morocco", "title": "Sultan", "years": [1859, 1873], "did": null, "src": ["s17"]},
+    {"name": "Hassan I of Morocco", "title": "Sultan", "years": [1873, 1894], "did": null, "src": ["s17"]},
+    {"name": "Abdelaziz of Morocco", "title": "Sultan", "years": [1894, 1900], "did": null, "src": ["s17"]}
+   ],
+   "known_people": [
+    {"name": "Ali ibn Abdallah Errifi", "title": "governor", "years": null, "did": "Built the kasbah mosque and founded the new Great Mosque.", "src": ["s4", "s5"]},
+    {"name": "Moulay Slimane", "title": "sultan", "years": null, "did": "Ordered the Great Mosque completely rebuilt in 1815.", "src": ["s5"]},
+    {"name": "Eugene Delacroix", "title": "French painter", "years": null, "did": "Came in 1832 and sketched and painted constantly.", "src": ["s1"]},
+    {"name": "Jose Maria Lerchundi", "title": "Spanish Franciscan", "years": null, "did": "Built up the Franciscan mission, a church and a hospital.", "src": ["s8"]},
+    {"name": "Emily Keene", "title": "British-born Sherifa of Wazzan", "years": [1849, 1944], "did": "Introduced the smallpox vaccine to Morocco.", "src": ["s9"]},
+    {"name": "Hassan I", "title": "sultan", "years": null, "did": "Stayed in the kasbah palace in 1889.", "src": ["s3"]}
+   ],
+   "people": {
+    "count": null,
+    "language": null,
+    "religion": "Islam, with Jewish and Christian communities",
+    "food": null,
+    "clothes": null,
+    "work": "Trade, diplomacy and crafts",
+    "money": null,
+    "src": ["s1", "s4", "s7"]
+   },
+   "city": {
+    "look": "A walled medina with a kasbah on the height, mosques, legations and a Spanish church",
+    "has": ["walls", "medina", "kasbah", "mosque", "church", "synagogue", "port"],
+    "area_km2": null
+   },
+   "standing": ["kasbah-palace", "kasbah-mosque", "grand-mosque", "immaculate-conception-church", "beit-yehuda-synagogue", "american-legation"],
+   "events": [
+    {"year": 1684, "what": "Moroccan forces occupy the city and the kasbah is rebuilt.", "src": ["s1", "s4"]},
+    {"year": 1790, "what": "Spain attacks the city.", "src": ["s1"]},
+    {"year": 1821, "what": "Moulay Suliman grants a building to the United States.", "src": ["s1"]},
+    {"year": 1844, "what": "The French under the Prince of Joinville bombard Tangier.", "src": ["s1"]},
+    {"year": 1880, "what": "A Spanish Catholic church is begun in the medina.", "src": ["s7"]}
+   ],
+   "src": ["s1", "s4", "s7"]
+  }
+ ],
+ "places": [
+  {
+   "id": "kasbah-palace",
+   "name": "Kasbah Palace",
+   "kind": "palace",
+   "years": [1700, 1900],
+   "where": {"text": "On a high point of the Kasbah", "near": "center", "metres": 1548, "bearing": 329},
+   "size": {"width": null, "depth": null, "height": null, "text": "not given"},
+   "made_of": ["wood", "marble"],
+   "look": "Two courtyards with wooden ceilings, marble fountains and arabesques",
+   "changes": [],
+   "sure": {"level": "documented", "why": "Built in the early 18th century under Moulay Ismail; the start year 1700 is an estimate"},
+   "src": ["s3"]
+  },
+  {
+   "id": "kasbah-mosque",
+   "name": "Kasbah Mosque",
+   "kind": "mosque",
+   "years": [1684, 1900],
+   "where": {"text": "In the Kasbah, near the palace", "near": "center", "metres": 1486, "bearing": 329},
+   "size": {"width": null, "depth": null, "height": null, "text": "one minaret"},
+   "made_of": null,
+   "look": "White walls and rows of white arches",
+   "changes": [{"year": 1859, "what": "Prayer hall expanded between 1859 and 1873", "src": ["s4"]}, {"year": 1889, "what": "Restored for the sultan's visit", "src": ["s4"]}],
+   "sure": {"level": "documented", "why": "Built after 1684, late 17th century, under Moulay Ismail"},
+   "src": ["s4"]
+  },
+  {
+   "id": "grand-mosque",
+   "name": "Grand Mosque of Tangier",
+   "kind": "mosque",
+   "years": [1684, 1900],
+   "where": {"text": "In the medina", "near": "center", "metres": 1107, "bearing": 333},
+   "size": {"width": null, "depth": null, "height": null, "text": "not given"},
+   "made_of": null,
+   "look": "An Alaouite mosque on a site used for worship since antiquity",
+   "changes": [{"year": 1817, "what": "Completely rebuilt, finished 1817-1818", "src": ["s5"]}],
+   "sure": {"level": "documented", "why": "Founded 1684; present building 1817-1818"},
+   "src": ["s5"]
+  },
+  {
+   "id": "english-mole",
+   "name": "English mole",
+   "kind": "harbour wall",
+   "years": [1663, 1683],
+   "where": {"text": "In the harbour", "near": null, "metres": null, "bearing": null},
+   "size": {"width": 438, "depth": null, "height": null, "text": "Reached about 438 m (1436 ft) in length"},
+   "made_of": ["stone"],
+   "look": "A long stone breakwater built by the English",
+   "changes": [],
+   "sure": {"level": "partly", "why": "Destroyed by the English before leaving; start year approximate"},
+   "src": ["s1"]
+  },
+  {
+   "id": "immaculate-conception-church",
+   "name": "Church of the Immaculate Conception (La Purisima)",
+   "kind": "church",
+   "years": [1881, 1900],
+   "where": {"text": "In the medina, on the former Swedish legation ground", "near": "center", "metres": 1171, "bearing": 325},
+   "size": {"width": null, "depth": null, "height": null, "text": "not given"},
+   "made_of": null,
+   "look": "A Spanish Catholic church; its clock tower was added in 1892-1893",
+   "changes": [{"year": 1892, "what": "Clock tower with a spire added", "src": ["s7"]}],
+   "sure": {"level": "documented", "why": "Built 1880-1881"},
+   "src": ["s7"]
+  },
+  {
+   "id": "beit-yehuda-synagogue",
+   "name": "Beit Yehuda Synagogue",
+   "kind": "synagogue",
+   "years": [1890, 1900],
+   "where": {"text": "Just north of Beni Idder, across rue Es-Siaghine", "near": "center", "metres": 1185, "bearing": 326},
+   "size": {"width": null, "depth": null, "height": null, "text": "not given"},
+   "made_of": null,
+   "look": "A synagogue in the medina",
+   "changes": [],
+   "sure": {"level": "documented", "why": "Completed 1890"},
+   "src": ["s10"]
+  },
+  {
+   "id": "american-legation",
+   "name": "American Legation building",
+   "kind": "legation",
+   "years": [1821, 1900],
+   "where": {"text": "In the old city", "near": null, "metres": null, "bearing": null},
+   "size": {"width": null, "depth": null, "height": null, "text": "not given"},
+   "made_of": null,
+   "look": "A house given by the sultan to the United States as consulate",
+   "changes": [],
+   "sure": {"level": "documented", "why": "Granted in 1821"},
+   "src": ["s1"]
+  }
+ ],
+ "open": [
+  "What was the size of the Great Mosque and the kasbah palace?",
+  "How large was the city under the Romans?",
+  "What became of the townspeople when Portugal occupied the city in 1471?"
+ ],
+ "sources": {
+  "s1": {"title": "Tangier (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Tangier"},
+  "s2": {"title": "Timeline of Tangier (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Timeline_of_Tangier"},
+  "s3": {"title": "Kasbah Palace, Tangier (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Kasbah_Palace,_Tangier"},
+  "s4": {"title": "Kasbah Mosque, Tangier (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Kasbah_Mosque,_Tangier"},
+  "s5": {"title": "Grand Mosque of Tangier (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Grand_Mosque_of_Tangier"},
+  "s7": {"title": "Church of the Immaculate Conception (Tangier) (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Church_of_the_Immaculate_Conception_(Tangier)"},
+  "s8": {"title": "Roman Catholic Cathedral of Tangier (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Roman_Catholic_Cathedral_of_Tangier"},
+  "s9": {"title": "St Andrew's Church, Tangier (Wikipedia)", "url": "https://en.wikipedia.org/wiki/St_Andrew's_Church,_Tangier"},
+  "s10": {"title": "Beit Yehuda Synagogue (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Beit_Yehuda_Synagogue"},
+  "s11": {"title": "Rulers: Roman Empire", "url": "https://www.wikidata.org/wiki/Q2277"},
+  "s12": {"title": "Rulers: Umayyad Caliphate", "url": "https://www.wikidata.org/wiki/Q8575586"},
+  "s13": {"title": "Rulers: Idrisid Dynasty", "url": "https://www.wikidata.org/wiki/Q431575"},
+  "s14": {"title": "Rulers: Almoravid Empire", "url": "https://www.wikidata.org/wiki/Q75613"},
+  "s15": {"title": "Rulers: Almohad Caliphate", "url": "https://www.wikidata.org/wiki/Q199688"},
+  "s16": {"title": "Rulers: Marinid Sultanate", "url": "https://www.wikidata.org/wiki/Q582861"},
+  "s17": {"title": "Rulers: Alaouite Sultanate of Morocco", "url": "https://www.wikidata.org/wiki/Q14566713"}
+ }
+}

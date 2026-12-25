@@ -1,0 +1,206 @@
+{
+ "id": "bagan",
+ "name": "Bagan",
+ "at": [21.17, 94.86],
+ "years": [850, 1900],
+ "about": "Capital of the first great kingdom of Burma, on a bend of the Irrawaddy. Thousands of brick temples and domes stand spread over a dry plain.",
+ "eras": [
+  {
+   "years": [850, 1043],
+   "title": "Founded on the river",
+   "state": "Kings of Bagan",
+   "leaders": null,
+   "people": {
+    "count": null,
+    "language": null,
+    "religion": null,
+    "food": "rice, with pulses, sesame and millet",
+    "clothes": null,
+    "work": null,
+    "money": null,
+    "src": ["s11"],
+    "wider": ["food"]
+   },
+   "city": {"look": "A small settlement. The main brick wall goes up only about 1020; anything earlier was of mud or wood", "has": ["walls"], "area_km2": null},
+   "standing": ["walls-and-tharabha-gate"],
+   "known_people": null,
+   "src": ["s1", "s7"]
+  },
+  {
+   "years": [1044, 1287],
+   "title": "Capital of an empire",
+   "state": "Bagan Empire",
+   "leaders": [
+    {"name": "Anawrahta", "title": "king", "years": [1044, 1077], "did": "founder of the empire", "src": ["s5", "s6"]},
+    {"name": "Kyansittha", "title": "king", "years": [1084, 1112], "did": "builds the Ananda Temple", "src": ["s2", "s5"]},
+    {
+     "name": "Sithu I",
+     "title": "king",
+     "years": [1144, 1150],
+     "years_are": "seen in the source, not the whole reign",
+     "did": "builds the Thatbyinnyu Temple",
+     "src": ["s4"]
+    },
+    {"name": "Narathu", "title": "king", "years": [1167, 1170], "did": "builds the Dhammayangyi Temple", "src": ["s3"]}
+   ],
+   "people": {
+    "count": null,
+    "language": null,
+    "religion": "Buddhism, with Hindu schools and local spirits",
+    "food": "rice, with pulses, sesame and millet",
+    "clothes": "mostly cotton, with imported silk, satin and velvet for the rich",
+    "work": "brick making, metal, wood carving, pottery",
+    "money": null,
+    "src": ["s1", "s10", "s11"],
+    "wider": ["clothes", "food"]
+   },
+   "city": {
+    "look": "A walled core of 140 hectares and a strip of about 9 km of temples along the east bank. Building reaches its peak in the 13th century",
+    "has": ["walls", "temples"],
+    "area_km2": 1.4
+   },
+   "standing": ["ananda-temple", "thatbyinnyu-temple", "dhammayangyi-temple", "shwesandaw-pagoda", "shwezigon-pagoda", "walls-and-tharabha-gate"],
+   "known_people": [{"name": "Shin Arahan", "title": "monk", "years": [1034, 1115], "did": "makes Theravada the teaching of the court", "src": ["s9"]}],
+   "src": ["s1", "s8"]
+  },
+  {
+   "years": [1288, 1450],
+   "title": "After the empire",
+   "state": "Myinsaing and later kingdoms",
+   "leaders": null,
+   "people": {
+    "count": null,
+    "language": null,
+    "religion": null,
+    "food": "rice, with pulses, sesame and millet",
+    "clothes": null,
+    "work": null,
+    "money": null,
+    "src": ["s11"],
+    "wider": ["food"]
+   },
+   "city": {"look": "No longer the capital, but some new temples still go up", "has": ["temples"], "area_km2": null},
+   "standing": ["ananda-temple", "thatbyinnyu-temple", "dhammayangyi-temple", "shwesandaw-pagoda", "shwezigon-pagoda", "walls-and-tharabha-gate"],
+   "known_people": null,
+   "src": ["s1"]
+  },
+  {
+   "years": [1451, 1900],
+   "title": "Plain of old temples",
+   "state": "later Burmese kingdoms, then the British",
+   "leaders": null,
+   "people": {
+    "count": null,
+    "language": null,
+    "religion": null,
+    "food": "rice with curries, soup and vegetables, and pickled tea leaves",
+    "clothes": null,
+    "work": null,
+    "money": null,
+    "src": ["s12"],
+    "wider": ["food"]
+   },
+   "city": {
+    "look": "Fewer than 200 temples are built in five centuries. Old ones are plastered over again between 1752 and 1885, often not like the originals",
+    "has": ["temples"],
+    "area_km2": null
+   },
+   "standing": ["ananda-temple", "thatbyinnyu-temple", "dhammayangyi-temple", "shwesandaw-pagoda", "shwezigon-pagoda", "walls-and-tharabha-gate"],
+   "known_people": null,
+   "src": ["s1"]
+  }
+ ],
+ "places": [
+  {
+   "id": "ananda-temple",
+   "name": "Ananda Temple",
+   "kind": "temple",
+   "years": [1090, 1900],
+   "where": {"text": "just outside the walled core", "near": null, "metres": null, "bearing": null},
+   "size": {"width": 53, "depth": 53, "height": 51, "wall.height": 12, "text": "central square of 53 m; 51 m high; outer walls about 12 m high; about 88 m from end to end"},
+   "made_of": null,
+   "look": "A white temple shaped like a cross, with stepped terraces and a tower like those of India",
+   "sure": {"level": "partly", "why": "It stands. Books disagree on whether it was built about 1090 or 1105"},
+   "src": ["s2"]
+  },
+  {
+   "id": "thatbyinnyu-temple",
+   "name": "Thatbyinnyu Temple",
+   "kind": "temple",
+   "years": [1151, 1900],
+   "where": {"text": "inside the southeast corner of the old wall", "near": null, "metres": null, "bearing": null},
+   "size": {"width": null, "depth": null, "height": 61.3, "text": "61.3 m high, 66 m with its spire"},
+   "made_of": ["brick", "stucco"],
+   "look": "Five-storey brick temple covered in white stucco, with a tower on top and an entry hall of 7.3 by 11.6 m on the east",
+   "sure": {"level": "documented", "why": "Still standing"},
+   "src": ["s4"]
+  },
+  {
+   "id": "dhammayangyi-temple",
+   "name": "Dhammayangyi Temple",
+   "kind": "temple",
+   "years": [1170, 1900],
+   "where": {"text": "in the plain outside the wall", "near": null, "metres": null, "bearing": null},
+   "size": {"width": null, "depth": null, "height": null},
+   "made_of": ["brick"],
+   "look": "The largest temple of Bagan, a heavy stepped mass of brick with four porches; the inner ring is bricked up",
+   "sure": {"level": "partly", "why": "Built under King Narathu, 1167 to 1170. No height in the pages read"},
+   "src": ["s3"]
+  },
+  {
+   "id": "shwesandaw-pagoda",
+   "name": "Shwesandaw Pagoda",
+   "kind": "stupa",
+   "years": [1057, 1900],
+   "where": {"text": "in the plain outside the wall", "near": null, "metres": null, "bearing": null},
+   "size": {"width": null, "depth": null, "height": [50, 55], "text": "50 to 55 m high"},
+   "made_of": ["earth", "tiles"],
+   "look": "A round dome on stepped square terraces, once with clay tiles telling the lives of the Buddha",
+   "sure": {"level": "documented", "why": "Many websites say 100 m, which is wrong by the page itself"},
+   "src": ["s6"]
+  },
+  {
+   "id": "shwezigon-pagoda",
+   "name": "Shwezigon Pagoda",
+   "kind": "stupa",
+   "years": [1100, 1900],
+   "where": {"text": "in Nyaung-U, up the river from the old city", "near": null, "metres": null, "bearing": null},
+   "size": {"width": null, "depth": null, "height": 48.8, "text": "48.8 m high"},
+   "made_of": ["earth", "tiles"],
+   "look": "A dome on terraces with glazed clay tiles",
+   "sure": {"level": "partly", "why": "It stands; the first year is an estimate"},
+   "src": ["s5"]
+  },
+  {
+   "id": "walls-and-tharabha-gate",
+   "name": "Walls and Tharabha Gate",
+   "kind": "gate",
+   "years": [1020, 1900],
+   "where": {"text": "around the old core, the gate on the east", "near": null, "metres": null, "bearing": null},
+   "size": {"width": null, "depth": null, "height": null, "wall.area_m2": 1400000, "text": "walls around 140 hectares; heights unknown"},
+   "made_of": ["brick"],
+   "look": "Brick walls, and one gate left with two small shrines beside it",
+   "sure": {"level": "partly", "why": "Dated by radiocarbon. Only one gate survives"},
+   "src": ["s1", "s7"]
+  }
+ ],
+ "open": [
+  "What did the wooden royal palace look like? Nothing of it stands",
+  "Where were the houses, markets and kilns between the temples?",
+  "Which temples looked different before the repairs of 1752 to 1885?"
+ ],
+ "sources": {
+  "s1": {"title": "Bagan (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Bagan"},
+  "s2": {"title": "Ananda Temple (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Ananda_Temple"},
+  "s3": {"title": "Dhammayangyi Temple (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Dhammayangyi_Temple"},
+  "s4": {"title": "Thatbyinnyu Temple (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Thatbyinnyu_Temple"},
+  "s5": {"title": "Shwezigon Pagoda (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Shwezigon_Pagoda"},
+  "s6": {"title": "Shwesandaw Pagoda (Bagan) (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Shwesandaw_Pagoda_(Bagan)"},
+  "s7": {"title": "Tharabha Gate (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Tharabha_Gate"},
+  "s8": {"title": "UNESCO World Heritage: Bagan", "url": "https://whc.unesco.org/en/list/1588/"},
+  "s9": {"title": "Shin Arahan (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Shin_Arahan"},
+  "s10": {"title": "Burmese clothing (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Burmese_clothing"},
+  "s11": {"title": "Pagan Kingdom (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Pagan_Kingdom"},
+  "s12": {"title": "Burmese cuisine (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Burmese_cuisine"}
+ }
+}

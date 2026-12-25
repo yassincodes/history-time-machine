@@ -1,0 +1,247 @@
+{
+ "id": "makassar",
+ "name": "Makassar",
+ "at": [-5.13, 119.41],
+ "years": [1300, 1900],
+ "about": "The great spice age port of the Gowa and Tallo sultanates, taken by the Dutch East India Company in the 1660s and reopened as a free port in 1846.",
+ "eras": [
+  {
+   "years": [1300, 1511],
+   "title": "A place known to Majapahit, then a port at the Tallo mouth",
+   "state": "local rulers",
+   "leaders": null,
+   "known_people": null,
+   "people": {"count": null, "language": null, "religion": null, "food": null, "clothes": null, "work": "Sea trade", "money": null, "src": ["s1"], "wider": ["work"]},
+   "city": {"look": "A river mouth port.", "has": ["harbour"], "area_km2": null},
+   "standing": [],
+   "events": [
+    {"year": 1365, "what": "The Nagarakretagama names Makassar among Majapahit's conquests.", "src": ["s2"]},
+    {"year": 1490, "what": "The port of Tallo grows in the late 15th century.", "src": ["s2"]}
+   ],
+   "src": ["s1"]
+  },
+  {
+   "years": [1512, 1604],
+   "title": "Gowa and Tallo join and open an international port",
+   "state": "Gowa and Tallo",
+   "leaders": [
+    {"name": "Tumaparisi Kallonna", "title": "9th King of Gowa", "years": [1512, 1546], "did": ["First allied Gowa with Tallo and built walls."], "src": ["s1"]},
+    {"name": "Tunipalangga", "title": "king of Gowa", "years": [1548, 1566], "did": ["Allowed Malay merchants to set up a trading port."], "src": ["s4"]}
+   ],
+   "known_people": [
+    {"name": "Antonio dos Reis", "title": "Portuguese missionary priest", "years": null, "did": "Visited in 1525 with two other priests.", "src": ["s5"]},
+    {"name": "Tomé Pires", "title": "Portuguese traveller", "years": null, "did": "Mentioned Makassar in his Suma Oriental.", "src": ["s2"]}
+   ],
+   "people": {
+    "count": null,
+    "language": "Makassarese and Buginese, written in Lontara script",
+    "religion": null,
+    "food": null,
+    "clothes": null,
+    "work": "Trade to the Spice Islands, sandalwood, rice",
+    "money": null,
+    "src": ["s1"]
+   },
+   "city": {"look": "A growing port and fortress at Sombaopu near the Jeneberang mouth.", "has": ["walls", "harbour", "fort"], "area_km2": null},
+   "standing": ["fort-somba-opu", "fort-rotterdam"],
+   "events": [
+    {"year": 1525, "what": "Portuguese priests visit.", "src": ["s5"]},
+    {"year": 1544, "what": "A Portuguese mission opens trade, mainly in sandalwood.", "src": ["s2"]},
+    {"year": 1545, "what": "The stone and clay Fort Ujung Pandang is built.", "src": ["s2"]}
+   ],
+   "src": ["s1"]
+  },
+  {
+   "years": [1605, 1668],
+   "title": "Open Muslim port at its height",
+   "state": "Gowa and Tallo sultanates",
+   "leaders": [{"name": "Alauddin", "title": "Sultan of Gowa", "years": [1593, 1638], "did": ["Accepted Islam and let Catholics worship freely in 1633."], "src": ["s1"]}],
+   "known_people": [
+    {
+     "name": "Karaeng Matoaya",
+     "title": "ruler of Tallo and chancellor of Gowa",
+     "years": [1573, 1636],
+     "did": "Guided the young king to Islam and reformed government.",
+     "src": ["s1"]
+    },
+    {
+     "name": "Karaeng Pattingalloang",
+     "title": "chancellor and scholar",
+     "years": [1600, 1654],
+     "did": "Led affairs from 1639 and read widely in European languages.",
+     "src": ["s1"]
+    },
+    {"name": "John Jourdain", "title": "English East India Company", "years": null, "did": "Set up an English factory in 1613.", "src": ["s2"]},
+    {"name": "Francisco Vieira de Figueiredo", "title": "Portuguese merchant leader", "years": null, "did": "Headed the Portuguese community about 1660.", "src": ["s1"]}
+   ],
+   "people": {
+    "count": [{"min": 25000, "max": 25000, "year": 1615}],
+    "language": "Makassarese, Malay and Portuguese",
+    "religion": "Islam, with Catholic churches of the Portuguese",
+    "food": null,
+    "clothes": null,
+    "work": "Spice, rice and sandalwood trade; Chinese, English, Danish, French and Indian merchants",
+    "money": null,
+    "src": ["s2", "s1"]
+   },
+   "city": {"look": "Eleven forts and a sea wall along the coast, a crowded port.", "has": ["walls", "harbour", "fort", "market"], "area_km2": null},
+   "standing": ["fort-somba-opu", "fort-rotterdam"],
+   "events": [
+    {"year": 1607, "what": "The rulers of Gowa and Tallo adopt Islam.", "src": ["s2"]},
+    {"year": 1636, "what": "An epidemic reportedly kills 60,000 in forty days.", "src": ["s2"]},
+    {"year": 1641, "what": "Many Portuguese move here after Malacca falls to the Dutch.", "src": ["s2"]},
+    {"year": 1667, "what": "Fort Ujung Pandang is ceded to the Dutch under the Treaty of Bongaya.", "src": ["s1"]}
+   ],
+   "src": ["s1"]
+  },
+  {
+   "years": [1669, 1824],
+   "title": "A Dutch walled trading town",
+   "state": "Dutch East India Company, later Dutch East Indies",
+   "leaders": null,
+   "known_people": [
+    {"name": "Ongwatko", "title": "Chinese Kapitan", "years": null, "did": "Built the Tianhou temple in the late 17th century.", "src": ["s2"]},
+    {"name": "Godert van der Capellen", "title": "Governor-General", "years": null, "did": "Came in 1824 to negotiate with South Sulawesi rulers.", "src": ["s2"]}
+   ],
+   "people": {
+    "count": null,
+    "language": null,
+    "religion": "Islam, Chinese temple worship and Christianity",
+    "food": null,
+    "clothes": null,
+    "work": "Copra, rattan, pearls, trepang, sandalwood and bado nut oil; trepang fleets sail to north Australia",
+    "money": null,
+    "src": ["s1"]
+   },
+   "city": {"look": "The walled quarter of Vlaardingen by Fort Rotterdam.", "has": ["walls", "harbour", "fort"], "area_km2": null},
+   "standing": ["fort-somba-opu", "fort-rotterdam", "tianhou-temple"],
+   "events": [
+    {"year": 1669, "what": "The Dutch and Bugis destroy Sombaopu.", "src": ["s1"]},
+    {"year": 1679, "what": "The Dutch finish rebuilding Fort Rotterdam.", "src": ["s3"]},
+    {"year": 1735, "what": "Chinese are admitted in the 1730s and the trepang trade grows.", "src": ["s2"]},
+    {"year": 1814, "what": "British forces mount an expedition to Makassar against Bone.", "src": ["s2"]}
+   ],
+   "src": ["s1"]
+  },
+  {
+   "years": [1825, 1900],
+   "title": "Colonial port, free from 1846",
+   "state": "Dutch East Indies",
+   "leaders": [
+    {"name": "Leonard du Bus de Gisignies", "title": "Governor-General", "years": [1826, 1830], "did": null, "src": ["s6"]},
+    {"name": "Johannes van den Bosch", "title": "Governor-General", "years": [1830, 1833], "did": null, "src": ["s6"]},
+    {"name": "Carel Sirardus Willem van Hogendorp", "title": "Governor-General", "years": [1840, 1841], "did": null, "src": ["s6"]},
+    {"name": "Pieter Merkus", "title": "Governor-General", "years": [1841, 1844], "did": null, "src": ["s6"]},
+    {"name": "Albertus Jacobus Duymaer van Twist", "title": "Governor-General", "years": [1851, 1856], "did": null, "src": ["s6"]},
+    {"name": "James Loudon", "title": "Governor-General", "years": [1872, 1874], "did": null, "src": ["s6"]},
+    {"name": "Frederik s'Jacob", "title": "Governor-General", "years": [1881, 1884], "did": null, "src": ["s6"]},
+    {"name": "Otto van Rees", "title": "Governor-General", "years": [1884, 1888], "did": null, "src": ["s6"]},
+    {"name": "Carel Herman Aart van der Wijck", "title": "Governor-General", "years": [1893, 1899], "did": null, "src": ["s6"]},
+    {"name": "Jo van Heutsz", "title": "Governor-General", "years": [1899, 1900], "did": null, "src": ["s6"]}
+   ],
+   "known_people": [
+    {"name": "Diponegoro", "title": "Javanese prince", "years": null, "did": "Held in exile in Fort Rotterdam until his death.", "src": ["s3"]},
+    {"name": "Odoardo Beccari", "title": "Italian botanist", "years": null, "did": "Photographed Aboriginal Australians living in the city in 1873.", "src": ["s2"]}
+   ],
+   "people": {
+    "count": null,
+    "language": "Makassarese, Buginese, Malay and Dutch",
+    "religion": "Muslim, with Christian and Chinese communities",
+    "food": null,
+    "clothes": null,
+    "work": "Trepang, copra and rattan trade, fishing",
+    "money": null,
+    "src": ["s1"]
+   },
+   "city": {"look": "A Dutch fort and town with perahus in the harbour.", "has": ["harbour", "fort"], "area_km2": null},
+   "standing": ["fort-rotterdam", "tianhou-temple", "babus-firdaus-mosque", "sacred-heart-church"],
+   "events": [
+    {"year": 1830, "what": "Diponegoro is exiled to the fort.", "src": ["s3"]},
+    {"year": 1846, "what": "Makassar becomes a free port.", "src": ["s2"]},
+    {"year": 1861, "what": "The first newspaper appears.", "src": ["s2"]},
+    {"year": 1893, "what": "The Babus Firdaus mosque is built.", "src": ["s2"]}
+   ],
+   "src": ["s1"]
+  }
+ ],
+ "places": [
+  {
+   "id": "fort-somba-opu",
+   "name": "Fort Somba Opu",
+   "kind": "citadel",
+   "years": [1525, 1669],
+   "where": {"text": "south of the centre at the old river mouth", "near": "center", "metres": 6653, "bearing": 188},
+   "size": {"width": null, "depth": null, "height": null, "text": null},
+   "made_of": ["red brick"],
+   "look": "wall 3.5 m thick with cannon",
+   "changes": [{"year": 1669, "what": "Conquered and destroyed by the Dutch.", "src": ["s4"]}],
+   "sure": {"level": "partly", "why": "ruins; walls begun by Tumaparisi Kallonna"},
+   "src": ["s4"]
+  },
+  {
+   "id": "fort-rotterdam",
+   "name": "Fort Rotterdam",
+   "kind": "fort",
+   "years": [1545, 1900],
+   "where": {"text": "on the shore", "near": "center", "metres": 675, "bearing": 226},
+   "size": {"width": null, "depth": null, "height": null, "text": null},
+   "made_of": ["stone from Maros", "limestone", "timber"],
+   "look": "five bastions, turtle shape",
+   "changes": [{"year": 1634, "what": "The first fort is enlarged and strengthened.", "src": ["s2"]}, {"year": 1673, "what": "The Dutch rebuild it completely.", "src": ["s3"]}],
+   "sure": {"level": "documented", "why": "first built 1545, rebuilt 1673 to 1679"},
+   "src": ["s3"]
+  },
+  {
+   "id": "tianhou-temple",
+   "name": "Tianhou temple",
+   "kind": "temple",
+   "years": [1690, 1900],
+   "where": {"text": "in the city", "near": null, "metres": null, "bearing": null},
+   "size": {"width": null, "depth": null, "height": null, "text": null},
+   "made_of": null,
+   "look": "Chinese temple",
+   "changes": [],
+   "sure": {"level": "partly", "why": "page gives late 17th century"},
+   "src": ["s2"]
+  },
+  {
+   "id": "babus-firdaus-mosque",
+   "name": "Babus Firdaus mosque",
+   "kind": "mosque",
+   "years": [1893, 1900],
+   "where": {"text": "in the city", "near": null, "metres": null, "bearing": null},
+   "size": {"width": null, "depth": null, "height": null, "text": null},
+   "made_of": null,
+   "look": null,
+   "changes": [],
+   "sure": {"level": "documented", "why": "built 1893"},
+   "src": ["s2"]
+  },
+  {
+   "id": "sacred-heart-church",
+   "name": "Sacred Heart church",
+   "kind": "church",
+   "years": [1900, 1900],
+   "where": {"text": "city centre", "near": "center", "metres": 678, "bearing": 180},
+   "size": {"width": null, "depth": null, "height": null, "text": null},
+   "made_of": null,
+   "look": null,
+   "changes": [],
+   "sure": {"level": "documented", "why": "built 1898 to 1900"},
+   "src": ["s5"]
+  }
+ ],
+ "open": [
+  "What was the town like when the Javanese poem named it?",
+  "Where did the foreign traders' quarters around Sombaopu stand?",
+  "What was the size of the main buildings? The pages read give none."
+ ],
+ "sources": {
+  "s1": {"title": "Makassar (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Makassar"},
+  "s2": {"title": "Timeline of Makassar (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Timeline_of_Makassar"},
+  "s3": {"title": "Fort Rotterdam (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Fort_Rotterdam"},
+  "s4": {"title": "Fort Somba Opu (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Fort_Somba_Opu"},
+  "s5": {"title": "Sacred Heart Cathedral, Makassar (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Sacred_Heart_Cathedral,_Makassar"},
+  "s6": {"title": "Rulers: Dutch East Indies", "url": "https://www.wikidata.org/wiki/Q188161"}
+ }
+}

@@ -1,0 +1,402 @@
+{
+ "id": "hyderabad",
+ "name": "Hyderabad",
+ "at": [17.3617, 78.4747],
+ "years": [1158, 1900],
+ "about": "City of diamonds and pearls on the Musi river, planned around the four minarets of the Charminar and heir to the granite fortress of Golconda.",
+ "eras": [
+  {
+   "years": [1158, 1363],
+   "title": "Hill fort of the Kakatiyas",
+   "state": "Kakatiya dynasty; Delhi Sultanate from 1321; Musunuri Nayakas from 1336",
+   "leaders": [
+    {"name": "Ganapatideva", "title": "king", "years": [1199, 1262], "did": "builds the hilltop outpost later called Golconda Fort", "src": ["s1"]},
+    {"name": "Rudrama Devi", "title": "queen", "years": null, "did": "rebuilds and strengthens the fort", "src": ["s2"]},
+    {"name": "Prataparudra", "title": "king", "years": null, "did": "strengthens the fort after her", "src": ["s2"]}
+   ],
+   "people": {"count": null, "language": null, "religion": null, "food": null, "clothes": null, "work": null, "money": null},
+   "city": {"look": "No city yet: an outpost on a granite hill 120 m high, guarding the west of the kingdom of Warangal", "has": ["fort"], "area_km2": null},
+   "standing": ["golconda-fort"],
+   "known_people": null,
+   "events": [
+    {"year": 1158, "what": "The Kakatiyas take control of Golconda", "src": ["s1"]},
+    {"year": 1310, "what": "The Kakatiyas become vassals of the Khaljis of Delhi", "src": ["s1"]},
+    {"year": 1321, "what": "Delhi annexes the kingdom", "src": ["s1", "s2"]}
+   ],
+   "src": ["s1", "s2"]
+  },
+  {
+   "years": [1364, 1517],
+   "title": "Bahmani fort",
+   "state": "Bahmani Sultanate",
+   "leaders": [
+    {
+     "name": "Sultan Quli",
+     "title": "governor",
+     "years": [1496, 1517],
+     "did": "governs Telangana for the Bahmanis and makes Golconda his seat",
+     "src": ["s1", "s2"],
+     "years_are": "as governor; he rules as sultan from 1518"
+    }
+   ],
+   "people": {"count": null, "language": null, "religion": "Islam, Hinduism", "food": null, "clothes": null, "work": null, "money": null, "src": ["s1"]},
+   "city": {"look": "A mud fort on the hill, widened and strengthened, with a town at its foot", "has": ["fort"], "area_km2": null},
+   "standing": ["golconda-fort"],
+   "known_people": null,
+   "events": [
+    {"year": 1364, "what": "The Musunuri Nayakas give Golconda Fort to the Bahmani sultan by treaty", "src": ["s1", "s2"]},
+    {"year": 1496, "what": "Sultan Quli becomes governor and rebuilds the old mud fort", "src": ["s1"]}
+   ],
+   "src": ["s1", "s2"]
+  },
+  {
+   "years": [1518, 1590],
+   "title": "Golconda, capital of the Qutb Shahis",
+   "state": "Golconda Sultanate",
+   "leaders": [
+    {
+     "name": "Sultan Quli Qutb Shah",
+     "title": "sultan",
+     "years": [1518, 1543],
+     "did": "breaks with the Bahmanis and founds the dynasty; names the city Muhammad Nagar",
+     "src": ["s1", "s2"]
+    },
+    {
+     "name": "Ibrahim Quli Qutb Shah",
+     "title": "sultan",
+     "years": [1563, 1563],
+     "did": "the Hussain Sagar lake is made in his reign",
+     "src": ["s2"],
+     "years_are": "seen in the source, not the whole reign"
+    },
+    {
+     "name": "Muhammad Quli Qutb Shah",
+     "title": "sultan",
+     "years": [1589, 1590],
+     "did": "chooses the site by the Musi river for a new city",
+     "src": ["s1", "s2"],
+     "years_are": "seen in the source, not the whole reign"
+    }
+   ],
+   "people": {
+    "count": null,
+    "language": null,
+    "religion": "Islam, Hinduism",
+    "food": null,
+    "clothes": null,
+    "work": "diamond trade, printed cloth and chintz, steel, arms, Golconda painting",
+    "money": null,
+    "src": ["s1", "s2"]
+   },
+   "city": {
+    "look": "A granite fortress about 5 km around on its hill, crowded and short of water; a new lake to the northeast and a stone bridge over the Musi",
+    "has": ["fort", "lake", "bridge"],
+    "area_km2": null
+   },
+   "standing": ["golconda-fort", "purana-pul", "hussain-sagar"],
+   "known_people": [{"name": "Hussain Shah Wali", "title": "engineer and holy man", "years": null, "did": "helps design the lake that has his name", "src": ["s2"]}],
+   "events": [
+    {"year": 1518, "what": "Sultan Quli founds the Golconda Sultanate", "src": ["s1", "s2"]},
+    {"year": 1563, "what": "The Hussain Sagar lake is built", "src": ["s2"]},
+    {"year": 1578, "what": "The Purana Pul bridge is built", "src": ["s1"]}
+   ],
+   "src": ["s1", "s2"]
+  },
+  {
+   "years": [1591, 1686],
+   "title": "The new city around the Charminar",
+   "state": "Golconda Sultanate",
+   "leaders": [
+    {
+     "name": "Muhammad Quli Qutb Shah",
+     "title": "sultan",
+     "years": [1591, 1591],
+     "did": "founds Hyderabad and orders the Charminar and the Mecca Masjid",
+     "src": ["s1", "s2"],
+     "years_are": "seen in the source, not the whole reign"
+    },
+    {
+     "name": "Muhammad Qutb Shah",
+     "title": "sultan",
+     "years": [1617, 1617],
+     "did": "sixth of the dynasty, begins the Mecca Masjid",
+     "src": ["s3"],
+     "years_are": "seen in the source, not the whole reign"
+    }
+   ],
+   "people": {
+    "count": null,
+    "language": "Persian and Telugu at court",
+    "religion": "Islam, Hinduism",
+    "food": null,
+    "clothes": null,
+    "work": "a leading world market for diamonds and pearls, also steel, arms and printed cloth",
+    "money": null,
+    "src": ["s1", "s2"]
+   },
+   "city": {
+    "look": "A planned city of gardens south of the Musi, laid out around the four arches and four minarets of the Charminar, with bazaars on the street that runs north toward the fort",
+    "has": ["gardens", "markets", "gates", "mosques"],
+    "area_km2": null
+   },
+   "standing": ["golconda-fort", "purana-pul", "hussain-sagar", "charminar"],
+   "known_people": [{"name": "Mir Momin Astarabadi", "title": "prime minister", "years": null, "did": "draws up the plan of the city, the Charminar and the four arches", "src": ["s2"]}],
+   "events": [
+    {"year": 1591, "what": "Hyderabad is founded and the Charminar ordered", "src": ["s1", "s2"]},
+    {"year": 1597, "what": "The city gets the title Farkhunda Bunyad", "src": ["s1"]},
+    {"year": 1617, "what": "Sultan Muhammad Qutb Shah lays the first stone of the Mecca Masjid", "src": ["s3"]},
+    {"year": 1686, "what": "Aurangzeb's army besieges Golconda", "src": ["s2"]}
+   ],
+   "src": ["s1", "s2"]
+  },
+  {
+   "years": [1687, 1723],
+   "title": "Mughal provincial city",
+   "state": "Mughal Empire",
+   "leaders": [
+    {"name": "Jan Sipar Khan", "title": "governor", "years": [1688, 1700], "did": "governs for the Mughals", "src": ["s1", "s2"]},
+    {"name": "Rustam Dil Khan", "title": "governor", "years": [1700, 1713], "did": "son of Jan Sipar Khan, governs after him", "src": ["s1", "s2"]},
+    {"name": "Mubariz Khan", "title": "governor", "years": [1713, 1724], "did": "fortifies the city", "src": ["s1", "s2"]}
+   ],
+   "people": {
+    "count": null,
+    "language": null,
+    "religion": "Islam, Hinduism",
+    "food": null,
+    "clothes": null,
+    "work": "the diamond trade is all but destroyed",
+    "money": "Mughal coins struck in the city with its new title",
+    "src": ["s1", "s2"]
+   },
+   "city": {
+    "look": "The great mosque is finished and a city wall with 12 gates is closed around the city, which declines",
+    "has": ["walls", "gates", "mosques"],
+    "area_km2": null
+   },
+   "standing": ["golconda-fort", "purana-pul", "hussain-sagar", "charminar", "mecca-masjid"],
+   "known_people": [{"name": "Aurangzeb", "title": "emperor", "years": null, "did": "takes Golconda in person after a long siege", "src": ["s1", "s2"]}],
+   "events": [
+    {"year": 1687, "what": "Golconda falls to Aurangzeb on 21 September; Hyderabad is renamed", "src": ["s1", "s2"]},
+    {"year": 1694, "what": "The Mecca Masjid is finished under Aurangzeb", "src": ["s3"]},
+    {"year": 1714, "what": "Farrukhsiyar makes the later Asaf Jah I viceroy of the Deccan", "src": ["s1", "s2"]}
+   ],
+   "src": ["s1", "s2"]
+  },
+  {
+   "years": [1724, 1768],
+   "title": "First Nizams",
+   "state": "Asaf Jahi dynasty",
+   "leaders": [
+    {"name": "Asaf Jah I", "title": "nizam", "years": [1724, 1748], "did": "beats Mubariz Khan and founds the dynasty", "src": ["s1", "s2"]},
+    {"name": "Nasir Jung", "title": "nizam", "years": [1748, 1750], "did": "son of Asaf Jah I, fights for the throne", "src": ["s1"]},
+    {"name": "Muzaffar Jang", "title": "nizam", "years": [1750, 1751], "did": "grandson of Asaf Jah I", "src": ["s1"]},
+    {"name": "Salabat Jung", "title": "nizam", "years": [1751, 1762], "did": "holds the throne until Asaf Jah II", "src": ["s1"]},
+    {"name": "Asaf Jah II", "title": "nizam", "years": [1762, 1803], "did": "ends the years of unrest", "src": ["s1", "s2"]}
+   ],
+   "people": {
+    "count": null,
+    "language": null,
+    "religion": "Islam, Hinduism",
+    "food": null,
+    "clothes": null,
+    "work": "crafts for the court: gold and silver embroidery, filigree, inlaid metal ware",
+    "money": null,
+    "src": ["s1"]
+   },
+   "city": {"look": null, "has": null, "area_km2": null},
+   "standing": ["golconda-fort", "purana-pul", "hussain-sagar", "charminar", "mecca-masjid", "city-wall"],
+   "known_people": null,
+   "events": [
+    {"year": 1724, "what": "Asaf Jah I beats Mubariz Khan and rules on his own", "src": ["s1", "s2"]},
+    {"year": 1748, "what": "His death opens a fight between his heirs", "src": ["s1", "s2"]},
+    {"year": 1768, "what": "Treaty with the East India Company over the coast", "src": ["s1", "s2"]}
+   ],
+   "src": ["s1", "s2"]
+  },
+  {
+   "years": [1769, 1856],
+   "title": "Capital of the Nizams",
+   "state": "Hyderabad State, allied to the East India Company",
+   "leaders": [
+    {"name": "Asaf Jah II", "title": "nizam", "years": [1762, 1803], "did": "makes the city his formal capital; signs the alliance of 1798", "src": ["s1", "s2"]},
+    {"name": "Sikandar Jah", "title": "nizam", "years": null, "did": "third Nizam; Secunderabad is founded in his reign", "src": ["s2"]}
+   ],
+   "people": {
+    "count": null,
+    "language": "Urdu, Telugu, Persian",
+    "religion": "Islam, Hinduism",
+    "food": "rice, wheat and meat dishes with many spices: biryani, haleem, nihari, stuffed aubergine, sweets of apricot and of bread",
+    "clothes": "men in a long coat or shirt with narrow trousers, women in a long tunic with a wide scarf",
+    "work": "jewels and pearls, court crafts, soldiers",
+    "money": null,
+    "src": ["s1", "s2"],
+    "wider": ["food", "clothes"]
+   },
+   "city": {
+    "look": "A walled city of palaces and bazaars south of the river, with a British garrison town growing to the north beyond the lake",
+    "has": ["walls", "palaces", "markets", "barracks"],
+    "area_km2": null
+   },
+   "standing": ["golconda-fort", "purana-pul", "hussain-sagar", "charminar", "mecca-masjid", "city-wall", "chowmahalla-palace"],
+   "known_people": null,
+   "events": [
+    {"year": 1769, "what": "The city becomes the formal capital of the Nizams", "src": ["s1", "s2"]},
+    {"year": 1798, "what": "The Nizam lets British troops be based nearby, at his cost", "src": ["s1", "s2"]},
+    {"year": 1855, "what": "Salar Jung sets up a central treasury", "src": ["s2"]}
+   ],
+   "src": ["s1", "s2"]
+  },
+  {
+   "years": [1857, 1900],
+   "title": "Railways and reforms",
+   "state": "Hyderabad State under the British Raj",
+   "leaders": [
+    {"name": "Asaf Jah V", "title": "nizam", "years": [1857, 1869], "did": "his minister reforms taxes, courts and post", "src": ["s2", "s9"]},
+    {
+     "name": "Mahbub Ali Khan",
+     "title": "nizam",
+     "years": [1866, 1911],
+     "did": "sixth Nizam, a child when he comes to the throne; the page counts his rule from 1866",
+     "src": ["s2"]
+    }
+   ],
+   "people": {
+    "count": null,
+    "language": "Urdu, Telugu, with Arab, Marathi, Persian and Punjabi communities",
+    "religion": "Islam, Hinduism",
+    "food": "rice, wheat and meat dishes with many spices: biryani, haleem, nihari, stuffed aubergine, sweets of apricot and of bread",
+    "clothes": "men in a long coat or shirt with narrow trousers, women in a long tunic with a wide scarf",
+    "work": "four factories near the lake from the 1880s; pearls and jewels; artists come from Delhi after 1857",
+    "money": "the state has its own currency and mint",
+    "note": "The city has 448,000 people in 1901, fourth largest in British India",
+    "src": ["s1", "s2"],
+    "wider": ["food", "clothes"]
+   },
+   "city": {
+    "look": "The old city with its four-towered gate and palaces in Mughal, baroque and classical forms; a station and factories to the north by the lake",
+    "has": ["walls", "palaces", "markets", "station", "factories"],
+    "area_km2": null
+   },
+   "standing": ["golconda-fort", "purana-pul", "hussain-sagar", "charminar", "mecca-masjid", "city-wall", "chowmahalla-palace", "falaknuma-palace"],
+   "known_people": [
+    {"name": "Salar Jung I", "title": "prime minister", "years": null, "did": "reforms taxes and courts, brings post, telegraph and rail", "src": ["s2"]},
+    {"name": "Turrebaz Khan", "title": "rebel leader", "years": null, "did": "leads the attack on the Residency", "src": ["s2"]}
+   ],
+   "events": [
+    {"year": 1857, "what": "Turrebaz Khan and Maulvi Allauddin lead an attack on the British Residency, soon crushed", "src": ["s2"]},
+    {"year": 1879, "what": "The Nizam's railway company is set up", "src": ["s2"]},
+    {"year": 1893, "what": "The Falaknuma Palace is finished for the noble Sir Vicar", "src": ["s10"]}
+   ],
+   "src": ["s1", "s2"]
+  }
+ ],
+ "places": [
+  {
+   "id": "golconda-fort",
+   "name": "Golconda Fort",
+   "kind": "fort",
+   "years": [1262, 1900],
+   "where": {"text": "on a granite hill to the west of the city", "near": null, "metres": null, "bearing": null},
+   "size": {"width": null, "depth": null, "height": null, "perimeter": 5000, "hill.height": 120, "text": "about 5 km around, on a hill 120 m high"},
+   "made_of": ["granite"],
+   "look": "Massive granite walls round a hill 120 m high; a mud fort at first, rebuilt in stone in the 16th century, a ruin by the 19th",
+   "sure": {"level": "partly", "why": "Built by Ganapatideva, who ruled 1199 to 1262; the start is the last possible year. Measured, ruins stand"},
+   "src": ["s1", "s2"],
+   "changes": [{"year": 1518, "what": "rebuilding in granite begins, spread over 62 years"}, {"year": 1687, "what": "taken by Aurangzeb"}]
+  },
+  {
+   "id": "purana-pul",
+   "name": "Purana Pul",
+   "kind": "bridge",
+   "years": [1578, 1900],
+   "where": {"text": "over the Musi river, on the way to Golconda", "near": null, "metres": null, "bearing": null},
+   "size": {"width": null, "depth": null, "height": null},
+   "made_of": null,
+   "look": "The oldest bridge over the Musi",
+   "sure": {"level": "documented", "why": "Built in 1578; it alone survived the flood of 1908"},
+   "src": ["s1", "s2"]
+  },
+  {
+   "id": "hussain-sagar",
+   "name": "Hussain Sagar",
+   "kind": "lake",
+   "years": [1563, 1900],
+   "where": {"text": "north of the old city", "near": null, "metres": null, "bearing": null},
+   "size": {"width": null, "depth": null, "height": null},
+   "made_of": null,
+   "look": "A lake made by a dam; later factories stand to its south and east",
+   "sure": {"level": "documented", "why": "Made in 1563, still there"},
+   "src": ["s1", "s2"]
+  },
+  {
+   "id": "charminar",
+   "name": "Charminar",
+   "kind": "gate",
+   "years": [1591, 1900],
+   "where": {"text": "in the middle of the old city, south of the Musi", "near": null, "metres": null, "bearing": null},
+   "size": {"width": 20, "depth": 20, "height": 56, "text": "sides 20 m long, minarets 56 m high as the city page gives them"},
+   "made_of": null,
+   "look": "A square building with a great arch on each side, each over a street, and a tall minaret at every corner",
+   "sure": {"level": "documented", "why": "Ordered in 1591, measured, still standing"},
+   "src": ["s1", "s2"]
+  },
+  {
+   "id": "mecca-masjid",
+   "name": "Mecca Masjid",
+   "kind": "mosque",
+   "years": [1694, 1900],
+   "where": {"text": "near the Charminar", "near": null, "metres": null, "bearing": null},
+   "size": {"width": 68.6, "depth": 54.9, "height": 22.9, "text": "prayer hall 225 by 180 ft, 75 ft high; the site is 15.2 acres"},
+   "made_of": ["granite", "brick"],
+   "look": "A hall of dressed stone with five open arches on a wide court, a minaret with a dome at each side of the front",
+   "sure": {"level": "documented", "why": "Begun in 1617, finished in 1694, measured, still standing"},
+   "src": ["s1", "s2", "s3"]
+  },
+  {
+   "id": "city-wall",
+   "name": "City wall",
+   "kind": "wall",
+   "years": [1724, 1900],
+   "where": {"text": "around the old city south of the Musi", "near": null, "metres": null, "bearing": null},
+   "size": {"width": null, "depth": null, "height": null},
+   "made_of": null,
+   "look": "A wall with 12 gateways",
+   "sure": {"level": "partly", "why": "Finished under Mughal rule, 1687 to 1724, so the start is the last possible year; how much stood in 1900 is not on the pages"},
+   "src": ["s2"]
+  },
+  {
+   "id": "chowmahalla-palace",
+   "name": "Chowmahalla Palace",
+   "kind": "palace",
+   "years": [1769, 1900],
+   "where": {"text": "in the old city, south of the Musi", "near": "center", "metres": 503, "bearing": 219},
+   "size": {"width": null, "depth": null, "height": null},
+   "made_of": null,
+   "look": "Seat of the Nizams: palace halls round two courts, with a great pillared durbar hall and a clock tower",
+   "sure": {"level": "documented", "why": "Begun in 1750 under Salabat Jung or in 1769 under Asaf Jah II, both on its page; finished between 1857 and 1869. Still standing"},
+   "src": ["s11"]
+  },
+  {
+   "id": "falaknuma-palace",
+   "name": "Falaknuma Palace",
+   "kind": "palace",
+   "years": [1893, 1900],
+   "where": {"text": "on a hillock south of the old city", "near": "center", "metres": 3552, "bearing": 192},
+   "size": {"width": null, "depth": null, "height": null, "grounds.area_m2": 129500, "text": "grounds of 32 acres; building not measured"},
+   "made_of": ["marble"],
+   "look": "A palace of Italian marble with stained-glass windows, the tallest building of the city when finished",
+   "sure": {"level": "documented", "why": "First stone in 1884, finished in 1893, still standing; the page measures only the grounds"},
+   "src": ["s10"],
+   "changes": [{"year": 1897, "what": "passes to the sixth Nizam about this year"}]
+  }
+ ],
+ "open": ["Height, length and material of the city wall", "How many people lived here before 1900?", "How was the city of 1591 laid out: streets, gardens, palace?"],
+ "sources": {
+  "s1": {"title": "Hyderabad (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Hyderabad"},
+  "s2": {"title": "History of Hyderabad (Wikipedia)", "url": "https://en.wikipedia.org/wiki/History_of_Hyderabad"},
+  "s3": {"title": "Makkah Masjid, Hyderabad (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Makkah_Masjid,_Hyderabad"},
+  "s9": {"title": "Rulers: Hyderabad State", "url": "https://www.wikidata.org/wiki/Q1240096"},
+  "s10": {"title": "Falaknuma Palace (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Falaknuma_Palace"},
+  "s11": {"title": "Chowmahalla Palace (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Chowmahalla_Palace"}
+ }
+}

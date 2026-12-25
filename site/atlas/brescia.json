@@ -1,0 +1,393 @@
+{
+ "id": "brescia",
+ "name": "Brescia",
+ "at": [45.5417, 10.2167],
+ "years": [-600, 1900],
+ "about": "A city of Lombardy below the Cidneo hill, a Gallic capital and then Roman Brixia. It was a Lombard duchy, a free commune and for centuries a Venetian possession.",
+ "eras": [
+  {
+   "years": [-600, -226],
+   "title": "Town of the Cenomani",
+   "state": "Cenomani Gauls",
+   "leaders": null,
+   "known_people": null,
+   "people": {"count": null, "language": null, "religion": null, "food": null, "clothes": null, "work": null, "money": null, "src": ["s1"]},
+   "city": {"look": "A hill town used as a Gallic capital.", "has": ["settlement"], "area_km2": null},
+   "standing": [],
+   "events": [
+    {"year": -600, "what": "Gallic Cenomani invaded in the 7th century BC and made the town their capital, according to the city page.", "src": ["s1"]},
+    {"year": -350, "what": "The Cenomani took the town from the Etruscans, about this date in another account.", "src": ["s2"]}
+   ],
+   "src": ["s1", "s2"]
+  },
+  {
+   "years": [-225, 401],
+   "title": "Roman Brixia",
+   "state": "Rome",
+   "leaders": null,
+   "known_people": [
+    {"name": "Augustus", "title": "emperor", "years": null, "did": "Founded a civil colony here in 27 BC.", "src": ["s1"]},
+    {"name": "Vespasian", "title": "emperor", "years": null, "did": "A temple was built in the forum under him.", "src": ["s1"]},
+    {"name": "Gaudentius", "title": "bishop", "years": null, "did": "Became bishop of the city in 387.", "src": ["s2"]}
+   ],
+   "people": {
+    "count": null,
+    "language": null,
+    "religion": "Cult of the Capitoline Triad and other temples; a Christian diocese from about 320",
+    "food": null,
+    "clothes": null,
+    "work": null,
+    "money": null,
+    "src": ["s1", "s2"]
+   },
+   "city": {"look": "A Roman town with a forum, temples, a large theatre, baths and an aqueduct.", "has": ["forum", "theatre", "temples", "aqueduct", "baths"], "area_km2": null},
+   "standing": ["theatre", "capitolium"],
+   "events": [
+    {"year": -225, "what": "The Cenomani submitted to or allied with Rome.", "src": ["s1", "s2"]},
+    {"year": -27, "what": "Augustus founded a civil colony; he and Tiberius built an aqueduct.", "src": ["s1"]},
+    {"year": 73, "what": "The Capitolium was built.", "src": ["s2", "s1"]},
+    {"year": 312, "what": "Constantine's army drove the enemy from here towards Verona.", "src": ["s1"]},
+    {"year": 387, "what": "Gaudentius became bishop.", "src": ["s2"]}
+   ],
+   "src": ["s1", "s2"]
+  },
+  {
+   "years": [402, 773],
+   "title": "Sacks and the Lombard duchy",
+   "state": "Rome, then Byzantines and Lombards",
+   "leaders": null,
+   "known_people": [
+    {"name": "Alachis", "title": "first Lombard duke", "years": null, "did": "Ruled the duchy until 573.", "src": ["s1"]},
+    {"name": "Rothari", "title": "duke, later king", "years": null, "did": "Was duke here before becoming king.", "src": ["s1"]},
+    {"name": "Desiderius", "title": "duke, later king", "years": null, "did": "Founded San Salvatore with his wife.", "src": ["s1", "s2"]},
+    {"name": "Ansa", "title": "wife of Desiderius", "years": null, "did": "Built the monastery with him.", "src": ["s1"]}
+   ],
+   "people": {
+    "count": null,
+    "language": null,
+    "religion": "Christian, with bishops; some Lombard rulers opposed Catholics",
+    "food": null,
+    "clothes": null,
+    "work": null,
+    "money": null,
+    "src": ["s1"]
+   },
+   "city": {"look": "A damaged Roman town with a Lombard monastery.", "has": ["monastery", "churches"], "area_km2": null},
+   "standing": ["theatre", "capitolium", "santa-giulia"],
+   "events": [
+    {"year": 402, "what": "The Visigoths of Alaric ravaged the city.", "src": ["s1"]},
+    {"year": 452, "what": "Attila's Huns besieged and sacked it.", "src": ["s1", "s2"]},
+    {"year": 568, "what": "The Lombards took the city and made it a duchy.", "src": ["s1"]},
+    {"year": 753, "what": "Desiderius, duke and later king, and Ansa built the San Salvatore monastery.", "src": ["s1", "s2"]}
+   ],
+   "src": ["s1", "s2"]
+  },
+  {
+   "years": [774, 1099],
+   "title": "Bishops and counts under the empire",
+   "state": "Frankish kingdom and Holy Roman Empire",
+   "leaders": null,
+   "known_people": [
+    {"name": "Notingus", "title": "prince bishop", "years": null, "did": "First bishop to bear the title of count, in 844.", "src": ["s1"]},
+    {"name": "Louis II", "title": "emperor", "years": null, "did": "Made the city his capital in practice.", "src": ["s1"]}
+   ],
+   "people": {
+    "count": null,
+    "language": null,
+    "religion": "Christian, under a bishop; a reform movement in the 11th century",
+    "food": null,
+    "clothes": null,
+    "work": null,
+    "money": null,
+    "src": ["s1"]
+   },
+   "city": {"look": "A bishop's city within old Roman ruins.", "has": ["churches", "monastery"], "area_km2": null},
+   "standing": ["theatre", "capitolium", "santa-giulia"],
+   "events": [
+    {"year": 844, "what": "Notingus became the first bishop with the title of count.", "src": ["s1"]},
+    {"year": 855, "what": "Under Louis II the city was a de facto imperial capital, to 875.", "src": ["s1"]}
+   ],
+   "src": ["s1"]
+  },
+  {
+   "years": [1100, 1257],
+   "title": "Free commune",
+   "state": "Commune of Brescia",
+   "leaders": null,
+   "known_people": [
+    {"name": "Arnold of Brescia", "title": "reforming canon", "years": null, "did": "Led the reform revolt and was exiled in 1139.", "src": ["s1"]},
+    {"name": "Manfred", "title": "bishop", "years": null, "did": "Clashed with the commune and was forced out.", "src": ["s1"]},
+    {"name": "Rambertino Buvalelli", "title": "podesta", "years": null, "did": "Made peace and a league with neighbouring cities in 1201.", "src": ["s1"]}
+   ],
+   "people": {"count": null, "language": null, "religion": "Catholic, with calls for church reform", "food": null, "clothes": null, "work": null, "money": null, "src": ["s1"]},
+   "city": {"look": "A walled commune with a round cathedral, a town hall and towers.", "has": ["walls", "cathedral", "broletto", "towers"], "area_km2": null},
+   "standing": ["theatre", "capitolium", "santa-giulia", "old-cathedral", "broletto", "pallata", "castle"],
+   "events": [
+    {"year": 1100, "what": "Work on the Old Cathedral began about this time.", "src": ["s3", "s2"]},
+    {"year": 1138, "what": "The commune revolted against Bishop Manfred, with Arnold of Brescia.", "src": ["s1"]},
+    {"year": 1183, "what": "The Peace of Constance confirmed the commune's freedom.", "src": ["s1"]},
+    {"year": 1222, "what": "An earthquake struck.", "src": ["s2"]},
+    {"year": 1238, "what": "Frederick II besieged the city.", "src": ["s1", "s2"]}
+   ],
+   "src": ["s1", "s2", "s3"]
+  },
+  {
+   "years": [1258, 1425],
+   "title": "Lords fight over the city",
+   "state": "Ezzelino, families, Visconti, Malatesta",
+   "leaders": null,
+   "known_people": [
+    {"name": "Ezzelino da Romano", "title": "lord", "years": null, "did": "Took the city in 1258.", "src": ["s1"]},
+    {"name": "Berardo Maggi", "title": "bishop", "years": null, "did": "His red marble sarcophagus of 1308 is in the Old Cathedral.", "src": ["s3"]},
+    {"name": "Pandolfo III Malatesta", "title": "lord", "years": null, "did": "Held the city from 1406.", "src": ["s1"]},
+    {"name": "Filippo Maria Visconti", "title": "duke of Milan", "years": null, "did": "Got the city in 1416 and sold it to Venice.", "src": ["s1"]}
+   ],
+   "people": {"count": null, "language": null, "religion": "Catholic", "food": null, "clothes": null, "work": null, "money": null, "src": ["s1"]},
+   "city": {"look": "A walled city with a new massive tower and a growing hill castle.", "has": ["walls", "castle", "towers"], "area_km2": null},
+   "standing": ["theatre", "capitolium", "santa-giulia", "old-cathedral", "broletto", "pallata", "castle"],
+   "events": [
+    {"year": 1258, "what": "The city fell to Ezzelino da Romano.", "src": ["s1"]},
+    {"year": 1311, "what": "Emperor Henry VII besieged it for six months.", "src": ["s1"]},
+    {"year": 1406, "what": "Pandolfo Malatesta took possession.", "src": ["s1"]},
+    {"year": 1416, "what": "Malatesta traded it to Filippo Maria Visconti of Milan.", "src": ["s1"]}
+   ],
+   "src": ["s1", "s3"]
+  },
+  {
+   "years": [1426, 1796],
+   "title": "Venetian city",
+   "state": "Republic of Venice, with a French break from 1512",
+   "leaders": null,
+   "known_people": [
+    {"name": "Vincenzo Foppa", "title": "painter", "years": [1427, 1515], "did": "A painter listed among the city's people.", "src": ["s1"]},
+    {"name": "Angela Merici", "title": "founder of the Ursulines", "years": [1474, 1540], "did": "Founded the Order of Ursulines here in 1535.", "src": ["s1"]},
+    {"name": "Veronica Gambara", "title": "poet and stateswoman", "years": [1485, 1550], "did": "A poet listed among the city's people.", "src": ["s1"]},
+    {"name": "Bartolomeo Beretta", "title": "gunsmith", "years": [1490, 1565], "did": "Founded the Beretta firearm company.", "src": ["s1"]},
+    {"name": "Moretto da Brescia", "title": "painter", "years": [1498, 1554], "did": "Painted works for the Old Cathedral.", "src": ["s1", "s3"]},
+    {"name": "Romanino", "title": "painter", "years": [1485, 1566], "did": "A painter listed among the city's people.", "src": ["s1"]}
+   ],
+   "people": {
+    "count": null,
+    "language": null,
+    "religion": "Catholic",
+    "food": null,
+    "clothes": null,
+    "work": "Gunsmithing; lending houses served the poor",
+    "money": "Accounts were in ducats and lire",
+    "src": ["s1", "s5"]
+   },
+   "city": {
+    "look": "A Venetian city with renaissance squares, a clock tower, churches and many fountains.",
+    "has": ["castle", "walls", "loggia", "clock tower", "lending houses", "library"],
+    "area_km2": null
+   },
+   "standing": ["theatre", "capitolium", "santa-giulia", "old-cathedral", "broletto", "pallata", "castle", "miracoli", "loggia", "new-cathedral"],
+   "events": [
+    {"year": 1438, "what": "Milanese forces besieged the city until 1440.", "src": ["s2"]},
+    {"year": 1473, "what": "A printing press was working.", "src": ["s2"]},
+    {"year": 1492, "what": "Work began on the Loggia under Filippo de' Grassi.", "src": ["s1"]},
+    {"year": 1512, "what": "French forces sacked the city.", "src": ["s2", "s1"]},
+    {"year": 1604, "what": "Building of the New Cathedral began.", "src": ["s4", "s2"]},
+    {"year": 1769, "what": "Lightning set off an explosion.", "src": ["s2"]}
+   ],
+   "src": ["s1", "s2", "s3", "s4", "s5"]
+  },
+  {
+   "years": [1797, 1900],
+   "title": "Napoleon, Austria and Italy",
+   "state": "French backed states, Austria, then Kingdom of Italy",
+   "leaders": null,
+   "known_people": [
+    {"name": "Rodolfo Vantini", "title": "architect", "years": null, "did": "Designed the monumental cemetery and worked on it all his life.", "src": ["s6"]},
+    {
+     "name": "Maria Crocifissa di Rosa",
+     "title": "founder of an order of nuns",
+     "years": [1813, 1855],
+     "did": "Founded the Handmaids of Charity here in 1840.",
+     "src": ["s1"]
+    },
+    {"name": "Julius Jacob von Haynau", "title": "Austrian general", "years": null, "did": "Led the Austrian side against the rising of 1849.", "src": ["s1"]},
+    {"name": "Giacomo Rossetti", "title": "painter and photographer", "years": [1807, 1882], "did": "A painter listed among the city's people.", "src": ["s1"]},
+    {"name": "Paul de Musset", "title": "French author", "years": [1804, 1880], "did": "Wrote of the city's wide streets and fountains.", "src": ["s1"]}
+   ],
+   "people": {
+    "count": [{"min": 67923, "max": 67923, "year": 1897}],
+    "language": null,
+    "religion": "Catholic",
+    "food": null,
+    "clothes": null,
+    "work": null,
+    "money": null,
+    "src": ["s2", "s1"]
+   },
+   "city": {
+    "look": "A city losing its walls, with a railway, trams, a grand cemetery with a lighthouse and uncovered Roman ruins.",
+    "has": ["railway", "tram", "cemetery", "opera house", "castle"],
+    "area_km2": null
+   },
+   "standing": ["theatre", "capitolium", "santa-giulia", "old-cathedral", "broletto", "pallata", "castle", "miracoli", "loggia", "new-cathedral", "cemetery"],
+   "events": [
+    {"year": 1813, "what": "Rodolfo Vantini began the monumental cemetery.", "src": ["s6", "s2"]},
+    {"year": 1823, "what": "The buried Capitolium was rediscovered.", "src": ["s1"]},
+    {"year": 1849, "what": "The people held out against the Austrians for ten days of street fighting.", "src": ["s1", "s2"]},
+    {"year": 1859, "what": "Italian troops took the city into the new kingdom.", "src": ["s1"]},
+    {"year": 1875, "what": "Taking down of the city walls began.", "src": ["s2"]}
+   ],
+   "src": ["s1", "s2", "s6"]
+  }
+ ],
+ "places": [
+  {
+   "id": "theatre",
+   "name": "Roman theatre",
+   "kind": "theatre",
+   "years": [70, 1900],
+   "where": {"text": "East of the Capitolium.", "near": null, "metres": null, "bearing": null},
+   "size": {"width": 86, "depth": null, "height": null, "text": "86 m across, for about 15,000 spectators"},
+   "made_of": null,
+   "look": "A large theatre, later ruined and built over.",
+   "changes": [{"year": 450, "what": "An earthquake in the 5th century badly damaged it.", "src": ["s1"]}],
+   "sure": {"level": "partly", "why": "Built in the Flavian era; ruins remained."},
+   "src": ["s1"]
+  },
+  {
+   "id": "capitolium",
+   "name": "Capitolium",
+   "kind": "temple",
+   "years": [73, 1900],
+   "where": {"text": "In the Roman forum.", "near": null, "metres": null, "bearing": null},
+   "size": {"width": null, "depth": null, "height": null, "text": null},
+   "made_of": ["marble"],
+   "look": "A temple with three cellae and coloured marble floors.",
+   "changes": [{"year": 1823, "what": "Rediscovered after being buried by a landslide.", "src": ["s1"]}],
+   "sure": {"level": "documented", "why": "Dated 73 AD."},
+   "src": ["s1"]
+  },
+  {
+   "id": "santa-giulia",
+   "name": "San Salvatore and Santa Giulia",
+   "kind": "monastery",
+   "years": [753, 1900],
+   "where": {"text": "In the old town.", "near": null, "metres": null, "bearing": null},
+   "size": {"width": null, "depth": null, "height": null, "text": null},
+   "made_of": null,
+   "look": "A large monastery with chapels and treasures.",
+   "changes": [],
+   "sure": {"level": "documented", "why": "Founded 753."},
+   "src": ["s1", "s2"]
+  },
+  {
+   "id": "old-cathedral",
+   "name": "Old Cathedral",
+   "kind": "cathedral",
+   "years": [1100, 1900],
+   "where": {"text": "Beside the New Cathedral.", "near": "center", "metres": 532, "bearing": 135},
+   "size": {"width": null, "depth": null, "height": null, "text": null},
+   "made_of": null,
+   "look": "A round Romanesque church with old frescoes.",
+   "changes": [],
+   "sure": {"level": "documented", "why": "Begun about 1100 according to the earliest documents."},
+   "src": ["s3", "s1"]
+  },
+  {
+   "id": "broletto",
+   "name": "Broletto",
+   "kind": "town hall",
+   "years": [1235, 1900],
+   "where": {"text": "In the centre.", "near": null, "metres": null, "bearing": null},
+   "size": {"width": null, "depth": null, "height": null, "text": null},
+   "made_of": null,
+   "look": "The medieval town hall.",
+   "changes": [],
+   "sure": {"level": "documented", "why": "Dated in the timeline."},
+   "src": ["s2", "s1"]
+  },
+  {
+   "id": "pallata",
+   "name": "Torre della Pallata",
+   "kind": "tower",
+   "years": [1254, 1900],
+   "where": {"text": "Part of the medieval walls.", "near": null, "metres": null, "bearing": null},
+   "size": {"width": null, "depth": null, "height": null, "text": null},
+   "made_of": null,
+   "look": "A massive tower with later clock and turret.",
+   "changes": [{"year": 1450, "what": "Clock, merlons and turret added in the 15th century.", "src": ["s1"]}],
+   "sure": {"level": "documented", "why": "Built 1254."},
+   "src": ["s1"]
+  },
+  {
+   "id": "castle",
+   "name": "Castle of Brescia",
+   "kind": "castle",
+   "years": [1250, 1900],
+   "where": {"text": "On the Cidneo hill.", "near": null, "metres": null, "bearing": null},
+   "size": {"width": null, "depth": null, "height": null, "text": null},
+   "made_of": null,
+   "look": "One of the largest castles in Italy.",
+   "changes": [],
+   "sure": {"level": "estimated", "why": "Built between the 13th and 16th centuries."},
+   "src": ["s1"]
+  },
+  {
+   "id": "miracoli",
+   "name": "Santa Maria dei Miracoli",
+   "kind": "church",
+   "years": [1488, 1900],
+   "where": {"text": "In the old town.", "near": null, "metres": null, "bearing": null},
+   "size": {"width": null, "depth": null, "height": null, "text": null},
+   "made_of": null,
+   "look": "A church with a richly carved front.",
+   "changes": [],
+   "sure": {"level": "documented", "why": "Dated 1488 to 1523."},
+   "src": ["s1"]
+  },
+  {
+   "id": "loggia",
+   "name": "Palazzo della Loggia",
+   "kind": "town hall",
+   "years": [1492, 1900],
+   "where": {"text": "On Piazza della Loggia.", "near": null, "metres": null, "bearing": null},
+   "size": {"width": null, "depth": null, "height": null, "text": null},
+   "made_of": null,
+   "look": "A renaissance town hall.",
+   "changes": [{"year": 1769, "what": "Vanvitelli designed the upper room.", "src": ["s1"]}],
+   "sure": {"level": "documented", "why": "Begun 1492."},
+   "src": ["s1"]
+  },
+  {
+   "id": "new-cathedral",
+   "name": "New Cathedral",
+   "kind": "cathedral",
+   "years": [1604, 1900],
+   "where": {"text": "On the site of an older basilica.", "near": "center", "metres": 532, "bearing": 130},
+   "size": {"width": null, "depth": null, "height": 80, "text": "a dome 80 m high"},
+   "made_of": null,
+   "look": "A marble fronted cathedral with a tall dome.",
+   "changes": [{"year": 1825, "what": "The dome was completed.", "src": ["s4", "s1"]}],
+   "sure": {"level": "documented", "why": "Dated on its page."},
+   "src": ["s4", "s1"]
+  },
+  {
+   "id": "cemetery",
+   "name": "Monumental Cemetery",
+   "kind": "cemetery",
+   "years": [1813, 1900],
+   "where": {"text": "Outside Porta San Giovanni.", "near": "center", "metres": 1131, "bearing": 267},
+   "size": {"width": null, "depth": null, "height": 60, "text": "a lighthouse 60 m high"},
+   "made_of": null,
+   "look": "A neoclassical cemetery with a tall lighthouse at its centre.",
+   "changes": [{"year": 1870, "what": "The lighthouse was finished.", "src": ["s6"]}],
+   "sure": {"level": "documented", "why": "Dated on its page."},
+   "src": ["s6", "s1"]
+  }
+ ],
+ "open": ["What did people eat and wear in the Venetian city?", "How many people lived in Roman Brixia and in the commune?", "What language did the Cenomani speak?"],
+ "sources": {
+  "s1": {"title": "Brescia (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Brescia"},
+  "s2": {"title": "Timeline of Brescia (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Timeline_of_Brescia"},
+  "s3": {"title": "Old Cathedral, Brescia (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Old_Cathedral,_Brescia"},
+  "s4": {"title": "New Cathedral, Brescia (Wikipedia)", "url": "https://en.wikipedia.org/wiki/New_Cathedral,_Brescia"},
+  "s5": {"title": "Martinengo Mausoleum (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Martinengo_Mausoleum"},
+  "s6": {"title": "Monumental Cemetery of Brescia (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Monumental_Cemetery_of_Brescia"}
+ }
+}

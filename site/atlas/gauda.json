@@ -1,0 +1,274 @@
+{
+ "id": "gauda",
+ "name": "Gauda",
+ "at": [24.8667, 88.1333],
+ "years": [590, 1600],
+ "about": "A great walled Bengal capital by the Ganges, left when the river moved away.",
+ "eras": [
+  {
+   "years": [590, 749],
+   "title": "Seat of the Gauda kingdom of Shashanka",
+   "state": "Kingdom of Gauda",
+   "leaders": null,
+   "known_people": [{"name": "Shashanka", "title": "king of Gauda", "years": null, "did": "Ruled from about 590 to 625.", "src": ["s1"]}],
+   "people": {"count": null, "language": null, "religion": null, "food": null, "clothes": null, "work": null, "money": null},
+   "city": {"look": "The early town is little described.", "has": null, "area_km2": null},
+   "standing": [],
+   "events": [{"year": 590, "what": "Shashanka's reign begins.", "src": ["s1"]}],
+   "src": ["s1"]
+  },
+  {
+   "years": [750, 1202],
+   "title": "Under the Pala kings and after",
+   "state": "Pala Empire and successors",
+   "leaders": null,
+   "known_people": null,
+   "people": {
+    "count": null,
+    "language": "Bengali language and script developing",
+    "religion": null,
+    "food": null,
+    "clothes": null,
+    "work": "Water works, a great reservoir",
+    "money": null,
+    "src": ["s1"],
+    "wider": ["work"]
+   },
+   "city": {"look": "A huge reservoir north of the embankments.", "has": ["reservoir"], "area_km2": null},
+   "standing": ["sagar-dighi"],
+   "events": [],
+   "src": ["s1"]
+  },
+  {
+   "years": [1203, 1341],
+   "title": "Taken by a Ghurid lieutenant",
+   "state": "Ghurid, then Delhi governors",
+   "leaders": null,
+   "known_people": [{"name": "Muhammad Bakhtiyar Khalji", "title": "Ghurid lieutenant", "years": null, "did": "Conquered the city in 1203.", "src": ["s1"]}],
+   "people": {
+    "count": null,
+    "language": "Bengali; Persian used by rulers",
+    "religion": "Muslim rulers",
+    "food": null,
+    "clothes": null,
+    "work": null,
+    "money": null,
+    "src": ["s1"],
+    "wider": ["language"]
+   },
+   "city": {"look": null, "has": null, "area_km2": null},
+   "standing": ["sagar-dighi"],
+   "events": [
+    {"year": 1203, "what": "Bakhtiyar Khalji conquers the city.", "src": ["s1"]},
+    {"year": 1303, "what": "The Gour forces fight in the conquest of Sylhet.", "src": ["s1"]}
+   ],
+   "src": ["s1"]
+  },
+  {
+   "years": [1342, 1452],
+   "title": "Ilyas Shah makes Bengal independent",
+   "state": "Bengal Sultanate",
+   "leaders": [
+    {"name": "Shamsuddin Ilyas Shah", "title": "Sultan", "years": [1342, 1358], "did": null, "src": ["s9"]},
+    {"name": "Sikandar Shah", "title": "Sultan", "years": [1358, 1390], "did": null, "src": ["s9"]},
+    {"name": "Ghiyasuddin Azam Shah", "title": "Sultan", "years": [1390, 1411], "did": null, "src": ["s9"]},
+    {"name": "Saifuddin Hamza Shah", "title": "Sultan", "years": [1411, 1413], "did": null, "src": ["s9"]},
+    {"name": "Shihabuddin Bayazid Shah", "title": "Sultan", "years": [1413, 1414], "did": null, "src": ["s9"]}
+   ],
+   "known_people": [{"name": "Ilyas Shah", "title": "ruler of Bengal", "years": null, "did": "Overthrew the governor and united Bengal.", "src": ["s1"]}],
+   "people": {
+    "count": null,
+    "language": "Bengali",
+    "religion": "Islam",
+    "food": null,
+    "clothes": null,
+    "work": "Trade with many merchants",
+    "money": null,
+    "src": ["s1"],
+    "wider": ["language", "work"]
+   },
+   "city": {"look": null, "has": null, "area_km2": null},
+   "standing": ["sagar-dighi"],
+   "events": [
+    {"year": 1342, "what": "Ilyas Shah overthrows governor Alauddin Ali Shah.", "src": ["s1"]},
+    {"year": 1352, "what": "Bengal is united as an independent state.", "src": ["s1"]}
+   ],
+   "src": ["s1"]
+  },
+  {
+   "years": [1453, 1564],
+   "title": "Capital of the sultanate, one of the great cities",
+   "state": "Bengal Sultanate",
+   "leaders": [
+    {"name": "Alauddin Husain Shah", "title": "Sultan", "years": [1494, 1518], "did": null, "src": ["s9"]},
+    {"name": "Taj Khan Karrani", "title": "Sultan", "years": [1564, 1566], "did": null, "src": ["s9"]}
+   ],
+   "known_people": [
+    {"name": "Rukunuddin Barbak Shah", "title": "sultan", "years": null, "did": "His inscription names a fountain and water channel.", "src": ["s1"]},
+    {"name": "Shamsuddin Yusuf Shah", "title": "sultan", "years": null, "did": "Built Darasbari Mosque.", "src": ["s6"]},
+    {"name": "Alauddin Husain Shah", "title": "sultan", "years": null, "did": "His reign saw Choto Sona Mosque built.", "src": ["s5"]},
+    {"name": "Nasiruddin Nusrat Shah", "title": "sultan", "years": null, "did": "Built the Qadam Rasul Mosque.", "src": ["s4"]},
+    {"name": "Majlis Mansur Wali Muhammad", "title": "patron", "years": null, "did": "Built the Choto Sona Mosque.", "src": ["s5"]},
+    {"name": "Krittibas Ojha", "title": "Bengali poet", "years": null, "did": "Told of the nine guarded gates.", "src": ["s1"]}
+   ],
+   "people": {
+    "count": [{"min": 40000, "max": 40000, "year": 1515}, {"min": 200000, "max": 200000, "year": 1500}],
+    "language": "Bengali",
+    "religion": "Islam, with many mosques",
+    "food": null,
+    "clothes": null,
+    "work": "Eurasian merchants and bazaars; brick and tile work",
+    "money": "Sultanate trade centre",
+    "src": ["s1"],
+    "wider": ["money"]
+   },
+   "city": {
+    "look": "High ramparts, a walled palace, canals, bridges and brick mosques with enamelled tiles.",
+    "has": ["walls", "citadel", "palace", "canals", "bridges", "bazaars", "mosques"],
+    "area_km2": null
+   },
+   "standing": ["choto-sona-mosque", "darasbari-mosque", "qadam-rasul-mosque", "lattan-mosque", "khania-dighi-mosque", "dakhil-darwaza", "sagar-dighi"],
+   "events": [
+    {"year": 1453, "what": "Gaur is capital of the Bengal Sultanate.", "src": ["s1"]},
+    {"year": 1530, "what": "Qadam Rasul Mosque is built.", "src": ["s4"]},
+    {"year": 1550, "what": "In the 16th century: The Mughal Humayun occupies the city.", "src": ["s1"]}
+   ],
+   "src": ["s1"]
+  },
+  {
+   "years": [1565, 1600],
+   "title": "Lost the capital, taken by the Mughals, then abandoned",
+   "state": "Bengal Sultanate, then Mughal Empire",
+   "leaders": [
+    {"name": "Akbar", "title": "Emperor", "years": [1556, 1605], "did": null, "src": ["s10"]},
+    {"name": "Taj Khan Karrani", "title": "Sultan", "years": [1564, 1566], "did": null, "src": ["s9"]},
+    {"name": "Sulaiman Khan Karrani", "title": "Sultan", "years": [1566, 1572], "did": null, "src": ["s9"]},
+    {"name": "Daud Khan Karrani", "title": "Sultan", "years": [1572, 1576], "did": null, "src": ["s9"]}
+   ],
+   "known_people": [{"name": "Faria y Sousa", "title": "Portuguese historian", "years": null, "did": "Described the city as having 1200000 people.", "src": ["s1"]}],
+   "people": {
+    "count": null,
+    "language": "Bengali",
+    "religion": "Islam",
+    "food": null,
+    "clothes": null,
+    "work": "Trade declining as the river moved",
+    "money": null,
+    "src": ["s1"],
+    "wider": ["work"]
+   },
+   "city": {"look": "A walled city losing its river.", "has": null, "area_km2": null},
+   "standing": ["choto-sona-mosque", "darasbari-mosque", "qadam-rasul-mosque", "lattan-mosque", "khania-dighi-mosque", "dakhil-darwaza", "sagar-dighi"],
+   "events": [
+    {"year": 1565, "what": "The capital leaves Gaur.", "src": ["s1"]},
+    {"year": 1576, "what": "The sultanate ends at Rajmahal.", "src": ["s1"]},
+    {"year": 1600, "what": "The great Sagar Dighi reservoir dates from this time.", "src": ["s1"]}
+   ],
+   "src": ["s1"]
+  }
+ ],
+ "places": [
+  {
+   "id": "choto-sona-mosque",
+   "name": "Choto Sona Mosque",
+   "kind": "mosque",
+   "years": [1493, 1600],
+   "where": {"text": "Chapai Nawabganj side", "near": "center", "metres": 5977, "bearing": 170},
+   "size": {"width": 15.9, "depth": 25.1, "height": null, "text": null},
+   "made_of": ["brick", "stone"],
+   "look": "rectangular mosque in a walled yard",
+   "changes": [{"year": 1897, "what": "The 1897 earthquake damages it.", "src": ["s5"]}],
+   "sure": {"level": "estimated", "why": "built between 1493 and 1519"},
+   "src": ["s5"]
+  },
+  {
+   "id": "darasbari-mosque",
+   "name": "Darasbari Mosque",
+   "kind": "mosque",
+   "years": [1479, 1600],
+   "where": {"text": "south-west of Kotwali Gate", "near": "center", "metres": 3816, "bearing": 178},
+   "size": {"width": 20.6, "depth": 34, "height": null, "text": null},
+   "made_of": ["brick", "stone"],
+   "look": "brick mosque with stone pillars and eleven mihrabs",
+   "changes": [],
+   "sure": {"level": "documented", "why": "dated 1479"},
+   "src": ["s6"]
+  },
+  {
+   "id": "qadam-rasul-mosque",
+   "name": "Qadam Rasul Mosque",
+   "kind": "mosque",
+   "years": [1530, 1600],
+   "where": {"text": "Gaur", "near": "center", "metres": 346, "bearing": 330},
+   "size": {"width": null, "depth": null, "height": null, "text": null},
+   "made_of": ["brick", "stone"],
+   "look": "single-domed brick mosque with three arches",
+   "changes": [],
+   "sure": {"level": "documented", "why": "built 1530-1531"},
+   "src": ["s4"]
+  },
+  {
+   "id": "lattan-mosque",
+   "name": "Lattan Mosque",
+   "kind": "mosque",
+   "years": [1500, 1600],
+   "where": {"text": "Gour Road", "near": "center", "metres": 1879, "bearing": 343},
+   "size": {"width": 10.36, "depth": 10.36, "height": null, "text": null},
+   "made_of": ["brick"],
+   "look": "square prayer hall with verandah",
+   "changes": [],
+   "sure": {"level": "partly", "why": "stylistically dated"},
+   "src": ["s3"]
+  },
+  {
+   "id": "khania-dighi-mosque",
+   "name": "Khania Dighi Mosque",
+   "kind": "mosque",
+   "years": [1480, 1600],
+   "where": {"text": "near Choto Sona", "near": "center", "metres": 3392, "bearing": 154},
+   "size": {"width": 13.05, "depth": 17.78, "height": null, "text": null},
+   "made_of": ["brick"],
+   "look": "domed brick mosque",
+   "changes": [],
+   "sure": {"level": "documented", "why": "completed 1480"},
+   "src": ["s7"]
+  },
+  {
+   "id": "dakhil-darwaza",
+   "name": "Dakhil Darwaza",
+   "kind": "gate",
+   "years": [1470, 1600],
+   "where": {"text": "citadel entrance", "near": "center", "metres": 0, "bearing": 0},
+   "size": {"width": null, "depth": null, "height": null, "text": null},
+   "made_of": ["brick"],
+   "look": "magnificent gateway of the citadel",
+   "changes": [],
+   "sure": {"level": "partly", "why": "dated 1459-1474"},
+   "src": ["s1"]
+  },
+  {
+   "id": "sagar-dighi",
+   "name": "Sagar Dighi",
+   "kind": "reservoir",
+   "years": [1126, 1600],
+   "where": {"text": "north of the outer embankment", "near": "center", "metres": 0, "bearing": 0},
+   "size": {"width": 731.5, "depth": 1463, "height": null, "text": null},
+   "made_of": ["earth"],
+   "look": "great reservoir",
+   "changes": [],
+   "sure": {"level": "documented", "why": "dated 1126"},
+   "src": ["s1"]
+  }
+ ],
+ "open": ["How many people really lived in Gaur at its height?", "Who was the noble woman who built the Khania Dighi Mosque?"],
+ "sources": {
+  "s1": {"title": "Gauḍa (city) (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Gau%E1%B8%8Da_(city)"},
+  "s3": {"title": "Lattan Mosque (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Lattan_Mosque"},
+  "s4": {"title": "Qadam Rasul Mosque (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Qadam_Rasul_Mosque"},
+  "s5": {"title": "Choto Sona Mosque (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Choto_Sona_Mosque"},
+  "s6": {"title": "Darasbari Mosque (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Darasbari_Mosque"},
+  "s7": {"title": "Khania Dighi Mosque (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Khania_Dighi_Mosque"},
+  "s9": {"title": "Rulers: Bengal Sultanate", "url": "https://www.wikidata.org/wiki/Q4083686"},
+  "s10": {"title": "Rulers: Mughal Empire", "url": "https://www.wikidata.org/wiki/Q33296"}
+ }
+}

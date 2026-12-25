@@ -1,0 +1,370 @@
+{
+ "id": "meroe",
+ "name": "Meroe",
+ "at": [16.9333, 33.7264],
+ "years": [-800, 1900],
+ "about": "Capital of the Kingdom of Kush on the east bank of the Nile, between the Fifth and the Sixth Cataract. More than two hundred pyramids in three groups still mark the place.",
+ "eras": [
+  {
+   "years": [-800, -592],
+   "title": "A town of the southern kingdom",
+   "state": "Kingdom of Kush",
+   "leaders": [
+    {"name": "Senkamanisken", "title": "King", "years": [-640, -620], "did": null, "src": ["s3"]},
+    {"name": "Anlamani", "title": "King", "years": [-620, -600], "did": null, "src": ["s3"]},
+    {"name": "Aspelta", "title": "King", "years": [-593, -568], "did": null, "src": ["s3"]}
+   ],
+   "known_people": null,
+   "people": {
+    "count": null,
+    "language": null,
+    "religion": "Egyptian gods such as Amun, Isis, Horus and Thoth, beside southern gods such as the lion god Apedemak",
+    "food": null,
+    "clothes": "cotton cloth, gold jewelry",
+    "work": "iron working, pottery, cotton cloth, jewelry, trade in ivory, skins, ostrich feathers, copper, ebony and slaves; farming with rain and with water raised by the sakia wheel",
+    "money": null,
+    "src": ["s1"],
+    "wider": ["work", "clothes", "religion"]
+   },
+   "city": {"look": "A settlement by the Nile with a cemetery of high ranking people beside it, the Western Cemetery", "has": ["cemetery"], "area_km2": null},
+   "standing": ["west-cemetery"],
+   "src": ["s1"]
+  },
+  {
+   "years": [-591, -543],
+   "title": "The king moves the capital here",
+   "state": "Kingdom of Kush",
+   "leaders": [
+    {"name": "Aspelta", "title": "King", "years": [-593, -568], "did": "moves the capital from Napata to Meroe", "src": ["s3", "s1"]},
+    {"name": "Aramatle-qo", "title": "King", "years": [-568, -555], "did": null, "src": ["s3"]},
+    {"name": "Malonaqen", "title": "King", "years": [-555, -542], "did": null, "src": ["s3"]}
+   ],
+   "known_people": null,
+   "people": {
+    "count": null,
+    "language": null,
+    "religion": "Egyptian gods such as Amun, Isis, Horus and Thoth, beside southern gods such as the lion god Apedemak",
+    "food": null,
+    "clothes": null,
+    "work": "iron working, pottery, cotton cloth, jewelry, trade in ivory, skins, ostrich feathers, copper, ebony and slaves; farming with rain and with water raised by the sakia wheel",
+    "money": null,
+    "src": ["s1"],
+    "wider": ["work", "religion"]
+   },
+   "city": {"look": "The royal seat stands at the edge of the summer rains, close to iron ore and hardwood", "has": ["cemetery"], "area_km2": null},
+   "standing": ["west-cemetery", "south-cemetery", "royal-palace"],
+   "events": [{"year": -591, "what": "King Aspelta moves the capital from Napata to Meroe, possibly in this year, after an Egyptian army sacked Napata", "src": ["s1"]}],
+   "src": ["s1"]
+  },
+  {
+   "years": [-542, -271],
+   "title": "Palace here, great temple still at Napata",
+   "state": "Kingdom of Kush",
+   "leaders": [
+    {"name": "Malonaqen", "title": "King", "years": [-555, -542], "did": null, "src": ["s3"]},
+    {"name": "Analmaye", "title": "King", "years": [-542, -538], "did": "first king of the first Meroitic period", "src": ["s3", "s1"]},
+    {"name": "Amaninatakilebte", "title": "King", "years": [-538, -519], "did": null, "src": ["s3"]},
+    {"name": "Karakamani", "title": "King", "years": [-519, -510], "did": null, "src": ["s3"]},
+    {"name": "Amaniastabarqa", "title": "King", "years": [-510, -487], "did": null, "src": ["s3"]},
+    {"name": "Siaspiqa", "title": "King", "years": [-487, -468], "did": null, "src": ["s3"]},
+    {"name": "Nasakhma", "title": "King", "years": [-468, -463], "did": null, "src": ["s3"]},
+    {"name": "Malewiebamani", "title": "King", "years": [-463, -435], "did": null, "src": ["s3"]},
+    {"name": "Amanineteyerike", "title": "King", "years": [-431, -405], "did": null, "src": ["s3"]},
+    {"name": "Baskakeren", "title": "King", "years": [-405, -404], "did": null, "src": ["s3"]},
+    {"name": "Harsiotef", "title": "King", "years": [-404, -369], "did": null, "src": ["s3"]},
+    {
+     "name": "Nastasen",
+     "title": "King",
+     "years": [-365, -310],
+     "did": "last king of the first Meroitic period; the city page gives him 335 to 315 BC",
+     "src": ["s3", "s1"]
+    }
+   ],
+   "known_people": [
+    {
+     "name": "Herodotus",
+     "title": "Greek historian",
+     "years": null,
+     "did": "describes Meroe in the 5th century BC as a great city, mother city of the other Ethiopians",
+     "src": ["s1"]
+    }
+   ],
+   "people": {
+    "count": null,
+    "language": null,
+    "religion": "Egyptian gods such as Amun, Isis, Horus and Thoth, beside southern gods such as the lion god Apedemak",
+    "food": null,
+    "clothes": "cotton cloth, gold jewelry",
+    "work": "iron working, pottery, cotton cloth, jewelry, trade in ivory, skins, ostrich feathers, copper, ebony and slaves; farming with rain and with water raised by the sakia wheel",
+    "money": null,
+    "src": ["s1"],
+    "wider": ["work", "clothes", "religion"]
+   },
+   "city": {
+    "look": "The royal palace and the government are here. Some queens lie in the West Cemetery and, in the 3rd century BC, kings in the South Cemetery. A Greek writer of the 5th century BC calls it a great city",
+    "has": ["palace", "cemetery", "pyramids"],
+    "area_km2": null
+   },
+   "standing": ["west-cemetery", "south-cemetery", "royal-palace"],
+   "events": [
+    {"year": -542, "what": "The first Meroitic period begins; Analmaye is its earliest king", "src": ["s1"]},
+    {"year": -400, "what": "Cotton weaving reaches its height in Nubia about this time", "src": ["s1"]},
+    {"year": -300, "what": "Royal burials under pyramids begin at Meroe about this time", "src": ["s1"]},
+    {"year": -280, "what": "The royal burial ground moves from Napata to Meroe about this time", "src": ["s1"]}
+   ],
+   "src": ["s1"]
+  },
+  {
+   "years": [-270, -24],
+   "title": "Kings buried at their own capital",
+   "state": "Kingdom of Kush",
+   "leaders": [
+    {"name": "Arakamani", "title": "king", "years": [-270, -260], "did": "first king of the third Meroitic period; the royal burial ground moves to Meroe", "src": ["s1"]},
+    {"name": "Shanakdakhete", "title": "King", "years": [-170, -150], "did": "her temple carries the oldest known Meroitic signs", "src": ["s3", "s1"]},
+    {"name": "Amanirenas", "title": "King", "years": [-40, -10], "did": null, "src": ["s3"]}
+   ],
+   "known_people": null,
+   "people": {
+    "count": null,
+    "language": "Meroitic, spoken in the city; written in a cursive and in a hieroglyphic form",
+    "religion": "Egyptian gods such as Amun, Isis, Horus and Thoth, beside southern gods such as the lion god Apedemak",
+    "food": null,
+    "clothes": "cotton cloth, gold jewelry",
+    "work": "iron working, pottery, cotton cloth, jewelry, trade in ivory, skins, ostrich feathers, copper, ebony and slaves; farming with rain and with water raised by the sakia wheel",
+    "money": null,
+    "src": ["s1"],
+    "wider": ["work", "clothes", "religion"]
+   },
+   "city": {
+    "look": "The city flourishes and much is built. Kings are buried in the North Cemetery, queens in the West Cemetery",
+    "has": ["palace", "temples", "pyramids"],
+    "area_km2": null
+   },
+   "standing": ["west-cemetery", "south-cemetery", "north-cemetery", "royal-palace"],
+   "events": [
+    {"year": -270, "what": "Arakamani begins the third Meroitic period", "src": ["s1"]},
+    {"year": -180, "what": "The oldest known text in Meroitic writing is cut about this time, on the temple of Queen Shanakdakhete", "src": ["s1"]}
+   ],
+   "src": ["s1"]
+  },
+  {
+   "years": [-23, 100],
+   "title": "War and peace with Rome",
+   "state": "Kingdom of Kush",
+   "leaders": [
+    {"name": "Amanirenas", "title": "King", "years": [-40, -10], "did": "makes peace with Rome in 22 BC", "src": ["s3", "s1"]},
+    {"name": "Amanikhatashan", "title": "King", "years": [62, 85], "did": null, "src": ["s3"]}
+   ],
+   "known_people": null,
+   "people": {
+    "count": null,
+    "language": "Meroitic, spoken in the city; written in a cursive and in a hieroglyphic form",
+    "religion": "Egyptian gods such as Amun, Isis, Horus and Thoth, beside southern gods such as the lion god Apedemak",
+    "food": null,
+    "clothes": "cotton cloth, gold jewelry",
+    "work": "iron working, pottery, cotton cloth, jewelry, trade in ivory, skins, ostrich feathers, copper, ebony and slaves; farming with rain and with water raised by the sakia wheel",
+    "money": null,
+    "src": ["s1"],
+    "wider": ["work", "clothes", "religion"]
+   },
+   "city": {
+    "look": "Temples, a palace and growing pyramid fields. The head of a looted statue of Augustus lies under the steps of a temple",
+    "has": ["palace", "temples", "pyramids"],
+    "area_km2": null
+   },
+   "standing": ["west-cemetery", "south-cemetery", "north-cemetery", "pyramid-of-amanishakheto", "royal-palace", "temple-of-the-augustus-head"],
+   "events": [
+    {"year": -23, "what": "The Roman governor of Egypt, Publius Petronius, marches into Nubia after an attack on southern Egypt", "src": ["s1"]},
+    {"year": -22, "what": "Peace is signed between Rome under Augustus and Meroe under Amanirenas", "src": ["s1"]},
+    {"year": 61, "what": "A party of Praetorian soldiers sent by Nero reaches the city and is given an escort up the White Nile", "src": ["s1"]}
+   ],
+   "src": ["s1"]
+  },
+  {
+   "years": [101, 350],
+   "title": "Fading power and the end of the kingdom",
+   "state": "Kingdom of Kush",
+   "leaders": [
+    {"name": "Maleqorobar", "title": "King", "years": [266, 283], "did": null, "src": ["s3"]},
+    {"name": "Amanipilade", "title": "King", "years": [308, 320], "did": null, "src": ["s3"]}
+   ],
+   "known_people": null,
+   "people": {
+    "count": null,
+    "language": "Meroitic, spoken in the city; written in a cursive and in a hieroglyphic form",
+    "religion": "Egyptian gods such as Amun, Isis, Horus and Thoth, beside southern gods such as the lion god Apedemak",
+    "food": null,
+    "clothes": "cotton cloth, gold jewelry",
+    "work": "iron working, pottery, cotton cloth, jewelry, trade in ivory, skins, ostrich feathers, copper, ebony and slaves; farming with rain and with water raised by the sakia wheel",
+    "money": null,
+    "src": ["s1"],
+    "wider": ["work", "clothes", "religion"]
+   },
+   "city": {"look": "Kings are still buried in the North Cemetery while trade and industry decline", "has": ["palace", "pyramids"], "area_km2": null},
+   "standing": ["west-cemetery", "south-cemetery", "north-cemetery", "pyramid-of-amanishakheto", "royal-palace", "temple-of-the-augustus-head"],
+   "events": [
+    {"year": 300, "what": "Signs of economic and political decline are clear about this time", "src": ["s1"]},
+    {"year": 330, "what": "An Aksumite king, probably Ezana, leaves a stone with writing at Meroe about this time", "src": ["s1"]},
+    {"year": 350, "what": "Axum destroys the city; some scholars think it had already declined", "src": ["s1"]}
+   ],
+   "src": ["s1"]
+  },
+  {
+   "years": [351, 1820],
+   "title": "Fallen capital",
+   "state": "Aksum for a short time, then Alodia; later rulers not named by the page",
+   "leaders": null,
+   "known_people": null,
+   "people": {"count": null, "language": "Meroitic, until it died out about 400", "religion": null, "food": null, "clothes": null, "work": null, "money": null, "src": ["s1"]},
+   "city": {"look": "Ruins and pyramids near the Nile", "has": ["ruins", "pyramids"], "area_km2": null},
+   "standing": ["west-cemetery", "south-cemetery", "north-cemetery", "pyramid-of-amanishakheto"],
+   "events": [{"year": 400, "what": "The Meroitic language dies out about this time", "src": ["s1"]}],
+   "src": ["s1"]
+  },
+  {
+   "years": [1821, 1900],
+   "title": "The ruins become known in Europe",
+   "state": "Egypt under the Muhammad Ali dynasty, then the Mahdist State",
+   "leaders": [
+    {"name": "Badi VII", "title": "Sultan", "years": [1805, 1821], "did": null, "src": ["s4"]},
+    {"name": "Abbas I of Egypt", "title": "Wali", "years": [1849, 1854], "did": null, "src": ["s5"]},
+    {"name": "Isma'il Pasha", "title": "Khedive", "years": [1863, 1879], "did": null, "src": ["s5"]},
+    {"name": "Tevfik Paşa", "title": "Khedive", "years": [1879, 1892], "did": null, "src": ["s5"]}
+   ],
+   "known_people": [
+    {"name": "Frederic Cailliaud", "title": "mineralogist", "years": [1787, 1869], "did": "describes and draws the ruins", "src": ["s1"]},
+    {
+     "name": "Giuseppe Ferlini",
+     "title": "excavator",
+     "years": null,
+     "did": "digs here in 1834 and destroys more than 40 pyramids; the jewelry is now in Berlin and Munich",
+     "src": ["s1", "s2"]
+    }
+   ],
+   "people": {"count": null, "language": null, "religion": null, "food": null, "clothes": null, "work": null, "money": null},
+   "city": {"look": "Three groups of pyramids, many of them in ruins, and the mounds of the city", "has": ["ruins", "pyramids"], "area_km2": null},
+   "standing": ["west-cemetery", "south-cemetery", "north-cemetery", "pyramid-of-amanishakheto"],
+   "events": [
+    {"year": 1821, "what": "Frederic Cailliaud brings the site to the knowledge of Europe and later publishes drawings of the ruins", "src": ["s1"]},
+    {"year": 1834, "what": "Giuseppe Ferlini breaks open pyramids in search of treasure and finds jewelry of Queen Amanishakheto", "src": ["s2"]}
+   ],
+   "src": ["s1"]
+  }
+ ],
+ "places": [
+  {
+   "id": "west-cemetery",
+   "name": "Western Cemetery",
+   "kind": "cemetery",
+   "years": [-800, 1900],
+   "where": {"text": "on low hills near the city", "near": null, "metres": null, "bearing": null},
+   "size": {"width": null, "depth": null, "height": null, "pyramid.width": [3.4, 10.65], "pyramid.depth": [3.4, 10.65], "text": "listed pyramids have sides of 3.4 to 10.65 m"},
+   "made_of": ["sandstone", "brick"],
+   "look": "More than 800 graves, at least 82 of them with a pyramid, for high dignitaries and their families",
+   "sure": {
+    "level": "partly",
+    "why": "Real and excavated. The page of the pyramids puts the first graves in the 9th century BC and sees no monarchs here; the page of the city also names queens. Only the pyramids in the table of the page have a side length"
+   },
+   "src": ["s1", "s2"]
+  },
+  {
+   "id": "south-cemetery",
+   "name": "South Cemetery",
+   "kind": "cemetery",
+   "years": [-580, 1900],
+   "where": {"text": "on low hills near the city", "near": null, "metres": null, "bearing": null},
+   "size": {"width": null, "depth": null, "height": null, "pyramid.width": [4.75, 10.45], "pyramid.depth": [4.75, 10.45], "text": "listed pyramids have sides of 4.75 to 10.45 m"},
+   "made_of": ["sandstone"],
+   "look": "About 220 graves, at least 24 of them with a pyramid. High ranking people lie here first, then the first kings buried at Meroe",
+   "sure": {
+    "level": "partly",
+    "why": "Real and excavated. In use from about 580 BC at the latest; kings from about 280 BC, given up about 250 BC. Only the pyramids in the table of the page have a side length"
+   },
+   "src": ["s1", "s2"]
+  },
+  {
+   "id": "north-cemetery",
+   "name": "North Cemetery",
+   "kind": "cemetery",
+   "years": [-250, 1900],
+   "where": {"text": "on low hills near the city", "near": "center", "metres": 2488, "bearing": 77},
+   "size": {
+    "width": null,
+    "depth": null,
+    "height": null,
+    "pyramid.height": [10, 30],
+    "pyramid.width": [4.5, 19.29],
+    "pyramid.depth": [4.5, 19.29],
+    "text": "listed pyramids have sides of 4.5 to 19.29 m; royal ones average 18 m until the end of the 1st century BC, then 6.6 m; pyramids of Meroe are mostly 10 to 30 m high, at 72 degrees"
+   },
+   "made_of": ["sandstone", "brick"],
+   "look": "41 known pyramids, mostly of kings and ruling queens: steep, stepped, a little flat at the top, on a low base, each with a small carved temple in front",
+   "sure": {
+    "level": "documented",
+    "why": "Measured, many in ruins, some restored. The sides are the smallest and largest in the table of the page; the height is the general range for all of Meroe; the first year is about 250 BC"
+   },
+   "src": ["s1", "s2"],
+   "changes": [
+    {"year": 50, "what": "from about this time the royal pyramids are much smaller"},
+    {"year": 1834, "what": "Giuseppe Ferlini takes pyramids apart in search of treasure; more than 40 are destroyed"}
+   ]
+  },
+  {
+   "id": "pyramid-of-amanishakheto",
+   "name": "Pyramid of Queen Amanishakheto",
+   "kind": "tomb",
+   "years": [-1, 1834],
+   "where": {"text": "in the North Cemetery", "near": "north-cemetery", "metres": null, "bearing": null},
+   "size": {"width": 17.68, "depth": 17.68, "height": null, "text": "side 17.68 m; its own height is not given"},
+   "made_of": ["sandstone"],
+   "look": "A great royal pyramid, number N 6, almost wholly destroyed by Giuseppe Ferlini in the search for treasure",
+   "sure": {"level": "documented", "why": "Side length measured. The first year is an estimate: the page puts the queen at the end of the 1st century BC"},
+   "src": ["s2"]
+  },
+  {
+   "id": "royal-palace",
+   "name": "Royal palace",
+   "kind": "palace",
+   "years": [-591, 350],
+   "where": {"text": "in the city", "near": null, "metres": null, "bearing": null},
+   "size": {"width": null, "depth": null, "height": null},
+   "made_of": null,
+   "look": null,
+   "sure": {"level": "partly", "why": "The page says the palace and the government were here but not what it looked like. The first year is that of the new capital"},
+   "src": ["s1"]
+  },
+  {
+   "id": "temple-of-the-augustus-head",
+   "name": "Temple with the buried head of Augustus",
+   "kind": "temple",
+   "years": [-22, 350],
+   "where": {"text": "in the city", "near": null, "metres": null, "bearing": null},
+   "size": {"width": null, "depth": null, "height": null},
+   "made_of": null,
+   "look": "A temple with steps, under which a looted head from a statue of Augustus was buried",
+   "sure": {"level": "partly", "why": "The head was found and is in the British Museum; the years of the building are not on the page"},
+   "src": ["s1"]
+  }
+ ],
+ "leaders_without_years": [
+  {"name": "Aktisanes", "title": "king", "years": null, "did": "first king of the second Meroitic period, early 3rd century BC", "src": ["s1"]},
+  {"name": "Sabrakamani", "title": "king", "years": null, "did": "last king of the second Meroitic period, first half of the 3rd century BC", "src": ["s1"]},
+  {"name": "Amanitore", "title": "queen", "years": null, "did": "last ruler of the third Meroitic period, 1st century AD", "src": ["s1"]},
+  {"name": "Shorkaror", "title": "king", "years": null, "did": "first king of the fourth Meroitic period, 1st century AD", "src": ["s1"]},
+  {"name": "Yesebokheamani", "title": "king", "years": null, "did": "perhaps one of the last kings, 4th century AD", "src": ["s1"]},
+  {"name": "Talakhidamani", "title": "king", "years": null, "did": "perhaps one of the last kings, 4th century AD", "src": ["s1"]}
+ ],
+ "open": [
+  "How high was each pyramid, and how large was the palace? The page gives side lengths and only a general height",
+  "How many people lived here at the height of the kingdom?",
+  "Did Axum destroy the city about 350, or was it already falling apart?",
+  "What did the houses and the iron works look like?"
+ ],
+ "sources": {
+  "s1": {"title": "Meroë (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Mero%C3%AB"},
+  "s2": {"title": "Pyramids of Meroë (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Pyramids_of_Mero%C3%AB"},
+  "s3": {"title": "Rulers: Kingdom of Kush", "url": "https://www.wikidata.org/wiki/Q241790"},
+  "s4": {"title": "Rulers: Sultanate of Sennar", "url": "https://www.wikidata.org/wiki/Q14954314"},
+  "s5": {"title": "Rulers: Egypt under the Muhammad Ali dynasty", "url": "https://www.wikidata.org/wiki/Q127861"}
+ }
+}

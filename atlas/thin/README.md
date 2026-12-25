@@ -1,0 +1,1 @@
+Towns whose Wikipedia pages do not hold enough yet (mostly fewer than four real buildings from before 1900). What was found is kept here as short lines (`atlas/tools/short.py`); they do not count in the percentage.

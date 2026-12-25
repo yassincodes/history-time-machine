@@ -1,0 +1,310 @@
+{
+ "id": "wrocaw",
+ "name": "Wrocław",
+ "at": [51.11, 17.0325],
+ "years": [940, 1900],
+ "about": "A city on the Oder begun on its cathedral island, ruled in turn by Polish, Bohemian, Hungarian, Austrian and Prussian lords.",
+ "eras": [
+  {
+   "years": [940, 1137],
+   "title": "A stronghold and bishopric on the cathedral island",
+   "state": "Bohemia and Poland",
+   "leaders": [
+    {"name": "Mieszko II", "title": "King", "years": [1025, 1031], "did": null, "src": ["s6"]},
+    {"name": "Bolesław II the Generous", "title": "King", "years": [1076, 1079], "did": null, "src": ["s6"]}
+   ],
+   "known_people": [
+    {"name": "Thietmar of Merseburg", "title": "chronicler and bishop", "years": null, "did": "First wrote of the town, in 1000.", "src": ["s1"]},
+    {"name": "Piotr Wlast Dunin", "title": "magnate", "years": [1080, 1153], "did": "Lived at Olbin by St Vincent's abbey.", "src": ["s2"]}
+   ],
+   "people": {
+    "count": [{"min": 1000, "max": 1000, "year": 1000}],
+    "language": null,
+    "religion": "Christian, with a pagan reaction in the 1030s",
+    "food": null,
+    "clothes": null,
+    "work": null,
+    "money": null,
+    "src": ["s2", "s1"]
+   },
+   "city": {"look": "A small fortified island town with a stone church.", "has": null, "area_km2": null},
+   "standing": ["wrocaw-cathedral"],
+   "events": [
+    {"year": 985, "what": "Mieszko I takes Silesia and the town.", "src": ["s2"]},
+    {"year": 1000, "what": "The bishopric of Wroclaw is founded.", "src": ["s1"]},
+    {"year": 1038, "what": "Bohemia holds the town until 1054.", "src": ["s1"]},
+    {"year": 1109, "what": "Boleslaw III defeats Henry V at Hundsfeld nearby.", "src": ["s1"]}
+   ],
+   "src": ["s1"]
+  },
+  {
+   "years": [1138, 1240],
+   "title": "Capital of the Piast Duchy of Silesia",
+   "state": "Piast dukes",
+   "leaders": [
+    {"name": "Henry I the Bearded", "title": "duke of Silesia", "years": null, "did": ["Reunited much of the Polish kingdom from here."], "src": ["s1"]},
+    {"name": "Henry II the Pious", "title": "duke", "years": null, "did": ["Founded St Vincent's church and was buried there."], "src": ["s1"]}
+   ],
+   "known_people": [{"name": "Gallus Anonymus", "title": "chronicler", "years": null, "did": "Named the city one of three capitals of Poland.", "src": ["s1"]}],
+   "people": {"count": null, "language": "Polish", "religion": "Catholic", "food": null, "clothes": null, "work": null, "money": null, "src": ["s1"]},
+   "city": {"look": "Settlements on islands and banks of the Oder.", "has": null, "area_km2": null},
+   "standing": ["wrocaw-cathedral"],
+   "events": [{"year": 1175, "what": "The name is written as Wrezlaw.", "src": ["s1"]}],
+   "src": ["s1"]
+  },
+  {
+   "years": [1241, 1334],
+   "title": "A rebuilt town with German law and a great market square",
+   "state": "Piast dukes of Wroclaw",
+   "leaders": [
+    {"name": "Henry IV Probus", "title": "duke", "years": null, "did": ["Gave the staple right and founded Holy Cross church."], "src": ["s1"]},
+    {"name": "Henry VI the Good", "title": "duke", "years": null, "did": ["Agreed that the duchy should pass to Bohemia."], "src": ["s1"]}
+   ],
+   "known_people": [{"name": "Benedict of Poland", "title": "Franciscan friar and traveller", "years": null, "did": "Joined the papal envoy to the Mongol khan in 1245.", "src": ["s3"]}],
+   "people": {
+    "count": null,
+    "language": "German gradually prevails; Polish stays in the courts",
+    "religion": "Catholic",
+    "food": "beer and fare in the Swidnica cellar, open from 1273",
+    "clothes": null,
+    "work": "trade, staple market",
+    "money": null,
+    "src": ["s1", "s3"]
+   },
+   "city": {"look": "A 60 hectare town with a square of timber-framed houses and new brick churches.", "has": ["market"], "area_km2": null},
+   "standing": ["wrocaw-cathedral", "church-of-saint-giles", "holy-cross-church", "piwnica-swidnicka"],
+   "events": [
+    {"year": 1241, "what": "The Mongol invasion devastates the city.", "src": ["s1"]},
+    {"year": 1261, "what": "The city receives Magdeburg rights.", "src": ["s1"]},
+    {"year": 1272, "what": "The cathedral choir is consecrated.", "src": ["s4"]},
+    {"year": 1274, "what": "The city gains the staple right.", "src": ["s1"]}
+   ],
+   "src": ["s1"]
+  },
+  {
+   "years": [1335, 1525],
+   "title": "A Bohemian, then Hungarian, trading city",
+   "state": "Bohemia and Hungary",
+   "leaders": [
+    {"name": "Charles IV", "title": "king of Bohemia and emperor", "years": null, "did": ["Visited the town."], "src": ["s2"]},
+    {"name": "Matthias Corvinus", "title": "king of Hungary", "years": [1469, 1490], "did": ["Ruled the city and held it through the siege of 1474."], "src": ["s1"]}
+   ],
+   "known_people": [
+    {"name": "Przeclaw of Pogorzela", "title": "bishop", "years": null, "did": "Bought the duchy of Grodkow for the bishopric.", "src": ["s2"]},
+    {"name": "Jan Dlugosz", "title": "Polish diplomat and chronicler", "years": null, "did": "Met the papal legate here in 1466 to open peace talks.", "src": ["s3"]},
+    {"name": "Kasper Elyan", "title": "printer", "years": null, "did": "Opened the first printing house in 1475 and printed the first Polish incunable.", "src": ["s1"]},
+    {"name": "Nicolaus Copernicus", "title": "astronomer", "years": null, "did": "Was scholaster of Holy Cross from 1503 to 1538.", "src": ["s1"]}
+   ],
+   "people": {
+    "count": null,
+    "language": "German; Polish still spoken",
+    "religion": "Catholic until the Reformation",
+    "food": null,
+    "clothes": null,
+    "work": "trade, Hanseatic commerce, printing",
+    "money": null,
+    "src": ["s1"]
+   },
+   "city": {"look": "Brick churches and town hall around the market.", "has": ["market"], "area_km2": null},
+   "standing": ["wrocaw-cathedral", "church-of-saint-giles", "holy-cross-church", "st-mary-magdalene-church", "piwnica-swidnicka"],
+   "events": [
+    {"year": 1342, "what": "Fires in 1342 and 1344 destroy large parts of the city.", "src": ["s1"]},
+    {"year": 1418, "what": "Guild craftsmen revolt and kill seven councillors.", "src": ["s2"]},
+    {"year": 1475, "what": "Printing begins.", "src": ["s1"]},
+    {"year": 1523, "what": "The Reformation takes hold.", "src": ["s1"]}
+   ],
+   "src": ["s1"]
+  },
+  {
+   "years": [1526, 1741],
+   "title": "A Protestant city under Catholic Habsburgs",
+   "state": "Habsburg Monarchy",
+   "leaders": [
+    {"name": "Ferdinand I", "title": "king", "years": null, "did": ["Gave the city its coat of arms in 1530."], "src": ["s1"]},
+    {"name": "Leopold I", "title": "emperor", "years": null, "did": ["Founded the Jesuit academy in 1702."], "src": ["s1"]}
+   ],
+   "known_people": [{"name": "Angelus Silesius", "title": "mystic and religious poet", "years": null, "did": "A writer of the city who turned Catholic.", "src": ["s1"]}],
+   "people": {
+    "count": null,
+    "language": null,
+    "religion": "Lutheran majority, with Catholic orders returning",
+    "food": "Schops beer",
+    "clothes": null,
+    "work": "brewing, publishing",
+    "money": null,
+    "src": ["s1"]
+   },
+   "city": {"look": "Lutheran churches and Baroque Jesuit college.", "has": ["market"], "area_km2": null},
+   "standing": ["wrocaw-cathedral", "church-of-saint-giles", "holy-cross-church", "st-mary-magdalene-church", "piwnica-swidnicka"],
+   "events": [
+    {"year": 1540, "what": "A fire destroys the cathedral roof.", "src": ["s4"]},
+    {"year": 1666, "what": "A Polish municipal school opens.", "src": ["s1"]},
+    {"year": 1702, "what": "The Leopoldine Academy is founded.", "src": ["s2"]}
+   ],
+   "src": ["s1"]
+  },
+  {
+   "years": [1742, 1870],
+   "title": "A Prussian city of learning and industry",
+   "state": "Prussia",
+   "leaders": [
+    {"name": "Augustus III of Poland", "title": "King", "years": [1736, 1763], "did": null, "src": ["s6"]},
+    {"name": "Frederick II of Prussia", "title": "King", "years": [1740, 1786], "did": null, "src": ["s7"]},
+    {"name": "Stanisław August Poniatowski", "title": "King", "years": [1764, 1795], "did": null, "src": ["s6"]},
+    {"name": "Friedrich Wilhelm II of Prussia", "title": "King", "years": [1786, 1797], "did": null, "src": ["s7"]},
+    {"name": "Frederick William III of Prussia", "title": "King", "years": [1797, 1840], "did": null, "src": ["s7"]},
+    {"name": "Frederick William IV of Prussia", "title": "King", "years": [1840, 1861], "did": null, "src": ["s7"]},
+    {"name": "Wilhelm I", "title": "King", "years": [1861, 1871], "did": null, "src": ["s7"]}
+   ],
+   "known_people": [
+    {"name": "Giacomo Casanova", "title": "Venetian adventurer", "years": null, "did": "Stayed in the city in 1766.", "src": ["s1"]},
+    {"name": "Jan Evangelista Purkyne", "title": "Czech scholar", "years": null, "did": "Founded a Slavic literary society here in 1836.", "src": ["s1"]},
+    {"name": "Carl Ferdinand Langhans", "title": "architect", "years": [1781, 1869], "did": "Designed the White Stork Synagogue.", "src": ["s5"]}
+   ],
+   "people": {
+    "count": [{"min": 76813, "max": 76813, "year": 1823}],
+    "language": "German, with Polish speakers",
+    "religion": "Protestant, Catholic and Jewish",
+    "food": null,
+    "clothes": null,
+    "work": "publishing, railways, travel agency",
+    "money": null,
+    "src": ["s3", "s1"]
+   },
+   "city": {"look": "Spreading streets and a large central station.", "has": ["market"], "area_km2": null},
+   "standing": ["wrocaw-cathedral", "church-of-saint-giles", "holy-cross-church", "st-mary-magdalene-church", "white-stork-synagogue", "piwnica-swidnicka"],
+   "events": [
+    {"year": 1806, "what": "Troops of the Rhine Confederation occupy the city.", "src": ["s1"]},
+    {"year": 1829, "what": "The White Stork Synagogue opens.", "src": ["s5"]},
+    {"year": 1854, "what": "The Jewish Theological Seminary opens.", "src": ["s1"]}
+   ],
+   "src": ["s1"]
+  },
+  {
+   "years": [1871, 1900],
+   "title": "A large industrial city of the German Empire",
+   "state": "German Empire",
+   "leaders": [
+    {"name": "Wilhelm I", "title": "King", "years": [1861, 1871], "did": null, "src": ["s7"]},
+    {"name": "Wilhelm I", "title": "Emperor", "years": [1871, 1888], "did": null, "src": ["s8"]},
+    {"name": "Wilhelm II", "title": "Emperor", "years": [1888, 1900], "did": null, "src": ["s8"]}
+   ],
+   "known_people": [
+    {"name": "Johannes Brahms", "title": "composer", "years": [1833, 1897], "did": "Wrote the Academic Festival Overture to thank the university.", "src": ["s1"]},
+    {"name": "Max Bruch", "title": "composer and conductor", "years": null, "did": "Conducted the orchestra in 1880.", "src": ["s1"]}
+   ],
+   "people": {
+    "count": [{"min": 208000, "max": 208000, "year": 1871}, {"min": 335186, "max": 335186, "year": 1890}],
+    "language": null,
+    "religion": "Protestant, Catholic and Jewish",
+    "food": null,
+    "clothes": null,
+    "work": "industry and finance",
+    "money": null,
+    "src": ["s2", "s3", "s1"]
+   },
+   "city": {"look": "A dense big city with opera house and new quarters.", "has": null, "area_km2": null},
+   "standing": ["wrocaw-cathedral", "church-of-saint-giles", "holy-cross-church", "st-mary-magdalene-church", "white-stork-synagogue", "piwnica-swidnicka"],
+   "events": [
+    {"year": 1872, "what": "Rabbis Joel and Tiktin consecrate the New Synagogue.", "src": ["s2"]},
+    {"year": 1879, "what": "Brahms is honoured by the university.", "src": ["s2"]}
+   ],
+   "src": ["s1"]
+  }
+ ],
+ "places": [
+  {
+   "id": "wrocaw-cathedral",
+   "name": "Wrocław Cathedral",
+   "kind": "cathedral",
+   "years": [950, 1900],
+   "where": {"text": "on Cathedral Island", "near": "center", "metres": 1058, "bearing": 64},
+   "size": {"width": null, "depth": null, "height": null, "text": null},
+   "made_of": ["first fieldstone", "from 1244 brick"],
+   "look": "Gothic",
+   "changes": [
+    {"year": 1244, "what": "A new brick choir is begun.", "src": ["s4"]},
+    {"year": 1540, "what": "Fire destroys the roof.", "src": ["s4"]},
+    {"year": 1759, "what": "Fire ruins the towers.", "src": ["s4"]}
+   ],
+   "sure": {"level": "documented", "why": "history on its page"},
+   "src": ["s4"]
+  },
+  {
+   "id": "church-of-saint-giles",
+   "name": "Church of Saint Giles",
+   "kind": "church",
+   "years": [1242, 1900],
+   "where": {"text": "on Cathedral Island", "near": "center", "metres": 747, "bearing": 4},
+   "size": {"width": null, "depth": null, "height": null, "text": null},
+   "made_of": null,
+   "look": "Romanesque",
+   "changes": [],
+   "sure": {"level": "documented", "why": "built 1242"},
+   "src": ["s3"]
+  },
+  {
+   "id": "holy-cross-church",
+   "name": "Holy Cross Church",
+   "kind": "church",
+   "years": [1295, 1900],
+   "where": {"text": "on Cathedral Island", "near": "center", "metres": 747, "bearing": 4},
+   "size": {"width": null, "depth": null, "height": null, "text": null},
+   "made_of": null,
+   "look": null,
+   "changes": [],
+   "sure": {"level": "documented", "why": "consecrated 1295"},
+   "src": ["s3"]
+  },
+  {
+   "id": "st-mary-magdalene-church",
+   "name": "St. Mary Magdalene Church",
+   "kind": "church",
+   "years": [1362, 1900],
+   "where": {"text": "near the market", "near": "center", "metres": 747, "bearing": 4},
+   "size": {"width": null, "depth": null, "height": null, "text": null},
+   "made_of": null,
+   "look": "domeless; Protestant from 1523",
+   "changes": [],
+   "sure": {"level": "documented", "why": "date in the timeline"},
+   "src": ["s3"]
+  },
+  {
+   "id": "white-stork-synagogue",
+   "name": "White Stork Synagogue",
+   "kind": "synagogue",
+   "years": [1829, 1900],
+   "where": {"text": "Wlodkowica Street", "near": "center", "metres": 584, "bearing": 249},
+   "size": {"width": null, "depth": null, "height": null, "text": null},
+   "made_of": null,
+   "look": "three-storey Neoclassical",
+   "changes": [],
+   "sure": {"level": "documented", "why": "opened 1829"},
+   "src": ["s5"]
+  },
+  {
+   "id": "piwnica-swidnicka",
+   "name": "Piwnica Świdnicka",
+   "kind": "restaurant",
+   "years": [1273, 1900],
+   "where": {"text": "under the old town hall", "near": "center", "metres": 0, "bearing": 0},
+   "size": {"width": null, "depth": null, "height": null, "text": null},
+   "made_of": null,
+   "look": "cellar",
+   "changes": [],
+   "sure": {"level": "documented", "why": "open since 1273"},
+   "src": ["s1"]
+  }
+ ],
+ "open": ["Who was the city named after?", "How badly did the Mongol attack of 1241 really empty the city?", "What was the size of the main buildings? The pages read give none."],
+ "sources": {
+  "s1": {"title": "Wrocław (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Wroc%C5%82aw"},
+  "s2": {"title": "History of Wrocław (Wikipedia)", "url": "https://en.wikipedia.org/wiki/History_of_Wroc%C5%82aw"},
+  "s3": {"title": "Timeline of Wrocław (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Timeline_of_Wroc%C5%82aw"},
+  "s4": {"title": "Wrocław Cathedral (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Wroc%C5%82aw_Cathedral"},
+  "s5": {"title": "White Stork Synagogue (Wikipedia)", "url": "https://en.wikipedia.org/wiki/White_Stork_Synagogue"},
+  "s6": {"title": "Rulers: Kingdom of Poland and Commonwealth", "url": "https://www.wikidata.org/wiki/Q172107"},
+  "s7": {"title": "Rulers: Brandenburg and Prussia", "url": "https://www.wikidata.org/wiki/Q38872"},
+  "s8": {"title": "Rulers: German Empire", "url": "https://www.wikidata.org/wiki/Q43287"}
+ }
+}

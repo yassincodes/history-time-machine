@@ -1,0 +1,251 @@
+{
+ "people": {
+  "bart": {
+   "name": "Bartholomew Columbus",
+   "life": null,
+   "page": "Santo Domingo"
+  },
+  "ovando": {
+   "name": "Nicolás de Ovando",
+   "life": null,
+   "page": "Santo Domingo"
+  },
+  "diego": {
+   "name": "Diego Columbus",
+   "life": [
+    null,
+    1526
+   ],
+   "page": "Santo Domingo"
+  },
+  "maria": {
+   "name": "María Álvarez de Toledo",
+   "life": [
+    null,
+    1549
+   ],
+   "page": "Santo Domingo"
+  },
+  "ferdinand": {
+   "name": "Ferdinand II of Aragon",
+   "life": null,
+   "page": "Santo Domingo"
+  },
+  "drake": {
+   "name": "Francis Drake",
+   "life": null,
+   "page": "Santo Domingo"
+  },
+  "nunez": {
+   "name": "José Núñez de Cáceres",
+   "life": null,
+   "page": "Santo Domingo"
+  },
+  "duarte": {
+   "name": "Juan Pablo Duarte",
+   "life": null,
+   "page": "Santo Domingo"
+  },
+  "santana": {
+   "name": "Pedro Santana",
+   "life": null,
+   "page": "Santo Domingo"
+  },
+  "isabella2": {
+   "name": "Isabella II",
+   "life": null,
+   "page": "Santo Domingo"
+  }
+ },
+ "groups": {
+  "spain": {
+   "name": "Spanish crown",
+   "kind": "kingdom",
+   "page": "Santo Domingo"
+  },
+  "france": {
+   "name": "France",
+   "kind": "state",
+   "page": "Santo Domingo"
+  },
+  "haiti": {
+   "name": "Haiti",
+   "kind": "state",
+   "page": "Santo Domingo"
+  },
+  "trinitaria": {
+   "name": "La Trinitaria",
+   "kind": "secret society",
+   "page": "Santo Domingo"
+  }
+ },
+ "power": [
+  {
+   "who": "bart",
+   "holds": [
+    "office"
+   ],
+   "years": [
+    1496,
+    1498
+   ],
+   "what": "Founder of the town",
+   "page": "Timeline of Santo Domingo"
+  },
+  {
+   "who": "ovando",
+   "holds": [
+    "office"
+   ],
+   "years": [
+    1502,
+    1508
+   ],
+   "what": "Rebuilds the city on the west bank",
+   "page": "Fortaleza Ozama"
+  },
+  {
+   "who": "diego",
+   "holds": [
+    "office"
+   ],
+   "years": [
+    1509,
+    null
+   ],
+   "what": "Viceroy and admiral",
+   "page": "Santo Domingo"
+  },
+  {
+   "who": "maria",
+   "holds": [
+    "office"
+   ],
+   "years": [
+    1514,
+    1520
+   ],
+   "what": "Regent while her husband is away",
+   "page": "Timeline of Santo Domingo"
+  }
+ ],
+ "ties": [
+  {
+   "from": "maria",
+   "tie": "spouse",
+   "to": "diego",
+   "years": null,
+   "what": null,
+   "sure": "accepted",
+   "page": "Alcázar de Colón"
+  },
+  {
+   "from": "ferdinand",
+   "tie": "patron",
+   "to": "diego",
+   "years": null,
+   "what": "Gives him the plot for the palace",
+   "sure": "accepted",
+   "page": "Alcázar de Colón"
+  },
+  {
+   "from": "drake",
+   "tie": "at war",
+   "to": "spain",
+   "years": [
+    1586,
+    1586
+   ],
+   "what": "Takes the city and asks a ransom",
+   "sure": "accepted",
+   "page": "Santo Domingo"
+  },
+  {
+   "from": "duarte",
+   "tie": "member",
+   "to": "trinitaria",
+   "years": null,
+   "what": "A founder of the republic",
+   "sure": "accepted",
+   "page": "Fortaleza Ozama"
+  },
+  {
+   "from": "trinitaria",
+   "tie": "at war",
+   "to": "haiti",
+   "years": [
+    1844,
+    1844
+   ],
+   "what": "Takes the Ozama fortress",
+   "sure": "accepted",
+   "page": "Timeline of Santo Domingo"
+  },
+  {
+   "from": "santana",
+   "tie": "allied",
+   "to": "isabella2",
+   "years": [
+    1861,
+    1861
+   ],
+   "what": "Trades the independence of the country for titles",
+   "sure": "accepted",
+   "page": "Santo Domingo"
+  },
+  {
+   "from": "nunez",
+   "tie": "overthrew",
+   "to": "spain",
+   "years": [
+    1821,
+    1821
+   ],
+   "what": "Ends Spanish rule",
+   "sure": "accepted",
+   "page": "Santo Domingo"
+  }
+ ],
+ "turns": [
+  {
+   "year": 1795,
+   "from": "spain",
+   "to": "france",
+   "how": "treaty",
+   "what": "The colony is ceded",
+   "page": "Santo Domingo"
+  },
+  {
+   "year": 1809,
+   "from": "france",
+   "to": "spain",
+   "how": "conquest",
+   "what": "Spain takes the city back",
+   "page": "Santo Domingo"
+  },
+  {
+   "year": 1822,
+   "from": "nunez",
+   "to": "haiti",
+   "how": "annexation",
+   "what": "The new state lasts two months",
+   "page": "Santo Domingo"
+  },
+  {
+   "year": 1844,
+   "from": "haiti",
+   "to": "trinitaria",
+   "how": "revolt",
+   "what": "Independence on 27 February",
+   "page": "Santo Domingo"
+  },
+  {
+   "year": 1861,
+   "from": "santana",
+   "to": "isabella2",
+   "how": "annexation",
+   "what": "Spain rules again until 1865",
+   "page": "Santo Domingo"
+  }
+ ]
+}

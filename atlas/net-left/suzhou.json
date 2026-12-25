@@ -1,0 +1,197 @@
+{
+ "people": {
+  "helu": {
+   "name": "King Helü of Wu",
+   "life": [
+    null,
+    -496
+   ],
+   "page": "Suzhou"
+  },
+  "wu-zixu": {
+   "name": "Wu Zixu",
+   "life": null,
+   "page": "Suzhou"
+  },
+  "yin-tong": {
+   "name": "Yin Tong",
+   "life": null,
+   "page": "Suzhou"
+  },
+  "xiang-liang": {
+   "name": "Xiang Liang",
+   "life": null,
+   "page": "Suzhou"
+  },
+  "xiang-yu": {
+   "name": "Xiang Yu",
+   "life": null,
+   "page": "Suzhou"
+  },
+  "zhang-shicheng": {
+   "name": "Zhang Shicheng",
+   "life": null,
+   "page": "Suzhou"
+  },
+  "hongwu": {
+   "name": "Zhu Yuanzhang, Hongwu Emperor",
+   "life": null,
+   "page": "Suzhou"
+  },
+  "wen-zhengming": {
+   "name": "Wen Zhengming",
+   "life": [
+    1470,
+    1559
+   ],
+   "page": "Suzhou"
+  },
+  "wang-xianchen": {
+   "name": "Wang Xianchen",
+   "life": null,
+   "page": "Humble Administrator's Garden"
+  }
+ },
+ "groups": {
+  "taiping": {
+   "name": "Taiping rebels",
+   "kind": "army and state",
+   "page": "Suzhou"
+  },
+  "ever-victorious-army": {
+   "name": "Ever-Victorious Army of Charles Gordon",
+   "kind": "army",
+   "page": "Suzhou"
+  },
+  "wu": {
+   "name": "State of Wu",
+   "kind": "state",
+   "page": "Suzhou"
+  },
+  "yue": {
+   "name": "State of Yue",
+   "kind": "state",
+   "page": "Suzhou"
+  }
+ },
+ "power": [
+  {
+   "who": "yin-tong",
+   "holds": [
+    "office"
+   ],
+   "years": null,
+   "what": "governor of Kuaiji at the end of Qin",
+   "page": "Suzhou"
+  },
+  {
+   "who": "zhang-shicheng",
+   "holds": [
+    "army",
+    "office"
+   ],
+   "years": [
+    1356,
+    1367
+   ],
+   "what": "king with his capital here",
+   "page": "Suzhou"
+  },
+  {
+   "who": "hongwu",
+   "holds": [
+    "tax"
+   ],
+   "years": [
+    1367,
+    null
+   ],
+   "what": "puts crushing taxes on the great families of the city",
+   "page": "Suzhou"
+  }
+ ],
+ "ties": [
+  {
+   "from": "wu-zixu",
+   "tie": "serves",
+   "to": "helu",
+   "years": null,
+   "what": "is his minister",
+   "sure": "accepted",
+   "page": "Suzhou"
+  },
+  {
+   "from": "xiang-liang",
+   "tie": "killed",
+   "to": "yin-tong",
+   "years": null,
+   "what": "after he had planned a revolt with him",
+   "sure": "accepted",
+   "page": "Suzhou"
+  },
+  {
+   "from": "xiang-yu",
+   "tie": "allied",
+   "to": "xiang-liang",
+   "years": null,
+   "what": "nephew and helper in the revolt that starts from the city",
+   "sure": "accepted",
+   "page": "Suzhou"
+  },
+  {
+   "from": "hongwu",
+   "tie": "at war",
+   "to": "zhang-shicheng",
+   "years": [
+    null,
+    1367
+   ],
+   "what": null,
+   "sure": "accepted",
+   "page": "Suzhou"
+  },
+  {
+   "from": "wen-zhengming",
+   "tie": "allied",
+   "to": "wang-xianchen",
+   "years": null,
+   "what": "friend who writes about and paints his garden",
+   "sure": "accepted",
+   "page": "Humble Administrator's Garden"
+  }
+ ],
+ "turns": [
+  {
+   "year": -473,
+   "from": "wu",
+   "to": "yue",
+   "how": "conquest",
+   "what": "Wu is defeated and annexed",
+   "page": "Suzhou"
+  },
+  {
+   "year": 1367,
+   "from": "zhang-shicheng",
+   "to": "hongwu",
+   "how": "conquest",
+   "what": "after a siege of 10 months",
+   "page": "Suzhou"
+  },
+  {
+   "year": 1860,
+   "from": null,
+   "to": "taiping",
+   "how": "conquest",
+   "what": "the rebels take the prefecture",
+   "page": "Suzhou"
+  },
+  {
+   "year": 1863,
+   "from": "taiping",
+   "to": "ever-victorious-army",
+   "how": "conquest",
+   "what": "the city is retaken in ruins",
+   "page": "Suzhou"
+  }
+ ]
+}

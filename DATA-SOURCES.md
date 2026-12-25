@@ -8,7 +8,12 @@ The files in `data/` and the place and ruler files in `site/` are built from the
 - Reba, Reitsma and Seto 2016, Spatializing 6,000 years of global urbanization from 3700 BC to AD 2000, https://doi.org/10.1038/sdata.2016.34: CC BY 4.0. City populations, after Chandler and Modelski.
 - E. Buringh, European urban population 700 to 2000, https://doi.org/10.17026/dans-xzy-u62q: CC0.
 - T. Hotham, The Renamed World, https://github.com/Tristan-Hotham/renamed-world: CC0. Built on Wikidata.
+- Wikipedia, https://en.wikipedia.org: CC BY-SA 4.0. Facts in `site/atlas/`, in our own words; each file lists its pages.
+- UNESCO World Heritage Centre, https://whc.unesco.org: facts in `site/atlas/`, in our own words; each file lists its pages.
 
 Single facts looked up on other pages name the page next to the fact, in each file's `src`, `sources` or last column.
 
 `site/three.min.js` is three.js, MIT licence, Copyright 2010-2023 Three.js Authors.
+
+## Picture of the globe
+`site/img/earth.jpg`: NASA Blue Marble, public domain; the copy comes from the npm package three-globe (MIT). `site/img/earth-height.jpg`: the elevation picture from the same package, saved as JPEG. A modern view, whatever the year.

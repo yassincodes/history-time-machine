@@ -1,0 +1,427 @@
+{
+ "id": "rio-de-janeiro",
+ "name": "Rio de Janeiro",
+ "at": [-22.9111, -43.2056],
+ "years": [1502, 1900],
+ "about": "A port on a bay between steep rocks, founded in a war against the French. Gold, then a whole royal court, then coffee made it the capital of Brazil, on the labor of enslaved Africans.",
+ "eras": [
+  {
+   "years": [1502, 1554],
+   "title": "The bay before the city",
+   "state": null,
+   "leaders": null,
+   "known_people": [{"name": "Gaspar de Lemos", "title": "explorer", "years": null, "did": "sails with the first Portuguese expedition into the bay", "src": ["s1", "s2"]}],
+   "people": {
+    "count": null,
+    "language": "some 20 native languages in the region",
+    "religion": null,
+    "food": null,
+    "clothes": null,
+    "work": "trade in brazilwood with French ships",
+    "money": null,
+    "src": ["s1", "s2"]
+   },
+   "city": {"look": "A great bay with a narrow mouth between steep rocks, forest and native villages", "has": ["harbor"], "area_km2": null},
+   "standing": ["sugarloaf"],
+   "events": [{"year": 1502, "what": "A Portuguese expedition enters the bay on 1 January and takes it for the name River of January", "src": ["s1", "s2"]}],
+   "src": ["s1", "s2"]
+  },
+  {
+   "years": [1555, 1564],
+   "title": "French colony in the bay",
+   "state": "France Antarctique",
+   "leaders": [
+    {
+     "name": "Nicolas Durand de Villegaignon",
+     "title": "admiral",
+     "years": [1555, 1555],
+     "did": "builds Fort Coligny",
+     "src": ["s1", "s2"],
+     "years_are": "seen in the source, not the whole reign"
+    }
+   ],
+   "known_people": null,
+   "people": {
+    "count": [{"min": 500, "max": 500, "year": 1555}],
+    "language": "French; native languages",
+    "religion": null,
+    "food": null,
+    "clothes": null,
+    "work": null,
+    "money": null,
+    "note": "The count is of the French colonists",
+    "src": ["s1", "s2"]
+   },
+   "city": {"look": "A French fort, Coligny, on a small island inside the bay", "has": ["fort"], "area_km2": null},
+   "standing": ["fort-coligny", "sugarloaf"],
+   "events": [
+    {"year": 1555, "what": "Five hundred French colonists occupy the island", "src": ["s1", "s2"]},
+    {"year": 1560, "what": "The order is given to drive them out", "src": ["s1"]}
+   ],
+   "src": ["s1", "s2"]
+  },
+  {
+   "years": [1565, 1762],
+   "title": "Portuguese town and gold port",
+   "state": "Colonial Brazil (Portugal)",
+   "leaders": [
+    {"name": "Sebastian of Portugal", "title": "King of Portugal", "years": [1557, 1578], "did": "the city takes the name of his patron saint", "src": ["s5", "s1"]},
+    {
+     "name": "Mem de Sá",
+     "title": "governor-general of Brazil",
+     "years": [1560, 1567],
+     "did": "begins the war on the French",
+     "src": ["s1"],
+     "years_are": "seen in the source, not the whole reign"
+    },
+    {
+     "name": "Estácio de Sá",
+     "title": "founder and commander",
+     "years": [1565, 1565],
+     "did": "founds the city",
+     "src": ["s1"],
+     "years_are": "seen in the source, not the whole reign"
+    },
+    {"name": "Henry I of Portugal", "title": "King of Portugal", "years": [1578, 1580], "did": null, "src": ["s5"]},
+    {"name": "John IV of Portugal", "title": "King of Portugal", "years": [1640, 1656], "did": null, "src": ["s5"]},
+    {"name": "Afonso VI of Portugal", "title": "King of Portugal", "years": [1656, 1683], "did": null, "src": ["s5"]},
+    {"name": "Peter II of Portugal", "title": "King of Portugal", "years": [1683, 1706], "did": null, "src": ["s5"]},
+    {"name": "John V of Portugal", "title": "King of Portugal", "years": [1706, 1750], "did": null, "src": ["s5"]},
+    {"name": "José I of Portugal", "title": "King of Portugal", "years": [1750, 1777], "did": null, "src": ["s5"]}
+   ],
+   "known_people": [
+    {"name": "Jean-François Duclerc", "title": "French raider", "years": null, "did": "attacks the city early in the 18th century", "src": ["s1", "s2"]},
+    {"name": "René Duguay-Trouin", "title": "French raider", "years": null, "did": "attacks the city early in the 18th century or before", "src": ["s1", "s2"]}
+   ],
+   "people": {
+    "count": null,
+    "language": "Portuguese",
+    "religion": "Roman Catholic",
+    "food": null,
+    "clothes": null,
+    "work": "export of sugar, then gold and precious stones; shipbuilding; enslaved labor",
+    "money": null,
+    "src": ["s1", "s2", "s3"]
+   },
+   "city": {
+    "look": "A small fortified port at the mouth of the bay that grows rich when gold comes down from the mines; an aqueduct on arches brings water",
+    "has": ["forts", "port", "churches", "aqueduct", "palace"],
+    "area_km2": null
+   },
+   "standing": ["sao-joao-fort", "sugarloaf", "paco-imperial", "carioca-aqueduct"],
+   "events": [
+    {"year": 1565, "what": "Estacio de Sa founds the city on 1 March", "src": ["s1", "s2", "s3"]},
+    {"year": 1567, "what": "The French are finally defeated on 20 January", "src": ["s1"]},
+    {"year": 1676, "what": "The diocese is founded", "src": ["s1"]},
+    {"year": 1743, "what": "The palace of the governors, Paco Imperial, is built", "src": ["s3"]},
+    {"year": 1750, "what": "The Carioca aqueduct is built", "src": ["s3"]}
+   ],
+   "src": ["s1", "s2", "s3"]
+  },
+  {
+   "years": [1763, 1807],
+   "title": "Capital of colonial Brazil",
+   "state": "Colonial Brazil (Portugal)",
+   "leaders": [
+    {"name": "José I of Portugal", "title": "King of Portugal", "years": [1750, 1777], "did": null, "src": ["s5"]},
+    {"name": "Maria I of Portugal", "title": "Queen of Portugal", "years": [1777, 1816], "did": null, "src": ["s5"]}
+   ],
+   "known_people": null,
+   "people": {
+    "count": null,
+    "language": "Portuguese",
+    "religion": "Roman Catholic",
+    "food": null,
+    "clothes": null,
+    "work": "administration, export of gold and sugar, slave trade",
+    "money": null,
+    "src": ["s1", "s3"]
+   },
+   "city": {"look": "The seat of the viceroys, with a public garden by the water", "has": ["port", "churches", "palace", "public garden", "aqueduct"], "area_km2": null},
+   "standing": ["sao-joao-fort", "sugarloaf", "paco-imperial", "carioca-aqueduct", "old-cathedral", "passeio-publico"],
+   "events": [
+    {"year": 1763, "what": "The colonial government moves here from Salvador on 27 January", "src": ["s1", "s2"]},
+    {"year": 1770, "what": "The church later called the Old Cathedral is consecrated", "src": ["s3"]},
+    {"year": 1783, "what": "The Passeio Publico garden is made", "src": ["s3"]}
+   ],
+   "src": ["s1", "s2", "s3"]
+  },
+  {
+   "years": [1808, 1821],
+   "title": "Home of the Portuguese court",
+   "state": "Portugal; from 1815 United Kingdom of Portugal, Brazil and the Algarves",
+   "leaders": [
+    {"name": "Maria I of Portugal", "title": "Queen of Portugal", "years": [1777, 1816], "did": "comes with her court; her son John rules for her", "src": ["s5", "s1"]},
+    {"name": "John VI of Portugal", "title": "King of Portugal", "years": [1816, 1822], "did": null, "src": ["s5"]}
+   ],
+   "known_people": null,
+   "people": {
+    "count": null,
+    "language": "Portuguese",
+    "religion": "Roman Catholic",
+    "food": null,
+    "clothes": null,
+    "work": "court service, trade, printing; enslaved labor everywhere",
+    "money": null,
+    "note": "Hundreds of thousands of enslaved Africans land at the Valongo wharf between 1811 and 1831",
+    "src": ["s1", "s3"]
+   },
+   "city": {
+    "look": "A colonial port suddenly full of nobles, who take over the houses of townspeople; academies, a library, a printing press and a botanical garden appear",
+    "has": ["port", "palaces", "churches", "library", "gardens", "slave market wharf"],
+    "area_km2": null
+   },
+   "standing": ["sao-joao-fort", "sugarloaf", "paco-imperial", "carioca-aqueduct", "old-cathedral", "passeio-publico", "candelaria", "valongo-wharf", "botanical-garden"],
+   "events": [
+    {"year": 1808, "what": "The royal family arrives, fleeing the army of Napoleon", "src": ["s1", "s2"]},
+    {"year": 1808, "what": "The first printed newspaper of Brazil appears on 10 September", "src": ["s3"]},
+    {"year": 1810, "what": "The National Library is created", "src": ["s1"]},
+    {"year": 1811, "what": "Work on the Valongo wharf begins", "src": ["s3"]},
+    {"year": 1821, "what": "The royal family returns to Lisbon", "src": ["s1"]}
+   ],
+   "src": ["s1", "s2", "s3"]
+  },
+  {
+   "years": [1822, 1888],
+   "title": "Imperial capital",
+   "state": "Empire of Brazil",
+   "leaders": [
+    {"name": "John VI of Portugal", "title": "King of Portugal", "years": [1816, 1822], "did": null, "src": ["s5"]},
+    {"name": "Pedro I of Brazil", "title": "Emperor", "years": [1822, 1831], "did": "proclaims independence and keeps the city as his capital", "src": ["s6", "s1", "s2"]},
+    {"name": "Pedro II of Brazil", "title": "Emperor", "years": [1831, 1889], "did": null, "src": ["s6"]}
+   ],
+   "known_people": [
+    {"name": "Machado de Assis", "title": "writer", "years": null, "did": "born here; writes on the life of the city", "src": ["s1"]},
+    {"name": "Joaquim Manuel de Macedo", "title": "writer", "years": null, "did": "publishes A Moreninha in 1844", "src": ["s1"]},
+    {"name": "Manuel Antônio de Almeida", "title": "writer", "years": null, "did": "publishes a novel of lower middle class city life in 1854", "src": ["s1"]}
+   ],
+   "people": {
+    "count": [{"min": 274972, "max": 274972, "year": 1872}],
+    "language": "Portuguese",
+    "religion": "Roman Catholic",
+    "food": null,
+    "clothes": null,
+    "work": "coffee and sugar export, crafts and carrying by enslaved people, later free wage work; a stock exchange from 1845",
+    "money": null,
+    "note": "Slavery ends in 1888",
+    "src": ["s1", "s3"]
+   },
+   "city": {
+    "look": "A city of coffee trade and slavery, later with gas light, drains, trams pulled by animals and railway stations",
+    "has": ["port", "palaces", "theatres", "railway", "trams", "gardens", "churches"],
+    "area_km2": null
+   },
+   "standing": [
+    "sao-joao-fort",
+    "sugarloaf",
+    "paco-imperial",
+    "carioca-aqueduct",
+    "old-cathedral",
+    "passeio-publico",
+    "candelaria",
+    "valongo-wharf",
+    "botanical-garden",
+    "corcovado-railway"
+   ],
+   "events": [
+    {"year": 1822, "what": "Prince Pedro proclaims independence and keeps the city as capital", "src": ["s1", "s2"]},
+    {"year": 1834, "what": "The city is cut out of the province as the Neutral Municipality", "src": ["s1"]},
+    {"year": 1840, "what": "The first Carnival masked ball", "src": ["s1"]},
+    {"year": 1858, "what": "The Dom Pedro II railway begins to run", "src": ["s3"]},
+    {"year": 1884, "what": "The Corcovado rack railway opens", "src": ["s3"]}
+   ],
+   "src": ["s1", "s2", "s3"]
+  },
+  {
+   "years": [1889, 1900],
+   "title": "Republic",
+   "state": "Republic of Brazil",
+   "leaders": [
+    {"name": "Pedro II of Brazil", "title": "Emperor", "years": [1831, 1889], "did": null, "src": ["s6"]},
+    {"name": "Deodoro da Fonseca", "title": "President", "years": [1889, 1891], "did": null, "src": ["s7"]},
+    {"name": "Floriano Peixoto", "title": "President", "years": [1891, 1894], "did": null, "src": ["s7"]},
+    {"name": "Prudente de Morais", "title": "President", "years": [1894, 1898], "did": null, "src": ["s7"]},
+    {"name": "Manuel Ferraz de Campos Sales", "title": "President", "years": [1898, 1900], "did": null, "src": ["s7"]}
+   ],
+   "known_people": [
+    {"name": "Machado de Assis", "title": "writer", "years": null, "did": "publishes Dom Casmurro in 1899", "src": ["s1"]},
+    {"name": "Thomas Donohoe", "title": "mill worker from Scotland", "years": null, "did": "brings football to Bangu", "src": ["s1"]}
+   ],
+   "people": {
+    "count": [{"min": 522651, "max": 522651, "year": 1890}, {"min": 811443, "max": 811443, "year": 1900}],
+    "language": "Portuguese",
+    "religion": "Roman Catholic",
+    "food": null,
+    "clothes": null,
+    "work": "port work, textile mills, small trade; many migrants from Portugal",
+    "money": null,
+    "note": "In 1890 people born in Portugal and their children are about half the city; yellow fever and smallpox spread",
+    "src": ["s1"]
+   },
+   "city": {
+    "look": "Crowded tenements called corticos in the old center, a textile mill and red-brick workers houses at Bangu, electric trams crossing the old aqueduct",
+    "has": ["port", "trams", "railway", "factories", "tenements", "gardens"],
+    "area_km2": null
+   },
+   "standing": ["sao-joao-fort", "sugarloaf", "paco-imperial", "carioca-aqueduct", "old-cathedral", "passeio-publico", "candelaria", "botanical-garden", "corcovado-railway"],
+   "events": [
+    {"year": 1889, "what": "The empire falls; the city stays capital", "src": ["s1", "s2"]},
+    {"year": 1893, "what": "The Bangu textile mill opens on 8 March", "src": ["s1"]},
+    {"year": 1894, "what": "British mill workers play a first football match beside the Bangu mill", "src": ["s1"]},
+    {"year": 1896, "what": "Electric trams run to Santa Teresa over the aqueduct", "src": ["s1"]}
+   ],
+   "src": ["s1", "s2", "s3"]
+  }
+ ],
+ "places": [
+  {
+   "id": "fort-coligny",
+   "name": "Fort Coligny",
+   "kind": "fort",
+   "years": [1555, 1560],
+   "where": {"text": "on Villegagnon Island inside the bay", "near": null, "metres": null, "bearing": null},
+   "size": {"width": null, "depth": null, "height": null},
+   "made_of": null,
+   "look": "A French island fort",
+   "sure": {"level": "partly", "why": "Built 1555; the end is the year of the order to expel the French, the fall itself is not dated in the pages"},
+   "src": ["s1", "s2"]
+  },
+  {
+   "id": "sao-joao-fort",
+   "name": "Fortaleza de Sao Joao",
+   "kind": "fort",
+   "years": [1565, 1900],
+   "where": {"text": "by the founding place of the city, at the mouth of the bay", "near": null, "metres": null, "bearing": null},
+   "size": {"width": null, "depth": null, "height": null},
+   "made_of": null,
+   "look": "The first Portuguese fort",
+   "sure": {"level": "documented", "why": "Year from the timeline; its position is not described there"},
+   "src": ["s3"]
+  },
+  {
+   "id": "sugarloaf",
+   "name": "Sugarloaf",
+   "kind": "hill",
+   "years": [1502, 1900],
+   "where": {"text": "at the mouth of Guanabara Bay", "near": null, "metres": null, "bearing": null},
+   "size": {"width": null, "depth": null, "height": null, "climbing_route.length": 280, "text": "climbing routes on it are up to 280 m; the height is not given in the pages"},
+   "made_of": ["rock"],
+   "look": "A bare rock at the entrance of the bay, the sign of the city",
+   "sure": {"level": "documented", "why": "A natural landmark, no building on it before 1900 is named"},
+   "src": ["s1"]
+  },
+  {
+   "id": "paco-imperial",
+   "name": "Paco Imperial",
+   "kind": "palace",
+   "years": [1743, 1900],
+   "where": {"text": "by the harbor in the old center", "near": null, "metres": null, "bearing": null},
+   "size": {"width": null, "depth": null, "height": null},
+   "made_of": null,
+   "look": "A colonial palace, house of governors and later of the court",
+   "sure": {"level": "partly", "why": "Year from the timeline; that the court used it is our reading of its name"},
+   "src": ["s1", "s3"]
+  },
+  {
+   "id": "carioca-aqueduct",
+   "name": "Carioca Aqueduct",
+   "kind": "aqueduct",
+   "years": [1750, 1900],
+   "where": {"text": "between the center and the hill of Santa Teresa", "near": null, "metres": null, "bearing": null},
+   "size": {"width": null, "depth": null, "height": null},
+   "made_of": null,
+   "look": "A raised aqueduct wide enough to carry trams on top from 1896",
+   "sure": {"level": "documented", "why": "Year from the timeline; still standing"},
+   "src": ["s3", "s1"],
+   "changes": [{"year": 1896, "what": "electric trams run on top"}]
+  },
+  {
+   "id": "old-cathedral",
+   "name": "Old Cathedral of Rio de Janeiro",
+   "kind": "church",
+   "years": [1770, 1900],
+   "where": {"text": "in the old center near the harbor", "near": null, "metres": null, "bearing": null},
+   "size": {"width": null, "depth": null, "height": null},
+   "made_of": null,
+   "look": "The church of Our Lady of Mount Carmel, cathedral from early in the 19th century",
+   "sure": {"level": "documented", "why": "Consecrated 1770"},
+   "src": ["s3", "s4"]
+  },
+  {
+   "id": "passeio-publico",
+   "name": "Passeio Publico",
+   "kind": "garden",
+   "years": [1783, 1900],
+   "where": {"text": "on the edge of the old center", "near": null, "metres": null, "bearing": null},
+   "size": {"width": null, "depth": null, "height": null},
+   "made_of": null,
+   "look": "The first public park of the Americas",
+   "sure": {"level": "documented", "why": "Year from the timeline"},
+   "src": ["s1", "s3"]
+  },
+  {
+   "id": "candelaria",
+   "name": "Candelaria Church",
+   "kind": "church",
+   "years": [1811, 1900],
+   "where": {"text": "in the old center", "near": null, "metres": null, "bearing": null},
+   "size": {"width": null, "depth": null, "height": null},
+   "made_of": null,
+   "look": "A large town church",
+   "sure": {"level": "documented", "why": "Opened 1811; still standing"},
+   "src": ["s1", "s3"]
+  },
+  {
+   "id": "valongo-wharf",
+   "name": "Valongo Wharf",
+   "kind": "harbor",
+   "years": [1811, 1831],
+   "where": {"text": "on the harbor north of the old center", "near": null, "metres": null, "bearing": null},
+   "size": {"width": null, "depth": null, "height": null},
+   "made_of": null,
+   "look": "The landing place where hundreds of thousands of enslaved Africans came ashore",
+   "sure": {"level": "partly", "why": "Begun 1811; the pages count arrivals until 1831, the later use is not told"},
+   "src": ["s1", "s3"]
+  },
+  {
+   "id": "botanical-garden",
+   "name": "Rio de Janeiro Botanical Garden",
+   "kind": "garden",
+   "years": [1808, 1900],
+   "where": {"text": "south of the old center, below Corcovado", "near": null, "metres": null, "bearing": null},
+   "size": {"width": null, "depth": null, "height": null},
+   "made_of": null,
+   "look": "A garden begun in the time of the court and open to visitors from 1822",
+   "sure": {"level": "partly", "why": "The pages place it in the first years of the court; the timeline gives 1822 for the opening"},
+   "src": ["s1", "s3"],
+   "changes": [{"year": 1822, "what": "opens"}]
+  },
+  {
+   "id": "corcovado-railway",
+   "name": "Corcovado Rack Railway",
+   "kind": "railway",
+   "years": [1884, 1900],
+   "where": {"text": "up the Corcovado mountain", "near": null, "metres": null, "bearing": null},
+   "size": {"width": null, "depth": null, "height": null},
+   "made_of": null,
+   "look": "A toothed railway through the forest to the top",
+   "sure": {"level": "documented", "why": "Year from the timeline"},
+   "src": ["s3"]
+  }
+ ],
+ "open": [
+  "Length and height of the Carioca aqueduct, and how many arches",
+  "How large was the walled or built-up town in 1750 and in 1808?",
+  "What did people eat and wear? The pages say little before 1900",
+  "Population before 1872"
+ ],
+ "sources": {
+  "s1": {"title": "Rio de Janeiro (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Rio_de_Janeiro"},
+  "s2": {"title": "History of Rio de Janeiro (Wikipedia)", "url": "https://en.wikipedia.org/wiki/History_of_Rio_de_Janeiro"},
+  "s3": {"title": "Timeline of Rio de Janeiro (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Timeline_of_Rio_de_Janeiro"},
+  "s4": {"title": "Rio de Janeiro Cathedral (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Rio_de_Janeiro_Cathedral"},
+  "s5": {"title": "Rulers: Colonial Brazil (Portugal)", "url": "https://www.wikidata.org/wiki/Q2088324"},
+  "s6": {"title": "Rulers: Empire of Brazil", "url": "https://www.wikidata.org/wiki/Q217230"},
+  "s7": {"title": "Rulers: Republic of Brazil", "url": "https://www.wikidata.org/wiki/Q2414171"}
+ }
+}

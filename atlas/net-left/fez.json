@@ -1,0 +1,341 @@
+{
+ "people": {
+  "idris1": {
+   "name": "Idris I",
+   "life": null,
+   "page": "History of Fez"
+  },
+  "idris2": {
+   "name": "Idris II",
+   "life": [
+    null,
+    828
+   ],
+   "page": "History of Fez"
+  },
+  "muhammad": {
+   "name": "Muhammad ibn Idris",
+   "life": null,
+   "page": "History of Fez"
+  },
+  "ajisa": {
+   "name": "Ajisa",
+   "life": null,
+   "page": "History of Fez"
+  },
+  "ftouh": {
+   "name": "el-Ftouh",
+   "life": null,
+   "page": "History of Fez"
+  },
+  "muansir": {
+   "name": "Mu'ansir ibn Ziri",
+   "life": null,
+   "page": "History of Fez"
+  },
+  "tashfin": {
+   "name": "Yusuf ibn Tashfin",
+   "life": null,
+   "page": "History of Fez"
+  },
+  "mumin": {
+   "name": "Abd al-Mu'min",
+   "life": null,
+   "page": "History of Fez"
+  },
+  "sahrawiyya": {
+   "name": "Yahya ibn al-Sahrawiyya",
+   "life": null,
+   "page": "History of Fez"
+  },
+  "jayyani": {
+   "name": "Abdallah ibn Khiyyar al-Jayyani",
+   "life": null,
+   "page": "History of Fez"
+  }
+ },
+ "groups": {
+  "almoravids": {
+   "name": "Almoravids",
+   "kind": "royal house",
+   "page": "History of Fez"
+  },
+  "marinids": {
+   "name": "Marinids",
+   "kind": "royal house",
+   "page": "History of Fez"
+  },
+  "wattasids": {
+   "name": "Wattasids",
+   "kind": "family of viziers, then kings",
+   "page": "History of Fez"
+  },
+  "saadians": {
+   "name": "Saadians",
+   "kind": "royal house",
+   "page": "History of Fez"
+  },
+  "udayas": {
+   "name": "Udayas",
+   "kind": "garrison tribe",
+   "page": "History of Fez"
+  },
+  "fassi": {
+   "name": "Great families of Fez",
+   "kind": "city elite",
+   "page": "History of Fez"
+  },
+  "sultans": {
+   "name": "Alaouite sultans",
+   "kind": "royal house",
+   "page": "History of Fez"
+  },
+  "maghrawa": {
+   "name": "Maghrawa rulers of Fez",
+   "kind": "ruling tribe",
+   "page": "History of Fez"
+  },
+  "people": {
+   "name": "People of Fez",
+   "kind": "city crowd",
+   "page": "History of Fez"
+  }
+ },
+ "power": [
+  {
+   "who": "jayyani",
+   "holds": [
+    "money"
+   ],
+   "years": [
+    null,
+    1145
+   ],
+   "what": "Financial administrator of the Almoravids; opens the gates to the Almohads",
+   "page": "History of Fez"
+  },
+  {
+   "who": "sahrawiyya",
+   "holds": [
+    "army",
+    "office"
+   ],
+   "years": [
+    null,
+    1145
+   ],
+   "what": "Almoravid governor who leads the defence",
+   "page": "History of Fez"
+  },
+  {
+   "who": "wattasids",
+   "holds": [
+    "office"
+   ],
+   "years": [
+    null,
+    1465
+   ],
+   "what": "Viziers of the Marinids before they are kings",
+   "page": "History of Fez"
+  },
+  {
+   "who": "udayas",
+   "holds": [
+    "army"
+   ],
+   "years": [
+    1727,
+    1760
+   ],
+   "what": "Garrison in the Kasbah Cherarda, in conflict with the city",
+   "page": "History of Fez"
+  },
+  {
+   "who": "fassi",
+   "holds": [
+    "court",
+    "people"
+   ],
+   "years": [
+    1822,
+    1900
+   ],
+   "what": "Leading players in politics and learning after the death of Moulay Slimane",
+   "page": "History of Fez"
+  }
+ ],
+ "ties": [
+  {
+   "from": "idris1",
+   "tie": "parent",
+   "to": "idris2",
+   "years": null,
+   "what": null,
+   "sure": "accepted",
+   "page": "History of Fez"
+  },
+  {
+   "from": "idris2",
+   "tie": "parent",
+   "to": "muhammad",
+   "years": null,
+   "what": null,
+   "sure": "accepted",
+   "page": "History of Fez"
+  },
+  {
+   "from": "ajisa",
+   "tie": "sibling",
+   "to": "ftouh",
+   "years": null,
+   "what": null,
+   "sure": "accepted",
+   "page": "History of Fez"
+  },
+  {
+   "from": "ajisa",
+   "tie": "at war",
+   "to": "ftouh",
+   "years": [
+    1059,
+    1061
+   ],
+   "what": "Each holds and fortifies one bank",
+   "sure": "accepted",
+   "page": "History of Fez"
+  },
+  {
+   "from": "tashfin",
+   "tie": "at war",
+   "to": "muansir",
+   "years": [
+    1063,
+    null
+   ],
+   "what": "Years of siege; Mu'ansir dies in a sortie",
+   "sure": "accepted",
+   "page": "History of Fez"
+  },
+  {
+   "from": "tashfin",
+   "tie": "member",
+   "to": "almoravids",
+   "years": null,
+   "what": null,
+   "sure": "accepted",
+   "page": "History of Fez"
+  },
+  {
+   "from": "sahrawiyya",
+   "tie": "serves",
+   "to": "almoravids",
+   "years": [
+    null,
+    1145
+   ],
+   "what": "Governor of the city",
+   "sure": "accepted",
+   "page": "History of Fez"
+  },
+  {
+   "from": "jayyani",
+   "tie": "serves",
+   "to": "almoravids",
+   "years": [
+    null,
+    1145
+   ],
+   "what": "Financial administrator",
+   "sure": "accepted",
+   "page": "History of Fez"
+  },
+  {
+   "from": "jayyani",
+   "tie": "allied",
+   "to": "mumin",
+   "years": [
+    1145,
+    1145
+   ],
+   "what": "Changes sides and opens the gates",
+   "sure": "accepted",
+   "page": "History of Fez"
+  },
+  {
+   "from": "wattasids",
+   "tie": "serves",
+   "to": "marinids",
+   "years": [
+    null,
+    1465
+   ],
+   "what": "Viziers",
+   "sure": "accepted",
+   "page": "History of Fez"
+  },
+  {
+   "from": "fassi",
+   "tie": "allied",
+   "to": "sultans",
+   "years": [
+    1822,
+    1900
+   ],
+   "what": null,
+   "sure": "accepted",
+   "page": "History of Fez"
+  },
+  {
+   "from": "muansir",
+   "tie": "member",
+   "to": "maghrawa",
+   "years": null,
+   "what": null,
+   "sure": "accepted",
+   "page": "History of Fez"
+  }
+ ],
+ "turns": [
+  {
+   "year": 1070,
+   "from": "maghrawa",
+   "to": "tashfin",
+   "how": "conquest",
+   "what": "The Almoravids take the city for good; Mu'ansir had fallen some years before",
+   "page": "History of Fez"
+  },
+  {
+   "year": 1145,
+   "from": "almoravids",
+   "to": "mumin",
+   "how": "conquest",
+   "what": "The Almohads enter by a gate opened from inside",
+   "page": "History of Fez"
+  },
+  {
+   "year": 1465,
+   "from": "marinids",
+   "to": "people",
+   "how": "revolt",
+   "what": "A revolt in the city overthrows the last Marinid sultan",
+   "page": "History of Fez"
+  },
+  {
+   "year": 1549,
+   "from": "wattasids",
+   "to": "saadians",
+   "how": "conquest",
+   "what": "Mohammed ash-Sheikh takes Fez",
+   "page": "History of Fez"
+  },
+  {
+   "year": 1760,
+   "from": "udayas",
+   "to": "sultans",
+   "how": "purge",
+   "what": "Muhammad ibn Abdallah arrests the leaders of the tribe and destroys its force",
+   "page": "History of Fez"
+  }
+ ]
+}

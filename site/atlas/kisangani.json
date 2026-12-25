@@ -1,0 +1,190 @@
+{
+ "id": "kisangani",
+ "name": "Kisangani",
+ "at": [0.5167, 25.2],
+ "years": [1850, 1900],
+ "about": "A river town at the head of navigation on the Congo, beside falls where the Wagenya fish.",
+ "eras": [
+  {
+   "years": [1850, 1876],
+   "title": "Wagenya fishers work the falls before Europeans arrive",
+   "state": "Local communities",
+   "leaders": null,
+   "known_people": null,
+   "people": {
+    "count": null,
+    "language": null,
+    "religion": null,
+    "food": "fish from the falls, much of it smoked",
+    "clothes": null,
+    "work": "fishing with woven cone traps hung from scaffolds among the rocks; canoe and wooden furniture making",
+    "money": "trade by exchange in food, canoes, nets, pottery and metal goods",
+    "src": ["s1"]
+   },
+   "city": {"look": "Wooden scaffolds across the rapids with great cone-shaped traps, in equatorial forest.", "has": null, "area_km2": null},
+   "standing": ["wagenia-fishery"],
+   "events": [{"year": 1850, "what": "In the mid 19th century the Wagenya live by the falls, fishing on the rapids.", "src": ["s1"]}],
+   "src": ["s1"]
+  },
+  {
+   "years": [1877, 1882],
+   "title": "Stanley passes the falls and Arab-Swahili traders settle",
+   "state": "Local communities and traders",
+   "leaders": null,
+   "known_people": [{"name": "Henry Morton Stanley", "title": "explorer for Leopold II", "years": null, "did": "explorer for Leopold II", "src": ["s1"]}],
+   "people": {
+    "count": null,
+    "language": "Swahili among the incoming traders",
+    "religion": null,
+    "food": "fish, much of it smoked",
+    "clothes": null,
+    "work": "fishing, trade, slave raiding",
+    "money": null,
+    "src": ["s1"]
+   },
+   "city": {"look": null, "has": null, "area_km2": null},
+   "standing": ["kisangani-singitini-village", "wagenia-fishery"],
+   "events": [
+    {"year": 1877, "what": "Stanley crosses the falls area, thinking he is on the Nile.", "src": ["s1"]},
+    {"year": 1882, "what": "Arab-Swahili traders from Zanzibar settle in the area.", "src": ["s1"]}
+   ],
+   "src": ["s1"]
+  },
+  {
+   "years": [1883, 1886],
+   "title": "The Stanley Falls station is set up and an uneasy truce holds",
+   "state": "Congo International Association, then Congo Free State",
+   "leaders": [{"name": "Leopold II of Belgium", "title": "Sovereign", "years": [1885, 1900], "did": null, "src": ["s3"]}],
+   "known_people": [
+    {"name": "Binnie", "title": "station overseer", "years": null, "did": "station overseer", "src": ["s1"]},
+    {"name": "Arvid Wester", "title": "lieutenant", "years": null, "did": "lieutenant", "src": ["s1"]},
+    {"name": "Tippu Tip", "title": "Zanzibari trader", "years": null, "did": "Zanzibari trader", "src": ["s1"]}
+   ],
+   "people": {"count": null, "language": "Swahili", "religion": null, "food": "fish", "clothes": null, "work": "fishing, trading, the slave trade", "money": null, "src": ["s1"]},
+   "city": {"look": null, "has": null, "area_km2": null},
+   "standing": ["stanley-falls-station", "kisangani-singitini-village", "wagenia-fishery"],
+   "events": [
+    {"year": 1883, "what": "Stanley founds the trading post at Stanley Falls.", "src": ["s1"]},
+    {"year": 1884, "what": "A treaty meant to curb slave raiding is signed.", "src": ["s1"]},
+    {"year": 1886, "what": "Tippu Tip leaves for Zanzibar, and fighting with the station breaks out.", "src": ["s1"]}
+   ],
+   "src": ["s1"]
+  },
+  {
+   "years": [1887, 1893],
+   "title": "Tippu Tip governs for the Free State and war follows",
+   "state": "Congo Free State, with Arab-Swahili control",
+   "leaders": [{"name": "Leopold II of Belgium", "title": "Sovereign", "years": [1885, 1900], "did": null, "src": ["s3"]}],
+   "known_people": [
+    {"name": "Bwana Nzige", "title": "trader, Tippu Tip's partner", "years": null, "did": "trader, Tippu Tip's partner", "src": ["s1"]},
+    {"name": "Rashid", "title": "son of Bwana Nzige", "years": null, "did": "son of Bwana Nzige", "src": ["s1"]}
+   ],
+   "people": {
+    "count": null,
+    "language": "Swahili",
+    "religion": "Muslim traders among the newcomers ~",
+    "food": null,
+    "clothes": null,
+    "work": "slave trade, fishing, food trade",
+    "money": null,
+    "src": ["s1"]
+   },
+   "city": {"look": null, "has": null, "area_km2": null},
+   "standing": ["stanley-falls-station", "kisangani-singitini-village", "wagenia-fishery"],
+   "events": [
+    {"year": 1887, "what": "Tippu Tip takes up the post of governor of the district.", "src": ["s1"]},
+    {"year": 1888, "what": "Arab control of the district lasts until June.", "src": ["s1"]},
+    {"year": 1893, "what": "Arab-Swahili power at the falls is finally broken.", "src": ["s1"]}
+   ],
+   "src": ["s1"]
+  },
+  {
+   "years": [1894, 1900],
+   "title": "A commercial capital of the northern Congo takes shape",
+   "state": "Congo Free State",
+   "leaders": [{"name": "Leopold II of Belgium", "title": "Sovereign", "years": [1885, 1900], "did": null, "src": ["s3"]}],
+   "known_people": null,
+   "people": {
+    "count": null,
+    "language": "Swahili",
+    "religion": "Catholic mission",
+    "food": null,
+    "clothes": null,
+    "work": "river port and trading; food traded for indigo got from soldiers",
+    "money": "exchange in kind",
+    "src": ["s1", "s2"]
+   },
+   "city": {"look": null, "has": ["harbour"], "area_km2": null},
+   "standing": ["our-lady-of-the-rosary-cathedral", "stanley-falls-station", "kisangani-singitini-village", "wagenia-fishery"],
+   "events": [
+    {"year": 1896, "what": "In the late 19th century the town is the commercial capital of the northern Congo.", "src": ["s1"]},
+    {"year": 1899, "what": "The history of the Catholic cathedral begins.", "src": ["s2"]}
+   ],
+   "src": ["s1"]
+  }
+ ],
+ "places": [
+  {
+   "id": "our-lady-of-the-rosary-cathedral",
+   "name": "Our Lady of the Rosary Cathedral",
+   "kind": "cathedral",
+   "years": [1899, 1900],
+   "where": {"text": "Kisangani", "near": "center", "metres": 1706, "bearing": 243},
+   "size": {"width": null, "depth": null, "height": null, "text": null},
+   "made_of": null,
+   "look": "Catholic cathedral",
+   "changes": [],
+   "sure": {"level": "partly", "why": "the page says its history dates back to 1899"},
+   "src": ["s2"]
+  },
+  {
+   "id": "stanley-falls-station",
+   "name": "Stanley Falls Station",
+   "kind": "trading station",
+   "years": [1883, 1900],
+   "where": {"text": "by the falls", "near": "center", "metres": 0, "bearing": 0},
+   "size": {"width": null, "depth": null, "height": null, "text": null},
+   "made_of": null,
+   "look": "first trading post of the region",
+   "changes": [],
+   "sure": {"level": "documented", "why": "founded 1883"},
+   "src": ["s1"]
+  },
+  {
+   "id": "kisangani-singitini-village",
+   "name": "Kisangani-Singitini village",
+   "kind": "village",
+   "years": [1882, 1900],
+   "where": {"text": "around the falls", "near": "center", "metres": 0, "bearing": 0},
+   "size": {"width": null, "depth": null, "height": null, "text": null},
+   "made_of": null,
+   "look": "village of the Arab-Swahili traders, said to look prosperous",
+   "changes": [],
+   "sure": {"level": "estimated", "why": "traders settled about 1882"},
+   "src": ["s1"]
+  },
+  {
+   "id": "wagenia-fishery",
+   "name": "Wagenia fishery",
+   "kind": "fishing works",
+   "years": [1850, 1900],
+   "where": {"text": "on the falls", "near": "center", "metres": 0, "bearing": 0},
+   "size": {"width": null, "depth": null, "height": null, "text": null},
+   "made_of": ["wood", "vines"],
+   "look": "scaffolds among the rocks holding cone-shaped traps",
+   "changes": [],
+   "sure": {"level": "estimated", "why": "an old practice with no year given"},
+   "src": ["s1"]
+  }
+ ],
+ "open": [
+  "How old are the Wagenya fishing settlements at the falls?",
+  "How many people were carried off in the slave raids around the falls?",
+  "What was the size of the main buildings? The pages read give none."
+ ],
+ "sources": {
+  "s1": {"title": "Kisangani (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Kisangani"},
+  "s2": {"title": "Our Lady of the Rosary Cathedral, Kisangani (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Our_Lady_of_the_Rosary_Cathedral,_Kisangani"},
+  "s3": {"title": "Rulers: Congo Free State", "url": "https://www.wikidata.org/wiki/Q76048"}
+ }
+}

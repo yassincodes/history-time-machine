@@ -1,0 +1,577 @@
+{
+ "id": "tripoli",
+ "name": "Tripoli",
+ "at": [32.8875, 13.1875],
+ "years": [-700, 1900],
+ "about": "White harbour town on the coast of Libya, once Phoenician Oyat and Roman Oea, later a corsair port with a castle above the harbour. It is the only one of the three cities of Tripolitania that was never left.",
+ "eras": [
+  {
+   "years": [-700, -151],
+   "title": "Phoenician harbour town of Oyat",
+   "state": "Phoenician settlers, then the Greeks of Cyrene, then Carthage",
+   "leaders": null,
+   "known_people": null,
+   "people": {"count": null, "language": null, "religion": null, "food": null, "clothes": null, "work": "harbour and trade", "money": null, "src": ["s1"]},
+   "city": {"look": "A colony on a small peninsula beside a natural harbour, perhaps on the site of an older Berber town", "has": ["harbour"], "area_km2": null},
+   "standing": [],
+   "events": [{"year": -700, "what": "Phoenicians found the town about this time; the page says only 7th century BC", "src": ["s1"]}],
+   "src": ["s1"]
+  },
+  {
+   "years": [-150, 454],
+   "title": "Roman Oea",
+   "state": "Roman Republic, then Roman Empire",
+   "leaders": [
+    {"name": "Augustus", "title": "Emperor", "years": [-27, 14], "did": null, "src": ["s8"]},
+    {"name": "Tiberius", "title": "Emperor", "years": [14, 37], "did": null, "src": ["s8"]},
+    {"name": "Caligula", "title": "Emperor", "years": [37, 41], "did": null, "src": ["s8"]},
+    {"name": "Claudius", "title": "Emperor", "years": [41, 54], "did": null, "src": ["s8"]},
+    {"name": "Nero", "title": "Emperor", "years": [54, 68], "did": null, "src": ["s8"]},
+    {"name": "Galba", "title": "Emperor", "years": [68, 69], "did": null, "src": ["s8"]},
+    {"name": "Vespasian", "title": "Emperor", "years": [69, 79], "did": null, "src": ["s8"]},
+    {"name": "Titus", "title": "Emperor", "years": [79, 81], "did": null, "src": ["s8"]},
+    {"name": "Domitian", "title": "Emperor", "years": [81, 96], "did": null, "src": ["s8"]},
+    {"name": "Nerva", "title": "Emperor", "years": [96, 98], "did": null, "src": ["s8"]},
+    {"name": "Trajan", "title": "Emperor", "years": [98, 117], "did": null, "src": ["s8"]},
+    {"name": "Hadrian", "title": "Emperor", "years": [117, 138], "did": null, "src": ["s8"]},
+    {"name": "Antoninus Pius", "title": "Emperor", "years": [138, 161], "did": null, "src": ["s8"]},
+    {"name": "Marcus Aurelius", "title": "Emperor", "years": [161, 180], "did": "the arch in the town bears his name", "src": ["s8", "s1"]},
+    {"name": "Commodus", "title": "Emperor", "years": [180, 192], "did": null, "src": ["s8"]},
+    {"name": "Pertinax", "title": "Emperor", "years": [192, 193], "did": null, "src": ["s8"]},
+    {
+     "name": "Septimius Severus",
+     "title": "Emperor",
+     "years": [193, 211],
+     "did": "probably makes the region a province of its own; he was born in nearby Leptis Magna",
+     "src": ["s8", "s1"]
+    },
+    {"name": "Caracalla", "title": "Emperor", "years": [211, 217], "did": null, "src": ["s8"]},
+    {"name": "Macrinus", "title": "Emperor", "years": [217, 218], "did": null, "src": ["s8"]},
+    {"name": "Elagabalus", "title": "Emperor", "years": [218, 222], "did": null, "src": ["s8"]},
+    {"name": "Severus Alexander", "title": "Emperor", "years": [222, 235], "did": null, "src": ["s8"]},
+    {"name": "Maximinus Thrax", "title": "Emperor", "years": [235, 238], "did": null, "src": ["s8"]},
+    {"name": "Gordian III", "title": "Emperor", "years": [238, 244], "did": null, "src": ["s8"]},
+    {"name": "Philip the Arab", "title": "Emperor", "years": [244, 249], "did": null, "src": ["s8"]},
+    {"name": "Decius", "title": "Emperor", "years": [249, 251], "did": null, "src": ["s8"]},
+    {"name": "Trebonianus Gallus", "title": "Emperor", "years": [251, 253], "did": null, "src": ["s8"]},
+    {"name": "Valerian", "title": "Emperor", "years": [253, 260], "did": null, "src": ["s8"]},
+    {"name": "Gallienus", "title": "Emperor", "years": [260, 268], "did": null, "src": ["s8"]},
+    {"name": "Claudius Gothicus", "title": "Emperor", "years": [268, 270], "did": null, "src": ["s8"]},
+    {"name": "Aurelian", "title": "Emperor", "years": [270, 275], "did": null, "src": ["s8"]},
+    {"name": "Tacitus", "title": "Emperor", "years": [275, 276], "did": null, "src": ["s8"]},
+    {"name": "Probus", "title": "Emperor", "years": [276, 282], "did": null, "src": ["s8"]},
+    {"name": "Carus", "title": "Emperor", "years": [282, 283], "did": null, "src": ["s8"]},
+    {"name": "Numerian", "title": "Emperor", "years": [283, 284], "did": null, "src": ["s8"]},
+    {"name": "Carinus", "title": "Emperor", "years": [284, 285], "did": null, "src": ["s8"]},
+    {"name": "Diocletian", "title": "Emperor", "years": [285, 305], "did": null, "src": ["s8"]},
+    {"name": "Constantius Chlorus", "title": "Emperor", "years": [305, 306], "did": null, "src": ["s8"]},
+    {"name": "Galerius", "title": "Emperor", "years": [306, 311], "did": null, "src": ["s8"]},
+    {"name": "Maxentius", "title": "Emperor", "years": [311, 312], "did": null, "src": ["s8"]},
+    {"name": "Constantine the Great", "title": "Emperor", "years": [312, 337], "did": null, "src": ["s8"]},
+    {"name": "Constantine II", "title": "Emperor", "years": [337, 340], "did": null, "src": ["s8"]},
+    {"name": "Constans", "title": "Emperor", "years": [340, 350], "did": null, "src": ["s8"]},
+    {"name": "Constantius II", "title": "Emperor", "years": [350, 361], "did": null, "src": ["s8"]},
+    {"name": "Julian", "title": "Emperor", "years": [361, 363], "did": null, "src": ["s8"]},
+    {"name": "Jovian", "title": "Emperor", "years": [363, 364], "did": null, "src": ["s8"]},
+    {"name": "Valentinian I", "title": "Emperor", "years": [364, 375], "did": null, "src": ["s8"]},
+    {"name": "Valens", "title": "Emperor", "years": [375, 378], "did": null, "src": ["s8"]},
+    {"name": "Gratian", "title": "Emperor", "years": [378, 383], "did": null, "src": ["s8"]},
+    {"name": "Valentinian II", "title": "Emperor", "years": [383, 392], "did": null, "src": ["s8"]},
+    {"name": "Theodosius I", "title": "Emperor", "years": [392, 395], "did": null, "src": ["s8"]},
+    {"name": "Honorius", "title": "Emperor", "years": [395, 423], "did": null, "src": ["s8"]},
+    {"name": "Valentinian III", "title": "Emperor", "years": [424, 435], "did": null, "src": ["s8"]}
+   ],
+   "known_people": null,
+   "people": {"count": null, "language": null, "religion": null, "food": null, "clothes": null, "work": null, "money": null},
+   "city": {
+    "look": "A Roman town, one of the three cities that gave Tripolitania its name. An arch of Marcus Aurelius stands from the 2nd century",
+    "has": ["arch", "harbour"],
+    "area_km2": null
+   },
+   "standing": ["arch-of-marcus-aurelius"],
+   "events": [
+    {"year": -150, "what": "By about this time Rome holds the town and counts it in its province of Africa", "src": ["s1"]},
+    {"year": 200, "what": "About the start of the 3rd century the region is called Regio Tripolitana, land of the three cities", "src": ["s1"]}
+   ],
+   "src": ["s1"]
+  },
+  {
+   "years": [455, 642],
+   "title": "Vandals and Byzantines",
+   "state": "Vandal Kingdom, then Byzantine Empire",
+   "leaders": [
+    {"name": "Geiseric", "title": "King", "years": [435, 477], "did": null, "src": ["s9"]},
+    {"name": "Huneric", "title": "King", "years": [477, 484], "did": null, "src": ["s9"]},
+    {"name": "Gunthamund", "title": "King", "years": [484, 496], "did": null, "src": ["s9"]},
+    {"name": "Thrasamund", "title": "King", "years": [496, 523], "did": null, "src": ["s9"]},
+    {"name": "Hilderic", "title": "King", "years": [523, 530], "did": null, "src": ["s9"]},
+    {"name": "Justinian I", "title": "Emperor", "years": [527, 565], "did": null, "src": ["s10"]},
+    {"name": "Gelimer", "title": "King", "years": [530, 534], "did": null, "src": ["s9"]},
+    {"name": "Justin II", "title": "Emperor", "years": [565, 574], "did": null, "src": ["s10"]},
+    {"name": "Tiberius II Constantine", "title": "Emperor", "years": [574, 582], "did": null, "src": ["s10"]},
+    {"name": "Maurice", "title": "Emperor", "years": [582, 602], "did": null, "src": ["s10"]},
+    {"name": "Phocas", "title": "Emperor", "years": [602, 610], "did": null, "src": ["s10"]},
+    {"name": "Heraclius", "title": "Emperor", "years": [610, 641], "did": null, "src": ["s10"]},
+    {"name": "Constans II", "title": "Emperor", "years": [641, 668], "did": null, "src": ["s10"]}
+   ],
+   "known_people": null,
+   "people": {"count": null, "language": null, "religion": null, "food": null, "clothes": null, "work": null, "money": null},
+   "city": {"look": "A walled town with an open stretch toward the beach on the west side; the region grows poorer", "has": ["walls", "harbour"], "area_km2": null},
+   "standing": ["arch-of-marcus-aurelius"],
+   "events": [
+    {
+     "year": 642,
+     "what": "Amr ibn al-As besieges the town for the caliphate; seven soldiers slip in where the beach has no wall and the garrison flees to its ships. The date falls between November 642 and November 643",
+     "src": ["s1"]
+    }
+   ],
+   "src": ["s1"]
+  },
+  {
+   "years": [643, 972],
+   "title": "Under the caliphs and Kairouan",
+   "state": "Caliphates, then Aghlabids, then Fatimids",
+   "leaders": [
+    {"name": "Umar ibn Al-Khattāb", "title": "Caliph", "years": [641, 644], "did": "his general Amr ibn al-As takes the town", "src": ["s11", "s1"]},
+    {"name": "Constans II", "title": "Emperor", "years": [641, 668], "did": null, "src": ["s10"]},
+    {"name": "Uthman ibn Affan", "title": "Caliph", "years": [644, 656], "did": null, "src": ["s11"]},
+    {"name": "Alī ibn Abī Ṭālib", "title": "Caliph", "years": [656, 661], "did": null, "src": ["s11"]},
+    {"name": "Mu'awiya I", "title": "Caliph", "years": [661, 680], "did": null, "src": ["s12"]},
+    {"name": "Yazid I", "title": "Caliph", "years": [680, 683], "did": null, "src": ["s12"]},
+    {"name": "Mu'awiya II", "title": "Caliph", "years": [683, 684], "did": null, "src": ["s12"]},
+    {"name": "Marwan I", "title": "Caliph", "years": [684, 685], "did": null, "src": ["s12"]},
+    {"name": "Abd al-Malik ibn Marwan", "title": "Caliph", "years": [685, 705], "did": null, "src": ["s12"]},
+    {"name": "Al-Walid I", "title": "Caliph", "years": [705, 715], "did": null, "src": ["s12"]},
+    {"name": "Sulayman ibn Abd al-Malik", "title": "Caliph", "years": [715, 717], "did": null, "src": ["s12"]},
+    {"name": "Umar II", "title": "Caliph", "years": [717, 720], "did": null, "src": ["s12"]},
+    {"name": "Yazid II", "title": "Caliph", "years": [720, 724], "did": null, "src": ["s12"]},
+    {"name": "Hisham ibn Abd al-Malik", "title": "Caliph", "years": [724, 743], "did": null, "src": ["s12"]},
+    {"name": "Al-Walid II", "title": "Caliph", "years": [743, 744], "did": null, "src": ["s12"]},
+    {"name": "Marwan II", "title": "Caliph", "years": [744, 750], "did": null, "src": ["s12"]},
+    {"name": "Al-Mansur", "title": "Caliph", "years": [754, 775], "did": null, "src": ["s13"]},
+    {"name": "Al-Mahdi", "title": "Caliph", "years": [775, 785], "did": null, "src": ["s13"]},
+    {"name": "Al-Hadi", "title": "Caliph", "years": [785, 786], "did": null, "src": ["s13"]},
+    {"name": "Harun al-Rashid", "title": "Caliph", "years": [786, 809], "did": null, "src": ["s13"]},
+    {"name": "Ibrahim Aghlab", "title": "Emir", "years": [800, 812], "did": null, "src": ["s14"]},
+    {"name": "Abu al-Abbas Abdallah ibn Ibrahim", "title": "Emir", "years": [812, 817], "did": null, "src": ["s14"]},
+    {"name": "Ziyadat Allah I of Ifriqiya", "title": "Emir", "years": [817, 838], "did": null, "src": ["s14"]},
+    {"name": "Abu Iqal al-Aghlab ibn Ibrahim", "title": "Emir", "years": [838, 841], "did": null, "src": ["s14"]},
+    {"name": "Muhammad I Abu 'l-Abbas", "title": "Emir", "years": [841, 856], "did": null, "src": ["s14"]},
+    {"name": "Abu Ibrahim Ahmad", "title": "Emir", "years": [856, 864], "did": null, "src": ["s14"]},
+    {"name": "Muhammad II of Ifriqiya", "title": "Emir", "years": [864, 875], "did": null, "src": ["s14"]},
+    {"name": "Ibn al-Aghlab", "title": "Emir", "years": [875, 902], "did": null, "src": ["s14"]},
+    {"name": "Ziyadat Allah III of Ifriqiya", "title": "Emir", "years": [903, 909], "did": null, "src": ["s14"]},
+    {"name": "Abdullah al-Mahdi Billah", "title": "Caliph", "years": [909, 934], "did": null, "src": ["s15"]},
+    {"name": "Al-Qa'im Bi-Amrillah", "title": "Caliph", "years": [934, 946], "did": null, "src": ["s15"]},
+    {"name": "Al-Mansur Billah", "title": "Caliph", "years": [946, 953], "did": null, "src": ["s15"]},
+    {"name": "Al-Mu'izz li-Din Allah", "title": "Caliph", "years": [953, 975], "did": null, "src": ["s15"]}
+   ],
+   "known_people": null,
+   "people": {"count": null, "language": null, "religion": "Islam", "food": null, "clothes": null, "work": null, "money": null, "src": ["s1"]},
+   "city": {"look": "An old town inside walls by a natural harbour", "has": ["walls", "harbour"], "area_km2": null},
+   "standing": ["arch-of-marcus-aurelius"],
+   "src": ["s1"]
+  },
+  {
+   "years": [973, 1550],
+   "title": "Between Cairo, Tunis and Morocco",
+   "state": "Fatimids, Banu Khazrun, Almohads, Hafsids, Banu Thabit; Knights Hospitaller at the end",
+   "leaders": [
+    {
+     "name": "Al-Mu'izz",
+     "title": "Fatimid caliph",
+     "years": [973, 973],
+     "did": "probably founds the al-Naqah Mosque",
+     "src": ["s1"],
+     "years_are": "seen in the source, not the whole reign"
+    },
+    {"name": "Abd al-Mu'min", "title": "Caliph", "years": [1147, 1163], "did": null, "src": ["s17"]},
+    {"name": "Abu Yaqub Yusuf I", "title": "Caliph", "years": [1163, 1184], "did": null, "src": ["s17"]},
+    {"name": "Abu Yusuf Yaqub al-Mansur", "title": "Caliph", "years": [1184, 1199], "did": null, "src": ["s17"]},
+    {"name": "Muhammad al-Nasir", "title": "Caliph", "years": [1199, 1213], "did": null, "src": ["s17"]},
+    {"name": "Yusuf II al-Mustansir", "title": "Caliph", "years": [1213, 1224], "did": null, "src": ["s17"]},
+    {"name": "Abdallah al-Adil", "title": "Caliph", "years": [1224, 1227], "did": null, "src": ["s17"]},
+    {"name": "Yahya, Almohad Caliph", "title": "Caliph", "years": [1227, 1229], "did": null, "src": ["s17"]},
+    {"name": "Idris al-Ma'mun", "title": "Caliph", "years": [1229, 1232], "did": null, "src": ["s17"]},
+    {"name": "Mohammad Abu Zakariya Yahya", "title": "Sultan", "years": [1229, 1249], "did": null, "src": ["s18"]},
+    {"name": "Muhammad I al-Mustansir", "title": "Sultan", "years": [1249, 1277], "did": null, "src": ["s18"]},
+    {"name": "Yahya II al-Wàthiq", "title": "Sultan", "years": [1277, 1279], "did": null, "src": ["s18"]},
+    {"name": "Abu-Ishaq Ibrahim", "title": "Sultan", "years": [1279, 1283], "did": null, "src": ["s18"]},
+    {"name": "Ibn Abi-Umara", "title": "Sultan", "years": [1283, 1284], "did": null, "src": ["s18"]},
+    {"name": "Abu Hafs Umar I", "title": "Sultan", "years": [1284, 1295], "did": null, "src": ["s18"]},
+    {"name": "Abu-Zakariyyà Yahya III", "title": "Sultan", "years": [1295, 1301], "did": null, "src": ["s18"]},
+    {"name": "Abu-Assida Muhàmmad", "title": "Sultan", "years": [1301, 1309], "did": null, "src": ["s18"]},
+    {"name": "Abu-l-Baqà Khàlid", "title": "Sultan", "years": [1309, 1311], "did": null, "src": ["s18"]},
+    {"name": "Abu-Yahya Abu-Bakr", "title": "Sultan", "years": [1318, 1350], "did": null, "src": ["s18"]},
+    {"name": "Abu-Ishaq Ibrahim II", "title": "Sultan", "years": [1350, 1369], "did": null, "src": ["s18"]},
+    {"name": "Abu-l-Baqà Khàlid", "title": "Sultan", "years": [1369, 1371], "did": null, "src": ["s18"]},
+    {"name": "Abu al-Abbas Ahmad II", "title": "Sultan", "years": [1371, 1394], "did": null, "src": ["s18"]},
+    {"name": "Uthman", "title": "Sultan", "years": [1435, 1488], "did": null, "src": ["s18"]},
+    {"name": "Abu Zakariya Yahya IV", "title": "Sultan", "years": [1488, 1489], "did": null, "src": ["s18"]},
+    {"name": "Abd-al-Mumin ibn Ibrahim", "title": "Sultan", "years": [1489, 1490], "did": null, "src": ["s18"]},
+    {"name": "Abu Yahya Zakariya", "title": "Sultan", "years": [1490, 1494], "did": null, "src": ["s18"]},
+    {"name": "Abû `Abd Allâh Muhammad IV al-Mutawakkil", "title": "Sultan", "years": [1494, 1526], "did": null, "src": ["s18"]}
+   ],
+   "known_people": null,
+   "people": {"count": null, "language": null, "religion": "Islam", "food": null, "clothes": null, "work": null, "money": null, "src": ["s1"]},
+   "city": {"look": "A walled town with the al-Naqah Mosque and, from about 1260, a madrasa that is now lost", "has": ["walls", "mosques", "harbour"], "area_km2": null},
+   "standing": ["arch-of-marcus-aurelius", "al-naqah-mosque"],
+   "events": [
+    {"year": 973, "what": "The al-Naqah Mosque is built, probably under the Fatimid caliph al-Muizz", "src": ["s1"]},
+    {"year": 1257, "what": "The al-Mustansiriyya Madrasa is begun, the first known in the town; finished in 1260", "src": ["s1"]}
+   ],
+   "src": ["s1"]
+  },
+  {
+   "years": [1551, 1710],
+   "title": "Ottoman province and corsair port",
+   "state": "Ottoman Empire",
+   "leaders": [
+    {
+     "name": "Turgut Reis",
+     "title": "governor, also called Dragut",
+     "years": [1551, 1565],
+     "did": "takes the city with Sinan Pasha, strengthens the walls and builds the mosque where he is buried",
+     "src": ["s1"],
+     "years_are": "seen in the source, not the whole reign"
+    },
+    {
+     "name": "Iskander Pasha",
+     "title": "pasha",
+     "years": [1602, 1602],
+     "did": "alters the mosque of Turgut and its bath",
+     "src": ["s2"],
+     "years_are": "seen in the source, not the whole reign"
+    },
+    {
+     "name": "Sulayman",
+     "title": "dey",
+     "years": [1609, 1609],
+     "did": "brought to power by a revolt of the Janissaries",
+     "src": ["s1"],
+     "years_are": "seen in the source, not the whole reign"
+    },
+    {
+     "name": "Uthman Pasha",
+     "title": "pasha",
+     "years": [1654, 1654],
+     "did": "builds a madrasa with his own tomb",
+     "src": ["s1"],
+     "years_are": "seen in the source, not the whole reign"
+    },
+    {
+     "name": "Uthman Bey",
+     "title": "ruler",
+     "years": [1672, 1672],
+     "did": "raises taxes and his share of the corsair booty; overthrown in November 1672",
+     "src": ["s1"],
+     "years_are": "seen in the source, not the whole reign"
+    }
+   ],
+   "known_people": [{"name": "John Narborough", "title": "English naval commander", "years": null, "did": "attacks the harbour in January 1676", "src": ["s1"]}],
+   "people": {
+    "count": null,
+    "language": null,
+    "religion": "Islam",
+    "food": null,
+    "clothes": null,
+    "work": "corsair raids, ransom and sale of captives, trade in camels, sheep and grain",
+    "money": null,
+    "src": ["s1"]
+   },
+   "city": {
+    "look": "A five sided walled town with a castle by the sea, new mosques roofed with many small domes, baths, markets, and two storey inns around courtyards",
+    "has": ["walls", "castle", "mosques", "baths", "markets", "harbour"],
+    "area_km2": null
+   },
+   "standing": ["arch-of-marcus-aurelius", "city-walls", "al-naqah-mosque", "darghut-mosque", "uthman-pasha-madrasa", "darghut-bath", "red-castle"],
+   "events": [
+    {"year": 1551, "what": "An Ottoman force under Sinan Pasha and Turgut Reis takes the city", "src": ["s1"]},
+    {"year": 1587, "what": "Townspeople complain to Istanbul that Janissaries take illegal taxes and seize goods", "src": ["s1"]},
+    {"year": 1609, "what": "A Janissary revolt makes Sulayman dey; pashas sent by the sultan keep little power", "src": ["s1"]},
+    {"year": 1670, "what": "The bath beside the mosque of Turgut is set up, 1670 or 1671", "src": ["s4"]},
+    {"year": 1672, "what": "Uthman Bey is overthrown", "src": ["s1"]},
+    {"year": 1676, "what": "English ships under John Narborough burn four ships in the harbour", "src": ["s1"]}
+   ],
+   "src": ["s1"]
+  },
+  {
+   "years": [1711, 1834],
+   "title": "The Karamanli family",
+   "state": "Karamanli dynasty under the Ottoman sultan",
+   "leaders": [
+    {
+     "name": "Ahmed Karamanli",
+     "title": "pasha",
+     "years": [1711, 1738],
+     "did": "cavalry officer who seizes power, kills Ottoman officials and founds a dynasty; builds a great mosque",
+     "src": ["s1"],
+     "years_are": "seen in the source, not the whole reign"
+    },
+    {"name": "Yusuf Karamanli", "title": "pasha", "years": [1795, 1832], "did": "asks the United States for more tribute and goes to war", "src": ["s1", "s3"]}
+   ],
+   "known_people": [
+    {"name": "William Bainbridge", "title": "American captain", "years": null, "did": "captured with his crew in 1803", "src": ["s1"]},
+    {"name": "Stephen Decatur", "title": "American naval officer", "years": null, "did": "burns the captured frigate in 1804", "src": ["s1"]},
+    {
+     "name": "Hamet Karamanli",
+     "title": "exiled brother of Yusuf",
+     "years": null,
+     "did": "marches from Egypt with American help in 1805 to take his place",
+     "src": ["s1"]
+    },
+    {"name": "Mustafa Gurgi", "title": "naval captain", "years": null, "did": "builds the Gurgi Mosque, where he is buried", "src": ["s3"]}
+   ],
+   "people": {
+    "count": [{"min": 15000, "max": 15000, "year": 1823}],
+    "language": null,
+    "religion": "Islam",
+    "food": null,
+    "clothes": null,
+    "work": "trade, corsair raids, payments by foreign states for safe passage, sale of captives",
+    "money": null,
+    "src": ["s1", "s7"]
+   },
+   "city": {
+    "look": "The old town takes the look it still has: white houses of several floors around inner courts, domed mosques, the castle above the harbour",
+    "has": ["walls", "castle", "mosques", "markets", "harbour"],
+    "area_km2": null
+   },
+   "standing": [
+    "arch-of-marcus-aurelius",
+    "city-walls",
+    "al-naqah-mosque",
+    "darghut-mosque",
+    "uthman-pasha-madrasa",
+    "karamanli-mosque",
+    "gurgi-mosque",
+    "darghut-bath",
+    "red-castle"
+   ],
+   "events": [
+    {"year": 1711, "what": "Ahmed Karamanli seizes power", "src": ["s1"]},
+    {"year": 1801, "what": "Yusuf Karamanli declares war on the United States", "src": ["s1"]},
+    {"year": 1803, "what": "An American frigate runs aground and is captured with Captain Bainbridge and his crew", "src": ["s1"]},
+    {"year": 1804, "what": "Stephen Decatur leads a raid into the harbour and burns the captured frigate", "src": ["s1"]},
+    {"year": 1805, "what": "Peace: prisoners are exchanged and the United States pays a ransom of 60,000 dollars", "src": ["s1"]},
+    {"year": 1834, "what": "The naval captain Mustafa Gurgi has the Gurgi Mosque built", "src": ["s3"]}
+   ],
+   "src": ["s1"]
+  },
+  {
+   "years": [1835, 1900],
+   "title": "Direct rule from Istanbul",
+   "state": "Ottoman Empire",
+   "leaders": [
+    {"name": "Mahmud II", "title": "Sultan", "years": [1808, 1839], "did": "his fleet ends Karamanli rule in 1835", "src": ["s19", "s1"]},
+    {"name": "Abdülmecid I", "title": "Sultan", "years": [1839, 1861], "did": null, "src": ["s19"]},
+    {
+     "name": "Mahmud Nedim Pasha",
+     "title": "governor",
+     "years": [1860, 1869],
+     "did": "supports new courts, a printing press, post and telegraph; the page says only in the 1860s",
+     "src": ["s1"],
+     "years_are": "seen in the source, not the whole reign"
+    },
+    {"name": "Abdülaziz", "title": "Sultan", "years": [1861, 1876], "did": null, "src": ["s19"]},
+    {"name": "Abdul Hamid II", "title": "Sultan", "years": [1876, 1900], "did": null, "src": ["s19"]}
+   ],
+   "known_people": null,
+   "people": {
+    "count": [{"min": 25000, "max": 25000, "year": 1882}],
+    "language": null,
+    "religion": "Islam",
+    "food": null,
+    "clothes": null,
+    "work": "trade with the Sahara, for long also in enslaved people",
+    "money": null,
+    "src": ["s1", "s7"]
+   },
+   "city": {
+    "look": "The walled town with its castle, and new public works: courts, a printing press, post and telegraph, and a clock tower 18 m high",
+    "has": ["walls", "castle", "mosques", "markets", "clock tower", "harbour"],
+    "area_km2": null
+   },
+   "standing": [
+    "arch-of-marcus-aurelius",
+    "city-walls",
+    "al-naqah-mosque",
+    "darghut-mosque",
+    "uthman-pasha-madrasa",
+    "karamanli-mosque",
+    "gurgi-mosque",
+    "darghut-bath",
+    "clock-tower",
+    "red-castle"
+   ],
+   "events": [
+    {"year": 1835, "what": "An Ottoman fleet ends Karamanli rule", "src": ["s1"]},
+    {"year": 1855, "what": "The slave market of the city is closed", "src": ["s1"]},
+    {"year": 1857, "what": "An imperial decree forbids the trade in enslaved Africans; it goes on in secret", "src": ["s1"]},
+    {"year": 1870, "what": "The clock tower is finished, begun in 1866", "src": ["s1"]}
+   ],
+   "src": ["s1"]
+  }
+ ],
+ "places": [
+  {
+   "id": "arch-of-marcus-aurelius",
+   "name": "Arch of Marcus Aurelius",
+   "kind": "arch",
+   "years": [161, 1900],
+   "where": {"text": "in the north of the old town, near the later Gurgi Mosque", "near": "gurgi-mosque", "metres": null, "bearing": null},
+   "size": {"width": null, "depth": null, "height": null},
+   "made_of": null,
+   "look": "A Roman arch, the only large Roman work still to be seen in the town",
+   "sure": {"level": "partly", "why": "Stands. The page says 2nd century; the first year is the start of the reign of Marcus Aurelius"},
+   "src": ["s1", "s3"]
+  },
+  {
+   "id": "city-walls",
+   "name": "Walls of the old town",
+   "kind": "wall",
+   "years": [1551, 1900],
+   "where": {"text": "around the old town", "near": null, "metres": null, "bearing": null},
+   "size": {"width": null, "depth": null, "height": null},
+   "made_of": null,
+   "look": "Walls in the form of a pentagon with at least three gates: southeast, west, and north to the sea",
+   "sure": {"level": "partly", "why": "Parts still stand. Rebuilt many times since Roman times; the last form is of the 16th century"},
+   "src": ["s1"]
+  },
+  {
+   "id": "al-naqah-mosque",
+   "name": "Al-Naqah Mosque",
+   "kind": "mosque",
+   "years": [973, 1900],
+   "where": {"text": "in the old town", "near": null, "metres": null, "bearing": null},
+   "size": {"width": null, "depth": null, "height": null},
+   "made_of": null,
+   "look": "The oldest mosque of the town, rebuilt in the early 17th century",
+   "sure": {"level": "partly", "why": "Stands. The page says probably 973, perhaps older"},
+   "src": ["s1"]
+  },
+  {
+   "id": "darghut-mosque",
+   "name": "Sidi Darghut Mosque",
+   "kind": "mosque",
+   "years": [1560, 1900],
+   "where": {"text": "in the old town, not far from the harbour", "near": "center", "metres": 1588, "bearing": 322},
+   "size": {"width": null, "depth": null, "height": null},
+   "made_of": null,
+   "look": "A wide hall in the form of a T under 27 small domes, made around an older church of the Knights; tombs, a bath and a graveyard inside its wall",
+   "sure": {"level": "documented", "why": "Stands, repaired after 1945. Built about 1560 by its own page, 1556 by the city page"},
+   "src": ["s1", "s2"],
+   "changes": [{"year": 1602, "what": "minaret remodelled by Iskander Pasha"}]
+  },
+  {
+   "id": "uthman-pasha-madrasa",
+   "name": "Madrasa of Uthman Pasha",
+   "kind": "madrasa",
+   "years": [1654, 1900],
+   "where": {"text": "in the old town", "near": null, "metres": null, "bearing": null},
+   "size": {"width": null, "depth": null, "height": null},
+   "made_of": null,
+   "look": "A square court with vaulted galleries and small rooms for students; two domed rooms at the northeast corner, one of them with tombs",
+   "sure": {"level": "documented", "why": "Dated and still standing"},
+   "src": ["s1"]
+  },
+  {
+   "id": "karamanli-mosque",
+   "name": "Karamanli Mosque",
+   "kind": "mosque",
+   "years": [1738, 1900],
+   "where": {"text": "in the old town", "near": null, "metres": null, "bearing": null},
+   "size": {"width": null, "depth": null, "height": null},
+   "made_of": null,
+   "look": "A many domed mosque with entrances on three sides, a school and the tombs of the Karamanli family",
+   "sure": {"level": "documented", "why": "Stands. Begun in 1736, finished about 1738"},
+   "src": ["s1", "s5"]
+  },
+  {
+   "id": "gurgi-mosque",
+   "name": "Gurgi Mosque",
+   "kind": "mosque",
+   "years": [1834, 1900],
+   "where": {"text": "in the old town, near the Roman arch", "near": "center", "metres": 1728, "bearing": 320},
+   "size": {"width": null, "depth": null, "height": null, "minaret.height": 25, "text": "minaret about 25 m high"},
+   "made_of": ["marble"],
+   "look": "A mosque under 15 small domes, with a minaret that has two balconies of green marble",
+   "sure": {"level": "documented", "why": "Measured, still standing"},
+   "src": ["s3"]
+  },
+  {
+   "id": "darghut-bath",
+   "name": "Darghut Bath",
+   "kind": "bath",
+   "years": [1670, 1900],
+   "where": {"text": "beside the Sidi Darghut Mosque", "near": "darghut-mosque", "metres": null, "bearing": null},
+   "size": {"width": null, "depth": null, "height": null},
+   "made_of": null,
+   "look": null,
+   "sure": {"level": "partly", "why": "Set up in 1670 or 1671 by its own page, in the 17th century by the city page"},
+   "src": ["s1", "s4"]
+  },
+  {
+   "id": "clock-tower",
+   "name": "Clock tower",
+   "kind": "tower",
+   "years": [1870, 1900],
+   "where": {"text": "in the old town", "near": null, "metres": null, "bearing": null},
+   "size": {"width": null, "depth": null, "height": 18, "text": "18 m high"},
+   "made_of": null,
+   "look": "A clock tower built by the Ottoman governor",
+   "sure": {"level": "documented", "why": "Dated 1866 to 1870, still standing"},
+   "src": ["s1"]
+  },
+  {
+   "id": "red-castle",
+   "name": "Red Castle",
+   "kind": "castle",
+   "years": [1551, 1900],
+   "where": {"text": "at the edge of the old town, in this time directly on the sea", "near": "center", "metres": 1164, "bearing": 325},
+   "size": {
+    "width": null,
+    "depth": null,
+    "height": null,
+    "northeast.length": 115,
+    "northwest.length": 90,
+    "southwest.length": 130,
+    "southeast.length": 140,
+    "text": "an uneven square with sides of 115, 90, 130 and 140 m"
+   },
+   "made_of": null,
+   "look": "A vast palace castle with many courts, with fountains and old statues from Ottoman times",
+   "sure": {
+    "level": "partly",
+    "why": "Measured, stands, but changed in the 1920s: its arches of today are not old. Much of it seems to date from after 1510; the first year is that of the Ottoman conquest, and older castles stood here"
+   },
+   "src": ["s1", "s6"]
+  }
+ ],
+ "open": [
+  "How many people lived in Tripoli before 1823?",
+  "What did the Red Castle look like before the changes of the 1920s?",
+  "How large is the arch of Marcus Aurelius?",
+  "What did people eat and wear in the Karamanli town?"
+ ],
+ "sources": {
+  "s1": {"title": "Tripoli, Libya (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Tripoli,_Libya"},
+  "s2": {"title": "Sidi Darghut Mosque (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Sidi_Darghut_Mosque"},
+  "s3": {"title": "Gurgi Mosque (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Gurgi_Mosque"},
+  "s4": {"title": "Darghouth Turkish Bath (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Darghouth_Turkish_Bath"},
+  "s5": {"title": "Karamanli Mosque (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Karamanli_Mosque"},
+  "s6": {"title": "Red Castle of Tripoli (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Red_Castle_of_Tripoli"},
+  "s7": {"title": "Timeline of Tripoli, Libya (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Timeline_of_Tripoli,_Libya"},
+  "s8": {"title": "Rulers: Roman Empire", "url": "https://www.wikidata.org/wiki/Q2277"},
+  "s9": {"title": "Rulers: Vandal Kingdom", "url": "https://www.wikidata.org/wiki/Q10416611"},
+  "s10": {"title": "Rulers: Eastern Roman (Byzantine) Empire", "url": "https://www.wikidata.org/wiki/Q12544"},
+  "s11": {"title": "Rulers: Rashidun Caliphate", "url": "https://www.wikidata.org/wiki/Q12490507"},
+  "s12": {"title": "Rulers: Umayyad Caliphate", "url": "https://www.wikidata.org/wiki/Q8575586"},
+  "s13": {"title": "Rulers: Abbasid Caliphate", "url": "https://www.wikidata.org/wiki/Q12536"},
+  "s14": {"title": "Rulers: Aghlabid Emirate of Ifriqiya", "url": "https://www.wikidata.org/wiki/Q207600"},
+  "s15": {"title": "Rulers: Fatimid Caliphate", "url": "https://www.wikidata.org/wiki/Q160307"},
+  "s17": {"title": "Rulers: Almohad Caliphate", "url": "https://www.wikidata.org/wiki/Q199688"},
+  "s18": {"title": "Rulers: Hafsid Sultanate", "url": "https://www.wikidata.org/wiki/Q752662"},
+  "s19": {"title": "Rulers: Ottoman Empire", "url": "https://www.wikidata.org/wiki/Q12560"}
+ }
+}

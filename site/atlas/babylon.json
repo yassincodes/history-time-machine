@@ -1,0 +1,819 @@
+{
+ "id": "babylon",
+ "name": "Babylon",
+ "at": [32.54, 44.42],
+ "years": [-1894, 649],
+ "scene": "babylon",
+ "about": "This city already stands in the time machine in 3D, with 17 named landmarks. Capital of the First Dynasty of Babylon, the city of Hammurabi. Nabopolassar and his son Nebuchadnezzar are making it a great capital. A shrinking city under Parthian rule, among old crumbling buildings.",
+ "eras": [
+  {
+   "years": [-1894, -1801],
+   "title": "First Babylonian kingdom",
+   "state": "First Babylonian kingdom",
+   "leaders": [
+    {"name": "Sumu-abum", "title": "King of Babylon", "years": [-1894, -1880], "did": null, "src": ["s1"]},
+    {"name": "Sumu-la-El", "title": "King of Babylon", "years": [-1880, -1844], "did": null, "src": ["s1"]},
+    {"name": "Sabium", "title": "King of Babylon", "years": [-1844, -1830], "did": null, "src": ["s1"]},
+    {"name": "Apil-Sin", "title": "King of Babylon", "years": [-1830, -1812], "did": null, "src": ["s1"]},
+    {"name": "Sin-Muballit", "title": "King of Babylon", "years": [-1812, -1792], "did": null, "src": ["s1"]}
+   ],
+   "people": {
+    "count": null,
+    "language": "Akkadian, with Sumerian in religious texts",
+    "religion": "Polytheism; the city's chief god is Marduk",
+    "food": "Barley bread, beer, dates and vegetables",
+    "clothes": null,
+    "work": "Farming, canal digging, wool weaving and trade",
+    "money": "Silver by weight, measured in shekels",
+    "src": ["s7"]
+   },
+   "city": {"look": null, "has": null, "area_km2": null},
+   "standing": ["the-old-esagila"],
+   "known_people": null,
+   "events": [
+    {"year": -1894, "what": "Sumu-abum begins the First Dynasty of Babylon", "src": ["s1"], "about": true},
+    {"year": -1844, "what": "King Sabium begins his reign, which has the oldest recorded renovation of the Esagila temple", "src": ["s4"], "about": true}
+   ],
+   "src": ["s1"]
+  },
+  {
+   "years": [-1800, -1596],
+   "title": "Capital of the First Dynasty of Babylon, the city of Hammurabi",
+   "state": "First Babylonian kingdom",
+   "leaders": [
+    {"name": "Sin-Muballit", "title": "King of Babylon", "years": [-1812, -1792], "did": null, "src": ["s1"]},
+    {"name": "Hammurabi", "title": "King of Babylon", "years": [-1792, -1749], "did": null, "src": ["s1"]},
+    {"name": "Samsu-iluna", "title": "King of Babylon", "years": [-1749, -1711], "did": null, "src": ["s1"]},
+    {"name": "Abi-Eshuh", "title": "King of Babylon", "years": [-1711, -1683], "did": null, "src": ["s1"]},
+    {"name": "Ammi-Ditana", "title": "King of Babylon", "years": [-1683, -1646], "did": null, "src": ["s1"]},
+    {"name": "Ammi-Saduqa", "title": "King of Babylon", "years": [-1646, -1625], "did": null, "src": ["s1"]},
+    {"name": "Samsu-Ditana", "title": "King of Babylon", "years": [-1625, -1595], "did": null, "src": ["s1"]}
+   ],
+   "people": {
+    "count": [{"min": 25000, "max": 60000, "year": -1770}, {"min": 60000, "max": 60000, "year": -1700}],
+    "language": "Akkadian, with Sumerian in religious texts",
+    "religion": "Polytheism; the city's chief god is Marduk",
+    "food": "Barley bread, beer, dates and vegetables",
+    "clothes": null,
+    "work": "Farming, canal digging, wool weaving and trade",
+    "money": "Silver by weight, measured in shekels",
+    "src": ["s7"]
+   },
+   "city": {"look": "Capital of the First Dynasty of Babylon, the city of Hammurabi", "has": null, "area_km2": null},
+   "standing": ["the-old-esagila"],
+   "known_people": null,
+   "events": [{"year": -1792, "what": "Hammurabi takes power and makes Babylon the capital of a large kingdom", "src": ["s2"]}],
+   "src": null
+  },
+  {
+   "years": [-1595, -1156],
+   "title": "Babylon under the Kassite kings",
+   "state": "Kassite Babylonia",
+   "leaders": [
+    {"name": "Samsu-Ditana", "title": "King of Babylon", "years": [-1625, -1595], "did": null, "src": ["s1"]},
+    {"name": "Burna-Buriash I", "title": "King of Babylon", "years": [-1530, -1500], "did": null, "src": ["s1"]},
+    {"name": "Kadashman-Enlil I", "title": "King of Babylon", "years": [-1374, -1359], "did": null, "src": ["s1"]},
+    {"name": "Burna-Buriash II", "title": "King of Babylon", "years": [-1359, -1332], "did": null, "src": ["s1"]},
+    {"name": "Kurigalzu II", "title": "King of Babylon", "years": [-1332, -1307], "did": null, "src": ["s1"]},
+    {"name": "Nazi-Maruttash", "title": "King of Babylon", "years": [-1307, -1281], "did": null, "src": ["s1"]},
+    {"name": "Kadashman-Turgu", "title": "King of Babylon", "years": [-1281, -1263], "did": null, "src": ["s1"]},
+    {"name": "Kadashman-Enlil II", "title": "King of Babylon", "years": [-1263, -1254], "did": null, "src": ["s1"]},
+    {"name": "Kudur-Enlil", "title": "King of Babylon", "years": [-1254, -1245], "did": null, "src": ["s1"]},
+    {"name": "Shagarakti-Shuriash", "title": "King of Babylon", "years": [-1245, -1232], "did": null, "src": ["s1"]},
+    {"name": "Kashtiliash IV", "title": "King of Babylon", "years": [-1232, -1224], "did": null, "src": ["s1"]},
+    {"name": "Enlil-nadin-shumi", "title": "King of Babylon", "years": [-1224, -1223], "did": null, "src": ["s1"]},
+    {"name": "Kadashman-Harbe II", "title": "King of Babylon", "years": [-1223, -1222], "did": null, "src": ["s1"]},
+    {"name": "Adad-shuma-iddina", "title": "King of Babylon", "years": [-1222, -1216], "did": null, "src": ["s1"]},
+    {"name": "Adad-shuma-usur", "title": "King of Babylon", "years": [-1216, -1186], "did": null, "src": ["s1"]},
+    {"name": "Meli-Shipak", "title": "King of Babylon", "years": [-1186, -1171], "did": null, "src": ["s1"]},
+    {"name": "Marduk-apla-iddina I", "title": "King of Babylon", "years": [-1171, -1158], "did": null, "src": ["s1"]},
+    {"name": "Zababa-shuma-iddin", "title": "King of Babylon", "years": [-1158, -1157], "did": null, "src": ["s1"]},
+    {"name": "Enlil-nadin-ahi", "title": "King of Babylon", "years": [-1157, -1154], "did": null, "src": ["s1"]}
+   ],
+   "people": {
+    "count": [{"min": 80000, "max": 80000, "year": -1200}],
+    "language": "Akkadian for writing; the early rulers spoke Kassite",
+    "religion": "Polytheism, with Marduk foremost",
+    "food": "bread, broths and stews of mutton, beef and game with onions, leeks and garlic; cheese and dates",
+    "clothes": null,
+    "work": null,
+    "money": null,
+    "src": ["s9", "s17"],
+    "wider": ["food"]
+   },
+   "city": {"look": "Babylon under the Kassite kings", "has": null, "area_km2": null},
+   "standing": ["old-ziggurat-of-babylon", "the-old-esagila"],
+   "known_people": null,
+   "events": [
+    {"year": -1595, "what": "The Hittite king Mursili I sacks Babylon and its first dynasty ends", "src": ["s9"], "about": true},
+    {"year": -1225, "what": "The Assyrian king Tukulti-Ninurta I seizes Babylon", "src": ["s1"], "about": true}
+   ],
+   "src": null
+  },
+  {
+   "years": [-1155, -690],
+   "title": "The sacred city of Marduk, between local kings and Assyrian influence",
+   "state": "Kingdom of Babylon, Second Dynasty of Isin; Kingdom of Babylon, successive local dynasties; Babylon under the influence of the Neo-Assyrian Empire",
+   "leaders": [
+    {"name": "Enlil-nadin-ahi", "title": "King of Babylon", "years": [-1157, -1154], "did": null, "src": ["s1"]},
+    {"name": "Marduk-kabit-ahheshu", "title": "King of Babylon", "years": [-1153, -1135], "did": null, "src": ["s1"]},
+    {"name": "Itti-Marduk-balatu", "title": "King of Babylon", "years": [-1135, -1127], "did": null, "src": ["s1"]},
+    {"name": "Ninurta-nadin-shumi", "title": "King of Babylon", "years": [-1127, -1121], "did": null, "src": ["s1"]},
+    {"name": "Nebuchadnezzar I", "title": "King of Babylon", "years": [-1121, -1099], "did": null, "src": ["s1"]},
+    {"name": "Enlil-nadin-apli", "title": "King of Babylon", "years": [-1099, -1095], "did": null, "src": ["s1"]},
+    {"name": "Marduk-nadin-ahhe", "title": "King of Babylon", "years": [-1095, -1077], "did": null, "src": ["s1"]},
+    {"name": "Marduk-shapik-zeri", "title": "King of Babylon", "years": [-1077, -1064], "did": null, "src": ["s1"]},
+    {"name": "Adad-apla-iddina", "title": "King of Babylon", "years": [-1064, -1042], "did": null, "src": ["s1"]},
+    {"name": "Marduk-ahhe-eriba", "title": "King of Babylon", "years": [-1042, -1041], "did": null, "src": ["s1"]},
+    {"name": "Marduk-zer", "title": "King of Babylon", "years": [-1041, -1029], "did": null, "src": ["s1"]},
+    {"name": "Nabu-shum-libur", "title": "King of Babylon", "years": [-1029, -1021], "did": null, "src": ["s1"]},
+    {"name": "Simbar-shipak", "title": "King of Babylon", "years": [-1021, -1003], "did": null, "src": ["s1"]},
+    {"name": "Kashshu-nadin-ahi", "title": "King of Babylon", "years": [-1003, -1000], "did": null, "src": ["s1"]},
+    {"name": "Eulmash-shakin-shumi", "title": "King of Babylon", "years": [-1000, -983], "did": null, "src": ["s1"]},
+    {"name": "Ninurta-kudurri-usur I", "title": "King of Babylon", "years": [-983, -980], "did": null, "src": ["s1"]},
+    {"name": "Mar-biti-apla-usur", "title": "King of Babylon", "years": [-980, -974], "did": null, "src": ["s1"]},
+    {"name": "Nabu-mukin-apli", "title": "King of Babylon", "years": [-974, -938], "did": null, "src": ["s1"]},
+    {"name": "Nabu-shuma-ukin I", "title": "King of Babylon", "years": [-900, -886], "did": null, "src": ["s1"]},
+    {"name": "Nabu-apla-iddina", "title": "King of Babylon", "years": [-886, -852], "did": null, "src": ["s1"]},
+    {"name": "Marduk-zakir-shumi I", "title": "King of Babylon", "years": [-852, -824], "did": null, "src": ["s1"]},
+    {"name": "Marduk-balassu-iqbi", "title": "King of Babylon", "years": [-824, -813], "did": null, "src": ["s1"]},
+    {"name": "Baba-aha-iddina", "title": "King of Babylon", "years": [-813, -812], "did": null, "src": ["s1"]},
+    {"name": "Eriba-Marduk", "title": "King of Babylon", "years": [-769, -760], "did": null, "src": ["s1"]},
+    {"name": "Nabu-shuma-ishkun", "title": "King of Babylon", "years": [-760, -748], "did": null, "src": ["s1"]},
+    {"name": "Nabonassar", "title": "King of Babylon", "years": [-748, -734], "did": null, "src": ["s1"]},
+    {"name": "Nabu-nadin-zeri", "title": "King of Babylon", "years": [-734, -732], "did": null, "src": ["s1"]},
+    {"name": "Nabu-mukin-zeri", "title": "King of Babylon", "years": [-732, -729], "did": null, "src": ["s1"]},
+    {"name": "Tiglath-Pileser III", "title": "King of Assyria and Babylon", "years": [-729, -727], "did": null, "src": ["s1"]},
+    {"name": "Shalmaneser V", "title": "King of Assyria and Babylon", "years": [-727, -722], "did": null, "src": ["s1"]},
+    {"name": "Marduk-apla-iddina II", "title": "King of Babylon", "years": [-722, -710], "did": null, "src": ["s1"]},
+    {"name": "Sargon II", "title": "King of Assyria and Babylon", "years": [-710, -705], "did": null, "src": ["s1"]},
+    {"name": "Sennacherib", "title": "King of Assyria and Babylon", "years": [-705, -703], "did": null, "src": ["s1"]},
+    {"name": "Bel-ibni", "title": "King of Babylon", "years": [-703, -700], "did": null, "src": ["s1"]},
+    {"name": "Ashur-nadin-shumi", "title": "King of Babylon", "years": [-700, -694], "did": null, "src": ["s1"]},
+    {"name": "Nergal-ushezib", "title": "King of Babylon", "years": [-694, -693], "did": null, "src": ["s1"]},
+    {"name": "Mushezib-Marduk", "title": "King of Babylon", "years": [-693, -689], "did": null, "src": ["s1"]}
+   ],
+   "people": {
+    "count": [{"min": 100000, "max": 100000, "year": -1000}, {"min": 100000, "max": 120000, "year": -700}],
+    "language": "Akkadian for writing; the early rulers spoke Kassite",
+    "religion": "Polytheism, with Marduk foremost",
+    "food": null,
+    "clothes": null,
+    "work": null,
+    "money": null,
+    "src": ["s9"]
+   },
+   "city": {"look": "The sacred city of Marduk, between local kings and Assyrian influence", "has": null, "area_km2": null},
+   "standing": ["old-ziggurat-of-babylon", "the-old-esagila"],
+   "known_people": null,
+   "events": [
+    {"year": -1155, "what": "The Elamite king Shutruk-Nakhunte sacks Babylon and Kassite rule ends", "src": ["s9"], "about": true},
+    {"year": -1110, "what": "Nebuchadnezzar I recovers the statue of Marduk from Elam during his reign", "src": ["s9"], "about": true},
+    {"year": -748, "what": "Nabonassar becomes king and restores stability", "src": ["s9"]},
+    {"year": -729, "what": "The Assyrian king Tiglath-Pileser III also becomes king of Babylon", "src": ["s1"]}
+   ],
+   "src": null
+  },
+  {
+   "years": [-689, -682],
+   "title": "Ruined by the Assyrian king Sennacherib",
+   "state": "Babylon under the influence of the Neo-Assyrian Empire",
+   "leaders": [
+    {"name": "Mushezib-Marduk", "title": "King of Babylon", "years": [-693, -689], "did": null, "src": ["s1"]},
+    {"name": "Sennacherib", "title": "King of Assyria and Babylon", "years": [-689, -681], "did": null, "src": ["s1"]}
+   ],
+   "people": {
+    "count": null,
+    "language": "Akkadian, with Aramaic spreading in speech",
+    "religion": "Polytheism, with Marduk foremost",
+    "food": null,
+    "clothes": null,
+    "work": null,
+    "money": null,
+    "src": ["s9"]
+   },
+   "city": {"look": "Ruined by the Assyrian king Sennacherib", "has": ["ruins"], "area_km2": null},
+   "standing": ["old-ziggurat-of-babylon", "esagila"],
+   "known_people": null,
+   "events": [{"year": -689, "what": "Sennacherib devastates the city after a revolt", "src": ["s2"]}],
+   "src": null
+  },
+  {
+   "years": [-681, -627],
+   "title": "Esarhaddon and his successors are rebuilding the city",
+   "state": "Babylon under the influence of the Neo-Assyrian Empire",
+   "leaders": [
+    {"name": "Sennacherib", "title": "King of Assyria and Babylon", "years": [-689, -681], "did": null, "src": ["s1"]},
+    {"name": "Esarhaddon", "title": "King of Assyria and Babylon", "years": [-681, -669], "did": null, "src": ["s1"]},
+    {"name": "Ashurbanipal", "title": "King of Assyria and Babylon", "years": [-669, -668], "did": null, "src": ["s1"]},
+    {"name": "Shamash-shum-ukin", "title": "King of Babylon", "years": [-668, -648], "did": null, "src": ["s1"]},
+    {"name": "Ashurbanipal", "title": "King of Assyria and Babylon", "years": [-648, -647], "did": null, "src": ["s1"]},
+    {"name": "Kandalanu", "title": "King of Babylon", "years": [-647, -627], "did": null, "src": ["s1"]}
+   ],
+   "people": {
+    "count": null,
+    "language": "Akkadian, with Aramaic spreading in speech",
+    "religion": "Polytheism, with Marduk foremost",
+    "food": null,
+    "clothes": null,
+    "work": null,
+    "money": null,
+    "src": ["s9"]
+   },
+   "city": {"look": "Esarhaddon and his successors are rebuilding the city", "has": null, "area_km2": null},
+   "standing": ["temple-of-ninmah", "temple-of-nabu-sha-hare", "old-ziggurat-of-babylon", "esagila"],
+   "known_people": null,
+   "events": [
+    {"year": -680, "what": "Esarhaddon begins rebuilding Babylon", "src": ["s2"], "about": true},
+    {"year": -652, "what": "War between Shamash-shum-ukin and his brother Ashurbanipal, then siege and famine in Babylon", "src": ["s2"]}
+   ],
+   "src": null
+  },
+  {
+   "years": [-626, -581],
+   "title": "Nabopolassar and his son Nebuchadnezzar are making it a great capital",
+   "state": "Neo-Babylonian kingdom",
+   "leaders": [
+    {"name": "Nabopolassar", "title": "King of Babylon", "years": [-626, -605], "did": null, "src": ["s1"]},
+    {"name": "Nebuchadnezzar II", "title": "King of Babylon", "years": [-605, -562], "did": null, "src": ["s1"]}
+   ],
+   "people": {
+    "count": [{"min": 100000, "max": 200000, "year": -600}],
+    "language": "Aramaic in daily life and Akkadian in administration",
+    "religion": "Polytheism, with the Akitu New Year festival for Marduk",
+    "food": "Barley is a staple of the rations",
+    "clothes": null,
+    "work": "Farming, herding, trade and temple work",
+    "money": "Silver is the main means of payment",
+    "src": ["s8"]
+   },
+   "city": {"look": "Nabopolassar and his son Nebuchadnezzar are making it a great capital", "has": null, "area_km2": null},
+   "standing": [
+    "southern-palace",
+    "palace-of-nabopolassar",
+    "northern-palace",
+    "temple-of-ninmah",
+    "temple-of-nabu-sha-hare",
+    "temple-of-ishtar-of-akkad",
+    "temple-of-ninurta",
+    "ziggurat-precinct",
+    "old-ziggurat-of-babylon",
+    "etemenanki-tower-of-babel",
+    "esagila",
+    "euphrates-bridge"
+   ],
+   "known_people": [{"name": "Nabonidus", "title": "king and collector of old inscriptions", "years": [-620, -522], "did": "digs up and repairs old temples", "src": ["s15"]}],
+   "events": [
+    {"year": -626, "what": "Nabopolassar breaks away from Assyria and becomes king of Babylon", "src": ["s5"]},
+    {"year": -612, "what": "The Babylonians and Medes bring down Nineveh", "src": ["s5"]},
+    {"year": -605, "what": "Nebuchadnezzar II takes power and begins the greatest building works", "src": ["s1"]},
+    {"year": -587, "what": "Nebuchadnezzar II captures Jerusalem", "src": ["s8"]}
+   ],
+   "src": null
+  },
+  {
+   "years": [-580, -540],
+   "title": "Capital of the Neo-Babylonian kingdom at the height of its building",
+   "state": "Neo-Babylonian kingdom",
+   "leaders": [
+    {"name": "Nebuchadnezzar II", "title": "King of Babylon", "years": [-605, -562], "did": null, "src": ["s1"]},
+    {"name": "Amel-Marduk", "title": "King of Babylon", "years": [-562, -560], "did": null, "src": ["s1"]},
+    {"name": "Neriglissar", "title": "King of Babylon", "years": [-560, -556], "did": null, "src": ["s1"]},
+    {"name": "Nabonidus", "title": "King of Babylon", "years": [-556, -539], "did": null, "src": ["s1"]}
+   ],
+   "people": {
+    "count": null,
+    "language": "Aramaic in daily life and Akkadian in administration",
+    "religion": "Polytheism, with the Akitu New Year festival for Marduk",
+    "food": "Barley is a staple of the rations",
+    "clothes": null,
+    "work": "Farming, herding, trade and temple work",
+    "money": "Silver is the main means of payment",
+    "src": ["s8"]
+   },
+   "city": {"look": "Capital of the Neo-Babylonian kingdom at the height of its building", "has": null, "area_km2": null},
+   "standing": [
+    "ishtar-gate",
+    "processional-way",
+    "southern-palace",
+    "northern-palace",
+    "temple-of-ninmah",
+    "temple-of-nabu-sha-hare",
+    "temple-of-ishtar-of-akkad",
+    "temple-of-ninurta",
+    "ziggurat-precinct",
+    "etemenanki-tower-of-babel",
+    "esagila",
+    "euphrates-bridge"
+   ],
+   "known_people": [{"name": "Nabonidus", "title": "king and collector of old inscriptions", "years": [-620, -522], "did": "digs up and repairs old temples", "src": ["s15"]}],
+   "events": [{"year": -569, "what": "The blue Ishtar Gate is built; scholars also give other dates close to this one", "src": ["s10"], "about": true}],
+   "src": null
+  },
+  {
+   "years": [-539, -332],
+   "title": "One of the most important cities of the Achaemenid Persian Empire",
+   "state": "Achaemenid Persian Empire",
+   "leaders": [
+    {"name": "Nabonidus", "title": "King of Babylon", "years": [-556, -539], "did": null, "src": ["s1"]},
+    {"name": "Cyrus II", "title": "King of Kings", "years": [-539, -530], "did": null, "src": ["s1"]},
+    {"name": "Cambyses II", "title": "King of Kings", "years": [-530, -522], "did": null, "src": ["s1"]},
+    {"name": "Darius I", "title": "King of Kings", "years": [-522, -486], "did": null, "src": ["s1"]},
+    {"name": "Xerxes I", "title": "King of Kings", "years": [-486, -465], "did": null, "src": ["s1"]},
+    {"name": "Artaxerxes I", "title": "King of Kings", "years": [-465, -424], "did": null, "src": ["s1"]},
+    {"name": "Darius II", "title": "King of Kings", "years": [-424, -404], "did": null, "src": ["s1"]},
+    {"name": "Artaxerxes II", "title": "King of Kings", "years": [-404, -358], "did": null, "src": ["s1"]},
+    {"name": "Artaxerxes III", "title": "King of Kings", "years": [-358, -338], "did": null, "src": ["s1"]},
+    {"name": "Artaxerxes IV", "title": "King of Kings", "years": [-338, -336], "did": null, "src": ["s1"]},
+    {"name": "Darius III", "title": "King of Kings", "years": [-336, -331], "did": null, "src": ["s1"]}
+   ],
+   "people": {
+    "count": [{"min": 150000, "max": 200000, "year": -500}, {"min": 200000, "max": 200000, "year": -430}],
+    "language": null,
+    "religion": "Worship of Marduk continued at the Esagila temple",
+    "food": null,
+    "clothes": null,
+    "work": null,
+    "money": null,
+    "src": ["s5"]
+   },
+   "city": {"look": "One of the most important cities of the Achaemenid Persian Empire", "has": null, "area_km2": null},
+   "standing": [
+    "ishtar-gate",
+    "processional-way",
+    "southern-palace",
+    "northern-palace",
+    "temple-of-ninmah",
+    "temple-of-nabu-sha-hare",
+    "temple-of-ishtar-of-akkad",
+    "temple-of-ninurta",
+    "ziggurat-precinct",
+    "etemenanki-tower-of-babel",
+    "esagila",
+    "euphrates-bridge"
+   ],
+   "known_people": [{"name": "Nabonidus", "title": "king and collector of old inscriptions", "years": [-620, -522], "did": "digs up and repairs old temples", "src": ["s15"]}],
+   "events": [
+    {"year": -539, "what": "Cyrus II enters Babylon and the Babylonian kingdom ends", "src": ["s8"]},
+    {"year": -522, "what": "A revolt in Babylon against Persian rule", "src": ["s2"]},
+    {"year": -484, "what": "Xerxes puts down a revolt in Babylon", "src": ["s5"]},
+    {"year": -400, "what": "The North Palace burns", "src": ["s4"], "about": true}
+   ],
+   "src": null
+  },
+  {
+   "years": [-331, -142],
+   "title": "The city of Alexander and then of the Seleucids, as Seleucia began to draw away its activity",
+   "state": "Empire of Alexander and his successors; Seleucid Empire",
+   "leaders": [
+    {"name": "Darius III", "title": "King of Kings", "years": [-336, -331], "did": null, "src": ["s1"]},
+    {"name": "Alexander III of Macedon", "title": "King", "years": [-331, -323], "did": null, "src": ["s1"]},
+    {"name": "Philip III Arrhidaeus", "title": "King", "years": [-323, -317], "did": null, "src": ["s1"]},
+    {"name": "Antigonus I", "title": "King", "years": [-317, -309], "did": null, "src": ["s1"]},
+    {"name": "Seleucus I", "title": "Seleucid king", "years": [-305, -281], "did": null, "src": ["s1"]},
+    {"name": "Antiochus I", "title": "Seleucid king", "years": [-281, -261], "did": null, "src": ["s1"]},
+    {"name": "Antiochus II", "title": "Seleucid king", "years": [-261, -246], "did": null, "src": ["s1"]},
+    {"name": "Seleucus II", "title": "Seleucid king", "years": [-246, -225], "did": null, "src": ["s1"]},
+    {"name": "Seleucus III", "title": "Seleucid king", "years": [-225, -223], "did": null, "src": ["s1"]},
+    {"name": "Antiochus III", "title": "Seleucid king", "years": [-223, -187], "did": null, "src": ["s1"]},
+    {"name": "Seleucus IV", "title": "Seleucid king", "years": [-187, -175], "did": null, "src": ["s1"]},
+    {"name": "Antiochus IV", "title": "Seleucid king", "years": [-175, -164], "did": null, "src": ["s1"]},
+    {"name": "Antiochus V", "title": "Seleucid king", "years": [-164, -161], "did": null, "src": ["s1"]},
+    {"name": "Demetrius I", "title": "Seleucid king", "years": [-161, -150], "did": null, "src": ["s1"]},
+    {"name": "Alexander Balas", "title": "Seleucid king", "years": [-150, -146], "did": null, "src": ["s1"]},
+    {"name": "Demetrius II", "title": "Seleucid king", "years": [-146, -141], "did": null, "src": ["s1"]}
+   ],
+   "people": {
+    "count": null,
+    "language": null,
+    "religion": "Babylonian cults continued, alongside a Greek community with its own administration",
+    "food": null,
+    "clothes": null,
+    "work": "The city remained a center of learning and stargazing",
+    "money": null,
+    "src": ["s5"]
+   },
+   "city": {"look": "The city of Alexander and then of the Seleucids, as Seleucia began to draw away its activity", "has": null, "area_km2": null},
+   "standing": [
+    "ishtar-gate",
+    "processional-way",
+    "southern-palace",
+    "northern-palace",
+    "temple-of-ninmah",
+    "temple-of-nabu-sha-hare",
+    "temple-of-ishtar-of-akkad",
+    "temple-of-ninurta",
+    "ziggurat-precinct",
+    "etemenanki-tower-of-babel",
+    "esagila",
+    "euphrates-bridge",
+    "greek-theater"
+   ],
+   "known_people": [
+    {
+     "name": "Berossus",
+     "title": "priest and historian",
+     "years": [-290, -278],
+     "years_are": "seen in the source, not the whole life",
+     "did": "writes the history of Babylonia in Greek",
+     "src": ["s14"]
+    }
+   ],
+   "events": [
+    {"year": -331, "what": "Alexander of Macedon enters Babylon after the Battle of Gaugamela", "src": ["s2"]},
+    {"year": -323, "what": "Alexander dies in Babylon, after ordering the rubble of the ziggurat cleared so it could be rebuilt", "src": ["s6"]},
+    {"year": -281, "what": "Antiochus I clears the temple rubble with the help of elephants in these years", "src": ["s5"], "about": true},
+    {"year": -170, "what": "Antiochus IV encourages Greek settlement in Babylon during his reign", "src": ["s5"], "about": true}
+   ],
+   "src": null
+  },
+  {
+   "years": [-141, 199],
+   "title": "A shrinking city under Parthian rule, among old crumbling buildings",
+   "state": "Parthian Empire",
+   "leaders": [
+    {"name": "Demetrius II", "title": "Seleucid king", "years": [-146, -141], "did": null, "src": ["s1"]},
+    {"name": "Mithridates I", "title": "Parthian King of Kings", "years": [-141, -132], "did": null, "src": ["s1"]},
+    {"name": "Phraates II", "title": "Parthian King of Kings", "years": [-132, -127], "did": null, "src": ["s1"]},
+    {"name": "Artabanus I", "title": "Parthian King of Kings", "years": [-127, -124], "did": null, "src": ["s1"]},
+    {"name": "Mithridates II", "title": "Parthian King of Kings", "years": [-124, -91], "did": null, "src": ["s1"]},
+    {"name": "Gotarzes I", "title": "Parthian King of Kings", "years": [-91, -80], "did": null, "src": ["s1"]},
+    {"name": "Orodes I", "title": "Parthian King of Kings", "years": [-80, -75], "did": null, "src": ["s1"]},
+    {"name": "Sinatruces", "title": "Parthian King of Kings", "years": [-75, -69], "did": null, "src": ["s1"]},
+    {"name": "Phraates III", "title": "Parthian King of Kings", "years": [-69, -57], "did": null, "src": ["s1"]},
+    {"name": "Orodes II", "title": "Parthian King of Kings", "years": [-57, -38], "did": null, "src": ["s1"]},
+    {"name": "Phraates IV", "title": "Parthian King of Kings", "years": [-38, -2], "did": null, "src": ["s1"]},
+    {"name": "Phraates V", "title": "Parthian King of Kings", "years": [-2, 4], "did": null, "src": ["s1"]},
+    {"name": "Orodes III", "title": "Parthian King of Kings", "years": [4, 6], "did": null, "src": ["s1"]},
+    {"name": "Vonones I", "title": "Parthian King of Kings", "years": [6, 12], "did": null, "src": ["s1"]},
+    {"name": "Artabanus II", "title": "Parthian King of Kings", "years": [12, 38], "did": null, "src": ["s1"]},
+    {"name": "Gotarzes II", "title": "Parthian King of Kings", "years": [38, 51], "did": null, "src": ["s1"]},
+    {"name": "Vologases I", "title": "Parthian King of Kings", "years": [51, 78], "did": null, "src": ["s1"]},
+    {"name": "Pacorus II", "title": "Parthian King of Kings", "years": [78, 110], "did": null, "src": ["s1"]},
+    {"name": "Vologases III", "title": "Parthian King of Kings", "years": [110, 147], "did": null, "src": ["s1"]},
+    {"name": "Vologases IV", "title": "Parthian King of Kings", "years": [147, 191], "did": null, "src": ["s1"]},
+    {"name": "Vologases V", "title": "Parthian King of Kings", "years": [191, 208], "did": null, "src": ["s1"]}
+   ],
+   "people": {
+    "count": null,
+    "language": "Texts were still written in Babylonian until a late date",
+    "religion": "The Babylonian Akitu festival continued",
+    "food": null,
+    "clothes": "belted tunic or jacket over wide, folded trousers for the Parthian upper class; rich women a long-sleeved robe over a dress",
+    "work": "Chaldean astronomers continue their observations",
+    "money": null,
+    "src": ["s5", "s16"],
+    "wider": ["clothes"]
+   },
+   "city": {"look": "A shrinking city under Parthian rule, among old crumbling buildings", "has": null, "area_km2": null},
+   "standing": [
+    "ishtar-gate",
+    "processional-way",
+    "southern-palace",
+    "northern-palace",
+    "temple-of-ninmah",
+    "temple-of-nabu-sha-hare",
+    "temple-of-ishtar-of-akkad",
+    "temple-of-ninurta",
+    "ziggurat-precinct",
+    "etemenanki-tower-of-babel",
+    "esagila",
+    "euphrates-bridge",
+    "greek-theater",
+    "parthian-colonnade"
+   ],
+   "known_people": null,
+   "events": [
+    {"year": -141, "what": "The Parthians seize Babylon", "src": ["s5"]},
+    {"year": 116, "what": "The Roman emperor Trajan reaches Babylon and finds it in ruins", "src": ["s5"]}
+   ],
+   "src": null
+  },
+  {
+   "years": [200, 223],
+   "title": "Parthian Empire",
+   "state": "Parthian Empire",
+   "leaders": [
+    {"name": "Vologases V", "title": "Parthian King of Kings", "years": [191, 208], "did": null, "src": ["s1"]},
+    {"name": "Vologases VI", "title": "Parthian King of Kings", "years": [208, 216], "did": null, "src": ["s1"]},
+    {"name": "Artabanus IV", "title": "Parthian King of Kings", "years": [216, 224], "did": null, "src": ["s1"]}
+   ],
+   "people": {
+    "count": null,
+    "language": null,
+    "religion": null,
+    "food": null,
+    "clothes": "belted tunic or jacket over wide, folded trousers for the Parthian upper class; rich women a long-sleeved robe over a dress",
+    "work": null,
+    "money": null,
+    "src": ["s16"],
+    "wider": ["clothes"]
+   },
+   "city": {"look": null, "has": null, "area_km2": null},
+   "standing": [
+    "ishtar-gate",
+    "processional-way",
+    "southern-palace",
+    "northern-palace",
+    "temple-of-ninmah",
+    "temple-of-nabu-sha-hare",
+    "temple-of-ishtar-of-akkad",
+    "temple-of-ninurta",
+    "etemenanki-tower-of-babel",
+    "esagila",
+    "euphrates-bridge",
+    "greek-theater",
+    "parthian-colonnade"
+   ],
+   "known_people": null,
+   "src": ["s1"]
+  },
+  {
+   "years": [224, 649],
+   "title": "Sasanian Empire",
+   "state": "Sasanian Empire",
+   "leaders": [{"name": "Artabanus IV", "title": "Parthian King of Kings", "years": [216, 224], "did": null, "src": ["s1"]}],
+   "people": {"count": null, "language": null, "religion": null, "food": null, "clothes": null, "work": null, "money": null},
+   "city": {"look": null, "has": null, "area_km2": null},
+   "standing": [],
+   "known_people": null,
+   "events": [{"year": 230, "what": "A fort stands over the remains of the ziggurat in the Sasanian period; the date is approximate", "src": ["s4"], "about": true}],
+   "src": ["s2"]
+  }
+ ],
+ "places": [
+  {
+   "id": "ishtar-gate",
+   "name": "Ishtar Gate",
+   "kind": "gate",
+   "years": [-580, 200],
+   "where": {"text": null, "near": "center", "metres": 335, "bearing": 0, "from": "our 3D scene, distances may be shortened"},
+   "size": {"width": null, "depth": null, "height": 15, "text": "15 m high, foundations 14 m deeper", "model_plan": [32, 52], "src": ["s10"]},
+   "made_of": ["brick"],
+   "look": "A double gate in the northern wall, in blue glazed brick. Rows of bulls of the god Adad alternate on it with dragons of the god Marduk",
+   "changes": [
+    {"year": -580, "what": "Workers of Nebuchadnezzar II are building the new gate in baked and glazed brick"},
+    {"year": -200, "what": "The old gate still stands, though it has lost its battlements and doors. About 12 meters of its walls survived until the excavations"}
+   ],
+   "sure": {
+    "level": "partly",
+    "why": "Site, plan and decoration are from Koldewey's excavations. Its front facade in the Berlin museum is 14 meters high, but the height of the rear gate is an estimate"
+   },
+   "src": ["s10"]
+  },
+  {
+   "id": "processional-way",
+   "name": "Processional Way",
+   "kind": "street",
+   "years": [-580, 200],
+   "where": {"text": null, "near": "center", "metres": 450, "bearing": 0, "from": "our 3D scene, distances may be shortened"},
+   "size": {"width": 20, "depth": null, "height": null, "length": 800, "text": "traced for over 800 m, up to 20 m wide", "model_plan": [36, 178], "src": ["s10"]},
+   "made_of": null,
+   "look": "Its ancient name was Ay-ibur-shabu. At the New Year festival the processions of the gods passed along it. On its walls are about 120 lions, each about two meters long",
+   "sure": {"level": "partly", "why": "The 180 meter lion frieze, the 7 meter thick walls and the paving are from Koldewey's excavations; the height of the walls is an estimate"},
+   "src": null
+  },
+  {
+   "id": "southern-palace",
+   "name": "Southern Palace",
+   "kind": "palace",
+   "years": [-604, 200],
+   "where": {"text": null, "near": "center", "metres": 285, "bearing": 315, "from": "our 3D scene, distances may be shortened"},
+   "size": {"width": null, "depth": null, "height": null, "model_plan": [166, 288]},
+   "made_of": ["brick"],
+   "look": "The largest palace in Babylon: five large courtyards and about fifty small ones. The facade of the throne room is glazed brick with lions and columns. Alexander died in Babylon in 323 BC",
+   "changes": [
+    {"year": -604, "what": "Nebuchadnezzar II is enlarging the palace of his father, Nabopolassar, and building it in brick"},
+    {"year": -100, "what": "The palace has fallen into ruin, and its walls remain amid the rubble"}
+   ],
+   "sure": {"level": "partly", "why": "The five courtyards are documented by excavations. The rooms are simplified, and the height, battlements and date of ruin are estimates"},
+   "src": null
+  },
+  {
+   "id": "palace-of-nabopolassar",
+   "name": "Palace of Nabopolassar",
+   "kind": "palace",
+   "years": [-625, -605],
+   "where": {"text": null, "near": "center", "metres": 285, "bearing": 315, "from": "our 3D scene, distances may be shortened"},
+   "size": {"width": null, "depth": null, "height": null, "model_plan": [150, 250]},
+   "made_of": null,
+   "look": "Nabopolassar built a palace here, and his son Nebuchadnezzar II later raised his larger palace on top of it",
+   "sure": {"level": "partly", "why": "The existence of the older palace is documented; its form here is an estimate"},
+   "src": null
+  },
+  {
+   "id": "northern-palace",
+   "name": "Northern Palace",
+   "kind": "palace",
+   "years": [-590, 200],
+   "where": {"text": null, "near": "center", "metres": 470, "bearing": 0, "from": "our 3D scene, distances may be shortened"},
+   "size": {"width": null, "depth": null, "height": null, "model_plan": [128, 150]},
+   "made_of": null,
+   "look": "A palace and fortress built by Nebuchadnezzar II outside the inner wall, right beside the Processional Way",
+   "changes": [{"year": -400, "what": "The palace burned down around 400 BC, and only masses of brick remain"}],
+   "sure": {"level": "partly", "why": "The location is documented, and so is the fire; the form and courtyards are estimates"},
+   "src": null
+  },
+  {
+   "id": "temple-of-ninmah",
+   "name": "Temple of Ninmah",
+   "kind": "temple",
+   "years": [-668, 200],
+   "where": {"text": null, "near": "center", "metres": 275, "bearing": 0, "from": "our 3D scene, distances may be shortened"},
+   "size": {"width": null, "depth": null, "height": null, "model_plan": [52, 39]},
+   "made_of": null,
+   "look": "The temple of the mother goddess near the Ishtar Gate, in whitewashed mudbrick with a courtyard in the middle",
+   "sure": {
+    "level": "partly",
+    "why": "The location is from excavations, and the retaining wall is from the reign of Ashurbanipal. The height and the end of its use are estimates"
+   },
+   "src": null
+  },
+  {
+   "id": "temple-of-nabu-sha-hare",
+   "name": "Temple of Nabu sha hare",
+   "kind": "temple",
+   "years": [-680, 200],
+   "where": {"text": null, "near": "center", "metres": 110, "bearing": 315, "from": "our 3D scene, distances may be shortened"},
+   "size": {"width": null, "depth": null, "height": null, "model_plan": [44, 49]},
+   "made_of": null,
+   "look": "The temple of Nabu, god of writing, west of the Processional Way. Its surviving walls stood about four meters high",
+   "sure": {"level": "partly", "why": "The location is from excavations; the dimensions, height and date of ruin are estimates"},
+   "src": null
+  },
+  {
+   "id": "temple-of-ishtar-of-akkad",
+   "name": "Temple of Ishtar of Akkad",
+   "kind": "temple",
+   "years": [-620, 200],
+   "where": {"text": null, "near": "center", "metres": 220, "bearing": 90, "from": "our 3D scene, distances may be shortened"},
+   "size": {"width": null, "depth": null, "height": null, "model_plan": [31, 40]},
+   "made_of": null,
+   "look": "A temple of 22 rooms among the houses of the residential quarter, measuring about 37 by 31 meters. Nabonidus renovated it",
+   "sure": {"level": "partly", "why": "The dimensions are from the UNESCO file; the height and date of ruin are estimates"},
+   "src": null
+  },
+  {
+   "id": "temple-of-ninurta",
+   "name": "Temple of Ninurta",
+   "kind": "temple",
+   "years": [-620, 200],
+   "where": {"text": null, "near": "center", "metres": 340, "bearing": 180, "from": "our 3D scene, distances may be shortened"},
+   "size": {"width": null, "depth": null, "height": null, "model_plan": [44, 43]},
+   "made_of": null,
+   "look": "The temple of the god Ninurta in the south of the city, around a wide courtyard",
+   "sure": {"level": "partly", "why": "Its foundations were uncovered in excavations; the dimensions, height and date of ruin are estimates"},
+   "src": null
+  },
+  {
+   "id": "ziggurat-precinct",
+   "name": "Ziggurat precinct",
+   "kind": "temple",
+   "years": [-610, -141],
+   "where": {"text": null, "near": "center", "metres": 190, "bearing": 225, "from": "our 3D scene, distances may be shortened"},
+   "size": {"width": null, "depth": null, "height": null, "model_plan": [288, 296]},
+   "made_of": ["lead"],
+   "look": "A wide walled court around the tower. Its eastern gate opens onto the Processional Way, and a triple gate on the south leads toward the Temple of Marduk",
+   "sure": {"level": "partly", "why": "The gates are documented; the court is smaller here than in reality, and the height is an estimate"},
+   "src": null
+  },
+  {
+   "id": "old-ziggurat-of-babylon",
+   "name": "Old ziggurat of Babylon",
+   "kind": "temple",
+   "years": [-1200, -626],
+   "where": {"text": null, "near": "center", "metres": 195, "bearing": 225, "from": "our 3D scene, distances may be shortened"},
+   "size": {"width": null, "depth": null, "height": null, "model_plan": [58.3, 96.7]},
+   "made_of": null,
+   "look": "Babylon had a stepped tower for the god Marduk before Nebuchadnezzar's tower. We do not know when it was first built",
+   "changes": [
+    {"year": -689, "what": "Sennacherib said that he demolished the tower in 689 BC"},
+    {"year": -660, "what": "An old, crumbling tower. Nabopolassar later wrote that he found it weak and leaning"}
+   ],
+   "sure": {"level": "partly", "why": "Its existence is from the texts, and one scholar suggests it was built between 1500 and 1000 BC. The size and form are estimates"},
+   "src": null
+  },
+  {
+   "id": "etemenanki-tower-of-babel",
+   "name": "Etemenanki (Tower of Babel)",
+   "kind": "tower",
+   "years": [-625, 200],
+   "where": {"text": null, "near": "center", "metres": 195, "bearing": 225, "from": "our 3D scene, distances may be shortened"},
+   "size": {
+    "width": 91,
+    "depth": 91,
+    "height": [54, 91],
+    "text": "base 91 m a side; a tablet says 91 m high, modern studies say 54 to 66 m",
+    "model_plan": [94, 156],
+    "src": ["s11"]
+   },
+   "made_of": null,
+   "look": "The ziggurat of the god Marduk. Its base is about 91 by 91 meters, and an ancient tablet gives its height as 91 meters. Many link it to the story of the Tower of Babel",
+   "changes": [
+    {"year": -625, "what": "Nabopolassar began the rebuilding, and his son Nebuchadnezzar II completed it"},
+    {
+     "year": -483,
+     "what": "Greek sources say Xerxes damaged the tower around 483 BC, but there is little cuneiform evidence for this. We see it here without its uppermost temple"
+    },
+    {"year": -323, "what": "In 323 BC Alexander ordered the old structure cleared so it could be built anew, but he died and it was never built"}
+   ],
+   "sure": {
+    "level": "partly",
+    "why": "The base and southern stairways are from excavations. The height is from the text, though some scholars estimate about 66 meters; the division and colors of the tiers are estimates"
+   },
+   "src": null
+  },
+  {
+   "id": "the-old-esagila",
+   "name": "The old Esagila",
+   "kind": "temple",
+   "years": [-1831, -690],
+   "where": {"text": null, "near": "center", "metres": 370, "bearing": 225, "from": "our 3D scene, distances may be shortened"},
+   "size": {"width": null, "depth": null, "height": null, "model_plan": [66, 61]},
+   "made_of": null,
+   "look": "The temple of Marduk, god of the city. Its earliest recorded renovation dates from the reign of King Sabium in the 19th century BC",
+   "sure": {"level": "partly", "why": "Its existence is from the texts; its form in this period is unknown"},
+   "src": null
+  },
+  {
+   "id": "esagila",
+   "name": "Esagila",
+   "kind": "temple",
+   "years": [-689, 200],
+   "where": {"text": null, "near": "center", "metres": 370, "bearing": 225, "from": "our 3D scene, distances may be shortened"},
+   "size": {"width": null, "depth": null, "height": null, "model_plan": [79, 89]},
+   "made_of": null,
+   "look": "The temple of Marduk, the most important temple in Babylon. It measures about 86 by 78 meters, with a courtyard in the middle. Nebuchadnezzar II rebuilt it",
+   "changes": [
+    {"year": -689, "what": "Sennacherib ruined the city and its temples in 689 BC and carried the statue of Marduk off to Assyria"},
+    {"year": -681, "what": "Esarhaddon began rebuilding the temple"},
+    {"year": 116, "what": "The emperor Trajan visited Babylon around 116 and found it in ruins"}
+   ],
+   "sure": {"level": "partly", "why": "The dimensions and courtyard are from Koldewey's plan; the height, colors and date of ruin are estimates"},
+   "src": null
+  },
+  {
+   "id": "euphrates-bridge",
+   "name": "Euphrates bridge",
+   "kind": "bridge",
+   "years": [-615, 200],
+   "where": {"text": null, "near": "center", "metres": 475, "bearing": 225, "from": "our 3D scene, distances may be shortened"},
+   "size": {"width": null, "depth": null, "height": null, "model_plan": [122, 26]},
+   "made_of": ["brick"],
+   "look": "A bridge from the time of Nabopolassar or the early reign of his son: seven brick piers, each about 21 meters long and 9 meters apart",
+   "changes": [{"year": -100, "what": "Only the piers of the bridge remain"}],
+   "sure": {"level": "partly", "why": "The seven piers are from excavations, the wooden deck is simplified, and the date it disappeared is an estimate"},
+   "src": null
+  },
+  {
+   "id": "greek-theater",
+   "name": "Greek theater",
+   "kind": "theater",
+   "years": [-300, 200],
+   "where": {"text": null, "near": "center", "metres": 455, "bearing": 45, "from": "our 3D scene, distances may be shortened"},
+   "size": {"width": null, "depth": null, "height": null, "model_plan": [70, 58]},
+   "made_of": null,
+   "look": "Built of mudbrick after the Macedonian conquest and repaired by the Parthians. Its site is the mound of Homera, in the northeast of the city",
+   "sure": {"level": "partly", "why": "The location is from excavations; the construction year and form are estimates"},
+   "src": null
+  },
+  {
+   "id": "parthian-colonnade",
+   "name": "Parthian colonnade",
+   "kind": "street",
+   "years": [-60, 200],
+   "where": {"text": null, "near": "center", "metres": 85, "bearing": 45, "from": "our 3D scene, distances may be shortened"},
+   "size": {"width": null, "depth": null, "height": null, "model_plan": [40, 9]},
+   "made_of": null,
+   "look": "The Parthians built a colonnaded street in Babylon",
+   "sure": {"level": "partly", "why": "The street is mentioned in the UNESCO file; the location and form here are estimates"},
+   "src": null
+  }
+ ],
+ "open": [
+  "Estimated so far: The distances from north to south and from the center to the eastern wall are shortened, and the ziggurat court is smaller than in reality, while the large buildings are roughly their real size",
+  "Estimated so far: Nearly all heights, and the form and colors of the tower's tiers",
+  "Estimated so far: Hammurabi's city: its layers lie below the water table and we do not know its plan",
+  "Estimated so far: The houses and small streets, and the dates when the temples and the bridge fell into ruin in the Parthian period",
+  "Tie each building to the one source that proves it, and give its real place on the ground instead of its place in our scene"
+ ],
+ "sources": {
+  "s1": {"title": "List of kings of Babylon, Wikipedia", "url": "https://en.wikipedia.org/wiki/List_of_kings_of_Babylon"},
+  "s2": {"title": "Babylon, Wikipedia", "url": "https://en.wikipedia.org/wiki/Babylon"},
+  "s3": {"title": "List of largest cities throughout history, Wikipedia", "url": "https://en.wikipedia.org/wiki/List_of_largest_cities_throughout_history"},
+  "s4": {"title": "UNESCO, Babylon nomination file", "url": "https://whc.unesco.org/document/166322"},
+  "s5": {"title": "Babylon, Livius", "url": "https://www.livius.org/articles/place/babylon/"},
+  "s6": {"title": "Etemenanki, Livius", "url": "https://www.livius.org/articles/place/babylon/etemenanki/"},
+  "s7": {"title": "Daily life in ancient Babylon, History.com", "url": "https://www.history.com/articles/daily-life-ancient-babylon-mesopotamia"},
+  "s8": {"title": "Neo-Babylonian Empire, Wikipedia", "url": "https://en.wikipedia.org/wiki/Neo-Babylonian_Empire"},
+  "s9": {"title": "Babylonia, Wikipedia", "url": "https://en.wikipedia.org/wiki/Babylonia"},
+  "s10": {"title": "Ishtar Gate, Wikipedia", "url": "https://en.wikipedia.org/wiki/Ishtar_Gate"},
+  "s11": {"title": "Etemenanki, Wikipedia", "url": "https://en.wikipedia.org/wiki/Etemenanki"},
+  "s12": {"title": "R. Koldewey, The Excavations at Babylon", "url": "https://gutenberg.org/cache/epub/71398/pg71398.txt"},
+  "s13": {"title": "Babylon, Oracc (BTMAo)", "url": "https://oracc.museum.upenn.edu/btmao/babylon/"},
+  "s14": {"title": "Berossus (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Berossus"},
+  "s15": {"title": "Nabonidus (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Nabonidus"},
+  "s16": {"title": "Parthian Empire (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Parthian_Empire"},
+  "s17": {"title": "Iraqi cuisine (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Iraqi_cuisine"}
+ }
+}

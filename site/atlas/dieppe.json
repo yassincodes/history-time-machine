@@ -1,0 +1,356 @@
+{
+ "id": "dieppe",
+ "name": "Dieppe",
+ "at": [49.925, 1.075],
+ "years": [1000, 1900],
+ "about": "A Norman port on the Channel coast, known for fishing, navigators and map makers, and later as a seaside resort.",
+ "eras": [
+  {
+   "years": [1000, 1187],
+   "title": "A fishing settlement is first recorded",
+   "state": "Duchy of Normandy, within the Kingdom of France",
+   "leaders": [
+    {"name": "Richard II", "title": "Duke", "years": [996, 1026], "did": null, "src": ["s5"]},
+    {"name": "Robert II of France", "title": "King", "years": [996, 1031], "did": null, "src": ["s4"]},
+    {"name": "Richard III", "title": "Duke", "years": [1026, 1027], "did": null, "src": ["s5"]},
+    {"name": "Robert I, Duke of Normandy", "title": "Duke", "years": [1027, 1035], "did": null, "src": ["s5"]},
+    {"name": "Henry I of France", "title": "King", "years": [1031, 1060], "did": null, "src": ["s4"]},
+    {"name": "William the Conqueror", "title": "Duke", "years": [1035, 1087], "did": null, "src": ["s5"]},
+    {"name": "Philip I of France", "title": "King", "years": [1060, 1108], "did": null, "src": ["s4"]},
+    {"name": "Robert Curthose", "title": "Duke", "years": [1087, 1106], "did": null, "src": ["s5"]},
+    {"name": "Louis VI of France", "title": "King", "years": [1108, 1137], "did": null, "src": ["s4"]},
+    {"name": "Louis VII of France", "title": "King", "years": [1137, 1180], "did": null, "src": ["s4"]},
+    {"name": "Philip II of France", "title": "King", "years": [1180, 1223], "did": null, "src": ["s4"]}
+   ],
+   "known_people": null,
+   "people": {"count": null, "language": null, "religion": null, "food": null, "clothes": null, "work": "fishing; a harbour settlement", "money": null, "src": ["s1"]},
+   "city": {"look": "A small fishing settlement by a stream and the sea.", "has": ["harbour"], "area_km2": null},
+   "standing": [],
+   "events": [
+    {"year": 1015, "what": "The name appears as Deppae in documents of about 1015 to 1029.", "src": ["s1"]},
+    {"year": 1030, "what": "A permanent fishing settlement is first mentioned.", "src": ["s1"]}
+   ],
+   "src": ["s1"]
+  },
+  {
+   "years": [1188, 1359],
+   "title": "A castle is founded and then destroyed",
+   "state": "Duchy of Normandy, later the Kingdom of France",
+   "leaders": [
+    {"name": "Philip II of France", "title": "King", "years": [1180, 1223], "did": "Destroyed the castle in 1195.", "src": ["s4", "s2"]},
+    {"name": "Richard I of England", "title": "Duke", "years": [1189, 1199], "did": null, "src": ["s5"]},
+    {"name": "Louis VIII of France", "title": "King", "years": [1223, 1226], "did": null, "src": ["s4"]},
+    {"name": "Louis IX of France", "title": "King", "years": [1226, 1270], "did": null, "src": ["s4"]},
+    {"name": "Philip III of France", "title": "King", "years": [1270, 1285], "did": null, "src": ["s4"]},
+    {"name": "Philip IV of France", "title": "King", "years": [1285, 1314], "did": null, "src": ["s4"]},
+    {"name": "Louis X of France", "title": "King", "years": [1314, 1316], "did": null, "src": ["s4"]},
+    {"name": "Philip V of France", "title": "King", "years": [1316, 1322], "did": null, "src": ["s4"]},
+    {"name": "Charles IV of France", "title": "King", "years": [1322, 1328], "did": null, "src": ["s4"]},
+    {"name": "Philip VI of France", "title": "King", "years": [1328, 1350], "did": null, "src": ["s4"]},
+    {"name": "John II of France", "title": "King", "years": [1350, 1364], "did": null, "src": ["s4"]}
+   ],
+   "known_people": null,
+   "people": {"count": null, "language": null, "religion": null, "food": null, "clothes": null, "work": "fishing and sea trade", "money": null, "src": ["s1", "s2"]},
+   "city": {"look": null, "has": ["harbour", "castle"], "area_km2": null},
+   "standing": ["chateau"],
+   "events": [
+    {"year": 1188, "what": "King Henry II of England founds a castle.", "src": ["s2"]},
+    {"year": 1195, "what": "King Philip II of France destroys the castle.", "src": ["s2"]}
+   ],
+   "src": ["s1", "s2"]
+  },
+  {
+   "years": [1360, 1443],
+   "title": "Town walls and English control",
+   "state": "Kingdom of France; at times under English control",
+   "leaders": [
+    {"name": "John II of France", "title": "King", "years": [1350, 1364], "did": null, "src": ["s4"]},
+    {"name": "Charles V of France", "title": "King", "years": [1364, 1380], "did": null, "src": ["s4"]},
+    {"name": "Charles VI of France", "title": "King", "years": [1380, 1422], "did": null, "src": ["s4"]},
+    {"name": "Charles VII of France", "title": "King", "years": [1422, 1461], "did": null, "src": ["s4"]}
+   ],
+   "known_people": [{"name": "Charles des Marets", "title": "rebuilder of the castle", "years": null, "did": "Rebuilt a large part of the castle in 1433.", "src": ["s2"]}],
+   "people": {"count": null, "language": null, "religion": null, "food": null, "clothes": null, "work": "fishing and sea trade", "money": null, "src": ["s1", "s2"]},
+   "city": {"look": "A walled port under a castle with a large west tower.", "has": ["harbour", "castle", "walls"], "area_km2": null},
+   "standing": ["chateau", "town-walls"],
+   "events": [
+    {"year": 1360, "what": "Town walls are built around 1360.", "src": ["s2"]},
+    {"year": 1433, "what": "Charles des Marets rebuilds a large part of the castle.", "src": ["s2"]},
+    {"year": 1443, "what": "Intermittent English control of the town ends.", "src": ["s1"]}
+   ],
+   "src": ["s1", "s2"]
+  },
+  {
+   "years": [1444, 1599],
+   "title": "Navigators and map makers",
+   "state": "Kingdom of France",
+   "leaders": [
+    {"name": "Charles VII of France", "title": "King", "years": [1422, 1461], "did": null, "src": ["s4"]},
+    {"name": "Louis XI of France", "title": "King", "years": [1461, 1483], "did": null, "src": ["s4"]},
+    {"name": "Charles VIII of France", "title": "King", "years": [1483, 1498], "did": null, "src": ["s4"]},
+    {"name": "Louis XII of France", "title": "King", "years": [1498, 1515], "did": null, "src": ["s4"]},
+    {"name": "Francis I of France", "title": "King", "years": [1515, 1547], "did": null, "src": ["s4"]},
+    {"name": "Henry II of France", "title": "King", "years": [1547, 1559], "did": null, "src": ["s4"]},
+    {"name": "Francis II of France", "title": "King", "years": [1559, 1560], "did": null, "src": ["s4"]},
+    {"name": "Charles IX of France", "title": "King", "years": [1560, 1574], "did": null, "src": ["s4"]},
+    {"name": "Henry III of France", "title": "King", "years": [1574, 1589], "did": null, "src": ["s4"]},
+    {"name": "Henry IV of France", "title": "King", "years": [1589, 1610], "did": null, "src": ["s4"]}
+   ],
+   "known_people": [
+    {"name": "Jean Ango", "title": "ship owner", "years": [1480, 1551], "did": "Provided ships to King Francis I.", "src": ["s1"]},
+    {
+     "name": "Jean Parmentier",
+     "title": "navigator, map maker and poet",
+     "years": [1494, 1529],
+     "did": "A Dieppe navigator who also made maps and wrote poetry.",
+     "src": ["s1"]
+    },
+    {
+     "name": "Jean Ribault",
+     "title": "navigator",
+     "years": [1520, 1565],
+     "did": "Huguenot captain who led an expedition that founded Charlesfort in North America.",
+     "src": ["s1"]
+    },
+    {
+     "name": "Michel le Vasseur",
+     "title": "navigator",
+     "years": null,
+     "did": "Lived in Dieppe and joined the 1564 expedition to Florida with his brother Thomas.",
+     "src": ["s1"]
+    },
+    {"name": "John Knox", "title": "Protestant reformer", "years": null, "did": "Stayed briefly in Dieppe on his way to Geneva.", "src": ["s1"]}
+   ],
+   "people": {
+    "count": null,
+    "language": null,
+    "religion": "Christian churches; Huguenot Protestants among the townspeople",
+    "food": null,
+    "clothes": null,
+    "work": "seafaring, map making, trade with West Africa; an advanced school of cartography",
+    "money": null,
+    "src": ["s1"]
+   },
+   "city": {"look": "A busy port of sailors and map makers below the castle.", "has": ["harbour", "castle", "walls", "aqueduct"], "area_km2": null},
+   "standing": ["chateau", "town-walls", "aqueduct"],
+   "events": [{"year": 1564, "what": "The brothers Le Vasseur are recruited from Dieppe for Laudonniere's voyage to Florida.", "src": ["s1"]}],
+   "src": ["s1"]
+  },
+  {
+   "years": [1600, 1693],
+   "title": "France's leading port and colonial voyages",
+   "state": "Kingdom of France",
+   "leaders": [
+    {"name": "Henry IV of France", "title": "King", "years": [1589, 1610], "did": null, "src": ["s4"]},
+    {"name": "Louis XIII of France", "title": "King", "years": [1610, 1643], "did": null, "src": ["s4"]},
+    {"name": "Louis XIV of France", "title": "King", "years": [1643, 1715], "did": null, "src": ["s4"]}
+   ],
+   "known_people": [
+    {
+     "name": "Abraham Duquesne",
+     "title": "naval commander",
+     "years": [1610, 1688],
+     "did": "Born of Dieppe, he became a lieutenant general of the French Navy.",
+     "src": ["s1"]
+    },
+    {"name": "Jean Pecquet", "title": "physiologist", "years": [1622, 1674], "did": "A Dieppe scholar who investigated the thoracic duct.", "src": ["s1"]},
+    {
+     "name": "Richard Simon",
+     "title": "priest and historian",
+     "years": [1638, 1712],
+     "did": "A Dieppe priest known for biblical criticism and oriental studies.",
+     "src": ["s1"]
+    },
+    {
+     "name": "Guillaume Le Vasseur de Beauplan",
+     "title": "cartographer and engineer",
+     "years": [1600, 1673],
+     "did": "A Dieppe-born map maker who worked in Poland.",
+     "src": ["s1"]
+    },
+    {"name": "Thomas Lambert", "title": "sea captain", "years": null, "did": "Sailed from Dieppe in 1637 and founded a post on the Senegal River.", "src": ["s1"]}
+   ],
+   "people": {
+    "count": null,
+    "language": "Norman French, also used as a trade language in Senegal ports",
+    "religion": "Catholic and Huguenot Protestant",
+    "food": null,
+    "clothes": null,
+    "work": "shipping, colonial trade, ivory carving",
+    "money": null,
+    "src": ["s1"]
+   },
+   "city": {"look": "The kingdom's main port, with ships leaving for Africa and North America.", "has": ["harbour", "castle"], "area_km2": null},
+   "standing": ["chateau", "town-walls", "aqueduct"],
+   "events": [
+    {"year": 1632, "what": "300 colonists leave Dieppe for New France.", "src": ["s1"]},
+    {"year": 1637, "what": "Captain Thomas Lambert sails from Dieppe and sets up a trading post on the Senegal River.", "src": ["s1"]},
+    {"year": 1685, "what": "After the Edict of Nantes is revoked, 3,000 Huguenots leave the town.", "src": ["s1"]}
+   ],
+   "src": ["s1"]
+  },
+  {
+   "years": [1694, 1815],
+   "title": "Bombardment and classical rebuilding",
+   "state": "Kingdom of France, then France after 1792",
+   "leaders": [
+    {"name": "Louis XIV of France", "title": "King", "years": [1643, 1715], "did": null, "src": ["s4"]},
+    {"name": "Louis XV of France", "title": "King", "years": [1715, 1774], "did": null, "src": ["s4"]},
+    {"name": "Louis XVI of France", "title": "King", "years": [1774, 1792], "did": null, "src": ["s4"]},
+    {"name": "Napoleon", "title": "Emperor", "years": [1804, 1814], "did": null, "src": ["s6"]},
+    {"name": "Louis XVIII of France", "title": "King", "years": [1814, 1824], "did": null, "src": ["s6"]}
+   ],
+   "known_people": [
+    {"name": "Ventabren", "title": "architect", "years": null, "did": "Rebuilt the town after 1696 in a classical style.", "src": ["s1"]},
+    {"name": "Gabriel de Clieu", "title": "naval officer", "years": [1687, 1774], "did": "Born of Dieppe, he became governor of Guadeloupe.", "src": ["s1"]},
+    {"name": "Joseph Lavallee", "title": "poet and novelist", "years": [1747, 1816], "did": "A Dieppe writer and journalist.", "src": ["s1"]}
+   ],
+   "people": {
+    "count": null,
+    "language": null,
+    "religion": null,
+    "food": null,
+    "clothes": null,
+    "work": "port trade, ivory carving including lacy folding fans, lace making",
+    "money": null,
+    "src": ["s1"]
+   },
+   "city": {"look": "A rebuilt town in regular classical style beside the old castle.", "has": ["harbour", "castle"], "area_km2": null},
+   "standing": ["chateau", "town-walls", "aqueduct"],
+   "events": [
+    {"year": 1694, "what": "An English and Dutch naval bombardment largely destroys the town; the castle survives.", "src": ["s1"]},
+    {"year": 1696, "what": "Rebuilding after this year follows a French classical style by the architect Ventabren.", "src": ["s1"]}
+   ],
+   "src": ["s1"]
+  },
+  {
+   "years": [1816, 1900],
+   "title": "A seaside resort",
+   "state": "France",
+   "leaders": [
+    {"name": "Louis XVIII of France", "title": "King", "years": [1814, 1824], "did": null, "src": ["s6"]},
+    {"name": "Charles X of France", "title": "King", "years": [1824, 1830], "did": null, "src": ["s6"]},
+    {"name": "Louis-Philippe I", "title": "King", "years": [1830, 1848], "did": null, "src": ["s6"]},
+    {"name": "Napoleon III", "title": "President", "years": [1848, 1852], "did": null, "src": ["s6"]},
+    {"name": "Napoleon III", "title": "Emperor", "years": [1852, 1870], "did": null, "src": ["s6"]},
+    {"name": "Louis Jules Trochu", "title": "President", "years": [1870, 1871], "did": null, "src": ["s6"]},
+    {"name": "Adolphe Thiers", "title": "President", "years": [1871, 1873], "did": null, "src": ["s6"]},
+    {"name": "Patrice de MacMahon", "title": "President", "years": [1873, 1879], "did": null, "src": ["s6"]},
+    {"name": "Jules Grévy", "title": "President", "years": [1879, 1887], "did": null, "src": ["s6"]},
+    {"name": "Sadi Carnot", "title": "President", "years": [1887, 1894], "did": null, "src": ["s6"]},
+    {"name": "Jean Casimir-Perier", "title": "President", "years": [1894, 1895], "did": null, "src": ["s6"]},
+    {"name": "Félix Faure", "title": "President", "years": [1895, 1899], "did": null, "src": ["s6"]},
+    {"name": "Émile Loubet", "title": "President", "years": [1899, 1900], "did": null, "src": ["s6"]}
+   ],
+   "known_people": [
+    {
+     "name": "Duchess of Berry",
+     "title": "royal visitor and patron",
+     "years": null,
+     "did": "Her 1824 visit made Dieppe fashionable; she encouraged the municipal theatre.",
+     "src": ["s1"]
+    },
+    {"name": "Camille Saint-Saens", "title": "composer", "years": null, "did": "Closely linked with the town theatre; his papers are kept in Dieppe.", "src": ["s1"]},
+    {"name": "Victor Langlois", "title": "historian", "years": [1829, 1869], "did": "A Dieppe-born historian, archaeologist and coin scholar.", "src": ["s1"]}
+   ],
+   "people": {
+    "count": null,
+    "language": null,
+    "religion": "Catholic; sailors known for their piety",
+    "food": null,
+    "clothes": null,
+    "work": "fishing, hand-made lace until about mid-century, seaside tourism",
+    "money": null,
+    "src": ["s1", "s3"]
+   },
+   "city": {"look": "A port and beach resort visited by English artists.", "has": ["harbour", "castle", "theatre", "beach"], "area_km2": null},
+   "standing": ["chateau", "town-walls", "aqueduct", "petit-theatre", "bon-secours"],
+   "events": [
+    {"year": 1824, "what": "The Duchess of Berry visits and the town becomes a popular seaside resort.", "src": ["s1"]},
+    {"year": 1826, "what": "The Duchess of Berry gives the theatre to the town.", "src": ["s1"]},
+    {"year": 1876, "what": "A chapel is built for sailors lost at sea.", "src": ["s3"]}
+   ],
+   "src": ["s1", "s3"]
+  }
+ ],
+ "places": [
+  {
+   "id": "chateau",
+   "name": "Chateau de Dieppe",
+   "kind": "castle",
+   "years": [1188, 1900],
+   "where": {"text": "about 340 m from the town centre", "near": "center", "metres": 338, "bearing": 264},
+   "size": {"width": null, "depth": null, "height": null, "text": null},
+   "made_of": ["flint", "sandstone", "brick"],
+   "look": "A castle of flint and sandstone with a large west tower and an added brick bastion.",
+   "changes": [{"year": 1195, "what": "Destroyed by Philip II.", "src": ["s2"]}, {"year": 1433, "what": "Largely rebuilt by Charles des Marets.", "src": ["s2"]}],
+   "sure": {"level": "documented", "why": "named and dated on the page"},
+   "src": ["s2"]
+  },
+  {
+   "id": "town-walls",
+   "name": "Town walls",
+   "kind": "wall",
+   "years": [1360, 1900],
+   "where": {"text": "around the old town", "near": null, "metres": null, "bearing": null},
+   "size": {"width": null, "depth": null, "height": null, "text": null},
+   "made_of": null,
+   "look": "Walls enclosing the town, extended in the 15th century.",
+   "changes": [{"year": 1435, "what": "Extended between 1435 and 1442.", "src": ["s2"]}],
+   "sure": {"level": "partly", "why": "the page gives the building date but not when they came down"},
+   "src": ["s2"]
+  },
+  {
+   "id": "aqueduct",
+   "name": "Aqueduct of the blue source",
+   "kind": "aqueduct",
+   "years": [1500, 1900],
+   "where": {"text": "under the Janval plateau", "near": null, "metres": null, "bearing": null},
+   "size": {"width": null, "depth": null, "height": null, "text": null},
+   "made_of": null,
+   "look": "An underground gravity aqueduct drilled by the engineer Toustain.",
+   "changes": [],
+   "sure": {"level": "partly", "why": "dated only to the 16th century"},
+   "src": ["s1"]
+  },
+  {
+   "id": "petit-theatre",
+   "name": "Municipal theatre",
+   "kind": "theatre",
+   "years": [1825, 1900],
+   "where": {"text": "in the town near the sea", "near": null, "metres": null, "bearing": null},
+   "size": {"width": null, "depth": null, "height": null, "text": null},
+   "made_of": null,
+   "look": "A small Italian-style theatre built by the engineer Frissard.",
+   "changes": [],
+   "sure": {"level": "documented", "why": "named and dated on the page"},
+   "src": ["s1"]
+  },
+  {
+   "id": "bon-secours",
+   "name": "Notre-Dame-de-Bon-Secours Chapel",
+   "kind": "church",
+   "years": [1876, 1900],
+   "where": {"text": "at Dieppe, a sailors' chapel", "near": null, "metres": null, "bearing": null},
+   "size": {"width": null, "depth": null, "height": null, "text": null},
+   "made_of": null,
+   "look": "A Gothic Revival chapel where fishermen offer model boats to the Virgin.",
+   "changes": [],
+   "sure": {"level": "documented", "why": "named and dated on the page"},
+   "src": ["s3"]
+  }
+ ],
+ "open": [
+  "What was the size of the castle, the town walls and the theatre?",
+  "When were the town walls taken down?",
+  "Which language and religion did the earliest fishers have?"
+ ],
+ "sources": {
+  "s1": {"title": "Dieppe (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Dieppe"},
+  "s2": {"title": "Château de Dieppe (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Ch%C3%A2teau_de_Dieppe"},
+  "s3": {"title": "Notre-Dame-de-Bon-Secours Chapel of Dieppe (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Notre-Dame-de-Bon-Secours_Chapel_of_Dieppe"},
+  "s4": {"title": "Rulers: Kingdom of France", "url": "https://www.wikidata.org/wiki/Q70972"},
+  "s5": {"title": "Rulers: Duchy of Normandy", "url": "https://www.wikidata.org/wiki/Q842091"},
+  "s6": {"title": "Rulers: France", "url": "https://www.wikidata.org/wiki/Q5373953"}
+ }
+}

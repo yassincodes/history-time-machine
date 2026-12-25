@@ -1,0 +1,269 @@
+{
+ "id": "dura-europos",
+ "name": "Dura-Europos",
+ "at": [34.747, 40.73],
+ "years": [-300, 256],
+ "about": "A walled fortress town on the Euphrates held by Seleucids, Parthians and Romans.",
+ "eras": [
+  {
+   "years": [-300, -114],
+   "title": "A Seleucid fortress grows into a city",
+   "state": "Seleucid Empire",
+   "leaders": [
+    {"name": "Seleucus I", "title": "King", "years": [-305, -281], "did": null, "src": ["s9"]},
+    {"name": "Antiochus I", "title": "King", "years": [-281, -261], "did": null, "src": ["s9"]},
+    {"name": "Antiochus II", "title": "King", "years": [-261, -246], "did": null, "src": ["s9"]},
+    {"name": "Seleucus II", "title": "King", "years": [-246, -225], "did": null, "src": ["s9"]},
+    {"name": "Seleucus III", "title": "King", "years": [-225, -223], "did": null, "src": ["s9"]},
+    {"name": "Antiochus III", "title": "King", "years": [-223, -187], "did": null, "src": ["s9"]},
+    {"name": "Seleucus IV", "title": "King", "years": [-187, -175], "did": null, "src": ["s9"]},
+    {"name": "Antiochus IV", "title": "King", "years": [-175, -164], "did": null, "src": ["s9"]},
+    {"name": "Antiochus V", "title": "King", "years": [-164, -162], "did": null, "src": ["s9"]},
+    {"name": "Demetrius I", "title": "King", "years": [-162, -150], "did": null, "src": ["s9"]},
+    {"name": "Alexander Balas", "title": "King", "years": [-150, -145], "did": null, "src": ["s9"]},
+    {"name": "Demetrius II", "title": "King", "years": [-145, -138], "did": null, "src": ["s9"]},
+    {"name": "Antiochus VII", "title": "King", "years": [-138, -129], "did": null, "src": ["s9"]},
+    {"name": "Demetrius II", "title": "King", "years": [-129, -125], "did": null, "src": ["s9"]},
+    {"name": "Antiochus VIII", "title": "King", "years": [-125, -96], "did": null, "src": ["s9"]}
+   ],
+   "known_people": [{"name": "Seleucus I Nicator", "title": "founder king", "years": null, "did": "Founded the city; honoured there for centuries.", "src": ["s1"]}],
+   "people": {
+    "count": null,
+    "language": "Greek, with Aramaic",
+    "religion": "Greek gods such as Zeus and Artemis",
+    "food": null,
+    "clothes": null,
+    "work": "trade-route fortress and farming",
+    "money": null,
+    "src": ["s1"]
+   },
+   "city": {"look": null, "has": ["walls", "market"], "area_km2": null},
+   "standing": [],
+   "events": [
+    {"year": -300, "what": "About 300 BC: Seleucus I founds the city.", "src": ["s1"]},
+    {"year": -200, "what": "About 200 BC: A coin of Antiochos III dates the oldest palace floor.", "src": ["s1"]},
+    {"year": -150, "what": "In the 2nd century BC: It is rebuilt on a grid around a large agora.", "src": ["s6"]}
+   ],
+   "src": ["s1"]
+  },
+  {
+   "years": [-113, 49],
+   "title": "A Parthian frontier town",
+   "state": "Parthian Empire",
+   "leaders": null,
+   "known_people": [{"name": "Isidore of Charax", "title": "geographer", "years": null, "did": "Made the earliest known mention of the town.", "src": ["s1"]}],
+   "people": {
+    "count": null,
+    "language": "Greek and Aramaic dialects, Parthian",
+    "religion": "Greek and Palmyrene gods, Bel",
+    "food": null,
+    "clothes": null,
+    "work": "frontier fortress and caravan stop",
+    "money": null,
+    "src": ["s1", "s2", "s3"]
+   },
+   "city": {"look": null, "has": null, "area_km2": null},
+   "standing": ["temple-of-bel", "necropolis-temple", "temple-of-artemis-azzanathkona"],
+   "events": [{"year": -113, "what": "The Parthians conquer the city.", "src": ["s1"]}, {"year": -33, "what": "A Palmyrene temple is built in the necropolis.", "src": ["s3"]}],
+   "src": ["s1"]
+  },
+  {
+   "years": [50, 164],
+   "title": "A crowded city of mixed peoples",
+   "state": "Parthians, briefly Rome",
+   "leaders": null,
+   "known_people": [
+    {"name": "Seleukos", "title": "temple builder", "years": null, "did": "Named as builder of the Zeus Theos temple.", "src": ["s5"]},
+    {"name": "Hairan bar Maliku", "title": "dedicator", "years": null, "did": "Made reliefs of the guardian gods.", "src": ["s6"]},
+    {"name": "Solaeas", "title": "temple patron", "years": null, "did": "Raised a peristyle and wine cellar.", "src": ["s8"]}
+   ],
+   "people": {
+    "count": null,
+    "language": "Greek, Palmyrene, Syriac, Hatran, Parthian, Latin",
+    "religion": "Mithra, Palmyrene and local gods, Atargatis, Adonis",
+    "food": null,
+    "clothes": null,
+    "work": "farming and caravan trade",
+    "money": null,
+    "src": ["s1"],
+    "wider": ["work"]
+   },
+   "city": {"look": null, "has": null, "area_km2": null},
+   "standing": ["temple-of-bel", "necropolis-temple", "temple-of-zeus-theos", "temple-of-atargatis", "temple-of-adonis", "temple-of-artemis-azzanathkona"],
+   "events": [
+    {"year": 114, "what": "Trajan takes the city and a triumphal arch goes up.", "src": ["s1"]},
+    {"year": 117, "what": "Rome gives up Mesopotamia and later retakes Dura.", "src": ["s1"]},
+    {"year": 159, "what": "Reliefs are set in the Temple of the Gadde.", "src": ["s6"]}
+   ],
+   "src": ["s1"]
+  },
+  {
+   "years": [165, 210],
+   "title": "A Roman stronghold",
+   "state": "Roman Empire",
+   "leaders": [
+    {"name": "Marcus Aurelius", "title": "Emperor", "years": [161, 180], "did": null, "src": ["s10"]},
+    {"name": "Commodus", "title": "Emperor", "years": [180, 193], "did": null, "src": ["s10"]},
+    {"name": "Septimius Severus", "title": "Emperor", "years": [193, 211], "did": null, "src": ["s10"]}
+   ],
+   "known_people": [{"name": "Lucius Verus", "title": "Roman emperor", "years": null, "did": "His army retook the city.", "src": ["s1"]}],
+   "people": {
+    "count": null,
+    "language": "Greek, Latin, Aramaic dialects",
+    "religion": "Mithraism, many temples, Judaism",
+    "food": null,
+    "clothes": null,
+    "work": "supplying a military outpost",
+    "money": null,
+    "src": ["s1"]
+   },
+   "city": {"look": null, "has": null, "area_km2": null},
+   "standing": ["temple-of-bel", "necropolis-temple", "temple-of-zeus-theos", "temple-of-atargatis", "temple-of-adonis", "temple-of-artemis-azzanathkona"],
+   "events": [
+    {"year": 165, "what": "Rome takes the city and greatly enlarges it.", "src": ["s1"]},
+    {"year": 168, "what": "A Mithraeum is founded as the troops arrive.", "src": ["s1"]},
+    {"year": 198, "what": "The city becomes a base for war on Parthia.", "src": ["s1"]},
+    {"year": 209, "what": "A walled Roman camp takes the north of the town.", "src": ["s1"]}
+   ],
+   "src": ["s1"]
+  },
+  {
+   "years": [211, 256],
+   "title": "Garrison town and siege",
+   "state": "Roman Empire",
+   "leaders": [
+    {"name": "Septimius Severus", "title": "Emperor", "years": [193, 211], "did": null, "src": ["s10"]},
+    {"name": "Caracalla", "title": "Emperor", "years": [211, 217], "did": null, "src": ["s10"]},
+    {"name": "Macrinus", "title": "Emperor", "years": [217, 218], "did": null, "src": ["s10"]},
+    {"name": "Elagabalus", "title": "Emperor", "years": [218, 222], "did": null, "src": ["s10"]},
+    {"name": "Severus Alexander", "title": "Emperor", "years": [222, 235], "did": null, "src": ["s10"]},
+    {"name": "Maximinus I", "title": "Emperor", "years": [235, 238], "did": null, "src": ["s10"]},
+    {"name": "Gordian III", "title": "Emperor", "years": [238, 244], "did": null, "src": ["s10"]},
+    {"name": "Philip the Arab", "title": "Emperor", "years": [244, 249], "did": null, "src": ["s10"]},
+    {"name": "Decius", "title": "Emperor", "years": [249, 251], "did": null, "src": ["s10"]},
+    {"name": "Trebonianus Gallus", "title": "Emperor", "years": [251, 253], "did": null, "src": ["s10"]},
+    {"name": "Valerian", "title": "Emperor", "years": [253, 260], "did": null, "src": ["s10"]}
+   ],
+   "known_people": [
+    {"name": "Shapur I", "title": "Sasanian king", "years": null, "did": "Besieged and took the city.", "src": ["s1"]},
+    {"name": "Zabdibol", "title": "temple founder", "years": null, "did": "A founder of the necropolis temple.", "src": ["s1"]}
+   ],
+   "people": {
+    "count": null,
+    "language": "Greek, Latin, Aramaic, Hebrew, Middle Persian",
+    "religion": "Judaism, Christianity, Mithraism and pagan cults",
+    "food": null,
+    "clothes": "Roman tunics, caftans and Parthian trousers in the frescoes",
+    "work": "soldiers quartered among civilians",
+    "money": "coins",
+    "src": ["s1"],
+    "wider": ["clothes"]
+   },
+   "city": {"look": "Walls heightened and streets along them filled with rubble.", "has": ["walls"], "area_km2": null},
+   "standing": ["temple-of-bel", "necropolis-temple", "temple-of-zeus-theos", "temple-of-atargatis", "temple-of-adonis", "temple-of-artemis-azzanathkona"],
+   "events": [
+    {"year": 235, "what": "Christian frescoes are painted in a house baptistry.", "src": ["s1"]},
+    {"year": 244, "what": "The synagogue with its paintings is finished.", "src": ["s1"]},
+    {"year": 256, "what": "Shapur I besieges the city.", "src": ["s1"]}
+   ],
+   "src": ["s1"]
+  }
+ ],
+ "places": [
+  {
+   "id": "temple-of-bel",
+   "name": "Temple of Bel",
+   "kind": "temple",
+   "years": [-50, 256],
+   "where": {"text": "against the north-west city wall", "near": "center", "metres": 571, "bearing": 318},
+   "size": {"width": null, "depth": null, "height": null, "text": null},
+   "made_of": ["plaster", "stone", "mudbrick"],
+   "look": "sanctuary with vivid wall paintings",
+   "changes": [],
+   "sure": {"level": "estimated", "why": "page says first century BC"},
+   "src": ["s2"]
+  },
+  {
+   "id": "necropolis-temple",
+   "name": "Necropolis Temple",
+   "kind": "temple",
+   "years": [-33, 256],
+   "where": {"text": "outside the walls, north of the main gate", "near": "center", "metres": 655, "bearing": 262},
+   "size": {"width": null, "depth": null, "height": null, "text": null},
+   "made_of": null,
+   "look": "caravan-side temple to Bel",
+   "changes": [{"year": 173, "what": "An annex is added.", "src": ["s3"]}],
+   "sure": {"level": "documented", "why": "building year on the page"},
+   "src": ["s3"]
+  },
+  {
+   "id": "temple-of-zeus-theos",
+   "name": "Temple of Zeus Theos",
+   "kind": "temple",
+   "years": [114, 256],
+   "where": {"text": "city centre", "near": "center", "metres": 83, "bearing": 98},
+   "size": {"width": null, "depth": null, "height": null, "text": null},
+   "made_of": null,
+   "look": "court with benched rooms and painted walls",
+   "changes": [],
+   "sure": {"level": "documented", "why": "inscription gives the year"},
+   "src": ["s5"]
+  },
+  {
+   "id": "temple-of-atargatis",
+   "name": "Temple of Atargatis",
+   "kind": "temple",
+   "years": [50, 256],
+   "where": {"text": "south of the agora", "near": "center", "metres": 101, "bearing": 96},
+   "size": {"width": null, "depth": null, "height": null, "text": null},
+   "made_of": null,
+   "look": "courtyard, entrance, pronaos and three shrines",
+   "changes": [],
+   "sure": {"level": "estimated", "why": "page says first century AD"},
+   "src": ["s4"]
+  },
+  {
+   "id": "temple-of-adonis",
+   "name": "Temple of Adonis",
+   "kind": "temple",
+   "years": [150, 256],
+   "where": {"text": "near the centre", "near": "center", "metres": 241, "bearing": 289},
+   "size": {"width": null, "depth": null, "height": null, "text": null},
+   "made_of": null,
+   "look": "courtyard temple with benched rooms",
+   "changes": [],
+   "sure": {"level": "partly", "why": "inscriptions date its founding"},
+   "src": ["s8"]
+  },
+  {
+   "id": "temple-of-artemis-azzanathkona",
+   "name": "Temple of Artemis Azzanathkona",
+   "kind": "temple",
+   "years": [12, 256],
+   "where": {"text": "block E7, north side", "near": "center", "metres": 494, "bearing": 329},
+   "size": {"width": null, "depth": null, "height": null, "text": null},
+   "made_of": ["mudbrick", "stone", "plaster"],
+   "look": "temple complex of many rooms",
+   "changes": [{"year": 165, "what": "The Roman army takes over part of it.", "src": ["s7"]}],
+   "sure": {"level": "estimated", "why": "earliest inscription"},
+   "src": ["s7"]
+  }
+ ],
+ "open": [
+  "How many people lived here at its height?",
+  "What happened to the townspeople after they were deported?",
+  "What was the size of the main buildings? The pages read give none."
+ ],
+ "sources": {
+  "s1": {"title": "Dura-Europos (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Dura-Europos"},
+  "s2": {"title": "Temple of Bel, Dura-Europos (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Temple_of_Bel,_Dura-Europos"},
+  "s3": {"title": "Necropolis Temple of Dura-Europos (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Necropolis_Temple_of_Dura-Europos"},
+  "s4": {"title": "Temple of Atargatis (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Temple_of_Atargatis"},
+  "s5": {"title": "Temple of Zeus Theos, Dura-Europos (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Temple_of_Zeus_Theos,_Dura-Europos"},
+  "s6": {"title": "Temple of the Gadde (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Temple_of_the_Gadde"},
+  "s7": {"title": "Temple of Artemis Azzanathkona (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Temple_of_Artemis_Azzanathkona"},
+  "s8": {"title": "Temple of Adonis, Dura-Europos (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Temple_of_Adonis,_Dura-Europos"},
+  "s9": {"title": "Rulers: Seleucid Empire", "url": "https://en.wikipedia.org/wiki/List_of_Seleucid_rulers"},
+  "s10": {"title": "Rulers: Roman, then Byzantine Empire", "url": "https://en.wikipedia.org/wiki/List_of_Roman_emperors"}
+ }
+}

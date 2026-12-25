@@ -1,0 +1,860 @@
+{
+ "id": "delhi",
+ "name": "Delhi",
+ "at": [28.65, 77.23],
+ "years": [1050, 1900],
+ "scene": "delhi",
+ "about": "This city already stands in the time machine in 3D, with 15 named landmarks. Villages below the ridge, just before Lal Kot was founded. A smaller city after the raid of Timur. A city in British India, with the railway inside its walls.",
+ "eras": [
+  {
+   "years": [1050, 1051],
+   "title": "Villages below the ridge, just before Lal Kot was founded",
+   "state": "Tomar kingdom",
+   "leaders": null,
+   "people": {
+    "count": null,
+    "language": null,
+    "religion": null,
+    "food": "rice or wheat with lentils, vegetables and spices, and milk products",
+    "clothes": "cut and sewn garments beside the wrapped dhoti; tunic with side slits and tight trousers",
+    "work": null,
+    "money": null,
+    "src": ["s23", "s24"],
+    "wider": ["food", "clothes"]
+   },
+   "city": {"look": null, "has": null, "area_km2": null},
+   "standing": [],
+   "known_people": null,
+   "src": ["s2"]
+  },
+  {
+   "years": [1052, 1179],
+   "title": "Lal Kot, the fort of the Tomar kings",
+   "state": "Tomar kingdom",
+   "leaders": [{"name": "Anangpal Tomar", "title": "King", "years": [1052, 1053], "did": null, "src": ["s1"]}],
+   "people": {
+    "count": null,
+    "language": null,
+    "religion": "Hinduism and Jainism",
+    "food": "rice or wheat with lentils, vegetables and spices, and milk products",
+    "clothes": "cut and sewn garments beside the wrapped dhoti; tunic with side slits and tight trousers",
+    "work": "Temple building and stone carving",
+    "money": null,
+    "src": ["s2", "s23", "s24"],
+    "wider": ["food", "clothes"]
+   },
+   "city": {"look": "Lal Kot, the fort of the Tomar kings", "has": null, "area_km2": null},
+   "standing": ["temples-and-the-iron-pillar"],
+   "known_people": null,
+   "events": [{"year": 1052, "what": "Anangpal Tomar founds Lal Kot, and is said to set up the Iron Pillar there", "src": ["s5"]}],
+   "src": null
+  },
+  {
+   "years": [1180, 1192],
+   "title": "Qila Rai Pithora, the larger city of the Chauhans",
+   "state": "Chauhan kingdom",
+   "leaders": [{"name": "Prithviraj Chauhan", "title": "King", "years": [1191, 1193], "did": null, "src": ["s2"]}],
+   "people": {
+    "count": null,
+    "language": null,
+    "religion": "Hinduism and Jainism",
+    "food": "rice or wheat with lentils, vegetables and spices, and milk products",
+    "clothes": "cut and sewn garments beside the wrapped dhoti; tunic with side slits and tight trousers",
+    "work": "Temple building and stone carving",
+    "money": null,
+    "src": ["s2", "s23", "s24"],
+    "wider": ["food", "clothes"]
+   },
+   "city": {"look": "Qila Rai Pithora, the larger city of the Chauhans", "has": null, "area_km2": null},
+   "standing": ["temples-and-the-iron-pillar"],
+   "known_people": null,
+   "events": [
+    {"year": 1180, "what": "The Chauhans have taken Lal Kot and call it Qila Rai Pithora", "src": ["s2"], "about": true},
+    {"year": 1192, "what": "Muhammad of Ghor defeats Prithviraj Chauhan at Tarain and takes Delhi", "src": ["s1"]}
+   ],
+   "src": null
+  },
+  {
+   "years": [1193, 1205],
+   "title": "Taken by the Ghurids, who begin a great mosque",
+   "state": "Ghurid Empire",
+   "leaders": [{"name": "Prithviraj Chauhan", "title": "King", "years": [1191, 1193], "did": null, "src": ["s2"]}],
+   "people": {
+    "count": null,
+    "language": null,
+    "religion": null,
+    "food": "rice or wheat with lentils, vegetables and spices, and milk products",
+    "clothes": "cotton cloth tied around the body: the sari for women, the dhoti for men, with a turban",
+    "work": null,
+    "money": null,
+    "src": ["s23", "s24"],
+    "wider": ["food", "clothes"]
+   },
+   "city": {"look": "Taken by the Ghurids, who begin a great mosque", "has": ["mosques"], "area_km2": null},
+   "standing": ["quwwat-ul-islam-mosque", "qutb-minar"],
+   "known_people": null,
+   "events": [
+    {"year": 1193, "what": "Work begins on the Quwwat ul-Islam mosque", "src": ["s7"]},
+    {"year": 1199, "what": "The Qutb Minar is rising beside the mosque", "src": ["s7"], "about": true}
+   ],
+   "src": null
+  },
+  {
+   "years": [1206, 1289],
+   "title": "Capital of the first sultans of Delhi",
+   "state": "Delhi Sultanate under the Mamluk dynasty",
+   "leaders": [
+    {"name": "Qutbuddin Aibak", "title": "Sultan", "years": [1206, 1210], "did": null, "src": ["s3"]},
+    {"name": "Aram Shah", "title": "Sultan", "years": [1210, 1211], "did": null, "src": ["s3"]},
+    {"name": "Iltutmish", "title": "Sultan", "years": [1211, 1236], "did": null, "src": ["s3"]},
+    {"name": "Razia", "title": "Sultan", "years": [1236, 1240], "did": null, "src": ["s3"]},
+    {"name": "Bahram", "title": "Sultan", "years": [1240, 1242], "did": null, "src": ["s3"]},
+    {"name": "Masud", "title": "Sultan", "years": [1242, 1246], "did": null, "src": ["s3"]},
+    {"name": "Nasiruddin Mahmud", "title": "Sultan", "years": [1246, 1266], "did": null, "src": ["s3"]},
+    {"name": "Balban", "title": "Sultan", "years": [1266, 1287], "did": null, "src": ["s3"]},
+    {"name": "Kayqabad", "title": "Sultan", "years": [1287, 1290], "did": null, "src": ["s3"]}
+   ],
+   "people": {
+    "count": null,
+    "language": "Hindustani and Persian",
+    "religion": "Islam was the religion of the state; most people of the sultanate were Hindus",
+    "food": "rice or wheat with lentils, vegetables and spices, and milk products",
+    "clothes": "cotton cloth tied around the body: the sari for women, the dhoti for men, with a turban",
+    "work": null,
+    "money": null,
+    "src": ["s12", "s23", "s24"],
+    "wider": ["food", "clothes"]
+   },
+   "city": {"look": "Capital of the first sultans of Delhi", "has": null, "area_km2": null},
+   "standing": ["quwwat-ul-islam-mosque", "qutb-minar"],
+   "known_people": [
+    {"name": "Amir Khusrau", "title": "poet and musician", "years": [1253, 1325], "did": "writes at the court of the sultans", "src": ["s18"]},
+    {"name": "Razia Sultana", "title": "sultan", "years": [1205, 1240], "did": "the only woman to rule from Delhi in her time", "src": ["s19"]}
+   ],
+   "events": [
+    {"year": 1206, "what": "Qutbuddin Aibak becomes the first sultan of Delhi", "src": ["s1"]},
+    {"year": 1220, "what": "Iltutmish adds three storeys to the Qutb Minar and enlarges the mosque", "src": ["s7"], "about": true},
+    {"year": 1235, "what": "The tomb of Iltutmish is built behind the mosque", "src": ["s7"]}
+   ],
+   "src": null
+  },
+  {
+   "years": [1290, 1319],
+   "title": "The Khalji sultans, and a new fort at Siri",
+   "state": "Delhi Sultanate under the Khalji dynasty",
+   "leaders": [
+    {"name": "Kayqabad", "title": "Sultan", "years": [1287, 1290], "did": null, "src": ["s3"]},
+    {"name": "Jalaluddin Khalji", "title": "Sultan", "years": [1290, 1296], "did": null, "src": ["s3"]},
+    {"name": "Alauddin Khalji", "title": "Sultan", "years": [1296, 1316], "did": null, "src": ["s3"]},
+    {"name": "Mubarak Khalji", "title": "Sultan", "years": [1316, 1320], "did": null, "src": ["s3"]}
+   ],
+   "people": {
+    "count": null,
+    "language": "Hindustani and Persian",
+    "religion": "Islam was the religion of the state; most people of the sultanate were Hindus",
+    "food": "rice or wheat with lentils, vegetables and spices, and milk products",
+    "clothes": "cotton cloth tied around the body: the sari for women, the dhoti for men, with a turban",
+    "work": null,
+    "money": null,
+    "src": ["s12", "s23", "s24"],
+    "wider": ["food", "clothes"]
+   },
+   "city": {"look": "The Khalji sultans, and a new fort at Siri", "has": null, "area_km2": null},
+   "standing": ["quwwat-ul-islam-mosque", "qutb-minar", "alai-darwaza"],
+   "known_people": [{"name": "Amir Khusrau", "title": "poet and musician", "years": [1253, 1325], "did": "writes at the court of the sultans", "src": ["s18"]}],
+   "events": [
+    {"year": 1296, "what": "Alauddin Khalji takes the throne and enlarges the mosque", "src": ["s7"]},
+    {"year": 1311, "what": "The Alai Darwaza, a new gate of the mosque, is built", "src": ["s7"]},
+    {"year": 1316, "what": "Alauddin dies and work on a second, much larger tower stops at the first storey", "src": ["s7"]}
+   ],
+   "src": null
+  },
+  {
+   "years": [1320, 1350],
+   "title": "The Tughlaq sultans build one new city after another",
+   "state": "Delhi Sultanate under the Tughlaq dynasty",
+   "leaders": [
+    {"name": "Mubarak Khalji", "title": "Sultan", "years": [1316, 1320], "did": null, "src": ["s3"]},
+    {"name": "Ghiyasuddin Tughlaq", "title": "Sultan", "years": [1320, 1325], "did": null, "src": ["s3"]},
+    {"name": "Muhammad bin Tughlaq", "title": "Sultan", "years": [1325, 1351], "did": null, "src": ["s3"]}
+   ],
+   "people": {
+    "count": null,
+    "language": "Hindustani and Persian",
+    "religion": "Islam was the religion of the state; most people of the sultanate were Hindus",
+    "food": "rice or wheat with lentils, vegetables and spices, and milk products",
+    "clothes": "cotton cloth tied around the body: the sari for women, the dhoti for men, with a turban",
+    "work": null,
+    "money": null,
+    "src": ["s12", "s23", "s24"],
+    "wider": ["food", "clothes"]
+   },
+   "city": {"look": "The Tughlaq sultans build one new city after another", "has": null, "area_km2": null},
+   "standing": ["quwwat-ul-islam-mosque", "qutb-minar", "alai-darwaza", "tomb-of-ghiyasuddin-tughlaq"],
+   "known_people": [{"name": "Amir Khusrau", "title": "poet and musician", "years": [1253, 1325], "did": "writes at the court of the sultans", "src": ["s18"]}],
+   "events": [
+    {"year": 1321, "what": "Ghiyasuddin Tughlaq begins the fort city of Tughlaqabad", "src": ["s13"]},
+    {"year": 1327, "what": "Tughlaqabad is abandoned, and the walls of Jahanpanah go up", "src": ["s13"]}
+   ],
+   "src": null
+  },
+  {
+   "years": [1351, 1397],
+   "title": "Firuzabad, the riverside city of Firuz Shah",
+   "state": "Delhi Sultanate under the Tughlaq dynasty",
+   "leaders": [
+    {"name": "Muhammad bin Tughlaq", "title": "Sultan", "years": [1325, 1351], "did": null, "src": ["s3"]},
+    {"name": "Firuz Shah Tughlaq", "title": "Sultan", "years": [1351, 1388], "did": null, "src": ["s3"]},
+    {"name": "Tughlaq II", "title": "Sultan", "years": [1388, 1389], "did": null, "src": ["s3"]},
+    {"name": "Abu Bakr Shah", "title": "Sultan", "years": [1389, 1390], "did": null, "src": ["s3"]},
+    {"name": "Muhammad III", "title": "Sultan", "years": [1390, 1394], "did": null, "src": ["s3"]},
+    {"name": "Mahmud Tughlaq", "title": "Sultan", "years": [1394, 1413], "did": null, "src": ["s3"]}
+   ],
+   "people": {
+    "count": null,
+    "language": "Hindustani and Persian",
+    "religion": "Islam was the religion of the state; most people of the sultanate were Hindus",
+    "food": "rice or wheat with lentils, vegetables and spices, and milk products",
+    "clothes": "cotton cloth tied around the body: the sari for women, the dhoti for men, with a turban",
+    "work": null,
+    "money": null,
+    "src": ["s12", "s23", "s24"],
+    "wider": ["food", "clothes"]
+   },
+   "city": {"look": "Firuzabad, the riverside city of Firuz Shah", "has": null, "area_km2": null},
+   "standing": ["quwwat-ul-islam-mosque", "qutb-minar", "alai-darwaza", "tomb-of-ghiyasuddin-tughlaq", "ashokan-pillar-at-firuz-shah-kotla"],
+   "known_people": null,
+   "events": [
+    {"year": 1356, "what": "Firuz Shah sets up a pillar of Ashoka in his new palace", "src": ["s13"]},
+    {"year": 1368, "what": "Lightning breaks the top of the Qutb Minar, and Firuz Shah replaces it with two storeys", "src": ["s7"]}
+   ],
+   "src": null
+  },
+  {
+   "years": [1398, 1450],
+   "title": "A smaller city after the raid of Timur",
+   "state": "Delhi Sultanate under the Tughlaq dynasty; Delhi Sultanate under the Sayyid dynasty",
+   "leaders": [
+    {"name": "Mahmud Tughlaq", "title": "Sultan", "years": [1394, 1413], "did": null, "src": ["s3"]},
+    {"name": "Khizr Khan", "title": "Sultan", "years": [1414, 1421], "did": null, "src": ["s3"]},
+    {"name": "Mubarak Shah", "title": "Sultan", "years": [1421, 1434], "did": null, "src": ["s3"]},
+    {"name": "Muhammad Shah", "title": "Sultan", "years": [1434, 1445], "did": null, "src": ["s3"]},
+    {"name": "Alam Shah", "title": "Sultan", "years": [1445, 1451], "did": null, "src": ["s3"]}
+   ],
+   "people": {
+    "count": null,
+    "language": "Hindustani and Persian",
+    "religion": "Islam was the religion of the state; most people of the sultanate were Hindus",
+    "food": "rice or wheat with lentils, vegetables and spices, and milk products",
+    "clothes": "cotton cloth tied around the body: the sari for women, the dhoti for men, with a turban",
+    "work": null,
+    "money": null,
+    "src": ["s12", "s23", "s24"],
+    "wider": ["food", "clothes"]
+   },
+   "city": {"look": "A smaller city after the raid of Timur", "has": null, "area_km2": null},
+   "standing": ["quwwat-ul-islam-mosque", "qutb-minar", "alai-darwaza", "tomb-of-ghiyasuddin-tughlaq", "ashokan-pillar-at-firuz-shah-kotla"],
+   "known_people": null,
+   "events": [
+    {"year": 1398, "what": "Timur takes and plunders Delhi in December, and very many people are killed", "src": ["s2"]},
+    {"year": 1414, "what": "Khizr Khan begins the Sayyid dynasty", "src": ["s1"]}
+   ],
+   "src": null
+  },
+  {
+   "years": [1451, 1525],
+   "title": "The Lodi sultans and their domed tombs",
+   "state": "Delhi Sultanate under the Lodi dynasty",
+   "leaders": [
+    {"name": "Alam Shah", "title": "Sultan", "years": [1445, 1451], "did": null, "src": ["s3"]},
+    {"name": "Bahlul Lodi", "title": "Sultan", "years": [1451, 1489], "did": null, "src": ["s3"]},
+    {"name": "Sikandar Lodi", "title": "Sultan", "years": [1489, 1517], "did": null, "src": ["s3"]},
+    {"name": "Ibrahim Lodi", "title": "Sultan", "years": [1517, 1526], "did": null, "src": ["s3"]}
+   ],
+   "people": {
+    "count": null,
+    "language": "Hindustani and Persian",
+    "religion": "Islam was the religion of the state; most people of the sultanate were Hindus",
+    "food": "rice or wheat with lentils, vegetables and spices, and milk products",
+    "clothes": "cotton cloth tied around the body: the sari for women, the dhoti for men, with a turban",
+    "work": null,
+    "money": null,
+    "src": ["s12", "s23", "s24"],
+    "wider": ["food", "clothes"]
+   },
+   "city": {"look": "The Lodi sultans and their domed tombs", "has": null, "area_km2": null},
+   "standing": ["quwwat-ul-islam-mosque", "qutb-minar", "alai-darwaza", "tomb-of-ghiyasuddin-tughlaq", "ashokan-pillar-at-firuz-shah-kotla", "lodi-tombs"],
+   "known_people": null,
+   "events": [
+    {"year": 1451, "what": "Bahlul Lodi becomes sultan", "src": ["s1"]},
+    {"year": 1503, "what": "Sikandar Lodi repairs the Qutb Minar after another lightning strike", "src": ["s7"]}
+   ],
+   "src": null
+  },
+  {
+   "years": [1526, 1554],
+   "title": "Humayun and Sher Shah build the Old Fort",
+   "state": "Mughal Empire; Sur Empire",
+   "leaders": [
+    {"name": "Ibrahim Lodi", "title": "Sultan", "years": [1517, 1526], "did": null, "src": ["s3"]},
+    {"name": "Babur", "title": "Emperor", "years": [1526, 1530], "did": null, "src": ["s4"]},
+    {"name": "Humayun", "title": "Emperor", "years": [1530, 1540], "did": null, "src": ["s4"]},
+    {"name": "Sher Shah Suri and his successors", "title": "Sultan", "years": [1540, 1555], "did": null, "src": ["s2"]}
+   ],
+   "people": {
+    "count": null,
+    "language": null,
+    "religion": null,
+    "food": "wheat bread, spiced rice with meat (biryani, pilau), meat in yoghurt, sweets and dried fruits at the court",
+    "clothes": "men wear a side-fastened coat, the jama, with a waist sash, trousers and a turban; women wear trousers and long robes",
+    "work": null,
+    "money": null,
+    "src": ["s21", "s22"],
+    "wider": ["clothes", "food"]
+   },
+   "city": {"look": "Humayun and Sher Shah build the Old Fort", "has": null, "area_km2": null},
+   "standing": ["quwwat-ul-islam-mosque", "qutb-minar", "alai-darwaza", "tomb-of-ghiyasuddin-tughlaq", "ashokan-pillar-at-firuz-shah-kotla", "lodi-tombs", "purana-qila"],
+   "known_people": null,
+   "events": [
+    {"year": 1526, "what": "Babur defeats Ibrahim Lodi at Panipat, and Mughal rule begins", "src": ["s1"]},
+    {"year": 1540, "what": "Sher Shah drives out Humayun and rebuilds the city", "src": ["s5"]},
+    {"year": 1541, "what": "Sher Shah builds the mosque inside the Old Fort", "src": ["s14"]}
+   ],
+   "src": null
+  },
+  {
+   "years": [1555, 1638],
+   "title": "Under the Mughals, while the court lives in other cities",
+   "state": "Mughal Empire",
+   "leaders": [
+    {"name": "Sher Shah Suri and his successors", "title": "Sultan", "years": [1540, 1555], "did": null, "src": ["s2"]},
+    {"name": "Humayun", "title": "Emperor", "years": [1555, 1556], "did": null, "src": ["s4"]},
+    {"name": "Akbar", "title": "Emperor", "years": [1556, 1605], "did": null, "src": ["s4"]},
+    {"name": "Jahangir", "title": "Emperor", "years": [1605, 1628], "did": null, "src": ["s4"]},
+    {"name": "Shah Jahan", "title": "Emperor", "years": [1628, 1658], "did": null, "src": ["s4"]}
+   ],
+   "people": {
+    "count": null,
+    "language": null,
+    "religion": null,
+    "food": "wheat bread, spiced rice with meat (biryani, pilau), meat in yoghurt, sweets and dried fruits at the court",
+    "clothes": "men wear a side-fastened coat, the jama, with a waist sash, trousers and a turban; women wear trousers and long robes",
+    "work": null,
+    "money": null,
+    "src": ["s21", "s22"],
+    "wider": ["clothes", "food"]
+   },
+   "city": {"look": "Under the Mughals, while the court lives in other cities", "has": null, "area_km2": null},
+   "standing": [
+    "quwwat-ul-islam-mosque",
+    "qutb-minar",
+    "alai-darwaza",
+    "tomb-of-ghiyasuddin-tughlaq",
+    "ashokan-pillar-at-firuz-shah-kotla",
+    "lodi-tombs",
+    "purana-qila",
+    "humayun-s-tomb"
+   ],
+   "known_people": null,
+   "events": [
+    {"year": 1556, "what": "Humayun dies after a fall on the stairs of his library tower", "src": ["s14"]},
+    {"year": 1572, "what": "Humayun's Tomb is standing. Sources give different years for the work", "src": ["s10"], "about": true}
+   ],
+   "src": null
+  },
+  {
+   "years": [1639, 1706],
+   "title": "Shahjahanabad, the new walled capital of Shah Jahan",
+   "state": "Mughal Empire",
+   "leaders": [
+    {"name": "Shah Jahan", "title": "Emperor", "years": [1628, 1658], "did": null, "src": ["s4"]},
+    {"name": "Aurangzeb", "title": "Emperor", "years": [1658, 1707], "did": null, "src": ["s4"]}
+   ],
+   "people": {
+    "count": null,
+    "language": null,
+    "religion": null,
+    "food": "wheat bread, spiced rice with meat (biryani, pilau), meat in yoghurt, sweets and dried fruits at the court",
+    "clothes": "men wear a side-fastened coat, the jama, with a waist sash, trousers and a turban; women wear trousers and long robes",
+    "work": "Markets for the court, with silk and jewelry in the covered bazaar of the fort",
+    "money": null,
+    "src": ["s9", "s21", "s22"],
+    "wider": ["clothes", "food"]
+   },
+   "city": {"look": "Shahjahanabad, the new walled capital of Shah Jahan", "has": ["walls"], "area_km2": null},
+   "standing": [
+    "quwwat-ul-islam-mosque",
+    "qutb-minar",
+    "alai-darwaza",
+    "tomb-of-ghiyasuddin-tughlaq",
+    "ashokan-pillar-at-firuz-shah-kotla",
+    "lodi-tombs",
+    "purana-qila",
+    "humayun-s-tomb",
+    "red-fort",
+    "diwan-i-am",
+    "diwan-i-khas-and-the-river-palaces",
+    "jama-masjid"
+   ],
+   "known_people": null,
+   "events": [
+    {"year": 1639, "what": "Shah Jahan begins the Red Fort", "src": ["s9"]},
+    {"year": 1648, "what": "The Red Fort is finished, and the new city is named Shahjahanabad", "src": ["s8"]},
+    {"year": 1656, "what": "The Jama Masjid is finished", "src": ["s15"]},
+    {"year": 1657, "what": "The mud walls of the city have been rebuilt in red stone", "src": ["s8"]},
+    {"year": 1659, "what": "The Pearl Mosque is built inside the Red Fort", "src": ["s9"]}
+   ],
+   "src": null
+  },
+  {
+   "years": [1707, 1802],
+   "title": "A great city through hard times and many raids",
+   "state": "Mughal Empire; Mughal Empire under Maratha protection",
+   "leaders": [
+    {"name": "Aurangzeb", "title": "Emperor", "years": [1658, 1707], "did": null, "src": ["s4"]},
+    {"name": "Bahadur Shah I", "title": "Emperor", "years": [1707, 1712], "did": null, "src": ["s4"]},
+    {"name": "Jahandar Shah", "title": "Emperor", "years": [1712, 1713], "did": null, "src": ["s4"]},
+    {"name": "Farrukhsiyar", "title": "Emperor", "years": [1713, 1719], "did": null, "src": ["s4"]},
+    {"name": "Muhammad Shah", "title": "Emperor", "years": [1719, 1748], "did": null, "src": ["s4"]},
+    {"name": "Ahmad Shah Bahadur", "title": "Emperor", "years": [1748, 1754], "did": null, "src": ["s4"]},
+    {"name": "Alamgir II", "title": "Emperor", "years": [1754, 1759], "did": null, "src": ["s4"]},
+    {"name": "Shah Jahan III", "title": "Emperor", "years": [1759, 1760], "did": null, "src": ["s4"]},
+    {"name": "Shah Alam II", "title": "Emperor", "years": [1760, 1806], "did": null, "src": ["s4"]}
+   ],
+   "people": {
+    "count": null,
+    "language": null,
+    "religion": null,
+    "food": "wheat bread, spiced rice with meat (biryani, pilau), meat in yoghurt, sweets and dried fruits at the court",
+    "clothes": "men wear a side-fastened coat, the jama, with a waist sash, trousers and a turban; women wear trousers and long robes",
+    "work": "Markets for the court, with silk and jewelry in the covered bazaar of the fort",
+    "money": null,
+    "src": ["s9", "s21", "s22"],
+    "wider": ["clothes", "food"]
+   },
+   "city": {"look": "A great city through hard times and many raids", "has": null, "area_km2": null},
+   "standing": [
+    "quwwat-ul-islam-mosque",
+    "qutb-minar",
+    "alai-darwaza",
+    "tomb-of-ghiyasuddin-tughlaq",
+    "ashokan-pillar-at-firuz-shah-kotla",
+    "lodi-tombs",
+    "purana-qila",
+    "humayun-s-tomb",
+    "red-fort",
+    "diwan-i-am",
+    "diwan-i-khas-and-the-river-palaces",
+    "jama-masjid"
+   ],
+   "known_people": null,
+   "events": [
+    {"year": 1739, "what": "Nadir Shah takes the city, thousands of people are killed, and the Peacock Throne is carried off", "src": ["s2"]},
+    {"year": 1753, "what": "The Jats of Suraj Mal plunder the city", "src": ["s2"]},
+    {"year": 1757, "what": "Ahmad Shah Durrani enters Delhi in January, and the Marathas take it in August", "src": ["s2"]},
+    {"year": 1771, "what": "The Marathas bring Shah Alam II back to the throne", "src": ["s5"]},
+    {"year": 1783, "what": "Sikh forces briefly hold the Red Fort", "src": ["s1"]}
+   ],
+   "src": null
+  },
+  {
+   "years": [1803, 1857],
+   "title": "The last Mughal emperors under the East India Company",
+   "state": "British East India Company, with a Mughal emperor in name",
+   "leaders": [
+    {"name": "Shah Alam II", "title": "Emperor", "years": [1760, 1806], "did": null, "src": ["s4"]},
+    {"name": "Akbar Shah II", "title": "Emperor", "years": [1806, 1837], "did": null, "src": ["s4"]},
+    {"name": "Bahadur Shah II", "title": "Emperor", "years": [1837, 1857], "did": null, "src": ["s4"]}
+   ],
+   "people": {
+    "count": [{"min": 152424, "max": 152424, "year": 1853}],
+    "language": null,
+    "religion": null,
+    "food": "wheat bread, spiced rice with meat (biryani, pilau), meat in yoghurt, sweets and dried fruits at the court",
+    "clothes": "men wear a side-fastened coat, the jama, with a waist sash, trousers and a turban; women wear trousers and long robes",
+    "work": "Markets for the court, with silk and jewelry in the covered bazaar of the fort",
+    "money": null,
+    "src": ["s9", "s21", "s22"],
+    "wider": ["clothes", "food"]
+   },
+   "city": {"look": "The last Mughal emperors under the East India Company", "has": null, "area_km2": null},
+   "standing": [
+    "quwwat-ul-islam-mosque",
+    "qutb-minar",
+    "alai-darwaza",
+    "tomb-of-ghiyasuddin-tughlaq",
+    "ashokan-pillar-at-firuz-shah-kotla",
+    "lodi-tombs",
+    "purana-qila",
+    "humayun-s-tomb",
+    "red-fort",
+    "diwan-i-am",
+    "diwan-i-khas-and-the-river-palaces",
+    "jama-masjid"
+   ],
+   "known_people": [{"name": "Mirza Ghalib", "title": "poet", "years": [1797, 1869], "did": "lives through the fall of the city in 1857", "src": ["s20"]}],
+   "events": [
+    {"year": 1803, "what": "The army of the East India Company defeats the Marathas and takes Delhi", "src": ["s5"]},
+    {"year": 1836, "what": "Colonel James Skinner builds St. James' Church", "src": ["s8"]},
+    {"year": 1857, "what": "Rebel soldiers take the city in May. The British storm it in September after a siege, and exile Bahadur Shah II", "src": ["s2"]}
+   ],
+   "src": null
+  },
+  {
+   "years": [1858, 1900],
+   "title": "A city in British India, with the railway inside its walls",
+   "state": "British India",
+   "leaders": [{"name": "Victoria", "title": "Queen", "years": [1858, 1900], "did": null, "src": ["s11"]}],
+   "people": {
+    "count": [{"min": 154417, "max": 154417, "year": 1868}],
+    "language": null,
+    "religion": "Hinduism and Islam",
+    "food": "Wheat, barley and sugar cane from the district",
+    "clothes": "cotton cloth tied around the body: the sari for women, the dhoti for men, with a turban",
+    "work": "Gold and silver filigree, embroidery, jewelry, muslin, shawls, pottery and steam mills",
+    "money": null,
+    "src": ["s5", "s24"],
+    "wider": ["clothes"]
+   },
+   "city": {"look": "A city in British India, with the railway inside its walls", "has": ["walls", "railway"], "area_km2": null},
+   "standing": [
+    "quwwat-ul-islam-mosque",
+    "qutb-minar",
+    "alai-darwaza",
+    "tomb-of-ghiyasuddin-tughlaq",
+    "ashokan-pillar-at-firuz-shah-kotla",
+    "lodi-tombs",
+    "purana-qila",
+    "humayun-s-tomb",
+    "red-fort",
+    "diwan-i-am",
+    "diwan-i-khas-and-the-river-palaces",
+    "jama-masjid",
+    "town-hall-and-clock-tower",
+    "railway-bridge"
+   ],
+   "known_people": [{"name": "Mirza Ghalib", "title": "poet", "years": [1797, 1869], "did": "lives through the fall of the city in 1857", "src": ["s20"]}],
+   "events": [
+    {"year": 1858, "what": "The East India Company is abolished and India comes under the British crown", "src": ["s11"]},
+    {"year": 1877, "what": "A great assembly in Delhi proclaims Victoria Empress of India", "src": ["s11"]},
+    {"year": 1890, "what": "St. Stephen's College gets a new building", "src": ["s8"]}
+   ],
+   "src": null
+  }
+ ],
+ "places": [
+  {
+   "id": "temples-and-the-iron-pillar",
+   "name": "Temples and the Iron Pillar",
+   "kind": "temple",
+   "years": [1052, 1192],
+   "where": {"text": null, "near": "center", "metres": 615, "bearing": 225, "from": "our 3D scene, distances may be shortened"},
+   "size": {
+    "width": null,
+    "depth": null,
+    "height": null,
+    "pillar.height": 7.21,
+    "pillar.diameter": 0.41,
+    "text": "iron pillar 7.21 m, of which 1.12 m is below ground",
+    "model_plan": [74, 60],
+    "src": ["s25"]
+   },
+   "made_of": ["iron"],
+   "look": "The Tomar king Anangpal is said to have moved the Iron Pillar here in 1052. The pillar itself is from about 400. The temples around it were later taken down for the first mosque",
+   "sure": {"level": "documented", "why": "The pillar and the story are from the sources. The temples are drawn in a general style"},
+   "src": null
+  },
+  {
+   "id": "quwwat-ul-islam-mosque",
+   "name": "Quwwat ul-Islam mosque",
+   "kind": "mosque",
+   "years": [1193, 1900],
+   "where": {"text": null, "near": "center", "metres": 615, "bearing": 225, "from": "our 3D scene, distances may be shortened"},
+   "size": {
+    "width": null,
+    "depth": null,
+    "height": null,
+    "court.width": 43,
+    "court.depth": 32,
+    "text": "courtyard 43 by 32 m (141 by 105 ft)",
+    "model_plan": [104, 196],
+    "src": ["s7"]
+   },
+   "made_of": ["stone", "iron"],
+   "look": "The first great mosque of Delhi, begun in 1193 with stones from 27 temples. A screen of arches up to 16 meters high was added in 1196, and the Iron Pillar, about 7.2 meters high, stands in the court",
+   "changes": [
+    {"year": 1193, "what": "The first court of the mosque is going up, with pillars taken from temples"},
+    {"year": 1800, "what": "The first great mosque of Delhi, now a ruin. Its tall arches and the Iron Pillar, which has hardly rusted in some 1,500 years, still stand"}
+   ],
+   "sure": {"level": "partly", "why": "The size of the court, the screen and the pillar are from the sources. The later enlargements are simplified"},
+   "src": null
+  },
+  {
+   "id": "qutb-minar",
+   "name": "Qutb Minar",
+   "kind": "market",
+   "years": [1199, 1900],
+   "where": {"text": null, "near": "center", "metres": 640, "bearing": 225, "from": "our 3D scene, distances may be shortened"},
+   "size": {
+    "width": null,
+    "depth": null,
+    "height": 72.5,
+    "base.diameter": 14.3,
+    "top.diameter": 2.7,
+    "text": "72.5 m high, 14.3 m across at the base and 2.7 m at the top",
+    "model_plan": [17, 17],
+    "src": ["s26"]
+   },
+   "made_of": ["sandstone"],
+   "look": "A tower of red and buff sandstone about 72.5 meters high, with five storeys and 379 steps. Qutbuddin Aibak began it, and Iltutmish added three storeys",
+   "changes": [
+    {"year": 1199, "what": "Qutbuddin Aibak is building the first storey"},
+    {"year": 1210, "what": "Only the first storey stands so far. Iltutmish will add three more"},
+    {"year": 1220, "what": "Iltutmish added three storeys above the first. The top one was destroyed by lightning in 1368"},
+    {"year": 1803, "what": "An earthquake around 1802 threw down the small dome on top"},
+    {"year": 1828, "what": "Major Robert Smith put a pavilion in Bengal style on top. It was taken down in 1848 and set on the lawn"}
+   ],
+   "sure": {
+    "level": "partly",
+    "why": "Height, widths and builders are from the sources. The year it began is given as anywhere from 1192 to 1200, and the height of each storey is an estimate"
+   },
+   "src": ["s7"]
+  },
+  {
+   "id": "alai-darwaza",
+   "name": "Alai Darwaza",
+   "kind": "mosque",
+   "years": [1311, 1900],
+   "where": {"text": null, "near": "center", "metres": 655, "bearing": 225, "from": "our 3D scene, distances may be shortened"},
+   "size": {
+    "width": null,
+    "depth": null,
+    "height": 18.3,
+    "wall.thickness": 3.4,
+    "dome.height": 14.3,
+    "text": "18.3 m high, walls 3.4 m thick (60 and 11 ft)",
+    "model_plan": [21, 24],
+    "src": ["s27"]
+   },
+   "made_of": ["marble", "stone"],
+   "look": "The south gate of the enlarged mosque, built by Alauddin Khalji in 1311. It has a dome, pointed arches, and red stone inlaid with white marble",
+   "sure": {"level": "partly", "why": "The year, the material and the form are from the sources. The size is an estimate"},
+   "src": null
+  },
+  {
+   "id": "tomb-of-ghiyasuddin-tughlaq",
+   "name": "Tomb of Ghiyasuddin Tughlaq",
+   "kind": "tomb",
+   "years": [1325, 1900],
+   "where": {"text": null, "near": "center", "metres": 665, "bearing": 180, "from": "our 3D scene, distances may be shortened"},
+   "size": {"width": null, "depth": null, "height": null, "model_plan": [62, 142]},
+   "made_of": ["marble"],
+   "look": "The founder of Tughlaqabad lies in this small fortress tomb with sloping walls and a marble dome. A causeway joined it to the fort across a lake",
+   "sure": {"level": "partly", "why": "The form, the dome and the causeway are from the sources. The causeway is shorter here, and the sizes are estimates"},
+   "src": null
+  },
+  {
+   "id": "ashokan-pillar-at-firuz-shah-kotla",
+   "name": "Ashokan pillar at Firuz Shah Kotla",
+   "kind": "palace",
+   "years": [1354, 1900],
+   "where": {"text": null, "near": "center", "metres": 345, "bearing": 45, "from": "our 3D scene, distances may be shortened"},
+   "size": {"width": null, "depth": null, "height": 13.1, "text": "pillar 13.1 m high", "model_plan": [88, 92], "src": ["s31"]},
+   "made_of": ["stone"],
+   "look": "Firuz Shah brought this polished stone pillar, about 13 meters long and from the 200s BC, to his new palace in 1356 and set it on a stepped building",
+   "changes": [
+    {"year": 1354, "what": "Firuz Shah is building his palace fort by the river"},
+    {"year": 1640, "what": "The palace is a ruin, but the pillar from the 200s BC still stands on its stepped building"}
+   ],
+   "sure": {"level": "partly", "why": "The pillar and the year are from the sources. The building under it and the mosque beside it are simplified"},
+   "src": null
+  },
+  {
+   "id": "lodi-tombs",
+   "name": "Lodi tombs",
+   "kind": "tomb",
+   "years": [1490, 1900],
+   "where": {"text": null, "near": "center", "metres": 205, "bearing": 225, "from": "our 3D scene, distances may be shortened"},
+   "size": {"width": null, "depth": null, "height": null, "model_plan": [80, 64]},
+   "made_of": null,
+   "look": "Domed tombs from the days of the Lodi sultans. The eight sided tomb in the walled court is the type built for Sikandar Lodi, who died in 1517",
+   "sure": {"level": "partly", "why": "The types are from the sources. The year of the square tomb, the sizes and the exact places are estimates"},
+   "src": null
+  },
+  {
+   "id": "purana-qila",
+   "name": "Purana Qila, the Old Fort",
+   "kind": "fort",
+   "years": [1538, 1900],
+   "where": {"text": null, "near": "center", "metres": 285, "bearing": 90, "from": "our 3D scene, distances may be shortened"},
+   "size": {"width": null, "depth": null, "height": null, "model_plan": [168, 146]},
+   "made_of": null,
+   "look": "Humayun began this fort and Sher Shah finished it. Inside are the mosque of 1541 and the eight sided tower where Humayun fell to his death in 1556",
+   "changes": [{"year": 1538, "what": "Sher Shah is strengthening the fort that Humayun began"}],
+   "sure": {"level": "documented", "why": "The gates, the mosque and the wall height of about 18 meters are from the sources. The fort is much smaller here"},
+   "src": null
+  },
+  {
+   "id": "humayun-s-tomb",
+   "name": "Humayun's Tomb",
+   "kind": "tomb",
+   "years": [1565, 1900],
+   "where": {"text": null, "near": "center", "metres": 360, "bearing": 135, "from": "our 3D scene, distances may be shortened"},
+   "size": {"width": 91, "depth": 91, "height": 47, "text": "47 m high, plinth 91 m wide", "model_plan": [184, 188], "src": ["s28"]},
+   "made_of": ["sandstone", "marble"],
+   "look": "The tomb of the emperor Humayun, ordered by his widow and designed by the Persian Mirak Mirza Ghiyath. Red sandstone and white marble rise from a terrace about 7 meters high",
+   "changes": [{"year": 1565, "what": "Workers are building the tomb of the emperor Humayun"}],
+   "sure": {
+    "level": "documented",
+    "why": "The terrace, the 42.5 meter dome and the garden plan are from the sources. Building years differ between sources, from 1562 to 1572. The garden is smaller here"
+   },
+   "src": ["s10"]
+  },
+  {
+   "id": "red-fort",
+   "name": "Red Fort, Lahore Gate",
+   "kind": "gate",
+   "years": [1639, 1900],
+   "where": {"text": null, "near": "center", "metres": 480, "bearing": 0, "from": "our 3D scene, distances may be shortened"},
+   "size": {
+    "width": null,
+    "depth": null,
+    "height": null,
+    "wall.height": [18, 33],
+    "text": "fort walls 18 m high on the river side, 33 m on the city side",
+    "model_plan": [40, 96],
+    "src": ["s29"]
+   },
+   "made_of": null,
+   "look": "The main gate of Shah Jahan's fort, begun in 1639 and finished in 1648. Behind it runs a covered market street. City side walls reach about 33 meters in height",
+   "changes": [
+    {"year": 1639, "what": "Shah Jahan's fort is under construction"},
+    {"year": 1648, "what": "The main gate of Shah Jahan's fort, finished in 1648. Aurangzeb later built an outer wall in front of it"}
+   ],
+   "sure": {"level": "documented", "why": "The years and the layout are from the sources. The fort is much smaller here, and its walls are lower"},
+   "src": null
+  },
+  {
+   "id": "diwan-i-am",
+   "name": "Diwan-i-Am",
+   "kind": "houses",
+   "years": [1639, 1900],
+   "where": {"text": null, "near": "center", "metres": 520, "bearing": 45, "from": "our 3D scene, distances may be shortened"},
+   "size": {"width": null, "depth": null, "height": null, "model_plan": [62, 88]},
+   "made_of": ["stone", "plaster"],
+   "look": "The hall where the emperor heard the public. Its red stone was once covered in white plaster. The drum house stands in front",
+   "changes": [{"year": 1639, "what": "The hall of public audience is under construction"}],
+   "sure": {"level": "documented", "why": "The form and the size of the hall are from the sources. The court is smaller here"},
+   "src": null
+  },
+  {
+   "id": "diwan-i-khas-and-the-river-palaces",
+   "name": "Diwan-i-Khas and the river palaces",
+   "kind": "palace",
+   "years": [1639, 1900],
+   "where": {"text": null, "near": "center", "metres": 565, "bearing": 45, "from": "our 3D scene, distances may be shortened"},
+   "size": {"width": null, "depth": null, "height": null, "model_plan": [196, 38]},
+   "made_of": ["marble"],
+   "look": "White marble pavilions above the river. The Peacock Throne stood in the fort until Nadir Shah carried it off in 1739",
+   "changes": [
+    {"year": 1639, "what": "The marble palaces above the river are under construction"},
+    {"year": 1858, "what": "The British tore down much of the palace after 1857, but several marble halls by the river were spared"}
+   ],
+   "sure": {"level": "partly", "why": "The marble halls and the throne are from the sources. The sizes and the order are simplified"},
+   "src": null
+  },
+  {
+   "id": "jama-masjid",
+   "name": "Jama Masjid",
+   "kind": "mosque",
+   "years": [1650, 1900],
+   "where": {"text": null, "near": "center", "metres": 340, "bearing": 0, "from": "our 3D scene, distances may be shortened"},
+   "size": {
+    "width": null,
+    "depth": null,
+    "height": null,
+    "hall.width": 61,
+    "hall.depth": 27,
+    "minaret.height": 41,
+    "court.width": 99,
+    "text": "prayer hall 61 by 27 m, court at least 99 m a side, minarets 41 m",
+    "model_plan": [122, 134],
+    "src": ["s30"]
+   },
+   "made_of": ["marble"],
+   "look": "Shah Jahan's great mosque, finished in 1656. It has three marble domes and two minarets about 41 meters high",
+   "changes": [{"year": 1650, "what": "The great mosque of Shah Jahan is under construction"}],
+   "sure": {"level": "documented", "why": "The years, the domes and the minarets are from the sources. The court is about two thirds of its real size"},
+   "src": ["s15"]
+  },
+  {
+   "id": "town-hall-and-clock-tower",
+   "name": "Town hall and clock tower",
+   "kind": "tower",
+   "years": [1864, 1900],
+   "where": {"text": null, "near": "center", "metres": 545, "bearing": 0, "from": "our 3D scene, distances may be shortened"},
+   "size": {"width": null, "depth": null, "height": null, "model_plan": [104, 120]},
+   "made_of": null,
+   "look": "The British town hall took the place of an old inn on Chandni Chowk. A clock tower stood in the square before it, and the railway station lay behind it",
+   "sure": {"level": "partly", "why": "All three are from the sources. Their form, size and exact years here are estimates"},
+   "src": null
+  },
+  {
+   "id": "railway-bridge",
+   "name": "Railway bridge",
+   "kind": "bridge",
+   "years": [1867, 1900],
+   "where": {"text": null, "near": "center", "metres": 805, "bearing": 45, "from": "our 3D scene, distances may be shortened"},
+   "size": {"width": null, "depth": null, "height": null, "model_plan": [236, 12]},
+   "made_of": ["iron"],
+   "look": "An iron bridge carried the railway across the Yamuna into the city, next to the fort",
+   "sure": {"level": "partly", "why": "The year and the form are estimates"},
+   "src": null
+  }
+ ],
+ "open": [
+  "Estimated so far: The distances between the sites are shortened to about a fifteenth, and the walled city to about a quarter, while the famous buildings keep about their real size",
+  "Estimated so far: The forts, gardens and courts are smaller than in reality",
+  "Estimated so far: Houses, small streets and quarters are imagined",
+  "Estimated so far: The temples of the first city are drawn in the general style of North India, since they were taken down",
+  "Estimated so far: The Yamuna has changed its course, and its banks here are an estimate",
+  "Estimated so far: Many tombs and mosques of Delhi, and the Fatehpuri Masjid at the end of Chandni Chowk, are not drawn",
+  "Tie each building to the one source that proves it, and give its real place on the ground instead of its place in our scene"
+ ],
+ "sources": {
+  "s1": {"title": "Timeline of Delhi (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Timeline_of_Delhi"},
+  "s2": {"title": "History of Delhi (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Dhillika"},
+  "s3": {"title": "List of sultans of Delhi (Wikipedia)", "url": "https://en.wikipedia.org/wiki/List_of_sultans_of_Delhi"},
+  "s4": {"title": "List of Mughal emperors (Wikipedia)", "url": "https://en.wikipedia.org/wiki/List_of_emperors_of_the_Mughal_Empire"},
+  "s5": {"title": "Delhi (Encyclopaedia Britannica 1911)", "url": "https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Delhi"},
+  "s6": {"title": "Delhi (Encyclopaedia Britannica, ninth edition)", "url": "https://en.wikisource.org/wiki/Encyclop%C3%A6dia_Britannica,_Ninth_Edition/Delhi"},
+  "s7": {"title": "Qutb Minar complex (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Qutb_Minar_complex"},
+  "s8": {"title": "Shahjahanabad (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Shahjahanabad"},
+  "s9": {"title": "Red Fort (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Lal_Kila"},
+  "s10": {"title": "Humayun's Tomb (Archaeological Survey of India)", "url": "https://asi.nic.in/pages/WorldHeritageHumayunTomb"},
+  "s11": {
+   "title": "The Delhi Durbar and the proclamation of Queen Victoria (Library of Congress)",
+   "url": "https://blogs.loc.gov/international-collections/2017/11/the-delhi-durbar-and-the-proclamation-of-queen-victoria/"
+  },
+  "s12": {"title": "Delhi Sultanate (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Delhi_Sultanate"},
+  "s13": {"title": "Delhi 1300 to 1400 (Government of Delhi)", "url": "https://srdc.delhi.gov.in/en/srdc/1300-1400"},
+  "s14": {"title": "Purana Qila (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Purana_Qila"},
+  "s15": {"title": "Jama Masjid, Delhi (Wikiwand)", "url": "https://wikiwand.com/en/Jama_Masjid,_Delhi"},
+  "s16": {"title": "Sen, Delhi and Its Monuments (excerpt)", "url": "https://www.cse.iitk.ac.in/users/amit/books/sen-1954-delhi-its-monuments.html"},
+  "s17": {"title": "Tughlaqabad (World Monuments Fund)", "url": "https://wmf.org/node/16201"},
+  "s18": {"title": "Amir Khusrau (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Amir_Khusrau"},
+  "s19": {"title": "Razia Sultana (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Razia_Sultan"},
+  "s20": {"title": "Mirza Ghalib (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Ghalib"},
+  "s21": {"title": "Mughal clothing (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Mughal_clothing"},
+  "s22": {"title": "Mughlai cuisine (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Mughlai_cuisine"},
+  "s23": {"title": "Indian cuisine (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Indian_cuisine"},
+  "s24": {"title": "History of clothing in the Indian subcontinent (Wikipedia)", "url": "https://en.wikipedia.org/wiki/History_of_clothing_in_the_Indian_subcontinent"},
+  "s25": {"title": "Iron pillar of Delhi (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Iron_pillar_of_Delhi"},
+  "s26": {"title": "Qutb Minar (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Qutb_Minar"},
+  "s27": {"title": "Alai Darwaza (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Alai_Darwaza"},
+  "s28": {"title": "Humayun's Tomb (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Humayun%27s_Tomb"},
+  "s29": {"title": "Red Fort (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Red_Fort"},
+  "s30": {"title": "Jama Masjid, Delhi (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Jama_Masjid,_Delhi"},
+  "s31": {"title": "Feroz Shah Kotla (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Feroz_Shah_Kotla"}
+ }
+}

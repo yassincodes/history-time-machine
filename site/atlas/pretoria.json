@@ -1,0 +1,285 @@
+{
+ "id": "pretoria",
+ "name": "Pretoria",
+ "at": [-25.7461, 28.1881],
+ "years": [1855, 1900],
+ "about": "Founded in 1855 by Marthinus Pretorius on the Apies river as capital of the South African Republic.",
+ "eras": [
+  {
+   "years": [1855, 1859],
+   "title": "A new town on the Apies river",
+   "state": "South African Republic",
+   "leaders": null,
+   "known_people": [
+    {"name": "Marthinus Pretorius", "title": "Voortrekker leader", "years": null, "did": "Founded the town in 1855 and named it after his father.", "src": ["s1"]},
+    {
+     "name": "Andries Pretorius",
+     "title": "Voortrekker leader",
+     "years": null,
+     "did": "The town is named for him; he had become a hero at Blood River in 1838.",
+     "src": ["s1"]
+    },
+    {"name": "David Botha", "title": "Farmer", "years": null, "did": "Built a farmhouse in the area that later became the Pioneer Museum.", "src": ["s2"]}
+   ],
+   "people": {
+    "count": null,
+    "language": null,
+    "religion": "Christian; a church was built on the market square.",
+    "food": null,
+    "clothes": null,
+    "work": "Farming; produce came to the market square by ox wagon.",
+    "money": null,
+    "src": ["s2", "s3"]
+   },
+   "city": {"look": "A small new town on two farms beside the river, with a market square and a first church.", "has": ["market", "church"], "area_km2": null},
+   "standing": ["church-square", "first-church"],
+   "events": [
+    {"year": 1855, "what": "The town is founded on the farms Elandspoort and Koedoespoort.", "src": ["s2"]},
+    {"year": 1857, "what": "The first church on the market square is inaugurated.", "src": ["s3"]}
+   ],
+   "src": ["s1", "s2", "s3"]
+  },
+  {
+   "years": [1860, 1876],
+   "title": "Capital of the Boer republic",
+   "state": "South African Republic",
+   "leaders": [
+    {"name": "Willem Janse van Rensburg", "title": "President", "years": [1862, 1864], "did": null, "src": ["s7"]},
+    {"name": "Thomas François Burgers", "title": "President", "years": [1872, 1877], "did": null, "src": ["s7"]}
+   ],
+   "known_people": [
+    {
+     "name": "De Vries",
+     "title": "Prosecutor and Volksraad member",
+     "years": null,
+     "did": "The first Jewish inhabitant, a leading citizen and a pioneer of the Afrikaans language.",
+     "src": ["s1"]
+    }
+   ],
+   "people": {
+    "count": null,
+    "language": "Dutch in official use; Dutch and English newspapers.",
+    "religion": "Christian, with a Jewish presence from early on.",
+    "food": null,
+    "clothes": null,
+    "work": "Farm produce market, government.",
+    "money": null,
+    "src": ["s1", "s2", "s3"]
+   },
+   "city": {"look": "A republican capital with a church in the middle of its market square.", "has": ["market", "church", "government"], "area_km2": null},
+   "standing": ["church-square", "first-church"],
+   "events": [
+    {"year": 1860, "what": "On 1 May Pretoria becomes capital of the South African Republic.", "src": ["s1"]},
+    {"year": 1873, "what": "The Dutch and English newspaper De Volkstem begins.", "src": ["s2"]},
+    {"year": 1874, "what": "Burgers Park is laid out as the first botanical garden.", "src": ["s2"]}
+   ],
+   "src": ["s1", "s2", "s3"]
+  },
+  {
+   "years": [1877, 1880],
+   "title": "British annexation and siege",
+   "state": "British-annexed Transvaal",
+   "leaders": null,
+   "known_people": null,
+   "people": {
+    "count": null,
+    "language": null,
+    "religion": "Christian and Jewish.",
+    "food": null,
+    "clothes": null,
+    "work": "Market and government.",
+    "money": null,
+    "src": ["s2", "s3"]
+   },
+   "city": {"look": "A small capital under British rule, besieged at the end of 1880.", "has": ["market", "church"], "area_km2": null},
+   "standing": ["church-square", "first-church"],
+   "events": [
+    {"year": 1877, "what": "Britain annexes the Transvaal.", "src": ["s2"]},
+    {"year": 1880, "what": "In December the city is besieged by Republican forces in the First Boer War.", "src": ["s1"]}
+   ],
+   "src": ["s1", "s2"]
+  },
+  {
+   "years": [1881, 1899],
+   "title": "The republic restored: Kruger's capital",
+   "state": "South African Republic",
+   "leaders": [{"name": "Paul Kruger", "title": "President", "years": [1883, 1900], "did": null, "src": ["s7"]}],
+   "known_people": [
+    {"name": "Paul Kruger", "title": "President of the republic", "years": null, "did": "Laid the foundation stone of the Palace of Justice in 1897.", "src": ["s4"]},
+    {"name": "Sytze Wierda", "title": "Dutch architect", "years": null, "did": "Designed the Palace of Justice.", "src": ["s4"]},
+    {"name": "John Munro", "title": "Builder", "years": null, "did": "Built the Palace of Justice.", "src": ["s4"]},
+    {"name": "J. W. B. Gunning", "title": "Museum and zoo founder", "years": null, "did": "Founded the zoo in 1899.", "src": ["s6"]},
+    {"name": "William Hawke", "title": "Architect", "years": null, "did": "Designed the General Post Office on the square.", "src": ["s3"]},
+    {"name": "Sammy Marks", "title": "Jewish Pretorian", "years": null, "did": "Named as a famed Jewish resident of the city.", "src": ["s1"]},
+    {
+     "name": "De Vries",
+     "title": "Prosecutor and Volksraad member",
+     "years": null,
+     "did": "The first Jewish inhabitant, a leading citizen and a pioneer of the Afrikaans language.",
+     "src": ["s1"]
+    }
+   ],
+   "people": {
+    "count": null,
+    "language": "Dutch, Afrikaans and English; many Jewish newcomers spoke only Yiddish.",
+    "religion": "Christian churches, and a first synagogue in 1898.",
+    "food": null,
+    "clothes": null,
+    "work": "Shopkeeping, market trade and government.",
+    "money": "Pounds: the Palace of Justice cost £115,260.",
+    "src": ["s1", "s3", "s4", "s5"]
+   },
+   "city": {
+    "look": "A growing capital with grand public buildings around the market square, horse trams to the railway station and forts on the hills.",
+    "has": ["market", "church", "courts", "synagogue", "trams", "railway station", "forts", "museum"],
+    "area_km2": null
+   },
+   "standing": ["church-square", "first-church", "kruger-house", "melrose-house", "raadsaal", "palace-of-justice", "fort-schanskop", "old-synagogue"],
+   "events": [
+    {"year": 1881, "what": "The Pretoria Convention, signed on 3 August, ends the First Boer War.", "src": ["s1"]},
+    {"year": 1892, "what": "The Raadsaal is rebuilt and a state museum founded.", "src": ["s2"]},
+    {"year": 1897, "what": "The foundation stone of the Palace of Justice is laid.", "src": ["s4"]},
+    {"year": 1898, "what": "The first synagogue is consecrated on Paul Kruger Street.", "src": ["s5"]},
+    {"year": 1899, "what": "The zoo is founded as the Second Boer War breaks out.", "src": ["s6"]}
+   ],
+   "src": ["s1", "s2", "s3", "s4", "s5", "s6"]
+  },
+  {
+   "years": [1900, 1900],
+   "title": "British occupation",
+   "state": "British military rule in the Transvaal",
+   "leaders": [{"name": "Frederick Roberts", "title": "British commander", "years": null, "did": "Occupied the city.", "src": ["s1"]}],
+   "known_people": [{"name": "Frederick Roberts", "title": "British commander", "years": null, "did": "Took the surrender of the city on 5 June 1900.", "src": ["s1"]}],
+   "people": {
+    "count": null,
+    "language": "Dutch, Afrikaans and English.",
+    "religion": "Christian and Jewish.",
+    "food": null,
+    "clothes": null,
+    "work": null,
+    "money": null,
+    "src": ["s1", "s5"]
+   },
+   "city": {"look": "The capital in British hands, the new law courts used as a military hospital.", "has": ["market", "church", "courts", "forts"], "area_km2": null},
+   "standing": ["church-square", "kruger-house", "melrose-house", "raadsaal", "palace-of-justice", "fort-schanskop", "old-synagogue"],
+   "events": [{"year": 1900, "what": "On 5 June the city surrenders to British forces.", "src": ["s1"]}],
+   "src": ["s1", "s4", "s5"]
+  }
+ ],
+ "places": [
+  {
+   "id": "church-square",
+   "name": "Church Square",
+   "kind": "square",
+   "years": [1855, 1900],
+   "where": {"text": "Historic centre of the city", "near": "center", "metres": 46, "bearing": 167},
+   "size": {"width": null, "depth": null, "height": null, "text": "about 1 ha"},
+   "made_of": null,
+   "look": "The market square where farm wagons came, with a church in the middle.",
+   "changes": [],
+   "sure": {"level": "documented", "why": "named and dated on the page"},
+   "src": ["s3"]
+  },
+  {
+   "id": "first-church",
+   "name": "First church on the square",
+   "kind": "church",
+   "years": [1857, 1882],
+   "where": {"text": "Middle of Church Square", "near": null, "metres": null, "bearing": null},
+   "size": {"width": null, "depth": null, "height": null, "text": null},
+   "made_of": null,
+   "look": "A church built by Skinner and Devereux, replaced by a larger one that burnt in 1882.",
+   "changes": [],
+   "sure": {"level": "partly", "why": "the year it was replaced is not given; 1882 is when its successor burnt"},
+   "src": ["s3"]
+  },
+  {
+   "id": "kruger-house",
+   "name": "Kruger House",
+   "kind": "house",
+   "years": [1884, 1900],
+   "where": {"text": "In the city", "near": null, "metres": null, "bearing": null},
+   "size": {"width": null, "depth": null, "height": null, "text": null},
+   "made_of": null,
+   "look": "The house of President Kruger.",
+   "changes": [],
+   "sure": {"level": "partly", "why": "only the building year is given"},
+   "src": ["s2"]
+  },
+  {
+   "id": "melrose-house",
+   "name": "Melrose House",
+   "kind": "house",
+   "years": [1886, 1900],
+   "where": {"text": "Jacob Mare Street", "near": null, "metres": null, "bearing": null},
+   "size": {"width": null, "depth": null, "height": null, "text": null},
+   "made_of": null,
+   "look": "A large house where the peace of 1902 was later signed.",
+   "changes": [],
+   "sure": {"level": "documented", "why": "named and dated on the page"},
+   "src": ["s2"]
+  },
+  {
+   "id": "raadsaal",
+   "name": "Raadsaal",
+   "kind": "assembly",
+   "years": [1892, 1900],
+   "where": {"text": "South side of Church Square", "near": null, "metres": null, "bearing": null},
+   "size": {"width": null, "depth": null, "height": null, "text": null},
+   "made_of": null,
+   "look": "The council chamber of the republic.",
+   "changes": [],
+   "sure": {"level": "documented", "why": "rebuilt in 1892"},
+   "src": ["s2"]
+  },
+  {
+   "id": "palace-of-justice",
+   "name": "Palace of Justice",
+   "kind": "court",
+   "years": [1897, 1900],
+   "where": {"text": "North side of Church Square", "near": "center", "metres": 159, "bearing": 191},
+   "size": {"width": null, "depth": null, "height": null, "text": null},
+   "made_of": null,
+   "look": "A large court building by Sytze Wierda.",
+   "changes": [],
+   "sure": {"level": "documented", "why": "foundation stone 1897; it was still being finished in the war"},
+   "src": ["s4"]
+  },
+  {
+   "id": "fort-schanskop",
+   "name": "Fort Schanskop",
+   "kind": "fort",
+   "years": [1897, 1900],
+   "where": {"text": "On a hill outside the centre", "near": null, "metres": null, "bearing": null},
+   "size": {"width": null, "depth": null, "height": null, "text": null},
+   "made_of": null,
+   "look": "A fort built by the republic after the Jameson Raid.",
+   "changes": [],
+   "sure": {"level": "documented", "why": "named and dated on the page"},
+   "src": ["s2"]
+  },
+  {
+   "id": "old-synagogue",
+   "name": "Old Synagogue",
+   "kind": "synagogue",
+   "years": [1898, 1900],
+   "where": {"text": "Paul Kruger Street", "near": null, "metres": null, "bearing": null},
+   "size": {"width": null, "depth": null, "height": null, "text": null},
+   "made_of": ["brick"],
+   "look": "A brick synagogue in Byzantine Revival style with red and white bands and a rose window.",
+   "changes": [],
+   "sure": {"level": "documented", "why": "named and dated on the page"},
+   "src": ["s5"]
+  }
+ ],
+ "open": ["Who lived at the site before the settlers, and what happened to them?", "What did people in the town eat and wear?", "What were the sizes of the main buildings?"],
+ "sources": {
+  "s1": {"title": "Pretoria (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Pretoria"},
+  "s2": {"title": "Timeline of Pretoria (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Timeline_of_Pretoria"},
+  "s3": {"title": "Church Square, Pretoria (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Church_Square,_Pretoria"},
+  "s4": {"title": "Palace of Justice, Pretoria (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Palace_of_Justice,_Pretoria"},
+  "s5": {"title": "Old Synagogue, Pretoria (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Old_Synagogue,_Pretoria"},
+  "s6": {"title": "Pretoria Zoo (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Pretoria_Zoo"},
+  "s7": {"title": "Rulers: South African Republic (Transvaal)", "url": "https://www.wikidata.org/wiki/Q550374"}
+ }
+}

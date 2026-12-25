@@ -1,0 +1,302 @@
+{
+ "id": "rostock",
+ "name": "Rostock",
+ "at": [54.0833, 12.1333],
+ "years": [1050, 1900],
+ "about": "A Hanseatic port on the Warnow in Mecklenburg, with the oldest university on the Baltic.",
+ "eras": [
+  {
+   "years": [1050, 1217],
+   "title": "A Polabian Slav settlement on the river fork",
+   "state": "Slav princes",
+   "leaders": [
+    {"name": "Henry III", "title": "Emperor", "years": [1046, 1056], "did": null, "src": ["s6"]},
+    {"name": "Henry IV", "title": "Emperor", "years": [1084, 1106], "did": null, "src": ["s6"]},
+    {"name": "Henry V", "title": "Emperor", "years": [1106, 1125], "did": null, "src": ["s6"]},
+    {"name": "Lothair III", "title": "Emperor", "years": [1133, 1137], "did": null, "src": ["s6"]},
+    {"name": "Conrad III of Germany", "title": "Emperor", "years": [1138, 1152], "did": null, "src": ["s6"]},
+    {"name": "Frederick Barbarossa", "title": "Emperor", "years": [1152, 1190], "did": null, "src": ["s6"]},
+    {"name": "Henry VI", "title": "Emperor", "years": [1191, 1197], "did": null, "src": ["s6"]},
+    {"name": "Otto IV, Holy Roman Emperor", "title": "ruler", "years": [1209, 1215], "did": null, "src": ["s6"]}
+   ],
+   "known_people": null,
+   "people": {"count": null, "language": "Polabian Slavic", "religion": null, "food": null, "clothes": null, "work": null, "money": null, "src": ["s1"]},
+   "city": {"look": null, "has": ["harbour"], "area_km2": null},
+   "standing": [],
+   "events": [
+    {"year": 1050, "what": "In the 11th century Slavs found Roztoc on the Warnow.", "src": ["s1"]},
+    {"year": 1161, "what": "King Valdemar I of Denmark burns the town.", "src": ["s1"]}
+   ],
+   "src": ["s1"]
+  },
+  {
+   "years": [1218, 1418],
+   "title": "A town of Lübeck law grows into a Hanseatic power",
+   "state": "Lords of Mecklenburg",
+   "leaders": [
+    {"name": "Frederick II, Holy Roman Emperor", "title": "ruler", "years": [1220, 1250], "did": null, "src": ["s6"]},
+    {"name": "William II of Holland", "title": "Emperor", "years": [1250, 1256], "did": null, "src": ["s6"]},
+    {"name": "Rudolph I of Germany", "title": "Emperor", "years": [1273, 1291], "did": null, "src": ["s6"]},
+    {"name": "Albert I of Germany", "title": "Emperor", "years": [1298, 1308], "did": null, "src": ["s6"]},
+    {"name": "Henry VII, Holy Roman Emperor", "title": "ruler", "years": [1312, 1313], "did": null, "src": ["s6"]},
+    {"name": "Louis IV of Bavaria", "title": "Emperor", "years": [1328, 1347], "did": null, "src": ["s6"]},
+    {"name": "Charles IV", "title": "Emperor", "years": [1355, 1378], "did": null, "src": ["s6"]},
+    {"name": "Sigismund", "title": "Emperor", "years": [1411, 1437], "did": null, "src": ["s6"]}
+   ],
+   "known_people": [{"name": "Henry Borwin I", "title": "lord of Mecklenburg", "years": null, "did": "Granted the town Lübeck law in 1218.", "src": ["s2"]}],
+   "people": {
+    "count": [{"min": 10785, "max": 10785, "year": 1378}],
+    "language": null,
+    "religion": "Christian, with parish churches of Saint Peter, Saint Mary and Saint James",
+    "food": null,
+    "clothes": null,
+    "work": "sea trade and shipping",
+    "money": null,
+    "src": ["s2", "s1"]
+   },
+   "city": {"look": null, "has": ["harbour", "market", "walls"], "area_km2": null},
+   "standing": ["saint-mary-s-church-rostock", "saint-peter-s-church-rostock", "saint-nicholas-church", "rostock-town-hall", "kropeliner-tor"],
+   "events": [
+    {"year": 1218, "what": "The town receives Lübeck city rights.", "src": ["s2"]},
+    {"year": 1270, "what": "The Abbey of the Holy Cross is founded.", "src": ["s2"]},
+    {"year": 1323, "what": "The fishing village of Warnemünde joins the town to secure access to the sea.", "src": ["s1"]},
+    {"year": 1358, "what": "A Hanseatic diet meets in Rostock.", "src": ["s2"]}
+   ],
+   "src": ["s1"]
+  },
+  {
+   "years": [1419, 1564],
+   "title": "University town under rising pressure from the dukes",
+   "state": "Dukes of Mecklenburg",
+   "leaders": [
+    {"name": "Sigismund", "title": "Emperor", "years": [1411, 1437], "did": null, "src": ["s6"]},
+    {"name": "Albert II of Germany", "title": "Emperor", "years": [1438, 1439], "did": null, "src": ["s6"]},
+    {"name": "Frederick III, Holy Roman Emperor", "title": "ruler", "years": [1440, 1493], "did": null, "src": ["s6"]},
+    {"name": "Maximilian I", "title": "Emperor", "years": [1493, 1519], "did": null, "src": ["s6"]},
+    {"name": "Charles V, Holy Roman Emperor", "title": "ruler", "years": [1519, 1556], "did": null, "src": ["s6"]},
+    {"name": "Ferdinand I, Holy Roman Emperor", "title": "ruler", "years": [1556, 1564], "did": null, "src": ["s6"]},
+    {"name": "Maximilian II, Holy Roman Emperor", "title": "ruler", "years": [1564, 1576], "did": null, "src": ["s6"]}
+   ],
+   "known_people": [{"name": "Hans Düringer", "title": "clockmaker", "years": null, "did": "Built the astronomical clock in Saint Mary's in 1472.", "src": ["s3"]}],
+   "people": {
+    "count": null,
+    "language": null,
+    "religion": "Catholic, then Lutheran",
+    "food": null,
+    "clothes": null,
+    "work": "Hanseatic trade and a university",
+    "money": null,
+    "src": ["s1"]
+   },
+   "city": {
+    "look": "Three old quarters round the Old Market, New Market and Hop Market, with brick Gothic gable houses.",
+    "has": ["harbour", "market", "walls"],
+    "area_km2": null
+   },
+   "standing": ["saint-mary-s-church-rostock", "saint-peter-s-church-rostock", "saint-nicholas-church", "rostock-town-hall", "kropeliner-tor"],
+   "events": [
+    {"year": 1419, "what": "The university is founded.", "src": ["s1"]},
+    {"year": 1472, "what": "The astronomical clock is set up in Saint Mary's.", "src": ["s3"]},
+    {"year": 1543, "what": "Lightning destroys the tall tower of Saint Peter's.", "src": ["s4"]}
+   ],
+   "src": ["s1"]
+  },
+  {
+   "years": [1565, 1699],
+   "title": "The dukes curb the town; war and fire",
+   "state": "Duchy of Mecklenburg",
+   "leaders": [
+    {"name": "Maximilian II, Holy Roman Emperor", "title": "ruler", "years": [1564, 1576], "did": null, "src": ["s6"]},
+    {"name": "Emperor Rudolf II", "title": "ruler", "years": [1576, 1612], "did": null, "src": ["s6"]},
+    {"name": "Matthias, Holy Roman Emperor", "title": "ruler", "years": [1612, 1619], "did": null, "src": ["s6"]},
+    {"name": "Ferdinand II, Holy Roman Emperor", "title": "ruler", "years": [1619, 1637], "did": null, "src": ["s6"]},
+    {"name": "Ferdinand III, Holy Roman Emperor", "title": "ruler", "years": [1637, 1657], "did": null, "src": ["s6"]},
+    {"name": "Leopold I, Holy Roman Emperor", "title": "ruler", "years": [1658, 1705], "did": null, "src": ["s6"]}
+   ],
+   "known_people": [
+    {"name": "John Albert I", "title": "duke of Mecklenburg", "years": null, "did": "Marched on the town with 500 horsemen and razed its wall.", "src": ["s1"]},
+    {"name": "Tycho Brahe", "title": "astronomer", "years": [1546, 1601], "did": "A Danish scholar connected with Rostock.", "src": ["s1"]},
+    {"name": "Vicke Schorler", "title": "merchant", "years": null, "did": "A German merchant of the town.", "src": ["s1"]},
+    {"name": "Rudolf Stockmann", "title": "carver", "years": null, "did": "Made the pulpit of Saint Mary's in 1574.", "src": ["s3"]},
+    {"name": "Simon Paulli", "title": "physician and naturalist", "years": [1603, 1680], "did": "A Danish scholar born in Rostock.", "src": ["s1"]}
+   ],
+   "people": {"count": null, "language": null, "religion": "Lutheran", "food": null, "clothes": null, "work": "trade, under heavier ducal taxes", "money": null, "src": ["s1"]},
+   "city": {"look": "The Stone Gate in Dutch Renaissance style with a motto calling for harmony.", "has": ["harbour", "market", "walls"], "area_km2": null},
+   "standing": ["saint-mary-s-church-rostock", "saint-peter-s-church-rostock", "saint-nicholas-church", "rostock-town-hall", "kropeliner-tor", "stone-gate"],
+   "events": [
+    {"year": 1565, "what": "New clashes with the duke of Schwerin; the wall is razed.", "src": ["s1"]},
+    {"year": 1577, "what": "The walls, the Lagebusch tower and the Stone Gate are rebuilt, after work from 1575.", "src": ["s1"]},
+    {"year": 1584, "what": "A second inheritance agreement cuts the town's tax privileges.", "src": ["s1"]},
+    {"year": 1677, "what": "A great fire strikes Rostock.", "src": ["s2"]}
+   ],
+   "src": ["s1"]
+  },
+  {
+   "years": [1700, 1812],
+   "title": "Foreign armies and a slow age",
+   "state": "Duchy of Mecklenburg-Schwerin",
+   "leaders": [
+    {"name": "Leopold I, Holy Roman Emperor", "title": "ruler", "years": [1658, 1705], "did": null, "src": ["s6"]},
+    {"name": "Joseph I, Holy Roman Emperor", "title": "ruler", "years": [1705, 1711], "did": null, "src": ["s6"]},
+    {"name": "Charles VI, Holy Roman Emperor", "title": "ruler", "years": [1711, 1740], "did": null, "src": ["s6"]},
+    {"name": "Charles VII, Holy Roman Emperor", "title": "ruler", "years": [1742, 1745], "did": null, "src": ["s6"]},
+    {"name": "Francis I, Holy Roman Emperor", "title": "ruler", "years": [1745, 1765], "did": null, "src": ["s6"]},
+    {"name": "Joseph II, Holy Roman Emperor", "title": "ruler", "years": [1765, 1790], "did": null, "src": ["s6"]},
+    {"name": "Leopold II, Holy Roman Emperor", "title": "ruler", "years": [1790, 1792], "did": null, "src": ["s6"]},
+    {"name": "Francis II, Holy Roman Emperor", "title": "ruler", "years": [1792, 1806], "did": null, "src": ["s6"]}
+   ],
+   "known_people": [
+    {"name": "Franz Aepinus", "title": "natural philosopher", "years": [1724, 1802], "did": "Born in Rostock; worked in Russia.", "src": ["s1"]},
+    {"name": "Gebhard Leberecht von Blücher", "title": "general", "years": null, "did": "Born in Rostock; fought the French.", "src": ["s1"]},
+    {"name": "Matthias Christian Sprengel", "title": "geographer and historian", "years": [1746, 1803], "did": "A scholar from Rostock.", "src": ["s1"]},
+    {"name": "Christian Martin Frähn", "title": "numismatist and historian", "years": [1782, 1851], "did": "Born in Rostock; worked in Russia.", "src": ["s1"]}
+   ],
+   "people": {"count": null, "language": null, "religion": "Lutheran", "food": null, "clothes": null, "work": null, "money": null, "src": ["s1"]},
+   "city": {"look": "The town hall gains a Baroque front and Saint Mary's its tower lantern.", "has": ["harbour", "market"], "area_km2": null},
+   "standing": ["saint-mary-s-church-rostock", "saint-peter-s-church-rostock", "saint-nicholas-church", "rostock-town-hall", "kropeliner-tor", "stone-gate"],
+   "events": [
+    {"year": 1700, "what": "Danes and Swedes occupy the city in the years to 1721.", "src": ["s1"]},
+    {"year": 1716, "what": "The Russians take Rostock.", "src": ["s2"]},
+    {"year": 1788, "what": "A new municipal constitution takes effect.", "src": ["s2"]}
+   ],
+   "src": ["s1"]
+  },
+  {
+   "years": [1813, 1900],
+   "title": "Wheat, shipyards and new quarters",
+   "state": "Mecklenburg-Schwerin",
+   "leaders": [
+    {"name": "Wilhelm I", "title": "Emperor", "years": [1871, 1888], "did": null, "src": ["s7"]},
+    {"name": "Wilhelm II", "title": "Emperor", "years": [1888, 1900], "did": null, "src": ["s7"]}
+   ],
+   "known_people": [
+    {"name": "John Brinckman", "title": "poet and writer in Low German", "years": [1814, 1870], "did": "A writer from Rostock.", "src": ["s1"]},
+    {"name": "Friedrich Eggers", "title": "art historian", "years": [1819, 1872], "did": "Born in Rostock.", "src": ["s1"]},
+    {"name": "Paul Tischbein", "title": "painter and illustrator", "years": [1820, 1874], "did": "A landscape painter from Rostock.", "src": ["s1"]},
+    {"name": "Ferdinand von Mueller", "title": "botanist and physician", "years": [1825, 1896], "did": "Born in Rostock; worked in Australia.", "src": ["s1"]}
+   ],
+   "people": {
+    "count": [{"min": 36967, "max": 36967, "year": 1880}],
+    "language": "German, with Low German writing",
+    "religion": "Lutheran",
+    "food": "beer brewed in the western suburb",
+    "clothes": null,
+    "work": "wheat trade, then industry and shipbuilding; a brewery",
+    "money": null,
+    "src": ["s2", "s1"]
+   },
+   "city": {"look": "New suburbs of large houses in the south and workers' and factory quarters in the west.", "has": ["harbour", "market"], "area_km2": null},
+   "standing": ["saint-mary-s-church-rostock", "saint-peter-s-church-rostock", "saint-nicholas-church", "rostock-town-hall", "kropeliner-tor", "stone-gate", "warnemunde-lighthouse"],
+   "events": [
+    {"year": 1813, "what": "The French occupation of about a decade ends.", "src": ["s1"]},
+    {"year": 1890, "what": "The Neptun shipyard is in business.", "src": ["s2"]},
+    {"year": 1895, "what": "The city theatre opens.", "src": ["s2"]},
+    {"year": 1898, "what": "The new Warnemünde lighthouse enters service.", "src": ["s5"]}
+   ],
+   "src": ["s1"]
+  }
+ ],
+ "places": [
+  {
+   "id": "saint-mary-s-church-rostock",
+   "name": "Saint Mary's Church, Rostock",
+   "kind": "church",
+   "years": [1265, 1900],
+   "where": {"text": "by the New Market", "near": "center", "metres": 833, "bearing": 27},
+   "size": {"width": null, "depth": null, "height": null, "text": null},
+   "made_of": ["brick"],
+   "look": "Brick Gothic basilica with a huge tower",
+   "changes": [{"year": 1400, "what": "Enlarged at the end of the 14th century into a cross-shaped basilica.", "src": ["s1"]}],
+   "sure": {"level": "documented", "why": "the pages give its stages"},
+   "src": ["s3"]
+  },
+  {
+   "id": "saint-peter-s-church-rostock",
+   "name": "Saint Peter's Church, Rostock",
+   "kind": "church",
+   "years": [1252, 1900],
+   "where": {"text": "Old Market", "near": "center", "metres": 1261, "bearing": 50},
+   "size": {"width": null, "depth": null, "height": 117, "text": null},
+   "made_of": ["brick"],
+   "look": "town church with a tall spire serving as a landmark",
+   "changes": [{"year": 1543, "what": "Lightning destroys the 127 m tower.", "src": ["s4"]}, {"year": 1578, "what": "The spire is rebuilt, 117 m high.", "src": ["s4"]}],
+   "sure": {"level": "documented", "why": "the page gives building and storms"},
+   "src": ["s4"]
+  },
+  {
+   "id": "saint-nicholas-church",
+   "name": "Saint Nicholas Church",
+   "kind": "church",
+   "years": [1250, 1900],
+   "where": {"text": "old town", "near": "center", "metres": 0, "bearing": 0},
+   "size": {"width": null, "depth": null, "height": null, "text": null},
+   "made_of": ["brick"],
+   "look": "the oldest church of the town, Brick Gothic",
+   "changes": [],
+   "sure": {"level": "estimated", "why": "mid 13th century"},
+   "src": ["s1"]
+  },
+  {
+   "id": "rostock-town-hall",
+   "name": "Rostock Town Hall",
+   "kind": "town hall",
+   "years": [1280, 1900],
+   "where": {"text": "New Market", "near": "center", "metres": 0, "bearing": 0},
+   "size": {"width": null, "depth": null, "height": null, "text": null},
+   "made_of": ["brick"],
+   "look": "Brick Gothic hall with a Baroque front",
+   "changes": [],
+   "sure": {"level": "estimated", "why": "the page says 13th century"},
+   "src": ["s1"]
+  },
+  {
+   "id": "kropeliner-tor",
+   "name": "Kröpeliner Tor",
+   "kind": "gate",
+   "years": [1350, 1900],
+   "where": {"text": "west end of Kröpeliner Straße", "near": "center", "metres": 0, "bearing": 0},
+   "size": {"width": null, "depth": null, "height": null, "text": null},
+   "made_of": ["brick"],
+   "look": "a former town gate",
+   "changes": [],
+   "sure": {"level": "estimated", "why": "the page says 14th century"},
+   "src": ["s1"]
+  },
+  {
+   "id": "stone-gate",
+   "name": "Stone Gate",
+   "kind": "gate",
+   "years": [1577, 1900],
+   "where": {"text": "south side of the wall", "near": "center", "metres": 0, "bearing": 0},
+   "size": {"width": null, "depth": null, "height": null, "text": null},
+   "made_of": ["brick"],
+   "look": "Renaissance town gate",
+   "changes": [],
+   "sure": {"level": "documented", "why": "rebuilt 1575 to 1577"},
+   "src": ["s1"]
+  },
+  {
+   "id": "warnemunde-lighthouse",
+   "name": "Warnemünde Lighthouse",
+   "kind": "lighthouse",
+   "years": [1898, 1900],
+   "where": {"text": "Warnemünde", "near": "center", "metres": 11340, "bearing": 344},
+   "size": {"width": null, "depth": null, "height": 36.9, "text": null},
+   "made_of": ["glazed white and green brick"],
+   "look": "tapered tower with a copper lantern",
+   "changes": [],
+   "sure": {"level": "documented", "why": "the page gives the year"},
+   "src": ["s5"]
+  }
+ ],
+ "open": ["How large was the Slav settlement of Roztoc?", "What set off the unrest of the poorer townspeople known as the Domfehde?"],
+ "sources": {
+  "s1": {"title": "Rostock (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Rostock"},
+  "s2": {"title": "Timeline of Rostock (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Timeline_of_Rostock"},
+  "s3": {"title": "St. Mary's Church, Rostock (Wikipedia)", "url": "https://en.wikipedia.org/wiki/St._Mary%27s_Church,_Rostock"},
+  "s4": {"title": "St. Peter's Church, Rostock (Wikipedia)", "url": "https://en.wikipedia.org/wiki/St._Peter%27s_Church,_Rostock"},
+  "s5": {"title": "Warnemünde Lighthouse (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Warnem%C3%BCnde_Lighthouse"},
+  "s6": {"title": "Rulers: Holy Roman Empire", "url": "https://www.wikidata.org/wiki/Q12548"},
+  "s7": {"title": "Rulers: German Empire", "url": "https://www.wikidata.org/wiki/Q43287"}
+ }
+}

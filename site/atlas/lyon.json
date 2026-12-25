@@ -1,0 +1,332 @@
+{
+ "id": "lyon",
+ "name": "Lyon",
+ "at": [45.7675, 4.835],
+ "years": [-43, 1900],
+ "about": "A city at the meeting of Rhone and Saone, capital of Roman Gaul's provinces and later the silk capital of France.",
+ "eras": [
+  {
+   "years": [-43, 475],
+   "title": "Roman colony and capital",
+   "state": "Roman Empire",
+   "leaders": null,
+   "known_people": [
+    {"name": "Claudius", "title": "emperor, born here", "years": null, "did": "Born in the city and returned often.", "src": ["s2"]},
+    {"name": "Pothinus", "title": "first bishop", "years": null, "did": "Martyred in the persecution of 177.", "src": ["s2"]},
+    {"name": "Irenaeus", "title": "bishop and theologian", "years": null, "did": "Succeeded Pothinus and wrote major works.", "src": ["s2"]},
+    {"name": "Sidonius Apollinaris", "title": "writer", "years": null, "did": "Kept up the city's learning.", "src": ["s2"]}
+   ],
+   "people": {
+    "count": null,
+    "language": "Latin; many residents had Greek names",
+    "religion": "Roman cults, then Christians from Asia Minor",
+    "food": "Wine sellers among the traders",
+    "clothes": null,
+    "work": "Sailors, vintners, plasterers, potters; an imperial mint",
+    "money": "Coins struck at the imperial mint",
+    "src": ["s2"],
+    "wider": ["language"]
+   },
+   "city": {"look": "Aqueducts, forum, theatre and amphitheatre on the hill and slopes.", "has": ["aqueducts", "theatre", "forum", "mint"], "area_km2": null},
+   "standing": ["ancient-theatre-of-fourviere", "amphitheatre-of-the-three-gauls"],
+   "events": [
+    {"year": -43, "what": "The Senate orders a settlement for refugees.", "src": ["s1"]},
+    {"year": -12, "what": "The Sanctuary of the Three Gauls is opened.", "src": ["s2"]},
+    {"year": 59, "what": "The town burns and is rebuilt with Nero's money.", "src": ["s3"]},
+    {"year": 177, "what": "Christians are martyred.", "src": ["s2"]},
+    {"year": 197, "what": "The Battle of Lugdunum; the city never fully recovers.", "src": ["s3"]}
+   ],
+   "src": ["s1"]
+  },
+  {
+   "years": [476, 1077],
+   "title": "Burgundian capital, then Frankish and imperial",
+   "state": "Burgundians, Franks, Kingdom of Arles",
+   "leaders": [
+    {"name": "Romulus Augustus", "title": "Emperor", "years": [475, 476], "did": null, "src": ["s11"]},
+    {"name": "Clovis I", "title": "King", "years": [481, 511], "did": null, "src": ["s12"]},
+    {"name": "Childeric II", "title": "King", "years": [662, 675], "did": null, "src": ["s12"]},
+    {"name": "Theuderic III", "title": "King", "years": [675, 691], "did": null, "src": ["s12"]},
+    {"name": "Clovis IV", "title": "King", "years": [691, 695], "did": null, "src": ["s12"]},
+    {"name": "Childebert III", "title": "King", "years": [695, 711], "did": null, "src": ["s12"]},
+    {"name": "Dagobert III", "title": "King", "years": [711, 715], "did": null, "src": ["s12"]},
+    {"name": "Chilperic II", "title": "King", "years": [715, 721], "did": null, "src": ["s12"]},
+    {"name": "Theuderic IV", "title": "King", "years": [721, 737], "did": null, "src": ["s12"]},
+    {"name": "Childeric III", "title": "King", "years": [743, 751], "did": null, "src": ["s12"]},
+    {"name": "Pepin the Short", "title": "King", "years": [751, 768], "did": null, "src": ["s12"]},
+    {"name": "Louis the Pious", "title": "King", "years": [814, 840], "did": null, "src": ["s12"]}
+   ],
+   "known_people": [{"name": "Patiens", "title": "bishop", "years": null, "did": "Enlarged the cathedral church.", "src": ["s6"]}],
+   "people": {
+    "count": null,
+    "language": "Latin turning into Franco-Provencal",
+    "religion": "Christian",
+    "food": null,
+    "clothes": null,
+    "work": "river trade and farming",
+    "money": null,
+    "src": ["s1", "s6"],
+    "wider": ["language", "work"]
+   },
+   "city": {"look": "A smaller town with churches, damaged by raids.", "has": ["church"], "area_km2": null},
+   "standing": [],
+   "events": [
+    {"year": 478, "what": "It is the capital of the Burgundian kingdom.", "src": ["s3"]},
+    {"year": 534, "what": "The Franks conquer the Burgundians.", "src": ["s1"]},
+    {"year": 843, "what": "The treaty of Verdun gives the city to Lothair.", "src": ["s1"]}
+   ],
+   "src": ["s1"]
+  },
+  {
+   "years": [1078, 1419],
+   "title": "The archbishop's city joins France",
+   "state": "Church rule, then the Kingdom of France",
+   "leaders": null,
+   "known_people": [
+    {"name": "Frederick Barbarossa", "title": "emperor", "years": null, "did": "Recognised the church's control of the city.", "src": ["s2"]},
+    {"name": "Philip the Fair", "title": "king of France", "years": null, "did": "Brought the city into France.", "src": ["s3"]}
+   ],
+   "people": {
+    "count": null,
+    "language": "Franco-Provencal dialects",
+    "religion": "Catholic, seat of the Primate; Jews until 1394; Waldensians [2]",
+    "food": null,
+    "clothes": null,
+    "work": "Trade in jewels, metals and fabrics; moneylending",
+    "money": null,
+    "src": ["s1", "s3", "s2"]
+   },
+   "city": {"look": "Cathedral under construction by the Saone.", "has": ["church", "clock"], "area_km2": null},
+   "standing": ["lyon-cathedral"],
+   "events": [
+    {"year": 1157, "what": "The Golden Bull confirms church rule.", "src": ["s2"]},
+    {"year": 1245, "what": "The First Council of Lyon meets.", "src": ["s3"]},
+    {"year": 1307, "what": "Lyon becomes part of France.", "src": ["s3"]},
+    {"year": 1394, "what": "Jews are expelled from France; Lombard bankers lend.", "src": ["s2"]}
+   ],
+   "src": ["s1"]
+  },
+  {
+   "years": [1420, 1599],
+   "title": "Fairs, silk and printing",
+   "state": "Kingdom of France",
+   "leaders": [
+    {"name": "Charles VIII of France", "title": "King", "years": [1483, 1498], "did": null, "src": ["s13"]},
+    {"name": "Louis XII of France", "title": "King", "years": [1498, 1515], "did": null, "src": ["s13"]},
+    {"name": "Francis I of France", "title": "King", "years": [1515, 1547], "did": null, "src": ["s13"]},
+    {"name": "Henry II of France", "title": "King", "years": [1547, 1559], "did": null, "src": ["s13"]},
+    {"name": "Francis II of France", "title": "King", "years": [1559, 1560], "did": null, "src": ["s13"]},
+    {"name": "Charles IX of France", "title": "King", "years": [1560, 1574], "did": null, "src": ["s13"]},
+    {"name": "Henry III of France", "title": "King", "years": [1574, 1589], "did": null, "src": ["s13"]},
+    {"name": "Henry IV of France", "title": "King", "years": [1589, 1610], "did": null, "src": ["s13"]}
+   ],
+   "known_people": [
+    {"name": "Louise Labe", "title": "poet", "years": null, "did": "Wrote in the city's literary circle.", "src": ["s1"]},
+    {"name": "Maurice Sceve", "title": "poet", "years": null, "did": "Wrote in the city's literary circle.", "src": ["s1"]},
+    {"name": "Antoine Heroet", "title": "writer", "years": null, "did": "Part of the city's literary circle.", "src": ["s1"]},
+    {"name": "Luigi Alamanni", "title": "Italian poet in exile", "years": null, "did": "Published here.", "src": ["s1"]},
+    {"name": "Philibert Delorme", "title": "architect", "years": null, "did": "Carved a doorway at Saint-Nizier.", "src": ["s1"]}
+   ],
+   "people": {
+    "count": null,
+    "language": "French replacing the Lyon dialect",
+    "religion": "Catholic, with religious wars against Protestants",
+    "food": "Spices traded",
+    "clothes": "Silk woven under royal privilege",
+    "work": "Silk, printing, fairs, spice trade, banking [1]",
+    "money": "French coin",
+    "src": ["s1", "s2"],
+    "wider": ["money"]
+   },
+   "city": {"look": "Renaissance quarter of shops by the river.", "has": ["market", "exchange", "printing"], "area_km2": null},
+   "standing": ["lyon-cathedral"],
+   "events": [
+    {"year": 1436, "what": "An urban revolt.", "src": ["s2"]},
+    {"year": 1473, "what": "The printing press is at work.", "src": ["s3"]},
+    {"year": 1540, "what": "Printers strike.", "src": ["s3"]},
+    {"year": 1562, "what": "Protestant troops seize the city.", "src": ["s2"]}
+   ],
+   "src": ["s1"]
+  },
+  {
+   "years": [1600, 1788],
+   "title": "Silk supremacy and planned growth",
+   "state": "Kingdom of France",
+   "leaders": [
+    {"name": "Henry IV of France", "title": "King", "years": [1589, 1610], "did": null, "src": ["s13"]},
+    {"name": "Louis XIII of France", "title": "King", "years": [1610, 1643], "did": null, "src": ["s13"]},
+    {"name": "Louis XIV of France", "title": "King", "years": [1643, 1715], "did": null, "src": ["s13"]},
+    {"name": "Louis XV of France", "title": "King", "years": [1715, 1774], "did": null, "src": ["s13"]},
+    {"name": "Louis XVI of France", "title": "King", "years": [1774, 1792], "did": null, "src": ["s13"]}
+   ],
+   "known_people": [
+    {"name": "Francis de Sales", "title": "churchman", "years": null, "did": "Consecrated the Trinity chapel.", "src": ["s8"]},
+    {"name": "Vaucanson", "title": "inventor", "years": null, "did": "Improved the silk industry.", "src": ["s2"]},
+    {"name": "Jacques-Germain Soufflot", "title": "architect", "years": null, "did": "Rebuilt the money exchange.", "src": ["s7"]},
+    {"name": "Antoine-Michel Perrache", "title": "planner", "years": null, "did": "Planned city extensions.", "src": ["s2"]}
+   ],
+   "people": {
+    "count": null,
+    "language": "French",
+    "religion": "Catholic",
+    "food": null,
+    "clothes": "Silk",
+    "work": "Silk, banking, public works",
+    "money": "French livres",
+    "src": ["s1", "s8", "s2"],
+    "wider": ["money"]
+   },
+   "city": {"look": "Baroque churches, town hall and hospital.", "has": ["hospital", "library", "exchange"], "area_km2": null},
+   "standing": ["lyon-cathedral", "temple-du-change", "chapelle-de-la-trinite"],
+   "events": [
+    {"year": 1652, "what": "The town hall is built.", "src": ["s3"]},
+    {"year": 1744, "what": "The silk workers revolt.", "src": ["s3"]},
+    {"year": 1784, "what": "A Montgolfier balloon rises from Brotteaux.", "src": ["s3"]}
+   ],
+   "src": ["s1"]
+  },
+  {
+   "years": [1789, 1900],
+   "title": "Revolution, silk risings and industry",
+   "state": "France",
+   "leaders": [
+    {"name": "Louis XVI of France", "title": "King", "years": [1774, 1792], "did": null, "src": ["s13"]},
+    {"name": "Napoleon", "title": "Emperor", "years": [1804, 1814], "did": null, "src": ["s14"]},
+    {"name": "Louis XVIII of France", "title": "King", "years": [1814, 1824], "did": null, "src": ["s14"]},
+    {"name": "Charles X of France", "title": "King", "years": [1824, 1830], "did": null, "src": ["s14"]},
+    {"name": "Louis-Philippe I", "title": "King", "years": [1830, 1848], "did": null, "src": ["s14"]},
+    {"name": "Napoleon III", "title": "President", "years": [1848, 1852], "did": null, "src": ["s14"]},
+    {"name": "Napoleon III", "title": "Emperor", "years": [1852, 1870], "did": null, "src": ["s14"]},
+    {"name": "Louis Jules Trochu", "title": "President", "years": [1870, 1871], "did": null, "src": ["s14"]},
+    {"name": "Adolphe Thiers", "title": "President", "years": [1871, 1873], "did": null, "src": ["s14"]},
+    {"name": "Patrice de MacMahon", "title": "President", "years": [1873, 1879], "did": null, "src": ["s14"]},
+    {"name": "Jules Grévy", "title": "President", "years": [1879, 1887], "did": null, "src": ["s14"]},
+    {"name": "Sadi Carnot", "title": "President", "years": [1887, 1894], "did": null, "src": ["s14"]},
+    {"name": "Jean Casimir-Perier", "title": "President", "years": [1894, 1895], "did": null, "src": ["s14"]},
+    {"name": "Félix Faure", "title": "President", "years": [1895, 1899], "did": null, "src": ["s14"]},
+    {"name": "Émile Loubet", "title": "President", "years": [1899, 1900], "did": null, "src": ["s14"]}
+   ],
+   "known_people": [
+    {"name": "Jacquard", "title": "inventor", "years": null, "did": "His loom was invented in the city.", "src": ["s3"]},
+    {"name": "Lumiere brothers", "title": "pioneers", "years": null, "did": "Pioneered cinema in the town.", "src": ["s1"]},
+    {"name": "Gaspard Andre", "title": "architect", "years": null, "did": "Designed the Celestins theatre.", "src": ["s1"]}
+   ],
+   "people": {
+    "count": [{"min": 115841, "max": 115841, "year": 1820}, {"min": 401930, "max": 401930, "year": 1886}],
+    "language": "French",
+    "religion": "Catholic, Protestants and Jews with their own temples [7]",
+    "food": "Charcuterie and Beaujolais at the machons",
+    "clothes": "Silk from the looms of the canuts",
+    "work": "Silk weaving, industry, banking [1]",
+    "money": "francs",
+    "src": ["s3", "s1"],
+    "wider": ["money"]
+   },
+   "city": {"look": "Weavers' slopes with traboules, stations and a basilica on Fourviere.", "has": ["railway", "stations", "funicular", "synagogue"], "area_km2": null},
+   "standing": ["lyon-cathedral", "temple-du-change", "chapelle-de-la-trinite", "basilica-of-notre-dame-de-fourviere"],
+   "events": [
+    {"year": 1793, "what": "Revolutionary armies take the city after a siege.", "src": ["s1"]},
+    {"year": 1831, "what": "The silk workers rise.", "src": ["s1"]},
+    {"year": 1863, "what": "The Credit Lyonnais bank is founded.", "src": ["s3"]},
+    {"year": 1895, "what": "The Lumieres pioneer cinema.", "src": ["s1"]}
+   ],
+   "src": ["s1"]
+  }
+ ],
+ "places": [
+  {
+   "id": "ancient-theatre-of-fourviere",
+   "name": "Ancient Theatre of Fourviere",
+   "kind": "theatre",
+   "years": [-15, 437],
+   "where": {"text": "Fourviere hill", "near": "center", "metres": 1470, "bearing": 234},
+   "size": {"width": 108, "depth": null, "height": null, "text": null},
+   "made_of": ["stone"],
+   "look": "Roman theatre for 10,000",
+   "changes": [{"year": 150, "what": "In the 2nd century: A last seating section is added.", "src": ["s10"]}],
+   "sure": {"level": "partly", "why": "end of use not given"},
+   "src": ["s10"]
+  },
+  {
+   "id": "amphitheatre-of-the-three-gauls",
+   "name": "Amphitheatre of the Three Gauls",
+   "kind": "theatre",
+   "years": [19, 437],
+   "where": {"text": "Croix-Rousse", "near": "center", "metres": 485, "bearing": 315},
+   "size": {"width": null, "depth": null, "height": null, "text": null},
+   "made_of": ["stone"],
+   "look": "amphitheatre with arena",
+   "changes": [{"year": 130, "what": "It is enlarged.", "src": ["s5"]}],
+   "sure": {"level": "partly", "why": "end of use not given"},
+   "src": ["s5"]
+  },
+  {
+   "id": "lyon-cathedral",
+   "name": "Lyon Cathedral",
+   "kind": "church",
+   "years": [1180, 1900],
+   "where": {"text": "by the Saone", "near": "center", "metres": 963, "bearing": 217},
+   "size": {"width": null, "depth": null, "height": null, "text": null},
+   "made_of": ["stone"],
+   "look": "Gothic cathedral of Saint John",
+   "changes": [{"year": 1476, "what": "The cathedral is completed.", "src": ["s3"]}],
+   "sure": {"level": "documented", "why": "begun and finished"},
+   "src": ["s6"]
+  },
+  {
+   "id": "temple-du-change",
+   "name": "Temple du Change",
+   "kind": "market",
+   "years": [1631, 1900],
+   "where": {"text": "Old Lyon", "near": "center", "metres": 637, "bearing": 238},
+   "size": {"width": null, "depth": null, "height": null, "text": null},
+   "made_of": ["stone"],
+   "look": "exchange, later Protestant temple",
+   "changes": [{"year": 1803, "what": "It is given to the Protestants.", "src": ["s7"]}],
+   "sure": {"level": "documented", "why": "years of building"},
+   "src": ["s7"]
+  },
+  {
+   "id": "chapelle-de-la-trinite",
+   "name": "Chapelle de la Trinite",
+   "kind": "church",
+   "years": [1617, 1900],
+   "where": {"text": "Presqu'ile", "near": "center", "metres": 280, "bearing": 142},
+   "size": {"width": null, "depth": null, "height": null, "text": null},
+   "made_of": ["marble facings"],
+   "look": "Baroque college chapel",
+   "changes": [],
+   "sure": {"level": "documented", "why": "years of building"},
+   "src": ["s8"]
+  },
+  {
+   "id": "basilica-of-notre-dame-de-fourviere",
+   "name": "Basilica of Notre-Dame de Fourviere",
+   "kind": "church",
+   "years": [1872, 1900],
+   "where": {"text": "Fourviere hill", "near": "center", "metres": 1118, "bearing": 240},
+   "size": {"width": null, "depth": null, "height": null, "text": null},
+   "made_of": null,
+   "look": "large basilica above the city",
+   "changes": [],
+   "sure": {"level": "documented", "why": "years of building"},
+   "src": ["s9"]
+  }
+ ],
+ "open": ["Where was the temple of the early sanctuary of the Three Gauls?", "What happened in the city between the Frankish conquest and the 9th century?"],
+ "sources": {
+  "s1": {"title": "Lyon (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Lyon"},
+  "s2": {"title": "History of Lyon (Wikipedia)", "url": "https://en.wikipedia.org/wiki/History_of_Lyon"},
+  "s3": {"title": "Timeline of Lyon (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Timeline_of_Lyon"},
+  "s5": {"title": "Amphitheatre of the Three Gauls (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Amphitheatre_of_the_Three_Gauls"},
+  "s6": {"title": "Lyon Cathedral (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Lyon_Cathedral"},
+  "s7": {"title": "Temple du Change (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Temple_du_Change"},
+  "s8": {"title": "Chapelle de la Trinité (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Chapelle_de_la_Trinit%C3%A9"},
+  "s9": {"title": "Basilica of Notre-Dame de Fourvière (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Basilica_of_Notre-Dame_de_Fourvi%C3%A8re"},
+  "s10": {"title": "Ancient Theatre of Fourvière (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Ancient_Theatre_of_Fourvi%C3%A8re"},
+  "s11": {"title": "Rulers: Roman Empire", "url": "https://www.wikidata.org/wiki/Q2277"},
+  "s12": {"title": "Rulers: Frankish Kingdom", "url": "https://www.wikidata.org/wiki/Q146246"},
+  "s13": {"title": "Rulers: Kingdom of France", "url": "https://www.wikidata.org/wiki/Q70972"},
+  "s14": {"title": "Rulers: France", "url": "https://www.wikidata.org/wiki/Q5373953"}
+ }
+}

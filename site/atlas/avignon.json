@@ -1,0 +1,475 @@
+{
+ "id": "avignon",
+ "name": "Avignon",
+ "at": [43.95, 4.8075],
+ "years": [-539, 1900],
+ "about": "A town on the Rhone that began as a Greek trading post and became the home of the popes in the 14th century. It stayed papal until the French Revolution.",
+ "eras": [
+  {
+   "years": [-539, -121],
+   "title": "A Greek trading post among Gauls",
+   "state": "Celtic lands",
+   "leaders": null,
+   "known_people": null,
+   "people": {"count": null, "language": null, "religion": null, "food": null, "clothes": null, "work": "Trade as a Greek emporium.", "money": null, "src": ["s2"]},
+   "city": {"look": "A small river port on the Rhone.", "has": ["river port"], "area_km2": null},
+   "standing": [],
+   "events": [{"year": -539, "what": "Phocaeans from Marseille founded a trading post about this year.", "src": ["s2"]}],
+   "src": ["s2"]
+  },
+  {
+   "years": [-120, 471],
+   "title": "A Roman town",
+   "state": "Roman Republic, then Roman Empire",
+   "leaders": [
+    {"name": "Augustus", "title": "Emperor", "years": [-27, 14], "did": null, "src": ["s8"]},
+    {"name": "Tiberius", "title": "Emperor", "years": [14, 37], "did": null, "src": ["s8"]},
+    {"name": "Caligula", "title": "Emperor", "years": [37, 41], "did": null, "src": ["s8"]},
+    {"name": "Claudius", "title": "Emperor", "years": [41, 54], "did": null, "src": ["s8"]},
+    {"name": "Nero", "title": "Emperor", "years": [54, 68], "did": null, "src": ["s8"]},
+    {"name": "Galba", "title": "Emperor", "years": [68, 69], "did": null, "src": ["s8"]},
+    {"name": "Vespasian", "title": "Emperor", "years": [69, 79], "did": null, "src": ["s8"]},
+    {"name": "Titus", "title": "Emperor", "years": [79, 81], "did": null, "src": ["s8"]},
+    {"name": "Domitian", "title": "Emperor", "years": [81, 96], "did": null, "src": ["s8"]},
+    {"name": "Nerva", "title": "Emperor", "years": [96, 98], "did": null, "src": ["s8"]},
+    {"name": "Trajan", "title": "Emperor", "years": [98, 117], "did": null, "src": ["s8"]},
+    {"name": "Hadrian", "title": "Emperor", "years": [117, 138], "did": null, "src": ["s8"]},
+    {"name": "Antoninus Pius", "title": "Emperor", "years": [138, 161], "did": null, "src": ["s8"]},
+    {"name": "Marcus Aurelius", "title": "Emperor", "years": [161, 180], "did": null, "src": ["s8"]},
+    {"name": "Commodus", "title": "Emperor", "years": [180, 192], "did": null, "src": ["s8"]},
+    {"name": "Pertinax", "title": "Emperor", "years": [192, 193], "did": null, "src": ["s8"]},
+    {"name": "Septimius Severus", "title": "Emperor", "years": [193, 211], "did": null, "src": ["s8"]},
+    {"name": "Caracalla", "title": "Emperor", "years": [211, 217], "did": null, "src": ["s8"]},
+    {"name": "Macrinus", "title": "Emperor", "years": [217, 218], "did": null, "src": ["s8"]},
+    {"name": "Elagabalus", "title": "Emperor", "years": [218, 222], "did": null, "src": ["s8"]},
+    {"name": "Severus Alexander", "title": "Emperor", "years": [222, 235], "did": null, "src": ["s8"]},
+    {"name": "Maximinus Thrax", "title": "Emperor", "years": [235, 238], "did": null, "src": ["s8"]},
+    {"name": "Gordian III", "title": "Emperor", "years": [238, 244], "did": null, "src": ["s8"]},
+    {"name": "Philip the Arab", "title": "Emperor", "years": [244, 249], "did": null, "src": ["s8"]},
+    {"name": "Decius", "title": "Emperor", "years": [249, 251], "did": null, "src": ["s8"]},
+    {"name": "Trebonianus Gallus", "title": "Emperor", "years": [251, 253], "did": null, "src": ["s8"]},
+    {"name": "Valerian", "title": "Emperor", "years": [253, 260], "did": null, "src": ["s8"]},
+    {"name": "Gallienus", "title": "Emperor", "years": [260, 268], "did": null, "src": ["s8"]},
+    {"name": "Claudius Gothicus", "title": "Emperor", "years": [268, 270], "did": null, "src": ["s8"]},
+    {"name": "Aurelian", "title": "Emperor", "years": [270, 275], "did": null, "src": ["s8"]},
+    {"name": "Tacitus", "title": "Emperor", "years": [275, 276], "did": null, "src": ["s8"]},
+    {"name": "Probus", "title": "Emperor", "years": [276, 282], "did": null, "src": ["s8"]},
+    {"name": "Carus", "title": "Emperor", "years": [282, 283], "did": null, "src": ["s8"]},
+    {"name": "Numerian", "title": "Emperor", "years": [283, 284], "did": null, "src": ["s8"]},
+    {"name": "Carinus", "title": "Emperor", "years": [284, 285], "did": null, "src": ["s8"]},
+    {"name": "Diocletian", "title": "Emperor", "years": [285, 305], "did": null, "src": ["s8"]},
+    {"name": "Constantius Chlorus", "title": "Emperor", "years": [305, 306], "did": null, "src": ["s8"]},
+    {"name": "Galerius", "title": "Emperor", "years": [306, 311], "did": null, "src": ["s8"]},
+    {"name": "Maxentius", "title": "Emperor", "years": [311, 312], "did": null, "src": ["s8"]},
+    {"name": "Constantine the Great", "title": "Emperor", "years": [312, 337], "did": null, "src": ["s8"]},
+    {"name": "Constantine II", "title": "Emperor", "years": [337, 340], "did": null, "src": ["s8"]},
+    {"name": "Constans", "title": "Emperor", "years": [340, 350], "did": null, "src": ["s8"]},
+    {"name": "Constantius II", "title": "Emperor", "years": [350, 361], "did": null, "src": ["s8"]},
+    {"name": "Julian", "title": "Emperor", "years": [361, 363], "did": null, "src": ["s8"]},
+    {"name": "Jovian", "title": "Emperor", "years": [363, 364], "did": null, "src": ["s8"]},
+    {"name": "Valentinian I", "title": "Emperor", "years": [364, 375], "did": null, "src": ["s8"]},
+    {"name": "Valens", "title": "Emperor", "years": [375, 378], "did": null, "src": ["s8"]},
+    {"name": "Gratian", "title": "Emperor", "years": [378, 383], "did": null, "src": ["s8"]},
+    {"name": "Valentinian II", "title": "Emperor", "years": [383, 392], "did": null, "src": ["s8"]},
+    {"name": "Theodosius I", "title": "Emperor", "years": [392, 395], "did": null, "src": ["s8"]},
+    {"name": "Honorius", "title": "Emperor", "years": [395, 423], "did": null, "src": ["s8"]},
+    {"name": "Valentinian III", "title": "Emperor", "years": [424, 455], "did": null, "src": ["s8"]},
+    {"name": "Avitus", "title": "Emperor", "years": [455, 456], "did": null, "src": ["s8"]},
+    {"name": "Majorian", "title": "Emperor", "years": [457, 461], "did": null, "src": ["s8"]},
+    {"name": "Libius Severus", "title": "Emperor", "years": [461, 465], "did": null, "src": ["s8"]},
+    {"name": "Anthemius", "title": "Emperor", "years": [467, 472], "did": null, "src": ["s8"]}
+   ],
+   "known_people": [
+    {"name": "Hadrian", "title": "Roman emperor", "years": null, "did": "Visited the town.", "src": ["s2"]},
+    {"name": "Nectarius of Avignon", "title": "church leader", "years": null, "did": "Attended the Council of Orange in 441.", "src": ["s2"]}
+   ],
+   "people": {
+    "count": null,
+    "language": null,
+    "religion": "A Christian community existed by the 3rd century.",
+    "food": null,
+    "clothes": null,
+    "work": null,
+    "money": null,
+    "src": ["s2"]
+   },
+   "city": {"look": "A town of Gallia Narbonensis with a small Christian community outside its walls by the 3rd century.", "has": ["walls"], "area_km2": null},
+   "standing": [],
+   "events": [
+    {"year": -49, "what": "Avignon became a city of Roman law.", "src": ["s2"]},
+    {"year": -43, "what": "It was given the status of a Roman colony.", "src": ["s2"]},
+    {"year": 121, "what": "The emperor Hadrian visited during his stay in the province of 121-122.", "src": ["s2"]},
+    {"year": 441, "what": "Nectarius of Avignon took part in the Council of Orange.", "src": ["s2"]}
+   ],
+   "src": ["s2"]
+  },
+  {
+   "years": [472, 1032],
+   "title": "Franks, Saracens and counts of Provence",
+   "state": "Changing Frankish, Provencal and Burgundian rule",
+   "leaders": null,
+   "known_people": [
+    {"name": "Saint Agricol", "title": "bishop", "years": null, "did": "Bishop in the later 7th century and patron saint of the town.", "src": ["s2"]},
+    {"name": "Gregory of Tours", "title": "historian", "years": null, "did": "Wrote of the town's senators and judges.", "src": ["s2"]},
+    {"name": "Bermond", "title": "viscount", "years": null, "did": "Appointed Viscount of Avignon in 976.", "src": ["s2"]},
+    {"name": "Bishop Garnier", "title": "bishop", "years": null, "did": "Formed the cathedral canons into a chapter in 980.", "src": ["s2"]}
+   ],
+   "people": {
+    "count": null,
+    "language": null,
+    "religion": "Christian; Saracens held the town for a time in the 8th century.",
+    "food": "Wheat was sent in after the sack of 472.",
+    "clothes": null,
+    "work": null,
+    "money": null,
+    "src": ["s2", "s3"]
+   },
+   "city": {"look": "A walled river town with a cathedral chapter and churches, several times besieged.", "has": ["walls", "church"], "area_km2": null},
+   "standing": ["saint-ruf"],
+   "events": [
+    {"year": 472, "what": "The Burgundians sacked the town and wheat was sent from Lyon.", "src": ["s2"]},
+    {"year": 500, "what": "Clovis I besieged the town and gave up the siege.", "src": ["s3"]},
+    {"year": 536, "what": "Avignon was ceded to the Merovingian Franks.", "src": ["s2"]},
+    {"year": 737, "what": "Charles Martel's Franks took and destroyed the town.", "src": ["s2"]},
+    {"year": 890, "what": "Part of the old bridge was restored.", "src": ["s2"]}
+   ],
+   "src": ["s2", "s3"]
+  },
+  {
+   "years": [1033, 1250],
+   "title": "Imperial town with its own commune",
+   "state": "Holy Roman Empire in name; self-governing commune",
+   "leaders": null,
+   "known_people": [
+    {
+     "name": "Nicholas Breakspear",
+     "title": "abbot, later Pope Adrian IV",
+     "years": null,
+     "did": "English monk elected abbot of Saint-Ruf before becoming pope.",
+     "src": ["s6"]
+    },
+    {"name": "Bertran Folcon d'Avignon", "title": "troubadour", "years": null, "did": "Provencal nobleman and poet of the early 13th century.", "src": ["s1"]}
+   ],
+   "people": {
+    "count": null,
+    "language": "Occitan of the Provencal kind.",
+    "religion": "Christian.",
+    "food": null,
+    "clothes": null,
+    "work": null,
+    "money": null,
+    "src": ["s2", "s3", "s6"]
+   },
+   "city": {"look": "A walled town with a long stone bridge and a Romanesque cathedral.", "has": ["walls", "bridge", "cathedral", "abbey"], "area_km2": null},
+   "standing": ["saint-benezet", "cathedral", "saint-ruf"],
+   "events": [
+    {"year": 1096, "what": "Arbert, abbot of Saint-Ruf, was elected bishop of Avignon.", "src": ["s6"]},
+    {"year": 1129, "what": "The commune, a time of self-government, began about this year.", "src": ["s3"]},
+    {"year": 1185, "what": "The Saint-Benezet bridge over the Rhone was completed by the traditional date.", "src": ["s3"]},
+    {"year": 1226, "what": "Louis VIII took the town after a three-month siege; the bridge was wrecked.", "src": ["s3"]},
+    {"year": 1249, "what": "The city again declared itself a republic.", "src": ["s2"]}
+   ],
+   "src": ["s2", "s3", "s6"]
+  },
+  {
+   "years": [1251, 1308],
+   "title": "Angevin lords",
+   "state": "Counts of Toulouse, Poitiers and Provence",
+   "leaders": [{"name": "Charles II of Naples", "title": "lord of the city", "years": null, "did": "Became sole lord in 1290.", "src": ["s3"]}],
+   "known_people": null,
+   "people": {
+    "count": null,
+    "language": "Occitan of the Provencal kind.",
+    "religion": "Christian.",
+    "food": null,
+    "clothes": null,
+    "work": null,
+    "money": null,
+    "src": ["s2", "s3"]
+   },
+   "city": {"look": "A town of modest importance with a new university.", "has": ["walls", "bridge", "cathedral", "university"], "area_km2": null},
+   "standing": ["saint-benezet", "cathedral", "saint-ruf"],
+   "events": [
+    {"year": 1251, "what": "The commune ended and Alphonse of Poitiers and Charles of Anjou took control.", "src": ["s3"]},
+    {"year": 1290, "what": "Charles II of Naples became the sole lord of the city.", "src": ["s3"]},
+    {"year": 1303, "what": "Pope Boniface VIII founded the university.", "src": ["s2"]}
+   ],
+   "src": ["s2", "s3"]
+  },
+  {
+   "years": [1309, 1377],
+   "title": "Seat of the popes",
+   "state": "Papacy, with the town bought in 1348",
+   "leaders": [
+    {"name": "Clement V", "title": "Pope", "years": [1305, 1314], "did": "Moved the court to Avignon in 1309.", "src": ["s2"]},
+    {"name": "Clement VI", "title": "Pope", "years": null, "did": "Bought the town in 1348.", "src": ["s2"]},
+    {"name": "Innocent VI", "title": "Pope", "years": null, "did": "Endowed the city walls.", "src": ["s2"]},
+    {"name": "Urban V", "title": "Pope", "years": [1362, 1370], "did": "Went to Rome in 1367 and returned in 1370.", "src": ["s2"]},
+    {"name": "Gregory XI", "title": "Pope", "years": [1370, 1378], "did": "Left Avignon for Rome.", "src": ["s2"]}
+   ],
+   "known_people": [
+    {"name": "Joanna I of Naples", "title": "queen and countess of Provence", "years": null, "did": "Sold the town to the pope.", "src": ["s2"]},
+    {"name": "Pope John XXII", "title": "pope", "years": null, "did": "Began the palace in 1316; his tomb is in the cathedral.", "src": ["s1"]},
+    {"name": "Benedict XII", "title": "pope", "years": null, "did": "Elected at Avignon in 1334; the palace rose under him.", "src": ["s3"]}
+   ],
+   "people": {
+    "count": null,
+    "language": "Occitan of the Provencal kind.",
+    "religion": "Catholic; seat of the papacy.",
+    "food": "Grain and wine from Provence, the south and the Lyon country.",
+    "clothes": null,
+    "work": "Traders supplying the papal court and visitors; law studies.",
+    "money": "Florins.",
+    "src": ["s2", "s3"]
+   },
+   "city": {
+    "look": "A fast-growing court city with the huge Gothic palace, many churches and new ramparts with towers.",
+    "has": ["walls", "palace", "cathedral", "university", "library", "markets"],
+    "area_km2": null
+   },
+   "standing": ["papal-palace", "city-walls", "saint-benezet", "cathedral", "saint-ruf", "saint-didier"],
+   "events": [
+    {"year": 1309, "what": "Pope Clement V moved his court to Avignon.", "src": ["s2"]},
+    {"year": 1335, "what": "Building of the papal palace went forward under Benedict XII.", "src": ["s3"]},
+    {"year": 1348, "what": "Clement VI bought the town from Joanna I for 80,000 florins; the Black Death struck.", "src": ["s2"]},
+    {"year": 1376, "what": "Gregory XI left for Rome.", "src": ["s3"]}
+   ],
+   "src": ["s2", "s3"]
+  },
+  {
+   "years": [1378, 1481],
+   "title": "Schism and antipopes",
+   "state": "Papal territory",
+   "leaders": null,
+   "known_people": [
+    {"name": "Benedict XIII", "title": "antipope", "years": null, "did": "Held his court here until he escaped in 1408.", "src": ["s3"]},
+    {"name": "Abraham Farissol", "title": "Jewish geographer and scribe", "years": [1451, 1525], "did": "Listed among the notable people of Avignon.", "src": ["s1"]},
+    {"name": "Louis XI", "title": "king of France", "years": null, "did": "Occupied the city in 1476 and in 1479 ordered a bridge repaired.", "src": ["s2"]}
+   ],
+   "people": {"count": null, "language": "Occitan of the Provencal kind.", "religion": "Catholic.", "food": null, "clothes": null, "work": null, "money": null, "src": ["s2", "s3"]},
+   "city": {"look": "A walled papal city around the palace.", "has": ["walls", "palace", "cathedral", "university"], "area_km2": null},
+   "standing": ["papal-palace", "city-walls", "saint-benezet", "cathedral", "saint-ruf", "saint-didier"],
+   "events": [
+    {"year": 1378, "what": "The Western Schism began with Clement VII in Avignon.", "src": ["s3"]},
+    {"year": 1408, "what": "Benedict XIII escaped from Avignon.", "src": ["s3"]},
+    {"year": 1475, "what": "The diocese became an archdiocese.", "src": ["s3"]},
+    {"year": 1476, "what": "Louis XI sent troops to occupy the city.", "src": ["s2"]}
+   ],
+   "src": ["s2", "s3"]
+  },
+  {
+   "years": [1482, 1790],
+   "title": "A papal enclave inside France",
+   "state": "Papal States",
+   "leaders": null,
+   "known_people": [
+    {"name": "Andre Alciat", "title": "Italian legal scholar", "years": null, "did": "Taught at the university from 1517.", "src": ["s3"]},
+    {"name": "Francois Morenas", "title": "newspaper founder", "years": null, "did": "Started the Courrier d'Avignon.", "src": ["s2"]},
+    {"name": "Jean Althen", "title": "grower from Persia", "years": null, "did": "Brought in the growing of madder in 1765.", "src": ["s1"]},
+    {"name": "Claude-Joseph Vernet", "title": "painter", "years": [1714, 1789], "did": "Painter of night landscapes linked with the city.", "src": ["s1"]},
+    {"name": "Jean-Pierre Franque", "title": "architect", "years": null, "did": "Designed a new gatehouse in the walls.", "src": ["s5"]},
+    {"name": "Cardinal Richelieu", "title": "French minister", "years": null, "did": "Spent time in exile here in 1618.", "src": ["s2"]}
+   ],
+   "people": {
+    "count": null,
+    "language": "Occitan of the Provencal kind.",
+    "religion": "Catholic; defended against the Huguenots.",
+    "food": null,
+    "clothes": "A local cloth trade used madder dye.",
+    "work": "Mulberry growing, orchards, and from 1765 madder for the cloth trade.",
+    "money": null,
+    "src": ["s1", "s2", "s3"]
+   },
+   "city": {
+    "look": "Ramparts with seven gates, narrow winding streets, and mulberry plantations and orchards outside.",
+    "has": ["walls", "palace", "university", "mint", "newspaper"],
+    "area_km2": null
+   },
+   "standing": ["papal-palace", "city-walls", "saint-benezet", "cathedral", "saint-ruf", "saint-didier"],
+   "events": [
+    {"year": 1517, "what": "The scholars Sannazar de Ripa and Andre Alciat arrived to teach at the university.", "src": ["s3"]},
+    {"year": 1564, "what": "A Jesuit college was set up.", "src": ["s3"]},
+    {"year": 1669, "what": "The Saint-Benezet bridge was abandoned.", "src": ["s3"]},
+    {"year": 1733, "what": "Francois Morenas founded the newspaper Courrier d'Avignon.", "src": ["s2"]},
+    {"year": 1755, "what": "A severe flood put most of the town under water.", "src": ["s3"]}
+   ],
+   "src": ["s1", "s2", "s3"]
+  },
+  {
+   "years": [1791, 1900],
+   "title": "Part of France",
+   "state": "France",
+   "leaders": [
+    {"name": "Louis XVI of France", "title": "King", "years": [1774, 1792], "did": null, "src": ["s9"]},
+    {"name": "Napoleon", "title": "Emperor", "years": [1804, 1814], "did": null, "src": ["s10"]},
+    {"name": "Louis XVIII of France", "title": "King", "years": [1814, 1824], "did": null, "src": ["s10"]},
+    {"name": "Charles X of France", "title": "King", "years": [1824, 1830], "did": null, "src": ["s10"]},
+    {"name": "Louis-Philippe I", "title": "King", "years": [1830, 1848], "did": null, "src": ["s10"]},
+    {"name": "Napoleon III", "title": "President", "years": [1848, 1852], "did": null, "src": ["s10"]},
+    {"name": "Napoleon III", "title": "Emperor", "years": [1852, 1870], "did": null, "src": ["s10"]},
+    {"name": "Louis Jules Trochu", "title": "President", "years": [1870, 1871], "did": null, "src": ["s10"]},
+    {"name": "Adolphe Thiers", "title": "President", "years": [1871, 1873], "did": null, "src": ["s10"]},
+    {"name": "Patrice de MacMahon", "title": "President", "years": [1873, 1879], "did": null, "src": ["s10"]},
+    {"name": "Jules Grévy", "title": "President", "years": [1879, 1887], "did": null, "src": ["s10"]},
+    {"name": "Sadi Carnot", "title": "President", "years": [1887, 1894], "did": null, "src": ["s10"]},
+    {"name": "Jean Casimir-Perier", "title": "President", "years": [1894, 1895], "did": null, "src": ["s10"]},
+    {"name": "Félix Faure", "title": "President", "years": [1895, 1899], "did": null, "src": ["s10"]},
+    {"name": "Émile Loubet", "title": "President", "years": [1899, 1900], "did": null, "src": ["s10"]}
+   ],
+   "known_people": [
+    {"name": "Esprit Calvet", "title": "physician and collector", "years": null, "did": "Left his collections to the town in 1810.", "src": ["s1"]},
+    {"name": "Eugene Viollet-le-Duc", "title": "architect", "years": null, "did": "Directed the restoration of the walls.", "src": ["s1"]},
+    {"name": "John Stuart Mill", "title": "English philosopher", "years": [1806, 1873], "did": "Died in Avignon and is buried in its cemetery.", "src": ["s1"]},
+    {"name": "Dorothea von Rodde-Schlozer", "title": "artist and scholar", "years": [1770, 1825], "did": "German scholar who died in Avignon.", "src": ["s1"]},
+    {"name": "Augustin Deloye", "title": "museum curator", "years": null, "did": "Ran the Calvet Museum from 1852 to 1890.", "src": ["s7"]}
+   ],
+   "people": {
+    "count": [{"min": 21412, "max": 21412, "year": 1800}],
+    "language": "Occitan of the Provencal kind.",
+    "religion": "Catholic, with a synagogue built in the 19th century.",
+    "food": null,
+    "clothes": null,
+    "work": "The madder-based cloth trade continued.",
+    "money": null,
+    "src": ["s2", "s3", "s1", "s7"]
+   },
+   "city": {
+    "look": "Medieval ramparts around old streets, with a new city hall, theatre, railway station and suspension bridge.",
+    "has": ["walls", "city hall", "theatre", "museum", "railway station", "bridge"],
+    "area_km2": null
+   },
+   "standing": ["papal-palace", "city-walls", "saint-benezet", "cathedral", "saint-ruf", "saint-didier", "hotel-de-ville", "calvet-museum"],
+   "events": [
+    {"year": 1791, "what": "The French Assembly voted to annex Avignon after a referendum.", "src": ["s2"]},
+    {"year": 1793, "what": "Avignon became capital of the new department of Vaucluse.", "src": ["s2"]},
+    {"year": 1815, "what": "Guillaume Brune was assassinated in the town.", "src": ["s3"]},
+    {"year": 1856, "what": "A flood struck and part of the walls collapsed.", "src": ["s3"]},
+    {"year": 1860, "what": "The central railway station was built.", "src": ["s2"]}
+   ],
+   "src": ["s2", "s3", "s1", "s7"]
+  }
+ ],
+ "places": [
+  {
+   "id": "papal-palace",
+   "name": "Palais des Papes",
+   "kind": "palace",
+   "years": [1335, 1900],
+   "where": {"text": "On a rock spur by the cathedral.", "near": null, "metres": null, "bearing": null},
+   "size": {"width": null, "depth": null, "height": null, "text": "Walls 5.2 to 5.5 m thick."},
+   "made_of": ["stone"],
+   "look": "A vast Gothic fortress palace.",
+   "changes": [],
+   "sure": {"level": "documented", "why": "Dates and wall thickness stated."},
+   "src": ["s2"]
+  },
+  {
+   "id": "city-walls",
+   "name": "Walls of Avignon",
+   "kind": "wall",
+   "years": [1355, 1900],
+   "where": {"text": "Around the old city.", "near": "center", "metres": 217, "bearing": 193},
+   "size": {"width": null, "depth": null, "height": null, "text": "About 4.8 km long with 39 towers."},
+   "made_of": null,
+   "look": "Battlemented ramparts with 39 towers and several gates.",
+   "changes": [{"year": 1479, "what": "Repairs began that reduced the gates to seven.", "src": ["s3"]}, {"year": 1856, "what": "Part collapsed in a flood.", "src": ["s3"]}],
+   "sure": {"level": "documented", "why": "Stated on the history page."},
+   "src": ["s2"]
+  },
+  {
+   "id": "saint-benezet",
+   "name": "Pont Saint-Benezet",
+   "kind": "bridge",
+   "years": [1185, 1900],
+   "where": {"text": "Across the Rhone.", "near": null, "metres": null, "bearing": null},
+   "size": {"width": 900, "depth": null, "height": null, "text": "About 900 m long when built."},
+   "made_of": null,
+   "look": "A long many-arched bridge, later broken.",
+   "changes": [{"year": 1226, "what": "Destroyed in the siege by Louis VIII.", "src": ["s1"]}, {"year": 1669, "what": "Abandoned.", "src": ["s3"]}],
+   "sure": {"level": "documented", "why": "Traditional completion date."},
+   "src": ["s3", "s1"]
+  },
+  {
+   "id": "cathedral",
+   "name": "Notre-Dame des Doms",
+   "kind": "cathedral",
+   "years": [1150, 1900],
+   "where": {"text": "Beside the papal palace.", "near": "center", "metres": 189, "bearing": 0},
+   "size": {"width": null, "depth": null, "height": null, "text": null},
+   "made_of": null,
+   "look": "A Romanesque cathedral with a bell tower.",
+   "changes": [{"year": 1425, "what": "Collapsed bell tower rebuilt.", "src": ["s4"]}, {"year": 1859, "what": "Gilded statue of the Virgin set on the tower.", "src": ["s4"]}],
+   "sure": {"level": "estimated", "why": "Built mainly in the second half of the 12th century; 1150 is an estimate."},
+   "src": ["s4"]
+  },
+  {
+   "id": "saint-ruf",
+   "name": "Abbey of Saint-Ruf",
+   "kind": "abbey",
+   "years": [917, 1796],
+   "where": {"text": "Outside the walls.", "near": "center", "metres": 1961, "bearing": 167},
+   "size": {"width": null, "depth": null, "height": null, "text": null},
+   "made_of": null,
+   "look": "An old abbey of canons, crenellated in the 14th century.",
+   "changes": [{"year": 1628, "what": "Renovated after war damage.", "src": ["s6"]}],
+   "sure": {"level": "documented", "why": "First record 917; sold off 1796."},
+   "src": ["s6"]
+  },
+  {
+   "id": "saint-didier",
+   "name": "Church of Saint-Didier",
+   "kind": "church",
+   "years": [1350, 1900],
+   "where": {"text": "In the old city.", "near": null, "metres": null, "bearing": null},
+   "size": {"width": null, "depth": null, "height": null, "text": null},
+   "made_of": null,
+   "look": "A Gothic church.",
+   "changes": [],
+   "sure": {"level": "partly", "why": "Dated only to the 14th century."},
+   "src": ["s1"]
+  },
+  {
+   "id": "hotel-de-ville",
+   "name": "Hotel de Ville",
+   "kind": "city hall",
+   "years": [1856, 1900],
+   "where": {"text": "At the Place de l'Horloge.", "near": null, "metres": null, "bearing": null},
+   "size": {"width": null, "depth": null, "height": null, "text": null},
+   "made_of": null,
+   "look": "A city hall keeping a 14th century clock tower.",
+   "changes": [],
+   "sure": {"level": "documented", "why": "Completion date stated."},
+   "src": ["s3"]
+  },
+  {
+   "id": "calvet-museum",
+   "name": "Calvet Museum",
+   "kind": "museum",
+   "years": [1833, 1900],
+   "where": {"text": "In the Hotel de Villeneuve-Martignan.", "near": "center", "metres": 432, "bearing": 222},
+   "size": {"width": null, "depth": null, "height": null, "text": null},
+   "made_of": null,
+   "look": "A town mansion turned museum.",
+   "changes": [],
+   "sure": {"level": "documented", "why": "Acquisition date stated."},
+   "src": ["s7"]
+  }
+ ],
+ "open": [
+  "How many people lived in Avignon under the popes?",
+  "What did ordinary townspeople wear and eat?",
+  "Who governed the town between the bishops and the legates in each period?"
+ ],
+ "sources": {
+  "s1": {"title": "Avignon (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Avignon"},
+  "s2": {"title": "History of Avignon (Wikipedia)", "url": "https://en.wikipedia.org/wiki/History_of_Avignon"},
+  "s3": {"title": "Timeline of Avignon (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Timeline_of_Avignon"},
+  "s4": {"title": "Avignon Cathedral (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Avignon_Cathedral"},
+  "s5": {"title": "Walls of Avignon (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Walls_of_Avignon"},
+  "s6": {"title": "Abbey of Saint-Ruf, Avignon (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Abbey_of_Saint-Ruf,_Avignon"},
+  "s7": {"title": "Calvet Museum (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Calvet_Museum"},
+  "s8": {"title": "Rulers: Roman Empire", "url": "https://www.wikidata.org/wiki/Q2277"},
+  "s9": {"title": "Rulers: Kingdom of France", "url": "https://www.wikidata.org/wiki/Q70972"},
+  "s10": {"title": "Rulers: France", "url": "https://www.wikidata.org/wiki/Q5373953"}
+ }
+}

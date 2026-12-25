@@ -1,0 +1,580 @@
+{
+ "id": "machu-picchu",
+ "name": "Machu Picchu",
+ "at": [-13.16, -72.55],
+ "years": [1400, 1900],
+ "scene": "machupicchu",
+ "about": "This city already stands in the time machine in 3D, with 13 named landmarks. A forest-covered summit above the Urubamba River, before the city was built. Years of abandonment: most people left after the Spanish arrived. Ruins under the forest, known only to local people.",
+ "eras": [
+  {
+   "years": [1400, 1419],
+   "title": "A forest-covered summit above the Urubamba River, before the city was built",
+   "state": "Inca state in Cusco",
+   "leaders": [
+    {"name": "Yahuar Huacac", "title": "Inca king in Cusco", "years": [1400, 1410], "did": null, "src": ["s5"]},
+    {"name": "Viracocha Inca", "title": "Inca king in Cusco", "years": [1410, 1438], "did": null, "src": ["s5"]}
+   ],
+   "people": {
+    "count": [{"min": 0, "max": 0, "year": 1419}],
+    "language": null,
+    "religion": null,
+    "food": "potatoes and other tubers, maize, guinea pig and llama meat, chili, and chicha to drink",
+    "clothes": "men wear the unku, a tunic, women a long dress, of llama and alpaca wool",
+    "work": null,
+    "money": null,
+    "src": ["s15", "s16"],
+    "wider": ["clothes", "food"]
+   },
+   "city": {"look": null, "has": null, "area_km2": null},
+   "standing": [],
+   "known_people": [{"name": "Pachacuti", "title": "Inca emperor", "years": [1403, 1471], "did": "the estate is thought to be his", "src": ["s14"]}],
+   "events": [{"year": 1410, "what": "Viracocha became the Inca king in nearby Cusco", "src": ["s5"], "about": true}],
+   "src": ["s1", "s5"]
+  },
+  {
+   "years": [1420, 1449],
+   "title": "A great building site: the summit is leveled, and terraces and temples are built",
+   "state": "Inca state in Cusco; Inca Empire",
+   "leaders": [
+    {"name": "Viracocha Inca", "title": "Inca king in Cusco", "years": [1410, 1438], "did": null, "src": ["s5"]},
+    {"name": "Pachacuti Inca Yupanqui", "title": "Inca emperor", "years": [1438, 1471], "did": null, "src": ["s5"]}
+   ],
+   "people": {
+    "count": null,
+    "language": "Quechua",
+    "religion": "Worship of the sun god Inti and reverence for the mountains",
+    "food": "Corn, potatoes and legumes",
+    "clothes": "men wear the unku, a tunic, women a long dress, of llama and alpaca wool",
+    "work": "Building walls and terraces, and cutting granite",
+    "money": null,
+    "src": ["s2", "s15"],
+    "wider": ["clothes"]
+   },
+   "city": {"look": "A great building site: the summit is leveled, and terraces and temples are built", "has": ["temples", "platforms"], "area_km2": null},
+   "standing": [
+    "agricultural-terraces",
+    "guardhouse",
+    "city-gate",
+    "quarry-and-upper-houses",
+    "temple-of-the-sun-the-tower",
+    "the-inca-s-house-and-the-stairway-of-fountains",
+    "main-temple",
+    "temple-of-the-three-windows",
+    "intihuatana",
+    "main-plaza",
+    "sacred-rock",
+    "temple-of-the-condor",
+    "eastern-district"
+   ],
+   "known_people": [{"name": "Pachacuti", "title": "Inca emperor", "years": [1403, 1471], "did": "the estate is thought to be his", "src": ["s14"]}],
+   "events": [
+    {
+     "year": 1420,
+     "what": "People began living and building on the ridge, according to radiocarbon dating of the bones of those buried there",
+     "src": ["s1"],
+     "about": true
+    },
+    {"year": 1438, "what": "Pachacuti came to power in Cusco. The estate of Machu Picchu is attributed to him", "src": ["s5"]}
+   ],
+   "src": null
+  },
+  {
+   "years": [1450, 1531],
+   "title": "An estate of the Inca kings among mountains and clouds",
+   "state": "Inca Empire",
+   "leaders": [
+    {"name": "Pachacuti Inca Yupanqui", "title": "Inca emperor", "years": [1438, 1471], "did": null, "src": ["s5"]},
+    {"name": "Topa Inca Yupanqui", "title": "Inca emperor", "years": [1471, 1493], "did": null, "src": ["s5"]},
+    {"name": "Huayna Capac", "title": "Inca emperor", "years": [1493, 1525], "did": null, "src": ["s5"]},
+    {"name": "Huascar", "title": "Inca emperor", "years": [1525, 1532], "did": null, "src": ["s5"]}
+   ],
+   "people": {
+    "count": [{"min": 300, "max": 1000, "year": 1450}, {"min": 300, "max": 1000, "year": 1500}, {"min": 300, "max": 750, "year": 1530}],
+    "language": "Quechua",
+    "religion": "Worship of the sun god Inti and reverence for the mountains",
+    "food": "Corn, potatoes, legumes, fish and llama meat",
+    "clothes": "men wear the unku, a tunic, women a long dress, of llama and alpaca wool",
+    "work": "Service on the king's estate, farming and crafts",
+    "money": null,
+    "src": ["s2", "s15"],
+    "wider": ["clothes"]
+   },
+   "city": {"look": "An estate of the Inca kings among mountains and clouds", "has": null, "area_km2": null},
+   "standing": [
+    "agricultural-terraces",
+    "guardhouse",
+    "city-gate",
+    "quarry-and-upper-houses",
+    "temple-of-the-sun-the-tower",
+    "the-inca-s-house-and-the-stairway-of-fountains",
+    "main-temple",
+    "temple-of-the-three-windows",
+    "intihuatana",
+    "main-plaza",
+    "sacred-rock",
+    "temple-of-the-condor",
+    "eastern-district"
+   ],
+   "known_people": [{"name": "Pachacuti", "title": "Inca emperor", "years": [1403, 1471], "did": "the estate is thought to be his", "src": ["s14"]}],
+   "events": [
+    {"year": 1450, "what": "Most of the city was complete: temples, terraces and houses on the mountain ridge", "src": ["s4"], "about": true},
+    {"year": 1460, "what": "A water channel feeds 16 fountains in a row beside a long stairway", "src": ["s9"], "about": true},
+    {"year": 1471, "what": "Topa Inca succeeded his father Pachacuti", "src": ["s5"]},
+    {"year": 1493, "what": "Huayna Capac took over rule of the empire", "src": ["s5"]},
+    {"year": 1500, "what": "Rainfall increased, averaging about 2090 mm a year between 1500 and 1540", "src": ["s3"], "about": true},
+    {"year": 1525, "what": "Huayna Capac died of smallpox, and the empire was split between his two sons", "src": ["s5"]},
+    {"year": 1529, "what": "War began between Huascar and Atahualpa", "src": ["s5"]}
+   ],
+   "src": null
+  },
+  {
+   "years": [1532, 1544],
+   "title": "Years of abandonment: most people left after the Spanish arrived",
+   "state": "Inca Empire; Spanish Empire (the Spanish did not reach the city)",
+   "leaders": [
+    {"name": "Huascar", "title": "Inca emperor", "years": [1525, 1532], "did": null, "src": ["s5"]},
+    {"name": "Atahualpa", "title": "Inca emperor", "years": [1532, 1533], "did": null, "src": ["s5"]},
+    {"name": "Charles I", "title": "King of Spain", "years": [1533, 1556], "did": null, "src": ["s6"]},
+    {"name": "Manco Inca", "title": "Inca of independent Vilcabamba", "years": [1535, 1544], "did": null, "src": ["s5"]},
+    {"name": "Sayri Tupac", "title": "Inca of independent Vilcabamba", "years": [1544, 1558], "did": null, "src": ["s5"]}
+   ],
+   "people": {
+    "count": null,
+    "language": "Quechua",
+    "religion": "Worship of the sun god Inti and reverence for the mountains",
+    "food": "Corn, potatoes, legumes, fish and llama meat",
+    "clothes": "men wear the unku, a tunic, women a long dress, of llama and alpaca wool",
+    "work": "Service on the king's estate, farming and crafts",
+    "money": null,
+    "src": ["s2", "s15"],
+    "wider": ["clothes"]
+   },
+   "city": {"look": "Years of abandonment: most people left after the Spanish arrived", "has": null, "area_km2": null},
+   "standing": [
+    "agricultural-terraces",
+    "guardhouse",
+    "city-gate",
+    "quarry-and-upper-houses",
+    "temple-of-the-sun-the-tower",
+    "the-inca-s-house-and-the-stairway-of-fountains",
+    "main-temple",
+    "temple-of-the-three-windows",
+    "intihuatana",
+    "main-plaza",
+    "sacred-rock",
+    "temple-of-the-condor",
+    "eastern-district"
+   ],
+   "known_people": null,
+   "events": [
+    {"year": 1532, "what": "Pizarro arrived in Peru. The city's known occupation, as dated, ends around this time", "src": ["s1"], "about": true},
+    {"year": 1533, "what": "Atahualpa was executed and the Spanish entered Cusco", "src": ["s5"]},
+    {"year": 1536, "what": "Manco Inca besieged Cusco, then withdrew to the mountains", "src": ["s5"]},
+    {"year": 1539, "what": "Manco Inca founded the refuge of Vilcabamba in the forest", "src": ["s5"]},
+    {"year": 1540, "what": "The city was almost abandoned, though a few people may have remained", "src": ["s3"], "about": true},
+    {"year": 1544, "what": "Manco Inca was killed and the Viceroyalty of Peru was established", "src": ["s5"]}
+   ],
+   "src": null
+  },
+  {
+   "years": [1545, 1639],
+   "title": "An empty city whose roofs have fallen",
+   "state": "Spanish Empire (the Spanish did not reach the city)",
+   "leaders": [
+    {"name": "Charles I", "title": "King of Spain", "years": [1533, 1556], "did": null, "src": ["s6"]},
+    {"name": "Philip II", "title": "King of Spain", "years": [1556, 1598], "did": null, "src": ["s6"]},
+    {"name": "Philip III", "title": "King of Spain", "years": [1598, 1621], "did": null, "src": ["s6"]},
+    {"name": "Philip IV", "title": "King of Spain", "years": [1621, 1665], "did": null, "src": ["s6"]},
+    {"name": "Sayri Tupac", "title": "Inca of independent Vilcabamba", "years": [1544, 1558], "did": null, "src": ["s5"]},
+    {"name": "Titu Cusi Yupanqui", "title": "Inca of independent Vilcabamba", "years": [1558, 1571], "did": null, "src": ["s5"]},
+    {"name": "Tupac Amaru", "title": "Inca of independent Vilcabamba", "years": [1571, 1572], "did": null, "src": ["s5"]}
+   ],
+   "people": {
+    "count": [{"min": 0, "max": 0, "year": 1575}],
+    "language": null,
+    "religion": null,
+    "food": null,
+    "clothes": null,
+    "work": "The city is empty. In the valley there are fields of corn and coca",
+    "money": null,
+    "src": ["s8"]
+   },
+   "city": {"look": "An empty city whose roofs have fallen", "has": null, "area_km2": null},
+   "standing": [
+    "agricultural-terraces",
+    "guardhouse",
+    "city-gate",
+    "quarry-and-upper-houses",
+    "temple-of-the-sun-the-tower",
+    "the-inca-s-house-and-the-stairway-of-fountains",
+    "main-temple",
+    "temple-of-the-three-windows",
+    "intihuatana",
+    "main-plaza",
+    "sacred-rock",
+    "temple-of-the-condor",
+    "eastern-district"
+   ],
+   "known_people": null,
+   "events": [
+    {"year": 1568, "what": "A document of the Augustinian friars in Cusco mentioned the chiefs of Picchu and lands the Incas had farmed in the valley", "src": ["s8"]},
+    {"year": 1572, "what": "Vilcabamba fell and Tupac Amaru, the last Inca ruler, was killed. No residents of the city are known after this date", "src": ["s5"]},
+    {"year": 1590, "what": "Spanish writings mentioned that local people thought of returning to a site they called Huayna Picchu", "src": ["s10"], "about": true}
+   ],
+   "src": null
+  },
+  {
+   "years": [1640, 1900],
+   "title": "Ruins under the forest, known only to local people",
+   "state": "Spanish Empire (the Spanish did not reach the city); Republic of Peru",
+   "leaders": [
+    {"name": "Philip IV", "title": "King of Spain", "years": [1621, 1665], "did": null, "src": ["s6"]},
+    {"name": "Charles II", "title": "King of Spain", "years": [1665, 1700], "did": null, "src": ["s6"]},
+    {"name": "Philip V", "title": "King of Spain", "years": [1700, 1746], "did": null, "src": ["s6"]},
+    {"name": "Ferdinand VI", "title": "King of Spain", "years": [1746, 1759], "did": null, "src": ["s6"]},
+    {"name": "Charles III", "title": "King of Spain", "years": [1759, 1788], "did": null, "src": ["s6"]},
+    {"name": "Charles IV", "title": "King of Spain", "years": [1788, 1808], "did": null, "src": ["s6"]},
+    {"name": "Joseph Bonaparte and Ferdinand VII", "title": "King of Spain", "years": [1808, 1813], "did": null, "src": ["s6"]},
+    {"name": "Ferdinand VII", "title": "King of Spain", "years": [1813, 1821], "did": null, "src": ["s6"]},
+    {"name": "José de San Martín", "title": "Protector of Peru", "years": [1821, 1822], "did": null, "src": ["s7"]},
+    {"name": "José de La Mar", "title": "President of the Supreme Junta", "years": [1822, 1823], "did": null, "src": ["s7"]},
+    {"name": "José Bernardo de Tagle", "title": "President", "years": [1823, 1824], "did": null, "src": ["s7"]},
+    {"name": "Simón Bolívar", "title": "Dictator", "years": [1824, 1827], "did": null, "src": ["s7"]},
+    {"name": "José de La Mar", "title": "President", "years": [1827, 1829], "did": null, "src": ["s7"]},
+    {"name": "Agustín Gamarra", "title": "President", "years": [1829, 1833], "did": null, "src": ["s7"]},
+    {"name": "Luis José de Orbegoso", "title": "President", "years": [1833, 1835], "did": null, "src": ["s7"]},
+    {"name": "Felipe Salaverry", "title": "Supreme Chief", "years": [1835, 1836], "did": null, "src": ["s7"]},
+    {"name": "Andrés de Santa Cruz", "title": "Protector of the Peru-Bolivian Confederation", "years": [1836, 1839], "did": null, "src": ["s7"]},
+    {"name": "Agustín Gamarra", "title": "President", "years": [1839, 1841], "did": null, "src": ["s7"]},
+    {"name": "Manuel Menéndez", "title": "Provisional president", "years": [1841, 1842], "did": null, "src": ["s7"]},
+    {"name": "Juan Francisco de Vidal", "title": "Provisional president", "years": [1842, 1843], "did": null, "src": ["s7"]},
+    {"name": "Manuel Ignacio de Vivanco", "title": "Supreme Director", "years": [1843, 1844], "did": null, "src": ["s7"]},
+    {"name": "Manuel Menéndez", "title": "Provisional president", "years": [1844, 1845], "did": null, "src": ["s7"]},
+    {"name": "Ramón Castilla", "title": "President", "years": [1845, 1851], "did": null, "src": ["s7"]},
+    {"name": "José Rufino Echenique", "title": "President", "years": [1851, 1855], "did": null, "src": ["s7"]},
+    {"name": "Ramón Castilla", "title": "President", "years": [1855, 1862], "did": null, "src": ["s7"]},
+    {"name": "Miguel de San Román", "title": "President", "years": [1862, 1863], "did": null, "src": ["s7"]},
+    {"name": "Juan Antonio Pezet", "title": "President", "years": [1863, 1865], "did": null, "src": ["s7"]},
+    {"name": "Mariano Ignacio Prado", "title": "President", "years": [1865, 1868], "did": null, "src": ["s7"]},
+    {"name": "José Balta", "title": "President", "years": [1868, 1872], "did": null, "src": ["s7"]},
+    {"name": "Manuel Pardo", "title": "President", "years": [1872, 1876], "did": null, "src": ["s7"]},
+    {"name": "Mariano Ignacio Prado", "title": "President", "years": [1876, 1879], "did": null, "src": ["s7"]},
+    {"name": "Nicolás de Piérola", "title": "Supreme Chief", "years": [1879, 1881], "did": null, "src": ["s7"]},
+    {"name": "Lizardo Montero", "title": "Provisional president", "years": [1881, 1882], "did": null, "src": ["s7"]},
+    {"name": "Miguel Iglesias", "title": "President", "years": [1882, 1885], "did": null, "src": ["s7"]},
+    {"name": "Antonio Arenas", "title": "Provisional president", "years": [1885, 1886], "did": null, "src": ["s7"]},
+    {"name": "Andrés Avelino Cáceres", "title": "President", "years": [1886, 1890], "did": null, "src": ["s7"]},
+    {"name": "Remigio Morales Bermúdez", "title": "President", "years": [1890, 1894], "did": null, "src": ["s7"]},
+    {"name": "Andrés Avelino Cáceres", "title": "President", "years": [1894, 1895], "did": null, "src": ["s7"]},
+    {"name": "Nicolás de Piérola", "title": "President", "years": [1895, 1899], "did": null, "src": ["s7"]},
+    {"name": "Eduardo López de Romaña", "title": "President", "years": [1899, 1900], "did": null, "src": ["s7"]}
+   ],
+   "people": {
+    "count": [{"min": 0, "max": 0, "year": 1700}, {"min": 0, "max": 0, "year": 1840}, {"min": 0, "max": 0, "year": 1900}],
+    "language": null,
+    "religion": null,
+    "food": null,
+    "clothes": null,
+    "work": "The city is empty. In the valley there are fields of corn and coca",
+    "money": null,
+    "src": ["s8"]
+   },
+   "city": {"look": "Ruins under the forest, known only to local people", "has": ["ruins"], "area_km2": null},
+   "standing": [
+    "agricultural-terraces",
+    "guardhouse",
+    "city-gate",
+    "quarry-and-upper-houses",
+    "temple-of-the-sun-the-tower",
+    "the-inca-s-house-and-the-stairway-of-fountains",
+    "main-temple",
+    "temple-of-the-three-windows",
+    "intihuatana",
+    "main-plaza",
+    "sacred-rock",
+    "temple-of-the-condor",
+    "eastern-district"
+   ],
+   "known_people": null,
+   "events": [
+    {"year": 1801, "what": "The Oricain map showed the valley and the farms near the site", "src": ["s8"]},
+    {"year": 1821, "what": "Peru's independence from Spain was declared", "src": ["s7"]},
+    {"year": 1836, "what": "The Peru-Bolivian Confederation was formed. It ended in 1839", "src": ["s7"]},
+    {"year": 1865, "what": "Raimondi's map marked Machu Picchu mountain but did not mention the city", "src": ["s8"], "about": true},
+    {
+     "year": 1874,
+     "what": "The engineer Göhring mentioned the fort of Picchu, the first explicit reference to the site in the republican era",
+     "src": ["s8"],
+     "about": true
+    },
+    {"year": 1880, "what": "The traveler Wiener reported, from the people of Ollantaytambo, ruins at Huayna Picchu and Machu Picchu", "src": ["s8"], "about": true},
+    {"year": 1881, "what": "Berns drew a map of the area's farms. He had a sawmill near the site", "src": ["s8"]}
+   ],
+   "src": null
+  }
+ ],
+ "places": [
+  {
+   "id": "agricultural-terraces",
+   "name": "Agricultural terraces",
+   "kind": "hill",
+   "years": [1420, 1900],
+   "where": {"text": null, "near": "center", "metres": 305, "bearing": 180, "from": "our 3D scene, distances may be shortened"},
+   "size": {"width": null, "depth": null, "height": null, "model_plan": [2, 2]},
+   "made_of": ["stone"],
+   "look": "Farming terraces with stone walls, over layers that drain rainwater. Maize was grown on them, and perhaps potatoes. The average wall height is about two and a half meters",
+   "changes": [
+    {"year": 1420, "what": "Workers build the walls from the bottom up and fill in behind them with stones and earth"},
+    {"year": 1545, "what": "Farming has stopped and weeds have begun to cover the terraces"},
+    {"year": 1640, "what": "The forest has covered the terraces. Their walls remain under the trees"}
+   ],
+   "sure": {"level": "partly", "why": "The place and general shape are known; the number of steps here is approximate"},
+   "src": null
+  },
+  {
+   "id": "guardhouse",
+   "name": "Guardhouse",
+   "kind": "wall",
+   "years": [1420, 1900],
+   "where": {"text": null, "near": "center", "metres": 330, "bearing": 180, "from": "our 3D scene, distances may be shortened"},
+   "size": {"width": null, "depth": null, "height": null, "model_plan": [50, 22]},
+   "made_of": null,
+   "look": "A three-walled house overlooking the city and the entrance road. Near it is a carved rock with steps",
+   "changes": [
+    {"year": 1420, "what": "The guardhouse and its courtyard are under construction"},
+    {"year": 1545, "what": "The thatched roof has fallen and the walls remain"},
+    {"year": 1640, "what": "The thatched roof has fallen and the walls remain"}
+   ],
+   "sure": {"level": "partly", "why": "The place and shape are known; the long hall behind it is approximate"},
+   "src": null
+  },
+  {
+   "id": "city-gate",
+   "name": "City gate",
+   "kind": "gate",
+   "years": [1420, 1900],
+   "where": {"text": null, "near": "center", "metres": 210, "bearing": 180, "from": "our 3D scene, distances may be shortened"},
+   "size": {"width": null, "depth": null, "height": null, "model_plan": [6, 19]},
+   "made_of": ["stone"],
+   "look": "The only main entrance in the wall that separates the fields from the houses. Above the door is a huge stone lintel",
+   "changes": [
+    {"year": 1420, "what": "The city wall and its gate are under construction"},
+    {"year": 1545, "what": "The gate stands unguarded"},
+    {"year": 1640, "what": "The gate stands unguarded"}
+   ],
+   "sure": {"level": "partly", "why": "The place is known; the sizes are estimates"},
+   "src": null
+  },
+  {
+   "id": "quarry-and-upper-houses",
+   "name": "Quarry and upper houses",
+   "kind": "houses",
+   "years": [1420, 1900],
+   "where": {"text": null, "near": "center", "metres": 120, "bearing": 225, "from": "our 3D scene, distances may be shortened"},
+   "size": {"width": null, "depth": null, "height": null, "model_plan": [40, 25]},
+   "made_of": ["granite"],
+   "look": "The granite used to build the city was cut here. Some blocks are still as the masons left them",
+   "changes": [
+    {"year": 1420, "what": "Rows of houses are being built on terraces above the quarry"},
+    {"year": 1545, "what": "Houses without roofs. The gabled walls remain"},
+    {"year": 1640, "what": "Houses without roofs. The gabled walls remain"}
+   ],
+   "sure": {"level": "partly", "why": "The quarry is known; the layout of the houses is simplified"},
+   "src": null
+  },
+  {
+   "id": "temple-of-the-sun-the-tower",
+   "name": "Temple of the Sun (the tower)",
+   "kind": "temple",
+   "years": [1420, 1900],
+   "where": {"text": null, "near": "center", "metres": 115, "bearing": 180, "from": "our 3D scene, distances may be shortened"},
+   "size": {"width": null, "depth": null, "height": null, "model_plan": [15, 14]},
+   "made_of": null,
+   "look": "A semicircular wall on top of a natural rock. One of its windows catches the sunrise at the June solstice, and beneath it is a carved cave",
+   "changes": [
+    {"year": 1420, "what": "Masons grind the stones so they fit together without mortar"},
+    {"year": 1545, "what": "The tower has been abandoned and its curved wall remains"},
+    {"year": 1640, "what": "Trees have grown around the tower, and its curved wall is still intact"}
+   ],
+   "sure": {"level": "documented", "why": "The wall, the two windows and the cave are real. We do not know the shape of its roof, so we left it open"},
+   "src": null
+  },
+  {
+   "id": "the-inca-s-house-and-the-stairway-of-fountains",
+   "name": "The Inca's house and the stairway of fountains",
+   "kind": "water",
+   "years": [1420, 1900],
+   "where": {"text": null, "near": "center", "metres": 130, "bearing": 180, "from": "our 3D scene, distances may be shortened"},
+   "size": {"width": null, "depth": null, "height": null, "model_plan": [14, 26]},
+   "made_of": ["stone"],
+   "look": "A house of finely cut stone, thought to have been the king's residence. Beside it begins a series of 16 fountains along a descending stairway",
+   "changes": [
+    {"year": 1420, "what": "The Inca's house is being built, and the water channel is being laid to the fountains"},
+    {"year": 1545, "what": "The fountains have stopped and the houses are left without roofs"},
+    {"year": 1640, "what": "The fountains have stopped and the houses are left without roofs"}
+   ],
+   "sure": {"level": "partly", "why": "The number of fountains and the place of the house come from the sources; the shape of the stairway is simplified"},
+   "src": null
+  },
+  {
+   "id": "main-temple",
+   "name": "Main Temple",
+   "kind": "temple",
+   "years": [1420, 1900],
+   "where": {"text": null, "near": "center", "metres": 90, "bearing": 225, "from": "our 3D scene, distances may be shortened"},
+   "size": {"width": null, "depth": null, "height": null, "model_plan": [27, 28]},
+   "made_of": ["stone"],
+   "look": "Three walls of huge blocks, open to the south, on the north side of the Sacred Plaza. At its back is a long stone like an altar",
+   "changes": [
+    {"year": 1420, "what": "The large blocks are raised on earth ramps"},
+    {"year": 1545, "what": "A corner of the wall has tilted, and the temple stands open to the sky"},
+    {"year": 1640, "what": "A corner of the wall has tilted, and the temple stands open to the sky"}
+   ],
+   "sure": {"level": "documented", "why": "The shape is known; we do not know whether it had a roof"},
+   "src": null
+  },
+  {
+   "id": "temple-of-the-three-windows",
+   "name": "Temple of the Three Windows",
+   "kind": "temple",
+   "years": [1420, 1900],
+   "where": {"text": null, "near": "center", "metres": 80, "bearing": 225, "from": "our 3D scene, distances may be shortened"},
+   "size": {"width": null, "depth": null, "height": null, "model_plan": [8, 14]},
+   "made_of": ["granite"],
+   "look": "Three large trapezoidal windows in a single granite wall, looking east over the plaza and the mountains",
+   "changes": [
+    {"year": 1420, "what": "The wall of windows rises block by block"},
+    {"year": 1545, "what": "The roof has fallen and the three windows remain"},
+    {"year": 1640, "what": "The roof has fallen and the three windows remain"}
+   ],
+   "sure": {"level": "partly", "why": "The wall is real; the roof is an estimate"},
+   "src": null
+  },
+  {
+   "id": "intihuatana",
+   "name": "Intihuatana",
+   "kind": "hill",
+   "years": [1420, 1900],
+   "where": {"text": null, "near": "center", "metres": 90, "bearing": 270, "from": "our 3D scene, distances may be shortened"},
+   "size": {"width": null, "depth": null, "height": null, "model_plan": [14, 18]},
+   "made_of": ["stone"],
+   "look": "A carved stone on the highest hill in the city, with a short, leaning pillar. It may have been used to observe the sun",
+   "changes": [
+    {"year": 1420, "what": "The hill is being shaped into terraces and steps"},
+    {"year": 1545, "what": "The carved stone remains at the top of the hill"},
+    {"year": 1640, "what": "The carved stone remains at the top of the hill"}
+   ],
+   "sure": {"level": "documented", "why": "The stone and hill are real; its exact purpose is debated"},
+   "src": null
+  },
+  {
+   "id": "main-plaza",
+   "name": "Main Plaza",
+   "kind": "square",
+   "years": [1420, 1900],
+   "where": {"text": null, "near": "center", "metres": 0, "bearing": null, "from": "our 3D scene, distances may be shortened"},
+   "size": {"width": null, "depth": null, "height": null, "model_plan": [35, 98]},
+   "made_of": null,
+   "look": "A meadow about 90 meters long and 25 meters wide that separates the upper district from the lower one. Its ground is filled to a depth of about two and a half meters",
+   "changes": [
+    {"year": 1420, "what": "The flat ground is being filled with stones and earth to make a level plaza"},
+    {"year": 1545, "what": "Tall grass has grown in the plaza"},
+    {"year": 1640, "what": "The plaza has become forest"}
+   ],
+   "sure": {"level": "partly", "why": "The sizes come from archaeological research; the steps around it are simplified"},
+   "src": null
+  },
+  {
+   "id": "sacred-rock",
+   "name": "Sacred Rock",
+   "kind": "square",
+   "years": [1420, 1900],
+   "where": {"text": null, "near": "center", "metres": 170, "bearing": 0, "from": "our 3D scene, distances may be shortened"},
+   "size": {"width": null, "depth": null, "height": null, "model_plan": [66, 48]},
+   "made_of": ["stone"],
+   "look": "A large stone slab whose shape resembles the mountains behind it, between two houses that open onto the plaza",
+   "changes": [
+    {"year": 1420, "what": "The ground around the rock is being leveled"},
+    {"year": 1545, "what": "The rock stands between two roofless houses"},
+    {"year": 1640, "what": "The rock stands between two roofless houses"}
+   ],
+   "sure": {"level": "partly", "why": "The place and shape are known; the size is an estimate"},
+   "src": null
+  },
+  {
+   "id": "temple-of-the-condor",
+   "name": "Temple of the Condor",
+   "kind": "temple",
+   "years": [1420, 1900],
+   "where": {"text": null, "near": "center", "metres": 110, "bearing": 135, "from": "our 3D scene, distances may be shortened"},
+   "size": {"width": null, "depth": null, "height": null, "model_plan": [29, 34]},
+   "made_of": null,
+   "look": "Two leaning rocks like spread wings, with a carved bird's head on the ground in front of them",
+   "changes": [
+    {"year": 1420, "what": "The rocks are being carved into the wings of a bird"},
+    {"year": 1545, "what": "The place has been abandoned and the rocks remain"},
+    {"year": 1640, "what": "The place has been abandoned and the rocks remain"}
+   ],
+   "sure": {"level": "documented", "why": "The rocks are real. Seeing them as a condor is the common interpretation"},
+   "src": null
+  },
+  {
+   "id": "eastern-district",
+   "name": "Eastern district",
+   "kind": "palace",
+   "years": [1420, 1900],
+   "where": {"text": null, "near": "center", "metres": 55, "bearing": 45, "from": "our 3D scene, distances may be shortened"},
+   "size": {"width": null, "depth": null, "height": null, "model_plan": [34, 168]},
+   "made_of": null,
+   "look": "Houses around enclosed courtyards, and workshops, most likely home to the palace's servants and craftspeople. They came from many regions of the empire",
+   "changes": [
+    {"year": 1420, "what": "The eastern district is under construction"},
+    {"year": 1545, "what": "Houses without roofs and empty courtyards"},
+    {"year": 1640, "what": "Houses without roofs and empty courtyards"}
+   ],
+   "sure": {"level": "partly", "why": "The idea of the courtyards comes from the real plan; the number and positions of the houses are approximate"},
+   "src": null
+  }
+ ],
+ "open": [
+  "Estimated so far: There are fewer houses here than in reality, and their layout is simplified",
+  "Estimated so far: The exact distances between landmarks are estimates; their order comes from the sources",
+  "Estimated so far: The heights of the terraces and levels are estimated from descriptions and photos",
+  "Estimated so far: Huayna Picchu is moved closer to the city by about a third, and the valley is shallower than the real one",
+  "Estimated so far: The building stages between 1420 and 1450, and the time when the roofs fell and the forest grew, are estimates",
+  "Tie each building to the one source that proves it, and give its real place on the ground instead of its place in our scene"
+ ],
+ "sources": {
+  "s1": {
+   "title": "New AMS dates for Machu Picchu (Antiquity, Cambridge)",
+   "url": "https://cambridge.org/core/journals/antiquity/article/new-ams-dates-for-machu-picchu-results-and-implications/323804857B6EE4DD85B5B337F9E3C933"
+  },
+  "s2": {"title": "Machu Picchu (Wikipedia via Wikiwand)", "url": "https://www.wikiwand.com/en/articles/Machu_Picchu"},
+  "s3": {"title": "Ancient Machu Picchu drainage engineering (waterhistory.org)", "url": "https://waterhistory.org/histories/machupicchu"},
+  "s4": {"title": "Machu Picchu (World History Encyclopedia)", "url": "https://www.worldhistory.org/Machu_Picchu/.md"},
+  "s5": {"title": "Central Incas king list (History Files)", "url": "https://historyfiles.co.uk/KingListsAmericas/CentralIncas.htm"},
+  "s6": {
+   "title": "Rulers of Spain since 1474 (Encyclopedia.com)",
+   "url": "https://www.encyclopedia.com/reference/encyclopedias-almanacs-transcripts-and-maps/rulers-spain-1474-table"
+  },
+  "s7": {"title": "List of presidents of Peru (Wikipedia)", "url": "https://en.wikipedia.org/wiki/List_of_presidents_of_Peru"},
+  "s8": {
+   "title": "Estado de la cuestión, historia y arqueología de Machupicchu",
+   "url": "https://www.machupicchu.gob.pe/wp-content/uploads/2022/02/05-Art.-Estado-de-la-cuestión-historia-y-arqueología-de-la-llaqta-de-Machupicchu.pdf"
+  },
+  "s9": {
+   "title": "Machu Picchu, maravilla de la ingeniería civil (Wright y Valencia)",
+   "url": "https://www.machupicchu.gob.pe/wp-content/uploads/2022/02/11-Art.-Machu-Picchu-maravilla-de-la-ingeniería-civil.pdf"
+  },
+  "s10": {"title": "Study reconsiders name of Peru's Machu Picchu (UIC)", "url": "https://today.uic.edu/study-reconsiders-name-of-perus-machu-picchu/"},
+  "s11": {
+   "title": "Llaqta de Machupicchu: sacralidad y proceso constructivo (Astete)",
+   "url": "https://www.machupicchu.gob.pe/wp-content/uploads/2022/02/09-Art.-Llaqta-de-Machupicchu-sacralidad-y-proceso-constructivo.pdf"
+  },
+  "s12": {"title": "Machu Picchu, el centro sagrado (Reinhard)", "url": "https://www.machupicchu.gob.pe/wp-content/uploads/2022/02/08-Art.-Machu-Picchu-el-centro-sagrado.pdf"},
+  "s13": {"title": "In the Wonderland of Peru (Bingham, 1913)", "url": "https://dn790008.ca.archive.org/0/items/inwonderlandofpe00bing/inwonderlandofpe00bing_djvu.txt"},
+  "s14": {"title": "Pachacuti (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Pachacuti"},
+  "s15": {"title": "Andean textiles (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Andean_textiles"},
+  "s16": {"title": "Inca cuisine (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Inca_cuisine"}
+ }
+}

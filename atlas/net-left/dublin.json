@@ -1,0 +1,244 @@
+{
+ "people": {
+  "mael": {
+   "name": "Máel Sechnaill II",
+   "life": null,
+   "page": "History of Dublin"
+  },
+  "glun": {
+   "name": "Glun Iarainn",
+   "life": null,
+   "page": "History of Dublin"
+  },
+  "diarmait": {
+   "name": "Diarmait mac Murchada",
+   "life": null,
+   "page": "History of Dublin"
+  },
+  "ascall": {
+   "name": "Ascall mac Ragnaill",
+   "life": null,
+   "page": "History of Dublin"
+  },
+  "strongbow": {
+   "name": "Richard de Clare, Strongbow",
+   "life": null,
+   "page": "History of Dublin"
+  },
+  "henry2": {
+   "name": "Henry II",
+   "life": null,
+   "page": "History of Dublin"
+  },
+  "silken": {
+   "name": "Silken Thomas",
+   "life": null,
+   "page": "History of Dublin"
+  },
+  "gerald": {
+   "name": "Gerald Fitzgerald, 9th Earl of Kildare",
+   "life": null,
+   "page": "History of Dublin"
+  },
+  "henry8": {
+   "name": "Henry VIII",
+   "life": null,
+   "page": "History of Dublin"
+  },
+  "oconnell": {
+   "name": "Daniel O'Connell",
+   "life": null,
+   "page": "History of Dublin"
+  }
+ },
+ "groups": {
+  "norse": {
+   "name": "Norse of Dublin",
+   "kind": "ruling community",
+   "page": "History of Dublin"
+  },
+  "fitzgeralds": {
+   "name": "Fitzgerald Earls of Kildare",
+   "kind": "noble family",
+   "page": "History of Dublin"
+  },
+  "property": {
+   "name": "Protestant guilds and property holders",
+   "kind": "voters of the city",
+   "page": "History of Dublin"
+  },
+  "corporation": {
+   "name": "Dublin Corporation",
+   "kind": "city government",
+   "page": "History of Dublin"
+  }
+ },
+ "power": [
+  {
+   "who": "norse",
+   "holds": [
+    "army",
+    "money"
+   ],
+   "years": [
+    841,
+    1171
+   ],
+   "what": "hold the port and its slave market, with a break from 902 to 917",
+   "page": "History of Dublin"
+  },
+  {
+   "who": "fitzgeralds",
+   "holds": [
+    "army",
+    "office"
+   ],
+   "years": [
+    null,
+    1537
+   ],
+   "what": "left by the English crown to defend the city",
+   "page": "History of Dublin"
+  },
+  {
+   "who": "property",
+   "holds": [
+    "office"
+   ],
+   "years": [
+    1690,
+    1840
+   ],
+   "what": "only they vote in the city until the reform of 1840",
+   "page": "History of Dublin"
+  }
+ ],
+ "ties": [
+  {
+   "from": "mael",
+   "tie": "rival",
+   "to": "glun",
+   "years": [
+    988,
+    988
+   ],
+   "what": "makes him pay taxes",
+   "sure": "accepted",
+   "page": "History of Dublin"
+  },
+  {
+   "from": "diarmait",
+   "tie": "overthrew",
+   "to": "ascall",
+   "years": [
+    1171,
+    1171
+   ],
+   "what": null,
+   "sure": "accepted",
+   "page": "History of Dublin"
+  },
+  {
+   "from": "diarmait",
+   "tie": "in-law",
+   "to": "strongbow",
+   "years": null,
+   "what": "father-in-law",
+   "sure": "accepted",
+   "page": "History of Dublin"
+  },
+  {
+   "from": "silken",
+   "tie": "member",
+   "to": "fitzgeralds",
+   "years": null,
+   "what": null,
+   "sure": "accepted",
+   "page": "History of Dublin"
+  },
+  {
+   "from": "gerald",
+   "tie": "member",
+   "to": "fitzgeralds",
+   "years": null,
+   "what": null,
+   "sure": "accepted",
+   "page": "History of Dublin"
+  },
+  {
+   "from": "silken",
+   "tie": "at war",
+   "to": "henry8",
+   "years": [
+    1534,
+    1537
+   ],
+   "what": "besieges the castle over the imprisonment of Gerald",
+   "sure": "accepted",
+   "page": "History of Dublin"
+  },
+  {
+   "from": "ascall",
+   "tie": "member",
+   "to": "norse",
+   "years": null,
+   "what": "last Norse king",
+   "sure": "accepted",
+   "page": "History of Dublin"
+  },
+  {
+   "from": "oconnell",
+   "tie": "member",
+   "to": "corporation",
+   "years": [
+    1841,
+    1841
+   ],
+   "what": "as mayor",
+   "sure": "accepted",
+   "page": "History of Dublin"
+  }
+ ],
+ "turns": [
+  {
+   "year": 1171,
+   "from": "ascall",
+   "to": "diarmait",
+   "how": "conquest",
+   "what": "with Norman soldiers",
+   "page": "History of Dublin"
+  },
+  {
+   "year": 1171,
+   "from": "diarmait",
+   "to": "strongbow",
+   "how": "inheritance",
+   "what": "against the claim of Diarmait's son",
+   "page": "History of Dublin"
+  },
+  {
+   "year": 1171,
+   "from": "strongbow",
+   "to": "henry2",
+   "how": "submission",
+   "what": "the king lands with an army",
+   "page": "History of Dublin"
+  },
+  {
+   "year": 1537,
+   "from": "fitzgeralds",
+   "to": "henry8",
+   "how": "conquest",
+   "what": "English officials replace the family",
+   "page": "History of Dublin"
+  },
+  {
+   "year": 1841,
+   "from": "property",
+   "to": "oconnell",
+   "how": "election",
+   "what": "first vote under the new rules",
+   "page": "History of Dublin"
+  }
+ ]
+}

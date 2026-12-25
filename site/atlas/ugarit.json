@@ -1,0 +1,218 @@
+{
+ "id": "ugarit",
+ "name": "Ugarit",
+ "at": [35.602, 35.782],
+ "years": [-2000, -1180],
+ "about": "A port city north of modern Latakia that ruled a trading coastal kingdom in the Late Bronze Age. It was destroyed around the early 12th century BC and forgotten until 1928.",
+ "eras": [
+  {
+   "years": [-2000, -1821],
+   "title": "A Middle Bronze Age town",
+   "state": "local rule",
+   "leaders": null,
+   "known_people": null,
+   "people": {"count": null, "language": null, "religion": null, "food": null, "clothes": null, "work": null, "money": null, "src": ["s1"]},
+   "city": {"look": "an old settlement on the mound, then in the Middle Bronze Age", "has": null, "area_km2": null},
+   "standing": [],
+   "events": [
+    {"year": -2000, "what": "Contacts with the Egyptian Middle Kingdom began about this time.", "src": ["s1"]},
+    {"year": -1900, "what": "A cult site may have stood where the Temple of Dagan was later built.", "src": ["s1"]}
+   ],
+   "src": ["s1"]
+  },
+  {
+   "years": [-1820, -1501],
+   "title": "In the age of Yamhad and Mari",
+   "state": "local kings in a region led by Yamhad",
+   "leaders": null,
+   "known_people": [{"name": "Zimri-Lim", "title": "king of Mari", "years": null, "did": "made a state visit to Ugarit", "src": ["s1"]}],
+   "people": {"count": null, "language": null, "religion": null, "food": null, "clothes": null, "work": null, "money": null, "src": ["s1"]},
+   "city": {"look": "a town with links to Mari and Egypt", "has": null, "area_km2": null},
+   "standing": [],
+   "events": [
+    {"year": -1765, "what": "The Mari archive mentions Ugarit.", "src": ["s1"]},
+    {"year": -1600, "what": "Hittite raids brought down the great kingdom of Yamhad.", "src": ["s1"]}
+   ],
+   "src": ["s1"]
+  },
+  {
+   "years": [-1500, -1351],
+   "title": "The golden age begins",
+   "state": "Kingdom of Ugarit",
+   "leaders": [{"name": "Ammittamru I", "title": "king", "years": null, "did": "kept cordial ties with Egypt from here", "src": ["s1"]}],
+   "known_people": [{"name": "Ammittamru I", "title": "king of Ugarit", "years": null, "did": "wrote to the pharaoh in friendly terms", "src": ["s1"]}],
+   "people": {
+    "count": [{"min": 7000, "max": 8000, "year": -1400}],
+    "language": "Ugaritic, a Northwest Semitic language, with Akkadian also written",
+    "religion": "gods including El, Baal and Dagan",
+    "food": null,
+    "clothes": null,
+    "work": "seaborne trade across the eastern Mediterranean; scribes writing on clay tablets",
+    "money": null,
+    "src": ["s1"]
+   },
+   "city": {"look": "a walled port capital with a stone royal palace and temples on an acropolis", "has": ["walls", "gates", "palace", "temples", "harbor"], "area_km2": 0.28},
+   "standing": ["royal-palace", "palace-fortress-gate", "temple-of-baal", "temple-of-dagan", "house-of-high-priest"],
+   "events": [
+    {"year": -1500, "what": "The city entered its golden age as head of a mercantile coastal kingdom.", "src": ["s1"]},
+    {"year": -1400, "what": "Scribes appear to have developed an alphabet of 30 letters.", "src": ["s1"]}
+   ],
+   "src": ["s1"]
+  },
+  {
+   "years": [-1350, -1251],
+   "title": "A vassal of the Hittites",
+   "state": "Kingdom of Ugarit under the Hittite Empire",
+   "leaders": [{"name": "Niqmaddu II", "title": "king", "years": [-1350, -1315], "did": "ruled as a Hittite vassal", "src": ["s1"]}],
+   "known_people": [
+    {"name": "Niqmaddu II", "title": "king of Ugarit", "years": null, "did": "became a Hittite vassal and asked Egypt for a physician", "src": ["s1"]},
+    {"name": "Heba", "title": "wife of Niqmaddu II", "years": null, "did": "sent her own letter to the pharaoh", "src": ["s1"]}
+   ],
+   "people": {
+    "count": null,
+    "language": "Ugaritic, with Akkadian in diplomacy",
+    "religion": "temples of Baal and Dagan; communal feasts for gods such as El",
+    "food": "olive oil pressed at a temple press; wine at feasts; food was shipped to other states",
+    "clothes": "a stela shows a god in a linen cloth; purple dye was made from murex shells",
+    "work": "trade, oil pressing, dyeing, bronze working, ivory carving",
+    "money": "stone weights were used in trade",
+    "src": ["s1"]
+   },
+   "city": {"look": "a city of stone palace, temples, two-storey houses and workshops", "has": ["walls", "gates", "palace", "temples", "harbor", "oil press"], "area_km2": 0.28},
+   "standing": ["royal-palace", "palace-fortress-gate", "temple-of-baal", "temple-of-dagan", "house-of-high-priest", "temple-of-rhyton", "house-of-alabaster-vessels"],
+   "events": [
+    {"year": -1350, "what": "Under Niqmaddu II the kingdom became a vassal of the Hittites.", "src": ["s1"]},
+    {"year": -1334, "what": "Letters from the king and queen went to Egypt, probably to Akhenaten, by about this time.", "src": ["s1"]}
+   ],
+   "src": ["s1"]
+  },
+  {
+   "years": [-1250, -1180],
+   "title": "Famine, attacks and destruction",
+   "state": "Kingdom of Ugarit under the Hittite Empire",
+   "leaders": [
+    {"name": "Niqmaddu III", "title": "king", "years": null, "did": "supplied troops to the Hittites", "src": ["s1"]},
+    {"name": "Ammurapi", "title": "king", "years": [-1215, -1180], "did": "the last king", "src": ["s1"]}
+   ],
+   "known_people": [
+    {"name": "Ammurapi", "title": "last king of Ugarit", "years": null, "did": "asked the Hittite viceroy for troops as attackers threatened", "src": ["s1"]},
+    {"name": "Niqmaddu III", "title": "king of Ugarit", "years": null, "did": "his kingdom supplied troops to the Hittites", "src": ["s1"]}
+   ],
+   "people": {
+    "count": null,
+    "language": "Ugaritic and Akkadian",
+    "religion": "gods including Baal, El and Dagan",
+    "food": "food shortages across the region, with neighbours asking Ugarit for grain and supplies",
+    "clothes": null,
+    "work": "trade and food transport",
+    "money": null,
+    "src": ["s1"]
+   },
+   "city": {"look": "a rich but threatened capital; its Dagan temple already ruined", "has": ["walls", "gates", "palace", "temples", "harbor"], "area_km2": 0.28},
+   "standing": ["royal-palace", "palace-fortress-gate", "temple-of-baal", "temple-of-dagan", "house-of-high-priest", "temple-of-rhyton", "house-of-alabaster-vessels"],
+   "events": [
+    {"year": -1250, "what": "About the mid-13th century the Temple of Dagan was destroyed, possibly by an earthquake.", "src": ["s1"]},
+    {"year": -1192, "what": "Records and an eclipse suggest destruction between 1192 and 1190 BC, one of several datings.", "src": ["s1"]}
+   ],
+   "src": ["s1"]
+  }
+ ],
+ "places": [
+  {
+   "id": "royal-palace",
+   "name": "Royal Palace",
+   "kind": "palace",
+   "years": [-1450, -1180],
+   "where": {"text": "on the acropolis side of the city", "near": null, "metres": null, "bearing": null},
+   "size": {"width": 75, "depth": 110, "height": null, "text": "about 110 by 75 m, 6,500 square metres; ashlar blocks preserved up to 4 m high"},
+   "made_of": ["ashlar stone", "wood", "plaster"],
+   "look": "rooms round courtyards with plastered walls, built in four stages",
+   "changes": [],
+   "sure": {"level": "documented", "why": "built between the 15th and 13th centuries BC"},
+   "src": ["s1", "s2"]
+  },
+  {
+   "id": "palace-fortress-gate",
+   "name": "Palace fortress gate",
+   "kind": "gate",
+   "years": [-1450, -1180],
+   "where": {"text": "north-west of the royal palace", "near": null, "metres": null, "bearing": null},
+   "size": {"width": null, "depth": null, "height": null, "text": "towers with walls 5 m thick"},
+   "made_of": ["stone"],
+   "look": "the main palace entrance guarded by towers, in a wall with a sloping stone base",
+   "changes": [],
+   "sure": {"level": "partly", "why": "year is an estimate for the 15th century BC"},
+   "src": ["s1", "s2"]
+  },
+  {
+   "id": "temple-of-baal",
+   "name": "Temple of Baal",
+   "kind": "temple",
+   "years": [-1500, -1180],
+   "where": {"text": "on the acropolis", "near": null, "metres": null, "bearing": null},
+   "size": {"width": null, "depth": null, "height": null, "text": "no size given"},
+   "made_of": null,
+   "look": "a walled court with an altar and steps up to a raised porch and inner room",
+   "changes": [],
+   "sure": {"level": "estimated", "why": "building date not given"},
+   "src": ["s1"]
+  },
+  {
+   "id": "temple-of-dagan",
+   "name": "Temple of Dagan",
+   "kind": "temple",
+   "years": [-1500, -1250],
+   "where": {"text": "on the acropolis", "near": null, "metres": null, "bearing": null},
+   "size": {"width": null, "depth": null, "height": null, "text": "foundation walls 4.4 m thick on the north side"},
+   "made_of": ["stone"],
+   "look": "a temple with a porch and inner room on thick foundations",
+   "changes": [{"year": -1250, "what": "Destroyed, possibly by an earthquake, and not rebuilt.", "src": ["s1"]}],
+   "sure": {"level": "estimated", "why": "building date not given; end from the page"},
+   "src": ["s1"]
+  },
+  {
+   "id": "house-of-high-priest",
+   "name": "House of the High Priest",
+   "kind": "house",
+   "years": [-1400, -1180],
+   "where": {"text": "west of the Temple of Dagan", "near": null, "metres": null, "bearing": null},
+   "size": {"width": null, "depth": null, "height": null, "text": "two storeys"},
+   "made_of": null,
+   "look": "a large well built house where mythological tablets were kept and scribes trained",
+   "changes": [],
+   "sure": {"level": "estimated", "why": "date and use are estimates"},
+   "src": ["s1"]
+  },
+  {
+   "id": "temple-of-rhyton",
+   "name": "Temple of the Rhyton",
+   "kind": "sanctuary",
+   "years": [-1300, -1180],
+   "where": {"text": "in the city centre", "near": null, "metres": null, "bearing": null},
+   "size": {"width": 6, "depth": 7, "height": null, "text": "a hall of about 6 by 7 m"},
+   "made_of": ["stone"],
+   "look": "a rectangular hall with benches along the walls",
+   "changes": [],
+   "sure": {"level": "estimated", "why": "date not given; also identified as a temple of El"},
+   "src": ["s1"]
+  },
+  {
+   "id": "house-of-alabaster-vessels",
+   "name": "House of Alabaster Vessels",
+   "kind": "house",
+   "years": [-1300, -1180],
+   "where": {"text": "residential quarter east of the royal palace", "near": null, "metres": null, "bearing": null},
+   "size": {"width": null, "depth": null, "height": null, "text": "triangular, sides about 45 m, 30 m and 50 m"},
+   "made_of": null,
+   "look": "a large two-storey house named for alabaster vessels found in it",
+   "changes": [],
+   "sure": {"level": "estimated", "why": "building date not given"},
+   "src": ["s1"]
+  }
+ ],
+ "open": ["What did ordinary people of Ugarit wear and eat?", "Who ruled before the fourteenth century BC, and in which order?", "Where exactly did the three other gates stand?"],
+ "sources": {
+  "s1": {"title": "Ugarit (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Ugarit"},
+  "s2": {"title": "Royal Palace of Ugarit (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Royal_Palace_of_Ugarit"}
+ }
+}

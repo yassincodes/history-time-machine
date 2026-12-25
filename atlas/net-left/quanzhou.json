@@ -1,0 +1,236 @@
+{
+ "people": {
+  "liu-congxiao": {
+   "name": "Liu Congxiao",
+   "life": null,
+   "page": "Quanzhou"
+  },
+  "chen-hongjin": {
+   "name": "Chen Hongjin",
+   "life": null,
+   "page": "Quanzhou"
+  },
+  "pu-shougeng": {
+   "name": "Pu Shougeng",
+   "life": null,
+   "page": "Quanzhou"
+  },
+  "sayf-ad-din": {
+   "name": "Sayf ad-Din",
+   "life": [
+    null,
+    1362
+   ],
+   "page": "Quanzhou"
+  },
+  "amir-ad-din": {
+   "name": "Amir ad-Din",
+   "life": [
+    null,
+    1362
+   ],
+   "page": "Quanzhou"
+  },
+  "nawuna": {
+   "name": "Nawuna",
+   "life": null,
+   "page": "Quanzhou"
+  },
+  "chen-youding": {
+   "name": "Chen Youding",
+   "life": null,
+   "page": "Quanzhou"
+  }
+ },
+ "groups": {
+  "song": {
+   "name": "Song dynasty",
+   "kind": "throne",
+   "page": "Quanzhou"
+  },
+  "yuan": {
+   "name": "Yuan dynasty",
+   "kind": "throne",
+   "page": "Quanzhou"
+  },
+  "ispah-garrison": {
+   "name": "Ispah garrison",
+   "kind": "army in the city",
+   "page": "Quanzhou"
+  }
+ },
+ "power": [
+  {
+   "who": "liu-congxiao",
+   "holds": [
+    "office",
+    "army"
+   ],
+   "years": [
+    949,
+    null
+   ],
+   "what": "military governor, independent in fact",
+   "page": "Quanzhou"
+  },
+  {
+   "who": "pu-shougeng",
+   "holds": [
+    "office",
+    "tax"
+   ],
+   "years": [
+    1277,
+    null
+   ],
+   "what": "superintendent of foreign trade; the office passes to his descendants",
+   "page": "Quanzhou"
+  },
+  {
+   "who": "ispah-garrison",
+   "holds": [
+    "army"
+   ],
+   "years": [
+    1357,
+    1367
+   ],
+   "what": "holds the city against the Yuan",
+   "page": "Quanzhou"
+  }
+ ],
+ "ties": [
+  {
+   "from": "pu-shougeng",
+   "tie": "serves",
+   "to": "yuan",
+   "years": [
+    1277,
+    null
+   ],
+   "what": null,
+   "sure": "accepted",
+   "page": "Quanzhou"
+  },
+  {
+   "from": "sayf-ad-din",
+   "tie": "member",
+   "to": "ispah-garrison",
+   "years": [
+    1357,
+    1362
+   ],
+   "what": "leads it",
+   "sure": "accepted",
+   "page": "Quanzhou"
+  },
+  {
+   "from": "amir-ad-din",
+   "tie": "member",
+   "to": "ispah-garrison",
+   "years": [
+    1357,
+    1362
+   ],
+   "what": "leads it",
+   "sure": "accepted",
+   "page": "Quanzhou"
+  },
+  {
+   "from": "nawuna",
+   "tie": "killed",
+   "to": "sayf-ad-din",
+   "years": [
+    1362,
+    1362
+   ],
+   "what": null,
+   "sure": "accepted",
+   "page": "Quanzhou"
+  },
+  {
+   "from": "nawuna",
+   "tie": "killed",
+   "to": "amir-ad-din",
+   "years": [
+    1362,
+    1362
+   ],
+   "what": null,
+   "sure": "accepted",
+   "page": "Quanzhou"
+  },
+  {
+   "from": "chen-youding",
+   "tie": "killed",
+   "to": "nawuna",
+   "years": null,
+   "what": null,
+   "sure": "accepted",
+   "page": "Quanzhou"
+  },
+  {
+   "from": "chen-youding",
+   "tie": "serves",
+   "to": "yuan",
+   "years": null,
+   "what": "the page speaks of loyal Yuan forces that beat the revolt",
+   "sure": "accepted",
+   "page": "Quanzhou"
+  },
+  {
+   "from": "ispah-garrison",
+   "tie": "at war",
+   "to": "yuan",
+   "years": [
+    1357,
+    1367
+   ],
+   "what": null,
+   "sure": "accepted",
+   "page": "Quanzhou"
+  }
+ ],
+ "turns": [
+  {
+   "year": 949,
+   "from": null,
+   "to": "liu-congxiao",
+   "how": "settlement",
+   "what": "the Qingyuan Circuit becomes independent in fact",
+   "page": "Quanzhou"
+  },
+  {
+   "year": 978,
+   "from": "chen-hongjin",
+   "to": "song",
+   "how": "handover",
+   "what": "gives up his state to spare it a war",
+   "page": "Quanzhou"
+  },
+  {
+   "year": 1357,
+   "from": "yuan",
+   "to": "ispah-garrison",
+   "how": "revolt",
+   "what": null,
+   "page": "Quanzhou"
+  },
+  {
+   "year": 1362,
+   "from": "sayf-ad-din",
+   "to": "nawuna",
+   "how": "murder",
+   "what": "both leaders are killed and Nawuna takes over",
+   "page": "Quanzhou"
+  },
+  {
+   "year": 1367,
+   "from": "nawuna",
+   "to": "yuan",
+   "how": "crushed revolt",
+   "what": "the garrison is defeated",
+   "page": "Quanzhou"
+  }
+ ]
+}

@@ -1,0 +1,461 @@
+{
+ "id": "cagliari",
+ "name": "Cagliari",
+ "at": [39.2278, 9.1111],
+ "years": [-700, 1900],
+ "about": "Sardinia's main port on a gulf: Phoenician trading post, Roman city, Pisan castle town and capital of the island kingdom.",
+ "eras": [
+  {
+   "years": [-700, -239],
+   "title": "Phoenician and Punic port",
+   "state": "Phoenicians, then Carthage",
+   "leaders": null,
+   "known_people": null,
+   "people": {
+    "count": null,
+    "language": "Phoenician and Punic speech",
+    "religion": "temples, one to Astarte",
+    "food": null,
+    "clothes": null,
+    "work": "seaborne trade",
+    "money": null,
+    "src": ["s2"],
+    "wider": ["language"]
+   },
+   "city": {"look": "Harbour settlement with a rock-cut necropolis on Tuvixeddu.", "has": ["harbour"], "area_km2": null},
+   "standing": ["tuvixeddu-necropolis"],
+   "events": [
+    {"year": -650, "what": "Phoenicians found Karaly, around the 8th or 7th century BC.", "src": ["s1"]},
+    {"year": -550, "what": "In the 6th century BC: Carthage takes control and the city grows.", "src": ["s1"]}
+   ],
+   "src": ["s1"]
+  },
+  {
+   "years": [-238, 455],
+   "title": "Roman city, chief town of Sardinia",
+   "state": "Roman Republic and Empire",
+   "leaders": [
+    {"name": "Augustus", "title": "Emperor", "years": [-27, 14], "did": null, "src": ["s12"]},
+    {"name": "Tiberius", "title": "Emperor", "years": [14, 37], "did": null, "src": ["s12"]},
+    {"name": "Caligula", "title": "Emperor", "years": [37, 41], "did": null, "src": ["s12"]},
+    {"name": "Claudius", "title": "Emperor", "years": [41, 54], "did": null, "src": ["s12"]},
+    {"name": "Nero", "title": "Emperor", "years": [54, 68], "did": null, "src": ["s12"]},
+    {"name": "Galba", "title": "Emperor", "years": [68, 69], "did": null, "src": ["s12"]},
+    {"name": "Vespasian", "title": "Emperor", "years": [69, 79], "did": null, "src": ["s12"]},
+    {"name": "Titus", "title": "Emperor", "years": [79, 81], "did": null, "src": ["s12"]},
+    {"name": "Domitian", "title": "Emperor", "years": [81, 96], "did": null, "src": ["s12"]},
+    {"name": "Nerva", "title": "Emperor", "years": [96, 98], "did": null, "src": ["s12"]},
+    {"name": "Trajan", "title": "Emperor", "years": [98, 117], "did": null, "src": ["s12"]},
+    {"name": "Hadrian", "title": "Emperor", "years": [117, 138], "did": null, "src": ["s12"]},
+    {"name": "Antoninus Pius", "title": "Emperor", "years": [138, 161], "did": null, "src": ["s12"]},
+    {"name": "Marcus Aurelius", "title": "Emperor", "years": [161, 180], "did": null, "src": ["s12"]},
+    {"name": "Commodus", "title": "Emperor", "years": [180, 192], "did": null, "src": ["s12"]},
+    {"name": "Pertinax", "title": "Emperor", "years": [192, 193], "did": null, "src": ["s12"]},
+    {"name": "Septimius Severus", "title": "Emperor", "years": [193, 211], "did": null, "src": ["s12"]},
+    {"name": "Caracalla", "title": "Emperor", "years": [211, 217], "did": null, "src": ["s12"]},
+    {"name": "Macrinus", "title": "Emperor", "years": [217, 218], "did": null, "src": ["s12"]},
+    {"name": "Elagabalus", "title": "Emperor", "years": [218, 222], "did": null, "src": ["s12"]},
+    {"name": "Severus Alexander", "title": "Emperor", "years": [222, 235], "did": null, "src": ["s12"]},
+    {"name": "Maximinus Thrax", "title": "Emperor", "years": [235, 238], "did": null, "src": ["s12"]},
+    {"name": "Gordian III", "title": "Emperor", "years": [238, 244], "did": null, "src": ["s12"]},
+    {"name": "Philip the Arab", "title": "Emperor", "years": [244, 249], "did": null, "src": ["s12"]},
+    {"name": "Decius", "title": "Emperor", "years": [249, 251], "did": null, "src": ["s12"]},
+    {"name": "Trebonianus Gallus", "title": "Emperor", "years": [251, 253], "did": null, "src": ["s12"]},
+    {"name": "Valerian", "title": "Emperor", "years": [253, 260], "did": null, "src": ["s12"]},
+    {"name": "Gallienus", "title": "Emperor", "years": [260, 268], "did": null, "src": ["s12"]},
+    {"name": "Claudius Gothicus", "title": "Emperor", "years": [268, 270], "did": null, "src": ["s12"]},
+    {"name": "Aurelian", "title": "Emperor", "years": [270, 275], "did": null, "src": ["s12"]},
+    {"name": "Tacitus", "title": "Emperor", "years": [275, 276], "did": null, "src": ["s12"]},
+    {"name": "Probus", "title": "Emperor", "years": [276, 282], "did": null, "src": ["s12"]},
+    {"name": "Carus", "title": "Emperor", "years": [282, 283], "did": null, "src": ["s12"]},
+    {"name": "Numerian", "title": "Emperor", "years": [283, 284], "did": null, "src": ["s12"]},
+    {"name": "Carinus", "title": "Emperor", "years": [284, 285], "did": null, "src": ["s12"]},
+    {"name": "Diocletian", "title": "Emperor", "years": [285, 305], "did": null, "src": ["s12"]},
+    {"name": "Constantius Chlorus", "title": "Emperor", "years": [305, 306], "did": null, "src": ["s12"]},
+    {"name": "Galerius", "title": "Emperor", "years": [306, 311], "did": null, "src": ["s12"]},
+    {"name": "Maxentius", "title": "Emperor", "years": [311, 312], "did": null, "src": ["s12"]},
+    {"name": "Constantine the Great", "title": "Emperor", "years": [312, 337], "did": null, "src": ["s12"]},
+    {"name": "Constantine II", "title": "Emperor", "years": [337, 340], "did": null, "src": ["s12"]},
+    {"name": "Constans", "title": "Emperor", "years": [340, 350], "did": null, "src": ["s12"]},
+    {"name": "Constantius II", "title": "Emperor", "years": [350, 361], "did": null, "src": ["s12"]},
+    {"name": "Julian", "title": "Emperor", "years": [361, 363], "did": null, "src": ["s12"]},
+    {"name": "Jovian", "title": "Emperor", "years": [363, 364], "did": null, "src": ["s12"]},
+    {"name": "Valentinian I", "title": "Emperor", "years": [364, 375], "did": null, "src": ["s12"]},
+    {"name": "Valens", "title": "Emperor", "years": [375, 378], "did": null, "src": ["s12"]},
+    {"name": "Gratian", "title": "Emperor", "years": [378, 383], "did": null, "src": ["s12"]},
+    {"name": "Valentinian II", "title": "Emperor", "years": [383, 392], "did": null, "src": ["s12"]},
+    {"name": "Theodosius I", "title": "Emperor", "years": [392, 395], "did": null, "src": ["s12"]},
+    {"name": "Honorius", "title": "Emperor", "years": [395, 423], "did": null, "src": ["s12"]},
+    {"name": "Valentinian III", "title": "Emperor", "years": [424, 455], "did": null, "src": ["s12"]},
+    {"name": "Avitus", "title": "Emperor", "years": [455, 456], "did": null, "src": ["s12"]}
+   ],
+   "known_people": [
+    {"name": "Tiberius Sempronius Gracchus", "title": "Roman commander", "years": null, "did": "His army occupied the city.", "src": ["s2"]},
+    {"name": "Lucifer", "title": "bishop", "years": null, "did": "Exiled for opposing the sentence on Athanasius.", "src": ["s1"]},
+    {"name": "Saturninus", "title": "martyr and patron saint", "years": null, "did": "Said to be martyred here.", "src": ["s7"]}
+   ],
+   "people": {
+    "count": [{"min": 20000, "max": 30000, "year": -238}],
+    "language": "late Latin of an urban kind",
+    "religion": "temples; Christians from the 3rd century",
+    "food": "grain and cheese of the region",
+    "clothes": null,
+    "work": "grain, leather, salt, mining outlet, export",
+    "money": "coins were minted here",
+    "src": ["s2", "s1"],
+    "wider": ["food"]
+   },
+   "city": {"look": "Amphitheatre cut in rock, villas, aqueducts, houses near the shore.", "has": ["harbour", "market"], "area_km2": null},
+   "standing": ["roman-amphitheatre", "tuvixeddu-necropolis", "basilica-of-san-saturnino"],
+   "events": [
+    {"year": -238, "what": "Rome takes Sardinia and Cagliari.", "src": ["s1"]},
+    {"year": 250, "what": "In the 3rd century: A Christian community and then a bishop are attested.", "src": ["s2"]},
+    {"year": 304, "what": "Saturninus is said to be martyred.", "src": ["s7"]},
+    {"year": 350, "what": "In the 4th century: Bishop Lucifer is exiled.", "src": ["s2"]}
+   ],
+   "src": ["s1"]
+  },
+  {
+   "years": [456, 1214],
+   "title": "Vandal, Byzantine and judges' capital",
+   "state": "Vandals, Byzantium, Judicate of Cagliari",
+   "leaders": [
+    {"name": "Avitus", "title": "Emperor", "years": [455, 456], "did": null, "src": ["s12"]},
+    {"name": "Majorian", "title": "Emperor", "years": [457, 461], "did": null, "src": ["s12"]},
+    {"name": "Libius Severus", "title": "Emperor", "years": [461, 465], "did": null, "src": ["s12"]},
+    {"name": "Anthemius", "title": "Emperor", "years": [467, 472], "did": null, "src": ["s12"]},
+    {"name": "Glycerius", "title": "Emperor", "years": [473, 474], "did": null, "src": ["s12"]},
+    {"name": "Julius Nepos", "title": "Emperor", "years": [474, 475], "did": null, "src": ["s12"]},
+    {"name": "Romulus Augustus", "title": "Emperor", "years": [475, 476], "did": null, "src": ["s12"]},
+    {"name": "Odoacer", "title": "King", "years": [476, 493], "did": null, "src": ["s13"]},
+    {"name": "Theodoric the Great", "title": "King", "years": [493, 526], "did": null, "src": ["s14"]},
+    {"name": "Athalaric", "title": "King", "years": [526, 534], "did": null, "src": ["s14"]},
+    {"name": "Theodahad", "title": "King", "years": [534, 536], "did": null, "src": ["s14"]},
+    {"name": "Vitiges", "title": "King", "years": [536, 540], "did": null, "src": ["s14"]}
+   ],
+   "known_people": [
+    {"name": "Genseric", "title": "Vandal king", "years": null, "did": "Led the Vandals who took the city.", "src": ["s2"]},
+    {"name": "Justinian I", "title": "emperor", "years": null, "did": "His forces conquered Sardinia.", "src": ["s2"]},
+    {"name": "Constantine II", "title": "judge of Cagliari", "years": null, "did": "Gave San Saturnino to monks of Marseille.", "src": ["s7"]}
+   ],
+   "people": {
+    "count": null,
+    "language": "late Latin growing into Sardinian",
+    "religion": "Christian; a monastery at San Saturnino",
+    "food": null,
+    "clothes": null,
+    "work": null,
+    "money": null,
+    "src": ["s1", "s7"],
+    "wider": ["language"]
+   },
+   "city": {"look": "The old city thins out; a lagoon town at Santa Igia.", "has": ["harbour"], "area_km2": null},
+   "standing": ["roman-amphitheatre", "tuvixeddu-necropolis", "basilica-of-san-saturnino", "castle-of-san-michele"],
+   "events": [
+    {"year": 456, "what": "The Vandals occupy the city.", "src": ["s2"]},
+    {"year": 534, "what": "Sardinia returns to the eastern Romans.", "src": ["s2"]},
+    {"year": 550, "what": "In the 6th century: An urban centre with temples takes shape.", "src": ["s2"]},
+    {"year": 599, "what": "A Lombard fleet raids and is repulsed.", "src": ["s2"]},
+    {"year": 750, "what": "In the 8th century: Arab raids; people take refuge elsewhere.", "src": ["s1"]},
+    {"year": 1020, "what": "About 1020: The independent Judicate is born.", "src": ["s1"]},
+    {"year": 1089, "what": "San Saturnino goes to the Victorine monks.", "src": ["s7"]}
+   ],
+   "src": ["s1"]
+  },
+  {
+   "years": [1215, 1325],
+   "title": "Pisan castle town",
+   "state": "Republic of Pisa",
+   "leaders": null,
+   "known_people": [
+    {"name": "Lamberto Visconti", "title": "Pisan judge of Gallura", "years": null, "did": "Forced the handover of the hill.", "src": ["s1"]},
+    {"name": "Benedetta", "title": "ruler of Cagliari", "years": null, "did": "Forced to yield the hill to Visconti.", "src": ["s1"]},
+    {"name": "Giovanni Capula", "title": "architect", "years": null, "did": "Designed the two white limestone towers.", "src": ["s1"]}
+   ],
+   "people": {
+    "count": null,
+    "language": "Sardinian; the castle was called Casteddu",
+    "religion": "Catholic; the cathedral gains its see",
+    "food": null,
+    "clothes": null,
+    "work": "merchant trade from the port",
+    "money": null,
+    "src": ["s2", "s8"]
+   },
+   "city": {"look": "White limestone towers over a walled hill, suburbs below, peasants in Villanova.", "has": ["walls", "castle", "harbour"], "area_km2": null},
+   "standing": [
+    "roman-amphitheatre",
+    "tuvixeddu-necropolis",
+    "basilica-of-san-saturnino",
+    "cagliari-cathedral",
+    "castle-of-san-michele",
+    "tower-of-san-pancrazio",
+    "sanctuary-of-bonaria"
+   ],
+   "events": [
+    {"year": 1215, "what": "Visconti obtains the hill; Castel di Castro follows.", "src": ["s1"]},
+    {"year": 1258, "what": "Pisans destroy the old capital Santa Igia.", "src": ["s2"]},
+    {"year": 1305, "what": "The tower of San Pancrazio is built.", "src": ["s3"]},
+    {"year": 1307, "what": "The Elephant tower is built.", "src": ["s3"]}
+   ],
+   "src": ["s1"]
+  },
+  {
+   "years": [1326, 1707],
+   "title": "Catalan-Aragonese and Spanish capital",
+   "state": "Crown of Aragon, Spanish Monarchy",
+   "leaders": [
+    {"name": "James II of Aragon", "title": "King", "years": [1291, 1327], "did": null, "src": ["s15"]},
+    {"name": "Alfonso IV of Aragon", "title": "King", "years": [1327, 1336], "did": null, "src": ["s15"]},
+    {"name": "Peter IV of Aragon", "title": "King", "years": [1336, 1387], "did": null, "src": ["s15"]},
+    {"name": "John I of Aragon", "title": "King", "years": [1387, 1396], "did": null, "src": ["s15"]},
+    {"name": "Martin of Aragon", "title": "King", "years": [1396, 1410], "did": null, "src": ["s15"]},
+    {"name": "Ferdinand I of Aragon", "title": "King", "years": [1412, 1416], "did": null, "src": ["s15"]},
+    {"name": "Alfonso V of Aragon", "title": "King", "years": [1416, 1458], "did": null, "src": ["s15"]},
+    {"name": "John II of Aragon", "title": "King", "years": [1458, 1479], "did": null, "src": ["s15"]},
+    {"name": "Ferdinand II of Aragon", "title": "King", "years": [1479, 1516], "did": null, "src": ["s15"]},
+    {"name": "Charles V, Holy Roman Emperor", "title": "King", "years": [1516, 1556], "did": null, "src": ["s16"]},
+    {"name": "Philip II of Spain", "title": "King", "years": [1556, 1598], "did": null, "src": ["s16"]},
+    {"name": "Philip III of Spain", "title": "King", "years": [1598, 1621], "did": null, "src": ["s16"]},
+    {"name": "Philip IV of Spain", "title": "King", "years": [1621, 1665], "did": null, "src": ["s16"]},
+    {"name": "Charles II of Spain", "title": "King", "years": [1665, 1700], "did": null, "src": ["s16"]},
+    {"name": "Philip V of Spain", "title": "King", "years": [1700, 1746], "did": null, "src": ["s16"]}
+   ],
+   "known_people": [
+    {"name": "Alfonso IV of Aragon", "title": "prince", "years": null, "did": "Led the siege of the castle.", "src": ["s1"]},
+    {"name": "Sigismund Arquer", "title": "scholar and jurist", "years": null, "did": "Born or lived here; burnt at Toledo.", "src": ["s2"]},
+    {"name": "Juan Francisco Carmona", "title": "poet", "years": null, "did": "Wrote a Spanish hymn to Cagliari.", "src": ["s1"]}
+   ],
+   "people": {
+    "count": [{"min": 17390, "max": 17390, "year": 1688}],
+    "language": "Sardinian daily; Catalan, later Spanish, official",
+    "religion": "Catholic; the Mercedarians at Bonaria",
+    "food": null,
+    "clothes": null,
+    "work": "port, university, law",
+    "money": null,
+    "src": ["s3", "s2", "s10", "s1"]
+   },
+   "city": {"look": "Bastions round the hill, the Bonaria sanctuary to the south.", "has": ["walls", "castle", "harbour"], "area_km2": null},
+   "standing": [
+    "roman-amphitheatre",
+    "tuvixeddu-necropolis",
+    "basilica-of-san-saturnino",
+    "cagliari-cathedral",
+    "castle-of-san-michele",
+    "tower-of-san-pancrazio",
+    "sanctuary-of-bonaria"
+   ],
+   "events": [
+    {"year": 1326, "what": "Aragon takes the city.", "src": ["s2"]},
+    {"year": 1492, "what": "Jews of Sardinia are expelled.", "src": ["s3"]},
+    {"year": 1535, "what": "Charles V gathers a fleet in the harbour.", "src": ["s2"]},
+    {"year": 1606, "what": "The university is founded.", "src": ["s3"]},
+    {"year": 1652, "what": "Plague; San Michele castle serves as hospital.", "src": ["s9"]}
+   ],
+   "src": ["s1"]
+  },
+  {
+   "years": [1708, 1860],
+   "title": "Savoy rule in the Kingdom of Sardinia",
+   "state": "Austria briefly, then House of Savoy",
+   "leaders": [
+    {"name": "Victor Amadeus II of Savoy", "title": "Duke", "years": [1675, 1730], "did": null, "src": ["s17"]},
+    {"name": "Philip V of Spain", "title": "King", "years": [1700, 1746], "did": null, "src": ["s16"]},
+    {"name": "Carlo Emanuele III of Sardinia", "title": "King", "years": [1730, 1773], "did": null, "src": ["s17"]},
+    {"name": "Vittorio Amadeo III of Sardinia", "title": "King", "years": [1773, 1796], "did": null, "src": ["s17"]},
+    {"name": "Carlo Emanuele IV of Sardinia", "title": "King", "years": [1796, 1802], "did": null, "src": ["s17"]},
+    {"name": "Vittorio Emanuele I of Sardinia", "title": "King", "years": [1802, 1821], "did": null, "src": ["s17"]},
+    {"name": "Carlo Felice I of Sardinia", "title": "King", "years": [1821, 1831], "did": null, "src": ["s17"]},
+    {"name": "Carlo Alberto I of Sardinia", "title": "King", "years": [1831, 1849], "did": null, "src": ["s17"]},
+    {"name": "Victor Emmanuel II of Italy", "title": "King", "years": [1849, 1861], "did": null, "src": ["s17"]}
+   ],
+   "known_people": [
+    {"name": "Luigi Damiano", "title": "engineer captain", "years": null, "did": "Built the Bonaria cemetery.", "src": ["s11"]},
+    {"name": "Giovanni Matteo Mario", "title": "tenor", "years": [1810, 1883], "did": "Opera singer from Cagliari.", "src": ["s1"]},
+    {"name": "Pietro Martini", "title": "historian", "years": [1800, 1866], "did": "Buried in the Bonaria cemetery.", "src": ["s11"]},
+    {"name": "Giovanni Spano", "title": "clergyman and scholar", "years": null, "did": "Directed the excavation of the amphitheatre.", "src": ["s5"]}
+   ],
+   "people": {
+    "count": [{"min": 31935, "max": 31935, "year": 1821}],
+    "language": "Sardinian; Spanish still official for half a century, then Italian",
+    "religion": "Catholic; feast procession of Sant'Efis",
+    "food": null,
+    "clothes": null,
+    "work": "port, agriculture society",
+    "money": null,
+    "src": ["s3", "s2", "s1"]
+   },
+   "city": {"look": "Old walls and towers, new gardens and a cemetery.", "has": ["walls", "harbour"], "area_km2": null},
+   "standing": [
+    "roman-amphitheatre",
+    "tuvixeddu-necropolis",
+    "basilica-of-san-saturnino",
+    "cagliari-cathedral",
+    "castle-of-san-michele",
+    "tower-of-san-pancrazio",
+    "sanctuary-of-bonaria"
+   ],
+   "events": [
+    {"year": 1720, "what": "Sardinia passes to the duke of Savoy.", "src": ["s3"]},
+    {"year": 1793, "what": "A French fleet bombards Cagliari.", "src": ["s3"]},
+    {"year": 1828, "what": "The Bonaria cemetery is built.", "src": ["s11"]},
+    {"year": 1840, "what": "The public gardens open.", "src": ["s3"]}
+   ],
+   "src": ["s1"]
+  },
+  {
+   "years": [1861, 1900],
+   "title": "City of united Italy",
+   "state": "Kingdom of Italy",
+   "leaders": [
+    {"name": "Victor Emmanuel II of Italy", "title": "King", "years": [1849, 1861], "did": null, "src": ["s17"]},
+    {"name": "Victor Emmanuel II of Italy", "title": "King", "years": [1861, 1878], "did": null, "src": ["s18"]},
+    {"name": "Umberto I of Italy", "title": "King", "years": [1878, 1900], "did": null, "src": ["s18"]}
+   ],
+   "known_people": [
+    {"name": "Ottone Bacaredda", "title": "mayor", "years": null, "did": "Many buildings rose in his term.", "src": ["s1"]},
+    {"name": "Jenny Nurchis", "title": "woman of the city", "years": null, "did": "Commemorated by a marble statue by Sartorio.", "src": ["s11"]}
+   ],
+   "people": {
+    "count": [{"min": 44624, "max": 44624, "year": 1897}],
+    "language": "Italian and Sardinian",
+    "religion": "Catholic",
+    "food": null,
+    "clothes": null,
+    "work": "port, railway, press",
+    "money": null,
+    "src": ["s3", "s1"]
+   },
+   "city": {"look": "A growing city beyond the old walls.", "has": ["walls", "harbour", "railway"], "area_km2": null},
+   "standing": [
+    "roman-amphitheatre",
+    "tuvixeddu-necropolis",
+    "basilica-of-san-saturnino",
+    "cagliari-cathedral",
+    "castle-of-san-michele",
+    "tower-of-san-pancrazio",
+    "sanctuary-of-bonaria"
+   ],
+   "events": [
+    {"year": 1871, "what": "The railway to Golfo Aranci begins.", "src": ["s3"]},
+    {"year": 1879, "what": "The railway station opens.", "src": ["s3"]},
+    {"year": 1889, "what": "L'Unione Sarda starts publishing.", "src": ["s3"]}
+   ],
+   "src": ["s1"]
+  }
+ ],
+ "places": [
+  {
+   "id": "roman-amphitheatre",
+   "name": "Roman Amphitheatre",
+   "kind": "amphitheatre",
+   "years": [150, 1900],
+   "where": {"text": "on the hillside", "near": "center", "metres": 470, "bearing": 157},
+   "size": {"width": null, "depth": null, "height": 20, "text": null},
+   "made_of": ["limestone"],
+   "look": "Half cut in rock, facade over 20 m; later a quarry.",
+   "changes": [{"year": 87, "what": "Falls out of use and is quarried.", "src": ["s1"]}],
+   "sure": {"level": "documented", "why": "built 2nd century"},
+   "src": ["s5"]
+  },
+  {
+   "id": "tuvixeddu-necropolis",
+   "name": "Tuvixeddu necropolis",
+   "kind": "necropolis",
+   "years": [-550, 1900],
+   "where": {"text": "Tuvixeddu hill", "near": "center", "metres": 870, "bearing": 278},
+   "size": {"width": null, "depth": null, "height": null, "text": null},
+   "made_of": ["limestone"],
+   "look": "Shaft tombs cut in rock on a hill.",
+   "changes": [],
+   "sure": {"level": "documented", "why": "used from the 6th century BC"},
+   "src": ["s4"]
+  },
+  {
+   "id": "basilica-of-san-saturnino",
+   "name": "Basilica of San Saturnino",
+   "kind": "church",
+   "years": [450, 1900],
+   "where": {"text": "east of the old town", "near": "center", "metres": 1869, "bearing": 146},
+   "size": {"width": null, "depth": null, "height": null, "text": null},
+   "made_of": null,
+   "look": "Early Christian basilica over the saint's burial.",
+   "changes": [{"year": 1119, "what": "The renewed basilica is consecrated.", "src": ["s7"]}],
+   "sure": {"level": "documented", "why": "built 5th century"},
+   "src": ["s3"]
+  },
+  {
+   "id": "cagliari-cathedral",
+   "name": "Cagliari Cathedral",
+   "kind": "cathedral",
+   "years": [1258, 1900],
+   "where": {"text": "Castello", "near": "center", "metres": 1120, "bearing": 152},
+   "size": {"width": null, "depth": null, "height": null, "text": null},
+   "made_of": null,
+   "look": "Pisan Romanesque church, later Baroque inside.",
+   "changes": [{"year": 1669, "what": "Interior and front rebuilt in Baroque style.", "src": ["s8"]}],
+   "sure": {"level": "partly", "why": "built in the 13th century"},
+   "src": ["s8"]
+  },
+  {
+   "id": "castle-of-san-michele",
+   "name": "Castle of San Michele",
+   "kind": "castle",
+   "years": [1150, 1900],
+   "where": {"text": "hill north of the town", "near": "center", "metres": 1894, "bearing": 356},
+   "size": {"width": null, "depth": null, "height": null, "text": null},
+   "made_of": null,
+   "look": "Castle built over a rural church to guard Santa Igia.",
+   "changes": [],
+   "sure": {"level": "documented", "why": "built 12th century"},
+   "src": ["s9"]
+  },
+  {
+   "id": "tower-of-san-pancrazio",
+   "name": "Tower of San Pancrazio",
+   "kind": "tower",
+   "years": [1305, 1900],
+   "where": {"text": "Castello", "near": "center", "metres": 0, "bearing": 0},
+   "size": {"width": null, "depth": null, "height": null, "text": null},
+   "made_of": ["white limestone"],
+   "look": "Tall Pisan gate tower.",
+   "changes": [],
+   "sure": {"level": "documented", "why": "built 1305"},
+   "src": ["s3"]
+  },
+  {
+   "id": "sanctuary-of-bonaria",
+   "name": "Sanctuary of Bonaria",
+   "kind": "church",
+   "years": [1324, 1900],
+   "where": {"text": "Bonaria hill", "near": "center", "metres": 0, "bearing": 0},
+   "size": {"width": null, "depth": null, "height": null, "text": null},
+   "made_of": null,
+   "look": "Sanctuary built by the Catalan besiegers.",
+   "changes": [],
+   "sure": {"level": "documented", "why": "built 1324 to 1326"},
+   "src": ["s1"]
+  }
+ ],
+ "open": ["Who founded Caralis, and what does its name mean?", "Where exactly did the town of Santa Igia stand?"],
+ "sources": {
+  "s1": {"title": "Cagliari (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Cagliari"},
+  "s2": {"title": "History of Cagliari (Wikipedia)", "url": "https://en.wikipedia.org/wiki/History_of_Cagliari"},
+  "s3": {"title": "Timeline of Cagliari (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Timeline_of_Cagliari"},
+  "s4": {"title": "Tuvixeddu necropolis (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Tuvixeddu_necropolis"},
+  "s5": {"title": "Roman Amphitheatre of Cagliari (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Roman_Amphitheatre_of_Cagliari"},
+  "s7": {"title": "Basilica of San Saturnino (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Basilica_of_San_Saturnino"},
+  "s8": {"title": "Cagliari Cathedral (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Cagliari_Cathedral"},
+  "s9": {"title": "Castle of San Michele (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Castle_of_San_Michele"},
+  "s10": {"title": "Shrine of Our Lady of Bonaria (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Shrine_of_Our_Lady_of_Bonaria"},
+  "s11": {"title": "Monumental Cemetery of Bonaria (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Monumental_Cemetery_of_Bonaria"},
+  "s12": {"title": "Rulers: Roman Empire", "url": "https://www.wikidata.org/wiki/Q2277"},
+  "s13": {"title": "Rulers: Kingdom of Odoacer", "url": "https://www.wikidata.org/wiki/Q3755547"},
+  "s14": {"title": "Rulers: Ostrogothic Kingdom", "url": "https://www.wikidata.org/wiki/Q583038"},
+  "s15": {"title": "Rulers: Kingdom and Crown of Aragon", "url": "https://www.wikidata.org/wiki/Q204920"},
+  "s16": {"title": "Rulers: Spanish Monarchy", "url": "https://www.wikidata.org/wiki/Q80702"},
+  "s17": {"title": "Rulers: Savoy and Kingdom of Sardinia", "url": "https://www.wikidata.org/wiki/Q165154"},
+  "s18": {"title": "Rulers: Kingdom of Italy", "url": "https://www.wikidata.org/wiki/Q172579"}
+ }
+}

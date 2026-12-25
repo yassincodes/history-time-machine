@@ -1,0 +1,405 @@
+{
+ "id": "ravenna",
+ "name": "Ravenna",
+ "at": [44.4161, 12.2017],
+ "years": [-450, 1900],
+ "about": "A lagoon town that became capital of emperors, Goths and Byzantine governors.",
+ "eras": [
+  {
+   "years": [-450, 400],
+   "title": "Town on piles and Roman fleet harbour",
+   "state": "Umbri, then Rome",
+   "leaders": null,
+   "known_people": [
+    {"name": "Julius Caesar", "title": "general", "years": null, "did": "Gathered forces here before crossing the Rubicon.", "src": ["s1"]},
+    {"name": "Octavian", "title": "ruler of Rome", "years": null, "did": "Founded the military harbour of Classis.", "src": ["s1"]},
+    {"name": "Trajan", "title": "emperor", "years": null, "did": "Built a 70 km aqueduct.", "src": ["s1"]}
+   ],
+   "people": {
+    "count": null,
+    "language": "Umbrian, then Latin",
+    "religion": null,
+    "food": null,
+    "clothes": null,
+    "work": "imperial fleet harbour",
+    "money": null,
+    "src": ["s1"],
+    "wider": ["language", "work"]
+   },
+   "city": {"look": "Houses on piles on small islands in a marsh.", "has": ["harbour", "walls"], "area_km2": null},
+   "standing": [],
+   "events": [
+    {"year": -89, "what": "Ravenna joins the Roman Republic as a federated town.", "src": ["s1"]},
+    {"year": -49, "what": "Caesar gathers his army here.", "src": ["s1"]},
+    {"year": -31, "what": "Octavian founds the fleet harbour of Classis.", "src": ["s1"]},
+    {"year": 150, "what": "In the 2nd century: Trajan builds an aqueduct.", "src": ["s1"]}
+   ],
+   "src": ["s1"]
+  },
+  {
+   "years": [401, 475],
+   "title": "Capital of the western emperors",
+   "state": "Western Roman Empire",
+   "leaders": [
+    {"name": "Honorius", "title": "Emperor", "years": [395, 423], "did": null, "src": ["s8"]},
+    {"name": "Valentinian III", "title": "Emperor", "years": [424, 455], "did": null, "src": ["s8"]},
+    {"name": "Avitus", "title": "Emperor", "years": [455, 456], "did": null, "src": ["s8"]},
+    {"name": "Majorian", "title": "Emperor", "years": [457, 461], "did": null, "src": ["s8"]},
+    {"name": "Libius Severus", "title": "Emperor", "years": [461, 465], "did": null, "src": ["s8"]},
+    {"name": "Anthemius", "title": "Emperor", "years": [467, 472], "did": null, "src": ["s8"]},
+    {"name": "Glycerius", "title": "Emperor", "years": [473, 474], "did": null, "src": ["s8"]},
+    {"name": "Julius Nepos", "title": "Emperor", "years": [474, 475], "did": null, "src": ["s8"]},
+    {"name": "Romulus Augustus", "title": "Emperor", "years": [475, 476], "did": null, "src": ["s8"]}
+   ],
+   "known_people": [
+    {"name": "Honorius", "title": "emperor", "years": null, "did": "Moved his court here from Milan.", "src": ["s1"]},
+    {"name": "Galla Placidia", "title": "imperial daughter", "years": null, "did": "Built the church of San Giovanni Evangelista.", "src": ["s1"]},
+    {"name": "Ursus", "title": "bishop", "years": null, "did": "Built the first cathedral.", "src": ["s7"]}
+   ],
+   "people": {
+    "count": null,
+    "language": "Latin",
+    "religion": "Christian, favoured by the court",
+    "food": null,
+    "clothes": null,
+    "work": "imperial court and fleet harbour",
+    "money": null,
+    "src": ["s1"]
+   },
+   "city": {"look": null, "has": ["harbour", "walls"], "area_km2": null},
+   "standing": ["mausoleum-of-galla-placidia", "archiepiscopal-chapel", "ravenna-cathedral"],
+   "events": [
+    {"year": 401, "what": "The imperial court moves here.", "src": ["s1"]},
+    {"year": 409, "what": "Alaric passes Ravenna by and sacks Rome.", "src": ["s1"]},
+    {"year": 417, "what": "A church for the palace is built.", "src": ["s2"]}
+   ],
+   "src": ["s1"]
+  },
+  {
+   "years": [476, 539],
+   "title": "Odoacer and the Ostrogoth Theodoric",
+   "state": "Odoacer, then Ostrogoths",
+   "leaders": [
+    {"name": "Romulus Augustus", "title": "Emperor", "years": [475, 476], "did": null, "src": ["s8"]},
+    {"name": "Odoacer", "title": "King", "years": [476, 493], "did": null, "src": ["s9"]},
+    {"name": "Theodoric the Great", "title": "King", "years": [493, 526], "did": null, "src": ["s10"]},
+    {"name": "Athalaric", "title": "King", "years": [526, 534], "did": null, "src": ["s10"]},
+    {"name": "Theodahad", "title": "King", "years": [534, 536], "did": null, "src": ["s10"]},
+    {"name": "Vitiges", "title": "King", "years": [536, 540], "did": null, "src": ["s10"]}
+   ],
+   "known_people": [
+    {"name": "Odoacer", "title": "king of Italy", "years": null, "did": "Deposed the last western emperor here.", "src": ["s1"]},
+    {"name": "Theodoric the Great", "title": "Ostrogoth king", "years": null, "did": "Ruled here and built churches and his tomb.", "src": ["s1"]},
+    {"name": "Amalasuintha", "title": "regent", "years": null, "did": "Guided her son Athalaric's reign.", "src": ["s1"]},
+    {"name": "Peter II", "title": "bishop", "years": null, "did": "Built the archbishop's chapel.", "src": ["s3"]}
+   ],
+   "people": {
+    "count": null,
+    "language": "Latin and Gothic",
+    "religion": "Arian Goths living with Nicene Latins",
+    "food": null,
+    "clothes": null,
+    "work": "court and building, stone brought from Istria",
+    "money": "gold solidi",
+    "src": ["s1", "s5", "s6"]
+   },
+   "city": {"look": null, "has": ["harbour", "walls"], "area_km2": null},
+   "standing": ["mausoleum-of-galla-placidia", "archiepiscopal-chapel", "sant-apollinare-nuovo", "mausoleum-of-theodoric", "ravenna-cathedral"],
+   "events": [
+    {"year": 476, "what": "Romulus Augustulus is deposed.", "src": ["s1"]},
+    {"year": 520, "what": "Theodoric raises his mausoleum.", "src": ["s5"]},
+    {"year": 526, "what": "Work begins on San Vitale.", "src": ["s6"]},
+    {"year": 526, "what": "Theodoric dies; his grandson follows.", "src": ["s1"]},
+    {"year": 535, "what": "Belisarius takes the city.", "src": ["s1"]}
+   ],
+   "src": ["s1"]
+  },
+  {
+   "years": [540, 750],
+   "title": "Seat of the Byzantine exarch",
+   "state": "Eastern Roman Empire",
+   "leaders": [
+    {"name": "Vitiges", "title": "King", "years": [536, 540], "did": null, "src": ["s10"]},
+    {"name": "Justinian I", "title": "Emperor", "years": [536, 565], "did": null, "src": ["s11"]},
+    {"name": "Totila", "title": "King", "years": [541, 552], "did": null, "src": ["s10"]},
+    {"name": "Justin II", "title": "Emperor", "years": [565, 574], "did": null, "src": ["s11"]},
+    {"name": "Alboin", "title": "King", "years": [568, 572], "did": null, "src": ["s12"]},
+    {"name": "Cleph", "title": "King", "years": [572, 574], "did": null, "src": ["s12"]},
+    {"name": "Tiberius II Constantine", "title": "Emperor", "years": [574, 582], "did": null, "src": ["s11"]},
+    {"name": "Maurice", "title": "Emperor", "years": [582, 602], "did": null, "src": ["s11"]},
+    {"name": "Authari", "title": "King", "years": [584, 590], "did": null, "src": ["s12"]},
+    {"name": "Agilulf", "title": "King", "years": [591, 616], "did": null, "src": ["s12"]},
+    {"name": "Phocas", "title": "Emperor", "years": [602, 610], "did": null, "src": ["s11"]},
+    {"name": "Heraclius", "title": "Emperor", "years": [610, 641], "did": null, "src": ["s11"]},
+    {"name": "Constans II", "title": "Emperor", "years": [641, 668], "did": null, "src": ["s11"]},
+    {"name": "Constantine IV", "title": "Emperor", "years": [668, 685], "did": null, "src": ["s11"]},
+    {"name": "Justinian II", "title": "Emperor", "years": [685, 695], "did": null, "src": ["s11"]},
+    {"name": "Leontius", "title": "Emperor", "years": [695, 698], "did": null, "src": ["s11"]},
+    {"name": "Tiberios III", "title": "Emperor", "years": [698, 705], "did": null, "src": ["s11"]},
+    {"name": "Justinian II", "title": "Emperor", "years": [705, 711], "did": null, "src": ["s11"]},
+    {"name": "Philippikos Bardanes", "title": "Emperor", "years": [711, 713], "did": null, "src": ["s11"]},
+    {"name": "Liutprand, King of the Lombards", "title": "King", "years": [712, 744], "did": null, "src": ["s12"]},
+    {"name": "Anastasios II", "title": "Emperor", "years": [713, 715], "did": null, "src": ["s11"]},
+    {"name": "Theodosios III", "title": "Emperor", "years": [715, 717], "did": null, "src": ["s11"]},
+    {"name": "Leo III the Syrian", "title": "Emperor", "years": [717, 741], "did": null, "src": ["s11"]},
+    {"name": "Konstantinos V", "title": "Emperor", "years": [741, 775], "did": null, "src": ["s11"]}
+   ],
+   "known_people": [
+    {"name": "Belisarius", "title": "general", "years": null, "did": "Conquered Ravenna in 540.", "src": ["s1"]},
+    {"name": "Justinian I", "title": "emperor", "years": null, "did": "Shown in San Vitale's mosaics; his governors sat here.", "src": ["s6"]},
+    {"name": "Maximianus", "title": "bishop", "years": null, "did": "His tomb is in the cathedral.", "src": ["s7"]}
+   ],
+   "people": {
+    "count": null,
+    "language": "Latin and Greek",
+    "religion": "Chalcedonian Christian",
+    "food": null,
+    "clothes": null,
+    "work": "government of Byzantine Italy",
+    "money": "gold solidi",
+    "src": ["s1", "s6"]
+   },
+   "city": {"look": "Churches lined with bright mosaics.", "has": ["harbour", "walls"], "area_km2": null},
+   "standing": ["mausoleum-of-galla-placidia", "archiepiscopal-chapel", "sant-apollinare-nuovo", "mausoleum-of-theodoric", "san-vitale", "ravenna-cathedral"],
+   "events": [
+    {"year": 540, "what": "Bishops launch a great church building programme.", "src": ["s1"]},
+    {"year": 547, "what": "San Vitale's mosaics are finished.", "src": ["s6"]},
+    {"year": 561, "what": "Theodoric's church is reconsecrated as Catholic.", "src": ["s4"]}
+   ],
+   "src": ["s1"]
+  },
+  {
+   "years": [751, 1239],
+   "title": "Lombards, then papal overlords",
+   "state": "Lombards, Franks and popes",
+   "leaders": null,
+   "known_people": [{"name": "Peter Damian", "title": "cardinal and saint", "years": null, "did": "A saint born at Ravenna.", "src": ["s1"]}],
+   "people": {
+    "count": null,
+    "language": "Latin",
+    "religion": "Catholic Christian",
+    "food": null,
+    "clothes": null,
+    "work": null,
+    "money": null,
+    "src": ["s1", "s4"],
+    "wider": ["language"]
+   },
+   "city": {"look": null, "has": null, "area_km2": null},
+   "standing": ["mausoleum-of-galla-placidia", "archiepiscopal-chapel", "sant-apollinare-nuovo", "mausoleum-of-theodoric", "san-vitale", "ravenna-cathedral"],
+   "events": [
+    {"year": 856, "what": "Relics of Apollinaris move into the city from Classe.", "src": ["s4"]},
+    {"year": 1208, "what": "The great bells of a church date from then.", "src": ["s1"]}
+   ],
+   "src": ["s1"]
+  },
+  {
+   "years": [1240, 1505],
+   "title": "Traversari, popes and Venetians",
+   "state": "Local lords, popes and Venice",
+   "leaders": null,
+   "known_people": [
+    {"name": "Frederick II", "title": "Holy Roman Emperor", "years": null, "did": "Besieged the city and expelled the Traversari.", "src": ["s1"]},
+    {"name": "Pope Innocent IV", "title": "pope", "years": null, "did": "Took Ravenna in 1248.", "src": ["s1"]},
+    {"name": "Dante Alighieri", "title": "poet", "years": null, "did": "His funeral was held here.", "src": ["s1"]}
+   ],
+   "people": {
+    "count": null,
+    "language": "Italian dialect and Latin",
+    "religion": "Catholic",
+    "food": null,
+    "clothes": null,
+    "work": null,
+    "money": null,
+    "src": ["s1"],
+    "wider": ["language"]
+   },
+   "city": {"look": null, "has": ["walls"], "area_km2": null},
+   "standing": ["mausoleum-of-galla-placidia", "archiepiscopal-chapel", "sant-apollinare-nuovo", "mausoleum-of-theodoric", "san-vitale", "ravenna-cathedral", "rocca-brancaleone"],
+   "events": [
+    {"year": 1240, "what": "Frederick II expels the Traversari.", "src": ["s1"]},
+    {"year": 1248, "what": "The pope takes the city and the Traversari return.", "src": ["s1"]},
+    {"year": 1321, "what": "Dante's funeral is held.", "src": ["s1"]},
+    {"year": 1457, "what": "Venice builds the Brancaleone fortress.", "src": ["s1"]}
+   ],
+   "src": ["s1"]
+  },
+  {
+   "years": [1506, 1900],
+   "title": "Papal city, drained marshes, then Italy",
+   "state": "Papal States, then Kingdom of Italy",
+   "leaders": [
+    {"name": "Julius II", "title": "Pope", "years": [1503, 1513], "did": null, "src": ["s13"]},
+    {"name": "Leo X", "title": "Pope", "years": [1513, 1521], "did": null, "src": ["s13"]},
+    {"name": "Adrian VI", "title": "Pope", "years": [1522, 1523], "did": null, "src": ["s13"]},
+    {"name": "Clement VII", "title": "Pope", "years": [1523, 1534], "did": null, "src": ["s13"]},
+    {"name": "Paul III", "title": "Pope", "years": [1534, 1549], "did": null, "src": ["s13"]},
+    {"name": "Julius III", "title": "Pope", "years": [1550, 1555], "did": null, "src": ["s13"]},
+    {"name": "Paul IV", "title": "Pope", "years": [1555, 1559], "did": null, "src": ["s13"]},
+    {"name": "Pius IV", "title": "Pope", "years": [1560, 1565], "did": null, "src": ["s13"]},
+    {"name": "Pius V", "title": "Pope", "years": [1566, 1572], "did": null, "src": ["s13"]},
+    {"name": "Gregory XIII", "title": "Pope", "years": [1572, 1585], "did": null, "src": ["s13"]},
+    {"name": "Sixtus V", "title": "Pope", "years": [1585, 1590], "did": null, "src": ["s13"]},
+    {"name": "Gregory XIV", "title": "Pope", "years": [1590, 1591], "did": null, "src": ["s13"]},
+    {"name": "Clement VIII", "title": "Pope", "years": [1592, 1605], "did": null, "src": ["s13"]},
+    {"name": "Paul V", "title": "Pope", "years": [1605, 1621], "did": null, "src": ["s13"]},
+    {"name": "Gregory XV", "title": "Pope", "years": [1621, 1623], "did": null, "src": ["s13"]},
+    {"name": "Urban VIII", "title": "Pope", "years": [1623, 1644], "did": null, "src": ["s13"]},
+    {"name": "Innocent X", "title": "Pope", "years": [1644, 1655], "did": null, "src": ["s13"]},
+    {"name": "Alexander VII", "title": "Pope", "years": [1655, 1667], "did": null, "src": ["s13"]},
+    {"name": "Clement IX", "title": "Pope", "years": [1667, 1669], "did": null, "src": ["s13"]},
+    {"name": "Clement X", "title": "Pope", "years": [1670, 1676], "did": null, "src": ["s13"]},
+    {"name": "Innocent XI", "title": "Pope", "years": [1676, 1689], "did": null, "src": ["s13"]},
+    {"name": "Alexander VIII", "title": "Pope", "years": [1689, 1691], "did": null, "src": ["s13"]},
+    {"name": "Innocent XII", "title": "Pope", "years": [1691, 1700], "did": null, "src": ["s13"]},
+    {"name": "Clement XI", "title": "Pope", "years": [1700, 1721], "did": null, "src": ["s13"]},
+    {"name": "Innocent XIII", "title": "Pope", "years": [1721, 1724], "did": null, "src": ["s13"]},
+    {"name": "Benedict XIII", "title": "Pope", "years": [1724, 1730], "did": null, "src": ["s13"]},
+    {"name": "Clement XII", "title": "Pope", "years": [1730, 1740], "did": null, "src": ["s13"]},
+    {"name": "Benedict XIV", "title": "Pope", "years": [1740, 1758], "did": null, "src": ["s13"]},
+    {"name": "Clement XIII", "title": "Pope", "years": [1758, 1769], "did": null, "src": ["s13"]},
+    {"name": "Clement XIV", "title": "Pope", "years": [1769, 1774], "did": null, "src": ["s13"]},
+    {"name": "Pius VI", "title": "Pope", "years": [1775, 1799], "did": null, "src": ["s13"]},
+    {"name": "Pius VII", "title": "Pope", "years": [1800, 1823], "did": null, "src": ["s13"]},
+    {"name": "Leo XII", "title": "Pope", "years": [1823, 1829], "did": null, "src": ["s13"]},
+    {"name": "Pius VIII", "title": "Pope", "years": [1829, 1830], "did": null, "src": ["s13"]},
+    {"name": "Gregory XVI", "title": "Pope", "years": [1831, 1846], "did": null, "src": ["s13"]},
+    {"name": "Pius IX", "title": "Pope", "years": [1846, 1870], "did": null, "src": ["s13"]},
+    {"name": "Victor Emmanuel II of Italy", "title": "King", "years": [1861, 1878], "did": null, "src": ["s14"]},
+    {"name": "Umberto I of Italy", "title": "King", "years": [1878, 1900], "did": null, "src": ["s14"]}
+   ],
+   "known_people": [
+    {"name": "Luca Longhi", "title": "painter", "years": null, "did": "Painted tempera work in the archbishop's chapel.", "src": ["s3"]},
+    {"name": "Giacomo Anziani", "title": "architect and painter", "years": [1681, 1723], "did": "An artist of the city.", "src": ["s1"]},
+    {"name": "Camillo Spreti", "title": "marquis and writer", "years": [1743, 1830], "did": "A writer of the city.", "src": ["s1"]},
+    {"name": "Lord Byron", "title": "poet", "years": null, "did": "Lived here from 1819 to 1821.", "src": ["s1"]},
+    {"name": "Teresa Guiccioli", "title": "aristocrat", "years": null, "did": "Byron stayed for love of her.", "src": ["s1"]},
+    {"name": "Giuseppe Garibaldi", "title": "patriot", "years": null, "did": "Hid in a hut near the town in 1849.", "src": ["s1"]}
+   ],
+   "people": {"count": null, "language": "Italian", "religion": "Catholic", "food": null, "clothes": null, "work": "farming on drained land", "money": null, "src": ["s1", "s4"]},
+   "city": {"look": "Canals, farmland and old domed churches.", "has": ["harbour"], "area_km2": null},
+   "standing": ["mausoleum-of-galla-placidia", "sant-apollinare-nuovo", "mausoleum-of-theodoric", "san-vitale", "ravenna-cathedral", "rocca-brancaleone"],
+   "events": [
+    {"year": 1512, "what": "Battle of Ravenna; the city is looted.", "src": ["s1"]},
+    {"year": 1636, "what": "A great flood damages the city.", "src": ["s1"]},
+    {"year": 1796, "what": "French rule replaces the pope.", "src": ["s1"]},
+    {"year": 1859, "what": "Piedmont occupies the city, which joins Italy.", "src": ["s1"]}
+   ],
+   "src": ["s1"]
+  }
+ ],
+ "places": [
+  {
+   "id": "mausoleum-of-galla-placidia",
+   "name": "Mausoleum of Galla Placidia",
+   "kind": "tomb chapel",
+   "years": [425, 1900],
+   "where": {"text": "by the palace church", "near": "center", "metres": 674, "bearing": 326},
+   "size": {"width": null, "depth": null, "height": null, "text": null},
+   "made_of": null,
+   "look": "cross-shaped chapel with mosaics",
+   "changes": [],
+   "sure": {"level": "documented", "why": "years of building"},
+   "src": ["s1"]
+  },
+  {
+   "id": "archiepiscopal-chapel",
+   "name": "Archiepiscopal Chapel",
+   "kind": "chapel",
+   "years": [433, 1495],
+   "where": {"text": "bishop's palace", "near": "center", "metres": 325, "bearing": 258},
+   "size": {"width": null, "depth": null, "height": null, "text": null},
+   "made_of": ["marble"],
+   "look": "marble-lined chapel with mosaics",
+   "changes": [],
+   "sure": {"level": "documented", "why": "built after 495"},
+   "src": ["s1"]
+  },
+  {
+   "id": "sant-apollinare-nuovo",
+   "name": "Sant'Apollinare Nuovo",
+   "kind": "basilica",
+   "years": [504, 1900],
+   "where": {"text": "centre", "near": "center", "metres": 247, "bearing": 74},
+   "size": {"width": null, "depth": null, "height": null, "text": null},
+   "made_of": ["marble"],
+   "look": "palace church with a later portico and tower",
+   "changes": [],
+   "sure": {"level": "documented", "why": "dedicated 504"},
+   "src": ["s1"]
+  },
+  {
+   "id": "mausoleum-of-theodoric",
+   "name": "Mausoleum of Theodoric",
+   "kind": "tomb",
+   "years": [520, 1900],
+   "where": {"text": "just outside the walls", "near": "center", "metres": 1155, "bearing": 31},
+   "size": {"width": null, "depth": null, "height": null, "text": null},
+   "made_of": ["Istrian stone"],
+   "look": "two ten-sided storeys under one huge roof stone",
+   "changes": [],
+   "sure": {"level": "documented", "why": "year built"},
+   "src": ["s1"]
+  },
+  {
+   "id": "san-vitale",
+   "name": "San Vitale",
+   "kind": "basilica",
+   "years": [547, 1900],
+   "where": {"text": "centre", "near": null, "metres": null, "bearing": null},
+   "size": {"width": null, "depth": null, "height": null, "text": null},
+   "made_of": null,
+   "look": "domed octagonal church with mosaics",
+   "changes": [],
+   "sure": {"level": "documented", "why": "completed 547"},
+   "src": ["s1"]
+  },
+  {
+   "id": "ravenna-cathedral",
+   "name": "Ravenna Cathedral",
+   "kind": "church",
+   "years": [410, 1900],
+   "where": {"text": "centre", "near": "center", "metres": 409, "bearing": 262},
+   "size": {"width": null, "depth": null, "height": null, "text": null},
+   "made_of": null,
+   "look": "early basilica rebuilt in Baroque style",
+   "changes": [],
+   "sure": {"level": "partly", "why": "rebuilt in the 1700s"},
+   "src": ["s1"]
+  },
+  {
+   "id": "rocca-brancaleone",
+   "name": "Rocca Brancaleone",
+   "kind": "fortress",
+   "years": [1457, 1900],
+   "where": {"text": "edge of town", "near": "center", "metres": 0, "bearing": 0},
+   "size": {"width": null, "depth": null, "height": null, "text": null},
+   "made_of": null,
+   "look": "Venetian castle",
+   "changes": [],
+   "sure": {"level": "documented", "why": "year built"},
+   "src": ["s1"]
+  }
+ ],
+ "open": [
+  "Where exactly did Theodoric's palace stand and what was left of it?",
+  "What did the town look like before the Romans?",
+  "What was the size of the main buildings? The pages read give none."
+ ],
+ "sources": {
+  "s1": {"title": "Ravenna (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Ravenna"},
+  "s2": {"title": "Mausoleum of Galla Placidia (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Mausoleum_of_Galla_Placidia"},
+  "s3": {"title": "Archbishop's Chapel (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Archbishop%27s_Chapel"},
+  "s4": {"title": "Basilica of Sant'Apollinare Nuovo (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Basilica_of_Sant%27Apollinare_Nuovo"},
+  "s5": {"title": "Mausoleum of Theodoric (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Mausoleum_of_Theodoric"},
+  "s6": {"title": "Basilica of San Vitale (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Basilica_of_San_Vitale"},
+  "s7": {"title": "Ravenna Cathedral (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Ravenna_Cathedral"},
+  "s8": {"title": "Rulers: Roman Empire", "url": "https://www.wikidata.org/wiki/Q2277"},
+  "s9": {"title": "Rulers: Kingdom of Odoacer", "url": "https://www.wikidata.org/wiki/Q3755547"},
+  "s10": {"title": "Rulers: Ostrogothic Kingdom", "url": "https://www.wikidata.org/wiki/Q583038"},
+  "s11": {"title": "Rulers: Eastern Roman (Byzantine) Empire", "url": "https://www.wikidata.org/wiki/Q12544"},
+  "s12": {"title": "Rulers: Kingdom of the Lombards", "url": "https://www.wikidata.org/wiki/Q854415"},
+  "s13": {"title": "Rulers: Papal States", "url": "https://www.wikidata.org/wiki/Q170174"},
+  "s14": {"title": "Rulers: Kingdom of Italy", "url": "https://www.wikidata.org/wiki/Q172579"}
+ }
+}

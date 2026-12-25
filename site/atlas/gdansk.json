@@ -1,0 +1,346 @@
+{
+ "id": "gdansk",
+ "name": "Gdańsk",
+ "at": [54.3481, 18.655],
+ "years": [950, 1900],
+ "about": "A Baltic port near the Vistula delta, a great grain and merchant city.",
+ "eras": [
+  {
+   "years": [950, 1214],
+   "title": "Fortified settlement and stronghold on the Motlawa",
+   "state": "Piast Poland",
+   "leaders": [
+    {"name": "Mieszko II", "title": "King", "years": [1025, 1031], "did": null, "src": ["s12"]},
+    {"name": "Bolesław II the Generous", "title": "King", "years": [1076, 1079], "did": null, "src": ["s12"]}
+   ],
+   "known_people": [{"name": "Saint Adalbert of Prague", "title": "missionary bishop", "years": null, "did": "Baptized the inhabitants in 997.", "src": ["s2"]}],
+   "people": {
+    "count": null,
+    "language": null,
+    "religion": "Christianity, after the baptisms of 997",
+    "food": null,
+    "clothes": null,
+    "work": "craftsmen and traders at a Baltic river mouth",
+    "money": null,
+    "src": ["s2", "s1"]
+   },
+   "city": {"look": "A wooden stronghold with rampart where the Motlawa met the Vistula.", "has": ["stronghold", "harbour"], "area_km2": null},
+   "standing": [],
+   "events": [
+    {"year": 999, "what": "Saint Adalbert baptizes the people of the town, then in Poland.", "src": ["s2"]},
+    {"year": 1047, "what": "Casimir I takes back control of Gdansk.", "src": ["s3"]},
+    {"year": 1054, "what": "Timber is cut for the first phase of the riverside stronghold.", "src": ["s2"]},
+    {"year": 1112, "what": "Boleslaw III of Poland subdues Pomerelia again.", "src": ["s2"]}
+   ],
+   "src": ["s1"]
+  },
+  {
+   "years": [1215, 1307],
+   "title": "Seat of Pomerelian dukes; German merchants settle",
+   "state": "Samborid dukes",
+   "leaders": [
+    {"name": "Swietopelk II", "title": "duke", "years": [1215, 1266], "did": ["Granted the town Lubeck city rights."], "src": ["s2"]},
+    {"name": "Mestwin II", "title": "duke", "years": [1271, 1294], "did": ["Ceded his lands to Przemysl II of Poland."], "src": ["s2"]}
+   ],
+   "known_people": [{"name": "Mestwin I", "title": "duke of Pomerelia", "years": null, "did": "Resided in the Gdansk stronghold.", "src": ["s2"]}],
+   "people": {
+    "count": [{"min": 2000, "max": 2000, "year": 1224}],
+    "language": "German among the merchants from Lubeck, beside the local people",
+    "religion": "Christian; Saint Nicholas church held by Dominicans",
+    "food": null,
+    "clothes": null,
+    "work": "trade, fishing, crafts; merchants from Lubeck and Bremen",
+    "money": null,
+    "src": ["s2", "s1"]
+   },
+   "city": {"look": "Ducal stronghold, craftsmen's lanes and German merchant quarter by Saint Nicholas.", "has": ["stronghold", "market", "church", "harbour"], "area_km2": null},
+   "standing": [],
+   "events": [
+    {"year": 1224, "what": "The town of some 2,000 receives Lubeck city rights.", "src": ["s2"]},
+    {"year": 1227, "what": "Dominicans found a monastery.", "src": ["s3"]},
+    {"year": 1260, "what": "Saint Dominic's Fair begins.", "src": ["s3"]},
+    {"year": 1282, "what": "Mestwin II cedes his lands, Gdansk included, to Przemysl II.", "src": ["s2"]}
+   ],
+   "src": ["s1"]
+  },
+  {
+   "years": [1308, 1453],
+   "title": "Teutonic Knights take and rebuild the town",
+   "state": "State of the Teutonic Order",
+   "leaders": null,
+   "known_people": [
+    {"name": "Bartholomaus Gross", "title": "city councillor", "years": null, "did": "Murdered by the Teutonic Order in 1411.", "src": ["s7"]},
+    {"name": "Henryk Ungerdin", "title": "builder", "years": null, "did": "Led the enlargement of the town hall, finished 1382.", "src": ["s8"]}
+   ],
+   "people": {
+    "count": null,
+    "language": "mainly German, from Lubeck and other settlers",
+    "religion": "Catholic Christianity",
+    "food": null,
+    "clothes": null,
+    "work": "sea trade, fishing; Scots and Armenians among newcomers",
+    "money": null,
+    "src": ["s2", "s9", "s3"]
+   },
+   "city": {"look": "Brick churches, a town hall, the Crane Gate on the river.", "has": ["market", "harbour", "church", "town hall"], "area_km2": null},
+   "standing": ["main-city-hall"],
+   "events": [
+    {"year": 1308, "what": "The Teutonic Knights take over Gdansk.", "src": ["s3"]},
+    {"year": 1360, "what": "The city joins the Hanseatic League, about this year.", "src": ["s3"]},
+    {"year": 1410, "what": "The city recognizes King Wladyslaw II Jagiello, for a short time.", "src": ["s3"]},
+    {"year": 1416, "what": "A revolt breaks out against weak city government.", "src": ["s3"]},
+    {"year": 1440, "what": "The city joins the Prussian Confederation against the Order.", "src": ["s3"]},
+    {"year": 1442, "what": "After a fire the Crane Gate is built.", "src": ["s2"]}
+   ],
+   "src": ["s1"]
+  },
+  {
+   "years": [1454, 1568],
+   "title": "Under the Polish crown; rich Baltic port, Lutheran turn",
+   "state": "Kingdom of Poland",
+   "leaders": [
+    {"name": "Casimir IV Jagiellon", "title": "King", "years": [1447, 1492], "did": null, "src": ["s12"]},
+    {"name": "John I Albert", "title": "King", "years": [1492, 1501], "did": null, "src": ["s12"]},
+    {"name": "Alexander Jagiellon", "title": "King", "years": [1501, 1506], "did": null, "src": ["s12"]},
+    {"name": "Sigismund I the Old", "title": "King", "years": [1507, 1548], "did": null, "src": ["s12"]},
+    {"name": "Sigismund II Augustus", "title": "King", "years": [1548, 1572], "did": null, "src": ["s12"]}
+   ],
+   "known_people": [
+    {"name": "Nicolaus Copernicus", "title": "astronomer", "years": null, "did": "Visited the city; an account of his theory was printed there.", "src": ["s1"]},
+    {"name": "Jakob Hegge", "title": "cleric", "years": null, "did": "Held the first Lutheran liturgy in 1522.", "src": ["s2"]},
+    {"name": "Eberhard Ferber", "title": "mayor", "years": null, "did": "Target of the Lutheran revolt of 1525.", "src": ["s3"]}
+   ],
+   "people": {
+    "count": null,
+    "language": "mostly German; Polish also present",
+    "religion": "Catholic, then largely Lutheran",
+    "food": null,
+    "clothes": null,
+    "work": "grain and seaborne trade down the Vistula, much with the Netherlands",
+    "money": null,
+    "src": ["s2"]
+   },
+   "city": {"look": "The largest city on the Baltic seaboard, crowded with merchant houses.", "has": ["harbour", "market", "church", "town hall", "walls"], "area_km2": null},
+   "standing": ["saint-mary-s-church", "main-city-hall", "green-gate"],
+   "events": [
+    {"year": 1454, "what": "The mayor pledges allegiance to the Polish king.", "src": ["s1"]},
+    {"year": 1463, "what": "Gdansk and Elblag ships beat the Order on the Vistula Lagoon.", "src": ["s3"]},
+    {"year": 1466, "what": "The Second Peace of Thorn ends the war.", "src": ["s1"]},
+    {"year": 1520, "what": "Lutheran writings are printed; the Reformation soon spreads.", "src": ["s2"]},
+    {"year": 1525, "what": "Lutherans rise against mayor Eberhard Ferber.", "src": ["s3"]}
+   ],
+   "src": ["s1"]
+  },
+  {
+   "years": [1569, 1733],
+   "title": "Golden age of gates and fountains, then wars and plague",
+   "state": "Polish-Lithuanian Commonwealth",
+   "leaders": [
+    {"name": "Sigismund II Augustus", "title": "King", "years": [1548, 1572], "did": null, "src": ["s12"]},
+    {"name": "Henry III of France", "title": "King", "years": [1573, 1574], "did": null, "src": ["s12"]},
+    {"name": "Stephen Báthory", "title": "King", "years": [1576, 1586], "did": null, "src": ["s12"]},
+    {"name": "Sigismund III Vasa", "title": "King", "years": [1587, 1632], "did": null, "src": ["s12"]},
+    {"name": "Władysław IV Vasa", "title": "King", "years": [1632, 1648], "did": null, "src": ["s12"]},
+    {"name": "John II Casimir Vasa", "title": "King", "years": [1648, 1668], "did": null, "src": ["s12"]},
+    {"name": "Michał Korybut Wiśniowiecki", "title": "King", "years": [1669, 1673], "did": null, "src": ["s12"]},
+    {"name": "John III Sobieski", "title": "King", "years": [1674, 1696], "did": null, "src": ["s12"]},
+    {"name": "Augustus II the Strong", "title": "King", "years": [1697, 1706], "did": null, "src": ["s12"]},
+    {"name": "Stanisław Leszczyński", "title": "King", "years": [1706, 1709], "did": null, "src": ["s12"]},
+    {"name": "Augustus II the Strong", "title": "King", "years": [1709, 1733], "did": null, "src": ["s12"]},
+    {"name": "Friedrich Wilhelm I of Prussia", "title": "King", "years": [1713, 1740], "did": null, "src": ["s13"]},
+    {"name": "Stanisław Leszczyński", "title": "King", "years": [1733, 1736], "did": null, "src": ["s12"]}
+   ],
+   "known_people": [
+    {"name": "Andreas Hunefeld", "title": "printer", "years": [1606, 1652], "did": "Printed an edition of the Rosicrucian manifestos.", "src": ["s2"]},
+    {"name": "Abraham van den Blocke", "title": "architect", "years": null, "did": "Designed the Golden Gate.", "src": ["s5"]},
+    {"name": "Bartholomaeus Nigrinus", "title": "pastor and editor", "years": null, "did": "Helped edit Opitz's poems for a city printer.", "src": ["s2"]},
+    {"name": "Hans Kramer", "title": "builder", "years": null, "did": "Built the first Highland Gate and rebuilt Lion Castle.", "src": ["s4"]}
+   ],
+   "people": {
+    "count": [{"min": 5000, "max": 5000, "year": 1577}],
+    "language": "German mostly; Polish taught in schools",
+    "religion": "mostly Lutheran; Calvinists, Catholics, Mennonites",
+    "food": null,
+    "clothes": null,
+    "work": "grain export, port trade, printing",
+    "money": null,
+    "src": ["s1", "s2"]
+   },
+   "city": {"look": "Dutch-style gates, Neptune's Fountain on the Long Market.", "has": ["harbour", "market", "walls", "town hall", "theatre"], "area_km2": null},
+   "standing": ["saint-mary-s-church", "main-city-hall", "highland-gate", "golden-gate", "green-gate", "lion-castle"],
+   "events": [
+    {"year": 1577, "what": "The city's mercenary army is beaten in the field by the king.", "src": ["s1"]},
+    {"year": 1589, "what": "Polish is taught at the Academic Gymnasium.", "src": ["s2"]},
+    {"year": 1601, "what": "English travelling players first recorded in the city.", "src": ["s10"]},
+    {"year": 1626, "what": "War with Sweden; the sea fight of Oliwa follows in 1627.", "src": ["s1"]},
+    {"year": 1655, "what": "Sweden besieges the city without success.", "src": ["s1"]},
+    {"year": 1709, "what": "Bubonic plague strikes the city.", "src": ["s2"]}
+   ],
+   "src": ["s1"]
+  },
+  {
+   "years": [1734, 1792],
+   "title": "Taken by Russians, decline and recovery as grain port",
+   "state": "Polish-Lithuanian Commonwealth",
+   "leaders": null,
+   "known_people": [
+    {"name": "Johann Uphagen", "title": "merchant and historian", "years": null, "did": "Councillor and collector who remodelled a Long Lane house.", "src": ["s6"]},
+    {"name": "Stanislaw Leszczynski", "title": "claimant to the Polish throne", "years": null, "did": "The city was a stronghold of his supporters.", "src": ["s1"]}
+   ],
+   "people": {
+    "count": null,
+    "language": "German, with Polish",
+    "religion": "mostly Lutheran with a growing Catholic share",
+    "food": null,
+    "clothes": null,
+    "work": "grain export, merchant trade",
+    "money": null,
+    "src": ["s2", "s1"]
+   },
+   "city": {"look": "Tall merchant houses along the Long Lane.", "has": ["harbour", "market", "walls", "town hall"], "area_km2": null},
+   "standing": ["saint-mary-s-church", "main-city-hall", "highland-gate", "golden-gate", "green-gate", "lion-castle", "uphagen-s-house"],
+   "events": [
+    {"year": 1734, "what": "Russians take the city after a siege.", "src": ["s1"]},
+    {"year": 1750, "what": "The port again leads Baltic grain export.", "src": ["s1"]},
+    {"year": 1775, "what": "Merchant Johann Uphagen buys the house that bears his name.", "src": ["s6"]}
+   ],
+   "src": ["s1"]
+  },
+  {
+   "years": [1793, 1900],
+   "title": "Prussian, briefly a Napoleonic free city, then German",
+   "state": "Prussia and Germany",
+   "leaders": null,
+   "known_people": [{"name": "Napoleon Bonaparte", "title": "French emperor", "years": null, "did": "Created the Free City of Danzig.", "src": ["s2"]}],
+   "people": {
+    "count": [{"min": 62000, "max": 62000, "year": 1843}, {"min": 114805, "max": 114805, "year": 1885}],
+    "language": "German predominant; Polish and Kashubian minorities",
+    "religion": "Protestant and Catholic, with a Jewish minority",
+    "food": null,
+    "clothes": null,
+    "work": "shipbuilding, timber, food industry, grain export",
+    "money": "thalers",
+    "src": ["s2", "s3", "s1"]
+   },
+   "city": {"look": "Railways and a larger port around the old gabled centre.", "has": ["harbour", "market", "railway"], "area_km2": null},
+   "standing": ["saint-mary-s-church", "main-city-hall", "highland-gate", "golden-gate", "green-gate", "lion-castle", "uphagen-s-house"],
+   "events": [
+    {"year": 1793, "what": "Prussia annexes Danzig in the Second Partition.", "src": ["s1"]},
+    {"year": 1793, "what": "The city surrenders to Prussia.", "src": ["s1"]},
+    {"year": 1807, "what": "Napoleon makes it a semi-independent Free City until 1814.", "src": ["s2"]},
+    {"year": 1832, "what": "Over a thousand Polish insurgents leave through the port.", "src": ["s1"]},
+    {"year": 1871, "what": "The city becomes part of the German Empire.", "src": ["s1"]},
+    {"year": 1891, "what": "A Polish newspaper, Gazeta Gdanska, is printed.", "src": ["s2"]}
+   ],
+   "src": ["s1"]
+  }
+ ],
+ "places": [
+  {
+   "id": "saint-mary-s-church",
+   "name": "Saint Mary's Church",
+   "kind": "church",
+   "years": [1502, 1900],
+   "where": {"text": "by the Main Town", "near": "center", "metres": 207, "bearing": 336},
+   "size": {"width": null, "depth": null, "height": null, "text": null},
+   "made_of": ["brick"],
+   "look": "very large church, tower raised 1452-1466",
+   "changes": [],
+   "sure": {"level": "partly", "why": "completion year from timeline"},
+   "src": ["s1"]
+  },
+  {
+   "id": "main-city-hall",
+   "name": "Main City Hall",
+   "kind": "town hall",
+   "years": [1327, 1900],
+   "where": {"text": "Long Street corner", "near": "center", "metres": 174, "bearing": 297},
+   "size": {"width": null, "depth": null, "height": 83.45, "text": null},
+   "made_of": null,
+   "look": "tall tower, Gothic core later remodelled",
+   "changes": [],
+   "sure": {"level": "estimated", "why": "year not confirmed in the text of the named page"},
+   "src": ["s1"]
+  },
+  {
+   "id": "highland-gate",
+   "name": "Highland Gate",
+   "kind": "gate",
+   "years": [1575, 1900],
+   "where": {"text": "entry to the Royal Route", "near": "center", "metres": 586, "bearing": 290},
+   "size": {"width": null, "depth": null, "height": null, "text": null},
+   "made_of": ["stone"],
+   "look": "tall imposing gate with carved stone front",
+   "changes": [],
+   "sure": {"level": "documented", "why": "built 1574-1575"},
+   "src": ["s1"]
+  },
+  {
+   "id": "golden-gate",
+   "name": "Golden Gate",
+   "kind": "gate",
+   "years": [1614, 1900],
+   "where": {"text": "end of the Long Lane", "near": "center", "metres": 481, "bearing": 292},
+   "size": {"width": null, "depth": null, "height": null, "text": null},
+   "made_of": null,
+   "look": "Dutch Mannerist gate with statues",
+   "changes": [],
+   "sure": {"level": "estimated", "why": "year not confirmed in the text of the named page"},
+   "src": ["s1"]
+  },
+  {
+   "id": "green-gate",
+   "name": "Green Gate",
+   "kind": "gate and residence",
+   "years": [1568, 1900],
+   "where": {"text": "Long Market by the river", "near": "center", "metres": 56, "bearing": 113},
+   "size": {"width": null, "depth": null, "height": null, "text": null},
+   "made_of": null,
+   "look": "Flemish mannerist gate built for Polish monarchs",
+   "changes": [],
+   "sure": {"level": "estimated", "why": "year not confirmed in the text of the named page"},
+   "src": ["s1"]
+  },
+  {
+   "id": "lion-castle",
+   "name": "Lion Castle",
+   "kind": "townhouse",
+   "years": [1569, 1900],
+   "where": {"text": "35 Long Street", "near": "center", "metres": 234, "bearing": 289},
+   "size": {"width": null, "depth": null, "height": null, "text": null},
+   "made_of": null,
+   "look": "four-floor Renaissance house; lions added later",
+   "changes": [],
+   "sure": {"level": "documented", "why": "page gives year"},
+   "src": ["s1"]
+  },
+  {
+   "id": "uphagen-s-house",
+   "name": "Uphagen's House",
+   "kind": "townhouse",
+   "years": [1750, 1900],
+   "where": {"text": "Long Lane", "near": "center", "metres": 961, "bearing": 277},
+   "size": {"width": null, "depth": null, "height": null, "text": null},
+   "made_of": null,
+   "look": "baroque merchant house",
+   "changes": [],
+   "sure": {"level": "estimated", "why": "page says 18th century"},
+   "src": ["s1"]
+  }
+ ],
+ "open": ["Who founded the first settlement, and in which decade?", "How large was the town the Teutonic Order took in 1308?"],
+ "sources": {
+  "s1": {"title": "Gdańsk (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Gda%C5%84sk"},
+  "s2": {"title": "History of Gdańsk (Wikipedia)", "url": "https://en.wikipedia.org/wiki/History_of_Gda%C5%84sk"},
+  "s3": {"title": "Timeline of Gdańsk (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Timeline_of_Gda%C5%84sk"},
+  "s4": {"title": "Highland Gate (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Highland_Gate"},
+  "s5": {"title": "Golden Gate (Gdańsk) (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Golden_Gate_(Gda%C5%84sk)"},
+  "s6": {"title": "Uphagen's House (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Uphagen%27s_House"},
+  "s7": {"title": "Lion Castle (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Lion_Castle"},
+  "s8": {"title": "Main City Hall (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Main_City_Hall"},
+  "s9": {"title": "St. Mary's Church, Gdańsk (Wikipedia)", "url": "https://en.wikipedia.org/wiki/St._Mary%27s_Church,_Gda%C5%84sk"},
+  "s10": {"title": "Gdańsk Shakespeare Theatre (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Gda%C5%84sk_Shakespeare_Theatre"},
+  "s12": {"title": "Rulers: Kingdom of Poland and Commonwealth", "url": "https://www.wikidata.org/wiki/Q172107"},
+  "s13": {"title": "Rulers: Brandenburg and Prussia", "url": "https://www.wikidata.org/wiki/Q38872"}
+ }
+}

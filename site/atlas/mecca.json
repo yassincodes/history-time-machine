@@ -1,0 +1,483 @@
+{
+ "id": "mecca",
+ "name": "Mecca",
+ "at": [21.4225, 39.8233],
+ "years": [401, 1900],
+ "about": "A city in a narrow desert valley, 70 km from the Red Sea, living from pilgrims and caravans. At its centre stands the Kaaba, inside the court of the Great Mosque.",
+ "eras": [
+  {
+   "years": [401, 621],
+   "title": "Caravan town of the Quraysh",
+   "state": "Quraysh tribe",
+   "leaders": [
+    {
+     "name": "Abd al-Muttalib",
+     "title": "leader of the Quraysh",
+     "years": [570, 570],
+     "did": "tells the people to hide in the hills when Abraha comes, as tradition tells",
+     "src": ["s1"],
+     "years_are": "seen in the source, not the whole reign"
+    }
+   ],
+   "people": {
+    "count": [{"min": 550, "max": 10000, "year": 610}],
+    "language": null,
+    "religion": "many Arab gods, Hubal first among them; a yearly truce and pilgrimage",
+    "food": "cereals and wine brought by caravan; clarified butter",
+    "clothes": null,
+    "work": "camel caravans to Syria and Iraq with leather, hides, wool, butter, metal and spices; yearly fairs",
+    "money": null,
+    "src": ["s1"]
+   },
+   "known_people": [
+    {
+     "name": "Muhammad",
+     "title": "founder of Islam",
+     "years": [570, 632],
+     "did": "born here into the Banu Hashim of the Quraysh; leaves for Yathrib in 622",
+     "src": ["s1"],
+     "depict": false
+    }
+   ],
+   "city": {
+    "look": "A small rich town in a bare rocky valley, around the Kaaba and the well of Zamzam, where main caravan roads cross",
+    "has": ["shrine", "well", "markets"],
+    "area_km2": null
+   },
+   "standing": ["kaaba", "zamzam-well"],
+   "events": [{"year": 570, "what": "Year of the Elephant: tradition tells that an army of Abraha of Yemen comes against the city and fails", "src": ["s1"]}],
+   "src": ["s1"]
+  },
+  {
+   "years": [622, 749],
+   "title": "City of the pilgrimage",
+   "state": "First Muslim state, Rashidun and Umayyad caliphates; Ibn al-Zubayr to 692",
+   "leaders": [
+    {
+     "name": "Attab ibn Asid",
+     "title": "governor",
+     "years": [630, 630],
+     "did": "set over the city",
+     "src": ["s1", "s2"],
+     "years_are": "seen in the source, not the whole reign"
+    },
+    {
+     "name": "Muhammad",
+     "title": "founder of Islam",
+     "years": [630, 632],
+     "did": "enters the city with 10,000 followers and makes it the centre of the pilgrimage",
+     "src": ["s1", "s2"],
+     "years_are": "seen in the source, not the whole reign",
+     "depict": false
+    },
+    {"name": "Abu Bakr", "title": "Caliph", "years": [632, 634], "did": null, "src": ["s5"]},
+    {
+     "name": "Umar ibn al-Khattab",
+     "title": "Caliph",
+     "years": [634, 644],
+     "did": "enlarges the mosque court and has dykes built against floods",
+     "src": ["s5", "s1", "s2"]
+    },
+    {"name": "Uthman ibn Affan", "title": "Caliph", "years": [644, 656], "did": "adds the first covered porticoes to the mosque", "src": ["s5", "s2"]},
+    {"name": "Ali ibn Abi Talib", "title": "Caliph", "years": [656, 661], "did": null, "src": ["s5"]},
+    {"name": "Mu'awiya I", "title": "Caliph", "years": [661, 680], "did": null, "src": ["s5"]},
+    {"name": "Yazid I", "title": "Caliph", "years": [680, 683], "did": null, "src": ["s5"]},
+    {
+     "name": "Abd Allah ibn al-Zubayr",
+     "title": "rival caliph in Mecca",
+     "years": [682, 692],
+     "did": "enlarges the mosque; besieged twice by the Umayyads",
+     "src": ["s1", "s2"]
+    },
+    {"name": "Mu'awiya II", "title": "Caliph", "years": [683, 684], "did": null, "src": ["s5"]},
+    {"name": "Marwan I", "title": "Caliph", "years": [684, 685], "did": null, "src": ["s5"]},
+    {"name": "Abd al-Malik", "title": "Caliph", "years": [685, 705], "did": "has the first great renewal of the mosque done after 692", "src": ["s5", "s2"]},
+    {"name": "Al-Walid I", "title": "Caliph", "years": [705, 715], "did": "gives the mosque a minaret and marble columns", "src": ["s5", "s2"]},
+    {"name": "Sulayman", "title": "Caliph", "years": [715, 717], "did": null, "src": ["s5"]},
+    {"name": "Umar II (Umar ibn Abd al-Aziz)", "title": "Caliph", "years": [717, 720], "did": null, "src": ["s5"]},
+    {"name": "Yazid II", "title": "Caliph", "years": [720, 724], "did": null, "src": ["s5"]},
+    {"name": "Hisham", "title": "Caliph", "years": [724, 743], "did": null, "src": ["s5"]},
+    {"name": "Al-Walid II", "title": "Caliph", "years": [743, 744], "did": null, "src": ["s5"]},
+    {"name": "Marwan II", "title": "Caliph", "years": [744, 750], "did": null, "src": ["s5"]}
+   ],
+   "people": {"count": null, "language": null, "religion": "Islam", "food": null, "clothes": null, "work": "serving pilgrims, scholarship", "money": null, "src": ["s1", "s2"]},
+   "known_people": null,
+   "city": {
+    "look": "A valley town with dykes against floods; the Kaaba in an open court with porticoes and, later, marble columns",
+    "has": ["mosque", "dykes", "well"],
+    "area_km2": null
+   },
+   "standing": ["great-mosque", "kaaba", "zamzam-well"],
+   "events": [
+    {"year": 630, "what": "Muhammad and his followers take the city", "src": ["s1", "s2"]},
+    {"year": 637, "what": "Umar enlarges the mosque", "src": ["s2"]},
+    {"year": 683, "what": "The Umayyads besiege the city", "src": ["s1"]},
+    {"year": 692, "what": "A second siege ends the rule of Ibn al-Zubayr", "src": ["s1", "s2"]}
+   ],
+   "src": ["s1", "s2"]
+  },
+  {
+   "years": [750, 966],
+   "title": "Abbasid builders",
+   "state": "Abbasid Caliphate",
+   "leaders": [
+    {"name": "Marwan II", "title": "Caliph", "years": [744, 750], "did": null, "src": ["s5"]},
+    {"name": "Al-Saffah", "title": "Caliph", "years": [750, 754], "did": null, "src": ["s5"]},
+    {"name": "Al-Mansur", "title": "Caliph", "years": [754, 775], "did": "enlarges the mosque between 754 and 757", "src": ["s5", "s2"]},
+    {"name": "Al-Mahdi", "title": "Caliph", "years": [775, 785], "did": "begins the largest enlargement of the mosque in 779", "src": ["s5", "s2"]},
+    {"name": "Al-Hadi", "title": "Caliph", "years": [785, 786], "did": "completes the work of al-Mahdi", "src": ["s5", "s2"]},
+    {"name": "Harun al-Rashid", "title": "Caliph", "years": [786, 809], "did": null, "src": ["s5"]},
+    {"name": "Al-Amin", "title": "Caliph", "years": [809, 813], "did": null, "src": ["s5"]},
+    {"name": "Al-Ma'mun", "title": "Caliph", "years": [813, 833], "did": null, "src": ["s5"]},
+    {"name": "Al-Mu'tasim", "title": "Caliph", "years": [833, 842], "did": null, "src": ["s5"]},
+    {"name": "Al-Wathiq", "title": "Caliph", "years": [842, 847], "did": null, "src": ["s5"]},
+    {"name": "Al-Mutawakkil", "title": "Caliph", "years": [847, 861], "did": null, "src": ["s5"]},
+    {"name": "Al-Muntasir", "title": "Caliph", "years": [861, 862], "did": null, "src": ["s5"]},
+    {"name": "Al-Musta'in", "title": "Caliph", "years": [862, 866], "did": null, "src": ["s5"]},
+    {"name": "Al-Mu'tazz", "title": "Caliph", "years": [866, 869], "did": null, "src": ["s5"]},
+    {"name": "Al-Muhtadi", "title": "Caliph", "years": [869, 870], "did": null, "src": ["s5"]},
+    {"name": "Al-Mu'tamid", "title": "Caliph", "years": [870, 892], "did": null, "src": ["s5"]},
+    {"name": "Al-Mu'tadid", "title": "Caliph", "years": [892, 902], "did": "adds an extension in 894 to 895", "src": ["s5", "s2"]},
+    {"name": "Al-Muktafi", "title": "Caliph", "years": [902, 908], "did": null, "src": ["s5"]},
+    {"name": "Al-Muqtadir", "title": "Caliph", "years": [908, 932], "did": "adds an extension in 918", "src": ["s5", "s2"]},
+    {"name": "Al-Qahir", "title": "Caliph", "years": [932, 934], "did": null, "src": ["s5"]},
+    {"name": "Al-Radi", "title": "Caliph", "years": [934, 940], "did": null, "src": ["s5"]},
+    {"name": "Al-Muttaqi", "title": "Caliph", "years": [940, 944], "did": null, "src": ["s5"]},
+    {"name": "Al-Mustakfi", "title": "Caliph", "years": [944, 946], "did": null, "src": ["s5"]},
+    {"name": "Al-Muti", "title": "Caliph", "years": [946, 974], "did": null, "src": ["s5"]}
+   ],
+   "people": {"count": null, "language": null, "religion": "Islam", "food": null, "clothes": null, "work": "serving pilgrims, scholarship", "money": null, "src": ["s1", "s2"]},
+   "known_people": [
+    {
+     "name": "Zubayda",
+     "title": "wife of the caliph Harun al-Rashid",
+     "years": null,
+     "did": "pays for deepening Zamzam and for an underground aqueduct to the city",
+     "src": ["s1"]
+    },
+    {
+     "name": "Abu Tahir al-Jannabi",
+     "title": "Qarmatian leader",
+     "years": [930, 930],
+     "did": "attacks and sacks the city",
+     "src": ["s1"],
+     "years_are": "seen in the source, not the whole reign"
+    }
+   ],
+   "city": {
+    "look": "A city of scholars and pilgrims around a mosque court of 28,000 square metres, with water led in underground",
+    "has": ["mosque", "aqueduct", "well"],
+    "area_km2": null
+   },
+   "standing": ["great-mosque", "kaaba", "zamzam-well", "zubayda-aqueduct"],
+   "events": [
+    {"year": 779, "what": "Al-Mahdi begins to enlarge the mosque to 28,000 square metres", "src": ["s2"]},
+    {"year": 930, "what": "The Qarmatians attack and sack the city", "src": ["s1"]}
+   ],
+   "src": ["s1", "s2"]
+  },
+  {
+   "years": [967, 1516],
+   "title": "City of the sharifs",
+   "state": "Sharifs of Mecca, under Fatimid, Ayyubid and Mamluk overlords",
+   "leaders": [
+    {"name": "Al-Muti", "title": "Caliph", "years": [946, 974], "did": null, "src": ["s5"]},
+    {"name": "Saladin", "title": "Sultan in Damascus", "years": [1174, 1193], "did": null, "src": ["s6"]},
+    {"name": "Al-Afdal Ali", "title": "Sultan in Damascus", "years": [1193, 1196], "did": null, "src": ["s6"]},
+    {"name": "Al-Adil I", "title": "Sultan in Damascus", "years": [1196, 1218], "did": null, "src": ["s6"]},
+    {"name": "Al-Mu'azzam Isa", "title": "Sultan in Damascus", "years": [1218, 1227], "did": null, "src": ["s6"]},
+    {"name": "Al-Nasir Dawud", "title": "Sultan in Damascus", "years": [1227, 1229], "did": null, "src": ["s6"]},
+    {"name": "Al-Ashraf Musa", "title": "Sultan in Damascus", "years": [1229, 1238], "did": null, "src": ["s6"]},
+    {"name": "Al-Zahir Baybars", "title": "Sultan", "years": [1260, 1277], "did": null, "src": ["s7"]},
+    {"name": "Al-Sa'id Baraka", "title": "Sultan", "years": [1277, 1279], "did": null, "src": ["s7"]},
+    {"name": "Al-Mansur Qalawun", "title": "Sultan", "years": [1279, 1290], "did": null, "src": ["s7"]},
+    {"name": "Al-Ashraf Khalil", "title": "Sultan", "years": [1290, 1293], "did": null, "src": ["s7"]},
+    {"name": "Al-Nasir Muhammad ibn Qalawun", "title": "Sultan", "years": [1293, 1294], "did": null, "src": ["s7"]},
+    {"name": "Al-Adil Kitbugha", "title": "Sultan", "years": [1294, 1296], "did": null, "src": ["s7"]},
+    {"name": "Al-Mansur Lajin", "title": "Sultan", "years": [1296, 1298], "did": null, "src": ["s7"]},
+    {"name": "Al-Nasir Muhammad ibn Qalawun", "title": "Sultan", "years": [1298, 1309], "did": null, "src": ["s7"]},
+    {"name": "Baybars al-Jashnakir", "title": "Sultan", "years": [1309, 1310], "did": null, "src": ["s7"]},
+    {"name": "Al-Nasir Muhammad ibn Qalawun", "title": "Sultan", "years": [1310, 1341], "did": null, "src": ["s7"]},
+    {"name": "Al-Ashraf Kujuk", "title": "Sultan", "years": [1341, 1342], "did": null, "src": ["s7"]},
+    {"name": "Al-Salih Isma'il", "title": "Sultan", "years": [1342, 1345], "did": null, "src": ["s7"]},
+    {"name": "Al-Kamil Sha'ban", "title": "Sultan", "years": [1345, 1346], "did": null, "src": ["s7"]},
+    {"name": "Al-Muzaffar Hajji", "title": "Sultan", "years": [1346, 1347], "did": null, "src": ["s7"]},
+    {"name": "Al-Nasir Hasan", "title": "Sultan", "years": [1347, 1351], "did": null, "src": ["s7"]},
+    {"name": "Al-Salih Salih", "title": "Sultan", "years": [1351, 1354], "did": null, "src": ["s7"]},
+    {"name": "Al-Nasir Hasan", "title": "Sultan", "years": [1354, 1361], "did": null, "src": ["s7"]},
+    {"name": "Al-Mansur Muhammad", "title": "Sultan", "years": [1361, 1363], "did": null, "src": ["s7"]},
+    {"name": "Al-Ashraf Sha'ban", "title": "Sultan", "years": [1363, 1377], "did": null, "src": ["s7"]},
+    {"name": "Al-Mansur Ali II", "title": "Sultan", "years": [1377, 1381], "did": null, "src": ["s7"]},
+    {"name": "Al-Salih Hajji", "title": "Sultan", "years": [1381, 1382], "did": null, "src": ["s7"]},
+    {"name": "Al-Zahir Barquq", "title": "Sultan", "years": [1382, 1389], "did": "rebuilding of the burned mosque begins", "src": ["s7", "s2"]},
+    {"name": "Al-Salih Hajji", "title": "Sultan", "years": [1389, 1390], "did": null, "src": ["s7"]},
+    {"name": "Al-Zahir Barquq", "title": "Sultan", "years": [1390, 1399], "did": null, "src": ["s7"]},
+    {"name": "Al-Nasir Faraj", "title": "Sultan", "years": [1399, 1412], "did": "rebuilds the burned arcades and has the Kaaba repaired", "src": ["s7", "s2"]},
+    {"name": "Al-Mu'ayyad Shaykh", "title": "Sultan", "years": [1412, 1421], "did": null, "src": ["s7"]},
+    {"name": "Al-Zahir Tatar", "title": "Sultan", "years": [1421, 1422], "did": null, "src": ["s7"]},
+    {"name": "Al-Ashraf Barsbay", "title": "Sultan", "years": [1422, 1438], "did": null, "src": ["s7"]},
+    {"name": "Al-Zahir Jaqmaq", "title": "Sultan", "years": [1438, 1453], "did": null, "src": ["s7"]},
+    {"name": "Al-Ashraf Inal", "title": "Sultan", "years": [1453, 1461], "did": null, "src": ["s7"]},
+    {"name": "Al-Zahir Khushqadam", "title": "Sultan", "years": [1461, 1467], "did": null, "src": ["s7"]},
+    {"name": "Al-Zahir Timurbugha", "title": "Sultan", "years": [1467, 1468], "did": null, "src": ["s7"]},
+    {"name": "Al-Ashraf Qaytbay", "title": "Sultan", "years": [1468, 1496], "did": "pays for repairs of arcades, domes and minarets", "src": ["s7", "s2"]},
+    {"name": "Al-Nasir Muhammad ibn Qaytbay", "title": "Sultan", "years": [1496, 1498], "did": null, "src": ["s7"]},
+    {"name": "Al-Zahir Qansuh", "title": "Sultan", "years": [1498, 1500], "did": null, "src": ["s7"]},
+    {"name": "Al-Ashraf Janbalat", "title": "Sultan", "years": [1500, 1501], "did": null, "src": ["s7"]},
+    {"name": "Qansuh al-Ghuri", "title": "Sultan", "years": [1501, 1516], "did": null, "src": ["s7"]},
+    {"name": "Tuman Bay", "title": "Sultan", "years": [1516, 1517], "did": null, "src": ["s7"]}
+   ],
+   "people": {
+    "count": null,
+    "language": null,
+    "religion": "Islam",
+    "food": null,
+    "clothes": null,
+    "work": "serving pilgrims; gifts from abroad for the poor",
+    "money": null,
+    "src": ["s1", "s2"]
+   },
+   "known_people": [
+    {
+     "name": "Ibn Battuta",
+     "title": "traveller",
+     "years": [1327, 1330],
+     "did": "stays three years; finds the people kind and very clean",
+     "src": ["s1"],
+     "years_are": "seen in the source, not the whole reign"
+    },
+    {
+     "name": "Ludovico di Varthema",
+     "title": "traveller from Bologna",
+     "years": [1503, 1503],
+     "did": "first recorded non-Muslim visitor",
+     "src": ["s1"],
+     "years_are": "seen in the source, not the whole reign"
+    }
+   ],
+   "city": {
+    "look": "A clean, elegant small city around the mosque, whose arcades burn in 1400 and are rebuilt with stone columns; minarets in the style of Cairo",
+    "has": ["mosque", "aqueduct", "minarets"],
+    "area_km2": null
+   },
+   "standing": ["great-mosque", "kaaba", "zamzam-well", "zubayda-aqueduct"],
+   "events": [
+    {"year": 1245, "what": "The aqueduct is repaired; again in 1361, 1400, 1474 and 1510", "src": ["s1"]},
+    {"year": 1349, "what": "The Black Death reaches the city", "src": ["s1"]},
+    {"year": 1400, "what": "A great fire damages the colonnades and roofs of the mosque", "src": ["s2"]}
+   ],
+   "src": ["s1", "s2"]
+  },
+  {
+   "years": [1517, 1802],
+   "title": "Under the Ottoman sultans",
+   "state": "Sharifs of Mecca under the Ottoman Empire",
+   "leaders": [
+    {"name": "Selim I", "title": "Sultan", "years": [1512, 1520], "did": null, "src": ["s8"]},
+    {"name": "Tuman Bay", "title": "Sultan", "years": [1516, 1517], "did": null, "src": ["s7"]},
+    {
+     "name": "Barakat bin Muhammad",
+     "title": "Sharif of Mecca",
+     "years": [1517, 1517],
+     "did": "accepts the Ottoman sultan and keeps wide freedom",
+     "src": ["s1"],
+     "years_are": "seen in the source, not the whole reign"
+    },
+    {"name": "Suleiman the Magnificent", "title": "Sultan", "years": [1520, 1566], "did": "has the aqueduct rebuilt from 1525 on", "src": ["s8", "s1"]},
+    {"name": "Selim II", "title": "Sultan", "years": [1566, 1574], "did": "sends the architect Sinan to renew the mosque in 1570", "src": ["s8", "s2"]},
+    {"name": "Murad III", "title": "Sultan", "years": [1574, 1595], "did": null, "src": ["s8"]},
+    {"name": "Mehmed III", "title": "Sultan", "years": [1595, 1603], "did": null, "src": ["s8"]},
+    {"name": "Ahmed I", "title": "Sultan", "years": [1603, 1617], "did": null, "src": ["s8"]},
+    {"name": "Mustafa I", "title": "Sultan", "years": [1617, 1618], "did": null, "src": ["s8"]},
+    {"name": "Osman II", "title": "Sultan", "years": [1618, 1622], "did": null, "src": ["s8"]},
+    {"name": "Mustafa I", "title": "Sultan", "years": [1622, 1623], "did": null, "src": ["s8"]},
+    {"name": "Murad IV", "title": "Sultan", "years": [1623, 1640], "did": "has the mosque rebuilt after the floods in 1629", "src": ["s8", "s2"]},
+    {"name": "Ibrahim I", "title": "Sultan", "years": [1640, 1648], "did": null, "src": ["s8"]},
+    {"name": "Mehmed IV", "title": "Sultan", "years": [1648, 1687], "did": null, "src": ["s8"]},
+    {"name": "Suleiman II", "title": "Sultan", "years": [1687, 1691], "did": null, "src": ["s8"]},
+    {"name": "Ahmed II", "title": "Sultan", "years": [1691, 1695], "did": null, "src": ["s8"]},
+    {"name": "Mustafa II", "title": "Sultan", "years": [1695, 1703], "did": null, "src": ["s8"]},
+    {"name": "Ahmed III", "title": "Sultan", "years": [1703, 1730], "did": null, "src": ["s8"]},
+    {"name": "Mahmud I", "title": "Sultan", "years": [1730, 1754], "did": null, "src": ["s8"]},
+    {"name": "Osman III", "title": "Sultan", "years": [1754, 1757], "did": null, "src": ["s8"]},
+    {"name": "Mustafa III", "title": "Sultan", "years": [1757, 1774], "did": null, "src": ["s8"]},
+    {"name": "Abdulhamid I", "title": "Sultan", "years": [1774, 1789], "did": null, "src": ["s8"]},
+    {"name": "Selim III", "title": "Sultan", "years": [1789, 1807], "did": null, "src": ["s8"]}
+   ],
+   "people": {
+    "count": null,
+    "language": null,
+    "religion": "Islam",
+    "food": null,
+    "clothes": null,
+    "work": "serving pilgrims from the great caravans of Syria and Iraq and from ships at Jeddah",
+    "money": null,
+    "src": ["s1", "s2"]
+   },
+   "known_people": [
+    {
+     "name": "Mimar Sinan",
+     "title": "architect",
+     "years": [1570, 1570],
+     "did": "replaces the flat roof of the mosque with domes",
+     "src": ["s2"],
+     "years_are": "seen in the source, not the whole reign"
+    }
+   ],
+   "city": {
+    "look": "Houses of local stone, two and three storeys high, around a mosque court ringed with small domes and, after 1629, seven minarets",
+    "has": ["mosque", "aqueduct", "minarets", "stone houses"],
+    "area_km2": null
+   },
+   "standing": ["great-mosque", "kaaba", "zamzam-well", "zubayda-aqueduct", "ajyad-fortress"],
+   "events": [
+    {"year": 1517, "what": "Sharif Barakat accepts Ottoman overlordship", "src": ["s1"]},
+    {"year": 1570, "what": "Sinan begins to renew the mosque", "src": ["s2"]},
+    {"year": 1571, "what": "The new aqueduct is finished", "src": ["s1"]},
+    {"year": 1629, "what": "After heavy floods the mosque is renewed and gets three more minarets", "src": ["s2"]},
+    {"year": 1780, "what": "The Ajyad Fortress is built above the mosque", "src": ["s3"]}
+   ],
+   "src": ["s1", "s2"]
+  },
+  {
+   "years": [1803, 1900],
+   "title": "Saudi conquest, Egypt and the age of cholera",
+   "state": "First Saudi state to 1813, then sharifs under the Ottoman Empire",
+   "leaders": [
+    {"name": "Selim III", "title": "Sultan", "years": [1789, 1807], "did": null, "src": ["s8"]},
+    {"name": "Mustafa IV", "title": "Sultan", "years": [1807, 1808], "did": null, "src": ["s8"]},
+    {"name": "Mahmud II", "title": "Sultan", "years": [1808, 1839], "did": null, "src": ["s8"]},
+    {
+     "name": "Muhammad Ali Pasha",
+     "title": "viceroy of Egypt",
+     "years": [1813, 1813],
+     "did": "brings the city back under Ottoman rule",
+     "src": ["s1"],
+     "years_are": "seen in the source, not the whole reign"
+    },
+    {"name": "Abdulmejid I", "title": "Sultan", "years": [1839, 1861], "did": null, "src": ["s8"]},
+    {"name": "Abdulaziz", "title": "Sultan", "years": [1861, 1876], "did": null, "src": ["s8"]},
+    {"name": "Abdulhamid II", "title": "Sultan", "years": [1876, 1900], "did": null, "src": ["s8"]}
+   ],
+   "people": {"count": null, "language": null, "religion": "Islam", "food": null, "clothes": null, "work": "serving pilgrims", "money": null, "src": ["s1"]},
+   "known_people": [
+    {
+     "name": "Richard Francis Burton",
+     "title": "English traveller",
+     "years": [1853, 1853],
+     "did": "makes the pilgrimage in disguise",
+     "src": ["s1"],
+     "years_are": "seen in the source, not the whole reign"
+    },
+    {"name": "Osman Pasha", "title": "Ottoman official", "years": null, "did": "has the water supply cleaned and repaired", "src": ["s1"]}
+   ],
+   "city": {
+    "look": "Stone houses crowded around the great mosque in the hollow between bare hills; some tombs and domes are gone after 1803; people of South Asian origin make up a fifth of the city",
+    "has": ["mosque", "aqueduct", "minarets", "stone houses"],
+    "area_km2": null
+   },
+   "standing": ["great-mosque", "kaaba", "zamzam-well", "zubayda-aqueduct", "ajyad-fortress"],
+   "events": [
+    {"year": 1803, "what": "The first Saudi state captures the city and destroys some historic tombs and domes", "src": ["s1"]},
+    {"year": 1813, "what": "Muhammad Ali Pasha returns the city to Ottoman rule", "src": ["s1"]},
+    {"year": 1830, "what": "Cholera breaks out among pilgrims, the first of 27 outbreaks in a hundred years", "src": ["s1"]}
+   ],
+   "src": ["s1"]
+  }
+ ],
+ "places": [
+  {
+   "id": "great-mosque",
+   "name": "Great Mosque of Mecca",
+   "kind": "mosque",
+   "years": [638, 1900],
+   "where": {"text": "centre of the city, in the bottom of the valley", "near": "center", "metres": 290, "bearing": 90},
+   "size": {
+    "width": null,
+    "depth": null,
+    "height": null,
+    "area_m2": 28000,
+    "text": "28,000 square metres after the enlargement finished under al-Hadi; it kept this form until the Ottoman renewal"
+   },
+   "made_of": ["stone", "marble", "wood"],
+   "look": "From outside: long arcades around an open court, small domes on the roof and slender minarets, seven of them after 1629",
+   "changes": [
+    {"year": 682, "what": "enlarged to 7,465 square metres"},
+    {"year": 779, "what": "the greatest enlargement begins, 28,000 square metres in the end"},
+    {"year": 1400, "what": "a fire burns colonnades and roofs"},
+    {"year": 1570, "what": "domes replace the flat roof"},
+    {"year": 1629, "what": "new stone arcade; seven minarets"}
+   ],
+   "sure": {
+    "level": "documented",
+    "why": "Real and rebuilt many times; the page gives 637 for the first enlargement and 638 as the founding year. Nothing older than 1570 is left"
+   },
+   "src": ["s2"]
+  },
+  {
+   "id": "kaaba",
+   "name": "Kaaba",
+   "kind": "shrine",
+   "years": [401, 1900],
+   "where": {"text": "in the middle of the court of the Great Mosque", "near": "great-mosque", "metres": null, "bearing": null},
+   "size": {"width": null, "depth": null, "height": null},
+   "made_of": ["stone"],
+   "look": "A cube-shaped stone building in the middle of the open court, wrapped in cloth that is changed every year",
+   "changes": [{"year": 1410, "what": "repaired under Sultan al-Nasir Faraj"}, {"year": 1629, "what": "the mosque is renewed after floods had damaged the walls of the Kaaba"}],
+   "sure": {"level": "partly", "why": "Older than any record and rebuilt several times; the start is the first century the page speaks about"},
+   "src": ["s1", "s2"]
+  },
+  {
+   "id": "zamzam-well",
+   "name": "Zamzam Well",
+   "kind": "well",
+   "years": [401, 1900],
+   "where": {"text": "20 m east of the Kaaba", "near": "kaaba", "metres": 20, "bearing": 90},
+   "size": {"width": null, "depth": null, "height": null},
+   "made_of": null,
+   "look": "A well in the court; later under a two-storey domed house",
+   "sure": {"level": "partly", "why": "Known in the 6th century, the start is the first century the page speaks about"},
+   "src": ["s1", "s2"]
+  },
+  {
+   "id": "zubayda-aqueduct",
+   "name": "Aqueduct of Zubayda",
+   "kind": "aqueduct",
+   "years": [786, 1900],
+   "where": {"text": "from springs outside the city to the mosque", "near": null, "metres": null, "bearing": null},
+   "size": {"width": null, "depth": null, "height": null},
+   "made_of": null,
+   "look": "An underground channel that brings spring water from the hills and from Arafat",
+   "changes": [{"year": 1525, "what": "complete rebuilding begins under Suleiman"}, {"year": 1571, "what": "rebuilding finished"}],
+   "sure": {"level": "partly", "why": "Begun for Zubayda, wife of Harun al-Rashid; the start year is the first of his reign and an estimate"},
+   "src": ["s1"]
+  },
+  {
+   "id": "ajyad-fortress",
+   "name": "Ajyad Fortress",
+   "kind": "fort",
+   "years": [1780, 1900],
+   "where": {"text": "on Bulbul mountain, south of the Great Mosque", "near": "center", "metres": 513, "bearing": 141},
+   "size": {"width": null, "depth": null, "height": null, "area_m2": 23000, "text": "23,000 square metres"},
+   "made_of": null,
+   "look": "An Ottoman hill fort that looks down on the Great Mosque",
+   "sure": {"level": "documented", "why": "Built in 1780; it stood until 2002"},
+   "src": ["s3"]
+  }
+ ],
+ "open": [
+  "How many people lived in Mecca between 700 and 1900?",
+  "Who ruled as sharif, year by year?",
+  "Where did markets, houses and gates stand in the time of Ibn Battuta?",
+  "What did people of the city eat and wear in each age?"
+ ],
+ "sources": {
+  "s1": {"title": "Mecca (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Mecca"},
+  "s2": {"title": "Masjid al-Haram (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Masjid_al-Haram"},
+  "s3": {"title": "Ajyad Fortress (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Ajyad_Fortress"},
+  "s5": {"title": "Rulers: Rashidun Caliphate", "url": "https://en.wikipedia.org/wiki/List_of_caliphs"},
+  "s6": {"title": "Rulers: Ayyubid dynasty", "url": "https://en.wikipedia.org/wiki/List_of_Ayyubid_rulers"},
+  "s7": {"title": "Rulers: Mamluk Sultanate", "url": "https://en.wikipedia.org/wiki/Mamluk_Sultanate"},
+  "s8": {"title": "Rulers: Ottoman Empire", "url": "https://en.wikipedia.org/wiki/List_of_sultans_of_the_Ottoman_Empire"}
+ }
+}

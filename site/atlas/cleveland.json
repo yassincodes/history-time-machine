@@ -1,0 +1,278 @@
+{
+ "id": "cleveland",
+ "name": "Cleveland",
+ "at": [41.5, -81.7],
+ "years": [-500, 1900],
+ "about": "A lake port founded by the Connecticut Land Company that the canal and industry made a great city.",
+ "eras": [
+  {
+   "years": [-500, 1639],
+   "title": "Woodland and Whittlesey villages along the Cuyahoga",
+   "state": "Indigenous peoples",
+   "leaders": null,
+   "known_people": null,
+   "people": {
+    "count": null,
+    "language": null,
+    "religion": null,
+    "food": "maize, beans, fish and gathered plants",
+    "clothes": null,
+    "work": "farming, fishing, hunting, pottery",
+    "money": null,
+    "src": ["s2"]
+   },
+   "city": {"look": "Fortified villages of long-houses with sweat lodges above the river.", "has": null, "area_km2": null},
+   "standing": [],
+   "events": [
+    {"year": -500, "what": "Woodland ceremonial exchange and rituals grow.", "src": ["s2"]},
+    {"year": 400, "what": "Maize comes to dominate.", "src": ["s2"]},
+    {"year": 1300, "what": "Farming of beans and maize becomes predominant.", "src": ["s2"]},
+    {"year": 1500, "what": "About 1500: Fortified villages with long-houses appear.", "src": ["s2"]}
+   ],
+   "src": ["s1"]
+  },
+  {
+   "years": [1640, 1795],
+   "title": "Emptied land, then traders",
+   "state": "Indigenous and colonial claims",
+   "leaders": null,
+   "known_people": [{"name": "George Croghan", "title": "Irish-born fur trader", "years": null, "did": "Ran a post and learned local languages.", "src": ["s2"]}],
+   "people": {
+    "count": null,
+    "language": "local Indigenous languages, and English of traders",
+    "religion": null,
+    "food": null,
+    "clothes": null,
+    "work": "fur trade",
+    "money": null,
+    "src": ["s2"],
+    "wider": ["language"]
+   },
+   "city": {"look": null, "has": null, "area_km2": null},
+   "standing": [],
+   "events": [
+    {"year": 1640, "what": "The region seems uninhabited for about a century.", "src": ["s2"]},
+    {"year": 1745, "what": "George Croghan sets up a trading post.", "src": ["s2"]}
+   ],
+   "src": ["s1"]
+  },
+  {
+   "years": [1796, 1824],
+   "title": "A tiny surveyed settlement and village",
+   "state": "United States",
+   "leaders": [
+    {"name": "George Washington", "title": "President", "years": [1789, 1797], "did": null, "src": ["s12"]},
+    {"name": "John Adams", "title": "President", "years": [1797, 1801], "did": null, "src": ["s12"]},
+    {"name": "Thomas Jefferson", "title": "President", "years": [1801, 1809], "did": null, "src": ["s12"]},
+    {"name": "James Madison", "title": "President", "years": [1809, 1817], "did": null, "src": ["s12"]},
+    {"name": "James Monroe", "title": "President", "years": [1817, 1825], "did": null, "src": ["s12"]}
+   ],
+   "known_people": [
+    {"name": "Moses Cleaveland", "title": "general of the land company", "years": null, "did": "Founded the city that bears his name.", "src": ["s1"]},
+    {"name": "Lorenzo Carter", "title": "pioneer", "years": null, "did": "First permanent settler; built the first ship here.", "src": ["s3"]},
+    {"name": "Talitha Cumi Elderkin", "title": "schoolteacher and settler", "years": null, "did": "Stayed the first winter and bore a child.", "src": ["s2"]},
+    {"name": "Job Phelps Stiles", "title": "schoolteacher", "years": null, "did": "One of the first winter settlers.", "src": ["s2"]},
+    {"name": "Alfred Kelley", "title": "lawyer", "years": null, "did": "Secured incorporation of the village.", "src": ["s2"]}
+   ],
+   "people": {
+    "count": null,
+    "language": "English of New England settlers",
+    "religion": "New England Protestant",
+    "food": null,
+    "clothes": null,
+    "work": "trade, shipbuilding, supply",
+    "money": null,
+    "src": ["s1", "s3"]
+   },
+   "city": {"look": "Cabins on a lakeshore bluff above a marshy river valley.", "has": ["court", "bridge"], "area_km2": null},
+   "standing": ["first-cuyahoga-courthouse"],
+   "events": [
+    {"year": 1796, "what": "Moses Cleaveland founds the town.", "src": ["s1"]},
+    {"year": 1797, "what": "Lorenzo Carter builds the first permanent cabin.", "src": ["s1"]},
+    {"year": 1812, "what": "The village supplies forces at the Battle of Lake Erie.", "src": ["s1"]},
+    {"year": 1814, "what": "The village is incorporated.", "src": ["s2"]},
+    {"year": 1822, "what": "A free bridge crosses the Cuyahoga.", "src": ["s3"]}
+   ],
+   "src": ["s1"]
+  },
+  {
+   "years": [1825, 1859],
+   "title": "Canal boom and city charter",
+   "state": "United States",
+   "leaders": [
+    {"name": "James Monroe", "title": "President", "years": [1817, 1825], "did": null, "src": ["s12"]},
+    {"name": "John Quincy Adams", "title": "President", "years": [1825, 1829], "did": null, "src": ["s12"]},
+    {"name": "Andrew Jackson", "title": "President", "years": [1829, 1837], "did": null, "src": ["s12"]},
+    {"name": "Martin Van Buren", "title": "President", "years": [1837, 1841], "did": null, "src": ["s12"]},
+    {"name": "John Tyler", "title": "President", "years": [1841, 1845], "did": null, "src": ["s12"]},
+    {"name": "James K. Polk", "title": "President", "years": [1845, 1849], "did": null, "src": ["s12"]},
+    {"name": "Zachary Taylor", "title": "President", "years": [1849, 1850], "did": null, "src": ["s12"]},
+    {"name": "Millard Fillmore", "title": "President", "years": [1850, 1853], "did": null, "src": ["s12"]},
+    {"name": "Franklin Pierce", "title": "President", "years": [1853, 1857], "did": null, "src": ["s12"]},
+    {"name": "James Buchanan", "title": "President", "years": [1857, 1861], "did": null, "src": ["s12"]}
+   ],
+   "known_people": [
+    {"name": "John W. Willey", "title": "first mayor", "years": null, "did": "Saw the city incorporated and built a bridge.", "src": ["s2"]},
+    {"name": "Louis Amadeus Rappe", "title": "first Catholic bishop", "years": null, "did": "Named bishop of the new diocese.", "src": ["s10"]}
+   ],
+   "people": {
+    "count": [{"min": 1076, "max": 1076, "year": 1830}, {"min": 6071, "max": 6071, "year": 1840}],
+    "language": "English, with Irish settlers",
+    "religion": "Presbyterian and Catholic churches",
+    "food": null,
+    "clothes": null,
+    "work": "canal and lake trade, newspapers, banking",
+    "money": null,
+    "src": ["s3", "s10", "s8"]
+   },
+   "city": {"look": "Canal basin, sandstone and timber churches, growing lake port.", "has": ["canal", "railway", "church", "newspaper"], "area_km2": null},
+   "standing": ["first-cuyahoga-courthouse", "old-stone-church", "third-cuyahoga-courthouse", "cathedral-of-st-john-the-evangelist"],
+   "events": [
+    {"year": 1832, "what": "The Ohio and Erie Canal turns the village into a hub.", "src": ["s2"]},
+    {"year": 1836, "what": "Cleveland is incorporated as a city.", "src": ["s2"]},
+    {"year": 1848, "what": "A Colored National Convention meets.", "src": ["s3"]},
+    {"year": 1851, "what": "A railway to Columbus and Cincinnati is finished.", "src": ["s3"]},
+    {"year": 1854, "what": "Ohio City is annexed.", "src": ["s2"]}
+   ],
+   "src": ["s1"]
+  },
+  {
+   "years": [1860, 1900],
+   "title": "Industrial city of immigrants",
+   "state": "United States",
+   "leaders": [
+    {"name": "James Buchanan", "title": "President", "years": [1857, 1861], "did": null, "src": ["s12"]},
+    {"name": "Abraham Lincoln", "title": "President", "years": [1861, 1865], "did": null, "src": ["s12"]},
+    {"name": "Andrew Johnson", "title": "President", "years": [1865, 1869], "did": null, "src": ["s12"]},
+    {"name": "Ulysses S. Grant", "title": "President", "years": [1869, 1877], "did": null, "src": ["s12"]},
+    {"name": "Rutherford B. Hayes", "title": "President", "years": [1877, 1881], "did": null, "src": ["s12"]},
+    {"name": "Chester A. Arthur", "title": "President", "years": [1881, 1885], "did": null, "src": ["s12"]},
+    {"name": "Grover Cleveland", "title": "President", "years": [1885, 1889], "did": null, "src": ["s12"]},
+    {"name": "Benjamin Harrison", "title": "President", "years": [1889, 1893], "did": null, "src": ["s12"]},
+    {"name": "Grover Cleveland", "title": "President", "years": [1893, 1897], "did": null, "src": ["s12"]},
+    {"name": "William McKinley", "title": "President", "years": [1897, 1900], "did": null, "src": ["s12"]}
+   ],
+   "known_people": [
+    {"name": "Mark Hanna", "title": "industrialist and political boss", "years": null, "did": "Entered politics on the Board of Education.", "src": ["s2"]},
+    {"name": "Robert E. McKisson", "title": "mayor", "years": null, "did": "Launched a new water and sewer system.", "src": ["s2"]},
+    {"name": "Charles F. Brush", "title": "inventor", "years": null, "did": "Lit public streets with electricity.", "src": ["s2"]},
+    {"name": "Alexander Winton", "title": "carmaker", "years": null, "did": "Sold an early American automobile.", "src": ["s2"]},
+    {"name": "William Howard Brett", "title": "librarian", "years": null, "did": "Opened the library's first children's room.", "src": ["s6"]},
+    {"name": "Charles Schweinfurth", "title": "architect", "years": null, "did": "Rebuilt the Old Stone Church.", "src": ["s8"]}
+   ],
+   "people": {
+    "count": [{"min": 92829, "max": 92829, "year": 1870}, {"min": 261353, "max": 261353, "year": 1890}, {"min": 381768, "max": 381768, "year": 1900}],
+    "language": "English, and many languages of a 42 percent foreign-born city",
+    "religion": "Protestant, Catholic, Orthodox and Jewish",
+    "food": null,
+    "clothes": null,
+    "work": "shipbuilding, industry, paint, streetcars, law",
+    "money": "dollars",
+    "src": ["s2", "s3", "s1", "s5"]
+   },
+   "city": {"look": "Mansions on Euclid Avenue, factories, streetcars and an arcade.", "has": ["library", "arcade", "railway", "harbour"], "area_km2": null},
+   "standing": ["old-stone-church", "third-cuyahoga-courthouse", "cathedral-of-st-john-the-evangelist", "the-arcade", "st-theodosius-first-church"],
+   "events": [
+    {"year": 1863, "what": "Cleveland builds a fifth of Great Lakes ships.", "src": ["s2"]},
+    {"year": 1866, "what": "A police department is established.", "src": ["s1"]},
+    {"year": 1879, "what": "Brush lights public streets by electricity.", "src": ["s2"]},
+    {"year": 1890, "what": "The Arcade opens as an indoor shopping centre.", "src": ["s2"]},
+    {"year": 1896, "what": "Carpatho-Rusyn immigrants form an Orthodox parish.", "src": ["s9"]},
+    {"year": 1899, "what": "A violent streetcar strike.", "src": ["s2"]}
+   ],
+   "src": ["s1"]
+  }
+ ],
+ "places": [
+  {
+   "id": "first-cuyahoga-courthouse",
+   "name": "First Cuyahoga Courthouse",
+   "kind": "courthouse",
+   "years": [1813, 1828],
+   "where": {"text": "in the county seat", "near": "center", "metres": 449, "bearing": 35},
+   "size": {"width": null, "depth": null, "height": null, "text": null},
+   "made_of": ["stone"],
+   "look": "simple Federal style stone building",
+   "changes": [],
+   "sure": {"level": "partly", "why": "end year from the successor courthouse"},
+   "src": ["s5"]
+  },
+  {
+   "id": "old-stone-church",
+   "name": "Old Stone Church",
+   "kind": "church",
+   "years": [1834, 1900],
+   "where": {"text": "Public Square", "near": "center", "metres": 443, "bearing": 86},
+   "size": {"width": null, "depth": null, "height": 76, "text": null},
+   "made_of": ["gray sandstone"],
+   "look": "Romanesque church with a tall steeple",
+   "changes": [{"year": 1858, "what": "The church is rededicated after fire.", "src": ["s8"]}, {"year": 1884, "what": "Rebuilt by Schweinfurth and rededicated.", "src": ["s8"]}],
+   "sure": {"level": "documented", "why": "page gives years; steeple height 250 ft"},
+   "src": ["s8"]
+  },
+  {
+   "id": "third-cuyahoga-courthouse",
+   "name": "Third Cuyahoga Courthouse",
+   "kind": "courthouse",
+   "years": [1858, 1875],
+   "where": {"text": "in Cleveland", "near": "center", "metres": 449, "bearing": 35},
+   "size": {"width": null, "depth": null, "height": null, "text": null},
+   "made_of": null,
+   "look": "courthouse designed by J.J. Husband",
+   "changes": [],
+   "sure": {"level": "partly", "why": "end year from successor"},
+   "src": ["s5"]
+  },
+  {
+   "id": "cathedral-of-st-john-the-evangelist",
+   "name": "Cathedral of St. John the Evangelist",
+   "kind": "church",
+   "years": [1852, 1900],
+   "where": {"text": "Superior Avenue", "near": "center", "metres": 1015, "bearing": 72},
+   "size": {"width": null, "depth": null, "height": null, "text": null},
+   "made_of": ["limestone trim"],
+   "look": "Catholic cathedral by Patrick Keely",
+   "changes": [{"year": 1876, "what": "Decoration and limestone trim are completed.", "src": ["s10"]}],
+   "sure": {"level": "documented", "why": "page gives building year"},
+   "src": ["s10"]
+  },
+  {
+   "id": "the-arcade",
+   "name": "The Arcade",
+   "kind": "shopping arcade",
+   "years": [1890, 1900],
+   "where": {"text": "downtown", "near": null, "metres": null, "bearing": null},
+   "size": {"width": null, "depth": null, "height": null, "text": null},
+   "made_of": null,
+   "look": "indoor shopping centre",
+   "changes": [],
+   "sure": {"level": "partly", "why": "page gives opening year"},
+   "src": ["s2"]
+  },
+  {
+   "id": "st-theodosius-first-church",
+   "name": "St. Theodosius first church",
+   "kind": "church",
+   "years": [1896, 1900],
+   "where": {"text": "Literary Road and West 6th Street", "near": "center", "metres": 2958, "bearing": 149},
+   "size": {"width": null, "depth": null, "height": null, "text": null},
+   "made_of": ["wood"],
+   "look": "light-frame church of Tremont immigrants",
+   "changes": [],
+   "sure": {"level": "partly", "why": "end year assumed"},
+   "src": ["s9"]
+  }
+ ],
+ "open": ["Why was the land around the Cuyahoga empty for a century?", "How did the Seneca living nearby see the new town?"],
+ "sources": {
+  "s1": {"title": "Cleveland (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Cleveland"},
+  "s2": {"title": "History of Cleveland (Wikipedia)", "url": "https://en.wikipedia.org/wiki/History_of_Cleveland"},
+  "s3": {"title": "Timeline of Cleveland (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Timeline_of_Cleveland"},
+  "s5": {"title": "Cuyahoga County Courthouse (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Cuyahoga_County_Courthouse"},
+  "s6": {"title": "Cleveland Public Library (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Cleveland_Public_Library"},
+  "s8": {"title": "Old Stone Church (Cleveland) (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Old_Stone_Church_(Cleveland)"},
+  "s9": {"title": "St. Theodosius Russian Orthodox Cathedral (Wikipedia)", "url": "https://en.wikipedia.org/wiki/St._Theodosius_Russian_Orthodox_Cathedral"},
+  "s10": {"title": "Cathedral of St. John the Evangelist (Cleveland) (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Cathedral_of_St._John_the_Evangelist_(Cleveland)"},
+  "s12": {"title": "Rulers: United States", "url": "https://www.wikidata.org/wiki/Q30"}
+ }
+}

@@ -1,0 +1,368 @@
+{
+ "id": "montevideo",
+ "name": "Montevideo",
+ "at": [-34.9056, -56.1842],
+ "years": [1724, 1900],
+ "about": "Port city on the Rio de la Plata, begun as a fortified post in the 1720s and capital of Uruguay.",
+ "eras": [
+  {
+   "years": [1724, 1775],
+   "title": "A Spanish fortified post is founded",
+   "state": "Spanish Empire",
+   "leaders": null,
+   "known_people": [
+    {
+     "name": "Bruno Mauricio de Zabala",
+     "title": "Spanish governor of Buenos Aires",
+     "years": null,
+     "did": "Expelled the Portuguese garrison in 1724; his diary gives 24 December 1726 as the foundation.",
+     "src": ["s1"]
+    },
+    {
+     "name": "Manuel de Freitas da Fonseca",
+     "title": "Portuguese field marshal",
+     "years": null,
+     "did": "Built the Montevieu fort by the bay on 22 November 1723.",
+     "src": ["s1"]
+    }
+   ],
+   "people": {
+    "count": null,
+    "language": null,
+    "religion": "Catholic church in use from 1740.",
+    "food": null,
+    "clothes": null,
+    "work": "Soldiering and building the fortified town; enslaved Africans were among the inhabitants.",
+    "money": null,
+    "src": ["s1", "s2"]
+   },
+   "city": {"look": "A small fortified town on a point by the bay, round one open square.", "has": ["fortifications", "square", "church"], "area_km2": null},
+   "standing": ["fortifications", "cathedral", "plaza"],
+   "events": [
+    {"year": 1724, "what": "A Spanish expedition under Zabala expels the Portuguese garrison established in 1723.", "src": ["s1"]},
+    {"year": 1726, "what": "Date given by Zabala's diary for the foundation of the city.", "src": ["s1"]},
+    {"year": 1730, "what": "The city becomes fully independent of Buenos Aires as a city of its own.", "src": ["s1"]},
+    {"year": 1740, "what": "A brick church is built on the site of the later cathedral.", "src": ["s1"]}
+   ],
+   "src": ["s1", "s2"]
+  },
+  {
+   "years": [1776, 1806],
+   "title": "Walled port of the Spanish viceroyalty",
+   "state": "Viceroyalty of the Rio de la Plata",
+   "leaders": [
+    {"name": "Pedro de Cevallos", "title": "Viceroy", "years": [1776, 1778], "did": null, "src": ["s6"]},
+    {"name": "Juan José de Vértiz y Salcedo", "title": "Viceroy", "years": [1778, 1784], "did": null, "src": ["s6"]},
+    {"name": "Nicolás Antonio de Arredondo", "title": "Viceroy", "years": [1789, 1795], "did": null, "src": ["s6"]},
+    {"name": "Antonio de Olaguer y Feliú", "title": "Viceroy", "years": [1797, 1799], "did": null, "src": ["s6"]},
+    {"name": "Gabriel de Avilés, 2nd Marquis of Avilés", "title": "Viceroy", "years": [1799, 1801], "did": null, "src": ["s6"]}
+   ],
+   "known_people": [
+    {
+     "name": "Jose Manuel Perez Castellano",
+     "title": "priest and book owner",
+     "years": null,
+     "did": "His private library, left after his death in 1815, began the first public library.",
+     "src": ["s1"]
+    }
+   ],
+   "people": {
+    "count": null,
+    "language": null,
+    "religion": "Catholic; a church was consecrated in 1804.",
+    "food": null,
+    "clothes": null,
+    "work": "Port trade and garrison service.",
+    "money": null,
+    "src": ["s1", "s2", "s5"]
+   },
+   "city": {
+    "look": "A walled town, today the Old City; buildings rise round the main square at the end of the century.",
+    "has": ["city walls", "port", "square", "church", "cabildo"],
+    "area_km2": null
+   },
+   "standing": ["fortifications", "cathedral", "plaza"],
+   "events": [
+    {"year": 1778, "what": "The city gains free port status.", "src": ["s2"]},
+    {"year": 1797, "what": "The British ship Lady Shore arrives in the harbour.", "src": ["s2"]},
+    {"year": 1804, "what": "The cathedral is consecrated.", "src": ["s1", "s2"]}
+   ],
+   "src": ["s1", "s2", "s5"]
+  },
+  {
+   "years": [1807, 1827],
+   "title": "British occupation, sieges, then Luso-Brazilian rule",
+   "state": "Spain, then revolutionaries, then Portugal and Brazil",
+   "leaders": null,
+   "known_people": [
+    {
+     "name": "Francisco Javier de Elio",
+     "title": "governor of Montevideo",
+     "years": null,
+     "did": "Opposed the viceroy Liniers and formed a governing junta in the city.",
+     "src": ["s1"]
+    },
+    {"name": "Samuel Auchmuty", "title": "British general", "years": null, "did": "Took the city in 1807 with Admiral Charles Stirling.", "src": ["s1"]},
+    {
+     "name": "Juan Antonio Lavalleja",
+     "title": "independence leader",
+     "years": null,
+     "did": "Led the Thirty-Three Orientals in 1825; buried in the cathedral.",
+     "src": ["s1"]
+    },
+    {
+     "name": "Jose Manuel Perez Castellano",
+     "title": "priest",
+     "years": null,
+     "did": "His books, 5,000 volumes in 1816 as a public library stock, began the first public library; he died in 1815.",
+     "src": ["s1"]
+    }
+   ],
+   "people": {"count": null, "language": null, "religion": "Catholic.", "food": null, "clothes": null, "work": "Port and garrison.", "money": null, "src": ["s1", "s2"]},
+   "city": {"look": "A walled port town changing hands.", "has": ["city walls", "port", "hospital"], "area_km2": null},
+   "standing": ["fortifications", "cathedral", "plaza"],
+   "events": [
+    {"year": 1807, "what": "British troops under Samuel Auchmuty take the city in February; it returns to Spain in September.", "src": ["s1"]},
+    {"year": 1810, "what": "The Spanish colonial government moves to Montevideo during the May Revolution.", "src": ["s1"]},
+    {"year": 1814, "what": "The Spanish governor is expelled.", "src": ["s1"]},
+    {"year": 1817, "what": "Luso-Brazilian forces occupy the city.", "src": ["s2"]},
+    {"year": 1821, "what": "The city becomes part of the Brazilian province Cisplatina.", "src": ["s2"]},
+    {"year": 1825, "what": "Lavalleja and the Thirty-Three Orientals re-establish the independence of the region.", "src": ["s1"]}
+   ],
+   "src": ["s1", "s2"]
+  },
+  {
+   "years": [1828, 1842],
+   "title": "Capital of independent Uruguay; walls come down",
+   "state": "Uruguay",
+   "leaders": null,
+   "known_people": [
+    {"name": "Manuel Oribe", "title": "president and Blanco leader", "years": null, "did": "Resigned the presidency in 1838 and formed a rebel army.", "src": ["s1"]},
+    {"name": "Fructuoso Rivera", "title": "Colorado leader", "years": null, "did": "Fought Oribe for power; buried in the cathedral.", "src": ["s1"]},
+    {"name": "Carlo Zucchi", "title": "Italian architect", "years": null, "did": "Designed the Solis Theatre.", "src": ["s3"]}
+   ],
+   "people": {"count": null, "language": null, "religion": "Catholic.", "food": null, "clothes": null, "work": "Port trade.", "money": null, "src": ["s1", "s2", "s3"]},
+   "city": {"look": "The old town opening out beyond the line of its former walls.", "has": ["port", "square", "library", "hospital", "museum"], "area_km2": null},
+   "standing": ["fortifications", "cathedral", "plaza"],
+   "events": [
+    {"year": 1829, "what": "Demolition of the fortifications begins and a New City is planned.", "src": ["s1"]},
+    {"year": 1830, "what": "The Apostolic Vicariate of Montevideo is created.", "src": ["s1"]},
+    {"year": 1833, "what": "A public library is founded.", "src": ["s2"]},
+    {"year": 1838, "what": "Oribe is forced to resign the presidency and starts a civil war.", "src": ["s1"]},
+    {"year": 1840, "what": "Carlo Zucchi presents plans for a theatre.", "src": ["s3"]}
+   ],
+   "src": ["s1", "s2", "s3"]
+  },
+  {
+   "years": [1843, 1851],
+   "title": "The Great Siege",
+   "state": "Uruguay, city held against Oribe",
+   "leaders": null,
+   "known_people": [
+    {"name": "Giuseppe Garibaldi", "title": "Italian fighter", "years": null, "did": "Lived in the city in the 1840s while taking part in the civil war.", "src": ["s1"]},
+    {"name": "Manuel Oribe", "title": "rebel leader", "years": null, "did": "Led the rebel side in the war.", "src": ["s1"]}
+   ],
+   "people": {
+    "count": [{"min": 30000, "max": 30000, "year": 1843}],
+    "language": "Spanish among others; large groups of Italians, Spaniards and Argentines lived in the city.",
+    "religion": "Catholic majority tradition; an Anglican church from 1847.",
+    "food": null,
+    "clothes": null,
+    "work": "Defence of the city; supply by sea.",
+    "money": null,
+    "src": ["s1", "s2"]
+   },
+   "city": {"look": "A besieged, very mixed port city; only a third of the people were Uruguayans.", "has": ["port", "square", "university", "churches"], "area_km2": null},
+   "standing": ["cathedral", "plaza"],
+   "events": [
+    {"year": 1843, "what": "An eight-year siege begins; the city is supplied by sea with British and French support.", "src": ["s1", "s2"]},
+    {"year": 1847, "what": "An Anglican church is built.", "src": ["s2"]},
+    {"year": 1849, "what": "The University of the Republic is founded.", "src": ["s2"]},
+    {"year": 1851, "what": "The siege ends.", "src": ["s1", "s2"]}
+   ],
+   "src": ["s1", "s2"]
+  },
+  {
+   "years": [1852, 1879],
+   "title": "Rebuilding, gas light and new services",
+   "state": "Uruguay",
+   "leaders": [
+    {"name": "Juan Francisco Giró", "title": "President", "years": [1852, 1853], "did": null, "src": ["s7"]},
+    {"name": "Fructuoso Rivera", "title": "President", "years": [1853, 1854], "did": null, "src": ["s7"]},
+    {"name": "Venancio Flores", "title": "President", "years": [1854, 1855], "did": null, "src": ["s7"]},
+    {"name": "Manuel Basilio Bustamante", "title": "President", "years": [1855, 1856], "did": null, "src": ["s7"]},
+    {"name": "Bernardo Berro", "title": "President", "years": [1860, 1864], "did": null, "src": ["s7"]},
+    {"name": "Atanasio Aguirre", "title": "President", "years": [1864, 1865], "did": null, "src": ["s7"]},
+    {"name": "Venancio Flores", "title": "President", "years": [1865, 1868], "did": null, "src": ["s7"]},
+    {"name": "Lorenzo Batlle y Grau", "title": "President", "years": [1868, 1872], "did": null, "src": ["s7"]},
+    {"name": "Tomás Gomensoro Albín", "title": "President", "years": [1872, 1873], "did": null, "src": ["s7"]},
+    {"name": "José Eugenio Ellauri", "title": "President", "years": [1873, 1875], "did": null, "src": ["s7"]},
+    {"name": "Lorenzo Latorre", "title": "President", "years": [1876, 1880], "did": null, "src": ["s7"]}
+   ],
+   "known_people": [
+    {"name": "Lorenzo Batlle y Grau", "title": "president", "years": null, "did": "Formally opened the fountain in Constitution Square.", "src": ["s5"]},
+    {"name": "Carlo Zucchi", "title": "Italian architect", "years": null, "did": "His theatre design was built and opened in 1856.", "src": ["s3"]}
+   ],
+   "people": {
+    "count": [{"min": 91167, "max": 91167, "year": 1879}],
+    "language": null,
+    "religion": "Catholic; the diocese was set up in 1878.",
+    "food": null,
+    "clothes": null,
+    "work": "Port, exchange, markets and a Sunday market in Cordon.",
+    "money": null,
+    "src": ["s1", "s2"]
+   },
+   "city": {
+    "look": "A growing city of new quarters, gas lamps and public buildings.",
+    "has": ["port", "theatre", "market", "exchange", "post office", "gas lighting", "water supply", "hospital"],
+    "area_km2": null
+   },
+   "standing": ["cathedral", "plaza", "solis", "estevez", "mercado"],
+   "events": [
+    {"year": 1853, "what": "A stagecoach bus line and the first gas street lights open.", "src": ["s1"]},
+    {"year": 1856, "what": "The Solis Theatre opens.", "src": ["s1", "s3"]},
+    {"year": 1861, "what": "Aguada and Cordon are added to the New City.", "src": ["s1"]},
+    {"year": 1868, "what": "The Port Market is built.", "src": ["s2"]},
+    {"year": 1871, "what": "Public water supply arrives, pumped from the Santa Lucia River.", "src": ["s1", "s5"]}
+   ],
+   "src": ["s1", "s2"]
+  },
+  {
+   "years": [1880, 1900],
+   "title": "Immigrant metropolis of the late century",
+   "state": "Uruguay",
+   "leaders": [
+    {"name": "Lorenzo Latorre", "title": "President", "years": [1876, 1880], "did": null, "src": ["s7"]},
+    {"name": "Julio Herrera y Obes", "title": "President", "years": [1890, 1894], "did": null, "src": ["s7"]}
+   ],
+   "known_people": [
+    {"name": "Francisco Estevez", "title": "Argentine businessman", "years": null, "did": "Had the palace on Independence Square built as his home.", "src": ["s4"]},
+    {"name": "Edouard Manuel de Castel", "title": "French-born engineer", "years": null, "did": "Designed the Estevez Palace.", "src": ["s4"]},
+    {"name": "Francisco Antonino Vidal", "title": "president", "years": null, "did": "Inaugurated the government palace on 25 May 1880.", "src": ["s4"]}
+   ],
+   "people": {
+    "count": null,
+    "language": "Spanish; many immigrants were Italians and Spaniards.",
+    "religion": "Catholic; an archdiocese from 1897.",
+    "food": "Cooking shaped by Italian and Spanish immigrants.",
+    "clothes": null,
+    "work": "Port, banks and department stores in the Centre and Old City.",
+    "money": null,
+    "src": ["s1", "s2", "s4"],
+    "wider": ["food"]
+   },
+   "city": {
+    "look": "A much enlarged port city with railway station, electric light and new neighbourhoods.",
+    "has": ["port", "railway station", "electric light", "telephone", "hospital", "racecourse", "department stores"],
+    "area_km2": null
+   },
+   "standing": ["cathedral", "plaza", "solis", "estevez", "mercado"],
+   "events": [
+    {"year": 1880, "what": "The refurbished Estevez Palace is formally opened as a government house.", "src": ["s4"]},
+    {"year": 1882, "what": "The first telephone lines are installed.", "src": ["s1"]},
+    {"year": 1886, "what": "Electric street lights replace gas.", "src": ["s1"]},
+    {"year": 1894, "what": "The new port is built.", "src": ["s1"]},
+    {"year": 1897, "what": "The Central Railway Station opens.", "src": ["s1"]}
+   ],
+   "src": ["s1", "s2", "s4"]
+  }
+ ],
+ "places": [
+  {
+   "id": "fortifications",
+   "name": "City walls of the Old City",
+   "kind": "wall",
+   "years": [1724, 1829],
+   "where": {"text": "Around the Old City", "near": null, "metres": null, "bearing": null},
+   "size": {"width": null, "depth": null, "height": null, "text": "The source gives no size."},
+   "made_of": null,
+   "look": "Fortifications enclosing the oldest part of the city; one gate remnant is left.",
+   "changes": [{"year": 1829, "what": "Demolition begins.", "src": ["s1"]}],
+   "sure": {"level": "partly", "why": "demolition began in 1829; the start year of the walls is approximate"},
+   "src": ["s1"]
+  },
+  {
+   "id": "cathedral",
+   "name": "Montevideo Cathedral",
+   "kind": "church",
+   "years": [1740, 1900],
+   "where": {"text": "West side of Constitution Square", "near": null, "metres": null, "bearing": null},
+   "size": {"width": null, "depth": null, "height": null, "text": "The source gives no size."},
+   "made_of": ["brick"],
+   "look": "A brick church of 1740, later the Neoclassical cathedral.",
+   "changes": [{"year": 1804, "what": "Consecrated.", "src": ["s1", "s2"]}],
+   "sure": {"level": "documented", "why": "named and dated in the source"},
+   "src": ["s1", "s2"]
+  },
+  {
+   "id": "plaza",
+   "name": "Constitution Square (Plaza Matriz)",
+   "kind": "square",
+   "years": [1726, 1900],
+   "where": {"text": "Old City", "near": "center", "metres": 1763, "bearing": 266},
+   "size": {"width": null, "depth": null, "height": null, "text": "The source gives no size."},
+   "made_of": null,
+   "look": "The main square, a dusty open space until buildings rose round it.",
+   "changes": [
+    {"year": 1851, "what": "Laid out with diagonal tree-lined paths, benches and lanterns.", "src": ["s5"]},
+    {"year": 1871, "what": "A fountain receives piped water.", "src": ["s5"]}
+   ],
+   "sure": {"level": "documented", "why": "named and dated in the source"},
+   "src": ["s5"]
+  },
+  {
+   "id": "solis",
+   "name": "Solis Theatre",
+   "kind": "theatre",
+   "years": [1856, 1900],
+   "where": {"text": "Corner of Buenos Aires and Bartolome Mitre streets", "near": "center", "metres": 1566, "bearing": 260},
+   "size": {"width": null, "depth": null, "height": null, "text": "The source gives no size."},
+   "made_of": null,
+   "look": "A theatre designed by Carlo Zucchi, in the Old City.",
+   "changes": [{"year": 1878, "what": "The first Uruguayan national opera is premiered here.", "src": ["s3"]}],
+   "sure": {"level": "documented", "why": "named and dated in the source"},
+   "src": ["s1", "s3"]
+  },
+  {
+   "id": "estevez",
+   "name": "Estevez Palace",
+   "kind": "palace",
+   "years": [1874, 1900],
+   "where": {"text": "Independence Square", "near": "center", "metres": 1396, "bearing": 263},
+   "size": {"width": null, "depth": null, "height": null, "text": "The source gives no size."},
+   "made_of": null,
+   "look": "A classical residential palace that became the house of government.",
+   "changes": [{"year": 1880, "what": "Opened as the seat of government.", "src": ["s4"]}],
+   "sure": {"level": "documented", "why": "named and dated in the source"},
+   "src": ["s2", "s4"]
+  },
+  {
+   "id": "mercado",
+   "name": "Port Market",
+   "kind": "market",
+   "years": [1868, 1900],
+   "where": {"text": "Near the port", "near": null, "metres": null, "bearing": null},
+   "size": {"width": null, "depth": null, "height": null, "text": "The source gives no size."},
+   "made_of": null,
+   "look": "A market building by the port.",
+   "changes": [],
+   "sure": {"level": "documented", "why": "named and dated in the source"},
+   "src": ["s2"]
+  }
+ ],
+ "open": [
+  "What was the size of the city walls, the cathedral and the theatre?",
+  "What did ordinary people eat and wear in the colonial town?",
+  "What money was used in the city?"
+ ],
+ "sources": {
+  "s1": {"title": "Montevideo (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Montevideo"},
+  "s2": {"title": "Timeline of Montevideo (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Timeline_of_Montevideo"},
+  "s3": {"title": "Solís Theatre (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Solís_Theatre"},
+  "s4": {"title": "Estévez Palace (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Estévez_Palace"},
+  "s5": {"title": "Constitution Square, Montevideo (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Constitution_Square,_Montevideo"},
+  "s6": {"title": "Rulers: Viceroyalty of the Rio de la Plata", "url": "https://www.wikidata.org/wiki/Q210551"},
+  "s7": {"title": "Rulers: Uruguay", "url": "https://www.wikidata.org/wiki/Q77"}
+ }
+}

@@ -1,0 +1,355 @@
+{
+ "id": "belfast",
+ "name": "Belfast",
+ "at": [54.6, -5.93],
+ "years": [1200, 1900],
+ "about": "A port at the mouth of the River Lagan that grew from a fort at a ford into a plantation town. In the 19th century it became a great centre of linen and shipbuilding.",
+ "eras": [
+  {
+   "years": [1200, 1335],
+   "title": "Fort and chapel at the ford",
+   "state": "Normans",
+   "leaders": null,
+   "known_people": null,
+   "people": {"count": null, "language": null, "religion": "Christian, with a parish church at the ford", "food": null, "clothes": null, "work": null, "money": null, "src": ["s1"]},
+   "city": {"look": "A small settlement by a river ford with an earth and timber fort, a church and a watermill.", "has": ["fort", "church", "watermill"], "area_km2": null},
+   "standing": ["ford-chapel"],
+   "events": [
+    {"year": 1262, "what": "The earliest surviving reference to the fort at Belfast.", "src": ["s2"]},
+    {"year": 1306, "what": "Papal tax rolls mention the Chapel of the Ford.", "src": ["s2", "s1"]}
+   ],
+   "src": ["s2", "s1"]
+  },
+  {
+   "years": [1336, 1603],
+   "title": "A castle fought over by Gaelic lords and the English",
+   "state": "O'Neills of Clandeboye, contested",
+   "leaders": null,
+   "known_people": [
+    {"name": "Hugh Roe O'Donnell", "title": "king of Tir Chonaill", "years": null, "did": "Took and demolished the castle in 1489.", "src": ["s2"]},
+    {"name": "Gerald, 8th Earl of Kildare", "title": "Lord Deputy of Ireland", "years": null, "did": "Took the castle in 1503 and 1512.", "src": ["s2"]},
+    {"name": "James Croft", "title": "Lord Deputy of Ireland", "years": null, "did": "Fortified the castle in 1552.", "src": ["s2"]}
+   ],
+   "people": {"count": null, "language": "Gaelic Irish among the ruling O'Neills", "religion": null, "food": null, "clothes": null, "work": null, "money": null, "src": ["s1"]},
+   "city": {"look": "A ford with a castle that was often ruined and rebuilt.", "has": ["castle", "ford"], "area_km2": null},
+   "standing": ["ford-chapel"],
+   "events": [
+    {"year": 1476, "what": "Einri O'Neill took and demolished Belfast Castle.", "src": ["s2"]},
+    {"year": 1503, "what": "The Earl of Kildare took the castle, and again in 1512.", "src": ["s2"]},
+    {"year": 1552, "what": "Sir James Croft fortified the castle for the English.", "src": ["s2"]},
+    {"year": 1568, "what": "Brian McPhelim O'Neill negotiated with the Lord Deputy about a bridge at the ford.", "src": ["s2"]}
+   ],
+   "src": ["s2", "s1"]
+  },
+  {
+   "years": [1604, 1688],
+   "title": "Plantation town",
+   "state": "English Crown",
+   "leaders": null,
+   "known_people": [
+    {"name": "Arthur Chichester", "title": "Lord Deputy of Ireland", "years": null, "did": "Planted the town and built a new castle.", "src": ["s2", "s1"]},
+    {"name": "Thomas Wentworth", "title": "Lord Deputy of Ireland", "years": null, "did": "Gave the town trade privileges in 1640.", "src": ["s2"]},
+    {"name": "John Milton", "title": "poet", "years": null, "did": "Wrote against the Scots of the town in 1649.", "src": ["s1"]}
+   ],
+   "people": {
+    "count": null,
+    "language": null,
+    "religion": "Church of Ireland established; Scottish Presbyterians settled",
+    "food": null,
+    "clothes": null,
+    "work": "Trade through the port",
+    "money": null,
+    "src": ["s1", "s2"]
+   },
+   "city": {"look": "A small town of timber houses round a castle beside the river.", "has": ["castle", "church", "port", "timber houses"], "area_km2": null},
+   "standing": ["ford-chapel", "old-castle"],
+   "events": [
+    {"year": 1611, "what": "Arthur Chichester replaced the old castle with one of stone and timber.", "src": ["s2"]},
+    {"year": 1613, "what": "The town received a corporation with a sovereign and twelve burgesses.", "src": ["s2", "s1"]},
+    {"year": 1640, "what": "Wentworth bought Carrickfergus trade rights and gave them to Belfast.", "src": ["s2"]},
+    {"year": 1649, "what": "An English Parliamentary army expelled the Scottish newcomers for a time.", "src": ["s1"]}
+   ],
+   "src": ["s2", "s1"]
+  },
+  {
+   "years": [1689, 1759],
+   "title": "After the Williamite war",
+   "state": "Kingdom of Ireland",
+   "leaders": null,
+   "known_people": [{"name": "William of Orange", "title": "prince, later king", "years": null, "did": "Passed through the town in 1690.", "src": ["s1", "s2"]}],
+   "people": {
+    "count": null,
+    "language": null,
+    "religion": "Presbyterians and Church of Ireland; Presbyterians shared some of the limits laid on Catholics",
+    "food": null,
+    "clothes": null,
+    "work": "Linen and flax spinning, brought in with Scots and French Huguenots, and Atlantic trade",
+    "money": null,
+    "src": ["s1", "s2"]
+   },
+   "city": {"look": "A port town of linen makers and merchants, its castle burnt and not rebuilt.", "has": ["port", "churches", "market"], "area_km2": null},
+   "standing": ["old-castle"],
+   "events": [
+    {"year": 1689, "what": "Jacobite forces left the town before William of Orange landed.", "src": ["s1"]},
+    {"year": 1690, "what": "William passed through Belfast on his way to the Boyne.", "src": ["s1"]},
+    {"year": 1708, "what": "Fire destroyed the castle.", "src": ["s2"]},
+    {"year": 1740, "what": "Great frost and then drought struck.", "src": ["s2"]}
+   ],
+   "src": ["s1", "s2"]
+  },
+  {
+   "years": [1760, 1800],
+   "title": "Merchants, volunteers and rebellion",
+   "state": "Kingdom of Ireland",
+   "leaders": null,
+   "known_people": [
+    {"name": "Henry Joy McCracken", "title": "United Irishman", "years": [1767, 1798], "did": "Led rebels and was hanged in the town.", "src": ["s2", "s1"]},
+    {"name": "Mary Ann McCracken", "title": "social activist and abolitionist", "years": [1766, 1866], "did": "A United Irishwoman of the city.", "src": ["s1"]},
+    {"name": "Samuel Neilson", "title": "woollen merchant and publisher", "years": [1761, 1803], "did": "Published the Northern Star.", "src": ["s1"]},
+    {"name": "Waddell Cunningham", "title": "merchant", "years": [1729, 1797], "did": "Traded across the Atlantic and held slaves in the West Indies.", "src": ["s1"]}
+   ],
+   "people": {
+    "count": null,
+    "language": null,
+    "religion": "Mostly Presbyterian, with Church of Ireland and a Catholic chapel from 1784",
+    "food": "Salted provisions were shipped out; sugar and rum were traded",
+    "clothes": "Rough linen clothing was made for export",
+    "work": "Linen trade, shipping and new quays and canal",
+    "money": null,
+    "src": ["s1", "s2"]
+   },
+   "city": {
+    "look": "A growing merchant town with new docks, a canal, the White Linen Hall and new straight streets.",
+    "has": ["canal", "docks", "linen hall", "churches", "poorhouse"],
+    "area_km2": null
+   },
+   "standing": ["clifton-house", "st-marys", "linen-hall"],
+   "events": [
+    {"year": 1784, "what": "The first Catholic church, St Mary's, opened with help from Protestants.", "src": ["s2", "s1"]},
+    {"year": 1786, "what": "The River Farset was covered to make High Street.", "src": ["s2"]},
+    {"year": 1792, "what": "A harp gathering celebrated Gaelic poetry and music.", "src": ["s2"]},
+    {"year": 1798, "what": "United Irishmen rose; they were defeated near the town and McCracken was hanged.", "src": ["s2", "s1"]}
+   ],
+   "src": ["s1", "s2"]
+  },
+  {
+   "years": [1801, 1860],
+   "title": "Linenopolis",
+   "state": "United Kingdom",
+   "leaders": null,
+   "known_people": [
+    {"name": "William Drennan", "title": "physician and United Irishman", "years": [1754, 1820], "did": "Founded the Academical Institution.", "src": ["s1"]},
+    {"name": "Daniel O'Connell", "title": "politician", "years": null, "did": "Spoke in the town in 1841.", "src": ["s2"]},
+    {"name": "Henry Cooke", "title": "Presbyterian spokesman", "years": null, "did": "Spoke against repeal of the Union.", "src": ["s2"]},
+    {"name": "James MacDonnell", "title": "physician and patron", "years": [1763, 1845], "did": "Supported the city's learned and medical institutions.", "src": ["s1"]},
+    {"name": "John Templeton", "title": "botanist", "years": [1766, 1825], "did": "Supported the town's scientific societies.", "src": ["s1"]}
+   ],
+   "people": {
+    "count": [{"min": 19000, "max": 19000, "year": 1801}, {"min": 70000, "max": 70000, "year": 1841}],
+    "language": null,
+    "religion": "Presbyterians, Church of Ireland and a fast growing Catholic population",
+    "food": "Potatoes were a staple whose failure brought famine to Ireland",
+    "clothes": null,
+    "work": "Cotton and then linen mills, many workers women and children",
+    "money": null,
+    "wider": ["food"],
+    "src": ["s1", "s2"]
+   },
+   "city": {"look": "Tall mills with chimneys, terraces, quays and new public buildings.", "has": ["mills", "docks", "colleges", "churches", "gaol"], "area_km2": null},
+   "standing": ["clifton-house", "st-marys", "linen-hall", "st-georges", "mulholland-mill", "queens"],
+   "events": [
+    {"year": 1816, "what": "A new St George's Church opened.", "src": ["s3"]},
+    {"year": 1828, "what": "Mulholland's mill burned and was rebuilt to spin flax.", "src": ["s2"]},
+    {"year": 1841, "what": "Daniel O'Connell's visit led to stone throwing.", "src": ["s2"]},
+    {"year": 1847, "what": "Famine sufferers overflowed the town's hospitals.", "src": ["s2"]},
+    {"year": 1857, "what": "Riots broke out between Catholics and Protestants.", "src": ["s2"]}
+   ],
+   "src": ["s1", "s2", "s3"]
+  },
+  {
+   "years": [1861, 1900],
+   "title": "Shipyards and city status",
+   "state": "United Kingdom",
+   "leaders": null,
+   "known_people": [
+    {"name": "Edward Harland", "title": "shipbuilder", "years": null, "did": "Built the shipyard that became Harland and Wolff.", "src": ["s2"]},
+    {"name": "Gustav Wolff", "title": "shipbuilder", "years": null, "did": "Partner of Harland from 1861.", "src": ["s2"]},
+    {
+     "name": "Charles Lanyon",
+     "title": "architect",
+     "years": [1813, 1889],
+     "did": "Designed the university building, Palm House, courthouse, gaol and new castle.",
+     "src": ["s1", "s2"]
+    },
+    {"name": "William Thomson, Lord Kelvin", "title": "physicist", "years": [1824, 1907], "did": "A physicist listed among the city's people.", "src": ["s1"]},
+    {"name": "Robert Shipboy MacAdam", "title": "folklorist and linguist", "years": [1808, 1895], "did": "Studied Irish language and lore.", "src": ["s1"]}
+   ],
+   "people": {
+    "count": null,
+    "language": null,
+    "religion": "Protestant majority with a large Catholic population; a new monastery off the Falls Road",
+    "food": null,
+    "clothes": null,
+    "work": "Linen, shipbuilding, heavy engineering, tobacco and rope making",
+    "money": null,
+    "src": ["s1", "s2", "s4"]
+   },
+   "city": {
+    "look": "A great industrial city of red brick terraces, mills, shipyards and grand halls.",
+    "has": ["shipyards", "mills", "concert hall", "opera house", "gaol"],
+    "area_km2": null
+   },
+   "standing": ["clifton-house", "st-marys", "linen-hall", "st-georges", "mulholland-mill", "queens", "ulster-hall", "cave-castle"],
+   "events": [
+    {"year": 1861, "what": "Harland and Wolff formed their shipbuilding partnership.", "src": ["s2"]},
+    {"year": 1864, "what": "Heavy riots brought troops and two field guns from Dublin.", "src": ["s2"]},
+    {"year": 1886, "what": "Deadly riots followed the defeat of the first Home Rule Bill.", "src": ["s2"]},
+    {"year": 1888, "what": "Queen Victoria granted city status.", "src": ["s2", "s1"]}
+   ],
+   "src": ["s1", "s2", "s4"]
+  }
+ ],
+ "places": [
+  {
+   "id": "ford-chapel",
+   "name": "Chapel of the Ford",
+   "kind": "church",
+   "years": [1306, 1612],
+   "where": {"text": "At the ford, on the High Street site of St George's.", "near": null, "metres": null, "bearing": null},
+   "size": {"width": null, "depth": null, "height": null, "text": null},
+   "made_of": null,
+   "look": "A small church by the ford.",
+   "changes": [],
+   "sure": {"level": "estimated", "why": "First recorded 1306; the end year is not stated."},
+   "src": ["s3", "s2"]
+  },
+  {
+   "id": "old-castle",
+   "name": "Chichester's Belfast Castle",
+   "kind": "castle",
+   "years": [1611, 1708],
+   "where": {"text": "In what is now Castle Place.", "near": null, "metres": null, "bearing": null},
+   "size": {"width": null, "depth": null, "height": null, "text": null},
+   "made_of": ["stone", "timber"],
+   "look": "A castle of stone and timber on the old fort site.",
+   "changes": [{"year": 1708, "what": "Destroyed by fire.", "src": ["s2"]}],
+   "sure": {"level": "documented", "why": "Dated in the history."},
+   "src": ["s2"]
+  },
+  {
+   "id": "clifton-house",
+   "name": "Clifton House",
+   "kind": "poorhouse",
+   "years": [1774, 1900],
+   "where": {"text": "On North Queen Street.", "near": null, "metres": null, "bearing": null},
+   "size": {"width": null, "depth": null, "height": null, "text": null},
+   "made_of": null,
+   "look": "The poorhouse of the Belfast Charitable Society.",
+   "changes": [],
+   "sure": {"level": "documented", "why": "Built 1771 to 1774."},
+   "src": ["s1"]
+  },
+  {
+   "id": "st-marys",
+   "name": "St Mary's Church",
+   "kind": "church",
+   "years": [1784, 1900],
+   "where": {"text": "In Chapel Lane.", "near": null, "metres": null, "bearing": null},
+   "size": {"width": null, "depth": null, "height": null, "text": null},
+   "made_of": null,
+   "look": "The first Catholic church of the town.",
+   "changes": [],
+   "sure": {"level": "documented", "why": "First mass in 1784."},
+   "src": ["s2", "s1"]
+  },
+  {
+   "id": "linen-hall",
+   "name": "White Linen Hall",
+   "kind": "market hall",
+   "years": [1788, 1900],
+   "where": {"text": "Where City Hall now stands, in Donegall Square.", "near": null, "metres": null, "bearing": null},
+   "size": {"width": null, "depth": null, "height": null, "text": null},
+   "made_of": null,
+   "look": "A hall for the linen trade among new streets.",
+   "changes": [],
+   "sure": {"level": "estimated", "why": "Built by 1788; City Hall, finished in 1906, took its site, but the year it came down is not stated."},
+   "src": ["s2", "s1"]
+  },
+  {
+   "id": "st-georges",
+   "name": "St George's Church",
+   "kind": "church",
+   "years": [1816, 1900],
+   "where": {"text": "On High Street.", "near": null, "metres": null, "bearing": null},
+   "size": {"width": null, "depth": null, "height": null, "text": null},
+   "made_of": null,
+   "look": "A parish church by John Bowden.",
+   "changes": [{"year": 1865, "what": "The ceiling was opened and the trusses decorated.", "src": ["s3"]}],
+   "sure": {"level": "documented", "why": "Dated on its page."},
+   "src": ["s3"]
+  },
+  {
+   "id": "mulholland-mill",
+   "name": "Mulholland's mill",
+   "kind": "mill",
+   "years": [1828, 1900],
+   "where": {"text": "On York Street.", "near": null, "metres": null, "bearing": null},
+   "size": {"width": null, "depth": null, "height": 56.7, "text": "five storeys with a chimney 186 feet tall and 15,300 spindles"},
+   "made_of": null,
+   "look": "An enormous steam flax mill with a tall chimney.",
+   "changes": [],
+   "sure": {"level": "partly", "why": "Size given; how long it stood is not stated."},
+   "src": ["s2"]
+  },
+  {
+   "id": "queens",
+   "name": "Queen's College building",
+   "kind": "university",
+   "years": [1849, 1900],
+   "where": {"text": "South of the centre.", "near": null, "metres": null, "bearing": null},
+   "size": {"width": null, "depth": null, "height": null, "text": null},
+   "made_of": null,
+   "look": "A Tudor style college building by Lanyon.",
+   "changes": [],
+   "sure": {"level": "documented", "why": "Dated on the city page."},
+   "src": ["s1"]
+  },
+  {
+   "id": "ulster-hall",
+   "name": "Ulster Hall",
+   "kind": "concert hall",
+   "years": [1862, 1900],
+   "where": {"text": "In the city centre.", "near": null, "metres": null, "bearing": null},
+   "size": {"width": null, "depth": null, "height": null, "text": null},
+   "made_of": null,
+   "look": "An Italianate concert hall.",
+   "changes": [],
+   "sure": {"level": "documented", "why": "Dated on the city page."},
+   "src": ["s1"]
+  },
+  {
+   "id": "cave-castle",
+   "name": "New Belfast Castle",
+   "kind": "mansion",
+   "years": [1870, 1900],
+   "where": {"text": "On the slopes of Cave Hill.", "near": null, "metres": null, "bearing": null},
+   "size": {"width": null, "depth": null, "height": null, "text": null},
+   "made_of": ["stone"],
+   "look": "A stone mansion by Charles Lanyon above the town.",
+   "changes": [],
+   "sure": {"level": "documented", "why": "Completed in 1870."},
+   "src": ["s2"]
+  }
+ ],
+ "open": [
+  "What was the size of the early castle and the White Linen Hall?",
+  "When was the White Linen Hall taken down?",
+  "What did ordinary people in the plantation town eat and wear?"
+ ],
+ "sources": {
+  "s1": {"title": "Belfast (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Belfast"},
+  "s2": {"title": "History of Belfast (Wikipedia)", "url": "https://en.wikipedia.org/wiki/History_of_Belfast"},
+  "s3": {"title": "St George's Church, Belfast (Wikipedia)", "url": "https://en.wikipedia.org/wiki/St_George's_Church,_Belfast"},
+  "s4": {"title": "Clonard Monastery (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Clonard_Monastery"}
+ }
+}

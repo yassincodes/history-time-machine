@@ -1,0 +1,314 @@
+{
+ "id": "malacca-city",
+ "name": "Malacca City",
+ "at": [2.1944, 102.2486],
+ "years": [1396, 1900],
+ "about": "Port at the mouth of the Malacca River, seat of a sultanate and then held by Portuguese, Dutch and British.",
+ "eras": [
+  {
+   "years": [1396, 1423],
+   "title": "A fishing village becomes a port state",
+   "state": "Malacca Sultanate",
+   "leaders": [
+    {"name": "Parameswara", "title": "ruler", "years": [1396, 1414], "did": ["Founded the city and built up its port."], "src": ["s1"]},
+    {"name": "Megat Iskandar Shah", "title": "Sultan", "years": null, "did": ["Succeeded his father in 1414."], "src": ["s1"]}
+   ],
+   "known_people": [
+    {
+     "name": "Parameswara",
+     "title": "founder",
+     "years": null,
+     "did": "Founded the city, paid tribute in person in China in 1411 and became a Muslim on marrying a princess of Pasai.",
+     "src": ["s1"]
+    },
+    {"name": "Yin Qing", "title": "Chinese admiral and envoy", "years": null, "did": "Led the first official Chinese trade mission in 1403.", "src": ["s1"]},
+    {"name": "Zheng He", "title": "Chinese admiral", "years": null, "did": "Used the port as an important stop for his fleet.", "src": ["s1"]}
+   ],
+   "people": {
+    "count": null,
+    "language": "Malay",
+    "religion": "Islam spreading under Arab, Persian and Indian influence; Hindu Malay and Tamil Malay communities formed",
+    "food": null,
+    "clothes": null,
+    "work": "port trade",
+    "money": null,
+    "src": ["s1"]
+   },
+   "city": {"look": "A port growing from a fishing village at the mouth of the river", "has": ["port"], "area_km2": null},
+   "standing": ["guan-chang"],
+   "events": [
+    {"year": 1396, "what": "Parameswara, a Sumatran prince, founded the city at a Malay fishing village at the river mouth and named it Malaka.", "src": ["s1"]},
+    {"year": 1403, "what": "The first official Chinese trade envoy, Admiral Yin Qing, arrived.", "src": ["s1"]},
+    {"year": 1405, "what": "The Ming court sent Zheng He with a stone tablet and an order raising the port to the status of a country.", "src": ["s1"]},
+    {"year": 1414, "what": "Parameswara died and was succeeded by his son, Megat Iskandar Shah.", "src": ["s1"]}
+   ],
+   "src": ["s1"]
+  },
+  {
+   "years": [1424, 1510],
+   "title": "The great trading sultanate",
+   "state": "Malacca Sultanate",
+   "leaders": [
+    {"name": "Muhammad Shah", "title": "Sultan", "years": [1424, 1444], "did": null, "src": ["s1"]},
+    {
+     "name": "Mansur Shah",
+     "title": "Sultan",
+     "years": [1456, 1477],
+     "did": ["By folklore, married Hang Li Po, whose followers settled mostly at Bukit Cina."],
+     "src": ["s1"]
+    },
+    {"name": "Mahmud Shah", "title": "Sultan", "years": null, "did": ["The last reign of the sultanate named before the Portuguese came."], "src": ["s1"]}
+   ],
+   "known_people": [
+    {"name": "Ma Huan", "title": "Chinese visitor and writer", "years": null, "did": "Recorded the prosperity of the port; he travelled with Zheng He.", "src": ["s1"]},
+    {
+     "name": "Hang Li Po",
+     "title": "Chinese princess of local folklore",
+     "years": null,
+     "did": "Said to have married Sultan Mansur Shah; a well is named after her.",
+     "src": ["s1"]
+    }
+   ],
+   "people": {
+    "count": null,
+    "language": "Malay",
+    "religion": "Islam; Chinese temples around Bukit Cina",
+    "food": null,
+    "clothes": null,
+    "work": "Gujaratis, Tamils and Bengalis were mostly cloth merchants; Arabs and Persians shipped goods from China; Chinese traded silk, camphor and porcelain",
+    "money": null,
+    "src": ["s1"]
+   },
+   "city": {"look": "A busy port with a Chinese quarter around the hill of Bukit Cina", "has": ["port", "temples", "well", "warehouses"], "area_km2": null},
+   "standing": ["hang-li-poh-well", "guan-chang"],
+   "events": [
+    {"year": 1424, "what": "Muhammad Shah began a reign in which, by the Malay Annals, Arab merchants named the kingdom for its crowds of traders.", "src": ["s1"]},
+    {"year": 1456, "what": "Mansur Shah began his reign; by local folklore Hang Li Po, a Ming princess, came with 500 attendants to marry him.", "src": ["s1"]}
+   ],
+   "src": ["s1"]
+  },
+  {
+   "years": [1511, 1640],
+   "title": "Portuguese fortress town",
+   "state": "Portugal",
+   "leaders": null,
+   "known_people": [
+    {
+     "name": "Afonso de Albuquerque",
+     "title": "Portuguese commander",
+     "years": null,
+     "did": "Took the city and had the fortress built by a hill near the sea.",
+     "src": ["s2"]
+    },
+    {"name": "Tome Pires", "title": "Portuguese writer", "years": null, "did": "Explained the city's name in his Suma Oriental.", "src": ["s1"]}
+   ],
+   "people": {
+    "count": null,
+    "language": "Malay; the Portuguese of Malacca developed their own creole, Kristang",
+    "religion": "Christianity of the Portuguese alongside Islam and Chinese religion",
+    "food": null,
+    "clothes": null,
+    "work": "spice route trade",
+    "money": null,
+    "src": ["s1", "s2"]
+   },
+   "city": {"look": "A walled fortress with a four-storey keep about 60 m high and town houses inside", "has": ["walls", "fortress", "towers", "town houses"], "area_km2": null},
+   "standing": ["a-famosa", "hang-li-poh-well"],
+   "events": [
+    {"year": 1511, "what": "Afonso de Albuquerque arrived with a fleet and took the city.", "src": ["s1"]},
+    {"year": 1512, "what": "The fortress A Famosa was built around this time with stone taken from Muslim graves, mosques and other buildings.", "src": ["s1", "s2"]},
+    {"year": 1586, "what": "Extensions were added as the population outgrew the first fort.", "src": ["s2"]},
+    {"year": 1587, "what": "Johor attacked the Portuguese, ending a short arrangement against Aceh.", "src": ["s1"]}
+   ],
+   "src": ["s1", "s2"]
+  },
+  {
+   "years": [1641, 1794],
+   "title": "Under the Dutch",
+   "state": "Dutch East India Company",
+   "leaders": null,
+   "known_people": [
+    {
+     "name": "Abraham de Wind",
+     "title": "Malacca-born captain of the burghers",
+     "years": null,
+     "did": "Laid the foundation stone of the new Dutch church for his father.",
+     "src": ["s3"]
+    },
+    {
+     "name": "Claas de Wind",
+     "title": "burgher and former deputy governor",
+     "years": null,
+     "did": "Had the foundation stone of the church laid in his name.",
+     "src": ["s3"]
+    },
+    {"name": "Domingos Monteiro", "title": "Catholic of Malacca", "years": null, "did": "Named the church of 1710 after Saint Peter, patron of fishermen.", "src": ["s4"]}
+   ],
+   "people": {
+    "count": null,
+    "language": null,
+    "religion": "Dutch Reformed church; Catholics again built a church in 1710",
+    "food": null,
+    "clothes": null,
+    "work": "fishing among the Portuguese Catholics",
+    "money": null,
+    "src": ["s3", "s4"]
+   },
+   "city": {"look": "Dutch brick buildings around a square and an enlarged fort", "has": ["fort", "churches", "town hall"], "area_km2": null},
+   "standing": ["a-famosa", "christ-church", "st-peters", "hang-li-poh-well"],
+   "events": [
+    {"year": 1641, "what": "The Dutch, allied with Johor, took Malacca; Roman Catholicism was banned and churches turned to Dutch Reformed use.", "src": ["s1", "s3"]},
+    {"year": 1670, "what": "The Dutch renovated the fort gate.", "src": ["s2"]},
+    {"year": 1710, "what": "St Peter's Church was built for Portuguese Catholics.", "src": ["s4"]},
+    {"year": 1753, "what": "The new Dutch Reformed church, now Christ Church, was completed.", "src": ["s3"]}
+   ],
+   "src": ["s1", "s2", "s3", "s4"]
+  },
+  {
+   "years": [1795, 1823],
+   "title": "Between Dutch and British",
+   "state": "Britain for the Netherlands, then Dutch again",
+   "leaders": null,
+   "known_people": [
+    {"name": "William Farquhar", "title": "British captain", "years": null, "did": "Was given the task of destroying the fort.", "src": ["s2"]},
+    {
+     "name": "Stamford Raffles",
+     "title": "British official",
+     "years": null,
+     "did": "Stepped in during 1807 while on sick leave, so part of the fort survived.",
+     "src": ["s2"]
+    }
+   ],
+   "people": {"count": null, "language": null, "religion": null, "food": null, "clothes": null, "work": null, "money": null, "src": ["s1", "s2"]},
+   "city": {"look": null, "has": ["fort"], "area_km2": null},
+   "standing": ["a-famosa", "christ-church", "st-peters", "hang-li-poh-well"],
+   "events": [
+    {"year": 1795, "what": "The fort passed from Dutch to British hands to keep it from Napoleonic France.", "src": ["s2"]},
+    {"year": 1807, "what": "Most of the fortress was demolished; a small gate house was saved.", "src": ["s2"]},
+    {"year": 1811, "what": "Malacca served as the staging area for a British victory.", "src": ["s1"]},
+    {"year": 1818, "what": "The city was returned to the Dutch.", "src": ["s1"]}
+   ],
+   "src": ["s1", "s2"]
+  },
+  {
+   "years": [1824, 1900],
+   "title": "British Straits Settlements",
+   "state": "Britain",
+   "leaders": null,
+   "known_people": [
+    {"name": "Daniel Wilson", "title": "Bishop of Calcutta", "years": null, "did": "Consecrated the church for the Church of England.", "src": ["s3"]},
+    {"name": "Tan Beng Swee", "title": "Chinese philanthropist", "years": null, "did": "Gave the town a clock; the later tower honours him.", "src": ["s5"]},
+    {"name": "Tan Jiak Kim", "title": "businessman", "years": null, "did": "Built the clock tower in 1886.", "src": ["s5"]}
+   ],
+   "people": {
+    "count": null,
+    "language": "Malay, Hokkien and English; creoles among the Baba Nyonya, Chitty and Kristang",
+    "religion": "Anglican church; Muslims among Malays; Buddhist, Confucian and Taoist practice among Chinese",
+    "food": null,
+    "clothes": null,
+    "work": null,
+    "money": null,
+    "src": ["s1", "s3", "s5"],
+    "wider": ["religion", "language"]
+   },
+   "city": {"look": "A Dutch square with churches and a clock tower; Chinatown across the river", "has": ["churches", "clock tower", "cemetery"], "area_km2": null},
+   "standing": ["a-famosa", "christ-church", "st-peters", "clock-tower", "hang-li-poh-well"],
+   "events": [
+    {"year": 1824, "what": "The Anglo-Dutch Treaty gave Malacca to the British, who took it over in 1825.", "src": ["s1"]},
+    {"year": 1838, "what": "The Dutch church was consecrated for the Church of England by Bishop Daniel Wilson and named Christ Church.", "src": ["s3"]},
+    {"year": 1858, "what": "The Straits Settlements government took over upkeep of the church.", "src": ["s3"]},
+    {"year": 1886, "what": "Tan Jiak Kim built a clock tower in Dutch Square in memory of his father.", "src": ["s5"]}
+   ],
+   "src": ["s1", "s3", "s5"]
+  }
+ ],
+ "places": [
+  {
+   "id": "a-famosa",
+   "name": "A Famosa",
+   "kind": "fortress",
+   "years": [1512, 1900],
+   "where": {"text": "by St Paul's Hill near the sea", "near": "center", "metres": 364, "bearing": 149},
+   "size": {"width": null, "depth": null, "height": 60, "text": "keep 60 m, four storeys"},
+   "made_of": ["stone"],
+   "look": "Fortress with walls and a tall keep; after 1807 mainly a gate house",
+   "changes": [{"year": 1586, "what": "extended", "src": ["s2"]}, {"year": 1807, "what": "largely demolished", "src": ["s2"]}],
+   "sure": {"level": "documented", "why": "dated fortress with its later history"},
+   "src": ["s2"]
+  },
+  {
+   "id": "christ-church",
+   "name": "Christ Church",
+   "kind": "church",
+   "years": [1753, 1900],
+   "where": {"text": "Dutch Square", "near": "center", "metres": 90, "bearing": 97},
+   "size": {"width": 25.0, "depth": 12.8, "height": 12.2, "text": "82 ft by 42 ft, ceiling 40 ft"},
+   "made_of": ["brick", "laterite", "tile"],
+   "look": "Plain rectangle of Dutch brick coated in plaster, tiled roof, painted white until 1911",
+   "changes": [{"year": 1838, "what": "became Anglican", "src": ["s3"]}],
+   "sure": {"level": "documented", "why": "building dates given"},
+   "src": ["s3"]
+  },
+  {
+   "id": "st-peters",
+   "name": "St Peter's Church",
+   "kind": "church",
+   "years": [1710, 1900],
+   "where": {"text": "Jalan Bendahara", "near": "center", "metres": 1026, "bearing": 30},
+   "size": {"width": null, "depth": null, "height": null, "text": null},
+   "made_of": null,
+   "look": "Church in Dutch colonial baroque style",
+   "changes": [],
+   "sure": {"level": "documented", "why": "completed 1710"},
+   "src": ["s4"]
+  },
+  {
+   "id": "clock-tower",
+   "name": "Tan Beng Swee clock tower",
+   "kind": "clock tower",
+   "years": [1886, 1900],
+   "where": {"text": "Dutch Square", "near": "center", "metres": 35, "bearing": 108},
+   "size": {"width": null, "depth": null, "height": 15.2, "text": "50 ft"},
+   "made_of": null,
+   "look": "Tower with a four-faced clock with Roman numerals",
+   "changes": [],
+   "sure": {"level": "documented", "why": "built 1886"},
+   "src": ["s5"]
+  },
+  {
+   "id": "hang-li-poh-well",
+   "name": "Hang Li Poh's Well",
+   "kind": "well",
+   "years": [1456, 1900],
+   "where": {"text": "Bukit Cina", "near": null, "metres": null, "bearing": null},
+   "size": {"width": null, "depth": null, "height": null, "text": null},
+   "made_of": null,
+   "look": "A well of the Chinese quarter",
+   "changes": [],
+   "sure": {"level": "partly", "why": "tied to a princess known from folklore"},
+   "src": ["s1"]
+  },
+  {
+   "id": "guan-chang",
+   "name": "Guan Chang warehouse",
+   "kind": "warehouse",
+   "years": [1405, 1433],
+   "where": {"text": "north bank of the Malacca River", "near": "center", "metres": 111, "bearing": 0},
+   "size": {"width": null, "depth": null, "height": null, "text": "10 acres (about 4 hectares) of lowland"},
+   "made_of": null,
+   "look": "Store compound for goods of the Chinese fleets",
+   "changes": [],
+   "sure": {"level": "estimated", "why": "believed to be the site; dates follow the voyages"},
+   "src": ["s6", "s1"]
+  }
+ ],
+ "open": ["When exactly was the city founded?", "How many people lived here before 1900?", "Was Hang Li Po a historical person?"],
+ "sources": {
+  "s1": {"title": "Malacca City (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Malacca_City"},
+  "s2": {"title": "A Famosa (Wikipedia)", "url": "https://en.wikipedia.org/wiki/A_Famosa"},
+  "s3": {"title": "Christ Church, Malacca (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Christ_Church,_Malacca"},
+  "s4": {"title": "St. Peter's Church (Melaka) (Wikipedia)", "url": "https://en.wikipedia.org/wiki/St._Peter's_Church_(Melaka)"},
+  "s5": {"title": "Malacca clock tower (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Malacca_clock_tower"},
+  "s6": {"title": "Cheng Ho Cultural Museum (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Cheng_Ho_Cultural_Museum"}
+ }
+}

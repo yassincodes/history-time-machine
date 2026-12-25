@@ -1,0 +1,350 @@
+{
+ "id": "mysore",
+ "name": "Mysore",
+ "at": [12.3086, 76.6531],
+ "years": [1500, 1900],
+ "about": "A fort town that became a seat of the Wodeyar kingdom. It lost the government to Seringapatam and later Bangalore, and had it again in 1799 and 1881.",
+ "eras": [
+  {
+   "years": [1500, 1609],
+   "title": "A village and a fort",
+   "state": "Vijayanagara Empire; local Wodeyar chiefs, more independent after 1565",
+   "leaders": [
+    {
+     "name": "Chamaraja Wodeyar III",
+     "title": "Wodeyar chief, 1513 to 1553",
+     "years": null,
+     "did": "Built the Mysore fort in 1524 and passed Puragere to his son.",
+     "src": ["s1"]
+    }
+   ],
+   "known_people": null,
+   "people": {
+    "count": null,
+    "language": null,
+    "religion": "Hindu; a Vijayanagara king's grant to a temple deity is recorded in an inscription of 1499.",
+    "food": null,
+    "clothes": null,
+    "work": null,
+    "money": null,
+    "src": ["s2"]
+   },
+   "city": {"look": "A village called Puragere where the palace now stands, and from 1524 a fort.", "has": ["village", "fort"], "area_km2": null},
+   "standing": ["fort"],
+   "events": [
+    {"year": 1524, "what": "Chamaraja Wodeyar III built the fort.", "src": ["s1"]},
+    {"year": 1565, "what": "After the battle of Talikota the Vijayanagara empire declined and the Mysore kingdom gradually became independent.", "src": ["s1"]}
+   ],
+   "src": ["s1", "s2"]
+  },
+  {
+   "years": [1610, 1760],
+   "title": "Wodeyar kingdom ruled from Seringapatam",
+   "state": "Kingdom of Mysore (Wodeyar dynasty)",
+   "leaders": [
+    {
+     "name": "Raja Wodeyar",
+     "title": "king, 1578 to 1617",
+     "years": null,
+     "did": "Started the ten-day Dasara festival in 1610 and is credited with patronage of Mysore painting.",
+     "src": ["s1"]
+    },
+    {"name": "Narasaraja Wodeyar", "title": "king", "years": null, "did": "Under him the state had become sovereign by 1637 and grew.", "src": ["s1"]},
+    {
+     "name": "Chikka Devaraja Wodeyar",
+     "title": "king",
+     "years": null,
+     "did": "Widened the kingdom into what is now southern Karnataka and parts of Tamil Nadu.",
+     "src": ["s1"]
+    }
+   ],
+   "known_people": null,
+   "people": {
+    "count": null,
+    "language": "Kannada",
+    "religion": "Hindu; the Dasara festival with its procession.",
+    "food": null,
+    "clothes": null,
+    "work": null,
+    "money": null,
+    "src": ["s1"]
+   },
+   "city": {"look": "A fort town near the capital at Seringapatam, with festival processions in its streets.", "has": ["fort", "palace"], "area_km2": null},
+   "standing": ["fort"],
+   "events": [
+    {"year": 1610, "what": "The kingdom made Seringapatam its capital, and Raja Wodeyar introduced the Dasara festivities.", "src": ["s1"]},
+    {"year": 1637, "what": "By this time the kingdom had become a sovereign state.", "src": ["s1"]}
+   ],
+   "src": ["s1"]
+  },
+  {
+   "years": [1761, 1798],
+   "title": "Hyder Ali and Tipu Sultan",
+   "state": "Kingdom of Mysore (Wodeyar dynasty), under the de facto rule of Hyder Ali and then Tipu Sultan",
+   "leaders": [
+    {
+     "name": "Hyder Ali",
+     "title": "de facto ruler, 1761 to 1782",
+     "years": null,
+     "did": "Held power over the kingdom and planted mulberry and silk in the region.",
+     "src": ["s1", "s3"]
+    },
+    {
+     "name": "Tipu Sultan",
+     "title": "sultan, 1782 to 1799",
+     "years": [1751, 1799],
+     "did": "Demolished the old palace and parts of the fort walls in 1793 and began a new fortress, Nazarabad, to the east.",
+     "src": ["s2", "s3"]
+    }
+   ],
+   "known_people": [
+    {
+     "name": "Purnaiah",
+     "title": "minister under Tipu",
+     "years": null,
+     "did": "Served Tipu Sultan and was later chief minister of the restored state.",
+     "src": ["s1", "s3"]
+    }
+   ],
+   "people": {
+    "count": null,
+    "language": "Kannada",
+    "religion": null,
+    "food": null,
+    "clothes": null,
+    "work": "Mulberry growing and the start of silk making; weaving.",
+    "money": "Pagodas, gold mohurs and silver rupees.",
+    "src": ["s1", "s3"],
+    "wider": ["work", "money"]
+   },
+   "city": {"look": "A fort being pulled down, with stone carried off for a new fortress to the east.", "has": ["fort", "new fortress under construction"], "area_km2": null},
+   "standing": ["fort"],
+   "events": [
+    {"year": 1761, "what": "Hyder Ali became the de facto ruler of the kingdom.", "src": ["s3"]},
+    {"year": 1782, "what": "Tipu Sultan succeeded his father.", "src": ["s3"]},
+    {"year": 1793, "what": "Tipu demolished the palace and parts of the fort walls to build Nazarabad.", "src": ["s2"]}
+   ],
+   "src": ["s1", "s2", "s3"]
+  },
+  {
+   "years": [1799, 1830],
+   "title": "The capital returns under Krishnaraja III",
+   "state": "Kingdom of Mysore (Wodeyar dynasty), under British suzerainty",
+   "leaders": [
+    {
+     "name": "Krishnaraja Wodeyar III",
+     "title": "maharaja from 1799",
+     "years": null,
+     "did": "Was installed aged five; the palace was rebuilt at Mysore.",
+     "src": ["s1", "s2"]
+    }
+   ],
+   "known_people": [{"name": "Purnaiah", "title": "chief minister (diwan)", "years": null, "did": "Ran the government and is credited with improving public works.", "src": ["s1"]}],
+   "people": {
+    "count": null,
+    "language": "Kannada",
+    "religion": "Hindu; a temple was built in the palace grounds in 1809.",
+    "food": null,
+    "clothes": null,
+    "work": null,
+    "money": null,
+    "src": ["s1", "s2"]
+   },
+   "city": {"look": "A rebuilt palace, mainly of wood, inside the fort of a capital city again.", "has": ["fort", "palace", "temple"], "area_km2": null},
+   "standing": ["fort", "old-palace"],
+   "events": [
+    {"year": 1799, "what": "Tipu fell at Seringapatam; the capital moved back to Mysore and the Wodeyars were restored.", "src": ["s1", "s2"]},
+    {"year": 1809, "what": "A temple idol was moved into a new temple on the palace grounds.", "src": ["s2"]}
+   ],
+   "src": ["s1", "s2"]
+  },
+  {
+   "years": [1831, 1880],
+   "title": "British commissioners rule",
+   "state": "Kingdom of Mysore (Wodeyar dynasty) under direct rule of British Commissioners",
+   "leaders": [
+    {
+     "name": "Krishnaraja Wodeyar III",
+     "title": "maharaja without direct power",
+     "years": null,
+     "did": "A church was built in the city during his reign, and a work on yoga postures is attributed to him.",
+     "src": ["s5", "s2"]
+    },
+    {
+     "name": "Chamarajendra Wadiyar X",
+     "title": "maharaja from 1868",
+     "years": null,
+     "did": "Was crowned as a child in a pavilion in the palace courtyard.",
+     "src": ["s2"]
+    }
+   ],
+   "known_people": [
+    {
+     "name": "Lewin Bowring",
+     "title": "British commissioner",
+     "years": null,
+     "did": "Sought to bring the palace under British control, cut departments and seized firearms.",
+     "src": ["s2"]
+    }
+   ],
+   "people": {
+    "count": null,
+    "language": "Kannada",
+    "religion": "Hindu; also a Catholic church from 1843.",
+    "food": null,
+    "clothes": null,
+    "work": null,
+    "money": null,
+    "src": ["s1", "s5"]
+   },
+   "city": {
+    "look": "A royal town with a walled palace, a new three-floor mansion nearby and a church, no longer the seat of government.",
+    "has": ["fort", "palace", "church", "college"],
+    "area_km2": null
+   },
+   "standing": ["fort", "old-palace", "jaganmohan", "church"],
+   "events": [
+    {"year": 1831, "what": "The British Commissioner moved the capital to Bangalore.", "src": ["s1"]},
+    {"year": 1843, "what": "A church was built where St Philomena's now stands.", "src": ["s5"]},
+    {"year": 1864, "what": "Maharaja's College was founded.", "src": ["s1"]},
+    {"year": 1876, "what": "The great famine began; the page says nearly a fifth of the population died.", "src": ["s1"]}
+   ],
+   "src": ["s1", "s2", "s5"]
+  },
+  {
+   "years": [1881, 1900],
+   "title": "Rendition, plague and fire",
+   "state": "Kingdom of Mysore (Wodeyar dynasty), a princely state under British suzerainty",
+   "leaders": [
+    {
+     "name": "Chamarajendra Wadiyar X",
+     "title": "maharaja, until 1894",
+     "years": null,
+     "did": "Was given control in 1881 and patronised the Oriental Library of 1891.",
+     "src": ["s1", "s6"]
+    },
+    {
+     "name": "Kempananjammanni Devi",
+     "title": "regent from 1895",
+     "years": null,
+     "did": "Ruled for her young son and commissioned a new palace after the fire of 1897.",
+     "src": ["s2", "s7"]
+    },
+    {"name": "Krishnaraja Wadiyar IV", "title": "boy maharaja from 1895", "years": [1884, 1940], "did": "Was married at the Jaganmohan Palace in 1900.", "src": ["s7"]}
+   ],
+   "known_people": [
+    {"name": "Henry Irwin", "title": "British architect", "years": null, "did": "Was commissioned to design the new palace.", "src": ["s2"]},
+    {"name": "E.W. Fritchley", "title": "British architect", "years": null, "did": "Was commissioned with Irwin to design the new palace.", "src": ["s2"]}
+   ],
+   "people": {
+    "count": null,
+    "language": "Kannada",
+    "religion": "Hindu, with a Christian church in use.",
+    "food": null,
+    "clothes": "The royal turban, the Mysore peta, and silk saris are named for the city.",
+    "work": "Weaving, sandalwood carving, bronze work, lime and salt are named as traditional industries.",
+    "money": "Rupees.",
+    "src": ["s1", "s2"]
+   },
+   "city": {"look": "A capital with eight municipal wards; after 1897 a burnt palace being rebuilt.", "has": ["fort", "palace", "college", "library", "church"], "area_km2": null},
+   "standing": ["fort", "old-palace", "new-palace", "jaganmohan", "church", "library"],
+   "events": [
+    {"year": 1881, "what": "The maharaja was given control again and Mysore regained its place as capital.", "src": ["s1"]},
+    {"year": 1888, "what": "The municipality was set up with eight wards.", "src": ["s1"]},
+    {"year": 1891, "what": "The Government Oriental Library was started.", "src": ["s6"]},
+    {"year": 1897, "what": "Fire ruined much of the palace, and plague killed nearly half the people according to the city page.", "src": ["s1", "s2"]}
+   ],
+   "src": ["s1", "s2", "s6"]
+  }
+ ],
+ "places": [
+  {
+   "id": "fort",
+   "name": "Mysore fort",
+   "kind": "fort",
+   "years": [1524, 1900],
+   "where": {"text": "around the palace", "near": null, "metres": null, "bearing": null},
+   "size": {"width": null, "depth": null, "height": null, "text": "No size given."},
+   "made_of": null,
+   "look": "A fort enclosing the palace ground, with walls partly pulled down in 1793.",
+   "changes": [{"year": 1793, "what": "Tipu demolished parts of the outer walls.", "src": ["s2"]}],
+   "sure": {"level": "partly", "why": "Built 1524; altered later."},
+   "src": ["s1", "s2"]
+  },
+  {
+   "id": "old-palace",
+   "name": "Old wooden palace",
+   "kind": "palace",
+   "years": [1803, 1897],
+   "where": {"text": "inside the fort", "near": null, "metres": null, "bearing": null},
+   "size": {"width": null, "depth": null, "height": null, "text": "No size given."},
+   "made_of": ["wood"],
+   "look": "A Hindu-style palace, mainly of wood, looking from outside like a stone citadel.",
+   "changes": [{"year": 1897, "what": "Fire destroyed much of it; the rear part survived.", "src": ["s2"]}],
+   "sure": {"level": "partly", "why": "Rebuilding took four years after 1799; lost by fire in 1897."},
+   "src": ["s2", "s4"]
+  },
+  {
+   "id": "new-palace",
+   "name": "New palace under construction",
+   "kind": "palace",
+   "years": [1897, 1900],
+   "where": {"text": "on the site of the burnt palace", "near": "center", "metres": 551, "bearing": 162},
+   "size": {"width": 74.7, "depth": 47.5, "height": null, "text": "When finished in 1912 it measured about 74.7 by 47.5 m."},
+   "made_of": ["granite", "brick", "iron"],
+   "look": "A building site where a three-storey granite palace was rising.",
+   "changes": [],
+   "sure": {"level": "partly", "why": "Size is of the finished building."},
+   "src": ["s2"]
+  },
+  {
+   "id": "jaganmohan",
+   "name": "Jaganmohana Palace",
+   "kind": "palace",
+   "years": [1861, 1900],
+   "where": {"text": "west of the main palace", "near": "center", "metres": 401, "bearing": 240},
+   "size": {"width": null, "depth": null, "height": null, "text": "Three floors."},
+   "made_of": null,
+   "look": "A three-floor royal mansion in Indo-Saracenic style.",
+   "changes": [],
+   "sure": {"level": "documented", "why": "Construction years given."},
+   "src": ["s4"]
+  },
+  {
+   "id": "church",
+   "name": "Church on the cathedral site",
+   "kind": "church",
+   "years": [1843, 1900],
+   "where": {"text": "on the site of St Philomena's", "near": "center", "metres": 1500, "bearing": 22},
+   "size": {"width": null, "depth": null, "height": null, "text": "No size given."},
+   "made_of": null,
+   "look": "A Catholic church that stood before the present cathedral of 1933.",
+   "changes": [],
+   "sure": {"level": "partly", "why": "Only the date is given."},
+   "src": ["s5"]
+  },
+  {
+   "id": "library",
+   "name": "Jubilee Hall and Oriental Library",
+   "kind": "library",
+   "years": [1887, 1900],
+   "where": {"text": "north end of Krishnaraja Boulevard", "near": "center", "metres": 1433, "bearing": 260},
+   "size": {"width": null, "depth": null, "height": null, "text": "Palm leaf manuscripts there are cut to 150 by 35 mm."},
+   "made_of": null,
+   "look": "A handsome hall built for a jubilee, holding manuscripts from 1891.",
+   "changes": [],
+   "sure": {"level": "documented", "why": "Dates given."},
+   "src": ["s6"]
+  }
+ ],
+ "open": ["How large was the town before 1799?", "What did ordinary townspeople eat and wear?", "What was left of the town after the plague of 1897?"],
+ "sources": {
+  "s1": {"title": "Mysore (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Mysore"},
+  "s2": {"title": "Mysore Palace (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Mysore_Palace"},
+  "s3": {"title": "Tipu Sultan (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Tipu_Sultan"},
+  "s4": {"title": "Jaganmohan Palace (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Jaganmohan_Palace"},
+  "s5": {"title": "St. Philomena's Cathedral, Mysore (Wikipedia)", "url": "https://en.wikipedia.org/wiki/St._Philomena's_Cathedral,_Mysore"},
+  "s6": {"title": "Oriental Research Institute Mysore (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Oriental_Research_Institute_Mysore"},
+  "s7": {"title": "Krishna Raja Wadiyar IV (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Krishna_Raja_Wadiyar_IV"}
+ }
+}

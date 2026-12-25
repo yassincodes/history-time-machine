@@ -1,0 +1,758 @@
+{
+ "id": "angkor",
+ "name": "Angkor",
+ "at": [13.41, 103.87],
+ "years": [800, 1900],
+ "scene": "angkor",
+ "about": "This city already stands in the time machine in 3D, with 12 named landmarks. Villages and rice fields, before the capital came here. Jayavarman VII is building Angkor Thom and the Bayon. Ruins in the forest, with the area under the rule of Siam.",
+ "eras": [
+  {
+   "years": [800, 888],
+   "title": "Villages and rice fields, before the capital came here",
+   "state": "Khmer Empire",
+   "leaders": [
+    {"name": "Jayavarman II", "title": "King", "years": [802, 835], "did": null, "src": ["s2"]},
+    {"name": "Jayavarman III", "title": "King", "years": [835, 877], "did": null, "src": ["s2"]},
+    {"name": "Indravarman I", "title": "King", "years": [877, 889], "did": null, "src": ["s2"]}
+   ],
+   "people": {
+    "count": [{"min": 160000, "max": 249000, "year": 829}],
+    "language": "Old Khmer, with Sanskrit for religion",
+    "religion": "Hinduism, especially the worship of Shiva and Vishnu",
+    "food": "Rice, fish and fermented fish paste",
+    "clothes": "common people wear a cloth wrapped at the waist, drawn between the legs and tied at the back; women add a strip of cloth over the chest; nobles wear finer cloth",
+    "work": "Rice farming, fishing, temple building and canal digging",
+    "money": null,
+    "src": ["s2"],
+    "wider": ["clothes"]
+   },
+   "city": {"look": null, "has": null, "area_km2": null},
+   "standing": [],
+   "known_people": null,
+   "events": [{"year": 802, "what": "Jayavarman II founds the Khmer kingdom and the cult of the god-king", "src": ["s3"]}],
+   "src": ["s2", "s5"]
+  },
+  {
+   "years": [889, 927],
+   "title": "Yasodharapura, the new capital around the hill of Bakheng",
+   "state": "Khmer Empire",
+   "leaders": [
+    {"name": "Indravarman I", "title": "King", "years": [877, 889], "did": null, "src": ["s2"]},
+    {"name": "Yasovarman I", "title": "King", "years": [889, 910], "did": null, "src": ["s2"]},
+    {"name": "Harshavarman I", "title": "King", "years": [910, 923], "did": null, "src": ["s2"]},
+    {"name": "Ishanavarman II", "title": "King", "years": [923, 928], "did": null, "src": ["s2"]}
+   ],
+   "people": {
+    "count": null,
+    "language": "Old Khmer, with Sanskrit for religion",
+    "religion": "Hinduism, especially the worship of Shiva and Vishnu",
+    "food": "Rice, fish and fermented fish paste",
+    "clothes": "common people wear a cloth wrapped at the waist, drawn between the legs and tied at the back; women add a strip of cloth over the chest; nobles wear finer cloth",
+    "work": "Rice farming, fishing, temple building and canal digging",
+    "money": null,
+    "src": ["s2"],
+    "wider": ["clothes"]
+   },
+   "city": {"look": "Yasodharapura, the new capital around the hill of Bakheng", "has": null, "area_km2": null},
+   "standing": ["phnom-bakheng", "baksei-chamkrong"],
+   "known_people": null,
+   "events": [
+    {"year": 889, "what": "Yasovarman I begins his new capital, Yasodharapura, here", "src": ["s3"]},
+    {"year": 905, "what": "The state temple on Bakheng hill is completed between 889 and 910", "src": ["s8"], "about": true}
+   ],
+   "src": null
+  },
+  {
+   "years": [928, 943],
+   "title": "The king moved to Koh Ker, and the people stayed here",
+   "state": "Khmer Empire",
+   "leaders": [
+    {"name": "Ishanavarman II", "title": "King", "years": [923, 928], "did": null, "src": ["s2"]},
+    {"name": "Jayavarman IV", "title": "King", "years": [928, 941], "did": null, "src": ["s2"]},
+    {"name": "Harshavarman II", "title": "King", "years": [941, 944], "did": null, "src": ["s2"]}
+   ],
+   "people": {
+    "count": null,
+    "language": "Old Khmer, with Sanskrit for religion",
+    "religion": "Hinduism, especially the worship of Shiva and Vishnu",
+    "food": "Rice, fish and fermented fish paste",
+    "clothes": "common people wear a cloth wrapped at the waist, drawn between the legs and tied at the back; women add a strip of cloth over the chest; nobles wear finer cloth",
+    "work": "Rice farming, fishing, temple building and canal digging",
+    "money": null,
+    "src": ["s2"],
+    "wider": ["clothes"]
+   },
+   "city": {"look": "The king moved to Koh Ker, and the people stayed here", "has": null, "area_km2": null},
+   "standing": ["phnom-bakheng", "baksei-chamkrong"],
+   "known_people": null,
+   "events": [{"year": 928, "what": "Jayavarman IV rules from Koh Ker, away from Angkor", "src": ["s3"], "about": true}],
+   "src": null
+  },
+  {
+   "years": [944, 1112],
+   "title": "The kings returned, and the city center is shifting north toward the palace",
+   "state": "Khmer Empire",
+   "leaders": [
+    {"name": "Harshavarman II", "title": "King", "years": [941, 944], "did": null, "src": ["s2"]},
+    {"name": "Rajendravarman II", "title": "King", "years": [944, 968], "did": null, "src": ["s2"]},
+    {"name": "Jayavarman V", "title": "King", "years": [968, 1001], "did": null, "src": ["s2"]},
+    {"name": "Udayadityavarman I, then Jayaviravarman", "title": "King", "years": [1001, 1006], "did": null, "src": ["s2"]},
+    {"name": "Suryavarman I", "title": "King", "years": [1006, 1050], "did": null, "src": ["s2"]},
+    {"name": "Udayadityavarman II", "title": "King", "years": [1050, 1066], "did": null, "src": ["s2"]},
+    {"name": "Harshavarman III", "title": "King", "years": [1066, 1080], "did": null, "src": ["s2"]},
+    {"name": "Jayavarman VI", "title": "King", "years": [1080, 1107], "did": null, "src": ["s3"]},
+    {"name": "Dharanindravarman I", "title": "King", "years": [1107, 1113], "did": null, "src": ["s2"]}
+   ],
+   "people": {
+    "count": [{"min": 395000, "max": 525000, "year": 945}, {"min": 548000, "max": 762000, "year": 1057}],
+    "language": "Old Khmer, with Sanskrit for religion",
+    "religion": "Hinduism, especially the worship of Shiva and Vishnu",
+    "food": "Rice, fish and fermented fish paste",
+    "clothes": "common people wear a cloth wrapped at the waist, drawn between the legs and tied at the back; women add a strip of cloth over the chest; nobles wear finer cloth",
+    "work": "Rice farming, fishing, temple building and canal digging",
+    "money": null,
+    "src": ["s2"],
+    "wider": ["clothes"]
+   },
+   "city": {"look": "The kings returned, and the city center is shifting north toward the palace", "has": ["palaces"], "area_km2": null},
+   "standing": ["phnom-bakheng", "baksei-chamkrong", "phimeanakas", "royal-palace", "baphuon"],
+   "known_people": null,
+   "events": [
+    {"year": 944, "what": "Rajendravarman II returns the capital to Angkor", "src": ["s3"]},
+    {"year": 968, "what": "The pyramid of Baksei Chamkrong is completed", "src": ["s9"]},
+    {"year": 1002, "what": "A war for the throne lasts about nine years", "src": ["s3"]},
+    {"year": 1055, "what": "The temple mountain of Baphuon is built in the mid-11th century", "src": ["s12"], "about": true}
+   ],
+   "src": null
+  },
+  {
+   "years": [1113, 1176],
+   "title": "The time when Angkor Wat was built",
+   "state": "Khmer Empire",
+   "leaders": [
+    {"name": "Dharanindravarman I", "title": "King", "years": [1107, 1113], "did": null, "src": ["s2"]},
+    {"name": "Suryavarman II", "title": "King", "years": [1113, 1150], "did": null, "src": ["s3"]},
+    {"name": "Dharanindravarman II", "title": "King", "years": [1150, 1160], "did": null, "src": ["s2"]},
+    {"name": "Yasovarman II", "title": "King", "years": [1160, 1167], "did": null, "src": ["s2"]},
+    {"name": "Tribhuvanadityavarman", "title": "King", "years": [1167, 1177], "did": null, "src": ["s2"]}
+   ],
+   "people": {
+    "count": [{"min": 614000, "max": 848000, "year": 1146}],
+    "language": "Old Khmer, with Sanskrit for religion",
+    "religion": "Hinduism, especially the worship of Shiva and Vishnu",
+    "food": "Rice, fish and fermented fish paste",
+    "clothes": "common people wear a cloth wrapped at the waist, drawn between the legs and tied at the back; women add a strip of cloth over the chest; nobles wear finer cloth",
+    "work": "Rice farming, fishing, temple building and canal digging",
+    "money": null,
+    "src": ["s2"],
+    "wider": ["clothes"]
+   },
+   "city": {"look": "The time when Angkor Wat was built", "has": null, "area_km2": null},
+   "standing": ["phnom-bakheng", "baksei-chamkrong", "phimeanakas", "royal-palace", "baphuon", "angkor-wat", "western-entrance"],
+   "known_people": null,
+   "events": [
+    {"year": 1122, "what": "Work begins on Angkor Wat under Suryavarman II", "src": ["s1"], "about": true},
+    {"year": 1150, "what": "Most of Angkor Wat is completed", "src": ["s1"], "about": true}
+   ],
+   "src": null
+  },
+  {
+   "years": [1177, 1180],
+   "title": "After the attack by the kingdom of Champa",
+   "state": "Khmer Empire",
+   "leaders": [{"name": "Tribhuvanadityavarman", "title": "King", "years": [1167, 1177], "did": null, "src": ["s2"]}],
+   "people": {
+    "count": null,
+    "language": "Old Khmer, with Sanskrit for religion",
+    "religion": "Hinduism, especially the worship of Shiva and Vishnu",
+    "food": "Rice, fish and fermented fish paste",
+    "clothes": "common people wear a cloth wrapped at the waist, drawn between the legs and tied at the back; women add a strip of cloth over the chest; nobles wear finer cloth",
+    "work": "Rice farming, fishing, temple building and canal digging",
+    "money": null,
+    "src": ["s2"],
+    "wider": ["clothes"]
+   },
+   "city": {"look": "After the attack by the kingdom of Champa", "has": null, "area_km2": null},
+   "standing": ["phnom-bakheng", "baksei-chamkrong", "phimeanakas", "royal-palace", "baphuon", "angkor-wat", "western-entrance"],
+   "known_people": null,
+   "events": [{"year": 1177, "what": "The army of Champa attacks and sacks Angkor", "src": ["s3"]}],
+   "src": null
+  },
+  {
+   "years": [1181, 1219],
+   "title": "Jayavarman VII is building Angkor Thom and the Bayon",
+   "state": "Khmer Empire",
+   "leaders": [
+    {"name": "Jayavarman VII", "title": "King", "years": [1181, 1219], "did": null, "src": ["s3"]},
+    {"name": "Indravarman II", "title": "King", "years": [1219, 1243], "did": null, "src": ["s2"]}
+   ],
+   "people": {
+    "count": null,
+    "language": "Old Khmer, with Sanskrit for religion",
+    "religion": "Mahayana Buddhism at court, alongside Hinduism",
+    "food": "Rice, fish and fermented fish paste",
+    "clothes": "common people wear a cloth wrapped at the waist, drawn between the legs and tied at the back; women add a strip of cloth over the chest; nobles wear finer cloth",
+    "work": "Farming, building and crafts; women run the market",
+    "money": "Barter in rice and cloth, with gold and silver for large deals",
+    "src": ["s2"],
+    "wider": ["clothes"]
+   },
+   "city": {"look": "Jayavarman VII is building Angkor Thom and the Bayon", "has": null, "area_km2": null},
+   "standing": [
+    "phnom-bakheng",
+    "baksei-chamkrong",
+    "phimeanakas",
+    "royal-palace",
+    "baphuon",
+    "angkor-wat",
+    "western-entrance",
+    "ta-prohm",
+    "bayon",
+    "south-gate",
+    "terrace-of-the-elephants",
+    "prasat-suor-prat-towers"
+   ],
+   "known_people": null,
+   "events": [
+    {"year": 1181, "what": "Jayavarman VII becomes king and begins the largest building program", "src": ["s3"]},
+    {"year": 1186, "what": "The monastery of Ta Prohm is founded; 12,640 people live within its walls", "src": ["s10"]},
+    {"year": 1190, "what": "The walls of Angkor Thom and the Bayon are built in the late 12th century", "src": ["s7"], "about": true},
+    {"year": 1195, "what": "The Terrace of the Elephants is built in front of the royal palace", "src": ["s14"], "about": true}
+   ],
+   "src": null
+  },
+  {
+   "years": [1220, 1326],
+   "title": "One of the largest cities in the world, described by the Chinese visitor Zhou Daguan",
+   "state": "Khmer Empire",
+   "leaders": [
+    {"name": "Indravarman II", "title": "King", "years": [1219, 1243], "did": null, "src": ["s2"]},
+    {"name": "Jayavarman VIII", "title": "King", "years": [1243, 1295], "did": null, "src": ["s2"]},
+    {"name": "Indravarman III", "title": "King", "years": [1295, 1308], "did": null, "src": ["s2"]},
+    {"name": "Indrajayavarman", "title": "King", "years": [1308, 1327], "did": null, "src": ["s2"]}
+   ],
+   "people": {
+    "count": [{"min": 658000, "max": 904000, "year": 1240}],
+    "language": "Old Khmer, with Sanskrit for religion",
+    "religion": "A brief return to Hinduism at court, as Buddhism spreads",
+    "food": "Rice, fish and fermented fish paste",
+    "clothes": "common people wear a cloth wrapped at the waist, drawn between the legs and tied at the back; women add a strip of cloth over the chest; nobles wear finer cloth",
+    "work": "Farming and crafts; women run the market",
+    "money": "Barter in rice and cloth, with gold and silver for large deals",
+    "src": ["s2"],
+    "wider": ["clothes"]
+   },
+   "city": {"look": "One of the largest cities in the world, described by the Chinese visitor Zhou Daguan", "has": null, "area_km2": null},
+   "standing": [
+    "phnom-bakheng",
+    "baksei-chamkrong",
+    "phimeanakas",
+    "royal-palace",
+    "baphuon",
+    "angkor-wat",
+    "western-entrance",
+    "ta-prohm",
+    "bayon",
+    "south-gate",
+    "terrace-of-the-elephants",
+    "prasat-suor-prat-towers"
+   ],
+   "known_people": [
+    {
+     "name": "Zhou Daguan",
+     "title": "Chinese envoy",
+     "years": [1296, 1297],
+     "years_are": "seen in the source, not the whole life",
+     "did": "lives here for about a year and describes the city",
+     "src": ["s23"]
+    }
+   ],
+   "events": [
+    {"year": 1240, "what": "Angkor and its countryside hold between 700,000 and 900,000 people", "src": ["s5"], "about": true},
+    {"year": 1270, "what": "Jayavarman VIII restores Hinduism and alters the Bayon temple", "src": ["s13"], "about": true},
+    {"year": 1295, "what": "The last known temple inside Angkor Thom is consecrated", "src": ["s7"]},
+    {"year": 1296, "what": "The Chinese envoy Zhou Daguan arrives and writes a description of the city", "src": ["s15"]},
+    {"year": 1300, "what": "Theravada Buddhism becomes the official religion", "src": ["s2"], "about": true}
+   ],
+   "src": null
+  },
+  {
+   "years": [1327, 1430],
+   "title": "A city weakening through drought, floods and wars",
+   "state": "Khmer Empire",
+   "leaders": [
+    {"name": "Indrajayavarman", "title": "King", "years": [1308, 1327], "did": null, "src": ["s2"]},
+    {"name": "Jayavarman IX", "title": "King", "years": [1327, 1336], "did": null, "src": ["s2"]},
+    {"name": "Trasak Paem", "title": "King", "years": [1336, 1340], "did": null, "src": ["s2"]},
+    {"name": "Nippean Bat", "title": "King", "years": [1340, 1346], "did": null, "src": ["s2"]},
+    {"name": "Sithean Reachea", "title": "King", "years": [1346, 1347], "did": null, "src": ["s2"]},
+    {"name": "Lompong Reachea", "title": "King", "years": [1347, 1352], "did": null, "src": ["s2"]},
+    {"name": "Soriyavong", "title": "King", "years": [1357, 1363], "did": null, "src": ["s2"]},
+    {"name": "Borom Reachea I", "title": "King", "years": [1363, 1373], "did": null, "src": ["s2"]},
+    {"name": "Thomma Saok", "title": "King", "years": [1373, 1393], "did": null, "src": ["s2"]},
+    {"name": "In Reachea", "title": "King", "years": [1394, 1405], "did": null, "src": ["s2"]},
+    {"name": "Ponhea Yat", "title": "King", "years": [1405, 1463], "did": null, "src": ["s4"]}
+   ],
+   "people": {
+    "count": null,
+    "language": "Khmer",
+    "religion": "Theravada Buddhism",
+    "food": "Rice, fish and fermented fish paste",
+    "clothes": "common people wear a cloth wrapped at the waist, drawn between the legs and tied at the back; women add a strip of cloth over the chest; nobles wear finer cloth",
+    "work": "Rice farming, and a market every morning on mats spread on the ground",
+    "money": "Rice and grain for small purchases, then cloth, then gold and silver",
+    "src": ["s16", "s2"],
+    "wider": ["clothes"]
+   },
+   "city": {"look": "A city weakening through drought, floods and wars", "has": null, "area_km2": null},
+   "standing": [
+    "phnom-bakheng",
+    "baksei-chamkrong",
+    "phimeanakas",
+    "royal-palace",
+    "baphuon",
+    "angkor-wat",
+    "western-entrance",
+    "ta-prohm",
+    "bayon",
+    "south-gate",
+    "terrace-of-the-elephants",
+    "prasat-suor-prat-towers"
+   ],
+   "known_people": null,
+   "events": [
+    {"year": 1327, "what": "The last known inscription in Sanskrit", "src": ["s2"]},
+    {"year": 1345, "what": "A long drought lasts about thirty years", "src": ["s6"]},
+    {"year": 1353, "what": "The kingdom of Ayutthaya seizes Angkor for a short time", "src": ["s3"]},
+    {"year": 1390, "what": "People return to live inside the walls of Angkor Wat", "src": ["s6"], "about": true},
+    {"year": 1401, "what": "A second drought lasts about twenty-five years, with strong floods between the two droughts", "src": ["s6"]}
+   ],
+   "src": null
+  },
+  {
+   "years": [1431, 1549],
+   "title": "The court has left the city, and the forest is advancing",
+   "state": "Kingdom of Cambodia",
+   "leaders": [
+    {"name": "Ponhea Yat", "title": "King", "years": [1405, 1463], "did": null, "src": ["s4"]},
+    {"name": "Thommo Reachea I", "title": "King of Cambodia", "years": [1463, 1486], "did": null, "src": ["s4"]},
+    {"name": "Srei Sukonthor", "title": "King of Cambodia", "years": [1486, 1512], "did": null, "src": ["s4"]},
+    {"name": "Ney Kan", "title": "King of Cambodia", "years": [1512, 1516], "did": null, "src": ["s4"]},
+    {"name": "Ang Chan I", "title": "King of Cambodia", "years": [1516, 1566], "did": null, "src": ["s4"]}
+   ],
+   "people": {
+    "count": null,
+    "language": "Middle Khmer",
+    "religion": "Theravada Buddhism",
+    "food": "rice and fish",
+    "clothes": "a wrapped lower cloth, the sampot, worn by women and men, and a shawl across the chest for women",
+    "work": "Small villages and monastery life around Angkor Wat",
+    "money": null,
+    "src": ["s17", "s24", "s2"],
+    "wider": ["clothes", "food"]
+   },
+   "city": {"look": "The court has left the city, and the forest is advancing", "has": null, "area_km2": null},
+   "standing": [
+    "phnom-bakheng",
+    "baksei-chamkrong",
+    "phimeanakas",
+    "baphuon",
+    "angkor-wat",
+    "western-entrance",
+    "ta-prohm",
+    "bayon",
+    "south-gate",
+    "terrace-of-the-elephants",
+    "prasat-suor-prat-towers"
+   ],
+   "known_people": null,
+   "events": [
+    {"year": 1431, "what": "Ayutthaya attacks the city, and the court moves south toward Phnom Penh", "src": ["s7"]},
+    {"year": 1435, "what": "A reclining statue 70 meters long is added to the Baphuon temple", "src": ["s12"], "about": true}
+   ],
+   "src": null
+  },
+  {
+   "years": [1550, 1599],
+   "title": "A brief return of the kings to Angkor Wat",
+   "state": "Kingdom of Cambodia",
+   "leaders": [
+    {"name": "Ang Chan I", "title": "King of Cambodia", "years": [1516, 1566], "did": null, "src": ["s4"]},
+    {"name": "Barom Reachea I", "title": "King of Cambodia", "years": [1566, 1576], "did": null, "src": ["s4"]},
+    {"name": "Satha I", "title": "King of Cambodia", "years": [1576, 1594], "did": null, "src": ["s4"]},
+    {"name": "Reamea Chung Prei", "title": "King of Cambodia", "years": [1594, 1596], "did": null, "src": ["s4"]},
+    {"name": "Preah Ram II", "title": "King of Cambodia", "years": [1596, 1597], "did": null, "src": ["s4"]},
+    {"name": "Barom Reachea II", "title": "King of Cambodia", "years": [1597, 1599], "did": null, "src": ["s4"]},
+    {"name": "Barom Reachea III", "title": "King of Cambodia", "years": [1599, 1600], "did": null, "src": ["s4"]}
+   ],
+   "people": {
+    "count": null,
+    "language": "Middle Khmer",
+    "religion": "Theravada Buddhism",
+    "food": "rice and fish",
+    "clothes": "a wrapped lower cloth, the sampot, worn by women and men, and a shawl across the chest for women",
+    "work": "Small villages and monastery life around Angkor Wat",
+    "money": null,
+    "src": ["s17", "s24", "s2"],
+    "wider": ["clothes", "food"]
+   },
+   "city": {"look": "A brief return of the kings to Angkor Wat", "has": null, "area_km2": null},
+   "standing": [
+    "phnom-bakheng",
+    "baksei-chamkrong",
+    "phimeanakas",
+    "baphuon",
+    "angkor-wat",
+    "western-entrance",
+    "ta-prohm",
+    "bayon",
+    "south-gate",
+    "terrace-of-the-elephants",
+    "prasat-suor-prat-towers"
+   ],
+   "known_people": null,
+   "events": [
+    {"year": 1550, "what": "King Ang Chan I returns to Angkor Wat, and some temples are restored", "src": ["s4"], "about": true},
+    {"year": 1586, "what": "The Portuguese friar António da Madalena visits the ruins", "src": ["s1"]}
+   ],
+   "src": null
+  },
+  {
+   "years": [1600, 1794],
+   "title": "A vast forest with a temple still inhabited at its center",
+   "state": "Kingdom of Cambodia",
+   "leaders": [
+    {"name": "Barom Reachea III", "title": "King of Cambodia", "years": [1599, 1600], "did": null, "src": ["s4"]},
+    {"name": "Kaev Hua I", "title": "King of Cambodia", "years": [1600, 1603], "did": null, "src": ["s4"]},
+    {"name": "Srei Soriyopear", "title": "King of Cambodia", "years": [1603, 1618], "did": null, "src": ["s4"]},
+    {"name": "Chey Chettha II", "title": "King of Cambodia", "years": [1618, 1627], "did": null, "src": ["s4"]},
+    {"name": "Outey", "title": "King of Cambodia", "years": [1628, 1630], "did": null, "src": ["s4"]},
+    {"name": "Ang Tong Reachea", "title": "King of Cambodia", "years": [1630, 1640], "did": null, "src": ["s4"]},
+    {"name": "Ang Non I", "title": "King of Cambodia", "years": [1640, 1642], "did": null, "src": ["s4"]},
+    {"name": "Ramathipadi I", "title": "King of Cambodia", "years": [1642, 1658], "did": null, "src": ["s4"]},
+    {"name": "Barom Reachea V", "title": "King of Cambodia", "years": [1659, 1672], "did": null, "src": ["s4"]},
+    {"name": "Chey Chettha III", "title": "King of Cambodia", "years": [1672, 1673], "did": null, "src": ["s4"]},
+    {"name": "Ang Chee", "title": "King of Cambodia", "years": [1673, 1674], "did": null, "src": ["s4"]},
+    {"name": "Chey Chettha IV", "title": "King of Cambodia", "years": [1675, 1695], "did": null, "src": ["s4"]},
+    {"name": "Outey I", "title": "King of Cambodia", "years": [1695, 1696], "did": null, "src": ["s4"]},
+    {"name": "Chey Chettha IV", "title": "King of Cambodia", "years": [1696, 1699], "did": null, "src": ["s4"]},
+    {"name": "Ang Em", "title": "King of Cambodia", "years": [1699, 1701], "did": null, "src": ["s4"]},
+    {"name": "Chey Chettha IV", "title": "King of Cambodia", "years": [1701, 1702], "did": null, "src": ["s4"]},
+    {"name": "Thommo Reachea II", "title": "King of Cambodia", "years": [1702, 1703], "did": null, "src": ["s4"]},
+    {"name": "Chey Chettha IV", "title": "King of Cambodia", "years": [1703, 1706], "did": null, "src": ["s4"]},
+    {"name": "Thommo Reachea II", "title": "King of Cambodia", "years": [1706, 1710], "did": null, "src": ["s4"]},
+    {"name": "Ang Em", "title": "King of Cambodia", "years": [1710, 1722], "did": null, "src": ["s4"]},
+    {"name": "Satha II", "title": "King of Cambodia", "years": [1722, 1738], "did": null, "src": ["s4"]},
+    {"name": "Thommo Reachea II", "title": "King of Cambodia", "years": [1738, 1747], "did": null, "src": ["s4"]},
+    {"name": "Ang Tong", "title": "King of Cambodia", "years": [1747, 1749], "did": null, "src": ["s4"]},
+    {"name": "Chey Chettha V", "title": "King of Cambodia", "years": [1749, 1755], "did": null, "src": ["s4"]},
+    {"name": "Ang Tong", "title": "King of Cambodia", "years": [1755, 1757], "did": null, "src": ["s4"]},
+    {"name": "Outey II", "title": "King of Cambodia", "years": [1758, 1775], "did": null, "src": ["s4"]},
+    {"name": "Ang Non II", "title": "King of Cambodia", "years": [1775, 1779], "did": null, "src": ["s4"]},
+    {"name": "Ang Eng", "title": "King of Cambodia", "years": [1779, 1782], "did": null, "src": ["s4"]},
+    {"name": "Ang Eng", "title": "King of Cambodia", "years": [1794, 1795], "did": null, "src": ["s4"]}
+   ],
+   "people": {
+    "count": null,
+    "language": "Middle Khmer",
+    "religion": "Theravada Buddhism",
+    "food": "rice, fish and fermented fish (prahok), soups and vegetables",
+    "clothes": "a wrapped lower cloth, the sampot, worn by women and men, and a shawl across the chest for women",
+    "work": "Small villages and monastery life around Angkor Wat",
+    "money": null,
+    "src": ["s17", "s24", "s25"],
+    "wider": ["clothes", "food"]
+   },
+   "city": {"look": "A vast forest with a temple still inhabited at its center", "has": ["temples"], "area_km2": null},
+   "standing": [
+    "phnom-bakheng",
+    "baksei-chamkrong",
+    "phimeanakas",
+    "baphuon",
+    "angkor-wat",
+    "western-entrance",
+    "ta-prohm",
+    "bayon",
+    "south-gate",
+    "terrace-of-the-elephants",
+    "prasat-suor-prat-towers"
+   ],
+   "known_people": null,
+   "events": [
+    {"year": 1632, "what": "The Japanese pilgrim Ukondayu Kazufusa celebrates the New Year at Angkor Wat", "src": ["s1"]},
+    {"year": 1715, "what": "The oldest surviving plan of Angkor Wat is drawn, by a Japanese hand", "src": ["s1"]},
+    {"year": 1747, "what": "The last major inscription at Angkor Wat", "src": ["s17"]}
+   ],
+   "src": null
+  },
+  {
+   "years": [1795, 1900],
+   "title": "Ruins in the forest, with the area under the rule of Siam",
+   "state": "Kingdom of Siam",
+   "leaders": [
+    {"name": "Ang Eng", "title": "King of Cambodia", "years": [1794, 1795], "did": null, "src": ["s4"]},
+    {"name": "Rama I", "title": "King of Siam", "years": [1795, 1809], "did": null, "src": ["s18"]},
+    {"name": "Rama II", "title": "King of Siam", "years": [1809, 1824], "did": null, "src": ["s18"]},
+    {"name": "Rama III", "title": "King of Siam", "years": [1824, 1851], "did": null, "src": ["s18"]},
+    {"name": "Rama IV (Mongkut)", "title": "King of Siam", "years": [1851, 1868], "did": null, "src": ["s18"]},
+    {"name": "Rama V (Chulalongkorn)", "title": "King of Siam", "years": [1868, 1900], "did": null, "src": ["s18"]}
+   ],
+   "people": {
+    "count": null,
+    "language": "Modern Khmer",
+    "religion": "Theravada Buddhism",
+    "food": "rice, fish and fermented fish (prahok), soups and vegetables",
+    "clothes": "a wrapped lower cloth, the sampot, worn by women and men, and a shawl across the chest for women",
+    "work": null,
+    "money": null,
+    "src": ["s17", "s24", "s25"],
+    "wider": ["clothes", "food"]
+   },
+   "city": {"look": "Ruins in the forest, with the area under the rule of Siam", "has": ["ruins"], "area_km2": null},
+   "standing": [
+    "phnom-bakheng",
+    "baksei-chamkrong",
+    "phimeanakas",
+    "baphuon",
+    "angkor-wat",
+    "western-entrance",
+    "ta-prohm",
+    "bayon",
+    "south-gate",
+    "terrace-of-the-elephants",
+    "prasat-suor-prat-towers"
+   ],
+   "known_people": null,
+   "events": [
+    {"year": 1795, "what": "Siam annexes the Siem Reap area", "src": ["s17"]},
+    {"year": 1860, "what": "The French traveler Henri Mouhot visits Angkor, and his writings make it famous in Europe", "src": ["s1"]},
+    {"year": 1863, "what": "Cambodia becomes a French protectorate, while Angkor remains under Siamese rule", "src": ["s1"]},
+    {"year": 1880, "what": "The scholar Étienne Aymonier gives the Bayon temple its present name", "src": ["s13"]}
+   ],
+   "src": null
+  }
+ ],
+ "places": [
+  {
+   "id": "phnom-bakheng",
+   "name": "Phnom Bakheng",
+   "kind": "temple",
+   "years": [889, 1900],
+   "where": {"text": null, "near": "center", "metres": 510, "bearing": 225, "from": "our 3D scene, distances may be shortened"},
+   "size": {"width": null, "depth": null, "height": null, "model_plan": [100, 100]},
+   "made_of": null,
+   "look": "The first state temple at Angkor, built by Yasovarman I on a hill around 900. It has five tiers topped by five towers, with more than a hundred small towers around them",
+   "changes": [
+    {"year": 889, "what": "The building site of the state temple on the hilltop, in the reign of Yasovarman I"},
+    {"year": 1431, "what": "Most of its small towers have collapsed. It was later turned into a Buddhist temple"}
+   ],
+   "sure": {
+    "level": "partly",
+    "why": "The 76 meter base and the 13 meter height are from the sources. The hill here is 50 meters high instead of 65, and the number of small towers is approximate"
+   },
+   "src": ["s20"]
+  },
+  {
+   "id": "baksei-chamkrong",
+   "name": "Baksei Chamkrong",
+   "kind": "pyramid",
+   "years": [915, 1900],
+   "where": {"text": null, "near": "center", "metres": 295, "bearing": 225, "from": "our 3D scene, distances may be shortened"},
+   "size": {"width": null, "depth": null, "height": null, "model_plan": [34, 34]},
+   "made_of": ["brick"],
+   "look": "A small pyramid of red laterite topped by a brick tower. Harshavarman I dedicated it to his father, Yasovarman, and it was completed in 968",
+   "changes": [{"year": 944, "what": "The tower is being renovated in the reign of Rajendravarman II, until 968"}],
+   "sure": {"level": "partly", "why": "The 27 meter width of the base is from the source, and the height of the tower is an estimate. The starting year is approximate"},
+   "src": ["s9"]
+  },
+  {
+   "id": "phimeanakas",
+   "name": "Phimeanakas",
+   "kind": "pyramid",
+   "years": [960, 1900],
+   "where": {"text": null, "near": "center", "metres": 685, "bearing": 315, "from": "our 3D scene, distances may be shortened"},
+   "size": {"width": null, "depth": null, "height": null, "model_plan": [38, 45]},
+   "made_of": ["gold"],
+   "look": "A three-tiered pyramid inside the royal palace. Zhou Daguan described it in 1297 as the golden tower",
+   "changes": [{"year": 1431, "what": "The palace pyramid without its golden tower, with trees around it"}],
+   "sure": {"level": "partly", "why": "The three tiers and the golden tower are from the sources; the dimensions and the form of the tower are estimates"},
+   "src": ["s21"]
+  },
+  {
+   "id": "royal-palace",
+   "name": "Royal Palace",
+   "kind": "palace",
+   "years": [1010, 1430],
+   "where": {"text": null, "near": "center", "metres": 650, "bearing": 315, "from": "our 3D scene, distances may be shortened"},
+   "size": {"width": null, "depth": null, "height": null, "model_plan": [96, 52]},
+   "made_of": ["stone", "wood", "tiles", "lead"],
+   "look": "Wooden buildings inside a stone wall. Zhou Daguan reported that the main residence had a lead roof and the other buildings had yellow tiles",
+   "sure": {"level": "partly", "why": "The wall and the use of wood are certain; the form and number of the halls are imagined"},
+   "src": null
+  },
+  {
+   "id": "baphuon",
+   "name": "Baphuon",
+   "kind": "temple",
+   "years": [1035, 1900],
+   "where": {"text": null, "near": "center", "metres": 575, "bearing": 315, "from": "our 3D scene, distances may be shortened"},
+   "size": {"width": 120, "depth": 100, "height": 34, "text": "base 120 m east to west by 100 m, 34 m high without its lost tower", "model_plan": [104, 126], "src": ["s12"]},
+   "made_of": ["bronze"],
+   "look": "A state temple from the middle of the 11th century, with a base of 120 by 100 meters. Zhou Daguan called it the bronze tower",
+   "changes": [
+    {"year": 1035, "what": "A mountain of stone rising in the middle of the 11th century"},
+    {"year": 1431, "what": "The upper tower has disappeared. On the west side a reclining Buddha 70 meters long was added, shown here as a simple mass of stone"},
+    {"year": 1600, "what": "A large part of it collapsed, because it was built on ground filled with sand"}
+   ],
+   "sure": {"level": "partly", "why": "The base and tiers are from the sources. The upper tower is lost, and its form here is an estimate"},
+   "src": ["s12"]
+  },
+  {
+   "id": "angkor-wat",
+   "name": "Angkor Wat",
+   "kind": "temple",
+   "years": [1113, 1900],
+   "where": {"text": null, "near": "center", "metres": 475, "bearing": 180, "from": "our 3D scene, distances may be shortened"},
+   "size": {
+    "width": 1024,
+    "depth": 802,
+    "height": 65,
+    "moat.width": 190,
+    "wall.height": 4.5,
+    "text": "outer wall 1024 by 802 m, moat 190 m wide, central tower 65 m above the ground",
+    "model_plan": [192, 222],
+    "src": ["s1"]
+   },
+   "made_of": null,
+   "look": "The largest temple of Angkor, built by Suryavarman II between about 1113 and 1150 for the god Vishnu. It has five towers like lotus buds, the tallest 65 meters high. It later became a Buddhist temple",
+   "changes": [
+    {"year": 1113, "what": "Thousands of workers are building the largest temple of Angkor in the reign of Suryavarman II"},
+    {"year": 1431, "what": "It became a Buddhist monastery and remained inhabited after the government left the city. In the 16th century the kings restored it"},
+    {"year": 1600, "what": "It was never abandoned. Pilgrims from Japan visited it in the 17th century, and the traveler Henri Mouhot described it in 1860"}
+   ],
+   "sure": {
+    "level": "partly",
+    "why": "The dimensions of the galleries and the central tower are from the sources. Some sources put the start of construction in 1122. The gilding is based on surviving traces, and its extent is an estimate"
+   },
+   "src": null
+  },
+  {
+   "id": "western-entrance",
+   "name": "Western entrance",
+   "kind": "gate",
+   "years": [1118, 1900],
+   "where": {"text": null, "near": "center", "metres": 525, "bearing": 225, "from": "our 3D scene, distances may be shortened"},
+   "size": {"width": null, "depth": null, "height": null, "model_plan": [232, 16]},
+   "made_of": ["stone"],
+   "look": "A gate with three towers and long galleries. From it runs a raised stone causeway flanked by naga serpents and two libraries",
+   "changes": [{"year": 1600, "what": "The tops of the three towers have collapsed, and the path is still in use"}],
+   "sure": {"level": "documented", "why": "The layout is certain. The causeway is about 104 meters long here and 350 meters in reality"},
+   "src": null
+  },
+  {
+   "id": "ta-prohm",
+   "name": "Ta Prohm",
+   "kind": "monastery",
+   "years": [1181, 1900],
+   "where": {"text": null, "near": "center", "metres": 510, "bearing": 90, "from": "our 3D scene, distances may be shortened"},
+   "size": {"width": 1000, "depth": 650, "height": null, "text": "outer wall 1000 by 650 m", "model_plan": [108, 122], "src": ["s11"]},
+   "made_of": null,
+   "look": "A Buddhist monastery founded by Jayavarman VII in 1186. Its inscription says that 12640 people lived within its walls. Face towers were added to its gates in the 13th century",
+   "changes": [{"year": 1500, "what": "People left it, and huge trees grew on the walls and wrapped their roots around the doorways"}],
+   "sure": {"level": "partly", "why": "The general plan is from the sources, the outer wall is smaller than the real one, and the positions of the trees are imagined"},
+   "src": ["s10"]
+  },
+  {
+   "id": "bayon",
+   "name": "Bayon",
+   "kind": "temple",
+   "years": [1185, 1900],
+   "where": {"text": null, "near": "center", "metres": 360, "bearing": 315, "from": "our 3D scene, distances may be shortened"},
+   "size": {"width": null, "depth": null, "height": 43, "text": "43 m high", "model_plan": [146, 176], "src": ["s13"]},
+   "made_of": null,
+   "look": "The state temple at the center of Angkor Thom, built by Jayavarman VII. Dozens of towers carry about 200 large, calm faces, and the central tower rises 43 meters",
+   "changes": [
+    {"year": 1185, "what": "Construction continues, and the faces are appearing tower by tower"},
+    {"year": 1431, "what": "The roofs of the outer galleries have fallen and trees have covered the towers. The scholar Étienne Aymonier called it the Bayon in 1880"}
+   ],
+   "sure": {"level": "partly", "why": "The dimensions and height are from the sources. There are fewer towers here than in the original, and their layout is simplified"},
+   "src": ["s19"]
+  },
+  {
+   "id": "south-gate",
+   "name": "South Gate",
+   "kind": "gate",
+   "years": [1190, 1900],
+   "where": {"text": null, "near": "center", "metres": 180, "bearing": 270, "from": "our 3D scene, distances may be shortened"},
+   "size": {"width": null, "depth": null, "height": null, "model_plan": [20, 15]},
+   "made_of": null,
+   "look": "A gate of Angkor Thom, with a tower 23 meters high bearing faces that look in the different directions. On the bridge, two rows of statues pull on a naga serpent",
+   "changes": [{"year": 1431, "what": "The faces remain above the gate, and many statues are missing from the two rows"}],
+   "sure": {"level": "documented", "why": "The gate and its height are certain. The moat is narrower here than the real one, so there are fewer statues"},
+   "src": null
+  },
+  {
+   "id": "terrace-of-the-elephants",
+   "name": "Terrace of the Elephants",
+   "kind": "hill",
+   "years": [1190, 1900],
+   "where": {"text": null, "near": "center", "metres": 580, "bearing": 0, "from": "our 3D scene, distances may be shortened"},
+   "size": {"width": null, "depth": null, "height": null, "length": 350, "text": "about 350 m long", "model_plan": [235, 22], "src": ["s14"]},
+   "made_of": ["wood"],
+   "look": "A long platform overlooking the royal square, with elephants carved close to life size on its wall. Wooden buildings once stood on top",
+   "sure": {"level": "partly", "why": "The real length is about 350 meters, and here it is 235 meters. The wooden buildings on top are estimates"},
+   "src": ["s14"]
+  },
+  {
+   "id": "prasat-suor-prat-towers",
+   "name": "Prasat Suor Prat towers",
+   "kind": "tower",
+   "years": [1200, 1900],
+   "where": {"text": null, "near": "center", "metres": 500, "bearing": 0, "from": "our 3D scene, distances may be shortened"},
+   "size": {"width": null, "depth": null, "height": null, "model_plan": [2, 2]},
+   "made_of": null,
+   "look": "Twelve laterite towers facing the square. Zhou Daguan reported that people in a dispute were made to sit in them until it became clear who was in the right",
+   "sure": {"level": "partly", "why": "The number and location are certain. The real purpose is unknown, and the dimensions and exact date are estimates"},
+   "src": null
+  }
+ ],
+ "open": [
+  "Estimated so far: The distances between landmarks are shortened to about a quarter, and inside Angkor Thom to about a half, while the temples are roughly their real size",
+  "Estimated so far: The wall of Angkor Thom is 760 meters here instead of three kilometers, and the moats are narrower",
+  "Estimated so far: The grounds and causeway of Angkor Wat are shorter than in reality, and Ta Prohm is closer to the city",
+  "Estimated so far: The market: Zhou Daguan described mats on the ground without stalls, and its location here is imagined",
+  "Estimated so far: The wooden houses and halls and their positions are imagined, because the wood has not survived",
+  "Estimated so far: The year each temple was abandoned and the growth of trees on it are estimates",
+  "Tie each building to the one source that proves it, and give its real place on the ground instead of its place in our scene"
+ ],
+ "sources": {
+  "s1": {"title": "Angkor Wat (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Angkor_Wat"},
+  "s2": {"title": "Khmer Empire (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Khmer_Empire"},
+  "s3": {"title": "The History Files: Khmer kings", "url": "https://www.historyfiles.co.uk/KingListsFarEast/SouthEastKhmer.htm"},
+  "s4": {"title": "The History Files: Cambodia, kings from 1434", "url": "https://www.historyfiles.co.uk/KingListsFarEast/SouthEastCambodiaMiddle.htm"},
+  "s5": {"title": "Diachronic modeling of the population of Greater Angkor (Science Advances 2021)", "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8104873"},
+  "s6": {"title": "Temple occupation and the tempo of collapse at Angkor Wat (PNAS 2019)", "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6589680"},
+  "s7": {"title": "Angkor Thom (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Angkor_Thom"},
+  "s8": {"title": "Phnom Bakheng (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Phnom_Bakheng"},
+  "s9": {"title": "Prasat Baksei Chamkrong (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Prasat_Baksei_Chamkrong"},
+  "s10": {"title": "Ta Prohm (The Angkor Guide)", "url": "https://www.theangkorguide.com/text/part-two/small-circuit/taprohm.htm"},
+  "s11": {"title": "Ta Prohm (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Ta_Prohm"},
+  "s12": {"title": "Baphuon (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Baphuon"},
+  "s13": {"title": "Bayon (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Bayon"},
+  "s14": {"title": "Terrace of the Elephants (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Terrace_of_the_Elephants"},
+  "s15": {"title": "The Customs of Cambodia (Wikipedia)", "url": "https://en.wikipedia.org/wiki/The_Customs_of_Cambodia"},
+  "s16": {
+   "title": "National Library of Australia: way of life in the Khmer empire",
+   "url": "https://www.library.gov.au/learn/digital-classroom/angkorkhmer-empire-802-1431/way-life-khmer-empire"
+  },
+  "s17": {"title": "Post-Angkor period (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Post-Angkor_period"},
+  "s18": {"title": "List of monarchs of Thailand (Wikipedia)", "url": "https://en.wikipedia.org/wiki/List_of_monarchs_of_Thailand"},
+  "s19": {"title": "Bayon (The Angkor Guide, after Glaize)", "url": "https://www.theangkorguide.com/text/part-two/angkorthom/bayon.htm"},
+  "s20": {"title": "Phnom Bakheng (The Angkor Guide)", "url": "https://www.theangkorguide.com/text/part-two/angkorwat-to-angkorthom/phnombakheng.htm"},
+  "s21": {"title": "Phimeanakas (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Phimeanakas"},
+  "s22": {"title": "Prasat Suor Prat (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Prasat_Suor_Prat"},
+  "s23": {"title": "Zhou Daguan (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Zhou_Daguan"},
+  "s24": {"title": "Sbai (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Sbai"},
+  "s25": {"title": "Cambodian cuisine (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Cambodian_cuisine"}
+ }
+}

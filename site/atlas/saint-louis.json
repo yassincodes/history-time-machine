@@ -1,0 +1,239 @@
+{
+ "id": "saint-louis",
+ "name": "Saint-Louis",
+ "at": [16.0333, -16.5],
+ "years": [1450, 1900],
+ "about": "An island town near the mouth of the Senegal River, long a French colonial capital trading in slaves, gold, hides and gum arabic.",
+ "eras": [
+  {
+   "years": [1450, 1658],
+   "title": "A Wolof fishing settlement and pilgrim departure point; European traders call",
+   "state": "Wolof rulers",
+   "leaders": null,
+   "known_people": null,
+   "people": {
+    "count": null,
+    "language": null,
+    "religion": "Muslim; pilgrims set out from here for Mecca",
+    "food": null,
+    "clothes": null,
+    "work": "trade with Portuguese, Dutch and English visitors",
+    "money": null,
+    "src": ["s1"]
+   },
+   "city": {"look": "A settlement at Guet Ndar by the river and the ocean.", "has": null, "area_km2": null},
+   "standing": [],
+   "events": [
+    {"year": 1450, "what": "About this year a Wolof settlement exists at Guet Ndar.", "src": ["s1"]},
+    {"year": 1638, "what": "The French build a fort on Bocos Island, about 25 km away.", "src": ["s1"]}
+   ],
+   "src": ["s1"]
+  },
+  {
+   "years": [1659, 1757],
+   "title": "A French fort and company trading post on Ndar island",
+   "state": "French chartered companies, paying rent to the local leader",
+   "leaders": [
+    {"name": "Louis XIV of France", "title": "King of France", "years": [1659, 1715], "did": null, "src": ["s4"]},
+    {"name": "Louis XV of France", "title": "King of France", "years": [1715, 1774], "did": null, "src": ["s4"]}
+   ],
+   "known_people": [
+    {
+     "name": "Diagne of Sor",
+     "title": "local leader",
+     "years": null,
+     "did": "Allowed the French to settle on the island for yearly payments in cloth, iron bars and brandy.",
+     "src": ["s1"]
+    }
+   ],
+   "people": {
+    "count": null,
+    "language": "Wolof among the inhabitants, French among the company traders",
+    "religion": null,
+    "food": "eau de vie was among the goods paid to the local leader",
+    "clothes": "blue and scarlet cloth came as payment goods",
+    "work": "export of slaves, gold, hides, beeswax, ambergris and later gum arabic",
+    "money": "the island's rent was paid in blue and scarlet cloth, iron bars and eau de vie",
+    "src": ["s1"],
+    "wider": ["clothes", "language"]
+   },
+   "city": {"look": null, "has": ["harbour"], "area_km2": null},
+   "standing": ["fort-of-saint-louis"],
+   "events": [{"year": 1659, "what": "Flooding moves the French fort to the island of Ndar.", "src": ["s1"]}],
+   "src": ["s1"]
+  },
+  {
+   "years": [1758, 1816],
+   "title": "British seizures, a Métis merchant society and the decline of the slave trade",
+   "state": "France, at times Britain",
+   "leaders": [
+    {"name": "Louis XV of France", "title": "King of France", "years": [1715, 1774], "did": null, "src": ["s4"]},
+    {"name": "Louis XVI of France", "title": "King of France", "years": [1774, 1791], "did": null, "src": ["s4"]},
+    {"name": "Napoleon", "title": "Emperor of the French", "years": [1804, 1814], "did": null, "src": ["s4"]},
+    {"name": "Louis XVIII of France", "title": "King of France", "years": [1814, 1824], "did": null, "src": ["s4"]}
+   ],
+   "known_people": null,
+   "people": {
+    "count": [{"min": 5000, "max": 5000, "year": 1780}],
+    "language": null,
+    "religion": null,
+    "food": null,
+    "clothes": null,
+    "work": "gum arabic and slave trade; \"signares\", women entrepreneurs, run businesses",
+    "money": null,
+    "src": ["s1"]
+   },
+   "city": {"look": "An island town where enslaved people are held in transit beside Creole merchant households.", "has": ["harbour"], "area_km2": null},
+   "standing": ["fort-of-saint-louis"],
+   "events": [
+    {"year": 1758, "what": "British forces capture Senegal in the Seven Years' War.", "src": ["s1"]},
+    {"year": 1778, "what": "The governor names a Métis mayor for the first time.", "src": ["s1"]},
+    {"year": 1790, "what": "After about this year gum arabic replaces the slave trade as the main business.", "src": ["s1"]}
+   ],
+   "src": ["s1"]
+  },
+  {
+   "years": [1817, 1853],
+   "title": "Fast growth on the gum trade",
+   "state": "France",
+   "leaders": [
+    {"name": "Louis XVIII of France", "title": "King of France", "years": [1814, 1824], "did": null, "src": ["s4"]},
+    {"name": "Charles X of France", "title": "King of France", "years": [1824, 1830], "did": null, "src": ["s4"]},
+    {"name": "Louis-Philippe I", "title": "King of France", "years": [1830, 1848], "did": null, "src": ["s4"]},
+    {"name": "Napoleon III", "title": "President of France", "years": [1848, 1852], "did": null, "src": ["s4"]},
+    {"name": "Napoleon III", "title": "Emperor of the French", "years": [1852, 1870], "did": null, "src": ["s4"]}
+   ],
+   "known_people": null,
+   "people": {
+    "count": [{"min": 10000, "max": 10000, "year": 1826}],
+    "language": null,
+    "religion": "mainly Muslim",
+    "food": null,
+    "clothes": null,
+    "work": "gum arabic trade; plantation trials in Waalo failed",
+    "money": null,
+    "src": ["s1"]
+   },
+   "city": {"look": "A crowded trading island reached only by boat.", "has": ["harbour"], "area_km2": null},
+   "standing": ["fort-of-saint-louis"],
+   "events": [
+    {"year": 1817, "what": "The town, taken again by the British in the Napoleonic Wars, returns to France.", "src": ["s1"]},
+    {"year": 1819, "what": "The French begin an attempt at plantations in Waalo, given up by 1830.", "src": ["s1"]},
+    {"year": 1848, "what": "Trade restrictions are removed, and again in 1853; exports soar.", "src": ["s1"]}
+   ],
+   "src": ["s1"]
+  },
+  {
+   "years": [1854, 1900],
+   "title": "Colonial capital with schools, courts, newspapers and bridges",
+   "state": "France",
+   "leaders": [
+    {"name": "Napoleon III", "title": "Emperor of the French", "years": [1852, 1870], "did": null, "src": ["s4"]},
+    {"name": "Louis Jules Trochu", "title": "President of France", "years": [1870, 1871], "did": null, "src": ["s4"]},
+    {"name": "Adolphe Thiers", "title": "President of France", "years": [1871, 1873], "did": null, "src": ["s4"]},
+    {"name": "Patrice de MacMahon", "title": "President of France", "years": [1873, 1879], "did": null, "src": ["s4"]},
+    {"name": "Jules Grévy", "title": "President of France", "years": [1879, 1887], "did": null, "src": ["s4"]},
+    {"name": "Sadi Carnot", "title": "President of France", "years": [1887, 1894], "did": null, "src": ["s4"]},
+    {"name": "Jean Casimir-Perier", "title": "President of France", "years": [1894, 1895], "did": null, "src": ["s4"]},
+    {"name": "Félix Faure", "title": "President of France", "years": [1895, 1899], "did": null, "src": ["s4"]},
+    {"name": "Émile Loubet", "title": "President of France", "years": [1899, 1900], "did": null, "src": ["s4"]}
+   ],
+   "known_people": [
+    {
+     "name": "Louis Faidherbe",
+     "title": "governor-era builder",
+     "years": null,
+     "did": "Saw that the ferry was overrun and decided on the first bridge over the Senegal.",
+     "src": ["s2"]
+    },
+    {
+     "name": "Cheikh Ahmadou Bamba Mbacké",
+     "title": "founder of Mouridism",
+     "years": null,
+     "did": "Said two prayers in the Governor's Palace in 1895, still commemorated by pilgrims.",
+     "src": ["s1"]
+    }
+   ],
+   "people": {
+    "count": null,
+    "language": "French in government, Wolof among the people",
+    "religion": "mainly Muslim, with Christian churches",
+    "food": null,
+    "clothes": null,
+    "work": "river and sea trade, fishing from Guet Ndar, politics and newspapers",
+    "money": null,
+    "src": ["s1"],
+    "wider": ["language"]
+   },
+   "city": {"look": "A European-planned island town, a long iron bridge to the mainland and fishermen's pirogues.", "has": ["harbour"], "area_km2": null},
+   "standing": ["fort-of-saint-louis", "first-faidherbe-bridge", "faidherbe-bridge", "governor-s-palace"],
+   "events": [
+    {"year": 1855, "what": "French marines defend the town at Leybar Bridge against a large Trarza force.", "src": ["s1"]},
+    {"year": 1885, "what": "The railway to Dakar is finished and up-country trade bypasses the port.", "src": ["s1"]},
+    {"year": 1895, "what": "The town also becomes capital of French West Africa.", "src": ["s1"]},
+    {"year": 1897, "what": "The new metal bridge opens on 14 July.", "src": ["s2"]}
+   ],
+   "src": ["s1"]
+  }
+ ],
+ "places": [
+  {
+   "id": "fort-of-saint-louis",
+   "name": "Fort of Saint-Louis",
+   "kind": "fort",
+   "years": [1659, 1900],
+   "where": {"text": "Ndar island", "near": "center", "metres": 0, "bearing": 0},
+   "size": {"width": null, "depth": null, "height": null, "text": null},
+   "made_of": null,
+   "look": "the French post moved from Bocos Island",
+   "changes": [],
+   "sure": {"level": "documented", "why": "the page gives the move of the fort"},
+   "src": ["s1"]
+  },
+  {
+   "id": "first-faidherbe-bridge",
+   "name": "First Faidherbe Bridge",
+   "kind": "bridge",
+   "years": [1865, 1897],
+   "where": {"text": "across the Senegal River", "near": "center", "metres": 842, "bearing": 188},
+   "size": {"width": null, "depth": null, "height": null, "text": null},
+   "made_of": ["pontoons"],
+   "look": "floating bridge",
+   "changes": [],
+   "sure": {"level": "documented", "why": "the page gives the years"},
+   "src": ["s2"]
+  },
+  {
+   "id": "faidherbe-bridge",
+   "name": "Faidherbe Bridge",
+   "kind": "bridge",
+   "years": [1897, 1900],
+   "where": {"text": "between the island and the mainland", "near": "center", "metres": 842, "bearing": 188},
+   "size": {"width": 10.5, "depth": 507.35, "height": null, "text": null},
+   "made_of": ["metal"],
+   "look": "eight spans",
+   "changes": [],
+   "sure": {"level": "documented", "why": "the page gives date and size"},
+   "src": ["s2"]
+  },
+  {
+   "id": "governor-s-palace",
+   "name": "Governor's Palace",
+   "kind": "palace",
+   "years": [1895, 1900],
+   "where": {"text": "on the island", "near": "center", "metres": 0, "bearing": 0},
+   "size": {"width": null, "depth": null, "height": null, "text": null},
+   "made_of": null,
+   "look": "seat of the governor",
+   "changes": [],
+   "sure": {"level": "partly", "why": "standing in 1895, building date not given"},
+   "src": ["s1"]
+  }
+ ],
+ "open": ["How large was the Wolof settlement at Guet Ndar before the French came?", "How many enslaved people passed through the town?"],
+ "sources": {
+  "s1": {"title": "Saint-Louis, Senegal (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Saint-Louis,_Senegal"},
+  "s2": {"title": "Faidherbe Bridge (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Faidherbe_Bridge"},
+  "s4": {"title": "Rulers: French Senegal and West Africa", "url": "https://www.wikidata.org/wiki/Q210682"}
+ }
+}

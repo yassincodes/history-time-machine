@@ -1,0 +1,838 @@
+{
+ "id": "aleppo",
+ "name": "Aleppo",
+ "at": [36.2, 37.16],
+ "years": [-2300, 1900],
+ "about": "A trading city of northern Syria between the Mediterranean and Mesopotamia, built of pale stone around a citadel on a high mound. For centuries the largest city of its region and one end of the Silk Road.",
+ "eras": [
+  {
+   "years": [-2300, -1525],
+   "title": "Halab, capital of Yamhad",
+   "state": "Kingdom of Yamhad",
+   "leaders": [
+    {"name": "Sumu-Epuh", "title": "King of Yamhad", "years": [-1810, -1780], "did": null, "src": ["s10"]},
+    {
+     "name": "Yarim-Lim I",
+     "title": "King of Yamhad",
+     "years": [-1780, -1764],
+     "did": "makes Yamhad one of the strongest kingdoms of the Near East, allied with Hammurabi of Babylon",
+     "src": ["s10", "s1"]
+    },
+    {"name": "Hammurabi I of Aleppo", "title": "King of Yamhad", "years": [-1764, -1750], "did": null, "src": ["s10"]},
+    {"name": "Abba-El I", "title": "King of Yamhad", "years": [-1750, -1720], "did": null, "src": ["s10"]},
+    {"name": "Yarim-Lim II", "title": "King of Yamhad", "years": [-1720, -1700], "did": null, "src": ["s10"]},
+    {"name": "Niqmi-Epuh", "title": "King of Yamhad", "years": [-1700, -1675], "did": null, "src": ["s10"]},
+    {"name": "Irkabtum", "title": "King of Yamhad", "years": [-1675, -1650], "did": null, "src": ["s10"]},
+    {"name": "Yarim-Lim III", "title": "King of Yamhad", "years": [-1650, -1625], "did": null, "src": ["s10"]},
+    {"name": "Hammurabi II of Aleppo", "title": "King of Yamhad", "years": [-1625, -1600], "did": null, "src": ["s10"]},
+    {
+     "name": "Ilim-Ilimma I",
+     "title": "King of Yamhad",
+     "years": [-1525, -1525],
+     "did": "last king of Yamhad, loses his life in a rebellion stirred up by Mitanni",
+     "src": ["s1"],
+     "years_are": "seen in the source, not the whole reign"
+    }
+   ],
+   "people": {
+    "count": null,
+    "language": null,
+    "religion": "storm god Hadad; the town is called the city of Hadad",
+    "food": null,
+    "clothes": null,
+    "work": "trade between the Mediterranean and Mesopotamia",
+    "money": null,
+    "src": ["s1"]
+   },
+   "known_people": null,
+   "city": {"look": "A sacred hill in the middle of the town carries the main temple of the storm god Hadad", "has": ["temples"], "area_km2": null},
+   "standing": ["citadel"],
+   "events": [{"year": -1525, "what": "Mitanni stirs up a rebellion that ends the life of the last king of Yamhad", "src": ["s1"]}],
+   "src": ["s1"]
+  },
+  {
+   "years": [-1524, -334],
+   "title": "Between great powers: Mitanni, Hittites, Assyria, Persia",
+   "state": "Mitanni, Hittite, Palistin, Bit Agusi, Assyrian, Babylonian, then Persian rule",
+   "leaders": [
+    {"name": "Parshatatar", "title": "King of Mitanni", "years": null, "did": "conquers the city", "src": ["s1"]},
+    {"name": "Niqmepa of Alalakh", "title": "vassal king", "years": null, "did": "holds the city for Mitanni", "src": ["s1"]},
+    {"name": "Suppiluliuma I", "title": "Hittite king", "years": null, "did": "conquers the city in the 14th century BC and gives it to his son", "src": ["s1"]},
+    {"name": "Telepinus", "title": "King of Aleppo", "years": null, "did": "son of the Hittite king, first of a new line of kings here", "src": ["s1"]},
+    {"name": "Talmi-Sharruma", "title": "King of Aleppo", "years": null, "did": "fights on the Hittite side at Kadesh against Ramesses II", "src": ["s1"]},
+    {
+     "name": "Taita",
+     "title": "King of Palistin",
+     "years": null,
+     "did": "leaves his statue and Luwian writing in the temple on the hill, 11th to 10th century BC",
+     "src": ["s1"]
+    },
+    {"name": "Tiglath-Pileser III", "title": "King of Assyria", "years": null, "did": "takes the city with all of Bit Agusi in the 8th century BC", "src": ["s1"]},
+    {"name": "Nabopolassar", "title": "King of Babylon", "years": [-626, -605], "did": null, "src": ["s11"]},
+    {"name": "Nebuchadnezzar II", "title": "King of Babylon", "years": [-605, -562], "did": null, "src": ["s11"]},
+    {"name": "Amel-Marduk", "title": "King of Babylon", "years": [-562, -560], "did": null, "src": ["s11"]},
+    {"name": "Neriglissar", "title": "King of Babylon", "years": [-560, -556], "did": null, "src": ["s11"]},
+    {"name": "Cyrus the Great", "title": "King of Kings", "years": [-559, -530], "did": null, "src": ["s12"]},
+    {"name": "Nabonidus", "title": "King of Babylon", "years": [-556, -539], "did": null, "src": ["s11"]},
+    {"name": "Cambyses II", "title": "King of Kings", "years": [-530, -522], "did": null, "src": ["s12"]},
+    {"name": "Darius I", "title": "King of Kings", "years": [-522, -486], "did": null, "src": ["s12"]},
+    {"name": "Xerxes I", "title": "King of Kings", "years": [-486, -465], "did": null, "src": ["s12"]},
+    {"name": "Artaxerxes I (Ardashir I)", "title": "King of Kings", "years": [-465, -424], "did": null, "src": ["s12"]},
+    {"name": "Darius II", "title": "King of Kings", "years": [-424, -404], "did": null, "src": ["s12"]},
+    {"name": "Artaxerxes II (Ardashir II)", "title": "King of Kings", "years": [-404, -358], "did": null, "src": ["s12"]},
+    {"name": "Artaxerxes III (Ardashir III)", "title": "King of Kings", "years": [-358, -338], "did": null, "src": ["s12"]},
+    {"name": "Artaxerxes IV", "title": "King of Kings", "years": [-338, -336], "did": null, "src": ["s12"]},
+    {"name": "Darius III", "title": "King of Kings", "years": [-336, -330], "did": null, "src": ["s12"]}
+   ],
+   "people": {
+    "count": null,
+    "language": null,
+    "religion": "the Storm God, also called Hadad, whose worship here matters to all the Hittites",
+    "food": null,
+    "clothes": null,
+    "work": null,
+    "money": null,
+    "src": ["s1"]
+   },
+   "known_people": null,
+   "city": {
+    "look": "The temple of the Storm God on the hill is the heart of the city; an Assyrian king has it renewed after the Hittite empire falls",
+    "has": ["temples"],
+    "area_km2": null
+   },
+   "standing": ["citadel"],
+   "src": ["s1"]
+  },
+  {
+   "years": [-333, -65],
+   "title": "Beroea, a Greek town",
+   "state": "Seleucid Empire, then Armenia from 88 BC",
+   "leaders": [
+    {"name": "Darius III", "title": "King of Kings", "years": [-336, -330], "did": null, "src": ["s12"]},
+    {"name": "Alexander the Great", "title": "King", "years": [-331, -323], "did": "takes the city in 333 BC", "src": ["s11", "s1"]},
+    {"name": "Philip III", "title": "King", "years": [-323, -317], "did": null, "src": ["s11"]},
+    {"name": "Alexander IV", "title": "King", "years": [-317, -305], "did": null, "src": ["s11"]},
+    {
+     "name": "Seleucus I",
+     "title": "King",
+     "years": [-305, -281],
+     "did": "founds a Greek settlement here between 301 and 286 BC and names it Beroea",
+     "src": ["s13", "s1"]
+    },
+    {"name": "Antiochus I", "title": "King", "years": [-281, -261], "did": null, "src": ["s13"]},
+    {"name": "Antiochus II", "title": "King", "years": [-261, -246], "did": null, "src": ["s13"]},
+    {"name": "Seleucus II", "title": "King", "years": [-246, -225], "did": null, "src": ["s13"]},
+    {"name": "Seleucus III", "title": "King", "years": [-225, -223], "did": null, "src": ["s13"]},
+    {"name": "Antiochus III", "title": "King", "years": [-223, -187], "did": null, "src": ["s13"]},
+    {"name": "Seleucus IV", "title": "King", "years": [-187, -175], "did": null, "src": ["s13"]},
+    {"name": "Antiochus IV", "title": "King", "years": [-175, -164], "did": null, "src": ["s13"]},
+    {"name": "Antiochus V", "title": "King", "years": [-164, -162], "did": null, "src": ["s13"]},
+    {"name": "Demetrius I", "title": "King", "years": [-162, -150], "did": null, "src": ["s13"]},
+    {"name": "Alexander Balas", "title": "King", "years": [-150, -145], "did": null, "src": ["s13"]},
+    {"name": "Demetrius II", "title": "King", "years": [-145, -138], "did": null, "src": ["s13"]},
+    {"name": "Antiochus VII", "title": "King", "years": [-138, -129], "did": null, "src": ["s13"]},
+    {"name": "Demetrius II", "title": "King", "years": [-129, -125], "did": null, "src": ["s13"]},
+    {"name": "Antiochus VIII", "title": "King", "years": [-125, -96], "did": null, "src": ["s13"]},
+    {"name": "Philip I", "title": "King", "years": [-96, -83], "did": null, "src": ["s13"]},
+    {"name": "Tigranes the Great", "title": "King of Armenia", "years": [-88, -64], "did": "conquers Syria with Beroea and loses it to Rome", "src": ["s1"]},
+    {"name": "Antiochus XIII", "title": "King", "years": [-82, -64], "did": null, "src": ["s13"]}
+   ],
+   "people": {"count": null, "language": "Greek among the settlers", "religion": null, "food": null, "clothes": null, "work": null, "money": null, "src": ["s1"]},
+   "known_people": null,
+   "city": {"look": "A new Greek settlement on the old site, probably with its own council of free citizens", "has": null, "area_km2": null},
+   "standing": ["citadel"],
+   "events": [
+    {"year": -333, "what": "Alexander the Great takes the city", "src": ["s1"]},
+    {"year": -88, "what": "Tigranes of Armenia conquers Syria; Beroea passes from the Seleucids to him", "src": ["s1"]}
+   ],
+   "src": ["s1"]
+  },
+  {
+   "years": [-64, 636],
+   "title": "Beroea under Rome and Byzantium",
+   "state": "Roman, then Byzantine Empire",
+   "leaders": [
+    {"name": "Antiochus XIII", "title": "King", "years": [-82, -64], "did": null, "src": ["s13"]},
+    {"name": "Augustus", "title": "Emperor", "years": [-27, 14], "did": null, "src": ["s14"]},
+    {"name": "Tiberius", "title": "Emperor", "years": [14, 37], "did": null, "src": ["s14"]},
+    {"name": "Caligula", "title": "Emperor", "years": [37, 41], "did": null, "src": ["s14"]},
+    {"name": "Claudius", "title": "Emperor", "years": [41, 54], "did": null, "src": ["s14"]},
+    {"name": "Nero", "title": "Emperor", "years": [54, 69], "did": null, "src": ["s14"]},
+    {"name": "Vespasian", "title": "Emperor", "years": [69, 79], "did": null, "src": ["s14"]},
+    {"name": "Titus", "title": "Emperor", "years": [79, 81], "did": null, "src": ["s14"]},
+    {"name": "Domitian", "title": "Emperor", "years": [81, 96], "did": null, "src": ["s14"]},
+    {"name": "Nerva", "title": "Emperor", "years": [96, 98], "did": null, "src": ["s14"]},
+    {"name": "Trajan", "title": "Emperor", "years": [98, 117], "did": null, "src": ["s14"]},
+    {"name": "Hadrian", "title": "Emperor", "years": [117, 138], "did": null, "src": ["s14"]},
+    {"name": "Antoninus Pius", "title": "Emperor", "years": [138, 161], "did": null, "src": ["s14"]},
+    {"name": "Marcus Aurelius", "title": "Emperor", "years": [161, 180], "did": null, "src": ["s14"]},
+    {"name": "Commodus", "title": "Emperor", "years": [180, 193], "did": null, "src": ["s14"]},
+    {"name": "Septimius Severus", "title": "Emperor", "years": [193, 211], "did": null, "src": ["s14"]},
+    {"name": "Caracalla", "title": "Emperor", "years": [211, 217], "did": null, "src": ["s14"]},
+    {"name": "Macrinus", "title": "Emperor", "years": [217, 218], "did": null, "src": ["s14"]},
+    {"name": "Elagabalus", "title": "Emperor", "years": [218, 222], "did": null, "src": ["s14"]},
+    {"name": "Severus Alexander", "title": "Emperor", "years": [222, 235], "did": null, "src": ["s14"]},
+    {"name": "Maximinus I", "title": "Emperor", "years": [235, 238], "did": null, "src": ["s14"]},
+    {"name": "Gordian III", "title": "Emperor", "years": [238, 244], "did": null, "src": ["s14"]},
+    {"name": "Philip the Arab", "title": "Emperor", "years": [244, 249], "did": null, "src": ["s14"]},
+    {"name": "Decius", "title": "Emperor", "years": [249, 251], "did": null, "src": ["s14"]},
+    {"name": "Trebonianus Gallus", "title": "Emperor", "years": [251, 253], "did": null, "src": ["s14"]},
+    {"name": "Valerian", "title": "Emperor", "years": [253, 260], "did": null, "src": ["s14"]},
+    {"name": "Gallienus", "title": "Emperor", "years": [260, 268], "did": null, "src": ["s14"]},
+    {"name": "Claudius II", "title": "Emperor", "years": [268, 270], "did": null, "src": ["s14"]},
+    {"name": "Aurelian", "title": "Emperor", "years": [270, 275], "did": null, "src": ["s14"]},
+    {"name": "Tacitus", "title": "Emperor", "years": [275, 276], "did": null, "src": ["s14"]},
+    {"name": "Probus", "title": "Emperor", "years": [276, 282], "did": null, "src": ["s14"]},
+    {"name": "Carus", "title": "Emperor", "years": [282, 284], "did": null, "src": ["s14"]},
+    {"name": "Diocletian", "title": "Emperor", "years": [284, 305], "did": null, "src": ["s14"]},
+    {"name": "Galerius", "title": "Emperor", "years": [305, 311], "did": null, "src": ["s14"]},
+    {"name": "Maximinus Daia", "title": "Emperor", "years": [311, 313], "did": null, "src": ["s14"]},
+    {"name": "Licinius", "title": "Emperor", "years": [313, 324], "did": null, "src": ["s14"]},
+    {"name": "Constantine I", "title": "Emperor", "years": [324, 337], "did": null, "src": ["s14"]},
+    {"name": "Constantius II", "title": "Emperor", "years": [337, 361], "did": "sends Bishop Cyrus of Beroea into exile", "src": ["s14", "s1"]},
+    {"name": "Julian", "title": "Emperor", "years": [361, 363], "did": null, "src": ["s14"]},
+    {"name": "Jovian", "title": "Emperor", "years": [363, 364], "did": null, "src": ["s14"]},
+    {"name": "Valens", "title": "Emperor", "years": [364, 379], "did": null, "src": ["s14"]},
+    {"name": "Theodosius I", "title": "Emperor", "years": [379, 395], "did": null, "src": ["s14"]},
+    {"name": "Arcadius", "title": "Emperor", "years": [395, 408], "did": null, "src": ["s14"]},
+    {"name": "Theodosius II", "title": "Emperor", "years": [408, 450], "did": null, "src": ["s14"]},
+    {"name": "Marcian", "title": "Emperor", "years": [450, 457], "did": null, "src": ["s14"]},
+    {"name": "Leo I", "title": "Emperor", "years": [457, 474], "did": null, "src": ["s14"]},
+    {"name": "Zeno", "title": "Emperor", "years": [474, 491], "did": null, "src": ["s14"]},
+    {"name": "Anastasius I", "title": "Emperor", "years": [491, 518], "did": null, "src": ["s14"]},
+    {"name": "Justin I", "title": "Emperor", "years": [518, 527], "did": "exiles Bishop Antoninus of Beroea in 518", "src": ["s14", "s1"]},
+    {"name": "Justinian I", "title": "Emperor", "years": [527, 565], "did": null, "src": ["s14"]},
+    {"name": "Justin II", "title": "Emperor", "years": [565, 578], "did": null, "src": ["s14"]},
+    {"name": "Tiberius II", "title": "Emperor", "years": [578, 582], "did": null, "src": ["s14"]},
+    {"name": "Maurice", "title": "Emperor", "years": [582, 602], "did": null, "src": ["s14"]},
+    {"name": "Khosrow II Parviz", "title": "King of Kings", "years": [590, 628], "did": null, "src": ["s12"]},
+    {"name": "Phocas", "title": "Emperor", "years": [602, 610], "did": null, "src": ["s14"]},
+    {"name": "Heraclius", "title": "Emperor", "years": [610, 641], "did": null, "src": ["s14"]},
+    {"name": "Artaxerxes III (Ardashir III)", "title": "King of Kings", "years": [628, 630], "did": null, "src": ["s12"]},
+    {"name": "Umar ibn al-Khattab", "title": "Caliph", "years": [634, 644], "did": null, "src": ["s15"]}
+   ],
+   "people": {
+    "count": null,
+    "language": "Greek among the ruling class, Aramaic among the people",
+    "religion": "Christianity in late antiquity, with a bishop; a Jewish community",
+    "food": null,
+    "clothes": null,
+    "work": null,
+    "money": null,
+    "src": ["s1"],
+    "note": "Second Syrian city after Antioch in late antiquity"
+   },
+   "known_people": [
+    {
+     "name": "Julian",
+     "title": "Roman emperor",
+     "years": [363, 363],
+     "did": "spends a day here, visits the citadel hill and talks with the town council",
+     "src": ["s2"],
+     "years_are": "seen in the source, not the whole reign"
+    },
+    {
+     "name": "Acacius of Beroea",
+     "title": "bishop",
+     "years": [381, 431],
+     "did": "leads the church of Beroea for more than 50 years",
+     "src": ["s1"],
+     "years_are": "seen in the source, not the whole reign"
+    },
+    {"name": "Meletius of Antioch", "title": "bishop", "years": null, "did": "bishop here for about a year after 359, then moved to Antioch", "src": ["s1"]}
+   ],
+   "city": {
+    "look": "A large town in thickly settled farmland with big estate houses and churches around it; churches on the citadel, a great synagogue from the 5th century",
+    "has": ["churches", "synagogues"],
+    "area_km2": null
+   },
+   "standing": ["citadel"],
+   "events": [
+    {"year": -64, "what": "Pompey takes Syria; the city becomes part of a Roman province", "src": ["s1"]},
+    {"year": 540, "what": "Khosrow I of Persia plunders and burns the city", "src": ["s1"]}
+   ],
+   "src": ["s1"]
+  },
+  {
+   "years": [637, 943],
+   "title": "Under the caliphs",
+   "state": "Rashidun, Umayyad and Abbasid caliphates",
+   "leaders": [
+    {"name": "Umar ibn al-Khattab", "title": "Caliph", "years": [634, 644], "did": null, "src": ["s15"]},
+    {"name": "Uthman ibn Affan", "title": "Caliph", "years": [644, 656], "did": null, "src": ["s15"]},
+    {"name": "Ali ibn Abi Talib", "title": "Caliph", "years": [656, 661], "did": null, "src": ["s15"]},
+    {"name": "Mu'awiya I", "title": "Caliph", "years": [661, 680], "did": null, "src": ["s15"]},
+    {"name": "Yazid I", "title": "Caliph", "years": [680, 683], "did": null, "src": ["s15"]},
+    {"name": "Mu'awiya II", "title": "Caliph", "years": [683, 684], "did": null, "src": ["s15"]},
+    {"name": "Marwan I", "title": "Caliph", "years": [684, 685], "did": null, "src": ["s15"]},
+    {"name": "Abd al-Malik", "title": "Caliph", "years": [685, 705], "did": null, "src": ["s15"]},
+    {"name": "Al-Walid I", "title": "Caliph", "years": [705, 715], "did": "founds the Great Mosque about 715", "src": ["s15", "s1"]},
+    {"name": "Sulayman", "title": "Caliph", "years": [715, 717], "did": "most likely completes the Great Mosque", "src": ["s15", "s1"]},
+    {"name": "Umar II (Umar ibn Abd al-Aziz)", "title": "Caliph", "years": [717, 720], "did": null, "src": ["s15"]},
+    {"name": "Yazid II", "title": "Caliph", "years": [720, 724], "did": null, "src": ["s15"]},
+    {"name": "Hisham", "title": "Caliph", "years": [724, 743], "did": null, "src": ["s15"]},
+    {"name": "Al-Walid II", "title": "Caliph", "years": [743, 744], "did": null, "src": ["s15"]},
+    {"name": "Marwan II", "title": "Caliph", "years": [744, 750], "did": null, "src": ["s15"]},
+    {"name": "Al-Saffah", "title": "Caliph", "years": [750, 754], "did": null, "src": ["s15"]},
+    {"name": "Al-Mansur", "title": "Caliph", "years": [754, 775], "did": null, "src": ["s15"]},
+    {"name": "Al-Mahdi", "title": "Caliph", "years": [775, 785], "did": null, "src": ["s15"]},
+    {"name": "Al-Hadi", "title": "Caliph", "years": [785, 786], "did": null, "src": ["s15"]},
+    {"name": "Harun al-Rashid", "title": "Caliph", "years": [786, 809], "did": null, "src": ["s15"]},
+    {"name": "Al-Amin", "title": "Caliph", "years": [809, 813], "did": null, "src": ["s15"]},
+    {"name": "Al-Ma'mun", "title": "Caliph", "years": [813, 833], "did": null, "src": ["s15"]},
+    {"name": "Al-Mu'tasim", "title": "Caliph", "years": [833, 842], "did": null, "src": ["s15"]},
+    {"name": "Al-Wathiq", "title": "Caliph", "years": [842, 847], "did": null, "src": ["s15"]},
+    {"name": "Al-Mutawakkil", "title": "Caliph", "years": [847, 861], "did": null, "src": ["s15"]},
+    {"name": "Al-Muntasir", "title": "Caliph", "years": [861, 862], "did": null, "src": ["s15"]},
+    {"name": "Al-Musta'in", "title": "Caliph", "years": [862, 866], "did": null, "src": ["s15"]},
+    {"name": "Al-Mu'tazz", "title": "Caliph", "years": [866, 869], "did": null, "src": ["s15"]},
+    {"name": "Al-Muhtadi", "title": "Caliph", "years": [869, 870], "did": null, "src": ["s15"]},
+    {"name": "Al-Mu'tamid", "title": "Caliph", "years": [870, 892], "did": null, "src": ["s15"]},
+    {"name": "Al-Mu'tadid", "title": "Caliph", "years": [892, 902], "did": null, "src": ["s15"]},
+    {"name": "Al-Muktafi", "title": "Caliph", "years": [902, 908], "did": null, "src": ["s15"]},
+    {"name": "Al-Muqtadir", "title": "Caliph", "years": [908, 932], "did": null, "src": ["s15"]},
+    {"name": "Al-Qahir", "title": "Caliph", "years": [932, 934], "did": null, "src": ["s15"]},
+    {"name": "Al-Radi", "title": "Caliph", "years": [934, 940], "did": null, "src": ["s15"]}
+   ],
+   "people": {"count": null, "language": null, "religion": "Islam, Christianity, Judaism", "food": null, "clothes": null, "work": null, "money": null, "src": ["s1"]},
+   "known_people": null,
+   "city": {"look": "The first Great Mosque goes up about 715; a synagogue is dated to the 9th century", "has": ["mosques", "synagogues"], "area_km2": null},
+   "standing": ["citadel", "great-mosque", "central-synagogue"],
+   "events": [
+    {"year": 637, "what": "Abu Ubaidah ibn al-Jarrah takes the city for the Rashidun Caliphate", "src": ["s1"]},
+    {"year": 715, "what": "The Great Mosque is founded about this year", "src": ["s1"]}
+   ],
+   "src": ["s1"]
+  },
+  {
+   "years": [944, 1127],
+   "title": "Seat of its own emirs",
+   "state": "Hamdanids, Fatimids, Mirdasids, then Seljuks",
+   "leaders": [
+    {"name": "Sayf al-Dawla", "title": "Emir", "years": [945, 967], "did": "makes the city the seat of an independent emirate and a home of poets", "src": ["s10", "s1"]},
+    {"name": "Sa'd al-Dawla", "title": "Emir", "years": [967, 969], "did": null, "src": ["s10"]},
+    {"name": "Qarghuyah", "title": "Emir", "years": [969, 975], "did": null, "src": ["s10"]},
+    {"name": "Bakjur", "title": "Emir", "years": [975, 977], "did": null, "src": ["s10"]},
+    {"name": "Sa'd al-Dawla", "title": "Emir", "years": [977, 991], "did": null, "src": ["s10"]},
+    {"name": "Sa'id al-Dawla", "title": "Emir", "years": [991, 1002], "did": null, "src": ["s10"]},
+    {"name": "Ali II", "title": "Emir", "years": [1002, 1004], "did": null, "src": ["s10"]},
+    {"name": "Lu'lu' al-Kabir", "title": "Emir", "years": [1004, 1009], "did": null, "src": ["s10"]},
+    {"name": "Murtada al-Dawla Mansur", "title": "Emir", "years": [1009, 1016], "did": null, "src": ["s10"]},
+    {"name": "Salih ibn Mirdas", "title": "Emir", "years": [1025, 1029], "did": "besieges Fatimid Aleppo and is let in by its people", "src": ["s10", "s1"]},
+    {"name": "Nasr ibn Salih", "title": "Emir", "years": [1029, 1038], "did": null, "src": ["s10"]},
+    {"name": "Anushtakin al-Dizbari", "title": "Fatimid governor", "years": [1038, 1042], "did": null, "src": ["s10"]},
+    {"name": "Thimal ibn Salih", "title": "Emir", "years": [1042, 1057], "did": null, "src": ["s10"]},
+    {"name": "Makin al-Dawla", "title": "Fatimid governor", "years": [1057, 1060], "did": null, "src": ["s10"]},
+    {"name": "Mahmud ibn Nasr", "title": "Emir", "years": [1060, 1061], "did": null, "src": ["s10"]},
+    {"name": "Thimal ibn Salih", "title": "Emir", "years": [1061, 1062], "did": null, "src": ["s10"]},
+    {"name": "Atiyya ibn Salih", "title": "Emir", "years": [1062, 1065], "did": null, "src": ["s10"]},
+    {"name": "Mahmud ibn Nasr", "title": "Emir", "years": [1065, 1075], "did": null, "src": ["s10"]},
+    {"name": "Nasr ibn Mahmud", "title": "Emir", "years": [1075, 1076], "did": null, "src": ["s10"]},
+    {"name": "Sabiq ibn Mahmud", "title": "Emir", "years": [1076, 1080], "did": null, "src": ["s10"]},
+    {
+     "name": "Tutush I",
+     "title": "Sultan or emir",
+     "years": [1079, 1095],
+     "did": "attacks the walls in 1086; the great minaret is built in his time",
+     "src": ["s10", "s1"]
+    },
+    {
+     "name": "Aq Sunqur al-Hajib",
+     "title": "Seljuk governor",
+     "years": [1087, 1087],
+     "did": "governor for Malik-Shah I; later executed by Tutush",
+     "src": ["s1"],
+     "years_are": "seen in the source, not the whole reign"
+    },
+    {"name": "Ridwan ibn Tutush", "title": "Sultan or emir", "years": [1095, 1113], "did": "rules the town after the death of his father Tutush", "src": ["s10", "s1"]},
+    {"name": "Alp Arslan al-Akhras", "title": "Sultan or emir", "years": [1113, 1114], "did": null, "src": ["s10"]},
+    {"name": "Sultan Shah", "title": "Sultan or emir", "years": [1114, 1118], "did": null, "src": ["s10"]},
+    {"name": "Ilghazi the Artuqid", "title": "Sultan or emir", "years": [1118, 1122], "did": null, "src": ["s10"]},
+    {"name": "Sulayman II the Artuqid", "title": "Sultan or emir", "years": [1122, 1123], "did": null, "src": ["s10"]},
+    {"name": "Belek Ghazi", "title": "Sultan or emir", "years": [1123, 1124], "did": null, "src": ["s10"]},
+    {"name": "Timurtash", "title": "Sultan or emir", "years": [1124, 1127], "did": null, "src": ["s10"]},
+    {"name": "Sulayman II the Artuqid", "title": "Sultan or emir", "years": [1127, 1128], "did": null, "src": ["s10"]}
+   ],
+   "people": {
+    "count": null,
+    "language": null,
+    "religion": "Islam, with Christian and Jewish communities",
+    "food": null,
+    "clothes": null,
+    "work": null,
+    "money": null,
+    "src": ["s1"]
+   },
+   "known_people": [
+    {"name": "Al-Mutanabbi", "title": "poet", "years": null, "did": "at the court of Sayf al-Dawla", "src": ["s1"]},
+    {"name": "Al-Farabi", "title": "philosopher", "years": null, "did": "at the court of Sayf al-Dawla", "src": ["s1"]}
+   ],
+   "city": {
+    "look": "A walled town under its citadel, where the emirs turn two Byzantine churches into mosques; a tall stone minaret of 1090 to 1092 beside the Great Mosque",
+    "has": ["walls", "mosques", "citadel"],
+    "area_km2": null
+   },
+   "standing": ["citadel", "great-mosque", "central-synagogue"],
+   "events": [
+    {"year": 944, "what": "Sayf al-Dawla makes Aleppo the seat of an independent emirate", "src": ["s1"]},
+    {"year": 962, "what": "The Byzantine general Nikephoros Phokas sacks the city", "src": ["s1"]},
+    {"year": 1024, "what": "Salih ibn Mirdas attacks, and after some months the people let him in", "src": ["s1"]},
+    {"year": 1086, "what": "Tutush holds parts of the walls and towers, then leaves", "src": ["s1"]},
+    {"year": 1124, "what": "Crusaders under Baldwin II besiege the city until help comes from Mosul in January 1125", "src": ["s1"]}
+   ],
+   "src": ["s1"]
+  },
+  {
+   "years": [1128, 1259],
+   "title": "Zengid and Ayyubid capital",
+   "state": "Zengids, then Ayyubids from 1183",
+   "leaders": [
+    {"name": "Sulayman II the Artuqid", "title": "Sultan or emir", "years": [1127, 1128], "did": null, "src": ["s10"]},
+    {"name": "Al-Nasir Yusuf", "title": "Ayyubid emir", "years": null, "did": "rules Syria from his seat in Aleppo until the Mongols come", "src": ["s1"]},
+    {"name": "Imad al-Din Zengi", "title": "Atabeg", "years": [1128, 1146], "did": null, "src": ["s10"]},
+    {"name": "Nur al-Din Mahmud", "title": "Atabeg", "years": [1146, 1174], "did": "has the present Great Mosque begun in 1158", "src": ["s10", "s1"]},
+    {"name": "Al-Salih Isma'il", "title": "Atabeg", "years": [1174, 1181], "did": null, "src": ["s10"]},
+    {"name": "Mas'ud", "title": "Atabeg", "years": [1181, 1182], "did": null, "src": ["s10"]},
+    {"name": "Zengi II", "title": "Atabeg", "years": [1182, 1183], "did": null, "src": ["s10"]},
+    {
+     "name": "Saladin",
+     "title": "Ayyubid sultan",
+     "years": [1183, 1183],
+     "did": "takes control of the city",
+     "src": ["s1"],
+     "years_are": "seen in the source, not the whole reign"
+    },
+    {
+     "name": "Az-Zahir Ghazi",
+     "title": "Ayyubid ruler",
+     "years": [1193, 1215],
+     "did": "son of Saladin; gives the citadel its present form, widens the city walls and builds the Hammam al-Sultan",
+     "src": ["s1", "s2"]
+    }
+   ],
+   "people": {
+    "count": null,
+    "language": null,
+    "religion": "Islam; a Jewish community of 5,000 people in the 12th century; Armenian merchants and families",
+    "food": null,
+    "clothes": null,
+    "work": "trade",
+    "money": null,
+    "src": ["s1"]
+   },
+   "known_people": [{"name": "Benjamin of Tudela", "title": "traveller", "years": null, "did": "counts the Jewish community in the 12th century", "src": ["s1"]}],
+   "city": {
+    "look": "A walled city of white stone below the citadel, whose main buildings date from the 13th century; 177 bathhouses in the time before the Mongols",
+    "has": ["walls", "citadel", "bathhouses", "madrasas", "mosques"],
+    "area_km2": null
+   },
+   "standing": ["citadel", "great-mosque", "city-walls", "hammam-al-sultan", "central-synagogue"],
+   "events": [
+    {"year": 1128, "what": "The city becomes capital of the growing Zengid state", "src": ["s1"]},
+    {"year": 1138, "what": "A Byzantine and Crusader army attacks in April and gives up; on 11 October a great earthquake ravages the city", "src": ["s1"]},
+    {"year": 1158, "what": "Work begins on the present Great Mosque", "src": ["s1"]},
+    {"year": 1183, "what": "Saladin takes control", "src": ["s1"]},
+    {"year": 1213, "what": "The great entrance block of the citadel is rebuilt", "src": ["s2"]}
+   ],
+   "src": ["s1"]
+  },
+  {
+   "years": [1260, 1515],
+   "title": "Mongol raids and Mamluk rule",
+   "state": "Mamluk Sultanate",
+   "leaders": [
+    {"name": "Al-Nasir Yusuf", "title": "Sultan in Damascus", "years": [1250, 1260], "did": null, "src": ["s16"]},
+    {"name": "Al-Muzaffar Qutuz", "title": "Sultan", "years": [1259, 1260], "did": null, "src": ["s17"]},
+    {
+     "name": "Turanshah",
+     "title": "defender of the city",
+     "years": [1260, 1260],
+     "did": "holds the citadel for four weeks after the walls fall; the Mongols let him live",
+     "src": ["s1"],
+     "years_are": "seen in the source, not the whole reign"
+    },
+    {
+     "name": "Al-Zahir Baybars",
+     "title": "Sultan",
+     "years": [1260, 1277],
+     "did": "sends an army to win the city back in 1261 and drives off the Mongols in 1271",
+     "src": ["s17", "s1"]
+    },
+    {"name": "Al-Sa'id Baraka", "title": "Sultan", "years": [1277, 1279], "did": null, "src": ["s17"]},
+    {
+     "name": "Al-Mansur Qalawun",
+     "title": "Sultan",
+     "years": [1279, 1290],
+     "did": "gathers his army at Damascus against the Mongols who hold the city",
+     "src": ["s17", "s1"]
+    },
+    {"name": "Al-Ashraf Khalil", "title": "Sultan", "years": [1290, 1293], "did": null, "src": ["s17"]},
+    {"name": "Al-Nasir Muhammad ibn Qalawun", "title": "Sultan", "years": [1293, 1294], "did": null, "src": ["s17"]},
+    {"name": "Al-Adil Kitbugha", "title": "Sultan", "years": [1294, 1296], "did": null, "src": ["s17"]},
+    {"name": "Al-Mansur Lajin", "title": "Sultan", "years": [1296, 1298], "did": null, "src": ["s17"]},
+    {"name": "Al-Nasir Muhammad ibn Qalawun", "title": "Sultan", "years": [1298, 1309], "did": null, "src": ["s17"]},
+    {"name": "Baybars al-Jashnakir", "title": "Sultan", "years": [1309, 1310], "did": null, "src": ["s17"]},
+    {"name": "Al-Nasir Muhammad ibn Qalawun", "title": "Sultan", "years": [1310, 1341], "did": null, "src": ["s17"]},
+    {"name": "Al-Ashraf Kujuk", "title": "Sultan", "years": [1341, 1342], "did": null, "src": ["s17"]},
+    {"name": "Al-Salih Isma'il", "title": "Sultan", "years": [1342, 1345], "did": null, "src": ["s17"]},
+    {"name": "Al-Kamil Sha'ban", "title": "Sultan", "years": [1345, 1346], "did": null, "src": ["s17"]},
+    {"name": "Al-Muzaffar Hajji", "title": "Sultan", "years": [1346, 1347], "did": null, "src": ["s17"]},
+    {"name": "Al-Nasir Hasan", "title": "Sultan", "years": [1347, 1351], "did": null, "src": ["s17"]},
+    {"name": "Al-Salih Salih", "title": "Sultan", "years": [1351, 1354], "did": null, "src": ["s17"]},
+    {"name": "Al-Nasir Hasan", "title": "Sultan", "years": [1354, 1361], "did": null, "src": ["s17"]},
+    {"name": "Al-Mansur Muhammad", "title": "Sultan", "years": [1361, 1363], "did": null, "src": ["s17"]},
+    {"name": "Al-Ashraf Sha'ban", "title": "Sultan", "years": [1363, 1377], "did": null, "src": ["s17"]},
+    {"name": "Al-Mansur Ali II", "title": "Sultan", "years": [1377, 1381], "did": null, "src": ["s17"]},
+    {"name": "Al-Salih Hajji", "title": "Sultan", "years": [1381, 1382], "did": null, "src": ["s17"]},
+    {"name": "Al-Zahir Barquq", "title": "Sultan", "years": [1382, 1389], "did": null, "src": ["s17"]},
+    {"name": "Al-Salih Hajji", "title": "Sultan", "years": [1389, 1390], "did": null, "src": ["s17"]},
+    {"name": "Al-Zahir Barquq", "title": "Sultan", "years": [1390, 1399], "did": null, "src": ["s17"]},
+    {"name": "Al-Nasir Faraj", "title": "Sultan", "years": [1399, 1412], "did": null, "src": ["s17"]},
+    {"name": "Al-Mu'ayyad Shaykh", "title": "Sultan", "years": [1412, 1421], "did": null, "src": ["s17"]},
+    {"name": "Al-Zahir Tatar", "title": "Sultan", "years": [1421, 1422], "did": null, "src": ["s17"]},
+    {"name": "Al-Ashraf Barsbay", "title": "Sultan", "years": [1422, 1438], "did": null, "src": ["s17"]},
+    {"name": "Al-Zahir Jaqmaq", "title": "Sultan", "years": [1438, 1453], "did": null, "src": ["s17"]},
+    {"name": "Al-Ashraf Inal", "title": "Sultan", "years": [1453, 1461], "did": null, "src": ["s17"]},
+    {"name": "Al-Zahir Khushqadam", "title": "Sultan", "years": [1461, 1467], "did": null, "src": ["s17"]},
+    {"name": "Al-Zahir Timurbugha", "title": "Sultan", "years": [1467, 1468], "did": null, "src": ["s17"]},
+    {"name": "Al-Ashraf Qaytbay", "title": "Sultan", "years": [1468, 1496], "did": null, "src": ["s17"]},
+    {"name": "Al-Nasir Muhammad ibn Qaytbay", "title": "Sultan", "years": [1496, 1498], "did": null, "src": ["s17"]},
+    {"name": "Al-Zahir Qansuh", "title": "Sultan", "years": [1498, 1500], "did": null, "src": ["s17"]},
+    {"name": "Al-Ashraf Janbalat", "title": "Sultan", "years": [1500, 1501], "did": null, "src": ["s17"]},
+    {"name": "Qansuh al-Ghuri", "title": "Sultan", "years": [1501, 1516], "did": null, "src": ["s17"]}
+   ],
+   "people": {
+    "count": [{"min": 50000, "max": 100000, "year": 1415}],
+    "language": null,
+    "religion": "Islam, Christianity, Judaism",
+    "food": null,
+    "clothes": null,
+    "work": "long distance trade, crafts by street: wool, copper and others",
+    "money": null,
+    "src": ["s1"]
+   },
+   "known_people": null,
+   "city": {
+    "look": "Rebuilt after each raid: walls with nine gates and a deep ditch, covered markets named after their crafts, and from 1420 a new Christian quarter, al-Jdeydeh, outside the walls to the north",
+    "has": ["walls", "markets", "citadel", "bathhouses", "suburbs"],
+    "area_km2": null
+   },
+   "standing": ["citadel", "great-mosque", "city-walls", "al-madina-souq", "hammam-al-sultan", "hammam-yalbugha", "central-synagogue", "forty-martyrs"],
+   "events": [
+    {"year": 1260, "what": "Hulagu's Mongols break the walls in six days on 24 January and take the citadel four weeks later; many are massacred", "src": ["s1"]},
+    {"year": 1280, "what": "Mongols plunder the markets and burn the mosques", "src": ["s1"]},
+    {"year": 1299, "what": "Ghazan takes the city", "src": ["s1"]},
+    {"year": 1400, "what": "Timur takes the city, massacres many people and has a tower of 20,000 skulls built outside", "src": ["s1"]},
+    {"year": 1415, "what": "The citadel is rebuilt under the governor Sayf al-Din", "src": ["s2"]},
+    {"year": 1420, "what": "Christians found the new quarter of al-Jdeydeh outside the northern walls", "src": ["s1"]}
+   ],
+   "src": ["s1"]
+  },
+  {
+   "years": [1516, 1821],
+   "title": "Great market of the Ottoman Empire",
+   "state": "Ottoman Empire",
+   "leaders": [
+    {"name": "Qansuh al-Ghuri", "title": "Sultan", "years": [1501, 1516], "did": null, "src": ["s17"]},
+    {"name": "Selim I", "title": "Sultan", "years": [1512, 1520], "did": "takes the city in 1516; in 1517 a massacre of Alawites follows", "src": ["s18", "s1"]},
+    {"name": "Tuman Bay", "title": "Sultan", "years": [1516, 1517], "did": null, "src": ["s17"]},
+    {"name": "Suleiman the Magnificent", "title": "Sultan", "years": [1520, 1566], "did": null, "src": ["s18"]},
+    {"name": "Selim II", "title": "Sultan", "years": [1566, 1574], "did": null, "src": ["s18"]},
+    {"name": "Murad III", "title": "Sultan", "years": [1574, 1595], "did": null, "src": ["s18"]},
+    {"name": "Mehmed III", "title": "Sultan", "years": [1595, 1603], "did": null, "src": ["s18"]},
+    {"name": "Ahmed I", "title": "Sultan", "years": [1603, 1617], "did": null, "src": ["s18"]},
+    {"name": "Mustafa I", "title": "Sultan", "years": [1617, 1618], "did": null, "src": ["s18"]},
+    {"name": "Osman II", "title": "Sultan", "years": [1618, 1622], "did": null, "src": ["s18"]},
+    {"name": "Mustafa I", "title": "Sultan", "years": [1622, 1623], "did": null, "src": ["s18"]},
+    {"name": "Murad IV", "title": "Sultan", "years": [1623, 1640], "did": null, "src": ["s18"]},
+    {"name": "Ibrahim I", "title": "Sultan", "years": [1640, 1648], "did": null, "src": ["s18"]},
+    {"name": "Mehmed IV", "title": "Sultan", "years": [1648, 1687], "did": null, "src": ["s18"]},
+    {"name": "Suleiman II", "title": "Sultan", "years": [1687, 1691], "did": null, "src": ["s18"]},
+    {"name": "Ahmed II", "title": "Sultan", "years": [1691, 1695], "did": null, "src": ["s18"]},
+    {"name": "Mustafa II", "title": "Sultan", "years": [1695, 1703], "did": null, "src": ["s18"]},
+    {"name": "Ahmed III", "title": "Sultan", "years": [1703, 1730], "did": null, "src": ["s18"]},
+    {"name": "Mahmud I", "title": "Sultan", "years": [1730, 1754], "did": null, "src": ["s18"]},
+    {"name": "Osman III", "title": "Sultan", "years": [1754, 1757], "did": null, "src": ["s18"]},
+    {"name": "Mustafa III", "title": "Sultan", "years": [1757, 1774], "did": null, "src": ["s18"]},
+    {"name": "Abdulhamid I", "title": "Sultan", "years": [1774, 1789], "did": null, "src": ["s18"]},
+    {"name": "Selim III", "title": "Sultan", "years": [1789, 1807], "did": null, "src": ["s18"]},
+    {"name": "Mustafa IV", "title": "Sultan", "years": [1807, 1808], "did": null, "src": ["s18"]},
+    {"name": "Mahmud II", "title": "Sultan", "years": [1808, 1839], "did": null, "src": ["s18"]}
+   ],
+   "people": {
+    "count": [{"min": 50000, "max": 50000, "year": 1516}, {"min": 400000, "max": 400000, "year": 1821}],
+    "language": null,
+    "religion": "Islam; Christians, Jews and Armenians with their own quarters",
+    "food": null,
+    "clothes": null,
+    "work": "trade in Iranian silk, spices and dyes from India, coffee, soap; farms with water mills on the river",
+    "money": null,
+    "src": ["s1"]
+   },
+   "known_people": [
+    {"name": "Khwaja Petik Chelebi", "title": "Armenian silk merchant", "years": null, "did": "richest merchant of the city around 1600", "src": ["s1"]},
+    {"name": "Khwaja Sanos Chelebi", "title": "Armenian silk merchant", "years": null, "did": "holds the silk trade together with his brother", "src": ["s1"]},
+    {
+     "name": "Khachadur Bali",
+     "title": "Armenian sculptor",
+     "years": [1691, 1691],
+     "did": "carves the decoration of Beit Ghazaleh",
+     "src": ["s1"],
+     "years_are": "seen in the source, not the whole reign"
+    },
+    {
+     "name": "Henry Teonge",
+     "title": "English naval chaplain",
+     "years": [1675, 1675],
+     "did": "visits and describes the European merchants in his diary",
+     "src": ["s1"],
+     "years_are": "seen in the source, not the whole reign"
+    }
+   ],
+   "city": {
+    "look": "Stone courtyard mansions, narrow lanes, miles of covered markets and khans with fortified wooden doors; consulates of Venice, France, England and the Netherlands",
+    "has": ["walls", "markets", "khans", "consulates", "mansions", "churches", "mosques"],
+    "area_km2": null
+   },
+   "standing": [
+    "citadel",
+    "great-mosque",
+    "city-walls",
+    "al-madina-souq",
+    "hammam-al-sultan",
+    "hammam-yalbugha",
+    "beit-wakil",
+    "beit-achiqbash",
+    "central-synagogue",
+    "forty-martyrs"
+   ],
+   "events": [
+    {"year": 1516, "what": "The city passes to the Ottoman Empire", "src": ["s1"]},
+    {"year": 1548, "what": "Venice opens a consulate", "src": ["s1"]},
+    {"year": 1583, "what": "England opens a consulate; the Levant Company runs its trade from here", "src": ["s1"]},
+    {"year": 1722, "what": "The Safavids fall in Iran and the silk caravans begin to dry up", "src": ["s1"]},
+    {"year": 1798, "what": "By this year a long famine is said to have killed half the inhabitants", "src": ["s1"]}
+   ],
+   "src": ["s1"]
+  },
+  {
+   "years": [1822, 1900],
+   "title": "Earthquake, plague and slow recovery",
+   "state": "Ottoman Empire",
+   "leaders": [
+    {"name": "Mahmud II", "title": "Sultan", "years": [1808, 1839], "did": null, "src": ["s18"]},
+    {"name": "Abdulmejid I", "title": "Sultan", "years": [1839, 1861], "did": null, "src": ["s18"]},
+    {"name": "Abdulaziz", "title": "Sultan", "years": [1861, 1876], "did": null, "src": ["s18"]},
+    {"name": "Abdulhamid II", "title": "Sultan", "years": [1876, 1900], "did": null, "src": ["s18"]}
+   ],
+   "people": {
+    "count": [{"min": 110000, "max": 110000, "year": 1900}],
+    "language": null,
+    "religion": "Mostly Muslim, about a fifth Christian, and Jews",
+    "food": null,
+    "clothes": null,
+    "work": "regional trade in wool, cotton, tobacco and farm goods; soap",
+    "money": null,
+    "src": ["s1"]
+   },
+   "known_people": null,
+   "city": {
+    "look": "The old walled city of about 160 hectares, its citadel broken by the earthquake, with newer quarters outside and baroque houses in al-Azizyah",
+    "has": ["citadel", "markets", "khans", "churches", "mosques", "suburbs"],
+    "area_km2": 3.5
+   },
+   "standing": [
+    "citadel",
+    "great-mosque",
+    "city-walls",
+    "al-madina-souq",
+    "hammam-al-sultan",
+    "hammam-yalbugha",
+    "beit-wakil",
+    "beit-achiqbash",
+    "central-synagogue",
+    "forty-martyrs"
+   ],
+   "events": [
+    {"year": 1822, "what": "An earthquake ruins much of the city and badly damages the citadel", "src": ["s1"]},
+    {"year": 1827, "what": "Plague kills about a fifth to a quarter of the people", "src": ["s1"]},
+    {"year": 1850, "what": "A mob attacks the Christian quarters; tens are killed and churches are looted", "src": ["s1"]},
+    {"year": 1866, "what": "The city becomes centre of the new Vilayet of Aleppo", "src": ["s1"]},
+    {"year": 1869, "what": "The Suez Canal opens and takes away much of the trade", "src": ["s1"]}
+   ],
+   "src": ["s1"]
+  }
+ ],
+ "places": [
+  {
+   "id": "citadel",
+   "name": "Citadel of Aleppo",
+   "kind": "fort",
+   "years": [-2300, 1900],
+   "where": {"text": "centre of the old city", "near": "center", "metres": 241, "bearing": 112},
+   "size": {
+    "width": 325,
+    "depth": 450,
+    "height": null,
+    "mound.height": 50,
+    "top.width": 160,
+    "top.depth": 285,
+    "moat.depth": 22,
+    "moat.width": 30,
+    "text": "oval mound 450 by 325 m at the foot, 285 by 160 m at the top, 50 m high; moat of 22 m and 30 m, taken here as depth and width"
+   },
+   "made_of": ["limestone"],
+   "look": "A walled palace fortress on a steep mound once faced with gleaming limestone, with a moat, a tall bridge and a huge bent gateway; first a temple hill",
+   "changes": [
+    {"year": 1213, "what": "entrance block rebuilt"},
+    {"year": 1260, "what": "damaged by the Mongols"},
+    {"year": 1400, "what": "destroyed by Timur"},
+    {"year": 1415, "what": "rebuilt, with two new towers on the slopes and a palace over the gate"},
+    {"year": 1822, "what": "ruined by the earthquake; afterwards only soldiers live there"},
+    {"year": 1850, "what": "restored under Sultan Abdulmejid"}
+   ],
+   "sure": {
+    "level": "documented",
+    "why": "Measured. The temple on the hill goes back to the middle of the third millennium BC; the walls and gate are mostly of the time of az-Zahir Ghazi, after 1193. The page also calls the arched bridge a Mamluk work"
+   },
+   "src": ["s1", "s2"]
+  },
+  {
+   "id": "great-mosque",
+   "name": "Great Mosque of Aleppo",
+   "kind": "mosque",
+   "years": [715, 1900],
+   "where": {"text": "in the old city", "near": null, "metres": null, "bearing": null},
+   "size": {"width": null, "depth": null, "height": null, "minaret.height": 45, "text": "the minaret is 45 m high"},
+   "made_of": ["stone"],
+   "look": "A great court mosque; its square stone minaret has four different faces",
+   "changes": [
+    {"year": 1090, "what": "work on the 45 m minaret begins, finished in 1092"},
+    {"year": 1158, "what": "the present building is begun for Nur al-Din"},
+    {"year": 1260, "what": "damaged by the Mongols, then rebuilt"}
+   ],
+   "sure": {"level": "documented", "why": "Founded about 715; the present building was begun in 1158 and rebuilt after 1260"},
+   "src": ["s1"]
+  },
+  {
+   "id": "city-walls",
+   "name": "City walls and gates",
+   "kind": "wall",
+   "years": [1150, 1900],
+   "where": {"text": "around the old city", "near": null, "metres": null, "bearing": null},
+   "size": {"width": null, "depth": null, "height": null, "perimeter": 5000, "area_m2": 1600000, "text": "5 km around, about 160 hectares inside"},
+   "made_of": ["stone"],
+   "look": "A ring of thick walls with nine gates and a broad deep ditch",
+   "sure": {
+    "level": "partly",
+    "why": "The course and the gates are known; Nur al-Din, who ruled 1147 to 1174, rebuilt the walls and the Mamluks renewed them for the last time; the start year is an estimate"
+   },
+   "src": ["s1", "s2"]
+  },
+  {
+   "id": "al-madina-souq",
+   "name": "Al-Madina Souq",
+   "kind": "market",
+   "years": [1300, 1900],
+   "where": {"text": "inside the walls, by the Great Mosque", "near": null, "metres": null, "bearing": null},
+   "size": {"width": null, "depth": null, "height": null, "streets.length": 13000, "text": "about 13 km of covered streets in all"},
+   "made_of": ["stone"],
+   "look": "A net of covered market streets, each named after its craft, with khans behind fortified wooden doors",
+   "sure": {"level": "partly", "why": "Most of the markets date to the 14th century; the start year is an estimate"},
+   "src": ["s1"]
+  },
+  {
+   "id": "hammam-al-sultan",
+   "name": "Hammam al-Sultan",
+   "kind": "bath",
+   "years": [1211, 1900],
+   "where": {"text": "in the old city", "near": null, "metres": null, "bearing": null},
+   "size": {"width": null, "depth": null, "height": null},
+   "made_of": null,
+   "look": "A public bathhouse of the Ayyubid time",
+   "sure": {"level": "documented", "why": "Built in 1211 by Az-Zahir Ghazi"},
+   "src": ["s1"]
+  },
+  {
+   "id": "hammam-yalbugha",
+   "name": "Hammam Yalbugha",
+   "kind": "bath",
+   "years": [1491, 1900],
+   "where": {"text": "in the old city", "near": null, "metres": null, "bearing": null},
+   "size": {"width": null, "depth": null, "height": null},
+   "made_of": null,
+   "look": "A public bathhouse",
+   "sure": {"level": "documented", "why": "Built in 1491 by the emir Yalbugha al-Naseri"},
+   "src": ["s1"]
+  },
+  {
+   "id": "beit-wakil",
+   "name": "Beit Wakil",
+   "kind": "house",
+   "years": [1603, 1900],
+   "where": {"text": "in the Christian quarter of al-Jdeydeh, north of the walls", "near": null, "metres": null, "bearing": null},
+   "size": {"width": null, "depth": null, "height": null},
+   "made_of": ["stone", "wood"],
+   "look": "A mansion with unusual wooden decoration; one room was later taken to Berlin",
+   "sure": {"level": "documented", "why": "Dated on the page; still standing in 1900"},
+   "src": ["s1"]
+  },
+  {
+   "id": "beit-achiqbash",
+   "name": "Beit Achiqbash",
+   "kind": "house",
+   "years": [1757, 1900],
+   "where": {"text": "in the quarter of al-Jdeydeh", "near": null, "metres": null, "bearing": null},
+   "size": {"width": null, "depth": null, "height": null},
+   "made_of": ["stone"],
+   "look": "A courtyard house with fine carved decoration",
+   "sure": {"level": "documented", "why": "Dated on the page"},
+   "src": ["s1"]
+  },
+  {
+   "id": "central-synagogue",
+   "name": "Central Synagogue of Aleppo",
+   "kind": "synagogue",
+   "years": [801, 1900],
+   "where": {"text": "in the old city", "near": null, "metres": null, "bearing": null},
+   "size": {"width": null, "depth": null, "height": null},
+   "made_of": null,
+   "look": null,
+   "sure": {"level": "estimated", "why": "The page says 9th century in one place and 5th century in another; the start year is an estimate"},
+   "src": ["s1"]
+  },
+  {
+   "id": "forty-martyrs",
+   "name": "Forty Martyrs Cathedral",
+   "kind": "church",
+   "years": [1491, 1900],
+   "where": {"text": "in the old Christian quarter of Jdeydeh", "near": "center", "metres": 813, "bearing": 328},
+   "size": {"width": null, "depth": null, "height": null},
+   "made_of": null,
+   "look": "An Armenian church with three naves and no dome; an upper story was built in 1874",
+   "changes": [{"year": 1616, "what": "renovated by the community leader Khoja Bedig Chelebi"}, {"year": 1874, "what": "an upper story is built"}],
+   "sure": {"level": "documented", "why": "Completed in 1491 in place of a small chapel, still standing"},
+   "src": ["s9"]
+  }
+ ],
+ "open": [
+  "What did the city look like between the Hittites and the Greeks? Hardly anything has been dug up under the living town.",
+  "How far does the figure of 400,000 people before 1822 hold? It comes from a single later historian.",
+  "Size and course of the Roman and Byzantine town of Beroea",
+  "What did people eat and wear here before 1900?"
+ ],
+ "sources": {
+  "s1": {"title": "Aleppo (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Aleppo"},
+  "s2": {"title": "Citadel of Aleppo (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Citadel_of_Aleppo"},
+  "s9": {"title": "Forty Martyrs Cathedral (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Forty_Martyrs_Cathedral"},
+  "s10": {"title": "Rulers: Kingdom of Yamhad", "url": "https://en.wikipedia.org/wiki/List_of_rulers_of_Aleppo"},
+  "s11": {"title": "Rulers: Neo-Babylonian Empire", "url": "https://en.wikipedia.org/wiki/List_of_kings_of_Babylon"},
+  "s12": {"title": "Rulers: Achaemenid Empire", "url": "https://en.wikipedia.org/wiki/List_of_monarchs_of_Iran"},
+  "s13": {"title": "Rulers: Seleucid Empire", "url": "https://en.wikipedia.org/wiki/List_of_Seleucid_rulers"},
+  "s14": {"title": "Rulers: Roman, then Byzantine Empire", "url": "https://en.wikipedia.org/wiki/List_of_Roman_emperors"},
+  "s15": {"title": "Rulers: Rashidun Caliphate", "url": "https://en.wikipedia.org/wiki/List_of_caliphs"},
+  "s16": {"title": "Rulers: Ayyubid dynasty", "url": "https://en.wikipedia.org/wiki/List_of_Ayyubid_rulers"},
+  "s17": {"title": "Rulers: Mamluk Sultanate", "url": "https://en.wikipedia.org/wiki/Mamluk_Sultanate"},
+  "s18": {"title": "Rulers: Ottoman Empire", "url": "https://en.wikipedia.org/wiki/List_of_sultans_of_the_Ottoman_Empire"}
+ }
+}

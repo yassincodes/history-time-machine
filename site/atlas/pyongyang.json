@@ -1,0 +1,293 @@
+{
+ "id": "pyongyang",
+ "name": "Pyongyang",
+ "at": [39.0167, 125.7475],
+ "years": [-194, 1900],
+ "about": "One of the oldest cities of Korea, on a flat plain beside the Taedong River. Seat of Gojoseon and of Goguryeo, later the Western Capital of Goryeo, and often the first great city an army from the north or south had to take.",
+ "eras": [
+  {
+   "years": [-194, -109],
+   "title": "Wanggeom-seong, capital of Gojoseon",
+   "state": "Gojoseon",
+   "leaders": null,
+   "people": {"count": null, "language": null, "religion": null, "food": null, "clothes": null, "work": null, "money": null},
+   "city": {"look": "A royal seat in the same place as the later city", "has": ["royal seat"], "area_km2": null},
+   "standing": ["wanggeom-seong", "pyongyang-plain"],
+   "known_people": null,
+   "events": [{"year": -194, "what": "Wanggeom-seong serves as the capital of Gojoseon", "src": ["s1"]}],
+   "src": ["s1"]
+  },
+  {
+   "years": [-108, 312],
+   "title": "Chief town of the Lelang Commandery",
+   "state": "Han and later commanderies",
+   "leaders": [
+    {
+     "name": "Emperor Wu of Han",
+     "title": "emperor",
+     "years": [-108, -108],
+     "did": "conquers Gojoseon and sets up four commanderies, with Lelang in the center",
+     "src": ["s1"],
+     "years_are": "seen in the source, not the whole reign"
+    }
+   ],
+   "people": {"count": null, "language": null, "religion": null, "food": null, "clothes": null, "work": "trade and crafts of a commercial outpost", "money": null, "src": ["s1"]},
+   "city": {"look": "Seat of the commandery, a place of trade and culture", "has": ["a seat of government"], "area_km2": null},
+   "standing": ["wanggeom-seong", "seat-of-lelang", "pyongyang-plain"],
+   "known_people": null,
+   "events": [{"year": -108, "what": "Gojoseon falls to the Han; the seat of Lelang is placed here", "src": ["s1"]}],
+   "src": ["s1"]
+  },
+  {
+   "years": [313, 426],
+   "title": "Town of Goguryeo",
+   "state": "Goguryeo",
+   "leaders": [
+    {"name": "Micheon", "title": "King", "years": [300, 331], "did": null, "src": ["s3"]},
+    {"name": "Gwanggaeto the Great", "title": "King", "years": [391, 413], "did": null, "src": ["s3"]}
+   ],
+   "people": {"count": null, "language": null, "religion": null, "food": null, "clothes": null, "work": "trade", "money": null, "src": ["s1"]},
+   "city": {"look": "Still a town of trade and culture after the commandery was destroyed", "has": null, "area_km2": null},
+   "standing": ["seat-of-lelang", "pyongyang-plain"],
+   "known_people": null,
+   "events": [{"year": 313, "what": "Goguryeo destroys the Lelang Commandery", "src": ["s1"]}],
+   "src": ["s1"]
+  },
+  {
+   "years": [427, 667],
+   "title": "Capital of Goguryeo",
+   "state": "Goguryeo",
+   "leaders": [
+    {"name": "Munjamyeong", "title": "King", "years": [491, 519], "did": null, "src": ["s3"]},
+    {"name": "Yeongyang of Goguryeo", "title": "King", "years": [590, 618], "did": null, "src": ["s3"]},
+    {"name": "Bojang", "title": "King", "years": [642, 668], "did": null, "src": ["s3"]}
+   ],
+   "people": {"count": null, "language": null, "religion": null, "food": null, "clothes": null, "work": null, "money": null},
+   "city": {
+    "look": "The royal capital on the river plain. In the second half of the 6th century a stone-walled fortress is built over 42 years",
+    "has": ["a fortress", "walls"],
+    "area_km2": null
+   },
+   "standing": ["pyongyang-fortress", "tomb-of-king-tongmyong", "pyongyang-plain"],
+   "known_people": null,
+   "events": [{"year": 427, "what": "Goguryeo moves its capital here", "src": ["s1"]}],
+   "src": ["s1", "s2"]
+  },
+  {
+   "years": [668, 917],
+   "title": "Tang seat, then an abandoned border town",
+   "state": "Tang, then the border of Silla and Balhae",
+   "leaders": [{"name": "Bojang", "title": "King", "years": [642, 668], "did": null, "src": ["s3"]}],
+   "people": {"count": null, "language": null, "religion": null, "food": null, "clothes": null, "work": null, "money": null},
+   "city": {"look": "For a few years the seat of the Tang protectorate, afterwards left empty between Silla and Balhae", "has": ["ruins"], "area_km2": null},
+   "standing": ["pyongyang-fortress", "tomb-of-king-tongmyong", "pyongyang-plain"],
+   "known_people": null,
+   "events": [
+    {"year": 668, "what": "The Tang make it the capital of their Protectorate General to Pacify the East", "src": ["s1"]},
+    {"year": 676, "what": "By this year Silla has conquered it", "src": ["s1"]}
+   ],
+   "src": ["s1"]
+  },
+  {
+   "years": [918, 1391],
+   "title": "Western Capital of Goryeo",
+   "state": "Goryeo",
+   "leaders": [
+    {"name": "Gwangjong of Goryeo", "title": "King", "years": [950, 975], "did": null, "src": ["s4"]},
+    {"name": "Gongmin", "title": "King", "years": [1351, 1374], "did": null, "src": ["s4"]},
+    {"name": "Wang Geon", "title": "king of Goryeo", "years": null, "did": "takes the abandoned city back and makes it the Western Capital", "src": ["s1"]}
+   ],
+   "people": {"count": null, "language": null, "religion": null, "food": null, "clothes": null, "work": null, "money": null},
+   "city": {"look": "The city is taken back and raised to Western Capital", "has": null, "area_km2": null},
+   "standing": ["pyongyang-fortress", "tomb-of-king-tongmyong", "pyongyang-plain"],
+   "known_people": null,
+   "src": ["s1"]
+  },
+  {
+   "years": [1392, 1591],
+   "title": "City of Joseon",
+   "state": "Joseon",
+   "leaders": [
+    {"name": "Taejo of Joseon", "title": "King", "years": [1392, 1398], "did": null, "src": ["s5"]},
+    {"name": "Jeongjong of Joseon", "title": "King", "years": [1398, 1400], "did": null, "src": ["s5"]},
+    {"name": "Taejong of Joseon", "title": "King", "years": [1400, 1418], "did": null, "src": ["s5"]},
+    {"name": "Sejong the Great", "title": "King", "years": [1418, 1450], "did": null, "src": ["s5"]},
+    {"name": "Munjong of Joseon", "title": "King", "years": [1450, 1452], "did": null, "src": ["s5"]},
+    {"name": "Danjong of Joseon", "title": "King", "years": [1452, 1455], "did": null, "src": ["s5"]},
+    {"name": "Sejo of Joseon", "title": "King", "years": [1455, 1468], "did": null, "src": ["s5"]},
+    {"name": "Yejong of Joseon", "title": "King", "years": [1468, 1469], "did": null, "src": ["s5"]},
+    {"name": "Seongjong of Joseon", "title": "King", "years": [1469, 1495], "did": null, "src": ["s5"]},
+    {"name": "Yeonsangun of Joseon", "title": "King", "years": [1495, 1506], "did": null, "src": ["s5"]},
+    {"name": "Jungjong of Joseon", "title": "King", "years": [1506, 1544], "did": null, "src": ["s5"]},
+    {"name": "Injong of Joseon", "title": "King", "years": [1544, 1545], "did": null, "src": ["s5"]},
+    {"name": "Myeongjong of Joseon", "title": "King", "years": [1545, 1567], "did": null, "src": ["s5"]},
+    {"name": "Seonjo of Joseon", "title": "King", "years": [1567, 1608], "did": null, "src": ["s5"]}
+   ],
+   "people": {"count": null, "language": null, "religion": null, "food": null, "clothes": null, "work": null, "money": null},
+   "city": {"look": "The pages say almost nothing about this time", "has": ["walls"], "area_km2": null},
+   "standing": ["pyongyang-fortress", "tomb-of-king-tongmyong", "pyongyang-plain"],
+   "known_people": null,
+   "src": ["s1"]
+  },
+  {
+   "years": [1592, 1893],
+   "title": "Wars, trade and churches",
+   "state": "Joseon",
+   "leaders": [
+    {"name": "Seonjo of Joseon", "title": "King", "years": [1567, 1608], "did": null, "src": ["s5"]},
+    {"name": "Gwanghaegun of Joseon", "title": "King", "years": [1608, 1623], "did": null, "src": ["s5"]},
+    {"name": "Injo of Joseon", "title": "King", "years": [1623, 1649], "did": null, "src": ["s5"]},
+    {"name": "Hyojong of Joseon", "title": "King", "years": [1649, 1659], "did": null, "src": ["s5"]},
+    {"name": "Hyeonjong of Joseon", "title": "King", "years": [1659, 1674], "did": null, "src": ["s5"]},
+    {"name": "Sukjong of Joseon", "title": "King", "years": [1674, 1720], "did": null, "src": ["s5"]},
+    {"name": "Gyeongjong of Joseon", "title": "King", "years": [1720, 1724], "did": null, "src": ["s5"]},
+    {"name": "Yeongjo of Joseon", "title": "King", "years": [1724, 1776], "did": null, "src": ["s5"]},
+    {"name": "Jeongjo of Joseon", "title": "King", "years": [1776, 1800], "did": null, "src": ["s5"]},
+    {"name": "Sunjo of Joseon", "title": "King", "years": [1800, 1834], "did": null, "src": ["s5"]},
+    {"name": "Heonjong of Joseon", "title": "King", "years": [1834, 1849], "did": null, "src": ["s5"]},
+    {"name": "Cheoljong of Joseon", "title": "King", "years": [1849, 1863], "did": null, "src": ["s5"]},
+    {"name": "Gojong of the Korean Empire", "title": "King", "years": [1863, 1897], "did": null, "src": ["s5"]}
+   ],
+   "people": {
+    "count": [{"min": 40000, "max": 40000, "year": 1890}],
+    "language": null,
+    "religion": "Christianity grows strong; by 1880 the page counts more than 100 churches",
+    "food": "buckwheat noodles in cold broth, mullet soup from the Taedong River, warm rice with mushrooms and chicken",
+    "clothes": null,
+    "work": null,
+    "money": null,
+    "note": "The dishes are the known ones of the city; the page does not say how old they are",
+    "src": ["s1"]
+   },
+   "city": {"look": "A walled city, taken and lost in the wars with Japan and the Qing. Houses are heated through the floor", "has": ["walls", "churches"], "area_km2": null},
+   "standing": ["pyongyang-fortress", "tomb-of-king-tongmyong", "pyongyang-plain", "churches-of-pyongyang"],
+   "known_people": null,
+   "events": [
+    {"year": 1592, "what": "Japanese troops capture the city in the Imjin War", "src": ["s1"]},
+    {"year": 1593, "what": "The Japanese are beaten in the siege of Pyongyang", "src": ["s1"]},
+    {"year": 1880, "what": "By this year the city has more than 100 churches, says the page", "src": ["s1"]},
+    {"year": 1890, "what": "The city has 40,000 inhabitants", "src": ["s1"]}
+   ],
+   "src": ["s1"]
+  },
+  {
+   "years": [1894, 1900],
+   "title": "Ruined by the battle of 1894",
+   "state": "Joseon, from 1897 the Korean Empire",
+   "leaders": [
+    {"name": "Gojong of the Korean Empire", "title": "King", "years": [1863, 1897], "did": null, "src": ["s5"]},
+    {"name": "Gojong of the Korean Empire", "title": "Emperor", "years": [1897, 1900], "did": null, "src": ["s6"]}
+   ],
+   "people": {
+    "count": null,
+    "language": null,
+    "religion": "Christianity is strong",
+    "food": "buckwheat noodles in cold broth, mullet soup from the Taedong River, warm rice with mushrooms and chicken",
+    "clothes": null,
+    "work": null,
+    "money": null,
+    "note": "The dishes are the known ones of the city; the page does not say how old they are",
+    "src": ["s1"]
+   },
+   "city": {"look": "Much of the city is destroyed and empty after the battle between China and Japan", "has": ["ruins", "churches"], "area_km2": null},
+   "standing": ["tomb-of-king-tongmyong", "pyongyang-plain", "churches-of-pyongyang"],
+   "known_people": null,
+   "events": [
+    {"year": 1894, "what": "The Battle of Pyongyang destroys and empties much of the city", "src": ["s1"]},
+    {"year": 1896, "what": "It becomes the capital of South Pyongan Province", "src": ["s1"]}
+   ],
+   "src": ["s1"]
+  }
+ ],
+ "places": [
+  {
+   "id": "wanggeom-seong",
+   "name": "Wanggeom-seong",
+   "kind": "royal seat",
+   "years": [-194, -108],
+   "where": {"text": "in the same place as the later city", "near": null, "metres": null, "bearing": null},
+   "size": {"width": null, "depth": null, "height": null},
+   "made_of": null,
+   "look": null,
+   "sure": {"level": "partly", "why": "The capital of Gojoseon is placed here by the page; nothing about its shape"},
+   "src": ["s1"]
+  },
+  {
+   "id": "seat-of-lelang",
+   "name": "Seat of the Lelang Commandery",
+   "kind": "seat of government",
+   "years": [-108, 313],
+   "where": {"text": "at the location of the city", "near": null, "metres": null, "bearing": null},
+   "size": {"width": null, "depth": null, "height": null},
+   "made_of": null,
+   "look": null,
+   "sure": {"level": "partly", "why": "The years are on the page; nothing about its buildings"},
+   "src": ["s1"]
+  },
+  {
+   "id": "pyongyang-fortress",
+   "name": "Pyongyang Fortress",
+   "kind": "fort",
+   "years": [551, 1593],
+   "where": {"text": "in the city", "near": null, "metres": null, "bearing": null},
+   "size": {"width": null, "depth": null, "height": null},
+   "made_of": ["stone"],
+   "look": "A stone-walled fortress with inscribed wall stones",
+   "sure": {
+    "level": "estimated",
+    "why": "Presumably built in the mid to late 6th century over 42 years; 551 stands for that. In 1592 and 1593 the city wall was still held by an army. That it is one and the same wall is our reading"
+   },
+   "src": ["s2", "s1"]
+  },
+  {
+   "id": "tomb-of-king-tongmyong",
+   "name": "Tomb of King Tongmyong",
+   "kind": "tomb",
+   "years": [427, 1900],
+   "where": {"text": "at the city, the place is not given", "near": null, "metres": null, "bearing": null},
+   "size": {"width": null, "depth": null, "height": null},
+   "made_of": null,
+   "look": null,
+   "sure": {"level": "estimated", "why": "The page only names it. 427, when the capital moved here, is our guess for the earliest year"},
+   "src": ["s1"]
+  },
+  {
+   "id": "pyongyang-plain",
+   "name": "Pyongyang plain",
+   "kind": "plain",
+   "years": [-194, 1900],
+   "where": {"text": "around the city, on both sides of the Taedong River", "near": null, "metres": null, "bearing": null},
+   "size": {"width": null, "depth": null, "height": null, "area_km2": 500, "text": "about 500 square km, the whole plain and not the city"},
+   "made_of": ["soil"],
+   "look": "A wide flat river plain, about 50 km east of the sea",
+   "sure": {"level": "documented", "why": "Land, not a building; it is here because the city takes its name, flat land, from it"},
+   "src": ["s1"]
+  },
+  {
+   "id": "churches-of-pyongyang",
+   "name": "Churches of Pyongyang",
+   "kind": "church",
+   "years": [1880, 1900],
+   "where": {"text": "in the city", "near": null, "metres": null, "bearing": null},
+   "size": {"width": null, "depth": null, "height": null},
+   "made_of": null,
+   "look": null,
+   "sure": {"level": "partly", "why": "More than 100 by 1880 according to the page, which seems early and high; no single church is named"},
+   "src": ["s1"]
+  }
+ ],
+ "open": [
+  "Course, gates and height of the walls of Goguryeo and of Joseon",
+  "The Goguryeo palace of 427: where did it stand and how large was it?",
+  "Who governed the city under Goryeo and Joseon?",
+  "Were there really more than 100 churches by 1880?"
+ ],
+ "sources": {
+  "s1": {"title": "Pyongyang (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Pyongyang"},
+  "s2": {"title": "Seoul (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Seoul"},
+  "s3": {"title": "Rulers: Goguryeo", "url": "https://www.wikidata.org/wiki/Q28370"},
+  "s4": {"title": "Rulers: Goryeo", "url": "https://www.wikidata.org/wiki/Q28208"},
+  "s5": {"title": "Rulers: Joseon", "url": "https://www.wikidata.org/wiki/Q28179"},
+  "s6": {"title": "Rulers: Korean Empire", "url": "https://www.wikidata.org/wiki/Q28233"}
+ }
+}

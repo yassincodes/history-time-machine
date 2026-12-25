@@ -1,0 +1,314 @@
+{
+ "id": "tartu",
+ "name": "Tartu",
+ "at": [58.38, 26.72],
+ "years": [500, 1900],
+ "about": "A southern Estonian town on the Emajogi river, known for centuries as Dorpat and as a university town.",
+ "eras": [
+  {
+   "years": [500, 1223],
+   "title": "Hill fort of the Ungannians",
+   "state": "Local Estonians, raided by Rus' and crusaders",
+   "leaders": null,
+   "known_people": [
+    {
+     "name": "Yaroslav the Wise",
+     "title": "Grand Prince of Kiev",
+     "years": null,
+     "did": "Invaded the region about 1030 and built a fort, by the chronicles.",
+     "src": ["s1"]
+    }
+   ],
+   "people": {"count": null, "language": null, "religion": null, "food": null, "clothes": null, "work": null, "money": null, "src": ["s1"]},
+   "city": {"look": "A wooden hill fort above the Emajogi river.", "has": ["fort"], "area_km2": null},
+   "standing": [],
+   "events": [
+    {"year": 600, "what": "By the 7th century people had built a wooden fort on the east side of Toome Hill.", "src": ["s1"]},
+    {"year": 1030, "what": "According to the chronicles, Yaroslav the Wise took the area about this year and built a fort named Yuryev.", "src": ["s1"]},
+    {"year": 1134, "what": "Novgorod troops reportedly captured Tartu in 1133 or 1134.", "src": ["s1"]}
+   ],
+   "src": ["s1"]
+  },
+  {
+   "years": [1224, 1557],
+   "title": "A bishop's town of the Hansa",
+   "state": "Bishopric of Dorpat",
+   "leaders": null,
+   "known_people": [
+    {"name": "Vyachko of Kukenois", "title": "prince", "years": null, "did": "Led troops to help the Estonian defenders in 1224.", "src": ["s1"]},
+    {"name": "Hermann of Dorpat", "title": "bishop", "years": null, "did": "Founder of the cathedral.", "src": ["s4"]},
+    {"name": "Dmitri of Pereslavl", "title": "prince", "years": null, "did": "Attacked and destroyed the town in 1262.", "src": ["s1"]}
+   ],
+   "people": {
+    "count": null,
+    "language": "German was spoken by the merchant settlers; local people were Estonians.",
+    "religion": "Roman Catholic under the bishops.",
+    "food": null,
+    "clothes": null,
+    "work": "Hanseatic trade; German merchants and artisans lived beside the bishop's fort.",
+    "money": null,
+    "src": ["s1", "s4"]
+   },
+   "city": {"look": "A walled town of brick under a bishop's castle and a cathedral.", "has": ["cathedral", "fortress", "city wall", "church"], "area_km2": null},
+   "standing": ["tartu-cathedral", "st-johns-church"],
+   "events": [
+    {"year": 1224, "what": "Teutonic crusaders took the fort for the last time.", "src": ["s1"]},
+    {"year": 1262, "what": "Prince Dmitri of Pereslavl stormed and destroyed the town.", "src": ["s1"]},
+    {"year": 1280, "what": "In the 1280s Dorpat joined the Hanseatic League.", "src": ["s1"]},
+    {"year": 1470, "what": "About this year the high choir of the cathedral was finished.", "src": ["s4"]}
+   ],
+   "src": ["s1", "s4"]
+  },
+  {
+   "years": [1558, 1624],
+   "title": "War between Russia, Poland and Sweden",
+   "state": "Russians, then Poland-Lithuania, with a Swedish interval",
+   "leaders": null,
+   "known_people": [
+    {"name": "Hermann Wesel", "title": "bishop", "years": null, "did": "Last Catholic bishop, deported to Russia; he died in 1563.", "src": ["s4"]},
+    {"name": "Jan Karol Chodkiewicz", "title": "hetman", "years": null, "did": "Retook the town in 1603.", "src": ["s1"]},
+    {"name": "Hermann Wrangel", "title": "commander", "years": null, "did": "Changed sides and opened the gates to the Swedes.", "src": ["s1"]}
+   ],
+   "people": {"count": null, "language": null, "religion": null, "food": null, "clothes": null, "work": null, "money": null, "src": ["s1", "s4"]},
+   "city": {"look": null, "has": ["city wall", "school"], "area_km2": null},
+   "standing": ["tartu-cathedral", "st-johns-church"],
+   "events": [
+    {"year": 1558, "what": "The Livonian War began, in which Russian troops devastated the city.", "src": ["s4"]},
+    {"year": 1583, "what": "A Jesuit grammar school was set up.", "src": ["s1"]},
+    {"year": 1600, "what": "Swedish forces of Charles IX besieged the city.", "src": ["s1"]},
+    {"year": 1603, "what": "Hetman Jan Karol Chodkiewicz retook the town for Poland-Lithuania.", "src": ["s1"]}
+   ],
+   "src": ["s1", "s4"]
+  },
+  {
+   "years": [1625, 1703],
+   "title": "Swedish rule and the university",
+   "state": "Kingdom of Sweden",
+   "leaders": [
+    {"name": "Gustavus Adolphus of Sweden", "title": "King", "years": [1611, 1632], "did": null, "src": ["s8"]},
+    {"name": "Christina of Sweden", "title": "Queen", "years": [1632, 1654], "did": null, "src": ["s8"]},
+    {"name": "Charles X Gustav of Sweden", "title": "King", "years": [1654, 1660], "did": null, "src": ["s8"]},
+    {"name": "Charles XI of Sweden", "title": "King", "years": [1660, 1697], "did": null, "src": ["s8"]},
+    {"name": "Carl XII of Sweden", "title": "King", "years": [1697, 1718], "did": null, "src": ["s8"]}
+   ],
+   "known_people": [{"name": "Gustavus Adolphus", "title": "King of Sweden", "years": null, "did": "Founded the university in 1632.", "src": ["s1"]}],
+   "people": {"count": null, "language": null, "religion": null, "food": null, "clothes": null, "work": null, "money": null, "src": ["s1", "s4"]},
+   "city": {"look": "The old cathedral stood as a ruin and served as a barn.", "has": ["university", "city wall"], "area_km2": null},
+   "standing": ["tartu-cathedral", "st-johns-church"],
+   "events": [
+    {"year": 1625, "what": "Sweden captured Tartu for good.", "src": ["s1"]},
+    {"year": 1632, "what": "King Gustavus Adolphus founded the University of Tartu.", "src": ["s1"]}
+   ],
+   "src": ["s1", "s4"]
+  },
+  {
+   "years": [1704, 1774],
+   "title": "Conquest and ruin under Russia",
+   "state": "Russian Empire",
+   "leaders": [
+    {"name": "Peter the Great", "title": "Tsar", "years": [1682, 1725], "did": null, "src": ["s9"]},
+    {"name": "Carl XII of Sweden", "title": "King", "years": [1697, 1718], "did": null, "src": ["s8"]},
+    {"name": "Ulrika Eleonora I of Sweden", "title": "Queen", "years": [1718, 1720], "did": null, "src": ["s8"]},
+    {"name": "Frederick I of Sweden", "title": "King", "years": [1720, 1751], "did": null, "src": ["s8"]},
+    {"name": "Catherine I of Russia", "title": "Empress", "years": [1725, 1727], "did": null, "src": ["s9"]},
+    {"name": "Peter II of Russia", "title": "Emperor", "years": [1727, 1730], "did": null, "src": ["s9"]},
+    {"name": "Anna I of Russia", "title": "Empress", "years": [1730, 1740], "did": null, "src": ["s9"]},
+    {"name": "Ivan VI of Russia", "title": "Emperor", "years": [1740, 1741], "did": null, "src": ["s9"]},
+    {"name": "Elizabeth I of Russia", "title": "Empress", "years": [1741, 1762], "did": null, "src": ["s9"]},
+    {"name": "Catherine II of Russia", "title": "Empress", "years": [1762, 1796], "did": null, "src": ["s9"]}
+   ],
+   "known_people": [
+    {"name": "Peter the Great", "title": "Tsar", "years": null, "did": "Was present when his army took the town.", "src": ["s1"]},
+    {"name": "George Browne", "title": "Governor of Dorpat", "years": [1698, 1792], "did": "Irish-born governor of the town.", "src": ["s1"]},
+    {"name": "Franz Aepinus", "title": "German scientist", "years": [1724, 1802], "did": "Lived and died in the town, according to the page.", "src": ["s1"]}
+   ],
+   "people": {"count": null, "language": null, "religion": null, "food": null, "clothes": null, "work": null, "money": null, "src": ["s1", "s4"]},
+   "city": {"look": null, "has": null, "area_km2": null},
+   "standing": ["tartu-cathedral", "st-johns-church"],
+   "events": [
+    {"year": 1704, "what": "The Russian army took the town in the presence of Peter the Great.", "src": ["s1"]},
+    {"year": 1708, "what": "Fortifications and houses were blown up and all citizens deported to Russia.", "src": ["s1"]},
+    {"year": 1746, "what": "A Baroque chapel was added to St John's Church.", "src": ["s2"]}
+   ],
+   "src": ["s1", "s4"]
+  },
+  {
+   "years": [1775, 1860],
+   "title": "Rebuilt after the Great Fire",
+   "state": "Russian Empire, Governorate of Livonia",
+   "leaders": [
+    {"name": "Catherine II of Russia", "title": "Empress", "years": [1762, 1796], "did": null, "src": ["s9"]},
+    {"name": "Paul I of Russia", "title": "Emperor", "years": [1796, 1801], "did": null, "src": ["s9"]},
+    {"name": "Alexander I of Russia", "title": "Emperor", "years": [1801, 1825], "did": null, "src": ["s9"]},
+    {"name": "Nicholas I of Russia", "title": "Emperor", "years": [1825, 1855], "did": null, "src": ["s9"]},
+    {"name": "Alexander II of Russia", "title": "Emperor", "years": [1855, 1881], "did": null, "src": ["s9"]}
+   ],
+   "known_people": [
+    {"name": "Johann Heinrich Bartholomaus Walther", "title": "German architect", "years": null, "did": "Designed the town hall.", "src": ["s3"]},
+    {"name": "Friedrich Maximilian von Klinger", "title": "German writer", "years": [1752, 1831], "did": "Dramatist and novelist who died in the town.", "src": ["s1"]},
+    {
+     "name": "Friedrich Robert Faehlmann",
+     "title": "writer and doctor",
+     "years": [1798, 1850],
+     "did": "Initiated the Estonian national epic, the Kalevipoeg.",
+     "src": ["s4"]
+    },
+    {"name": "Karl Ernst von Baer", "title": "naturalist", "years": [1792, 1876], "did": "Scientist from Tartu, a pioneer of embryology.", "src": ["s1"]},
+    {"name": "Nikolay Pirogov", "title": "Russian doctor", "years": [1810, 1881], "did": "Listed among the noted people remembered on Toome Hill.", "src": ["s4"]},
+    {"name": "Johann Friedrich von Eschscholtz", "title": "physician and naturalist", "years": [1793, 1831], "did": "Baltic German scientist of the town.", "src": ["s1"]}
+   ],
+   "people": {"count": null, "language": null, "religion": null, "food": null, "clothes": null, "work": null, "money": null, "src": ["s1", "s3", "s5"]},
+   "city": {"look": "A town of Late Baroque and Neoclassical buildings with a stone bridge.", "has": ["town hall", "university", "bridge", "churches"], "area_km2": null},
+   "standing": ["tartu-cathedral", "st-johns-church", "town-hall", "stone-bridge", "st-marys-church"],
+   "events": [
+    {"year": 1775, "what": "The Great Fire destroyed most of the buildings in the centre.", "src": ["s1"]},
+    {"year": 1776, "what": "The stone bridge over the Emajogi was begun, finished in 1778.", "src": ["s1"]},
+    {"year": 1789, "what": "The new town hall was completed.", "src": ["s3"]},
+    {"year": 1842, "what": "The new St Mary's Church was consecrated.", "src": ["s5"]}
+   ],
+   "src": ["s1", "s3", "s5"]
+  },
+  {
+   "years": [1861, 1900],
+   "title": "Centre of the Estonian awakening",
+   "state": "Russian Empire",
+   "leaders": [
+    {"name": "Alexander II of Russia", "title": "Emperor", "years": [1855, 1881], "did": null, "src": ["s9"]},
+    {"name": "Alexander III of Russia", "title": "Emperor", "years": [1881, 1894], "did": null, "src": ["s9"]},
+    {"name": "Nicholas II of Russia", "title": "Emperor", "years": [1894, 1900], "did": null, "src": ["s9"]}
+   ],
+   "known_people": [
+    {"name": "Carl Robert Jakobson", "title": "writer and politician", "years": [1841, 1882], "did": "Writer, politician and teacher of the town.", "src": ["s1"]},
+    {"name": "Viktor Schroter", "title": "architect", "years": null, "did": "Designed St Peter's Church.", "src": ["s6"]},
+    {"name": "Julie Hagen-Schwarz", "title": "painter", "years": null, "did": "Based in Tartu; painted an altar picture for St Mary's in 1889.", "src": ["s5"]}
+   ],
+   "people": {
+    "count": null,
+    "language": null,
+    "religion": "Lutheran parishes, and a Catholic church consecrated in 1899.",
+    "food": null,
+    "clothes": null,
+    "work": null,
+    "money": null,
+    "src": ["s1", "s6", "s7"]
+   },
+   "city": {"look": null, "has": ["theatre", "railway", "university", "churches"], "area_km2": null},
+   "standing": ["tartu-cathedral", "st-johns-church", "town-hall", "stone-bridge", "st-marys-church", "st-peters-church", "catholic-church"],
+   "events": [
+    {"year": 1869, "what": "Estonia's first song festival was held in the city.", "src": ["s1"]},
+    {"year": 1870, "what": "The Vanemuine national theatre was founded.", "src": ["s1"]},
+    {"year": 1876, "what": "The railway to Tapa opened.", "src": ["s1"]},
+    {"year": 1895, "what": "Russian was made compulsory in university teaching.", "src": ["s1"]}
+   ],
+   "src": ["s1", "s6", "s7"]
+  }
+ ],
+ "places": [
+  {
+   "id": "tartu-cathedral",
+   "name": "Tartu Cathedral",
+   "kind": "cathedral",
+   "years": [1250, 1900],
+   "where": {"text": "On Toome Hill", "near": "center", "metres": 292, "bearing": 274},
+   "size": {"width": null, "depth": null, "height": 66, "text": "Stone parts of the towers, without spires, were 66 m high before the 1760s."},
+   "made_of": ["brick"],
+   "look": "A Brick Gothic cathedral, a ruin after the 16th century.",
+   "changes": [
+    {"year": 1470, "what": "High choir completed.", "src": ["s4"]},
+    {"year": 1760, "what": "In the 1760s the towers were cut from 66 m to 22 m as a cannon platform.", "src": ["s4"]}
+   ],
+   "sure": {"level": "documented", "why": "Ruins still stand."},
+   "src": ["s4"]
+  },
+  {
+   "id": "st-johns-church",
+   "name": "St John's Church",
+   "kind": "church",
+   "years": [1323, 1900],
+   "where": {"text": "At Jaani 5 in the old town", "near": "center", "metres": 300, "bearing": 2},
+   "size": {"width": null, "depth": null, "height": null, "text": null},
+   "made_of": ["red brick"],
+   "look": "A Brick Gothic church with many clay figures.",
+   "changes": [{"year": 1769, "what": "A second Baroque chapel added.", "src": ["s2"]}],
+   "sure": {"level": "documented", "why": "Oldest parts are 14th century; a church stood there earlier."},
+   "src": ["s2"]
+  },
+  {
+   "id": "town-hall",
+   "name": "Tartu Town Hall",
+   "kind": "town hall",
+   "years": [1789, 1900],
+   "where": {"text": "On the town hall square", "near": "center", "metres": 340, "bearing": 349},
+   "size": {"width": null, "depth": null, "height": null, "text": null},
+   "made_of": null,
+   "look": "A town hall rebuilt after the fire.",
+   "changes": [],
+   "sure": {"level": "documented", "why": "Dates and architect given."},
+   "src": ["s3"]
+  },
+  {
+   "id": "stone-bridge",
+   "name": "Stone Bridge",
+   "kind": "bridge",
+   "years": [1778, 1900],
+   "where": {"text": "Over the Emajogi river", "near": null, "metres": null, "bearing": null},
+   "size": {"width": null, "depth": null, "height": null, "text": null},
+   "made_of": ["stone"],
+   "look": "A stone bridge, the Kivisild.",
+   "changes": [],
+   "sure": {"level": "documented", "why": "Built 1776-1778."},
+   "src": ["s1"]
+  },
+  {
+   "id": "st-marys-church",
+   "name": "St Mary's Church",
+   "kind": "church",
+   "years": [1841, 1900],
+   "where": {"text": "In the city", "near": "center", "metres": 444, "bearing": 206},
+   "size": {"width": null, "depth": null, "height": null, "text": null},
+   "made_of": null,
+   "look": "A Neoclassical Lutheran church.",
+   "changes": [],
+   "sure": {"level": "documented", "why": "Built 1838-1841."},
+   "src": ["s5"]
+  },
+  {
+   "id": "st-peters-church",
+   "name": "St Peter's Church",
+   "kind": "church",
+   "years": [1884, 1900],
+   "where": {"text": "North of the centre", "near": "center", "metres": 1250, "bearing": 24},
+   "size": {"width": null, "depth": null, "height": null, "text": null},
+   "made_of": null,
+   "look": "A Neo-Gothic Lutheran church.",
+   "changes": [],
+   "sure": {"level": "documented", "why": "Built 1883-1884."},
+   "src": ["s6"]
+  },
+  {
+   "id": "catholic-church",
+   "name": "Immaculate Conception Church",
+   "kind": "church",
+   "years": [1899, 1900],
+   "where": {"text": "In the city", "near": "center", "metres": 651, "bearing": 296},
+   "size": {"width": null, "depth": null, "height": null, "text": null},
+   "made_of": null,
+   "look": "A Neo-Gothic Catholic church.",
+   "changes": [],
+   "sure": {"level": "documented", "why": "Consecrated 1899."},
+   "src": ["s7"]
+  }
+ ],
+ "open": ["What did townspeople eat and wear in the Hanseatic period?", "How large was the medieval walled town?"],
+ "sources": {
+  "s1": {"title": "Tartu (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Tartu"},
+  "s2": {"title": "St. John's Church, Tartu (Wikipedia)", "url": "https://en.wikipedia.org/wiki/St._John's_Church,_Tartu"},
+  "s3": {"title": "Tartu Town Hall (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Tartu_Town_Hall"},
+  "s4": {"title": "Tartu Cathedral (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Tartu_Cathedral"},
+  "s5": {"title": "St Mary's Church, Tartu (Wikipedia)", "url": "https://en.wikipedia.org/wiki/St_Mary's_Church,_Tartu"},
+  "s6": {"title": "St Peter's Church, Tartu (Wikipedia)", "url": "https://en.wikipedia.org/wiki/St_Peter's_Church,_Tartu"},
+  "s7": {"title": "Immaculate Conception Church, Tartu (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Immaculate_Conception_Church,_Tartu"},
+  "s8": {"title": "Rulers: Kingdom of Sweden", "url": "https://www.wikidata.org/wiki/Q34"},
+  "s9": {"title": "Rulers: Tsardom of Russia and Russian Empire", "url": "https://www.wikidata.org/wiki/Q34266"}
+ }
+}

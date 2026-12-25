@@ -1,0 +1,350 @@
+{
+ "id": "livorno",
+ "name": "Livorno",
+ "at": [43.5519, 10.3083],
+ "years": [1017, 1900],
+ "about": "A Tuscan port that grew from a village into a free port planned by the Medici, home to merchants of many nations.",
+ "eras": [
+  {
+   "years": [1017, 1102],
+   "title": "A small coastal village",
+   "state": "Under Lucca",
+   "leaders": null,
+   "known_people": [{"name": "Matilda of Tuscany", "title": "countess", "years": null, "did": "Had a tower built here in 1077.", "src": ["s1"]}],
+   "people": {"count": null, "language": null, "religion": null, "food": null, "clothes": null, "work": null, "money": null, "src": ["s1"]},
+   "city": {"look": "A small village with a little port and towers.", "has": ["port", "tower"], "area_km2": null},
+   "standing": [],
+   "events": [
+    {"year": 1017, "what": "The village was first mentioned, with a port and the remains of a Roman tower.", "src": ["s1"]},
+    {"year": 1077, "what": "Matilda of Tuscany had a square tower built by the old Pisan port.", "src": ["s1"]}
+   ],
+   "src": ["s1"]
+  },
+  {
+   "years": [1103, 1420],
+   "title": "A Pisan fort, then sold",
+   "state": "Pisa; Milan from 1399, Genoa from 1405",
+   "leaders": null,
+   "known_people": [
+    {"name": "Giovanni Pisano", "title": "sculptor and builder", "years": null, "did": "The lighthouse design is attributed to him.", "src": ["s3"]},
+    {"name": "Gambacorti", "title": "doge of Pisa", "years": null, "did": "Built the square fort.", "src": ["s1"]}
+   ],
+   "people": {"count": null, "language": null, "religion": null, "food": null, "clothes": null, "work": null, "money": null, "src": ["s1", "s3"]},
+   "city": {"look": "A small port guarded by towers, a fort, a wall and a tall lighthouse.", "has": ["port", "fort", "lighthouse", "wall"], "area_km2": null},
+   "standing": ["lighthouse"],
+   "events": [
+    {"year": 1103, "what": "Pisa came to own the village and fortified it.", "src": ["s1"]},
+    {"year": 1284, "what": "The Pisan fleet was crushed at Meloria and Porto Pisano was destroyed.", "src": ["s1"]},
+    {"year": 1303, "what": "The Pisans built the lighthouse.", "src": ["s3"]},
+    {"year": 1377, "what": "Pisa built a square fort to defend the port.", "src": ["s1"]},
+    {"year": 1399, "what": "Pisa sold Livorno to the Visconti of Milan.", "src": ["s1"]},
+    {"year": 1405, "what": "It was sold to Genoa.", "src": ["s1"]}
+   ],
+   "src": ["s1", "s3"]
+  },
+  {
+   "years": [1421, 1573],
+   "title": "Florentine port",
+   "state": "Republic, then Duchy of Florence",
+   "leaders": [{"name": "Cosimo I de' Medici, Grand Duke of Tuscany", "title": "Grand Duke", "years": [1537, 1574], "did": null, "src": ["s9"]}],
+   "known_people": [{"name": "Antonio da Sangallo the Elder", "title": "architect", "years": null, "did": "According to one source built the Old Fortress.", "src": ["s2"]}],
+   "people": {
+    "count": [{"min": 423, "max": 423, "year": 1429}, {"min": 1562, "max": 1562, "year": 1551}],
+    "language": null,
+    "religion": null,
+    "food": null,
+    "clothes": null,
+    "work": "Fishing and port work.",
+    "money": null,
+    "src": ["s1"]
+   },
+   "city": {"look": "A fishing village beside a great new brick fortress.", "has": ["port", "fortress", "lighthouse"], "area_km2": null},
+   "standing": ["old-fortress", "lighthouse"],
+   "events": [
+    {"year": 1421, "what": "Florence bought the place on 28 August.", "src": ["s1"]},
+    {"year": 1429, "what": "A census counted 118 families with 423 persons.", "src": ["s1"]},
+    {"year": 1534, "what": "The Old Fortress was completed under Alessandro de' Medici.", "src": ["s1"]},
+    {"year": 1561, "what": "It became the seat of the Order of Saint Stephen.", "src": ["s1"]}
+   ],
+   "src": ["s1"]
+  },
+  {
+   "years": [1574, 1606],
+   "title": "An ideal fortified town and free port",
+   "state": "Grand Duchy of Tuscany",
+   "leaders": [{"name": "Cosimo I de' Medici, Grand Duke of Tuscany", "title": "Grand Duke", "years": [1537, 1574], "did": null, "src": ["s9"]}],
+   "known_people": [
+    {"name": "Bernardo Buontalenti", "title": "architect", "years": null, "did": "Drew the plan of the new town.", "src": ["s1"]},
+    {"name": "Bernardetto Borromei", "title": "first gonfaloniere", "years": null, "did": "Headed the new community.", "src": ["s1"]},
+    {"name": "Alessandro Pieroni", "title": "architect", "years": null, "did": "Designed churches and the cathedral porch.", "src": ["s1"]}
+   ],
+   "people": {
+    "count": [{"min": 3000, "max": 3000, "year": 1606}],
+    "language": null,
+    "religion": "Catholic; Jews, Greeks, Armenians and others were invited.",
+    "food": null,
+    "clothes": null,
+    "work": "Trade under the free port laws; galley service; a slave trade.",
+    "money": null,
+    "src": ["s1", "s2", "s8"]
+   },
+   "city": {
+    "look": "A pentagon of walls, bastions and canals being filled with houses and churches.",
+    "has": ["walls", "bastions", "canals", "port", "fortress", "synagogue"],
+    "area_km2": null
+   },
+   "standing": ["old-fortress", "new-fortress", "lighthouse", "cathedral", "synagogue"],
+   "events": [
+    {"year": 1577, "what": "The first stone of the new bastions was laid, on Bernardo Buontalenti's plan.", "src": ["s1"]},
+    {"year": 1590, "what": "Work on the New Fortress started.", "src": ["s1"]},
+    {"year": 1603, "what": "The first synagogue was completed.", "src": ["s8"]},
+    {"year": 1606, "what": "Ferdinando I proclaimed Livorno a city.", "src": ["s1"]}
+   ],
+   "src": ["s1", "s2", "s8"]
+  },
+  {
+   "years": [1607, 1736],
+   "title": "A cosmopolitan free city",
+   "state": "Grand Duchy of Tuscany",
+   "leaders": null,
+   "known_people": [
+    {"name": "Pietro Tacca", "title": "sculptor", "years": null, "did": "Made the four bronze captives of the monument.", "src": ["s7"]},
+    {"name": "Cosimo II de' Medici", "title": "grand duke", "years": null, "did": "Unveiled the monument of his father in 1617.", "src": ["s1"]},
+    {"name": "Giovanni del Fantasia", "title": "architect", "years": null, "did": "Completed the future courthouse building in 1707.", "src": ["s6"]}
+   ],
+   "people": {
+    "count": null,
+    "language": "Italian; the Jewish community used a mixed speech called bagitto.",
+    "religion": "Catholics, Jews, Protestants, Armenians, Greeks and Muslims lived here.",
+    "food": "Grain from the Levant was stored; fish was landed by the canals.",
+    "clothes": null,
+    "work": "Shipping and warehousing; Armenians ran shops.",
+    "money": null,
+    "src": ["s1", "s4", "s5", "s7"]
+   },
+   "city": {
+    "look": "A walled port with canals, warehouses, churches of many nations and a bronze-figured monument.",
+    "has": ["walls", "canals", "warehouses", "churches", "synagogue", "fish market", "cemetery"],
+    "area_km2": null
+   },
+   "standing": ["old-fortress", "new-fortress", "lighthouse", "four-moors", "cathedral", "english-cemetery", "synagogue"],
+   "events": [
+    {"year": 1626, "what": "The monument of the Four Moors was completed.", "src": ["s1"]},
+    {"year": 1629, "what": "Part of the fortress gave way to the new Venezia Nuova quarter.", "src": ["s1"]},
+    {"year": 1645, "what": "The English cemetery was in use about this time.", "src": ["s4"]},
+    {"year": 1653, "what": "A sea battle of the Anglo-Dutch war was fought off the port.", "src": ["s1"]},
+    {"year": 1705, "what": "A new fish market was built in Venezia Nuova.", "src": ["s1"]}
+   ],
+   "src": ["s1", "s4", "s5", "s7"]
+  },
+  {
+   "years": [1737, 1814],
+   "title": "Lorraine rule and the Napoleonic wars",
+   "state": "Grand Duchy of Tuscany, then French-dominated states",
+   "leaders": null,
+   "known_people": [
+    {"name": "Robert Bateman", "title": "English merchant", "years": null, "did": "Left money to rail the English cemetery.", "src": ["s4"]},
+    {"name": "Giuseppe Maria Terreni", "title": "painter", "years": [1739, 1811], "did": "Painter of the city.", "src": ["s1"]},
+    {"name": "Chaim Joseph David Azulai", "title": "rabbinic scholar", "years": [1724, 1807], "did": "Listed among the notable people of Livorno.", "src": ["s1"]},
+    {
+     "name": "Elizabeth Ann Seton",
+     "title": "American visitor, later Catholic convert",
+     "years": null,
+     "did": "Stayed with friends here and became a Catholic.",
+     "src": ["s1"]
+    }
+   ],
+   "people": {
+    "count": [{"min": 32534, "max": 32534, "year": 1745}],
+    "language": null,
+    "religion": "Many faiths.",
+    "food": null,
+    "clothes": null,
+    "work": "International trade, disturbed by embargoes and seizures.",
+    "money": null,
+    "src": ["s1", "s4"]
+   },
+   "city": {"look": "A crowded trading port with parks and villas outside the walls.", "has": ["port", "walls", "cathedral", "canals"], "area_km2": null},
+   "standing": ["old-fortress", "new-fortress", "lighthouse", "four-moors", "cathedral", "english-cemetery", "synagogue"],
+   "events": [
+    {"year": 1737, "what": "The house of Habsburg-Lorraine came to rule and the old fort's role changed.", "src": ["s1"]},
+    {"year": 1745, "what": "The town had 32,534 people.", "src": ["s1"]},
+    {"year": 1769, "what": "The Old Fortress housed a military college.", "src": ["s1"]},
+    {"year": 1806, "what": "The main church became a cathedral.", "src": ["s1"]}
+   ],
+   "src": ["s1", "s4"]
+  },
+  {
+   "years": [1815, 1900],
+   "title": "Tuscan port, then Italian city",
+   "state": "Grand Duchy of Tuscany, then Kingdom of Italy",
+   "leaders": [
+    {"name": "Victor Emmanuel II of Italy", "title": "King", "years": [1861, 1878], "did": null, "src": ["s10"]},
+    {"name": "Umberto I of Italy", "title": "King", "years": [1878, 1900], "did": null, "src": ["s10"]}
+   ],
+   "known_people": [
+    {
+     "name": "Francesco Domenico Guerrazzi",
+     "title": "writer and politician",
+     "years": [1804, 1873],
+     "did": "Held in the Old Fortress as a political prisoner.",
+     "src": ["s1"]
+    },
+    {"name": "Enrico Mayer", "title": "educator and writer", "years": [1802, 1877], "did": "Teacher of the city.", "src": ["s1"]},
+    {"name": "Elijah Benamozegh", "title": "rabbi and scholar", "years": [1823, 1900], "did": "Scholar of Kabbalah.", "src": ["s1"]},
+    {"name": "Sabato Morais", "title": "rabbi", "years": [1823, 1897], "did": "Born here; later founded a seminary in New York.", "src": ["s1"]},
+    {
+     "name": "Moses Haim Montefiore",
+     "title": "financier and philanthropist",
+     "years": [1784, 1885],
+     "did": "Listed among the notable people of Livorno; active in Britain.",
+     "src": ["s1"]
+    },
+    {"name": "Giovanni Pascoli", "title": "poet", "years": null, "did": "Taught Greek and Latin from 1887 to 1895.", "src": ["s1"]}
+   ],
+   "people": {
+    "count": null,
+    "language": "Italian.",
+    "religion": "Catholic, Jewish and others.",
+    "food": "Wheat passed through the port.",
+    "clothes": null,
+    "work": "Commercial houses run largely by Greeks and Jews; wheat from the Black Sea was re-shipped.",
+    "money": null,
+    "src": ["s1"]
+   },
+   "city": {
+    "look": "A city spread beyond its old walls with neoclassical cisterns, theatres and squares.",
+    "has": ["port", "cisterns", "theatre", "museum", "library", "synagogue"],
+    "area_km2": null
+   },
+   "standing": ["old-fortress", "new-fortress", "lighthouse", "four-moors", "cathedral", "english-cemetery", "synagogue", "piazza-repubblica"],
+   "events": [
+    {"year": 1817, "what": "A 50 m bell tower was added to the cathedral.", "src": ["s1"]},
+    {"year": 1838, "what": "The old English cemetery was closed.", "src": ["s4"]},
+    {"year": 1847, "what": "The great vaulted square over the Fosso Reale was opened.", "src": ["s1"]},
+    {"year": 1848, "what": "The Cisternino water building was finished.", "src": ["s1"]},
+    {"year": 1887, "what": "The poet Giovanni Pascoli began teaching here.", "src": ["s1"]}
+   ],
+   "src": ["s1"]
+  }
+ ],
+ "places": [
+  {
+   "id": "old-fortress",
+   "name": "Old Fortress",
+   "kind": "fort",
+   "years": [1534, 1900],
+   "where": {"text": "At the harbour.", "near": "center", "metres": 484, "bearing": 270},
+   "size": {"width": null, "depth": null, "height": null, "text": "Perimeter 1500 m."},
+   "made_of": ["brick", "stone"],
+   "look": "A massive red brick fort with sloping walls, holding older towers.",
+   "changes": [],
+   "sure": {"level": "documented", "why": "Completion date stated."},
+   "src": ["s1"]
+  },
+  {
+   "id": "new-fortress",
+   "name": "New Fortress",
+   "kind": "fort",
+   "years": [1604, 1900],
+   "where": {"text": "Beside Venezia Nuova.", "near": null, "metres": null, "bearing": null},
+   "size": {"width": null, "depth": null, "height": null, "text": null},
+   "made_of": ["stone", "brick"],
+   "look": "A moated fort of stone and red brick.",
+   "changes": [{"year": 1629, "what": "Partly demolished to build new quarters.", "src": ["s1"]}],
+   "sure": {"level": "documented", "why": "Dates stated."},
+   "src": ["s1"]
+  },
+  {
+   "id": "lighthouse",
+   "name": "Fanale dei Pisani",
+   "kind": "lighthouse",
+   "years": [1303, 1900],
+   "where": {"text": "At the harbour.", "near": "center", "metres": 1406, "bearing": 230},
+   "size": {"width": null, "depth": null, "height": null, "text": "53 m spiral stair."},
+   "made_of": ["stone"],
+   "look": "A two-stage round stone tower.",
+   "changes": [],
+   "sure": {"level": "documented", "why": "Date stated."},
+   "src": ["s3"]
+  },
+  {
+   "id": "four-moors",
+   "name": "Monument of the Four Moors",
+   "kind": "monument",
+   "years": [1626, 1900],
+   "where": {"text": "Near the harbour.", "near": "center", "metres": 388, "bearing": 227},
+   "size": {"width": null, "depth": null, "height": null, "text": null},
+   "made_of": null,
+   "look": "A marble grand duke above four bronze chained captives.",
+   "changes": [],
+   "sure": {"level": "documented", "why": "Date stated."},
+   "src": ["s7"]
+  },
+  {
+   "id": "cathedral",
+   "name": "Cathedral of St Francis",
+   "kind": "church",
+   "years": [1606, 1900],
+   "where": {"text": "On the main square.", "near": null, "metres": null, "bearing": null},
+   "size": {"width": null, "depth": null, "height": 50, "text": "Bell tower 50 m."},
+   "made_of": null,
+   "look": "A church with a marble porch and later bell tower.",
+   "changes": [],
+   "sure": {"level": "documented", "why": "Dates stated."},
+   "src": ["s1"]
+  },
+  {
+   "id": "english-cemetery",
+   "name": "Old English Cemetery",
+   "kind": "cemetery",
+   "years": [1645, 1900],
+   "where": {"text": "Outside the old walls.", "near": "center", "metres": 697, "bearing": 167},
+   "size": {"width": null, "depth": null, "height": null, "text": null},
+   "made_of": null,
+   "look": "A cemetery with marble tombs.",
+   "changes": [],
+   "sure": {"level": "documented", "why": "Oldest graves about the 1640s."},
+   "src": ["s4"]
+  },
+  {
+   "id": "synagogue",
+   "name": "Old Synagogue",
+   "kind": "synagogue",
+   "years": [1603, 1900],
+   "where": {"text": "In the old town.", "near": "center", "metres": 341, "bearing": 168},
+   "size": {"width": null, "depth": null, "height": null, "text": null},
+   "made_of": null,
+   "look": "The main Jewish place of worship.",
+   "changes": [],
+   "sure": {"level": "documented", "why": "Completion date stated."},
+   "src": ["s8"]
+  },
+  {
+   "id": "piazza-repubblica",
+   "name": "Piazza della Repubblica",
+   "kind": "square",
+   "years": [1847, 1900],
+   "where": {"text": "Over the Fosso Reale canal.", "near": null, "metres": null, "bearing": null},
+   "size": {"width": 90, "depth": 240, "height": null, "text": "Vault 240 m long, 90 m wide."},
+   "made_of": null,
+   "look": "A wide paved square on a vault with benches and two statues.",
+   "changes": [],
+   "sure": {"level": "documented", "why": "Opening date stated."},
+   "src": ["s1"]
+  }
+ ],
+ "open": ["Who ran the village in Lucca's time?", "What did townspeople wear?", "What money did merchants use in the free port?"],
+ "sources": {
+  "s1": {"title": "Livorno (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Livorno"},
+  "s2": {"title": "Old Fortress, Livorno (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Old_Fortress,_Livorno"},
+  "s3": {"title": "Livorno Lighthouse (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Livorno_Lighthouse"},
+  "s4": {"title": "Old English Cemetery, Livorno (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Old_English_Cemetery,_Livorno"},
+  "s5": {"title": "Dutch German Church, Livorno (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Dutch_German_Church,_Livorno"},
+  "s6": {"title": "Livorno Courthouse (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Livorno_Courthouse"},
+  "s7": {"title": "Monument of the Four Moors (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Monument_of_the_Four_Moors"},
+  "s8": {"title": "New Synagogue of Livorno (Wikipedia)", "url": "https://en.wikipedia.org/wiki/New_Synagogue_of_Livorno"},
+  "s9": {"title": "Rulers: Duchy of Florence and Grand Duchy of Tuscany", "url": "https://www.wikidata.org/wiki/Q154849"},
+  "s10": {"title": "Rulers: Kingdom of Italy", "url": "https://www.wikidata.org/wiki/Q172579"}
+ }
+}

@@ -1,0 +1,654 @@
+{
+ "id": "beijing",
+ "name": "Beijing",
+ "at": [39.91, 116.4],
+ "years": [938, 1900],
+ "scene": "beijing",
+ "about": "This city already stands in the time machine in 3D, with 17 named landmarks. Nanjing, southern capital of the Liao dynasty. Dadu, or Khanbaliq, capital of Kublai Khan. Capital of the Qing dynasty.",
+ "eras": [
+  {
+   "years": [938, 1122],
+   "title": "Nanjing, southern capital of the Liao dynasty",
+   "state": "Liao dynasty (Khitan); Jin dynasty (Jurchen)",
+   "leaders": [
+    {"name": "Emperor Taizong of Liao", "title": "", "years": [938, 947], "did": null, "src": ["s7"]},
+    {"name": "Emperor Shizong of Liao", "title": "", "years": [947, 951], "did": null, "src": ["s7"]},
+    {"name": "Emperor Muzong of Liao", "title": "", "years": [951, 969], "did": null, "src": ["s7"]},
+    {"name": "Emperor Jingzong of Liao", "title": "", "years": [969, 982], "did": null, "src": ["s7"]},
+    {"name": "Emperor Shengzong of Liao", "title": "", "years": [982, 1031], "did": null, "src": ["s7"]},
+    {"name": "Emperor Xingzong of Liao", "title": "", "years": [1031, 1055], "did": null, "src": ["s7"]},
+    {"name": "Emperor Daozong of Liao", "title": "", "years": [1055, 1101], "did": null, "src": ["s7"]},
+    {"name": "Emperor Tianzuo of Liao", "title": "", "years": [1101, 1122], "did": null, "src": ["s7"]}
+   ],
+   "people": {
+    "count": [{"min": 22000, "max": 60000, "year": 938}, {"min": 50000, "max": 150000, "year": 1113}],
+    "language": null,
+    "religion": "Buddhist temples, and a mosque in the Niujie district since 996",
+    "food": "wheat noodles and dumplings, as in all the north, more than rice",
+    "clothes": "robes and jackets with skirt or trousers; the color of an official's gown shows his rank, purple for the highest",
+    "work": null,
+    "money": null,
+    "src": ["s1", "s14", "s15"],
+    "wider": ["food", "clothes"]
+   },
+   "city": {"look": "Nanjing, southern capital of the Liao dynasty", "has": null, "area_km2": null},
+   "standing": ["tianning-temple-pagoda", "niujie-mosque", "minzhong-pavilion"],
+   "known_people": null,
+   "events": [
+    {"year": 938, "what": "The city became Nanjing, the southern capital of the Liao dynasty", "src": ["s1"]},
+    {"year": 979, "what": "Emperor Taizong of Song besieged the city and was defeated at the Battle of Gaoliang River", "src": ["s1"]},
+    {"year": 996, "what": "Niujie Mosque founded", "src": ["s1"]},
+    {"year": 1120, "what": "The pagoda of Tianning Temple completed", "src": ["s1"], "about": true},
+    {"year": 1122, "what": "The Jin dynasty captured the city in winter", "src": ["s1"]}
+   ],
+   "src": null
+  },
+  {
+   "years": [1123, 1152],
+   "title": "Yanjing after the end of Liao rule",
+   "state": "Song dynasty; Jin dynasty (Jurchen)",
+   "leaders": [
+    {"name": "Emperor Taizong of Jin", "title": "", "years": [1125, 1135], "did": null, "src": ["s7"]},
+    {"name": "Emperor Xizong of Jin", "title": "", "years": [1135, 1150], "did": null, "src": ["s7"]},
+    {"name": "Emperor Hailingwang of Jin", "title": "", "years": [1150, 1161], "did": null, "src": ["s7"]}
+   ],
+   "people": {
+    "count": [{"min": 48000, "max": 82000, "year": 1125}, {"min": 100000, "max": 130000, "year": 1150}],
+    "language": null,
+    "religion": "Buddhist temples, and a mosque in the Niujie district since 996",
+    "food": "wheat noodles and dumplings, as in all the north, more than rice",
+    "clothes": null,
+    "work": null,
+    "money": null,
+    "src": ["s1", "s14"],
+    "wider": ["food"]
+   },
+   "city": {"look": "Yanjing after the end of Liao rule", "has": null, "area_km2": null},
+   "standing": ["tianning-temple-pagoda", "niujie-mosque", "minzhong-pavilion", "jin-palace-in-zhongdu"],
+   "known_people": null,
+   "src": null
+  },
+  {
+   "years": [1153, 1214],
+   "title": "Zhongdu, capital of the Jin dynasty",
+   "state": "Jin dynasty (Jurchen)",
+   "leaders": [
+    {"name": "Emperor Hailingwang of Jin", "title": "", "years": [1150, 1161], "did": null, "src": ["s7"]},
+    {"name": "Emperor Shizong of Jin", "title": "", "years": [1161, 1189], "did": null, "src": ["s7"]},
+    {"name": "Emperor Zhangzong of Jin", "title": "", "years": [1189, 1209], "did": null, "src": ["s7"]},
+    {"name": "Wanyan Yongji", "title": "Emperor", "years": [1209, 1213], "did": null, "src": ["s7"]},
+    {"name": "Emperor Xuanzong of Jin", "title": "", "years": [1213, 1215], "did": null, "src": ["s7"]}
+   ],
+   "people": {
+    "count": [{"min": 130000, "max": 400000, "year": 1207}],
+    "language": null,
+    "religion": "Buddhist temples, and a mosque in the Niujie district since 996",
+    "food": "wheat noodles and dumplings, as in all the north, more than rice",
+    "clothes": null,
+    "work": null,
+    "money": null,
+    "src": ["s1", "s14"],
+    "wider": ["food"]
+   },
+   "city": {"look": "Zhongdu, capital of the Jin dynasty", "has": null, "area_km2": null},
+   "standing": ["guanghan-hall-on-the-island", "tianning-temple-pagoda", "niujie-mosque", "minzhong-pavilion", "jin-palace-in-zhongdu"],
+   "known_people": null,
+   "events": [
+    {"year": 1153, "what": "Wanyan Liang moved the Jin capital to the city, which was named Zhongdu", "src": ["s1"]},
+    {"year": 1179, "what": "Daning Palace built on Qionghua Island", "src": ["s1"]},
+    {"year": 1214, "what": "Genghis Khan besieged the city, and the siege ended with a treaty", "src": ["s1"]}
+   ],
+   "src": null
+  },
+  {
+   "years": [1215, 1266],
+   "title": "Yanjing after the Mongols destroyed Zhongdu",
+   "state": "Mongol Empire",
+   "leaders": [
+    {"name": "Emperor Xuanzong of Jin", "title": "", "years": [1213, 1215], "did": null, "src": ["s7"]},
+    {"name": "Genghis Khan", "title": "Great Khan", "years": [1215, 1227], "did": null, "src": ["s8"]},
+    {"name": "Tolui", "title": "Great Khan", "years": [1227, 1229], "did": null, "src": ["s8"]},
+    {"name": "Ögedei Khan", "title": "Great Khan", "years": [1229, 1241], "did": null, "src": ["s8"]},
+    {"name": "Güyük Khan", "title": "Great Khan", "years": [1246, 1248], "did": null, "src": ["s8"]},
+    {"name": "Oghul Qaimish", "title": "Great Khan", "years": [1248, 1251], "did": null, "src": ["s8"]}
+   ],
+   "people": {
+    "count": [{"min": 91000, "max": 140000, "year": 1216}],
+    "language": null,
+    "religion": null,
+    "food": "wheat noodles and dumplings, as in all the north, more than rice",
+    "clothes": null,
+    "work": null,
+    "money": null,
+    "src": ["s14"],
+    "wider": ["food"]
+   },
+   "city": {"look": "Yanjing after the Mongols destroyed Zhongdu", "has": null, "area_km2": null},
+   "standing": ["guanghan-hall-on-the-island", "tianning-temple-pagoda", "niujie-mosque", "minzhong-pavilion", "jin-palace-in-zhongdu"],
+   "known_people": [{"name": "Guo Shoujing", "title": "astronomer and engineer", "years": [1231, 1314], "did": "builds canals and instruments for the Yuan capital", "src": ["s9"]}],
+   "events": [
+    {"year": 1215, "what": "The city surrendered to the Mongols after a harsh siege", "src": ["s1"]},
+    {"year": 1260, "what": "The imperial mint set up in or near the city", "src": ["s2"]}
+   ],
+   "src": null
+  },
+  {
+   "years": [1267, 1367],
+   "title": "Dadu, or Khanbaliq, capital of Kublai Khan",
+   "state": "Mongol Empire; Mongol Yuan dynasty",
+   "leaders": [
+    {"name": "Kublai Khan", "title": "Emperor", "years": [1271, 1294], "did": null, "src": ["s7"]},
+    {"name": "Temür Khan", "title": "Emperor", "years": [1294, 1307], "did": null, "src": ["s7"]},
+    {"name": "Külüg Khan", "title": "Emperor", "years": [1307, 1311], "did": null, "src": ["s7"]},
+    {"name": "Ayurbarwada Buyantu Khan", "title": "Emperor", "years": [1311, 1320], "did": null, "src": ["s7"]},
+    {"name": "Gegeen Khan", "title": "Emperor", "years": [1320, 1323], "did": null, "src": ["s7"]},
+    {"name": "Yesün Temür Khan", "title": "Emperor", "years": [1323, 1328], "did": null, "src": ["s7"]},
+    {"name": "Jayaatu Khan", "title": "Emperor", "years": [1328, 1332], "did": null, "src": ["s7"]},
+    {"name": "Toghon Temür", "title": "Emperor", "years": [1333, 1368], "did": null, "src": ["s7"]}
+   ],
+   "people": {
+    "count": [{"min": 401000, "max": 418000, "year": 1270}, {"min": 400000, "max": 952000, "year": 1327}],
+    "language": null,
+    "religion": "Buddhism, Islam, Christianity and Confucianism side by side",
+    "food": "Grain arriving on Grand Canal boats",
+    "clothes": "Mongol men wear a robe with tight sleeves and pleats at the waist; Chinese people keep their own dress",
+    "work": "Court service, construction and canal trade",
+    "money": null,
+    "src": ["s1", "s13"],
+    "wider": ["clothes"]
+   },
+   "city": {"look": "Dadu, or Khanbaliq, capital of Kublai Khan", "has": null, "area_km2": null},
+   "standing": [
+    "drum-tower",
+    "white-dagoba-of-miaoying-temple",
+    "guanghan-hall-on-the-island",
+    "tianning-temple-pagoda",
+    "niujie-mosque",
+    "minzhong-pavilion",
+    "hall-of-great-brightness-daming"
+   ],
+   "known_people": [{"name": "Guo Shoujing", "title": "astronomer and engineer", "years": [1231, 1314], "did": "builds canals and instruments for the Yuan capital", "src": ["s9"]}],
+   "events": [
+    {"year": 1267, "what": "Work began on the earthen walls of Dadu, completed in 1285", "src": ["s1"]},
+    {"year": 1271, "what": "Kublai Khan ordered the building of the White Dagoba", "src": ["s1"]},
+    {"year": 1274, "what": "The imperial palace in Dadu completed", "src": ["s1"]},
+    {"year": 1293, "what": "The Tonghui Canal brought Grand Canal boats to the heart of the city", "src": ["s1"]},
+    {"year": 1307, "what": "A Catholic diocese set up in Khanbaliq", "src": ["s2"]}
+   ],
+   "src": null
+  },
+  {
+   "years": [1368, 1402],
+   "title": "Beiping, after the Mongols left",
+   "state": "Ming dynasty",
+   "leaders": [
+    {"name": "Toghon Temür", "title": "Emperor", "years": [1333, 1368], "did": null, "src": ["s7"]},
+    {"name": "Hongwu Emperor", "title": "", "years": [1368, 1398], "did": null, "src": ["s7"]},
+    {"name": "Jianwen Emperor", "title": "", "years": [1398, 1402], "did": null, "src": ["s7"]},
+    {"name": "Yongle Emperor", "title": "", "years": [1402, 1424], "did": null, "src": ["s7"]}
+   ],
+   "people": {
+    "count": [{"min": 95000, "max": 150000, "year": 1369}],
+    "language": null,
+    "religion": null,
+    "food": "Grain from the imperial granaries, and roast duck since the 15th century",
+    "clothes": "the wrapped jacket with skirt or trousers and the long robe; officials wear a cap and robe of their rank, and yellow is kept for the emperor",
+    "work": "Service at court and in the army, and coal from the Western Hills for heating",
+    "money": null,
+    "src": ["s1", "s15"],
+    "wider": ["clothes"]
+   },
+   "city": {"look": "Beiping, after the Mongols left", "has": null, "area_km2": null},
+   "standing": [
+    "drum-tower",
+    "white-dagoba-of-miaoying-temple",
+    "guanghan-hall-on-the-island",
+    "tianning-temple-pagoda",
+    "niujie-mosque",
+    "minzhong-pavilion",
+    "hall-of-great-brightness-daming"
+   ],
+   "known_people": [{"name": "Kuai Xiang", "title": "architect", "years": [1377, 1451], "did": "works on the Forbidden City", "src": ["s10"]}],
+   "events": [{"year": 1368, "what": "The Ming army entered the city, which was named Beiping, and the Yuan palaces were demolished", "src": ["s2"]}],
+   "src": null
+  },
+  {
+   "years": [1403, 1420],
+   "title": "Beijing is rebuilt under Yongle",
+   "state": "Ming dynasty",
+   "leaders": [{"name": "Yongle Emperor", "title": "", "years": [1402, 1424], "did": null, "src": ["s7"]}],
+   "people": {
+    "count": [{"min": 150000, "max": 150000, "year": 1419}],
+    "language": null,
+    "religion": null,
+    "food": "Grain from the imperial granaries, and roast duck since the 15th century",
+    "clothes": "the wrapped jacket with skirt or trousers and the long robe; officials wear a cap and robe of their rank, and yellow is kept for the emperor",
+    "work": "Service at court and in the army, and coal from the Western Hills for heating",
+    "money": null,
+    "src": ["s1", "s15"],
+    "wider": ["clothes"]
+   },
+   "city": {"look": "Beijing is rebuilt under Yongle", "has": null, "area_km2": null},
+   "standing": [
+    "hall-of-supreme-harmony",
+    "palace-of-heavenly-purity",
+    "meridian-gate",
+    "gate-of-heavenly-peace-tiananmen",
+    "qianmen-zhengyang-gate",
+    "jingshan-hill",
+    "drum-tower",
+    "white-dagoba-of-miaoying-temple",
+    "guanghan-hall-on-the-island",
+    "hall-of-prayer-for-good-harvests",
+    "tianning-temple-pagoda",
+    "niujie-mosque",
+    "minzhong-pavilion",
+    "hall-of-great-brightness-daming"
+   ],
+   "known_people": [{"name": "Kuai Xiang", "title": "architect", "years": [1377, 1451], "did": "works on the Forbidden City", "src": ["s10"]}],
+   "events": [
+    {"year": 1403, "what": "The Yongle Emperor named it Beijing, meaning northern capital", "src": ["s1"]},
+    {"year": 1406, "what": "Construction of the Forbidden City began", "src": ["s1"]},
+    {"year": 1420, "what": "The Forbidden City and the Temple of Heaven completed", "src": ["s1"]}
+   ],
+   "src": null
+  },
+  {
+   "years": [1421, 1643],
+   "title": "Capital of the Ming dynasty",
+   "state": "Ming dynasty",
+   "leaders": [
+    {"name": "Yongle Emperor", "title": "", "years": [1402, 1424], "did": null, "src": ["s7"]},
+    {"name": "Hongxi Emperor", "title": "", "years": [1424, 1425], "did": null, "src": ["s7"]},
+    {"name": "Xuande Emperor", "title": "", "years": [1425, 1435], "did": null, "src": ["s7"]},
+    {"name": "Zhengtong Emperor", "title": "", "years": [1435, 1449], "did": null, "src": ["s7"]},
+    {"name": "Jingtai Emperor", "title": "", "years": [1449, 1457], "did": null, "src": ["s7"]},
+    {"name": "Zhengtong Emperor", "title": "", "years": [1457, 1464], "did": null, "src": ["s7"]},
+    {"name": "Chenghua Emperor", "title": "", "years": [1464, 1487], "did": null, "src": ["s7"]},
+    {"name": "Hongzhi Emperor", "title": "", "years": [1487, 1505], "did": null, "src": ["s7"]},
+    {"name": "Zhengde Emperor", "title": "", "years": [1505, 1521], "did": null, "src": ["s7"]},
+    {"name": "Jiajing Emperor of Ming", "title": "", "years": [1521, 1567], "did": null, "src": ["s7"]},
+    {"name": "Longqing Emperor", "title": "", "years": [1567, 1572], "did": null, "src": ["s7"]},
+    {"name": "Wanli", "title": "Emperor", "years": [1572, 1620], "did": null, "src": ["s7"]},
+    {"name": "Tianqi Emperor", "title": "", "years": [1620, 1627], "did": null, "src": ["s7"]},
+    {"name": "Chongzhen Emperor", "title": "", "years": [1627, 1644], "did": null, "src": ["s7"]}
+   ],
+   "people": {
+    "count": [{"min": 600000, "max": 960000, "year": 1448}, {"min": 672000, "max": 672000, "year": 1500}, {"min": 706000, "max": 706000, "year": 1600}],
+    "language": null,
+    "religion": null,
+    "food": "Grain from the imperial granaries, and roast duck since the 15th century",
+    "clothes": "the wrapped jacket with skirt or trousers and the long robe; officials wear a cap and robe of their rank, and yellow is kept for the emperor",
+    "work": "Service at court and in the army, and coal from the Western Hills for heating",
+    "money": null,
+    "src": ["s1", "s15"],
+    "wider": ["clothes"]
+   },
+   "city": {"look": "Capital of the Ming dynasty", "has": null, "area_km2": null},
+   "standing": [
+    "hall-of-supreme-harmony",
+    "palace-of-heavenly-purity",
+    "meridian-gate",
+    "gate-of-heavenly-peace-tiananmen",
+    "qianmen-zhengyang-gate",
+    "jingshan-hill",
+    "drum-tower",
+    "white-dagoba-of-miaoying-temple",
+    "guanghan-hall-on-the-island",
+    "hall-of-prayer-for-good-harvests",
+    "tianning-temple-pagoda",
+    "niujie-mosque"
+   ],
+   "known_people": [
+    {"name": "Kuai Xiang", "title": "architect", "years": [1377, 1451], "did": "works on the Forbidden City", "src": ["s10"]},
+    {"name": "Matteo Ricci", "title": "Jesuit scholar", "years": [1552, 1610], "did": "draws a world map in Chinese", "src": ["s12"]}
+   ],
+   "events": [
+    {"year": 1425, "what": "Beijing became the largest city in the world, by one estimate", "src": ["s1"], "about": true},
+    {"year": 1449, "what": "The Oirat Mongols reached the city after capturing the emperor, and Yu Qian drove them back", "src": ["s1"]},
+    {"year": 1461, "what": "The rebellion of Cao Qin was put down", "src": ["s1"]},
+    {"year": 1530, "what": "The Circular Mound Altar and the temples of the Sun, Earth and Moon built", "src": ["s1"]},
+    {"year": 1550, "what": "Altan Khan raided the city's northern suburbs", "src": ["s1"]},
+    {"year": 1553, "what": "The Outer City wall built, with seven gates", "src": ["s1"]},
+    {"year": 1605, "what": "Matteo Ricci founded the South Church", "src": ["s1"]},
+    {"year": 1629, "what": "Yuan Chonghuan repelled a Manchu raid at the gates", "src": ["s1"]},
+    {"year": 1643, "what": "An epidemic killed about 200,000 people", "src": ["s1"]}
+   ],
+   "src": null
+  },
+  {
+   "years": [1644, 1900],
+   "title": "Capital of the Qing dynasty",
+   "state": "Qing dynasty",
+   "leaders": [
+    {"name": "Chongzhen Emperor", "title": "", "years": [1627, 1644], "did": null, "src": ["s7"]},
+    {"name": "Li Zicheng", "title": "Emperor", "years": [1644, 1645], "did": null, "src": ["s7"]},
+    {"name": "Shunzhi Emperor", "title": "", "years": [1645, 1661], "did": null, "src": ["s7"]},
+    {"name": "Kangxi Emperor", "title": "", "years": [1661, 1722], "did": null, "src": ["s7"]},
+    {"name": "Yongzheng Emperor", "title": "", "years": [1722, 1735], "did": null, "src": ["s7"]},
+    {"name": "Qianlong Emperor", "title": "", "years": [1735, 1796], "did": null, "src": ["s7"]},
+    {"name": "Jiaqing Emperor", "title": "", "years": [1796, 1820], "did": null, "src": ["s7"]},
+    {"name": "Daoguang Emperor", "title": "", "years": [1820, 1850], "did": null, "src": ["s7"]},
+    {"name": "Xianfeng Emperor", "title": "", "years": [1850, 1861], "did": null, "src": ["s7"]},
+    {"name": "Tongzhi Emperor", "title": "", "years": [1861, 1875], "did": null, "src": ["s7"]},
+    {"name": "Guangxu Emperor", "title": "", "years": [1875, 1900], "did": null, "src": ["s7"]}
+   ],
+   "people": {
+    "count": [{"min": 144000, "max": 144000, "year": 1644}, {"min": 470000, "max": 539000, "year": 1647}, {"min": 650000, "max": 650000, "year": 1700}],
+    "language": null,
+    "religion": null,
+    "food": "Tax grain arriving by canal, and roast duck",
+    "clothes": "men wear a long robe after the Manchu way with a riding jacket over it, and by order the Manchu hairstyle; Manchu women a loose straight robe",
+    "work": "Temple markets such as the Huguo Temple fair, and shops such as the Tongrentang pharmacy",
+    "money": null,
+    "src": ["s1", "s16"],
+    "wider": ["clothes"]
+   },
+   "city": {"look": "Capital of the Qing dynasty", "has": null, "area_km2": null},
+   "standing": [
+    "hall-of-supreme-harmony",
+    "palace-of-heavenly-purity",
+    "meridian-gate",
+    "gate-of-heavenly-peace-tiananmen",
+    "qianmen-zhengyang-gate",
+    "jingshan-hill",
+    "drum-tower",
+    "bell-tower",
+    "white-dagoba-of-miaoying-temple",
+    "white-dagoba-in-beihai",
+    "hall-of-prayer-for-good-harvests",
+    "tianning-temple-pagoda",
+    "niujie-mosque"
+   ],
+   "known_people": [{"name": "Cao Xueqin", "title": "novelist", "years": [1710, 1765], "did": "writes Dream of the Red Chamber", "src": ["s11"]}],
+   "events": [
+    {"year": 1644, "what": "Li Zicheng entered the city, then the Manchus entered it on May 3", "src": ["s1"]},
+    {"year": 1669, "what": "Tongrentang pharmacy founded", "src": ["s1"]},
+    {"year": 1697, "what": "The Hall of Supreme Harmony that stands today completed", "src": ["s5"]},
+    {"year": 1740, "what": "The Circular Mound Altar at the Temple of Heaven rebuilt", "src": ["s4"]},
+    {"year": 1750, "what": "The Summer Palace, Yiheyuan, built", "src": ["s1"]},
+    {"year": 1790, "what": "Opera troupes from Anhui performed for the Qianlong Emperor", "src": ["s1"]},
+    {"year": 1813, "what": "The Eight Trigrams sect attacked the Forbidden City and was driven back", "src": ["s1"]},
+    {"year": 1860, "what": "British and French troops entered the city and looted the summer palaces", "src": ["s1"]},
+    {"year": 1864, "what": "The Quanjude roast duck restaurant opened", "src": ["s1"]},
+    {"year": 1889, "what": "Lightning burned down the prayer hall at the Temple of Heaven", "src": ["s4"]},
+    {"year": 1897, "what": "The Tianjin railway reached Lugouqiao, near the city", "src": ["s1"]},
+    {"year": 1900, "what": "The Legation Quarter was besieged, then troops of eight nations entered and looted the city", "src": ["s1"]}
+   ],
+   "src": null
+  }
+ ],
+ "places": [
+  {
+   "id": "hall-of-supreme-harmony",
+   "name": "Hall of Supreme Harmony",
+   "kind": "hall",
+   "years": [1406, 1900],
+   "where": {"text": null, "near": "center", "metres": 75, "bearing": 0, "from": "our 3D scene, distances may be shortened"},
+   "size": {"width": null, "depth": null, "height": 30, "text": "rises about 30 m above the square", "model_plan": [224, 306], "src": ["s5"]},
+   "made_of": ["marble", "wood"],
+   "look": "The largest surviving wooden hall in China, on a three-tier marble terrace. Coronations and the great festivals were celebrated here",
+   "changes": [
+    {"year": 1406, "what": "The three great halls are being built under the Yongle Emperor, with timber brought from the south and white marble"},
+    {"year": 1421, "what": "The three halls burned down months after they opened, and the terrace stood without halls for about twenty years"},
+    {"year": 1557, "what": "The halls have burned again, and timber is being prepared to rebuild them"},
+    {"year": 1597, "what": "A third great fire. The halls were rebuilt in 1627"},
+    {"year": 1679, "what": "The main hall burned down, then the hall that survives today was built between 1695 and 1697"}
+   ],
+   "sure": {
+    "level": "documented",
+    "why": "The terrace and halls come from sources, as does the building of the present hall between 1695 and 1697. The dates of the earlier fires are from general knowledge and were not checked against a source. The courtyard is shortened to half"
+   },
+   "src": ["s5"]
+  },
+  {
+   "id": "palace-of-heavenly-purity",
+   "name": "Palace of Heavenly Purity",
+   "kind": "palace",
+   "years": [1406, 1900],
+   "where": {"text": null, "near": "center", "metres": 295, "bearing": 0, "from": "our 3D scene, distances may be shortened"},
+   "size": {"width": null, "depth": null, "height": null, "model_plan": [350, 136]},
+   "made_of": null,
+   "look": "The heart of the inner palace: the emperor's palace, then the square Hall of Union, then the Palace of Earthly Tranquility. On either side are six palaces to the east and six to the west",
+   "sure": {"level": "partly", "why": "The layout comes from sources; the side courtyards are simplified and closer together"},
+   "src": null
+  },
+  {
+   "id": "meridian-gate",
+   "name": "Meridian Gate",
+   "kind": "gate",
+   "years": [1406, 1900],
+   "where": {"text": null, "near": "center", "metres": 105, "bearing": 180, "from": "our 3D scene, distances may be shortened"},
+   "size": {"width": null, "depth": null, "height": null, "model_plan": [366, 24]},
+   "made_of": null,
+   "look": "The southern entrance to the Forbidden City: two wings reaching forward and five pavilions on top of the wall. It was completed in 1420",
+   "changes": [{"year": 1406, "what": "The wall and gates of the Forbidden City are being built between 1406 and 1420"}],
+   "sure": {"level": "documented", "why": "The wall and gate come from sources; the two wings are shorter than in reality"},
+   "src": null
+  },
+  {
+   "id": "gate-of-heavenly-peace-tiananmen",
+   "name": "Gate of Heavenly Peace (Tiananmen)",
+   "kind": "gate",
+   "years": [1417, 1900],
+   "where": {"text": null, "near": "center", "metres": 255, "bearing": 180, "from": "our 3D scene, distances may be shortened"},
+   "size": {"width": 66, "depth": 37, "height": 32, "text": "66 by 37 m, 32 m high", "model_plan": [122, 74], "src": ["s17"]},
+   "made_of": ["marble"],
+   "look": "The gate of the Imperial City, with five marble bridges, two lions and two carved columns in front. It was named Tiananmen early in the Qing period",
+   "changes": [
+    {"year": 1420, "what": "The first name of the gate that became Tiananmen. It was smaller at first"},
+    {"year": 1465, "what": "The old name of the gate before it was called Tiananmen"}
+   ],
+   "sure": {
+    "level": "documented",
+    "why": "The general form comes from the surviving building. The dates of the fire and rebuilding are from general knowledge and were not checked"
+   },
+   "src": null
+  },
+  {
+   "id": "qianmen-zhengyang-gate",
+   "name": "Qianmen (Zhengyang Gate)",
+   "kind": "gate",
+   "years": [1419, 1900],
+   "where": {"text": null, "near": "center", "metres": 370, "bearing": 180, "from": "our 3D scene, distances may be shortened"},
+   "size": {"width": null, "depth": null, "height": 42, "text": "42 m high", "model_plan": [104, 88], "src": ["s18"]},
+   "made_of": null,
+   "look": "The central southern gate of the Inner City. In front of it is the archery tower with its small windows, and a wall enclosing a courtyard links the two",
+   "sure": {"level": "partly", "why": "The form comes from the surviving building. The date of the archery tower (1439) is from general knowledge, and the courtyard is reduced"},
+   "src": null
+  },
+  {
+   "id": "jingshan-hill",
+   "name": "Jingshan Hill",
+   "kind": "hill",
+   "years": [1420, 1900],
+   "where": {"text": null, "near": "center", "metres": 470, "bearing": 0, "from": "our 3D scene, distances may be shortened"},
+   "size": {"width": null, "depth": null, "height": 45.7, "text": "45.7 m high", "model_plan": [30, 30], "src": ["s19"]},
+   "made_of": ["earth"],
+   "look": "An artificial hill north of the palace, made of earth from the moat. The five pavilions on its top date from the mid-18th century",
+   "changes": [{"year": 1420, "what": "An artificial hill made of earth from the moat, protecting the palace from the north. The five pavilions have not been built yet"}],
+   "sure": {
+    "level": "documented",
+    "why": "The site and general form are known, and it is lower here than in reality. The date of the pavilions (about 1750) is from general knowledge"
+   },
+   "src": null
+  },
+  {
+   "id": "drum-tower",
+   "name": "Drum Tower",
+   "kind": "tower",
+   "years": [1272, 1900],
+   "where": {"text": null, "near": "center", "metres": 620, "bearing": 0, "from": "our 3D scene, distances may be shortened"},
+   "size": {"width": null, "depth": null, "height": 47, "text": "47 m high", "model_plan": [58, 42], "src": ["s20"]},
+   "made_of": null,
+   "look": "The drums announced the hours of the night to the whole city. The standing building goes back in origin to the Yongle period, in 1420",
+   "changes": [{"year": 1272, "what": "The first drum tower in Dadu, built in the days of Kublai Khan to announce the time"}],
+   "sure": {"level": "documented", "why": "The site and form come from the surviving tower. The dates 1272 and 1420 are from general knowledge"},
+   "src": null
+  },
+  {
+   "id": "bell-tower",
+   "name": "Bell Tower",
+   "kind": "tower",
+   "years": [1745, 1900],
+   "where": {"text": null, "near": "center", "metres": 685, "bearing": 0, "from": "our 3D scene, distances may be shortened"},
+   "size": {"width": null, "depth": null, "height": 33, "text": "33 m high", "model_plan": [44, 44], "src": ["s20"]},
+   "made_of": ["brick", "stone", "wood", "bronze"],
+   "look": "A brick and stone tower with a huge bronze bell. It was rebuilt in stone after the wooden tower burned down",
+   "sure": {"level": "documented", "why": "The form comes from the surviving tower. The dates 1745 to 1747 are from general knowledge, and the earlier wooden tower is not shown"},
+   "src": null
+  },
+  {
+   "id": "white-dagoba-of-miaoying-temple",
+   "name": "White Dagoba of Miaoying Temple",
+   "kind": "temple",
+   "years": [1271, 1900],
+   "where": {"text": null, "near": "center", "metres": 670, "bearing": 315, "from": "our 3D scene, distances may be shortened"},
+   "size": {"width": null, "depth": null, "height": null, "model_plan": [54, 92]},
+   "made_of": null,
+   "look": "Ordered by Kublai Khan in 1271 and completed in 1279 by the Nepalese architect Araniko. It is about 51 meters high",
+   "sure": {"level": "documented", "why": "The order to build it comes from a source we read. The height and the architect's name are from general knowledge"},
+   "src": null
+  },
+  {
+   "id": "guanghan-hall-on-the-island",
+   "name": "Guanghan Hall on the island",
+   "kind": "hall",
+   "years": [1179, 1578],
+   "where": {"text": null, "near": "center", "metres": 525, "bearing": 315, "from": "our 3D scene, distances may be shortened"},
+   "size": {"width": null, "depth": null, "height": null, "model_plan": [42, 26]},
+   "made_of": null,
+   "look": "Qionghua Island had a summer palace of the Jin emperors from 1179. Kublai Khan later grew fond of it and built his capital around it",
+   "sure": {"level": "partly", "why": "The palace and island come from sources. The form of the hall and the year it collapsed (1579) are estimates"},
+   "src": null
+  },
+  {
+   "id": "white-dagoba-in-beihai",
+   "name": "White Dagoba in Beihai",
+   "kind": null,
+   "years": [1651, 1900],
+   "where": {"text": null, "near": "center", "metres": 525, "bearing": 315, "from": "our 3D scene, distances may be shortened"},
+   "size": {"width": null, "depth": null, "height": 40, "text": "40 m high", "model_plan": [32, 42], "src": ["s21"]},
+   "made_of": null,
+   "look": "Built by the Shunzhi Emperor in 1651 at the top of the island. It was ruined in two earthquakes and rebuilt",
+   "sure": {"level": "documented", "why": "The form comes from the surviving building. The dates of the two earthquakes (1679 and 1730) are from general knowledge"},
+   "src": null
+  },
+  {
+   "id": "hall-of-prayer-for-good-harvests",
+   "name": "Hall of Prayer for Good Harvests",
+   "kind": "hall",
+   "years": [1420, 1900],
+   "where": {"text": null, "near": "center", "metres": 685, "bearing": 180, "from": "our 3D scene, distances may be shortened"},
+   "size": {"width": null, "depth": null, "height": 38, "diameter": 36, "text": "36 m across, 38 m high", "model_plan": [124, 262], "src": ["s4"]},
+   "made_of": ["marble"],
+   "look": "A round hall 36 meters across and 38 meters high, on three tiers of marble. It is the heart of the Temple of Heaven",
+   "changes": [
+    {"year": 1420, "what": "The first hall in the Temple of Heaven was rectangular, built in 1420 along with the palace"},
+    {"year": 1545, "what": "A round hall with three roofs: blue at the top, then yellow, then green. They were all made blue in 1751"},
+    {"year": 1889, "what": "Lightning burned the hall down in 1889"},
+    {"year": 1890, "what": "The hall is being rebuilt in its old form after the fire of 1889"}
+   ],
+   "sure": {
+    "level": "documented",
+    "why": "The dimensions and the 1889 fire come from sources. The roof colors before 1751 and the end date of the rebuilding (1896) are from general knowledge"
+   },
+   "src": null
+  },
+  {
+   "id": "tianning-temple-pagoda",
+   "name": "Tianning Temple Pagoda",
+   "kind": "stupa",
+   "years": [1100, 1900],
+   "where": {"text": null, "near": "center", "metres": 910, "bearing": 225, "from": "our 3D scene, distances may be shortened"},
+   "size": {"width": null, "depth": null, "height": 57.8, "storeys": 13, "text": "57.8 m high, thirteen storeys", "model_plan": [34, 34], "src": ["s22"]},
+   "made_of": ["brick"],
+   "look": "A brick tower from the last days of the Liao, with eight sides and thirteen close-set eaves. It was completed around 1120",
+   "sure": {"level": "partly", "why": "The dates come from sources; the carvings are simplified"},
+   "src": null
+  },
+  {
+   "id": "niujie-mosque",
+   "name": "Niujie Mosque",
+   "kind": "mosque",
+   "years": [996, 1900],
+   "where": {"text": null, "near": "center", "metres": 800, "bearing": 225, "from": "our 3D scene, distances may be shortened"},
+   "size": {"width": null, "depth": null, "height": null, "model_plan": [104, 52]},
+   "made_of": ["wood"],
+   "look": "The oldest mosque in Beijing, founded in 996. It is built of wood with Chinese roofs, and has a hexagonal tower for sighting the new moon",
+   "changes": [{"year": 996, "what": "The mosque was founded in 996 in the days of the Liao dynasty. Its first form is unknown, and a simple hall is shown here"}],
+   "sure": {"level": "partly", "why": "The founding date comes from sources. The layout is simplified"},
+   "src": null
+  },
+  {
+   "id": "minzhong-pavilion",
+   "name": "Minzhong Pavilion",
+   "kind": "temple",
+   "years": [938, 1420],
+   "where": {"text": null, "near": "center", "metres": 645, "bearing": 225, "from": "our 3D scene, distances may be shortened"},
+   "size": {"width": null, "depth": null, "height": null, "model_plan": [60, 92]},
+   "made_of": null,
+   "look": "The tallest pavilion of the old city, in a Buddhist temple from Tang times now called Fayuan Temple",
+   "sure": {"level": "partly", "why": "The temple is from general knowledge; its position in the scene and its form are estimates"},
+   "src": null
+  },
+  {
+   "id": "jin-palace-in-zhongdu",
+   "name": "Jin palace in Zhongdu",
+   "kind": "palace",
+   "years": [1151, 1266],
+   "where": {"text": null, "near": "center", "metres": 970, "bearing": 225, "from": "our 3D scene, distances may be shortened"},
+   "size": {"width": null, "depth": null, "height": null, "model_plan": [104, 118]},
+   "made_of": null,
+   "look": "Emperor Wanyan Liang moved the Jin capital here in 1153. The Mongols destroyed the palace in 1215",
+   "changes": [{"year": 1215, "what": "Remains of the Jin palace after the Mongols entered the city in 1215"}],
+   "sure": {"level": "partly", "why": "The dates come from sources; the form and exact place are estimates"},
+   "src": null
+  },
+  {
+   "id": "hall-of-great-brightness-daming",
+   "name": "Hall of Great Brightness (Daming)",
+   "kind": "hall",
+   "years": [1271, 1405],
+   "where": {"text": null, "near": "center", "metres": 245, "bearing": 0, "from": "our 3D scene, distances may be shortened"},
+   "size": {"width": null, "depth": null, "height": null, "model_plan": [312, 500]},
+   "made_of": ["marble"],
+   "look": "The throne hall of Kublai Khan's palace, on a three-tier marble terrace. The main palace was completed in 1274",
+   "changes": [{"year": 1368, "what": "The Ming army demolished the Yuan palaces after 1368, and the Forbidden City was later built on the same axis"}],
+   "sure": {"level": "partly", "why": "The existence and date of the palace come from sources. The sizes, colors and layout are estimates"},
+   "src": null
+  }
+ ],
+ "open": [
+  "Estimated so far: Distances in the city are shortened to about a fifth, more so south of Qianmen, and to about half inside the Forbidden City. The buildings are close to their real sizes",
+  "Estimated so far: The houses and small alleys are imagined in the known style",
+  "Estimated so far: Palaces of the Liao, Jin and Yuan: nothing of them still stands, so the form and colors are estimates",
+  "Estimated so far: Not every building is shown: for example, the Imperial Ancestral Temple, Duanmen Gate, the Summer Palace and the archery towers at the other gates",
+  "Estimated so far: Many dates of fires and rebuilding are from general knowledge and could not be checked against an open source",
+  "Tie each building to the one source that proves it, and give its real place on the ground instead of its place in our scene"
+ ],
+ "sources": {
+  "s1": {"title": "History of Beijing (Wikipedia)", "url": "https://en.wikipedia.org/wiki/History_of_Beijing"},
+  "s2": {"title": "Khanbaliq (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Khanbaliq"},
+  "s3": {"title": "Forbidden City (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Forbidden_City"},
+  "s4": {"title": "Temple of Heaven (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Temple_of_Heaven"},
+  "s5": {"title": "Hall of Supreme Harmony (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Hall_of_Supreme_Harmony"},
+  "s6": {"title": "Chandler's estimates of city populations, from a local copy of the Largest cities project data", "url": "https://maps.tristanhotham.com/largest-cities/"},
+  "s7": {"title": "Wikidata: Emperor of China", "url": "https://www.wikidata.org/wiki/Q268218"},
+  "s8": {"title": "Wikidata: Khagan of the Mongol Empire", "url": "https://www.wikidata.org/wiki/Q60484572"},
+  "s9": {"title": "Guo Shoujing (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Guo_Shoujing"},
+  "s10": {"title": "Kuai Xiang (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Kuai_Xiang"},
+  "s11": {"title": "Cao Xueqin (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Cao_Xueqin"},
+  "s12": {"title": "Matteo Ricci (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Matteo_Ricci"},
+  "s13": {"title": "Fashion in the Yuan dynasty (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Fashion_in_the_Yuan_dynasty"},
+  "s14": {"title": "History of Chinese cuisine (Wikipedia)", "url": "https://en.wikipedia.org/wiki/History_of_Chinese_cuisine"},
+  "s15": {"title": "Hanfu (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Hanfu"},
+  "s16": {"title": "Changshan (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Changshan"},
+  "s17": {"title": "Tiananmen (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Tiananmen"},
+  "s18": {"title": "Zhengyangmen (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Zhengyangmen"},
+  "s19": {"title": "Jingshan Park (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Jingshan_Park"},
+  "s20": {"title": "Drum Tower and Bell Tower of Beijing (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Drum_Tower_and_Bell_Tower_of_Beijing"},
+  "s21": {"title": "Beihai Park (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Beihai_Park"},
+  "s22": {"title": "Tianning Temple (Beijing) (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Tianning_Temple_(Beijing)"}
+ }
+}

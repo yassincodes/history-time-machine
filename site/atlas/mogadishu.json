@@ -1,0 +1,287 @@
+{
+ "id": "mogadishu",
+ "name": "Mogadishu",
+ "at": [2.0392, 45.3419],
+ "years": [1, 1900],
+ "about": "An old Indian Ocean port on the Somali coast, long a centre of trade, weaving and Muslim learning.",
+ "eras": [
+  {
+   "years": [1, 799],
+   "title": "An ancient port on the Somali coast",
+   "state": "Somali coastal city-states",
+   "leaders": null,
+   "known_people": null,
+   "people": {
+    "count": null,
+    "language": null,
+    "religion": null,
+    "food": null,
+    "clothes": null,
+    "work": "Sea trade with Arabia, Egypt, Greece, Persia and Rome.",
+    "money": null,
+    "src": ["s2"],
+    "wider": ["work"]
+   },
+   "city": {"look": "A trading harbour, identified by some with the Sarapion of an ancient Greek sailing guide.", "has": ["harbour"], "area_km2": null},
+   "standing": [],
+   "events": [
+    {
+     "year": 50,
+     "what": "The Periplus of the Erythraean Sea, a 1st century Greek guide, lists trading ports on this coast; Sarapion is identified with the later city.",
+     "src": ["s2"]
+    }
+   ],
+   "src": ["s2"]
+  },
+  {
+   "years": [800, 1199],
+   "title": "The Sultanate of Mogadishu grows",
+   "state": "Sultanate of Mogadishu",
+   "leaders": null,
+   "known_people": [{"name": "Ibn al-Mujawir", "title": "Writer", "years": null, "did": "Recorded that the Banu Majid fled Yemen in 1159 and settled in the city.", "src": ["s2"]}],
+   "people": {
+    "count": null,
+    "language": null,
+    "religion": "Islam spread; some kept older beliefs.",
+    "food": null,
+    "clothes": null,
+    "work": "Indian Ocean trade, above all in gold.",
+    "money": null,
+    "src": ["s1", "s2"]
+   },
+   "city": {"look": "A port capital trading across the Indian Ocean.", "has": ["harbour", "mosques"], "area_km2": null},
+   "standing": [],
+   "events": [
+    {"year": 900, "what": "By about now the city is capital of the Sultanate of Mogadishu, which ran from the 9th to the 13th century.", "src": ["s1"]},
+    {"year": 1159, "what": "Banu Majid refugees from Yemen settle in the city.", "src": ["s2"]}
+   ],
+   "src": ["s1", "s2"]
+  },
+  {
+   "years": [1200, 1499],
+   "title": "Golden age of a great merchant city",
+   "state": "Sultanate of Mogadishu, then within the Ajuran Sultanate",
+   "leaders": [
+    {"name": "Fakhr ad-Din", "title": "Sultan", "years": null, "did": "Built a mosque in the city, dated 1269.", "src": ["s3"]},
+    {"name": "Abu Bakr ibn Shaikh Umar", "title": "Sultan", "years": null, "did": "Ruled the city when Ibn Battuta visited in 1331.", "src": ["s2"]}
+   ],
+   "known_people": [
+    {"name": "Yaqut al-Hamawi", "title": "Geographer", "years": null, "did": "Called it the most prominent town on the coast in 1220.", "src": ["s1"]},
+    {
+     "name": "Ibn Sa'id al-Maghribi",
+     "title": "Traveller and geographer",
+     "years": [1213, 1286],
+     "did": "Called it an exceedingly large city with many rich merchants, famous for fine cloth.",
+     "src": ["s2"]
+    },
+    {"name": "Fakhr ad-Din", "title": "Sultan", "years": null, "did": "Built the mosque that bears his name, dated 1269 by an inscription.", "src": ["s3"]},
+    {"name": "Khusra ibn Mubarak al-Shirazi", "title": "Founder of a mosque", "years": null, "did": "Founded the Arba'a Rukun Mosque about 1268 to 1269.", "src": ["s4"]},
+    {"name": "Ibn Battuta", "title": "Traveller from Tangier", "years": null, "did": "Visited in 1331 and found the city at the height of its wealth.", "src": ["s2"]},
+    {"name": "Abu Bakr ibn Shaikh Umar", "title": "Sultan", "years": null, "did": "Ruled when Ibn Battuta came; he spoke Somali and also Arabic.", "src": ["s2"]},
+    {
+     "name": "Vasco da Gama",
+     "title": "Portuguese navigator",
+     "years": null,
+     "did": "Passed by and saw houses four or five storeys high, palaces and many mosques.",
+     "src": ["s2"]
+    }
+   ],
+   "people": {
+    "count": null,
+    "language": "Somali; Arabic was also spoken and written.",
+    "religion": "Islam; the city was a leading Islamic centre.",
+    "food": null,
+    "clothes": "Rich white silk wrapped around the body and turbans; coast people wore sarongs.",
+    "work": "Weaving of fine cloth for Egypt and Syria, trade in gold and grain.",
+    "money": "The sultanate minted its own coins.",
+    "src": ["s1", "s2"]
+   },
+   "city": {
+    "look": "A very large port with stone houses of several storeys, palaces at the centre, many mosques with round minarets and stone walls.",
+    "has": ["walls", "mosques", "palaces", "harbour", "market"],
+    "area_km2": null
+   },
+   "standing": ["fakhr-al-din-mosque", "arbaa-rukun-mosque", "stone-walls"],
+   "events": [
+    {"year": 1220, "what": "Yaqut al-Hamawi describes it as the most prominent town on the coast.", "src": ["s1"]},
+    {"year": 1269, "what": "Sultan Fakhr ad-Din's mosque is dated by its inscription.", "src": ["s3"]},
+    {"year": 1331, "what": "Ibn Battuta visits.", "src": ["s2"]}
+   ],
+   "src": ["s1", "s2", "s3"]
+  },
+  {
+   "years": [1500, 1699],
+   "title": "A full Ajuran city",
+   "state": "Ajuran Sultanate",
+   "leaders": null,
+   "known_people": [
+    {
+     "name": "Duarte Barbosa",
+     "title": "Portuguese traveller",
+     "years": null,
+     "did": "Wrote around 1517 to 1518 of the meat, wheat, barley, horses and fruit in the markets.",
+     "src": ["s2"]
+    },
+    {
+     "name": "Leo Africanus",
+     "title": "Writer from Andalusia",
+     "years": null,
+     "did": "Knew the city as Magadazo and wrote that its people shared the origins of those of Zeila.",
+     "src": ["s1"]
+    }
+   ],
+   "people": {
+    "count": null,
+    "language": "Somali; Arabic as a shared trade language.",
+    "religion": "Islam.",
+    "food": "Meat, wheat, barley and fruit were plentiful in the coast markets.",
+    "clothes": null,
+    "work": "Weaving and Indian Ocean trade; cloth and spices came from Cambay for gold, wax and ivory.",
+    "money": null,
+    "src": ["s1", "s2"]
+   },
+   "city": {"look": "A rich port of stone buildings with busy markets and a weaving industry.", "has": ["walls", "mosques", "market", "harbour"], "area_km2": null},
+   "standing": ["fakhr-al-din-mosque", "arbaa-rukun-mosque", "stone-walls"],
+   "events": [
+    {"year": 1500, "what": "By the 1500s the city is no longer a vassal but fully part of the Ajuran state, under the Muzaffar family.", "src": ["s2"]},
+    {"year": 1517, "what": "Duarte Barbosa describes the trade, about 1517 to 1518.", "src": ["s2"]}
+   ],
+   "src": ["s2"]
+  },
+  {
+   "years": [1700, 1839],
+   "title": "Under the Hiraab Imamate",
+   "state": "Hiraab Imamate",
+   "leaders": null,
+   "known_people": null,
+   "people": {
+    "count": null,
+    "language": null,
+    "religion": "Islam.",
+    "food": "Rice and other foodstuffs were imported.",
+    "clothes": "Cloth and clothes were imported.",
+    "work": "Trade in livestock, hides, aromatic woods and raisins.",
+    "money": null,
+    "src": ["s2"],
+    "wider": ["work", "food", "clothes"]
+   },
+   "city": {"look": "A port that had passed from the Ajuran to the Imamate.", "has": ["mosques", "harbour"], "area_km2": null},
+   "standing": ["fakhr-al-din-mosque", "arbaa-rukun-mosque"],
+   "events": [{"year": 1700, "what": "By the 17th century the Ajuran state has collapsed and the Hiraab Imamate holds the area.", "src": ["s2"]}],
+   "src": ["s1", "s2"]
+  },
+  {
+   "years": [1840, 1887],
+   "title": "Geledi power, Zanzibar customs officers",
+   "state": "Sultanate of Geledi sphere, with Omani and Zanzibari representatives",
+   "leaders": null,
+   "known_people": [
+    {
+     "name": "Yusuf Mahamud",
+     "title": "Sultan of Geledi",
+     "years": null,
+     "did": "Was the stronger power on the coast; Said bin Sultan paid him to keep Omani representatives in the city.",
+     "src": ["s2"]
+    },
+    {"name": "Said bin Sultan", "title": "Sultan of Oman", "years": null, "did": "Paid tribute to the Geledi sultan to keep representatives in the city.", "src": ["s2"]},
+    {"name": "Ahmed Yusuf", "title": "Sultan of Geledi", "years": null, "did": "Trade with the Geledi flourished in his reign.", "src": ["s2"]},
+    {"name": "John Kirk", "title": "British explorer", "years": null, "did": "Visited the region in 1873 and saw dhows loaded with grain in the port.", "src": ["s2"]}
+   ],
+   "people": {
+    "count": null,
+    "language": null,
+    "religion": "Islam.",
+    "food": "Grain from the Geledi farms inland.",
+    "clothes": null,
+    "work": "Shipping of grain and cloth weaving.",
+    "money": null,
+    "src": ["s2"]
+   },
+   "city": {"look": "A port with dhows loading grain and a new fort, the Garesa.", "has": ["fort", "mosques", "harbour"], "area_km2": null},
+   "standing": ["fakhr-al-din-mosque", "arbaa-rukun-mosque", "garesa-fort"],
+   "events": [{"year": 1870, "what": "The Garesa fort is built.", "src": ["s2"]}, {"year": 1873, "what": "John Kirk sees large dhows full of grain in the harbour.", "src": ["s2"]}],
+   "src": ["s2"]
+  },
+  {
+   "years": [1888, 1900],
+   "title": "Italian treaties and company rule",
+   "state": "Zanzibar and Italy, with Somali clans",
+   "leaders": null,
+   "known_people": [
+    {
+     "name": "Filonardi",
+     "title": "Head of the Italian Commercial Company of Benadir",
+     "years": null,
+     "did": "Signed a treaty of peace and protection with a Somali chief in 1894.",
+     "src": ["s1"]
+    }
+   ],
+   "people": {"count": null, "language": null, "religion": "Islam.", "food": null, "clothes": null, "work": "Port trade.", "money": null, "src": ["s1"]},
+   "city": {"look": "An old stone port with its mosques and fort, where an Italian company was taking hold.", "has": ["fort", "mosques", "harbour"], "area_km2": null},
+   "standing": ["fakhr-al-din-mosque", "arbaa-rukun-mosque", "garesa-fort"],
+   "events": [{"year": 1894, "what": "A Somali chief signs a treaty with Filonardi of the Commercial Company of Benadir.", "src": ["s1"]}],
+   "src": ["s1"]
+  }
+ ],
+ "places": [
+  {
+   "id": "fakhr-al-din-mosque",
+   "name": "Fakhr al-Din Mosque",
+   "kind": "mosque",
+   "years": [1269, 1900],
+   "where": {"text": "Hamar Weyne district", "near": "center", "metres": 920, "bearing": 227},
+   "size": {"width": null, "depth": null, "height": null, "text": null},
+   "made_of": ["marble"],
+   "look": "A compact mosque with a marble mihrab and two cone-shaped domes, one round and one six-sided.",
+   "changes": [],
+   "sure": {"level": "documented", "why": "dated by an inscription"},
+   "src": ["s3"]
+  },
+  {
+   "id": "arbaa-rukun-mosque",
+   "name": "Arba'a Rukun Mosque",
+   "kind": "mosque",
+   "years": [1268, 1900],
+   "where": {"text": "Shangani district", "near": "center", "metres": 472, "bearing": 172},
+   "size": {"width": null, "depth": null, "height": null, "text": null},
+   "made_of": null,
+   "look": "One of the oldest mosques of the city.",
+   "changes": [],
+   "sure": {"level": "estimated", "why": "the first year is an estimate: about AH 667"},
+   "src": ["s4"]
+  },
+  {
+   "id": "stone-walls",
+   "name": "Walled stone fortifications",
+   "kind": "wall",
+   "years": [1331, 1600],
+   "where": {"text": "Around the city", "near": null, "metres": null, "bearing": null},
+   "size": {"width": null, "depth": null, "height": null, "text": null},
+   "made_of": ["stone"],
+   "look": "Walls of stone around the city.",
+   "changes": [],
+   "sure": {"level": "estimated", "why": "the page mentions walls without dates; the years are an estimate"},
+   "src": ["s2"]
+  },
+  {
+   "id": "garesa-fort",
+   "name": "Fort of Garessa",
+   "kind": "fort",
+   "years": [1870, 1900],
+   "where": {"text": "On the waterfront", "near": null, "metres": null, "bearing": null},
+   "size": {"width": null, "depth": null, "height": null, "text": null},
+   "made_of": null,
+   "look": "A two-storey building put up for the representatives of the Sultan of Zanzibar.",
+   "changes": [],
+   "sure": {"level": "documented", "why": "built about 1870"},
+   "src": ["s2"]
+  }
+ ],
+ "open": ["What was the size of the old city, its walls and its mosques?", "When were the stone walls built and lost?", "Who governed the city in the Hiraab period?"],
+ "sources": {
+  "s1": {"title": "Mogadishu (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Mogadishu"},
+  "s2": {"title": "History of Mogadishu (Wikipedia)", "url": "https://en.wikipedia.org/wiki/History_of_Mogadishu"},
+  "s3": {"title": "Fakhr al-Din Mosque (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Fakhr_al-Din_Mosque"},
+  "s4": {"title": "Arba'a Rukun Mosque (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Arba%27a_Rukun_Mosque"}
+ }
+}

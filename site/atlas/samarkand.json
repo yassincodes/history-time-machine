@@ -1,0 +1,305 @@
+{
+ "id": "samarkand",
+ "name": "Samarkand",
+ "at": [39.65, 66.96],
+ "years": [-650, 1900],
+ "about": "A Silk Road city that has moved only once: from the mound of Afrasiyab to the plain south of it, after the Mongol attack. Timur and his grandson Ulugh Beg gave it its blue domes.",
+ "eras": [
+  {
+   "years": [-650, -1],
+   "title": "Sogdian city on the mound",
+   "state": "Sogdian rulers, Persian and later Greek kings",
+   "leaders": null,
+   "people": {
+    "count": null,
+    "language": null,
+    "religion": "mostly Zoroastrian, with Buddhists, Manichaeans, Jews, Hindus and Christians",
+    "food": null,
+    "clothes": null,
+    "work": "silk trade",
+    "money": null,
+    "src": ["s1"]
+   },
+   "city": {"look": "A town on a hill cut by gullies, with high walls of clay. The city site covers about 220 hectares", "has": ["walls"], "area_km2": 2.2},
+   "standing": [],
+   "known_people": null,
+   "src": ["s1", "s2", "s9"]
+  },
+  {
+   "years": [1, 711],
+   "title": "City of Sogdian merchants",
+   "state": "Sogdian princes, for a time under the Turks",
+   "leaders": null,
+   "people": {
+    "count": null,
+    "language": null,
+    "religion": "mostly Zoroastrian, with Buddhists, Manichaeans, Jews, Hindus and Christians",
+    "food": null,
+    "clothes": null,
+    "work": "silk trade",
+    "money": null,
+    "src": ["s1"]
+   },
+   "city": {
+    "look": "Four rows of walls and four gates. Houses of raw brick on wooden frames. The ruler's palace has painted walls in the 7th century",
+    "has": ["walls", "gates", "palaces"],
+    "area_km2": null
+   },
+   "standing": [],
+   "known_people": null,
+   "src": ["s1", "s2", "s9"]
+  },
+  {
+   "years": [712, 1219],
+   "title": "Islamic city on the same mound",
+   "state": "Arab governors, Samanids, Karakhanids, Khwarazm at the end",
+   "leaders": [{"name": "Ibrahim Tamgach Khan", "title": "khan", "years": [1040, 1068], "did": "founds the Western Qarakhanid state", "src": ["s1"]}],
+   "people": {
+    "count": null,
+    "language": null,
+    "religion": null,
+    "food": "bread baked in a clay oven, mutton and mutton fat, rice with meat, carrots and onions, horse meat, and grapes",
+    "clothes": "turbans, kaftans and sleeved coats",
+    "work": null,
+    "money": null,
+    "src": ["s13", "s14"],
+    "wider": ["clothes", "food"]
+   },
+   "city": {
+    "look": "A great mosque, a citadel with a palace, houses lined with carved gypsum. It is a capital in the 9th century and again from 1040 to 1212",
+    "has": ["palaces", "mosques"],
+    "area_km2": null
+   },
+   "standing": ["shah-i-zinda-tombs", "great-mosque-of-afrasiyab"],
+   "known_people": null,
+   "src": ["s1", "s2"]
+  },
+  {
+   "years": [1220, 1369],
+   "title": "After the Mongols",
+   "state": "Mongol khans",
+   "leaders": null,
+   "people": {
+    "count": null,
+    "language": null,
+    "religion": null,
+    "food": "bread baked in a clay oven, mutton and mutton fat, rice with meat, carrots and onions, horse meat, and grapes",
+    "clothes": "turbans and robes; the ruler gives loyal men a robe of honor with embroidered bands that carry his name",
+    "work": null,
+    "money": null,
+    "src": ["s14", "s15"],
+    "wider": ["food", "clothes"]
+   },
+   "city": {"look": "The city on the mound is destroyed. People settle on the plain to the south", "has": ["platforms"], "area_km2": null},
+   "standing": ["shah-i-zinda-tombs", "great-mosque-of-afrasiyab"],
+   "known_people": null,
+   "events": [{"year": 1220, "what": "Genghis Khan destroys the city on the mound", "src": ["s9"]}],
+   "src": ["s1", "s9"]
+  },
+  {
+   "years": [1370, 1499],
+   "title": "Capital of Timur and Ulugh Beg",
+   "state": "Timurid dynasty",
+   "leaders": [
+    {"name": "Timur", "title": "ruler", "years": [1370, 1370], "years_are": "seen in the source, not the whole reign", "did": "makes the city his capital", "src": ["s1"]}
+   ],
+   "people": {
+    "count": [{"min": 150000, "max": 150000, "year": null}],
+    "language": null,
+    "religion": null,
+    "food": "bread baked in a clay oven, mutton and mutton fat, rice with meat, carrots and onions, horse meat, and grapes",
+    "clothes": null,
+    "work": null,
+    "money": null,
+    "note": "about 150,000 under Timur",
+    "src": ["s14"],
+    "wider": ["food"]
+   },
+   "city": {
+    "look": "Building sites everywhere: a giant mosque, royal tombs, the first madrasa of the Registan, a round observatory outside the town, all in brick with blue, white and turquoise tiles",
+    "has": ["mosques"],
+    "area_km2": null
+   },
+   "standing": ["ulugh-beg-madrasa", "bibi-khanym-mosque", "gur-e-amir", "ulugh-beg-observatory", "shah-i-zinda-tombs"],
+   "known_people": [
+    {"name": "Ali Qushji", "title": "astronomer", "years": [1403, 1474], "did": "helps make the star tables of Ulugh Beg", "src": ["s10"]},
+    {"name": "Jamshid al-Kashi", "title": "mathematician", "years": [1380, 1429], "did": "finds pi to sixteen places", "src": ["s11"]}
+   ],
+   "events": [
+    {"year": 1404, "what": "The Castilian envoy Clavijo visits and describes building work that never stops", "src": ["s1"]},
+    {"year": 1449, "what": "The observatory is destroyed", "src": ["s5"]}
+   ],
+   "src": ["s1", "s3", "s4", "s5", "s8"]
+  },
+  {
+   "years": [1500, 1867],
+   "title": "City of the khans of Bukhara",
+   "state": "Shaybanids, Ashtarkhanids, emirs of Bukhara",
+   "leaders": [{"name": "Yalangtush Bahadur", "title": "governor", "years": [1612, 1656], "did": "builds two madrasas on the Registan", "src": ["s1"]}],
+   "people": {
+    "count": null,
+    "language": null,
+    "religion": null,
+    "food": "bread baked in a clay oven, mutton and mutton fat, rice with meat, carrots and onions, horse meat, and grapes",
+    "clothes": "men wear a long striped coat, the chapan, a shirt, loose trousers and a sash, with a turban or skullcap",
+    "work": null,
+    "money": null,
+    "src": ["s12", "s14"],
+    "wider": ["clothes", "food"]
+   },
+   "city": {
+    "look": "Two more great madrasas close the Registan in the 17th century. Mud brick houses with courtyards and painted wooden ceilings fill narrow lanes",
+    "has": ["winding streets"],
+    "area_km2": null
+   },
+   "standing": ["ulugh-beg-madrasa", "bibi-khanym-mosque", "gur-e-amir", "shah-i-zinda-tombs", "sher-dor-madrasa", "chorsu"],
+   "known_people": null,
+   "src": ["s1", "s3", "s9"]
+  },
+  {
+   "years": [1868, 1900],
+   "title": "Russian city beside the old one",
+   "state": "Russian Empire",
+   "leaders": null,
+   "people": {
+    "count": null,
+    "language": null,
+    "religion": null,
+    "food": "bread baked in a clay oven, mutton and mutton fat, rice with meat, carrots and onions, horse meat, and grapes",
+    "clothes": "men wear a long striped coat, the chapan, a shirt, loose trousers and a sash, with a turban or skullcap",
+    "work": null,
+    "money": null,
+    "src": ["s12", "s14"],
+    "wider": ["clothes", "food"]
+   },
+   "city": {"look": "A new European-style quarter grows to the west of the old town. An earthquake in 1897 damages the old monuments", "has": null, "area_km2": null},
+   "standing": ["ulugh-beg-madrasa", "bibi-khanym-mosque", "gur-e-amir", "shah-i-zinda-tombs", "sher-dor-madrasa", "chorsu"],
+   "known_people": null,
+   "src": ["s1", "s9"]
+  }
+ ],
+ "places": [
+  {
+   "id": "ulugh-beg-madrasa",
+   "name": "Ulugh Beg Madrasa",
+   "kind": "madrasa",
+   "years": [1420, 1900],
+   "where": {"text": "west side of the Registan square", "near": null, "metres": null, "bearing": null},
+   "size": {"width": 56, "depth": 81, "height": null, "courtyard.width": 30, "courtyard.depth": 40, "text": "56 by 81 m, courtyard 30 by 40 m, four minarets of 33 m"},
+   "made_of": ["brick", "tiles"],
+   "look": "Rectangle of brick with a great portal, two floors of cells around the court, a domed classroom in each corner, tiles in geometric patterns",
+   "sure": {"level": "documented", "why": "Measured, still standing. Sources end the work in 1420 or 1421"},
+   "src": ["s1", "s3", "s8"]
+  },
+  {
+   "id": "bibi-khanym-mosque",
+   "name": "Bibi-Khanym Mosque",
+   "kind": "mosque",
+   "years": [1404, 1900],
+   "where": {"text": "in the Timurid city, north of the Registan", "near": null, "metres": null, "bearing": null},
+   "size": {"width": 167, "depth": 109, "height": null, "portal.height": 35, "dome.height": 40, "text": "167 by 109 m, portal 35 m high, main dome about 40 m high"},
+   "made_of": ["marble"],
+   "look": "A walled court with side halls 7.2 m high on more than 400 marble columns, three domed halls, a marble Quran stand in the court, blue outer dome over a lower inner one",
+   "changes": [{"year": 1897, "what": "An earthquake brings more of the ruin down"}],
+   "sure": {"level": "documented", "why": "Measured; the finish year is an estimate from Clavijo's visit in 1404"},
+   "src": ["s1", "s4"]
+  },
+  {
+   "id": "gur-e-amir",
+   "name": "Gur-e-Amir, tomb of Timur",
+   "kind": "tomb",
+   "years": [1404, 1900],
+   "where": {"text": "in the old town", "near": null, "metres": null, "bearing": null},
+   "size": {"width": null, "depth": null, "height": null, "dome.diameter": 15, "dome.height": 12.5, "text": "dome 15 m across and 12.5 m high"},
+   "made_of": ["brick", "tiles"],
+   "look": "A ribbed bright blue dome. Walls of plain brick set with blue, light blue and white tiles",
+   "sure": {"level": "documented", "why": "Begun in 1403, still standing"},
+   "src": ["s6"]
+  },
+  {
+   "id": "ulugh-beg-observatory",
+   "name": "Ulugh Beg Observatory",
+   "kind": "observatory",
+   "years": [1428, 1449],
+   "where": {"text": "on a hill 21 m high outside the city", "near": null, "metres": null, "bearing": null},
+   "size": {"width": null, "depth": null, "height": [30, 33], "diameter": 46, "text": "round, 46 m across, 30 to 33 m high; sextant with a radius of 40 m"},
+   "made_of": ["brick", "stone"],
+   "look": "A great brick drum. In its middle a curved stone track, partly sunk in a trench about 2 m wide",
+   "sure": {"level": "partly", "why": "The trench and the foundation are excavated; the walls above are a reconstruction. The end of the work is debated"},
+   "src": ["s5"]
+  },
+  {
+   "id": "shah-i-zinda-tombs",
+   "name": "Shah-i-Zinda tombs",
+   "kind": "tomb",
+   "years": [1100, 1900],
+   "where": {"text": "on the south slope of Afrasiyab", "near": null, "metres": null, "bearing": null},
+   "size": {"width": null, "depth": null, "height": null},
+   "made_of": null,
+   "look": "A narrow stepped lane between small domed tombs with tiled portals",
+   "changes": [{"year": 1435, "what": "Ulugh Beg adds the entrance gate at the south end"}],
+   "sure": {"level": "documented", "why": "Founded in the 11th century, tombs of 1372 and later"},
+   "src": ["s1", "s7"]
+  },
+  {
+   "id": "great-mosque-of-afrasiyab",
+   "name": "Great mosque of Afrasiyab",
+   "kind": "mosque",
+   "years": [900, 1220],
+   "where": {"text": "on the mound, near the citadel", "near": null, "metres": null, "bearing": null},
+   "size": {"width": 78, "depth": 78, "height": null, "text": "78 by 78 m, later 120 by 80 m"},
+   "made_of": ["brick", "clay"],
+   "look": "A courtyard mosque of brick and clay",
+   "changes": [{"year": 1100, "what": "The Karakhanids lengthen it, 11th to 12th century"}],
+   "sure": {"level": "partly", "why": "The plan is excavated, the height is not known and the start year is an estimate"},
+   "src": ["s2"]
+  },
+  {
+   "id": "sher-dor-madrasa",
+   "name": "Sher-Dor Madrasa",
+   "kind": "madrasa",
+   "years": [1636, 1900],
+   "where": {"text": "east side of the Registan, facing the Ulugh Beg Madrasa", "near": "ulugh-beg-madrasa", "metres": null, "bearing": null},
+   "size": {"width": null, "depth": null, "height": null},
+   "made_of": null,
+   "look": "A twin of the older madrasa across the square, with a tall tiled portal",
+   "sure": {"level": "documented", "why": "Built from 1619 to 1636; size has still to be looked up"},
+   "src": ["s1", "s3"]
+  },
+  {
+   "id": "chorsu",
+   "name": "Chorsu",
+   "kind": "market",
+   "years": [1785, 1900],
+   "where": {"text": "behind the Sher-Dor Madrasa", "near": "sher-dor-madrasa", "metres": null, "bearing": null},
+   "size": {"width": null, "depth": null, "height": null},
+   "made_of": ["brick"],
+   "look": "A domed market hall of brick, used by hat sellers",
+   "sure": {"level": "documented", "why": "This building is from 1785, an older one stood here from the 15th century"},
+   "src": ["s3"]
+  }
+ ],
+ "leaders_without_years": [{"name": "Ulugh Beg", "title": "ruler", "did": "builds the observatory and the first madrasa of the Registan", "src": ["s1", "s3"]}],
+ "open": [
+  "Measured size of the Sher-Dor and Tilya-Kori madrasas",
+  "The line of Timur's city wall and the place of its gates",
+  "How high were the walls of the observatory really?"
+ ],
+ "sources": {
+  "s1": {"title": "Samarkand (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Samarkand"},
+  "s2": {"title": "Afrasiyab (Samarkand) (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Afrasiyab_(Samarkand)"},
+  "s3": {"title": "Registan (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Registan"},
+  "s4": {"title": "Bibi-Khanym Mosque (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Bibi-Khanym_Mosque"},
+  "s5": {"title": "Ulugh Beg Observatory (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Ulugh_Beg_Observatory"},
+  "s6": {"title": "Gur-e-Amir (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Gur-e-Amir"},
+  "s7": {"title": "Shah-i-Zinda (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Shah-i-Zinda"},
+  "s8": {"title": "Ulugh Beg Madrasa (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Ulugh_Beg_Madrasa"},
+  "s9": {"title": "UNESCO World Heritage: Samarkand, Crossroad of Cultures", "url": "https://whc.unesco.org/en/list/603/"},
+  "s10": {"title": "Ali Qushji (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Ali_Qushji"},
+  "s11": {"title": "Jamshid al-Kashi (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Jamshid_al-Kashi"},
+  "s12": {"title": "Uzbek clothing (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Uzbek_clothing"},
+  "s13": {"title": "Sogdia (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Sogdia"},
+  "s14": {"title": "Uzbek cuisine (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Uzbek_cuisine"},
+  "s15": {"title": "Tiraz (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Tiraz"}
+ }
+}

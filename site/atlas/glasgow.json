@@ -1,0 +1,322 @@
+{
+ "id": "glasgow",
+ "name": "Glasgow",
+ "at": [55.8611, -4.25],
+ "years": [540, 1900],
+ "about": "A cathedral and university town on the Clyde that became a port and shipbuilding giant.",
+ "eras": [
+  {
+   "years": [540, 1135],
+   "title": "Saint Mungo's church and Govan",
+   "state": "Kingdom of Strathclyde",
+   "leaders": [{"name": "Rhydderch Hael", "title": "king of Strathclyde", "years": null, "did": ["Welcomed Saint Kentigern and had him made bishop."], "src": ["s1"]}],
+   "known_people": [{"name": "Saint Mungo", "title": "missionary and bishop", "years": null, "did": "Reputed founder of Glasgow.", "src": ["s1"]}],
+   "people": {
+    "count": null,
+    "language": null,
+    "religion": "Christian.",
+    "food": null,
+    "clothes": null,
+    "work": "Fishing on the Clyde.",
+    "money": null,
+    "src": ["s1"],
+    "wider": ["work"]
+   },
+   "city": {"look": "A church settlement and carved stones by the river. [1]", "has": null, "area_km2": null},
+   "standing": [],
+   "events": [
+    {"year": 540, "what": "About 540: Kentigern is made bishop.", "src": ["s1"]},
+    {"year": 1050, "what": "In the 11th century: Carved stones mark Govan as a major early medieval centre.", "src": ["s2"]}
+   ],
+   "src": ["s1"]
+  },
+  {
+   "years": [1136, 1450],
+   "title": "Bishops' burgh with a stone cathedral",
+   "state": "Kingdom of Scotland",
+   "leaders": [
+    {"name": "David I of Scotland", "title": "King", "years": [1124, 1153], "did": null, "src": ["s10"]},
+    {"name": "Malcolm IV of Scotland", "title": "King", "years": [1153, 1165], "did": null, "src": ["s10"]},
+    {"name": "William the Lion", "title": "King", "years": [1165, 1214], "did": null, "src": ["s10"]},
+    {"name": "Alexander", "title": "King", "years": [1214, 1249], "did": null, "src": ["s10"]},
+    {"name": "Alexander III of Scotland", "title": "King", "years": [1249, 1286], "did": null, "src": ["s10"]},
+    {"name": "Margaret, Maid of Norway", "title": "Queen", "years": [1286, 1290], "did": null, "src": ["s10"]},
+    {"name": "John of Scotland", "title": "King", "years": [1292, 1296], "did": null, "src": ["s10"]},
+    {"name": "Robert I of Scotland", "title": "King", "years": [1306, 1329], "did": null, "src": ["s10"]},
+    {"name": "David II of Scotland", "title": "King", "years": [1329, 1371], "did": null, "src": ["s10"]},
+    {"name": "Robert II of Scotland", "title": "King", "years": [1371, 1390], "did": null, "src": ["s10"]},
+    {"name": "Robert III of Scotland", "title": "King", "years": [1390, 1406], "did": null, "src": ["s10"]},
+    {"name": "James I of Scotland", "title": "King", "years": [1406, 1437], "did": null, "src": ["s10"]},
+    {"name": "James II of Scotland", "title": "King", "years": [1437, 1460], "did": null, "src": ["s10"]}
+   ],
+   "known_people": [
+    {"name": "William de Lauder", "title": "bishop", "years": null, "did": "Helped rebuild the cathedral tower and chapter house.", "src": ["s4"]},
+    {"name": "John Cameron", "title": "bishop", "years": null, "did": "Helped rebuild the cathedral tower and chapter house.", "src": ["s4"]}
+   ],
+   "people": {
+    "count": null,
+    "language": null,
+    "religion": "Catholic Christianity under the bishops. [2]",
+    "food": "Cured salmon and herring; brewed drink.",
+    "clothes": null,
+    "work": "Farming, brewing, fishing and fish export.",
+    "money": null,
+    "src": ["s4", "s1"]
+   },
+   "city": {"look": "A stone cathedral above a small riverside town.", "has": ["cathedral", "market"], "area_km2": null},
+   "standing": ["glasgow-cathedral", "provand-s-lordship", "cathcart-castle"],
+   "events": [
+    {"year": 1136, "what": "About 1136: The first stone cathedral is consecrated.", "src": ["s2"]},
+    {"year": 1190, "what": "The Glasgow Fair begins.", "src": ["s1"]},
+    {"year": 1408, "what": "Bishops begin rebuilding the tower and chapter house.", "src": ["s4"]},
+    {"year": 1450, "what": "St Nicholas' Hospital stands in the walled cathedral precinct.", "src": ["s4"]}
+   ],
+   "src": ["s1"]
+  },
+  {
+   "years": [1451, 1559],
+   "title": "University and archbishopric",
+   "state": "Kingdom of Scotland",
+   "leaders": [
+    {"name": "James II of Scotland", "title": "King", "years": [1437, 1460], "did": null, "src": ["s10"]},
+    {"name": "James III of Scotland", "title": "King", "years": [1460, 1488], "did": null, "src": ["s10"]},
+    {"name": "James IV of Scotland", "title": "King", "years": [1488, 1513], "did": null, "src": ["s10"]},
+    {"name": "James V of Scotland", "title": "King", "years": [1513, 1542], "did": null, "src": ["s10"]},
+    {"name": "Mary, Queen of Scots", "title": "Queen", "years": [1542, 1567], "did": null, "src": ["s10"]}
+   ],
+   "known_people": [{"name": "William Turnbull", "title": "bishop", "years": null, "did": "Helped rebuild the cathedral tower.", "src": ["s4"]}],
+   "people": {
+    "count": null,
+    "language": null,
+    "religion": "Catholic; archdiocese with a walled church precinct. [1]",
+    "food": "Salmon and herring.",
+    "clothes": null,
+    "work": "Church, learning, brewing, fishing and trade.",
+    "money": null,
+    "src": ["s4", "s1"]
+   },
+   "city": {"look": "Cathedral, bishop's castle and clergy houses in a walled close.", "has": ["cathedral", "university", "hospital", "castle"], "area_km2": null},
+   "standing": ["glasgow-cathedral", "provand-s-lordship", "cathcart-castle"],
+   "events": [{"year": 1451, "what": "The university is founded beside the cathedral.", "src": ["s1"]}, {"year": 1472, "what": "The bishops become archbishops.", "src": ["s2"]}],
+   "src": ["s1"]
+  },
+  {
+   "years": [1560, 1706],
+   "title": "Reformation, guilds and early trade",
+   "state": "Kingdom of Scotland",
+   "leaders": [
+    {"name": "Mary, Queen of Scots", "title": "Queen", "years": [1542, 1567], "did": null, "src": ["s10"]},
+    {"name": "James VI and I", "title": "King", "years": [1587, 1625], "did": null, "src": ["s10"]},
+    {"name": "Charles I of England", "title": "King", "years": [1625, 1649], "did": null, "src": ["s10"]},
+    {"name": "Charles II of England", "title": "King", "years": [1660, 1685], "did": null, "src": ["s10"]},
+    {"name": "James II of England", "title": "King", "years": [1685, 1688], "did": null, "src": ["s10"]},
+    {"name": "Mary II of England", "title": "Queen", "years": [1689, 1694], "did": null, "src": ["s10"]},
+    {"name": "William III of England", "title": "King", "years": [1694, 1702], "did": null, "src": ["s10"]},
+    {"name": "Anne of Great Britain", "title": "Queen", "years": [1702, 1707], "did": null, "src": ["s10"]}
+   ],
+   "known_people": [{"name": "Edward Wright", "title": "minister of the cathedral", "years": null, "did": "Served the cathedral from 1641.", "src": ["s4"]}],
+   "people": {
+    "count": null,
+    "language": null,
+    "religion": "Protestant Church of Scotland; Catholics in secret. [3]",
+    "food": "Salmon and herring, exported too.",
+    "clothes": null,
+    "work": "Craft and merchant guilds, linen, Atlantic trade.",
+    "money": null,
+    "src": ["s5", "s1", "s2"]
+   },
+   "city": {"look": "Trongate, Saltmarket and High Street around the cathedral town.", "has": ["cathedral", "university", "market"], "area_km2": null},
+   "standing": ["glasgow-cathedral", "provand-s-lordship", "cathcart-castle"],
+   "events": [
+    {"year": 1560, "what": "The Reformation; Catholics must now worship in secret.", "src": ["s5"]},
+    {"year": 1604, "what": "The Tailors are the largest guild.", "src": ["s2"]},
+    {"year": 1605, "what": "The crafts form a Trades House; merchants their own.", "src": ["s1"]},
+    {"year": 1700, "what": "The Darien colony scheme ends in ruin for Scotland.", "src": ["s2"]}
+   ],
+   "src": ["s1"]
+  },
+  {
+   "years": [1707, 1800],
+   "title": "Tobacco lords and the Atlantic",
+   "state": "Great Britain",
+   "leaders": [
+    {"name": "Anne of Great Britain", "title": "Queen", "years": [1702, 1707], "did": null, "src": ["s10"]},
+    {"name": "Anne of Great Britain", "title": "Queen", "years": [1707, 1714], "did": null, "src": ["s11"]},
+    {"name": "George I of Great Britain", "title": "King", "years": [1714, 1727], "did": null, "src": ["s11"]},
+    {"name": "George II of Great Britain", "title": "King", "years": [1727, 1760], "did": null, "src": ["s11"]},
+    {"name": "George III of Great Britain", "title": "King", "years": [1760, 1801], "did": null, "src": ["s11"]}
+   ],
+   "known_people": [
+    {"name": "Daniel Defoe", "title": "writer", "years": null, "did": "Called it the cleanest and best built city after London.", "src": ["s1"]},
+    {"name": "James Barrie", "title": "town planner", "years": null, "did": "Guided the new grid from about 1770.", "src": ["s2"]},
+    {"name": "Peter Murdoch of Rosehill", "title": "Lord Provost", "years": [1670, 1761], "did": "Lord Provost 1730-1732.", "src": ["s4"]}
+   ],
+   "people": {
+    "count": [{"min": 32000, "max": 32000, "year": 1750}],
+    "language": null,
+    "religion": "Presbyterian and Episcopal churches; Catholics covert. [5]",
+    "food": null,
+    "clothes": "Silk gauze from Paisley, worn by women of most classes.",
+    "work": "Tobacco, sugar and cotton trade; linen and muslin weaving. [1]",
+    "money": "Pounds.",
+    "src": ["s2", "s6", "s1"],
+    "wider": ["clothes"]
+   },
+   "city": {"look": "Merchants' great houses and churches, streets spreading west. [1]", "has": ["cathedral", "university", "harbour", "canal"], "area_km2": null},
+   "standing": ["glasgow-cathedral", "provand-s-lordship", "cathcart-castle", "st-andrew-s-in-the-square"],
+   "events": [
+    {"year": 1707, "what": "The Union opens imperial markets in sugar, tobacco and cotton.", "src": ["s1"]},
+    {"year": 1717, "what": "Slave ships from Clyde ports begin carrying Africans to America.", "src": ["s1"]},
+    {"year": 1770, "what": "About 1770: A grid of new streets is planned.", "src": ["s2"]},
+    {"year": 1776, "what": "About 1776: A new Catholic church is built in Clyde Street.", "src": ["s5"]},
+    {"year": 1787, "what": "Calton weavers are massacred.", "src": ["s9"]},
+    {"year": 1795, "what": "The Monkland Canal links the city to coal and iron.", "src": ["s1"]}
+   ],
+   "src": ["s1"]
+  },
+  {
+   "years": [1801, 1900],
+   "title": "Iron, ships and a crowded city",
+   "state": "United Kingdom",
+   "leaders": [
+    {"name": "George III of Great Britain", "title": "King", "years": [1760, 1801], "did": null, "src": ["s11"]},
+    {"name": "George III of Great Britain", "title": "King", "years": [1801, 1820], "did": null, "src": ["s12"]},
+    {"name": "George IV of the United Kingdom", "title": "King", "years": [1820, 1830], "did": null, "src": ["s12"]},
+    {"name": "William IV", "title": "King", "years": [1830, 1837], "did": null, "src": ["s12"]},
+    {"name": "Victoria", "title": "Queen", "years": [1837, 1900], "did": null, "src": ["s12"]}
+   ],
+   "known_people": [
+    {"name": "James Gillespie Graham", "title": "architect", "years": null, "did": "Designed St Andrew's Catholic church.", "src": ["s5"]},
+    {"name": "Andrew Scott", "title": "Catholic priest", "years": null, "did": "Decided to build the Clyde Street church.", "src": ["s5"]},
+    {"name": "James Sellars", "title": "architect", "years": null, "did": "Designed the theatre of 1878.", "src": ["s8"]},
+    {"name": "Queen Victoria", "title": "queen", "years": null, "did": "Opened a great project of 1859.", "src": ["s1"]},
+    {"name": "Robert Napier", "title": "shipbuilder", "years": null, "did": "Pioneer of Clyde shipbuilding.", "src": ["s1"]}
+   ],
+   "people": {
+    "count": [{"min": 200000, "max": 200000, "year": 1850}],
+    "language": null,
+    "religion": "Presbyterian, Episcopal and Catholic churches. [5]",
+    "food": "Food and drink industries.",
+    "clothes": null,
+    "work": "Shipbuilding, engineering, textiles, iron, coal and chemicals.",
+    "money": "Pounds.",
+    "src": ["s2", "s6", "s1"]
+   },
+   "city": {"look": "Docks, mills, tenements and ornate public buildings. [1]", "has": ["harbour", "railway", "university", "waterworks"], "area_km2": null},
+   "standing": ["glasgow-cathedral", "provand-s-lordship", "cathcart-castle", "st-andrew-s-in-the-square", "st-andrew-s-cathedral", "citizens-theatre", "people-s-palace"],
+   "events": [
+    {"year": 1801, "what": "Ironstone nearby starts iron making and export.", "src": ["s1"]},
+    {"year": 1821, "what": "Glasgow is now more populous than Edinburgh.", "src": ["s1"]},
+    {"year": 1846, "what": "Cholera kills some 4,000.", "src": ["s1"]},
+    {"year": 1893, "what": "The burgh becomes the County of the City of Glasgow.", "src": ["s2"]}
+   ],
+   "src": ["s1"]
+  }
+ ],
+ "places": [
+  {
+   "id": "glasgow-cathedral",
+   "name": "Glasgow Cathedral",
+   "kind": "cathedral",
+   "years": [1136, 1900],
+   "where": {"text": "Castle Street", "near": "center", "metres": 984, "bearing": 78},
+   "size": {"width": null, "depth": null, "height": null, "text": null},
+   "made_of": ["stone"],
+   "look": "medieval cathedral with tower and spire",
+   "changes": [{"year": 1197, "what": "A bigger cathedral is consecrated.", "src": ["s2"]}],
+   "sure": {"level": "documented", "why": "stone church about 1136, rebuilt"},
+   "src": ["s4"]
+  },
+  {
+   "id": "provand-s-lordship",
+   "name": "Provand's Lordship",
+   "kind": "house",
+   "years": [1450, 1900],
+   "where": {"text": "near the cathedral", "near": "center", "metres": 0, "bearing": 0},
+   "size": {"width": null, "depth": null, "height": null, "text": null},
+   "made_of": null,
+   "look": "medieval house",
+   "changes": [],
+   "sure": {"level": "partly", "why": "15th century"},
+   "src": ["s1"]
+  },
+  {
+   "id": "cathcart-castle",
+   "name": "Cathcart Castle",
+   "kind": "castle",
+   "years": [1450, 1900],
+   "where": {"text": "Cathcart", "near": "center", "metres": 0, "bearing": 0},
+   "size": {"width": null, "depth": null, "height": null, "text": null},
+   "made_of": null,
+   "look": "tower with wide view",
+   "changes": [],
+   "sure": {"level": "estimated", "why": "end year assumed"},
+   "src": ["s1"]
+  },
+  {
+   "id": "st-andrew-s-in-the-square",
+   "name": "St Andrew's in the Square",
+   "kind": "church",
+   "years": [1739, 1900],
+   "where": {"text": "east of Glasgow Cross", "near": "center", "metres": 0, "bearing": 0},
+   "size": {"width": null, "depth": null, "height": null, "text": null},
+   "made_of": null,
+   "look": "grand Presbyterian church",
+   "changes": [],
+   "sure": {"level": "documented", "why": "built 1739-1757"},
+   "src": ["s1"]
+  },
+  {
+   "id": "st-andrew-s-cathedral",
+   "name": "St Andrew's Cathedral",
+   "kind": "cathedral",
+   "years": [1814, 1900],
+   "where": {"text": "Clyde Street", "near": "center", "metres": 648, "bearing": 196},
+   "size": {"width": null, "depth": null, "height": null, "text": null},
+   "made_of": null,
+   "look": "Gothic Revival Catholic church",
+   "changes": [],
+   "sure": {"level": "documented", "why": "begun 1814"},
+   "src": ["s5"]
+  },
+  {
+   "id": "citizens-theatre",
+   "name": "Citizens Theatre",
+   "kind": "theatre",
+   "years": [1878, 1900],
+   "where": {"text": "Gorbals Street", "near": "center", "metres": 1139, "bearing": 189},
+   "size": {"width": null, "depth": null, "height": null, "text": null},
+   "made_of": null,
+   "look": "Victorian theatre",
+   "changes": [],
+   "sure": {"level": "documented", "why": "built 1878"},
+   "src": ["s8"]
+  },
+  {
+   "id": "people-s-palace",
+   "name": "People's Palace",
+   "kind": "museum",
+   "years": [1898, 1900],
+   "where": {"text": "Glasgow Green", "near": "center", "metres": 1369, "bearing": 144},
+   "size": {"width": null, "depth": null, "height": null, "text": null},
+   "made_of": null,
+   "look": "civic hall for the East End",
+   "changes": [],
+   "sure": {"level": "documented", "why": "opened 1898"},
+   "src": ["s9"]
+  }
+ ],
+ "open": ["Did Saint Mungo really found the town?", "How many people lived in the medieval burgh?", "What was the size of the main buildings? The pages read give none."],
+ "sources": {
+  "s1": {"title": "Glasgow (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Glasgow"},
+  "s2": {"title": "History of Glasgow (Wikipedia)", "url": "https://en.wikipedia.org/wiki/History_of_Glasgow"},
+  "s4": {"title": "Glasgow Cathedral (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Glasgow_Cathedral"},
+  "s5": {"title": "St Andrew's Cathedral, Glasgow (Wikipedia)", "url": "https://en.wikipedia.org/wiki/St_Andrew%27s_Cathedral,_Glasgow"},
+  "s6": {"title": "St Mary's Cathedral, Glasgow (Wikipedia)", "url": "https://en.wikipedia.org/wiki/St_Mary%27s_Cathedral,_Glasgow"},
+  "s8": {"title": "Citizens Theatre (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Citizens_Theatre"},
+  "s9": {"title": "People's Palace, Glasgow (Wikipedia)", "url": "https://en.wikipedia.org/wiki/People%27s_Palace,_Glasgow"},
+  "s10": {"title": "Rulers: Kingdom of Scotland", "url": "https://www.wikidata.org/wiki/Q230791"},
+  "s11": {"title": "Rulers: Great Britain", "url": "https://www.wikidata.org/wiki/Q161885"},
+  "s12": {"title": "Rulers: United Kingdom", "url": "https://www.wikidata.org/wiki/Q174193"}
+ }
+}

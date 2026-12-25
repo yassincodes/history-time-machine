@@ -1,0 +1,261 @@
+{
+ "id": "surat",
+ "name": "Surat",
+ "at": [21.205, 72.84],
+ "years": [950, 1900],
+ "about": "A river port of Gujarat that became a great Mughal trading city.",
+ "eras": [
+  {
+   "years": [950, 1406],
+   "title": "An early town, then a fort under Delhi",
+   "state": "Local chiefs, then Delhi Sultanate",
+   "leaders": [{"name": "Firoz Shah Tughlaq", "title": "Sultan of Delhi", "years": null, "did": ["Built a fort at Surat."], "src": ["s1"]}],
+   "known_people": [{"name": "Qutb ud-Din Aibak", "title": "general", "years": null, "did": "His victory is linked with an early mention of Surat.", "src": ["s1"]}],
+   "people": {
+    "count": null,
+    "language": null,
+    "religion": "Hindu, under a chief at Kamrej",
+    "food": null,
+    "clothes": null,
+    "work": "port trade",
+    "money": null,
+    "src": ["s1"],
+    "wider": ["religion", "work"]
+   },
+   "city": {"look": "A small port with a fort.", "has": ["fort"], "area_km2": null},
+   "standing": ["surat-fort"],
+   "events": [{"year": 950, "what": "In the 10th century: Early references to Surat appear.", "src": ["s1"]}, {"year": 1373, "what": "Firoz Shah builds a fort.", "src": ["s1"]}],
+   "src": ["s1"]
+  },
+  {
+   "years": [1407, 1572],
+   "title": "A rising port under Gujarat",
+   "state": "Gujarat Sultanate",
+   "leaders": null,
+   "known_people": [
+    {"name": "Gopi", "title": "merchant and governor", "years": null, "did": "Developed the city and had the Gopi lake built.", "src": ["s3"]},
+    {"name": "Duarte Barbosa", "title": "Portuguese traveller", "years": null, "did": "Described an important port with many ships.", "src": ["s3"]}
+   ],
+   "people": {
+    "count": null,
+    "language": null,
+    "religion": "Hindu merchants and Muslim rulers",
+    "food": null,
+    "clothes": null,
+    "work": "sea trade with Malabar and other ports",
+    "money": null,
+    "src": ["s1", "s3"]
+   },
+   "city": {"look": "A port with a lake and a new fort.", "has": ["harbour", "fort", "lake"], "area_km2": null},
+   "standing": ["surat-fort", "gopi-talav"],
+   "events": [
+    {"year": 1500, "what": "Tradition says the merchant Gopi built up Surat.", "src": ["s1"]},
+    {"year": 1512, "what": "The Portuguese burn the city.", "src": ["s1"]},
+    {"year": 1516, "what": "Gopi has the Gopi Talav lake built.", "src": ["s2"]},
+    {"year": 1538, "what": "Local nobles control the city after the Sultanate's fall.", "src": ["s1"]}
+   ],
+   "src": ["s1"]
+  },
+  {
+   "years": [1573, 1663],
+   "title": "The great port of the Mughals",
+   "state": "Mughal Empire",
+   "leaders": [
+    {"name": "Akbar", "title": "Emperor", "years": [1556, 1605], "did": null, "src": ["s4"]},
+    {"name": "Jahangir I", "title": "Emperor", "years": [1605, 1627], "did": null, "src": ["s4"]},
+    {"name": "Shah Jahan", "title": "Emperor", "years": [1628, 1658], "did": null, "src": ["s4"]},
+    {"name": "Aurangzeb", "title": "Emperor", "years": [1658, 1707], "did": null, "src": ["s4"]}
+   ],
+   "known_people": [
+    {"name": "Virji Vora", "title": "merchant prince", "years": null, "did": "Famous businessman of the Mughal era.", "src": ["s1"]},
+    {"name": "Pieter van den Broecke", "title": "Dutch trader", "years": null, "did": "Set up the Dutch trading post.", "src": ["s3"]},
+    {"name": "Hendrik van Rheede", "title": "Dutch botanist and official", "years": [1636, 1691], "did": "Buried in the Dutch Cemetery here.", "src": ["s1"]}
+   ],
+   "people": {
+    "count": null,
+    "language": null,
+    "religion": "Islam, Hinduism and Jainism; pilgrims sail to Mecca",
+    "food": null,
+    "clothes": null,
+    "work": "port trade with Europeans, Armenians and Turks",
+    "money": "trade in gold, pearls and gems",
+    "src": ["s2", "s1"],
+    "wider": ["money"]
+   },
+   "city": {"look": "Mud-and-bamboo houses, crooked streets and mansions along the river.", "has": ["harbour", "market", "fort", "warehouses"], "area_km2": null},
+   "standing": ["surat-fort", "gopi-talav", "mughal-sarai", "dutch-trading-post"],
+   "events": [{"year": 1573, "what": "Akbar's Mughals conquer the city.", "src": ["s1"]}],
+   "src": ["s1"]
+  },
+  {
+   "years": [1664, 1758],
+   "title": "Raids, rival powers and slow decline",
+   "state": "Mughal governors, Marathas near",
+   "leaders": [
+    {"name": "Aurangzeb", "title": "Emperor", "years": [1658, 1707], "did": null, "src": ["s4"]},
+    {"name": "Bahadur Shah I", "title": "Emperor", "years": [1707, 1712], "did": null, "src": ["s4"]},
+    {"name": "Jahandar Shah", "title": "Emperor", "years": [1712, 1713], "did": null, "src": ["s4"]},
+    {"name": "Farrukhsiyar", "title": "Emperor", "years": [1713, 1719], "did": null, "src": ["s4"]},
+    {"name": "Muhammad Shah", "title": "Emperor", "years": [1719, 1748], "did": null, "src": ["s4"]}
+   ],
+   "known_people": [
+    {"name": "Shivaji", "title": "Maratha king", "years": null, "did": "Raided the city twice.", "src": ["s1"]},
+    {"name": "John Ovington", "title": "English traveller", "years": null, "did": "Wrote of a voyage to Surat.", "src": ["s1"]},
+    {"name": "Teg Beg Khan", "title": "governor", "years": null, "did": "Took the governorship with merchant and English support.", "src": ["s2"]},
+    {"name": "Muhammad Ali", "title": "Bohra merchant", "years": null, "did": "Backed the overthrow of the governor.", "src": ["s2"]}
+   ],
+   "people": {
+    "count": null,
+    "language": null,
+    "religion": "Islam, Hinduism and Jainism",
+    "food": null,
+    "clothes": null,
+    "work": "trade, shipbuilding, cloth",
+    "money": null,
+    "src": ["s2"]
+   },
+   "city": {"look": "Crowded bazaars and foreign traders' houses by the river.", "has": ["harbour", "market", "fort"], "area_km2": null},
+   "standing": ["surat-fort", "gopi-talav", "mughal-sarai", "dutch-trading-post", "dutch-cemetery"],
+   "events": [
+    {"year": 1664, "what": "Marathas sack the city, again in 1670.", "src": ["s2"]},
+    {"year": 1664, "what": "Shivaji sacks the city.", "src": ["s1"]},
+    {"year": 1690, "what": "Pirates trouble the sea routes and relations with Europeans.", "src": ["s2"]},
+    {"year": 1732, "what": "The governor Sohrab Khan is overthrown.", "src": ["s2"]},
+    {"year": 1746, "what": "Unrest follows Teg Beg Khan's death.", "src": ["s2"]}
+   ],
+   "src": ["s1"]
+  },
+  {
+   "years": [1759, 1900],
+   "title": "English control, disaster and stagnation",
+   "state": "English, then British India",
+   "leaders": [
+    {"name": "Francis Rawdon-Hastings, 1st Marquess of Hastings", "title": "Governor-General", "years": [1813, 1823], "did": null, "src": ["s5"]},
+    {"name": "William Amherst, 1st Earl Amherst", "title": "Governor-General", "years": [1823, 1828], "did": null, "src": ["s5"]},
+    {"name": "Lord William Bentinck", "title": "Governor-General", "years": [1828, 1835], "did": null, "src": ["s5"]},
+    {"name": "Charles Metcalfe, 1st Baron Metcalfe", "title": "Governor-General", "years": [1835, 1836], "did": null, "src": ["s5"]},
+    {"name": "George Eden, 1st Earl of Auckland", "title": "Governor-General", "years": [1836, 1842], "did": null, "src": ["s5"]},
+    {"name": "Edward Law, 1st Earl of Ellenborough", "title": "Governor-General", "years": [1842, 1844], "did": null, "src": ["s5"]},
+    {"name": "Henry Hardinge, 1st Viscount Hardinge", "title": "Governor-General", "years": [1844, 1848], "did": null, "src": ["s5"]},
+    {"name": "James Broun-Ramsay, 1st Marquess of Dalhousie", "title": "Governor-General", "years": [1848, 1856], "did": null, "src": ["s5"]},
+    {"name": "Charles Canning, 1st Earl Canning", "title": "Governor-General", "years": [1856, 1858], "did": null, "src": ["s5"]},
+    {"name": "Charles Canning, 1st Earl Canning", "title": "Viceroy and Governor-General", "years": [1858, 1862], "did": null, "src": ["s6"]},
+    {"name": "James Bruce, 8th Earl of Elgin", "title": "Viceroy and Governor-General", "years": [1862, 1863], "did": null, "src": ["s6"]},
+    {"name": "Richard Bourke, 6th Earl of Mayo", "title": "Viceroy and Governor-General", "years": [1869, 1872], "did": null, "src": ["s6"]},
+    {"name": "Thomas Baring, 1st Earl of Northbrook", "title": "Viceroy and Governor-General", "years": [1872, 1876], "did": null, "src": ["s6"]},
+    {"name": "Robert Bulwer-Lytton, 1st Earl of Lytton", "title": "Viceroy and Governor-General", "years": [1876, 1880], "did": null, "src": ["s6"]},
+    {"name": "George Robinson, 1st Marquess of Ripon", "title": "Viceroy and Governor-General", "years": [1880, 1884], "did": null, "src": ["s6"]},
+    {
+     "name": "Frederick Hamilton-Temple-Blackwood, 1st Marquess of Dufferin and Ava",
+     "title": "Viceroy and Governor-General",
+     "years": [1884, 1888],
+     "did": null,
+     "src": ["s6"]
+    },
+    {"name": "Henry Petty-Fitzmaurice, 5th Marquess of Lansdowne", "title": "Viceroy and Governor-General", "years": [1888, 1894], "did": null, "src": ["s6"]},
+    {"name": "Victor Bruce, 9th Earl of Elgin", "title": "Viceroy and Governor-General", "years": [1894, 1899], "did": null, "src": ["s6"]},
+    {"name": "George Curzon, 1st Marquess Curzon of Kedleston", "title": "Viceroy and Governor-General", "years": [1899, 1900], "did": null, "src": ["s6"]}
+   ],
+   "known_people": [{"name": "Henry Barnes-Lawrence", "title": "clergyman", "years": [1815, 1896], "did": "Listed with the city; founded a sea-bird society.", "src": ["s1"]}],
+   "people": {
+    "count": [{"min": 80000, "max": 80000, "year": 1850}],
+    "language": null,
+    "religion": "Hinduism, Islam, Jainism; Armenians among the traders",
+    "food": null,
+    "clothes": null,
+    "work": "silks, cotton, brocades, gold and silver work, muslin",
+    "money": null,
+    "src": ["s2", "s1"]
+   },
+   "city": {"look": "A shrunken city rebuilding after fire.", "has": ["market", "fort", "library"], "area_km2": null},
+   "standing": ["surat-fort", "gopi-talav", "mughal-sarai", "dutch-trading-post", "dutch-cemetery"],
+   "events": [
+    {"year": 1759, "what": "The English command the castle and fleet.", "src": ["s2"]},
+    {"year": 1790, "what": "An epidemic kills great numbers.", "src": ["s2"]},
+    {"year": 1824, "what": "The Dutch quarter passes to the British.", "src": ["s3"]},
+    {"year": 1837, "what": "A great fire destroys thousands of houses.", "src": ["s2"]}
+   ],
+   "src": ["s1"]
+  }
+ ],
+ "places": [
+  {
+   "id": "surat-fort",
+   "name": "Surat Fort",
+   "kind": "fort",
+   "years": [1373, 1900],
+   "where": {"text": "by the river", "near": "center", "metres": 0, "bearing": 0},
+   "size": {"width": null, "depth": null, "height": null, "text": null},
+   "made_of": null,
+   "look": "fort, completed anew in 1546",
+   "changes": [],
+   "sure": {"level": "partly", "why": "later fort completed 1546"},
+   "src": ["s1", "s3"]
+  },
+  {
+   "id": "gopi-talav",
+   "name": "Gopi Talav",
+   "kind": "lake",
+   "years": [1516, 1900],
+   "where": {"text": "in the city", "near": null, "metres": null, "bearing": null},
+   "size": {"width": null, "depth": null, "height": null, "text": null},
+   "made_of": null,
+   "look": "artificial lake for water",
+   "changes": [],
+   "sure": {"level": "estimated", "why": "end year assumed"},
+   "src": ["s2"]
+  },
+  {
+   "id": "mughal-sarai",
+   "name": "Mughal Sarai",
+   "kind": "caravanserai",
+   "years": [1644, 1900],
+   "where": {"text": "in the city", "near": null, "metres": null, "bearing": null},
+   "size": {"width": null, "depth": null, "height": null, "text": null},
+   "made_of": null,
+   "look": "Mughal lodging house",
+   "changes": [],
+   "sure": {"level": "estimated", "why": "end year assumed"},
+   "src": ["s3"]
+  },
+  {
+   "id": "dutch-trading-post",
+   "name": "Dutch trading post",
+   "kind": "factory",
+   "years": [1616, 1824],
+   "where": {"text": "in the city", "near": null, "metres": null, "bearing": null},
+   "size": {"width": null, "depth": null, "height": null, "text": null},
+   "made_of": null,
+   "look": "Dutch merchants' station",
+   "changes": [],
+   "sure": {"level": "estimated", "why": "end taken from the cession"},
+   "src": ["s3"]
+  },
+  {
+   "id": "dutch-cemetery",
+   "name": "Dutch Cemetery",
+   "kind": "cemetery",
+   "years": [1691, 1900],
+   "where": {"text": "in the city", "near": "center", "metres": 0, "bearing": 0},
+   "size": {"width": null, "depth": null, "height": null, "text": null},
+   "made_of": null,
+   "look": "Dutch graves",
+   "changes": [],
+   "sure": {"level": "estimated", "why": "in use by van Rheede's death"},
+   "src": ["s1"]
+  }
+ ],
+ "open": [
+  "When did the town first take shape?",
+  "Where did the ordinary people of the Mughal port live and how many were they?",
+  "What was the size of the main buildings? The pages read give none."
+ ],
+ "sources": {
+  "s1": {"title": "Surat (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Surat"},
+  "s2": {"title": "History of Surat (Wikipedia)", "url": "https://en.wikipedia.org/wiki/History_of_Surat"},
+  "s3": {"title": "Timeline of Surat (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Timeline_of_Surat"},
+  "s4": {"title": "Rulers: Mughal Empire", "url": "https://www.wikidata.org/wiki/Q33296"},
+  "s5": {"title": "Rulers: British India (East India Company)", "url": "https://www.wikidata.org/wiki/Q641589"},
+  "s6": {"title": "Rulers: British Raj", "url": "https://www.wikidata.org/wiki/Q129286"}
+ }
+}

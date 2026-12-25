@@ -1,0 +1,464 @@
+{
+ "id": "warsaw",
+ "name": "Warsaw",
+ "at": [52.23, 21.01],
+ "years": [1300, 1900],
+ "about": "A town on the Vistula founded by a Mazovian prince, later the seat of the Polish diet and court, then a partitioned and industrial city.",
+ "eras": [
+  {
+   "years": [1300, 1412],
+   "title": "A new town of the Masovian dukes",
+   "state": "Duchy of Masovia",
+   "leaders": [
+    {
+     "name": "Boleslaw II",
+     "title": "Prince of Plock",
+     "years": null,
+     "did": "founds the town at the fishing village of Warszowa about 1300 and orders a brick church",
+     "src": ["s1", "s2"]
+    }
+   ],
+   "known_people": null,
+   "people": {
+    "count": null,
+    "language": null,
+    "religion": "Catholic",
+    "food": null,
+    "clothes": null,
+    "work": "crafts and trade; fishing in the older village",
+    "money": null,
+    "src": ["s1"]
+   },
+   "city": {"look": "A small walled town above the Vistula with a brick church of St. John and a tower", "has": ["walls", "church", "river"], "area_km2": null},
+   "standing": ["royal-castle", "st-john", "market-square", "st-mary"],
+   "events": [
+    {"year": 1313, "what": "A castellan of Warsaw is first recorded", "src": ["s1", "s2"]},
+    {"year": 1339, "what": "The court case against the Teutonic Knights is heard in the church", "src": ["s1"]},
+    {"year": 1390, "what": "St. John's is completed or begun; sources differ", "src": ["s2", "s3"]}
+   ],
+   "src": ["s1", "s2"]
+  },
+  {
+   "years": [1413, 1525],
+   "title": "Capital of Masovia",
+   "state": "Duchy of Masovia",
+   "leaders": [
+    {
+     "name": "Janusz I the Old",
+     "title": "Duke of Masovia",
+     "years": null,
+     "did": "confirms and extends the city rights and founds the church of St. Mary with his wife",
+     "src": ["s3", "s5"]
+    },
+    {"name": "Janusz III", "title": "last Mazovian duke", "years": null, "did": "dies suddenly, ending the local line", "src": ["s2", "s1"]}
+   ],
+   "known_people": [{"name": "Danute of Lithuania", "title": "Duchess of Masovia", "years": null, "did": "lays the foundation stone of St. Mary's with her husband", "src": ["s5"]}],
+   "people": {
+    "count": [{"min": 4500, "max": 4500, "year": 1429}],
+    "language": null,
+    "religion": "Catholic; Jews are kept out of the Old Town",
+    "food": null,
+    "clothes": null,
+    "work": "crafts and trade",
+    "money": null,
+    "src": ["s2", "s1"]
+   },
+   "city": {
+    "look": "The walled Old Town with its market and town hall, and a New Town growing north of the wall",
+    "has": ["walls", "market", "churches", "castle"],
+    "area_km2": null
+   },
+   "standing": ["royal-castle", "st-john", "market-square", "st-mary"],
+   "events": [
+    {"year": 1413, "what": "Warsaw becomes capital of Masovia", "src": ["s2", "s1"]},
+    {"year": 1525, "what": "Poor townspeople revolt against the rich", "src": ["s1", "s2"]}
+   ],
+   "src": ["s1", "s2"]
+  },
+  {
+   "years": [1526, 1595],
+   "title": "Joined to the Polish Crown",
+   "state": "Kingdom of Poland, then the Commonwealth",
+   "leaders": [
+    {"name": "Sigismund I", "title": "King of Poland", "years": null, "did": null, "src": ["s1"]},
+    {"name": "Sigismund II Augustus", "title": "King", "years": null, "did": "calls parliaments to the town", "src": ["s6"]},
+    {"name": "Stephen Bathory", "title": "King", "years": null, "did": null, "src": ["s1"]},
+    {"name": "Bona Sforza", "title": "Queen of Poland", "years": null, "did": "is rumoured to have had the last duke poisoned", "src": ["s1"]}
+   ],
+   "known_people": null,
+   "people": {
+    "count": null,
+    "language": null,
+    "religion": "Catholic; religious freedom proclaimed by the Warsaw Confederation of 1573",
+    "food": null,
+    "clothes": null,
+    "work": "paper making, trade and the business of the diet",
+    "money": null,
+    "src": ["s2", "s3"]
+   },
+   "city": {"look": "A diet town with Renaissance houses on the market and a wooden-era bridge over the river", "has": ["walls", "castle", "market", "bridge"], "area_km2": null},
+   "standing": ["royal-castle", "st-john", "market-square", "st-mary"],
+   "events": [
+    {"year": 1529, "what": "The first General Sejm meets here", "src": ["s2", "s3"]},
+    {"year": 1573, "what": "The Warsaw Confederation establishes religious freedom", "src": ["s2"]},
+    {"year": 1576, "what": "The first permanent bridge over the Vistula is built", "src": ["s1"]}
+   ],
+   "src": ["s1", "s2"]
+  },
+  {
+   "years": [1596, 1699],
+   "title": "The royal court moves in",
+   "state": "Polish-Lithuanian Commonwealth",
+   "leaders": [
+    {"name": "Sigismund III Vasa", "title": "King", "years": null, "did": "moves the court from Krakow and rebuilds the castle", "src": ["s2", "s6"]},
+    {"name": "Wladyslaw IV Vasa", "title": "King", "years": null, "did": "orders the column for his father", "src": ["s7"]},
+    {"name": "John III Sobieski", "title": "King", "years": null, "did": "builds Wilanow as his residence", "src": ["s8"]}
+   ],
+   "known_people": [
+    {"name": "Santa Gucci", "title": "royal architect", "years": null, "did": "starts rebuilding the castle in Baroque style", "src": ["s1"]},
+    {"name": "Clemente Molli", "title": "designer", "years": null, "did": "designs the king's column", "src": ["s7"]},
+    {"name": "Augustyn Wincenty Locci", "title": "architect", "years": null, "did": "designs Wilanow Palace", "src": ["s8"]},
+    {"name": "Alexander Chalmers", "title": "Scottish immigrant and mayor", "years": null, "did": "is elected mayor of the Old Town in 1691", "src": ["s1"]},
+    {"name": "Marie Louise Gonzaga", "title": "Queen", "years": null, "did": "brings the Visitation nuns and founds their church", "src": ["s9"]},
+    {"name": "Tito Livio Burattini", "title": "inventor", "years": null, "did": "flies a model flying machine and sets up an observatory", "src": ["s3"]}
+   ],
+   "people": {
+    "count": [{"min": 14000, "max": 14000, "year": 1596}],
+    "language": "Polish; communities of Italians, Scots and Armenians",
+    "religion": "Catholic, with Armenian and other communities",
+    "food": null,
+    "clothes": null,
+    "work": "craftsmen and merchants; a royal court",
+    "money": null,
+    "src": ["s1", "s2"]
+   },
+   "city": {
+    "look": "A capital with a rebuilt castle, late Renaissance houses, churches and noble palaces around it",
+    "has": ["castle", "walls", "churches", "palaces", "market"],
+    "area_km2": null
+   },
+   "standing": ["royal-castle", "st-john", "market-square", "st-mary", "sigismund-column", "wilanow", "holy-cross", "jesuit-church"],
+   "events": [
+    {"year": 1607, "what": "A great fire burns the Gothic houses", "src": ["s10"]},
+    {"year": 1644, "what": "The column of Sigismund III is unveiled", "src": ["s7"]},
+    {"year": 1655, "what": "Swedish and other armies besiege and pillage the city over three years", "src": ["s1", "s2"]}
+   ],
+   "src": ["s1", "s2"]
+  },
+  {
+   "years": [1700, 1763],
+   "title": "Saxon kings and foreign armies",
+   "state": "Commonwealth under the Saxon kings",
+   "leaders": [
+    {
+     "name": "Augustus II the Strong",
+     "title": "King of Poland",
+     "years": null,
+     "did": "is dethroned in 1704 and loses the city in 1705; employs German builders",
+     "src": ["s1", "s2"]
+    },
+    {"name": "Stanislaw Leszczynski", "title": "King", "years": null, "did": "is elected near the city with Swedish backing in 1704", "src": ["s1"]},
+    {"name": "Augustus III", "title": "King", "years": null, "did": "has a box built in the church of St. Anthony", "src": ["s11"]}
+   ],
+   "known_people": [
+    {"name": "Jozef Andrzej Zaluski", "title": "bishop and collector", "years": null, "did": "founds a great public library with his brother", "src": ["s1"]},
+    {"name": "Stanislaw Konarski", "title": "Catholic priest", "years": null, "did": "founds a college for noblemen's sons in 1740", "src": ["s1"]},
+    {"name": "Elzbieta Sieniawska", "title": "noblewoman and stateswoman", "years": null, "did": "pays for the new Visitation church", "src": ["s9"]},
+    {"name": "Jakub Fontana", "title": "architect", "years": null, "did": "finishes the Visitation church", "src": ["s9"]}
+   ],
+   "people": {
+    "count": [{"min": 24000, "max": 24000, "year": 1754}],
+    "language": "Polish",
+    "religion": "Catholic",
+    "food": null,
+    "clothes": null,
+    "work": "noble households, crafts and trade under war and occupation",
+    "money": null,
+    "src": ["s1"]
+   },
+   "city": {
+    "look": "Baroque churches and palaces, a public garden and a great library; foreign troops in the streets",
+    "has": ["castle", "park", "library", "palaces", "churches"],
+    "area_km2": null
+   },
+   "standing": ["royal-castle", "st-john", "market-square", "st-mary", "sigismund-column", "wilanow", "holy-cross", "visitation-church", "jesuit-church"],
+   "events": [
+    {"year": 1708, "what": "Plague strikes", "src": ["s1"]},
+    {"year": 1727, "what": "The Saxon Garden opens to the public", "src": ["s2", "s3"]},
+    {"year": 1747, "what": "The Zaluski Library is founded", "src": ["s1", "s2"]}
+   ],
+   "src": ["s1", "s2"]
+  },
+  {
+   "years": [1764, 1794],
+   "title": "Enlightenment and uprising",
+   "state": "Polish-Lithuanian Commonwealth",
+   "leaders": [{"name": "Stanislaw August Poniatowski", "title": "King", "years": null, "did": "favours Neoclassical building and has castle rooms rebuilt", "src": ["s2", "s6"]}],
+   "known_people": [
+    {"name": "Jan Dekert", "title": "city president", "years": null, "did": "works to bring the whole urban area under one administration", "src": ["s1"]},
+    {"name": "General Jozef Zajaczek", "title": "general", "years": null, "did": "fails to finish the fortifications in 1794", "src": ["s1"]},
+    {"name": "Izabela Lubomirska", "title": "noblewoman", "years": null, "did": "refurbishes Wilanow rooms in 1792-1793", "src": ["s8"]},
+    {"name": "Szymon Bogumil Zug", "title": "architect", "years": null, "did": "supervises new buildings at Wilanow", "src": ["s8"]}
+   ],
+   "people": {
+    "count": [{"min": 115000, "max": 115000, "year": 1792}],
+    "language": "Polish",
+    "religion": "Catholic, with others",
+    "food": null,
+    "clothes": null,
+    "work": "factories, workers, merchants and bankers",
+    "money": null,
+    "src": ["s1"]
+   },
+   "city": {
+    "look": "A growing capital of residences for nobles and bankers, factories and a new bridge",
+    "has": ["castle", "factories", "bridge", "palaces", "park"],
+    "area_km2": null
+   },
+   "standing": ["royal-castle", "st-john", "market-square", "st-mary", "sigismund-column", "wilanow", "holy-cross", "visitation-church", "jesuit-church"],
+   "events": [
+    {"year": 1775, "what": "A new bridge over the Vistula is built", "src": ["s1"]},
+    {"year": 1791, "what": "The City Act joins the private enclaves to the city", "src": ["s1"]},
+    {"year": 1794, "what": "The city rises; Russian troops storm Praga and kill many inhabitants", "src": ["s1"]}
+   ],
+   "src": ["s1", "s2"]
+  },
+  {
+   "years": [1795, 1814],
+   "title": "Prussian rule and the Duchy of Warsaw",
+   "state": "Prussia, then the Duchy of Warsaw",
+   "leaders": [
+    {"name": "Stanisław August Poniatowski", "title": "King", "years": [1764, 1795], "did": null, "src": ["s14"]},
+    {"name": "Friedrich Wilhelm II of Prussia", "title": "King", "years": [1786, 1797], "did": null, "src": ["s15"]},
+    {"name": "Frederick William III of Prussia", "title": "King", "years": [1797, 1840], "did": null, "src": ["s15"]}
+   ],
+   "known_people": null,
+   "people": {
+    "count": null,
+    "language": null,
+    "religion": "Catholic; a Catholic diocese is created in 1798",
+    "food": null,
+    "clothes": null,
+    "work": null,
+    "money": null,
+    "src": ["s4"]
+   },
+   "city": {"look": "A former capital turned provincial seat, then capital of a French client state", "has": ["castle", "churches"], "area_km2": null},
+   "standing": ["royal-castle", "st-john", "market-square", "st-mary", "sigismund-column", "wilanow", "holy-cross", "visitation-church", "jesuit-church"],
+   "events": [{"year": 1795, "what": "Prussia annexes the city", "src": ["s2", "s3"]}, {"year": 1807, "what": "It becomes capital of the Duchy of Warsaw", "src": ["s3", "s2"]}],
+   "src": ["s2", "s1"]
+  },
+  {
+   "years": [1815, 1863],
+   "title": "Congress Poland and two risings",
+   "state": "Kingdom of Poland joined to the Russian Empire",
+   "leaders": [
+    {
+     "name": "Alexander I",
+     "title": "Russian Emperor and King of Poland",
+     "years": null,
+     "did": "rules fairly liberally while the city grows and gains a university",
+     "src": ["s1"]
+    },
+    {"name": "Nicholas I", "title": "Russian Emperor", "years": null, "did": "repeatedly breaks the constitution, leading to the rising of 1830", "src": ["s1"]}
+   ],
+   "known_people": [
+    {
+     "name": "Frederic Chopin",
+     "title": "composer",
+     "years": [1810, 1849],
+     "did": "is linked to the city, whose Holy Cross church later receives his heart",
+     "src": ["s12"]
+    }
+   ],
+   "people": {
+    "count": null,
+    "language": "Polish",
+    "religion": "Catholic, with a large Jewish population",
+    "food": null,
+    "clothes": null,
+    "work": "trade, a commodity exchange and early railways",
+    "money": null,
+    "src": ["s1", "s3"]
+   },
+   "city": {"look": "Neoclassical squares, a grand theatre and the first railway station", "has": ["theatre", "university", "railway", "citadel"], "area_km2": null},
+   "standing": ["royal-castle", "st-john", "market-square", "st-mary", "sigismund-column", "wilanow", "holy-cross", "visitation-church", "jesuit-church"],
+   "events": [
+    {"year": 1816, "what": "The university is founded", "src": ["s1", "s2"]},
+    {"year": 1830, "what": "The November Uprising begins", "src": ["s1", "s2"]},
+    {"year": 1845, "what": "The Warsaw-Vienna railway starts running", "src": ["s3"]},
+    {"year": 1863, "what": "The January Uprising breaks out", "src": ["s1"]}
+   ],
+   "src": ["s1", "s2", "s3"]
+  },
+  {
+   "years": [1864, 1900],
+   "title": "Industry and Starynkiewicz",
+   "state": "Russian Empire",
+   "leaders": [{"name": "Sokrates Starynkiewicz", "title": "Mayor", "years": [1875, 1892], "did": "brings water, sewers, horse trams, lighting and gas works", "src": ["s1"]}],
+   "known_people": [{"name": "William Lindley", "title": "English engineer", "years": null, "did": "designs and builds the water and sewer system with his son", "src": ["s1"]}],
+   "people": {
+    "count": [{"min": 276000, "max": 276000, "year": 1872}, {"min": 624189, "max": 624189, "year": 1897}],
+    "language": "Polish; in the 1897 census 61.7% Polish, 27.1% Jewish, 7.3% Russian, 1.7% German",
+    "religion": "Catholic and Jewish, with Orthodox and Protestant churches",
+    "food": null,
+    "clothes": null,
+    "work": "industry in Wola, railways, a major horse market",
+    "money": null,
+    "src": ["s1", "s2", "s3"]
+   },
+   "city": {
+    "look": "A dense industrial city with iron bridges, railway lines, tenements and horse trams",
+    "has": ["railway", "bridge", "synagogue", "sewers", "factories"],
+    "area_km2": null
+   },
+   "standing": ["royal-castle", "st-john", "market-square", "st-mary", "sigismund-column", "wilanow", "holy-cross", "visitation-church", "jesuit-church"],
+   "events": [
+    {"year": 1864, "what": "The first iron road bridge opens", "src": ["s1"]},
+    {"year": 1878, "what": "The Great Synagogue is built", "src": ["s3"]},
+    {"year": 1885, "what": "Work to replace the marble column with a granite one begins; done by 1887", "src": ["s7"]}
+   ],
+   "src": ["s1", "s2"]
+  }
+ ],
+ "places": [
+  {
+   "id": "royal-castle",
+   "name": "Royal Castle",
+   "kind": "castle",
+   "years": [1410, 1900],
+   "where": {"text": "Beside the Old Town above the Vistula", "near": null, "metres": null, "bearing": null},
+   "size": {"width": null, "depth": null, "height": null, "text": null},
+   "made_of": null,
+   "look": "The dukes' manor grown into a Mannerist and Baroque royal castle",
+   "changes": [{"year": 1619, "what": "Royal rebuilding is finished", "src": ["s3"]}, {"year": 1767, "what": "The south wing burns and is rebuilt", "src": ["s6"]}],
+   "sure": {"level": "documented", "why": "The Curia Maior dates from 1407 to 1410"},
+   "src": ["s6"]
+  },
+  {
+   "id": "st-john",
+   "name": "St. John's Church",
+   "kind": "church",
+   "years": [1390, 1900],
+   "where": {"text": "Świętojańska Street", "near": "center", "metres": 2116, "bearing": 7},
+   "size": {"width": null, "depth": null, "height": null, "text": "a raised corridor of 80 m joined it to the castle"},
+   "made_of": ["brick"],
+   "look": "A Brick Gothic church, later a cathedral, restyled in the 19th century",
+   "changes": [],
+   "sure": {"level": "documented", "why": "Sources give 1390"},
+   "src": ["s4"]
+  },
+  {
+   "id": "market-square",
+   "name": "Old Town Market Square",
+   "kind": "square",
+   "years": [1300, 1900],
+   "where": {"text": "Heart of the Old Town", "near": null, "metres": null, "bearing": null},
+   "size": {"width": 90, "depth": 73, "height": null, "text": "90 by 73 m"},
+   "made_of": null,
+   "look": "A square ringed by merchants' houses, with a town hall until 1817",
+   "changes": [],
+   "sure": {"level": "documented", "why": "Dates from the late 13th century"},
+   "src": ["s10"]
+  },
+  {
+   "id": "st-mary",
+   "name": "Church of the Visitation of the Virgin Mary",
+   "kind": "church",
+   "years": [1411, 1900],
+   "where": {"text": "New Town", "near": "center", "metres": 2691, "bearing": 359},
+   "size": {"width": null, "depth": null, "height": null, "text": null},
+   "made_of": ["brick"],
+   "look": "A brick church with a tower of 1518",
+   "changes": [],
+   "sure": {"level": "documented", "why": "Consecrated in 1411"},
+   "src": ["s5"]
+  },
+  {
+   "id": "sigismund-column",
+   "name": "Sigismund's Column",
+   "kind": "column",
+   "years": [1644, 1900],
+   "where": {"text": "Castle Square", "near": "center", "metres": 1938, "bearing": 7},
+   "size": {"width": null, "depth": null, "height": 11.25, "text": "column 8.5 m, statue 2.75 m"},
+   "made_of": ["marble", "bronze", "granite"],
+   "look": "A tall column with a bronze king holding cross and sabre",
+   "changes": [{"year": 1885, "what": "Between 1885 and 1887 the marble column is replaced by granite", "src": ["s7"]}],
+   "sure": {"level": "documented", "why": "Unveiled in 1644"},
+   "src": ["s7"]
+  },
+  {
+   "id": "wilanow",
+   "name": "Wilanow Palace",
+   "kind": "palace",
+   "years": [1696, 1900],
+   "where": {"text": "South of the old city", "near": null, "metres": null, "bearing": null},
+   "size": {"width": null, "depth": null, "height": null, "text": null},
+   "made_of": null,
+   "look": "A Baroque royal villa with spired towers",
+   "changes": [],
+   "sure": {"level": "documented", "why": "Built 1677 to 1696"},
+   "src": ["s8"]
+  },
+  {
+   "id": "holy-cross",
+   "name": "Holy Cross Church",
+   "kind": "church",
+   "years": [1696, 1900],
+   "where": {"text": "In the southern suburb", "near": "center", "metres": 1060, "bearing": 26},
+   "size": {"width": null, "depth": null, "height": null, "text": null},
+   "made_of": null,
+   "look": "A large Baroque church with two late Baroque tower tops",
+   "changes": [],
+   "sure": {"level": "documented", "why": "Built 1679 to 1696"},
+   "src": ["s12"]
+  },
+  {
+   "id": "visitation-church",
+   "name": "Visitationist Church",
+   "kind": "church",
+   "years": [1761, 1900],
+   "where": {"text": "On the Royal Route area", "near": "center", "metres": 1336, "bearing": 22},
+   "size": {"width": null, "depth": null, "height": null, "text": null},
+   "made_of": null,
+   "look": "A Baroque convent church",
+   "changes": [],
+   "sure": {"level": "documented", "why": "Built in stages from 1728 to 1765"},
+   "src": ["s9"]
+  },
+  {
+   "id": "jesuit-church",
+   "name": "Jesuit Church",
+   "kind": "church",
+   "years": [1626, 1900],
+   "where": {"text": "Next to St. John's", "near": "center", "metres": 2112, "bearing": 6},
+   "size": {"width": null, "depth": null, "height": null, "text": null},
+   "made_of": null,
+   "look": "A Polish Mannerist church",
+   "changes": [],
+   "sure": {"level": "documented", "why": "Built 1609 to 1626"},
+   "src": ["s13"]
+  }
+ ],
+ "open": ["Was St. John's begun or finished in 1390?", "What did ordinary townspeople eat and wear before the 19th century?", "What did the first walls and houses look like?"],
+ "sources": {
+  "s1": {"title": "History of Warsaw (Wikipedia)", "url": "https://en.wikipedia.org/wiki/History_of_Warsaw"},
+  "s2": {"title": "Warsaw (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Warsaw"},
+  "s3": {"title": "Timeline of Warsaw (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Timeline_of_Warsaw"},
+  "s4": {"title": "St. John's Archcathedral, Warsaw (Wikipedia)", "url": "https://en.wikipedia.org/wiki/St._John's_Archcathedral,_Warsaw"},
+  "s5": {
+   "title": "Church of the Visitation of the Blessed Virgin Mary, Warsaw (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Church_of_the_Visitation_of_the_Blessed_Virgin_Mary,_Warsaw"
+  },
+  "s6": {"title": "Royal Castle, Warsaw (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Royal_Castle,_Warsaw"},
+  "s7": {"title": "Sigismund's Column (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Sigismund's_Column"},
+  "s8": {"title": "Wilanów Palace (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Wilanów_Palace"},
+  "s9": {"title": "Visitationist Church (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Visitationist_Church"},
+  "s10": {"title": "Old Town Market Square (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Old_Town_Market_Square"},
+  "s11": {"title": "St. Anthony of Padua Church (Śródmieście, Warsaw) (Wikipedia)", "url": "https://en.wikipedia.org/wiki/St._Anthony_of_Padua_Church_(Śródmieście,_Warsaw)"},
+  "s12": {"title": "Holy Cross Church, Warsaw (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Holy_Cross_Church,_Warsaw"},
+  "s13": {"title": "Jesuit Church, Warsaw (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Jesuit_Church,_Warsaw"},
+  "s14": {"title": "Rulers: Kingdom of Poland and Commonwealth", "url": "https://www.wikidata.org/wiki/Q172107"},
+  "s15": {"title": "Rulers: Brandenburg and Prussia", "url": "https://www.wikidata.org/wiki/Q38872"}
+ }
+}

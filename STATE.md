@@ -2,11 +2,18 @@
 English only; search understands Arabic; characters answer in the visitor's language.
 
 ## Clean front and About page (everything clean: known/imagined info ONLY on the About page, never in the guide or on the front)
-Front = search, map, year, BC/AD, dial, Go, plus two round buttons on the map (whole world, i = About). No sentences; trouble only as #note over the map. Famous trips open as a list when the search box is tapped.
+Front = the flat map in turquoise and white enamel (chosen by the user over a dark globe, which had no feeling of time travel), search and three tabs (Map, Link your agent, About) at the top, year, BC/AD, dial and Go at the bottom. A Globe button at the bottom left changes to the satellite globe and its dark look (`#machine.space`, S.ball; earth.js, NASA Blue Marble in site/img, fetched only then; without WebGL a plain ball). hist.js writes the names over both: TM.flatView and TM.earthView answer the same questions. No sentences; trouble only as #note over the map. Famous trips open as a list when the search box is tapped.
 About (#about, function about() in app.js): this place and year, the three levels, landmark evidence, estimates, sources of scene and guide, per-fact sources of the talk notes, data credits (GeoNames CC BY 4.0 etc.).
 Removed from scene, landmark cards and guide: the level line, the evidence line, Sources, estimate notes. Kept: "Imagined character, voiced by AI" in the talk header, and the walking hint that fades on arrival.
-Map on a 390x780 phone: about 634 px high, was about 290 to 340. Same layout on all sizes. Test: tests/front.js W H tag mapHeight.
-Known small bug, not touched: typing a year above 1900 while AD is on, then tapping BC, gives 1900 BC (choose BC first).
+Same layout on all sizes. `site/agent.html` (Link your agent, a tab at the top beside Globe and About; the tabs carry the city and year along, and the internal name of the text is never shown on the site) shows and copies the text of one city and year. To publish, run `python3 atlas/tools/pack.py <folder>` and publish its files in place of site/agent.html and site/atlas.
+
+## All of history, in text (the main work now)
+618 of 2,532 places (24.4%), 71 of them written by agents on 2026-12-24 from Wikipedia pages only; 30 random events of those were read against their pages. 31 come from the cities that already have a 3D scene. Ouagadougou was left out on purpose: its pages know three places before 1900. `python3 atlas/tools/check.py` gives the numbers of today. The network of power (`site/atlas/power.json`) covers 363 cities; see `atlas/README.md`. `site/atlas/draft/` holds sentences a script pulled from Wikipedia: nobody has read them, and they are never counted in the percentage.
+Cheap way, tried on Amman, Rabat, Peshawar, Tashkent and Cape Town: `atlas/tools/digest.py` cuts a city's pages to 17 to 34 KB, and one small agent writes from that, with well under half the reading per city of the first way. The facts sampled were right, but these five are thinner in named people, deeds and daily life; the next brief must ask for those.
+The list is 2,532 places (those that stood in it twice are out): the 1,306 chosen from our data, plus Wikipedia's own list (`atlas/wiki-list.tsv`: the cities of its Vital Articles that existed before 1900, and ancient cities with pages in ten or more languages). Made by `atlas/tools/widen.py`. Still outside: old towns that are on neither list (Lamu, Hoi An), and nine ancient cities whose place nobody knows (Akkad among them).
+309 cities were written in rounds; the last 96 by `atlas/tools/short.py`, at about a quarter of the cost. Towns with too few old buildings on their pages wait in `atlas/thin/`. Checked by script: 93% of their events have the year on the page named, about 3% have it nowhere on that page and do not say "about". From 2026-12-25 on, years are not typed by the writer: `atlas/tools/job.py` gives every dated sentence a number, the writer names the number, and the script puts in the year and the page. Script drafts (`site/atlas/draft/`, dated sentences quoted from Wikipedia, not read by anyone) now exist for 2,491 of the 2,532 places; they are not counted in the percentage.
+Weak points: the check proves the form, not the truth. The new texts rest mostly on Wikipedia and UNESCO pages. In the 31 scene cities the eras and buildings are not yet tied to one source each (`src: null`), and where a size is only `model_plan` it is the ground plan of our model, not a measurement. In the first 68 cities clothes are known in 76% of the eras and food in 87%, but nearly always from the wider culture of the time (`people.wider`), not from the city itself. Real sizes there: 292 of 779 places; the rest have only the plan of our own model, or nothing. Language, money, population and city area are the emptiest fields now.
+Lists of rulers in the scene cities are complete reigns; in the new cities only the rulers named in the pages read.
 
 ## Talking with people
 talk.js: what is known in a year (notes), who a figure is (cast), the instructions (rules), the fact sheet on the city card. app.js: section "talking with people". life.js: a held figure stands still and faces the visitor.
@@ -20,7 +27,7 @@ Tests: tests/chat1.js W H City year (whole flow in jsdom, fake Claude), tests/ge
 The folders engine/, data/, batch2/ are the pieces as delivered; batch2/carthage2 has windows floating in the air, fixed only in site/.
 
 ## Never tested
-A real phone, a real browser, sound by ear, real answers from inside the page (they were tested with the same prompts outside it).
+A real phone, a real graphics card, sound by ear, real answers from inside the page (they were tested with the same prompts outside it).
 
 ## Known weak points
 Borders approximate. Ruler gaps: Tunis Hafsids 1394-1435 and early Ottoman, Carthage before 146 BC, Muhammad Ali, Charlemagne. Populations thin in Africa and Asia. Many positions and sizes in the second batch are estimates. Paris has few lamps at night.

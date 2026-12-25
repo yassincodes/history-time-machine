@@ -1,0 +1,768 @@
+{
+ "id": "new-york-city",
+ "name": "New York City",
+ "at": [40.71, -74.01],
+ "years": [1500, 1900],
+ "scene": "newyork",
+ "about": "This city already stands in the time machine in 3D, with 22 named landmarks. Lenape land: woods, shore and a freshwater pond. British New York, a growing port. The bridge, the statue and the first skyscrapers.",
+ "eras": [
+  {
+   "years": [1500, 1623],
+   "title": "Lenape land: woods, shore and a freshwater pond",
+   "state": "Lenape land, without a state",
+   "leaders": null,
+   "people": {
+    "count": null,
+    "language": "Munsee, a Lenape language",
+    "religion": null,
+    "food": "maize, beans and squash, fish, clams and other shellfish",
+    "clothes": "the Lenape wear a loincloth or skirt in summer, fur mantles, buckskin leggings and moccasins in winter",
+    "work": null,
+    "money": null,
+    "src": ["s1", "s10"],
+    "wider": ["clothes", "food"]
+   },
+   "city": {"look": "Lenape land: woods, shore and a freshwater pond", "has": ["ponds"], "area_km2": null},
+   "standing": ["lenape-longhouse", "statue-of-liberty"],
+   "known_people": null,
+   "events": [
+    {"year": 1524, "what": "Giovanni da Verrazzano is the first European known to see New York Harbor", "src": ["s2"]},
+    {"year": 1613, "what": "Juan Rodriguez is the first documented resident of Manhattan who is not Native American", "src": ["s2"]}
+   ],
+   "src": null
+  },
+  {
+   "years": [1624, 1652],
+   "title": "New Amsterdam, a small Dutch trading post",
+   "state": "New Netherland, a Dutch colony",
+   "leaders": [
+    {"name": "Cornelius Jacobsen May", "title": "Director of New Netherland", "years": [1624, 1625], "did": null, "src": ["s1"]},
+    {"name": "Willem Verhulst", "title": "Director of New Netherland", "years": [1625, 1626], "did": null, "src": ["s1"]},
+    {"name": "Peter Minuit", "title": "Director of New Netherland", "years": [1626, 1632], "did": null, "src": ["s1"]},
+    {"name": "Sebastiaen Jansen Krol", "title": "Director of New Netherland", "years": [1632, 1633], "did": null, "src": ["s1"]},
+    {"name": "Wouter van Twiller", "title": "Director of New Netherland", "years": [1633, 1638], "did": null, "src": ["s1"]},
+    {"name": "Willem Kieft", "title": "Director of New Netherland", "years": [1638, 1647], "did": null, "src": ["s1"]},
+    {"name": "Peter Stuyvesant", "title": "Director of New Netherland", "years": [1647, 1664], "did": null, "src": ["s1"]}
+   ],
+   "people": {
+    "count": [{"min": 1000, "max": 1000, "year": 1650}],
+    "language": "Dutch",
+    "religion": "Dutch Protestant church, with some freedom for other faiths",
+    "food": null,
+    "clothes": "the Lenape wear a loincloth or skirt in summer, fur mantles, buckskin leggings and moccasins in winter",
+    "work": "Fur trade, farms, sawmills and shipping",
+    "money": "Beaver skins and wampum beads were used in trade",
+    "src": ["s1", "s10"],
+    "wider": ["clothes"]
+   },
+   "city": {"look": "New Amsterdam, a small Dutch trading post", "has": null, "area_km2": null},
+   "standing": ["lenape-longhouse", "fort-amsterdam", "windmill", "stadthuys", "dutch-houses", "statue-of-liberty", "the-landing"],
+   "known_people": null,
+   "events": [
+    {"year": 1624, "what": "The first Dutch settlers arrive on today's Governors Island", "src": ["s1"]},
+    {"year": 1626, "what": "A shipment of 7,246 beaver skins is reported", "src": ["s1"]},
+    {"year": 1626, "what": "Eleven enslaved Africans are brought to the town, the start of slavery here", "src": ["s2"]},
+    {"year": 1642, "what": "Director Kieft orders a stone church built inside the fort", "src": ["s1"]},
+    {"year": 1643, "what": "Kieft's War begins between the colonists and the Lenape and their neighbors", "src": ["s2"]}
+   ],
+   "src": null
+  },
+  {
+   "years": [1653, 1663],
+   "title": "New Amsterdam, now a city with a wall across the island",
+   "state": "New Netherland, a Dutch colony",
+   "leaders": [{"name": "Peter Stuyvesant", "title": "Director of New Netherland", "years": [1647, 1664], "did": null, "src": ["s1"]}],
+   "people": {
+    "count": [{"min": 1500, "max": 1500, "year": 1655}],
+    "language": "Dutch",
+    "religion": "Dutch Protestant church, with some freedom for other faiths",
+    "food": null,
+    "clothes": "men wear coat, waistcoat and breeches, with a wig for the fashionable; women a bodice and skirt, later the draped mantua",
+    "work": "Fur trade, farms, sawmills and shipping",
+    "money": "Beaver skins and wampum beads were used in trade",
+    "src": ["s1", "s11"],
+    "wider": ["clothes"]
+   },
+   "city": {"look": "New Amsterdam, now a city with a wall across the island", "has": ["walls"], "area_km2": null},
+   "standing": ["fort-amsterdam", "windmill", "stadthuys", "dutch-houses", "statue-of-liberty", "the-landing"],
+   "known_people": null,
+   "events": [
+    {"year": 1653, "what": "New Amsterdam receives city rights on February 2", "src": ["s1"]},
+    {"year": 1654, "what": "The first Jewish settlers arrive, including 23 refugees from Recife in Brazil", "src": ["s1"]},
+    {"year": 1655, "what": "Several hundred Munsee occupy the town at the start of the Peach War", "src": ["s1"]},
+    {"year": 1660, "what": "The Castello Plan shows nearly every building in New Amsterdam", "src": ["s1"]}
+   ],
+   "src": null
+  },
+  {
+   "years": [1664, 1672],
+   "title": "The English take the town and call it New York",
+   "state": "Province of New York, an English colony",
+   "leaders": [
+    {"name": "Peter Stuyvesant", "title": "Director of New Netherland", "years": [1647, 1664], "did": null, "src": ["s1"]},
+    {"name": "Charles II", "title": "King", "years": [1664, 1673], "did": null, "src": ["s4"]}
+   ],
+   "people": {
+    "count": [{"min": 2500, "max": 2500, "year": 1664}],
+    "language": null,
+    "religion": null,
+    "food": null,
+    "clothes": "men wear coat, waistcoat and breeches, with a wig for the fashionable; women a bodice and skirt, later the draped mantua",
+    "work": null,
+    "money": null,
+    "src": ["s11"],
+    "wider": ["clothes"]
+   },
+   "city": {"look": "The English take the town and call it New York", "has": null, "area_km2": null},
+   "standing": ["fort-amsterdam", "windmill", "stadthuys", "dutch-houses", "statue-of-liberty", "the-landing"],
+   "known_people": null,
+   "events": [
+    {"year": 1664, "what": "Four English frigates arrive and the town surrenders without a fight", "src": ["s1"]},
+    {"year": 1665, "what": "The city is chartered under English law and named New York for the Duke of York", "src": ["s1"]},
+    {"year": 1668, "what": "First yellow fever epidemic", "src": ["s2"]}
+   ],
+   "src": null
+  },
+  {
+   "years": [1673, 1673],
+   "title": "New Orange: the Dutch are back for one year",
+   "state": "New Netherland, back under the Dutch",
+   "leaders": [
+    {"name": "Charles II", "title": "King", "years": [1664, 1673], "did": null, "src": ["s4"]},
+    {"name": "Anthony Colve", "title": "Dutch governor", "years": [1673, 1674], "did": null, "src": ["s1"]}
+   ],
+   "people": {
+    "count": null,
+    "language": null,
+    "religion": null,
+    "food": null,
+    "clothes": "men wear coat, waistcoat and breeches, with a wig for the fashionable; women a bodice and skirt, later the draped mantua",
+    "work": null,
+    "money": null,
+    "src": ["s11"],
+    "wider": ["clothes"]
+   },
+   "city": {"look": "New Orange: the Dutch are back for one year", "has": null, "area_km2": null},
+   "standing": ["fort-amsterdam", "windmill", "stadthuys", "dutch-houses", "statue-of-liberty", "the-landing"],
+   "known_people": null,
+   "events": [{"year": 1673, "what": "The Dutch retake the city on August 9 and call it New Orange", "src": ["s1"]}],
+   "src": null
+  },
+  {
+   "years": [1674, 1699],
+   "title": "New York, an English port with Dutch houses",
+   "state": "Province of New York, a British colony",
+   "leaders": [
+    {"name": "Anthony Colve", "title": "Dutch governor", "years": [1673, 1674], "did": null, "src": ["s1"]},
+    {"name": "Charles II", "title": "King", "years": [1674, 1685], "did": null, "src": ["s4"]},
+    {"name": "James II", "title": "King", "years": [1685, 1689], "did": null, "src": ["s4"]},
+    {"name": "William III", "title": "King", "years": [1689, 1702], "did": null, "src": ["s4"]}
+   ],
+   "people": {
+    "count": null,
+    "language": null,
+    "religion": null,
+    "food": null,
+    "clothes": "men wear coat, waistcoat and breeches, with a wig for the fashionable; women a bodice and skirt, later the draped mantua",
+    "work": null,
+    "money": null,
+    "src": ["s11"],
+    "wider": ["clothes"]
+   },
+   "city": {"look": "New York, an English port with Dutch houses", "has": ["harbor"], "area_km2": null},
+   "standing": ["fort-amsterdam", "windmill", "stadthuys", "dutch-houses", "trinity-church", "statue-of-liberty", "the-landing", "east-river-docks"],
+   "known_people": null,
+   "events": [
+    {"year": 1674, "what": "The Dutch give the city back to the English on November 10", "src": ["s1"]},
+    {"year": 1676, "what": "The canal is filled and becomes Broad Street", "src": ["s1"]}
+   ],
+   "src": null
+  },
+  {
+   "years": [1700, 1775],
+   "title": "British New York, a growing port",
+   "state": "Province of New York, a British colony",
+   "leaders": [
+    {"name": "William III", "title": "King", "years": [1689, 1702], "did": null, "src": ["s4"]},
+    {"name": "Anne", "title": "Queen", "years": [1702, 1714], "did": null, "src": ["s4"]},
+    {"name": "George I", "title": "King", "years": [1714, 1727], "did": null, "src": ["s5"]},
+    {"name": "George II", "title": "King", "years": [1727, 1760], "did": null, "src": ["s5"]},
+    {"name": "George III", "title": "King", "years": [1760, 1783], "did": null, "src": ["s5"]}
+   ],
+   "people": {
+    "count": [{"min": 7248, "max": 7248, "year": 1723}, {"min": 13046, "max": 13046, "year": 1756}, {"min": 22861, "max": 22861, "year": 1774}],
+    "language": null,
+    "religion": null,
+    "food": null,
+    "clothes": "men wear coat, waistcoat and breeches with stockings; women of fashion a gown over hoops with lace and ribbons",
+    "work": null,
+    "money": null,
+    "src": ["s12"],
+    "wider": ["clothes"]
+   },
+   "city": {"look": "British New York, a growing port", "has": ["harbor"], "area_km2": null},
+   "standing": ["fort-amsterdam", "dutch-houses", "trinity-church", "city-hall-on-wall-street", "st-paul-s-chapel", "statue-of-liberty", "east-river-docks"],
+   "known_people": [{"name": "Alexander Hamilton", "title": "statesman", "years": [1755, 1804], "did": "founds the first American bank system", "src": ["s6"]}],
+   "events": [
+    {"year": 1702, "what": "Yellow fever kills more than 500 people", "src": ["s2"]},
+    {"year": 1703, "what": "A city hall is built on Wall Street", "src": ["s2"]},
+    {"year": 1712, "what": "Enslaved people rise in revolt in April", "src": ["s2"]},
+    {"year": 1733, "what": "The New York Weekly Journal begins publication", "src": ["s2"]},
+    {"year": 1741, "what": "Fires and fear of a slave revolt lead to about 100 people being hanged, exiled or burned", "src": ["s2"]},
+    {"year": 1766, "what": "St Paul's Chapel is built", "src": ["s2"]}
+   ],
+   "src": null
+  },
+  {
+   "years": [1776, 1783],
+   "title": "New York under British occupation, partly burned",
+   "state": "Province of New York, a British colony; United States of America",
+   "leaders": [{"name": "George III", "title": "King", "years": [1760, 1783], "did": null, "src": ["s5"]}],
+   "people": {
+    "count": null,
+    "language": null,
+    "religion": null,
+    "food": null,
+    "clothes": "coats, waistcoats and stockings, slimmer and in earthier colors; women's dress grows simpler, with light white gowns, shawls and sashes",
+    "work": null,
+    "money": null,
+    "src": ["s13"],
+    "wider": ["clothes"]
+   },
+   "city": {"look": "New York under British occupation, partly burned", "has": null, "area_km2": null},
+   "standing": ["fort-amsterdam", "trinity-church", "city-hall-on-wall-street", "st-paul-s-chapel", "statue-of-liberty", "east-river-docks"],
+   "known_people": [{"name": "Alexander Hamilton", "title": "statesman", "years": [1755, 1804], "did": "founds the first American bank system", "src": ["s6"]}],
+   "events": [
+    {"year": 1776, "what": "British troops capture the city, and a great fire on September 21 destroys about 1,000 houses", "src": ["s2"]},
+    {"year": 1783, "what": "British troops leave the city on November 25", "src": ["s2"]}
+   ],
+   "src": null
+  },
+  {
+   "years": [1784, 1811],
+   "title": "The young republic: New York is the first capital, until 1790",
+   "state": "United States of America",
+   "leaders": null,
+   "people": {
+    "count": [{"min": 33131, "max": 33131, "year": 1790}, {"min": 60489, "max": 60489, "year": 1800}],
+    "language": null,
+    "religion": null,
+    "food": null,
+    "clothes": "coats, waistcoats and stockings, slimmer and in earthier colors; women's dress grows simpler, with light white gowns, shawls and sashes",
+    "work": null,
+    "money": null,
+    "src": ["s13"],
+    "wider": ["clothes"]
+   },
+   "city": {"look": "The young republic: New York is the first capital, until 1790", "has": null, "area_km2": null},
+   "standing": [
+    "fort-amsterdam",
+    "trinity-church",
+    "city-hall-on-wall-street",
+    "st-paul-s-chapel",
+    "city-hall",
+    "castle-clinton",
+    "statue-of-liberty",
+    "east-river-docks",
+    "south-street",
+    "hudson-river-landing"
+   ],
+   "known_people": [{"name": "Alexander Hamilton", "title": "statesman", "years": [1755, 1804], "did": "founds the first American bank system", "src": ["s6"]}],
+   "events": [{"year": 1790, "what": "New York is now the largest city in the country", "src": ["s2"]}, {"year": 1798, "what": "Yellow fever kills 2,086 people", "src": ["s2"]}],
+   "src": null
+  },
+  {
+   "years": [1812, 1849],
+   "title": "A port of sailing ships grows into the largest American city",
+   "state": "United States of America",
+   "leaders": null,
+   "people": {
+    "count": [{"min": 166136, "max": 166136, "year": 1825}],
+    "language": null,
+    "religion": null,
+    "food": "oysters, cheap and sold on the streets, with seafood, bread, fruit and vegetables from public markets and vendors",
+    "clothes": "men wear a coat with broad shoulders and narrow waist and long trousers; women full skirts, wide sleeves, bonnets and caps",
+    "work": null,
+    "money": null,
+    "src": ["s14", "s17"],
+    "wider": ["clothes", "food"]
+   },
+   "city": {"look": "A port of sailing ships grows into the largest American city", "has": ["harbor"], "area_km2": null},
+   "standing": ["trinity-church", "city-hall-on-wall-street", "st-paul-s-chapel", "city-hall", "castle-clinton", "statue-of-liberty", "south-street", "hudson-river-landing"],
+   "known_people": [
+    {"name": "Walt Whitman", "title": "poet", "years": [1819, 1892], "did": "writes about the crowds and ferries of the city", "src": ["s7"]},
+    {"name": "Frederick Law Olmsted", "title": "landscape architect", "years": [1822, 1903], "did": "designs Central Park", "src": ["s9"]}
+   ],
+   "events": [
+    {"year": 1812, "what": "City Hall is built", "src": ["s2"]},
+    {"year": 1832, "what": "Cholera kills more than 3,500 people", "src": ["s2"]},
+    {"year": 1835, "what": "A great fire in December destroys the Stock Exchange and hundreds of buildings", "src": ["s2"]},
+    {"year": 1849, "what": "Riot at Astor Place on May 10; cholera kills thousands in 1848 and 1849", "src": ["s2"]}
+   ],
+   "src": null
+  },
+  {
+   "years": [1850, 1882],
+   "title": "City of immigrants, steamships and iron",
+   "state": "United States of America",
+   "leaders": null,
+   "people": {
+    "count": [{"min": 550394, "max": 550394, "year": 1850}, {"min": 813669, "max": 813669, "year": 1860}, {"min": 1206599, "max": 1206599, "year": 1880}],
+    "language": null,
+    "religion": "Roman Catholics, many of them from Ireland, were nearly half of the people by 1865",
+    "food": "oysters, cheap and sold on the streets, with seafood, bread, fruit and vegetables from public markets and vendors",
+    "clothes": "men wear a frock coat, waistcoat and detachable collar; women a wide bell-shaped skirt with a fitted bodice and a bonnet or cap",
+    "work": null,
+    "money": null,
+    "src": ["s2", "s15", "s17"],
+    "wider": ["clothes", "food"]
+   },
+   "city": {"look": "City of immigrants, steamships and iron", "has": null, "area_km2": null},
+   "standing": [
+    "trinity-church",
+    "city-hall-on-wall-street",
+    "st-paul-s-chapel",
+    "city-hall",
+    "castle-clinton",
+    "brooklyn-bridge",
+    "statue-of-liberty",
+    "elevated-railway",
+    "elevated-railway-on-pearl-street",
+    "south-street-1850-to-1900",
+    "hudson-river-piers"
+   ],
+   "known_people": [
+    {"name": "Walt Whitman", "title": "poet", "years": [1819, 1892], "did": "writes about the crowds and ferries of the city", "src": ["s7"]},
+    {"name": "Emily Warren Roebling", "title": "engineer", "years": [1843, 1903], "did": "leads the daily work on the Brooklyn Bridge", "src": ["s8"]},
+    {"name": "Frederick Law Olmsted", "title": "landscape architect", "years": [1822, 1903], "did": "designs Central Park", "src": ["s9"]}
+   ],
+   "events": [
+    {"year": 1851, "what": "The New-York Daily Times begins publication", "src": ["s2"]},
+    {"year": 1863, "what": "Riots against the military draft kill more than 100 people", "src": ["s2"]},
+    {"year": 1867, "what": "The first elevated railway is built along Greenwich Street", "src": ["s2"]},
+    {"year": 1870, "what": "Work on the Brooklyn Bridge begins on January 2", "src": ["s3"]},
+    {"year": 1876, "what": "The Manhattan tower of the Brooklyn Bridge is completed in July", "src": ["s3"]}
+   ],
+   "src": null
+  },
+  {
+   "years": [1883, 1900],
+   "title": "The bridge, the statue and the first skyscrapers",
+   "state": "United States of America",
+   "leaders": null,
+   "people": {
+    "count": [{"min": 1710715, "max": 1710715, "year": 1890}, {"min": 3437202, "max": 3437202, "year": 1900}],
+    "language": null,
+    "religion": "Roman Catholics, many of them from Ireland, were nearly half of the people by 1865",
+    "food": "oysters, cheap and sold on the streets, with seafood, bread, fruit and vegetables from public markets and vendors",
+    "clothes": "men wear a coat, waistcoat and hat; women a tight corseted dress with a bustle",
+    "work": null,
+    "money": null,
+    "src": ["s2", "s16", "s17"],
+    "wider": ["clothes", "food"]
+   },
+   "city": {"look": "The bridge, the statue and the first skyscrapers", "has": ["bridges"], "area_km2": null},
+   "standing": [
+    "trinity-church",
+    "city-hall-on-wall-street",
+    "st-paul-s-chapel",
+    "city-hall",
+    "castle-clinton",
+    "brooklyn-bridge",
+    "statue-of-liberty",
+    "world-building",
+    "park-row-building",
+    "elevated-railway",
+    "elevated-railway-on-pearl-street",
+    "south-street-1850-to-1900",
+    "hudson-river-piers"
+   ],
+   "known_people": [
+    {"name": "Walt Whitman", "title": "poet", "years": [1819, 1892], "did": "writes about the crowds and ferries of the city", "src": ["s7"]},
+    {"name": "Emily Warren Roebling", "title": "engineer", "years": [1843, 1903], "did": "leads the daily work on the Brooklyn Bridge", "src": ["s8"]},
+    {"name": "Frederick Law Olmsted", "title": "landscape architect", "years": [1822, 1903], "did": "designs Central Park", "src": ["s9"]}
+   ],
+   "events": [
+    {"year": 1883, "what": "The Brooklyn Bridge opens on May 24, and 150,300 people cross that day", "src": ["s3"]},
+    {"year": 1884, "what": "Barnum leads 21 elephants across the Brooklyn Bridge", "src": ["s3"]},
+    {"year": 1886, "what": "The Statue of Liberty is dedicated on October 28", "src": ["s2"]},
+    {"year": 1890, "what": "The World Building, 309 feet high, rises above the spire of Trinity Church", "src": ["s2"]},
+    {"year": 1892, "what": "The immigration station on Ellis Island begins operating", "src": ["s2"]},
+    {"year": 1899, "what": "The Park Row Building, 391 feet high, is completed", "src": ["s2"]}
+   ],
+   "src": null
+  }
+ ],
+ "places": [
+  {
+   "id": "lenape-longhouse",
+   "name": "Lenape longhouse",
+   "kind": "houses",
+   "years": [1500, 1625],
+   "where": {"text": null, "near": "center", "metres": 465, "bearing": 0, "from": "our 3D scene, distances may be shortened"},
+   "size": {"width": null, "depth": null, "height": null, "model_plan": [26, 7.6]},
+   "made_of": null,
+   "look": "A long house of bent poles covered with sheets of bark, shared by several related families. The Lenape lived here long before the Dutch came",
+   "sure": {"level": "partly", "why": "Such houses are well known, and this pond was a real place; the number, size and spot of these houses are estimates"},
+   "src": null
+  },
+  {
+   "id": "fort-amsterdam",
+   "name": "Fort Amsterdam",
+   "kind": "fort",
+   "years": [1625, 1789],
+   "where": {"text": null, "near": "center", "metres": 360, "bearing": 225, "from": "our 3D scene, distances may be shortened"},
+   "size": {"width": null, "depth": null, "height": null, "model_plan": [92, 92]},
+   "made_of": ["stone"],
+   "look": "The heart of New Amsterdam, with barracks, the director's house and a stone church begun in 1642. It stood just south of today's Bowling Green",
+   "changes": [
+    {"year": 1625, "what": "The place was staked out in 1624 or 1625, and the first fort was completed in 1626"},
+    {"year": 1664, "what": "The English took the fort without a fight in 1664"},
+    {"year": 1673, "what": "The Dutch retook the town in August 1673 and held it until November 1674"},
+    {"year": 1674, "what": "The English kept the old Dutch fort under several names. The church inside was destroyed in 1741"}
+   ],
+   "sure": {"level": "partly", "why": "The place and dates come from the sources; the size, the four corner bastions and the buildings inside are estimates"},
+   "src": null
+  },
+  {
+   "id": "windmill",
+   "name": "Windmill",
+   "kind": null,
+   "years": [1626, 1689],
+   "where": {"text": null, "near": "center", "metres": 355, "bearing": 270, "from": "our 3D scene, distances may be shortened"},
+   "size": {"width": null, "depth": null, "height": null, "model_plan": [15, 15]},
+   "made_of": ["wood"],
+   "look": "Windmills ground grain and sawed timber for the settlers",
+   "sure": {"level": "partly", "why": "That there were windmills is documented; this spot, the shape and the years are estimates"},
+   "src": null
+  },
+  {
+   "id": "stadthuys",
+   "name": "Stadthuys",
+   "kind": "hall",
+   "years": [1642, 1698],
+   "where": {"text": null, "near": "center", "metres": 175, "bearing": 225, "from": "our 3D scene, distances may be shortened"},
+   "size": {"width": null, "depth": null, "height": null, "model_plan": [21, 15]},
+   "made_of": null,
+   "look": "The first city hall, on the shore of the East River. New Amsterdam received its city rights on February 2, 1653",
+   "changes": [{"year": 1642, "what": "A large tavern on the shore, which became the city hall in 1653"}],
+   "sure": {
+    "level": "partly",
+    "why": "The place was found by excavation. The dates of building and the look come from general knowledge and were not checked; the size is an estimate"
+   },
+   "src": null
+  },
+  {
+   "id": "dutch-houses",
+   "name": "Dutch houses",
+   "kind": "houses",
+   "years": [1640, 1775],
+   "where": {"text": null, "near": "center", "metres": 230, "bearing": 270, "from": "our 3D scene, distances may be shortened"},
+   "size": {"width": null, "depth": null, "height": null, "model_plan": [30.2, 13]},
+   "made_of": ["brick"],
+   "look": "Brick houses with stepped gables facing the street, as in the towns of the Netherlands",
+   "sure": {"level": "partly", "why": "The houses are of a general Dutch type; their positions and number are estimates"},
+   "src": null
+  },
+  {
+   "id": "trinity-church",
+   "name": "Trinity Church",
+   "kind": "church",
+   "years": [1697, 1900],
+   "where": {"text": null, "near": "center", "metres": 275, "bearing": 270, "from": "our 3D scene, distances may be shortened"},
+   "size": {"width": null, "depth": null, "height": 85.6, "text": "the church of 1846: spire and cross 85.6 m (281 ft)", "model_plan": [27, 52], "src": ["s18"]},
+   "made_of": null,
+   "look": "The first church on this spot, finished in 1698 at the head of Wall Street",
+   "changes": [
+    {"year": 1776, "what": "The Great Fire of September 21, 1776 burned the church and about 1,000 houses"},
+    {"year": 1790, "what": "The second church on this spot, completed in 1790 and taken down in 1839"},
+    {"year": 1839, "what": "The third church is being built in brown sandstone"},
+    {
+     "year": 1846,
+     "what": "The third church, finished in 1846 in brown sandstone. Its spire was the highest point in the city until the World Building passed it in 1890"
+    }
+   ],
+   "sure": {
+    "level": "partly",
+    "why": "The place and the first church are documented. The dates of 1790 and 1846 and the sizes come from general knowledge and were not checked; the first two churches are drawn from an estimate"
+   },
+   "src": null
+  },
+  {
+   "id": "city-hall-on-wall-street",
+   "name": "City Hall on Wall Street",
+   "kind": "wall",
+   "years": [1703, 1900],
+   "where": {"text": null, "near": "center", "metres": 160, "bearing": 270, "from": "our 3D scene, distances may be shortened"},
+   "size": {"width": null, "depth": null, "height": null, "model_plan": [38, 28]},
+   "made_of": null,
+   "look": "The British city hall, built in 1703. It later became Federal Hall, the first seat of the United States government",
+   "changes": [
+    {"year": 1789, "what": "The old city hall was rebuilt for the new government. George Washington became the first President on its balcony on April 30, 1789"},
+    {"year": 1834, "what": "A marble custom house in the style of a Greek temple is being built where Federal Hall stood"},
+    {"year": 1842, "what": "A marble building in the style of a Greek temple, finished in 1842 on the site of Federal Hall. It is the building called Federal Hall today"},
+    {"year": 1862, "what": "The old custom house became a branch of the national treasury. The statue of George Washington on its steps dates from 1883"}
+   ],
+   "sure": {"level": "documented", "why": "The place and the date of 1703 come from the sources. The other dates and the sizes come from general knowledge and were not checked"},
+   "src": null
+  },
+  {
+   "id": "st-paul-s-chapel",
+   "name": "St Paul's Chapel",
+   "kind": "church",
+   "years": [1766, 1900],
+   "where": {"text": null, "near": "center", "metres": 270, "bearing": 315, "from": "our 3D scene, distances may be shortened"},
+   "size": {"width": null, "depth": null, "height": null, "model_plan": [24, 50]},
+   "made_of": null,
+   "look": "Built in 1766, it survived the great fire of 1776",
+   "changes": [{"year": 1794, "what": "The steeple is being added"}],
+   "sure": {"level": "documented", "why": "The date of 1766 comes from the sources; the steeple of 1796 and the sizes come from general knowledge"},
+   "src": null
+  },
+  {
+   "id": "city-hall",
+   "name": "City Hall",
+   "kind": "hall",
+   "years": [1803, 1900],
+   "where": {"text": null, "near": "center", "metres": 340, "bearing": 0, "from": "our 3D scene, distances may be shortened"},
+   "size": {"width": null, "depth": null, "height": null, "model_plan": [70, 38]},
+   "made_of": ["marble", "stone"],
+   "look": "Opened in 1812 and still the seat of the mayor. The front is marble and the back was built in brown stone",
+   "changes": [{"year": 1803, "what": "The new city hall is being built, with marble on the front and brown stone at the back"}],
+   "sure": {"level": "documented", "why": "The date of 1812 comes from the sources; the start in 1803, the materials and the size come from general knowledge"},
+   "src": null
+  },
+  {
+   "id": "castle-clinton",
+   "name": "Castle Clinton",
+   "kind": "fort",
+   "years": [1811, 1900],
+   "where": {"text": null, "near": "center", "metres": 520, "bearing": 225, "from": "our 3D scene, distances may be shortened"},
+   "size": {"width": null, "depth": null, "height": null, "wall.thickness": 2.4, "text": "wall 2.4 m thick (8 ft)", "model_plan": [62, 62], "src": ["s19"]},
+   "made_of": ["wood"],
+   "look": "A round fort built in 1811 on rocks off the tip of the island, reached by a wooden causeway",
+   "changes": [
+    {"year": 1824, "what": "The old fort became a place for concerts and shows, and later received a roof"},
+    {"year": 1855, "what": "Immigrants landed here before Ellis Island opened in 1892"},
+    {"year": 1890, "what": "The immigrant station closed in 1890"},
+    {"year": 1896, "what": "The round fort opened as the city's aquarium in 1896"}
+   ],
+   "sure": {"level": "partly", "why": "The place is known. The dates and size come from general knowledge and were not checked; the year when land filled the gap is an estimate"},
+   "src": null
+  },
+  {
+   "id": "brooklyn-bridge",
+   "name": "Brooklyn Bridge",
+   "kind": "bridge",
+   "years": [1870, 1900],
+   "where": {"text": null, "near": "center", "metres": 395, "bearing": 90, "from": "our 3D scene, distances may be shortened"},
+   "size": {
+    "width": 25.9,
+    "depth": null,
+    "height": null,
+    "length": 1834,
+    "span.length": 486,
+    "tower.height": 85,
+    "text": "1,834 m long, 25.9 m wide, main span 486 m, towers 85 m high",
+    "model_plan": [932, 30],
+    "src": ["s3"]
+   },
+   "made_of": ["stone", "steel"],
+   "look": "Two stone towers 84 meters high hold four steel cables. It opened on May 24, 1883, and 150,300 people crossed on the first day",
+   "changes": [
+    {
+     "year": 1870,
+     "what": "Work began on January 2, 1870. The Brooklyn tower was finished in 1875, the Manhattan tower in 1876, and the last cable wire crossed in October 1878"
+    }
+   ],
+   "sure": {
+    "level": "documented",
+    "why": "Heights, widths, dates and the four cables come from the sources. The main span is 264 meters here instead of 486, and the approaches are shorter"
+   },
+   "src": ["s3"]
+  },
+  {
+   "id": "statue-of-liberty",
+   "name": "Statue of Liberty",
+   "kind": "statue",
+   "years": [1500, 1900],
+   "where": {"text": null, "near": "center", "metres": 765, "bearing": 225, "from": "our 3D scene, distances may be shortened"},
+   "size": {
+    "width": null,
+    "depth": null,
+    "height": null,
+    "statue.height": 46,
+    "base.height": 27,
+    "text": "statue 46 m (151 ft) on a pedestal of 27 m (89 ft)",
+    "model_plan": [112, 112],
+    "src": ["s20"]
+   },
+   "made_of": ["copper"],
+   "look": "A gift from France, dedicated on October 28, 1886. The statue is made of copper sheets and was brown at first; the green color came years later",
+   "changes": [
+    {"year": 1500, "what": "One of the islands of the upper bay, later called Bedloe's Island"},
+    {"year": 1811, "what": "A stone fort in the shape of a star on Bedloe's Island. Its walls later became the base of the Statue of Liberty"},
+    {"year": 1884, "what": "The granite pedestal is being built inside the walls of the old star fort"}
+   ],
+   "sure": {
+    "level": "partly",
+    "why": "The date comes from the sources; the gift, the sizes, the fort and the years of the color come from general knowledge. The island is brought much nearer, and its shape is simplified"
+   },
+   "src": null
+  },
+  {
+   "id": "world-building",
+   "name": "World Building",
+   "kind": "hall",
+   "years": [1889, 1900],
+   "where": {"text": null, "near": "center", "metres": 260, "bearing": 0, "from": "our 3D scene, distances may be shortened"},
+   "size": {"width": null, "depth": null, "height": 94, "text": "94 m high (309 ft)", "model_plan": [36, 44], "src": ["s21"]},
+   "made_of": null,
+   "look": "The home of the newspaper The World, 309 feet (94 meters) high. In 1890 it became the first tall building to rise above the spire of Trinity Church",
+   "changes": [{"year": 1889, "what": "The new home of the newspaper The World is going up on Park Row"}],
+   "sure": {"level": "partly", "why": "The date and height come from the sources; the facade and the width are simplified"},
+   "src": null
+  },
+  {
+   "id": "park-row-building",
+   "name": "Park Row Building",
+   "kind": "garden",
+   "years": [1896, 1900],
+   "where": {"text": null, "near": "center", "metres": 220, "bearing": 0, "from": "our 3D scene, distances may be shortened"},
+   "size": {"width": null, "depth": null, "height": null, "model_plan": [34, 46]},
+   "made_of": null,
+   "look": "391 feet (119 meters) high with two towers on top. It was the tallest building in the city when it was completed in July 1899",
+   "changes": [{"year": 1896, "what": "A steel frame rises on Park Row, to be completed on July 20, 1899"}],
+   "sure": {"level": "partly", "why": "The height and date come from the sources; the start in 1896, the facade and the width are simplified or estimated"},
+   "src": null
+  },
+  {
+   "id": "elevated-railway",
+   "name": "Elevated railway",
+   "kind": "street",
+   "years": [1868, 1900],
+   "where": {"text": null, "near": "center", "metres": 320, "bearing": 270, "from": "our 3D scene, distances may be shortened"},
+   "size": {"width": null, "depth": null, "height": null, "model_plan": [10, 10]},
+   "made_of": null,
+   "look": "The first elevated line in the city opened along Greenwich Street in 1867 and 1868. Steam trains took over from the first cable cars",
+   "sure": {"level": "documented", "why": "The street and the year 1867 come from the sources; the change to steam, the columns and the stations come from general knowledge"},
+   "src": null
+  },
+  {
+   "id": "elevated-railway-on-pearl-street",
+   "name": "Elevated railway on Pearl Street",
+   "kind": "street",
+   "years": [1878, 1900],
+   "where": {"text": null, "near": "center", "metres": 45, "bearing": 270, "from": "our 3D scene, distances may be shortened"},
+   "size": {"width": null, "depth": null, "height": null, "model_plan": [10, 10]},
+   "made_of": null,
+   "look": "A second line ran above Pearl Street on the East River side",
+   "sure": {"level": "partly", "why": "The line is known from general knowledge; its year, stations and exact course are estimates"},
+   "src": null
+  },
+  {
+   "id": "the-landing",
+   "name": "The landing",
+   "kind": null,
+   "years": [1626, 1689],
+   "where": {"text": null, "near": "center", "metres": 305, "bearing": 225, "from": "our 3D scene, distances may be shortened"},
+   "size": {"width": null, "depth": null, "height": null, "model_plan": [40, 40]},
+   "made_of": null,
+   "look": "Ships brought goods from Europe and left with beaver skins. One ship of 1626 carried 7,246 of them",
+   "sure": {"level": "partly", "why": "The trade is documented; the wooden pier and the ships are of a general type and their positions are estimates"},
+   "src": null
+  },
+  {
+   "id": "east-river-docks",
+   "name": "East River docks",
+   "kind": "harbor",
+   "years": [1690, 1799],
+   "where": {"text": null, "near": "center", "metres": 200, "bearing": 225, "from": "our 3D scene, distances may be shortened"},
+   "size": {"width": null, "depth": null, "height": null, "model_plan": [40, 40]},
+   "made_of": null,
+   "look": "Merchant ships tied up along the East River, sheltered from the ice of the Hudson",
+   "sure": {"level": "partly", "why": "The harbor was here; the piers and ships are of a general type and their positions are estimates"},
+   "src": null
+  },
+  {
+   "id": "south-street",
+   "name": "South Street",
+   "kind": "street",
+   "years": [1800, 1849],
+   "where": {"text": null, "near": "center", "metres": 210, "bearing": 225, "from": "our 3D scene, distances may be shortened"},
+   "size": {"width": null, "depth": null, "height": null, "model_plan": [40, 40]},
+   "made_of": null,
+   "look": "The street of ships: sailing ships from all over the world stood along it with their bowsprits over the road",
+   "sure": {"level": "partly", "why": "The street is real; the piers and ships are of a general type and their positions are estimates"},
+   "src": null
+  },
+  {
+   "id": "south-street-1850-to-1900",
+   "name": "South Street (1850 to 1900)",
+   "kind": "street",
+   "years": [1850, 1900],
+   "where": {"text": null, "near": "center", "metres": 170, "bearing": 180, "from": "our 3D scene, distances may be shortened"},
+   "size": {"width": null, "depth": null, "height": null, "model_plan": [40, 40]},
+   "made_of": null,
+   "look": "The street of ships: sailing ships from all over the world stood along it with their bowsprits over the road",
+   "sure": {"level": "partly", "why": "The street is real; the piers and ships are of a general type and their positions are estimates"},
+   "src": null
+  },
+  {
+   "id": "hudson-river-landing",
+   "name": "Hudson River landing",
+   "kind": null,
+   "years": [1807, 1849],
+   "where": {"text": null, "near": "center", "metres": 395, "bearing": 270, "from": "our 3D scene, distances may be shortened"},
+   "size": {"width": null, "depth": null, "height": null, "model_plan": [40, 40]},
+   "made_of": null,
+   "look": "Steamboats to Albany left from this side of the island after Robert Fulton's first trip in 1807",
+   "sure": {"level": "documented", "why": "Fulton's year comes from general knowledge; the piers and boats are of a general type"},
+   "src": null
+  },
+  {
+   "id": "hudson-river-piers",
+   "name": "Hudson River piers",
+   "kind": null,
+   "years": [1850, 1900],
+   "where": {"text": null, "near": "center", "metres": 450, "bearing": 270, "from": "our 3D scene, distances may be shortened"},
+   "size": {"width": null, "depth": null, "height": null, "model_plan": [40, 40]},
+   "made_of": null,
+   "look": "Long covered piers for ocean steamers and river boats",
+   "sure": {"level": "documented", "why": "The piers stood here; their number and the ships are of a general type"},
+   "src": null
+  }
+ ],
+ "open": [
+  "Estimated so far: Distances between landmarks are halved; the buildings are at roughly their real size",
+  "Estimated so far: The East River is narrower here, so the main span of the bridge is 264 meters instead of 486",
+  "Estimated so far: The Statue of Liberty is brought much nearer; it really stands about 2.6 kilometers from the Battery",
+  "Estimated so far: The shoreline moves outward in four steps (1690, 1800 and 1850); the real filling was gradual",
+  "Estimated so far: Ordinary houses and small streets are imagined in the style of each period",
+  "Estimated so far: Most sizes, and the later dates of Trinity Church, Federal Hall, Castle Clinton and St Paul's steeple, come from general knowledge and were not checked against an open source",
+  "Tie each building to the one source that proves it, and give its real place on the ground instead of its place in our scene"
+ ],
+ "sources": {
+  "s1": {"title": "New Amsterdam (Wikipedia)", "url": "https://en.wikipedia.org/wiki/New_Orange"},
+  "s2": {"title": "Timeline of New York City (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Timeline_of_New_York_City"},
+  "s3": {"title": "Brooklyn Bridge (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Brooklyn_Bridge"},
+  "s4": {"title": "List of English monarchs (Wikipedia)", "url": "https://en.wikipedia.org/wiki/English_king"},
+  "s5": {"title": "Kings and queens of England (FIU)", "url": "https://faculty.fiu.edu/~casinesg/monarchs.htm"},
+  "s6": {"title": "Alexander Hamilton (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Alexander_Hamilton"},
+  "s7": {"title": "Walt Whitman (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Walt_Whitman"},
+  "s8": {"title": "Emily Warren Roebling (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Emily_Warren_Roebling"},
+  "s9": {"title": "Frederick Law Olmsted (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Frederick_Law_Olmsted"},
+  "s10": {"title": "Lenape (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Lenape"},
+  "s11": {"title": "1650–1700 in Western fashion (Wikipedia)", "url": "https://en.wikipedia.org/wiki/1650%E2%80%931700_in_Western_fashion"},
+  "s12": {"title": "1700–1750 in Western fashion (Wikipedia)", "url": "https://en.wikipedia.org/wiki/1700%E2%80%931750_in_Western_fashion"},
+  "s13": {"title": "1775–1795 in Western fashion (Wikipedia)", "url": "https://en.wikipedia.org/wiki/1775%E2%80%931795_in_Western_fashion"},
+  "s14": {"title": "1820s in Western fashion (Wikipedia)", "url": "https://en.wikipedia.org/wiki/1820s_in_Western_fashion"},
+  "s15": {"title": "1850s in Western fashion (Wikipedia)", "url": "https://en.wikipedia.org/wiki/1850s_in_Western_fashion"},
+  "s16": {"title": "1880s in Western fashion (Wikipedia)", "url": "https://en.wikipedia.org/wiki/1880s_in_Western_fashion"},
+  "s17": {"title": "Culinary history of New York City (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Culinary_history_of_New_York_City"},
+  "s18": {"title": "Trinity Church (Manhattan) (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Trinity_Church_(Manhattan)"},
+  "s19": {"title": "Castle Clinton (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Castle_Clinton"},
+  "s20": {"title": "Statue of Liberty (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Statue_of_Liberty"},
+  "s21": {"title": "New York World Building (Wikipedia)", "url": "https://en.wikipedia.org/wiki/New_York_World_Building"}
+ }
+}

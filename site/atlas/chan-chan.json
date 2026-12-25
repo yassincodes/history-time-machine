@@ -1,0 +1,134 @@
+{
+ "id": "chan-chan",
+ "name": "Chan Chan",
+ "at": [-8.11, -79.07],
+ "years": [900, 1534],
+ "about": "Capital of the Chimu on the dry coast of Peru, the largest earthen city of the Americas. Each great walled palace probably belonged to one king.",
+ "eras": [
+  {
+   "years": [900, 1099],
+   "title": "First palaces",
+   "state": "Kings of Chimor",
+   "leaders": null,
+   "people": {
+    "count": null,
+    "language": "Quingnam",
+    "religion": null,
+    "food": "fish and farming",
+    "clothes": "loincloths, sleeveless shirts, small ponchos and tunics of cotton and alpaca wool",
+    "work": "craftsmen, traders, fishers in reed boats, servants",
+    "money": null,
+    "src": ["s1", "s2", "s4"],
+    "wider": ["clothes"]
+   },
+   "city": {"look": "Wells about 15 m deep and long canals feed a city of mud brick near the sea", "has": ["canals"], "area_km2": null},
+   "standing": ["eight-other-great-palaces"],
+   "known_people": null,
+   "src": ["s1", "s2"]
+  },
+  {
+   "years": [1100, 1469],
+   "title": "Capital of an empire",
+   "state": "Kings of Chimor",
+   "leaders": null,
+   "people": {
+    "count": [{"min": 30000, "max": 60000, "year": null}],
+    "language": "Quingnam",
+    "religion": null,
+    "food": "fish and farming",
+    "clothes": "loincloths, sleeveless shirts, small ponchos and tunics of cotton and alpaca wool",
+    "work": "craftsmen, traders, fishers in reed boats, servants",
+    "money": null,
+    "src": ["s1", "s2", "s4"],
+    "wider": ["clothes"]
+   },
+   "city": {
+    "look": "Nine or more giant walled palaces in some 6 square km, 32 smaller compounds, crowded quarters of canes and workshops around them, about 20 square km in all",
+    "has": ["walls", "palaces", "workshops"],
+    "area_km2": 6.0
+   },
+   "standing": ["tschudi-palace-nik-an", "eight-other-great-palaces", "quarters-of-the-craftsmen", "long-canal"],
+   "known_people": null,
+   "src": ["s1", "s2", "s3"]
+  },
+  {
+   "years": [1470, 1534],
+   "title": "Under the Inca",
+   "state": "Inca Empire",
+   "leaders": null,
+   "people": {
+    "count": null,
+    "language": "Quingnam",
+    "religion": null,
+    "food": "fish and farming",
+    "clothes": "loincloths, sleeveless shirts, small ponchos and tunics of cotton and alpaca wool",
+    "work": "craftsmen, traders, fishers in reed boats, servants",
+    "money": null,
+    "src": ["s1", "s2", "s4"],
+    "wider": ["clothes"]
+   },
+   "city": {"look": "The craftsmen are taken away, the palaces empty", "has": ["palaces"], "area_km2": null},
+   "standing": ["tschudi-palace-nik-an", "eight-other-great-palaces", "quarters-of-the-craftsmen", "long-canal"],
+   "known_people": null,
+   "src": ["s1", "s3"]
+  }
+ ],
+ "places": [
+  {
+   "id": "tschudi-palace-nik-an",
+   "name": "Tschudi palace (Nik An)",
+   "kind": "palace",
+   "years": [1300, 1470],
+   "where": {"text": "in the southwest of the center, toward the sea", "near": null, "metres": null, "bearing": null},
+   "size": {"width": null, "depth": null, "height": null, "wall.height": 12, "thickness": 5, "text": "walls 12 m high, 5 m thick at the base and 1 m at the top"},
+   "made_of": ["mud brick"],
+   "look": "One gate in high walls of mud brick; inside are squares, storerooms, a walk-in well and walls with fish and birds in relief",
+   "sure": {"level": "partly", "why": "The ruin stands; the year is an estimate"},
+   "src": ["s1"]
+  },
+  {
+   "id": "eight-other-great-palaces",
+   "name": "Eight other great palaces",
+   "kind": "palace",
+   "years": [1000, 1470],
+   "where": {"text": "around the center", "near": null, "metres": null, "bearing": null},
+   "size": {"width": null, "depth": null, "height": null, "wall.height": 12, "text": "walls about 12 m high"},
+   "made_of": null,
+   "look": "High walled rectangles, one entrance each, like the Tschudi palace",
+   "sure": {"level": "partly", "why": "Ruins stand. Each one needs its own years and measures"},
+   "src": ["s1", "s3"]
+  },
+  {
+   "id": "quarters-of-the-craftsmen",
+   "name": "Quarters of the craftsmen",
+   "kind": "houses",
+   "years": [1100, 1470],
+   "where": {"text": "between and around the palaces", "near": null, "metres": null, "bearing": null},
+   "size": {"width": null, "depth": null, "height": null},
+   "made_of": ["wood"],
+   "look": "Low houses and workshops for weaving, wood and metal, packed close together",
+   "sure": {"level": "partly", "why": "Excavated in part; about 26,000 people"},
+   "src": ["s2", "s3"]
+  },
+  {
+   "id": "long-canal",
+   "name": "Long canal",
+   "kind": "water",
+   "years": [1100, 1470],
+   "where": {"text": "from the Chicama river toward the city", "near": null, "metres": null, "bearing": null},
+   "size": {"width": null, "depth": null, "height": null, "length": 80000, "text": "about 80 km long"},
+   "made_of": null,
+   "look": "An open channel in the dry land",
+   "sure": {"level": "partly", "why": "Traces are left; it is not known if it ever worked well"},
+   "src": ["s3"]
+  }
+ ],
+ "leaders_without_years": [{"name": "Taycanamo", "title": "first king", "did": "comes over the sea and founds the city by tradition", "src": ["s2"]}],
+ "open": ["Order and years of the nine palaces", "Measured plan of the Tschudi palace", "Were the outer walls painted?"],
+ "sources": {
+  "s1": {"title": "Chan Chan (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Chan_Chan"},
+  "s2": {"title": "Chimor (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Chimor"},
+  "s3": {"title": "UNESCO World Heritage: Chan Chan Archaeological Zone", "url": "https://whc.unesco.org/en/list/366/"},
+  "s4": {"title": "Chimú culture (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Chim%C3%BA_culture"}
+ }
+}

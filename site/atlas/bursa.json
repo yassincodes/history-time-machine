@@ -1,0 +1,574 @@
+{
+ "id": "bursa",
+ "name": "Bursa",
+ "at": [40.1972, 29.0622],
+ "years": [-183, 1900],
+ "about": "A green city of hot springs and silk at the foot of Mount Uludag. Founded as Prusa by a king of Bithynia, it became the first great capital of the Ottomans in 1326.",
+ "eras": [
+  {
+   "years": [-183, -75],
+   "title": "Prusa, city of a Bithynian king",
+   "state": "Kingdom of Bithynia",
+   "leaders": [
+    {
+     "name": "Prusias I",
+     "title": "king of Bithynia",
+     "years": [-183, -183],
+     "did": "founded the city, which has his name",
+     "src": ["s1", "s2"],
+     "years_are": "years when the source mentions them, not the whole reign"
+    },
+    {
+     "name": "Nicomedes IV",
+     "title": "last king of Bithynia",
+     "years": [-75, -75],
+     "did": "left his kingdom to Rome in his will",
+     "src": ["s1"],
+     "years_are": "years when the source mentions them, not the whole reign"
+    }
+   ],
+   "known_people": null,
+   "people": {"count": null, "language": null, "religion": null, "food": null, "clothes": null, "work": null, "money": null},
+   "city": {"look": "A new town below the Bithynian Olympus, known for its hot springs, the royal waters", "has": ["hot springs"], "area_km2": null},
+   "standing": [],
+   "events": [
+    {"year": -183, "what": "King Prusias founds the city", "src": ["s2"]},
+    {"year": -75, "what": "Bithynia is left to Rome, 75 or 74 BC; the timeline says 76 BC", "src": ["s1"]}
+   ],
+   "src": ["s1", "s2"]
+  },
+  {
+   "years": [-74, 394],
+   "title": "A Roman town with baths",
+   "state": "Roman Republic, then the Roman Empire",
+   "leaders": [
+    {"name": "Augustus", "title": "Emperor", "years": [-27, 14], "did": null, "src": ["s10"]},
+    {"name": "Tiberius", "title": "Emperor", "years": [14, 37], "did": null, "src": ["s10"]},
+    {"name": "Caligula", "title": "Emperor", "years": [37, 41], "did": null, "src": ["s10"]},
+    {"name": "Claudius", "title": "Emperor", "years": [41, 54], "did": null, "src": ["s10"]},
+    {"name": "Nero", "title": "Emperor", "years": [54, 68], "did": null, "src": ["s10"]},
+    {"name": "Galba", "title": "Emperor", "years": [68, 69], "did": null, "src": ["s10"]},
+    {"name": "Vespasian", "title": "Emperor", "years": [69, 79], "did": null, "src": ["s10"]},
+    {"name": "Titus", "title": "Emperor", "years": [79, 81], "did": null, "src": ["s10"]},
+    {"name": "Domitian", "title": "Emperor", "years": [81, 96], "did": null, "src": ["s10"]},
+    {"name": "Nerva", "title": "Emperor", "years": [96, 98], "did": null, "src": ["s10"]},
+    {"name": "Trajan", "title": "Emperor", "years": [98, 117], "did": "allowed the city to build new baths", "src": ["s10", "s1"]},
+    {"name": "Hadrian", "title": "Emperor", "years": [117, 138], "did": null, "src": ["s10"]},
+    {"name": "Antoninus Pius", "title": "Emperor", "years": [138, 161], "did": null, "src": ["s10"]},
+    {"name": "Marcus Aurelius", "title": "Emperor", "years": [161, 180], "did": null, "src": ["s10"]},
+    {"name": "Commodus", "title": "Emperor", "years": [180, 192], "did": null, "src": ["s10"]},
+    {"name": "Pertinax", "title": "Emperor", "years": [192, 193], "did": null, "src": ["s10"]},
+    {"name": "Septimius Severus", "title": "Emperor", "years": [193, 211], "did": null, "src": ["s10"]},
+    {"name": "Caracalla", "title": "Emperor", "years": [211, 217], "did": null, "src": ["s10"]},
+    {"name": "Macrinus", "title": "Emperor", "years": [217, 218], "did": null, "src": ["s10"]},
+    {"name": "Elagabalus", "title": "Emperor", "years": [218, 222], "did": null, "src": ["s10"]},
+    {"name": "Severus Alexander", "title": "Emperor", "years": [222, 235], "did": null, "src": ["s10"]},
+    {"name": "Maximinus Thrax", "title": "Emperor", "years": [235, 238], "did": null, "src": ["s10"]},
+    {"name": "Gordian III", "title": "Emperor", "years": [238, 244], "did": null, "src": ["s10"]},
+    {"name": "Philip the Arab", "title": "Emperor", "years": [244, 249], "did": null, "src": ["s10"]},
+    {"name": "Decius", "title": "Emperor", "years": [249, 251], "did": null, "src": ["s10"]},
+    {"name": "Trebonianus Gallus", "title": "Emperor", "years": [251, 253], "did": null, "src": ["s10"]},
+    {"name": "Valerian", "title": "Emperor", "years": [253, 260], "did": null, "src": ["s10"]},
+    {"name": "Gallienus", "title": "Emperor", "years": [260, 268], "did": null, "src": ["s10"]},
+    {"name": "Claudius Gothicus", "title": "Emperor", "years": [268, 270], "did": null, "src": ["s10"]},
+    {"name": "Aurelian", "title": "Emperor", "years": [270, 275], "did": null, "src": ["s10"]},
+    {"name": "Tacitus", "title": "Emperor", "years": [275, 276], "did": null, "src": ["s10"]},
+    {"name": "Probus", "title": "Emperor", "years": [276, 282], "did": null, "src": ["s10"]},
+    {"name": "Carus", "title": "Emperor", "years": [282, 283], "did": null, "src": ["s10"]},
+    {"name": "Numerian", "title": "Emperor", "years": [283, 284], "did": null, "src": ["s10"]},
+    {"name": "Carinus", "title": "Emperor", "years": [284, 285], "did": null, "src": ["s10"]},
+    {"name": "Diocletian", "title": "Emperor", "years": [285, 305], "did": null, "src": ["s10"]},
+    {"name": "Constantius Chlorus", "title": "Emperor", "years": [305, 306], "did": null, "src": ["s10"]},
+    {"name": "Galerius", "title": "Emperor", "years": [306, 311], "did": null, "src": ["s10"]},
+    {"name": "Maxentius", "title": "Emperor", "years": [311, 312], "did": null, "src": ["s10"]},
+    {"name": "Constantine the Great", "title": "Emperor", "years": [312, 337], "did": null, "src": ["s10"]},
+    {"name": "Constantine II", "title": "Emperor", "years": [337, 340], "did": null, "src": ["s10"]},
+    {"name": "Constans", "title": "Emperor", "years": [340, 350], "did": null, "src": ["s10"]},
+    {"name": "Constantius II", "title": "Emperor", "years": [350, 361], "did": null, "src": ["s10"]},
+    {"name": "Julian", "title": "Emperor", "years": [361, 363], "did": null, "src": ["s10"]},
+    {"name": "Jovian", "title": "Emperor", "years": [363, 364], "did": null, "src": ["s10"]},
+    {"name": "Valentinian I", "title": "Emperor", "years": [364, 375], "did": null, "src": ["s10"]},
+    {"name": "Valens", "title": "Emperor", "years": [375, 378], "did": null, "src": ["s10"]},
+    {"name": "Gratian", "title": "Emperor", "years": [378, 383], "did": null, "src": ["s10"]},
+    {"name": "Valentinian II", "title": "Emperor", "years": [383, 392], "did": null, "src": ["s10"]},
+    {"name": "Theodosius I", "title": "Emperor", "years": [392, 395], "did": null, "src": ["s10"]}
+   ],
+   "known_people": [{"name": "Pliny the Younger", "title": "Roman governor and author", "years": null, "did": "wrote to the emperor about a site for the baths", "src": ["s1"]}],
+   "people": {"count": null, "language": null, "religion": null, "food": null, "clothes": null, "work": null, "money": null},
+   "city": {"look": "Baths on hot springs; a once beautiful mansion stood in ruins where the new baths were planned", "has": ["baths"], "area_km2": null},
+   "standing": [],
+   "events": [],
+   "src": ["s1"]
+  },
+  {
+   "years": [395, 1096],
+   "title": "Byzantine town of silk and springs",
+   "state": "Eastern Roman (Byzantine) Empire",
+   "leaders": [
+    {"name": "Theodosius I", "title": "Emperor", "years": [392, 395], "did": null, "src": ["s10"]},
+    {"name": "Arcadius", "title": "Emperor", "years": [395, 408], "did": null, "src": ["s11"]},
+    {"name": "Theodosius II", "title": "Emperor", "years": [408, 450], "did": null, "src": ["s11"]},
+    {"name": "Marcian", "title": "Emperor", "years": [450, 457], "did": null, "src": ["s11"]},
+    {"name": "Leo I", "title": "Emperor", "years": [457, 474], "did": null, "src": ["s11"]},
+    {"name": "Zeno", "title": "Emperor", "years": [474, 475], "did": null, "src": ["s11"]},
+    {"name": "Basiliscus", "title": "Emperor", "years": [475, 476], "did": null, "src": ["s11"]},
+    {"name": "Zeno", "title": "Emperor", "years": [476, 491], "did": null, "src": ["s11"]},
+    {"name": "Anastasius I", "title": "Emperor", "years": [491, 518], "did": null, "src": ["s11"]},
+    {"name": "Justin I", "title": "Emperor", "years": [518, 527], "did": null, "src": ["s11"]},
+    {"name": "Justinian I", "title": "Emperor", "years": [527, 565], "did": "built a palace in the city", "src": ["s11", "s1"]},
+    {"name": "Justin II", "title": "Emperor", "years": [565, 574], "did": null, "src": ["s11"]},
+    {"name": "Tiberius II Constantine", "title": "Emperor", "years": [574, 582], "did": null, "src": ["s11"]},
+    {"name": "Maurice", "title": "Emperor", "years": [582, 602], "did": null, "src": ["s11"]},
+    {"name": "Phocas", "title": "Emperor", "years": [602, 610], "did": null, "src": ["s11"]},
+    {"name": "Heraclius", "title": "Emperor", "years": [610, 641], "did": null, "src": ["s11"]},
+    {"name": "Constans II", "title": "Emperor", "years": [641, 668], "did": null, "src": ["s11"]},
+    {"name": "Constantine IV", "title": "Emperor", "years": [668, 685], "did": null, "src": ["s11"]},
+    {"name": "Justinian II", "title": "Emperor", "years": [685, 695], "did": null, "src": ["s11"]},
+    {"name": "Leontius", "title": "Emperor", "years": [695, 698], "did": null, "src": ["s11"]},
+    {"name": "Tiberios III", "title": "Emperor", "years": [698, 705], "did": null, "src": ["s11"]},
+    {"name": "Justinian II", "title": "Emperor", "years": [705, 711], "did": null, "src": ["s11"]},
+    {"name": "Philippikos Bardanes", "title": "Emperor", "years": [711, 713], "did": null, "src": ["s11"]},
+    {"name": "Anastasios II", "title": "Emperor", "years": [713, 715], "did": null, "src": ["s11"]},
+    {"name": "Theodosios III", "title": "Emperor", "years": [715, 717], "did": null, "src": ["s11"]},
+    {"name": "Leo III the Syrian", "title": "Emperor", "years": [717, 741], "did": null, "src": ["s11"]},
+    {"name": "Konstantinos V", "title": "Emperor", "years": [741, 775], "did": null, "src": ["s11"]},
+    {"name": "Leo IV the Khazar", "title": "Emperor", "years": [775, 780], "did": null, "src": ["s11"]},
+    {"name": "Konstantinos VI", "title": "Emperor", "years": [780, 797], "did": null, "src": ["s11"]},
+    {"name": "Irene of Athens", "title": "Empress", "years": [797, 802], "did": null, "src": ["s11"]},
+    {"name": "Nikephoros I", "title": "Emperor", "years": [802, 811], "did": null, "src": ["s11"]},
+    {"name": "Staurakios", "title": "Emperor", "years": [811, 813], "did": null, "src": ["s11"]},
+    {"name": "Leo V the Armenian", "title": "Emperor", "years": [813, 820], "did": null, "src": ["s11"]},
+    {"name": "Michael II", "title": "Emperor", "years": [820, 829], "did": null, "src": ["s11"]},
+    {"name": "Theophilos", "title": "Emperor", "years": [829, 842], "did": null, "src": ["s11"]},
+    {"name": "Michael III", "title": "Emperor", "years": [842, 867], "did": null, "src": ["s11"]},
+    {"name": "Basil I", "title": "Emperor", "years": [867, 886], "did": null, "src": ["s11"]},
+    {"name": "Leo VI the Wise", "title": "Emperor", "years": [886, 912], "did": null, "src": ["s11"]},
+    {"name": "Alexander", "title": "Emperor", "years": [912, 913], "did": null, "src": ["s11"]},
+    {"name": "Konstantinos VII", "title": "Emperor", "years": [913, 959], "did": null, "src": ["s11"]},
+    {"name": "Romanos II", "title": "Emperor", "years": [959, 963], "did": null, "src": ["s11"]},
+    {"name": "Nikephoros II Phokas", "title": "Emperor", "years": [963, 969], "did": null, "src": ["s11"]},
+    {"name": "John I Tzimiskes", "title": "Emperor", "years": [969, 976], "did": null, "src": ["s11"]},
+    {"name": "Basil II", "title": "Emperor", "years": [976, 1025], "did": null, "src": ["s11"]},
+    {"name": "Konstantinos VIII", "title": "Emperor", "years": [1025, 1028], "did": null, "src": ["s11"]},
+    {"name": "Romanos III Argyros", "title": "Emperor", "years": [1028, 1034], "did": null, "src": ["s11"]},
+    {"name": "Michael IV the Paphlagonian", "title": "Emperor", "years": [1034, 1041], "did": null, "src": ["s11"]},
+    {"name": "Michael V Kalaphates", "title": "Emperor", "years": [1041, 1042], "did": null, "src": ["s11"]},
+    {"name": "Konstantinos IX Monomachos", "title": "Emperor", "years": [1042, 1055], "did": null, "src": ["s11"]},
+    {"name": "Theodora Porphyrogenita", "title": "Empress", "years": [1055, 1056], "did": null, "src": ["s11"]},
+    {"name": "Michael VI Bringas", "title": "Emperor", "years": [1056, 1057], "did": null, "src": ["s11"]},
+    {"name": "Isaac I Komnenos", "title": "Emperor", "years": [1057, 1059], "did": null, "src": ["s11"]},
+    {"name": "Konstantinos X Doukas", "title": "Emperor", "years": [1059, 1067], "did": null, "src": ["s11"]},
+    {"name": "Michael VII Doukas", "title": "Emperor", "years": [1067, 1078], "did": null, "src": ["s11"]},
+    {"name": "Nikephoros III Botaneiates", "title": "Emperor", "years": [1078, 1081], "did": null, "src": ["s11"]},
+    {"name": "Alexios I Komnenos", "title": "Emperor", "years": [1081, 1118], "did": null, "src": ["s11"]}
+   ],
+   "known_people": null,
+   "people": {
+    "count": null,
+    "language": null,
+    "religion": "Christian",
+    "food": null,
+    "clothes": null,
+    "work": "silk weaving, known since the 6th century; a garrison",
+    "money": null,
+    "src": ["s1"]
+   },
+   "city": {"look": "A garrison town with a palace, baths and churches", "has": ["palace", "garrison", "churches"], "area_km2": null},
+   "standing": [],
+   "events": [
+    {"year": 562, "what": "Imperial guards are stationed in the city", "src": ["s1"]},
+    {"year": 730, "what": "The church of Hagios Stephanos is built, 720 to 730", "src": ["s2"]},
+    {"year": 947, "what": "The army of Aleppo besieges the city", "src": ["s2"]}
+   ],
+   "src": ["s1", "s2"]
+  },
+  {
+   "years": [1097, 1325],
+   "title": "Sieges on a frontier",
+   "state": "Seljuks from about 1097, then Byzantium again, the Nicaean Empire from 1204",
+   "leaders": [
+    {
+     "name": "Andronikos I",
+     "title": "Byzantine emperor",
+     "years": [1184, 1184],
+     "did": "besieged and plundered the city",
+     "src": ["s2"],
+     "years_are": "years when the source mentions them, not the whole reign"
+    }
+   ],
+   "known_people": null,
+   "people": {
+    "count": null,
+    "language": null,
+    "religion": "Christian, with a small Greek-speaking Jewish community",
+    "food": null,
+    "clothes": null,
+    "work": null,
+    "money": null,
+    "src": ["s1"]
+   },
+   "city": {"look": "A walled town that was besieged again and again", "has": ["synagogue"], "area_km2": null},
+   "standing": [],
+   "events": [
+    {"year": 1097, "what": "The Seljuks hold the city, about this year", "src": ["s2"]},
+    {"year": 1184, "what": "Andronikos I besieges and plunders it", "src": ["s2"]},
+    {"year": 1204, "what": "French knights besiege it; it becomes part of the Nicaean Empire", "src": ["s2"]}
+   ],
+   "src": ["s1", "s2"]
+  },
+  {
+   "years": [1326, 1401],
+   "title": "Capital of the Ottomans",
+   "state": "Ottoman Empire",
+   "leaders": [
+    {
+     "name": "Orhan",
+     "title": "Sultan",
+     "years": [1326, 1362],
+     "did": "made the city his capital and built a mosque with a school, bath, kitchen and caravanserai",
+     "src": ["s12", "s1", "s5"]
+    },
+    {
+     "name": "Murad I",
+     "title": "Sultan",
+     "years": [1362, 1389],
+     "did": "built the Hudavendigar complex; the capital moved to Edirne in his time",
+     "src": ["s12", "s1", "s6"]
+    },
+    {"name": "Bayezid I", "title": "Sultan", "years": [1389, 1402], "did": "built the Yildirim complex and the Grand Mosque", "src": ["s12", "s1", "s3"]}
+   ],
+   "known_people": [
+    {"name": "Ibn Battuta", "title": "traveller", "years": null, "did": "visited in 1331", "src": ["s2"]},
+    {"name": "Ali Neccar", "title": "architect", "years": null, "did": "built the Grand Mosque", "src": ["s1", "s3"]},
+    {"name": "Emir Sultan", "title": "dervish and scholar from Bukhara", "years": null, "did": "adviser and son-in-law of Bayezid I", "src": ["s8"]}
+   ],
+   "people": {
+    "count": null,
+    "language": null,
+    "religion": "Islam, with Christians and Jews",
+    "food": null,
+    "clothes": null,
+    "work": "silk, trade, building",
+    "money": "the first official Ottoman mint stood here",
+    "src": ["s1"]
+   },
+   "city": {
+    "look": "New mosques with domes, schools, hospitals and caravanserais around the old town; hot baths",
+    "has": ["castle", "mosques", "caravanserais", "hospitals", "mint", "baths"],
+    "area_km2": null
+   },
+   "standing": ["grand-mosque", "yildirim-mosque", "orhan-mosque", "hudavendigar-mosque"],
+   "events": [
+    {"year": 1326, "what": "The Ottomans take the city after a siege and make it their capital", "src": ["s1", "s2"]},
+    {"year": 1339, "what": "Orhan founds his mosque", "src": ["s5"]},
+    {"year": 1385, "what": "The Hudavendigar Mosque is finished", "src": ["s6"]},
+    {"year": 1396, "what": "Work on the Grand Mosque begins", "src": ["s1"]}
+   ],
+   "src": ["s1", "s2", "s3", "s5", "s6", "s8"]
+  },
+  {
+   "years": [1402, 1491],
+   "title": "Burned by the army of Timur, rebuilt in green tiles",
+   "state": "Ottoman Empire, with a war of brothers until 1413",
+   "leaders": [
+    {"name": "Bayezid I", "title": "Sultan", "years": [1389, 1402], "did": null, "src": ["s12"]},
+    {
+     "name": "Isa Celebi",
+     "title": "Ottoman prince",
+     "years": [1402, 1403],
+     "did": "held the city in the war of the brothers",
+     "src": ["s1"],
+     "years_are": "years when the source mentions them, not the whole reign"
+    },
+    {
+     "name": "Mehmed I",
+     "title": "Sultan",
+     "years": [1413, 1421],
+     "did": "took the city in 1403 and built the Green Mosque; buried in the Green Tomb",
+     "src": ["s12", "s1", "s4"]
+    },
+    {
+     "name": "Murad II",
+     "title": "Sultan",
+     "years": [1421, 1444],
+     "did": "finished the decoration of the Green Mosque; the Muradiye complex dates from his time",
+     "src": ["s12", "s2", "s4"]
+    },
+    {"name": "Mehmed II", "title": "Sultan", "years": [1444, 1446], "did": null, "src": ["s12"]},
+    {"name": "Murad II", "title": "Sultan", "years": [1446, 1451], "did": null, "src": ["s12"]},
+    {"name": "Mehmed II", "title": "Sultan", "years": [1451, 1481], "did": null, "src": ["s12"]},
+    {"name": "Bayezid II", "title": "Sultan", "years": [1481, 1512], "did": null, "src": ["s12"]}
+   ],
+   "known_people": [
+    {"name": "Haci Ivaz Pasha", "title": "vizier and architect", "years": null, "did": "directed the building of the Green Mosque", "src": ["s4"]},
+    {"name": "Ali bin Ilyas Ali", "title": "artist", "years": null, "did": "led the decoration of the Green Mosque, finished in 1424", "src": ["s4"]},
+    {"name": "Muslihiddin", "title": "merchant", "years": null, "did": "paid for the Irgandi Bridge", "src": ["s7"]}
+   ],
+   "people": {
+    "count": [{"min": 40000, "max": 40000, "year": 1487}],
+    "language": null,
+    "religion": "Islam, with Christians and Jews",
+    "food": null,
+    "clothes": null,
+    "work": "silk trade with the East and with Genoa and Florence",
+    "money": null,
+    "note": "A tax list of 1487 counts 174 quarters with 6,457 tax-paying households; the timeline turns this year into 40,000 people",
+    "src": ["s1", "s2"]
+   },
+   "city": {
+    "look": "A city of 174 quarters, green and blue tiles on the new mosque and tomb, a bridge lined with thirty shops, a big caravanserai for silk",
+    "has": ["174 quarters", "Green Mosque and Tomb", "Irgandi Bridge", "Koza Han"],
+    "area_km2": null
+   },
+   "standing": ["grand-mosque", "green-mosque", "yildirim-mosque", "orhan-mosque", "hudavendigar-mosque", "irgandi-bridge", "koza-han", "emir-sultan-mosque"],
+   "events": [
+    {"year": 1402, "what": "After the Battle of Ankara a grandson of Timur has the city plundered and burned", "src": ["s1"]},
+    {"year": 1403, "what": "Mehmed Celebi takes the city", "src": ["s1"]},
+    {"year": 1413, "what": "The Karamanids besiege the city; the mosque of Orhan burns", "src": ["s2", "s5"]},
+    {"year": 1419, "what": "The Green Mosque is finished, December 1419 or January 1420", "src": ["s4"]},
+    {"year": 1442, "what": "The Irgandi Bridge is built", "src": ["s7"]},
+    {"year": 1490, "what": "The silk caravanserai Koza Han is built", "src": ["s2"]}
+   ],
+   "src": ["s1", "s2", "s4", "s5", "s7"]
+  },
+  {
+   "years": [1492, 1826],
+   "title": "Silk city and hot baths",
+   "state": "Ottoman Empire",
+   "leaders": [
+    {"name": "Bayezid II", "title": "Sultan", "years": [1481, 1512], "did": null, "src": ["s12"]},
+    {"name": "Selim I", "title": "Sultan", "years": [1512, 1520], "did": null, "src": ["s12"]},
+    {"name": "Suleiman the Magnificent", "title": "Sultan", "years": [1520, 1566], "did": null, "src": ["s12"]},
+    {"name": "Selim II", "title": "Sultan", "years": [1566, 1574], "did": null, "src": ["s12"]},
+    {"name": "Murad III", "title": "Sultan", "years": [1574, 1595], "did": null, "src": ["s12"]},
+    {"name": "Mehmed III", "title": "Sultan", "years": [1595, 1603], "did": null, "src": ["s12"]},
+    {"name": "Ahmed I", "title": "Sultan", "years": [1603, 1617], "did": null, "src": ["s12"]},
+    {"name": "Mustafa I", "title": "Sultan", "years": [1617, 1618], "did": null, "src": ["s12"]},
+    {"name": "Osman II", "title": "Sultan", "years": [1618, 1622], "did": null, "src": ["s12"]},
+    {"name": "Mustafa I", "title": "Sultan", "years": [1622, 1623], "did": null, "src": ["s12"]},
+    {"name": "Murad IV", "title": "Sultan", "years": [1623, 1640], "did": null, "src": ["s12"]},
+    {"name": "Ibrahim I", "title": "Sultan", "years": [1640, 1648], "did": null, "src": ["s12"]},
+    {"name": "Mehmed IV", "title": "Sultan", "years": [1648, 1687], "did": null, "src": ["s12"]},
+    {"name": "Suleiman II", "title": "Sultan", "years": [1687, 1691], "did": null, "src": ["s12"]},
+    {"name": "Ahmed II", "title": "Sultan", "years": [1691, 1695], "did": null, "src": ["s12"]},
+    {"name": "Mustafa II", "title": "Sultan", "years": [1695, 1703], "did": null, "src": ["s12"]},
+    {"name": "Ahmed III", "title": "Sultan", "years": [1703, 1730], "did": null, "src": ["s12"]},
+    {"name": "Mahmud I", "title": "Sultan", "years": [1730, 1754], "did": null, "src": ["s12"]},
+    {"name": "Osman III", "title": "Sultan", "years": [1754, 1757], "did": null, "src": ["s12"]},
+    {"name": "Mustafa III", "title": "Sultan", "years": [1757, 1774], "did": null, "src": ["s12"]},
+    {"name": "Abdul Hamid I", "title": "Sultan", "years": [1774, 1789], "did": null, "src": ["s12"]},
+    {"name": "Selim III", "title": "Sultan", "years": [1789, 1807], "did": "had the Emir Sultan Mosque rebuilt in 1804", "src": ["s12", "s8"]},
+    {"name": "Mustafa IV", "title": "Sultan", "years": [1807, 1808], "did": null, "src": ["s12"]},
+    {"name": "Mahmud II", "title": "Sultan", "years": [1808, 1839], "did": null, "src": ["s12"]}
+   ],
+   "known_people": null,
+   "people": {
+    "count": [{"min": 60000, "max": 60000, "year": 1823}],
+    "language": "Turkish; Ladino took over from Greek among the Jews",
+    "religion": "Islam, with Armenian and Greek Christians and Jews",
+    "food": null,
+    "clothes": null,
+    "work": "silk, textiles, goldsmiths, finance, guilds; hot baths for guests",
+    "money": null,
+    "src": ["s1", "s2"]
+   },
+   "city": {
+    "look": "Mosques, silk caravanserais, the Jewish quarter Kurucesme, and hot baths in the Cekirge area",
+    "has": ["silk caravanserais", "Jewish quarter", "hot baths", "mosques"],
+    "area_km2": null
+   },
+   "standing": ["grand-mosque", "green-mosque", "yildirim-mosque", "orhan-mosque", "hudavendigar-mosque", "irgandi-bridge", "koza-han", "emir-sultan-mosque", "yeni-kaplica"],
+   "events": [
+    {"year": 1492, "what": "Jews expelled from Spain begin to settle here", "src": ["s1"]},
+    {"year": 1552, "what": "The Yeni Kaplica bath is built", "src": ["s2"]},
+    {"year": 1607, "what": "The rebel Kalenderoglu besieges the city", "src": ["s2"]},
+    {"year": 1766, "what": "An earthquake brings down the Emir Sultan Mosque", "src": ["s8"]},
+    {"year": 1801, "what": "Fire, and another the next year", "src": ["s2"]}
+   ],
+   "src": ["s1", "s2", "s8"]
+  },
+  {
+   "years": [1827, 1900],
+   "title": "Earthquake and silk factories",
+   "state": "Ottoman Empire",
+   "leaders": [
+    {"name": "Mahmud II", "title": "Sultan", "years": [1808, 1839], "did": null, "src": ["s12"]},
+    {"name": "Abdülmecid I", "title": "Sultan", "years": [1839, 1861], "did": null, "src": ["s12"]},
+    {"name": "Abdülaziz", "title": "Sultan", "years": [1861, 1876], "did": "had the Emir Sultan Mosque rebuilt again in 1868", "src": ["s12", "s8"]},
+    {"name": "Abdul Hamid II", "title": "Sultan", "years": [1876, 1900], "did": null, "src": ["s12"]}
+   ],
+   "known_people": [
+    {"name": "Ahmed Vefik Pasha", "title": "governor", "years": null, "did": "settled refugees in new quarters and had the old monuments repaired", "src": ["s1", "s4"]},
+    {"name": "Leon Parvillee", "title": "French architect", "years": null, "did": "restored the Green Mosque and the mosque of Orhan from 1863", "src": ["s4", "s5"]}
+   ],
+   "people": {
+    "count": [{"min": 76000, "max": 76000, "year": 1892}],
+    "language": "Turkish, Armenian, Greek, Ladino",
+    "religion": "Islam, with Armenian and Greek Christians and Jews",
+    "food": null,
+    "clothes": null,
+    "work": "silk factories, many in foreign hands; silk farming, much of it by Armenians and Greeks",
+    "money": null,
+    "note": "The records of 1892 list 7,541 Armenians among the 76,000; 2,179 Jews were counted in 1883",
+    "src": ["s1"]
+   },
+   "city": {
+    "look": "A city repaired after the earthquake, with silk factories, a theatre and new quarters for refugees",
+    "has": ["silk factories", "theatre", "refugee quarters", "restored mosques"],
+    "area_km2": null
+   },
+   "standing": ["grand-mosque", "green-mosque", "yildirim-mosque", "orhan-mosque", "hudavendigar-mosque", "irgandi-bridge", "koza-han", "emir-sultan-mosque", "yeni-kaplica"],
+   "events": [
+    {"year": 1851, "what": "Fire destroys the oldest synagogue", "src": ["s1"]},
+    {"year": 1855, "what": "A great earthquake damages nearly all the old buildings", "src": ["s2", "s3", "s4"]},
+    {"year": 1877, "what": "Refugees from the Balkans arrive after the war with Russia", "src": ["s1"]},
+    {"year": 1879, "what": "The theatre is built", "src": ["s2"]},
+    {"year": 1888, "what": "A school for silk farming opens", "src": ["s1"]},
+    {"year": 1891, "what": "The railway to Mudanya opens", "src": ["s2"]}
+   ],
+   "src": ["s1", "s2", "s3", "s4", "s5", "s8"]
+  }
+ ],
+ "places": [
+  {
+   "id": "grand-mosque",
+   "name": "Grand Mosque of Bursa",
+   "kind": "mosque",
+   "years": [1399, 1900],
+   "where": {"text": "in the heart of the old city beside the markets", "near": "center", "metres": 1480, "bearing": 182},
+   "size": {"width": 69, "depth": 55, "height": null, "interior.area_m2": 3165.5, "text": "55 by 69 m, 3165.5 m2 inside"},
+   "made_of": null,
+   "look": "A long rectangle under twenty domes in four rows of five, two minarets, one of them standing apart",
+   "changes": [{"year": 1493, "what": "first known repairs"}, {"year": 1855, "what": "roof falls in an earthquake"}, {"year": 1889, "what": "repairs finished"}],
+   "sure": {"level": "documented", "why": "Built 1396 to 1399 and still standing"},
+   "src": ["s1", "s3"]
+  },
+  {
+   "id": "green-mosque",
+   "name": "Green Mosque",
+   "kind": "mosque",
+   "years": [1419, 1900],
+   "where": {"text": "in the east of the city", "near": "center", "metres": 1992, "bearing": 149},
+   "size": {"width": null, "depth": null, "height": null},
+   "made_of": ["tile"],
+   "look": "A mosque known for green and blue tiles, with the Green Tomb, a school, kitchen and bath around it",
+   "changes": [{"year": 1424, "what": "decoration finished"}, {"year": 1855, "what": "damaged in an earthquake"}, {"year": 1863, "what": "restoration begins"}],
+   "sure": {"level": "documented", "why": "Dated by its inscriptions; the outside was much renewed after 1855"},
+   "src": ["s4"]
+  },
+  {
+   "id": "yildirim-mosque",
+   "name": "Bayezid I Mosque",
+   "kind": "mosque",
+   "years": [1395, 1900],
+   "where": {"text": "in the Yildirim quarter", "near": "center", "metres": 2034, "bearing": 122},
+   "size": {"width": null, "depth": null, "height": null, "interior.area_m2": 5000, "text": "the page gives 5000 m2 inside"},
+   "made_of": ["cut stone"],
+   "look": "A mosque all of cut stone, a large dome with smaller ones beside it, a porch of five domed bays and two minarets",
+   "changes": [{"year": 1855, "what": "renewed after an earthquake"}],
+   "sure": {"level": "documented", "why": "Built 1391 to 1395 and still standing"},
+   "src": ["s9"]
+  },
+  {
+   "id": "orhan-mosque",
+   "name": "Orhan Gazi Mosque",
+   "kind": "mosque",
+   "years": [1339, 1900],
+   "where": {"text": "in the centre, close to the Grand Mosque", "near": "center", "metres": 1489, "bearing": 173},
+   "size": {"width": null, "depth": null, "height": null},
+   "made_of": ["brick"],
+   "look": "A small brick mosque, a domed square with three domed bays and a domed porch, one minaret",
+   "changes": [
+    {"year": 1413, "what": "front burned in a siege"},
+    {"year": 1417, "what": "repaired"},
+    {"year": 1855, "what": "damaged in an earthquake"},
+    {"year": 1863, "what": "restored"}
+   ],
+   "sure": {"level": "documented", "why": "Dated 1339 to 1340 by its inscription; most walls are old, much of the roof is newer"},
+   "src": ["s5"]
+  },
+  {
+   "id": "hudavendigar-mosque",
+   "name": "Hudavendigar Mosque",
+   "kind": "mosque",
+   "years": [1385, 1900],
+   "where": {"text": "in the west of the city", "near": "center", "metres": 3560, "bearing": 279},
+   "size": {"width": null, "depth": null, "height": null},
+   "made_of": null,
+   "look": "A mosque with one minaret and a T-shaped plan, with a school, tomb, kitchen and bath",
+   "changes": [{"year": 1855, "what": "renewed after an earthquake"}],
+   "sure": {"level": "documented", "why": "Built 1365 to 1385 and still standing"},
+   "src": ["s6"]
+  },
+  {
+   "id": "irgandi-bridge",
+   "name": "Irgandi Bridge",
+   "kind": "bridge",
+   "years": [1442, 1900],
+   "where": {"text": "over the Gokdere stream", "near": "center", "metres": 1868, "bearing": 156},
+   "size": {"width": 11, "depth": null, "height": null, "arch.span": 16, "text": "arch 16 m, width 11 m"},
+   "made_of": ["stone"],
+   "look": "One stone arch with a covered street of thirty shops on it, closed at night",
+   "changes": [{"year": 1855, "what": "damaged in an earthquake"}],
+   "sure": {"level": "documented", "why": "Built in 1442; bombed in 1922 and rebuilt in 1949"},
+   "src": ["s7"]
+  },
+  {
+   "id": "koza-han",
+   "name": "Koza Han",
+   "kind": "caravanserai",
+   "years": [1490, 1900],
+   "where": {"text": "not given on the pages", "near": null, "metres": null, "bearing": null},
+   "size": {"width": null, "depth": null, "height": null},
+   "made_of": null,
+   "look": "A caravanserai of the silk trade",
+   "sure": {"level": "documented", "why": "Dated by the timeline and still standing"},
+   "src": ["s1", "s2"]
+  },
+  {
+   "id": "emir-sultan-mosque",
+   "name": "Emir Sultan Mosque",
+   "kind": "mosque",
+   "years": [1451, 1900],
+   "where": {"text": "in the Emirsultan quarter in the east", "near": "center", "metres": 2399, "bearing": 138},
+   "size": {"width": null, "depth": null, "height": null},
+   "made_of": ["masonry", "wood"],
+   "look": "A tall single hall with two minarets on a long yard with a wooden arcade, facing the tomb of the dervish",
+   "changes": [{"year": 1766, "what": "falls in an earthquake"}, {"year": 1804, "what": "rebuilt"}, {"year": 1868, "what": "rebuilt in a Baroque style"}],
+   "sure": {"level": "partly", "why": "First built between 1421 and 1451, the last year is used. The look is that of the building of 1868"},
+   "src": ["s8"]
+  },
+  {
+   "id": "yeni-kaplica",
+   "name": "Yeni Kaplica bath",
+   "kind": "baths",
+   "years": [1552, 1900],
+   "where": {"text": "in the Cekirge area, where the hot springs are", "near": null, "metres": null, "bearing": null},
+   "size": {"width": null, "depth": null, "height": null},
+   "made_of": null,
+   "look": "A bath house over hot springs",
+   "sure": {"level": "documented", "why": "Dated by the timeline"},
+   "src": ["s1", "s2"]
+  }
+ ],
+ "open": [
+  "How large was the Byzantine palace, and where did it stand?",
+  "Length and course of the walls of the castle",
+  "How many people lived here when it was the capital?",
+  "Size of Koza Han"
+ ],
+ "sources": {
+  "s1": {"title": "Bursa (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Bursa"},
+  "s2": {"title": "Timeline of Bursa (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Timeline_of_Bursa"},
+  "s3": {"title": "Grand Mosque of Bursa (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Grand_Mosque_of_Bursa"},
+  "s4": {"title": "Green Mosque, Bursa (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Green_Mosque,_Bursa"},
+  "s5": {"title": "Orhan Gazi Mosque (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Orhan_Gazi_Mosque"},
+  "s6": {"title": "Hüdavendigar Mosque (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Hüdavendigar_Mosque"},
+  "s7": {"title": "Irgandı Bridge (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Irgandı_Bridge"},
+  "s8": {"title": "Emir Sultan Mosque (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Emir_Sultan_Mosque"},
+  "s9": {"title": "Bayezid I Mosque (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Bayezid_I_Mosque"},
+  "s10": {"title": "Rulers: Roman Empire", "url": "https://www.wikidata.org/wiki/Q2277"},
+  "s11": {"title": "Rulers: Eastern Roman (Byzantine) Empire", "url": "https://www.wikidata.org/wiki/Q12544"},
+  "s12": {"title": "Rulers: Ottoman Empire", "url": "https://www.wikidata.org/wiki/Q12560"}
+ }
+}

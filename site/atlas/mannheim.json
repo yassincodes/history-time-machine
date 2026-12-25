@@ -1,0 +1,275 @@
+{
+ "id": "mannheim",
+ "name": "Mannheim",
+ "at": [49.4878, 8.4661],
+ "years": [74, 1900],
+ "about": "A grid-plan fortress town at the meeting of Rhine and Neckar, Palatine capital, then an industrial port.",
+ "eras": [
+  {
+   "years": [74, 1605],
+   "title": "A Roman kiln site and later a village",
+   "state": "Roman Empire, then the Empire",
+   "leaders": null,
+   "known_people": null,
+   "people": {
+    "count": null,
+    "language": "German dialects in later times",
+    "religion": "Christian in the Middle Ages",
+    "food": null,
+    "clothes": null,
+    "work": "brick making in Roman times",
+    "money": null,
+    "src": ["s1"],
+    "wider": ["religion", "language"]
+   },
+   "city": {"look": "A Roman brick kiln at Seckenheim.", "has": ["kiln"], "area_km2": null},
+   "standing": [],
+   "events": [
+    {"year": 850, "what": "In the 9th century: Nearby Lorsch is a great centre of learning.", "src": ["s7"]},
+    {"year": 1557, "what": "Lorsch's library is carried to Heidelberg as the Palatine library.", "src": ["s7"]}
+   ],
+   "src": ["s1"]
+  },
+  {
+   "years": [1606, 1688],
+   "title": "A new fortress town with a grid of streets",
+   "state": "Electoral Palatinate",
+   "leaders": [{"name": "Frederick IV", "title": "elector palatine", "years": null, "did": ["Founded the fortress and town."], "src": ["s1"]}],
+   "known_people": [
+    {"name": "Frederick IV", "title": "elector palatine", "years": null, "did": "Laid out the fortress and city.", "src": ["s1"]},
+    {"name": "Johan Tilly", "title": "general", "years": null, "did": "His forces levelled the town.", "src": ["s1"]},
+    {"name": "John II of Zweibrucken", "title": "count palatine", "years": null, "did": "Gave the May Market its privileges.", "src": ["s9"]}
+   ],
+   "people": {
+    "count": null,
+    "language": "German",
+    "religion": "Protestant court and Jewish community",
+    "food": null,
+    "clothes": null,
+    "work": "shopkeepers and cattle dealers at the market",
+    "money": null,
+    "src": ["s1", "s2", "s9"]
+   },
+   "city": {"look": null, "has": ["fortress", "market", "synagogue"], "area_km2": null},
+   "standing": ["friedrichsburg-fortress", "synagogue-of-1660"],
+   "events": [
+    {"year": 1606, "what": "The fortress and gridded town are begun.", "src": ["s1"]},
+    {"year": 1607, "what": "Town privileges are granted.", "src": ["s2"]},
+    {"year": 1613, "what": "The May Market is chartered.", "src": ["s9"]},
+    {"year": 1622, "what": "Imperial-Spanish forces take the town.", "src": ["s2"]},
+    {"year": 1660, "what": "A synagogue is built.", "src": ["s2"]}
+   ],
+   "src": ["s1"]
+  },
+  {
+   "years": [1689, 1719],
+   "title": "Destruction by the French and rebuilding",
+   "state": "Electoral Palatinate",
+   "leaders": null,
+   "known_people": null,
+   "people": {
+    "count": null,
+    "language": "German",
+    "religion": "Christian and Jewish",
+    "food": null,
+    "clothes": null,
+    "work": "building the town anew",
+    "money": null,
+    "src": ["s1"]
+   },
+   "city": {"look": null, "has": ["market"], "area_km2": null},
+   "standing": ["friedrichsburg-fortress", "synagogue-of-1660"],
+   "events": [
+    {"year": 1689, "what": "The French army badly damages the city.", "src": ["s1"]},
+    {"year": 1698, "what": "Rebuilding begins.", "src": ["s1"]},
+    {"year": 1701, "what": "An almshouse is founded.", "src": ["s2"]}
+   ],
+   "src": ["s1"]
+  },
+  {
+   "years": [1720, 1802],
+   "title": "Capital of the Palatinate and court city",
+   "state": "Electoral Palatinate",
+   "leaders": [
+    {"name": "Karl III Philip", "title": "elector", "years": null, "did": ["Moved the capital here and built the palace."], "src": ["s1"]},
+    {"name": "Charles Theodore", "title": "elector", "years": null, "did": ["Completed the court church."], "src": ["s1"]}
+   ],
+   "known_people": [
+    {"name": "Friedrich Schiller", "title": "playwright", "years": null, "did": "His first play premiered here.", "src": ["s1"]},
+    {"name": "Alessandro Galli da Bibiena", "title": "architect", "years": null, "did": "Designed the Jesuit church.", "src": ["s5"]},
+    {"name": "Peter Anton von Verschaffelt", "title": "sculptor", "years": null, "did": "Made the marble altar of the church.", "src": ["s5"]},
+    {"name": "Abel Seyler", "title": "theatre director", "years": null, "did": "His company played here from 1778.", "src": ["s3"]},
+    {"name": "Ignaz Franzl", "title": "conductor", "years": null, "did": "Led theatre music 1779 to 1803.", "src": ["s3"]}
+   ],
+   "people": {
+    "count": [{"min": 24190, "max": 24190, "year": 1766}],
+    "language": "German, Palatine dialect",
+    "religion": "Catholic court, Protestants and Jews",
+    "food": null,
+    "clothes": null,
+    "work": "court, theatre, trade",
+    "money": null,
+    "src": ["s2", "s1", "s4"]
+   },
+   "city": {"look": null, "has": ["palace", "theatre", "observatory"], "area_km2": null},
+   "standing": ["mannheim-palace", "jesuit-church", "mannheim-observatory"],
+   "events": [
+    {"year": 1720, "what": "The elector makes Mannheim his capital.", "src": ["s4"]},
+    {"year": 1759, "what": "The palace is completed.", "src": ["s2"]},
+    {"year": 1779, "what": "The National Theatre is founded.", "src": ["s1"]},
+    {"year": 1782, "what": "Schiller's The Robbers premieres.", "src": ["s1"]}
+   ],
+   "src": ["s1"]
+  },
+  {
+   "years": [1803, 1870],
+   "title": "A Baden town with harbour and railway",
+   "state": "Electorate and Grand Duchy of Baden",
+   "leaders": null,
+   "known_people": [
+    {"name": "August von Kotzebue", "title": "writer", "years": null, "did": "Assassinated in the city.", "src": ["s2"]},
+    {"name": "Franz Lachner", "title": "conductor", "years": null, "did": "Led theatre music 1834 to 1836.", "src": ["s3"]}
+   ],
+   "people": {
+    "count": null,
+    "language": "German",
+    "religion": "Christian and Jewish",
+    "food": null,
+    "clothes": null,
+    "work": "river port, machinery works",
+    "money": null,
+    "src": ["s1", "s2"]
+   },
+   "city": {"look": null, "has": ["harbour", "railway"], "area_km2": null},
+   "standing": ["mannheim-palace", "jesuit-church", "mannheim-observatory"],
+   "events": [
+    {"year": 1816, "what": "Climate crisis brings famine.", "src": ["s1"]},
+    {"year": 1819, "what": "The writer Kotzebue is assassinated.", "src": ["s2"]},
+    {"year": 1828, "what": "The Rhine harbour opens.", "src": ["s2"]},
+    {"year": 1840, "what": "The railway to Heidelberg runs.", "src": ["s2"]},
+    {"year": 1849, "what": "Unrest in the Baden Revolution.", "src": ["s2"]}
+   ],
+   "src": ["s1"]
+  },
+  {
+   "years": [1871, 1900],
+   "title": "A fast-growing industrial city",
+   "state": "German Empire",
+   "leaders": [
+    {"name": "Wilhelm I", "title": "Emperor", "years": [1871, 1888], "did": null, "src": ["s10"]},
+    {"name": "Wilhelm II", "title": "Emperor", "years": [1888, 1900], "did": null, "src": ["s10"]}
+   ],
+   "known_people": [{"name": "Karl Benz", "title": "engineer and inventor", "years": null, "did": "Patented the first motor car here.", "src": ["s1"]}],
+   "people": {
+    "count": [{"min": 53465, "max": 53465, "year": 1880}, {"min": 141131, "max": 141131, "year": 1900}],
+    "language": "German",
+    "religion": "Christian and Jewish",
+    "food": null,
+    "clothes": null,
+    "work": "engines, machinery, harbour, markets",
+    "money": null,
+    "src": ["s2", "s1"]
+   },
+   "city": {"look": null, "has": ["harbour", "railway", "water tower"], "area_km2": null},
+   "standing": ["mannheim-palace", "jesuit-church", "water-tower", "mannheim-observatory"],
+   "events": [
+    {"year": 1871, "what": "Karl Benz opens a workshop.", "src": ["s1"]},
+    {"year": 1886, "what": "Benz drives the first automobile.", "src": ["s1"]},
+    {"year": 1886, "what": "The Water Tower is completed.", "src": ["s1"]},
+    {"year": 1896, "what": "It becomes a city of over 100,000.", "src": ["s1"]}
+   ],
+   "src": ["s1"]
+  }
+ ],
+ "places": [
+  {
+   "id": "mannheim-palace",
+   "name": "Mannheim Palace",
+   "kind": "palace",
+   "years": [1720, 1900],
+   "where": {"text": "city centre", "near": "center", "metres": 610, "bearing": 209},
+   "size": {"width": 450, "depth": null, "height": null, "text": null},
+   "made_of": null,
+   "look": "Huge electoral residence.",
+   "changes": [{"year": 1725, "what": "The first offices move in.", "src": ["s4"]}],
+   "sure": {"level": "documented", "why": "built 1720 to 1760"},
+   "src": ["s4"]
+  },
+  {
+   "id": "jesuit-church",
+   "name": "Jesuit Church",
+   "kind": "church",
+   "years": [1733, 1900],
+   "where": {"text": "beside the palace", "near": "center", "metres": 419, "bearing": 241},
+   "size": {"width": null, "depth": null, "height": null, "text": null},
+   "made_of": ["marble"],
+   "look": "Court church with a tall marble altar.",
+   "changes": [],
+   "sure": {"level": "documented", "why": "built 1733 to 1760"},
+   "src": ["s5"]
+  },
+  {
+   "id": "friedrichsburg-fortress",
+   "name": "Friedrichsburg fortress",
+   "kind": "fortress",
+   "years": [1606, 1689],
+   "where": {"text": "Rhine-Neckar junction", "near": "center", "metres": 0, "bearing": 0},
+   "size": {"width": null, "depth": null, "height": null, "text": null},
+   "made_of": null,
+   "look": "Fortress with a gridded town.",
+   "changes": [],
+   "sure": {"level": "partly", "why": "end after French attacks estimated"},
+   "src": ["s1"]
+  },
+  {
+   "id": "water-tower",
+   "name": "Water Tower",
+   "kind": "water tower",
+   "years": [1886, 1900],
+   "where": {"text": "Friedrichsplatz", "near": "center", "metres": 0, "bearing": 0},
+   "size": {"width": null, "depth": null, "height": 60, "text": null},
+   "made_of": null,
+   "look": "The city's symbol.",
+   "changes": [],
+   "sure": {"level": "documented", "why": "completed 1886"},
+   "src": ["s1"]
+  },
+  {
+   "id": "synagogue-of-1660",
+   "name": "Synagogue of 1660",
+   "kind": "synagogue",
+   "years": [1660, 1689],
+   "where": {"text": "city", "near": null, "metres": null, "bearing": null},
+   "size": {"width": null, "depth": null, "height": null, "text": null},
+   "made_of": null,
+   "look": "Early synagogue.",
+   "changes": [],
+   "sure": {"level": "estimated", "why": "end not stated"},
+   "src": ["s2"]
+  },
+  {
+   "id": "mannheim-observatory",
+   "name": "Mannheim Observatory",
+   "kind": "observatory",
+   "years": [1774, 1900],
+   "where": {"text": "city", "near": null, "metres": null, "bearing": null},
+   "size": {"width": null, "depth": null, "height": null, "text": null},
+   "made_of": null,
+   "look": "Observatory tower.",
+   "changes": [],
+   "sure": {"level": "estimated", "why": "standing to 1900 not stated"},
+   "src": ["s2"]
+  }
+ ],
+ "open": ["What did the village before the fortress look like?", "How many died in the destructions of 1622 and 1689?"],
+ "sources": {
+  "s1": {"title": "Mannheim (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Mannheim"},
+  "s2": {"title": "Timeline of Mannheim (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Timeline_of_Mannheim"},
+  "s3": {"title": "Mannheim National Theatre (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Mannheim_National_Theatre"},
+  "s4": {"title": "Mannheim Palace (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Mannheim_Palace"},
+  "s5": {"title": "Jesuit Church, Mannheim (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Jesuit_Church,_Mannheim"},
+  "s7": {"title": "Lorsch Abbey (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Lorsch_Abbey"},
+  "s9": {"title": "Mannheim May Market (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Mannheim_May_Market"},
+  "s10": {"title": "Rulers: German Empire", "url": "https://www.wikidata.org/wiki/Q43287"}
+ }
+}

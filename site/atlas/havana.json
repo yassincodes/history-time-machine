@@ -1,0 +1,468 @@
+{
+ "id": "havana",
+ "name": "Havana",
+ "at": [23.1367, -82.3589],
+ "years": [1514, 1900],
+ "about": "Main port of Spanish Cuba, built on one of the best harbors of the Caribbean and ringed with stone castles. Every treasure fleet once gathered here before crossing to Spain.",
+ "eras": [
+  {
+   "years": [1514, 1554],
+   "title": "A town that moves to the harbor",
+   "state": "Spanish Cuba",
+   "leaders": [{"name": "Charles V, Holy Roman Emperor", "title": "King of Spain", "years": [1516, 1556], "did": null, "src": ["s10"]}],
+   "known_people": [{"name": "Bartolomé de las Casas", "title": "friar and writer", "years": null, "did": "describes the bay as able to hold many ships", "src": ["s2"]}],
+   "people": {
+    "count": null,
+    "language": "Spanish",
+    "religion": "Roman Catholic",
+    "food": null,
+    "clothes": null,
+    "work": "careening and serving ships; base for expeditions to other lands",
+    "money": null,
+    "note": "Many settlers left for Mexico and South America",
+    "src": ["s1", "s2"]
+   },
+   "city": {
+    "look": "A small, thinly peopled settlement that shifts from the swampy south coast to the north coast and by 1519 to a deep bay with a narrow mouth. No fortress and no wall",
+    "has": ["harbor"],
+    "area_km2": null
+   },
+   "standing": [],
+   "events": [
+    {"year": 1514, "what": "Diego Velazquez founds San Cristobal de la Habana on the south coast", "src": ["s1", "s2"]},
+    {"year": 1519, "what": "The town is at its present place beside the bay then called Puerto de Carenas", "src": ["s1"]},
+    {"year": 1537, "what": "The town is sacked", "src": ["s3"]},
+    {"year": 1550, "what": "A city council is created", "src": ["s1"]}
+   ],
+   "src": ["s1", "s2"]
+  },
+  {
+   "years": [1555, 1606],
+   "title": "Burned, then fortified for the treasure fleet",
+   "state": "Spanish Cuba",
+   "leaders": [
+    {"name": "Charles V, Holy Roman Emperor", "title": "King of Spain", "years": [1516, 1556], "did": null, "src": ["s10"]},
+    {
+     "name": "Philip II of Spain",
+     "title": "King of Spain",
+     "years": [1556, 1598],
+     "did": "orders a system of forts centred on Havana in 1582 and grants the title of city in 1592",
+     "src": ["s10", "s1", "s5"]
+    },
+    {"name": "Juan de Tejeda", "title": "governor", "years": [1593, 1602], "did": "brings the engineer Antonelli and builds the forts", "src": ["s5"]},
+    {"name": "Philip III of Spain", "title": "King of Spain", "years": [1598, 1621], "did": null, "src": ["s10"]}
+   ],
+   "known_people": [{"name": "Battista Antonelli", "title": "military engineer", "years": [1547, 1616], "did": "designs the Morro castle and works on the Punta", "src": ["s4", "s5"]}],
+   "people": {
+    "count": null,
+    "language": "Spanish",
+    "religion": "Roman Catholic",
+    "food": "corn, manioc and cocoa are among the goods in the port",
+    "clothes": null,
+    "work": "feeding, watering and supplying the fleet; inns and taverns; trade in gold, silver, hides, dyewood and emeralds",
+    "money": null,
+    "src": ["s1", "s2"]
+   },
+   "city": {
+    "look": "A modest town around a bay crowded with ships from May to September. Three stone castles rise: the Real Fuerza in the centre, the Punta and the Morro at the two sides of the mouth",
+    "has": ["harbor", "castles", "churches"],
+    "area_km2": null
+   },
+   "standing": ["morro-castle", "la-punta", "real-fuerza"],
+   "events": [
+    {"year": 1555, "what": "The French corsair Jacques de Sores takes, plunders and burns the town", "src": ["s1", "s2"]},
+    {"year": 1557, "what": "The council forbids freed black men to own taverns and inns or to sell tobacco and wine", "src": ["s1"]},
+    {"year": 1561, "what": "A royal decree makes all ships bound for Spain gather in the bay", "src": ["s2"]},
+    {"year": 1577, "what": "The Castillo de la Real Fuerza is built", "src": ["s3"]},
+    {"year": 1592, "what": "Havana receives the title of city", "src": ["s1", "s2"]}
+   ],
+   "src": ["s1", "s2", "s3"]
+  },
+  {
+   "years": [1607, 1761],
+   "title": "Walled capital of Cuba",
+   "state": "Spanish Cuba",
+   "leaders": [
+    {"name": "Philip III of Spain", "title": "King of Spain", "years": [1598, 1621], "did": null, "src": ["s10"]},
+    {"name": "Philip IV of Spain", "title": "King of Spain", "years": [1621, 1665], "did": null, "src": ["s10"]},
+    {"name": "Charles II of Spain", "title": "King of Spain", "years": [1665, 1700], "did": null, "src": ["s10"]},
+    {"name": "Philip V of Spain", "title": "King of Spain", "years": [1700, 1746], "did": null, "src": ["s10"]},
+    {"name": "Ferdinand VI of Spain", "title": "King of Spain", "years": [1746, 1759], "did": null, "src": ["s10"]},
+    {"name": "Charles III of Spain", "title": "King of Spain", "years": [1759, 1788], "did": null, "src": ["s10"]}
+   ],
+   "known_people": [{"name": "Brook Watson", "title": "British sailor", "years": null, "did": "attacked by a shark in the harbor in 1749", "src": ["s9"]}],
+   "people": {
+    "count": [{"min": 70000, "max": null, "year": 1750}],
+    "language": "Spanish",
+    "religion": "Roman Catholic",
+    "food": null,
+    "clothes": null,
+    "work": "shipbuilding and repair, port trade, sugar and the slave trade",
+    "money": null,
+    "note": "By the middle of the 18th century third city of the Americas after Lima and Mexico City",
+    "src": ["s1", "s2"]
+   },
+   "city": {
+    "look": "The town grows fast in wood, in Iberian and Canarian styles, with many convents and churches. A city wall is begun in 1674 and finished by 1740. A chain can close the harbor mouth",
+    "has": ["walls", "castles", "convents", "shipyard", "harbor"],
+    "area_km2": null
+   },
+   "standing": ["morro-castle", "la-punta", "real-fuerza", "city-walls", "havana-cathedral"],
+   "events": [
+    {"year": 1607, "what": "Havana becomes capital of Cuba", "src": ["s3"]},
+    {"year": 1628, "what": "A Dutch fleet under Piet Heyn plunders Spanish ships in the harbor", "src": ["s5"]},
+    {"year": 1649, "what": "An epidemic brought from Cartagena kills or strikes a third of the people", "src": ["s1", "s2"]},
+    {"year": 1674, "what": "Work on the city walls begins", "src": ["s1"]},
+    {"year": 1728, "what": "The university is founded", "src": ["s3"]},
+    {"year": 1740, "what": "The yard is the largest and most active shipyard of Spain", "src": ["s1"]}
+   ],
+   "src": ["s1", "s2", "s3"]
+  },
+  {
+   "years": [1762, 1763],
+   "title": "British occupation",
+   "state": "Great Britain",
+   "leaders": [{"name": "George Keppel", "title": "governor for Great Britain", "years": [1762, 1763], "did": "takes the city and governs it", "src": ["s2", "s5"]}],
+   "known_people": [{"name": "Luis Vicente de Velasco e Isla", "title": "commander of the Morro", "years": null, "did": "dies defending the castle in 1762", "src": ["s2", "s4"]}],
+   "people": {
+    "count": null,
+    "language": "Spanish",
+    "religion": "Roman Catholic",
+    "food": null,
+    "clothes": null,
+    "work": "trade with the British colonies",
+    "money": "Spanish pesos",
+    "src": ["s1", "s4"]
+   },
+   "city": {
+    "look": "A besieged and shelled city: the Punta is wrecked, the Morro mined and broken, then a port suddenly open to trade with British North America",
+    "has": ["castles", "harbor"],
+    "area_km2": null
+   },
+   "standing": ["morro-castle", "la-punta", "real-fuerza", "city-walls", "la-cabana", "havana-cathedral"],
+   "events": [
+    {
+     "year": 1762,
+     "what": "More than 50 British ships and over 11,000 men land on 6 June; the Morro falls on 30 July and the city surrenders on 13 August",
+     "src": ["s2"]
+    },
+    {"year": 1762, "what": "By 18 October 4,708 of the British have died of sickness", "src": ["s4"]},
+    {"year": 1763, "what": "The Treaty of Paris gives Havana back to Spain in exchange for Florida", "src": ["s1", "s2"]}
+   ],
+   "src": ["s1", "s2", "s4"]
+  },
+  {
+   "years": [1764, 1836],
+   "title": "The most fortified city of the Americas",
+   "state": "Spanish Cuba",
+   "leaders": [
+    {
+     "name": "Charles III of Spain",
+     "title": "King of Spain",
+     "years": [1759, 1788],
+     "did": "expels the Jesuits in 1767, whose church becomes the cathedral",
+     "src": ["s10", "s6"]
+    },
+    {"name": "Charles IV of Spain", "title": "King of Spain", "years": [1788, 1808], "did": null, "src": ["s10"]},
+    {"name": "Joseph Bonaparte", "title": "King of Spain", "years": [1808, 1813], "did": null, "src": ["s10"]},
+    {"name": "Ferdinand VII of Spain", "title": "King of Spain", "years": [1814, 1833], "did": null, "src": ["s10"]},
+    {"name": "Isabella II of Spain", "title": "Queen of Spain", "years": [1833, 1868], "did": null, "src": ["s10"]}
+   ],
+   "known_people": [
+    {"name": "Alexander von Humboldt", "title": "scholar and traveler", "years": null, "did": "visits early in the 19th century and admires the busy port", "src": ["s2"]}
+   ],
+   "people": {
+    "count": [{"min": 51307, "max": 51307, "year": 1791}, {"min": 94023, "max": 94023, "year": 1811}],
+    "language": "Spanish",
+    "religion": "Roman Catholic",
+    "food": null,
+    "clothes": null,
+    "work": "shipbuilding, port trade, sugar and coffee",
+    "money": "pesos fuertes",
+    "src": ["s1", "s2", "s3"]
+   },
+   "city": {
+    "look": "La Cabana crowns the ridge over the bay, with Atares and Principe on the land side. A Baroque cathedral of coral stone, noble houses around its square and a promenade with poplars by the water. Later new classical mansions",
+    "has": ["walls", "castles", "promenades", "theatres", "shipyard", "palaces"],
+    "area_km2": null
+   },
+   "standing": ["morro-castle", "la-punta", "real-fuerza", "city-walls", "la-cabana", "havana-cathedral", "alameda-de-paula"],
+   "events": [
+    {"year": 1769, "what": "The shipyard launches the Santisima Trinidad, about 62 m long with 120 guns", "src": ["s2"]},
+    {"year": 1774, "what": "The fortress of La Cabana is finished", "src": ["s3", "s4"]},
+    {"year": 1776, "what": "The Alameda de Paula, the first promenade in Cuba, is laid out", "src": ["s1"]},
+    {"year": 1796, "what": "The remains of Christopher Columbus arrive from Santo Domingo", "src": ["s1", "s6"]},
+    {"year": 1828, "what": "El Templete is built on the Plaza de Armas", "src": ["s3"]}
+   ],
+   "src": ["s1", "s2", "s3"]
+  },
+  {
+   "years": [1837, 1862],
+   "title": "Railway and theatres",
+   "state": "Spanish Cuba",
+   "leaders": [{"name": "Isabella II of Spain", "title": "Queen of Spain", "years": [1833, 1868], "did": null, "src": ["s10"]}],
+   "known_people": [
+    {"name": "Manuel José Carrera", "title": "architect", "years": null, "did": "builds the Aldama palace", "src": ["s1"]},
+    {"name": "Narciso López", "title": "adventurer from Venezuela", "years": null, "did": "fails to take Cuba from Spain and is executed", "src": ["s5"]}
+   ],
+   "people": {
+    "count": [{"min": 184508, "max": 184508, "year": 1841}],
+    "language": "Spanish",
+    "religion": "Roman Catholic",
+    "food": null,
+    "clothes": null,
+    "work": "sugar shipped by rail and sea, cigarette making, enslaved labor; contract workers from China from the middle of the century",
+    "money": null,
+    "src": ["s1", "s3"]
+   },
+   "city": {
+    "look": "A fashionable city called the Paris of the Antilles: columned mansions with open arcades, gas street lamps from 1848, a railway to the sugar country",
+    "has": ["walls", "theatres", "railway", "mansions", "markets"],
+    "area_km2": null
+   },
+   "standing": ["morro-castle", "la-punta", "real-fuerza", "city-walls", "la-cabana", "havana-cathedral", "alameda-de-paula", "tacon-theatre", "aldama-palace"],
+   "events": [
+    {"year": 1837, "what": "The first railway of Latin America opens, 51 km to Bejucal", "src": ["s1"]},
+    {"year": 1838, "what": "The Tacon theatre opens", "src": ["s3", "s8"]},
+    {"year": 1844, "what": "The Aldama palace is built", "src": ["s1", "s3"]},
+    {"year": 1846, "what": "A great hurricane strikes", "src": ["s3"]},
+    {"year": 1851, "what": "Narciso Lopez is executed at the Punta", "src": ["s5"]}
+   ],
+   "src": ["s1", "s2", "s3"]
+  },
+  {
+   "years": [1863, 1897],
+   "title": "The walls come down",
+   "state": "Spanish Cuba",
+   "leaders": [
+    {"name": "Isabella II of Spain", "title": "Queen of Spain", "years": [1833, 1868], "did": null, "src": ["s10"]},
+    {"name": "Amadeo I of Spain", "title": "King of Spain", "years": [1870, 1873], "did": null, "src": ["s10"]},
+    {"name": "Alfonso XII of Spain", "title": "King of Spain", "years": [1874, 1885], "did": null, "src": ["s10"]},
+    {"name": "Alfonso XIII", "title": "King of Spain", "years": [1886, 1898], "did": null, "src": ["s10"]}
+   ],
+   "known_people": [
+    {"name": "Eugenio Rayneri y Sorrentino", "title": "architect", "years": null, "did": "designs the Villalba palace and the Tacon market", "src": ["s1"]},
+    {"name": "Calixto Arellano de Loira y Cardoso", "title": "architect", "years": null, "did": "designs the Colon cemetery and is its first resident", "src": ["s7"]}
+   ],
+   "people": {
+    "count": [{"min": 200000, "max": 200000, "year": 1889}],
+    "language": "Spanish",
+    "religion": "Roman Catholic",
+    "food": null,
+    "clothes": null,
+    "work": "tobacco factories, sugar trade, port work; slavery is legal until 1886",
+    "money": null,
+    "src": ["s1", "s3"]
+   },
+   "city": {
+    "look": "The strip where the wall stood fills with arcaded palaces and hotels, the Vedado district grows in the west with set back houses, and a great cemetery is laid out like a town",
+    "has": ["hotels", "theatres", "palaces", "cemetery", "markets", "aqueduct"],
+    "area_km2": null
+   },
+   "standing": ["morro-castle", "la-punta", "real-fuerza", "city-walls", "la-cabana", "havana-cathedral", "alameda-de-paula", "tacon-theatre", "aldama-palace", "colon-cemetery"],
+   "events": [
+    {"year": 1863, "what": "The city walls are knocked down", "src": ["s1"]},
+    {"year": 1871, "what": "Students are executed on 27 November", "src": ["s3"]},
+    {"year": 1878, "what": "The Albear aqueduct opens", "src": ["s3"]},
+    {"year": 1886, "what": "Slavery ends in Cuba", "src": ["s1"]},
+    {"year": 1890, "what": "Twenty eight firemen die in a burning hardware shop", "src": ["s7"]}
+   ],
+   "src": ["s1", "s2", "s3"]
+  },
+  {
+   "years": [1898, 1900],
+   "title": "The Maine and the end of Spanish rule",
+   "state": "Spain, then United States military occupation",
+   "leaders": [{"name": "Alfonso XIII", "title": "King of Spain", "years": [1886, 1898], "did": null, "src": ["s10"]}],
+   "known_people": null,
+   "people": {
+    "count": [{"min": 235981, "max": 235981, "year": 1899}],
+    "language": "Spanish",
+    "religion": "Roman Catholic",
+    "food": null,
+    "clothes": null,
+    "work": "tobacco, sugar and port trade",
+    "money": null,
+    "src": ["s1", "s3"]
+   },
+   "city": {
+    "look": "The mast and wreck of a warship lie in the harbor beside the old castles; the well-off move out to Vedado",
+    "has": ["castles", "hotels", "theatres", "cemetery"],
+    "area_km2": null
+   },
+   "standing": ["morro-castle", "la-punta", "real-fuerza", "la-cabana", "havana-cathedral", "alameda-de-paula", "tacon-theatre", "aldama-palace", "colon-cemetery"],
+   "events": [
+    {"year": 1898, "what": "The USS Maine explodes and sinks in the harbor on 15 February", "src": ["s3", "s9"]},
+    {"year": 1898, "what": "Spain gives up Cuba on 12 August; the remains of Columbus go to Seville", "src": ["s1", "s6"]},
+    {"year": 1899, "what": "The United States military occupation begins", "src": ["s3"]}
+   ],
+   "src": ["s1", "s2", "s3", "s9"]
+  }
+ ],
+ "places": [
+  {
+   "id": "morro-castle",
+   "name": "Castillo de los Tres Reyes del Morro",
+   "kind": "fort",
+   "years": [1589, 1900],
+   "where": {"text": "on the rock at the east side of the harbor mouth", "near": "center", "metres": 1551, "bearing": 8},
+   "size": {"width": null, "depth": null, "height": null},
+   "made_of": ["masonry"],
+   "look": "A fortress on a headland above the sea with a deep ditch on the land side; a lighthouse from 1846",
+   "sure": {"level": "partly", "why": "Still standing. Sources give 1589 as the year it was built or begun and 1630 or 1640 as its end"},
+   "src": ["s4", "s1", "s3"],
+   "changes": [{"year": 1762, "what": "mined and taken by the British"}, {"year": 1846, "what": "lighthouse added"}]
+  },
+  {
+   "id": "la-punta",
+   "name": "Castillo San Salvador de la Punta",
+   "kind": "fort",
+   "years": [1590, 1900],
+   "where": {"text": "on the west side of the harbor mouth, facing the Morro", "near": "center", "metres": 1075, "bearing": 7},
+   "size": {
+    "width": null,
+    "depth": null,
+    "height": null,
+    "floor_area_m2": 3247.5,
+    "grounds_area_m2": 23102.58,
+    "text": "floor 3,247.5 square metres, grounds 23,102.58 square metres"
+   },
+   "made_of": ["masonry"],
+   "look": "A small low fortress with bastions at the water, tied to the Morro by a chain",
+   "sure": {"level": "documented", "why": "Standing and measured. Begun by 1590, slow to finish"},
+   "src": ["s5"],
+   "changes": [
+    {"year": 1595, "what": "badly damaged by a hurricane and rebuilt with thicker walls"},
+    {"year": 1630, "what": "a heavy copper chain is laid to the Morro"},
+    {"year": 1762, "what": "curtains and bastions destroyed in the siege"}
+   ]
+  },
+  {
+   "id": "real-fuerza",
+   "name": "Castillo de la Real Fuerza",
+   "kind": "fort",
+   "years": [1577, 1900],
+   "where": {"text": "in the centre of the old town by the harbor", "near": null, "metres": null, "bearing": null},
+   "size": {"width": null, "depth": null, "height": null},
+   "made_of": null,
+   "look": "The castle in the middle of the town, home of the governor until a palace was built",
+   "sure": {"level": "documented", "why": "Year from the timeline; still standing"},
+   "src": ["s2", "s3"]
+  },
+  {
+   "id": "city-walls",
+   "name": "City walls of Havana",
+   "kind": "wall",
+   "years": [1674, 1863],
+   "where": {"text": "around Old Havana on the land side", "near": null, "metres": null, "bearing": null},
+   "size": {"width": null, "depth": null, "height": null},
+   "made_of": null,
+   "look": "A defensive wall that the town outgrew before it was finished",
+   "sure": {"level": "documented", "why": "Begun 1674, finished by 1740 or 1767 depending on the page, pulled down 1863"},
+   "src": ["s1", "s2"],
+   "changes": [{"year": 1740, "what": "finished, according to one account"}, {"year": 1863, "what": "knocked down so the city can grow"}]
+  },
+  {
+   "id": "la-cabana",
+   "name": "Fortress of San Carlos de la Cabana",
+   "kind": "fort",
+   "years": [1763, 1900],
+   "where": {"text": "on the ridge along the east side of the harbor, beside the Morro", "near": "morro-castle", "metres": null, "bearing": null},
+   "size": {"width": null, "depth": null, "height": null, "hill.height": 60, "text": "stands on a limestone ridge about 60 m high"},
+   "made_of": null,
+   "look": "A vast walled fortress along the hilltop looking down on city and bay",
+   "sure": {"level": "partly", "why": "Still standing. Begun after the city came back to Spain in 1763, finished 1774; the height is that of the hill"},
+   "src": ["s1", "s3", "s4"],
+   "changes": [{"year": 1774, "what": "finished"}]
+  },
+  {
+   "id": "havana-cathedral",
+   "name": "Havana Cathedral",
+   "kind": "cathedral",
+   "years": [1748, 1900],
+   "where": {"text": "on the Plaza de la Catedral in Old Havana", "near": null, "metres": null, "bearing": null},
+   "size": {"width": 30, "depth": 49, "height": null, "nave.width": 15, "text": "30 by 49 m, central nave 15 m wide"},
+   "made_of": ["coral stone"],
+   "look": "A Baroque front between two unequal bell towers, coral blocks with sea fossils, orange roof tiles hidden behind",
+   "sure": {"level": "documented", "why": "Measured, still standing. Built 1748 to 1777"},
+   "src": ["s6"],
+   "changes": [{"year": 1777, "what": "finished"}, {"year": 1782, "what": "consecrated"}]
+  },
+  {
+   "id": "alameda-de-paula",
+   "name": "Alameda de Paula",
+   "kind": "street",
+   "years": [1776, 1900],
+   "where": {"text": "along the harbor by the church of San Francisco de Paula", "near": null, "metres": null, "bearing": null},
+   "size": {"width": null, "depth": null, "height": null},
+   "made_of": null,
+   "look": "An embankment walk with two rows of poplars and benches; paved in tile with a fountain, stone benches and lamps from 1805",
+   "sure": {"level": "documented", "why": "Dated in the city page"},
+   "src": ["s1"],
+   "changes": [{"year": 1805, "what": "tiled paving, fountain, benches and lamps are finished"}, {"year": 1841, "what": "stairs widened and more lamps"}]
+  },
+  {
+   "id": "tacon-theatre",
+   "name": "Teatro Tacon",
+   "kind": "theatre",
+   "years": [1838, 1900],
+   "where": {"text": "on the Paseo del Prado, outside the old wall", "near": "center", "metres": 56, "bearing": 294},
+   "size": {"width": null, "depth": null, "height": null},
+   "made_of": null,
+   "look": "A large theatre called one of the most luxurious in the world",
+   "sure": {"level": "documented", "why": "Later built into the Gran Teatro"},
+   "src": ["s8", "s3", "s2"]
+  },
+  {
+   "id": "aldama-palace",
+   "name": "Palacio de Aldama",
+   "kind": "palace",
+   "years": [1844, 1900],
+   "where": {"text": "facing the old Campo de Marte, by the Plaza del Vapor", "near": null, "metres": null, "bearing": null},
+   "size": {"width": null, "depth": null, "height": null},
+   "made_of": null,
+   "look": "A neoclassical mansion with a columned front one whole block long",
+   "sure": {"level": "partly", "why": "Pages give 1840 and 1844"},
+   "src": ["s1", "s3"]
+  },
+  {
+   "id": "colon-cemetery",
+   "name": "Colon Cemetery",
+   "kind": "cemetery",
+   "years": [1876, 1900],
+   "where": {"text": "in Vedado, west of the old city", "near": "center", "metres": 4332, "bearing": 250},
+   "size": {
+    "width": 620,
+    "depth": 800,
+    "height": null,
+    "gate.height": 21.66,
+    "gate.width": 34.4,
+    "gate.depth": 2.5,
+    "text": "620 by 800 m; main gate 21.66 m high, 34.40 m long, 2.50 m thick"
+   },
+   "made_of": null,
+   "look": "A walled grid of streets of tombs with an octagonal chapel at the crossing and a Romanesque triple gate",
+   "sure": {"level": "documented", "why": "Measured. First stone 1871, founded 1876, finished 1886; burials since 1868"},
+   "src": ["s7"],
+   "changes": [{"year": 1886, "what": "building finished"}]
+  }
+ ],
+ "open": [
+  "Height and course of the city wall, and how many gates it had",
+  "What did people eat and wear here before 1800? The pages say almost nothing",
+  "Size of the Real Fuerza, the Morro and La Cabana",
+  "The wall was finished by 1740 on one page and in 1767 on another. Which is right?"
+ ],
+ "sources": {
+  "s1": {"title": "Havana (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Havana"},
+  "s2": {"title": "History of Havana (Wikipedia)", "url": "https://en.wikipedia.org/wiki/History_of_Havana"},
+  "s3": {"title": "Timeline of Havana (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Timeline_of_Havana"},
+  "s4": {"title": "Castillo de los Tres Reyes Del Morro (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Castillo_de_los_Tres_Reyes_Del_Morro"},
+  "s5": {"title": "Castillo San Salvador de la Punta (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Castillo_San_Salvador_de_la_Punta"},
+  "s6": {"title": "Havana Cathedral (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Havana_Cathedral"},
+  "s7": {"title": "Colon Cemetery, Havana (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Colon_Cemetery,_Havana"},
+  "s8": {"title": "Gran Teatro de La Habana (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Gran_Teatro_de_La_Habana"},
+  "s9": {"title": "Havana Harbor (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Havana_Harbor"},
+  "s10": {"title": "Rulers: Spanish Cuba", "url": "https://www.wikidata.org/wiki/Q2039931"}
+ }
+}

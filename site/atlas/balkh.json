@@ -1,0 +1,485 @@
+{
+ "id": "balkh",
+ "name": "Balkh",
+ "at": [36.7581, 66.8981],
+ "years": [-1500, 1900],
+ "about": "One of the oldest cities of Central Asia, called the mother of all cities, Bactra to the Greeks. Capital of Bactria, a centre of Zoroastrian and Buddhist life, then a rich city of Khorasan until the Mongols.",
+ "eras": [
+  {
+   "years": [-1500, -541],
+   "title": "First settlement on the mound of Bala Hissar",
+   "state": null,
+   "leaders": null,
+   "known_people": null,
+   "people": {"count": null, "language": null, "religion": null, "food": null, "clothes": null, "work": null, "money": null},
+   "city": {"look": "A settlement on an oval mound in fertile land", "has": ["Bala Hissar mound"], "area_km2": null},
+   "standing": ["bala-hissar"],
+   "events": [{"year": -1500, "what": "About now the first settlement starts on Bala Hissar, by the pottery found there", "src": ["s1"]}],
+   "src": ["s1"]
+  },
+  {
+   "years": [-540, -330],
+   "title": "Capital of Persian Bactria",
+   "state": "Achaemenid Empire",
+   "leaders": [
+    {"name": "Cyrus the Great", "title": "King of Kings", "years": [-559, -530], "did": null, "src": ["s2"]},
+    {"name": "Cambyses II", "title": "King of Kings", "years": [-530, -522], "did": null, "src": ["s2"]},
+    {"name": "Darius I", "title": "King of Kings", "years": [-522, -486], "did": null, "src": ["s2"]},
+    {"name": "Xerxes I", "title": "King of Kings", "years": [-486, -465], "did": null, "src": ["s2"]},
+    {"name": "Artaxerxes I (Ardashir I)", "title": "King of Kings", "years": [-465, -424], "did": null, "src": ["s2"]},
+    {"name": "Darius II", "title": "King of Kings", "years": [-424, -404], "did": null, "src": ["s2"]},
+    {"name": "Artaxerxes II (Ardashir II)", "title": "King of Kings", "years": [-404, -358], "did": null, "src": ["s2"]},
+    {"name": "Artaxerxes III (Ardashir III)", "title": "King of Kings", "years": [-358, -338], "did": null, "src": ["s2"]},
+    {"name": "Artaxerxes IV", "title": "King of Kings", "years": [-338, -336], "did": null, "src": ["s2"]},
+    {"name": "Darius III", "title": "King of Kings", "years": [-336, -330], "did": null, "src": ["s2"]}
+   ],
+   "known_people": null,
+   "people": {
+    "count": null,
+    "language": null,
+    "religion": "Zoroastrian; tradition speaks of a rich temple of Anahita",
+    "food": null,
+    "clothes": null,
+    "work": null,
+    "money": null,
+    "src": ["s1"]
+   },
+   "city": {
+    "look": "The town grows beyond the citadel mound: a second mound, Tepe Zargaran, and a wall on the north side",
+    "has": ["Bala Hissar", "Tepe Zargaran", "northern wall"],
+    "area_km2": null
+   },
+   "standing": ["bala-hissar", "tepe-zargaran", "city-walls"],
+   "events": [{"year": -540, "what": "About now the town spreads to Tepe Zargaran and the northern wall", "src": ["s1"]}],
+   "src": ["s1"]
+  },
+  {
+   "years": [-329, -126],
+   "title": "Bactra of the Greeks",
+   "state": "Empire of Alexander, Seleucid Empire, then the Greco-Bactrian Kingdom",
+   "leaders": [
+    {"name": "Alexander the Great", "title": "King", "years": [-331, -323], "did": "took the city and married Roxana of Bactria", "src": ["s3", "s1"]},
+    {"name": "Philip III", "title": "King", "years": [-323, -317], "did": null, "src": ["s3"]},
+    {"name": "Alexander IV", "title": "King", "years": [-317, -305], "did": null, "src": ["s3"]},
+    {"name": "Seleucus I", "title": "King", "years": [-305, -281], "did": null, "src": ["s4"]},
+    {"name": "Antiochus I", "title": "King", "years": [-281, -261], "did": null, "src": ["s4"]},
+    {"name": "Antiochus II", "title": "King", "years": [-261, -246], "did": null, "src": ["s4"]}
+   ],
+   "known_people": null,
+   "people": {
+    "count": null,
+    "language": null,
+    "religion": "Greek gods beside the older Zoroastrian faith",
+    "food": null,
+    "clothes": null,
+    "work": null,
+    "money": null,
+    "src": ["s1"]
+   },
+   "city": {"look": "A capital strong enough to stand a siege of three years", "has": ["walls"], "area_km2": null},
+   "standing": ["bala-hissar", "tepe-zargaran", "city-walls"],
+   "events": [],
+   "src": ["s1"]
+  },
+  {
+   "years": [-125, 644],
+   "title": "A city of Buddhist monasteries",
+   "state": "Kushans, Kidarites, Hephthalites and Sasanians in turn",
+   "leaders": null,
+   "known_people": [{"name": "Xuanzang", "title": "Chinese monk and traveller", "years": [602, 664], "did": "visited in 630 and described the monasteries", "src": ["s1"]}],
+   "people": {
+    "count": null,
+    "language": "Bactrian",
+    "religion": "Buddhist and Zoroastrian",
+    "food": null,
+    "clothes": null,
+    "work": null,
+    "money": null,
+    "note": "In 630 Xuanzang counted about a hundred Buddhist convents and 3,000 monks in and around the city",
+    "src": ["s1"]
+   },
+   "city": {
+    "look": "About a hundred convents, many round stupas, and the great Nava Vihara monastery with a giant statue of the Buddha, studded with jewels",
+    "has": ["Nava Vihara", "stupas", "convents"],
+    "area_km2": null
+   },
+   "standing": ["bala-hissar", "tepe-zargaran", "city-walls", "nava-vihara", "top-e-rustam", "takht-e-rustam"],
+   "events": [{"year": 630, "what": "The monk Xuanzang visits and finds a flourishing centre of Buddhism", "src": ["s1"]}],
+   "src": ["s1"]
+  },
+  {
+   "years": [645, 899],
+   "title": "Arab armies and the end of the monasteries",
+   "state": "Umayyad and Abbasid caliphates, with local princes; Saffarids from 870",
+   "leaders": [
+    {
+     "name": "Nezak Tarkhan",
+     "title": "local Buddhist prince",
+     "years": [671, 715],
+     "did": "drove the Arabs out in 670 or 671; killed in 715",
+     "src": ["s1"],
+     "years_are": "years when the source mentions them, not the whole reign"
+    },
+    {"name": "Qutayba ibn Muslim", "title": "Arab governor of Khurasan", "years": [705, 715], "did": "brought the city back under Arab rule in 715", "src": ["s1"]},
+    {
+     "name": "Asad ibn Abdallah al-Qasri",
+     "title": "Umayyad governor of Khurasan",
+     "years": [726, 736],
+     "did": "rebuilt the city in 726 with an Arab garrison and later moved the provincial capital here",
+     "src": ["s1"],
+     "years_are": "years when the source mentions them, not the whole reign"
+    },
+    {"name": "Al-Saffah", "title": "Caliph", "years": [750, 754], "did": null, "src": ["s5"]},
+    {"name": "Al-Mansur", "title": "Caliph", "years": [754, 775], "did": null, "src": ["s5"]},
+    {"name": "Al-Mahdi", "title": "Caliph", "years": [775, 785], "did": null, "src": ["s5"]},
+    {"name": "Al-Hadi", "title": "Caliph", "years": [785, 786], "did": null, "src": ["s5"]},
+    {"name": "Harun al-Rashid", "title": "Caliph", "years": [786, 809], "did": null, "src": ["s5"]},
+    {"name": "Al-Amin", "title": "Caliph", "years": [809, 813], "did": null, "src": ["s5"]},
+    {"name": "Al-Ma'mun", "title": "Caliph", "years": [813, 833], "did": null, "src": ["s5"]},
+    {
+     "name": "The khatun of Davud",
+     "title": "wife of the governor Davud",
+     "years": [848, 848],
+     "did": "ran the city while her husband built himself a palace called Nawshad",
+     "src": ["s1"],
+     "years_are": "years when the source mentions them, not the whole reign"
+    },
+    {"name": "Ya'qub ibn al-Layth", "title": "Emir", "years": [867, 879], "did": "took most of the region from the Abbasids", "src": ["s2", "s1"]},
+    {"name": "Amr ibn al-Layth", "title": "Emir", "years": [879, 901], "did": null, "src": ["s2"]}
+   ],
+   "known_people": [
+    {
+     "name": "Hyecho",
+     "title": "Korean monk and traveller",
+     "years": [704, 787],
+     "did": "wrote that the people still followed Buddhism after the Arab invasion",
+     "src": ["s1"]
+    },
+    {
+     "name": "Khalid ibn Barmak",
+     "title": "minister of the Abbasids",
+     "years": null,
+     "did": "son of a chief priest of the Buddhist monastery; had Sanskrit medical books translated",
+     "src": ["s1"]
+    },
+    {"name": "Abu Ma'shar al-Balkhi", "title": "astrologer and astronomer", "years": null, "did": "from Balkh, worked at the court in Baghdad", "src": ["s1"]},
+    {"name": "Hiwi al-Balkhi", "title": "critic of the Bible", "years": null, "did": "born in Balkh, 9th century", "src": ["s1"]}
+   ],
+   "people": {
+    "count": null,
+    "language": null,
+    "religion": "Buddhist at first, Islam firmly rooted by the 9th century; Zoroastrians and Jews",
+    "food": null,
+    "clothes": null,
+    "work": null,
+    "money": null,
+    "src": ["s1"]
+   },
+   "city": {"look": "Monasteries stand until 715, then are torn down and their books burnt; a rebuilt town with a garrison", "has": ["garrison"], "area_km2": null},
+   "standing": ["bala-hissar", "tepe-zargaran", "city-walls", "nava-vihara", "top-e-rustam", "takht-e-rustam"],
+   "events": [
+    {"year": 645, "what": "First Arab attack", "src": ["s1"]},
+    {"year": 653, "what": "Al-Ahnaf raids the city and makes it pay tribute", "src": ["s1"]},
+    {"year": 663, "what": "The Umayyads take it again and plunder the Nava Vihara", "src": ["s1"]},
+    {"year": 715, "what": "Qutayba takes the city; the monasteries are destroyed", "src": ["s1"]},
+    {"year": 726, "what": "The governor Asad rebuilds the city", "src": ["s1"]},
+    {"year": 747, "what": "Abu Muslim takes it for the Abbasids", "src": ["s1"]}
+   ],
+   "src": ["s1"]
+  },
+  {
+   "years": [900, 1219],
+   "title": "A rich city of Khorasan",
+   "state": "Samanids, Ghaznavids, Seljuks, Ghurids and Khwarazmians in turn",
+   "leaders": [
+    {"name": "Amr ibn al-Layth", "title": "Emir", "years": [879, 901], "did": null, "src": ["s2"]},
+    {"name": "Ismail Samani", "title": "Emir", "years": [892, 907], "did": "beat the Saffarids at the Battle of Balkh in 900", "src": ["s2", "s1"]},
+    {"name": "Ahmad Samani", "title": "Emir", "years": [907, 914], "did": null, "src": ["s2"]},
+    {"name": "Nasr II", "title": "Emir", "years": [914, 943], "did": null, "src": ["s2"]},
+    {"name": "Nuh I", "title": "Emir", "years": [943, 954], "did": null, "src": ["s2"]},
+    {"name": "Abd al-Malik I", "title": "Emir", "years": [954, 961], "did": null, "src": ["s2"]},
+    {"name": "Mansur I", "title": "Emir", "years": [961, 976], "did": null, "src": ["s2"]},
+    {"name": "Nuh II", "title": "Emir", "years": [976, 997], "did": null, "src": ["s2"]},
+    {"name": "Sabuktigin", "title": "Sultan", "years": [977, 998], "did": "founder of the Ghaznavids; died in Balkh", "src": ["s2", "s1"]},
+    {"name": "Mahmud of Ghazni", "title": "Sultan", "years": [998, 1030], "did": "had a garden here that the Jews of the city were made to keep", "src": ["s2", "s1"]},
+    {"name": "Mas'ud I", "title": "Sultan", "years": [1030, 1040], "did": null, "src": ["s2"]},
+    {"name": "Mahmud Khan", "title": "former Karakhanid khan", "years": [1157, 1162], "did": "held the city after the death of Sanjar", "src": ["s1"]},
+    {"name": "Ala al-Din Muhammad", "title": "Khwarazmshah", "years": [1200, 1220], "did": null, "src": ["s2"]}
+   ],
+   "known_people": [
+    {"name": "Rabi'a Balkhi", "title": "poet", "years": null, "did": "10th century, the first woman poet of Persian literature", "src": ["s1"]},
+    {"name": "Unsuri", "title": "poet", "years": null, "did": "court poet of the Ghaznavids", "src": ["s1"]},
+    {"name": "Anvari", "title": "poet and scientist", "years": null, "did": "12th century; lived and died in Balkh", "src": ["s1"]},
+    {"name": "Rumi", "title": "poet and mystic", "years": null, "did": "born in Balkh in the 13th century", "src": ["s1"]},
+    {"name": "Baha al-Din Walad", "title": "theologian", "years": null, "did": "father of Rumi", "src": ["s1"]}
+   ],
+   "people": {
+    "count": null,
+    "language": "Persian",
+    "religion": "Islam, with a Jewish community",
+    "food": null,
+    "clothes": null,
+    "work": "trade as far as India and China, schools and learning",
+    "money": "the Jews paid a yearly tax of 500 dirhams under Mahmud of Ghazni",
+    "src": ["s1"]
+   },
+   "city": {
+    "look": "A town built of clay, with ramparts and six gates, half a parasang across, a castle and a mosque",
+    "has": ["ramparts with six gates", "castle", "mosque", "schools", "Jewish quarter"],
+    "area_km2": null
+   },
+   "standing": ["bala-hissar", "tepe-zargaran", "city-walls", "nava-vihara", "top-e-rustam", "takht-e-rustam"],
+   "events": [
+    {"year": 900, "what": "Battle of Balkh: the Samanids capture the Saffarid ruler", "src": ["s1"]},
+    {"year": 1006, "what": "The Karakhanids take the city for two years", "src": ["s1"]},
+    {"year": 1059, "what": "The Seljuks conquer it", "src": ["s1"]},
+    {"year": 1115, "what": "Oghuz horsemen occupy and loot it", "src": ["s1"]},
+    {"year": 1198, "what": "The Ghurids take it", "src": ["s1"]},
+    {"year": 1206, "what": "The Khwarazmians take it", "src": ["s1"]}
+   ],
+   "src": ["s1"]
+  },
+  {
+   "years": [1220, 1505],
+   "title": "Destroyed by Genghis Khan, slowly rebuilt",
+   "state": "Mongol Empire and its successors, then the Timurid Empire",
+   "leaders": [
+    {"name": "Timur (Tamerlane)", "title": "Emir", "years": [1370, 1405], "did": "crowned in Balkh; took the city in 1389 and destroyed its citadel", "src": ["s2", "s1"]},
+    {"name": "Shah Rukh", "title": "Emir", "years": [1405, 1447], "did": "rebuilt the citadel in 1407", "src": ["s2", "s1"]},
+    {"name": "Ulugh Beg", "title": "Emir", "years": [1447, 1449], "did": null, "src": ["s2"]},
+    {"name": "Abd al-Latif", "title": "Emir", "years": [1449, 1450], "did": null, "src": ["s2"]},
+    {"name": "Abdullah", "title": "Emir", "years": [1450, 1451], "did": null, "src": ["s2"]},
+    {"name": "Abu Sa'id", "title": "Emir", "years": [1451, 1469], "did": null, "src": ["s2"]},
+    {"name": "Muhammad Shaybani", "title": "Khan", "years": [1501, 1511], "did": null, "src": ["s6"]}
+   ],
+   "known_people": [{"name": "Ibn Battuta", "title": "traveller", "years": null, "did": "saw the ruined city around 1333", "src": ["s1"]}],
+   "people": {
+    "count": null,
+    "language": null,
+    "religion": "Islam; a gated Jewish quarter under Timur, by oral tradition",
+    "food": null,
+    "clothes": null,
+    "work": null,
+    "money": null,
+    "src": ["s1"]
+   },
+   "city": {
+    "look": "Empty and in ruins around 1333, yet the mosques and colleges still looked whole from outside, with inscriptions in lapis blue",
+    "has": ["ruined mosques", "ruined colleges", "citadel"],
+    "area_km2": null
+   },
+   "standing": ["bala-hissar", "tepe-zargaran", "city-walls", "nava-vihara", "top-e-rustam", "takht-e-rustam"],
+   "events": [
+    {"year": 1220, "what": "Genghis Khan sacks the city, kills its people and levels its defences", "src": ["s1"]},
+    {"year": 1333, "what": "Ibn Battuta finds it empty, about this year", "src": ["s1"]},
+    {"year": 1338, "what": "Rebuilding begins", "src": ["s1"]},
+    {"year": 1389, "what": "Timur takes the city and destroys the citadel", "src": ["s1"]},
+    {"year": 1407, "what": "Shah Rukh rebuilds the citadel", "src": ["s1"]}
+   ],
+   "src": ["s1"]
+  },
+  {
+   "years": [1506, 1735],
+   "title": "Under the Uzbek khans",
+   "state": "Khanate of Bukhara, with short Safavid and Mughal rule",
+   "leaders": [
+    {"name": "Muhammad Shaybani", "title": "Khan", "years": [1501, 1511], "did": "took the city in 1506", "src": ["s6", "s1"]},
+    {"name": "Suyunchkhoja Khan", "title": "Khan", "years": [1511, 1512], "did": null, "src": ["s6"]},
+    {"name": "Babur", "title": "ruler for the Safavids", "years": [1511, 1512], "did": "held the city for a short time, then went back to Kabul", "src": ["s1"]},
+    {"name": "Kuchkunji Muhammad", "title": "Khan", "years": [1512, 1530], "did": null, "src": ["s6"]},
+    {"name": "Abu Sa'id Khan", "title": "Khan", "years": [1530, 1533], "did": null, "src": ["s6"]},
+    {"name": "Ubaydullah Khan", "title": "Khan", "years": [1533, 1540], "did": null, "src": ["s6"]},
+    {"name": "Abd al-Latif", "title": "Khan", "years": [1540, 1552], "did": null, "src": ["s6"]},
+    {"name": "Nawruz Ahmad", "title": "Khan", "years": [1552, 1556], "did": null, "src": ["s6"]},
+    {"name": "Pir Muhammad I", "title": "Khan", "years": [1556, 1561], "did": null, "src": ["s6"]},
+    {"name": "Iskandar Khan", "title": "Khan", "years": [1561, 1583], "did": null, "src": ["s6"]},
+    {"name": "Abdullah Khan II", "title": "Khan", "years": [1583, 1598], "did": null, "src": ["s6"]},
+    {"name": "Pir Muhammad II", "title": "Khan", "years": [1598, 1599], "did": null, "src": ["s6"]},
+    {"name": "Yar Muhammad", "title": "Khan", "years": [1599, 1600], "did": null, "src": ["s6"]},
+    {"name": "Baqi Muhammad", "title": "Khan", "years": [1600, 1606], "did": null, "src": ["s6"]},
+    {"name": "Vali Muhammad", "title": "Khan", "years": [1606, 1611], "did": null, "src": ["s6"]},
+    {"name": "Imam Quli Khan", "title": "Khan", "years": [1611, 1642], "did": null, "src": ["s6"]},
+    {"name": "Nadr Muhammad", "title": "Khan", "years": [1642, 1645], "did": null, "src": ["s6"]},
+    {"name": "Abd al-Aziz Khan", "title": "Khan", "years": [1645, 1681], "did": null, "src": ["s6"]},
+    {
+     "name": "Shah Jahan",
+     "title": "Mughal emperor",
+     "years": [1646, 1647],
+     "did": "made the city a province of his empire for one year",
+     "src": ["s1"],
+     "years_are": "the years he held the city"
+    },
+    {"name": "Subhan Quli Khan", "title": "Khan", "years": [1681, 1702], "did": null, "src": ["s6"]},
+    {"name": "Ubaydullah II", "title": "Khan", "years": [1702, 1711], "did": null, "src": ["s6"]},
+    {"name": "Abu al-Fayz Khan", "title": "Khan", "years": [1711, 1747], "did": null, "src": ["s6"]}
+   ],
+   "known_people": [{"name": "Aurangzeb", "title": "Mughal prince", "years": null, "did": "had his seat of government here in his youth", "src": ["s1"]}],
+   "people": {"count": null, "language": null, "religion": "Islam", "food": null, "clothes": null, "work": null, "money": null, "src": ["s1"]},
+   "city": {"look": null, "has": null, "area_km2": null},
+   "standing": ["bala-hissar", "tepe-zargaran", "city-walls", "nava-vihara", "top-e-rustam", "takht-e-rustam"],
+   "events": [
+    {"year": 1506, "what": "The Uzbeks enter the city", "src": ["s1"]},
+    {"year": 1510, "what": "The Safavids drive them out for a short time", "src": ["s1"]},
+    {"year": 1598, "what": "Safavid rule until 1601", "src": ["s1"]},
+    {"year": 1646, "what": "The Mughals make it a province and lose it the next year", "src": ["s1"]}
+   ],
+   "src": ["s1"]
+  },
+  {
+   "years": [1736, 1849],
+   "title": "Nader Shah and small Uzbek states",
+   "state": "Afsharid Iran until 1747, then local Uzbek rulers",
+   "leaders": [
+    {"name": "Nader Shah", "title": "Shah of Iran", "years": [1736, 1747], "did": "conquered the city in 1736", "src": ["s1"]},
+    {
+     "name": "Haji Khan",
+     "title": "local Uzbek ruler",
+     "years": [1747, 1747],
+     "did": "declared the independence of Balkh",
+     "src": ["s1"],
+     "years_are": "years when the source mentions them, not the whole reign"
+    }
+   ],
+   "known_people": null,
+   "people": {"count": null, "language": null, "religion": "Islam", "food": null, "clothes": null, "work": null, "money": null, "src": ["s1"]},
+   "city": {"look": null, "has": null, "area_km2": null},
+   "standing": ["bala-hissar", "tepe-zargaran", "city-walls", "nava-vihara", "top-e-rustam", "takht-e-rustam"],
+   "events": [{"year": 1736, "what": "Nader Shah conquers the city", "src": ["s1"]}, {"year": 1747, "what": "Haji Khan declares it independent", "src": ["s1"]}],
+   "src": ["s1"]
+  },
+  {
+   "years": [1850, 1900],
+   "title": "A vast ruin in Afghanistan",
+   "state": "Emirate of Afghanistan",
+   "leaders": [
+    {"name": "Dost Mohammad Khan", "title": "Emir", "years": [1843, 1863], "did": "took the city from the Uzbeks in 1850", "src": ["s7", "s1"]},
+    {"name": "Sher Ali Khan", "title": "Emir", "years": [1863, 1866], "did": null, "src": ["s7"]},
+    {"name": "Mohammad Afzal Khan", "title": "Emir", "years": [1866, 1867], "did": null, "src": ["s7"]},
+    {"name": "Mohammad Azam Khan", "title": "Emir", "years": [1867, 1868], "did": null, "src": ["s7"]},
+    {"name": "Sher Ali Khan", "title": "Emir", "years": [1868, 1879], "did": null, "src": ["s7"]},
+    {"name": "Mohammad Yaqub Khan", "title": "Emir", "years": [1879, 1880], "did": null, "src": ["s7"]},
+    {"name": "Abdur Rahman Khan", "title": "Emir", "years": [1880, 1900], "did": "conquered the region for good in 1888", "src": ["s7", "s1"]}
+   ],
+   "known_people": [{"name": "Charles Yate", "title": "British administrator", "years": null, "did": "described the ruined city in 1885", "src": ["s1"]}],
+   "people": {
+    "count": null,
+    "language": null,
+    "religion": "Islam, with a Jewish colony in its own quarter",
+    "food": null,
+    "clothes": null,
+    "work": null,
+    "money": null,
+    "note": "In 1885 there were no more than 500 houses, mostly of Afghan settlers, with few Uzbeks and a sizeable Jewish quarter",
+    "src": ["s1"]
+   },
+   "city": {
+    "look": "Nothing but a vast ruin, wrote a visitor in 1885: a few hundred houses inside miles of broken walls, and the arches of the Green Mosque",
+    "has": ["ruins", "broken walls", "Jewish quarter"],
+    "area_km2": null
+   },
+   "standing": ["bala-hissar", "tepe-zargaran", "city-walls", "nava-vihara", "top-e-rustam", "takht-e-rustam"],
+   "events": [
+    {"year": 1850, "what": "Dost Mohammad Khan takes the city", "src": ["s1"]},
+    {"year": 1866, "what": "After malaria in the flood season the government moves to Mazar-i-Sharif", "src": ["s1"]},
+    {"year": 1885, "what": "Charles Yate describes the ruins", "src": ["s1"]},
+    {"year": 1888, "what": "Abdur Rahman Khan makes the region a lasting part of Afghanistan", "src": ["s1"]}
+   ],
+   "src": ["s1"]
+  }
+ ],
+ "places": [
+  {
+   "id": "bala-hissar",
+   "name": "Bala Hissar",
+   "kind": "citadel mound",
+   "years": [-1500, 1900],
+   "where": {"text": "at the north of the old site; the lower town lies south of it", "near": null, "metres": null, "bearing": null},
+   "size": {"width": 1500, "depth": 1000, "height": null, "area_m2": 1200000, "text": "about 1500 by 1000 m, some 120 hectares"},
+   "made_of": null,
+   "look": "An oval mound with the citadel on it, in ruins by the 19th century",
+   "changes": [{"year": 1389, "what": "citadel destroyed by Timur"}, {"year": 1407, "what": "rebuilt by Shah Rukh"}],
+   "sure": {"level": "documented", "why": "Excavated and measured; the first date is about 1500 to 1000 BC"},
+   "src": ["s1"]
+  },
+  {
+   "id": "tepe-zargaran",
+   "name": "Tepe Zargaran",
+   "kind": "mound",
+   "years": [-540, 1900],
+   "where": {"text": "inside the old site", "near": null, "metres": null, "bearing": null},
+   "size": {"width": null, "depth": null, "height": null},
+   "made_of": null,
+   "look": "A settlement mound of the Persian period",
+   "sure": {"level": "documented", "why": "Excavated; occupied from about 540 BC"},
+   "src": ["s1"]
+  },
+  {
+   "id": "city-walls",
+   "name": "City walls of Balkh",
+   "kind": "wall",
+   "years": [-540, 1900],
+   "where": {"text": "around the old city", "near": null, "metres": null, "bearing": null},
+   "size": {"width": null, "depth": null, "height": null, "perimeter": [10461, 11265], "text": "6.5 to 7 miles around, estimated in 1911"},
+   "made_of": ["clay"],
+   "look": "Clay ramparts with six gates in the 10th century, high on a mound in the southeast, mostly broken by 1900",
+   "sure": {"level": "partly", "why": "The northern wall goes back to Persian times. The length is an estimate made in 1911 of a later line of walls"},
+   "src": ["s1"]
+  },
+  {
+   "id": "nava-vihara",
+   "name": "Nava Vihara",
+   "kind": "monastery",
+   "years": [630, 1900],
+   "where": {"text": "near the city, near Takht-e Rustam", "near": null, "metres": null, "bearing": null},
+   "size": {"width": null, "depth": null, "height": null},
+   "made_of": null,
+   "look": "A huge Buddhist monastery with a high stupa and 360 cells around it, statues set with jewels; a ruin after 715",
+   "changes": [{"year": 663, "what": "plundered by the Arab army"}, {"year": 715, "what": "destroyed"}],
+   "sure": {
+    "level": "partly",
+    "why": "Described by visitors; first year not given, so the visit of Xuanzang is used. Identified with the ruins of Takht-e Rustam only as a possibility"
+   },
+   "src": ["s1"]
+  },
+  {
+   "id": "top-e-rustam",
+   "name": "Top-Rustam",
+   "kind": "stupa",
+   "years": [630, 1900],
+   "where": {"text": "among the ruins of the old city; exact place not on the page", "near": null, "metres": null, "bearing": null},
+   "size": {"width": 46, "depth": 46, "height": 15, "top.diameter": 27, "text": "46 m across at the base, 27 m at the top, about 15 m high; bricks about 60 cm square"},
+   "made_of": ["sun-dried brick"],
+   "look": "A great round mound of brick, wider at the base, with four sunken vaults and four passages",
+   "sure": {"level": "partly", "why": "Measured and still standing; the building year is not on the page, so the first description of stupas here is used"},
+   "src": ["s1"]
+  },
+  {
+   "id": "takht-e-rustam",
+   "name": "Takht-e Rustam",
+   "kind": "ruin",
+   "years": [630, 1900],
+   "where": {"text": "near Top-Rustam", "near": "top-e-rustam", "metres": null, "bearing": null},
+   "size": {"width": null, "depth": null, "height": null},
+   "made_of": ["mud mixed with straw"],
+   "look": "A wedge-shaped platform with uneven sides",
+   "sure": {"level": "partly", "why": "Still standing; its age is not on the page"},
+   "src": ["s1"]
+  }
+ ],
+ "leaders_without_years": [{"name": "Diodotus I", "title": "Greek king of Bactria", "years": null, "did": "ruled in Balkh in the 3rd century BC", "src": ["s1"]}],
+ "open": [
+  "When were the Nine Domes Mosque and the Green Mosque built? The page gives no year",
+  "How many people lived here before 1220?",
+  "Where did the six gates stand?",
+  "Was the Nava Vihara really at Takht-e Rustam?"
+ ],
+ "sources": {
+  "s1": {"title": "Balkh (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Balkh"},
+  "s2": {"title": "Rulers: Achaemenid Empire", "url": "https://en.wikipedia.org/wiki/List_of_monarchs_of_Iran"},
+  "s3": {"title": "Rulers: Empire of Alexander and his first successors", "url": "https://en.wikipedia.org/wiki/List_of_kings_of_Babylon"},
+  "s4": {"title": "Rulers: Seleucid Empire", "url": "https://en.wikipedia.org/wiki/List_of_Seleucid_rulers"},
+  "s5": {"title": "Rulers: Abbasid Caliphate", "url": "https://en.wikipedia.org/wiki/List_of_caliphs"},
+  "s6": {"title": "Rulers: Khanate of Bukhara", "url": "https://en.wikipedia.org/wiki/Khanate_of_Bukhara"},
+  "s7": {"title": "Rulers: Emirate of Afghanistan", "url": "https://en.wikipedia.org/wiki/List_of_heads_of_state_of_Afghanistan"}
+ }
+}

@@ -1,0 +1,506 @@
+{
+ "id": "plovdiv",
+ "name": "Plovdiv",
+ "at": [42.15, 24.75],
+ "years": [-6000, 1900],
+ "about": "A city on hills in Thrace, lived in since the Stone Age, known as Philippopolis and Filibe.",
+ "eras": [
+  {
+   "years": [-6000, -343],
+   "title": "Settlement on the three hills",
+   "state": "Neolithic villagers, then Thracians; the Odrysian kingdom",
+   "leaders": null,
+   "known_people": [{"name": "Eumolpos", "title": "mythical Thracian king", "years": null, "did": "said by legend to have founded the city", "src": ["s1"]}],
+   "people": {"count": null, "language": null, "religion": null, "food": null, "clothes": null, "work": null, "money": null, "src": ["s1"]},
+   "city": {"look": "A settlement on Nebet hill that grows into the Thracian town of Eumolpias.", "has": ["fortified hill", "necropolis"], "area_km2": null},
+   "standing": [],
+   "events": [
+    {"year": -6000, "what": "Neolithic settlements stand here from the 6th millennium BC", "src": ["s1"]},
+    {"year": -516, "what": "Under Darius the Great, Thrace is included in the Persian Empire", "src": ["s1"]}
+   ],
+   "src": ["s1"]
+  },
+  {
+   "years": [-342, 45],
+   "title": "Philip's town between Macedon and Thrace",
+   "state": "Kingdom of Macedon and the Odrysian kingdom by turns; Rome at times",
+   "leaders": null,
+   "known_people": [
+    {
+     "name": "Philip II of Macedon",
+     "title": "king",
+     "years": null,
+     "did": "conquered the town, settled 2,000 Macedonians with Thracians and named it for himself",
+     "src": ["s1"]
+    },
+    {"name": "Theopompus", "title": "Greek historian", "years": null, "did": "called it Poneropolis, town of villains", "src": ["s1"]},
+    {"name": "Philip V of Macedon", "title": "king", "years": null, "did": "took the city again in 183 BC", "src": ["s1"]},
+    {"name": "Marcus Lucullus", "title": "Roman general", "years": null, "did": "seized the city in 72 BC", "src": ["s1"]}
+   ],
+   "people": {"count": null, "language": null, "religion": null, "food": null, "clothes": null, "work": null, "money": null, "src": ["s1", "s2"]},
+   "city": {"look": "A walled city on the hills, defended with a double wall.", "has": ["walls", "temple"], "area_km2": null},
+   "standing": [],
+   "events": [
+    {"year": -342, "what": "Philip II of Macedon takes the city", "src": ["s1"]},
+    {"year": -183, "what": "Philip V reoccupies it", "src": ["s1"]},
+    {"year": -72, "what": "The Romans seize it and soon give it back to Thracian control", "src": ["s1"]}
+   ],
+   "src": ["s1", "s2"]
+  },
+  {
+   "years": [46, 394],
+   "title": "Capital of Roman Thrace",
+   "state": "Roman Empire",
+   "leaders": [
+    {"name": "Claudius", "title": "Emperor", "years": [41, 54], "did": null, "src": ["s10"]},
+    {"name": "Nero", "title": "Emperor", "years": [54, 68], "did": null, "src": ["s10"]},
+    {"name": "Galba", "title": "Emperor", "years": [68, 69], "did": null, "src": ["s10"]},
+    {"name": "Vespasian", "title": "Emperor", "years": [69, 79], "did": null, "src": ["s10"]},
+    {"name": "Titus", "title": "Emperor", "years": [79, 81], "did": null, "src": ["s10"]},
+    {"name": "Domitian", "title": "Emperor", "years": [81, 96], "did": null, "src": ["s10"]},
+    {"name": "Nerva", "title": "Emperor", "years": [96, 98], "did": null, "src": ["s10"]},
+    {"name": "Trajan", "title": "Emperor", "years": [98, 117], "did": null, "src": ["s10"]},
+    {"name": "Hadrian", "title": "Emperor", "years": [117, 138], "did": null, "src": ["s10"]},
+    {"name": "Antoninus Pius", "title": "Emperor", "years": [138, 161], "did": null, "src": ["s10"]},
+    {"name": "Marcus Aurelius", "title": "Emperor", "years": [161, 180], "did": null, "src": ["s10"]},
+    {"name": "Commodus", "title": "Emperor", "years": [180, 192], "did": null, "src": ["s10"]},
+    {"name": "Pertinax", "title": "Emperor", "years": [192, 193], "did": null, "src": ["s10"]},
+    {"name": "Septimius Severus", "title": "Emperor", "years": [193, 211], "did": null, "src": ["s10"]},
+    {"name": "Caracalla", "title": "Emperor", "years": [211, 217], "did": null, "src": ["s10"]},
+    {"name": "Macrinus", "title": "Emperor", "years": [217, 218], "did": null, "src": ["s10"]},
+    {"name": "Elagabalus", "title": "Emperor", "years": [218, 222], "did": null, "src": ["s10"]},
+    {"name": "Severus Alexander", "title": "Emperor", "years": [222, 235], "did": null, "src": ["s10"]},
+    {"name": "Maximinus Thrax", "title": "Emperor", "years": [235, 238], "did": null, "src": ["s10"]},
+    {"name": "Gordian III", "title": "Emperor", "years": [238, 244], "did": null, "src": ["s10"]},
+    {"name": "Philip the Arab", "title": "Emperor", "years": [244, 249], "did": null, "src": ["s10"]},
+    {"name": "Decius", "title": "Emperor", "years": [249, 251], "did": null, "src": ["s10"]},
+    {"name": "Trebonianus Gallus", "title": "Emperor", "years": [251, 253], "did": null, "src": ["s10"]},
+    {"name": "Valerian", "title": "Emperor", "years": [253, 260], "did": null, "src": ["s10"]},
+    {"name": "Gallienus", "title": "Emperor", "years": [260, 268], "did": null, "src": ["s10"]},
+    {"name": "Claudius Gothicus", "title": "Emperor", "years": [268, 270], "did": null, "src": ["s10"]},
+    {"name": "Aurelian", "title": "Emperor", "years": [270, 275], "did": null, "src": ["s10"]},
+    {"name": "Tacitus", "title": "Emperor", "years": [275, 276], "did": null, "src": ["s10"]},
+    {"name": "Probus", "title": "Emperor", "years": [276, 282], "did": null, "src": ["s10"]},
+    {"name": "Carus", "title": "Emperor", "years": [282, 283], "did": null, "src": ["s10"]},
+    {"name": "Numerian", "title": "Emperor", "years": [283, 284], "did": null, "src": ["s10"]},
+    {"name": "Carinus", "title": "Emperor", "years": [284, 285], "did": null, "src": ["s10"]},
+    {"name": "Diocletian", "title": "Emperor", "years": [285, 305], "did": null, "src": ["s10"]},
+    {"name": "Constantius Chlorus", "title": "Emperor", "years": [305, 306], "did": null, "src": ["s10"]},
+    {"name": "Galerius", "title": "Emperor", "years": [306, 311], "did": null, "src": ["s10"]},
+    {"name": "Maxentius", "title": "Emperor", "years": [311, 312], "did": null, "src": ["s10"]},
+    {"name": "Constantine the Great", "title": "Emperor", "years": [312, 337], "did": null, "src": ["s10"]},
+    {"name": "Constantine II", "title": "Emperor", "years": [337, 340], "did": null, "src": ["s10"]},
+    {"name": "Constans", "title": "Emperor", "years": [340, 350], "did": null, "src": ["s10"]},
+    {"name": "Constantius II", "title": "Emperor", "years": [350, 361], "did": null, "src": ["s10"]},
+    {"name": "Julian", "title": "Emperor", "years": [361, 363], "did": null, "src": ["s10"]},
+    {"name": "Jovian", "title": "Emperor", "years": [363, 364], "did": null, "src": ["s10"]},
+    {"name": "Valentinian I", "title": "Emperor", "years": [364, 375], "did": null, "src": ["s10"]},
+    {"name": "Valens", "title": "Emperor", "years": [375, 378], "did": null, "src": ["s10"]},
+    {"name": "Gratian", "title": "Emperor", "years": [378, 383], "did": null, "src": ["s10"]},
+    {"name": "Valentinian II", "title": "Emperor", "years": [383, 392], "did": null, "src": ["s10"]},
+    {"name": "Theodosius I", "title": "Emperor", "years": [392, 395], "did": null, "src": ["s10"]}
+   ],
+   "known_people": [
+    {"name": "Claudius", "title": "emperor", "years": null, "did": "brought the city into the empire in 46", "src": ["s1"]},
+    {"name": "Caracalla", "title": "emperor", "years": null, "did": "visited Trimontium in 214", "src": ["s3"]},
+    {"name": "Cniva", "title": "Gothic ruler", "years": null, "did": "his Goths captured and looted the city in 250", "src": ["s1"]}
+   ],
+   "people": {
+    "count": null,
+    "language": null,
+    "religion": "Roman cults; a synagogue in the 3rd century and Christian basilicas in the 4th",
+    "food": null,
+    "clothes": null,
+    "work": "market trade in grain, wood and honey for pottery and bronze",
+    "money": "a royal mint struck coins with the ruling emperor's face",
+    "src": ["s1", "s4", "s6"]
+   },
+   "city": {
+    "look": "A Roman city with a theatre, a large forum, baths and walls that spread from the hills into the valley.",
+    "has": ["walls", "theatre", "forum", "baths", "basilica", "synagogue"],
+    "area_km2": null
+   },
+   "standing": ["city-walls", "roman-theatre", "roman-forum"],
+   "events": [
+    {"year": 46, "what": "Emperor Claudius adds the city to the empire", "src": ["s1"]},
+    {"year": 179, "what": "A second wall is built around the city in the valley", "src": ["s1"]},
+    {"year": 250, "what": "The Goths take and loot the city", "src": ["s1"]}
+   ],
+   "src": ["s1", "s3", "s4", "s6"]
+  },
+  {
+   "years": [395, 812],
+   "title": "Huns, Slavs and the Byzantine frontier",
+   "state": "Eastern Roman (Byzantine) Empire",
+   "leaders": [
+    {"name": "Theodosius I", "title": "Emperor", "years": [392, 395], "did": null, "src": ["s10"]},
+    {"name": "Arcadius", "title": "Emperor", "years": [395, 408], "did": null, "src": ["s11"]},
+    {"name": "Theodosius II", "title": "Emperor", "years": [408, 450], "did": null, "src": ["s11"]},
+    {"name": "Marcian", "title": "Emperor", "years": [450, 457], "did": null, "src": ["s11"]},
+    {"name": "Leo I", "title": "Emperor", "years": [457, 474], "did": null, "src": ["s11"]},
+    {"name": "Zeno", "title": "Emperor", "years": [474, 475], "did": null, "src": ["s11"]},
+    {"name": "Basiliscus", "title": "Emperor", "years": [475, 476], "did": null, "src": ["s11"]},
+    {"name": "Zeno", "title": "Emperor", "years": [476, 491], "did": null, "src": ["s11"]},
+    {"name": "Anastasius I", "title": "Emperor", "years": [491, 518], "did": null, "src": ["s11"]},
+    {"name": "Justin I", "title": "Emperor", "years": [518, 527], "did": null, "src": ["s11"]},
+    {"name": "Justinian I", "title": "Emperor", "years": [527, 565], "did": null, "src": ["s11"]},
+    {"name": "Justin II", "title": "Emperor", "years": [565, 574], "did": null, "src": ["s11"]},
+    {"name": "Tiberius II Constantine", "title": "Emperor", "years": [574, 582], "did": null, "src": ["s11"]},
+    {"name": "Maurice", "title": "Emperor", "years": [582, 602], "did": null, "src": ["s11"]},
+    {"name": "Phocas", "title": "Emperor", "years": [602, 610], "did": null, "src": ["s11"]},
+    {"name": "Heraclius", "title": "Emperor", "years": [610, 641], "did": null, "src": ["s11"]},
+    {"name": "Constans II", "title": "Emperor", "years": [641, 668], "did": null, "src": ["s11"]},
+    {"name": "Constantine IV", "title": "Emperor", "years": [668, 685], "did": null, "src": ["s11"]},
+    {"name": "Justinian II", "title": "Emperor", "years": [685, 695], "did": null, "src": ["s11"]},
+    {"name": "Leontius", "title": "Emperor", "years": [695, 698], "did": null, "src": ["s11"]},
+    {"name": "Tiberios III", "title": "Emperor", "years": [698, 705], "did": null, "src": ["s11"]},
+    {"name": "Justinian II", "title": "Emperor", "years": [705, 711], "did": null, "src": ["s11"]},
+    {"name": "Philippikos Bardanes", "title": "Emperor", "years": [711, 713], "did": null, "src": ["s11"]},
+    {"name": "Anastasios II", "title": "Emperor", "years": [713, 715], "did": null, "src": ["s11"]},
+    {"name": "Theodosios III", "title": "Emperor", "years": [715, 717], "did": null, "src": ["s11"]},
+    {"name": "Leo III the Syrian", "title": "Emperor", "years": [717, 741], "did": null, "src": ["s11"]},
+    {"name": "Konstantinos V", "title": "Emperor", "years": [741, 775], "did": null, "src": ["s11"]},
+    {"name": "Kormisosh of Bulgaria", "title": "Ruler", "years": [753, 756], "did": null, "src": ["s12"]},
+    {"name": "Vinekh of Bulgaria", "title": "Ruler", "years": [756, 762], "did": null, "src": ["s12"]},
+    {"name": "Sabin of Bulgaria", "title": "Ruler", "years": [765, 766], "did": null, "src": ["s12"]},
+    {"name": "Leo IV the Khazar", "title": "Emperor", "years": [775, 780], "did": null, "src": ["s11"]},
+    {"name": "Konstantinos VI", "title": "Emperor", "years": [780, 797], "did": null, "src": ["s11"]},
+    {"name": "Irene of Athens", "title": "Empress", "years": [797, 802], "did": null, "src": ["s11"]},
+    {"name": "Nikephoros I", "title": "Emperor", "years": [802, 811], "did": null, "src": ["s11"]},
+    {"name": "Staurakios", "title": "Emperor", "years": [811, 813], "did": null, "src": ["s11"]}
+   ],
+   "known_people": [{"name": "Attila", "title": "ruler of the Huns", "years": null, "did": "his Huns destroyed the city in 441 to 442", "src": ["s1"]}],
+   "people": {"count": null, "language": null, "religion": "Christian", "food": null, "clothes": null, "work": null, "money": null, "src": ["s1"]},
+   "city": {"look": "A walled city that falls back to the hills after raids; Slavs settle the country around.", "has": ["walls"], "area_km2": null},
+   "standing": ["city-walls", "roman-theatre", "roman-forum"],
+   "events": [
+    {"year": 441, "what": "Attila's Huns sack the city; the walls are rebuilt after", "src": ["s1"]},
+    {"year": 471, "what": "The Goths of Theodoric Strabo destroy it", "src": ["s1"]},
+    {"year": 550, "what": "Slavs have settled the area by the middle of the 6th century", "src": ["s1"]},
+    {"year": 812, "what": "Khan Krum captures the city", "src": ["s1"]}
+   ],
+   "src": ["s1"]
+  },
+  {
+   "years": [813, 1203],
+   "title": "Bulgarians and Byzantines contend",
+   "state": "First Bulgarian Empire and the Byzantine Empire by turns; Byzantine after 970",
+   "leaders": [
+    {"name": "Khan Krum", "title": "Bulgarian ruler", "years": null, "did": "took the city; the Christians left for a time in 813", "src": ["s1"]},
+    {"name": "Khan Malamir", "title": "Bulgarian ruler", "years": null, "did": "brought the region into Bulgaria in 834", "src": ["s1"]},
+    {"name": "Boris I", "title": "Bulgarian ruler", "years": null, "did": "the city was returned to him after a short Byzantine hold", "src": ["s1"]},
+    {"name": "Ivanko", "title": "Byzantine governor", "years": null, "did": "governor from 1196 who then joined the city to Bulgaria", "src": ["s1"]}
+   ],
+   "known_people": [
+    {"name": "Niketas Choniates", "title": "historian and governor", "years": null, "did": "governed the city in the 12th century", "src": ["s1"]},
+    {"name": "Michael Italikos", "title": "physician and bishop", "years": null, "did": "was its metropolitan bishop in the 12th century", "src": ["s1"]},
+    {"name": "Aime de Varennes", "title": "traveller", "years": null, "did": "heard Byzantine songs of Alexander here in 1180", "src": ["s1"]},
+    {"name": "Frederick Barbarossa", "title": "Holy Roman emperor", "years": null, "did": "his crusading army took the city", "src": ["s1"]}
+   ],
+   "people": {"count": null, "language": null, "religion": "Christian", "food": null, "clothes": null, "work": null, "money": null, "src": ["s1", "s2"]},
+   "city": {"look": "A prosperous walled city with walls restored in the 12th century.", "has": ["walls"], "area_km2": null},
+   "standing": ["city-walls", "roman-theatre"],
+   "events": [
+    {"year": 834, "what": "The region is fully joined to Bulgaria", "src": ["s1"]},
+    {"year": 970, "what": "The Byzantines take the city again", "src": ["s1"]},
+    {"year": 1189, "what": "The Third Crusade army of Barbarossa occupies it from this time", "src": ["s1"]}
+   ],
+   "src": ["s1", "s2"]
+  },
+  {
+   "years": [1204, 1363],
+   "title": "Latins, Bulgarians and Byzantines",
+   "state": "Latin Empire, Bulgaria and Byzantium by turns",
+   "leaders": [
+    {"name": "Kaloyan", "title": "ruler of Bulgaria", "years": null, "did": "twice occupied the city before 1207", "src": ["s1"]},
+    {"name": "Ivan Asen II", "title": "Bulgarian ruler", "years": null, "did": "finally conquered it in 1230", "src": ["s1"]},
+    {"name": "George Terter II", "title": "Bulgarian ruler", "years": null, "did": "took it from Byzantium in 1322", "src": ["s1"]},
+    {"name": "Ivan Alexander", "title": "Bulgarian ruler", "years": null, "did": "received it in 1344 as the price of his support", "src": ["s1"]}
+   ],
+   "known_people": null,
+   "people": {"count": null, "language": null, "religion": "Christian", "food": null, "clothes": null, "work": null, "money": null, "src": ["s1", "s2"]},
+   "city": {"look": "A walled city that changes hands many times.", "has": ["walls"], "area_km2": null},
+   "standing": ["city-walls", "roman-theatre"],
+   "events": [
+    {"year": 1204, "what": "The Latin Empire conquers the city", "src": ["s1"]},
+    {"year": 1208, "what": "The Latins defeat Boril in the battle of Philippopolis", "src": ["s2"]},
+    {"year": 1322, "what": "George Terter II takes the city", "src": ["s1"]},
+    {"year": 1344, "what": "It is given back to Bulgaria", "src": ["s1"]}
+   ],
+   "src": ["s1", "s2"]
+  },
+  {
+   "years": [1364, 1835],
+   "title": "Ottoman Filibe",
+   "state": "Ottoman Empire",
+   "leaders": [
+    {"name": "Ivan Alexander of Bulgaria", "title": "Tsar", "years": [1331, 1371], "did": null, "src": ["s13"]},
+    {"name": "Ivan Shishman of Bulgaria", "title": "Tsar", "years": [1371, 1395], "did": null, "src": ["s13"]},
+    {"name": "Bayezid I", "title": "Sultan", "years": [1389, 1402], "did": null, "src": ["s14"]},
+    {"name": "Mehmed I", "title": "Sultan", "years": [1413, 1421], "did": null, "src": ["s14"]},
+    {
+     "name": "Murad II",
+     "title": "Sultan",
+     "years": [1421, 1444],
+     "did": "the mosque that stands on the site of a conquered church is linked to his reign",
+     "src": ["s14", "s5"]
+    },
+    {"name": "Mehmed II", "title": "Sultan", "years": [1444, 1446], "did": null, "src": ["s14"]},
+    {"name": "Murad II", "title": "Sultan", "years": [1446, 1451], "did": null, "src": ["s14"]},
+    {"name": "Mehmed II", "title": "Sultan", "years": [1451, 1481], "did": null, "src": ["s14"]},
+    {"name": "Bayezid II", "title": "Sultan", "years": [1481, 1512], "did": null, "src": ["s14"]},
+    {"name": "Selim I", "title": "Sultan", "years": [1512, 1520], "did": null, "src": ["s14"]},
+    {"name": "Suleiman the Magnificent", "title": "Sultan", "years": [1520, 1566], "did": null, "src": ["s14"]},
+    {"name": "Selim II", "title": "Sultan", "years": [1566, 1574], "did": null, "src": ["s14"]},
+    {"name": "Murad III", "title": "Sultan", "years": [1574, 1595], "did": null, "src": ["s14"]},
+    {"name": "Mehmed III", "title": "Sultan", "years": [1595, 1603], "did": null, "src": ["s14"]},
+    {"name": "Ahmed I", "title": "Sultan", "years": [1603, 1617], "did": null, "src": ["s14"]},
+    {"name": "Mustafa I", "title": "Sultan", "years": [1617, 1618], "did": null, "src": ["s14"]},
+    {"name": "Osman II", "title": "Sultan", "years": [1618, 1622], "did": null, "src": ["s14"]},
+    {"name": "Mustafa I", "title": "Sultan", "years": [1622, 1623], "did": null, "src": ["s14"]},
+    {"name": "Murad IV", "title": "Sultan", "years": [1623, 1640], "did": null, "src": ["s14"]},
+    {"name": "Ibrahim I", "title": "Sultan", "years": [1640, 1648], "did": null, "src": ["s14"]},
+    {"name": "Mehmed IV", "title": "Sultan", "years": [1648, 1687], "did": null, "src": ["s14"]},
+    {"name": "Suleiman II", "title": "Sultan", "years": [1687, 1691], "did": null, "src": ["s14"]},
+    {"name": "Ahmed II", "title": "Sultan", "years": [1691, 1695], "did": null, "src": ["s14"]},
+    {"name": "Mustafa II", "title": "Sultan", "years": [1695, 1703], "did": null, "src": ["s14"]},
+    {"name": "Ahmed III", "title": "Sultan", "years": [1703, 1730], "did": null, "src": ["s14"]},
+    {"name": "Mahmud I", "title": "Sultan", "years": [1730, 1754], "did": null, "src": ["s14"]},
+    {"name": "Osman III", "title": "Sultan", "years": [1754, 1757], "did": null, "src": ["s14"]},
+    {"name": "Mustafa III", "title": "Sultan", "years": [1757, 1774], "did": null, "src": ["s14"]},
+    {"name": "Abdul Hamid I", "title": "Sultan", "years": [1774, 1789], "did": null, "src": ["s14"]},
+    {"name": "Selim III", "title": "Sultan", "years": [1789, 1807], "did": null, "src": ["s14"]},
+    {"name": "Mustafa IV", "title": "Sultan", "years": [1807, 1808], "did": null, "src": ["s14"]},
+    {"name": "Mahmud II", "title": "Sultan", "years": [1808, 1839], "did": null, "src": ["s14"]}
+   ],
+   "known_people": [
+    {"name": "Lala Shahin Pasha", "title": "Ottoman commander", "years": null, "did": "seized the city for the Ottomans", "src": ["s1"]},
+    {"name": "Argir Kuyumdzhioglu", "title": "merchant", "years": null, "did": "Plovdiv merchant of the 19th century who had a great house built", "src": ["s7"]},
+    {"name": "Hristo G. Danov", "title": "publisher", "years": [1828, 1911], "did": "publisher of Plovdiv", "src": ["s1"]}
+   ],
+   "people": {
+    "count": null,
+    "language": "Turkish, Bulgarian, Greek, Armenian and others",
+    "religion": "mostly Muslim from the early 15th to the late 17th century; Christians and Sephardic and other Jews",
+    "food": null,
+    "clothes": null,
+    "work": "trade",
+    "money": null,
+    "src": ["s1", "s2", "s6"]
+   },
+   "city": {"look": "An Ottoman city with mosques, churches and synagogues; for a time the seat of Rumelia.", "has": ["mosques", "synagogues", "market"], "area_km2": null},
+   "standing": ["city-walls", "roman-theatre", "dzhumaya-mosque"],
+   "events": [
+    {"year": 1364, "what": "The Ottomans seize the city", "src": ["s1"]},
+    {"year": 1443, "what": "Sofia replaces it as the capital of Rumelia", "src": ["s1"]},
+    {"year": 1540, "what": "The Aragon synagogue of Jews from Spain is standing", "src": ["s6"]},
+    {"year": 1710, "what": "The Jeshurun synagogue is built", "src": ["s6"]}
+   ],
+   "src": ["s1", "s2", "s6", "s7"]
+  },
+  {
+   "years": [1836, 1877],
+   "title": "The Bulgarian national revival",
+   "state": "Ottoman Empire",
+   "leaders": null,
+   "known_people": [
+    {
+     "name": "Nayden Gerov",
+     "title": "linguist, folklorist and writer",
+     "years": [1823, 1900],
+     "did": "a leader of the struggle for Bulgarian schools and church",
+     "src": ["s1"]
+    },
+    {"name": "Joakim Gruev", "title": "revival leader", "years": null, "did": "led the national struggle with Gerov", "src": ["s1"]},
+    {"name": "Hristo G. Danov", "title": "publisher", "years": [1828, 1911], "did": "created the first Bulgarian publishing house and press in 1855", "src": ["s1"]},
+    {"name": "Andrea Canova", "title": "Catholic vicar", "years": null, "did": "the Catholic cathedral was built in his time", "src": ["s8"]},
+    {"name": "Antonios Komizopoulos", "title": "Greek merchant", "years": null, "did": "member of the Greek secret society Filiki Eteria", "src": ["s1"]}
+   ],
+   "people": {
+    "count": null,
+    "language": "Bulgarian, Turkish, Greek and others",
+    "religion": "Orthodox, Muslim, Jewish, Armenian and Catholic",
+    "food": null,
+    "clothes": null,
+    "work": "trade and banking",
+    "money": null,
+    "src": ["s1", "s2"]
+   },
+   "city": {
+    "look": "Rich merchants build large painted houses on the old hills and new schools open.",
+    "has": ["schools", "mosques", "churches", "mansions", "railway"],
+    "area_km2": null
+   },
+   "standing": ["city-walls", "roman-theatre", "dzhumaya-mosque", "kuyumdzhioglu-house", "cathedral-st-louis"],
+   "events": [
+    {"year": 1836, "what": "The first Bulgarian school opens", "src": ["s2"]},
+    {"year": 1847, "what": "The Kuyumdzhioglu house is built", "src": ["s7"]},
+    {"year": 1858, "what": "Christmas liturgy is said in Bulgarian in the Church of the Virgin Mary", "src": ["s1"]},
+    {"year": 1874, "what": "The first railway reaches the city", "src": ["s2"]}
+   ],
+   "src": ["s1", "s2", "s7", "s8"]
+  },
+  {
+   "years": [1878, 1900],
+   "title": "Eastern Rumelia and union with Bulgaria",
+   "state": "Eastern Rumelia; Principality of Bulgaria from 1885",
+   "leaders": [
+    {"name": "Abdul Hamid II", "title": "Sultan", "years": [1876, 1900], "did": null, "src": ["s14"]},
+    {"name": "Ferdinand I of Bulgaria", "title": "Prince", "years": [1887, 1900], "did": null, "src": ["s15"]}
+   ],
+   "known_people": [
+    {"name": "Ivan Vazov", "title": "writer and poet", "years": null, "did": "worked in Plovdiv for five years, writing some of his best works", "src": ["s1"]},
+    {"name": "Zahari Stoyanov", "title": "revolutionary", "years": null, "did": "formed the secret committee for unification in 1885", "src": ["s1"]},
+    {"name": "Sava Mutkurov", "title": "officer and later regent", "years": [1852, 1891], "did": "chief architect of the unification", "src": ["s1"]},
+    {"name": "Pietro Montani", "title": "architect", "years": null, "did": "designed the assembly building of Eastern Rumelia", "src": ["s9"]}
+   ],
+   "people": {
+    "count": [{"min": 33442, "max": null, "year": 1885}],
+    "language": null,
+    "religion": "Orthodox, Muslim, Jewish, Armenian and Catholic",
+    "food": null,
+    "clothes": null,
+    "work": "trade, banking and industry with foreign capital",
+    "money": null,
+    "src": ["s1", "s2"]
+   },
+   "city": {
+    "look": "A growing city with a parliament building, library, synagogue, railway and international fair.",
+    "has": ["railway", "library", "synagogue", "cathedral", "mosques", "fair"],
+    "area_km2": null
+   },
+   "standing": ["city-walls", "roman-theatre", "dzhumaya-mosque", "kuyumdzhioglu-house", "cathedral-st-louis", "assembly-building", "zion-synagogue"],
+   "events": [
+    {"year": 1878, "what": "The Russian army takes the city from the Ottomans", "src": ["s1"]},
+    {"year": 1879, "what": "The public library is founded", "src": ["s1"]},
+    {"year": 1885, "what": "Eastern Rumelia unites with Bulgaria", "src": ["s9"]},
+    {"year": 1892, "what": "The first Bulgarian Fair with foreign guests is held", "src": ["s1"]}
+   ],
+   "src": ["s1", "s2", "s9"]
+  }
+ ],
+ "places": [
+  {
+   "id": "city-walls",
+   "name": "City walls",
+   "kind": "wall",
+   "years": [179, 1900],
+   "where": {"text": "around the Three Hills and into the valley", "near": null, "metres": null, "bearing": null},
+   "size": {"width": null, "depth": null, "height": null, "text": null},
+   "made_of": null,
+   "look": "Walls rebuilt after several sacks, with a second ring from 179.",
+   "changes": [],
+   "sure": {"level": "partly", "why": "dated by the source; remains survive"},
+   "src": ["s1"]
+  },
+  {
+   "id": "roman-theatre",
+   "name": "Ancient theatre",
+   "kind": "theatre",
+   "years": [90, 1900],
+   "where": {"text": "in the Old Town", "near": "center", "metres": 365, "bearing": 167},
+   "size": {"width": 82, "depth": null, "height": null, "text": "outer diameter 82 m; 28 rows of seats"},
+   "made_of": ["brick", "marble"],
+   "look": "A semicircle of marble seats cut into a slope, with a high stage wall of columns.",
+   "changes": [{"year": 214, "what": "Additions for the visit of Caracalla", "src": ["s3"]}],
+   "sure": {"level": "estimated", "why": "built in the 1st century AD, probably under Domitian; the year is an estimate"},
+   "src": ["s3"]
+  },
+  {
+   "id": "roman-forum",
+   "name": "Roman forum",
+   "kind": "forum",
+   "years": [70, 450],
+   "where": {"text": "by the present main street", "near": "center", "metres": 882, "bearing": 175},
+   "size": {"width": 136, "depth": 143, "height": null, "text": "143 by 136 m"},
+   "made_of": ["brick", "marble", "stone"],
+   "look": "A nearly square market place with three entrances, laid out under Vespasian.",
+   "changes": [],
+   "sure": {"level": "partly", "why": "1st century, abandoned in the 5th; years are estimates"},
+   "src": ["s4"]
+  },
+  {
+   "id": "dzhumaya-mosque",
+   "name": "Dzhumaya Mosque",
+   "kind": "mosque",
+   "years": [1364, 1900],
+   "where": {"text": "in the centre", "near": "center", "metres": 272, "bearing": 211},
+   "size": {"width": 27, "depth": 33, "height": null, "text": "prayer hall 33 by 27 m"},
+   "made_of": null,
+   "look": "A large Ottoman mosque of nine domes with one minaret.",
+   "changes": [],
+   "sure": {"level": "documented", "why": "named and dated by the source"},
+   "src": ["s5"]
+  },
+  {
+   "id": "kuyumdzhioglu-house",
+   "name": "Kuyumdzhioglu House",
+   "kind": "house",
+   "years": [1847, 1900],
+   "where": {"text": "near the eastern gate of the Old Town", "near": "center", "metres": 256, "bearing": 90},
+   "size": {"width": null, "depth": null, "height": null, "text": "covers 570 m2"},
+   "made_of": null,
+   "look": "A merchant's mansion in the local Baroque style.",
+   "changes": [],
+   "sure": {"level": "documented", "why": "named and dated by the source"},
+   "src": ["s7"]
+  },
+  {
+   "id": "cathedral-st-louis",
+   "name": "Cathedral of St Louis",
+   "kind": "cathedral",
+   "years": [1850, 1900],
+   "where": {"text": "in the city", "near": "center", "metres": 656, "bearing": 162},
+   "size": {"width": null, "depth": null, "height": null, "text": null},
+   "made_of": null,
+   "look": "A Catholic cathedral with a belfry added in 1898.",
+   "changes": [{"year": 1898, "what": "The belfry is built", "src": ["s8"]}],
+   "sure": {"level": "estimated", "why": "built in the 1850s; the year is an estimate"},
+   "src": ["s8"]
+  },
+  {
+   "id": "assembly-building",
+   "name": "Eastern Rumelian Assembly building",
+   "kind": "public building",
+   "years": [1885, 1900],
+   "where": {"text": "on Saedinenie Square", "near": null, "metres": null, "bearing": null},
+   "size": {"width": null, "depth": null, "height": null, "text": null},
+   "made_of": null,
+   "look": "The house of the regional parliament, built 1883 to 1885.",
+   "changes": [],
+   "sure": {"level": "documented", "why": "named and dated by the source"},
+   "src": ["s9"]
+  },
+  {
+   "id": "zion-synagogue",
+   "name": "Zion Synagogue",
+   "kind": "synagogue",
+   "years": [1892, 1900],
+   "where": {"text": "on Tsar Kaloyan Street", "near": "center", "metres": 761, "bearing": 275},
+   "size": {"width": null, "depth": null, "height": null, "text": null},
+   "made_of": null,
+   "look": "A synagogue in Ottoman Balkan style.",
+   "changes": [],
+   "sure": {"level": "documented", "why": "named and dated by the source"},
+   "src": ["s6"]
+  }
+ ],
+ "open": ["How did the city look between the 7th and 9th centuries?", "What did people eat and wear?", "How many lived in the city before 1878?"],
+ "sources": {
+  "s1": {"title": "Plovdiv (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Plovdiv"},
+  "s2": {"title": "History of Plovdiv (Wikipedia)", "url": "https://en.wikipedia.org/wiki/History_of_Plovdiv"},
+  "s3": {"title": "Roman theatre of Philippopolis (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Roman_theatre_of_Philippopolis"},
+  "s4": {"title": "Roman forum of Philippopolis (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Roman_forum_of_Philippopolis"},
+  "s5": {"title": "Dzhumaya Mosque (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Dzhumaya_Mosque"},
+  "s6": {"title": "Plovdiv Synagogue (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Plovdiv_Synagogue"},
+  "s7": {"title": "Plovdiv Regional Ethnographic Museum (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Plovdiv_Regional_Ethnographic_Museum"},
+  "s8": {"title": "Cathedral of St Louis (Plovdiv) (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Cathedral_of_St_Louis_(Plovdiv)"},
+  "s9": {"title": "Plovdiv Regional Historical Museum (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Plovdiv_Regional_Historical_Museum"},
+  "s10": {"title": "Rulers: Roman Empire", "url": "https://www.wikidata.org/wiki/Q2277"},
+  "s11": {"title": "Rulers: Eastern Roman (Byzantine) Empire", "url": "https://www.wikidata.org/wiki/Q12544"},
+  "s12": {"title": "Rulers: First Bulgarian Empire", "url": "https://www.wikidata.org/wiki/Q203817"},
+  "s13": {"title": "Rulers: Second Bulgarian Empire", "url": "https://www.wikidata.org/wiki/Q420759"},
+  "s14": {"title": "Rulers: Ottoman Empire", "url": "https://www.wikidata.org/wiki/Q12560"},
+  "s15": {"title": "Rulers: Principality of Bulgaria", "url": "https://www.wikidata.org/wiki/Q815731"}
+ }
+}

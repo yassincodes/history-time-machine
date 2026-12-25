@@ -1,0 +1,633 @@
+{
+ "id": "dublin",
+ "name": "Dublin",
+ "at": [53.35, -6.2603],
+ "years": [841, 1900],
+ "about": "A Viking port on a dark tidal pool of the Liffey that became the seat of English rule in Ireland and a large Georgian city.",
+ "eras": [
+  {
+   "years": [841, 1013],
+   "title": "Viking port",
+   "state": "Norse Kingdom of Dublin",
+   "leaders": [
+    {
+     "name": "Olaf Guthfrithson",
+     "title": "king of Dublin",
+     "years": null,
+     "did": "the town grew into a busy centre of trade under him in the 10th century",
+     "src": ["s1"]
+    },
+    {
+     "name": "Glun Iarainn",
+     "title": "king of Dublin",
+     "years": [988, 988],
+     "did": "recognised the Irish high king and agreed to pay taxes; the date may be 989",
+     "src": ["s2"],
+     "years_are": "seen in the source, not the whole reign"
+    },
+    {
+     "name": "Máel Sechnaill II",
+     "title": "high king of Ireland",
+     "years": [988, 989],
+     "did": "besieged the town for 20 nights and took it",
+     "src": ["s2"],
+     "years_are": "seen in the source, not the whole reign"
+    }
+   ],
+   "known_people": null,
+   "people": {
+    "count": null,
+    "language": "Norse and Irish",
+    "religion": "Norse beliefs beside an older Christian settlement",
+    "food": null,
+    "clothes": null,
+    "work": "trade, with a large slave market",
+    "money": null,
+    "src": ["s1", "s2"]
+   },
+   "city": {
+    "look": "A fortified settlement by a black pool where the Poddle meets the Liffey, a mound for assemblies, an Irish settlement by a ford upstream",
+    "has": ["Viking fort", "black pool", "Thingmote mound", "ford of hurdles", "slave market"],
+    "area_km2": null
+   },
+   "standing": ["thingmote"],
+   "events": [
+    {"year": 841, "what": "The Vikings set up a fortified base", "src": ["s1", "s2", "s3"]},
+    {"year": 902, "what": "The Vikings are driven out", "src": ["s2"]},
+    {"year": 917, "what": "The Vikings return", "src": ["s2"]},
+    {"year": 988, "what": "The king of Dublin accepts the high king of Ireland", "src": ["s1", "s2"]}
+   ],
+   "src": ["s1", "s2"]
+  },
+  {
+   "years": [1014, 1170],
+   "title": "Norse town after Clontarf",
+   "state": "Norse Kingdom of Dublin under Irish high kings",
+   "leaders": [
+    {
+     "name": "Brian Boru",
+     "title": "high king of Ireland",
+     "years": [1014, 1014],
+     "did": "defeated the Norse at Clontarf",
+     "src": ["s2"],
+     "years_are": "seen in the source, not the whole reign"
+    },
+    {
+     "name": "Ruaidrí Ua Conchobair",
+     "title": "high king of Ireland",
+     "years": [1166, 1166],
+     "did": "was made king of Ireland here",
+     "src": ["s1"],
+     "years_are": "seen in the source, not the whole reign"
+    },
+    {
+     "name": "Ascall mac Ragnaill",
+     "title": "last Norse king of Dublin",
+     "years": [1170, 1171],
+     "did": "lost the town, tried to take it back and was beheaded in 1171",
+     "src": ["s2"],
+     "years_are": "seen in the source, not the whole reign"
+    }
+   ],
+   "known_people": null,
+   "people": {"count": null, "language": "Norse and Irish", "religion": "Christianity", "food": null, "clothes": null, "work": "trade", "money": null, "src": ["s1", "s2"]},
+   "city": {"look": "A trading town on the south bank with a new church on the ridge", "has": ["Christ Church", "Thingmote mound", "harbour"], "area_km2": null},
+   "standing": ["thingmote", "christ-church-cathedral"],
+   "events": [
+    {"year": 1014, "what": "Battle of Clontarf", "src": ["s2", "s3"]},
+    {"year": 1028, "what": "Christ Church is founded about this year", "src": ["s3"]},
+    {"year": 1166, "what": "Ruaidri Ua Conchobair is made king of Ireland here", "src": ["s1"]}
+   ],
+   "src": ["s1", "s2"]
+  },
+  {
+   "years": [1171, 1347],
+   "title": "Capital of the English lordship",
+   "state": "Lordship of Ireland, English crown",
+   "leaders": [
+    {
+     "name": "Henry II of England",
+     "title": "King",
+     "years": [1154, 1189],
+     "did": "came with an army in 1171 and made himself Lord of Ireland",
+     "src": ["s4", "s1", "s2"]
+    },
+    {"name": "Richard I of England", "title": "King", "years": [1189, 1199], "did": null, "src": ["s4"]},
+    {
+     "name": "John, King of England",
+     "title": "King",
+     "years": [1199, 1216],
+     "did": "gave the first charter in 1192 and ordered the castle in 1204",
+     "src": ["s4", "s1", "s2"]
+    },
+    {"name": "Henry III of England", "title": "King", "years": [1216, 1272], "did": "let the citizens elect a mayor in 1229", "src": ["s4", "s2"]},
+    {"name": "Edward I of England", "title": "King", "years": [1272, 1307], "did": null, "src": ["s4"]},
+    {"name": "Edward II of England", "title": "King", "years": [1307, 1327], "did": null, "src": ["s4"]},
+    {"name": "Edward III of England", "title": "King", "years": [1327, 1377], "did": null, "src": ["s4"]},
+    {
+     "name": "Diarmait mac Murchada",
+     "title": "king of Leinster",
+     "years": [1171, 1171],
+     "did": "took the town with Norman help and died in May",
+     "src": ["s2"],
+     "years_are": "seen in the source, not the whole reign"
+    },
+    {
+     "name": "Richard de Clare, Strongbow",
+     "title": "lord of Leinster",
+     "years": [1171, 1176],
+     "did": "inherited Leinster and the town from his father-in-law",
+     "src": ["s1", "s2", "s3"],
+     "years_are": "seen in the source, not the whole reign"
+    }
+   ],
+   "known_people": null,
+   "people": {
+    "count": [{"min": 8000, "max": 8000, "year": 1300}],
+    "language": "English, French, Irish and Norse",
+    "religion": "Catholic Christianity",
+    "food": null,
+    "clothes": null,
+    "work": "trade and guilds; tanning outside the walls",
+    "money": null,
+    "note": "8,000 is given for the end of the 13th century",
+    "src": ["s1", "s2", "s3"]
+   },
+   "city": {
+    "look": "A small walled town with a royal castle at one corner and two cathedrals, one outside the walls; the Norse live across the river in Oxmantown",
+    "has": ["walls", "castle", "Christ Church Cathedral", "St Patrick's Cathedral", "Oxmantown"],
+    "area_km2": null
+   },
+   "standing": ["thingmote", "christ-church-cathedral", "st-patricks-cathedral", "dublin-castle"],
+   "events": [
+    {"year": 1171, "what": "Norman and Irish forces take the town; Henry II lands", "src": ["s1", "s2", "s3"]},
+    {"year": 1192, "what": "First written charter", "src": ["s2", "s3"]},
+    {"year": 1204, "what": "The castle is ordered by King John", "src": ["s1"]},
+    {"year": 1209, "what": "About 500 settlers from Bristol are killed at Ranelagh", "src": ["s2"]},
+    {"year": 1229, "what": "First mayor", "src": ["s1", "s2", "s3"]},
+    {"year": 1315, "what": "A Scottish army burns the suburbs", "src": ["s2"]}
+   ],
+   "src": ["s1", "s2"]
+  },
+  {
+   "years": [1348, 1536],
+   "title": "Plague and the Pale",
+   "state": "Lordship of Ireland, English crown",
+   "leaders": [
+    {"name": "Edward III of England", "title": "King", "years": [1327, 1377], "did": null, "src": ["s4"]},
+    {"name": "Richard II of England", "title": "King", "years": [1377, 1399], "did": "entered the town in 1394 with a great army", "src": ["s4", "s3"]},
+    {"name": "Henry IV of England", "title": "King", "years": [1399, 1413], "did": null, "src": ["s4"]},
+    {"name": "Henry V of England", "title": "King", "years": [1413, 1422], "did": null, "src": ["s4"]},
+    {"name": "Henry VI of England", "title": "King", "years": [1422, 1461], "did": null, "src": ["s4"]},
+    {"name": "Edward IV of England", "title": "King", "years": [1461, 1470], "did": null, "src": ["s4"]},
+    {"name": "Henry VI of England", "title": "King", "years": [1470, 1471], "did": null, "src": ["s4"]},
+    {"name": "Edward IV of England", "title": "King", "years": [1471, 1483], "did": null, "src": ["s4"]},
+    {"name": "Richard III of England", "title": "King", "years": [1483, 1485], "did": null, "src": ["s4"]},
+    {"name": "Henry VII of England", "title": "King", "years": [1485, 1509], "did": null, "src": ["s4"]},
+    {"name": "Henry VIII of England", "title": "King", "years": [1509, 1547], "did": null, "src": ["s4"]}
+   ],
+   "known_people": [
+    {
+     "name": "Lambert Simnel",
+     "title": "claimant to the English crown",
+     "years": [1487, 1487],
+     "did": "proclaimed king of England here",
+     "src": ["s2"],
+     "years_are": "seen in the source, not the whole life"
+    },
+    {
+     "name": "Silken Thomas",
+     "title": "Fitzgerald leader",
+     "years": [1534, 1537],
+     "did": "rose in revolt and besieged the castle",
+     "src": ["s2", "s3"],
+     "years_are": "seen in the source, not the whole life"
+    }
+   ],
+   "people": {
+    "count": [{"min": 5000, "max": 10000, "year": 1400}, {"min": 6443, "max": 6443, "year": 1510}],
+    "language": "English, with Irish widely spoken",
+    "religion": "Catholic Christianity",
+    "food": null,
+    "clothes": null,
+    "work": "trade, weaving and tanning; the town paid the Irish clans to be left alone",
+    "money": null,
+    "src": ["s1", "s2", "s3"]
+   },
+   "city": {
+    "look": "A tightly packed town on the south bank within walls, suburbs in the Liberties and Irishtown, the bullring where the mayor led new couples",
+    "has": ["walls", "castle", "cathedrals", "Liberties", "bullring"],
+    "area_km2": null
+   },
+   "standing": ["thingmote", "christ-church-cathedral", "st-patricks-cathedral", "dublin-castle"],
+   "events": [
+    {"year": 1348, "what": "The Black Death", "src": ["s1", "s2", "s3"]},
+    {"year": 1394, "what": "Richard II enters the town", "src": ["s3"]},
+    {"year": 1446, "what": "The weavers' guild gets its charter", "src": ["s3"]},
+    {"year": 1466, "what": "Ireland's first public clock on the Tholsel", "src": ["s3"]},
+    {"year": 1487, "what": "The Fitzgeralds hold the town and proclaim Lambert Simnel king", "src": ["s2"]}
+   ],
+   "src": ["s1", "s2"]
+  },
+  {
+   "years": [1537, 1659],
+   "title": "Seat of Tudor rule",
+   "state": "Kingdom of Ireland from 1541, English crown; Commonwealth in the 1650s",
+   "leaders": [
+    {
+     "name": "Henry VIII of England",
+     "title": "King",
+     "years": [1509, 1547],
+     "did": "sent an army against the Fitzgeralds and put in English officials",
+     "src": ["s4", "s2"]
+    },
+    {"name": "Edward VI of England", "title": "King", "years": [1547, 1553], "did": null, "src": ["s4"]},
+    {"name": "Mary I", "title": "Queen", "years": [1553, 1558], "did": null, "src": ["s4"]},
+    {
+     "name": "Elizabeth I of England",
+     "title": "Queen",
+     "years": [1558, 1603],
+     "did": "founded Trinity College in 1592 and turned both cathedrals Protestant",
+     "src": ["s4", "s1", "s2"]
+    },
+    {"name": "James VI and I", "title": "King", "years": [1603, 1625], "did": null, "src": ["s4"]},
+    {"name": "Charles I of England", "title": "King", "years": [1625, 1649], "did": null, "src": ["s4"]}
+   ],
+   "known_people": [
+    {
+     "name": "Margaret Ball",
+     "title": "mayoress",
+     "years": [1584, 1584],
+     "did": "died a prisoner in the castle for her Catholic faith",
+     "src": ["s2"],
+     "years_are": "seen in the source, not the whole life"
+    },
+    {
+     "name": "Dermot O'Hurley",
+     "title": "archbishop",
+     "years": [1584, 1584],
+     "did": "hanged outside the walls",
+     "src": ["s2"],
+     "years_are": "seen in the source, not the whole life"
+    },
+    {
+     "name": "John Speed",
+     "title": "map maker",
+     "years": [1610, 1610],
+     "did": "drew the earliest map of the city",
+     "src": ["s1"],
+     "years_are": "seen in the source, not the whole life"
+    }
+   ],
+   "people": {
+    "count": [{"min": 6771, "max": 6771, "year": 1550}, {"min": 7532, "max": 7532, "year": 1600}, {"min": 21000, "max": 21000, "year": 1640}],
+    "language": "English and Irish",
+    "religion": "Catholic old families, a growing Protestant community, the majority from the 1640s",
+    "food": null,
+    "clothes": null,
+    "work": "administration, garrison, trade",
+    "money": null,
+    "note": "The table of the page gives 5,888 for 1641, the text 21,000 for 1640",
+    "src": ["s1", "s2"]
+   },
+   "city": {
+    "look": "The old walled town, a college in fields to the east, soldiers lodged in the houses",
+    "has": ["walls", "castle", "Trinity College", "cathedrals"],
+    "area_km2": null
+   },
+   "standing": ["thingmote", "christ-church-cathedral", "st-patricks-cathedral", "dublin-castle", "trinity-college"],
+   "events": [
+    {"year": 1541, "what": "Capital of the Kingdom of Ireland", "src": ["s3"]},
+    {"year": 1592, "what": "Trinity College is founded", "src": ["s1", "s2", "s3"]},
+    {"year": 1597, "what": "A store of gunpowder explodes and kills nearly 200", "src": ["s2", "s3"]},
+    {"year": 1649, "what": "The attackers are beaten at Rathmines; a plague follows", "src": ["s1", "s2"]}
+   ],
+   "src": ["s1", "s2"]
+  },
+  {
+   "years": [1660, 1756],
+   "title": "The city turns to the river",
+   "state": "Kingdom of Ireland, English, later British crown",
+   "leaders": [
+    {"name": "Charles II of England", "title": "King", "years": [1660, 1685], "did": null, "src": ["s4"]},
+    {"name": "James II of England", "title": "King", "years": [1685, 1688], "did": null, "src": ["s4"]},
+    {"name": "Mary II of England", "title": "Queen", "years": [1689, 1694], "did": null, "src": ["s4"]},
+    {"name": "William III of England", "title": "King", "years": [1694, 1702], "did": null, "src": ["s4"]},
+    {"name": "Anne of Great Britain", "title": "Queen", "years": [1702, 1707], "did": null, "src": ["s4"]},
+    {"name": "Anne of Great Britain", "title": "Queen", "years": [1707, 1714], "did": null, "src": ["s5"]},
+    {"name": "George I of Great Britain", "title": "King", "years": [1714, 1727], "did": null, "src": ["s5"]},
+    {"name": "George II of Great Britain", "title": "King", "years": [1727, 1760], "did": null, "src": ["s5"]}
+   ],
+   "known_people": [
+    {"name": "James Butler, 1st Duke of Ormond", "title": "lord deputy", "years": null, "did": "ordered houses to face the river with good fronts", "src": ["s2"]},
+    {
+     "name": "Jonathan Swift",
+     "title": "dean and writer",
+     "years": [1745, 1745],
+     "did": "dean of St Patrick's; left his estate to found a hospital",
+     "src": ["s2"],
+     "years_are": "seen in the source, not the whole life"
+    },
+    {
+     "name": "Luke Gardiner",
+     "title": "builder",
+     "years": [1725, 1725],
+     "did": "laid out Henrietta Street",
+     "src": ["s3"],
+     "years_are": "seen in the source, not the whole life"
+    },
+    {
+     "name": "Handel",
+     "title": "composer",
+     "years": [1742, 1742],
+     "did": "his Messiah was first performed in Fishamble Street",
+     "src": ["s1", "s2", "s3"],
+     "years_are": "seen in the source, not the whole life"
+    }
+   ],
+   "people": {
+    "count": [
+     {"min": 8780, "max": 8780, "year": 1659},
+     {"min": 47000, "max": 47000, "year": 1695},
+     {"min": 89000, "max": 89000, "year": 1715},
+     {"min": 123000, "max": 123000, "year": 1733}
+    ],
+    "language": "English and Irish",
+    "religion": "Protestant majority around 1700, with Catholics under harsh laws",
+    "food": null,
+    "clothes": null,
+    "work": "wool, employing 12,000 people in 1698; linen",
+    "money": null,
+    "src": ["s1", "s2"]
+   },
+   "city": {
+    "look": "Quays with house fronts to the water, new brick streets and squares north of the river, coffee houses and theatres, a great deer park to the west",
+    "has": ["quays", "St Stephen's Green", "Phoenix Park", "Henrietta Street", "castle"],
+    "area_km2": null
+   },
+   "standing": ["thingmote", "christ-church-cathedral", "st-patricks-cathedral", "dublin-castle", "trinity-college"],
+   "events": [
+    {"year": 1662, "what": "The Smock Alley theatre opens and the royal park is laid out", "src": ["s3"]},
+    {"year": 1664, "what": "St Stephen's Green is walled in", "src": ["s3"]},
+    {"year": 1676, "what": "Essex Bridge opens the north side", "src": ["s3"]},
+    {"year": 1713, "what": "Election riot", "src": ["s2"]},
+    {"year": 1742, "what": "Handel's Messiah is first performed", "src": ["s1", "s2", "s3"]},
+    {"year": 1746, "what": "Royal charter for St Patrick's Hospital, founded by Swift", "src": ["s2"]}
+   ],
+   "src": ["s1", "s2"]
+  },
+  {
+   "years": [1757, 1800],
+   "title": "Georgian rebuilding",
+   "state": "Kingdom of Ireland, British crown",
+   "leaders": [
+    {"name": "George II of Great Britain", "title": "King", "years": [1727, 1760], "did": null, "src": ["s5"]},
+    {"name": "George III of Great Britain", "title": "King", "years": [1760, 1801], "did": null, "src": ["s5"]}
+   ],
+   "known_people": [
+    {"name": "James Gandon", "title": "architect", "years": null, "did": "designed the Custom House and the Four Courts", "src": ["s2"]},
+    {"name": "Wolfe Tone", "title": "leader of the United Irishmen", "years": null, "did": "came from the city", "src": ["s2"]},
+    {"name": "Henry Grattan", "title": "politician", "years": null, "did": "worked to repeal the laws against Catholics", "src": ["s2"]}
+   ],
+   "people": {
+    "count": [{"min": 141000, "max": 141000, "year": 1760}, {"min": 154000, "max": 154000, "year": 1778}, {"min": 180000, "max": 180000, "year": 1798}],
+    "language": "English, with some Irish",
+    "religion": "Protestant and Catholic; Catholics the majority again by the end of the century",
+    "food": "beer from the Guinness brewery",
+    "clothes": null,
+    "work": "linen, brewing, building; servants of the great houses",
+    "money": null,
+    "src": ["s1", "s2"]
+   },
+   "city": {
+    "look": "Wide straight streets and brick squares cut through the medieval town, great new public buildings, slums to the north and southwest",
+    "has": ["wide streets", "five Georgian squares", "Parliament House", "Royal Exchange", "Custom House", "quays"],
+    "area_km2": null
+   },
+   "standing": ["christ-church-cathedral", "st-patricks-cathedral", "dublin-castle", "trinity-college", "merrion-square", "custom-house"],
+   "events": [
+    {"year": 1757, "what": "The Wide Streets Commission is set up", "src": ["s1", "s3"]},
+    {"year": 1759, "what": "The Guinness brewery is founded", "src": ["s1", "s3"]},
+    {"year": 1779, "what": "The Royal Exchange is built", "src": ["s3"]},
+    {"year": 1791, "what": "The Custom House is built", "src": ["s3"]},
+    {"year": 1798, "what": "A planned rising in the city is stopped", "src": ["s2"]},
+    {"year": 1800, "what": "The Act of Union ends the Irish Parliament", "src": ["s2"]}
+   ],
+   "src": ["s1", "s2"]
+  },
+  {
+   "years": [1801, 1900],
+   "title": "After the Union",
+   "state": "United Kingdom of Great Britain and Ireland",
+   "leaders": [
+    {"name": "George III of Great Britain", "title": "King", "years": [1801, 1820], "did": null, "src": ["s6"]},
+    {"name": "George IV of the United Kingdom", "title": "King", "years": [1820, 1830], "did": null, "src": ["s6"]},
+    {"name": "William IV", "title": "King", "years": [1830, 1837], "did": null, "src": ["s6"]},
+    {"name": "Victoria", "title": "Queen", "years": [1837, 1900], "did": null, "src": ["s6"]}
+   ],
+   "known_people": [
+    {
+     "name": "Robert Emmet",
+     "title": "rebel",
+     "years": [1803, 1803],
+     "did": "led a one-day rising and was executed",
+     "src": ["s2"],
+     "years_are": "seen in the source, not the whole life"
+    },
+    {
+     "name": "Daniel O'Connell",
+     "title": "politician",
+     "years": [1829, 1841],
+     "did": "won rights for Catholics and became mayor in 1841",
+     "src": ["s2"],
+     "years_are": "seen in the source, not the whole life"
+    }
+   ],
+   "people": {
+    "count": [
+     {"min": 175319, "max": 175319, "year": 1814},
+     {"min": 186276, "max": 186276, "year": 1821},
+     {"min": 233726, "max": 233726, "year": 1841},
+     {"min": 254810, "max": 254810, "year": 1851},
+     {"min": 267717, "max": 267717, "year": 1871},
+     {"min": 352541, "max": 352541, "year": 1891}
+    ],
+    "language": "English; Irish speakers became few",
+    "religion": "Mostly Catholic, with a Protestant minority",
+    "food": "beer, whiskey, biscuits made in the city",
+    "clothes": null,
+    "work": "brewing, distilling, biscuits, trams; many without steady work",
+    "money": null,
+    "src": ["s1", "s2"]
+   },
+   "city": {
+    "look": "Great houses split into crowded tenements, new brick suburbs outside, trams, a tall pillar in the main street",
+    "has": ["tenements", "Georgian squares", "suburbs", "railway", "tramways", "Phoenix Park"],
+    "area_km2": null
+   },
+   "standing": [
+    "christ-church-cathedral",
+    "st-patricks-cathedral",
+    "dublin-castle",
+    "trinity-college",
+    "merrion-square",
+    "custom-house",
+    "four-courts",
+    "nelsons-pillar",
+    "hapenny-bridge"
+   ],
+   "events": [
+    {"year": 1803, "what": "Robert Emmet's rising", "src": ["s2"]},
+    {"year": 1809, "what": "Nelson's Pillar is raised", "src": ["s3"]},
+    {"year": 1841, "what": "Daniel O'Connell becomes mayor", "src": ["s2"]},
+    {"year": 1872, "what": "Tramways begin", "src": ["s3"]},
+    {"year": 1882, "what": "The Phoenix Park killings", "src": ["s2", "s3"]}
+   ],
+   "src": ["s1", "s2"]
+  }
+ ],
+ "places": [
+  {
+   "id": "thingmote",
+   "name": "Thingmote",
+   "kind": "assembly mound",
+   "years": [950, 1685],
+   "where": {"text": null, "near": null, "metres": null, "bearing": null},
+   "size": {"width": null, "depth": null, "height": 12.2, "circumference": 73.2, "text": "40 feet high and 240 feet round"},
+   "made_of": ["earth"],
+   "look": "Round raised mound where the Norse met and made laws.",
+   "sure": {"level": "partly", "why": "Its end in 1685 is given; the start is set in the Norse time"},
+   "src": ["s2"]
+  },
+  {
+   "id": "christ-church-cathedral",
+   "name": "Christ Church Cathedral",
+   "kind": "cathedral",
+   "years": [1028, 1900],
+   "where": {"text": "On high ground over the Norse town at Wood Quay", "near": "center", "metres": 1064, "bearing": 224},
+   "size": {"width": null, "depth": null, "height": null},
+   "made_of": ["wood at first", "stone from Somerset"],
+   "look": "Church on the ridge, first of wood, then a Romanesque and Gothic stone church; it got a new tower, buttresses and a covered bridge late in the 19th century.",
+   "changes": [{"year": 1358, "what": "The long choir is added"}, {"year": 1541, "what": "The priory is closed"}],
+   "sure": {"level": "partly", "why": "Founded probably after 1028; rebuilt in stone from the 1180s"},
+   "src": ["s7"]
+  },
+  {
+   "id": "st-patricks-cathedral",
+   "name": "St Patrick's Cathedral",
+   "kind": "cathedral",
+   "years": [1191, 1900],
+   "where": {"text": "Outside the walls, between two arms of the Poddle", "near": "center", "metres": 1390, "bearing": 212},
+   "size": {"width": 48.8, "depth": 91.4, "height": null, "text": "300 feet long outside and 160 feet across the transepts"},
+   "made_of": null,
+   "look": "Largest church in Ireland, in early English Gothic style.",
+   "changes": [{"year": 1254, "what": "Consecrated again"}, {"year": 1270, "what": "The Lady Chapel is added about this time"}],
+   "sure": {"level": "documented", "why": "The page gives 1191 to 1270"},
+   "src": ["s8"]
+  },
+  {
+   "id": "dublin-castle",
+   "name": "Dublin Castle",
+   "kind": "castle",
+   "years": [1204, 1900],
+   "where": {"text": "At the southeast corner of the walled town, at the Poddle", "near": "center", "metres": 923, "bearing": 211},
+   "size": {"width": null, "depth": null, "height": null, "grounds_m2": 44000, "text": "The grounds measure 44,000 square metres"},
+   "made_of": ["stone"],
+   "look": "Square court between high walls with a round tower at each corner; after the fire of 1684 rebuilt as a Georgian palace.",
+   "changes": [{"year": 1230, "what": "Mostly complete"}, {"year": 1673, "what": "Fire damages the Great Hall"}, {"year": 1684, "what": "Great fire; rebuilding as a palace"}],
+   "sure": {"level": "documented", "why": "The page gives the years"},
+   "src": ["s9"]
+  },
+  {
+   "id": "trinity-college",
+   "name": "Trinity College",
+   "kind": "college",
+   "years": [1592, 1900],
+   "where": {"text": "East of the walled town", "near": null, "metres": null, "bearing": null},
+   "size": {"width": null, "depth": null, "height": null},
+   "made_of": null,
+   "look": null,
+   "sure": {"level": "documented", "why": "The founding year is in all pages"},
+   "src": ["s1", "s2", "s3"]
+  },
+  {
+   "id": "merrion-square",
+   "name": "Merrion Square",
+   "kind": "square",
+   "years": [1762, 1900],
+   "where": {"text": "Beside Leinster House", "near": "center", "metres": 1362, "bearing": 147},
+   "size": {"width": null, "depth": null, "height": null, "area_ha": 4.73},
+   "made_of": ["red brick houses"],
+   "look": "Garden with trees and railings, with red brick houses on three sides.",
+   "changes": [{"year": 1792, "what": "Garden plan and the Rutland Fountain"}],
+   "sure": {"level": "documented", "why": "Laid out in 1762"},
+   "src": ["s10"]
+  },
+  {
+   "id": "custom-house",
+   "name": "Custom House",
+   "kind": "customs house",
+   "years": [1791, 1900],
+   "where": {"text": null, "near": null, "metres": null, "bearing": null},
+   "size": {"width": null, "depth": null, "height": null},
+   "made_of": null,
+   "look": "Public building by James Gandon.",
+   "sure": {"level": "documented", "why": "Year from the timeline, architect from the history page"},
+   "src": ["s2", "s3"]
+  },
+  {
+   "id": "four-courts",
+   "name": "Four Courts",
+   "kind": "law courts",
+   "years": [1802, 1900],
+   "where": {"text": null, "near": null, "metres": null, "bearing": null},
+   "size": {"width": null, "depth": null, "height": null},
+   "made_of": null,
+   "look": "Law courts by James Gandon.",
+   "sure": {"level": "documented", "why": "Year from the timeline, architect from the history page"},
+   "src": ["s2", "s3"]
+  },
+  {
+   "id": "nelsons-pillar",
+   "name": "Nelson's Pillar",
+   "kind": "monument",
+   "years": [1809, 1900],
+   "where": {"text": "In what is now O'Connell Street", "near": null, "metres": null, "bearing": null},
+   "size": {"width": null, "depth": null, "height": null},
+   "made_of": null,
+   "look": "Pillar with a statue of a British admiral.",
+   "sure": {"level": "documented", "why": "The timeline gives the year"},
+   "src": ["s1", "s3"]
+  },
+  {
+   "id": "hapenny-bridge",
+   "name": "Ha'penny Bridge",
+   "kind": "footbridge",
+   "years": [1816, 1900],
+   "where": {"text": "Over the Liffey", "near": "center", "metres": 469, "bearing": 202},
+   "size": {"width": 3.66, "depth": null, "height": null, "length": 43, "text": "The arch rises 3.35 m"},
+   "made_of": ["cast iron", "wooden deck"],
+   "look": "Light single arch of iron for people on foot, with a toll of a halfpenny.",
+   "sure": {"level": "documented", "why": "Opened in May 1816"},
+   "src": ["s11"]
+  }
+ ],
+ "open": [
+  "Was the first Viking base of 841 on the same spot as the town of 917?",
+  "How many people lived here in the Norse time? No page says.",
+  "When was the assembly mound raised?"
+ ],
+ "sources": {
+  "s1": {"title": "Dublin (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Dublin"},
+  "s2": {"title": "History of Dublin (Wikipedia)", "url": "https://en.wikipedia.org/wiki/History_of_Dublin"},
+  "s3": {"title": "Timeline of Dublin (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Timeline_of_Dublin"},
+  "s4": {"title": "Rulers: Kingdom of England", "url": "https://www.wikidata.org/wiki/Q179876"},
+  "s5": {"title": "Rulers: Great Britain", "url": "https://www.wikidata.org/wiki/Q161885"},
+  "s6": {"title": "Rulers: United Kingdom", "url": "https://www.wikidata.org/wiki/Q174193"},
+  "s7": {"title": "Christ Church Cathedral, Dublin (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Christ_Church_Cathedral,_Dublin"},
+  "s8": {"title": "St Patrick's Cathedral, Dublin (Wikipedia)", "url": "https://en.wikipedia.org/wiki/St_Patrick's_Cathedral,_Dublin"},
+  "s9": {"title": "Dublin Castle (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Dublin_Castle"},
+  "s10": {"title": "Merrion Square (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Merrion_Square"},
+  "s11": {"title": "Ha'penny Bridge (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Ha'penny_Bridge"}
+ }
+}

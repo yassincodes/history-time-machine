@@ -1,0 +1,339 @@
+{
+ "id": "bruges",
+ "name": "Bruges",
+ "at": [51.2089, 3.2242],
+ "years": [850, 1900],
+ "about": "A Flemish canal city that was the great market of north-western Europe, declined, and was rediscovered by visitors.",
+ "eras": [
+  {
+   "years": [850, 1126],
+   "title": "Fort and harbour of the counts of Flanders",
+   "state": "Counts of Flanders",
+   "leaders": null,
+   "known_people": [
+    {"name": "Baldwin I", "title": "margrave of Flanders", "years": null, "did": "Built a fort here.", "src": ["s2"]},
+    {"name": "Arnulf I", "title": "count of Flanders", "years": null, "did": "Built St Donatian's church for the saint's relics.", "src": ["s7"]},
+    {"name": "Emma of Normandy", "title": "exiled queen of England", "years": null, "did": "Received in Bruges by Baldwin V.", "src": ["s1"]}
+   ],
+   "people": {
+    "count": null,
+    "language": "Flemish Dutch",
+    "religion": "Christian; relics of Saint Donatian",
+    "food": null,
+    "clothes": null,
+    "work": "sea trade, many merchants",
+    "money": "coins struck with the town's name",
+    "src": ["s1", "s7"],
+    "wider": ["language"]
+   },
+   "city": {"look": "A port town full of ships with direct access to the sea.", "has": ["harbour", "castle"], "area_km2": null},
+   "standing": ["st-salvator-s-cathedral", "st-donatian-s-cathedral"],
+   "events": [
+    {"year": 864, "what": "Coins bear the name of Bruges.", "src": ["s1"]},
+    {"year": 865, "what": "Baldwin I builds a fort.", "src": ["s2"]},
+    {"year": 950, "what": "About 950: St Donatian's church is built.", "src": ["s7"]},
+    {"year": 1036, "what": "Emma of Normandy takes refuge.", "src": ["s1"]}
+   ],
+   "src": ["s1"]
+  },
+  {
+   "years": [1127, 1301],
+   "title": "Chartered cloth and wool market",
+   "state": "County of Flanders",
+   "leaders": null,
+   "known_people": [
+    {"name": "Charles I", "title": "count of Flanders", "years": null, "did": "Assassinated.", "src": ["s2"]},
+    {"name": "Thierry of Alsace", "title": "count of Flanders", "years": null, "did": "Brought the Holy Blood relic after crusade.", "src": ["s1"]}
+   ],
+   "people": {
+    "count": null,
+    "language": "Dutch of West Flanders",
+    "religion": "Catholic; beguinage and hospital",
+    "food": "Normandy grain and Gascon wine came in",
+    "clothes": "woollen cloth",
+    "work": "wool market, weaving, cloth fairs",
+    "money": null,
+    "src": ["s1", "s2"],
+    "wider": ["clothes"]
+   },
+   "city": {"look": "Walls and canals, belfry on the market.", "has": ["walls", "harbour", "market"], "area_km2": null},
+   "standing": ["belfry-of-bruges", "church-of-our-lady", "old-st-john-s-hospital", "st-salvator-s-cathedral", "st-donatian-s-cathedral", "basilica-of-the-holy-blood"],
+   "events": [
+    {"year": 1128, "what": "City charter, new walls and canals.", "src": ["s1"]},
+    {"year": 1134, "what": "A storm opens the Zwin to the sea.", "src": ["s2"]},
+    {"year": 1180, "what": "Damme harbour is built.", "src": ["s2"]},
+    {"year": 1277, "what": "The first Genoese fleet arrives.", "src": ["s1"]}
+   ],
+   "src": ["s1"]
+  },
+  {
+   "years": [1302, 1383],
+   "title": "Revolt and money market",
+   "state": "County of Flanders",
+   "leaders": null,
+   "known_people": [
+    {"name": "Jan Breydel", "title": "leader of the rising", "years": null, "did": "Led the Bruges militia against the French.", "src": ["s1"]},
+    {"name": "Pieter de Coninck", "title": "leader of the rising", "years": null, "did": "Led the rising with Breydel.", "src": ["s1"]}
+   ],
+   "people": {
+    "count": [{"min": 46000, "max": 46000, "year": 1350}],
+    "language": "Dutch",
+    "religion": "Catholic; Holy Blood procession",
+    "food": null,
+    "clothes": null,
+    "work": "finance, cloth and foreign trade",
+    "money": "a money market at the Bourse",
+    "src": ["s1", "s2"]
+   },
+   "city": {"look": "Cloth halls on the Grote Markt, merchants' colonies.", "has": ["walls", "harbour", "market"], "area_km2": null},
+   "standing": ["belfry-of-bruges", "church-of-our-lady", "old-st-john-s-hospital", "st-salvator-s-cathedral", "st-donatian-s-cathedral", "basilica-of-the-holy-blood"],
+   "events": [
+    {"year": 1302, "what": "The militia massacres the French garrison.", "src": ["s1"]},
+    {"year": 1309, "what": "The Bourse opens.", "src": ["s1"]},
+    {"year": 1323, "what": "Flemish revolts consume Bruges.", "src": ["s1"]}
+   ],
+   "src": ["s1"]
+  },
+  {
+   "years": [1384, 1499],
+   "title": "Burgundian court city",
+   "state": "Burgundian Netherlands",
+   "leaders": null,
+   "known_people": [
+    {"name": "Philip the Good", "title": "duke of Burgundy", "years": null, "did": "Set up a court here.", "src": ["s1"]},
+    {"name": "Jan van Eyck", "title": "painter", "years": null, "did": "Worked in Bruges and was buried there.", "src": ["s7"]},
+    {"name": "Hans Memling", "title": "painter", "years": null, "did": "Painted the St Ursula shrine for the hospital.", "src": ["s2"]},
+    {"name": "Margaret of York", "title": "duchess", "years": null, "did": "Married Duke Charles here.", "src": ["s2"]}
+   ],
+   "people": {
+    "count": null,
+    "language": "Dutch",
+    "religion": "Catholic",
+    "food": null,
+    "clothes": null,
+    "work": "painting, banking, Basque and Castilian wool and iron trade",
+    "money": null,
+    "src": ["s1", "s2"]
+   },
+   "city": {"look": "Gothic city hall, tall brick church tower, painters' city.", "has": ["walls", "harbour", "market"], "area_km2": null},
+   "standing": [
+    "belfry-of-bruges",
+    "church-of-our-lady",
+    "old-st-john-s-hospital",
+    "bruges-city-hall",
+    "st-salvator-s-cathedral",
+    "st-donatian-s-cathedral",
+    "basilica-of-the-holy-blood"
+   ],
+   "events": [
+    {"year": 1421, "what": "The city hall is completed.", "src": ["s5"]},
+    {"year": 1430, "what": "The Order of the Golden Fleece is founded.", "src": ["s2"]},
+    {"year": 1468, "what": "Charles and Margaret of York marry.", "src": ["s2"]},
+    {"year": 1475, "what": "A printing press works.", "src": ["s2"]}
+   ],
+   "src": ["s1"]
+  },
+  {
+   "years": [1500, 1794],
+   "title": "Decline, humanism, lace and exile court",
+   "state": "Burgundian, Spanish and Austrian Netherlands",
+   "leaders": [
+    {"name": "Charles V, Holy Roman Emperor", "title": "King", "years": [1516, 1556], "did": null, "src": ["s11"]},
+    {"name": "Philip II of Spain", "title": "King", "years": [1556, 1598], "did": null, "src": ["s11"]},
+    {"name": "Philip III of Spain", "title": "King", "years": [1598, 1621], "did": null, "src": ["s11"]},
+    {"name": "Philip IV of Spain", "title": "King", "years": [1621, 1665], "did": null, "src": ["s11"]},
+    {"name": "Charles II of Spain", "title": "King", "years": [1665, 1700], "did": null, "src": ["s11"]},
+    {"name": "Philip V of Spain", "title": "King", "years": [1700, 1746], "did": null, "src": ["s11"]},
+    {"name": "Charles VI, Holy Roman Emperor", "title": "ruler", "years": [1711, 1740], "did": null, "src": ["s12"]},
+    {"name": "Maria Theresa of Austria", "title": "Archduchess", "years": [1740, 1780], "did": null, "src": ["s12"]},
+    {"name": "Joseph II, Holy Roman Emperor", "title": "ruler", "years": [1780, 1790], "did": null, "src": ["s12"]},
+    {"name": "Leopold II, Holy Roman Emperor", "title": "ruler", "years": [1790, 1792], "did": null, "src": ["s12"]},
+    {"name": "Francis II, Holy Roman Emperor", "title": "ruler", "years": [1792, 1835], "did": null, "src": ["s12"]}
+   ],
+   "known_people": [
+    {"name": "Jan Provoost", "title": "painter", "years": null, "did": "Painted an altarpiece for St Donatian's.", "src": ["s7"]},
+    {"name": "Charles II", "title": "exiled king of England", "years": null, "did": "Held his court in exile here.", "src": ["s1"]}
+   ],
+   "people": {
+    "count": [{"min": 28000, "max": 38000, "year": 23}],
+    "language": "Dutch",
+    "religion": "Catholic, with Protestant currents in the 16th century",
+    "food": null,
+    "clothes": null,
+    "work": "lace making",
+    "money": "guilders",
+    "src": ["s1"]
+   },
+   "city": {"look": "A shrunken trading town, churches and canals.", "has": ["walls", "market"], "area_km2": null},
+   "standing": [
+    "belfry-of-bruges",
+    "church-of-our-lady",
+    "old-st-john-s-hospital",
+    "bruges-city-hall",
+    "st-salvator-s-cathedral",
+    "st-donatian-s-cathedral",
+    "basilica-of-the-holy-blood"
+   ],
+   "events": [
+    {"year": 1545, "what": "The Hanse moves to Antwerp.", "src": ["s2"]},
+    {"year": 1562, "what": "Bruges gets its first bishop.", "src": ["s7"]},
+    {"year": 1579, "what": "Ghent troops plunder St Trudo's abbey.", "src": ["s9"]},
+    {"year": 1719, "what": "An art academy opens.", "src": ["s2"]}
+   ],
+   "src": ["s1"]
+  },
+  {
+   "years": [1795, 1900],
+   "title": "French, Dutch and Belgian rule; revival by tourism",
+   "state": "France, Netherlands, Belgium",
+   "leaders": [
+    {"name": "Napoleon", "title": "Emperor", "years": [1804, 1814], "did": null, "src": ["s13"]},
+    {"name": "Louis XVIII of France", "title": "King", "years": [1814, 1824], "did": null, "src": ["s13"]},
+    {"name": "William I of the Netherlands", "title": "King", "years": [1815, 1840], "did": null, "src": ["s14"]},
+    {"name": "Leopold I of Belgium", "title": "King", "years": [1831, 1865], "did": null, "src": ["s15"]},
+    {"name": "Leopold II of Belgium", "title": "King", "years": [1865, 1900], "did": null, "src": ["s15"]}
+   ],
+   "known_people": [
+    {"name": "Louis Delacenserie", "title": "architect", "years": null, "did": "Restored the city hall interior.", "src": ["s5"]},
+    {"name": "Jean-Baptiste Bethune", "title": "architect", "years": null, "did": "Neo-Gothic restorer of the city hall.", "src": ["s5"]}
+   ],
+   "people": {
+    "count": [{"min": 50986, "max": 50986, "year": 1863}],
+    "language": "Dutch; a French newspaper appears",
+    "religion": "Catholic; diocese with St Salvator as cathedral",
+    "food": null,
+    "clothes": null,
+    "work": "tourism",
+    "money": null,
+    "src": ["s2", "s6", "s1"]
+   },
+   "city": {"look": "Restored Gothic buildings drawing British and French visitors.", "has": ["walls", "market", "railway"], "area_km2": null},
+   "standing": [
+    "belfry-of-bruges",
+    "church-of-our-lady",
+    "old-st-john-s-hospital",
+    "bruges-city-hall",
+    "st-salvator-s-cathedral",
+    "st-donatian-s-cathedral",
+    "basilica-of-the-holy-blood"
+   ],
+   "events": [
+    {"year": 1799, "what": "St Donatian's cathedral is destroyed.", "src": ["s7"]},
+    {"year": 1838, "what": "The railway station opens.", "src": ["s2"]},
+    {"year": 1839, "what": "Fire brings down St Salvator's roof.", "src": ["s6"]},
+    {"year": 1892, "what": "Rodenbach publishes Bruges-la-Morte.", "src": ["s2"]}
+   ],
+   "src": ["s1"]
+  }
+ ],
+ "places": [
+  {
+   "id": "belfry-of-bruges",
+   "name": "Belfry of Bruges",
+   "kind": "belfry",
+   "years": [1240, 1900],
+   "where": {"text": "Grote Markt", "near": null, "metres": null, "bearing": null},
+   "size": {"width": null, "depth": null, "height": null, "text": null},
+   "made_of": ["brick"],
+   "look": "Tall belfry with a carillon.",
+   "changes": [],
+   "sure": {"level": "partly", "why": "built about 1240"},
+   "src": ["s2"]
+  },
+  {
+   "id": "church-of-our-lady",
+   "name": "Church of Our Lady",
+   "kind": "church",
+   "years": [1280, 1900],
+   "where": {"text": "south of the centre", "near": "center", "metres": 467, "bearing": 178},
+   "size": {"width": null, "depth": null, "height": 115.6, "text": null},
+   "made_of": ["brick"],
+   "look": "Gothic church with a very tall brick tower.",
+   "changes": [],
+   "sure": {"level": "documented", "why": "choir 1270 to 1280"},
+   "src": ["s3"]
+  },
+  {
+   "id": "old-st-john-s-hospital",
+   "name": "Old St John's Hospital",
+   "kind": "hospital",
+   "years": [1150, 1900],
+   "where": {"text": "near Our Lady", "near": "center", "metres": 545, "bearing": 181},
+   "size": {"width": null, "depth": null, "height": null, "text": null},
+   "made_of": null,
+   "look": "Medieval hospital with wards.",
+   "changes": [],
+   "sure": {"level": "documented", "why": "mid 12th century"},
+   "src": ["s4"]
+  },
+  {
+   "id": "bruges-city-hall",
+   "name": "Bruges City Hall",
+   "kind": "town hall",
+   "years": [1421, 1900],
+   "where": {"text": "Burg square", "near": "center", "metres": 208, "bearing": 115},
+   "size": {"width": null, "depth": null, "height": null, "text": null},
+   "made_of": null,
+   "look": "Late Gothic hall with a timber vault.",
+   "changes": [],
+   "sure": {"level": "documented", "why": "built 1376 to 1421"},
+   "src": ["s5"]
+  },
+  {
+   "id": "st-salvator-s-cathedral",
+   "name": "St Salvator's Cathedral",
+   "kind": "church",
+   "years": [950, 1900],
+   "where": {"text": "west of the centre", "near": "center", "metres": 422, "bearing": 206},
+   "size": {"width": null, "depth": null, "height": 99, "text": null},
+   "made_of": null,
+   "look": "Parish church with a fortress-like west tower.",
+   "changes": [{"year": 1839, "what": "The roof collapses in a fire.", "src": ["s6"]}],
+   "sure": {"level": "documented", "why": "parish church since the 10th century"},
+   "src": ["s6"]
+  },
+  {
+   "id": "st-donatian-s-cathedral",
+   "name": "St Donatian's Cathedral",
+   "kind": "church",
+   "years": [950, 1799],
+   "where": {"text": "Burg square", "near": "center", "metres": 210, "bearing": 84},
+   "size": {"width": null, "depth": null, "height": null, "text": null},
+   "made_of": null,
+   "look": "Collegiate church, later cathedral.",
+   "changes": [],
+   "sure": {"level": "documented", "why": "built about 950, destroyed 1799"},
+   "src": ["s7"]
+  },
+  {
+   "id": "basilica-of-the-holy-blood",
+   "name": "Basilica of the Holy Blood",
+   "kind": "chapel",
+   "years": [1157, 1900],
+   "where": {"text": "Burg square", "near": "center", "metres": 191, "bearing": 114},
+   "size": {"width": null, "depth": null, "height": null, "text": null},
+   "made_of": null,
+   "look": "Double chapel holding the relic.",
+   "changes": [{"year": 1823, "what": "The upper chapel is remodelled.", "src": ["s8"]}],
+   "sure": {"level": "documented", "why": "built 1134 to 1157"},
+   "src": ["s8"]
+  }
+ ],
+ "open": ["What stood at Bruges before the first fort of the counts?", "How many foreign merchants lived in Bruges at its height?"],
+ "sources": {
+  "s1": {"title": "Bruges (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Bruges"},
+  "s2": {"title": "Timeline of Bruges (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Timeline_of_Bruges"},
+  "s3": {"title": "Church of Our Lady, Bruges (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Church_of_Our_Lady,_Bruges"},
+  "s4": {"title": "Old St. John's Hospital (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Old_St._John%27s_Hospital"},
+  "s5": {"title": "Bruges City Hall (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Bruges_City_Hall"},
+  "s6": {"title": "St. Salvator's Cathedral (Wikipedia)", "url": "https://en.wikipedia.org/wiki/St._Salvator%27s_Cathedral"},
+  "s7": {"title": "St. Donatian's Cathedral (Wikipedia)", "url": "https://en.wikipedia.org/wiki/St._Donatian%27s_Cathedral"},
+  "s8": {"title": "Basilica of the Holy Blood (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Basilica_of_the_Holy_Blood"},
+  "s9": {"title": "St. Trudo's Abbey, Bruges (Wikipedia)", "url": "https://en.wikipedia.org/wiki/St._Trudo%27s_Abbey,_Bruges"},
+  "s11": {"title": "Rulers: Spanish Monarchy", "url": "https://www.wikidata.org/wiki/Q80702"},
+  "s12": {"title": "Rulers: Austria under the Habsburgs", "url": "https://www.wikidata.org/wiki/Q699964"},
+  "s13": {"title": "Rulers: France", "url": "https://www.wikidata.org/wiki/Q5373953"},
+  "s14": {"title": "Rulers: Kingdom of the Netherlands", "url": "https://www.wikidata.org/wiki/Q2045066"},
+  "s15": {"title": "Rulers: Kingdom of Belgium", "url": "https://www.wikidata.org/wiki/Q13592862"}
+ }
+}

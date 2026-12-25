@@ -1,0 +1,347 @@
+{
+ "id": "kaliningrad",
+ "name": "Kaliningrad",
+ "at": [54.7003, 20.4531],
+ "years": [1255, 1900],
+ "about": "Königsberg, a Baltic port and capital of Prussia, founded by the Teutonic Knights; now Kaliningrad.",
+ "eras": [
+  {
+   "years": [1255, 1456],
+   "title": "Castle and three towns of the Order",
+   "state": "State of the Teutonic Order",
+   "leaders": null,
+   "known_people": [
+    {"name": "Peter of Dusburg", "title": "chronicler", "years": null, "did": "Probably wrote his chronicle of Prussia here.", "src": ["s2"]},
+    {"name": "Winrich von Kniprode", "title": "Grand Master", "years": null, "did": "Founded a Cistercian nunnery in the city.", "src": ["s2"]},
+    {"name": "Vytautas the Great", "title": "Lithuanian ruler", "years": null, "did": "Lived here in exile; Samogitian nobles visited him in 1390.", "src": ["s2"]}
+   ],
+   "people": {
+    "count": null,
+    "language": "German and Old Prussian; later also Polish and Lithuanian.",
+    "religion": "Catholic Christianity; seat of the Bishopric of Samland.",
+    "food": "Beer brewed by early townsmen.",
+    "clothes": null,
+    "work": "Armourers, weavers, brewers; Baltic trade.",
+    "money": null,
+    "src": ["s2"]
+   },
+   "city": {"look": "A castle on the hill and three walled towns by the Pregel.", "has": ["castle", "harbour", "cathedral"], "area_km2": null},
+   "standing": ["konigsberg-castle", "juditten-church", "konigsberg-cathedral"],
+   "events": [
+    {"year": 1255, "what": "Teutonic Knights found the fortress on the Prussian site of Twangste.", "src": ["s1"]},
+    {"year": 1262, "what": "The castle, besieged by Prussians, is relieved.", "src": ["s3"]},
+    {"year": 1286, "what": "The Old Town receives Culm town rights.", "src": ["s2"]},
+    {"year": 1327, "what": "Kneiphof receives town rights on its island.", "src": ["s2"]},
+    {"year": 1340, "what": "The city joins the Hanseatic League.", "src": ["s2"]},
+    {"year": 1440, "what": "The city helps found the anti-Teutonic Prussian Confederation.", "src": ["s3"]}
+   ],
+   "src": ["s1"]
+  },
+  {
+   "years": [1457, 1524],
+   "title": "Capital of the Order",
+   "state": "State of the Teutonic Order",
+   "leaders": null,
+   "known_people": [
+    {"name": "Ludwig von Erlichshausen", "title": "Grand Master", "years": null, "did": "Moved here; the city gave him a barrel of beer.", "src": ["s2"]},
+    {"name": "Georg Steinhaupt", "title": "mayor", "years": null, "did": "Became mayor in 1464.", "src": ["s3"]},
+    {"name": "Mikolaj Firlej", "title": "Polish hetman", "years": null, "did": "Besieged the city without success.", "src": ["s2"]}
+   ],
+   "people": {
+    "count": null,
+    "language": "German, Polish, Lithuanian and Old Prussian.",
+    "religion": "Catholic Christianity.",
+    "food": "Beer.",
+    "clothes": null,
+    "work": "Merchants in Kneiphof, artisans in the Old Town; salt shipping. [2]",
+    "money": "Polish coins could be minted by grant of 1454.",
+    "src": ["s2", "s3"]
+   },
+   "city": {"look": "Castle and three towns, with a cathedral on Kneiphof island.", "has": ["castle", "harbour", "cathedral"], "area_km2": null},
+   "standing": ["konigsberg-castle", "juditten-church", "konigsberg-cathedral"],
+   "events": [
+    {"year": 1457, "what": "The Grand Master flees here from Marienburg.", "src": ["s2"]},
+    {"year": 1466, "what": "Königsberg becomes capital of the reduced Order, a Polish fief.", "src": ["s2"]},
+    {"year": 1520, "what": "Polish forces take the Haberberg suburb in a siege.", "src": ["s3"]}
+   ],
+   "src": ["s1"]
+  },
+  {
+   "years": [1525, 1617],
+   "title": "Lutheran ducal residence",
+   "state": "Brandenburg and Prussia",
+   "leaders": [{"name": "Joachim I Nestor, Elector of Brandenburg", "title": "Elector", "years": [1499, 1535], "did": null, "src": ["s10"]}],
+   "known_people": [
+    {"name": "Albert of Prussia", "title": "duke", "years": null, "did": "Made Prussia Lutheran and founded the university.", "src": ["s2"]},
+    {"name": "Maciej Stryjkowski", "title": "Polish historian", "years": null, "did": "Published his chronicle here.", "src": ["s3"]}
+   ],
+   "people": {
+    "count": [{"min": 14000, "max": 14000, "year": 1550}],
+    "language": "German, Polish, Lithuanian; religious books in several tongues.",
+    "religion": "Mostly Lutheran, with a few Jews. [1]",
+    "food": null,
+    "clothes": null,
+    "work": "Sea trade with over a hundred ships a year.",
+    "money": null,
+    "src": ["s3", "s2"]
+   },
+   "city": {"look": "A busy port below the ducal castle.", "has": ["castle", "harbour", "university"], "area_km2": null},
+   "standing": ["konigsberg-castle", "juditten-church", "konigsberg-cathedral"],
+   "events": [
+    {"year": 1525, "what": "Grand Master Albert secularises the Order and turns Lutheran.", "src": ["s2"]},
+    {"year": 1538, "what": "The first Jews arrive.", "src": ["s2"]},
+    {"year": 1544, "what": "Duke Albert founds the university.", "src": ["s2"]},
+    {"year": 1582, "what": "Stryjkowski's Polish chronicle is printed here.", "src": ["s3"]}
+   ],
+   "src": ["s1"]
+  },
+  {
+   "years": [1618, 1700],
+   "title": "Under Brandenburg",
+   "state": "Brandenburg and Prussia",
+   "leaders": [
+    {"name": "Michael I of Russia", "title": "Tsar", "years": [1613, 1645], "did": null, "src": ["s11"]},
+    {"name": "Frederick William of Brandenburg", "title": "Elector", "years": [1640, 1688], "did": null, "src": ["s10"]},
+    {"name": "Alexei I of Russia", "title": "Tsar", "years": [1645, 1676], "did": null, "src": ["s11"]},
+    {"name": "Feodor III of Russia", "title": "Tsar", "years": [1676, 1682], "did": null, "src": ["s11"]},
+    {"name": "Peter the Great", "title": "Tsar", "years": [1682, 1725], "did": null, "src": ["s11"]},
+    {"name": "Frederick I of Prussia", "title": "Elector", "years": [1688, 1713], "did": null, "src": ["s10"]}
+   ],
+   "known_people": [
+    {"name": "Frederick William", "title": "elector", "years": null, "did": "Broke the city's resistance with troops and a garrison.", "src": ["s2"]},
+    {"name": "Hieronymus Roth", "title": "city opponent of the elector", "years": null, "did": "Refused to ask mercy and died in prison at Peitz.", "src": ["s2"]},
+    {"name": "Christian Ludwig von Kalckstein", "title": "colonel", "years": null, "did": "Sought Polish help for the estates; executed in 1672.", "src": ["s2"]},
+    {"name": "Jerzy Ossolinski", "title": "Polish governor of the duchy", "years": null, "did": "Appointed by the Polish king in 1636.", "src": ["s2"]}
+   ],
+   "people": {
+    "count": null,
+    "language": "German, Polish, Lithuanian, French and English in churches.",
+    "religion": "Mostly Lutheran; Catholic and Calvinist churches too.",
+    "food": null,
+    "clothes": null,
+    "work": "Transit trade between Poland and the Netherlands, England, France.",
+    "money": null,
+    "src": ["s1"]
+   },
+   "city": {"look": "A walled port with a stock exchange and many churches. [1]", "has": ["walls", "harbour", "castle", "university"], "area_km2": null},
+   "standing": ["konigsberg-castle", "juditten-church", "konigsberg-cathedral"],
+   "events": [
+    {"year": 1618, "what": "The Hohenzollern court flees here during the Thirty Years' War.", "src": ["s2"]},
+    {"year": 1626, "what": "The first defensive belt is begun.", "src": ["s2"]},
+    {"year": 1662, "what": "Frederick William brings troops and imposes his authority.", "src": ["s2"]},
+    {"year": 1668, "what": "The elector forces the city to accept Calvinists.", "src": ["s2"]}
+   ],
+   "src": ["s1"]
+  },
+  {
+   "years": [1701, 1757],
+   "title": "Royal Prussian city",
+   "state": "Brandenburg and Prussia",
+   "leaders": [
+    {"name": "Peter the Great", "title": "Tsar", "years": [1682, 1725], "did": null, "src": ["s11"]},
+    {"name": "Frederick I of Prussia", "title": "Elector", "years": [1688, 1713], "did": null, "src": ["s10"]},
+    {"name": "Friedrich Wilhelm I of Prussia", "title": "King", "years": [1713, 1740], "did": null, "src": ["s10"]},
+    {"name": "Catherine I of Russia", "title": "Empress", "years": [1725, 1727], "did": null, "src": ["s11"]},
+    {"name": "Peter II of Russia", "title": "Emperor", "years": [1727, 1730], "did": null, "src": ["s11"]},
+    {"name": "Anna I of Russia", "title": "Empress", "years": [1730, 1740], "did": null, "src": ["s11"]},
+    {"name": "Ivan VI of Russia", "title": "Emperor", "years": [1740, 1741], "did": null, "src": ["s11"]},
+    {"name": "Frederick II of Prussia", "title": "King", "years": [1740, 1786], "did": null, "src": ["s10"]},
+    {"name": "Elizabeth I of Russia", "title": "Empress", "years": [1741, 1762], "did": null, "src": ["s11"]}
+   ],
+   "known_people": [
+    {"name": "Stanislaw Leszczynski", "title": "Polish king", "years": null, "did": "Stayed here in 1734-1736 during the war of succession.", "src": ["s1"]},
+    {"name": "Leonhard Euler", "title": "mathematician", "years": null, "did": "His 1736 paper solved the puzzle of the city's seven bridges.", "src": ["s1"]}
+   ],
+   "people": {
+    "count": null,
+    "language": "German; Polish, Lithuanian and French in some churches.",
+    "religion": "Mostly Protestant; a Jewish congregation formed in 1704. [1]",
+    "food": null,
+    "clothes": null,
+    "work": "Port trade.",
+    "money": null,
+    "src": ["s1", "s7"]
+   },
+   "city": {"look": "Castle, cathedral and seven bridges over the river.", "has": ["walls", "harbour", "castle", "university", "synagogue"], "area_km2": null},
+   "standing": ["konigsberg-castle", "juditten-church", "konigsberg-cathedral", "old-synagogue"],
+   "events": [
+    {"year": 1701, "what": "Frederick I is crowned in the castle church.", "src": ["s2"]},
+    {"year": 1709, "what": "Plague kills 9,368 people, about a quarter.", "src": ["s2"]},
+    {"year": 1756, "what": "The first synagogue is built.", "src": ["s2"]}
+   ],
+   "src": ["s1"]
+  },
+  {
+   "years": [1758, 1761],
+   "title": "Russian occupation",
+   "state": "Tsardom of Russia and Russian Empire",
+   "leaders": [
+    {"name": "Frederick II of Prussia", "title": "King", "years": [1740, 1786], "did": null, "src": ["s10"]},
+    {"name": "Elizabeth I of Russia", "title": "Empress", "years": [1741, 1762], "did": null, "src": ["s11"]}
+   ],
+   "known_people": null,
+   "people": {
+    "count": null,
+    "language": "German.",
+    "religion": "Mostly Protestant, with a Jewish community.",
+    "food": null,
+    "clothes": null,
+    "work": "Port trade.",
+    "money": null,
+    "src": ["s1", "s2"],
+    "wider": ["work"]
+   },
+   "city": {"look": "The Prussian city under a Russian garrison.", "has": ["walls", "harbour", "castle"], "area_km2": null},
+   "standing": ["konigsberg-castle", "juditten-church", "konigsberg-cathedral", "old-synagogue"],
+   "events": [{"year": 1758, "what": "Russian troops take the city without resistance.", "src": ["s2"]}],
+   "src": ["s1"]
+  },
+  {
+   "years": [1762, 1900],
+   "title": "Prussian and German port",
+   "state": "Brandenburg and Prussia, then German Empire",
+   "leaders": [
+    {"name": "Frederick II of Prussia", "title": "King", "years": [1740, 1786], "did": null, "src": ["s10"]},
+    {"name": "Elizabeth I of Russia", "title": "Empress", "years": [1741, 1762], "did": null, "src": ["s11"]},
+    {"name": "Catherine II of Russia", "title": "Empress", "years": [1762, 1796], "did": null, "src": ["s11"]},
+    {"name": "Friedrich Wilhelm II of Prussia", "title": "King", "years": [1786, 1797], "did": null, "src": ["s10"]},
+    {"name": "Paul I of Russia", "title": "Emperor", "years": [1796, 1801], "did": null, "src": ["s11"]},
+    {"name": "Frederick William III of Prussia", "title": "King", "years": [1797, 1840], "did": null, "src": ["s10"]},
+    {"name": "Alexander I of Russia", "title": "Emperor", "years": [1801, 1825], "did": null, "src": ["s11"]},
+    {"name": "Nicholas I of Russia", "title": "Emperor", "years": [1825, 1855], "did": null, "src": ["s11"]},
+    {"name": "Frederick William IV of Prussia", "title": "King", "years": [1840, 1861], "did": null, "src": ["s10"]},
+    {"name": "Alexander II of Russia", "title": "Emperor", "years": [1855, 1881], "did": null, "src": ["s11"]},
+    {"name": "Wilhelm I", "title": "King", "years": [1861, 1871], "did": null, "src": ["s10"]},
+    {"name": "Wilhelm I", "title": "Emperor", "years": [1871, 1888], "did": null, "src": ["s12"]},
+    {"name": "Alexander III of Russia", "title": "Emperor", "years": [1881, 1894], "did": null, "src": ["s11"]},
+    {"name": "Wilhelm II", "title": "Emperor", "years": [1888, 1900], "did": null, "src": ["s12"]},
+    {"name": "Nicholas II of Russia", "title": "Emperor", "years": [1894, 1900], "did": null, "src": ["s11"]}
+   ],
+   "known_people": [
+    {"name": "Immanuel Kant", "title": "philosopher", "years": null, "did": "Lived here almost all his life; died in 1804. [2]", "src": ["s3"]},
+    {"name": "E.T.A. Hoffmann", "title": "writer", "years": null, "did": "Born in the city.", "src": ["s2"]},
+    {"name": "Christian Daniel Rauch", "title": "sculptor", "years": null, "did": "Made a statue unveiled here in 1864.", "src": ["s1"]},
+    {"name": "Wincenty Pol", "title": "Polish poet", "years": null, "did": "Interned here in 1831.", "src": ["s3"]},
+    {"name": "Friedrich August Stuler", "title": "architect", "years": null, "did": "Redesigned the King's Gate in 1850.", "src": ["s9"]}
+   ],
+   "people": {
+    "count": [
+     {"min": 60000, "max": 60000, "year": 1800},
+     {"min": 54000, "max": 54000, "year": 1830},
+     {"min": 101507, "max": 101507, "year": 1867},
+     {"min": 161666, "max": 161666, "year": 1890}
+    ],
+    "language": "German, with Polish and Lithuanian minorities.",
+    "religion": "Protestant majority; Jews numbered several thousand. [1]",
+    "food": "Local specialities were Königsberger Klopse and marzipan.",
+    "clothes": null,
+    "work": "Port trade, administration and learning.",
+    "money": null,
+    "src": ["s2", "s3", "s1", "s7"]
+   },
+   "city": {"look": "Baroque and newer gates, a second ring of forts. [1]", "has": ["walls", "forts", "harbour", "university"], "area_km2": null},
+   "standing": ["konigsberg-castle", "juditten-church", "konigsberg-cathedral", "king-s-gate", "old-synagogue", "new-synagogue"],
+   "events": [
+    {"year": 1762, "what": "Russia gives the city back to Prussia.", "src": ["s2"]},
+    {"year": 1811, "what": "The Gumbinnen Gate is renamed the King's Gate.", "src": ["s9"]},
+    {"year": 1817, "what": "Polish services end in the cathedral and two churches.", "src": ["s3"]},
+    {"year": 1864, "what": "A statue by Christian Daniel Rauch is unveiled.", "src": ["s1"]},
+    {"year": 1896, "what": "The New Synagogue is completed.", "src": ["s7"]}
+   ],
+   "src": ["s1"]
+  }
+ ],
+ "places": [
+  {
+   "id": "konigsberg-castle",
+   "name": "Königsberg Castle",
+   "kind": "castle",
+   "years": [1255, 1900],
+   "where": {"text": "above the river", "near": "center", "metres": 3867, "bearing": 73},
+   "size": {"width": null, "depth": null, "height": 100, "text": null},
+   "made_of": null,
+   "look": "seat of masters and dukes, very high Gothic tower",
+   "changes": [],
+   "sure": {"level": "documented", "why": "built 1255, demolished 1968"},
+   "src": ["s4"]
+  },
+  {
+   "id": "juditten-church",
+   "name": "Juditten Church",
+   "kind": "church",
+   "years": [1288, 1900],
+   "where": {"text": "Juditten", "near": "center", "metres": 0, "bearing": 0},
+   "size": {"width": null, "depth": null, "height": null, "text": null},
+   "made_of": null,
+   "look": "the oldest building",
+   "changes": [],
+   "sure": {"level": "partly", "why": "built before 1288"},
+   "src": ["s1"]
+  },
+  {
+   "id": "konigsberg-cathedral",
+   "name": "Königsberg Cathedral",
+   "kind": "cathedral",
+   "years": [1330, 1900],
+   "where": {"text": "Kneiphof island", "near": "center", "metres": 3826, "bearing": 80},
+   "size": {"width": null, "depth": null, "height": null, "text": null},
+   "made_of": null,
+   "look": "church with spire and library",
+   "changes": [],
+   "sure": {"level": "partly", "why": "begun about 1330"},
+   "src": ["s5"]
+  },
+  {
+   "id": "king-s-gate",
+   "name": "King's Gate",
+   "kind": "city gate",
+   "years": [1765, 1900],
+   "where": {"text": "edge of Neue Sorge", "near": "center", "metres": 5516, "bearing": 74},
+   "size": {"width": null, "depth": null, "height": null, "text": null},
+   "made_of": null,
+   "look": "gate of the ring of walls",
+   "changes": [{"year": 1850, "what": "Friedrich August Stüler redesigns the gate.", "src": ["s9"]}],
+   "sure": {"level": "documented", "why": "built 1765"},
+   "src": ["s9"]
+  },
+  {
+   "id": "old-synagogue",
+   "name": "Old Synagogue",
+   "kind": "synagogue",
+   "years": [1756, 1811],
+   "where": {"text": "Schnürlingsdamm street", "near": "center", "metres": 4061, "bearing": 81},
+   "size": {"width": null, "depth": null, "height": null, "text": null},
+   "made_of": null,
+   "look": "the first synagogue",
+   "changes": [],
+   "sure": {"level": "documented", "why": "built and burnt"},
+   "src": ["s7"]
+  },
+  {
+   "id": "new-synagogue",
+   "name": "New Synagogue",
+   "kind": "synagogue",
+   "years": [1896, 1900],
+   "where": {"text": "in the city", "near": "center", "metres": 4061, "bearing": 81},
+   "size": {"width": null, "depth": null, "height": null, "text": null},
+   "made_of": null,
+   "look": "Romanesque Revival",
+   "changes": [],
+   "sure": {"level": "documented", "why": "completed 1896"},
+   "src": ["s7"]
+  }
+ ],
+ "open": ["How large was the Old Prussian settlement of Twangste?", "How many people lived in the three medieval towns?"],
+ "sources": {
+  "s1": {"title": "Kaliningrad (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Kaliningrad"},
+  "s2": {"title": "Königsberg (Wikipedia)", "url": "https://en.wikipedia.org/wiki/K%C3%B6nigsberg"},
+  "s3": {"title": "Timeline of Kaliningrad (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Timeline_of_Kaliningrad"},
+  "s4": {"title": "Königsberg Castle (Wikipedia)", "url": "https://en.wikipedia.org/wiki/K%C3%B6nigsberg_Castle"},
+  "s5": {"title": "Königsberg Cathedral (Wikipedia)", "url": "https://en.wikipedia.org/wiki/K%C3%B6nigsberg_Cathedral"},
+  "s7": {"title": "Königsberg Synagogue (Wikipedia)", "url": "https://en.wikipedia.org/wiki/K%C3%B6nigsberg_Synagogue"},
+  "s9": {"title": "King's Gate (Kaliningrad) (Wikipedia)", "url": "https://en.wikipedia.org/wiki/King%27s_Gate_(Kaliningrad)"},
+  "s10": {"title": "Rulers: Brandenburg and Prussia", "url": "https://www.wikidata.org/wiki/Q38872"},
+  "s11": {"title": "Rulers: Tsardom of Russia and Russian Empire", "url": "https://www.wikidata.org/wiki/Q34266"},
+  "s12": {"title": "Rulers: German Empire", "url": "https://www.wikidata.org/wiki/Q43287"}
+ }
+}

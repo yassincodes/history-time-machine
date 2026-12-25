@@ -1,0 +1,257 @@
+{
+ "id": "shravasti",
+ "name": "Shravasti",
+ "at": [27.5171, 82.0506],
+ "years": [-800, 1900],
+ "about": "An ancient city of Kosala, important to Buddhists and Jains, that was later abandoned and rediscovered as ruins in the 19th century.",
+ "eras": [
+  {
+   "years": [-800, -323],
+   "title": "Capital of Kosala in the age of the Buddha and Mahavira",
+   "state": "Kingdom of Kosala",
+   "leaders": [{"name": "Prasenajit", "title": "King of Kosala", "years": null, "did": "Had his capital and palace here and supported the Buddha", "src": ["s1"]}],
+   "known_people": [
+    {"name": "The Buddha", "title": "Founder of Buddhism", "years": null, "did": "Stayed and taught here, above all at Jetavana", "src": ["s1"], "depict": false},
+    {"name": "Anathapindada", "title": "Rich donor", "years": null, "did": "Offered the Jetavana grove and residences to the Buddha", "src": ["s1"]},
+    {"name": "Nandinipriya", "title": "Wealthy merchant", "years": null, "did": "Hosted Mahavira, according to Jain sources", "src": ["s1"]}
+   ],
+   "people": {
+    "count": null,
+    "language": null,
+    "religion": "Buddhism, Jainism, Ajivikas and Vedic rites side by side",
+    "food": null,
+    "clothes": null,
+    "work": "Merchants were prominent",
+    "money": null,
+    "src": ["s1"]
+   },
+   "city": {"look": "A royal city by a river with the Jetavana grove outside it", "has": ["palace", "monastery"], "area_km2": null},
+   "standing": [],
+   "events": [
+    {"year": -800, "what": "Excavated layers at the site go back to about the 8th century BC.", "src": ["s1"]},
+    {"year": -500, "what": "The Buddha was often here around the 5th century BC; Anathapindada gave him the Jetavana grove.", "src": ["s1"]}
+   ],
+   "src": ["s1"]
+  },
+  {
+   "years": [-322, 99],
+   "title": "Walls and early monuments",
+   "state": "Maurya Empire and later rulers",
+   "leaders": [
+    {"name": "Chandragupta Maurya", "title": "Emperor", "years": [-321, -297], "did": null, "src": ["s3"]},
+    {"name": "Bindusara", "title": "Emperor", "years": [-297, -273], "did": null, "src": ["s3"]},
+    {"name": "Ashoka", "title": "Emperor", "years": [-268, -232], "did": null, "src": ["s3"]},
+    {"name": "Dasaratha Maurya", "title": "Emperor", "years": [-232, -224], "did": null, "src": ["s3"]},
+    {"name": "Samprati", "title": "Emperor", "years": [-224, -215], "did": null, "src": ["s3"]},
+    {"name": "Salisuka", "title": "Emperor", "years": [-215, -202], "did": null, "src": ["s3"]},
+    {"name": "Devavarman", "title": "Emperor", "years": [-202, -195], "did": null, "src": ["s3"]},
+    {"name": "Satadhanvan", "title": "Emperor", "years": [-195, -187], "did": null, "src": ["s3"]},
+    {"name": "Brihadratha Maurya", "title": "Emperor", "years": [-187, -185], "did": null, "src": ["s3"]},
+    {"name": "Kujula Kadphises", "title": "Emperor", "years": [30, 80], "did": null, "src": ["s4"]},
+    {"name": "Vima Takto", "title": "Emperor", "years": [80, 90], "did": null, "src": ["s4"]},
+    {"name": "Vima Kadphises", "title": "Emperor", "years": [90, 100], "did": null, "src": ["s4"]}
+   ],
+   "known_people": null,
+   "people": {"count": null, "language": null, "religion": "Buddhism, Jainism and Brahmanical learning", "food": null, "clothes": null, "work": null, "money": null, "src": ["s1"]},
+   "city": {"look": "A crescent-shaped city inside an earthen rampart about 5.2 km round", "has": ["walls", "stupas"], "area_km2": 1.6},
+   "standing": ["city-rampart"],
+   "events": [
+    {"year": -300, "what": "Two idols found at a Jain temple site are dated to before the Maurya age, about 300 BC.", "src": ["s1"]},
+    {"year": -250, "what": "Great walls were built about the 3rd century BC and later repaired.", "src": ["s1"]}
+   ],
+   "src": ["s1"]
+  },
+  {
+   "years": [100, 549],
+   "title": "Great monastery building",
+   "state": "Kushan Empire, then Gupta Empire",
+   "leaders": [
+    {"name": "Vima Kadphises", "title": "Emperor", "years": [90, 100], "did": null, "src": ["s4"]},
+    {"name": "Kanishka", "title": "Emperor", "years": [127, 150], "did": null, "src": ["s4"]},
+    {"name": "Huvishka", "title": "Emperor", "years": [151, 191], "did": null, "src": ["s4"]},
+    {"name": "Vasudeva I", "title": "Emperor", "years": [191, 232], "did": null, "src": ["s4"]},
+    {"name": "Chandragupta I", "title": "Emperor", "years": [320, 335], "did": null, "src": ["s5"]},
+    {"name": "Samudragupta", "title": "Emperor", "years": [335, 380], "did": null, "src": ["s5"]},
+    {"name": "Chandragupta II", "title": "Emperor", "years": [380, 415], "did": null, "src": ["s5"]},
+    {"name": "Kumaragupta I", "title": "Emperor", "years": [415, 455], "did": null, "src": ["s5"]},
+    {"name": "Skandagupta", "title": "Emperor", "years": [455, 467], "did": null, "src": ["s5"]},
+    {"name": "Purugupta", "title": "Emperor", "years": [467, 473], "did": null, "src": ["s5"]},
+    {"name": "Kumaragupta II", "title": "Emperor", "years": [473, 476], "did": null, "src": ["s5"]}
+   ],
+   "known_people": [
+    {"name": "Faxian", "title": "Chinese Buddhist pilgrim", "years": null, "did": "Described Jetavana and a tall Buddhist temple here", "src": ["s1"]},
+    {"name": "Buddhaghosa", "title": "Buddhist commentator and philosopher", "years": null, "did": "Wrote about the city in the 5th century", "src": ["s1"]}
+   ],
+   "people": {
+    "count": null,
+    "language": null,
+    "religion": "Buddhism with large monasteries; Hindu deva temples",
+    "food": null,
+    "clothes": null,
+    "work": "Monastic life and building; floods damaged monuments again and again",
+    "money": null,
+    "src": ["s1"]
+   },
+   "city": {"look": "Monasteries, stupas and temples of brick, one Buddhist temple about 18 m high", "has": ["walls", "monasteries", "stupas", "temples"], "area_km2": 1.6},
+   "standing": ["city-rampart", "jetavana", "angulimala-stupa"],
+   "events": [
+    {"year": 399, "what": "Faxian set out for India about this year; he later saw Jetavana, its two tall pillars and temples here.", "src": ["s1"]},
+    {"year": 450, "what": "Monasteries and city went through stagnation and decline about the 5th century.", "src": ["s1"]}
+   ],
+   "src": ["s1"]
+  },
+  {
+   "years": [550, 1199],
+   "title": "Revival, pilgrims and Jain kings",
+   "state": "Harsha's age, later local kings",
+   "leaders": [
+    {"name": "Mayurdhwaj", "title": "Jain king", "years": null, "did": "Ruled here about 900 and supported Jainism", "src": ["s2", "s1"]},
+    {"name": "Suhridhwaj", "title": "Jain king", "years": null, "did": "Ruled here about 1000", "src": ["s2"]}
+   ],
+   "known_people": [
+    {"name": "Xuanzang", "title": "Chinese Buddhist pilgrim", "years": null, "did": "Saw the decayed palace of Prasenajit and several stupas", "src": ["s1"]},
+    {"name": "Jinasena", "title": "Jain teacher and writer", "years": null, "did": "Wrote in 783 about images at the temple here", "src": ["s2"]}
+   ],
+   "people": {
+    "count": null,
+    "language": null,
+    "religion": "Buddhist monasteries studying Hinayana teaching; Jain temples",
+    "food": null,
+    "clothes": null,
+    "work": null,
+    "money": null,
+    "src": ["s1", "s2"]
+   },
+   "city": {"look": "Old ruins beside working monasteries; a highly symmetric brick and wood monastery", "has": ["walls", "monasteries", "stupas", "temples"], "area_km2": null},
+   "standing": ["city-rampart", "jetavana", "shobhnath-temple", "angulimala-stupa"],
+   "events": [
+    {"year": 783, "what": "Jinasena's Harivamsa Purana tells of images set up before the temple here.", "src": ["s2"]},
+    {"year": 900, "what": "A Jain king, Mayurdhwaj, ruled about this time, the first of a line.", "src": ["s2"]},
+    {"year": 1119, "what": "An inscribed stone of about this date shows the Jetavana monastery still active in the early 12th century.", "src": ["s1"]}
+   ],
+   "src": ["s1", "s2"]
+  },
+  {
+   "years": [1200, 1862],
+   "title": "Burnt, abandoned and covered by mounds",
+   "state": "Delhi Sultanate and later powers",
+   "leaders": null,
+   "known_people": [{"name": "Jinaprabha Suri", "title": "Jain teacher and writer", "years": null, "did": "Described the Shobhnath temple and its fate", "src": ["s1", "s2"]}],
+   "people": {
+    "count": null,
+    "language": null,
+    "religion": "Jain pilgrims still honoured the place in the 17th and 18th centuries",
+    "food": null,
+    "clothes": null,
+    "work": null,
+    "money": null,
+    "src": ["s1", "s2"]
+   },
+   "city": {"look": "Mounds and ruined walls overgrown with plants", "has": ["ruins"], "area_km2": null},
+   "standing": ["city-rampart", "jetavana", "shobhnath-temple", "angulimala-stupa"],
+   "events": [
+    {"year": 1300, "what": "The city was destroyed and covered with mounds sometime in or after the 13th century; burnt layers were found.", "src": ["s1"]},
+    {"year": 1650, "what": "In the 17th century the Jain monk Saubhagyavijaya described the place as an important Jain pilgrimage.", "src": ["s1"]}
+   ],
+   "src": ["s1", "s2"]
+  },
+  {
+   "years": [1863, 1900],
+   "title": "Rediscovery by excavators",
+   "state": "British Raj",
+   "leaders": [
+    {"name": "James Bruce, 8th Earl of Elgin", "title": "Viceroy and Governor-General", "years": [1862, 1863], "did": null, "src": ["s6"]},
+    {"name": "Richard Bourke, 6th Earl of Mayo", "title": "Viceroy and Governor-General", "years": [1869, 1872], "did": null, "src": ["s6"]},
+    {"name": "Thomas Baring, 1st Earl of Northbrook", "title": "Viceroy and Governor-General", "years": [1872, 1876], "did": null, "src": ["s6"]},
+    {"name": "Robert Bulwer-Lytton, 1st Earl of Lytton", "title": "Viceroy and Governor-General", "years": [1876, 1880], "did": null, "src": ["s6"]},
+    {"name": "George Robinson, 1st Marquess of Ripon", "title": "Viceroy and Governor-General", "years": [1880, 1884], "did": null, "src": ["s6"]},
+    {
+     "name": "Frederick Hamilton-Temple-Blackwood, 1st Marquess of Dufferin and Ava",
+     "title": "Viceroy and Governor-General",
+     "years": [1884, 1888],
+     "did": null,
+     "src": ["s6"]
+    },
+    {"name": "Henry Petty-Fitzmaurice, 5th Marquess of Lansdowne", "title": "Viceroy and Governor-General", "years": [1888, 1894], "did": null, "src": ["s6"]},
+    {"name": "Victor Bruce, 9th Earl of Elgin", "title": "Viceroy and Governor-General", "years": [1894, 1899], "did": null, "src": ["s6"]},
+    {"name": "George Curzon, 1st Marquess Curzon of Kedleston", "title": "Viceroy and Governor-General", "years": [1899, 1900], "did": null, "src": ["s6"]}
+   ],
+   "known_people": [
+    {"name": "Alexander Cunningham", "title": "British archaeologist", "years": null, "did": "Identified and first excavated the site", "src": ["s1"]},
+    {"name": "Hoey", "title": "Excavator", "years": null, "did": "Dug a monastery with a dated inscription", "src": ["s1"]}
+   ],
+   "people": {"count": null, "language": null, "religion": null, "food": null, "clothes": null, "work": "Archaeological digging", "money": null, "src": ["s1"]},
+   "city": {"look": "Two large mounds inside massive ruined walls", "has": ["ruins"], "area_km2": null},
+   "standing": ["city-rampart", "jetavana", "shobhnath-temple", "angulimala-stupa"],
+   "events": [
+    {"year": 1863, "what": "Alexander Cunningham identified the site.", "src": ["s1"]},
+    {"year": 1876, "what": "Cunningham led the first clearing and partial excavation.", "src": ["s1"]},
+    {"year": 1885, "what": "Hoey carried out a wider excavation.", "src": ["s1"]}
+   ],
+   "src": ["s1"]
+  }
+ ],
+ "places": [
+  {
+   "id": "city-rampart",
+   "name": "City rampart of Maheth",
+   "kind": "wall",
+   "years": [-250, 1900],
+   "where": {"text": "Around the old city", "near": null, "metres": null, "bearing": null},
+   "size": {"width": null, "depth": null, "height": 18.3, "text": "About 5.2 km round; ruined walls about 18.3 m high"},
+   "made_of": ["earth", "brick"],
+   "look": "A crescent-shaped earthen rampart",
+   "changes": [],
+   "sure": {"level": "documented", "why": "Built and repaired between the 3rd century BC and the 1st century"},
+   "src": ["s1"]
+  },
+  {
+   "id": "jetavana",
+   "name": "Jetavana monastery",
+   "kind": "monastery",
+   "years": [100, 1900],
+   "where": {"text": "South of the walled city", "near": null, "metres": null, "bearing": null},
+   "size": {"width": null, "depth": null, "height": null, "text": "In the 4th century two pillars about 21.3 m high stood in front"},
+   "made_of": ["brick"],
+   "look": "A grove with monasteries and stupas, later in ruins",
+   "changes": [{"year": 399, "what": "Faxian's journey began; he saw two tall pillars here", "src": ["s1"]}],
+   "sure": {"level": "partly", "why": "Tradition puts it in the Buddha's time; the dug remains are from the 1st century on"},
+   "src": ["s1"]
+  },
+  {
+   "id": "shobhnath-temple",
+   "name": "Shobhnath temple",
+   "kind": "temple",
+   "years": [900, 1900],
+   "where": {"text": "In the old city", "near": "center", "metres": 798, "bearing": 252},
+   "size": {"width": null, "depth": null, "height": null, "text": null},
+   "made_of": ["brick"],
+   "look": "A Jain temple of Sambhavanatha, later in ruin",
+   "changes": [],
+   "sure": {"level": "partly", "why": "Idols of the 10th and 11th centuries were found; rebuilt in the 12th"},
+   "src": ["s2", "s1"]
+  },
+  {
+   "id": "angulimala-stupa",
+   "name": "Angulimala's stupa",
+   "kind": "stupa",
+   "years": [100, 1900],
+   "where": {"text": "In the old city", "near": null, "metres": null, "bearing": null},
+   "size": {"width": null, "depth": null, "height": null, "text": null},
+   "made_of": ["brick"],
+   "look": "The remains of a brick stupa",
+   "changes": [],
+   "sure": {"level": "estimated", "why": "Its date is not stated; excavated remains here are of the 1st century on"},
+   "src": ["s1"]
+  }
+ ],
+ "open": ["Who destroyed or burnt the monasteries, and exactly when?", "How many people lived in the city at its height?"],
+ "sources": {
+  "s1": {"title": "Shravasti (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Shravasti"},
+  "s2": {"title": "Shobhnath temple (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Shobhnath_temple"},
+  "s3": {"title": "Rulers: Maurya Empire", "url": "https://www.wikidata.org/wiki/Q62943"},
+  "s4": {"title": "Rulers: Kushan Empire", "url": "https://www.wikidata.org/wiki/Q25979"},
+  "s5": {"title": "Rulers: Gupta Empire", "url": "https://www.wikidata.org/wiki/Q11774"},
+  "s6": {"title": "Rulers: British Raj", "url": "https://www.wikidata.org/wiki/Q129286"}
+ }
+}

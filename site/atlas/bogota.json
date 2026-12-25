@@ -1,0 +1,430 @@
+{
+ "id": "bogota",
+ "name": "Bogotá",
+ "at": [4.675, -74.0722],
+ "years": [1500, 1900],
+ "about": "A high Andean city founded by the Spanish in 1538 on the Muisca savanna, later the capital of New Granada and of Colombia.",
+ "eras": [
+  {
+   "years": [1500, 1537],
+   "title": "Muisca villages on the savanna",
+   "state": "Muisca Confederation",
+   "leaders": [
+    {
+     "name": "Tisquesusa",
+     "title": "zipa of Bacata",
+     "years": null,
+     "did": "Ruled Bacata when the Spanish came and fled north toward Cajica, where a Spanish soldier killed him.",
+     "src": ["s1"]
+    },
+    {
+     "name": "Sagipa",
+     "title": "last zipa",
+     "years": null,
+     "did": "Brother of Tisquesusa; took over against the usual line of succession and soon submitted to the Spanish.",
+     "src": ["s1"]
+    }
+   ],
+   "known_people": null,
+   "people": {
+    "count": null,
+    "language": "Muysccubun, a Chibcha language",
+    "religion": "Muisca gods linked to nature, among them the Sun (Sue) and the Moon",
+    "food": "Maize, potatoes and other tubers, beans, fruit, guinea pig meat and chicha",
+    "clothes": "Painted cotton mantles",
+    "work": "Farming on terraces, trade at markets every four days, salt cakes, pottery and gold work",
+    "money": "Barter of salt, cotton, coca and gold at markets",
+    "src": ["s1", "s2"],
+    "wider": ["religion", "food", "clothes", "work", "money"]
+   },
+   "city": {"look": "A scatter of small villages of wood and clay houses among farm fields on a cool high plain.", "has": ["villages", "markets"], "area_km2": null},
+   "standing": [],
+   "events": [
+    {"year": 1536, "what": "Quesada left Santa Marta with 800 soldiers toward the interior.", "src": ["s2"]},
+    {"year": 1537, "what": "The Spanish crossed the salt villages of Nemocon and Zipaquira in March and reached the savanna.", "src": ["s2"]},
+    {"year": 1537, "what": "Funza fell to Gonzalo Jimenez de Quesada and his brother Hernan Perez on 20 April.", "src": ["s1"]}
+   ],
+   "src": ["s1", "s2"]
+  },
+  {
+   "years": [1538, 1549],
+   "title": "A Spanish town is founded",
+   "state": "Spanish Crown",
+   "leaders": null,
+   "known_people": [
+    {
+     "name": "Gonzalo Jimenez de Quesada",
+     "title": "conquistador and founder",
+     "years": null,
+     "did": "Led the expedition from Santa Marta, founded the city and left for Spain in 1539.",
+     "src": ["s1"]
+    },
+    {"name": "Domingo de las Casas", "title": "Dominican friar", "years": null, "did": "Celebrated the first mass at the founding camp.", "src": ["s1"]}
+   ],
+   "people": {
+    "count": null,
+    "language": "Spanish among the newcomers, Muysccubun among the Muisca",
+    "religion": "Catholic among the Spanish, Muisca worship among the local people",
+    "food": "Maize, potatoes and local crops",
+    "clothes": null,
+    "work": "Muisca farming and trade; Spanish soldiering and building",
+    "money": "Gold and emeralds were taken by the expedition",
+    "src": ["s1", "s2", "s3"]
+   },
+   "city": {"look": "A new camp with a mud and straw chapel beside Muisca fields.", "has": ["chapel"], "area_km2": null},
+   "standing": ["calle-real"],
+   "events": [
+    {"year": 1538, "what": "Quesada founded the settlement on 6 August, with a first mass said by the Dominican Domingo de las Casas.", "src": ["s1"]},
+    {"year": 1539, "what": "The town council sat on 27 April.", "src": ["s3"]},
+    {"year": 1540, "what": "Charles I granted city status; the name became Santafe.", "src": ["s3"]}
+   ],
+   "src": ["s1", "s2", "s3"]
+  },
+  {
+   "years": [1550, 1716],
+   "title": "Seat of the Royal Audiencia",
+   "state": "New Kingdom of Granada under the Spanish Crown",
+   "leaders": null,
+   "known_people": [
+    {
+     "name": "Juan de los Barrios",
+     "title": "first archbishop",
+     "years": null,
+     "did": "Gave his house for a hospital in 1564 and carried the first stone for a new cathedral.",
+     "src": ["s3", "s4"]
+    },
+    {
+     "name": "Baltasar de Figueroa",
+     "title": "painter",
+     "years": null,
+     "did": "Headed a family of painters and kept the workshop where Vasquez de Arce trained.",
+     "src": ["s2"]
+    },
+    {
+     "name": "Gregorio Vazquez de Arce y Ceballos",
+     "title": "painter",
+     "years": [1638, 1711],
+     "did": "Trained in Figueroa's school and became a leading painter of the kingdom.",
+     "src": ["s2"]
+    }
+   ],
+   "people": {
+    "count": [{"min": 3000, "max": 3000, "year": 1616}],
+    "language": "Spanish; Muysccubun among the Muisca",
+    "religion": "Catholic, with Franciscan, Dominican, Augustinian and later Jesuit houses",
+    "food": "Maize, potatoes and chicha",
+    "clothes": null,
+    "work": "Building churches and convents, painting and wood carving",
+    "money": "Pesos",
+    "src": ["s1", "s2", "s3", "s4"]
+   },
+   "city": {
+    "look": "A grid of streets around the main plaza, with convents, churches and a cathedral rising slowly.",
+    "has": ["plaza", "convents", "cathedral", "university", "hospital"],
+    "area_km2": null
+   },
+   "standing": ["main-plaza", "calle-real", "cathedral", "jesuit-house"],
+   "events": [
+    {"year": 1550, "what": "The Royal Audiencia of the New Kingdom of Granada was set up with its seat here.", "src": ["s1"]},
+    {"year": 1553, "what": "The main plaza was moved.", "src": ["s3"]},
+    {"year": 1558, "what": "Smallpox struck.", "src": ["s3"]},
+    {"year": 1580, "what": "The Dominicans founded Saint Thomas Aquinas University.", "src": ["s3"]},
+    {"year": 1653, "what": "Our Lady of the Rosary University was founded.", "src": ["s3"]}
+   ],
+   "src": ["s1", "s2", "s3", "s4"]
+  },
+  {
+   "years": [1717, 1809],
+   "title": "Capital of the viceroyalty",
+   "state": "Viceroyalty of New Granada",
+   "leaders": null,
+   "known_people": [
+    {"name": "Jose Celestino Mutis", "title": "scientist", "years": null, "did": "Directed the botanical expedition, which later worked from Santafe.", "src": ["s2"]},
+    {
+     "name": "Antonio Narino",
+     "title": "precursor of independence",
+     "years": null,
+     "did": "Secretly translated and printed the Declaration of the Rights of Man in Santafe in 1794.",
+     "src": ["s1"]
+    },
+    {"name": "Jose Antonio Galan", "title": "Comunero leader", "years": null, "did": "Executed after the Comunero revolt.", "src": ["s2", "s3"]},
+    {"name": "Domingo de Petres", "title": "Capuchin friar and architect", "years": null, "did": "Designed the new cathedral.", "src": ["s4"]}
+   ],
+   "people": {
+    "count": [{"min": 18161, "max": 18161, "year": 1789}, {"min": 21394, "max": 21394, "year": 1801}],
+    "language": "Spanish",
+    "religion": "Catholic",
+    "food": null,
+    "clothes": null,
+    "work": "Government, schools, church building and the trades",
+    "money": "Coins struck at the Bogota mint",
+    "src": ["s1", "s2", "s3", "s4", "s6"]
+   },
+   "city": {
+    "look": "A colonial city of low buildings, convents and churches, with the main plaza as its heart.",
+    "has": ["plaza", "cathedral", "library", "observatory", "hospital", "mint"],
+    "area_km2": null
+   },
+   "standing": ["main-plaza", "calle-real", "cathedral", "jesuit-house", "observatory"],
+   "events": [
+    {"year": 1717, "what": "Santafe became capital of the Viceroyalty of New Granada.", "src": ["s1"]},
+    {"year": 1777, "what": "Viceroy Manuel de Guirior founded the royal library.", "src": ["s6"]},
+    {"year": 1782, "what": "Jose Antonio Galan and other Comunero leaders were executed in the main plaza.", "src": ["s3"]},
+    {"year": 1785, "what": "A strong earthquake badly damaged the cathedral.", "src": ["s4"]},
+    {"year": 1803, "what": "The astronomical observatory was built.", "src": ["s3"]}
+   ],
+   "src": ["s1", "s2", "s3", "s4", "s6"]
+  },
+  {
+   "years": [1810, 1819],
+   "title": "Revolution, civil strife and reconquest",
+   "state": "Independent juntas, then Spain again",
+   "leaders": null,
+   "known_people": [
+    {"name": "Simon Bolivar", "title": "independence general", "years": null, "did": "Led the republican army that reached Santafe in 1819.", "src": ["s1"]},
+    {"name": "Pablo Morillo", "title": "Spanish general", "years": null, "did": "Took the city for Spain in 1816.", "src": ["s1"]},
+    {"name": "Francisco de Paula Santander", "title": "independence general", "years": null, "did": "Fought with Bolivar at Vargas Swamp and Boyaca.", "src": ["s2"]},
+    {"name": "Antonio Narino", "title": "politician", "years": null, "did": "A leading figure of the city who had spread the Rights of Man.", "src": ["s1"]}
+   ],
+   "people": {
+    "count": [{"min": 30000, "max": 30000, "year": 1819}],
+    "language": "Spanish",
+    "religion": "Catholic",
+    "food": null,
+    "clothes": null,
+    "work": null,
+    "money": null,
+    "src": ["s1", "s2"]
+   },
+   "city": {"look": "A colonial city caught in war and repression.", "has": ["plaza", "cathedral"], "area_km2": null},
+   "standing": ["main-plaza", "calle-real", "cathedral", "jesuit-house", "observatory"],
+   "events": [
+    {"year": 1810, "what": "The July 20 movement began self-government.", "src": ["s2"]},
+    {"year": 1814, "what": "Bolivar led a campaign that forced the surrender of Cundinamarca province in December.", "src": ["s1"]},
+    {"year": 1816, "what": "Pablo Morillo's army captured Santafe on 6 May and repression followed.", "src": ["s1"]},
+    {"year": 1819, "what": "After the Battle of Boyaca, Bolivar entered the city on 10 August.", "src": ["s1"]}
+   ],
+   "src": ["s1", "s2"]
+  },
+  {
+   "years": [1820, 1849],
+   "title": "A republican capital, slowly changing",
+   "state": "Gran Colombia, then New Granada",
+   "leaders": null,
+   "known_people": null,
+   "people": {
+    "count": [{"min": 36465, "max": 36465, "year": 1832}],
+    "language": "Spanish",
+    "religion": "Catholic",
+    "food": null,
+    "clothes": null,
+    "work": "Artisan trades",
+    "money": null,
+    "src": ["s1", "s3", "s4"]
+   },
+   "city": {"look": "Much like the colonial city, with a new neoclassical cathedral on the plaza.", "has": ["plaza", "cathedral", "museum", "cemetery"], "area_km2": null},
+   "standing": ["main-plaza", "calle-real", "cathedral", "jesuit-house", "observatory", "central-cemetery"],
+   "events": [
+    {"year": 1823, "what": "The new neoclassical cathedral was finished.", "src": ["s4"]},
+    {"year": 1824, "what": "The Colombian National Museum opened.", "src": ["s3"]},
+    {"year": 1836, "what": "The Central Cemetery was set up.", "src": ["s3"]},
+    {"year": 1847, "what": "A Society of Artisans was organised.", "src": ["s3"]}
+   ],
+   "src": ["s1", "s3", "s4"]
+  },
+  {
+   "years": [1850, 1885],
+   "title": "Reforms, banks and newspapers",
+   "state": "Republic of Colombia and its predecessors",
+   "leaders": null,
+   "known_people": [
+    {
+     "name": "Tomas Cipriano de Mosquera",
+     "title": "president",
+     "years": null,
+     "did": "Encouraged the city to grow beyond its colonial limits in the 1860s.",
+     "src": ["s1"]
+    },
+    {
+     "name": "Agustin Codazzi",
+     "title": "Italian geographer",
+     "years": null,
+     "did": "Directed the Geographic Commission that studied the country in the 1850s.",
+     "src": ["s2"]
+    },
+    {"name": "Rafael Pombo", "title": "poet", "years": [1833, 1912], "did": "Romantic poet who left a well loved collection of fables.", "src": ["s2"]},
+    {
+     "name": "Alberto Urdaneta",
+     "title": "illustrator and publisher",
+     "years": null,
+     "did": "Brought the engraver Antonio Rodriguez to run an engraving school in the city.",
+     "src": ["s2"]
+    }
+   ],
+   "people": {
+    "count": [{"min": 84723, "max": 84723, "year": 1881}],
+    "language": "Spanish",
+    "religion": "Catholic; religious freedom was among the mid-century reforms",
+    "food": "Chocolate with homemade biscuits at evening gatherings; ajiaco as the typical dish",
+    "clothes": null,
+    "work": "Artisan workshops, hat shops, tailors, shops of imported goods and banks",
+    "money": null,
+    "src": ["s1", "s2", "s3"]
+   },
+   "city": {
+    "look": "Shops along the main streets near Plaza de Bolivar, with mule trams toward Chapinero late in the period.",
+    "has": ["plaza", "cathedral", "banks", "university", "tramway"],
+    "area_km2": null
+   },
+   "standing": ["main-plaza", "calle-real", "cathedral", "jesuit-house", "observatory", "central-cemetery", "capitol"],
+   "events": [
+    {"year": 1865, "what": "The telegraph began to work.", "src": ["s3"]},
+    {"year": 1867, "what": "The National University was founded.", "src": ["s1"]},
+    {"year": 1870, "what": "The Bank of Bogota was founded.", "src": ["s3"]},
+    {"year": 1884, "what": "The first mule tramway ran from Plaza de Bolivar to Chapinero on 25 December.", "src": ["s2"]}
+   ],
+   "src": ["s1", "s2", "s3"]
+  },
+  {
+   "years": [1886, 1900],
+   "title": "Capital of a centralised republic",
+   "state": "Republic of Colombia",
+   "leaders": null,
+   "known_people": [
+    {"name": "Rafael Nunez", "title": "president", "years": null, "did": "Ended federalism and made the country a centralised republic.", "src": ["s2"]},
+    {"name": "Jose Asuncion Silva", "title": "poet", "years": [1865, 1896], "did": "Born of the city's literary life, a pioneer of Modernism.", "src": ["s2"]},
+    {"name": "Andres de Santamaria", "title": "painter", "years": [1860, 1945], "did": "A painter of great renown in Colombia.", "src": ["s2"]}
+   ],
+   "people": {
+    "count": null,
+    "language": "Spanish",
+    "religion": "Catholic",
+    "food": "Chocolate and ajiaco",
+    "clothes": null,
+    "work": "Artisan production, shops, banks, a brewery and a glass factory",
+    "money": null,
+    "src": ["s1", "s2", "s3"]
+   },
+   "city": {"look": "A growing city with trams, new railway lines and the Capitol.", "has": ["plaza", "cathedral", "tramway", "railway", "aqueduct"], "area_km2": null},
+   "standing": ["main-plaza", "calle-real", "cathedral", "jesuit-house", "observatory", "central-cemetery", "capitol"],
+   "events": [
+    {"year": 1886, "what": "Colombia became a centralised republic.", "src": ["s2"]},
+    {"year": 1887, "what": "The aqueduct was upgraded with iron pipe.", "src": ["s3"]},
+    {"year": 1890, "what": "The Bavaria brewery was in business.", "src": ["s3"]},
+    {"year": 1894, "what": "A railway section toward the north opened.", "src": ["s2"]},
+    {"year": 1899, "what": "The Thousand Days War began.", "src": ["s2"]}
+   ],
+   "src": ["s1", "s2", "s3"]
+  }
+ ],
+ "places": [
+  {
+   "id": "main-plaza",
+   "name": "Main Plaza (Plaza de Bolivar)",
+   "kind": "square",
+   "years": [1553, 1900],
+   "where": {"text": "The centre of the old city", "near": null, "metres": null, "bearing": null},
+   "size": {"width": null, "depth": null, "height": null, "text": "No size given"},
+   "made_of": null,
+   "look": "The main square, later called Plaza de Bolivar.",
+   "changes": [{"year": 1553, "what": "The main plaza was moved here.", "src": ["s3"]}],
+   "sure": {"level": "documented", "why": "Named and dated on the page"},
+   "src": ["s3", "s2"]
+  },
+  {
+   "id": "calle-real",
+   "name": "Calle Real (Carrera Septima)",
+   "kind": "street",
+   "years": [1539, 1900],
+   "where": {"text": "Joining the main plaza and the Plaza of Herbs", "near": null, "metres": null, "bearing": null},
+   "size": {"width": 10, "depth": null, "height": null, "text": "Carreras of the old plan were 10 m wide"},
+   "made_of": null,
+   "look": "The chief street, later lined with shops.",
+   "changes": [],
+   "sure": {"level": "partly", "why": "The width is given for carreras of the early plan"},
+   "src": ["s1", "s2"]
+  },
+  {
+   "id": "cathedral",
+   "name": "Cathedral of Bogota",
+   "kind": "cathedral",
+   "years": [1572, 1900],
+   "where": {"text": "On the main plaza", "near": "center", "metres": 8568, "bearing": 182},
+   "size": {"width": null, "depth": null, "height": null, "text": "Atrium 110 m long"},
+   "made_of": ["stone"],
+   "look": "Neoclassical church in its last form, with a long raised forecourt.",
+   "changes": [
+    {"year": 1785, "what": "Earthquake damage.", "src": ["s4"]},
+    {"year": 1807, "what": "Rebuilding to Petres's design began.", "src": ["s4"]},
+    {"year": 1823, "what": "Rebuilding finished.", "src": ["s4"]}
+   ],
+   "sure": {"level": "documented", "why": "Named and dated on the page"},
+   "src": ["s4"]
+  },
+  {
+   "id": "jesuit-house",
+   "name": "Jesuit house, now the Colonial Museum",
+   "kind": "college",
+   "years": [1610, 1900],
+   "where": {"text": "Carrera 6 near the main plaza", "near": "center", "metres": 8724, "bearing": 182},
+   "size": {"width": null, "depth": null, "height": null, "text": "No size given"},
+   "made_of": null,
+   "look": "One of the oldest grand houses of the country.",
+   "changes": [{"year": 1767, "what": "The Jesuits' great complex ceased to be theirs.", "src": ["s5"]}],
+   "sure": {"level": "documented", "why": "Named and dated on the page"},
+   "src": ["s5"]
+  },
+  {
+   "id": "observatory",
+   "name": "Astronomical Observatory",
+   "kind": "observatory",
+   "years": [1803, 1900],
+   "where": {"text": "In the old city", "near": null, "metres": null, "bearing": null},
+   "size": {"width": null, "depth": null, "height": null, "text": "No size given"},
+   "made_of": null,
+   "look": null,
+   "changes": [],
+   "sure": {"level": "documented", "why": "Named and dated on the page"},
+   "src": ["s3"]
+  },
+  {
+   "id": "central-cemetery",
+   "name": "Central Cemetery",
+   "kind": "cemetery",
+   "years": [1836, 1900],
+   "where": {"text": "Outside the colonial centre", "near": null, "metres": null, "bearing": null},
+   "size": {"width": null, "depth": null, "height": null, "text": "No size given"},
+   "made_of": null,
+   "look": null,
+   "changes": [],
+   "sure": {"level": "documented", "why": "Named and dated on the page"},
+   "src": ["s3"]
+  },
+  {
+   "id": "capitol",
+   "name": "Capitol",
+   "kind": "government building",
+   "years": [1875, 1900],
+   "where": {"text": "Old city", "near": null, "metres": null, "bearing": null},
+   "size": {"width": null, "depth": null, "height": null, "text": "No size given"},
+   "made_of": null,
+   "look": null,
+   "changes": [],
+   "sure": {"level": "partly", "why": "The timeline gives only the year it was built"},
+   "src": ["s3"]
+  }
+ ],
+ "open": [
+  "Where exactly did the first chapel and the zipa's seat of Teusaquillo stand?",
+  "How did the Muisca population of the savanna fare inside the colonial city?",
+  "On what day was the city really founded?"
+ ],
+ "sources": {
+  "s1": {"title": "Bogotá (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Bogot%C3%A1"},
+  "s2": {"title": "History of Bogotá (Wikipedia)", "url": "https://en.wikipedia.org/wiki/History_of_Bogot%C3%A1"},
+  "s3": {"title": "Timeline of Bogotá (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Timeline_of_Bogot%C3%A1"},
+  "s4": {"title": "Primatial Cathedral of Bogotá (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Primatial_Cathedral_of_Bogot%C3%A1"},
+  "s5": {"title": "Colonial Museum (Bogotá) (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Colonial_Museum_(Bogot%C3%A1)"},
+  "s6": {"title": "National Library of Colombia (Wikipedia)", "url": "https://en.wikipedia.org/wiki/National_Library_of_Colombia"}
+ }
+}

@@ -1,0 +1,395 @@
+{
+ "id": "tokyo",
+ "name": "Tokyo",
+ "at": [35.6897, 139.6922],
+ "years": [628, 1900],
+ "about": "A village round an old temple that became Edo, seat of the Tokugawa shoguns, and from 1868 Tokyo, capital of Japan.",
+ "eras": [
+  {
+   "years": [628, 1179],
+   "title": "A temple village in Musashi",
+   "state": "Japan (Yamato and Heian rule)",
+   "leaders": null,
+   "known_people": [{"name": "Ariwara no Narihira", "title": "poet", "years": null, "did": "Wrote of using a ferry to cross the Sumida river.", "src": ["s2"]}],
+   "people": {
+    "count": null,
+    "language": null,
+    "religion": "Buddhism at Senso-ji.",
+    "food": "Rice farming and fish.",
+    "clothes": null,
+    "work": "Farming and fishing.",
+    "money": null,
+    "src": ["s1", "s2"],
+    "wider": ["work", "food"]
+   },
+   "city": {"look": "Scattered villages on a watered plain by rivers, with rice fields and the Asakusa temple.", "has": ["temple", "ferry", "rice fields"], "area_km2": null},
+   "standing": ["senso-ji"],
+   "events": [
+    {"year": 645, "what": "Senso-ji in Asakusa is founded, or completed, in this year; a story dates a statue found in the Sumida to 628.", "src": ["s1", "s2"]},
+    {"year": 737, "what": "Emperor Shomu orders a temple and monastery in every region of the Yamato people.", "src": ["s2"]},
+    {"year": 880, "what": "Ariwara no Narihira writes of crossing the Sumida by ferry.", "src": ["s2"]}
+   ],
+   "src": ["s1", "s2"]
+  },
+  {
+   "years": [1180, 1456],
+   "title": "Warrior strongholds and the small port of Edo",
+   "state": "Kamakura and Ashikaga shogunates",
+   "leaders": null,
+   "known_people": [
+    {"name": "Edo Shigetsugu", "title": "warrior", "years": null, "did": "Built his residence where the inner castle later stood.", "src": ["s3"]},
+    {"name": "Imai Kanehira", "title": "lord", "years": null, "did": "Lived at the Shigetsugu residence in the 12th century.", "src": ["s2"]}
+   ],
+   "people": {
+    "count": null,
+    "language": null,
+    "religion": null,
+    "food": null,
+    "clothes": null,
+    "work": "Fishing, farming and trade in Chinese goods at the dock.",
+    "money": null,
+    "src": ["s2", "s3"]
+   },
+   "city": {"look": "Three fishing villages where rivers meet the bay, with a warrior residence on the high ground.", "has": ["warrior residence", "dock"], "area_km2": null},
+   "standing": ["senso-ji"],
+   "events": [
+    {"year": 1180, "what": "Minamoto no Yoritomo breaks away from the imperial court, opening warrior rule in the east.", "src": ["s2"]},
+    {"year": 1455, "what": "Ota Dokan is appointed as a vassal of the Ogigayatsu family.", "src": ["s2"]}
+   ],
+   "src": ["s2", "s3"]
+  },
+  {
+   "years": [1457, 1589],
+   "title": "Ota Dokan and the first Edo Castle",
+   "state": "Ogigayatsu Uesugi, then the Later Hojo",
+   "leaders": [
+    {
+     "name": "Ota Dokan",
+     "title": "castle builder and vassal of the Uesugi",
+     "years": null,
+     "did": "Built Edo Castle and a Hachiman shrine and held the plain around it.",
+     "src": ["s2", "s3"]
+    }
+   ],
+   "known_people": null,
+   "people": {"count": null, "language": null, "religion": null, "food": null, "clothes": null, "work": "Fishing and farming.", "money": null, "src": ["s1", "s2", "s3"]},
+   "city": {"look": "A small earth and timber castle above a fishing settlement by the bay.", "has": ["castle", "shrine"], "area_km2": null},
+   "standing": ["senso-ji", "edo-castle"],
+   "events": [
+    {"year": 1457, "what": "Ota Dokan builds Edo Castle.", "src": ["s2", "s3"]},
+    {"year": 1486, "what": "Dokan is murdered at the house of his lord Sadamasa.", "src": ["s2"]},
+    {"year": 1524, "what": "The Later Hojo take over the area.", "src": ["s1"]}
+   ],
+   "src": ["s1", "s2", "s3"]
+  },
+  {
+   "years": [1590, 1656],
+   "title": "Tokugawa Ieyasu makes Edo the shogun's city",
+   "state": "Tokugawa Shogunate",
+   "leaders": [
+    {"name": "Go-Yōzei", "title": "Emperor", "years": [1586, 1603], "did": null, "src": ["s8"]},
+    {"name": "Tokugawa Ieyasu", "title": "Shogun", "years": [1603, 1605], "did": null, "src": ["s9"]},
+    {"name": "Tokugawa Hidetada", "title": "Shogun", "years": [1605, 1623], "did": null, "src": ["s9"]},
+    {"name": "Tokugawa Iemitsu", "title": "Shogun", "years": [1623, 1651], "did": null, "src": ["s9"]},
+    {"name": "Tokugawa Ietsuna", "title": "Shogun", "years": [1651, 1680], "did": null, "src": ["s9"]}
+   ],
+   "known_people": [
+    {
+     "name": "Tenkai",
+     "title": "Buddhist priest",
+     "years": null,
+     "did": "Asked by Hidetada in 1624 to build a temple in the northeast of the city, at Ueno.",
+     "src": ["s2"]
+    },
+    {
+     "name": "Rodrigo de Vivero",
+     "title": "Spanish governor general of the Philippines",
+     "years": null,
+     "did": "Saw the castle in 1608 to 1609 and described its huge stones and crowds.",
+     "src": ["s3"]
+    },
+    {"name": "Kobori Enshu", "title": "garden designer", "years": null, "did": "Planted the small Ninomaru garden of the castle in 1636.", "src": ["s3"]}
+   ],
+   "people": {
+    "count": [{"min": 500000, "max": 500000, "year": 1650}],
+    "language": null,
+    "religion": "Buddhist temples and shrines; Christianity banned.",
+    "food": "Rice and fish from the Yokkaichi market.",
+    "clothes": null,
+    "work": "Samurai service, building, crafts and trade organised in guilds.",
+    "money": null,
+    "src": ["s1", "s2", "s3"]
+   },
+   "city": {
+    "look": "A huge stone castle with moats, lords mansions round it, canals, new land fill and merchant streets.",
+    "has": ["castle", "moats", "canals", "water supply", "temples", "markets", "pleasure quarter"],
+    "area_km2": null
+   },
+   "standing": ["senso-ji", "edo-castle", "tamagawa-josui", "zojo-ji"],
+   "events": [
+    {"year": 1590, "what": "Hideyoshi defeats the Hojo at Odawara; Tokugawa Ieyasu then holds the region.", "src": ["s1"]},
+    {"year": 1603, "what": "Edo becomes the seat of the shogunate.", "src": ["s1"]},
+    {"year": 1606, "what": "The outer castle enclosures are completed.", "src": ["s2"]},
+    {"year": 1652, "what": "Work runs from 1652 to 1654 on the Tamagawa water channel.", "src": ["s2"]}
+   ],
+   "src": ["s1", "s2", "s3"]
+  },
+  {
+   "years": [1657, 1799],
+   "title": "Great fire, rebuilding and a city of a million",
+   "state": "Tokugawa Shogunate",
+   "leaders": [
+    {"name": "Tokugawa Ietsuna", "title": "Shogun", "years": [1651, 1680], "did": null, "src": ["s9"]},
+    {"name": "Tokugawa Tsunayoshi", "title": "Shogun", "years": [1680, 1709], "did": null, "src": ["s9"]},
+    {"name": "Tokugawa Ienobu", "title": "Shogun", "years": [1709, 1712], "did": null, "src": ["s9"]},
+    {"name": "Tokugawa Ietsugu", "title": "Shogun", "years": [1713, 1716], "did": null, "src": ["s9"]},
+    {"name": "Tokugawa Yoshimune", "title": "Shogun", "years": [1716, 1745], "did": null, "src": ["s9"]},
+    {"name": "Tokugawa Ieshige", "title": "Shogun", "years": [1745, 1760], "did": null, "src": ["s9"]},
+    {"name": "Tokugawa Ieharu", "title": "Shogun", "years": [1760, 1786], "did": null, "src": ["s9"]},
+    {"name": "Tokugawa Ienari", "title": "Shogun", "years": [1787, 1837], "did": null, "src": ["s9"]}
+   ],
+   "known_people": [
+    {"name": "Matsuo Basho", "title": "poet", "years": null, "did": "Was one of the two major writers of the Edo of that time.", "src": ["s2"]},
+    {"name": "Yanagisawa Yoshiyasu", "title": "official", "years": null, "did": "Made the Rikugi-en garden from 1695 to 1702.", "src": ["s7"]},
+    {"name": "Suzuki Harunobu", "title": "print artist", "years": null, "did": "Pictured the street life of Edo.", "src": ["s2"]},
+    {
+     "name": "Matsudaira Sadanobu",
+     "title": "councillor of the shogun",
+     "years": null,
+     "did": "Set up a detention centre for vagrants on Tsukudajima in the 1790s.",
+     "src": ["s2"]
+    },
+    {
+     "name": "Kira Yoshinaka",
+     "title": "court ritual master",
+     "years": null,
+     "did": "Lived by the Sumida in Ryogoku; his quarrel led to the forty-seven ronin affair.",
+     "src": ["s2"]
+    }
+   ],
+   "people": {
+    "count": [{"min": 1300000, "max": 1300000, "year": 1721}],
+    "language": "Japanese, with distinct speech of the Yamanote and Shitamachi districts.",
+    "religion": "Buddhism and Shinto, with devotion to Mount Fuji.",
+    "food": "White rice and fish; meat was not usually eaten.",
+    "clothes": "Bright colours for the upper classes and muted tones for the lower.",
+    "work": "Merchants, craftsmen, warehouse and water transport workers; many masterless samurai.",
+    "money": "Rice from the domains stored at Kuramae fed the shogun and the market.",
+    "src": ["s1", "s2", "s4"]
+   },
+   "city": {
+    "look": "A vast city of wooden houses, plastered storehouses, firebreaks, bridges and canals.",
+    "has": ["castle", "canals", "bridges", "kabuki theatres", "markets", "granaries", "temples"],
+    "area_km2": null
+   },
+   "standing": ["senso-ji", "edo-castle", "tamagawa-josui", "ryogoku-bridge", "zojo-ji", "nezu-shrine", "rikugien"],
+   "events": [
+    {"year": 1657, "what": "The Meireki fire destroys much of the city and about 108,000 people die.", "src": ["s2"]},
+    {"year": 1707, "what": "Mount Fuji erupts and ash falls on Edo.", "src": ["s4"]},
+    {"year": 1721, "what": "A census puts the population at about 1.3 million.", "src": ["s4"]}
+   ],
+   "src": ["s1", "s2", "s4"]
+  },
+  {
+   "years": [1800, 1867],
+   "title": "Late Edo: print culture, shocks and foreigners",
+   "state": "Tokugawa Shogunate",
+   "leaders": [
+    {"name": "Tokugawa Ienari", "title": "Shogun", "years": [1787, 1837], "did": null, "src": ["s9"]},
+    {"name": "Tokugawa Ieyoshi", "title": "Shogun", "years": [1837, 1853], "did": null, "src": ["s9"]},
+    {"name": "Tokugawa Iesada", "title": "Shogun", "years": [1853, 1858], "did": null, "src": ["s9"]},
+    {"name": "Tokugawa Iemochi", "title": "Shogun", "years": [1858, 1866], "did": null, "src": ["s9"]},
+    {"name": "Tokugawa Yoshinobu", "title": "Shogun", "years": [1866, 1868], "did": null, "src": ["s9"]}
+   ],
+   "known_people": [
+    {"name": "Hokusai", "title": "painter and print maker", "years": null, "did": "Painted landscapes and scenes of the city.", "src": ["s2"]},
+    {"name": "Hiroshige", "title": "print artist", "years": null, "did": "His One Hundred Famous Views of Edo was published in 1856.", "src": ["s4"]},
+    {"name": "Townsend Harris", "title": "American consul", "years": null, "did": "Opened the consulate at Zenpuku-ji temple in 1859.", "src": ["s2"]}
+   ],
+   "people": {
+    "count": null,
+    "language": null,
+    "religion": "Buddhism and Shinto.",
+    "food": "Rice and fish.",
+    "clothes": null,
+    "work": "Trade, crafts, publishing and entertainment.",
+    "money": null,
+    "src": ["s1", "s2"]
+   },
+   "city": {
+    "look": "A crowded wooden city with many bookshops and theatres, often damaged by fire and flood.",
+    "has": ["castle", "bookshops", "variety halls", "theatres", "canals", "markets"],
+    "area_km2": null
+   },
+   "standing": ["senso-ji", "edo-castle", "tamagawa-josui", "ryogoku-bridge", "zojo-ji", "nezu-shrine", "rikugien"],
+   "events": [
+    {"year": 1853, "what": "Commodore Perry arrives and seclusion ends.", "src": ["s1"]},
+    {"year": 1855, "what": "A strong earthquake hits the city.", "src": ["s2", "s4"]},
+    {"year": 1866, "what": "A sharp rise in rice prices causes riots.", "src": ["s2"]}
+   ],
+   "src": ["s1", "s2"]
+  },
+  {
+   "years": [1868, 1900],
+   "title": "Tokyo, capital of Meiji Japan",
+   "state": "Empire of Japan",
+   "leaders": [
+    {"name": "Tokugawa Yoshinobu", "title": "Shogun", "years": [1866, 1868], "did": null, "src": ["s9"]},
+    {"name": "Emperor Meiji", "title": "ruler", "years": [1868, 1900], "did": null, "src": ["s10"]}
+   ],
+   "known_people": [
+    {"name": "Emperor Meiji", "title": "emperor", "years": null, "did": "Moved his residence to the old Edo Castle.", "src": ["s3", "s5"]},
+    {"name": "Josiah Conder", "title": "British architect", "years": null, "did": "Designed the brick Mitsubishi building in Marunouchi finished in 1894.", "src": ["s6"]},
+    {"name": "Iwasaki Yataro", "title": "founder of Mitsubishi", "years": null, "did": "Bought the Rikugi-en garden in 1878 and began to restore it.", "src": ["s7"]},
+    {"name": "Shozo Arisaka", "title": "excavator", "years": null, "did": "Found the first Yayoi pottery in Bunkyo in 1884.", "src": ["s1"]}
+   ],
+   "people": {
+    "count": [{"min": 500000, "max": 500000, "year": 1869}],
+    "language": "Japanese.",
+    "religion": null,
+    "food": null,
+    "clothes": null,
+    "work": "Government, banking, industry and service work.",
+    "money": null,
+    "src": ["s1", "s2", "s4", "s6"]
+   },
+   "city": {
+    "look": "An old wooden city gaining brick business blocks, railways, a park, banks and a tall tower at Asakusa.",
+    "has": ["imperial palace", "railway", "port", "university", "stock exchange", "park", "banks", "brick buildings"],
+    "area_km2": null
+   },
+   "standing": ["senso-ji", "edo-castle", "tamagawa-josui", "ryogoku-bridge", "zojo-ji", "nezu-shrine", "rikugien", "mitsubishi-ichigokan"],
+   "events": [
+    {"year": 1868, "what": "Edo is renamed Tokyo after the Restoration.", "src": ["s1", "s4"]},
+    {"year": 1869, "what": "The emperor moves into the former castle.", "src": ["s2", "s3"]},
+    {"year": 1877, "what": "The University of Tokyo is established.", "src": ["s1"]},
+    {"year": 1889, "what": "The City of Tokyo is officially set up.", "src": ["s1"]}
+   ],
+   "src": ["s1", "s2", "s4", "s6"]
+  }
+ ],
+ "places": [
+  {
+   "id": "senso-ji",
+   "name": "Senso-ji",
+   "kind": "temple",
+   "years": [645, 1900],
+   "where": {"text": "Asakusa, near the Sumida.", "near": null, "metres": null, "bearing": null},
+   "size": {"width": null, "depth": null, "height": null, "text": null},
+   "made_of": null,
+   "look": "An old Buddhist temple of the goddess Kannon.",
+   "changes": [],
+   "sure": {"level": "partly", "why": "Founding date follows temple tradition and finds of the 7th and 8th centuries."},
+   "src": ["s1", "s2"]
+  },
+  {
+   "id": "edo-castle",
+   "name": "Edo Castle",
+   "kind": "castle",
+   "years": [1457, 1900],
+   "where": {"text": "At the centre, later the Imperial Palace.", "near": "center", "metres": 5620, "bearing": 92},
+   "size": {"width": null, "depth": null, "height": 20, "text": "Ramparts almost 20 m high and outer walls 12 m high."},
+   "made_of": ["granite", "earth", "wood"],
+   "look": "Moats and great stone walls; the main keep burned in 1657 and was not there after.",
+   "changes": [{"year": 1657, "what": "The keep burns in the Meireki fire.", "src": ["s3"]}, {"year": 1873, "what": "A fire destroys most of what was left.", "src": ["s3"]}],
+   "sure": {"level": "documented", "why": "Building and fires are dated."},
+   "src": ["s3"]
+  },
+  {
+   "id": "tamagawa-josui",
+   "name": "Tamagawa water channel",
+   "kind": "aqueduct",
+   "years": [1654, 1900],
+   "where": {"text": "From the Tama area into the city.", "near": null, "metres": null, "bearing": null},
+   "size": {"width": null, "depth": null, "height": null, "text": null},
+   "made_of": null,
+   "look": "A long channel bringing drinking water.",
+   "changes": [],
+   "sure": {"level": "documented", "why": "Dated in the history."},
+   "src": ["s2"]
+  },
+  {
+   "id": "ryogoku-bridge",
+   "name": "Ryogoku Bridge",
+   "kind": "bridge",
+   "years": [1660, 1900],
+   "where": {"text": "Over the Sumida on the east side.", "near": null, "metres": null, "bearing": null},
+   "size": {"width": null, "depth": null, "height": null, "text": null},
+   "made_of": ["wood"],
+   "look": "A bridge with a busy open space at its western end.",
+   "changes": [],
+   "sure": {"level": "estimated", "why": "Named in the history; the year is approximate."},
+   "src": ["s2"]
+  },
+  {
+   "id": "zojo-ji",
+   "name": "Zojo-ji",
+   "kind": "temple",
+   "years": [1598, 1900],
+   "where": {"text": "At Shiba.", "near": null, "metres": null, "bearing": null},
+   "size": {"width": null, "depth": null, "height": null, "text": null},
+   "made_of": null,
+   "look": "A large temple complex with many sub temples and shogun tombs.",
+   "changes": [],
+   "sure": {"level": "documented", "why": "Built 1598 according to the history."},
+   "src": ["s2"]
+  },
+  {
+   "id": "nezu-shrine",
+   "name": "Nezu Shrine",
+   "kind": "shrine",
+   "years": [1706, 1900],
+   "where": {"text": "Nezu, Bunkyo.", "near": "center", "metres": 7068, "bearing": 61},
+   "size": {"width": null, "depth": null, "height": null, "text": "A wall of 200 m surrounds the main shrine."},
+   "made_of": null,
+   "look": "A shrine with a gate tower, main hall and walls.",
+   "changes": [],
+   "sure": {"level": "documented", "why": "The structure dates from 1706."},
+   "src": ["s5"]
+  },
+  {
+   "id": "rikugien",
+   "name": "Rikugi-en garden",
+   "kind": "garden",
+   "years": [1702, 1900],
+   "where": {"text": "Komagome, Bunkyo.", "near": "center", "metres": 6893, "bearing": 46},
+   "size": {"width": null, "depth": null, "height": null, "text": "About 87,809 square metres."},
+   "made_of": null,
+   "look": "A landscape garden with a pond.",
+   "changes": [],
+   "sure": {"level": "documented", "why": "Made 1695 to 1702."},
+   "src": ["s7"]
+  },
+  {
+   "id": "mitsubishi-ichigokan",
+   "name": "Mitsubishi brick building",
+   "kind": "office building",
+   "years": [1894, 1900],
+   "where": {"text": "Marunouchi.", "near": "center", "metres": 6543, "bearing": 101},
+   "size": {"width": null, "depth": null, "height": null, "text": null},
+   "made_of": ["brick"],
+   "look": "A red brick Western style office building.",
+   "changes": [],
+   "sure": {"level": "documented", "why": "Completion and architect are given."},
+   "src": ["s6"]
+  }
+ ],
+ "open": [
+  "Was Senso-ji founded in 628 or 645?",
+  "How large was Edo, given figures of one million and 1.3 million?",
+  "What did Edo Shigetsugu's settlement look like?",
+  "Who held the area between Dokan and the Hojo?"
+ ],
+ "sources": {
+  "s1": {"title": "Tokyo (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Tokyo"},
+  "s2": {"title": "History of Tokyo (Wikipedia)", "url": "https://en.wikipedia.org/wiki/History_of_Tokyo"},
+  "s3": {"title": "Edo Castle (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Edo_Castle"},
+  "s4": {"title": "Timeline of Tokyo (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Timeline_of_Tokyo"},
+  "s5": {"title": "Nezu Shrine (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Nezu_Shrine"},
+  "s6": {"title": "Mitsubishi Ichigokan Museum, Tokyo (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Mitsubishi_Ichigokan_Museum,_Tokyo"},
+  "s7": {"title": "Rikugi-en Gardens (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Rikugi-en_Gardens"},
+  "s8": {"title": "Rulers: Japan in the Azuchi-Momoyama period", "url": "https://www.wikidata.org/wiki/Q319531"},
+  "s9": {"title": "Rulers: Tokugawa Shogunate", "url": "https://www.wikidata.org/wiki/Q205662"},
+  "s10": {"title": "Rulers: Empire of Japan", "url": "https://www.wikidata.org/wiki/Q188712"}
+ }
+}

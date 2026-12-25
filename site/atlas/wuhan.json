@@ -1,0 +1,335 @@
+{
+ "id": "wuhan",
+ "name": "Wuhan",
+ "at": [30.595, 114.2975],
+ "years": [-1510, 1900],
+ "about": "Three river towns, Wuchang, Hanyang and Hankou, that grew from early settlement into a great market and treaty port on the Yangtze.",
+ "eras": [
+  {
+   "years": [-1510, -224],
+   "title": "Panlongcheng and the realm of Chu",
+   "state": "An Erligang-culture town, later the state of Chu",
+   "leaders": null,
+   "known_people": null,
+   "people": {
+    "count": null,
+    "language": null,
+    "religion": null,
+    "food": "Hubei cooking is said to descend from the ancient cooking of Chu.",
+    "clothes": null,
+    "work": null,
+    "money": null,
+    "src": ["s1"],
+    "wider": ["food"]
+   },
+   "city": {"look": "Early settlement at Panlongcheng, then lands of Chu.", "has": null, "area_km2": null},
+   "standing": ["panlongcheng"],
+   "events": [
+    {"year": -1510, "what": "Around this time the site of Panlongcheng, in today's Huangpi district, flourished with the Erligang culture.", "src": ["s1"]},
+    {"year": -863, "what": "After the E state was conquered the area was held by Chu.", "src": ["s1"]},
+    {"year": -648, "what": "People of the conquered state of Huang were moved into the area.", "src": ["s1"]}
+   ],
+   "src": ["s1"]
+  },
+  {
+   "years": [-223, 588],
+   "title": "Walled outposts on the Yangtze",
+   "state": "Qin, Han, Wu and southern dynasties",
+   "leaders": null,
+   "known_people": [{"name": "Sun Quan", "title": "ruler of Eastern Wu", "years": null, "did": "Ordered the building of the Yellow Crane Tower.", "src": ["s2"]}],
+   "people": {"count": null, "language": null, "religion": null, "food": null, "clothes": null, "work": null, "money": null, "src": ["s1", "s2"]},
+   "city": {"look": "Walled strongholds at Hanyang and Wuchang, with a tower above the river.", "has": ["walls", "tower"], "area_km2": null},
+   "standing": ["yellow-crane"],
+   "events": [
+    {"year": -223, "what": "Qin conquered Chu.", "src": ["s1"]},
+    {"year": 208, "what": "In the winter of 208/9 the Battle of Red Cliffs was fought near the area.", "src": ["s1"]},
+    {"year": 223, "what": "By Sun Quan's order the fort of Xiakou was built and the Yellow Crane Tower raised.", "src": ["s2"]}
+   ],
+   "src": ["s1", "s2"]
+  },
+  {
+   "years": [589, 1279],
+   "title": "Poets and pagodas",
+   "state": "Sui, Tang, Five Dynasties and Song",
+   "leaders": [
+    {"name": "Emperor Wen of Sui", "title": "ruler", "years": [581, 604], "did": null, "src": ["s5"]},
+    {"name": "Chen Shubao", "title": "Emperor", "years": [582, 589], "did": null, "src": ["s4"]},
+    {"name": "Emperor Yang of Sui", "title": "ruler", "years": [604, 618], "did": null, "src": ["s5"]},
+    {"name": "Yang Tong", "title": "Emperor", "years": [618, 619], "did": null, "src": ["s6"]},
+    {"name": "Emperor Gaozu of Tang", "title": "ruler", "years": [619, 626], "did": null, "src": ["s6"]},
+    {"name": "Emperor Taizong of Tang", "title": "ruler", "years": [626, 649], "did": null, "src": ["s6"]},
+    {"name": "Emperor Gaozong of Tang", "title": "ruler", "years": [649, 683], "did": null, "src": ["s6"]},
+    {"name": "Emperor Ruizong of Tang", "title": "ruler", "years": [684, 690], "did": null, "src": ["s6"]},
+    {"name": "Wu Zetian", "title": "Empress", "years": [690, 705], "did": null, "src": ["s6"]},
+    {"name": "Emperor Zhongzong of Tang", "title": "ruler", "years": [705, 710], "did": null, "src": ["s6"]},
+    {"name": "Emperor Ruizong of Tang", "title": "ruler", "years": [710, 712], "did": null, "src": ["s6"]},
+    {"name": "Emperor Xuanzong of Tang", "title": "ruler", "years": [712, 756], "did": null, "src": ["s6"]},
+    {"name": "Emperor Suzong of Tang", "title": "ruler", "years": [756, 762], "did": null, "src": ["s6"]},
+    {"name": "Emperor Daizong of Tang", "title": "ruler", "years": [762, 779], "did": null, "src": ["s6"]},
+    {"name": "Emperor Dezong of Tang", "title": "ruler", "years": [779, 805], "did": null, "src": ["s6"]},
+    {"name": "Emperor Xianzong of Tang", "title": "ruler", "years": [805, 820], "did": null, "src": ["s6"]},
+    {"name": "Emperor Muzong of Tang", "title": "ruler", "years": [820, 824], "did": null, "src": ["s6"]},
+    {"name": "Emperor Jingzong of Tang", "title": "ruler", "years": [824, 827], "did": null, "src": ["s6"]},
+    {"name": "Emperor Wenzong of Tang", "title": "ruler", "years": [827, 840], "did": null, "src": ["s6"]},
+    {"name": "Emperor Wuzong of Tang", "title": "ruler", "years": [840, 846], "did": null, "src": ["s6"]},
+    {"name": "Emperor Xuánzong of Tang", "title": "ruler", "years": [846, 859], "did": null, "src": ["s6"]},
+    {"name": "Emperor Yizong of Tang", "title": "ruler", "years": [859, 873], "did": null, "src": ["s6"]},
+    {"name": "Emperor Xizong of Tang", "title": "ruler", "years": [873, 888], "did": null, "src": ["s6"]},
+    {"name": "Emperor Zhaozong of Tang", "title": "ruler", "years": [888, 900], "did": null, "src": ["s6"]},
+    {"name": "Emperor Zhaozong of Tang", "title": "ruler", "years": [901, 904], "did": null, "src": ["s6"]},
+    {"name": "Emperor Ai of Tang", "title": "ruler", "years": [904, 907], "did": null, "src": ["s6"]},
+    {"name": "Emperor Zhuangzong of Later Tang", "title": "ruler", "years": [923, 926], "did": null, "src": ["s7"]},
+    {"name": "Li Siyuan", "title": "Emperor", "years": [926, 933], "did": null, "src": ["s7"]},
+    {"name": "Emperor Min of Later Tang", "title": "ruler", "years": [933, 934], "did": null, "src": ["s7"]},
+    {"name": "Li Congke", "title": "Emperor", "years": [934, 937], "did": null, "src": ["s7"]},
+    {"name": "Emperor Taizu of Song", "title": "ruler", "years": [960, 976], "did": null, "src": ["s8"]},
+    {"name": "Emperor Taizong of Song", "title": "ruler", "years": [976, 997], "did": null, "src": ["s8"]},
+    {"name": "Emperor Zhenzong of Song", "title": "ruler", "years": [997, 1022], "did": null, "src": ["s8"]},
+    {"name": "Emperor Renzong of Song", "title": "ruler", "years": [1022, 1063], "did": null, "src": ["s8"]},
+    {"name": "Emperor Yingzong of Song", "title": "ruler", "years": [1063, 1067], "did": null, "src": ["s8"]},
+    {"name": "Emperor Shenzong of Song", "title": "ruler", "years": [1067, 1085], "did": null, "src": ["s8"]},
+    {"name": "Emperor Zhezong of Song", "title": "ruler", "years": [1085, 1100], "did": null, "src": ["s8"]},
+    {"name": "Emperor Huizong of Song", "title": "ruler", "years": [1100, 1126], "did": null, "src": ["s8"]},
+    {"name": "Emperor Qinzong of Song", "title": "ruler", "years": [1126, 1127], "did": null, "src": ["s8"]},
+    {"name": "Emperor Gaozong of Song", "title": "ruler", "years": [1127, 1162], "did": null, "src": ["s8"]},
+    {"name": "Emperor Xiaozong of Song", "title": "ruler", "years": [1162, 1189], "did": null, "src": ["s8"]},
+    {"name": "Emperor Guangzong of Song", "title": "ruler", "years": [1189, 1194], "did": null, "src": ["s8"]},
+    {"name": "Emperor Ningzong of Song", "title": "ruler", "years": [1194, 1224], "did": null, "src": ["s8"]},
+    {"name": "Emperor Lizong of Song", "title": "ruler", "years": [1224, 1264], "did": null, "src": ["s8"]},
+    {"name": "Emperor Duzong of Song", "title": "ruler", "years": [1264, 1274], "did": null, "src": ["s8"]},
+    {"name": "Kublai Khan", "title": "Emperor", "years": [1271, 1294], "did": null, "src": ["s9"]},
+    {"name": "Emperor Gong of Song", "title": "ruler", "years": [1274, 1276], "did": null, "src": ["s8"]},
+    {"name": "Emperor Duanzong of Song", "title": "ruler", "years": [1276, 1278], "did": null, "src": ["s8"]},
+    {"name": "Emperor Bing of Song", "title": "ruler", "years": [1278, 1279], "did": null, "src": ["s8"]}
+   ],
+   "known_people": [
+    {"name": "Cui Hao", "title": "Tang poet", "years": null, "did": "Visited the Yellow Crane Tower and made it famous with a poem.", "src": ["s1"]},
+    {"name": "Li Bai", "title": "Tang poet", "years": null, "did": "Wrote poems about the Yellow Crane Tower.", "src": ["s3"]}
+   ],
+   "people": {
+    "count": null,
+    "language": null,
+    "religion": null,
+    "food": null,
+    "clothes": null,
+    "work": "Cultivation of a local fruit began in Song times.",
+    "money": null,
+    "src": ["s1", "s2", "s3"],
+    "wider": ["work"]
+   },
+   "city": {"look": "River towns with the famous tower on the Wuchang side.", "has": ["tower", "pagoda"], "area_km2": null},
+   "standing": ["yellow-crane", "wuying-pagoda"],
+   "events": [
+    {"year": 877, "what": "Wang Xianzhi captured E Prefecture, and Huang Chao pillaged Huang Prefecture in the winter.", "src": ["s2"]},
+    {"year": 894, "what": "The prefect of Huang Prefecture offered to submit to Yang Xingmi.", "src": ["s2"]},
+    {"year": 1259, "what": "Kublai Khan arrived with a Mongol army.", "src": ["s2"]}
+   ],
+   "src": ["s1", "s2", "s3"]
+  },
+  {
+   "years": [1280, 1851],
+   "title": "Wuchang the capital, Hankou the market",
+   "state": "Yuan, then Ming and Qing",
+   "leaders": [
+    {"name": "Kublai Khan", "title": "Emperor", "years": [1271, 1294], "did": null, "src": ["s9"]},
+    {"name": "Temür Khan", "title": "Emperor", "years": [1294, 1307], "did": null, "src": ["s9"]},
+    {"name": "Külüg Khan", "title": "Emperor", "years": [1307, 1311], "did": null, "src": ["s9"]},
+    {"name": "Ayurbarwada Buyantu Khan", "title": "Emperor", "years": [1311, 1320], "did": null, "src": ["s9"]},
+    {"name": "Gegeen Khan", "title": "Emperor", "years": [1320, 1323], "did": null, "src": ["s9"]},
+    {"name": "Yesün Temür Khan", "title": "Emperor", "years": [1323, 1328], "did": null, "src": ["s9"]},
+    {"name": "Jayaatu Khan", "title": "Emperor", "years": [1328, 1332], "did": null, "src": ["s9"]},
+    {"name": "Toghon Temür", "title": "Emperor", "years": [1333, 1368], "did": null, "src": ["s9"]},
+    {"name": "Hongwu Emperor", "title": "ruler", "years": [1368, 1398], "did": null, "src": ["s10"]},
+    {"name": "Jianwen Emperor", "title": "ruler", "years": [1398, 1402], "did": null, "src": ["s10"]},
+    {"name": "Yongle Emperor", "title": "ruler", "years": [1402, 1424], "did": null, "src": ["s10"]},
+    {"name": "Hongxi Emperor", "title": "ruler", "years": [1424, 1425], "did": null, "src": ["s10"]},
+    {"name": "Xuande Emperor", "title": "ruler", "years": [1425, 1435], "did": null, "src": ["s10"]},
+    {"name": "Zhengtong Emperor", "title": "ruler", "years": [1435, 1449], "did": null, "src": ["s10"]},
+    {"name": "Jingtai Emperor", "title": "ruler", "years": [1449, 1457], "did": null, "src": ["s10"]},
+    {"name": "Zhengtong Emperor", "title": "ruler", "years": [1457, 1464], "did": null, "src": ["s10"]},
+    {"name": "Chenghua Emperor", "title": "ruler", "years": [1464, 1487], "did": null, "src": ["s10"]},
+    {"name": "Hongzhi Emperor", "title": "ruler", "years": [1487, 1505], "did": null, "src": ["s10"]},
+    {"name": "Zhengde Emperor", "title": "ruler", "years": [1505, 1521], "did": null, "src": ["s10"]},
+    {"name": "Jiajing Emperor of Ming", "title": "ruler", "years": [1521, 1567], "did": null, "src": ["s10"]},
+    {"name": "Longqing Emperor", "title": "ruler", "years": [1567, 1572], "did": null, "src": ["s10"]},
+    {"name": "Wanli", "title": "Emperor", "years": [1572, 1620], "did": null, "src": ["s10"]},
+    {"name": "Tianqi Emperor", "title": "ruler", "years": [1620, 1627], "did": null, "src": ["s10"]},
+    {"name": "Chongzhen Emperor", "title": "ruler", "years": [1627, 1644], "did": null, "src": ["s10"]},
+    {"name": "Li Zicheng", "title": "Emperor", "years": [1644, 1645], "did": null, "src": ["s11"]},
+    {"name": "Shunzhi Emperor", "title": "ruler", "years": [1645, 1661], "did": null, "src": ["s11"]},
+    {"name": "Kangxi Emperor", "title": "ruler", "years": [1661, 1722], "did": null, "src": ["s11"]},
+    {"name": "Yongzheng Emperor", "title": "ruler", "years": [1722, 1735], "did": null, "src": ["s11"]},
+    {"name": "Qianlong Emperor", "title": "ruler", "years": [1735, 1796], "did": null, "src": ["s11"]},
+    {"name": "Jiaqing Emperor", "title": "ruler", "years": [1796, 1820], "did": null, "src": ["s11"]},
+    {"name": "Daoguang Emperor", "title": "ruler", "years": [1820, 1850], "did": null, "src": ["s11"]},
+    {"name": "Xianfeng Emperor", "title": "ruler", "years": [1850, 1861], "did": null, "src": ["s11"]}
+   ],
+   "known_people": null,
+   "people": {
+    "count": null,
+    "language": null,
+    "religion": "Buddhism; the Guiyuan Temple.",
+    "food": null,
+    "clothes": null,
+    "work": "Trade at the great market of Hankou.",
+    "money": null,
+    "src": ["s1", "s3"]
+   },
+   "city": {
+    "look": "Wuchang and Hanyang as government towns, and Hankou, under Hanyang, one of China's great trading towns by Ming times.",
+    "has": ["market", "temples", "tower"],
+    "area_km2": null
+   },
+   "standing": ["yellow-crane", "wuying-pagoda", "guiyuan"],
+   "events": [
+    {"year": 1301, "what": "After this year Wuchang prefecture became the capital of Hubei province.", "src": ["s1"]},
+    {"year": 1658, "what": "The Guiyuan Temple of Hanyang was completed.", "src": ["s1"]}
+   ],
+   "src": ["s1", "s3"]
+  },
+  {
+   "years": [1852, 1888],
+   "title": "Taiping war and treaty port",
+   "state": "Qing dynasty; Taiping forces for a time",
+   "leaders": [
+    {"name": "Xianfeng Emperor", "title": "ruler", "years": [1850, 1861], "did": null, "src": ["s11"]},
+    {"name": "Tongzhi Emperor", "title": "ruler", "years": [1861, 1875], "did": null, "src": ["s11"]},
+    {"name": "Guangxu Emperor", "title": "ruler", "years": [1875, 1900], "did": null, "src": ["s11"]}
+   ],
+   "known_people": [{"name": "Harry Smith Parkes", "title": "British counselor", "years": null, "did": "Sent in 1861 to open a trading port.", "src": ["s1"]}],
+   "people": {
+    "count": null,
+    "language": null,
+    "religion": "Temples were reused or damaged under the Taiping.",
+    "food": null,
+    "clothes": null,
+    "work": "Russian factories pressed brick tea by machine; Japanese traders came from 1874.",
+    "money": null,
+    "src": ["s1", "s3"]
+   },
+   "city": {
+    "look": "A treaty port whose Hankou riverfront had foreign districts; temples and the tower suffered in the war.",
+    "has": ["foreign concessions", "factories"],
+    "area_km2": null
+   },
+   "standing": ["yellow-crane", "wuying-pagoda", "guiyuan"],
+   "events": [
+    {"year": 1852, "what": "Taiping forces captured the area in late 1852.", "src": ["s2"]},
+    {"year": 1861, "what": "British officers came to open a trading port.", "src": ["s1"]},
+    {"year": 1862, "what": "Russian tea merchants arrived in Hankou.", "src": ["s1"]},
+    {"year": 1868, "what": "The Yellow Crane Tower was rebuilt for the last time on its old site.", "src": ["s3"]},
+    {"year": 1884, "what": "The tower burned.", "src": ["s3"]}
+   ],
+   "src": ["s1", "s3"]
+  },
+  {
+   "years": [1889, 1900],
+   "title": "Zhang Zhidong's reforms",
+   "state": "Qing dynasty, with Zhang Zhidong as viceroy",
+   "leaders": [
+    {
+     "name": "Zhang Zhidong",
+     "title": "viceroy of Huguang",
+     "years": null,
+     "did": "Founded the Hanyang Arsenal and many modern schools, and reformed education.",
+     "src": ["s2"]
+    }
+   ],
+   "known_people": [{"name": "Zhang Zhidong", "title": "viceroy and reformer", "years": null, "did": "Built the arsenal and schools and early proposed a Yangtze bridge.", "src": ["s2"]}],
+   "people": {"count": null, "language": null, "religion": null, "food": null, "clothes": null, "work": "Arsenal work, river and rail trade.", "money": null, "src": ["s1", "s2"]},
+   "city": {
+    "look": "A river and rail transshipment city with an arsenal, new schools and foreign districts.",
+    "has": ["arsenal", "schools", "foreign concessions"],
+    "area_km2": null
+   },
+   "standing": ["wuying-pagoda", "guiyuan", "hanyang-arsenal"],
+   "events": [
+    {"year": 1889, "what": "Zhang Zhidong came as viceroy of Huguang.", "src": ["s2"]},
+    {"year": 1891, "what": "He founded the Hanyang Arsenal.", "src": ["s2"]},
+    {"year": 1894, "what": "The arsenal was completed and could make small cannon.", "src": ["s1"]}
+   ],
+   "src": ["s1", "s2"]
+  }
+ ],
+ "places": [
+  {
+   "id": "yellow-crane",
+   "name": "Yellow Crane Tower",
+   "kind": "tower",
+   "years": [223, 1884],
+   "where": {"text": "On the Wuchang side of the Yangtze, about 1 km from the present tower", "near": "center", "metres": 5349, "bearing": 181},
+   "size": {"width": null, "depth": null, "height": null, "text": "no size of the old tower given"},
+   "made_of": null,
+   "look": "A tall riverside tower made famous by poets, rebuilt many times.",
+   "changes": [{"year": 1868, "what": "Last rebuilt on the old site.", "src": ["s3"]}, {"year": 1884, "what": "Destroyed.", "src": ["s3"]}],
+   "sure": {"level": "documented", "why": "The tower page gives its first and last years."},
+   "src": ["s3"]
+  },
+  {
+   "id": "panlongcheng",
+   "name": "Panlongcheng",
+   "kind": "settlement",
+   "years": [-1510, -1460],
+   "where": {"text": "In Huangpi district", "near": null, "metres": null, "bearing": null},
+   "size": {"width": null, "depth": null, "height": null, "text": "no size given"},
+   "made_of": null,
+   "look": "An early town of the Erligang culture.",
+   "changes": [],
+   "sure": {"level": "documented", "why": "Dated on the city page."},
+   "src": ["s1"]
+  },
+  {
+   "id": "wuying-pagoda",
+   "name": "Wuying (Shadowless) Pagoda",
+   "kind": "pagoda",
+   "years": [1270, 1900],
+   "where": {"text": "In Wuhan; position not given", "near": null, "metres": null, "bearing": null},
+   "size": {"width": null, "depth": null, "height": null, "text": "no size given"},
+   "made_of": null,
+   "look": "The oldest standing structure of the city.",
+   "changes": [],
+   "sure": {"level": "partly", "why": "The city page dates it to the end of the Southern Song."},
+   "src": ["s1"]
+  },
+  {
+   "id": "guiyuan",
+   "name": "Guiyuan Temple",
+   "kind": "temple",
+   "years": [1658, 1900],
+   "where": {"text": "In Hanyang", "near": null, "metres": null, "bearing": null},
+   "size": {"width": null, "depth": null, "height": null, "text": "no size given"},
+   "made_of": null,
+   "look": "Buddhist temple.",
+   "changes": [],
+   "sure": {"level": "partly", "why": "Completion year from the city page."},
+   "src": ["s1"]
+  },
+  {
+   "id": "hanyang-arsenal",
+   "name": "Hanyang Arsenal",
+   "kind": "factory",
+   "years": [1891, 1900],
+   "where": {"text": "In Hanyang", "near": null, "metres": null, "bearing": null},
+   "size": {"width": null, "depth": null, "height": null, "text": "about 16 hectares (40 acres)"},
+   "made_of": null,
+   "look": "A large government arms works.",
+   "changes": [{"year": 1894, "what": "Construction completed.", "src": ["s1"]}],
+   "sure": {"level": "documented", "why": "Founding and area stated."},
+   "src": ["s2"]
+  }
+ ],
+ "open": ["What was the size of the old city walls?", "How many people lived in the three towns before 1900?"],
+ "sources": {
+  "s1": {"title": "Wuhan (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Wuhan"},
+  "s2": {"title": "History of Wuhan (Wikipedia)", "url": "https://en.wikipedia.org/wiki/History_of_Wuhan"},
+  "s3": {"title": "Yellow Crane Tower (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Yellow_Crane_Tower"},
+  "s4": {"title": "Rulers: Chen Dynasty", "url": "https://www.wikidata.org/wiki/Q62454"},
+  "s5": {"title": "Rulers: Sui Dynasty", "url": "https://www.wikidata.org/wiki/Q7405"},
+  "s6": {"title": "Rulers: Tang Dynasty", "url": "https://www.wikidata.org/wiki/Q9683"},
+  "s7": {"title": "Rulers: Five Dynasties and Ten Kingdoms", "url": "https://www.wikidata.org/wiki/Q268218"},
+  "s8": {"title": "Rulers: Song Dynasty", "url": "https://www.wikidata.org/wiki/Q7462"},
+  "s9": {"title": "Rulers: Yuan Dynasty", "url": "https://www.wikidata.org/wiki/Q7313"},
+  "s10": {"title": "Rulers: Ming Dynasty", "url": "https://www.wikidata.org/wiki/Q9903"},
+  "s11": {"title": "Rulers: Qing Dynasty", "url": "https://www.wikidata.org/wiki/Q8733"}
+ }
+}

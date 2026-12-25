@@ -1,0 +1,1124 @@
+{
+ "id": "london",
+ "name": "London",
+ "at": [51.51, -0.13],
+ "years": [47, 1900],
+ "scene": "london",
+ "about": "This city already stands in the time machine in 3D, with 27 named landmarks. A new port on the Thames, a few years after the Romans arrived. London during the Black Death and after. Victorian London, the largest city in the world.",
+ "eras": [
+  {
+   "years": [47, 61],
+   "title": "A new port on the Thames, a few years after the Romans arrived",
+   "state": "Roman Empire",
+   "leaders": [
+    {"name": "Claudius", "title": "Emperor", "years": [47, 54], "did": null, "src": ["s13"]},
+    {"name": "Nero", "title": "Emperor", "years": [54, 68], "did": null, "src": ["s13"]}
+   ],
+   "people": {
+    "count": [{"min": 10000, "max": 10000, "year": 60}],
+    "language": "Latin, the language of administration",
+    "religion": "Worship of Roman gods, including Mithras",
+    "food": "bread, wheat for the rich and barley for the poor, with legumes, vegetables, cheese, some meat and fish, olive oil, fish sauce, and wine mixed with water",
+    "clothes": "in the colder parts of the empire people also wear full-length trousers and cloaks with the tunic",
+    "work": "Port, trade and administration",
+    "money": null,
+    "src": ["s1", "s24", "s33"],
+    "wider": ["clothes", "food"]
+   },
+   "city": {"look": "A new port on the Thames, a few years after the Romans arrived", "has": ["river", "harbor"], "area_km2": null},
+   "standing": ["roman-bridge"],
+   "known_people": null,
+   "events": [
+    {"year": 47, "what": "The Romans founded Londinium on the north bank of the Thames", "src": ["s1"], "about": true},
+    {"year": 50, "what": "The first permanent bridge was built, of wood", "src": ["s6"], "about": true},
+    {"year": 60, "what": "Boudica's revolt burned the city, which was later rebuilt", "src": ["s1"], "about": true}
+   ],
+   "src": null
+  },
+  {
+   "years": [62, 199],
+   "title": "Londinium, capital of Roman Britain",
+   "state": "Roman Empire",
+   "leaders": [
+    {"name": "Nero", "title": "Emperor", "years": [54, 68], "did": null, "src": ["s13"]},
+    {"name": "Galba", "title": "Emperor", "years": [68, 69], "did": null, "src": ["s13"]},
+    {"name": "Vespasian", "title": "Emperor", "years": [69, 79], "did": null, "src": ["s13"]},
+    {"name": "Titus", "title": "Emperor", "years": [79, 81], "did": null, "src": ["s13"]},
+    {"name": "Domitian", "title": "Emperor", "years": [81, 96], "did": null, "src": ["s13"]},
+    {"name": "Nerva", "title": "Emperor", "years": [96, 98], "did": null, "src": ["s13"]},
+    {"name": "Trajan", "title": "Emperor", "years": [98, 117], "did": null, "src": ["s13"]},
+    {"name": "Hadrian", "title": "Emperor", "years": [117, 138], "did": null, "src": ["s13"]},
+    {"name": "Antoninus Pius", "title": "Emperor", "years": [138, 161], "did": null, "src": ["s13"]},
+    {"name": "Marcus Aurelius", "title": "Emperor", "years": [161, 180], "did": null, "src": ["s13"]},
+    {"name": "Commodus", "title": "Emperor", "years": [180, 193], "did": null, "src": ["s13"]},
+    {"name": "Septimius Severus", "title": "Emperor", "years": [193, 211], "did": null, "src": ["s13"]}
+   ],
+   "people": {
+    "count": [{"min": 45000, "max": 60000, "year": 140}, {"min": 30000, "max": 30000, "year": 150}],
+    "language": "Latin, the language of administration",
+    "religion": "Worship of Roman gods, including Mithras",
+    "food": "bread, wheat for the rich and barley for the poor, with legumes, vegetables, cheese, some meat and fish, olive oil, fish sauce, and wine mixed with water",
+    "clothes": "in the colder parts of the empire people also wear full-length trousers and cloaks with the tunic",
+    "work": "Port, trade and administration",
+    "money": null,
+    "src": ["s1", "s24", "s33"],
+    "wider": ["clothes", "food"]
+   },
+   "city": {"look": "Londinium, capital of Roman Britain", "has": null, "area_km2": null},
+   "standing": ["roman-bridge", "first-roman-forum", "forum-and-basilica", "roman-amphitheater", "roman-amphitheater-120-to-599"],
+   "known_people": null,
+   "events": [
+    {"year": 100, "what": "Londinium became the capital of Roman Britain", "src": ["s1"], "about": true},
+    {"year": 122, "what": "Emperor Hadrian visited Britain", "src": ["s1"]},
+    {"year": 125, "what": "A great fire destroyed most of the city", "src": ["s1"], "about": true}
+   ],
+   "src": null
+  },
+  {
+   "years": [200, 409],
+   "title": "A Roman city inside a stone wall",
+   "state": "Roman Empire; Gallic Empire, broken away from Rome; Realm of Carausius, broken away from Rome",
+   "leaders": [
+    {"name": "Septimius Severus", "title": "Emperor", "years": [193, 211], "did": null, "src": ["s13"]},
+    {"name": "Caracalla", "title": "Emperor", "years": [211, 217], "did": null, "src": ["s13"]},
+    {"name": "Macrinus", "title": "Emperor", "years": [217, 218], "did": null, "src": ["s13"]},
+    {"name": "Elagabalus", "title": "Emperor", "years": [218, 222], "did": null, "src": ["s13"]},
+    {"name": "Severus Alexander", "title": "Emperor", "years": [222, 235], "did": null, "src": ["s13"]},
+    {"name": "Maximinus Thrax", "title": "Emperor", "years": [235, 238], "did": null, "src": ["s13"]},
+    {"name": "Gordian III", "title": "Emperor", "years": [238, 244], "did": null, "src": ["s13"]},
+    {"name": "Philip the Arab", "title": "Emperor", "years": [244, 249], "did": null, "src": ["s13"]},
+    {"name": "Decius", "title": "Emperor", "years": [249, 251], "did": null, "src": ["s13"]},
+    {"name": "Trebonianus Gallus", "title": "Emperor", "years": [251, 253], "did": null, "src": ["s13"]},
+    {"name": "Valerian and Gallienus", "title": "Emperor", "years": [253, 260], "did": null, "src": ["s13"]},
+    {"name": "Postumus", "title": "Emperor", "years": [260, 269], "did": null, "src": ["s13"]},
+    {"name": "Victorinus", "title": "Emperor", "years": [269, 271], "did": null, "src": ["s13"]},
+    {"name": "Tetricus", "title": "Emperor", "years": [271, 274], "did": null, "src": ["s13"]},
+    {"name": "Aurelian", "title": "Emperor", "years": [274, 275], "did": null, "src": ["s13"]},
+    {"name": "Tacitus", "title": "Emperor", "years": [275, 276], "did": null, "src": ["s13"]},
+    {"name": "Probus", "title": "Emperor", "years": [276, 282], "did": null, "src": ["s13"]},
+    {"name": "Carus", "title": "Emperor", "years": [282, 283], "did": null, "src": ["s13"]},
+    {"name": "Carinus", "title": "Emperor", "years": [283, 285], "did": null, "src": ["s13"]},
+    {"name": "Diocletian", "title": "Emperor", "years": [285, 286], "did": null, "src": ["s13"]},
+    {"name": "Carausius, then Allectus", "title": "Emperor in Britain", "years": [286, 296], "did": null, "src": ["s1"]},
+    {"name": "Diocletian and Maximian", "title": "Emperor", "years": [296, 305], "did": null, "src": ["s13"]},
+    {"name": "Constantius I", "title": "Emperor", "years": [305, 306], "did": null, "src": ["s13"]},
+    {"name": "Constantine I", "title": "Emperor", "years": [306, 337], "did": null, "src": ["s13"]},
+    {"name": "Constantine II", "title": "Emperor", "years": [337, 340], "did": null, "src": ["s13"]},
+    {"name": "Constans", "title": "Emperor", "years": [340, 350], "did": null, "src": ["s13"]},
+    {"name": "Magnentius", "title": "Emperor", "years": [350, 353], "did": null, "src": ["s13"]},
+    {"name": "Constantius II", "title": "Emperor", "years": [353, 361], "did": null, "src": ["s13"]},
+    {"name": "Julian", "title": "Emperor", "years": [361, 363], "did": null, "src": ["s13"]},
+    {"name": "Jovian", "title": "Emperor", "years": [363, 364], "did": null, "src": ["s13"]},
+    {"name": "Valentinian I", "title": "Emperor", "years": [364, 375], "did": null, "src": ["s13"]},
+    {"name": "Gratian", "title": "Emperor", "years": [375, 383], "did": null, "src": ["s13"]},
+    {"name": "Valentinian II", "title": "Emperor", "years": [383, 392], "did": null, "src": ["s13"]},
+    {"name": "Theodosius I", "title": "Emperor", "years": [392, 395], "did": null, "src": ["s13"]},
+    {"name": "Honorius", "title": "Emperor", "years": [395, 410], "did": null, "src": ["s13"]}
+   ],
+   "people": {
+    "count": [{"min": 10000, "max": 20000, "year": 300}],
+    "language": "Latin, the language of administration",
+    "religion": "Worship of Roman gods, including Mithras",
+    "food": "bread, wheat for the rich and barley for the poor, with legumes, vegetables, cheese, some meat and fish, olive oil, fish sauce, and wine mixed with water",
+    "clothes": "in the colder parts of the empire people also wear full-length trousers and cloaks with the tunic",
+    "work": "Port, trade and administration",
+    "money": null,
+    "src": ["s1", "s24", "s33"],
+    "wider": ["clothes", "food"]
+   },
+   "city": {"look": "A Roman city inside a stone wall", "has": ["walls"], "area_km2": null},
+   "standing": ["roman-bridge", "forum-and-basilica", "roman-amphitheater-120-to-599", "temple-of-mithras"],
+   "known_people": null,
+   "events": [
+    {"year": 200, "what": "Work began on a stone wall around the city, about three kilometers long", "src": ["s1"], "about": true},
+    {"year": 240, "what": "The Temple of Mithras was built near the Walbrook stream", "src": ["s1"], "about": true},
+    {"year": 286, "what": "Carausius seized London and minted his coins there", "src": ["s1"]},
+    {"year": 296, "what": "Rome took the city back", "src": ["s1"]},
+    {"year": 367, "what": "The city was named Augusta", "src": ["s1"]}
+   ],
+   "src": null
+  },
+  {
+   "years": [410, 603],
+   "title": "Abandoned Roman walls and a few houses",
+   "state": null,
+   "leaders": [{"name": "Honorius", "title": "Emperor", "years": [395, 410], "did": null, "src": ["s13"]}],
+   "people": {
+    "count": null,
+    "language": null,
+    "religion": null,
+    "food": "bread, porridge and gruel of cereals for everybody, with vegetables, fruits and cheese; meat, game and spices for the rich; fish on fast days",
+    "clothes": "a sewn T-shaped tunic of wool or linen, mostly undyed, with a belt; leggings for men; brooches to close the cloak",
+    "work": null,
+    "money": null,
+    "src": ["s25", "s34"],
+    "wider": ["clothes", "food"]
+   },
+   "city": {"look": "Abandoned Roman walls and a few houses", "has": ["walls"], "area_km2": null},
+   "standing": ["roman-amphitheater-120-to-599"],
+   "known_people": null,
+   "events": [
+    {"year": 410, "what": "The Roman army and administration left Britain", "src": ["s1"], "about": true},
+    {"year": 450, "what": "The city was almost empty, and the Saxons lived near it", "src": ["s1"], "about": true}
+   ],
+   "src": null
+  },
+  {
+   "years": [604, 885],
+   "title": "Saxon Lundenwic, west of the old Roman wall",
+   "state": "Saxon Kingdom of Essex; Under the influence of the Kingdom of Mercia; Struggle between Vikings and English",
+   "leaders": null,
+   "people": {
+    "count": [{"min": 10000, "max": 12000, "year": 800}],
+    "language": "Old English",
+    "religion": "Christianity replacing the old Saxon religion",
+    "food": "bread, porridge and gruel of cereals for everybody, with vegetables, fruits and cheese; meat, game and spices for the rich; fish on fast days",
+    "clothes": "a tunic with a belt for men; women pin their gowns with brooches",
+    "work": "Trade at the port of Lundenwic",
+    "money": null,
+    "src": ["s14", "s26", "s34"],
+    "wider": ["clothes", "food"]
+   },
+   "city": {"look": "Saxon Lundenwic, west of the old Roman wall", "has": ["walls"], "area_km2": null},
+   "standing": ["first-st-paul-s"],
+   "known_people": null,
+   "events": [
+    {"year": 604, "what": "The first church of St Paul was consecrated", "src": ["s7"]},
+    {"year": 730, "what": "Bede described it as a market for many peoples coming by land and sea", "src": ["s14"], "about": true},
+    {"year": 842, "what": "A fierce Viking raid on London", "src": ["s14"]},
+    {"year": 871, "what": "The Viking army spent the winter inside the Roman walls", "src": ["s14"]}
+   ],
+   "src": null
+  },
+  {
+   "years": [886, 1065],
+   "title": "Alfred brings people back inside the old wall",
+   "state": "Kingdom of England; England under Danish rule",
+   "leaders": [
+    {"name": "Alfred the Great", "title": "King", "years": [886, 899], "did": null, "src": ["s2"]},
+    {"name": "Edward the Elder", "title": "King", "years": [899, 924], "did": null, "src": ["s2"]},
+    {"name": "Athelstan", "title": "King", "years": [924, 939], "did": null, "src": ["s2"]},
+    {"name": "Edmund I", "title": "King", "years": [939, 946], "did": null, "src": ["s2"]},
+    {"name": "Eadred", "title": "King", "years": [946, 955], "did": null, "src": ["s2"]},
+    {"name": "Eadwig", "title": "King", "years": [955, 959], "did": null, "src": ["s2"]},
+    {"name": "Edgar the Peaceful", "title": "King", "years": [959, 975], "did": null, "src": ["s2"]},
+    {"name": "Edward the Martyr", "title": "King", "years": [975, 978], "did": null, "src": ["s2"]},
+    {"name": "Ethelred II", "title": "King", "years": [978, 1013], "did": null, "src": ["s2"]},
+    {"name": "Sweyn Forkbeard", "title": "King", "years": [1013, 1014], "did": null, "src": ["s2"]},
+    {"name": "Ethelred II", "title": "King", "years": [1014, 1016], "did": null, "src": ["s2"]},
+    {"name": "Cnut the Great", "title": "King", "years": [1016, 1035], "did": null, "src": ["s2"]},
+    {"name": "Harold Harefoot", "title": "King", "years": [1035, 1040], "did": null, "src": ["s2"]},
+    {"name": "Harthacnut", "title": "King", "years": [1040, 1042], "did": null, "src": ["s2"]},
+    {"name": "Edward the Confessor", "title": "King", "years": [1042, 1066], "did": null, "src": ["s2"]}
+   ],
+   "people": {
+    "count": [{"min": 20000, "max": 25000, "year": 1000}],
+    "language": "Old English",
+    "religion": "Christianity",
+    "food": "bread, porridge and gruel of cereals for everybody, with vegetables, fruits and cheese; meat, game and spices for the rich; fish on fast days",
+    "clothes": "a tunic with a belt for men; women pin their gowns with brooches",
+    "work": null,
+    "money": null,
+    "src": ["s14", "s26", "s34"],
+    "wider": ["clothes", "food"]
+   },
+   "city": {"look": "Alfred brings people back inside the old wall", "has": ["walls"], "area_km2": null},
+   "standing": ["wooden-bridge", "first-st-paul-s", "westminster-abbey"],
+   "known_people": null,
+   "events": [
+    {"year": 886, "what": "Alfred the Great took London back and fortified it again", "src": ["s14"]},
+    {"year": 962, "what": "A third church of St Paul was built after Viking destruction", "src": ["s7"]},
+    {"year": 1013, "what": "Sweyn of Denmark took London", "src": ["s14"]},
+    {"year": 1016, "what": "Cnut was crowned in London", "src": ["s14"]},
+    {"year": 1065, "what": "Edward the Confessor's church at Westminster was consecrated", "src": ["s10"]}
+   ],
+   "src": null
+  },
+  {
+   "years": [1066, 1347],
+   "title": "A Norman city growing around the bridge and the castle",
+   "state": "Kingdom of England",
+   "leaders": [
+    {"name": "Edward the Confessor", "title": "King", "years": [1042, 1066], "did": null, "src": ["s2"]},
+    {"name": "William I the Conqueror", "title": "King", "years": [1066, 1087], "did": null, "src": ["s2"]},
+    {"name": "William II", "title": "King", "years": [1087, 1100], "did": null, "src": ["s2"]},
+    {"name": "Henry I", "title": "King", "years": [1100, 1135], "did": null, "src": ["s2"]},
+    {"name": "Stephen", "title": "King", "years": [1135, 1154], "did": null, "src": ["s2"]},
+    {"name": "Henry II", "title": "King", "years": [1154, 1189], "did": null, "src": ["s2"]},
+    {"name": "Richard I the Lionheart", "title": "King", "years": [1189, 1199], "did": null, "src": ["s2"]},
+    {"name": "John", "title": "King", "years": [1199, 1216], "did": null, "src": ["s2"]},
+    {"name": "Henry III", "title": "King", "years": [1216, 1272], "did": null, "src": ["s2"]},
+    {"name": "Edward I", "title": "King", "years": [1272, 1307], "did": null, "src": ["s2"]},
+    {"name": "Edward II", "title": "King", "years": [1307, 1327], "did": null, "src": ["s2"]},
+    {"name": "Edward III", "title": "King", "years": [1327, 1377], "did": null, "src": ["s2"]}
+   ],
+   "people": {
+    "count": [{"min": 20000, "max": 20000, "year": 1066}, {"min": 10000, "max": 20000, "year": 1100}, {"min": 20000, "max": 25000, "year": 1200}],
+    "language": "English, and French after the Norman Conquest",
+    "religion": null,
+    "food": "bread, porridge and gruel of cereals for everybody, with vegetables, fruits and cheese; meat, game and spices for the rich; fish on fast days",
+    "clothes": "men and women dress much alike: a tunic with a surcoat over a linen shirt, with hose, shoes and a head covering",
+    "work": "Crafts and trade",
+    "money": null,
+    "src": ["s3", "s34", "s37"],
+    "wider": ["food", "clothes"]
+   },
+   "city": {"look": "A Norman city growing around the bridge and the castle", "has": ["bridges"], "area_km2": null},
+   "standing": [
+    "wooden-bridge",
+    "old-london-bridge",
+    "first-st-paul-s",
+    "old-st-paul-s-cathedral",
+    "white-tower",
+    "tower-of-london",
+    "westminster-abbey",
+    "old-palace-of-westminster",
+    "st-mary-le-bow",
+    "southwark-church"
+   ],
+   "known_people": null,
+   "events": [
+    {"year": 1066, "what": "William the Conqueror entered London and was crowned at Westminster", "src": ["s3"]},
+    {"year": 1078, "what": "Work began on the White Tower", "src": ["s12"], "about": true},
+    {"year": 1087, "what": "A fire destroyed St Paul's, and work on a new cathedral began", "src": ["s7"]},
+    {"year": 1091, "what": "A tornado brought down about 600 houses", "src": ["s3"]},
+    {"year": 1209, "what": "The stone London Bridge was completed", "src": ["s6"]},
+    {"year": 1290, "what": "The Jews were expelled from England", "src": ["s3"]}
+   ],
+   "src": null
+  },
+  {
+   "years": [1348, 1399],
+   "title": "London during the Black Death and after",
+   "state": "Kingdom of England",
+   "leaders": [
+    {"name": "Edward III", "title": "King", "years": [1327, 1377], "did": null, "src": ["s2"]},
+    {"name": "Richard II", "title": "King", "years": [1377, 1399], "did": null, "src": ["s2"]},
+    {"name": "Henry IV", "title": "King", "years": [1399, 1413], "did": null, "src": ["s2"]}
+   ],
+   "people": {
+    "count": [{"min": 25000, "max": 50000, "year": 1350}],
+    "language": null,
+    "religion": null,
+    "food": "bread, porridge and gruel of cereals for everybody, with vegetables, fruits and cheese; meat, game and spices for the rich; fish on fast days",
+    "clothes": "clothes begin to be tailored, with buttons and laces; men's clothes grow shorter through the century; wool is the main cloth",
+    "work": "Guilds of craftsmen and merchants",
+    "money": null,
+    "src": ["s3", "s34", "s38"],
+    "wider": ["food", "clothes"]
+   },
+   "city": {"look": "London during the Black Death and after", "has": null, "area_km2": null},
+   "standing": [
+    "old-london-bridge",
+    "old-st-paul-s-cathedral",
+    "white-tower",
+    "tower-of-london",
+    "westminster-abbey",
+    "old-palace-of-westminster",
+    "st-mary-le-bow",
+    "southwark-church"
+   ],
+   "known_people": null,
+   "events": [
+    {"year": 1348, "what": "The Black Death, which killed half the population or more", "src": ["s3"], "about": true},
+    {"year": 1381, "what": "The Peasants' Revolt, led by Wat Tyler", "src": ["s3"]}
+   ],
+   "src": null
+  },
+  {
+   "years": [1400, 1557],
+   "title": "City of merchants and guilds",
+   "state": "Kingdom of England",
+   "leaders": [
+    {"name": "Henry IV", "title": "King", "years": [1399, 1413], "did": null, "src": ["s2"]},
+    {"name": "Henry V", "title": "King", "years": [1413, 1422], "did": null, "src": ["s2"]},
+    {"name": "Henry VI", "title": "King", "years": [1422, 1461], "did": null, "src": ["s2"]},
+    {"name": "Edward IV", "title": "King", "years": [1461, 1470], "did": null, "src": ["s2"]},
+    {"name": "Henry VI", "title": "King", "years": [1470, 1471], "did": null, "src": ["s2"]},
+    {"name": "Edward IV", "title": "King", "years": [1471, 1483], "did": null, "src": ["s2"]},
+    {"name": "Richard III", "title": "King", "years": [1483, 1485], "did": null, "src": ["s2"]},
+    {"name": "Henry VII", "title": "King", "years": [1485, 1509], "did": null, "src": ["s2"]},
+    {"name": "Henry VIII", "title": "King", "years": [1509, 1547], "did": null, "src": ["s2"]},
+    {"name": "Edward VI", "title": "King", "years": [1547, 1553], "did": null, "src": ["s2"]},
+    {"name": "Mary I", "title": "Queen", "years": [1553, 1558], "did": null, "src": ["s2"]}
+   ],
+   "people": {
+    "count": [{"min": 50000, "max": 100000, "year": 1500}, {"min": 120000, "max": 120000, "year": 1550}],
+    "language": null,
+    "religion": null,
+    "food": "bread, porridge and gruel of cereals for everybody, with vegetables, fruits and cheese; meat, game and spices for the rich; fish on fast days",
+    "clothes": "women wear a long gown over an undergown and a linen chemise, with veils, caps or draped hats; fur trims for the rich",
+    "work": "Guilds of craftsmen and merchants",
+    "money": null,
+    "src": ["s3", "s27", "s34"],
+    "wider": ["clothes", "food"]
+   },
+   "city": {"look": "City of merchants and guilds", "has": null, "area_km2": null},
+   "standing": [
+    "old-london-bridge",
+    "old-st-paul-s-cathedral",
+    "white-tower",
+    "tower-of-london",
+    "westminster-abbey",
+    "old-palace-of-westminster",
+    "st-mary-le-bow",
+    "guildhall",
+    "southwark-church",
+    "pool-of-london"
+   ],
+   "known_people": null,
+   "src": null
+  },
+  {
+   "years": [1558, 1665],
+   "title": "The London of Shakespeare, theaters and ships",
+   "state": "Kingdom of England; Commonwealth of England",
+   "leaders": [
+    {"name": "Mary I", "title": "Queen", "years": [1553, 1558], "did": null, "src": ["s2"]},
+    {"name": "Elizabeth I", "title": "Queen", "years": [1558, 1603], "did": null, "src": ["s2"]},
+    {"name": "James I", "title": "King", "years": [1603, 1625], "did": null, "src": ["s2"]},
+    {"name": "Charles I", "title": "King", "years": [1625, 1649], "did": null, "src": ["s2"]},
+    {"name": "Oliver Cromwell", "title": "Lord Protector", "years": [1653, 1658], "did": null, "src": ["s2"]},
+    {"name": "Richard Cromwell", "title": "Lord Protector", "years": [1658, 1659], "did": null, "src": ["s2"]},
+    {"name": "Charles II", "title": "King", "years": [1660, 1685], "did": null, "src": ["s2"]}
+   ],
+   "people": {
+    "count": [{"min": 100000, "max": 200000, "year": 1600}, {"min": 350000, "max": 400000, "year": 1650}],
+    "language": "Early Modern English",
+    "religion": null,
+    "food": "bread, coarse for the poor and white for the rich, gruels and pottage; pepper and cinnamon grow cheaper, and coffee, tea and chocolate arrive",
+    "clothes": "women wear a bodice and petticoat with a loose gown over it, and married women a linen cap or coif",
+    "work": "Overseas trade, printing and theater",
+    "money": null,
+    "src": ["s3", "s28", "s35"],
+    "wider": ["clothes", "food"]
+   },
+   "city": {"look": "The London of Shakespeare, theaters and ships", "has": null, "area_km2": null},
+   "standing": [
+    "old-london-bridge",
+    "old-st-paul-s-cathedral",
+    "white-tower",
+    "tower-of-london",
+    "westminster-abbey",
+    "old-palace-of-westminster",
+    "globe-theatre",
+    "st-mary-le-bow",
+    "guildhall",
+    "southwark-church",
+    "pool-of-london"
+   ],
+   "known_people": [
+    {"name": "William Shakespeare", "title": "playwright", "years": [1564, 1616], "did": "writes and acts for the London stage", "src": ["s20"]},
+    {"name": "Christopher Wren", "title": "architect", "years": [1632, 1723], "did": "builds St Paul's after the fire of 1666", "src": ["s21"]},
+    {"name": "Samuel Pepys", "title": "diarist", "years": [1633, 1703], "did": "describes the plague and the great fire", "src": ["s22"]}
+   ],
+   "events": [
+    {"year": 1561, "what": "The spire of St Paul's Cathedral fell in a fire", "src": ["s5"]},
+    {"year": 1599, "what": "The Globe Theatre opened", "src": ["s8"]},
+    {"year": 1642, "what": "The Civil War began and London sided with Parliament", "src": ["s3"]},
+    {"year": 1665, "what": "The Great Plague, which killed about 60 thousand people", "src": ["s3"]}
+   ],
+   "src": null
+  },
+  {
+   "years": [1666, 1666],
+   "title": "The Great Fire, September 1666",
+   "state": "Kingdom of England",
+   "leaders": [{"name": "Charles II", "title": "King", "years": [1660, 1685], "did": null, "src": ["s2"]}],
+   "people": {
+    "count": null,
+    "language": "English",
+    "religion": null,
+    "food": "bread, coarse for the poor and white for the rich, gruels and pottage; pepper and cinnamon grow cheaper, and coffee, tea and chocolate arrive",
+    "clothes": "men wear coat, waistcoat and breeches, with a wig for the fashionable; women a bodice and skirt, later the draped mantua",
+    "work": "Port, banks, insurance and silk weaving",
+    "money": null,
+    "src": ["s3", "s29", "s35"],
+    "wider": ["clothes", "food"]
+   },
+   "city": {"look": "The Great Fire, September 1666", "has": null, "area_km2": null},
+   "standing": [
+    "old-london-bridge",
+    "old-st-paul-s-cathedral",
+    "white-tower",
+    "tower-of-london",
+    "westminster-abbey",
+    "old-palace-of-westminster",
+    "st-mary-le-bow",
+    "guildhall",
+    "southwark-church",
+    "pool-of-london",
+    "the-great-fire"
+   ],
+   "known_people": [
+    {"name": "Christopher Wren", "title": "architect", "years": [1632, 1723], "did": "builds St Paul's after the fire of 1666", "src": ["s21"]},
+    {"name": "Samuel Pepys", "title": "diarist", "years": [1633, 1703], "did": "describes the plague and the great fire", "src": ["s22"]}
+   ],
+   "events": [{"year": 1666, "what": "The Great Fire consumed about 60 percent of the city, including 87 churches", "src": ["s3"]}],
+   "src": null
+  },
+  {
+   "years": [1667, 1710],
+   "title": "A city being rebuilt in brick and stone",
+   "state": "Kingdom of England; Great Britain",
+   "leaders": [
+    {"name": "Charles II", "title": "King", "years": [1660, 1685], "did": null, "src": ["s2"]},
+    {"name": "James II", "title": "King", "years": [1685, 1689], "did": null, "src": ["s2"]},
+    {"name": "William III", "title": "King", "years": [1689, 1702], "did": null, "src": ["s2"]},
+    {"name": "Anne", "title": "Queen", "years": [1702, 1714], "did": null, "src": ["s2"]}
+   ],
+   "people": {
+    "count": [{"min": 550000, "max": 600000, "year": 1700}],
+    "language": "English",
+    "religion": null,
+    "food": "bread, coarse for the poor and white for the rich, gruels and pottage; pepper and cinnamon grow cheaper, and coffee, tea and chocolate arrive",
+    "clothes": "men wear coat, waistcoat and breeches, with a wig for the fashionable; women a bodice and skirt, later the draped mantua",
+    "work": "Port, banks, insurance and silk weaving",
+    "money": null,
+    "src": ["s3", "s29", "s35"],
+    "wider": ["clothes", "food"]
+   },
+   "city": {"look": "A city being rebuilt in brick and stone", "has": null, "area_km2": null},
+   "standing": [
+    "old-london-bridge",
+    "old-st-paul-s-cathedral",
+    "st-paul-s-cathedral",
+    "white-tower",
+    "tower-of-london",
+    "westminster-abbey",
+    "old-palace-of-westminster",
+    "monument-to-the-great-fire",
+    "st-mary-le-bow",
+    "guildhall",
+    "southwark-church",
+    "pool-of-london"
+   ],
+   "known_people": [
+    {"name": "Christopher Wren", "title": "architect", "years": [1632, 1723], "did": "builds St Paul's after the fire of 1666", "src": ["s21"]},
+    {"name": "Samuel Pepys", "title": "diarist", "years": [1633, 1703], "did": "describes the plague and the great fire", "src": ["s22"]}
+   ],
+   "events": [{"year": 1697, "what": "The first service was held in the new St Paul's Cathedral", "src": ["s7"]}],
+   "src": null
+  },
+  {
+   "years": [1711, 1811],
+   "title": "Georgian London: the dome of St Paul's above all the rooftops",
+   "state": "Great Britain",
+   "leaders": [
+    {"name": "Anne", "title": "Queen", "years": [1702, 1714], "did": null, "src": ["s2"]},
+    {"name": "George I", "title": "King", "years": [1714, 1727], "did": null, "src": ["s15"]},
+    {"name": "George II", "title": "King", "years": [1727, 1760], "did": null, "src": ["s15"]},
+    {"name": "George III", "title": "King", "years": [1760, 1820], "did": null, "src": ["s15"]}
+   ],
+   "people": {
+    "count": [{"min": 700000, "max": 700000, "year": 1750}, {"min": 959300, "max": 1011157, "year": 1801}],
+    "language": "English",
+    "religion": null,
+    "food": "bread, coarse for the poor and white for the rich, gruels and pottage; pepper and cinnamon grow cheaper, and coffee, tea and chocolate arrive",
+    "clothes": "men wear coat, waistcoat and breeches with stockings; women of fashion a gown over hoops with lace and ribbons",
+    "work": "Port, banks, insurance and silk weaving",
+    "money": null,
+    "src": ["s3", "s30", "s35"],
+    "wider": ["clothes", "food"]
+   },
+   "city": {"look": "Georgian London: the dome of St Paul's above all the rooftops", "has": null, "area_km2": null},
+   "standing": [
+    "old-london-bridge",
+    "st-paul-s-cathedral",
+    "white-tower",
+    "tower-of-london",
+    "westminster-abbey",
+    "old-palace-of-westminster",
+    "monument-to-the-great-fire",
+    "st-mary-le-bow",
+    "guildhall",
+    "southwark-church",
+    "pool-of-london"
+   ],
+   "known_people": [{"name": "Christopher Wren", "title": "architect", "years": [1632, 1723], "did": "builds St Paul's after the fire of 1666", "src": ["s21"]}],
+   "events": [
+    {"year": 1711, "what": "St Paul's Cathedral was declared complete", "src": ["s7"]},
+    {"year": 1750, "what": "Westminster Bridge opened", "src": ["s3"]},
+    {"year": 1761, "what": "The removal of the houses on London Bridge was completed", "src": ["s6"]}
+   ],
+   "src": null
+  },
+  {
+   "years": [1812, 1836],
+   "title": "The first city to light its streets with gas",
+   "state": "Great Britain",
+   "leaders": [
+    {"name": "George III", "title": "King", "years": [1760, 1820], "did": null, "src": ["s15"]},
+    {"name": "George IV", "title": "King", "years": [1820, 1830], "did": null, "src": ["s15"]},
+    {"name": "William IV", "title": "King", "years": [1830, 1837], "did": null, "src": ["s15"]}
+   ],
+   "people": {
+    "count": [{"min": 1655000, "max": 1729949, "year": 1831}],
+    "language": "English",
+    "religion": null,
+    "food": "bread and cheese, roasted and stewed meats, meat pies, boiled vegetables, broths and fish",
+    "clothes": "men wear a coat with broad shoulders and narrow waist and long trousers; women full skirts, wide sleeves, bonnets and caps",
+    "work": "Docks, banking and clothing",
+    "money": null,
+    "src": ["s3", "s31", "s36"],
+    "wider": ["clothes", "food"]
+   },
+   "city": {"look": "The first city to light its streets with gas", "has": null, "area_km2": null},
+   "standing": [
+    "old-london-bridge",
+    "new-london-bridge",
+    "st-paul-s-cathedral",
+    "white-tower",
+    "tower-of-london",
+    "westminster-abbey",
+    "old-palace-of-westminster",
+    "monument-to-the-great-fire",
+    "st-mary-le-bow",
+    "guildhall",
+    "southwark-church",
+    "pool-of-london"
+   ],
+   "known_people": [{"name": "Mary Seacole", "title": "nurse", "years": [1805, 1881], "did": "cares for soldiers of the Crimean War", "src": ["s23"]}],
+   "events": [
+    {"year": 1829, "what": "The Metropolitan Police was founded", "src": ["s3"]},
+    {"year": 1831, "what": "The new London Bridge opened", "src": ["s6"]},
+    {"year": 1836, "what": "London's first railway line, from London Bridge to Greenwich", "src": ["s3"]}
+   ],
+   "src": null
+  },
+  {
+   "years": [1837, 1900],
+   "title": "Victorian London, the largest city in the world",
+   "state": "Great Britain",
+   "leaders": [
+    {"name": "William IV", "title": "King", "years": [1830, 1837], "did": null, "src": ["s15"]},
+    {"name": "Victoria", "title": "Queen", "years": [1837, 1900], "did": null, "src": ["s15"]}
+   ],
+   "people": {
+    "count": [{"min": 2286609, "max": 2363000, "year": 1851}, {"min": 3094391, "max": 3094391, "year": 1861}, {"min": 3902178, "max": 3902178, "year": 1871}],
+    "language": "English",
+    "religion": null,
+    "food": "bread and cheese, roasted and stewed meats, meat pies, boiled vegetables, broths and fish",
+    "clothes": "men wear a frock coat, waistcoat and detachable collar; women a wide bell-shaped skirt with a fitted bodice and a bonnet or cap",
+    "work": "Docks, banking and clothing",
+    "money": null,
+    "src": ["s3", "s32", "s36"],
+    "wider": ["clothes", "food"]
+   },
+   "city": {"look": "Victorian London, the largest city in the world", "has": null, "area_km2": null},
+   "standing": [
+    "new-london-bridge",
+    "tower-bridge",
+    "st-paul-s-cathedral",
+    "white-tower",
+    "tower-of-london",
+    "westminster-abbey",
+    "old-palace-of-westminster",
+    "palace-of-westminster",
+    "clock-tower-big-ben",
+    "monument-to-the-great-fire",
+    "st-mary-le-bow",
+    "guildhall",
+    "southwark-church",
+    "pool-of-london",
+    "trafalgar-square"
+   ],
+   "known_people": [{"name": "Mary Seacole", "title": "nurse", "years": [1805, 1881], "did": "cares for soldiers of the Crimean War", "src": ["s23"]}],
+   "events": [
+    {"year": 1851, "what": "The Great Exhibition at the Crystal Palace, seen by six million visitors", "src": ["s3"]},
+    {"year": 1858, "what": "The Great Stink: the smell of the river led to the building of a modern sewer system", "src": ["s3"]},
+    {"year": 1863, "what": "The first underground trains", "src": ["s3"]},
+    {"year": 1894, "what": "Tower Bridge opened", "src": ["s9"]}
+   ],
+   "src": null
+  }
+ ],
+ "places": [
+  {
+   "id": "roman-bridge",
+   "name": "Roman bridge",
+   "kind": "bridge",
+   "years": [50, 409],
+   "where": {"text": null, "near": "center", "metres": 420, "bearing": 90, "from": "our 3D scene, distances may be shortened"},
+   "size": {"width": null, "depth": null, "height": null, "model_plan": [238, 11]},
+   "made_of": ["wood"],
+   "look": "The first permanent bridge over the Thames, made of wood and built around 50 AD. The whole city grew around it",
+   "sure": {"level": "partly", "why": "Its existence and date come from the sources; its shape and length here are estimates"},
+   "src": ["s1", "s18"]
+  },
+  {
+   "id": "wooden-bridge",
+   "name": "Wooden bridge",
+   "kind": "bridge",
+   "years": [990, 1208],
+   "where": {"text": null, "near": "center", "metres": 420, "bearing": 90, "from": "our 3D scene, distances may be shortened"},
+   "size": {"width": null, "depth": null, "height": null, "model_plan": [238, 11]},
+   "made_of": ["wood"],
+   "look": "The wooden bridge was rebuilt several times after wars and fires, including the fire of 1136. Its last renewal was in 1163",
+   "sure": {"level": "partly", "why": "The year 990 is an estimate from the sources; the shape is an estimate"},
+   "src": null
+  },
+  {
+   "id": "old-london-bridge",
+   "name": "Old London Bridge",
+   "kind": "bridge",
+   "years": [1176, 1830],
+   "where": {"text": null, "near": "center", "metres": 390, "bearing": 90, "from": "our 3D scene, distances may be shortened"},
+   "size": {
+    "width": [6.1, 7.3],
+    "depth": null,
+    "height": null,
+    "length": 282,
+    "text": "282 m long, 6.1 to 7.3 m wide where houses stood (926 and 20 to 24 ft), nineteen piers",
+    "model_plan": [240, 24],
+    "src": ["s6"]
+   },
+   "made_of": ["stone"],
+   "look": "A stone bridge with nineteen arches, completed in 1209. It carried houses, shops and a small chapel, and its houses numbered 140 in the 14th century",
+   "changes": [
+    {"year": 1176, "what": "Peter of Colechurch began building a stone bridge in 1176, and it was completed in 1209"},
+    {
+     "year": 1761,
+     "what": "The houses were demolished between 1757 and 1761, and the middle arch was widened in 1759. The bridge remained until a new one opened beside it in 1831"
+    }
+   ],
+   "sure": {"level": "documented", "why": "The number of arches, houses and gates comes from the sources. Its real length was about 282 meters; it is shorter here"},
+   "src": null
+  },
+  {
+   "id": "new-london-bridge",
+   "name": "New London Bridge",
+   "kind": "bridge",
+   "years": [1824, 1900],
+   "where": {"text": null, "near": "center", "metres": 350, "bearing": 90, "from": "our 3D scene, distances may be shortened"},
+   "size": {"width": null, "depth": null, "height": null, "model_plan": [260, 17]},
+   "made_of": ["granite"],
+   "look": "Designed by John Rennie with five granite arches, it opened on the first of August, 1831",
+   "changes": [{"year": 1824, "what": "The new bridge is being built thirty meters west of the old one, while people still cross on the old one"}],
+   "sure": {"level": "documented", "why": "The five arches and the width come from the sources; the length here is shorter than the real 283 meters"},
+   "src": null
+  },
+  {
+   "id": "tower-bridge",
+   "name": "Tower Bridge",
+   "kind": "bridge",
+   "years": [1886, 1900],
+   "where": {"text": null, "near": "center", "metres": 750, "bearing": 90, "from": "our 3D scene, distances may be shortened"},
+   "size": {
+    "width": null,
+    "depth": null,
+    "height": null,
+    "length": 287,
+    "tower.height": 65,
+    "text": "287 m long, towers 65 m high (940 and 213 ft)",
+    "model_plan": [292, 26],
+    "src": ["s19"]
+   },
+   "made_of": ["stone", "steel"],
+   "look": "A movable bridge whose middle lifts to let ships pass, opened on June 30, 1894. Its two towers are steel clad in stone, each 65 meters high",
+   "changes": [{"year": 1886, "what": "Construction began in 1886: two piers in the river, then a steel frame clad in stone"}],
+   "sure": {"level": "partly", "why": "The height and the 61-meter central span come from the sources; the sides are shorter here, and the brown color is an estimate"},
+   "src": null
+  },
+  {
+   "id": "first-roman-forum",
+   "name": "First Roman forum",
+   "kind": "market",
+   "years": [75, 109],
+   "where": {"text": null, "near": "center", "metres": 425, "bearing": 90, "from": "our 3D scene, distances may be shortened"},
+   "size": {"width": null, "depth": null, "height": null, "model_plan": [104, 66]},
+   "made_of": null,
+   "look": "A market and court in the heart of Londinium, built after the fire of the revolt against the Romans",
+   "sure": {"level": "partly", "why": "Its existence is certain; the size and shape are estimates"},
+   "src": null
+  },
+  {
+   "id": "forum-and-basilica",
+   "name": "Forum and basilica",
+   "kind": "church",
+   "years": [110, 299],
+   "where": {"text": null, "near": "center", "metres": 435, "bearing": 45, "from": "our 3D scene, distances may be shortened"},
+   "size": {"width": null, "depth": null, "height": null, "model_plan": [164, 160]},
+   "made_of": null,
+   "look": "The market square and the hall of justice and administration. It was one of the largest buildings north of the Alps and rose up to three stories",
+   "changes": [{"year": 110, "what": "A much larger forum is being built on the site of the first, around 120"}],
+   "sure": {"level": "partly", "why": "The size and place come from excavations; the details of the facades are estimates"},
+   "src": ["s18"]
+  },
+  {
+   "id": "roman-amphitheater",
+   "name": "Roman amphitheater",
+   "kind": "theater",
+   "years": [74, 119],
+   "where": {"text": null, "near": "center", "metres": 365, "bearing": 45, "from": "our 3D scene, distances may be shortened"},
+   "size": {"width": null, "depth": null, "height": null, "model_plan": [98, 84]},
+   "made_of": ["wood"],
+   "look": "First built of wood in the late 1st century, for gladiator fights and shows",
+   "sure": {"level": "partly", "why": "The place comes from excavations beneath Guildhall Yard; the size and height are estimates"},
+   "src": null
+  },
+  {
+   "id": "roman-amphitheater-120-to-599",
+   "name": "Roman amphitheater (120 to 599)",
+   "kind": "theater",
+   "years": [120, 599],
+   "where": {"text": null, "near": "center", "metres": 365, "bearing": 45, "from": "our 3D scene, distances may be shortened"},
+   "size": {"width": null, "depth": null, "height": null, "model_plan": [98, 84]},
+   "made_of": ["stone"],
+   "look": "The amphitheater was rebuilt in stone and enlarged in the early 2nd century. Its remains are now beneath Guildhall Yard",
+   "changes": [{"year": 360, "what": "The amphitheater was abandoned, its stones were taken away, and grass covered it"}],
+   "sure": {"level": "partly", "why": "The place comes from excavations; the size, height and year of abandonment are estimates"},
+   "src": null
+  },
+  {
+   "id": "temple-of-mithras",
+   "name": "Temple of Mithras",
+   "kind": "temple",
+   "years": [240, 399],
+   "where": {"text": null, "near": "center", "metres": 295, "bearing": 45, "from": "our 3D scene, distances may be shortened"},
+   "size": {"width": null, "depth": null, "height": null, "model_plan": [9, 21]},
+   "made_of": null,
+   "look": "A small temple built around 240 beside the Walbrook stream. Its followers included soldiers and merchants",
+   "sure": {"level": "partly", "why": "The place and date come from excavations; the outer shape is an estimate"},
+   "src": null
+  },
+  {
+   "id": "first-st-paul-s",
+   "name": "First St Paul's",
+   "kind": "church",
+   "years": [604, 1086],
+   "where": {"text": null, "near": "center", "metres": 210, "bearing": 45, "from": "our 3D scene, distances may be shortened"},
+   "size": {"width": null, "depth": null, "height": null, "model_plan": [18, 40]},
+   "made_of": null,
+   "look": "The first church of St Paul in London, consecrated in 604",
+   "changes": [
+    {"year": 675, "what": "St Paul's was rebuilt in stone, then wrecked by the Vikings"},
+    {"year": 962, "what": "The third church on the same site, built in 962 and burned in 1087"}
+   ],
+   "sure": {"level": "partly", "why": "The dates come from the cathedral's records; the shape is entirely an estimate"},
+   "src": null
+  },
+  {
+   "id": "old-st-paul-s-cathedral",
+   "name": "Old St Paul's Cathedral",
+   "kind": "cathedral",
+   "years": [1087, 1674],
+   "where": {"text": null, "near": "center", "metres": 210, "bearing": 45, "from": "our 3D scene, distances may be shortened"},
+   "size": {
+    "width": 30,
+    "depth": 178,
+    "height": 149,
+    "transept.width": 88,
+    "text": "178 m long, 30 m wide, 88 m at the transepts, spire about 149 m (489 ft)",
+    "model_plan": [90, 184],
+    "src": ["s5"]
+   },
+   "made_of": null,
+   "look": "One of the longest churches in Europe: about 178 meters. Its spire is said to have reached 149 meters",
+   "changes": [
+    {"year": 1087, "what": "The Normans began the cathedral after the fire of 1087. Its spire was raised in 1221 and it was consecrated in 1240"},
+    {"year": 1561, "what": "On June 4, 1561 the spire burned and fell onto the roof, and it was not built again"},
+    {"year": 1640, "what": "It lost its spire in 1561. Inigo Jones added a classical portico in front of the west facade"},
+    {"year": 1666, "what": "The Great Fire consumed its roof and most of its stonework in 1666, and demolition began in 1668"}
+   ],
+   "sure": {"level": "documented", "why": "The length and width come from excavations in 1878. The height of the spire is disputed, between 140 and 158 meters"},
+   "src": ["s5", "s16"]
+  },
+  {
+   "id": "st-paul-s-cathedral",
+   "name": "St Paul's Cathedral",
+   "kind": "cathedral",
+   "years": [1675, 1900],
+   "where": {"text": null, "near": "center", "metres": 210, "bearing": 45, "from": "our 3D scene, distances may be shortened"},
+   "size": {"width": null, "depth": 158, "height": 111, "text": "158 m long, 111 m high (518 and 365 ft)", "model_plan": [78, 182], "src": ["s16"]},
+   "made_of": null,
+   "look": "Christopher Wren's masterpiece. Its dome rises with the cross to 111 meters, and it was declared complete in 1711",
+   "changes": [{"year": 1675, "what": "Christopher Wren began construction in 1675. The first service was held in 1697, and the last stone was laid in 1708"}],
+   "sure": {"level": "partly", "why": "The length and height come from the sources; the decorative details are simplified"},
+   "src": ["s5", "s16"]
+  },
+  {
+   "id": "white-tower",
+   "name": "White Tower",
+   "kind": "tower",
+   "years": [1078, 1900],
+   "where": {"text": null, "near": "center", "metres": 590, "bearing": 90, "from": "our 3D scene, distances may be shortened"},
+   "size": {"width": 36, "depth": 32, "height": 27, "text": "36 by 32 m, 27 m high", "model_plan": [42, 44], "src": ["s39"]},
+   "made_of": null,
+   "look": "The heart of the Tower of London: its base is 36 by 32 meters and it is 27 meters high. It was completed around 1100",
+   "changes": [
+    {"year": 1078, "what": "Construction began around 1078 under William the Conqueror, in the corner of the Roman wall"},
+    {"year": 1240, "what": "In 1240 Henry III ordered it painted white inside and out, so it became known as the White Tower"}
+   ],
+   "sure": {"level": "partly", "why": "The sizes and turrets come from the sources; the date of the small domes on the turrets is an estimate"},
+   "src": ["s12"]
+  },
+  {
+   "id": "tower-of-london",
+   "name": "Tower of London",
+   "kind": "fort",
+   "years": [1238, 1900],
+   "where": {"text": null, "near": "center", "metres": 590, "bearing": 90, "from": "our 3D scene, distances may be shortened"},
+   "size": {"width": null, "depth": null, "height": null, "model_plan": [150, 140]},
+   "made_of": null,
+   "look": "Walls within walls around the White Tower. Edward I surrounded it with a second wall and a moat between 1275 and 1285",
+   "changes": [{"year": 1238, "what": "Henry III enlarged the castle from 1238 with new walls and towers"}],
+   "sure": {"level": "documented", "why": "The number and positions of the towers are close to reality; the castle is smaller here by about a quarter"},
+   "src": null
+  },
+  {
+   "id": "westminster-abbey",
+   "name": "Westminster Abbey",
+   "kind": "church",
+   "years": [1065, 1900],
+   "where": {"text": null, "near": "center", "metres": 775, "bearing": 225, "from": "our 3D scene, distances may be shortened"},
+   "size": {"width": null, "depth": null, "height": 31, "text": "31 m high inside (101 ft)", "model_plan": [66, 158], "src": ["s40"]},
+   "made_of": null,
+   "look": "The coronation church of the kings of England. Its two western towers were completed in 1745 to a design by Nicholas Hawksmoor",
+   "changes": [
+    {"year": 1065, "what": "A large church in the Norman style, consecrated in 1065"},
+    {"year": 1245, "what": "Henry III demolished the eastern part in 1245 and began a new Gothic building"},
+    {"year": 1269, "what": "The Gothic east end was completed in 1269, and the nave took about 150 years to build. Henry VII's Chapel was built between 1503 and 1519"}
+   ],
+   "sure": {"level": "partly", "why": "The dates come from the abbey's website; the length and height are estimates"},
+   "src": ["s10"]
+  },
+  {
+   "id": "old-palace-of-westminster",
+   "name": "Old Palace of Westminster",
+   "kind": "palace",
+   "years": [1097, 1839],
+   "where": {"text": null, "near": "center", "metres": 670, "bearing": 225, "from": "our 3D scene, distances may be shortened"},
+   "size": {
+    "width": null,
+    "depth": null,
+    "height": null,
+    "hall.width": 20.7,
+    "hall.depth": 73.2,
+    "text": "Westminster Hall 73.2 by 20.7 m",
+    "model_plan": [66, 80],
+    "src": ["s41"]
+   },
+   "made_of": null,
+   "look": "A great hall built in 1097, surrounded by the palace of the kings and later Parliament",
+   "changes": [{"year": 1834, "what": "The old palace burned in 1834, and the great hall survived"}],
+   "sure": {
+    "level": "partly",
+    "why": "The place is known. The dates and sizes come from general knowledge and were not checked against a source here; the details are simplified"
+   },
+   "src": ["s10"]
+  },
+  {
+   "id": "palace-of-westminster",
+   "name": "Palace of Westminster",
+   "kind": "palace",
+   "years": [1840, 1900],
+   "where": {"text": null, "near": "center", "metres": 680, "bearing": 225, "from": "our 3D scene, distances may be shortened"},
+   "size": {"width": null, "depth": null, "height": null, "model_plan": [268, 106]},
+   "made_of": null,
+   "look": "The seat of the British Parliament on the bank of the Thames, in the Gothic style. The old hall was made part of it",
+   "changes": [{"year": 1840, "what": "The new palace is being built after the fire of 1834, to a design by Charles Barry and Augustus Pugin"}],
+   "sure": {
+    "level": "partly",
+    "why": "The place is known. The dates and sizes come from general knowledge and were not checked against a source here; the details are simplified"
+   },
+   "src": ["s10"]
+  },
+  {
+   "id": "clock-tower-big-ben",
+   "name": "Clock tower (Big Ben)",
+   "kind": "tower",
+   "years": [1843, 1900],
+   "where": {"text": null, "near": "center", "metres": 580, "bearing": 225, "from": "our 3D scene, distances may be shortened"},
+   "size": {"width": 12, "depth": 12, "height": 96, "text": "12 m a side, 96 m high (40 and 316 ft)", "model_plan": [14, 14], "src": ["s42"]},
+   "made_of": null,
+   "look": "Big Ben is the name of the great bell inside. The clock began running in 1859",
+   "changes": [{"year": 1843, "what": "The clock tower rises little by little; its clock started running in 1859"}],
+   "sure": {
+    "level": "partly",
+    "why": "The place is known. The dates and sizes come from general knowledge and were not checked against a source here; the details are simplified"
+   },
+   "src": null
+  },
+  {
+   "id": "globe-theatre",
+   "name": "Globe Theatre",
+   "kind": "theater",
+   "years": [1599, 1644],
+   "where": {"text": null, "near": "center", "metres": 275, "bearing": 135, "from": "our 3D scene, distances may be shortened"},
+   "size": {
+    "width": null,
+    "depth": null,
+    "height": null,
+    "diameter": 30,
+    "storeys": 3,
+    "stage.width": 13,
+    "stage.depth": 8,
+    "text": "about 30 m across, three storeys, stage about 13 by 8 m",
+    "model_plan": [33, 33],
+    "src": ["s8"]
+   },
+   "made_of": null,
+   "look": "The theater of Shakespeare and his company, built in 1599. A twenty-sided polygon about 30 meters across, it held three thousand people",
+   "changes": [
+    {"year": 1613, "what": "On June 29, 1613 the theater's cannon set the thatched roof alight, and the whole building burned"},
+    {"year": 1614, "what": "It was rebuilt in 1614 with a tiled roof. The theaters were closed in 1642 and it was then demolished"}
+   ],
+   "sure": {"level": "partly", "why": "The number of sides and the diameter come from the remains of the foundations; the facade is an estimate"},
+   "src": ["s8"]
+  },
+  {
+   "id": "monument-to-the-great-fire",
+   "name": "Monument to the Great Fire",
+   "kind": "tower",
+   "years": [1671, 1900],
+   "where": {"text": null, "near": "center", "metres": 430, "bearing": 90, "from": "our 3D scene, distances may be shortened"},
+   "size": {"width": null, "depth": null, "height": 62, "text": "62 m high (202 ft)", "model_plan": [10, 10], "src": ["s43"]},
+   "made_of": ["copper"],
+   "look": "A Doric column in memory of the Great Fire, near the place where it began. It was completed in 1677 and is topped by a copper urn with gilded flames coming out of it",
+   "sure": {
+    "level": "partly",
+    "why": "The place is known. The dates and sizes come from general knowledge and were not checked against a source here; the details are simplified"
+   },
+   "src": null
+  },
+  {
+   "id": "st-mary-le-bow",
+   "name": "St Mary-le-Bow",
+   "kind": "church",
+   "years": [1200, 1900],
+   "where": {"text": null, "near": "center", "metres": 275, "bearing": 45, "from": "our 3D scene, distances may be shortened"},
+   "size": {"width": null, "depth": null, "height": null, "tower.height": 67.6, "text": "tower 67.6 m high", "model_plan": [22, 34], "src": ["s44"]},
+   "made_of": null,
+   "look": "One of Christopher Wren's churches built after the fire. It is said that a true Londoner is one born within the sound of its bells",
+   "changes": [{"year": 1200, "what": "An old church on Cheapside, burned in 1666"}],
+   "sure": {
+    "level": "partly",
+    "why": "The place is known. The dates and sizes come from general knowledge and were not checked against a source here; the details are simplified"
+   },
+   "src": null
+  },
+  {
+   "id": "guildhall",
+   "name": "Guildhall",
+   "kind": "wall",
+   "years": [1411, 1900],
+   "where": {"text": null, "near": "center", "metres": 370, "bearing": 45, "from": "our 3D scene, distances may be shortened"},
+   "size": {"width": null, "depth": null, "height": null, "model_plan": [52, 24]},
+   "made_of": null,
+   "look": "The seat of government of the City of London and its guilds, begun in 1411. Its roof burned in 1666 and its walls remained",
+   "sure": {
+    "level": "partly",
+    "why": "The place is known. The dates and sizes come from general knowledge and were not checked against a source here; the details are simplified"
+   },
+   "src": null
+  },
+  {
+   "id": "southwark-church",
+   "name": "Southwark church",
+   "kind": "church",
+   "years": [1220, 1900],
+   "where": {"text": null, "near": "center", "metres": 380, "bearing": 135, "from": "our 3D scene, distances may be shortened"},
+   "size": {"width": null, "depth": null, "height": null, "model_plan": [40, 74]},
+   "made_of": null,
+   "look": "A Gothic church at the southern end of the bridge",
+   "sure": {"level": "partly", "why": "The place is known; the dates and shape are estimates"},
+   "src": null
+  },
+  {
+   "id": "pool-of-london",
+   "name": "Pool of London",
+   "kind": "water",
+   "years": [1500, 1900],
+   "where": {"text": null, "near": "center", "metres": 515, "bearing": 90, "from": "our 3D scene, distances may be shortened"},
+   "size": {"width": null, "depth": null, "height": null, "model_plan": [200, 70]},
+   "made_of": null,
+   "look": "Most of the city's ships moor here, below London Bridge. Goods are unloaded from here into the warehouses",
+   "sure": {"level": "partly", "why": "The ships are of general types; their positions are estimates"},
+   "src": null
+  },
+  {
+   "id": "trafalgar-square",
+   "name": "Trafalgar Square",
+   "kind": "square",
+   "years": [1843, 1900],
+   "where": {"text": null, "near": "center", "metres": 565, "bearing": 270, "from": "our 3D scene, distances may be shortened"},
+   "size": {"width": null, "depth": null, "height": null, "column.height": 51.5, "text": "Nelson's Column 51.5 m high (169 ft)", "model_plan": [70, 60], "src": ["s45"]},
+   "made_of": null,
+   "look": "Nelson's Column in the middle of the square, put up in 1843",
+   "sure": {
+    "level": "partly",
+    "why": "The place is known. The dates and sizes come from general knowledge and were not checked against a source here; the details are simplified"
+   },
+   "src": null
+  },
+  {
+   "id": "the-great-fire",
+   "name": "The Great Fire",
+   "kind": null,
+   "years": [1666, 1666],
+   "where": {"text": null, "near": "center", "metres": 295, "bearing": 45, "from": "our 3D scene, distances may be shortened"},
+   "size": {"width": null, "depth": null, "height": null, "model_plan": [380, 170]},
+   "made_of": null,
+   "look": "It began in a bakery on Pudding Lane on the night of September 2, 1666 and lasted four days",
+   "sure": {"level": "partly", "why": "The extent of the fire is known; the positions of the flames here are estimates"},
+   "src": null
+  }
+ ],
+ "open": [
+  "Estimated so far: Distances between landmarks are shortened to about a third; the buildings are at roughly their real size",
+  "Estimated so far: The river is narrower than the real one, so the bridges are shorter",
+  "Estimated so far: The houses and small alleys are imagined in the style of each period",
+  "Estimated so far: The sizes of Westminster Abbey, Parliament and the amphitheater are estimates",
+  "Estimated so far: The castle is smaller than in reality by about a quarter",
+  "Estimated so far: The gas lamps from 1812, and the dates of the Westminster buildings, the Monument, the Guildhall and Nelson's Column, were not checked against an open source",
+  "Tie each building to the one source that proves it, and give its real place on the ground instead of its place in our scene"
+ ],
+ "sources": {
+  "s1": {"title": "A timeline of Roman London (London Museum)", "url": "https://www.londonmuseum.org.uk/collections/london-stories/timeline-roman-london-londinium/"},
+  "s2": {"title": "List of English monarchs (Wikipedia)", "url": "https://en.wikipedia.org/wiki/English_king"},
+  "s3": {"title": "History of London (Wikipedia)", "url": "https://en.wikipedia.org/wiki/History_of_London"},
+  "s4": {"title": "Demographics of London (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Demography_of_London"},
+  "s5": {"title": "Old St Paul's Cathedral (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Old_St_Paul%27s_Cathedral"},
+  "s6": {"title": "London Bridge (Wikipedia)", "url": "https://en.wikipedia.org/wiki/London_Bridge"},
+  "s7": {"title": "St Paul's: our timeline", "url": "https://www.stpauls.co.uk/our-timeline"},
+  "s8": {"title": "Globe Theatre (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Globe_Theatre"},
+  "s9": {"title": "Tower Bridge construction timeline", "url": "https://www.towerbridge.org.uk/stories/timeline-the-construction-of-tower-bridge"},
+  "s10": {"title": "Westminster Abbey: architecture", "url": "https://www.westminster-abbey.org/about-the-abbey/history/architecture"},
+  "s11": {"title": "Londinium (Wikishire)", "url": "https://wikishire.co.uk/wiki/Londinium"},
+  "s12": {"title": "White Tower (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Whalesbourne"},
+  "s13": {"title": "Roman emperors (Roman Britain)", "url": "https://www.roman-britain.co.uk/people-of-roman-britain/roman-emperors"},
+  "s14": {"title": "Anglo-Saxon London (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Anglo-Saxon_London"},
+  "s15": {"title": "Kings and queens of England (FIU)", "url": "https://faculty.fiu.edu/~casinesg/monarchs.htm"},
+  "s16": {"title": "St Paul's Cathedral (Wikipedia)", "url": "https://en.wikipedia.org/wiki/St_Paul%27s_Cathedral"},
+  "s17": {"title": "Tower of London (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Salt_Tower"},
+  "s18": {"title": "London's Roman Basilica and Forum (Historic UK)", "url": "https://www.historic-uk.com/HistoryMagazine/DestinationsUK/Londons-Roman-Basilica-Forum/"},
+  "s19": {"title": "Tower Bridge (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Tower_Bridge"},
+  "s20": {"title": "William Shakespeare (Wikipedia)", "url": "https://en.wikipedia.org/wiki/William_Shakespeare"},
+  "s21": {"title": "Christopher Wren (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Christopher_Wren"},
+  "s22": {"title": "Samuel Pepys (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Samuel_Pepys"},
+  "s23": {"title": "Mary Seacole (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Mary_Seacole"},
+  "s24": {"title": "Clothing in ancient Rome (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Clothing_in_ancient_Rome"},
+  "s25": {"title": "Early medieval European dress (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Early_medieval_European_dress"},
+  "s26": {"title": "Anglo-Saxon dress (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Anglo-Saxon_dress"},
+  "s27": {"title": "1400–1500 in European fashion (Wikipedia)", "url": "https://en.wikipedia.org/wiki/1400%E2%80%931500_in_European_fashion"},
+  "s28": {"title": "1600–1650 in Western fashion (Wikipedia)", "url": "https://en.wikipedia.org/wiki/1600%E2%80%931650_in_Western_fashion"},
+  "s29": {"title": "1650–1700 in Western fashion (Wikipedia)", "url": "https://en.wikipedia.org/wiki/1650%E2%80%931700_in_Western_fashion"},
+  "s30": {"title": "1700–1750 in Western fashion (Wikipedia)", "url": "https://en.wikipedia.org/wiki/1700%E2%80%931750_in_Western_fashion"},
+  "s31": {"title": "1820s in Western fashion (Wikipedia)", "url": "https://en.wikipedia.org/wiki/1820s_in_Western_fashion"},
+  "s32": {"title": "1850s in Western fashion (Wikipedia)", "url": "https://en.wikipedia.org/wiki/1850s_in_Western_fashion"},
+  "s33": {"title": "Food and dining in the Roman Empire (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Food_and_dining_in_the_Roman_Empire"},
+  "s34": {"title": "Medieval cuisine (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Medieval_cuisine"},
+  "s35": {"title": "Early modern European cuisine (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Early_modern_European_cuisine"},
+  "s36": {"title": "English cuisine (Wikipedia)", "url": "https://en.wikipedia.org/wiki/English_cuisine"},
+  "s37": {"title": "1200–1300 in European fashion (Wikipedia)", "url": "https://en.wikipedia.org/wiki/1200%E2%80%931300_in_European_fashion"},
+  "s38": {"title": "1300–1400 in European fashion (Wikipedia)", "url": "https://en.wikipedia.org/wiki/1300%E2%80%931400_in_European_fashion"},
+  "s39": {"title": "White Tower (Tower of London) (Wikipedia)", "url": "https://en.wikipedia.org/wiki/White_Tower_(Tower_of_London)"},
+  "s40": {"title": "Westminster Abbey (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Westminster_Abbey"},
+  "s41": {"title": "Palace of Westminster (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Palace_of_Westminster"},
+  "s42": {"title": "Big Ben (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Big_Ben"},
+  "s43": {"title": "Monument to the Great Fire of London (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Monument_to_the_Great_Fire_of_London"},
+  "s44": {"title": "St Mary-le-Bow (Wikipedia)", "url": "https://en.wikipedia.org/wiki/St_Mary-le-Bow"},
+  "s45": {"title": "Trafalgar Square (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Trafalgar_Square"}
+ }
+}

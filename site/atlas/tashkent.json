@@ -1,0 +1,224 @@
+{
+ "id": "tashkent",
+ "name": "Tashkent",
+ "at": [41.3111, 69.2797],
+ "years": [-200, 1900],
+ "about": "Oasis city on the Silk Road, long known as Chach or Shash. It was destroyed by the Mongols, revived, and taken by Russia in 1865.",
+ "eras": [
+  {
+   "years": [-200, 449],
+   "title": "Oasis settlement of Chach",
+   "state": "Kangju sphere",
+   "leaders": null,
+   "known_people": null,
+   "people": {"count": null, "language": null, "religion": null, "food": null, "clothes": null, "work": null, "money": null, "src": ["s1"]},
+   "city": {"look": "A settlement in an oasis near the Chirchik River.", "has": null, "area_km2": null},
+   "standing": [],
+   "events": [{"year": -200, "what": "Chinese sources suggest a settlement here in the 2nd century BC.", "src": ["s1"]}],
+   "src": ["s1"]
+  },
+  {
+   "years": [450, 711],
+   "title": "Chach, a trade centre of many towns",
+   "state": "Local rulers under Hephthalite and Turkic power",
+   "leaders": null,
+   "known_people": null,
+   "people": {
+    "count": null,
+    "language": "Sogdian and Turkic culture was predominant.",
+    "religion": null,
+    "food": null,
+    "clothes": null,
+    "work": "Trade between Sogdians and Turkic nomads; canal farming.",
+    "money": "Local Turkic rulers minted coins.",
+    "src": ["s1"]
+   },
+   "city": {"look": "A principality of more than 30 towns and over 50 canals by the 7th century.", "has": ["canals"], "area_km2": null},
+   "standing": [],
+   "events": [
+    {"year": 558, "what": "Chach is part of the Turkic Khaganate from 558 to 603.", "src": ["s1"]},
+    {"year": 630, "what": "About this time the Western Turkic ruler had headquarters north of Chach.", "src": ["s1"]}
+   ],
+   "src": ["s1"]
+  },
+  {
+   "years": [712, 1218],
+   "title": "Shash under caliphs and Turkic dynasties",
+   "state": "Caliphates, Samanids, then Karakhanids",
+   "leaders": null,
+   "known_people": null,
+   "people": {"count": null, "language": null, "religion": "Islam spread from the 8th century.", "food": null, "clothes": null, "work": null, "money": null, "src": ["s1"]},
+   "city": {"look": "A citadel with two gates, an inner city and two suburbs.", "has": ["citadel", "walls", "palace", "prison"], "area_km2": null},
+   "standing": [],
+   "events": [
+    {"year": 712, "what": "Chach is conquered by the Umayyad Caliphate at the start of the 8th century.", "src": ["s1"]},
+    {"year": 998, "what": "The oasis passes to the Karakhanid Ahmad ibn Ali, in 998 or 999.", "src": ["s1"]},
+    {"year": 1177, "what": "A separate khanate forms in the oasis, centred on Banakat, in 1177 or 1178.", "src": ["s1"]}
+   ],
+   "src": ["s1"]
+  },
+  {
+   "years": [1219, 1369],
+   "title": "Destroyed by the Mongols",
+   "state": "Mongol Empire and Chagatai Khanate",
+   "leaders": null,
+   "known_people": null,
+   "people": {"count": null, "language": null, "religion": null, "food": null, "clothes": null, "work": null, "money": null, "src": ["s1"]},
+   "city": {"look": "A city that had lost much of its people, later rebuilt.", "has": null, "area_km2": null},
+   "standing": [],
+   "events": [
+    {"year": 1219, "what": "Genghis Khan destroys the city.", "src": ["s1"]},
+    {"year": 1220, "what": "The Mongols destroy the Khwarezmid Empire and the city loses much of its population.", "src": ["s1"]}
+   ],
+   "src": ["s1"]
+  },
+  {
+   "years": [1370, 1597],
+   "title": "Revival under Timurids and Shaybanids",
+   "state": "Timurid Empire, then Shaybanids",
+   "leaders": null,
+   "known_people": null,
+   "people": {
+    "count": null,
+    "language": null,
+    "religion": null,
+    "food": null,
+    "clothes": null,
+    "work": "Scholarship, commerce and Silk Road trade.",
+    "money": null,
+    "src": ["s1", "s2"]
+   },
+   "city": {"look": "A restored strategic city with a bazaar, madrasah and tiled mausoleum.", "has": ["markets", "madrasah"], "area_km2": null},
+   "standing": ["kukeldash-madrasah", "qaffol-shoshi-mausoleum"],
+   "events": [
+    {"year": 1391, "what": "Timur sets out from Tashkent against Tokhtamysh.", "src": ["s1", "s2"]},
+    {"year": 1542, "what": "The Qaffol Shoshi mausoleum is built in its present form.", "src": ["s3"]},
+    {"year": 1570, "what": "About this year the Kukeldash Madrasah is built.", "src": ["s2"]}
+   ],
+   "src": ["s1", "s2"]
+  },
+  {
+   "years": [1598, 1783],
+   "title": "Kazakh rule",
+   "state": "Kazakh Khanate to 1723, then changing powers",
+   "leaders": null,
+   "known_people": null,
+   "people": {"count": null, "language": null, "religion": null, "food": null, "clothes": null, "work": null, "money": null, "src": ["s1", "s2"]},
+   "city": {"look": "The madrasah turned into a caravanserai and later a fortress.", "has": null, "area_km2": null},
+   "standing": ["kukeldash-madrasah", "qaffol-shoshi-mausoleum"],
+   "events": [{"year": 1598, "what": "The city becomes part of the Kazakh Khanate.", "src": ["s1", "s2"]}, {"year": 1723, "what": "Kazakh rule ends.", "src": ["s1", "s2"]}],
+   "src": ["s1", "s2"]
+  },
+  {
+   "years": [1784, 1808],
+   "title": "An independent city state",
+   "state": "Tashkent state",
+   "leaders": [{"name": "Yunus Khoja", "title": "ruler", "years": null, "did": "United the whole city and created an independent state.", "src": ["s1"]}],
+   "known_people": null,
+   "people": {"count": null, "language": null, "religion": null, "food": null, "clothes": null, "work": null, "money": null, "src": ["s1"]},
+   "city": {"look": "A united city that seized wide lands.", "has": null, "area_km2": null},
+   "standing": ["kukeldash-madrasah", "qaffol-shoshi-mausoleum"],
+   "events": [{"year": 1784, "what": "Yunus Khoja unites the city under his rule.", "src": ["s1"]}, {"year": 1807, "what": "The independent state ends.", "src": ["s1"]}],
+   "src": ["s1"]
+  },
+  {
+   "years": [1809, 1864],
+   "title": "Under the Khanate of Kokand",
+   "state": "Khanate of Kokand",
+   "leaders": null,
+   "known_people": null,
+   "people": {
+    "count": [{"min": 100000, "max": 100000, "year": 1864}],
+    "language": null,
+    "religion": null,
+    "food": null,
+    "clothes": null,
+    "work": "Rich from trade with Russia; high taxes.",
+    "money": null,
+    "src": ["s1"]
+   },
+   "city": {"look": "A moat and adobe wall about 20 km long with 12 gates.", "has": ["walls", "moat", "gates"], "area_km2": null},
+   "standing": ["kukeldash-madrasah", "qaffol-shoshi-mausoleum", "kokand-era-wall"],
+   "events": [{"year": 1809, "what": "Tashkent is annexed to Kokand.", "src": ["s1"]}],
+   "src": ["s1"]
+  },
+  {
+   "years": [1865, 1900],
+   "title": "Russian conquest and a new town",
+   "state": "Russian Empire",
+   "leaders": null,
+   "known_people": [{"name": "Mikhail Chernyayev", "title": "Russian general", "years": null, "did": "Took the city in a night attack and became its military governor.", "src": ["s1"]}],
+   "people": {"count": null, "language": null, "religion": null, "food": null, "clothes": null, "work": null, "money": null, "src": ["s1"]},
+   "city": {"look": "The old adobe city, with a Russian town and cantonment across the Ankhor Canal.", "has": ["cantonment", "markets"], "area_km2": null},
+   "standing": ["kukeldash-madrasah", "qaffol-shoshi-mausoleum", "kokand-era-wall", "romanov-palace"],
+   "events": [
+    {"year": 1865, "what": "Chernyayev storms the city.", "src": ["s1"]},
+    {"year": 1868, "what": "An earthquake damages the Kukeldash Madrasah.", "src": ["s2"]},
+    {"year": 1889, "what": "The Trans-Caspian Railway arrives.", "src": ["s1"]},
+    {"year": 1891, "what": "A palace is built for Grand Duke Nikolai Konstantinovich.", "src": ["s4"]}
+   ],
+   "src": ["s1"]
+  }
+ ],
+ "places": [
+  {
+   "id": "kukeldash-madrasah",
+   "name": "Kukeldash Madrasah",
+   "kind": "madrasah",
+   "years": [1570, 1900],
+   "where": {"text": "Beside Chorsu Bazaar", "near": "center", "metres": 3902, "bearing": 290},
+   "size": {"width": null, "depth": null, "height": 20, "text": "Portal 20 m high."},
+   "made_of": ["brick"],
+   "look": "A square yellow brick college with a tall portal, two towers and student cells round a yard.",
+   "changes": [{"year": 1830, "what": "First floor demolished and the bricks reused.", "src": ["s2"]}, {"year": 1868, "what": "Damaged by earthquake.", "src": ["s2"]}],
+   "sure": {"level": "documented", "why": "Built about 1570."},
+   "src": ["s2"]
+  },
+  {
+   "id": "qaffol-shoshi-mausoleum",
+   "name": "Qaffol Shoshi Mausoleum",
+   "kind": "tomb",
+   "years": [1542, 1900],
+   "where": {"text": "", "near": "center", "metres": 4599, "bearing": 311},
+   "size": {"width": 13.3, "depth": 12.5, "height": null, "text": "13.3 by 12.5 m."},
+   "made_of": ["baked brick"],
+   "look": "A square baked brick tomb with carved panels and a dome of coloured tiles.",
+   "changes": [],
+   "sure": {"level": "documented", "why": "Construction year and architect given."},
+   "src": ["s3"]
+  },
+  {
+   "id": "kokand-era-wall",
+   "name": "City wall and moat",
+   "kind": "wall",
+   "years": [1809, 1865],
+   "where": {"text": "Around the city", "near": null, "metres": null, "bearing": null},
+   "size": {"width": 20000, "depth": null, "height": null, "text": "About 20 km long; another figure in the page is 25 km with 11 gates."},
+   "made_of": ["adobe"],
+   "look": "An adobe battlement with a moat and 12 gates.",
+   "changes": [],
+   "sure": {"level": "partly", "why": "Start and end years of the wall are not given."},
+   "src": ["s1"]
+  },
+  {
+   "id": "romanov-palace",
+   "name": "Romanov Palace",
+   "kind": "palace",
+   "years": [1891, 1900],
+   "where": {"text": "Sayilgoh street", "near": "center", "metres": 839, "bearing": 295},
+   "size": {"width": null, "depth": null, "height": null, "text": ""},
+   "made_of": null,
+   "look": "A palace with stained glass halls, a winter garden and a Japanese garden.",
+   "changes": [],
+   "sure": {"level": "documented", "why": "Construction year given."},
+   "src": ["s4"]
+  }
+ ],
+ "open": ["Was this Ptolemy's Stone Tower?", "Who ruled the city between 1723 and 1784?", "How many people lived here before the 19th century?"],
+ "sources": {
+  "s1": {"title": "Tashkent (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Tashkent"},
+  "s2": {"title": "Kukeldash Madrasah (Tashkent) (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Kukeldash_Madrasah_(Tashkent)"},
+  "s3": {"title": "Qaffol Shoshi mausoleum (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Qaffol_Shoshi_mausoleum"},
+  "s4": {"title": "Romanov Palace (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Romanov_Palace"}
+ }
+}

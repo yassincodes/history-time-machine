@@ -1,0 +1,319 @@
+{
+ "id": "singapore",
+ "name": "Singapore",
+ "at": [1.3, 103.8],
+ "years": [1299, 1900],
+ "about": "An island trading port of the 14th century that fell into obscurity and was founded again as a British free port in 1819.",
+ "eras": [
+  {
+   "years": [1299, 1399],
+   "title": "Temasek, the trading port",
+   "state": "Kingdom of Singapura, contested by Siam and Majapahit",
+   "leaders": [
+    {"name": "Sang Nila Utama", "title": "Sumatran prince", "years": null, "did": "The Malay Annals say he founded and named Singapura.", "src": ["s2"]},
+    {"name": "Parameswara (Iskandar Shah)", "title": "last ruler of Singapura", "years": null, "did": "Ruled for some years until driven out to Melaka.", "src": ["s1"]}
+   ],
+   "known_people": [
+    {
+     "name": "Wang Dayuan",
+     "title": "Chinese traveller",
+     "years": null,
+     "did": "Visited about 1330 and described two settlements, Long Ya Men and Ban Zu.",
+     "src": ["s1"]
+    }
+   ],
+   "people": {
+    "count": null,
+    "language": null,
+    "religion": null,
+    "food": null,
+    "clothes": "An account of the settlement speaks of short hair, turbans of gold-brocaded satin and red clothes.",
+    "work": "Sea trade, including tin; glass and gold workshops on the hill are dated to the 15th century.",
+    "money": null,
+    "src": ["s1", "s2", "s3"]
+   },
+   "city": {
+    "look": "A trading settlement with buildings on the hill later called Fort Canning and another at the harbour gate.",
+    "has": ["port", "hill settlement"],
+    "area_km2": null
+   },
+   "standing": ["fort-canning-settlement"],
+   "events": [
+    {"year": 1320, "what": "A Mongol trade mission came to Long Ya Men, thought to be Keppel Harbour.", "src": ["s1"]},
+    {"year": 1330, "what": "About this year Wang Dayuan visited.", "src": ["s2"]}
+   ],
+   "src": ["s1", "s2", "s3"]
+  },
+  {
+   "years": [1400, 1818],
+   "title": "Decline to ruins and a few villagers",
+   "state": "Sultanates of Melaka and then Johor, with Portuguese and Dutch power nearby",
+   "leaders": null,
+   "known_people": [{"name": "Afonso de Albuquerque", "title": "Portuguese commander", "years": null, "did": "Wrote that Singapura had become great ruins.", "src": ["s1"]}],
+   "people": {
+    "count": null,
+    "language": null,
+    "religion": null,
+    "food": null,
+    "clothes": null,
+    "work": "Sea peoples likely lived on the island after 1613.",
+    "money": null,
+    "src": ["s1"]
+   },
+   "city": {"look": "Ruins, some officials still stationed around 1600, and later mostly forest with shore dwellers.", "has": ["ruins"], "area_km2": null},
+   "standing": ["fort-canning-settlement"],
+   "events": [
+    {"year": 1600, "what": "Around this year government officials were still stationed there.", "src": ["s1"]},
+    {"year": 1613, "what": "The Portuguese destroyed the settlement.", "src": ["s1"]},
+    {"year": 1811, "what": "The Temenggong moved from Johor with about 100 Malays.", "src": ["s1"]}
+   ],
+   "src": ["s1"]
+  },
+  {
+   "years": [1819, 1826],
+   "title": "Raffles opens a free port",
+   "state": "Johor, then British East India Company control",
+   "leaders": [
+    {
+     "name": "Stamford Raffles",
+     "title": "founder of the British port",
+     "years": null,
+     "did": "Signed the 1819 treaty, set rules against slavery and gambling and planned the town.",
+     "src": ["s1"]
+    },
+    {"name": "William Farquhar", "title": "first Resident", "years": null, "did": "Led the settlement through its early years and invited settlers.", "src": ["s1"]},
+    {"name": "John Crawfurd", "title": "Resident after Farquhar", "years": null, "did": "Signed a second treaty with the Sultan and Temenggong in 1823.", "src": ["s1"]},
+    {"name": "Hussein Shah of Johor", "title": "Sultan", "years": null, "did": "Ordered the Sultan Mosque built at Kampong Glam.", "src": ["s4"]}
+   ],
+   "known_people": [
+    {"name": "Naraina Pillai", "title": "merchant", "years": null, "did": "Sought a site for a Hindu temple and founded Sri Mariamman.", "src": ["s6"]},
+    {
+     "name": "George Drumgoole Coleman",
+     "title": "architect",
+     "years": null,
+     "did": "Designed a house on the hill for Raffles and a mansion by the river.",
+     "src": ["s3"]
+    }
+   ],
+   "people": {
+    "count": [{"min": 1000, "max": 1000, "year": 1819}, {"min": 5000, "max": 5000, "year": 1821}, {"min": 10683, "max": 10683, "year": 1824}],
+    "language": "Malay, with Chinese and other migrants' tongues.",
+    "religion": "Islam, Hinduism and Chinese worship, including the sea goddess Mazu.",
+    "food": null,
+    "clothes": null,
+    "work": "Entrepot trade: 400,000 Spanish dollars of trade in the first year, 22 million by 1824.",
+    "money": "Spanish dollars.",
+    "src": ["s1", "s2", "s3", "s4", "s5", "s6"]
+   },
+   "city": {
+    "look": "A small Malay village at the river mouth grows into a port town with a mosque, joss house and government hill.",
+    "has": ["river", "port", "villages", "mosque"],
+    "area_km2": null
+   },
+   "standing": ["sultan-mosque", "thian-hock-keng"],
+   "events": [
+    {"year": 1819, "what": "The Treaty of Singapore was signed on 6 February.", "src": ["s1"]},
+    {"year": 1821, "what": "A small joss house for Mazu was built on the waterfront.", "src": ["s5"]},
+    {"year": 1822, "what": "Raffles set up a botanical garden on the hill.", "src": ["s3"]},
+    {"year": 1824, "what": "The first census counted 10,683 people.", "src": ["s1"]}
+   ],
+   "src": ["s1", "s2", "s3", "s4", "s5", "s6"]
+  },
+  {
+   "years": [1827, 1866],
+   "title": "Entrepot of the Straits Settlements",
+   "state": "British Straits Settlements under India",
+   "leaders": [{"name": "George Bonham", "title": "Governor", "years": null, "did": "Received the courthouse for the government and East India Company in 1842.", "src": ["s8"]}],
+   "known_people": [
+    {"name": "John Argyle Maxwell", "title": "Scottish merchant", "years": null, "did": "Had the mansion that became the Old Parliament House built.", "src": ["s8"]},
+    {"name": "Charles Edward Faber", "title": "army captain", "years": null, "did": "Built a brick wall and Gothic gateway on the hill in 1846.", "src": ["s3"]},
+    {"name": "Ronald MacPherson", "title": "architect", "years": null, "did": "Designed the second St Andrew's church.", "src": ["s7"]},
+    {"name": "Edmund White", "title": "chaplain", "years": null, "did": "Held the first service at St Andrew's in 1837.", "src": ["s7"]}
+   ],
+   "people": {
+    "count": [{"min": 60000, "max": 60000, "year": 1850}, {"min": 80000, "max": 80000, "year": 1860}],
+    "language": "Malay, Chinese languages, Tamil and English among the communities.",
+    "religion": "Islam, Chinese temples, Hinduism and Christianity.",
+    "food": null,
+    "clothes": null,
+    "work": "Trade through European and Asian merchant houses; Malays as fishermen, craftsmen and wage earners; labourers and convicts on public works.",
+    "money": "Spanish dollars; rupees in some government dealings.",
+    "src": ["s1", "s2", "s3", "s5", "s6", "s7", "s8"]
+   },
+   "city": {
+    "look": "A crowded port with kampungs, merchant houses, temples, a mosque and an Anglican church near the river.",
+    "has": ["port", "kampungs", "merchant houses", "temples", "church", "fort"],
+    "area_km2": null
+   },
+   "standing": ["sultan-mosque", "thian-hock-keng", "sri-mariamman", "old-parliament-house", "st-andrews", "fort-wall-gate"],
+   "events": [
+    {"year": 1836, "what": "Singapore became the regional capital.", "src": ["s2"]},
+    {"year": 1842, "what": "Thian Hock Keng Temple was completed.", "src": ["s5"]},
+    {"year": 1846, "what": "A wall and Gothic gateway were built on the hill.", "src": ["s3"]},
+    {"year": 1861, "what": "The new St Andrew's church held its first service.", "src": ["s7"]}
+   ],
+   "src": ["s1", "s2", "s3", "s5", "s6", "s7", "s8"]
+  },
+  {
+   "years": [1867, 1900],
+   "title": "Crown colony of steamships, tin and rubber",
+   "state": "British Crown colony (Straits Settlements)",
+   "leaders": [{"name": "Cecil Clementi Smith", "title": "Governor", "years": null, "did": "Banned secret societies in 1889.", "src": ["s1"]}],
+   "known_people": [
+    {
+     "name": "Pickering",
+     "title": "head of the Chinese Protectorate",
+     "years": null,
+     "did": "Ran the office set up in 1877 to curb abuses of the coolie trade and protect Chinese women.",
+     "src": ["s1"]
+    },
+    {"name": "Agnes Joaquim", "title": "gardener and breeder", "years": null, "did": "Crossbred the orchid named for her at Tanjong Pagar in 1893.", "src": ["s2"]},
+    {"name": "Sarkies Brothers", "title": "Armenian hoteliers", "years": null, "did": "Founded Raffles Hotel in 1887.", "src": ["s9"]},
+    {"name": "Regent Alfred John Bidwell", "title": "architect", "years": null, "did": "Designed the hotel building completed in 1899.", "src": ["s9"]},
+    {"name": "John Frederick Adolphus McNair", "title": "builder", "years": null, "did": "Carried out the 1873-1875 work on the courthouse.", "src": ["s8"]}
+   ],
+   "people": {
+    "count": [{"min": 100000, "max": 100000, "year": 1871}],
+    "language": "Malay, Chinese languages, Tamil and English.",
+    "religion": "Islam, Chinese temples, Hinduism and Christianity.",
+    "food": null,
+    "clothes": null,
+    "work": "Shipping through the Suez route, tin and later rubber sorting and export.",
+    "money": "Dollars.",
+    "src": ["s1", "s2", "s9", "s8"]
+   },
+   "city": {
+    "look": "A large port city with a Chinese majority, hotels, courts, temples and churches.",
+    "has": ["harbour", "courthouse", "hotel", "temples", "mosque", "church"],
+    "area_km2": null
+   },
+   "standing": ["sultan-mosque", "thian-hock-keng", "sri-mariamman", "old-parliament-house", "st-andrews", "fort-wall-gate", "raffles-hotel"],
+   "events": [
+    {"year": 1867, "what": "Singapore became part of a separate Crown Colony.", "src": ["s1"]},
+    {"year": 1869, "what": "The opening of the Suez Canal boosted trade.", "src": ["s1"]},
+    {"year": 1877, "what": "A Chinese Protectorate was set up.", "src": ["s1"]},
+    {"year": 1887, "what": "Raffles Hotel was founded.", "src": ["s9"]},
+    {"year": 1889, "what": "Secret societies were banned.", "src": ["s1"]}
+   ],
+   "src": ["s1", "s2", "s9", "s8"]
+  }
+ ],
+ "places": [
+  {
+   "id": "fort-canning-settlement",
+   "name": "Fort Canning Hill settlement",
+   "kind": "hill settlement",
+   "years": [1300, 1613],
+   "where": {"text": "Fort Canning Hill", "near": "center", "metres": 5251, "bearing": 97},
+   "size": {"width": null, "depth": null, "height": 47.5, "text": "The hill is about 47 m high and covers 18 hectares."},
+   "made_of": null,
+   "look": "Buildings and workshops on a hill with a ceremonial area near the top.",
+   "changes": [],
+   "sure": {"level": "partly", "why": "Excavated; the end year is taken from the destruction of the settlement."},
+   "src": ["s3", "s1"]
+  },
+  {
+   "id": "sultan-mosque",
+   "name": "Sultan Mosque",
+   "kind": "mosque",
+   "years": [1826, 1900],
+   "where": {"text": "Muscat Street, Kampong Glam", "near": "center", "metres": 6563, "bearing": 88},
+   "size": {"width": null, "depth": null, "height": null, "text": "No size given for the first building."},
+   "made_of": null,
+   "look": "The first mosque of 1826; the present domes and minarets are from 1932.",
+   "changes": [],
+   "sure": {"level": "partly", "why": "Date is given; the look of the first building is not."},
+   "src": ["s4"]
+  },
+  {
+   "id": "thian-hock-keng",
+   "name": "Thian Hock Keng Temple",
+   "kind": "temple",
+   "years": [1821, 1900],
+   "where": {"text": "158 Telok Ayer Street, then on the shore", "near": "center", "metres": 5683, "bearing": 112},
+   "size": {"width": null, "depth": null, "height": null, "text": "No size given."},
+   "made_of": ["stone", "timber", "tile"],
+   "look": "Hokkien-style temple with stone columns, timber and tiles, facing the sea.",
+   "changes": [{"year": 1842, "what": "The temple building was completed.", "src": ["s5"]}, {"year": 1849, "what": "A pagoda and a gate were added.", "src": ["s5"]}],
+   "sure": {"level": "documented", "why": "Dates and materials are given."},
+   "src": ["s5"]
+  },
+  {
+   "id": "sri-mariamman",
+   "name": "Sri Mariamman Temple",
+   "kind": "temple",
+   "years": [1827, 1900],
+   "where": {"text": "244 South Bridge Road", "near": "center", "metres": 5395, "bearing": 111},
+   "size": {"width": null, "depth": null, "height": null, "text": "No size given."},
+   "made_of": null,
+   "look": "Hindu temple in South Indian style.",
+   "changes": [{"year": 1862, "what": "A major part of the present structure was built.", "src": ["s6"]}],
+   "sure": {"level": "documented", "why": "Founded 1827; most of the present building dated 1862-1863."},
+   "src": ["s6"]
+  },
+  {
+   "id": "old-parliament-house",
+   "name": "Old Parliament House (courthouse)",
+   "kind": "courthouse",
+   "years": [1827, 1900],
+   "where": {"text": "by the Singapore River", "near": "center", "metres": 5820, "bearing": 103},
+   "size": {"width": null, "depth": null, "height": null, "text": "No size given."},
+   "made_of": null,
+   "look": "A Neo-Palladian mansion used as courts and offices.",
+   "changes": [{"year": 1875, "what": "Renovated, with the Supreme Court moving back.", "src": ["s8"]}],
+   "sure": {"level": "documented", "why": "Built 1826-1827."},
+   "src": ["s8"]
+  },
+  {
+   "id": "st-andrews",
+   "name": "St Andrew's Church",
+   "kind": "church",
+   "years": [1836, 1900],
+   "where": {"text": "St Andrew's Road", "near": "center", "metres": 5867, "bearing": 99},
+   "size": {"width": null, "depth": null, "height": null, "text": "No size given."},
+   "made_of": null,
+   "look": "First a church with a spire struck by lightning; then a Gothic Revival church of 1856-1861.",
+   "changes": [{"year": 1861, "what": "The second building was completed.", "src": ["s7"]}],
+   "sure": {"level": "documented", "why": "Both buildings are dated."},
+   "src": ["s7"]
+  },
+  {
+   "id": "fort-wall-gate",
+   "name": "Fort wall and Gothic gate",
+   "kind": "gate",
+   "years": [1846, 1900],
+   "where": {"text": "Fort Canning Hill", "near": null, "metres": null, "bearing": null},
+   "size": {"width": null, "depth": null, "height": null, "text": "No size given."},
+   "made_of": ["brick"],
+   "look": "A brick wall with a Gothic gateway.",
+   "changes": [],
+   "sure": {"level": "documented", "why": "Built 1846."},
+   "src": ["s3"]
+  },
+  {
+   "id": "raffles-hotel",
+   "name": "Raffles Hotel",
+   "kind": "hotel",
+   "years": [1887, 1900],
+   "where": {"text": "1 Beach Road", "near": null, "metres": null, "bearing": null},
+   "size": {"width": null, "depth": null, "height": null, "text": "Three floors today."},
+   "made_of": null,
+   "look": "A colonial hotel by the shore, with a main building completed in 1899.",
+   "changes": [{"year": 1899, "what": "The main building was completed.", "src": ["s9"]}],
+   "sure": {"level": "documented", "why": "Founded 1887, building completed 1899."},
+   "src": ["s9"]
+  }
+ ],
+ "open": ["When was the first town founded and by whom?", "What did the 14th century settlement look like on the ground?", "How was food supplied to the 19th century town?"],
+ "sources": {
+  "s1": {"title": "History of Singapore (Wikipedia)", "url": "https://en.wikipedia.org/wiki/History_of_Singapore"},
+  "s2": {"title": "Singapore (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Singapore"},
+  "s3": {"title": "Fort Canning Hill (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Fort_Canning_Hill"},
+  "s4": {"title": "Sultan Mosque (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Sultan_Mosque"},
+  "s5": {"title": "Thian Hock Keng Temple (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Thian_Hock_Keng_Temple"},
+  "s6": {"title": "Sri Mariamman Temple, Singapore (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Sri_Mariamman_Temple,_Singapore"},
+  "s7": {"title": "St Andrew's Cathedral, Singapore (Wikipedia)", "url": "https://en.wikipedia.org/wiki/St_Andrew%27s_Cathedral,_Singapore"},
+  "s8": {"title": "The Arts House (Wikipedia)", "url": "https://en.wikipedia.org/wiki/The_Arts_House"},
+  "s9": {"title": "Raffles Hotel (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Raffles_Hotel"}
+ }
+}

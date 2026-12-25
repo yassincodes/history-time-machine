@@ -1,0 +1,318 @@
+{
+ "id": "san-francisco",
+ "name": "San Francisco",
+ "at": [37.7775, -122.4164],
+ "years": [100, 1900],
+ "about": "A peninsula of the Ohlone that became the West's great port in the gold rush.",
+ "eras": [
+  {
+   "years": [100, 1768],
+   "title": "Ohlone bands live on the peninsula; ships pass in fog",
+   "state": "Ohlone",
+   "leaders": null,
+   "known_people": null,
+   "people": {
+    "count": null,
+    "language": "Ramaytush Ohlone speech",
+    "religion": "native beliefs, not described on the pages",
+    "food": null,
+    "clothes": null,
+    "work": "native bands around the bay; no town",
+    "money": null,
+    "src": ["s1", "s2"],
+    "wider": ["work"]
+   },
+   "city": {"look": "Foggy hills and shore with native settlements, no town.", "has": null, "area_km2": null},
+   "standing": [],
+   "events": [
+    {"year": 1550, "what": "In the 16th century: European voyages along the coast miss the Golden Gate.", "src": ["s10"]},
+    {"year": 1565, "what": "Manila galleons begin passing the bay without seeing it.", "src": ["s2"]}
+   ],
+   "src": ["s1"]
+  },
+  {
+   "years": [1769, 1820],
+   "title": "Spanish presidio and mission founded",
+   "state": "New Spain",
+   "leaders": [
+    {"name": "Carlos Francisco de Croix, marqués de Croix", "title": "Viceroy", "years": [1766, 1771], "did": null, "src": ["s11"]},
+    {"name": "Antonio María de Bucareli y Ursúa", "title": "Viceroy", "years": [1771, 1779], "did": null, "src": ["s11"]},
+    {"name": "Martín de Mayorga", "title": "Viceroy", "years": [1779, 1783], "did": null, "src": ["s11"]},
+    {"name": "Matías de Gálvez y Gallardo", "title": "Viceroy", "years": [1783, 1784], "did": null, "src": ["s11"]},
+    {"name": "Vicente de Herrera y Rivero", "title": "Viceroy", "years": [1784, 1785], "did": null, "src": ["s11"]},
+    {"name": "Bernardo de Gálvez", "title": "Viceroy", "years": [1785, 1786], "did": null, "src": ["s11"]},
+    {"name": "Eusebio Sánchez Pareja", "title": "Viceroy", "years": [1786, 1787], "did": null, "src": ["s11"]},
+    {"name": "Manuel Antonio Flórez", "title": "Viceroy", "years": [1787, 1789], "did": null, "src": ["s11"]},
+    {"name": "Juan Vicente de Güemes, 2nd Count of Revillagigedo", "title": "Viceroy", "years": [1789, 1794], "did": null, "src": ["s11"]},
+    {"name": "Miguel de la Grúa Talamanca, 1st Marquis of Branciforte", "title": "Viceroy", "years": [1794, 1798], "did": null, "src": ["s11"]},
+    {"name": "Miguel José de Azanza, Duke of Santa Fe", "title": "Viceroy", "years": [1798, 1800], "did": null, "src": ["s11"]},
+    {"name": "Félix Berenguer de Marquina", "title": "Viceroy", "years": [1800, 1803], "did": null, "src": ["s11"]},
+    {"name": "Pedro de Garibay", "title": "Viceroy", "years": [1808, 1809], "did": null, "src": ["s11"]},
+    {"name": "Francisco Javier Venegas", "title": "Viceroy", "years": [1810, 1813], "did": null, "src": ["s11"]},
+    {"name": "Félix María Calleja del Rey, 1st Count of Calderón", "title": "Viceroy", "years": [1813, 1816], "did": null, "src": ["s11"]},
+    {"name": "Juan Ruiz de Apodaca, 1st Count of Venadito", "title": "Viceroy", "years": [1816, 1821], "did": null, "src": ["s11"]}
+   ],
+   "known_people": [
+    {"name": "Juan Bautista de Anza", "title": "Spanish expedition leader", "years": null, "did": "Chose the sites for presidio and mission in 1774.", "src": ["s2"]},
+    {"name": "Pedro Fages", "title": "Spanish officer", "years": null, "did": "Sent in 1770 to find a route from Monterey.", "src": ["s1"]},
+    {"name": "George Vancouver", "title": "British explorer", "years": null, "did": "Visited in 1792.", "src": ["s2"]},
+    {"name": "Comte de La Perouse", "title": "French explorer", "years": null, "did": "Visited in 1786 and left a detailed account.", "src": ["s2"]}
+   ],
+   "people": {
+    "count": [{"min": 1100, "max": 1100, "year": 1810}],
+    "language": "Spanish among colonists; Ramaytush among the Ohlone",
+    "religion": "Catholic mission converting the Ohlone",
+    "food": null,
+    "clothes": null,
+    "work": "mission and military post",
+    "money": null,
+    "src": ["s1", "s2"]
+   },
+   "city": {"look": "An adobe fort at the Golden Gate and a mission inland.", "has": ["fort", "mission"], "area_km2": null},
+   "standing": ["presidio-of-san-francisco", "mission-dolores"],
+   "events": [
+    {"year": 1774, "what": "Anza's expedition picks sites for fort and mission.", "src": ["s2"]},
+    {"year": 1776, "what": "Presidio and Mission San Francisco de Asis are established.", "src": ["s3"]},
+    {"year": 1792, "what": "George Vancouver calls and looks over Spanish settlements.", "src": ["s2"]},
+    {"year": 1794, "what": "The Presidio builds the Castillo de San Joaquin.", "src": ["s1"]}
+   ],
+   "src": ["s1"]
+  },
+  {
+   "years": [1821, 1845],
+   "title": "Mexican rule; missions secularized, Yerba Buena grows",
+   "state": "Mexico",
+   "leaders": [
+    {"name": "Juan Ruiz de Apodaca, 1st Count of Venadito", "title": "Viceroy", "years": [1816, 1821], "did": null, "src": ["s11"]},
+    {"name": "Anastasio Bustamante", "title": "President", "years": [1830, 1832], "did": null, "src": ["s12"]},
+    {"name": "Manuel Gómez Pedraza", "title": "President", "years": [1832, 1833], "did": null, "src": ["s12"]},
+    {"name": "Miguel Barragán", "title": "President", "years": [1835, 1836], "did": null, "src": ["s12"]},
+    {"name": "José Justo Corro", "title": "President", "years": [1836, 1837], "did": null, "src": ["s12"]},
+    {"name": "Anastasio Bustamante", "title": "President", "years": [1837, 1841], "did": null, "src": ["s12"]},
+    {"name": "Nicolás Bravo", "title": "President", "years": [1842, 1843], "did": null, "src": ["s12"]},
+    {"name": "Valentín Canalizo", "title": "President", "years": [1843, 1844], "did": null, "src": ["s12"]},
+    {"name": "José Joaquín de Herrera", "title": "President", "years": [1844, 1845], "did": null, "src": ["s12"]},
+    {"name": "Mariano Paredes", "title": "President", "years": [1845, 1846], "did": null, "src": ["s12"]}
+   ],
+   "known_people": [
+    {"name": "John B. Montgomery", "title": "US naval commander", "years": null, "did": "Captured Yerba Buena in 1846.", "src": ["s1"]},
+    {"name": "Sam Brannan", "title": "Mormon leader, publicist", "years": null, "did": "Arrived 1846 with about 240 settlers.", "src": ["s2"]}
+   ],
+   "people": {
+    "count": null,
+    "language": "Spanish of the Californios; some English newcomers",
+    "religion": "Catholic; Mormons arrive in 1846",
+    "food": null,
+    "clothes": null,
+    "work": "small settlement by a cove; a merchant among residents",
+    "money": null,
+    "src": ["s1", "s2"]
+   },
+   "city": {"look": "A few houses of Yerba Buena by a cove.", "has": ["harbour", "fort", "mission"], "area_km2": null},
+   "standing": ["presidio-of-san-francisco", "mission-dolores"],
+   "events": [
+    {"year": 1821, "what": "Mexico wins independence from Spain.", "src": ["s9"]},
+    {"year": 1833, "what": "Secularization opens the mission lands to civilian settlement.", "src": ["s3"]}
+   ],
+   "src": ["s1"]
+  },
+  {
+   "years": [1846, 1855],
+   "title": "American conquest and the gold rush boom",
+   "state": "United States",
+   "leaders": [
+    {"name": "Mariano Paredes", "title": "President", "years": [1845, 1846], "did": null, "src": ["s12"]},
+    {"name": "James K. Polk", "title": "President", "years": [1845, 1849], "did": null, "src": ["s13"]},
+    {"name": "Zachary Taylor", "title": "President", "years": [1849, 1850], "did": null, "src": ["s13"]},
+    {"name": "Millard Fillmore", "title": "President", "years": [1850, 1853], "did": null, "src": ["s13"]},
+    {"name": "Franklin Pierce", "title": "President", "years": [1853, 1857], "did": null, "src": ["s13"]}
+   ],
+   "known_people": [
+    {"name": "Stephen Watts Kearny", "title": "military governor", "years": null, "did": "Granted Yerba Buena Cove to the city in 1847.", "src": ["s2"]},
+    {"name": "William Taylor", "title": "Methodist missionary", "years": null, "did": "Preached in the streets from a barrel.", "src": ["s1"]},
+    {"name": "Levi Strauss", "title": "merchant", "years": null, "did": "Opened a dry goods business.", "src": ["s1"]}
+   ],
+   "people": {
+    "count": [{"min": 25000, "max": 25000, "year": 1848}],
+    "language": "English, with Spanish and many immigrant tongues",
+    "religion": "Christians of several kinds; Jews arrive",
+    "food": null,
+    "clothes": null,
+    "work": "gold rush supply, shipping, trade, banking",
+    "money": "gold from the diggings",
+    "src": ["s2", "s1"]
+   },
+   "city": {"look": "Crowded tents and buildings; abandoned ships used as saloons and hotels.", "has": ["harbour", "market", "fort"], "area_km2": null},
+   "standing": ["presidio-of-san-francisco", "mission-dolores", "fort-point"],
+   "events": [
+    {"year": 1846, "what": "American forces capture Yerba Buena.", "src": ["s1"]},
+    {"year": 1848, "what": "Population jumps from 1,000 to 25,000 within two years.", "src": ["s2"]},
+    {"year": 1848, "what": "The Treaty of Guadalupe Hidalgo makes California American.", "src": ["s2"]},
+    {"year": 1850, "what": "California becomes a state and charters the city.", "src": ["s2"]},
+    {"year": 1853, "what": "Army engineers begin Fort Point.", "src": ["s9"]},
+    {"year": 1855, "what": "Sisters of Mercy run the county hospital during cholera.", "src": ["s2"]}
+   ],
+   "src": ["s1"]
+  },
+  {
+   "years": [1856, 1876],
+   "title": "Silver wealth, county divided, railway link to the East",
+   "state": "United States",
+   "leaders": [
+    {"name": "Franklin Pierce", "title": "President", "years": [1853, 1857], "did": null, "src": ["s13"]},
+    {"name": "James Buchanan", "title": "President", "years": [1857, 1861], "did": null, "src": ["s13"]},
+    {"name": "Abraham Lincoln", "title": "President", "years": [1861, 1865], "did": null, "src": ["s13"]},
+    {"name": "Andrew Johnson", "title": "President", "years": [1865, 1869], "did": null, "src": ["s13"]},
+    {"name": "Ulysses S. Grant", "title": "President", "years": [1869, 1877], "did": null, "src": ["s13"]}
+   ],
+   "known_people": [
+    {"name": "Charlotte L. Brown", "title": "Black resident", "years": null, "did": "Sued a segregated streetcar company and won.", "src": ["s3"]},
+    {"name": "Domingo Ghirardelli", "title": "chocolate maker", "years": null, "did": "Began manufacturing chocolate in the city.", "src": ["s1"]},
+    {"name": "Hugh H. Toland", "title": "surgeon", "years": null, "did": "Founded Toland Medical College in 1864.", "src": ["s2"]},
+    {"name": "William Haas", "title": "Bavarian-born merchant", "years": [1849, 1916], "did": "Prospered in business from 1868.", "src": ["s7"]}
+   ],
+   "people": {
+    "count": null,
+    "language": "English, Chinese, and European immigrant languages",
+    "religion": "Christian and Jewish communities",
+    "food": "chocolate made locally",
+    "clothes": "cross-dressing banned by law in 1863",
+    "work": "banking, port trade, dry goods, chocolate",
+    "money": null,
+    "src": ["s1", "s3", "s2"]
+   },
+   "city": {"look": "Hills filling with houses, cable cars on Clay Street.", "has": ["harbour", "market", "railway"], "area_km2": null},
+   "standing": ["presidio-of-san-francisco", "mission-dolores", "fort-point"],
+   "events": [
+    {"year": 1856, "what": "The state divides county from city.", "src": ["s1"]},
+    {"year": 1859, "what": "Comstock silver feeds a new boom.", "src": ["s1"]},
+    {"year": 1869, "what": "The Pacific Railroad links the city to the East.", "src": ["s1"]},
+    {"year": 1873, "what": "The first cable cars climb Clay Street.", "src": ["s1"]},
+    {"year": 1875, "what": "A banking empire collapses, bringing crisis.", "src": ["s1"]}
+   ],
+   "src": ["s1"]
+  },
+  {
+   "years": [1877, 1900],
+   "title": "Great city with parks; anti-Chinese violence",
+   "state": "United States",
+   "leaders": [
+    {"name": "Ulysses S. Grant", "title": "President", "years": [1869, 1877], "did": null, "src": ["s13"]},
+    {"name": "Rutherford B. Hayes", "title": "President", "years": [1877, 1881], "did": null, "src": ["s13"]},
+    {"name": "Chester A. Arthur", "title": "President", "years": [1881, 1885], "did": null, "src": ["s13"]},
+    {"name": "Grover Cleveland", "title": "President", "years": [1885, 1889], "did": null, "src": ["s13"]},
+    {"name": "Benjamin Harrison", "title": "President", "years": [1889, 1893], "did": null, "src": ["s13"]},
+    {"name": "Grover Cleveland", "title": "President", "years": [1893, 1897], "did": null, "src": ["s13"]},
+    {"name": "William McKinley", "title": "President", "years": [1897, 1900], "did": null, "src": ["s13"]}
+   ],
+   "known_people": [
+    {"name": "Adolph Sutro", "title": "mayor and donor", "years": null, "did": "Gave land for colleges; elected mayor 1894.", "src": ["s2"]},
+    {"name": "Bertha Haas", "title": "resident", "years": [1861, 1927], "did": "Lived in the Franklin Street house with William.", "src": ["s7"]},
+    {"name": "Peter R. Schmidt", "title": "architect", "years": null, "did": "Designed the Haas house in 1886.", "src": ["s7"]}
+   ],
+   "people": {
+    "count": [{"min": 300000, "max": 300000, "year": 1890}, {"min": 342782, "max": 342782, "year": 1900}],
+    "language": "English; Chinese in Chinatown",
+    "religion": "Catholic, Protestant, Jewish; Chinese residents' own faiths unstated",
+    "food": null,
+    "clothes": null,
+    "work": "finance, port, industry, newspapers",
+    "money": null,
+    "src": ["s1", "s3"]
+   },
+   "city": {"look": "A sea of Victorian houses, a great park, cable cars.", "has": ["harbour", "railway", "park", "market"], "area_km2": null},
+   "standing": ["presidio-of-san-francisco", "mission-dolores", "fort-point", "haas-lilienthal-house", "sutro-baths"],
+   "events": [
+    {"year": 1877, "what": "A mob attacks Chinatown, killing four.", "src": ["s1"]},
+    {"year": 1882, "what": "Riots culminate in the Chinese Exclusion Act.", "src": ["s2"]},
+    {"year": 1887, "what": "Golden Gate Park caps the city's spread.", "src": ["s2"]},
+    {"year": 1894, "what": "Adolph Sutro wins the mayor's race.", "src": ["s2"]},
+    {"year": 1900, "what": "Bubonic plague arrives by ship.", "src": ["s2"]}
+   ],
+   "src": ["s1"]
+  }
+ ],
+ "places": [
+  {
+   "id": "presidio-of-san-francisco",
+   "name": "Presidio of San Francisco",
+   "kind": "fort",
+   "years": [1776, 1900],
+   "where": {"text": "north end by the Golden Gate", "near": "center", "metres": 645, "bearing": 358},
+   "size": {"width": null, "depth": null, "height": null, "text": null},
+   "made_of": null,
+   "look": "Spanish military post, later US held",
+   "changes": [],
+   "sure": {"level": "documented", "why": "founding year from timeline"},
+   "src": ["s1"]
+  },
+  {
+   "id": "mission-dolores",
+   "name": "Mission Dolores",
+   "kind": "mission church",
+   "years": [1791, 1900],
+   "where": {"text": "Mission District", "near": "center", "metres": 645, "bearing": 358},
+   "size": {"width": null, "depth": null, "height": null, "text": null},
+   "made_of": null,
+   "look": "mission church of San Francisco de Asis",
+   "changes": [],
+   "sure": {"level": "estimated", "why": "year not confirmed in the text of the named page"},
+   "src": ["s1"]
+  },
+  {
+   "id": "fort-point",
+   "name": "Fort Point",
+   "kind": "fort",
+   "years": [1853, 1900],
+   "where": {"text": "at the Golden Gate", "near": "center", "metres": 6488, "bearing": 305},
+   "size": {"width": null, "depth": null, "height": null, "text": null},
+   "made_of": null,
+   "look": "US army fortification at the strait",
+   "changes": [],
+   "sure": {"level": "estimated", "why": "year not confirmed in the text of the named page"},
+   "src": ["s1"]
+  },
+  {
+   "id": "haas-lilienthal-house",
+   "name": "Haas-Lilienthal House",
+   "kind": "house",
+   "years": [1886, 1900],
+   "where": {"text": "2007 Franklin Street", "near": "center", "metres": 1868, "bearing": 337},
+   "size": {"width": null, "depth": null, "height": null, "text": null},
+   "made_of": null,
+   "look": "Queen Anne style family house",
+   "changes": [],
+   "sure": {"level": "estimated", "why": "year not confirmed in the text of the named page"},
+   "src": ["s1"]
+  },
+  {
+   "id": "sutro-baths",
+   "name": "Sutro Baths",
+   "kind": "baths",
+   "years": [1896, 1900],
+   "where": {"text": "by the ocean shore", "near": "center", "metres": 645, "bearing": 358},
+   "size": {"width": null, "depth": null, "height": null, "text": null},
+   "made_of": null,
+   "look": "public bathing house",
+   "changes": [],
+   "sure": {"level": "estimated", "why": "opening year only known"},
+   "src": ["s1"]
+  }
+ ],
+ "open": [
+  "How many villages stood on the peninsula before the Spanish came?",
+  "Were the earliest dwellers ancestors of the Ohlone?",
+  "What was the size of the main buildings? The pages read give none."
+ ],
+ "sources": {
+  "s1": {"title": "San Francisco (Wikipedia)", "url": "https://en.wikipedia.org/wiki/San_Francisco"},
+  "s2": {"title": "History of San Francisco (Wikipedia)", "url": "https://en.wikipedia.org/wiki/History_of_San_Francisco"},
+  "s3": {"title": "Timeline of San Francisco (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Timeline_of_San_Francisco"},
+  "s7": {"title": "Haas–Lilienthal House (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Haas%E2%80%93Lilienthal_House"},
+  "s9": {"title": "Fort Point National Historic Site (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Fort_Point_National_Historic_Site"},
+  "s10": {"title": "Golden Gate (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Golden_Gate"},
+  "s11": {"title": "Rulers: New Spain", "url": "https://www.wikidata.org/wiki/Q170603"},
+  "s12": {"title": "Rulers: Mexico", "url": "https://www.wikidata.org/wiki/Q96"},
+  "s13": {"title": "Rulers: United States", "url": "https://www.wikidata.org/wiki/Q30"}
+ }
+}

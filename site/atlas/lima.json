@@ -1,0 +1,533 @@
+{
+ "id": "lima",
+ "name": "Lima",
+ "at": [-12.06, -77.0375],
+ "years": [200, 1900],
+ "about": "The City of the Kings, founded by Pizarro in a desert valley of clay pyramids. Capital of Spanish South America, thrown down by earthquakes and rebuilt again and again.",
+ "eras": [
+  {
+   "years": [200, 1469],
+   "title": "Valley of shrines",
+   "state": "Lima culture, then Wari, then the Ichma lords",
+   "leaders": null,
+   "known_people": null,
+   "people": {
+    "count": null,
+    "language": "coastal Quechua and Aymara in later times",
+    "religion": "local shrines; an oracle called the speaker",
+    "food": null,
+    "clothes": null,
+    "work": "irrigated farming; pilgrims to the shrines",
+    "money": null,
+    "note": "The centuries are those of the valley, not of one town",
+    "src": ["s1", "s2"]
+   },
+   "city": {
+    "look": "Irrigated fields in a desert valley with some forty clay pyramids standing among the canals, and an oracle beside the Rimac river",
+    "has": ["pyramids", "canals", "shrines"],
+    "area_km2": null
+   },
+   "standing": [],
+   "events": [],
+   "src": ["s1", "s2"]
+  },
+  {
+   "years": [1470, 1534],
+   "title": "Inca province",
+   "state": "Inca Empire",
+   "leaders": [
+    {"name": "Pachacútec", "title": "Sapa Inca", "years": [1438, 1471], "did": null, "src": ["s8"]},
+    {"name": "Túpac Inca Yupanqui", "title": "Sapa Inca", "years": [1471, 1493], "did": null, "src": ["s8"]},
+    {"name": "Huayna Capac", "title": "Sapa Inca", "years": [1493, 1527], "did": null, "src": ["s8"]},
+    {"name": "Huascar", "title": "Sapa Inca", "years": [1527, 1532], "did": null, "src": ["s8"]},
+    {"name": "Atahualpa", "title": "Sapa Inca", "years": [1532, 1533], "did": null, "src": ["s8"]}
+   ],
+   "known_people": [
+    {
+     "name": "Taulichusco",
+     "title": "local lord of the settlement by the Rimac",
+     "years": null,
+     "did": "rules here for the Inca and holds a palace where the government palace stands today",
+     "src": ["s1"]
+    }
+   ],
+   "people": {
+    "count": null,
+    "language": "Quechua, Aymara; Quingnam in the north of the valley",
+    "religion": "Inca and local shrines",
+    "food": null,
+    "clothes": null,
+    "work": "irrigated farming",
+    "money": null,
+    "note": "One scholar suggested about 150,000 people in the whole valley; others read the Inca numbers as only a very large group",
+    "src": ["s1"]
+   },
+   "city": {
+    "look": "A crowded valley under three head towns; at the river a small settlement around a square, with the palace of the lord Taulichusco and a temple called Puma Inti",
+    "has": ["pyramids", "canals", "shrines", "palaces"],
+    "area_km2": null
+   },
+   "standing": [],
+   "events": [{"year": 1532, "what": "Spaniards led by Francisco Pizarro seize the Inca ruler Atahualpa in Cajamarca", "src": ["s1", "s2"]}],
+   "src": ["s1"]
+  },
+  {
+   "years": [1535, 1542],
+   "title": "City of the Kings",
+   "state": "Spain",
+   "leaders": [
+    {
+     "name": "Francisco Pizarro",
+     "title": "governor",
+     "years": [1535, 1541],
+     "did": "founds the city, traces the square and lays the first stone of the cathedral",
+     "src": ["s1", "s3"]
+    }
+   ],
+   "known_people": [
+    {
+     "name": "Inés Huaylas Yupanqui",
+     "title": "Inca princess",
+     "years": null,
+     "did": "sends to her mother Contarhuancho for the army that helps to save the city",
+     "src": ["s1"]
+    }
+   ],
+   "people": {
+    "count": null,
+    "language": "Spanish",
+    "religion": "Roman Catholic",
+    "food": null,
+    "clothes": null,
+    "work": "building the new city",
+    "money": null,
+    "src": ["s1", "s2"]
+   },
+   "city": {
+    "look": "A new grid of streets around a main square by the river, 117 blocks, with a thatched first church and the house of Pizarro",
+    "has": ["squares", "palaces", "churches"],
+    "area_km2": null
+   },
+   "standing": ["lima-cathedral", "house-of-pizarro", "plaza-mayor"],
+   "events": [
+    {"year": 1535, "what": "Francisco Pizarro founds the city in January, on the 6th or the 18th depending on the page", "src": ["s1", "s2"]},
+    {"year": 1536, "what": "The troops of Manco Inca besiege the city and are beaten off in August", "src": ["s1", "s2"]},
+    {"year": 1537, "what": "The crown grants a coat of arms on 7 December", "src": ["s1", "s2"]},
+    {"year": 1541, "what": "Pizarro is assassinated on 26 June; the diocese is founded", "src": ["s3"]}
+   ],
+   "src": ["s1", "s2", "s3"]
+  },
+  {
+   "years": [1543, 1686],
+   "title": "Capital of the Viceroyalty of Peru",
+   "state": "Spain, Viceroyalty of Peru",
+   "leaders": [
+    {"name": "Blasco Núñez Vela", "title": "Viceroy", "years": [1544, 1546], "did": null, "src": ["s9"]},
+    {"name": "Martín Enríquez de Almanza", "title": "Viceroy", "years": [1581, 1583], "did": "orders a new cathedral", "src": ["s9", "s4"]},
+    {"name": "Luis de Velasco, 1st Marquess of Salinas", "title": "Viceroy", "years": [1596, 1604], "did": null, "src": ["s9"]},
+    {"name": "Gaspar de Zúñiga, 5th Count of Monterrey", "title": "Viceroy", "years": [1604, 1606], "did": null, "src": ["s9"]},
+    {
+     "name": "Diego Fernández de Córdoba, Marquis of Guadalcázar",
+     "title": "Viceroy",
+     "years": [1622, 1629],
+     "did": "drives off a Dutch attack on Callao in 1624",
+     "src": ["s9", "s2"]
+    },
+    {"name": "Pedro de Toledo, 1st Marquis of Mancera", "title": "Viceroy", "years": [1639, 1648], "did": null, "src": ["s9"]},
+    {
+     "name": "Luis Enríquez de Guzmán, 9th Count of Alba de Liste",
+     "title": "Viceroy",
+     "years": [1650, 1653],
+     "did": "lays the first stone of the new San Francisco in 1657",
+     "src": ["s9", "s5"]
+    },
+    {"name": "Diego de Benavides", "title": "Viceroy", "years": [1661, 1666], "did": null, "src": ["s9"]},
+    {"name": "Melchor Liñán y Cisneros", "title": "Viceroy", "years": [1678, 1681], "did": null, "src": ["s9"]},
+    {"name": "Melchor de Navarra, Duke of Palata", "title": "Viceroy", "years": [1681, 1689], "did": "builds the city walls from 1684", "src": ["s9", "s1", "s2"]}
+   ],
+   "known_people": [
+    {"name": "Jerónimo de Loayza", "title": "archbishop", "years": null, "did": "opens the second cathedral in 1552 and starts a far larger one in 1564", "src": ["s4"]},
+    {"name": "Francisco Becerra", "title": "architect", "years": null, "did": "makes the plan of the third cathedral; dies in 1605", "src": ["s4"]},
+    {"name": "Constantino de Vasconcellos", "title": "architect", "years": null, "did": "plans the new San Francisco", "src": ["s5"]},
+    {"name": "Rose of Lima", "title": "religious woman, later a saint", "years": null, "did": "part of the monastic life of the 17th century city", "src": ["s1"]}
+   ],
+   "people": {
+    "count": [{"min": 25000, "max": 25000, "year": 1619}, {"min": 26000, "max": 26000, "year": 1610}, {"min": 80000, "max": 80000, "year": 1687}],
+    "language": "Spanish",
+    "religion": "Roman Catholic",
+    "food": null,
+    "clothes": null,
+    "work": "trade of Peruvian silver through Callao for goods from Europe and East Asia; craft guilds; enslaved Africans",
+    "money": "silver from Peru; a mint from 1565",
+    "note": "Around 1610 about 40 percent were black and 38 percent white",
+    "src": ["s1", "s2", "s3"]
+   },
+   "city": {
+    "look": "A rich trading city of convents, monasteries and hospitals, a stone bridge over the river from 1610, a quarter on the far bank and many balconies on the houses",
+    "has": ["squares", "palaces", "churches", "convents", "hospitals", "bridge"],
+    "area_km2": null
+   },
+   "standing": ["lima-cathedral", "house-of-pizarro", "plaza-mayor", "san-francisco", "rimac-bridge", "city-walls"],
+   "events": [
+    {"year": 1551, "what": "The University of San Marcos is founded", "src": ["s1", "s2", "s3"]},
+    {"year": 1584, "what": "The first printing press works", "src": ["s2"]},
+    {"year": 1586, "what": "A great earthquake", "src": ["s3"]},
+    {"year": 1610, "what": "The first stone bridge crosses the Rimac", "src": ["s1"]},
+    {"year": 1625, "what": "The naves of the third cathedral are consecrated in October", "src": ["s4"]},
+    {"year": 1655, "what": "An earthquake brings down the convent of San Francisco", "src": ["s3", "s5"]}
+   ],
+   "src": ["s1", "s2", "s3", "s4"]
+  },
+  {
+   "years": [1687, 1745],
+   "title": "After the great earthquake",
+   "state": "Spain, Viceroyalty of Peru",
+   "leaders": [
+    {"name": "Melchor de Navarra, Duke of Palata", "title": "Viceroy", "years": [1681, 1689], "did": "finishes the city walls in 1687", "src": ["s9", "s1", "s2"]},
+    {"name": "Manuel de Oms, 1st Marquis of Castelldosrius", "title": "Viceroy", "years": [1707, 1710], "did": null, "src": ["s9"]},
+    {"name": "Diego Morcillo Rubio de Auñón", "title": "Viceroy", "years": [1720, 1724], "did": null, "src": ["s9"]},
+    {"name": "José Manso de Velasco, 1st Count of Superunda", "title": "Viceroy", "years": [1745, 1761], "did": null, "src": ["s9"]}
+   ],
+   "known_people": null,
+   "people": {
+    "count": [{"min": null, "max": 40000, "year": 1692}, {"min": 37234, "max": 37234, "year": 1700}],
+    "language": "Spanish",
+    "religion": "Roman Catholic",
+    "food": "food was short after the disaster",
+    "clothes": null,
+    "work": "trade, now weaker as Buenos Aires competes; silver output falls",
+    "money": null,
+    "src": ["s2", "s3"]
+   },
+   "city": {
+    "look": "A city thrown down by two shocks and rebuilt behind a brand-new wall",
+    "has": ["walls", "squares", "palaces", "churches", "convents", "bridge"],
+    "area_km2": null
+   },
+   "standing": ["lima-cathedral", "house-of-pizarro", "plaza-mayor", "san-francisco", "rimac-bridge", "city-walls"],
+   "events": [
+    {"year": 1687, "what": "Earthquakes on 20 October and 2 December destroy most of the city; the walls are finished the same year", "src": ["s2"]},
+    {"year": 1690, "what": "Merchants of Lima rout the English buccaneers", "src": ["s2"]},
+    {"year": 1715, "what": "The Lord of Miracles becomes patron of the city", "src": ["s1"]}
+   ],
+   "src": ["s1", "s2", "s3"]
+  },
+  {
+   "years": [1746, 1820],
+   "title": "Rebuilt by the viceroys",
+   "state": "Spain, Viceroyalty of Peru",
+   "leaders": [
+    {
+     "name": "José Manso de Velasco, 1st Count of Superunda",
+     "title": "Viceroy",
+     "years": [1745, 1761],
+     "did": "leads the rebuilding of city and cathedral",
+     "src": ["s9", "s2", "s4"]
+    },
+    {"name": "Manuel d'Amat i de Junyent", "title": "Viceroy", "years": [1761, 1776], "did": null, "src": ["s9"]},
+    {"name": "Agustín de Jáuregui", "title": "Viceroy", "years": [1780, 1784], "did": null, "src": ["s9"]},
+    {"name": "Francisco Gil de Taboada", "title": "Viceroy", "years": [1790, 1796], "did": null, "src": ["s9"]},
+    {"name": "Ambrosio O'Higgins, 1st Marquis of Osorno", "title": "Viceroy", "years": [1796, 1801], "did": null, "src": ["s9"]},
+    {"name": "Gabriel de Avilés, 2nd Marquis of Avilés", "title": "Viceroy", "years": [1801, 1806], "did": null, "src": ["s9"]},
+    {"name": "José Fernando de Abascal y Sousa", "title": "Viceroy", "years": [1806, 1816], "did": "makes the city a stronghold of the king", "src": ["s9", "s2"]},
+    {"name": "Joaquín de la Pezuela, 1st Marquis of Viluma", "title": "Viceroy", "years": [1816, 1821], "did": null, "src": ["s9"]}
+   ],
+   "known_people": [
+    {"name": "Juan Rher", "title": "Jesuit builder from Prague", "years": null, "did": "rebuilds the cathedral with vaults of wood and cane", "src": ["s4"]},
+    {"name": "Matías Maestro", "title": "priest and architect", "years": null, "did": "finishes the cathedral towers between 1794 and 1797", "src": ["s4"]}
+   ],
+   "people": {
+    "count": [{"min": 52627, "max": 52627, "year": 1791}, {"min": 63900, "max": 63900, "year": 1812}],
+    "language": "Spanish",
+    "religion": "Roman Catholic",
+    "food": null,
+    "clothes": null,
+    "work": "posts under the crown and the Church; trade without its old monopoly",
+    "money": null,
+    "note": "In 1748 between 16,000 and 18,000 were counted as white",
+    "src": ["s1", "s2", "s3"]
+   },
+   "city": {
+    "look": "A walled city rebuilt after 1746 with lighter vaults of wood and cane, new cathedral towers, a bullring across the river and a cemetery outside",
+    "has": ["walls", "squares", "palaces", "churches", "convents", "bullring", "cemetery", "bridge"],
+    "area_km2": null
+   },
+   "standing": ["lima-cathedral", "house-of-pizarro", "plaza-mayor", "san-francisco", "rimac-bridge", "city-walls", "acho-bullring"],
+   "events": [
+    {"year": 1746, "what": "An earthquake on 28 October wrecks the city and destroys Callao", "src": ["s2"]},
+    {"year": 1768, "what": "The Acho bullring is built", "src": ["s3"]},
+    {"year": 1797, "what": "The cathedral is finished with its present towers", "src": ["s4"]},
+    {"year": 1808, "what": "A public cemetery ends burial in churches", "src": ["s3"]}
+   ],
+   "src": ["s1", "s2", "s3", "s4"]
+  },
+  {
+   "years": [1821, 1849],
+   "title": "Capital of a poor republic",
+   "state": "Peru",
+   "leaders": [
+    {"name": "Joaquín de la Pezuela, 1st Marquis of Viluma", "title": "Viceroy", "years": [1816, 1821], "did": null, "src": ["s9"]},
+    {
+     "name": "José de San Martín",
+     "title": "President",
+     "years": [1821, 1822],
+     "did": "enters at the invitation of the city council, proclaims independence and gives his books to found the library",
+     "src": ["s10", "s1", "s7"]
+    },
+    {"name": "José de La Serna", "title": "Viceroy", "years": [1821, 1824], "did": "leaves the city in July 1821 to save his army", "src": ["s9", "s1", "s2"]},
+    {"name": "Simón Bolívar", "title": "President", "years": [1824, 1827], "did": null, "src": ["s10"]},
+    {"name": "Agustín Gamarra", "title": "President", "years": [1829, 1833], "did": null, "src": ["s10"]},
+    {"name": "Agustín Gamarra", "title": "President", "years": [1839, 1841], "did": null, "src": ["s10"]},
+    {"name": "Juan Francisco de Vidal", "title": "President", "years": [1842, 1843], "did": null, "src": ["s10"]},
+    {"name": "Manuel Ignacio de Vivanco", "title": "President", "years": [1843, 1844], "did": null, "src": ["s10"]}
+   ],
+   "known_people": null,
+   "people": {
+    "count": null,
+    "language": "Spanish",
+    "religion": "Roman Catholic",
+    "food": null,
+    "clothes": null,
+    "work": null,
+    "money": null,
+    "note": "The war leaves the city considerably impoverished",
+    "src": ["s1", "s2"]
+   },
+   "city": {
+    "look": "The same walled colonial city, short of money and hardly building",
+    "has": ["walls", "squares", "palaces", "churches", "bullring", "bridge"],
+    "area_km2": null
+   },
+   "standing": ["lima-cathedral", "house-of-pizarro", "plaza-mayor", "san-francisco", "rimac-bridge", "city-walls", "acho-bullring"],
+   "events": [
+    {"year": 1821, "what": "The viceroy leaves in July and San Martin proclaims independence", "src": ["s1", "s2"]},
+    {"year": 1821, "what": "The National Library is founded", "src": ["s7"]},
+    {"year": 1828, "what": "An earthquake", "src": ["s3"]},
+    {"year": 1839, "what": "The newspaper El Comercio begins", "src": ["s1", "s3"]}
+   ],
+   "src": ["s1", "s2", "s3"]
+  },
+  {
+   "years": [1850, 1878],
+   "title": "Guano money",
+   "state": "Peru",
+   "leaders": [
+    {"name": "José Rufino Echenique", "title": "President", "years": [1851, 1855], "did": null, "src": ["s10"]},
+    {"name": "Mariano Ignacio Prado", "title": "President", "years": [1865, 1868], "did": null, "src": ["s10"]},
+    {"name": "José Balta", "title": "President", "years": [1868, 1872], "did": null, "src": ["s10"]},
+    {"name": "Manuel Pardo", "title": "President", "years": [1872, 1876], "did": null, "src": ["s10"]},
+    {"name": "Mariano Ignacio Prado", "title": "President", "years": [1876, 1879], "did": null, "src": ["s10"]}
+   ],
+   "known_people": [
+    {"name": "Henry Meiggs", "title": "engineer from the United States", "years": null, "did": "pulls down the city walls under contract", "src": ["s1"]},
+    {"name": "Antonio Leonardi", "title": "architect from Italy", "years": null, "did": "designs the front of the exhibition palace", "src": ["s6"]}
+   ],
+   "people": {
+    "count": [{"min": 100000, "max": null, "year": 1861}, {"min": 101488, "max": 101488, "year": 1876}],
+    "language": "Spanish",
+    "religion": "Roman Catholic",
+    "food": null,
+    "clothes": null,
+    "work": "export of guano, public building; a wide gap between rich and poor",
+    "money": null,
+    "src": ["s1", "s2", "s3"]
+   },
+   "city": {
+    "look": "Great public works replace the colonial city: a market hall, a prison, hospitals, an iron bridge, a railway to the sea, and an iron-framed exhibition palace where a gate stood. The wall is pulled down",
+    "has": ["railway", "markets", "palaces", "hospitals", "bridges", "churches"],
+    "area_km2": null
+   },
+   "standing": ["lima-cathedral", "house-of-pizarro", "plaza-mayor", "san-francisco", "rimac-bridge", "city-walls", "acho-bullring", "balta-bridge", "exhibition-palace"],
+   "events": [
+    {"year": 1850, "what": "The railway to Callao is finished", "src": ["s1", "s2"]},
+    {"year": 1854, "what": "Yellow fever", "src": ["s3"]},
+    {"year": 1870, "what": "The iron Balta bridge opens", "src": ["s1", "s2"]},
+    {"year": 1872, "what": "The walls come down and an international exhibition is held", "src": ["s1", "s3"]}
+   ],
+   "src": ["s1", "s2", "s3"]
+  },
+  {
+   "years": [1879, 1900],
+   "title": "War, occupation and recovery",
+   "state": "Peru; Chilean army 1881 to 1883",
+   "leaders": [
+    {"name": "Mariano Ignacio Prado", "title": "President", "years": [1876, 1879], "did": null, "src": ["s10"]},
+    {"name": "Andrés Avelino Cáceres", "title": "President", "years": [1886, 1890], "did": null, "src": ["s10"]},
+    {"name": "Remigio Morales Bermúdez", "title": "President", "years": [1890, 1894], "did": null, "src": ["s10"]},
+    {"name": "Andrés Avelino Cáceres", "title": "President", "years": [1894, 1895], "did": null, "src": ["s10"]},
+    {"name": "Eduardo López de Romaña", "title": "President", "years": [1899, 1900], "did": null, "src": ["s10"]}
+   ],
+   "known_people": [{"name": "Ricardo Palma", "title": "writer and librarian", "years": null, "did": "heads the library in 1884 and finds 378 of 56,000 works left", "src": ["s7"]}],
+   "people": {
+    "count": null,
+    "language": "Spanish",
+    "religion": "Roman Catholic",
+    "food": null,
+    "clothes": null,
+    "work": null,
+    "money": null,
+    "note": "Mobs attack wealthy citizens and the Asian community in the war",
+    "src": ["s1", "s2"]
+   },
+   "city": {
+    "look": "Looted museums, libraries and schools, then from the 1890s new building and a workers quarter, La Victoria",
+    "has": ["railway", "markets", "palaces", "hospitals", "bridges", "churches"],
+    "area_km2": null
+   },
+   "standing": ["lima-cathedral", "house-of-pizarro", "plaza-mayor", "san-francisco", "rimac-bridge", "acho-bullring", "balta-bridge", "exhibition-palace"],
+   "events": [
+    {"year": 1879, "what": "The Arco del Puente, an old city gate, burns", "src": ["s1"]},
+    {"year": 1881, "what": "The Chilean army occupies the city after the battles of San Juan and Miraflores", "src": ["s1", "s3"]},
+    {"year": 1883, "what": "The occupation ends", "src": ["s3"]},
+    {"year": 1896, "what": "The quarter of La Victoria is founded", "src": ["s2"]}
+   ],
+   "src": ["s1", "s2", "s3"]
+  }
+ ],
+ "places": [
+  {
+   "id": "lima-cathedral",
+   "name": "Metropolitan Cathedral of Lima",
+   "kind": "cathedral",
+   "years": [1535, 1900],
+   "where": {"text": "on the east side of the Plaza Mayor", "near": "center", "metres": 1686, "bearing": 30},
+   "size": {
+    "width": null,
+    "depth": null,
+    "height": null,
+    "second_church.width": 9,
+    "second_church.depth": 19,
+    "text": "the second church, opened in 1552, was only 9 by 19 m; no size is given for the present one"
+   },
+   "made_of": ["stone", "wood", "cane"],
+   "look": "Three naves, a Renaissance stone doorway and two bell towers; ribbed vaults of wood and cane against earthquakes",
+   "sure": {"level": "documented", "why": "Still standing. First church 1535 to 1540, second 1552, third from 1585, rebuilt after 1746"},
+   "src": ["s4"],
+   "changes": [
+    {"year": 1552, "what": "second church opened"},
+    {"year": 1604, "what": "first part of the third cathedral opened"},
+    {"year": 1625, "what": "main naves consecrated"},
+    {"year": 1649, "what": "towers finished"},
+    {"year": 1746, "what": "almost ruined by an earthquake"},
+    {"year": 1797, "what": "present towers finished"}
+   ]
+  },
+  {
+   "id": "house-of-pizarro",
+   "name": "House of Pizarro",
+   "kind": "palace",
+   "years": [1535, 1900],
+   "where": {"text": "on the Plaza Mayor, where the lord Taulichusco had lived", "near": null, "metres": null, "bearing": null},
+   "size": {"width": null, "depth": null, "height": null},
+   "made_of": null,
+   "look": "The seat of governors, viceroys and presidents beside the square",
+   "sure": {"level": "partly", "why": "The site is certain; the building was changed many times and rebuilt in the 20th century"},
+   "src": ["s1"]
+  },
+  {
+   "id": "plaza-mayor",
+   "name": "Plaza Mayor",
+   "kind": "square",
+   "years": [1535, 1900],
+   "where": {"text": "centre of the colonial grid, near the river", "near": null, "metres": null, "bearing": null},
+   "size": {"width": null, "depth": null, "height": null},
+   "made_of": null,
+   "look": "An open square between cathedral, palace and town hall, larger than the older square on the same spot",
+   "sure": {"level": "documented", "why": "Traced at the founding"},
+   "src": ["s1", "s3"]
+  },
+  {
+   "id": "san-francisco",
+   "name": "Basilica and Convent of San Francisco",
+   "kind": "convent",
+   "years": [1546, 1900],
+   "where": {"text": "northeast of the main square, near the river", "near": "center", "metres": 1951, "bearing": 34},
+   "size": {"width": null, "depth": null, "height": null, "choir.width": 12, "choir.depth": 22, "text": "choir 22 m long by 12 m wide"},
+   "made_of": null,
+   "look": "A large Baroque church and convent with arcaded courts lined with Seville tiles",
+   "sure": {"level": "documented", "why": "Still standing. The first church fell in 1655; the present one was opened in 1672"},
+   "src": ["s5"],
+   "changes": [{"year": 1655, "what": "brought down by an earthquake"}, {"year": 1657, "what": "first stone of the new building"}, {"year": 1672, "what": "new convent opened"}]
+  },
+  {
+   "id": "rimac-bridge",
+   "name": "Stone bridge over the Rimac",
+   "kind": "bridge",
+   "years": [1610, 1900],
+   "where": {"text": "north of the main square, to the Rimac quarter", "near": null, "metres": null, "bearing": null},
+   "size": {"width": null, "depth": null, "height": null},
+   "made_of": ["stone"],
+   "look": "The first stone bridge of the city, with the Arco del Puente gate at its city end until 1879",
+   "sure": {"level": "partly", "why": "Year from the city page; that it still stood in 1900 is assumed"},
+   "src": ["s1"],
+   "changes": [{"year": 1879, "what": "the gate at the bridge burns"}]
+  },
+  {
+   "id": "city-walls",
+   "name": "Walls of Lima",
+   "kind": "wall",
+   "years": [1684, 1872],
+   "where": {"text": "around the colonial city, down to the river", "near": null, "metres": null, "bearing": null},
+   "size": {"width": null, "depth": null, "height": null},
+   "made_of": null,
+   "look": "A wall with bastions and ten gates, a defence against pirates",
+   "sure": {"level": "documented", "why": "Built 1684 to 1687, pulled down about 1870 to 1872; the Santa Lucia bastion survives"},
+   "src": ["s1", "s2", "s6"],
+   "changes": [{"year": 1687, "what": "finished"}, {"year": 1872, "what": "pulled down"}]
+  },
+  {
+   "id": "acho-bullring",
+   "name": "Plaza de toros de Acho",
+   "kind": "bullring",
+   "years": [1768, 1900],
+   "where": {"text": "across the river in the Rimac quarter", "near": null, "metres": null, "bearing": null},
+   "size": {"width": null, "depth": null, "height": null},
+   "made_of": null,
+   "look": "A ring for bullfights, built to keep them in one place",
+   "sure": {"level": "documented", "why": "Year from the timeline; still in use"},
+   "src": ["s1", "s3"]
+  },
+  {
+   "id": "balta-bridge",
+   "name": "Balta Bridge",
+   "kind": "bridge",
+   "years": [1870, 1900],
+   "where": {"text": "over the Rimac river", "near": null, "metres": null, "bearing": null},
+   "size": {"width": null, "depth": null, "height": null},
+   "made_of": ["iron"],
+   "look": "An iron bridge",
+   "sure": {"level": "documented", "why": "Dated in two pages"},
+   "src": ["s1", "s2"]
+  },
+  {
+   "id": "exhibition-palace",
+   "name": "Palacio de la Exposicion",
+   "kind": "palace",
+   "years": [1872, 1900],
+   "where": {"text": "at the south edge of the old center, where the Guadalupe gate had stood", "near": null, "metres": null, "bearing": null},
+   "size": {"width": null, "depth": null, "height": null},
+   "made_of": ["cast iron"],
+   "look": "An Italian style front wrapped around a cast-iron frame, in a park",
+   "sure": {"level": "documented", "why": "Still standing, now an art museum"},
+   "src": ["s6", "s3"]
+  }
+ ],
+ "open": [
+  "Length, height and thickness of the city walls",
+  "Size of the present cathedral and of the main square",
+  "What did people eat and wear in the viceregal city? The pages read so far do not say",
+  "How many people lived in the valley under the Inca?"
+ ],
+ "sources": {
+  "s1": {"title": "Lima (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Lima"},
+  "s2": {"title": "History of Lima (Wikipedia)", "url": "https://en.wikipedia.org/wiki/History_of_Lima"},
+  "s3": {"title": "Timeline of Lima (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Timeline_of_Lima"},
+  "s4": {"title": "Metropolitan Cathedral of Lima (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Metropolitan_Cathedral_of_Lima"},
+  "s5": {"title": "Basilica and Convent of San Francisco, Lima (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Basilica_and_Convent_of_San_Francisco,_Lima"},
+  "s6": {"title": "Lima Art Museum (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Lima_Art_Museum"},
+  "s7": {"title": "National Library of Peru (Wikipedia)", "url": "https://en.wikipedia.org/wiki/National_Library_of_Peru"},
+  "s8": {"title": "Rulers: Inca Empire", "url": "https://www.wikidata.org/wiki/Q28573"},
+  "s9": {"title": "Rulers: Viceroyalty of Peru", "url": "https://www.wikidata.org/wiki/Q211435"},
+  "s10": {"title": "Rulers: Peru", "url": "https://www.wikidata.org/wiki/Q419"}
+ }
+}

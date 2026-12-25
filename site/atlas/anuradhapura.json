@@ -1,0 +1,230 @@
+{
+ "id": "anuradhapura",
+ "name": "Anuradhapura",
+ "at": [8.34, 80.4],
+ "years": [-700, 1017],
+ "about": "Capital of Sri Lanka for well over a thousand years and a great centre of Buddhist monks. Its brick domes were among the tallest buildings of the ancient world.",
+ "eras": [
+  {
+   "years": [-700, -378],
+   "title": "Iron Age settlement",
+   "state": null,
+   "leaders": null,
+   "people": {"count": null, "language": null, "religion": null, "food": null, "clothes": null, "work": null, "money": null},
+   "city": {"look": "Already at least 50 hectares, with iron, pottery, horses, cattle and rice fields", "has": ["fields"], "area_km2": 0.5},
+   "standing": [],
+   "known_people": null,
+   "src": ["s1"]
+  },
+  {
+   "years": [-377, -248],
+   "title": "Planned capital",
+   "state": "King Pandukabhaya and his heirs",
+   "leaders": [
+    {
+     "name": "Pandukabhaya",
+     "title": "king",
+     "years": [-377, -377],
+     "years_are": "seen in the source, not the whole reign",
+     "did": "makes the village a capital",
+     "src": ["s1"]
+    }
+   ],
+   "people": {
+    "count": null,
+    "language": null,
+    "religion": null,
+    "food": "rice, finger millet, milk, curd, ghee and butter; killing animals for food is looked down on",
+    "clothes": "cotton cloth, grown in the kingdom",
+    "work": null,
+    "money": null,
+    "src": ["s11"],
+    "wider": ["clothes", "food"]
+   },
+   "city": {"look": "A city with gates and separate quarters for traders", "has": ["gates"], "area_km2": null},
+   "standing": [],
+   "known_people": [{"name": "Sanghamitta", "title": "nun", "years": [-282, -203], "did": "brings the sapling of the sacred fig tree", "src": ["s10"]}],
+   "src": ["s1"]
+  },
+  {
+   "years": [-247, -90],
+   "title": "First Buddhist buildings",
+   "state": "Kings of Anuradhapura, for a time the Chola king Elara",
+   "leaders": [{"name": "Devanampiya Tissa", "title": "king", "years": [-247, -207], "did": "builds the first stupa", "src": ["s6"]}],
+   "people": {
+    "count": null,
+    "language": null,
+    "religion": "Buddhism, with Hindu influence",
+    "food": "rice",
+    "clothes": "cotton cloth, grown in the kingdom",
+    "work": "beads, ivory and gold work found in the stupas",
+    "money": null,
+    "src": ["s1", "s3", "s8", "s11"],
+    "wider": ["clothes"]
+   },
+   "city": {"look": "A small first stupa, a sacred fig tree on a high terrace, then the great white dome of King Dutugemunu", "has": ["temples", "platforms"], "area_km2": null},
+   "standing": ["ruwanwelisaya", "thuparamaya", "terrace-of-the-sacred-fig-tree"],
+   "known_people": [{"name": "Sanghamitta", "title": "nun", "years": [-282, -203], "did": "brings the sapling of the sacred fig tree", "src": ["s10"]}],
+   "src": ["s1", "s2", "s5", "s6"]
+  },
+  {
+   "years": [-89, 272],
+   "title": "Rival monasteries",
+   "state": "Kings of Anuradhapura",
+   "leaders": null,
+   "people": {
+    "count": null,
+    "language": null,
+    "religion": "Buddhism, with Hindu influence",
+    "food": "rice",
+    "clothes": "cotton cloth, grown in the kingdom",
+    "work": "beads, ivory and gold work found in the stupas",
+    "money": null,
+    "src": ["s1", "s3", "s8", "s11"],
+    "wider": ["clothes"]
+   },
+   "city": {
+    "look": "The Abhayagiri monastery grows north of the city, with buildings of many floors roofed with gilt bronze or glazed tiles",
+    "has": ["churches"],
+    "area_km2": null
+   },
+   "standing": ["ruwanwelisaya", "abhayagiri-monastery", "thuparamaya", "terrace-of-the-sacred-fig-tree"],
+   "known_people": null,
+   "src": ["s4"]
+  },
+  {
+   "years": [273, 992],
+   "title": "City of three giant domes",
+   "state": "Kings of Anuradhapura",
+   "leaders": [
+    {"name": "Mahasena", "title": "king", "years": [273, 301], "did": "begins the giant Jetavana stupa", "src": ["s3"]},
+    {"name": "Dhatusena", "title": "king", "years": [455, 473], "did": "builds 18 monasteries", "src": ["s1"]}
+   ],
+   "people": {
+    "count": null,
+    "language": null,
+    "religion": "Buddhism, with Hindu influence",
+    "food": "rice",
+    "clothes": "cotton cloth, grown in the kingdom",
+    "work": "beads, ivory and gold work found in the stupas",
+    "money": null,
+    "src": ["s1", "s3", "s8", "s11"],
+    "wider": ["clothes"]
+   },
+   "city": {"look": "The Jetavana dome, 122 m, rises over monasteries, ponds and streets", "has": ["churches", "ponds"], "area_km2": null},
+   "standing": ["jetavanaramaya", "ruwanwelisaya", "abhayagiri-monastery", "thuparamaya", "terrace-of-the-sacred-fig-tree"],
+   "known_people": [{"name": "Buddhaghosa", "title": "scholar", "years": [370, 450], "did": "writes the great commentaries here", "src": ["s9"]}],
+   "src": ["s1", "s3", "s4"]
+  },
+  {
+   "years": [993, 1017],
+   "title": "Taken by the Chola",
+   "state": "Chola Empire",
+   "leaders": null,
+   "people": {
+    "count": null,
+    "language": null,
+    "religion": "Buddhism, with Hindu influence",
+    "food": "rice",
+    "clothes": "cotton cloth, grown in the kingdom",
+    "work": "beads, ivory and gold work found in the stupas",
+    "money": null,
+    "src": ["s1", "s3", "s8", "s11"],
+    "wider": ["clothes"]
+   },
+   "city": {"look": "The city is destroyed and people leave; forest covers it later", "has": null, "area_km2": null},
+   "standing": ["jetavanaramaya", "ruwanwelisaya", "abhayagiri-monastery", "thuparamaya", "terrace-of-the-sacred-fig-tree"],
+   "known_people": null,
+   "src": ["s1", "s7"]
+  }
+ ],
+ "places": [
+  {
+   "id": "jetavanaramaya",
+   "name": "Jetavanaramaya",
+   "kind": "stupa",
+   "years": [301, 1017],
+   "where": {"text": "east side of the city", "near": null, "metres": null, "bearing": null},
+   "size": {"width": null, "depth": null, "height": 122, "foundation.depth_down": 8.5, "text": "122 m high when built, about 70 m today; foundations 8.5 m deep"},
+   "made_of": ["brick"],
+   "look": "A giant brick dome on three round ledges, with a square block and a spire on top, once plastered. Chapels project on the four sides",
+   "sure": {"level": "documented", "why": "Remains stand; the first height comes from texts and calculation"},
+   "src": ["s3"]
+  },
+  {
+   "id": "ruwanwelisaya",
+   "name": "Ruwanwelisaya",
+   "kind": "stupa",
+   "years": [-140, 1017],
+   "where": {"text": "in the middle of the sacred area", "near": null, "metres": null, "bearing": null},
+   "size": {"width": null, "depth": null, "height": null},
+   "made_of": ["brick"],
+   "look": "A white plastered brick dome on a broad square platform",
+   "sure": {"level": "partly", "why": "Built by King Dutugemunu; the dome seen today is heavily restored"},
+   "src": ["s2"]
+  },
+  {
+   "id": "abhayagiri-monastery",
+   "name": "Abhayagiri monastery",
+   "kind": "monastery",
+   "years": [-89, 1017],
+   "where": {"text": "north of the city, by the old north gate", "near": null, "metres": null, "bearing": null},
+   "size": {"width": null, "depth": null, "height": null},
+   "made_of": ["tiles", "bronze"],
+   "look": "A large monastery around a great dome, with halls of several floors, ponds and bronze or glazed tile roofs",
+   "sure": {"level": "partly", "why": "The place is certain. The roofs are described in texts; upper floors are gone"},
+   "src": ["s4"]
+  },
+  {
+   "id": "thuparamaya",
+   "name": "Thuparamaya",
+   "kind": "stupa",
+   "years": [-247, 1017],
+   "where": {"text": "in the sacred area", "near": null, "metres": null, "bearing": null},
+   "size": {"width": null, "depth": null, "height": null, "diameter": 18, "base.height": 3.4, "text": "about 18 m across at the base, on a base 3.4 m high"},
+   "made_of": ["stone"],
+   "look": "A small dome with rings of slim stone pillars around it",
+   "sure": {"level": "partly", "why": "The first stupa of the island by tradition. Its present shape is from later repairs"},
+   "src": ["s6"]
+  },
+  {
+   "id": "terrace-of-the-sacred-fig-tree",
+   "name": "Terrace of the sacred fig tree",
+   "kind": "hill",
+   "years": [-236, 1017],
+   "where": {"text": "in the royal park, south of the great stupa", "near": null, "metres": null, "bearing": null},
+   "size": {
+    "width": 118,
+    "depth": 84,
+    "height": null,
+    "wall.height": 3,
+    "wall.thickness": 1.5,
+    "text": "terrace 6.5 m above the ground, wall 3 m high and 1.5 m thick, about 118 by 84 m",
+    "terrace.height": 6.5
+   },
+   "made_of": ["stone"],
+   "look": "A living tree on a high terrace inside a stone wall",
+   "sure": {"level": "partly", "why": "The place is certain. The wall measured today is later than most of this time"},
+   "src": ["s5"]
+  }
+ ],
+ "leaders_without_years": [{"name": "Dutugemunu", "title": "king", "did": "builds the great white stupa", "src": ["s2"]}],
+ "open": [
+  "What did the royal palace and the citadel look like, and how high were their walls?",
+  "How many people and how many monks lived here around 400?",
+  "Which parts of each dome are ancient and which are restored?"
+ ],
+ "sources": {
+  "s1": {"title": "Anuradhapura (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Anuradhapura"},
+  "s2": {"title": "Ruwanwelisaya (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Ruwanwelisaya"},
+  "s3": {"title": "Jetavanaramaya (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Jetavanaramaya"},
+  "s4": {"title": "Abhayagiri Vihāra (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Abhayagiri_Vih%C4%81ra"},
+  "s5": {"title": "Jaya Sri Maha Bodhi (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Jaya_Sri_Maha_Bodhi"},
+  "s6": {"title": "Thuparamaya (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Thuparamaya"},
+  "s7": {"title": "UNESCO World Heritage: Sacred City of Anuradhapura", "url": "https://whc.unesco.org/en/list/200/"},
+  "s8": {"title": "Abhayagiri vihāra (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Abhayagiri_vih%C4%81ra"},
+  "s9": {"title": "Buddhaghosa (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Buddhaghosa"},
+  "s10": {"title": "Sanghamitta (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Sanghamitta"},
+  "s11": {"title": "Anuradhapura period (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Anuradhapura_period"}
+ }
+}

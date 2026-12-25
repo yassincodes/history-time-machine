@@ -1,0 +1,332 @@
+{
+ "id": "detroit",
+ "name": "Detroit",
+ "at": [42.3317, -83.0458],
+ "years": [1600, 1900],
+ "about": "A French fur-trading fort on the Detroit River of 1701 that passed to Britain and then the United States and grew into a large industrial city.",
+ "eras": [
+  {
+   "years": [1600, 1700],
+   "title": "Native peoples, missionaries and traders at the straits, and Iroquois wars over the fur trade",
+   "state": "Indigenous peoples of North America",
+   "leaders": null,
+   "known_people": [
+    {
+     "name": "Adrien Joliet",
+     "title": "French explorer",
+     "years": null,
+     "did": "Led an official expedition that came down the Detroit River in September 1669.",
+     "src": ["s1"]
+    },
+    {
+     "name": "Francois Dollier de Casson",
+     "title": "Sulpician priest",
+     "years": null,
+     "did": "Explored and mapped the region in 1670 and left written accounts.",
+     "src": ["s1"]
+    },
+    {"name": "Rene de Brehant de Galinee", "title": "Sulpician priest", "years": null, "did": "Explored and mapped the region in 1670.", "src": ["s1"]}
+   ],
+   "people": {
+    "count": null,
+    "language": "Huron, Odawa, Potawatomi and Iroquois peoples lived in the region.",
+    "religion": "Native worship at a stone idol; French missionaries destroyed it in the 1670s.",
+    "food": null,
+    "clothes": null,
+    "work": "fur trade",
+    "money": null,
+    "src": ["s2"],
+    "wider": ["language", "work"]
+   },
+   "city": {"look": null, "has": null, "area_km2": null},
+   "standing": [],
+   "events": [
+    {"year": 1669, "what": "A French expedition travels down through the Detroit River.", "src": ["s1"]},
+    {"year": 1679, "what": "La Salle sails the ship Le Griffon up into the Detroit River.", "src": ["s1"]}
+   ],
+   "src": ["s1"]
+  },
+  {
+   "years": [1701, 1759],
+   "title": "A French fortified fur-trading post",
+   "state": "New France",
+   "leaders": [{"name": "Louis XIV", "title": "king of France", "years": null, "did": ["Ordered the trading post founded on the river."], "src": ["s3"]}],
+   "known_people": [
+    {
+     "name": "Antoine de La Mothe Cadillac",
+     "title": "founder and commander",
+     "years": null,
+     "did": "Founded Fort Pontchartrain with about a hundred Frenchmen and as many Algonquian people.",
+     "src": ["s3"]
+    },
+    {"name": "Alphonse de Tonty", "title": "lieutenant", "years": null, "did": "Helped Cadillac set up the post in 1701.", "src": ["s3"]},
+    {
+     "name": "Francois-Marie Picote de Belestre",
+     "title": "last French commander",
+     "years": null,
+     "did": "Surrendered Fort Detroit to the British in 1760.",
+     "src": ["s2"]
+    }
+   ],
+   "people": {
+    "count": [{"min": 650, "max": 650, "year": 1750}, {"min": 2000, "max": 2000, "year": 1760}],
+    "language": "French",
+    "religion": "Catholic parish of Sainte-Anne and a Jesuit mission to the Huron",
+    "food": null,
+    "clothes": null,
+    "work": "fur trade, farming; some residents held enslaved people",
+    "money": null,
+    "src": ["s3", "s2", "s1"]
+   },
+   "city": {"look": null, "has": ["walls"], "area_km2": null},
+   "standing": ["fort-detroit"],
+   "events": [
+    {"year": 1701, "what": "Cadillac builds Fort Pontchartrain and the parish of Sainte-Anne is founded.", "src": ["s1"]},
+    {"year": 1712, "what": "Fox and Sauk warriors besiege the fort.", "src": ["s3"]},
+    {"year": 1747, "what": "The Jesuit Huron mission moves across the river.", "src": ["s1"]}
+   ],
+   "src": ["s1"]
+  },
+  {
+   "years": [1760, 1795],
+   "title": "British rule, Pontiac's siege, and formal cession to the United States while British troops stayed",
+   "state": "Kingdom of Great Britain",
+   "leaders": null,
+   "known_people": [
+    {"name": "Robert Rogers", "title": "British ranger major", "years": null, "did": "Took command of Fort Detroit in 1760.", "src": ["s3"]},
+    {"name": "Pontiac", "title": "Odawa war leader", "years": null, "did": "Besieged Detroit in 1763 but did not take it.", "src": ["s3"]}
+   ],
+   "people": {
+    "count": [{"min": 800, "max": 800, "year": 1765}, {"min": 1400, "max": 1400, "year": 1773}, {"min": 2144, "max": 2144, "year": 1778}],
+    "language": "French and English",
+    "religion": null,
+    "food": null,
+    "clothes": null,
+    "work": "fur trade, farming; companies sent voyageurs; enslaved people served in homes and on farms",
+    "money": null,
+    "src": ["s2", "s1"]
+   },
+   "city": {"look": null, "has": ["walls"], "area_km2": null},
+   "standing": ["fort-detroit"],
+   "events": [
+    {"year": 1760, "what": "The French commander surrenders the fort to the British.", "src": ["s2"]},
+    {"year": 1763, "what": "Native forces besiege Fort Detroit and fail to take it.", "src": ["s2"]},
+    {"year": 1778, "what": "Fort Lernault is built.", "src": ["s3"]},
+    {"year": 1783, "what": "The Treaty of Paris cedes the area to the United States, but British forces stay.", "src": ["s1"]}
+   ],
+   "src": ["s1"]
+  },
+  {
+   "years": [1796, 1824],
+   "title": "An American town, burnt in 1805, taken in 1812 and recovered in 1813",
+   "state": "United States",
+   "leaders": [
+    {"name": "George Washington", "title": "President", "years": [1789, 1797], "did": null, "src": ["s6"]},
+    {"name": "John Adams", "title": "President", "years": [1797, 1801], "did": null, "src": ["s6"]},
+    {"name": "Thomas Jefferson", "title": "President", "years": [1801, 1809], "did": null, "src": ["s6"]},
+    {"name": "James Madison", "title": "President", "years": [1809, 1817], "did": null, "src": ["s6"]},
+    {"name": "James Monroe", "title": "President", "years": [1817, 1825], "did": null, "src": ["s6"]}
+   ],
+   "known_people": [
+    {"name": "Augustus B. Woodward", "title": "territorial chief justice", "years": null, "did": "Ruled in the 1807 Denison slavery case.", "src": ["s2"]},
+    {"name": "Isaac Brock", "title": "British general", "years": null, "did": "Took Detroit without a shot in August 1812.", "src": ["s3"]}
+   ],
+   "people": {"count": null, "language": null, "religion": null, "food": null, "clothes": null, "work": null, "money": null},
+   "city": {"look": null, "has": null, "area_km2": null},
+   "standing": ["fort-detroit"],
+   "events": [
+    {"year": 1796, "what": "The British posts are handed to the United States.", "src": ["s3"]},
+    {"year": 1805, "what": "A great fire destroys nearly all the colonial town.", "src": ["s1"]},
+    {"year": 1807, "what": "The Denison family, held as slaves, later escape to Canada after a court ruling.", "src": ["s1"]},
+    {"year": 1812, "what": "Detroit surrenders to a British and Indian army.", "src": ["s3"]},
+    {"year": 1813, "what": "The British withdraw and American control returns.", "src": ["s3"]}
+   ],
+   "src": ["s1"]
+  },
+  {
+   "years": [1825, 1864],
+   "title": "The Erie Canal brings settlers and industry; immigrants arrive and the city is for a time state capital",
+   "state": "United States",
+   "leaders": [
+    {"name": "James Monroe", "title": "President", "years": [1817, 1825], "did": null, "src": ["s6"]},
+    {"name": "John Quincy Adams", "title": "President", "years": [1825, 1829], "did": null, "src": ["s6"]},
+    {"name": "Andrew Jackson", "title": "President", "years": [1829, 1837], "did": null, "src": ["s6"]},
+    {"name": "Martin Van Buren", "title": "President", "years": [1837, 1841], "did": null, "src": ["s6"]},
+    {"name": "John Tyler", "title": "President", "years": [1841, 1845], "did": null, "src": ["s6"]},
+    {"name": "James K. Polk", "title": "President", "years": [1845, 1849], "did": null, "src": ["s6"]},
+    {"name": "Zachary Taylor", "title": "President", "years": [1849, 1850], "did": null, "src": ["s6"]},
+    {"name": "Millard Fillmore", "title": "President", "years": [1850, 1853], "did": null, "src": ["s6"]},
+    {"name": "Franklin Pierce", "title": "President", "years": [1853, 1857], "did": null, "src": ["s6"]},
+    {"name": "James Buchanan", "title": "President", "years": [1857, 1861], "did": null, "src": ["s6"]},
+    {"name": "Abraham Lincoln", "title": "President", "years": [1861, 1865], "did": null, "src": ["s6"]}
+   ],
+   "known_people": [
+    {"name": "Joseph Campau", "title": "resident", "years": null, "did": "His house of 1835 still stood after 1900.", "src": ["s2"]},
+    {
+     "name": "William Woodbridge",
+     "title": "governor of Michigan",
+     "years": null,
+     "did": "Owned a large farm where the Woodbridge neighbourhood was later built.",
+     "src": ["s5"]
+    }
+   ],
+   "people": {
+    "count": [{"min": 9102, "max": 9102, "year": 1840}, {"min": 45619, "max": 45619, "year": 1860}],
+    "language": "English, French and German; Germans were the largest group by the 1830s",
+    "religion": "Catholic and Protestant churches",
+    "food": null,
+    "clothes": null,
+    "work": "machinery, metalworking and engine making",
+    "money": null,
+    "src": ["s3", "s1", "s2"]
+   },
+   "city": {"look": "Houses strung along Jefferson Avenue and Fort Street.", "has": null, "area_km2": null},
+   "standing": ["fort-detroit", "charles-trowbridge-house", "fort-wayne", "saints-peter-and-paul-church", "mariner-s-church"],
+   "events": [
+    {"year": 1832, "what": "Cholera strikes the city.", "src": ["s3"]},
+    {"year": 1838, "what": "The Detroit to Pontiac railway begins running.", "src": ["s3"]},
+    {"year": 1854, "what": "A rail link with New York opens.", "src": ["s3"]},
+    {"year": 1863, "what": "A riot against the draft and against Black residents breaks out.", "src": ["s3"]}
+   ],
+   "src": ["s1"]
+  },
+  {
+   "years": [1865, 1900],
+   "title": "An industrial city of stove works and pharmaceutical firms, with a reforming mayor",
+   "state": "United States",
+   "leaders": [
+    {"name": "Abraham Lincoln", "title": "President", "years": [1861, 1865], "did": null, "src": ["s6"]},
+    {"name": "Andrew Johnson", "title": "President", "years": [1865, 1869], "did": null, "src": ["s6"]},
+    {"name": "Ulysses S. Grant", "title": "President", "years": [1869, 1877], "did": null, "src": ["s6"]},
+    {"name": "Rutherford B. Hayes", "title": "President", "years": [1877, 1881], "did": null, "src": ["s6"]},
+    {"name": "Chester A. Arthur", "title": "President", "years": [1881, 1885], "did": null, "src": ["s6"]},
+    {"name": "Grover Cleveland", "title": "President", "years": [1885, 1889], "did": null, "src": ["s6"]},
+    {"name": "Benjamin Harrison", "title": "President", "years": [1889, 1893], "did": null, "src": ["s6"]},
+    {"name": "Grover Cleveland", "title": "President", "years": [1893, 1897], "did": null, "src": ["s6"]},
+    {"name": "William McKinley", "title": "President", "years": [1897, 1900], "did": null, "src": ["s6"]}
+   ],
+   "known_people": [
+    {"name": "James E. Scripps", "title": "patron", "years": null, "did": "Built Trinity Episcopal Church in 1890.", "src": ["s2"]},
+    {"name": "Francis G. Himpler", "title": "architect", "years": null, "did": "Designed the German church of St. Joseph, dedicated in 1873.", "src": ["s4"]},
+    {
+     "name": "Hazen Pingree",
+     "title": "mayor",
+     "years": null,
+     "did": "Paved streets, fought utility rates and opened empty lots as potato gardens in the depression.",
+     "src": ["s2"]
+    }
+   ],
+   "people": {
+    "count": [{"min": 79577, "max": 79577, "year": 1870}, {"min": 116340, "max": 116340, "year": 1880}, {"min": 285000, "max": 285000, "year": 1900}],
+    "language": "English, German and Polish among others",
+    "religion": "German and Polish Catholic and German Lutheran parishes, and Protestant churches",
+    "food": "garden potatoes grown in vacant lots during the depression",
+    "clothes": null,
+    "work": "cast-iron stoves, the top industry; pharmaceuticals",
+    "money": null,
+    "src": ["s3", "s1", "s2"]
+   },
+   "city": {"look": "Mansions along East Jefferson, apartment blocks and many churches; few streets paved around 1890.", "has": null, "area_km2": null},
+   "standing": ["fort-detroit", "charles-trowbridge-house", "fort-wayne", "saints-peter-and-paul-church", "mariner-s-church", "st-joseph-church"],
+   "events": [
+    {"year": 1871, "what": "A new City Hall is built.", "src": ["s3"]},
+    {"year": 1879, "what": "Belle Isle becomes part of the city.", "src": ["s3"]},
+    {"year": 1893, "what": "A national panic brings depression; vacant lots are farmed.", "src": ["s2"]}
+   ],
+   "src": ["s1"]
+  }
+ ],
+ "places": [
+  {
+   "id": "fort-detroit",
+   "name": "Fort Detroit",
+   "kind": "fort",
+   "years": [1701, 1900],
+   "where": {"text": "on the Detroit River, in today's downtown", "near": null, "metres": null, "bearing": null},
+   "size": {"width": null, "depth": null, "height": null, "text": null},
+   "made_of": null,
+   "look": "a French fortified settlement, reinforced 1758-1760",
+   "changes": [],
+   "sure": {"level": "estimated", "why": "the pages do not say when it was gone"},
+   "src": ["s2"]
+  },
+  {
+   "id": "charles-trowbridge-house",
+   "name": "Charles Trowbridge House",
+   "kind": "house",
+   "years": [1826, 1900],
+   "where": {"text": "Jefferson Avenue", "near": null, "metres": null, "bearing": null},
+   "size": {"width": null, "depth": null, "height": null, "text": null},
+   "made_of": null,
+   "look": "the oldest known structure in the city",
+   "changes": [],
+   "sure": {"level": "documented", "why": "the page gives the year"},
+   "src": ["s2"]
+  },
+  {
+   "id": "fort-wayne",
+   "name": "Fort Wayne",
+   "kind": "fort",
+   "years": [1849, 1900],
+   "where": {"text": "Detroit", "near": null, "metres": null, "bearing": null},
+   "size": {"width": null, "depth": null, "height": null, "text": null},
+   "made_of": null,
+   "look": "a fort surviving from before 1860",
+   "changes": [],
+   "sure": {"level": "documented", "why": "the page gives the year"},
+   "src": ["s2"]
+  },
+  {
+   "id": "saints-peter-and-paul-church",
+   "name": "Saints Peter and Paul Church",
+   "kind": "church",
+   "years": [1848, 1900],
+   "where": {"text": "Detroit", "near": null, "metres": null, "bearing": null},
+   "size": {"width": null, "depth": null, "height": null, "text": null},
+   "made_of": null,
+   "look": "a church surviving from before 1860",
+   "changes": [],
+   "sure": {"level": "documented", "why": "the page gives the year"},
+   "src": ["s2"]
+  },
+  {
+   "id": "mariner-s-church",
+   "name": "Mariner's Church",
+   "kind": "church",
+   "years": [1849, 1900],
+   "where": {"text": "Detroit", "near": null, "metres": null, "bearing": null},
+   "size": {"width": null, "depth": null, "height": null, "text": null},
+   "made_of": null,
+   "look": "a church surviving from before 1860",
+   "changes": [],
+   "sure": {"level": "documented", "why": "the page gives the year"},
+   "src": ["s2"]
+  },
+  {
+   "id": "st-joseph-church",
+   "name": "St. Joseph Church",
+   "kind": "church",
+   "years": [1873, 1900],
+   "where": {"text": "east side, near Eastern Market", "near": "center", "metres": 1729, "bearing": 29},
+   "size": {"width": null, "depth": null, "height": null, "text": null},
+   "made_of": null,
+   "look": "a Gothic German parish church",
+   "changes": [],
+   "sure": {"level": "documented", "why": "cornerstone 1870, dedicated 1873"},
+   "src": ["s4"]
+  }
+ ],
+ "open": [
+  "Who made and first venerated the stone idol that French missionaries found and destroyed at the site in the 1670s?",
+  "What daily life was like at the straits before the Iroquois wars drove out the competing peoples?",
+  "What was the size of the main buildings? The pages read give none."
+ ],
+ "sources": {
+  "s1": {"title": "Detroit (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Detroit"},
+  "s2": {"title": "History of Detroit (Wikipedia)", "url": "https://en.wikipedia.org/wiki/History_of_Detroit"},
+  "s3": {"title": "Timeline of Detroit (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Timeline_of_Detroit"},
+  "s4": {"title": "St. Joseph Oratory (Wikipedia)", "url": "https://en.wikipedia.org/wiki/St._Joseph_Oratory"},
+  "s5": {"title": "Woodbridge, Detroit (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Woodbridge,_Detroit"},
+  "s6": {"title": "Rulers: United States", "url": "https://www.wikidata.org/wiki/Q30"}
+ }
+}

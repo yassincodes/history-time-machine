@@ -1,0 +1,322 @@
+{
+ "id": "gao",
+ "name": "Gao",
+ "at": [16.2667, -0.05],
+ "years": [700, 1900],
+ "about": "A trading town on the bend of the Niger where Sahara caravans met the river. It became the capital of the Songhai Empire and shrank to a village of matting huts after 1591.",
+ "eras": [
+  {
+   "years": [700, 899],
+   "title": "Traders and smiths at Gao-Saney",
+   "state": "Kingdom of Gao (Kawkaw)",
+   "leaders": null,
+   "people": {
+    "count": null,
+    "language": null,
+    "religion": null,
+    "food": null,
+    "clothes": null,
+    "work": "iron smelting, crafts and long-distance trade",
+    "money": null,
+    "src": ["s1"]
+   },
+   "city": {
+    "look": "A settlement mound at Gao-Saney, with iron smelting and workshops. Imported glass and glazed pottery reach it across the desert",
+    "has": ["workshops"],
+    "area_km2": null
+   },
+   "standing": ["gao-saney"],
+   "known_people": null,
+   "src": ["s1"],
+   "events": [{"year": 872, "what": "Al-Yaqubi writes that Kawkaw is the greatest kingdom of the Sudan and that other kings obey its king (about this year)", "src": ["s1"]}]
+  },
+  {
+   "years": [900, 1078],
+   "title": "The kings move to Old Gao",
+   "state": "Kings of Gao",
+   "leaders": [
+    {
+     "name": "Zuwa Kusoy",
+     "title": "king",
+     "years": [1009, 1010],
+     "did": "first of the Zuwa rulers to accept Islam, as a later chronicle says",
+     "src": ["s1"],
+     "years_are": "seen in the source, not the whole reign"
+    }
+   ],
+   "people": {
+    "count": null,
+    "language": null,
+    "religion": "Islam at the court, at least in name; older beliefs beside it",
+    "food": null,
+    "clothes": null,
+    "work": "trade across the Sahara, markets",
+    "money": null,
+    "src": ["s1"]
+   },
+   "city": {
+    "look": "Two towns: Gao-Saney with markets and trading houses, and a royal town with monumental buildings and a mosque. The open prayer ground lies between them",
+    "has": ["markets", "mosques", "palaces"],
+    "area_km2": null
+   },
+   "standing": ["gao-saney", "saney-cemetery", "old-gao"],
+   "known_people": null,
+   "src": ["s1"],
+   "events": [
+    {"year": 1009, "what": "Zuwa Kusoy accepts Islam, in 1009 or 1010 by the chronicle", "src": ["s1"]},
+    {"year": 1042, "what": "Date of the oldest known inscription in the royal cemetery at Gao-Saney", "src": ["s1"]},
+    {"year": 1068, "what": "Al-Bakri writes of two towns", "src": ["s1"]}
+   ]
+  },
+  {
+   "years": [1079, 1279],
+   "title": "New rulers, one town left",
+   "state": "Kings of Gao",
+   "leaders": null,
+   "people": {"count": null, "language": null, "religion": "Islam at the court", "food": null, "clothes": null, "work": "trade across the Sahara", "money": null, "src": ["s1"]},
+   "city": {
+    "look": "Carved gravestones stand at Gao-Saney. Around 1154 a writer no longer speaks of a second town there, which may be empty by then",
+    "has": ["cemeteries", "mosques"],
+    "area_km2": null
+   },
+   "standing": ["gao-saney", "saney-cemetery", "old-gao"],
+   "known_people": null,
+   "src": ["s1"],
+   "events": [
+    {"year": 1079, "what": "A Sanhaja Berber group takes control, between about 1079 and 1082", "src": ["s1"]},
+    {"year": 1154, "what": "Al-Idrisi does not mention the second town (about this year)", "src": ["s1"]}
+   ]
+  },
+  {
+   "years": [1280, 1429],
+   "title": "Under Mali",
+   "state": "Mali Empire",
+   "leaders": [
+    {
+     "name": "Suleyman",
+     "title": "mansa of Mali",
+     "years": [1352, 1353],
+     "did": "rules Mali when Ibn Battuta stays a month in the town",
+     "src": ["s1"],
+     "years_are": "seen in the source, not the whole reign"
+    }
+   ],
+   "people": {
+    "count": null,
+    "language": null,
+    "religion": "Islam",
+    "food": "rice, milk, chickens, fish and cucumbers",
+    "clothes": null,
+    "work": "caravan and river trade, trade in enslaved people",
+    "money": "cowrie shells",
+    "src": ["s1"]
+   },
+   "city": {"look": "A large, rich river town reached by boat from Timbuktu, with a market and a mosque of the 14th century", "has": ["markets", "mosques"], "area_km2": null},
+   "standing": ["saney-cemetery", "old-gao", "kankou-moussa-mosque"],
+   "known_people": [
+    {
+     "name": "Ibn Battuta",
+     "title": "traveller",
+     "years": [1352, 1353],
+     "did": "stays a month and describes the food and the cowrie money",
+     "src": ["s1"],
+     "years_are": "seen in the source, not the whole life"
+    }
+   ],
+   "src": ["s1"],
+   "events": [
+    {"year": 1352, "what": "Ibn Battuta arrives by boat from Timbuktu, in 1352 or 1353", "src": ["s1"]},
+    {"year": 1374, "what": "War between Mali and Tuareg forces from Takedda devastates the city, in 1374 or 1375", "src": ["s1"]}
+   ]
+  },
+  {
+   "years": [1430, 1463],
+   "title": "Free again",
+   "state": "Sunni dynasty of the Songhai",
+   "leaders": null,
+   "people": {"count": null, "language": null, "religion": "Islam", "food": null, "clothes": null, "work": null, "money": null},
+   "city": {"look": null, "has": null, "area_km2": null},
+   "standing": ["saney-cemetery", "kankou-moussa-mosque"],
+   "known_people": null,
+   "src": ["s1"]
+  },
+  {
+   "years": [1464, 1591],
+   "title": "Capital of the Songhai Empire",
+   "state": "Songhai Empire",
+   "leaders": [
+    {"name": "Sunni Ali Ber", "title": "king", "years": [1464, 1492], "did": "makes Gao the capital and founds the Songhai Empire", "src": ["s1"]},
+    {
+     "name": "Askia Muhammad I",
+     "title": "askia",
+     "years": [1506, 1510],
+     "did": "first ruler of the Askia dynasty; his tomb complex is built here after his pilgrimage",
+     "src": ["s1", "s2"],
+     "years_are": "seen in the source, not the whole reign"
+    },
+    {"name": "Askiya Al-Hajj", "title": "askia", "years": [1582, 1586], "did": "the houses of the city are counted in his reign", "src": ["s1"]}
+   ],
+   "people": {
+    "count": [{"min": 45000, "max": 45000, "year": 1585}],
+    "language": null,
+    "religion": "Islam",
+    "food": "bread, meat, rice, melons, cucumbers and squash; no wine or fruit to be found",
+    "clothes": null,
+    "work": "trade by rich merchants, trade in enslaved people",
+    "money": "ducats used by a visitor to state prices",
+    "src": ["s1"],
+    "note": "The count is worked out by historians: 7,626 houses in a survey of 1582 to 1586, taken as 6 people each. Straw huts are left out."
+   },
+   "city": {
+    "look": "A large town without a wall, full of rich merchants. Thousands of houses and many straw huts, sweet water wells, a market square, and from the end of the 15th century a mud pyramid over the tomb of Askia Muhammad",
+    "has": ["markets", "mosques", "wells", "tombs"],
+    "area_km2": null
+   },
+   "standing": ["saney-cemetery", "kankou-moussa-mosque", "market-square", "tomb-of-askia"],
+   "known_people": [
+    {
+     "name": "Leo Africanus",
+     "title": "traveller and writer",
+     "years": [1506, 1510],
+     "did": "describes the town and its market",
+     "src": ["s1"],
+     "years_are": "seen in the source, not the whole life"
+    }
+   ],
+   "src": ["s1", "s2"],
+   "events": [
+    {"year": 1464, "what": "Sunni Ali Ber comes to power", "src": ["s1"]},
+    {"year": 1495, "what": "The tomb of Askia is built, by the city page", "src": ["s1"]},
+    {"year": 1506, "what": "Leo Africanus visits, between 1506 and 1510", "src": ["s1"]},
+    {"year": 1582, "what": "A survey begun in these years finds 7,626 houses", "src": ["s1"]},
+    {"year": 1591, "what": "A Moroccan army brings the empire down and rules from Timbuktu instead", "src": ["s1"]}
+   ]
+  },
+  {
+   "years": [1592, 1900],
+   "title": "From capital to village",
+   "state": "Moroccan conquerors at Timbuktu at first; later rule not told in the pages",
+   "leaders": null,
+   "people": {
+    "count": null,
+    "language": null,
+    "religion": null,
+    "food": null,
+    "clothes": null,
+    "work": "very poor, with only a few boats for lack of wood",
+    "money": null,
+    "src": ["s1"]
+   },
+   "city": {
+    "look": "In 1854 about 300 matting huts in clusters. The old town is overgrown with caper bushes, and the tomb and its mosque still stand",
+    "has": ["tombs", "mosques"],
+    "area_km2": null
+   },
+   "standing": ["saney-cemetery", "kankou-moussa-mosque", "tomb-of-askia"],
+   "known_people": [
+    {
+     "name": "Heinrich Barth",
+     "title": "explorer",
+     "years": [1854, 1854],
+     "did": "visits on his way back from Timbuktu and describes the village",
+     "src": ["s1"],
+     "years_are": "seen in the source, not the whole life"
+    }
+   ],
+   "src": ["s1", "s2"],
+   "events": [{"year": 1854, "what": "Heinrich Barth finds a poor village of about 300 huts", "src": ["s1"]}]
+  }
+ ],
+ "places": [
+  {
+   "id": "gao-saney",
+   "name": "Gao-Saney",
+   "kind": "settlement",
+   "years": [700, 1153],
+   "where": {"text": "about 4 km east of Old Gao, by the Wadi Gangaber", "near": "old-gao", "metres": 4000, "bearing": 90},
+   "size": {"width": null, "depth": null, "height": null},
+   "made_of": null,
+   "look": "A low mound of houses, workshops and iron furnaces, with trading houses in its later time",
+   "sure": {"level": "partly", "why": "Excavated. Settled by about 700; it may have been empty by 1154"},
+   "src": ["s1"]
+  },
+  {
+   "id": "saney-cemetery",
+   "name": "Royal cemetery of Gao-Saney",
+   "kind": "cemetery",
+   "years": [1042, 1900],
+   "where": {"text": "beside the mound of Gao-Saney", "near": "gao-saney", "metres": null, "bearing": null},
+   "size": {"width": null, "depth": null, "height": null},
+   "made_of": ["stone"],
+   "look": "Carved tombstones with Arabic epitaphs of kings and queens",
+   "sure": {"level": "documented", "why": "Oldest inscription is dated 1042"},
+   "src": ["s1"]
+  },
+  {
+   "id": "old-gao",
+   "name": "Old Gao, the royal town",
+   "kind": "palace",
+   "years": [900, 1400],
+   "where": {"text": "within the modern town, east of the later Tomb of Askia", "near": "tomb-of-askia", "metres": null, "bearing": null},
+   "size": {"width": null, "depth": null, "height": null},
+   "made_of": null,
+   "look": "Two monumental buildings, one of them probably a mosque without a prayer niche",
+   "sure": {"level": "partly", "why": "Excavated. Built in the early 10th century, the mosque is also dated 12th to 14th century on the same page; the end year is an estimate"},
+   "src": ["s1"]
+  },
+  {
+   "id": "kankou-moussa-mosque",
+   "name": "Kankou Moussa Mosque",
+   "kind": "mosque",
+   "years": [1325, 1900],
+   "where": {"text": "in the town", "near": null, "metres": null, "bearing": null},
+   "size": {"width": null, "depth": null, "height": null},
+   "made_of": null,
+   "look": "A low mosque; only its first date is known from the page",
+   "sure": {"level": "estimated", "why": "The page says 14th century; the year 1325 is an estimate"},
+   "src": ["s1"]
+  },
+  {
+   "id": "market-square",
+   "name": "Market square",
+   "kind": "market",
+   "years": [1506, 1591],
+   "where": {"text": "in the town", "near": null, "metres": null, "bearing": null},
+   "size": {"width": null, "depth": null, "height": null},
+   "made_of": null,
+   "look": "An open square, crowded on market days, where enslaved people are sold too",
+   "sure": {"level": "partly", "why": "Seen by Leo Africanus between 1506 and 1510; how long it lasted is not known"},
+   "src": ["s1"]
+  },
+  {
+   "id": "tomb-of-askia",
+   "name": "Tomb of Askia",
+   "kind": "tomb",
+   "years": [1495, 1900],
+   "where": {"text": "on the north side of the town", "near": "center", "metres": 2626, "bearing": 13},
+   "size": {
+    "width": null,
+    "depth": null,
+    "height": 17,
+    "mosque.area_m2": 2500,
+    "minaret.height": 12,
+    "site.area_m2": 42400,
+    "text": "17 m high; mosque about 2,500 m2 with a 12 m minaret; the protected site covers 4.24 hectares today"
+   },
+   "made_of": ["mud", "wood"],
+   "look": "A pyramid-shaped tomb of mud and wood, plastered again and again, beside mosques, a cemetery and an assembly ground",
+   "sure": {"level": "documented", "why": "Still standing, a World Heritage Site"},
+   "src": ["s1", "s2"]
+  }
+ ],
+ "open": [
+  "Which rulers held Gao between 1592 and 1900?",
+  "Was the mosque of Old Gao built in the 10th century or in the 12th to 14th? The page gives both",
+  "Size and place of the Kankou Moussa Mosque",
+  "What did people wear, and where was the west bank town of the 10th century writers?"
+ ],
+ "sources": {
+  "s1": {"title": "Gao (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Gao"},
+  "s2": {"title": "Tomb of Askia (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Tomb_of_Askia"}
+ }
+}

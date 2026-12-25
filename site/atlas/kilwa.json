@@ -1,0 +1,165 @@
+{
+ "id": "kilwa",
+ "name": "Kilwa",
+ "at": [-8.96, 39.51],
+ "years": [800, 1900],
+ "about": "An island port on the Swahili coast that lived from gold, ivory and the trade of the Indian Ocean. Built of coral stone and lime, it struck its own coins.",
+ "eras": [
+  {
+   "years": [800, 1099],
+   "title": "First port",
+   "state": null,
+   "leaders": null,
+   "people": {"count": null, "language": null, "religion": null, "food": null, "clothes": null, "work": null, "money": null},
+   "city": {"look": "Houses of wattle and daub on the shore of a low island. A first small mosque in the 10th century", "has": ["mosques"], "area_km2": null},
+   "standing": [],
+   "known_people": null,
+   "src": ["s1", "s2", "s3"]
+  },
+  {
+   "years": [1100, 1299],
+   "title": "Town of coral stone",
+   "state": "Sultans of Kilwa",
+   "leaders": null,
+   "people": {
+    "count": null,
+    "language": null,
+    "religion": null,
+    "food": null,
+    "clothes": null,
+    "work": "gold, iron, ivory, cotton cloth, tortoiseshell and incense against porcelain, beads and spices",
+    "money": null,
+    "src": ["s1"]
+   },
+   "city": {"look": "Stone buildings appear beside the earth houses, around the first stone hall of the Great Mosque", "has": ["mosques"], "area_km2": null},
+   "standing": ["great-mosque"],
+   "known_people": null,
+   "src": ["s1", "s2", "s3"]
+  },
+  {
+   "years": [1300, 1504],
+   "title": "Height of the sultanate",
+   "state": "Sultans of the Mahdali dynasty",
+   "leaders": null,
+   "people": {
+    "count": null,
+    "language": null,
+    "religion": null,
+    "food": null,
+    "clothes": null,
+    "work": "gold, iron, ivory, cotton cloth, tortoiseshell and incense against porcelain, beads and spices",
+    "money": null,
+    "src": ["s1"]
+   },
+   "city": {
+    "look": "Coral stone houses, squares and burial grounds, a mosque with domes and vaults, and a palace on the cliff outside the town. Ibn Battuta visits in 1331 and calls it one of the most beautiful cities",
+    "has": ["squares", "palaces", "mosques"],
+    "area_km2": null
+   },
+   "standing": ["great-mosque", "husuni-kubwa-palace", "husuni-ndogo"],
+   "known_people": null,
+   "src": ["s1", "s2", "s3"]
+  },
+  {
+   "years": [1505, 1512],
+   "title": "Portuguese fort",
+   "state": "Portugal",
+   "leaders": null,
+   "people": {"count": null, "language": null, "religion": null, "food": null, "clothes": null, "work": null, "money": null},
+   "city": {"look": "The town is sacked and burned in July 1505. A fort stands at the shore", "has": null, "area_km2": null},
+   "standing": ["great-mosque", "husuni-kubwa-palace", "husuni-ndogo", "gereza-fort"],
+   "known_people": null,
+   "src": ["s1", "s3"]
+  },
+  {
+   "years": [1513, 1839],
+   "title": "Smaller town",
+   "state": "local sultans, later under Oman",
+   "leaders": null,
+   "people": {"count": null, "language": null, "religion": null, "food": null, "clothes": null, "work": null, "money": null},
+   "city": {
+    "look": "A reduced town among older ruins, with a fort rebuilt on the Portuguese one. The Great Mosque is given up in the 18th century",
+    "has": ["mosques", "ruins"],
+    "area_km2": null
+   },
+   "standing": ["great-mosque", "husuni-kubwa-palace", "husuni-ndogo", "gereza-fort"],
+   "known_people": null,
+   "src": ["s1", "s2", "s3"]
+  },
+  {
+   "years": [1840, 1900],
+   "title": "Ruins",
+   "state": null,
+   "leaders": null,
+   "people": {"count": null, "language": null, "religion": null, "food": null, "clothes": null, "work": null, "money": null},
+   "city": {"look": "The city itself is abandoned in the 1840s. Coral walls and one dome still stand", "has": ["walls"], "area_km2": null},
+   "standing": ["great-mosque", "husuni-kubwa-palace", "husuni-ndogo", "gereza-fort"],
+   "known_people": null,
+   "src": ["s1", "s2"]
+  }
+ ],
+ "places": [
+  {
+   "id": "great-mosque",
+   "name": "Great Mosque",
+   "kind": "mosque",
+   "years": [1100, 1900],
+   "where": {"text": "in the middle of the old town", "near": null, "metres": null, "bearing": null},
+   "size": {"width": null, "depth": null, "height": null},
+   "made_of": ["coral", "plaster"],
+   "look": "A small northern hall of squared coral blocks, then a much larger southern hall roofed with domes and vaults, white lime plaster, some Chinese porcelain set into the vaults",
+   "changes": [
+    {"year": 1320, "what": "Sultan al-Hasan ibn Sulaiman adds the southern extension with a great dome"},
+    {"year": 1790, "what": "The south wall is cut for a new mihrab, the roof falls and the hall stays a ruin"}
+   ],
+   "sure": {"level": "documented", "why": "Phases are excavated; the ruin stands"},
+   "src": ["s1", "s2", "s3"]
+  },
+  {
+   "id": "husuni-kubwa-palace",
+   "name": "Husuni Kubwa palace",
+   "kind": "palace",
+   "years": [1310, 1900],
+   "where": {"text": "outside the town, on a high bluff over the ocean", "near": null, "metres": null, "bearing": null},
+   "size": {"width": null, "depth": null, "height": null, "room.height": 3, "text": "rooms about 3 m high"},
+   "made_of": ["coral", "stone", "wood", "plaster"],
+   "look": "Courts, rows of rooms and an eight-sided bathing pool in coral stone, flat roofs of cut stone on timbers, white plaster floors",
+   "sure": {"level": "partly", "why": "The plan is known. It was left before it was finished, so parts never had a final form"},
+   "src": ["s1", "s3"]
+  },
+  {
+   "id": "husuni-ndogo",
+   "name": "Husuni Ndogo",
+   "kind": "wall",
+   "years": [1300, 1900],
+   "where": {"text": "near Husuni Kubwa", "near": null, "metres": null, "bearing": null},
+   "size": {"width": null, "depth": null, "height": null},
+   "made_of": ["coral"],
+   "look": "A rectangular walled enclosure of coral rubble and lime with a tower at each corner",
+   "sure": {"level": "partly", "why": "The walls are known; its purpose is not, and the date is an estimate"},
+   "src": ["s1", "s3"]
+  },
+  {
+   "id": "gereza-fort",
+   "name": "Gereza fort",
+   "kind": "fort",
+   "years": [1505, 1900],
+   "where": {"text": "on the shore of the town", "near": null, "metres": null, "bearing": null},
+   "size": {"width": null, "depth": null, "height": null},
+   "made_of": ["coral", "stone"],
+   "look": "A fort of coral stone and lime, built on the ruins of the Portuguese fort",
+   "sure": {"level": "partly", "why": "The site is certain; what belongs to which century is not given here"},
+   "src": ["s3"]
+  }
+ ],
+ "open": [
+  "Much of the city is not excavated. What was the plan of its streets and squares?",
+  "Measured plans of the Great Mosque and of both palaces",
+  "How many people lived here around 1330?"
+ ],
+ "sources": {
+  "s1": {"title": "Kilwa Kisiwani (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Kilwa_Kisiwani"},
+  "s2": {"title": "Great Mosque of Kilwa (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Great_Mosque_of_Kilwa"},
+  "s3": {"title": "UNESCO World Heritage: Kilwa Kisiwani and Songo Mnara", "url": "https://whc.unesco.org/en/list/144/"}
+ }
+}

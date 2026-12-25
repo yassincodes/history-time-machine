@@ -1,0 +1,221 @@
+{
+ "people": {
+  "ambrose": {
+   "name": "Ambrose",
+   "life": null,
+   "page": "History of Milan"
+  },
+  "barbarossa": {
+   "name": "Frederick I Barbarossa",
+   "life": null,
+   "page": "History of Milan"
+  },
+  "martino": {
+   "name": "Martino della Torre",
+   "life": null,
+   "page": "History of Milan"
+  },
+  "ottone": {
+   "name": "Ottone Visconti",
+   "life": null,
+   "page": "History of Milan"
+  },
+  "gian-galeazzo": {
+   "name": "Gian Galeazzo Visconti",
+   "life": null,
+   "page": "History of Milan"
+  },
+  "filippo-maria": {
+   "name": "Filippo Maria Visconti",
+   "life": [
+    null,
+    1447
+   ],
+   "page": "History of Milan"
+  },
+  "francesco": {
+   "name": "Francesco I Sforza",
+   "life": null,
+   "page": "History of Milan"
+  },
+  "leonardo": {
+   "name": "Leonardo da Vinci",
+   "life": null,
+   "page": "History of Milan"
+  },
+  "radetzky": {
+   "name": "Joseph Radetzky",
+   "life": null,
+   "page": "History of Milan"
+  }
+ },
+ "groups": {
+  "commune": {
+   "name": "Commune of Milan",
+   "kind": "government",
+   "page": "History of Milan"
+  },
+  "visconti": {
+   "name": "Visconti",
+   "kind": "dynasty",
+   "page": "History of Milan"
+  },
+  "della-torre": {
+   "name": "Della Torre",
+   "kind": "noble family",
+   "page": "History of Milan"
+  },
+  "ambrosian": {
+   "name": "Ambrosian Republic",
+   "kind": "government",
+   "page": "History of Milan"
+  }
+ },
+ "power": [
+  {
+   "who": "martino",
+   "holds": [
+    "people",
+    "office"
+   ],
+   "years": [
+    1259,
+    1259
+   ],
+   "what": "put in power by the guilds",
+   "page": "History of Milan"
+  },
+  {
+   "who": "ambrose",
+   "holds": [
+    "people"
+   ],
+   "years": [
+    374,
+    397
+   ],
+   "what": "as bishop he stops the Arians and shapes the city",
+   "page": "History of Milan"
+  },
+  {
+   "who": "radetzky",
+   "holds": [
+    "army"
+   ],
+   "years": [
+    1848,
+    1848
+   ],
+   "what": "commands the Austrian army, driven out for some months",
+   "page": "History of Milan"
+  }
+ ],
+ "ties": [
+  {
+   "from": "commune",
+   "tie": "at war",
+   "to": "barbarossa",
+   "years": [
+    1158,
+    1162
+   ],
+   "what": "the city falls and is destroyed",
+   "sure": "accepted",
+   "page": "History of Milan"
+  },
+  {
+   "from": "martino",
+   "tie": "member",
+   "to": "della-torre",
+   "years": null,
+   "what": null,
+   "sure": "accepted",
+   "page": "History of Milan"
+  },
+  {
+   "from": "ottone",
+   "tie": "member",
+   "to": "visconti",
+   "years": null,
+   "what": null,
+   "sure": "accepted",
+   "page": "History of Milan"
+  },
+  {
+   "from": "della-torre",
+   "tie": "at war",
+   "to": "visconti",
+   "years": [
+    1262,
+    1277
+   ],
+   "what": "civil war over the city",
+   "sure": "accepted",
+   "page": "History of Milan"
+  },
+  {
+   "from": "gian-galeazzo",
+   "tie": "member",
+   "to": "visconti",
+   "years": null,
+   "what": null,
+   "sure": "accepted",
+   "page": "History of Milan"
+  },
+  {
+   "from": "francesco",
+   "tie": "overthrew",
+   "to": "ambrosian",
+   "years": [
+    1450,
+    1450
+   ],
+   "what": null,
+   "sure": "accepted",
+   "page": "History of Milan"
+  },
+  {
+   "from": "leonardo",
+   "tie": "serves",
+   "to": "francesco",
+   "years": null,
+   "what": "the page says the Sforza brought him; which duke is not named",
+   "sure": "doubted",
+   "page": "History of Milan"
+  }
+ ],
+ "turns": [
+  {
+   "year": 1259,
+   "from": "commune",
+   "to": "martino",
+   "how": "election",
+   "what": "Captain of the people, then sole power",
+   "page": "History of Milan"
+  },
+  {
+   "year": 1277,
+   "from": "della-torre",
+   "to": "ottone",
+   "how": "civil war",
+   "what": "Battle of Desio",
+   "page": "History of Milan"
+  },
+  {
+   "year": 1447,
+   "from": "filippo-maria",
+   "to": "ambrosian",
+   "how": "no heir",
+   "what": "The last Visconti duke dies without a son",
+   "page": "History of Milan"
+  },
+  {
+   "year": 1450,
+   "from": "ambrosian",
+   "to": "francesco",
+   "how": "conquest",
+   "what": "The Sforza take the city",
+   "page": "History of Milan"
+  }
+ ]
+}

@@ -1,0 +1,298 @@
+{
+ "id": "mantua",
+ "name": "Mantua",
+ "at": [45.1564, 10.7917],
+ "years": [-2000, 1900],
+ "about": "A lake-ringed city on the Mincio, seat of the Gonzaga court of arts and music.",
+ "eras": [
+  {
+   "years": [-2000, 475],
+   "title": "Island village, Etruscan then Roman",
+   "state": "Etruscans, then Rome",
+   "leaders": null,
+   "known_people": [
+    {"name": "Virgil", "title": "poet", "years": null, "did": "Born near the city; its most famous citizen.", "src": ["s1"]},
+    {"name": "Ocnus", "title": "legendary founder", "years": null, "did": "Re-founded the village in Etruscan tradition.", "src": ["s1"]}
+   ],
+   "people": {
+    "count": null,
+    "language": "Etruscan, later Latin",
+    "religion": "Etruscan and Roman tradition",
+    "food": null,
+    "clothes": null,
+    "work": "river and lake settlement",
+    "money": null,
+    "src": ["s1"],
+    "wider": ["religion", "work"]
+   },
+   "city": {"look": "An island village on the river.", "has": null, "area_km2": null},
+   "standing": [],
+   "events": [
+    {"year": -2000, "what": "A settlement is founded on an island in the Mincio.", "src": ["s1"]},
+    {"year": -550, "what": "In the 6th century BC: An Etruscan village is re-founded by Ocnus.", "src": ["s1"]},
+    {"year": -70, "what": "The poet Virgil is born at a nearby village.", "src": ["s1"]}
+   ],
+   "src": ["s1"]
+  },
+  {
+   "years": [476, 1114],
+   "title": "Goths, Lombards, Franks and Canossa",
+   "state": "Outside rulers",
+   "leaders": null,
+   "known_people": [
+    {"name": "Boniface of Canossa", "title": "marquis of Tuscany", "years": null, "did": "Held the city in the 11th century.", "src": ["s1"]},
+    {"name": "Matilda of Canossa", "title": "countess", "years": null, "did": "By legend ordered San Lorenzo built.", "src": ["s1"]}
+   ],
+   "people": {
+    "count": null,
+    "language": "Latin and early Romance",
+    "religion": "Christian, with a diocese",
+    "food": null,
+    "clothes": null,
+    "work": "town and lake life",
+    "money": null,
+    "src": ["s1", "s2"],
+    "wider": ["language", "work"]
+   },
+   "city": {"look": null, "has": null, "area_km2": null},
+   "standing": ["rotonda-di-san-lorenzo"],
+   "events": [
+    {"year": 476, "what": "The Ostrogoths take Mantua.", "src": ["s1"]},
+    {"year": 601, "what": "The Lombard Agilulf takes the town.", "src": ["s2"]},
+    {"year": 843, "what": "Mantua passes to Middle Francia.", "src": ["s1"]},
+    {"year": 1082, "what": "Matilda orders the round church of San Lorenzo.", "src": ["s1"]}
+   ],
+   "src": ["s1"]
+  },
+  {
+   "years": [1115, 1327],
+   "title": "Commune and Bonacolsi",
+   "state": "Commune, then Bonacolsi",
+   "leaders": [{"name": "Pinamonte Bonacolsi", "title": "podesta ruler", "years": null, "did": ["Seized the podesta's power."], "src": ["s1"]}],
+   "known_people": [{"name": "Giacomo Benefatti", "title": "bishop", "years": null, "did": "Bishop from 1304.", "src": ["s5"]}],
+   "people": {
+    "count": null,
+    "language": "local Italian speech",
+    "religion": "Roman Catholic",
+    "food": null,
+    "clothes": null,
+    "work": "trade and coining",
+    "money": "the city's own currency circulates from 1150",
+    "src": ["s1", "s2"],
+    "wider": ["language", "work"]
+   },
+   "city": {"look": "Artificial lakes on three sides.", "has": ["walls"], "area_km2": null},
+   "standing": ["rotonda-di-san-lorenzo"],
+   "events": [
+    {"year": 1115, "what": "The city becomes a quasi-independent commune.", "src": ["s2"]},
+    {"year": 1150, "what": "In the 12th century: Lakes are made as a defence system.", "src": ["s1"]},
+    {"year": 1167, "what": "Mantua joins the Lombard League.", "src": ["s2"]},
+    {"year": 1256, "what": "Santa Maria del Gradaro is begun.", "src": ["s1"]},
+    {"year": 1273, "what": "Pinamonte Bonacolsi seizes power.", "src": ["s1"]}
+   ],
+   "src": ["s1"]
+  },
+  {
+   "years": [1328, 1529],
+   "title": "Gonzaga marquises and humanists",
+   "state": "House of Gonzaga",
+   "leaders": [
+    {"name": "Luigi Gonzaga", "title": "captain and first Gonzaga lord", "years": null, "did": ["Led the revolt against the Bonacolsi."], "src": ["s1"]},
+    {"name": "Ludovico III Gonzaga", "title": "marquis", "years": null, "did": ["Centralised power and commissioned Sant'Andrea."], "src": ["s1"]},
+    {"name": "Francesco II Gonzaga", "title": "marquess", "years": null, "did": ["Married Isabella d'Este."], "src": ["s1"]}
+   ],
+   "known_people": [
+    {"name": "Vittorino da Feltre", "title": "humanist teacher", "years": null, "did": "Opened the Casa Giocosa school.", "src": ["s1"]},
+    {"name": "Andrea Mantegna", "title": "painter", "years": null, "did": "Worked at Mantua from 1460.", "src": ["s2"]},
+    {"name": "Leon Battista Alberti", "title": "architect", "years": null, "did": "Designed Sant'Andrea.", "src": ["s4"]},
+    {"name": "Isabella d'Este", "title": "marchioness", "years": null, "did": "Married Francesco II and kept a study.", "src": ["s1"]},
+    {"name": "Paola Malatesta", "title": "marchioness", "years": null, "did": "Willed the building of Santa Paola.", "src": ["s1"]},
+    {"name": "Pietro Pomponazzi", "title": "philosopher", "years": [1462, 1525], "did": "Born in the city.", "src": ["s1"]}
+   ],
+   "people": {
+    "count": null,
+    "language": "Italian, with Latin and Greek taught",
+    "religion": "Roman Catholic",
+    "food": null,
+    "clothes": null,
+    "work": "court art, teaching and building",
+    "money": "coins",
+    "src": ["s1", "s4"]
+   },
+   "city": {"look": "New walls with five gates and a castle.", "has": ["walls", "market"], "area_km2": null},
+   "standing": ["rotonda-di-san-lorenzo", "basilica-of-sant-andrea", "mantua-cathedral"],
+   "events": [
+    {"year": 1328, "what": "Luigi Gonzaga overthrows the Bonacolsi.", "src": ["s1"]},
+    {"year": 1423, "what": "Vittorino da Feltre opens his humanist school.", "src": ["s1"]},
+    {"year": 1460, "what": "The painter Mantegna moves to Mantua.", "src": ["s2"]},
+    {"year": 1472, "what": "Alberti's church of Sant'Andrea is begun.", "src": ["s4"]},
+    {"year": 1525, "what": "About 1525: Palazzo Te is built by Giulio Romano.", "src": ["s1"]}
+   ],
+   "src": ["s1"]
+  },
+  {
+   "years": [1530, 1707],
+   "title": "Duchy of music and art",
+   "state": "House of Gonzaga, dukes",
+   "leaders": [
+    {"name": "Federico II Gonzaga", "title": "first duke", "years": null, "did": ["Gained the ducal title from Charles V."], "src": ["s1"]},
+    {"name": "Vincenzo I Gonzaga", "title": "duke", "years": null, "did": ["Employed Monteverdi."], "src": ["s1"]}
+   ],
+   "known_people": [
+    {"name": "Giulio Romano", "title": "architect and painter", "years": null, "did": "Built Palazzo Te and lived here.", "src": ["s1"]},
+    {"name": "Claudio Monteverdi", "title": "composer", "years": null, "did": "Came from Cremona; premiered L'Orfeo here.", "src": ["s1"]},
+    {"name": "Claudia Cattaneo", "title": "court singer", "years": null, "did": "Married Monteverdi in 1599.", "src": ["s1"]},
+    {"name": "Salamone Rossi", "title": "Jewish violinist and composer", "years": [1570, 1630], "did": "Concertmaster of the court.", "src": ["s1"]},
+    {"name": "Domenico Fetti", "title": "painter", "years": [1589, 1623], "did": "Worked here 1613-1622 for Ferdinando.", "src": ["s3"]}
+   ],
+   "people": {
+    "count": null,
+    "language": "Italian",
+    "religion": "Roman Catholic; Jewish musicians and a rabbinate",
+    "food": null,
+    "clothes": null,
+    "work": "court music and painting",
+    "money": null,
+    "src": ["s1"]
+   },
+   "city": {"look": "A suburban pleasure palace beyond the walls.", "has": ["walls", "market"], "area_km2": null},
+   "standing": ["rotonda-di-san-lorenzo", "basilica-of-sant-andrea", "mantua-cathedral", "palazzo-te"],
+   "events": [
+    {"year": 1530, "what": "Federico II becomes the first duke.", "src": ["s1"]},
+    {"year": 1607, "what": "Monteverdi's L'Orfeo is premiered.", "src": ["s2"]},
+    {"year": 1630, "what": "An imperial army sacks the city and brings plague.", "src": ["s1"]}
+   ],
+   "src": ["s1"]
+  },
+  {
+   "years": [1708, 1900],
+   "title": "Austrian, French, then Italian",
+   "state": "Austria, France, Italy",
+   "leaders": [
+    {"name": "Alvise II Mocenigo", "title": "Doge", "years": [1700, 1709], "did": null, "src": ["s7"]},
+    {"name": "Giovanni II Cornaro", "title": "Doge", "years": [1709, 1722], "did": null, "src": ["s7"]},
+    {"name": "Sebastiano Mocenigo", "title": "Doge", "years": [1722, 1732], "did": null, "src": ["s7"]},
+    {"name": "Carlo Ruzzini", "title": "Doge", "years": [1732, 1735], "did": null, "src": ["s7"]},
+    {"name": "Alvise Pisani", "title": "Doge", "years": [1735, 1741], "did": null, "src": ["s7"]},
+    {"name": "Pietro Grimani", "title": "Doge", "years": [1741, 1752], "did": null, "src": ["s7"]},
+    {"name": "Francesco Loredan", "title": "Doge", "years": [1752, 1762], "did": null, "src": ["s7"]},
+    {"name": "Marco Foscarini", "title": "Doge", "years": [1762, 1763], "did": null, "src": ["s7"]},
+    {"name": "Alvise Giovanni Mocenigo", "title": "Doge", "years": [1763, 1778], "did": null, "src": ["s7"]},
+    {"name": "Paolo Renier", "title": "Doge", "years": [1779, 1789], "did": null, "src": ["s7"]},
+    {"name": "Ludovico Manin", "title": "Doge", "years": [1789, 1797], "did": null, "src": ["s7"]},
+    {"name": "Francis II, Holy Roman Emperor", "title": "ruler", "years": [1792, 1835], "did": null, "src": ["s8"]},
+    {"name": "Ferdinand I of Austria", "title": "Emperor", "years": [1835, 1848], "did": null, "src": ["s8"]},
+    {"name": "Franz Joseph I of Austria", "title": "Emperor", "years": [1848, 1900], "did": null, "src": ["s8"]},
+    {"name": "Victor Emmanuel II of Italy", "title": "King", "years": [1861, 1878], "did": null, "src": ["s9"]},
+    {"name": "Umberto I of Italy", "title": "King", "years": [1878, 1900], "did": null, "src": ["s9"]}
+   ],
+   "known_people": [
+    {"name": "Andreas Hofer", "title": "Tyrolean rebel leader", "years": null, "did": "Shot at a city gate in 1810.", "src": ["s1"]},
+    {"name": "Ippolito Nievo", "title": "writer and patriot", "years": [1831, 1861], "did": "A writer linked to the city.", "src": ["s1"]},
+    {"name": "Saverio Bettinelli", "title": "Jesuit writer", "years": [1718, 1808], "did": "Native man of letters.", "src": ["s1"]}
+   ],
+   "people": {
+    "count": [{"min": 29743, "max": 29743, "year": 1897}],
+    "language": "Italian",
+    "religion": "Roman Catholic; churches turned to stores",
+    "food": null,
+    "clothes": null,
+    "work": "banking, newspapers, railway",
+    "money": null,
+    "src": ["s2", "s1"]
+   },
+   "city": {"look": "Sant'Andrea with its great dome; a small theatre.", "has": ["walls"], "area_km2": null},
+   "standing": ["rotonda-di-san-lorenzo", "basilica-of-sant-andrea", "mantua-cathedral", "palazzo-te", "bibiena-theatre"],
+   "events": [
+    {"year": 1796, "what": "Napoleon besieges the city.", "src": ["s1"]},
+    {"year": 1799, "what": "Austrians recapture it.", "src": ["s1"]},
+    {"year": 1815, "what": "The city joins the Austrian kingdom of Lombardy-Venetia.", "src": ["s1"]},
+    {"year": 1851, "what": "A revolt against Austria begins.", "src": ["s1"]},
+    {"year": 1866, "what": "Mantua joins the Kingdom of Italy.", "src": ["s2"]}
+   ],
+   "src": ["s1"]
+  }
+ ],
+ "places": [
+  {
+   "id": "rotonda-di-san-lorenzo",
+   "name": "Rotonda di San Lorenzo",
+   "kind": "church",
+   "years": [1082, 1900],
+   "where": {"text": "city centre", "near": "center", "metres": 0, "bearing": 0},
+   "size": {"width": null, "depth": null, "height": null, "text": null},
+   "made_of": null,
+   "look": "round church",
+   "changes": [],
+   "sure": {"level": "partly", "why": "legend dates it to 1082"},
+   "src": ["s1"]
+  },
+  {
+   "id": "basilica-of-sant-andrea",
+   "name": "Basilica of Sant'Andrea",
+   "kind": "basilica",
+   "years": [1472, 1900],
+   "where": {"text": "city centre", "near": "center", "metres": 340, "bearing": 35},
+   "size": {"width": null, "depth": null, "height": null, "text": null},
+   "made_of": null,
+   "look": "Alberti front with a great dome",
+   "changes": [{"year": 1732, "what": "About 1732: Juvarra's massive dome is built.", "src": ["s4"]}],
+   "sure": {"level": "estimated", "why": "year as given in the pages read; begun 1472"},
+   "src": ["s1"]
+  },
+  {
+   "id": "mantua-cathedral",
+   "name": "Mantua Cathedral",
+   "kind": "cathedral",
+   "years": [1401, 1900],
+   "where": {"text": "city", "near": "center", "metres": 652, "bearing": 44},
+   "size": {"width": null, "depth": null, "height": null, "text": null},
+   "made_of": ["marble"],
+   "look": "Carrara marble facade",
+   "changes": [{"year": 1756, "what": "The present marble facade is built.", "src": ["s5"]}],
+   "sure": {"level": "estimated", "why": "year as given in the pages read; rebuilt 1395-1401"},
+   "src": ["s1"]
+  },
+  {
+   "id": "palazzo-te",
+   "name": "Palazzo Te",
+   "kind": "palace",
+   "years": [1535, 1900],
+   "where": {"text": "outskirts", "near": "center", "metres": 0, "bearing": 0},
+   "size": {"width": null, "depth": null, "height": null, "text": null},
+   "made_of": null,
+   "look": "mannerist pleasure palace",
+   "changes": [],
+   "sure": {"level": "documented", "why": "built 1525-1535"},
+   "src": ["s1"]
+  },
+  {
+   "id": "bibiena-theatre",
+   "name": "Bibiena Theatre",
+   "kind": "theatre",
+   "years": [1769, 1900],
+   "where": {"text": "city", "near": "center", "metres": 0, "bearing": 0},
+   "size": {"width": null, "depth": null, "height": null, "text": null},
+   "made_of": null,
+   "look": "small court theatre",
+   "changes": [],
+   "sure": {"level": "documented", "why": "opened 1769"},
+   "src": ["s1"]
+  }
+ ],
+ "open": [
+  "What was the island settlement of the earliest years like?",
+  "How did the city's common people live under the Gonzaga?",
+  "What was the size of the main buildings? The pages read give none."
+ ],
+ "sources": {
+  "s1": {"title": "Mantua (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Mantua"},
+  "s2": {"title": "Timeline of Mantua (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Timeline_of_Mantua"},
+  "s3": {"title": "Domenico Fetti (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Domenico_Fetti"},
+  "s4": {"title": "Basilica of Sant'Andrea, Mantua (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Basilica_of_Sant%27Andrea,_Mantua"},
+  "s5": {"title": "Mantua Cathedral (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Mantua_Cathedral"},
+  "s7": {"title": "Rulers: Republic of Venice", "url": "https://www.wikidata.org/wiki/Q4948"},
+  "s8": {"title": "Rulers: Austria under the Habsburgs", "url": "https://www.wikidata.org/wiki/Q699964"},
+  "s9": {"title": "Rulers: Kingdom of Italy", "url": "https://www.wikidata.org/wiki/Q172579"}
+ }
+}

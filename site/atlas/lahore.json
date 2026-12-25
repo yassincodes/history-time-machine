@@ -1,0 +1,681 @@
+{
+ "id": "lahore",
+ "name": "Lahore",
+ "at": [31.5497, 74.3436],
+ "years": [982, 1900],
+ "about": "Old capital of the Punjab beside the Ravi river: a crowded walled city with a palace fort and a huge Mughal mosque, ringed by gardens and tombs.",
+ "eras": [
+  {
+   "years": [982, 1020],
+   "title": "Town of temples and orchards",
+   "state": "Hindu Shahi",
+   "leaders": [
+    {
+     "name": "Anandapala",
+     "title": "raja",
+     "years": [1008, 1008],
+     "did": "leads an alliance against Mahmud near Peshawar; the city page says he moved his capital here",
+     "src": ["s1", "s2"],
+     "years_are": "seen in the source, not the whole reign"
+    }
+   ],
+   "people": {
+    "count": null,
+    "language": null,
+    "religion": "Hinduism; Jain merchants, the Bhabra, had temples in the city",
+    "food": null,
+    "clothes": null,
+    "work": "two large markets, orchards",
+    "money": null,
+    "src": ["s1", "s2"]
+   },
+   "city": {
+    "look": "A small town of impressive temples, two large markets with houses around them, great orchards, and mud walls that hold the two quarters together",
+    "has": ["temples", "markets", "walls", "orchards"],
+    "area_km2": null
+   },
+   "standing": [],
+   "known_people": null,
+   "events": [
+    {"year": 982, "what": "The first text that names the city, the Hudud al-Alam, describes its temples, markets and orchards", "src": ["s1", "s2"]},
+    {"year": 1008, "what": "Anandapala of Lahore and his allies meet Mahmud's army near Peshawar", "src": ["s2"]}
+   ],
+   "src": ["s1", "s2"]
+  },
+  {
+   "years": [1021, 1185],
+   "title": "Ghaznavid city",
+   "state": "Ghaznavid Empire",
+   "leaders": [
+    {"name": "Mahmud of Ghazni", "title": "Sultan", "years": [1010, 1030], "did": "takes the city and gives it to Malik Ayaz to govern", "src": ["s7", "s1", "s2"]},
+    {"name": "Mohammad Ghaznavi", "title": "Sultan", "years": [1030, 1041], "did": null, "src": ["s7"]},
+    {"name": "Maw'dud Ghaznavi", "title": "Sultan", "years": [1041, 1048], "did": null, "src": ["s7"]},
+    {"name": "Ali bin Masud", "title": "Sultan", "years": [1048, 1049], "did": null, "src": ["s7"]},
+    {"name": "Abd al-Rashid ben Mahmud", "title": "Sultan", "years": [1049, 1052], "did": null, "src": ["s7"]},
+    {"name": "Toghrul of Ghazna", "title": "Sultan", "years": [1052, 1053], "did": null, "src": ["s7"]},
+    {"name": "Farrukh-Zad of Ghazna", "title": "Sultan", "years": [1053, 1059], "did": null, "src": ["s7"]},
+    {"name": "Ibrahim of Ghazna", "title": "Sultan", "years": [1059, 1099], "did": null, "src": ["s7"]},
+    {"name": "Mas'ud III of Ghazna", "title": "Sultan", "years": [1099, 1115], "did": null, "src": ["s7"]},
+    {"name": "Arslan-Shah of Ghazna", "title": "Sultan", "years": [1115, 1117], "did": null, "src": ["s7"]},
+    {"name": "Bahram-Shah of Ghazna", "title": "Sultan", "years": [1117, 1152], "did": null, "src": ["s7"]},
+    {"name": "Khosro of Ghazni", "title": "Sultan", "years": [1152, 1160], "did": null, "src": ["s7"]},
+    {"name": "Khusrau Malik", "title": "Sultan", "years": [1160, 1186], "did": "last Ghaznavid ruler here, captured when the city falls in 1186", "src": ["s7", "s1"]}
+   ],
+   "people": {
+    "count": null,
+    "language": "Persian for poetry",
+    "religion": null,
+    "food": null,
+    "clothes": null,
+    "work": "learning and poetry; it draws poets and scholars from other cities of the empire",
+    "money": null,
+    "src": ["s1"]
+   },
+   "city": {
+    "look": "Burned and emptied in the conquest, then rebuilt with new walls and a masonry fort on older ruins. The town probably lay west of the later Shah Alami Bazaar and north of the Bhatti Gate",
+    "has": ["walls", "fort"],
+    "area_km2": null
+   },
+   "standing": [],
+   "known_people": [{"name": "Malik Ayaz", "title": "governor", "years": null, "did": "rebuilds and repeoples the city, raises walls and a fort", "src": ["s1", "s2"]}],
+   "events": [
+    {"year": 1021, "what": "Mahmud makes Malik Ayaz governor, who rebuilds and repeoples the city", "src": ["s1", "s2"]},
+    {"year": 1037, "what": "City walls and a masonry fort are begun, finished by 1040", "src": ["s1"]},
+    {"year": 1043, "what": "A league of Hindu princes besieges the city without success", "src": ["s1"]},
+    {"year": 1152, "what": "Lahore is formally the eastern capital of the empire", "src": ["s1", "s2"]},
+    {"year": 1163, "what": "After the fall of Ghazni it is the only capital", "src": ["s1", "s2"]}
+   ],
+   "src": ["s1", "s2"]
+  },
+  {
+   "years": [1186, 1240],
+   "title": "Ghurid and first Delhi sultans",
+   "state": "Ghurids, then the Delhi Sultanate",
+   "leaders": [
+    {"name": "Khusrau Malik", "title": "Sultan", "years": [1160, 1186], "did": null, "src": ["s7"]},
+    {"name": "Qutb-ud-din Aibak", "title": "Sultan", "years": [1206, 1210], "did": "crowned here in 1206; his court draws poets and scholars", "src": ["s8", "s1", "s2"]},
+    {"name": "Aram Shah", "title": "Sultan", "years": [1210, 1211], "did": null, "src": ["s8"]},
+    {
+     "name": "Iltutmish",
+     "title": "Sultan",
+     "years": [1211, 1236],
+     "did": "takes the city in 1217 and again in 1228; Delhi becomes the capital",
+     "src": ["s8", "s1", "s2"]
+    },
+    {"name": "Razia Sultana", "title": "Sultan", "years": [1236, 1240], "did": null, "src": ["s8"]},
+    {"name": "Muiz ud din Bahram", "title": "Sultan", "years": [1240, 1242], "did": null, "src": ["s8"]}
+   ],
+   "people": {
+    "count": null,
+    "language": "Persian for poetry",
+    "religion": "Islam; seen as a centre of Islamic culture",
+    "food": null,
+    "clothes": null,
+    "work": "poetry and learning; poets come from Turkestan, Khorasan, Persia and Mesopotamia",
+    "money": null,
+    "src": ["s1", "s2"]
+   },
+   "city": {"look": null, "has": null, "area_km2": null},
+   "standing": [],
+   "known_people": null,
+   "events": [
+    {"year": 1186, "what": "Muhammad of Ghor besieges and takes the city and imprisons Khusrau Malik", "src": ["s1"]},
+    {"year": 1206, "what": "First capital of the Mamluk sultans", "src": ["s1", "s2"]},
+    {"year": 1217, "what": "Iltutmish briefly takes the city", "src": ["s1", "s2"]},
+    {"year": 1223, "what": "Jalal al-Din Mangburni takes it with the local Khokhars", "src": ["s1", "s2"]},
+    {"year": 1228, "what": "The army of Iltutmish takes it back", "src": ["s1", "s2"]}
+   ],
+   "src": ["s1", "s2"]
+  },
+  {
+   "years": [1241, 1583],
+   "title": "From the Mongol ruin to the first Mughals",
+   "state": "Delhi Sultanate, often broken by Mongol and Khokhar rule; Mughal Empire from 1525, Sur Empire from 1540 to 1555",
+   "leaders": [
+    {"name": "Muiz ud din Bahram", "title": "Sultan", "years": [1240, 1242], "did": null, "src": ["s8"]},
+    {"name": "Ala-ud-Din Masud Shah", "title": "Sultan", "years": [1242, 1245], "did": null, "src": ["s8"]},
+    {"name": "Nasir ud din Mahmud", "title": "Sultan", "years": [1245, 1266], "did": null, "src": ["s8"]},
+    {"name": "Ghiyas ud din Balban", "title": "Sultan", "years": [1266, 1287], "did": "takes the city back in 1266", "src": ["s8", "s1", "s2"]},
+    {"name": "Muiz ud din Qaiqabad", "title": "Sultan", "years": [1287, 1290], "did": null, "src": ["s8"]},
+    {"name": "Jalal ud din Firuz Khalji", "title": "Sultan", "years": [1290, 1296], "did": null, "src": ["s8"]},
+    {"name": "Nasir ud din Muhammad Shah III", "title": "Sultan", "years": [1389, 1394], "did": null, "src": ["s8"]},
+    {"name": "Nàssir-ad-Din Mahmud Xah Tughluq", "title": "Sultan", "years": [1394, 1413], "did": null, "src": ["s8"]},
+    {"name": "Mubarak Shah", "title": "Sultan", "years": [1421, 1434], "did": null, "src": ["s8"]},
+    {"name": "Muhammad Shah", "title": "Sultan", "years": [1434, 1446], "did": null, "src": ["s8"]},
+    {"name": "Alauddin Shah", "title": "Sultan", "years": [1446, 1451], "did": null, "src": ["s8"]},
+    {"name": "Bahlul Khan Lodi", "title": "Sultan", "years": [1451, 1489], "did": "is given the city in 1441, before he is sultan", "src": ["s8", "s1", "s2"]},
+    {"name": "Sikandar Khan Lodi", "title": "Sultan", "years": [1489, 1517], "did": "removes the governor Said Khan Sarwani in 1500", "src": ["s8", "s1", "s2"]},
+    {"name": "Ibrahim Khan Lodi", "title": "Sultan", "years": [1517, 1526], "did": null, "src": ["s8"]},
+    {"name": "Babur", "title": "Emperor", "years": [1526, 1531], "did": "captures and sacks the city in 1525", "src": ["s9", "s1"]},
+    {"name": "Humayun", "title": "Emperor", "years": [1531, 1540], "did": "takes refuge here from Sher Shah Suri, and takes the city back in 1555", "src": ["s9", "s1"]},
+    {"name": "Humayun", "title": "Emperor", "years": [1555, 1556], "did": null, "src": ["s9"]},
+    {"name": "Akbar", "title": "Emperor", "years": [1556, 1605], "did": null, "src": ["s9"]}
+   ],
+   "people": {
+    "count": null,
+    "language": null,
+    "religion": "Islam, Hinduism",
+    "food": null,
+    "clothes": null,
+    "work": "trade with market towns such as Kasur and Eminabad, each tied to its villages, under the Mughals",
+    "money": null,
+    "src": ["s1", "s2"]
+   },
+   "city": {
+    "look": "Levelled by the Mongols in 1241; the history page says nothing older is left standing. A frontier town, poor by 1398, while the seat of the region moves south to Dipalpur",
+    "has": null,
+    "area_km2": null
+   },
+   "standing": [],
+   "known_people": [
+    {"name": "Daulat Khan Lodi", "title": "governor", "years": null, "did": "governs the city from 1500; one of those who invite Babur", "src": ["s1", "s2"]},
+    {"name": "Jasrat", "title": "ruler of Sialkot", "years": null, "did": "besieges the city twice, the longer siege in 1431 and 1432", "src": ["s1"]}
+   ],
+   "events": [
+    {"year": 1241, "what": "A Mongol army sacks and ruins the city", "src": ["s1", "s2"]},
+    {"year": 1266, "what": "Sultan Balban takes it back", "src": ["s1", "s2"]},
+    {"year": 1398, "what": "Timur takes the city and does not loot it, as it is no longer rich", "src": ["s1", "s2"]},
+    {"year": 1525, "what": "Babur captures and sacks the city", "src": ["s1"]},
+    {"year": 1540, "what": "Sher Shah Suri seizes it", "src": ["s1"]},
+    {"year": 1555, "what": "Humayun takes it back in February", "src": ["s1"]}
+   ],
+   "src": ["s1", "s2"]
+  },
+  {
+   "years": [1584, 1627],
+   "title": "Mughal capital of Akbar and Jahangir",
+   "state": "Mughal Empire",
+   "leaders": [
+    {
+     "name": "Akbar",
+     "title": "Emperor",
+     "years": [1556, 1605],
+     "did": "makes the city his capital, rebuilds fort and walls, sets up the Akbari Mandi grain market",
+     "src": ["s9", "s1"]
+    },
+    {
+     "name": "Jahangir I",
+     "title": "Emperor",
+     "years": [1605, 1627],
+     "did": "adds buildings to the fort, defeats his son's siege, chooses to be buried here",
+     "src": ["s9", "s1", "s2"]
+    }
+   ],
+   "people": {
+    "count": null,
+    "language": null,
+    "religion": "Islam, Hinduism, Sikhism; a first church under Akbar",
+    "food": null,
+    "clothes": null,
+    "work": "bazaars stocked with many kinds of goods and visited by foreigners; a grain market; market towns and villages around that feed the city",
+    "money": null,
+    "src": ["s1"]
+   },
+   "city": {
+    "look": "A strong citadel, new city walls stretched east, a grain market inside. Most people live outside the walls: only 9 of the 36 quarters are inside them",
+    "has": ["walls", "fort", "markets", "suburbs", "mansions"],
+    "area_km2": null
+   },
+   "standing": ["lahore-fort", "city-walls"],
+   "known_people": [
+    {"name": "Bhagwant Das", "title": "governor", "years": null, "did": "governs the city and its province from 1585 or 1586", "src": ["s1"]},
+    {"name": "Guru Arjan Dev", "title": "Sikh guru", "years": null, "did": "is executed in the city in 1606", "src": ["s1"], "depict": false}
+   ],
+   "events": [
+    {"year": 1584, "what": "The city becomes the Mughal capital, until 1598; Akbar fortifies the ruined citadel anew", "src": ["s1", "s2"]},
+    {"year": 1592, "what": "Shah Jahan is born in the city", "src": ["s1"]},
+    {"year": 1606, "what": "Prince Khusrau besieges the city and is beaten by his father Jahangir", "src": ["s1"]},
+    {"year": 1606, "what": "Guru Arjan Dev is executed here for his part in the revolt", "src": ["s1"]}
+   ],
+   "src": ["s1", "s2"]
+  },
+  {
+   "years": [1628, 1706],
+   "title": "The great Mughal buildings",
+   "state": "Mughal Empire",
+   "leaders": [
+    {
+     "name": "Shah Jahan",
+     "title": "Emperor",
+     "years": [1628, 1658],
+     "did": "born here; marble halls in the fort and the Shalimar Gardens; has the old church pulled down in 1632",
+     "src": ["s9", "s1"]
+    },
+    {"name": "Aurangzeb", "title": "Emperor", "years": [1658, 1707], "did": "river embankment, Badshahi Mosque and Alamgiri Gate", "src": ["s9", "s1"]}
+   ],
+   "people": {
+    "count": null,
+    "language": "Persian among scholars and poets",
+    "religion": "Islam, Hinduism, Sikhism",
+    "food": null,
+    "clothes": null,
+    "work": "bazaars stocked with many kinds of goods and visited by foreigners; a grain market; market towns and villages around that feed the city",
+    "money": null,
+    "src": ["s1", "s2"]
+   },
+   "city": {
+    "look": "White marble halls in the fort, tiled mosque and bath, tombs and terraced gardens outside, and at the end a vast mosque facing the fort. The suburbs may hold six times as many people as the walled city",
+    "has": ["walls", "fort", "gardens", "tombs", "mosques", "suburbs", "markets"],
+    "area_km2": null
+   },
+   "standing": ["lahore-fort", "city-walls", "shalimar-gardens", "badshahi-mosque", "wazir-khan-mosque", "tomb-of-jahangir", "tomb-of-asif-khan", "tomb-of-nur-jahan"],
+   "known_people": [
+    {
+     "name": "Wazir Khan",
+     "title": "governor and court physician",
+     "years": null,
+     "did": "builds the mosque and the bath that go by his time, and a pavilion",
+     "src": ["s1"]
+    },
+    {"name": "Muhammad Saleh Kamboh", "title": "scholar", "years": null, "did": "one of four local writers who revive Persian letters", "src": ["s2"]},
+    {"name": "Chandar Bhan Brahman", "title": "poet", "years": null, "did": "one of the same circle of four", "src": ["s2"]}
+   ],
+   "events": [
+    {"year": 1634, "what": "The Wazir Khan Mosque is built", "src": ["s3"]},
+    {"year": 1637, "what": "The tomb of Jahangir is built at Shahdara Bagh", "src": ["s1"]},
+    {"year": 1641, "what": "The Shalimar Gardens are laid out", "src": ["s1"]},
+    {"year": 1662, "what": "The Alamgiri Bund embankment holds the Ravi river off the city walls", "src": ["s1"]},
+    {"year": 1673, "what": "The Badshahi Mosque is raised", "src": ["s1"]},
+    {"year": 1674, "what": "The Alamgiri Gate of the fort is built", "src": ["s1"]}
+   ],
+   "src": ["s1", "s2"]
+  },
+  {
+   "years": [1707, 1766],
+   "title": "Decline and invasions",
+   "state": "Mughal governors, then Durrani, Maratha and Sikh rule in turn",
+   "leaders": [
+    {"name": "Aurangzeb", "title": "Emperor", "years": [1658, 1707], "did": null, "src": ["s9"]},
+    {"name": "Bahadur Shah I", "title": "Emperor", "years": [1707, 1712], "did": null, "src": ["s9"]},
+    {"name": "Jahandar Shah", "title": "Emperor", "years": [1712, 1713], "did": null, "src": ["s9"]},
+    {"name": "Farrukhsiyar", "title": "Emperor", "years": [1713, 1719], "did": null, "src": ["s9"]},
+    {"name": "Muhammad Shah", "title": "Emperor", "years": [1719, 1748], "did": null, "src": ["s9"]},
+    {"name": "Ahmad Shah Bahadur", "title": "Emperor", "years": [1748, 1754], "did": null, "src": ["s9"]}
+   ],
+   "people": {
+    "count": null,
+    "language": null,
+    "religion": "Islam, Hinduism, Sikhism",
+    "food": null,
+    "clothes": null,
+    "work": "trade shrinks as the routes shift south toward Kandahar and the Indus ports silt up",
+    "money": null,
+    "src": ["s1", "s2"]
+   },
+   "city": {"look": "Again and again plundered; the page says it had lost its former grandeur by 1765", "has": ["walls", "fort"], "area_km2": null},
+   "standing": ["lahore-fort", "city-walls", "shalimar-gardens", "badshahi-mosque", "wazir-khan-mosque", "tomb-of-jahangir", "tomb-of-asif-khan", "tomb-of-nur-jahan"],
+   "known_people": [
+    {"name": "Zakariya Khan Bahadur", "title": "governor", "years": null, "did": "governs the city; loses and regains it in 1739", "src": ["s1"]},
+    {"name": "Adina Beg", "title": "governor", "years": null, "did": "takes the city with Maratha help", "src": ["s1", "s2"]}
+   ],
+   "events": [
+    {"year": 1712, "what": "The sons of Bahadur Shah I fight for the throne outside the city; Jahandar wins", "src": ["s1"]},
+    {"year": 1739, "what": "Nader Shah takes control for a short time", "src": ["s1"]},
+    {"year": 1748, "what": "Ahmad Shah Durrani occupies the city", "src": ["s1"]},
+    {"year": 1758, "what": "Adina Beg and the Marathas drive the Durranis out", "src": ["s1", "s2"]},
+    {"year": 1761, "what": "Sikh forces take the city, plunder it and strike coins in its mint", "src": ["s2"]},
+    {"year": 1765, "what": "The Durranis withdraw and Sikh leaders occupy the city", "src": ["s1", "s2"]}
+   ],
+   "src": ["s1", "s2"]
+  },
+  {
+   "years": [1767, 1798],
+   "title": "Three Sikh chiefs",
+   "state": "Bhangi Misl",
+   "leaders": [
+    {
+     "name": "Lahna Singh",
+     "title": "chief",
+     "years": [1780, 1780],
+     "did": "holds the most important third of the divided city, an able administrator",
+     "src": ["s1", "s2"],
+     "years_are": "seen in the source, not the whole reign"
+    },
+    {
+     "name": "Gujjar Singh",
+     "title": "chief",
+     "years": [1780, 1780],
+     "did": "holds one third of the divided city",
+     "src": ["s1", "s2"],
+     "years_are": "seen in the source, not the whole reign"
+    },
+    {
+     "name": "Sobha Singh",
+     "title": "chief",
+     "years": [1780, 1780],
+     "did": "holds one third of the divided city",
+     "src": ["s1", "s2"],
+     "years_are": "seen in the source, not the whole reign"
+    }
+   ],
+   "people": {
+    "count": null,
+    "language": null,
+    "religion": "Islam, Sikhism, Hinduism",
+    "food": null,
+    "clothes": null,
+    "work": "Amritsar takes over as the trading centre of the region",
+    "money": null,
+    "src": ["s1"]
+   },
+   "city": {
+    "look": "People live only inside the walls. Travellers pass a few miles of empty, ruined suburbs before they reach the gates",
+    "has": ["walls", "fort", "ruins"],
+    "area_km2": null
+   },
+   "standing": ["lahore-fort", "city-walls", "shalimar-gardens", "badshahi-mosque", "wazir-khan-mosque", "tomb-of-jahangir", "tomb-of-asif-khan", "tomb-of-nur-jahan"],
+   "known_people": null,
+   "events": [
+    {"year": 1767, "what": "The Bhangi Misl secures the city", "src": ["s1"]},
+    {"year": 1780, "what": "The city is divided among three rulers", "src": ["s1"]},
+    {"year": 1796, "what": "Zaman Shah Durrani captures it, and again in 1798", "src": ["s1"]}
+   ],
+   "src": ["s1", "s2"]
+  },
+  {
+   "years": [1799, 1848],
+   "title": "Capital of the Sikh Empire",
+   "state": "Sikh Empire",
+   "leaders": [
+    {
+     "name": "Ranjit Singh",
+     "title": "maharaja",
+     "years": [1799, 1839],
+     "did": "takes the city, is crowned here in 1801, lives in the fort, adds an outer wall with a moat; his army strips Mughal tombs of marble",
+     "src": ["s1", "s2"]
+    },
+    {"name": "Kharak Singh", "title": "maharaja", "years": [1839, 1840], "did": "dies soon after he takes the throne", "src": ["s1", "s2"]},
+    {
+     "name": "Chand Kaur",
+     "title": "regent queen",
+     "years": [1840, 1841],
+     "did": "widow of Kharak Singh; holds the fort against Sher Singh, then gives up the throne",
+     "src": ["s1"]
+    },
+    {
+     "name": "Sher Singh",
+     "title": "maharaja",
+     "years": [1841, 1843],
+     "did": "shells the fort from the minarets of the Badshahi Mosque; murdered in the city",
+     "src": ["s1", "s2"]
+    },
+    {"name": "Duleep Singh", "title": "maharaja", "years": [1843, 1848], "did": "the last on the throne, deposed in the city by British troops", "src": ["s1", "s2"]}
+   ],
+   "people": {
+    "count": null,
+    "language": null,
+    "religion": "Islam, Sikhism, Hinduism",
+    "food": null,
+    "clothes": null,
+    "work": "a royal mint from 1800; Amritsar is the economic centre",
+    "money": "coins of the mint set up in 1800",
+    "src": ["s1"]
+   },
+   "city": {
+    "look": "A double ring of walls with a moat between them. Walled gardens of Sikh nobles all around, so that it is called a city of gardens, beside Mughal tombs stripped of their marble. The great mosque serves as stable and powder store",
+    "has": ["walls", "moat", "fort", "gardens", "temples", "mansions"],
+    "area_km2": null
+   },
+   "standing": [
+    "lahore-fort",
+    "city-walls",
+    "shalimar-gardens",
+    "badshahi-mosque",
+    "wazir-khan-mosque",
+    "tomb-of-jahangir",
+    "hazuri-bagh-baradari",
+    "tomb-of-asif-khan",
+    "tomb-of-nur-jahan"
+   ],
+   "known_people": [{"name": "Dhiyan Singh", "title": "chief minister", "years": null, "did": "wazir, killed together with Sher Singh", "src": ["s1"]}],
+   "events": [
+    {"year": 1799, "what": "Ranjit Singh takes the city", "src": ["s1", "s2"]},
+    {"year": 1801, "what": "He is crowned in the city on 12 April", "src": ["s2"]},
+    {"year": 1812, "what": "The second, outer ring of walls is mostly done", "src": ["s1"]},
+    {"year": 1818, "what": "The Hazuri Bagh pavilion is built", "src": ["s1"]},
+    {"year": 1841, "what": "Sher Singh shells the fort; its hall of public audience is destroyed", "src": ["s1", "s2"]},
+    {"year": 1846, "what": "The East India Company takes control in February", "src": ["s1", "s2"]}
+   ],
+   "src": ["s1", "s2"]
+  },
+  {
+   "years": [1849, 1900],
+   "title": "Capital of British Punjab",
+   "state": "East India Company, then the British Raj",
+   "leaders": [
+    {"name": "James Broun-Ramsay, 1st Marquess of Dalhousie", "title": "Governor-General", "years": [1848, 1856], "did": null, "src": ["s10"]},
+    {"name": "Charles Canning, 1st Earl Canning", "title": "Governor-General", "years": [1856, 1858], "did": null, "src": ["s10"]},
+    {"name": "Charles Canning, 1st Earl Canning", "title": "Viceroy and Governor-General", "years": [1858, 1862], "did": null, "src": ["s11"]},
+    {"name": "James Bruce, 8th Earl of Elgin", "title": "Viceroy and Governor-General", "years": [1862, 1863], "did": null, "src": ["s11"]},
+    {"name": "Richard Bourke, 6th Earl of Mayo", "title": "Viceroy and Governor-General", "years": [1869, 1872], "did": null, "src": ["s11"]},
+    {"name": "Thomas Baring, 1st Earl of Northbrook", "title": "Viceroy and Governor-General", "years": [1872, 1876], "did": null, "src": ["s11"]},
+    {"name": "Robert Bulwer-Lytton, 1st Earl of Lytton", "title": "Viceroy and Governor-General", "years": [1876, 1880], "did": null, "src": ["s11"]},
+    {"name": "George Robinson, 1st Marquess of Ripon", "title": "Viceroy and Governor-General", "years": [1880, 1884], "did": null, "src": ["s11"]},
+    {
+     "name": "Frederick Hamilton-Temple-Blackwood, 1st Marquess of Dufferin and Ava",
+     "title": "Viceroy and Governor-General",
+     "years": [1884, 1888],
+     "did": null,
+     "src": ["s11"]
+    },
+    {"name": "Henry Petty-Fitzmaurice, 5th Marquess of Lansdowne", "title": "Viceroy and Governor-General", "years": [1888, 1894], "did": null, "src": ["s11"]},
+    {"name": "Victor Bruce, 9th Earl of Elgin", "title": "Viceroy and Governor-General", "years": [1894, 1899], "did": null, "src": ["s11"]},
+    {"name": "George Curzon, 1st Marquess Curzon of Kedleston", "title": "Viceroy and Governor-General", "years": [1899, 1900], "did": null, "src": ["s11"]}
+   ],
+   "people": {
+    "count": [
+     {"min": 120000, "max": 120000, "year": 1849},
+     {"min": 125413, "max": 125413, "year": 1868},
+     {"min": 138878, "max": 149369, "year": 1881},
+     {"min": 159947, "max": 159947, "year": 1891}
+    ],
+    "language": null,
+    "religion": "Islam, Hinduism, Sikhism, Christianity",
+    "food": null,
+    "clothes": null,
+    "work": "offices, courts, colleges, railway, shops along The Mall",
+    "money": null,
+    "src": ["s1", "s3"]
+   },
+   "city": {
+    "look": "The crowded walled city is left mostly alone. South of it a spacious new Civil Station spreads along The Mall, with Mughal tombs turned into offices, and public buildings that mix Mughal, Gothic and Victorian forms. A cantonment lies further out at Mian Mir",
+    "has": ["walls", "gates", "station", "museum", "gardens", "colleges", "cantonment"],
+    "area_km2": null
+   },
+   "standing": [
+    "lahore-fort",
+    "city-walls",
+    "shalimar-gardens",
+    "badshahi-mosque",
+    "wazir-khan-mosque",
+    "tomb-of-jahangir",
+    "hazuri-bagh-baradari",
+    "railway-station",
+    "tomb-of-asif-khan",
+    "tomb-of-nur-jahan"
+   ],
+   "known_people": [{"name": "Ganga Ram", "title": "engineer and architect", "years": null, "did": "designs the museum, the post office and Aitchison College", "src": ["s1", "s2"]}],
+   "events": [
+    {"year": 1849, "what": "The Punjab is annexed and the city is its capital; army engineers begin to level the city wall", "src": ["s1", "s2"]},
+    {"year": 1851, "what": "The Tomb of Anarkali becomes an Anglican church", "src": ["s1"]},
+    {"year": 1860, "what": "The railway from Amritsar and the station open", "src": ["s3"]},
+    {"year": 1862, "what": "The Lawrence Garden is set up", "src": ["s1"]},
+    {"year": 1870, "what": "Prince Alfred visits on 9 February and receives rulers of the Punjab", "src": ["s1"]},
+    {"year": 1887, "what": "Public buildings mark the jubilee of Queen Victoria, among them the museum and an art school", "src": ["s1"]}
+   ],
+   "src": ["s1", "s2"]
+  }
+ ],
+ "places": [
+  {
+   "id": "lahore-fort",
+   "name": "Lahore Fort",
+   "kind": "fort",
+   "years": [1584, 1900],
+   "where": {"text": "at the northern end of the walled city", "near": null, "metres": null, "bearing": null},
+   "size": {"width": null, "depth": null, "height": null, "area_m2": 200000, "text": "more than 20 hectares"},
+   "made_of": ["marble"],
+   "look": "A walled citadel with marble halls and pavilions of several Mughal emperors, the great Alamgiri Gate on the side of the mosque",
+   "sure": {"level": "documented", "why": "Rebuilt under Akbar from 1584 on an older fort; the timeline gives 1566 for a first Mughal fort"},
+   "src": ["s1", "s2", "s3", "s4"],
+   "changes": [
+    {"year": 1627, "what": "the Khwabgah palace, by the timeline"},
+    {"year": 1632, "what": "the Shish Mahal, a palace"},
+    {"year": 1633, "what": "the Naulakha Pavilion"},
+    {"year": 1635, "what": "the Moti Masjid, a mosque"},
+    {"year": 1674, "what": "the Alamgiri Gate"},
+    {"year": 1841, "what": "shelled; the hall of public audience is destroyed"}
+   ]
+  },
+  {
+   "id": "city-walls",
+   "name": "City walls and gates",
+   "kind": "wall",
+   "years": [1584, 1900],
+   "where": {"text": "around the old city", "near": null, "metres": null, "bearing": null},
+   "size": {
+    "width": null,
+    "depth": null,
+    "height": null,
+    "enclosed.area_m2": 2560000,
+    "text": "walled city of 256 hectares, as measured today, with the wall line moved about 100 m east under the British"
+   },
+   "made_of": null,
+   "look": "A wall with thirteen gates around narrow lanes and dead ends, 256 hectares inside today; from about 1812 a second outer wall with a moat between the two",
+   "sure": {
+    "level": "partly",
+    "why": "Akbar rebuilt the walls after 1584, the exact year is not given. The British pulled most of it down after 1849 and 1857; some gates were rebuilt"
+   },
+   "src": ["s1", "s2", "s4"],
+   "changes": [{"year": 1812, "what": "outer ring and moat mostly finished"}, {"year": 1849, "what": "levelling begins"}]
+  },
+  {
+   "id": "shalimar-gardens",
+   "name": "Shalimar Gardens",
+   "kind": "garden",
+   "years": [1641, 1900],
+   "where": {"text": "outside the walled city", "near": null, "metres": null, "bearing": null},
+   "size": {"width": null, "depth": null, "height": null},
+   "made_of": ["marble"],
+   "look": "A walled garden in four squares on three terraces that step down",
+   "sure": {"level": "documented", "why": "Dated and still kept"},
+   "src": ["s1"],
+   "changes": [{"year": 1818, "what": "partly restored about this time, after its marble and agate had been taken"}]
+  },
+  {
+   "id": "badshahi-mosque",
+   "name": "Badshahi Mosque",
+   "kind": "mosque",
+   "years": [1673, 1900],
+   "where": {"text": "beside the fort, across the Hazuri Bagh garden", "near": "lahore-fort", "metres": null, "bearing": null},
+   "size": {"width": null, "depth": null, "height": null},
+   "made_of": ["sandstone", "marble"],
+   "look": "The largest Mughal building of the city: carved red sandstone inlaid with marble, tall minarets, facing the fort across a garden",
+   "sure": {"level": "documented", "why": "Begun in 1671, finished in 1673, still standing"},
+   "src": ["s1", "s2", "s4"],
+   "changes": [{"year": 1841, "what": "light guns on the minarets shell the fort"}]
+  },
+  {
+   "id": "wazir-khan-mosque",
+   "name": "Wazir Khan Mosque",
+   "kind": "mosque",
+   "years": [1634, 1900],
+   "where": {"text": "inside the walled city near the Delhi Gate", "near": null, "metres": null, "bearing": null},
+   "size": {"width": null, "depth": null, "height": null},
+   "made_of": ["tiles"],
+   "look": "Covered in fine glazed tile work outside and paintings inside",
+   "sure": {"level": "documented", "why": "Begun in 1634, finished in 1641, still standing"},
+   "src": ["s1", "s3", "s4"]
+  },
+  {
+   "id": "tomb-of-jahangir",
+   "name": "Tomb of Jahangir",
+   "kind": "tomb",
+   "years": [1637, 1900],
+   "where": {"text": "in the garden suburb of Shahdara Bagh", "near": null, "metres": null, "bearing": null},
+   "size": {"width": null, "depth": null, "height": null},
+   "made_of": null,
+   "look": "An emperor's tomb in a Mughal garden",
+   "sure": {"level": "documented", "why": "Still standing"},
+   "src": ["s1"]
+  },
+  {
+   "id": "hazuri-bagh-baradari",
+   "name": "Hazuri Bagh Baradari",
+   "kind": "pavilion",
+   "years": [1818, 1900],
+   "where": {"text": "in the garden between the fort and the Badshahi Mosque", "near": "lahore-fort", "metres": null, "bearing": null},
+   "size": {"width": null, "depth": null, "height": null},
+   "made_of": null,
+   "look": "An open pavilion in a garden, used by Ranjit Singh for his court of audience",
+   "sure": {"level": "documented", "why": "Still standing"},
+   "src": ["s1", "s2"]
+  },
+  {
+   "id": "railway-station",
+   "name": "Lahore Railway Station",
+   "kind": "station",
+   "years": [1860, 1900],
+   "where": {"text": "just outside the walled city", "near": null, "metres": null, "bearing": null},
+   "size": {"width": null, "depth": null, "height": null},
+   "made_of": null,
+   "look": "A railway station built like a medieval castle, with thick walls, turrets and holes for guns",
+   "sure": {"level": "documented", "why": "Dated and still in use"},
+   "src": ["s1", "s3"]
+  },
+  {
+   "id": "tomb-of-asif-khan",
+   "name": "Tomb of Asif Khan",
+   "kind": "tomb",
+   "years": [1645, 1900],
+   "where": {"text": "in Shahdara Bagh, by the tomb of Jahangir", "near": "center", "metres": 9198, "bearing": 332},
+   "size": {
+    "width": null,
+    "depth": null,
+    "height": null,
+    "octagon.side": 11.7,
+    "podium.height": 1.1,
+    "garden.side": 274.3,
+    "text": "each side of the octagon 11.7 m, podium 1.1 m, garden 274.3 m on each side"
+   },
+   "made_of": ["brick", "sandstone", "marble"],
+   "look": "An eight-sided brick tomb under a bulbous dome in the middle of a square garden, once faced with marble, red sandstone and blue tiles; stripped by 1900",
+   "sure": {"level": "documented", "why": "Begun after 1641, finished in 1645, measured, still standing"},
+   "src": ["s5"]
+  },
+  {
+   "id": "tomb-of-nur-jahan",
+   "name": "Tomb of Nur Jahan",
+   "kind": "tomb",
+   "years": [1645, 1900],
+   "where": {"text": "in Shahdara Bagh, near the tomb of Jahangir", "near": "center", "metres": 9173, "bearing": 330},
+   "size": {"width": 37.7, "depth": 37.7, "height": 5.9, "text": "37.7 m on each side, 5.9 m high"},
+   "made_of": ["sandstone", "marble"],
+   "look": "A low square tomb with a flat roof, clad in red sandstone, with seven vaulted arches on the outside",
+   "sure": {
+    "level": "estimated",
+    "why": "The page says 17th century and that she outlived Jahangir by 18 years; the rulers data end his reign in 1627, so about 1645. Measured, still standing"
+   },
+   "src": ["s6"]
+  }
+ ],
+ "open": [
+  "How large are the Badshahi Mosque, the Wazir Khan Mosque and the Shalimar Gardens? The pages read give no measures",
+  "Course, height and material of the city wall before the British levelled it",
+  "How many people lived here at the height of Mughal rule?",
+  "What did people eat and wear? No page read says it for this city"
+ ],
+ "sources": {
+  "s1": {"title": "Lahore (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Lahore"},
+  "s2": {"title": "History of Lahore (Wikipedia)", "url": "https://en.wikipedia.org/wiki/History_of_Lahore"},
+  "s3": {"title": "Timeline of Lahore (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Timeline_of_Lahore"},
+  "s4": {"title": "Walled City of Lahore (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Walled_City_of_Lahore"},
+  "s5": {"title": "Tomb of Asif Khan (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Tomb_of_Asif_Khan"},
+  "s6": {"title": "Tomb of Nur Jahan (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Tomb_of_Nur_Jahan"},
+  "s7": {"title": "Rulers: Ghaznavid Empire", "url": "https://www.wikidata.org/wiki/Q249578"},
+  "s8": {"title": "Rulers: Delhi Sultanate", "url": "https://www.wikidata.org/wiki/Q229411"},
+  "s9": {"title": "Rulers: Mughal Empire", "url": "https://www.wikidata.org/wiki/Q33296"},
+  "s10": {"title": "Rulers: British India (East India Company)", "url": "https://www.wikidata.org/wiki/Q641589"},
+  "s11": {"title": "Rulers: British Raj", "url": "https://www.wikidata.org/wiki/Q129286"}
+ }
+}

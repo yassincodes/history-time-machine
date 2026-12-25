@@ -1,0 +1,373 @@
+{
+ "id": "odesa",
+ "name": "Odesa",
+ "at": [46.478, 30.728],
+ "years": [-550, 1900],
+ "about": "A Black Sea port refounded by Russia in 1794 near an ancient Greek settlement and the old Khadjibey, which grew fast into a cosmopolitan city.",
+ "eras": [
+  {
+   "years": [-550, 1239],
+   "title": "An ancient Greek settlement on the bay, with later peoples whom the pages hardly describe",
+   "state": "Greek colonists and later others",
+   "leaders": null,
+   "known_people": null,
+   "people": {
+    "count": null,
+    "language": null,
+    "religion": null,
+    "food": null,
+    "clothes": null,
+    "work": "sea trade of the Greek colonies",
+    "money": null,
+    "src": ["s1"],
+    "wider": ["work"]
+   },
+   "city": {"look": "A Greek settlement with a necropolis of the 5th to 3rd centuries BC.", "has": null, "area_km2": null},
+   "standing": [],
+   "events": [{"year": -550, "what": "A large Greek settlement exists no later than the middle of the 6th century BC.", "src": ["s1"]}],
+   "src": ["s1"]
+  },
+  {
+   "years": [1240, 1528],
+   "title": "Khadjibey, a small port under the Golden Horde, Genoese contacts and Lithuania",
+   "state": "Golden Horde, then Lithuania",
+   "leaders": [
+    {"name": "Batu Khan", "title": "Khan", "years": [1242, 1255], "did": null, "src": ["s9"]},
+    {"name": "Sartaq Khan", "title": "Khan", "years": [1255, 1256], "did": null, "src": ["s9"]},
+    {"name": "Ulaghchi", "title": "Khan", "years": [1256, 1257], "did": null, "src": ["s9"]},
+    {"name": "Berke", "title": "Khan", "years": [1257, 1266], "did": null, "src": ["s9"]},
+    {"name": "Mengu-Timur", "title": "Khan", "years": [1266, 1280], "did": null, "src": ["s9"]},
+    {"name": "Tuda Mengu", "title": "Khan", "years": [1280, 1287], "did": null, "src": ["s9"]},
+    {"name": "Talabuga", "title": "Khan", "years": [1287, 1290], "did": null, "src": ["s9"]},
+    {"name": "Toqta", "title": "Khan", "years": [1290, 1312], "did": null, "src": ["s9"]},
+    {"name": "Öz Beg Khan", "title": "Khan", "years": [1312, 1341], "did": null, "src": ["s9"]},
+    {"name": "Tini Beg", "title": "Khan", "years": [1341, 1342], "did": null, "src": ["s9"]},
+    {"name": "Jani Beg", "title": "Khan", "years": [1342, 1357], "did": null, "src": ["s9"]},
+    {"name": "Berdi Beg", "title": "Khan", "years": [1357, 1359], "did": null, "src": ["s9"]},
+    {"name": "Qulpa", "title": "Khan", "years": [1359, 1360], "did": null, "src": ["s9"]},
+    {"name": "Mahmud Khizr", "title": "Khan", "years": [1360, 1361], "did": null, "src": ["s9"]},
+    {"name": "Kildibeg", "title": "Khan", "years": [1361, 1362], "did": null, "src": ["s9"]},
+    {"name": "Pulad", "title": "Khan", "years": [1362, 1364], "did": null, "src": ["s9"]},
+    {"name": "Aziz Xaikh", "title": "Khan", "years": [1364, 1367], "did": null, "src": ["s9"]},
+    {"name": "Abdullah Khan", "title": "Khan", "years": [1367, 1368], "did": null, "src": ["s9"]},
+    {"name": "Muhammad Sultan", "title": "Khan", "years": [1371, 1373], "did": null, "src": ["s9"]},
+    {"name": "Hājjī Cherkes", "title": "Khan", "years": [1373, 1374], "did": null, "src": ["s9"]},
+    {"name": "Urus Khan", "title": "Khan", "years": [1374, 1375], "did": null, "src": ["s9"]},
+    {"name": "Kaganbeg", "title": "Khan", "years": [1375, 1377], "did": null, "src": ["s9"]},
+    {"name": "Arabsharkh khan", "title": "Khan", "years": [1377, 1380], "did": null, "src": ["s9"]},
+    {"name": "Tokhtamysh", "title": "Khan", "years": [1380, 1395], "did": null, "src": ["s9"]},
+    {"name": "Toqtaqiya", "title": "Khan", "years": [1395, 1397], "did": null, "src": ["s9"]},
+    {"name": "Temür Qutlugh", "title": "Khan", "years": [1397, 1399], "did": null, "src": ["s9"]},
+    {"name": "Shadi Beg", "title": "Khan", "years": [1399, 1407], "did": null, "src": ["s9"]},
+    {"name": "Hacı I Giray", "title": "Khan of Crimea", "years": [1441, 1466], "did": ["Agreed to cede the area to Lithuania in search of allies."], "src": ["s1"]},
+    {"name": "Mehmed II", "title": "Sultan", "years": [1451, 1481], "did": null, "src": ["s10"]},
+    {"name": "Bayezid II", "title": "Sultan", "years": [1481, 1512], "did": null, "src": ["s10"]},
+    {"name": "Selim I", "title": "Sultan", "years": [1512, 1520], "did": null, "src": ["s10"]},
+    {"name": "Suleiman the Magnificent", "title": "Sultan", "years": [1520, 1566], "did": null, "src": ["s10"]}
+   ],
+   "known_people": [
+    {
+     "name": "Jan Długosz",
+     "title": "Polish chronicler",
+     "years": null,
+     "did": "Recorded the first mention of Khadjibey, with a grain ship sailing for Constantinople.",
+     "src": ["s1"]
+    }
+   ],
+   "people": {"count": null, "language": null, "religion": null, "food": "grain", "clothes": null, "work": "grain shipping; Yedisan Tatars trading", "money": null, "src": ["s1"]},
+   "city": {"look": "A small harbour; Italian charts show a castle called Ginestra.", "has": ["harbour"], "area_km2": null},
+   "standing": [],
+   "events": [
+    {"year": 1415, "what": "Khadjibey is first mentioned as grain ships leave for Constantinople.", "src": ["s1"]},
+    {"year": 1450, "what": "By the middle of the 15th century the settlement is depopulated.", "src": ["s1"]}
+   ],
+   "src": ["s1"]
+  },
+  {
+   "years": [1529, 1788],
+   "title": "An Ottoman settlement with a rebuilt fortress",
+   "state": "Ottoman Empire",
+   "leaders": [
+    {"name": "Suleiman the Magnificent", "title": "Sultan", "years": [1520, 1566], "did": null, "src": ["s10"]},
+    {"name": "Selim II", "title": "Sultan", "years": [1566, 1574], "did": null, "src": ["s10"]},
+    {"name": "Murad III", "title": "Sultan", "years": [1574, 1595], "did": null, "src": ["s10"]},
+    {"name": "Mehmed III", "title": "Sultan", "years": [1595, 1603], "did": null, "src": ["s10"]},
+    {"name": "Ahmed I", "title": "Sultan", "years": [1603, 1617], "did": null, "src": ["s10"]},
+    {"name": "Mustafa I", "title": "Sultan", "years": [1617, 1618], "did": null, "src": ["s10"]},
+    {"name": "Osman II", "title": "Sultan", "years": [1618, 1622], "did": null, "src": ["s10"]},
+    {"name": "Mustafa I", "title": "Sultan", "years": [1622, 1623], "did": null, "src": ["s10"]},
+    {"name": "Murad IV", "title": "Sultan", "years": [1623, 1640], "did": null, "src": ["s10"]},
+    {"name": "Ibrahim I", "title": "Sultan", "years": [1640, 1648], "did": null, "src": ["s10"]},
+    {"name": "Mehmed IV", "title": "Sultan", "years": [1648, 1687], "did": null, "src": ["s10"]},
+    {"name": "Suleiman II", "title": "Sultan", "years": [1687, 1691], "did": null, "src": ["s10"]},
+    {"name": "Ahmed II", "title": "Sultan", "years": [1691, 1695], "did": null, "src": ["s10"]},
+    {"name": "Mustafa II", "title": "Sultan", "years": [1695, 1703], "did": null, "src": ["s10"]},
+    {"name": "Ahmed III", "title": "Sultan", "years": [1703, 1730], "did": null, "src": ["s10"]},
+    {"name": "Mahmud I", "title": "Sultan", "years": [1730, 1754], "did": null, "src": ["s10"]},
+    {"name": "Osman III", "title": "Sultan", "years": [1754, 1757], "did": null, "src": ["s10"]},
+    {"name": "Mustafa III", "title": "Sultan", "years": [1757, 1774], "did": null, "src": ["s10"]},
+    {"name": "Abdul Hamid I", "title": "Sultan", "years": [1774, 1789], "did": null, "src": ["s10"]}
+   ],
+   "known_people": [
+    {
+     "name": "Antoni Protazy Potocki",
+     "title": "magnate and trader",
+     "years": null,
+     "did": "Opened trade routes through the port in the 1780s for the Polish Black Sea Company.",
+     "src": ["s1"]
+    }
+   ],
+   "people": {
+    "count": null,
+    "language": null,
+    "religion": null,
+    "food": null,
+    "clothes": null,
+    "work": "fishing and shipping trade; Moldavians building the fortress",
+    "money": null,
+    "src": ["s1"]
+   },
+   "city": {"look": "A sleepy fishing village beside a fortress.", "has": ["harbour", "walls"], "area_km2": null},
+   "standing": ["yeni-dunya-fortress"],
+   "events": [{"year": 1529, "what": "The Ottomans take direct control.", "src": ["s2"]}, {"year": 1764, "what": "The fortress Yeni Dünya is built at Khadjibey.", "src": ["s2"]}],
+   "src": ["s1"]
+  },
+  {
+   "years": [1789, 1802],
+   "title": "Russian conquest and the founding of a planned port city",
+   "state": "Russian Empire",
+   "leaders": [
+    {"name": "Catherine II of Russia", "title": "Empress", "years": [1762, 1796], "did": null, "src": ["s11"]},
+    {"name": "Paul I of Russia", "title": "Emperor", "years": [1796, 1801], "did": null, "src": ["s11"]},
+    {"name": "Alexander I of Russia", "title": "Emperor", "years": [1801, 1825], "did": null, "src": ["s11"]}
+   ],
+   "known_people": [
+    {"name": "Alexander Suvorov", "title": "Russian commander", "years": null, "did": "Commanded in the forces that took Khadjibey in 1789.", "src": ["s1"]},
+    {
+     "name": "José de Ribas",
+     "title": "major general of Spanish origin",
+     "years": null,
+     "did": "Led troops in the capture and received the 1794 order to build the city.",
+     "src": ["s1"]
+    },
+    {"name": "F. Devollan", "title": "engineer", "years": null, "did": "Drew the first city plan.", "src": ["s1"]},
+    {"name": "Gavril Bănulescu-Bodoni", "title": "churchman", "years": null, "did": "Founded the first cathedral in 1794.", "src": ["s4"]}
+   ],
+   "people": {
+    "count": [{"min": 3455, "max": 3455, "year": 1797}],
+    "language": "Russian, with about 800 Italians",
+    "religion": "Orthodox church; a Jewish synagogue from 1795",
+    "food": null,
+    "clothes": null,
+    "work": "port trade, commodity exchange, building",
+    "money": null,
+    "src": ["s1", "s5"]
+   },
+   "city": {"look": "A new street grid rising by the sea next to Moldavanka.", "has": ["harbour"], "area_km2": null},
+   "standing": ["yeni-dunya-fortress"],
+   "events": [
+    {"year": 1789, "what": "Russian forces take Khadjibey and its fortress.", "src": ["s1"]},
+    {"year": 1794, "what": "Catherine II orders the city founded.", "src": ["s2"]},
+    {"year": 1795, "what": "A city magistrate is set up; a council and commodity exchange follow in 1796.", "src": ["s1"]}
+   ],
+   "src": ["s1"]
+  },
+  {
+   "years": [1803, 1856],
+   "title": "A free port of many nations",
+   "state": "Russian Empire",
+   "leaders": [
+    {"name": "Alexander I of Russia", "title": "Emperor", "years": [1801, 1825], "did": null, "src": ["s11"]},
+    {"name": "Nicholas I of Russia", "title": "Emperor", "years": [1825, 1855], "did": null, "src": ["s11"]},
+    {"name": "Alexander II of Russia", "title": "Emperor", "years": [1855, 1881], "did": null, "src": ["s11"]}
+   ],
+   "known_people": [
+    {
+     "name": "Duc de Richelieu",
+     "title": "governor from France",
+     "years": null,
+     "did": "Governed 1803-1814, drove the city's early growth and acted during the plague of 1812.",
+     "src": ["s1"]
+    },
+    {"name": "Felix de Ribas", "title": "landowner", "years": null, "did": "Gave the city garden to the city in 1806.", "src": ["s6"]},
+    {"name": "Alexander Pushkin", "title": "Russian poet", "years": null, "did": "Lived here in internal exile in 1823-1824.", "src": ["s1"]},
+    {"name": "Francesco Boffo", "title": "Italian architect", "years": null, "did": "Built palaces and the great stairway.", "src": ["s1"]},
+    {"name": "Mikhail Vorontsov", "title": "prince and governor", "years": null, "did": "Had a palace and colonnade built by Boffo.", "src": ["s1"]},
+    {"name": "Grzegorz Razutowicz", "title": "Catholic priest", "years": null, "did": "Started the building of the Roman Catholic cathedral.", "src": ["s7"]}
+   ],
+   "people": {
+    "count": [{"min": 20000, "max": 20000, "year": 1814}, {"min": 100000, "max": 100000, "year": 1850}],
+    "language": "Russian, with Italian as a second official language",
+    "religion": "Orthodox, Jewish, Catholic",
+    "food": null,
+    "clothes": null,
+    "work": "free port trade",
+    "money": null,
+    "src": ["s1", "s2"]
+   },
+   "city": {"look": "Classical buildings, the opera house and a long stairway down to the harbour.", "has": ["harbour", "market"], "area_km2": null},
+   "standing": ["yeni-dunya-fortress", "city-theatre", "transfiguration-cathedral", "potemkin-stairs", "assumption-cathedral"],
+   "events": [
+    {"year": 1812, "what": "Plague strikes the city.", "src": ["s1"]},
+    {"year": 1814, "what": "The Greek society Filiki Eteria is founded here.", "src": ["s1"]},
+    {"year": 1819, "what": "Odesa becomes a free port.", "src": ["s1"]},
+    {"year": 1854, "what": "An Anglo-French fleet attacks the city.", "src": ["s2"]}
+   ],
+   "src": ["s1"]
+  },
+  {
+   "years": [1857, 1900],
+   "title": "Railway, university and a great multinational city with a large Jewish community",
+   "state": "Russian Empire",
+   "leaders": [
+    {"name": "Alexander II of Russia", "title": "Emperor", "years": [1855, 1881], "did": null, "src": ["s11"]},
+    {"name": "Alexander III of Russia", "title": "Emperor", "years": [1881, 1894], "did": null, "src": ["s11"]},
+    {"name": "Nicholas II of Russia", "title": "Emperor", "years": [1894, 1900], "did": null, "src": ["s11"]}
+   ],
+   "known_people": [
+    {"name": "Joseph N. Kollovich", "title": "architect", "years": null, "did": "Designed the Brodsky Synagogue, finished in 1868.", "src": ["s5"]},
+    {
+     "name": "Grigorios Maraslis",
+     "title": "mayor",
+     "years": null,
+     "did": "Bought the palace that became the art museum and sold it to the Society of Fine Arts.",
+     "src": ["s8"]
+    }
+   ],
+   "people": {
+    "count": [{"min": 162814, "max": 162814, "year": 1873}, {"min": 449673, "max": 449673, "year": 1900}],
+    "language": "Russian above all, with Jewish, Italian and other communities",
+    "religion": "Orthodox, a Jewish community about 37% in 1897, Catholic and Lutheran",
+    "food": null,
+    "clothes": null,
+    "work": "port, shipping company, railway, commerce",
+    "money": null,
+    "src": ["s2", "s1"]
+   },
+   "city": {"look": "Opera house, synagogues, churches and horse trams above the port.", "has": ["harbour", "market"], "area_km2": null},
+   "standing": ["yeni-dunya-fortress", "city-theatre", "odesa-opera-house", "transfiguration-cathedral", "potemkin-stairs", "assumption-cathedral", "brodsky-synagogue"],
+   "events": [
+    {"year": 1859, "what": "A pogrom is made against Jews.", "src": ["s2"]},
+    {"year": 1865, "what": "Novorossiya University is established.", "src": ["s2"]},
+    {"year": 1866, "what": "The Odesa-Balta railway begins to run.", "src": ["s2"]},
+    {"year": 1873, "what": "The first opera house burns.", "src": ["s1"]},
+    {"year": 1887, "what": "The new opera house opens.", "src": ["s3"]}
+   ],
+   "src": ["s1"]
+  }
+ ],
+ "places": [
+  {
+   "id": "yeni-dunya-fortress",
+   "name": "Yeni Dünya fortress",
+   "kind": "fort",
+   "years": [1764, 1900],
+   "where": {"text": "at Khadjibey", "near": null, "metres": null, "bearing": null},
+   "size": {"width": null, "depth": null, "height": null, "text": null},
+   "made_of": null,
+   "look": "Ottoman fortress",
+   "changes": [],
+   "sure": {"level": "documented", "why": "the page gives the year"},
+   "src": ["s2"]
+  },
+  {
+   "id": "city-theatre",
+   "name": "City Theatre",
+   "kind": "theatre",
+   "years": [1810, 1873],
+   "where": {"text": "site of the present opera house", "near": "center", "metres": 1347, "bearing": 51},
+   "size": {"width": null, "depth": null, "height": null, "text": null},
+   "made_of": null,
+   "look": "first opera house",
+   "changes": [],
+   "sure": {"level": "documented", "why": "opening and fire given"},
+   "src": ["s3"]
+  },
+  {
+   "id": "odesa-opera-house",
+   "name": "Odesa Opera House",
+   "kind": "theatre",
+   "years": [1887, 1900],
+   "where": {"text": "Tchaikovsky Lane", "near": "center", "metres": 1347, "bearing": 51},
+   "size": {"width": null, "depth": null, "height": null, "text": null},
+   "made_of": null,
+   "look": "neo-baroque by Fellner and Helmer",
+   "changes": [],
+   "sure": {"level": "documented", "why": "the page gives the years"},
+   "src": ["s3"]
+  },
+  {
+   "id": "transfiguration-cathedral",
+   "name": "Transfiguration Cathedral",
+   "kind": "cathedral",
+   "years": [1808, 1900],
+   "where": {"text": "Soborna Square", "near": "center", "metres": 622, "bearing": 22},
+   "size": {"width": null, "depth": null, "height": null, "text": null},
+   "made_of": null,
+   "look": "neoclassical",
+   "changes": [{"year": 1837, "what": "The bell tower is finished.", "src": ["s4"]}],
+   "sure": {"level": "documented", "why": "completion given"},
+   "src": ["s4"]
+  },
+  {
+   "id": "potemkin-stairs",
+   "name": "Potemkin Stairs",
+   "kind": "monument",
+   "years": [1841, 1900],
+   "where": {"text": "down to the harbour", "near": "center", "metres": 0, "bearing": 0},
+   "size": {"width": null, "depth": null, "height": null, "text": null},
+   "made_of": null,
+   "look": "200 steps by Boffo",
+   "changes": [],
+   "sure": {"level": "documented", "why": "built 1837-1841"},
+   "src": ["s1"]
+  },
+  {
+   "id": "assumption-cathedral",
+   "name": "Assumption Cathedral",
+   "kind": "church",
+   "years": [1853, 1900],
+   "where": {"text": "Odesa", "near": "center", "metres": 898, "bearing": 73},
+   "size": {"width": null, "depth": null, "height": null, "text": null},
+   "made_of": ["marble inside"],
+   "look": "Roman Catholic",
+   "changes": [],
+   "sure": {"level": "documented", "why": "built 1844-1853"},
+   "src": ["s7"]
+  },
+  {
+   "id": "brodsky-synagogue",
+   "name": "Brodsky Synagogue",
+   "kind": "synagogue",
+   "years": [1868, 1900],
+   "where": {"text": "Zhukovsky Street", "near": "center", "metres": 1089, "bearing": 80},
+   "size": {"width": null, "depth": null, "height": null, "text": null},
+   "made_of": ["local limestone"],
+   "look": "Gothic and Renaissance revival",
+   "changes": [],
+   "sure": {"level": "documented", "why": "consecration given"},
+   "src": ["s5"]
+  }
+ ],
+ "open": [
+  "How did the ancient Greek settlement on this site end?",
+  "Did the Moldavian settlement at Moldavanka exist before the city?",
+  "What was the size of the main buildings? The pages read give none."
+ ],
+ "sources": {
+  "s1": {"title": "Odesa (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Odesa"},
+  "s2": {"title": "Timeline of Odesa (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Timeline_of_Odesa"},
+  "s3": {"title": "Odesa Opera and Ballet Theatre (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Odesa_Opera_and_Ballet_Theatre"},
+  "s4": {"title": "Transfiguration Cathedral, Odesa (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Transfiguration_Cathedral,_Odesa"},
+  "s5": {"title": "Brodsky Synagogue (Odesa) (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Brodsky_Synagogue_(Odesa)"},
+  "s6": {"title": "Odesa city garden (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Odesa_city_garden"},
+  "s7": {
+   "title": "Assumption of the Blessed Virgin Mary Cathedral, Odesa (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Assumption_of_the_Blessed_Virgin_Mary_Cathedral,_Odesa"
+  },
+  "s8": {"title": "Odesa Fine Arts Museum (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Odesa_Fine_Arts_Museum"},
+  "s9": {"title": "Rulers: Golden Horde", "url": "https://www.wikidata.org/wiki/Q79965"},
+  "s10": {"title": "Rulers: Ottoman Empire", "url": "https://www.wikidata.org/wiki/Q12560"},
+  "s11": {"title": "Rulers: Tsardom of Russia and Russian Empire", "url": "https://www.wikidata.org/wiki/Q34266"}
+ }
+}

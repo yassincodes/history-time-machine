@@ -1,0 +1,434 @@
+{
+ "id": "auckland",
+ "name": "Auckland",
+ "at": [-36.85, 174.76],
+ "years": [1350, 1900],
+ "about": "A narrow neck of land between two harbours, dotted with small volcanoes. Māori terraced the cones and gardened here for centuries as Tāmaki Makaurau; the port town of Auckland began in 1840 and was capital of New Zealand until 1865.",
+ "eras": [
+  {
+   "years": [1350, 1599],
+   "title": "First Māori settlers",
+   "state": "Māori tribes of Tāmaki",
+   "leaders": null,
+   "people": {
+    "count": null,
+    "language": "Māori",
+    "religion": null,
+    "food": "kūmara and other root crops, fish and shellfish",
+    "clothes": null,
+    "work": "gardening, fishing, gathering shellfish, making stone adzes",
+    "money": null,
+    "src": ["s2"]
+   },
+   "city": {
+    "look": "Open villages and gardens on rich volcanic soil between two harbours; the volcano Rangitoto erupts around 1450 to 1500",
+    "has": ["villages", "gardens"],
+    "area_km2": null
+   },
+   "standing": ["waitemata-harbour"],
+   "known_people": null,
+   "src": ["s1", "s2", "s3"],
+   "events": [
+    {"year": 1350, "what": "Māori settle the isthmus about this year", "src": ["s1", "s2"]},
+    {"year": 1450, "what": "Rangitoto erupts and people see it; one page says about 1450, another about 1500", "src": ["s1"]}
+   ]
+  },
+  {
+   "years": [1600, 1740],
+   "title": "Terraced hills of the Waiohua",
+   "state": "Waiohua confederation",
+   "leaders": [
+    {
+     "name": "Huakaiwaka",
+     "title": "chief",
+     "years": [1650, 1650],
+     "did": "unites three tribes as the Waiohua, about this year",
+     "src": ["s3"],
+     "years_are": "seen in the source, not the whole reign"
+    },
+    {
+     "name": "Kiwi Tāmaki",
+     "title": "paramount chief of the Waiohua",
+     "years": [1740, 1741],
+     "did": "last great chief of the confederation, killed in battle around 1741",
+     "src": ["s1", "s2", "s3"],
+     "years_are": "seen in the source, not the whole reign"
+    }
+   ],
+   "people": {
+    "count": null,
+    "language": "Māori",
+    "religion": null,
+    "food": "kūmara and other root crops, fish and shellfish",
+    "clothes": null,
+    "work": "gardening, fishing, building terraces",
+    "money": null,
+    "src": ["s2"],
+    "note": "Tens of thousands of people at the peak around 1750, by the page; no closer number."
+   },
+   "city": {
+    "look": "Volcanic cones cut into terraces and fortified as pā, with about 2,000 hectares of kūmara gardens across the isthmus. Most people live in open villages",
+    "has": ["pā", "villages", "gardens"],
+    "area_km2": null
+   },
+   "standing": ["waitemata-harbour", "maungakiekie", "mangere-pa", "kumara-gardens"],
+   "known_people": null,
+   "src": ["s1", "s2", "s3"],
+   "events": [
+    {"year": 1600, "what": "Tribes begin to terrace the cones and build pā", "src": ["s2"]},
+    {"year": 1650, "what": "Three tribes unite as the Waiohua, about this year", "src": ["s3"]},
+    {"year": 1680, "what": "Kawharu raids settlements of the area, about this year", "src": ["s3"]}
+   ]
+  },
+  {
+   "years": [1741, 1820],
+   "title": "Ngāti Whātua take the isthmus",
+   "state": "Ngāti Whātua",
+   "leaders": [
+    {
+     "name": "Tuperiri",
+     "title": "chief of Ngāti Whātua",
+     "years": [1795, 1795],
+     "did": "dies about this year; the tribe then moves its centre",
+     "src": ["s3"],
+     "years_are": "seen in the source, not the whole reign"
+    }
+   ],
+   "people": {
+    "count": null,
+    "language": "Māori",
+    "religion": null,
+    "food": "kūmara and other root crops, fish and shellfish",
+    "clothes": null,
+    "work": "gardening, fishing",
+    "money": null,
+    "src": ["s2"]
+   },
+   "city": {
+    "look": "The terraced hills remain; around 1795 the main settlement moves from Maungakiekie to Onehunga and Māngere",
+    "has": ["pā", "villages", "gardens"],
+    "area_km2": null
+   },
+   "standing": ["waitemata-harbour", "maungakiekie", "mangere-pa", "kumara-gardens"],
+   "known_people": [
+    {
+     "name": "Samuel Marsden",
+     "title": "missionary",
+     "years": [1820, 1820],
+     "did": "visits the area and climbs Maungarei",
+     "src": ["s3"],
+     "years_are": "seen in the source, not the whole life"
+    }
+   ],
+   "src": ["s1", "s2", "s3"],
+   "events": [
+    {"year": 1741, "what": "Ngāti Whātua defeat the Waiohua and besiege Māngere, about this year", "src": ["s1", "s3"]},
+    {"year": 1769, "what": "James Cook visits the gulf and gives seed potatoes", "src": ["s3"]},
+    {"year": 1793, "what": "Sickness brought by Europeans kills many", "src": ["s3"]},
+    {"year": 1820, "what": "Samuel Marsden visits", "src": ["s3"]}
+   ]
+  },
+  {
+   "years": [1821, 1839],
+   "title": "Musket Wars",
+   "state": "Ngāti Whātua",
+   "leaders": [
+    {
+     "name": "Apihai Te Kawau",
+     "title": "chief of Ngāti Whātua",
+     "years": [1821, 1840],
+     "did": "takes part in a long war expedition in 1821 and 1822",
+     "src": ["s2"],
+     "years_are": "seen in the source, not the whole reign"
+    }
+   ],
+   "people": {"count": null, "language": "Māori", "religion": null, "food": null, "clothes": null, "work": null, "money": null},
+   "city": {"look": "Much of the isthmus is left empty for years; a few fighters stay to keep the claim to the land", "has": null, "area_km2": null},
+   "standing": ["waitemata-harbour", "mangere-pa"],
+   "known_people": null,
+   "src": ["s2", "s3"],
+   "events": [
+    {"year": 1821, "what": "A Ngāpuhi war party under Hongi Hika attacks Mokoia; most people flee", "src": ["s3"]},
+    {"year": 1827, "what": "Jules Dumont d'Urville surveys the gulf", "src": ["s3"]},
+    {"year": 1835, "what": "Tāmaki Māori return, about this year", "src": ["s3"]}
+   ]
+  },
+  {
+   "years": [1840, 1864],
+   "title": "Capital of the new colony",
+   "state": "New Zealand, a British colony",
+   "leaders": [
+    {
+     "name": "Apihai Te Kawau",
+     "title": "paramount chief of Ngāti Whātua",
+     "years": [1840, 1841],
+     "did": "signs the Treaty of Waitangi and gives land for the town",
+     "src": ["s2", "s3"],
+     "years_are": "seen in the source, not the whole reign"
+    },
+    {
+     "name": "William Hobson",
+     "title": "governor",
+     "years": [1840, 1841],
+     "did": "chooses the place and names the town",
+     "src": ["s1", "s2"],
+     "years_are": "seen in the source, not the whole reign"
+    },
+    {
+     "name": "George Grey",
+     "title": "governor",
+     "years": [1849, 1863],
+     "did": "sells Māngere land to Te Wherowhero in 1849 and uses the town as his war base",
+     "src": ["s2", "s3"],
+     "years_are": "seen in the source, not the whole reign"
+    }
+   ],
+   "people": {
+    "count": [
+     {"min": 1500, "max": 1500, "year": 1841},
+     {"min": 2895, "max": 2895, "year": 1842},
+     {"min": 3635, "max": 3635, "year": 1845},
+     {"min": 7989, "max": 7989, "year": 1861},
+     {"min": 12423, "max": 12423, "year": 1864}
+    ],
+    "language": "English and Māori",
+    "religion": "Christianity; services in both languages at one church",
+    "food": null,
+    "clothes": null,
+    "work": "port trade, farm produce for Sydney, market gardens, timber, garrison supply",
+    "money": null,
+    "src": ["s1", "s2", "s3"]
+   },
+   "city": {
+    "look": "A port town around Commercial Bay below Point Britomart, with barracks and a church on the point. Officials live on the east side, craftsmen on the west. Villages of old soldiers ring it from 1847",
+    "has": ["port", "barracks", "churches", "market gardens"],
+    "area_km2": null
+   },
+   "standing": ["waitemata-harbour", "mangere-pa", "acacia-cottage", "old-st-pauls", "fort-britomart", "st-patricks", "government-house", "highwic"],
+   "known_people": [
+    {
+     "name": "Logan Campbell",
+     "title": "settler and merchant",
+     "years": [1840, 1840],
+     "did": "builds the first house with William Brown",
+     "src": ["s2"],
+     "years_are": "seen in the source, not the whole life"
+    },
+    {
+     "name": "George Selwyn",
+     "title": "bishop of New Zealand",
+     "years": [1843, 1843],
+     "did": "opens St Paul's Church",
+     "src": ["s2"],
+     "years_are": "seen in the source, not the whole life"
+    },
+    {
+     "name": "Te Wherowhero",
+     "title": "leading Māori chief",
+     "years": [1849, 1849],
+     "did": "buys land at Māngere and settles there with 149 of his people as a guard",
+     "src": ["s2"],
+     "years_are": "seen in the source, not the whole life"
+    }
+   ],
+   "src": ["s1", "s2", "s3"],
+   "events": [
+    {"year": 1840, "what": "Auckland is founded on 18 September at Point Britomart", "src": ["s1", "s2"]},
+    {"year": 1841, "what": "It is declared the capital", "src": ["s1", "s2"]},
+    {"year": 1847, "what": "The first retired soldiers and their families settle around the town; one page says 1848", "src": ["s2", "s3"]},
+    {"year": 1851, "what": "A Ngāti Pāoa force lands from about 20 canoes; talks end it", "src": ["s2"]},
+    {"year": 1863, "what": "The invasion of the Waikato starts; Māori south of the town are ordered to swear loyalty or leave", "src": ["s3"]}
+   ]
+  },
+  {
+   "years": [1865, 1900],
+   "title": "Commercial city",
+   "state": "New Zealand, a British colony",
+   "leaders": [
+    {
+     "name": "Philip Philips",
+     "title": "mayor",
+     "years": [1871, 1871],
+     "did": "first mayor of the city",
+     "src": ["s3"],
+     "years_are": "seen in the source, not the whole reign"
+    }
+   ],
+   "people": {
+    "count": [{"min": 16664, "max": 16664, "year": 1881}, {"min": 33161, "max": 33161, "year": 1886}],
+    "language": "English and Māori",
+    "religion": "Christianity",
+    "food": null,
+    "clothes": null,
+    "work": "port trade in kauri gum, gold and wool; timber",
+    "money": null,
+    "src": ["s1", "s2", "s3"]
+   },
+   "city": {
+    "look": "A growing port city with Queen Street, public library, art gallery, horse trams from 1884 and a crowded centre. Point Britomart is cut away for land in the harbour in the 1880s",
+    "has": ["port", "railway", "churches", "museum", "library"],
+    "area_km2": null
+   },
+   "standing": ["waitemata-harbour", "mangere-pa", "acacia-cottage", "old-st-pauls", "fort-britomart", "st-patricks", "government-house", "highwic", "torpedo-bay"],
+   "known_people": null,
+   "src": ["s1", "s2", "s3"],
+   "events": [
+    {"year": 1865, "what": "The capital moves to Wellington", "src": ["s1", "s2"]},
+    {"year": 1871, "what": "Auckland becomes a city", "src": ["s1"]},
+    {"year": 1873, "what": "The railway to Onehunga opens", "src": ["s3"]},
+    {"year": 1883, "what": "The university college is founded", "src": ["s1", "s3"]},
+    {"year": 1884, "what": "Horse trams begin", "src": ["s3"]},
+    {"year": 1885, "what": "Old St Paul's Church is taken down", "src": ["s2", "s3"]}
+   ]
+  }
+ ],
+ "places": [
+  {
+   "id": "waitemata-harbour",
+   "name": "Waitematā Harbour",
+   "kind": "harbour",
+   "years": [1350, 1900],
+   "where": {"text": "north of the town and the isthmus", "near": null, "metres": null, "bearing": null},
+   "size": {"width": null, "depth": null, "height": null, "length": 18000, "text": "18 km long"},
+   "made_of": null,
+   "look": "A long sheltered arm of the sea reaching west",
+   "sure": {"level": "documented", "why": "Natural harbour"},
+   "src": ["s4"]
+  },
+  {
+   "id": "maungakiekie",
+   "name": "Maungakiekie / One Tree Hill",
+   "kind": "fort",
+   "years": [1650, 1795],
+   "where": {"text": "on the isthmus south of the town", "near": null, "metres": null, "bearing": null},
+   "size": {"width": null, "depth": null, "height": null},
+   "made_of": ["earth"],
+   "look": "A volcanic cone cut into terraces with a fortified village, main place of the Waiohua",
+   "sure": {"level": "partly", "why": "Earthworks can still be seen; years are rounded, main use from about 1650 to 1795"},
+   "src": ["s1", "s3"]
+  },
+  {
+   "id": "mangere-pa",
+   "name": "Māngere Mountain pā",
+   "kind": "fort",
+   "years": [1700, 1900],
+   "where": {"text": "southwest of the isthmus, by the Manukau Harbour", "near": null, "metres": null, "bearing": null},
+   "size": {"width": null, "depth": null, "height": null},
+   "made_of": ["earth"],
+   "look": "A volcanic cone with a fortified village",
+   "sure": {"level": "estimated", "why": "Major pā by the early 1700s and besieged around 1741; the first year is rounded, the hill remains"},
+   "src": ["s1", "s3"]
+  },
+  {
+   "id": "kumara-gardens",
+   "name": "Kūmara gardens of the isthmus",
+   "kind": "garden",
+   "years": [1600, 1750],
+   "where": {"text": "spread across the isthmus", "near": null, "metres": null, "bearing": null},
+   "size": {"width": null, "depth": null, "height": null, "area_m2": 20000000, "text": "about 2,000 hectares"},
+   "made_of": null,
+   "look": "Wide fields of sweet potato on volcanic soil",
+   "sure": {"level": "partly", "why": "The page gives the area for the time between 1600 and 1750"},
+   "src": ["s2"]
+  },
+  {
+   "id": "acacia-cottage",
+   "name": "Acacia Cottage",
+   "kind": "house",
+   "years": [1840, 1900],
+   "where": {"text": "in the first town; moved later to the park at One Tree Hill", "near": null, "metres": null, "bearing": null},
+   "size": {"width": null, "depth": null, "height": null},
+   "made_of": null,
+   "look": "The first house of the settlers",
+   "sure": {"level": "partly", "why": "Still standing; built soon after the founding in 1840"},
+   "src": ["s2"]
+  },
+  {
+   "id": "old-st-pauls",
+   "name": "Old St Paul's Church",
+   "kind": "church",
+   "years": [1841, 1885],
+   "where": {"text": "on Point Britomart, Emily Place", "near": null, "metres": null, "bearing": null},
+   "size": {"width": null, "depth": null, "height": null},
+   "made_of": null,
+   "look": "The first church of the town",
+   "sure": {"level": "documented", "why": "Founded in 1841, opened in 1843, taken down in 1885"},
+   "src": ["s2", "s3"],
+   "changes": [{"year": 1843, "what": "opened"}, {"year": 1885, "what": "demolished"}]
+  },
+  {
+   "id": "fort-britomart",
+   "name": "Fort Britomart barracks",
+   "kind": "fort",
+   "years": [1841, 1885],
+   "where": {"text": "on Point Britomart above the harbour", "near": "old-st-pauls", "metres": null, "bearing": null},
+   "size": {"width": null, "depth": null, "height": null},
+   "made_of": null,
+   "look": "Army barracks on a headland",
+   "sure": {"level": "partly", "why": "Built in 1841; the end is taken from the year the headland was dug away"},
+   "src": ["s2"]
+  },
+  {
+   "id": "st-patricks",
+   "name": "St Patrick's Cathedral",
+   "kind": "church",
+   "years": [1848, 1900],
+   "where": {"text": "in the town", "near": null, "metres": null, "bearing": null},
+   "size": {"width": null, "depth": null, "height": null},
+   "made_of": null,
+   "look": "The main Catholic church",
+   "sure": {"level": "documented", "why": "The timeline gives 1848; a first church opened in 1843"},
+   "src": ["s2", "s3"]
+  },
+  {
+   "id": "government-house",
+   "name": "Third Government House",
+   "kind": "house",
+   "years": [1856, 1900],
+   "where": {"text": "in the town, at the end of the parade from the dock up Queen Street", "near": null, "metres": null, "bearing": null},
+   "size": {"width": null, "depth": null, "height": null},
+   "made_of": null,
+   "look": "Residence of the governor when he is in Auckland",
+   "sure": {"level": "documented", "why": "Built in 1856 and in use long after 1900"},
+   "src": ["s1", "s2"]
+  },
+  {
+   "id": "highwic",
+   "name": "Highwic",
+   "kind": "house",
+   "years": [1863, 1900],
+   "where": {"text": "in Gillies Avenue, Newmarket", "near": null, "metres": null, "bearing": null},
+   "size": {"width": null, "depth": null, "height": null},
+   "made_of": null,
+   "look": "A homestead in Carpenter Gothic style, taken from an American pattern book",
+   "sure": {"level": "partly", "why": "Still standing; built about 1863"},
+   "src": ["s5"]
+  },
+  {
+   "id": "torpedo-bay",
+   "name": "Torpedo Bay mine station",
+   "kind": "fort",
+   "years": [1896, 1900],
+   "where": {"text": "at Devonport, at the mouth of the harbour", "near": "center", "metres": 4985, "bearing": 62},
+   "size": {"width": null, "depth": null, "height": null},
+   "made_of": null,
+   "look": "Buildings from which naval mines were controlled",
+   "sure": {"level": "documented", "why": "Still standing, now a museum"},
+   "src": ["s6"]
+  }
+ ],
+ "open": [
+  "Sizes of Fort Britomart and Old St Paul's",
+  "How many people lived on the isthmus in 1750?",
+  "What did people wear in each era?",
+  "Course of the first streets and the old shoreline before Point Britomart was dug away"
+ ],
+ "sources": {
+  "s1": {"title": "Auckland (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Auckland"},
+  "s2": {"title": "History of Auckland (Wikipedia)", "url": "https://en.wikipedia.org/wiki/History_of_Auckland"},
+  "s3": {"title": "Timeline of Auckland (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Timeline_of_Auckland"},
+  "s4": {"title": "Waitematā Harbour (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Waitemat%C4%81_Harbour"},
+  "s5": {"title": "Newmarket, New Zealand (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Newmarket,_New_Zealand"},
+  "s6": {"title": "Torpedo Bay Navy Museum (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Torpedo_Bay_Navy_Museum"}
+ }
+}

@@ -1,0 +1,160 @@
+{
+ "id": "cahokia",
+ "name": "Cahokia",
+ "at": [38.66, -90.06],
+ "years": [600, 1900],
+ "about": "Largest town north of Mexico before Columbus, near today's St. Louis. More than a hundred flat hills of earth stood around great open squares.",
+ "eras": [
+  {
+   "years": [600, 1049],
+   "title": "Villages on the river plain",
+   "state": "Woodland and early Mississippian people",
+   "leaders": null,
+   "people": {
+    "count": [{"min": 1000, "max": 1000, "year": 1050}],
+    "language": null,
+    "religion": null,
+    "food": null,
+    "clothes": null,
+    "work": null,
+    "money": null,
+    "note": "about 1,000 before 1050"
+   },
+   "city": {"look": "Small groups of houses, and the first layers of the great mound", "has": ["platforms"], "area_km2": null},
+   "standing": [],
+   "known_people": null,
+   "src": ["s1", "s2"]
+  },
+  {
+   "years": [1050, 1199],
+   "title": "Great town",
+   "state": "unknown rulers",
+   "leaders": null,
+   "people": {
+    "count": [{"min": 10000, "max": 20000, "year": null}],
+    "language": null,
+    "religion": null,
+    "food": "maize; in the center a more mixed diet",
+    "clothes": "red-dyed buckskin for men, as a loincloth and a shawl; seen by the first Europeans much later in the region",
+    "work": "shell, copper, wood and stone work",
+    "money": null,
+    "note": "10,000 to 20,000 at most estimates, extremes 6,000 to 40,000",
+    "src": ["s1", "s6"],
+    "wider": ["clothes"]
+   },
+   "city": {"look": "About 120 mounds over some 16 square km, leveled squares, rows of houses, circles of tall posts", "has": ["squares", "platforms"], "area_km2": 16.0},
+   "standing": ["monks-mound", "hall-on-top-of-monks-mound", "woodhenge", "mound-72", "log-fence"],
+   "known_people": null,
+   "src": ["s1", "s3", "s5"]
+  },
+  {
+   "years": [1200, 1350],
+   "title": "Emptying",
+   "state": "unknown rulers",
+   "leaders": null,
+   "people": {
+    "count": null,
+    "language": null,
+    "religion": null,
+    "food": "maize; in the center a more mixed diet",
+    "clothes": "red-dyed buckskin for men, as a loincloth and a shawl; seen by the first Europeans much later in the region",
+    "work": "shell, copper, wood and stone work",
+    "money": null,
+    "note": "half or less by the middle of the 13th century",
+    "src": ["s1", "s6"],
+    "wider": ["clothes"]
+   },
+   "city": {"look": "A fence of logs is rebuilt around smaller and smaller parts of the town", "has": null, "area_km2": null},
+   "standing": ["monks-mound", "woodhenge", "mound-72", "log-fence"],
+   "known_people": null,
+   "src": ["s1"]
+  },
+  {
+   "years": [1351, 1900],
+   "title": "Grass hills",
+   "state": "later Native peoples, then European settlers",
+   "leaders": null,
+   "people": {"count": null, "language": null, "religion": null, "food": null, "clothes": "buckskin clothing", "work": null, "money": null, "src": ["s6"], "wider": ["clothes"]},
+   "city": {
+    "look": "Green mounds in open land. New people live in the region between 1400 and 1700. Many mounds near St. Louis are dug away in the 19th century",
+    "has": ["platforms"],
+    "area_km2": null
+   },
+   "standing": ["monks-mound", "mound-72"],
+   "known_people": null,
+   "src": ["s1"]
+  }
+ ],
+ "places": [
+  {
+   "id": "monks-mound",
+   "name": "Monks Mound",
+   "kind": "hill",
+   "years": [1100, 1900],
+   "where": {"text": "in the middle of the town, north of the great square", "near": null, "metres": null, "bearing": null},
+   "size": {"width": 291, "depth": 236, "height": 30, "text": "30 m high, 291 by 236 m"},
+   "made_of": ["earth", "clay"],
+   "look": "Four terraces of earth and clay with a ramp on the south side",
+   "sure": {"level": "documented", "why": "Still there; it grew in fourteen stages from about 900, this is the finished one"},
+   "src": ["s2", "s5"]
+  },
+  {
+   "id": "hall-on-top-of-monks-mound",
+   "name": "Hall on top of Monks Mound",
+   "kind": "hall",
+   "years": [1100, 1150],
+   "where": {"text": "on the highest terrace, at the north end", "near": null, "metres": null, "bearing": null},
+   "size": {"width": null, "depth": null, "height": null, "length": 30, "text": "over 30 m long"},
+   "made_of": ["thatch"],
+   "look": "A long building of posts and thatch",
+   "sure": {"level": "estimated", "why": "The floor plan was found; walls, roof and end year are guesses"},
+   "src": ["s2"]
+  },
+  {
+   "id": "woodhenge",
+   "name": "Woodhenge",
+   "kind": "observatory",
+   "years": [1100, 1200],
+   "where": {"text": "about 850 m west of Monks Mound", "near": "monks-mound", "metres": 850, "bearing": 270},
+   "size": {"width": null, "depth": null, "height": 6, "diameter": 125, "text": "circle about 125 m across, 48 posts about 6 m high, 1.2 m in the ground"},
+   "made_of": null,
+   "look": "A ring of thick posts standing apart from each other",
+   "sure": {"level": "partly", "why": "Post holes are excavated. There were five rings one after the other; years are estimates"},
+   "src": ["s3", "s4"]
+  },
+  {
+   "id": "mound-72",
+   "name": "Mound 72",
+   "kind": "tomb",
+   "years": [1050, 1900],
+   "where": {"text": "about 850 m south of Monks Mound", "near": "monks-mound", "metres": 850, "bearing": 180},
+   "size": {"width": null, "depth": null, "height": null},
+   "made_of": null,
+   "look": "A small mound with a ridge on top, over many graves",
+   "sure": {"level": "documented", "why": "Excavated; show only the outside. The year is an estimate"},
+   "src": ["s4"]
+  },
+  {
+   "id": "log-fence",
+   "name": "Log fence",
+   "kind": "wall",
+   "years": [1175, 1350],
+   "where": {"text": "around the center", "near": null, "metres": null, "bearing": null},
+   "size": {"width": null, "depth": null, "height": null},
+   "made_of": ["logs"],
+   "look": "A high wall of logs, rebuilt several times",
+   "sure": {"level": "partly", "why": "The line of the holes is known in parts; height and years are estimates"},
+   "src": ["s1", "s5"]
+  }
+ ],
+ "leaders_note": "No name is known; they left no writing",
+ "open": ["Shape and number of houses, with a measured plan", "Course, height and years of each log fence", "Did the mounds have a colored clay surface?"],
+ "sources": {
+  "s1": {"title": "Cahokia (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Cahokia"},
+  "s2": {"title": "Monks Mound (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Monks_Mound"},
+  "s3": {"title": "Cahokia Woodhenge (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Cahokia_Woodhenge"},
+  "s4": {"title": "Mound 72 (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Mound_72"},
+  "s5": {"title": "UNESCO World Heritage: Cahokia Mounds", "url": "https://whc.unesco.org/en/list/198/"},
+  "s6": {"title": "Mississippian culture (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Mississippian_culture"}
+ }
+}

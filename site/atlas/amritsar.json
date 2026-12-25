@@ -1,0 +1,345 @@
+{
+ "id": "amritsar",
+ "name": "Amritsar",
+ "at": [31.64, 74.86],
+ "years": [1574, 1900],
+ "about": "A town the Sikh gurus founded around a sacred pool, home of the Golden Temple. Ranjit Singh walled and adorned it, and the British ruled it from 1849.",
+ "eras": [
+  {
+   "years": [1574, 1605],
+   "title": "The gurus found a town",
+   "state": "Mughal Empire; a town of the Sikh gurus",
+   "leaders": [
+    {
+     "name": "Guru Ram Das",
+     "title": "fourth Sikh guru",
+     "years": [1534, 1581],
+     "did": "Is credited with founding the town in 1574 and invited merchants and artisans to settle.",
+     "src": ["s1", "s2"]
+    },
+    {
+     "name": "Guru Arjan",
+     "title": "fifth Sikh guru",
+     "years": [1563, 1606],
+     "did": "Built the Harmandir Sahib and in 1604 placed the scripture in it.",
+     "src": ["s2", "s3"]
+    }
+   ],
+   "known_people": [
+    {
+     "name": "Baba Buddha",
+     "title": "first granthi",
+     "years": null,
+     "did": "Helped complete the pool and was appointed the first reader of the scripture.",
+     "src": ["s3"]
+    },
+    {
+     "name": "Mian Mir",
+     "title": "Sufi saint of Lahore",
+     "years": null,
+     "did": "Is believed by some later sources to have been invited to lay the foundation stone.",
+     "src": ["s3"]
+    }
+   ],
+   "people": {
+    "count": null,
+    "language": null,
+    "religion": "Sikh; a new temple in a sacred pool.",
+    "food": null,
+    "clothes": null,
+    "work": "Merchants and artisans settled in the new town.",
+    "money": "A Gazetteer account says the land was bought for 700 rupees.",
+    "src": ["s1", "s2", "s3"]
+   },
+   "city": {"look": "A new town of traders and craftsmen around a pool, with a temple rising in its midst.", "has": ["sacred pool", "gurdwara", "market"], "area_km2": null},
+   "standing": ["golden-temple"],
+   "events": [
+    {"year": 1574, "what": "In Sikh tradition Guru Ram Das founded the town.", "src": ["s1"]},
+    {"year": 1581, "what": "Work on the Golden Temple began in December, according to a source cited on its page.", "src": ["s3"]},
+    {"year": 1604, "what": "The Sikh scripture was installed in the new temple.", "src": ["s1", "s2"]}
+   ],
+   "src": ["s1", "s2", "s3"]
+  },
+  {
+   "years": [1606, 1761],
+   "title": "A seat of Sikh authority",
+   "state": "Mughal Empire",
+   "leaders": [
+    {
+     "name": "Guru Hargobind",
+     "title": "Sikh guru",
+     "years": null,
+     "did": "Established the Akal Takht in 1606 to uphold justice and handle worldly matters.",
+     "src": ["s4"]
+    }
+   ],
+   "known_people": [{"name": "Bhai Gurdas", "title": "scholar and builder", "years": null, "did": "Built the first Akal Takht with Baba Buddha.", "src": ["s4"]}],
+   "people": {
+    "count": null,
+    "language": null,
+    "religion": "Sikh; the Harmandir Sahib and the Akal Takht.",
+    "food": null,
+    "clothes": null,
+    "work": null,
+    "money": null,
+    "src": ["s4"]
+   },
+   "city": {"look": "The temple in its pool with the seat of authority facing it, and the town around.", "has": ["sacred pool", "gurdwara", "Akal Takht"], "area_km2": null},
+   "standing": ["golden-temple", "akal-takht", "gobindgarh", "durgiana"],
+   "events": [
+    {"year": 1606, "what": "The Akal Takht was completed.", "src": ["s4"]},
+    {"year": 1741, "what": "A Sikh hagiographic text telling of the town's building was likely written about now.", "src": ["s3", "s1"]}
+   ],
+   "src": ["s3", "s4"]
+  },
+  {
+   "years": [1762, 1801],
+   "title": "Destruction and rebuilding",
+   "state": "Sikh Confederacy, under Afghan invasion at times",
+   "leaders": [
+    {
+     "name": "Jassa Singh Ahluwalia",
+     "title": "leader of the Sikh Confederacy",
+     "years": [1718, 1783],
+     "did": "Collected donations to rebuild the temple and had the Akal Takht's upper floor rebuilt in brick.",
+     "src": ["s3", "s4"]
+    }
+   ],
+   "known_people": [
+    {
+     "name": "Ahmad Shah Durrani",
+     "title": "Afghan ruler and invader",
+     "years": null,
+     "did": "Invaded and in 1762 had the temple blown up with gunpowder.",
+     "src": ["s1", "s3"]
+    },
+    {"name": "Gujjar Singh", "title": "chief and fort builder", "years": null, "did": "Is named as a builder of Gobindgarh Fort.", "src": ["s5"]}
+   ],
+   "people": {
+    "count": null,
+    "language": null,
+    "religion": "Sikh; also a Hindu shrine by its own tank, dated by an 1880 report to the mid 18th century.",
+    "food": null,
+    "clothes": null,
+    "work": null,
+    "money": null,
+    "src": ["s3", "s6"]
+   },
+   "city": {"look": "A temple and seat being rebuilt after attack, and a brick fort on the south-west edge.", "has": ["sacred pool", "gurdwara", "fort"], "area_km2": null},
+   "standing": ["golden-temple", "akal-takht", "gobindgarh", "durgiana"],
+   "events": [
+    {"year": 1762, "what": "Ahmad Shah Durrani invaded and had the temple blown up.", "src": ["s3"]},
+    {"year": 1764, "what": "Rebuilding of the temple began with donations.", "src": ["s3"]},
+    {"year": 1774, "what": "The Akal Takht's first floor was rebuilt in brick.", "src": ["s4"]}
+   ],
+   "src": ["s3", "s4", "s5"]
+  },
+  {
+   "years": [1802, 1848],
+   "title": "Ranjit Singh fortifies and gilds",
+   "state": "Sikh Empire",
+   "leaders": [
+    {
+     "name": "Maharaja Ranjit Singh",
+     "title": "ruler of the Sikh Empire",
+     "years": null,
+     "did": "Took the city in 1802, rebuilt the temple in marble and gold, raised the Akal Takht to five storeys and walled the city.",
+     "src": ["s1", "s3", "s4"]
+    },
+    {"name": "Sher Singh", "title": "maharaja", "years": null, "did": "Continued the city wall and added twelve gates.", "src": ["s1"]}
+   ],
+   "known_people": [
+    {
+     "name": "Desa Singh Majithia",
+     "title": "temple manager",
+     "years": [1768, 1832],
+     "did": "Was appointed to manage the temple, which had land revenue for its upkeep.",
+     "src": ["s3"]
+    },
+    {"name": "Himmat Singh", "title": "sardar", "years": null, "did": "Founded the garden later called Jallianwala Bagh in 1812.", "src": ["s8"]},
+    {"name": "Fakir Azizuddin", "title": "client of the Ram Bagh", "years": null, "did": "Is named among those for whom the Ram Bagh palace was made.", "src": ["s7"]}
+   ],
+   "people": {"count": null, "language": null, "religion": "Sikh; land revenue paid for the temple.", "food": null, "clothes": null, "work": null, "money": null, "src": ["s3"]},
+   "city": {
+    "look": "A walled city with gates, a gilded temple in its pool, a fort and a walled garden with a palace.",
+    "has": ["walls", "gates", "fort", "gurdwara", "garden"],
+    "area_km2": null
+   },
+   "standing": ["golden-temple", "akal-takht", "gobindgarh", "city-wall", "durgiana", "jallianwala", "ram-bagh"],
+   "events": [
+    {"year": 1802, "what": "Ranjit Singh took Amritsar from the Bhangi misl and announced he would rebuild the temple.", "src": ["s3"]},
+    {"year": 1822, "what": "Ranjit Singh began fortifying the city with a wall.", "src": ["s1"]},
+    {"year": 1830, "what": "The sanctum was covered with gold leaf.", "src": ["s3"]},
+    {"year": 1831, "what": "The Ram Bagh palace garden was completed.", "src": ["s7"]}
+   ],
+   "src": ["s1", "s3", "s7"]
+  },
+  {
+   "years": [1849, 1900],
+   "title": "British rule",
+   "state": "British India",
+   "leaders": null,
+   "known_people": [
+    {
+     "name": "W. R. M. Holroyd",
+     "title": "director of public instruction",
+     "years": null,
+     "did": "Headed the committee set up to establish Khalsa College.",
+     "src": ["s9"]
+    },
+    {"name": "Sir Attar Singh", "title": "committee member", "years": null, "did": "Sat on the committee for Khalsa College.", "src": ["s9"]},
+    {"name": "Giani Gian Singh", "title": "writer", "years": null, "did": "Wrote a history of Amritsar in 1889.", "src": ["s3"]}
+   ],
+   "people": {
+    "count": [{"min": 136000, "max": 136000, "year": 1871}],
+    "language": null,
+    "religion": "Sikh and Hindu places of worship; the temple a centre of the Singh Sabha Movement from 1883.",
+    "food": null,
+    "clothes": null,
+    "work": "Trade; schooling at a new college.",
+    "money": null,
+    "src": ["s3", "s9", "s1"]
+   },
+   "city": {
+    "look": "A walled city with old and new gates, partly demolished and rebuilt, and a college campus to the west.",
+    "has": ["walls", "gates", "gurdwara", "temple", "college", "fort"],
+    "area_km2": null
+   },
+   "standing": ["golden-temple", "akal-takht", "gobindgarh", "city-wall", "durgiana", "jallianwala", "ram-bagh", "khalsa-college"],
+   "events": [
+    {"year": 1849, "what": "The British annexed Punjab; Amritsar was then a walled city.", "src": ["s1"]},
+    {"year": 1866, "what": "The British built a thirteenth gate, Hall Gate.", "src": ["s1"]},
+    {"year": 1885, "what": "An entire new city wall was completed.", "src": ["s1"]},
+    {"year": 1892, "what": "Khalsa College was founded.", "src": ["s9"]}
+   ],
+   "src": ["s1", "s9"]
+  }
+ ],
+ "places": [
+  {
+   "id": "golden-temple",
+   "name": "Harmandir Sahib (Golden Temple)",
+   "kind": "gurdwara",
+   "years": [1589, 1900],
+   "where": {"text": "in its pool in the old city", "near": "center", "metres": 2712, "bearing": 145},
+   "size": {"width": null, "depth": null, "height": null, "text": "No size given."},
+   "made_of": ["marble", "copper", "gold leaf"],
+   "look": "A shrine in the middle of a pool reached by a causeway; gilded in the 19th century.",
+   "changes": [
+    {"year": 1762, "what": "Blown up.", "src": ["s3"]},
+    {"year": 1764, "what": "Rebuilding began.", "src": ["s3"]},
+    {"year": 1809, "what": "Rebuilt in marble and copper.", "src": ["s3"]},
+    {"year": 1830, "what": "Sanctum covered in gold leaf.", "src": ["s3"]}
+   ],
+   "sure": {"level": "documented", "why": "Dated on its page."},
+   "src": ["s3"]
+  },
+  {
+   "id": "akal-takht",
+   "name": "Akal Takht",
+   "kind": "seat of authority",
+   "years": [1606, 1900],
+   "where": {"text": "in the temple complex", "near": "center", "metres": 2598, "bearing": 146},
+   "size": {"width": null, "depth": null, "height": null, "text": "Five storeys after the early 19th century."},
+   "made_of": ["brick"],
+   "look": "A building facing the temple, with painted walls and inlaid work.",
+   "changes": [{"year": 1774, "what": "First floor rebuilt in brick.", "src": ["s4"]}],
+   "sure": {"level": "documented", "why": "Founding date given."},
+   "src": ["s4"]
+  },
+  {
+   "id": "gobindgarh",
+   "name": "Gobindgarh Fort",
+   "kind": "fort",
+   "years": [1760, 1900],
+   "where": {"text": "south-west edge of the city", "near": "center", "metres": 1435, "bearing": 179},
+   "size": {"width": null, "depth": null, "height": null, "text": "Square, about 1,000 m around, walls 10 to 12 m thick, moat 5 m deep."},
+   "made_of": ["brick", "lime", "mud"],
+   "look": "A square brick fort with bastions, ravelins and a moat.",
+   "changes": [],
+   "sure": {"level": "documented", "why": "Build date and sizes given."},
+   "src": ["s5"]
+  },
+  {
+   "id": "city-wall",
+   "name": "City wall and gates",
+   "kind": "wall",
+   "years": [1822, 1900],
+   "where": {"text": "around the old city", "near": null, "metres": null, "bearing": null},
+   "size": {"width": null, "depth": null, "height": null, "text": "About 8 km around."},
+   "made_of": null,
+   "look": "A wall round the city with twelve gates, later thirteen.",
+   "changes": [{"year": 1866, "what": "Hall Gate added.", "src": ["s1"]}, {"year": 1885, "what": "New wall completed.", "src": ["s1"]}],
+   "sure": {"level": "documented", "why": "Dates and length given."},
+   "src": ["s1"]
+  },
+  {
+   "id": "durgiana",
+   "name": "Durgiana tank and temple",
+   "kind": "temple",
+   "years": [1750, 1900],
+   "where": {"text": "near Hathi Gate", "near": "center", "metres": 0, "bearing": 0},
+   "size": {"width": 160, "depth": 130, "height": null, "text": "Lake 160 by 130 m."},
+   "made_of": ["brick"],
+   "look": "A brick temple with colour decoration by a tank.",
+   "changes": [],
+   "sure": {"level": "partly", "why": "Date of first building is doubtful; an 1880 report says mid 18th century."},
+   "src": ["s6"]
+  },
+  {
+   "id": "jallianwala",
+   "name": "Jallianwala Bagh",
+   "kind": "garden",
+   "years": [1812, 1900],
+   "where": {"text": "near the Golden Temple", "near": "center", "metres": 2916, "bearing": 138},
+   "size": {"width": null, "depth": null, "height": null, "text": "About 2.8 ha."},
+   "made_of": null,
+   "look": "A walled open ground, first a garden.",
+   "changes": [],
+   "sure": {"level": "documented", "why": "Founding date given."},
+   "src": ["s8"]
+  },
+  {
+   "id": "ram-bagh",
+   "name": "Ram Bagh palace and garden",
+   "kind": "palace garden",
+   "years": [1831, 1900],
+   "where": {"text": "north-east of the old city", "near": "center", "metres": 1787, "bearing": 98},
+   "size": {"width": null, "depth": null, "height": 4.3, "text": "Walls about 4.3 m high."},
+   "made_of": ["red stone"],
+   "look": "A walled garden with a palace and a large gateway facing the Golden Temple.",
+   "changes": [],
+   "sure": {"level": "documented", "why": "Construction years given."},
+   "src": ["s7"]
+  },
+  {
+   "id": "khalsa-college",
+   "name": "Khalsa College",
+   "kind": "college",
+   "years": [1893, 1900],
+   "where": {"text": "west of the city on the Lahore road", "near": "center", "metres": 2407, "bearing": 254},
+   "size": {"width": null, "depth": null, "height": null, "text": "Campus of about 120 ha."},
+   "made_of": null,
+   "look": "A college on a wide campus.",
+   "changes": [],
+   "sure": {"level": "documented", "why": "Dates given."},
+   "src": ["s9"]
+  }
+ ],
+ "open": [
+  "What did townspeople eat and wear outside the temple kitchen?",
+  "How did the town change between 1606 and the Afghan invasions?",
+  "Which languages were heard in its markets?"
+ ],
+ "sources": {
+  "s1": {"title": "Amritsar (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Amritsar"},
+  "s2": {"title": "Guru Ram Das (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Guru_Ram_Das"},
+  "s3": {"title": "Golden Temple (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Golden_Temple"},
+  "s4": {"title": "Akal Takht (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Akal_Takht"},
+  "s5": {"title": "Gobindgarh Fort (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Gobindgarh_Fort"},
+  "s6": {"title": "Durgiana Temple (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Durgiana_Temple"},
+  "s7": {"title": "Ram Bagh, Amritsar (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Ram_Bagh,_Amritsar"},
+  "s8": {"title": "Jallianwala Bagh (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Jallianwala_Bagh"},
+  "s9": {"title": "Khalsa College, Amritsar (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Khalsa_College,_Amritsar"}
+ }
+}

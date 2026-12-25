@@ -1,0 +1,443 @@
+{
+ "id": "buenos-aires",
+ "name": "Buenos Aires",
+ "at": [-34.6039, -58.3814],
+ "years": [1536, 1900],
+ "about": "A river town founded twice, long a smugglers port at the edge of the Spanish empire, then the fast-growing capital of Argentina. By 1900 a grid city of immigrants, trams and docks.",
+ "eras": [
+  {
+   "years": [1536, 1542],
+   "title": "Mendoza's camp",
+   "state": "Spain",
+   "leaders": [
+    {
+     "name": "Pedro de Mendoza",
+     "title": "leader of the expedition",
+     "years": [1536, 1536],
+     "did": "founds the first settlement and names it after the Virgin of the Fair Winds",
+     "src": ["s1"],
+     "years_are": "seen in the source, not the whole reign"
+    }
+   ],
+   "known_people": null,
+   "people": {"count": null, "language": "Spanish", "religion": "Roman Catholic", "food": null, "clothes": null, "work": null, "money": null, "src": ["s1"]},
+   "city": {"look": "A small settlement on the river bank near the later San Telmo, under attack and then left empty", "has": null, "area_km2": null},
+   "standing": [],
+   "events": [
+    {"year": 1536, "what": "Pedro de Mendoza founds the settlement on 2 February", "src": ["s1", "s2"]},
+    {"year": 1542, "what": "After more attacks by the native people the settlers leave for Asuncion", "src": ["s1", "s2"]}
+   ],
+   "src": ["s1", "s2"]
+  },
+  {
+   "years": [1543, 1579],
+   "title": "Empty site",
+   "state": null,
+   "leaders": null,
+   "known_people": null,
+   "people": {"count": null, "language": null, "religion": null, "food": null, "clothes": null, "work": null, "money": null, "src": ["s1"]},
+   "city": {"look": "No town; grassland, streams and lagoons beside a very wide river", "has": null, "area_km2": null},
+   "standing": [],
+   "events": [],
+   "src": ["s1"]
+  },
+  {
+   "years": [1580, 1775],
+   "title": "Second founding, a smugglers port",
+   "state": "Spain, Viceroyalty of Peru",
+   "leaders": [
+    {
+     "name": "Juan de Garay",
+     "title": "founder",
+     "years": [1580, 1580],
+     "did": "founds the city for the second time",
+     "src": ["s1"],
+     "years_are": "seen in the source, not the whole reign"
+    },
+    {"name": "Martín Enríquez de Almanza", "title": "Viceroy", "years": [1581, 1583], "did": null, "src": ["s4"]},
+    {"name": "Luis de Velasco, 1st Marquess of Salinas", "title": "Viceroy", "years": [1596, 1604], "did": null, "src": ["s4"]},
+    {"name": "Gaspar de Zúñiga, 5th Count of Monterrey", "title": "Viceroy", "years": [1604, 1606], "did": null, "src": ["s4"]},
+    {"name": "Diego Fernández de Córdoba, Marquis of Guadalcázar", "title": "Viceroy", "years": [1622, 1629], "did": null, "src": ["s4"]},
+    {"name": "Pedro de Toledo, 1st Marquis of Mancera", "title": "Viceroy", "years": [1639, 1648], "did": null, "src": ["s4"]},
+    {"name": "Luis Enríquez de Guzmán, 9th Count of Alba de Liste", "title": "Viceroy", "years": [1650, 1653], "did": null, "src": ["s4"]},
+    {"name": "Diego de Benavides", "title": "Viceroy", "years": [1661, 1666], "did": null, "src": ["s4"]},
+    {"name": "Melchor Liñán y Cisneros", "title": "Viceroy", "years": [1678, 1681], "did": null, "src": ["s4"]},
+    {"name": "Melchor de Navarra, Duke of Palata", "title": "Viceroy", "years": [1681, 1689], "did": null, "src": ["s4"]},
+    {"name": "Manuel de Oms, 1st Marquis of Castelldosrius", "title": "Viceroy", "years": [1707, 1710], "did": null, "src": ["s4"]},
+    {"name": "Diego Morcillo Rubio de Auñón", "title": "Viceroy", "years": [1720, 1724], "did": null, "src": ["s4"]},
+    {"name": "José Manso de Velasco, 1st Count of Superunda", "title": "Viceroy", "years": [1745, 1761], "did": null, "src": ["s4"]},
+    {"name": "Manuel d'Amat i de Junyent", "title": "Viceroy", "years": [1761, 1776], "did": null, "src": ["s4"]}
+   ],
+   "known_people": [
+    {"name": "André Blanqui", "title": "architect from Italy", "years": null, "did": "works on San Ignacio, Pilar, the cathedral and the Cabildo", "src": ["s1"]},
+    {"name": "Antonio Masella", "title": "architect from Italy", "years": null, "did": "works on the same group of churches", "src": ["s1"]}
+   ],
+   "people": {
+    "count": null,
+    "language": "Spanish",
+    "religion": "Roman Catholic",
+    "food": null,
+    "clothes": null,
+    "work": "trade, much of it smuggling with the Portuguese because legal goods must come by way of Lima",
+    "money": null,
+    "src": ["s1", "s2"]
+   },
+   "city": {
+    "look": "A low town around a fort and a main square, with a cathedral, a town hall and several convents in a plain Baroque style",
+    "has": ["fort", "square", "convents", "churches", "port"],
+    "area_km2": null
+   },
+   "standing": ["plaza-de-mayo", "cabildo", "cathedral", "san-ignacio", "recoleta-church"],
+   "events": [
+    {"year": 1580, "what": "Juan de Garay founds the city again on 11 June, coming down the river from Asuncion", "src": ["s1"]},
+    {"year": 1591, "what": "The first Dominican monastery", "src": ["s2"]},
+    {"year": 1620, "what": "The town becomes capital of its province", "src": ["s2"]},
+    {"year": 1711, "what": "The Cabildo, the town hall, is built", "src": ["s2"]}
+   ],
+   "src": ["s1", "s2"]
+  },
+  {
+   "years": [1776, 1809],
+   "title": "Capital of a viceroyalty",
+   "state": "Spain, Viceroyalty of the Rio de la Plata",
+   "leaders": [
+    {"name": "Manuel d'Amat i de Junyent", "title": "Viceroy", "years": [1761, 1776], "did": null, "src": ["s4"]},
+    {"name": "Pedro de Cevallos", "title": "Viceroy", "years": [1776, 1778], "did": null, "src": ["s5"]},
+    {"name": "Juan José de Vértiz y Salcedo", "title": "Viceroy", "years": [1778, 1784], "did": null, "src": ["s5"]},
+    {"name": "Nicolás Antonio de Arredondo", "title": "Viceroy", "years": [1789, 1795], "did": null, "src": ["s5"]},
+    {"name": "Antonio de Olaguer y Feliú", "title": "Viceroy", "years": [1797, 1799], "did": null, "src": ["s5"]},
+    {"name": "Gabriel de Avilés, 2nd Marquis of Avilés", "title": "Viceroy", "years": [1799, 1801], "did": null, "src": ["s5"]},
+    {
+     "name": "Rafael Sobremonte",
+     "title": "viceroy",
+     "years": [1806, 1806],
+     "did": "escapes to Cordoba when the British take the city",
+     "src": ["s1"],
+     "years_are": "seen in the source, not the whole reign"
+    },
+    {
+     "name": "Santiago de Liniers",
+     "title": "viceroy",
+     "years": [1806, 1807],
+     "did": "retakes the city and defends it a second time",
+     "src": ["s1"],
+     "years_are": "seen in the source, not the whole reign"
+    },
+    {"name": "Baltasar Hidalgo de Cisneros", "title": "Viceroy", "years": [1809, 1810], "did": null, "src": ["s5"]}
+   ],
+   "known_people": null,
+   "people": {
+    "count": null,
+    "language": "Spanish",
+    "religion": "Roman Catholic",
+    "food": null,
+    "clothes": null,
+    "work": "open sea trade, a merchant guild from 1794",
+    "money": null,
+    "src": ["s1", "s2"]
+   },
+   "city": {"look": "A growing open port whose townsmen take up arms after two British attacks", "has": ["fort", "square", "convents", "churches", "port"], "area_km2": null},
+   "standing": ["plaza-de-mayo", "cabildo", "cathedral", "san-ignacio", "recoleta-church"],
+   "events": [
+    {"year": 1776, "what": "The city becomes capital of a new viceroyalty", "src": ["s1", "s2"]},
+    {"year": 1778, "what": "New trade rules open the port", "src": ["s2"]},
+    {"year": 1806, "what": "British troops take the city and are driven out by an army from Montevideo under Santiago de Liniers", "src": ["s1"]},
+    {"year": 1807, "what": "A second British attack is beaten off", "src": ["s1"]}
+   ],
+   "src": ["s1", "s2"]
+  },
+  {
+   "years": [1810, 1852],
+   "title": "May Revolution and blockades",
+   "state": "United Provinces, then the province of Buenos Aires",
+   "leaders": [
+    {"name": "Baltasar Hidalgo de Cisneros", "title": "Viceroy", "years": [1809, 1810], "did": "removed in the May Revolution", "src": ["s5", "s1"]},
+    {"name": "Bernardino Rivadavia", "title": "President", "years": [1826, 1827], "did": null, "src": ["s6"]}
+   ],
+   "known_people": null,
+   "people": {
+    "count": null,
+    "language": "Spanish",
+    "religion": "Roman Catholic",
+    "food": null,
+    "clothes": null,
+    "work": "trade, stopped at times by blockades",
+    "money": null,
+    "src": ["s1", "s2"]
+   },
+   "city": {
+    "look": "A flat colonial city around the Plaza de Mayo with its new pyramid; warships of France and Britain close the river",
+    "has": ["fort", "square", "monument", "churches", "theatre", "university"],
+    "area_km2": null
+   },
+   "standing": ["plaza-de-mayo", "cabildo", "cathedral", "san-ignacio", "recoleta-church"],
+   "events": [
+    {"year": 1810, "what": "The May Revolution removes the viceroy", "src": ["s1", "s2"]},
+    {"year": 1811, "what": "The Piramide de Mayo is raised on the square", "src": ["s2"]},
+    {"year": 1821, "what": "The university is founded", "src": ["s2"]},
+    {"year": 1838, "what": "A French blockade begins, lasting to 1840", "src": ["s1", "s2"]},
+    {"year": 1845, "what": "An English and French blockade begins", "src": ["s1", "s2"]},
+    {"year": 1852, "what": "Yellow fever", "src": ["s2"]}
+   ],
+   "src": ["s1", "s2"]
+  },
+  {
+   "years": [1853, 1860],
+   "title": "Capital of a breakaway state",
+   "state": "State of Buenos Aires",
+   "leaders": null,
+   "known_people": null,
+   "people": {"count": null, "language": "Spanish", "religion": "Roman Catholic", "food": null, "clothes": null, "work": "trade and customs", "money": null, "src": ["s1", "s2"]},
+   "city": {"look": "A trading town with a new custom house, an opera house and the first railway", "has": ["square", "theatre", "railway", "port", "churches"], "area_km2": null},
+   "standing": ["plaza-de-mayo", "cabildo", "cathedral", "san-ignacio", "recoleta-church", "teatro-colon-first"],
+   "events": [
+    {"year": 1853, "what": "The city becomes capital of the State of Buenos Aires", "src": ["s1", "s2"]},
+    {"year": 1855, "what": "The custom house is built", "src": ["s2"]},
+    {"year": 1857, "what": "The first Teatro Colon and the Western Railway open", "src": ["s2"]},
+    {"year": 1858, "what": "Yellow fever; the Cafe Tortoni is in business", "src": ["s2"]}
+   ],
+   "src": ["s1", "s2"]
+  },
+  {
+   "years": [1861, 1879],
+   "title": "Railways, trams and epidemics",
+   "state": "Argentina",
+   "leaders": [
+    {"name": "Santiago Derqui", "title": "President", "years": [1860, 1861], "did": null, "src": ["s6"]},
+    {"name": "Bartolomé Mitre", "title": "President", "years": [1862, 1868], "did": null, "src": ["s6"]},
+    {"name": "Domingo Faustino Sarmiento", "title": "President", "years": [1868, 1874], "did": null, "src": ["s6"]},
+    {"name": "Nicolás Avellaneda", "title": "President", "years": [1874, 1880], "did": null, "src": ["s6"]}
+   ],
+   "known_people": null,
+   "people": {
+    "count": [{"min": 177767, "max": 187126, "year": 1869}],
+    "language": "Spanish",
+    "religion": "Roman Catholic",
+    "food": null,
+    "clothes": null,
+    "work": "export of goods from the plains, customs, factories",
+    "money": null,
+    "src": ["s1", "s2"]
+   },
+   "city": {
+    "look": "Stations and tram lines, new market halls, the first big park, and poor families crowded into old houses",
+    "has": ["railway", "trams", "markets", "parks", "theatres", "hospitals"],
+    "area_km2": null
+   },
+   "standing": ["plaza-de-mayo", "cabildo", "cathedral", "san-ignacio", "recoleta-church", "teatro-colon-first"],
+   "events": [
+    {"year": 1861, "what": "The city joins the Argentine Confederation again", "src": ["s2"]},
+    {"year": 1863, "what": "Trams begin to run", "src": ["s2"]},
+    {"year": 1865, "what": "Constitucion station opens", "src": ["s2"]},
+    {"year": 1871, "what": "A yellow fever epidemic", "src": ["s2"]},
+    {"year": 1875, "what": "The Tres de Febrero park opens on 11 November", "src": ["s1", "s2"]}
+   ],
+   "src": ["s1", "s2"]
+  },
+  {
+   "years": [1880, 1900],
+   "title": "Federal capital of immigrants",
+   "state": "Argentina",
+   "leaders": [
+    {"name": "Nicolás Avellaneda", "title": "President", "years": [1874, 1880], "did": null, "src": ["s6"]},
+    {"name": "Julio Argentino Roca", "title": "President", "years": [1880, 1886], "did": null, "src": ["s6"]},
+    {"name": "Miguel Ángel Juárez Celman", "title": "President", "years": [1886, 1890], "did": null, "src": ["s6"]},
+    {"name": "Carlos Pellegrini", "title": "President", "years": [1890, 1892], "did": null, "src": ["s6"]},
+    {"name": "Luis Sáenz-Peña", "title": "President", "years": [1892, 1895], "did": null, "src": ["s6"]},
+    {"name": "José Evaristo Uriburu", "title": "President", "years": [1895, 1898], "did": null, "src": ["s6"]},
+    {"name": "Julio Argentino Roca", "title": "President", "years": [1898, 1900], "did": null, "src": ["s6"]}
+   ],
+   "known_people": [
+    {
+     "name": "Carlos Thays",
+     "title": "landscape designer from France",
+     "years": null,
+     "did": "lays out parks and the botanical garden; lives in it from 1892 to 1898",
+     "src": ["s1", "s3"]
+    },
+    {"name": "Eugène Py", "title": "filmmaker", "years": null, "did": "films the flag on the Plaza de Mayo in 1897", "src": ["s1"]}
+   ],
+   "people": {
+    "count": [{"min": 500000, "max": 500000, "year": 1887}, {"min": 663854, "max": 663854, "year": 1895}],
+    "language": "Spanish; dialects of Italy among newcomers",
+    "religion": "Roman Catholic",
+    "food": null,
+    "clothes": null,
+    "work": "port and factory work, building, trade; many migrants from Italy and Spain",
+    "money": null,
+    "note": "Tuberculosis is common in the poor quarters",
+    "src": ["s1", "s2"]
+   },
+   "city": {
+    "look": "Blocks 110 m long in a strict grid, tenements called conventillos, broad new avenues and French style public buildings, a new harbor at Puerto Madero",
+    "has": ["railway", "trams", "port", "parks", "tenements", "markets", "theatres", "waterworks"],
+    "area_km2": null
+   },
+   "standing": [
+    "plaza-de-mayo",
+    "cabildo",
+    "cathedral",
+    "san-ignacio",
+    "recoleta-church",
+    "teatro-colon-first",
+    "botanical-garden",
+    "casa-rosada",
+    "aguas-corrientes",
+    "puerto-madero"
+   ],
+   "events": [
+    {"year": 1880, "what": "The city is separated from its province and becomes the federal capital", "src": ["s1", "s2"]},
+    {"year": 1888, "what": "Belgrano and Flores are joined to the city", "src": ["s1"]},
+    {"year": 1896, "what": "The first film is shown on 18 July at the Teatro Odeon", "src": ["s1"]},
+    {"year": 1897, "what": "The Puerto Madero harbor is built", "src": ["s2"]},
+    {"year": 1898, "what": "The botanical garden opens on 7 September", "src": ["s1", "s3"]}
+   ],
+   "src": ["s1", "s2"]
+  }
+ ],
+ "places": [
+  {
+   "id": "plaza-de-mayo",
+   "name": "Plaza de Mayo",
+   "kind": "square",
+   "years": [1580, 1900],
+   "where": {"text": "the center of the colonial town, near the river", "near": null, "metres": null, "bearing": null},
+   "size": {"width": null, "depth": null, "height": null},
+   "made_of": null,
+   "look": "The open main square with the government house on the east and the town hall on the west; a pyramid monument from 1811",
+   "sure": {"level": "partly", "why": "The pages say the town was conceived around this square; its exact first year is not given"},
+   "src": ["s1", "s2"],
+   "changes": [{"year": 1811, "what": "pyramid monument raised"}]
+  },
+  {
+   "id": "cabildo",
+   "name": "Cabildo",
+   "kind": "town hall",
+   "years": [1711, 1900],
+   "where": {"text": "on the west side of the Plaza de Mayo", "near": "plaza-de-mayo", "metres": null, "bearing": 270},
+   "size": {"width": null, "depth": null, "height": null},
+   "made_of": null,
+   "look": "The colonial town hall in a plain Baroque style",
+   "sure": {"level": "documented", "why": "Year from the timeline; still standing, altered when avenues were cut"},
+   "src": ["s1", "s2"]
+  },
+  {
+   "id": "cathedral",
+   "name": "Buenos Aires Cathedral",
+   "kind": "cathedral",
+   "years": [1752, 1900],
+   "where": {"text": "on the Plaza de Mayo", "near": null, "metres": null, "bearing": null},
+   "size": {"width": null, "depth": null, "height": null},
+   "made_of": null,
+   "look": "A cathedral by architects from Italy",
+   "sure": {"level": "partly", "why": "An earlier one opened in 1671; the timeline gives 1752 for this one, but other parts may be later"},
+   "src": ["s2", "s1"]
+  },
+  {
+   "id": "san-ignacio",
+   "name": "Saint Ignatius Church",
+   "kind": "church",
+   "years": [1722, 1900],
+   "where": {"text": "in the old town", "near": null, "metres": null, "bearing": null},
+   "size": {"width": null, "depth": null, "height": null},
+   "made_of": null,
+   "look": "A church in the plain Baroque of the river towns",
+   "sure": {"level": "documented", "why": "Finished 1722"},
+   "src": ["s2", "s1"]
+  },
+  {
+   "id": "recoleta-church",
+   "name": "Recoleta church",
+   "kind": "church",
+   "years": [1720, 1900],
+   "where": {"text": "north of the old town", "near": null, "metres": null, "bearing": null},
+   "size": {"width": null, "depth": null, "height": null},
+   "made_of": null,
+   "look": "A small convent church, Nuestra Senora del Pilar, beside the cemetery of 1822",
+   "sure": {"level": "partly", "why": "The timeline gives 1720; that it is the same as the Pilar church is our reading"},
+   "src": ["s2", "s1"]
+  },
+  {
+   "id": "teatro-colon-first",
+   "name": "Teatro Colon, first building",
+   "kind": "theatre",
+   "years": [1857, 1888],
+   "where": {"text": "in the old center", "near": null, "metres": null, "bearing": null},
+   "size": {"width": null, "depth": null, "height": null},
+   "made_of": null,
+   "look": "The first opera house of this name",
+   "sure": {"level": "estimated", "why": "Opened 1857. The pages do not say when it closed; the end is a guess"},
+   "src": ["s2"]
+  },
+  {
+   "id": "botanical-garden",
+   "name": "Buenos Aires Botanical Garden",
+   "kind": "garden",
+   "years": [1898, 1900],
+   "where": {"text": "in Palermo, northwest of the center", "near": "center", "metres": 4154, "bearing": 305},
+   "size": {
+    "width": null,
+    "depth": null,
+    "height": null,
+    "area_m2": 69772,
+    "greenhouse.depth": 35,
+    "greenhouse.width": 8,
+    "text": "6.9772 hectares; the largest greenhouse is 35 by 8 m"
+   },
+   "made_of": ["iron", "glass"],
+   "look": "A three-cornered garden with statues, an English style brick house of 1881 and glasshouses, the largest in Art Nouveau style",
+   "sure": {"level": "documented", "why": "Measured, still there"},
+   "src": ["s3"]
+  },
+  {
+   "id": "casa-rosada",
+   "name": "Casa Rosada",
+   "kind": "palace",
+   "years": [1898, 1900],
+   "where": {"text": "on the east side of the Plaza de Mayo", "near": "plaza-de-mayo", "metres": null, "bearing": 90},
+   "size": {"width": null, "depth": null, "height": null},
+   "made_of": null,
+   "look": "The seat of the president",
+   "sure": {"level": "documented", "why": "The timeline says rebuilt in 1898; the seat is older"},
+   "src": ["s1", "s2"]
+  },
+  {
+   "id": "aguas-corrientes",
+   "name": "Palacio de Aguas Corrientes",
+   "kind": "waterworks",
+   "years": [1894, 1900],
+   "where": {"text": "west of the center", "near": null, "metres": null, "bearing": null},
+   "size": {"width": null, "depth": null, "height": null},
+   "made_of": null,
+   "look": "A palace built for the city water supply",
+   "sure": {"level": "documented", "why": "Year from the timeline"},
+   "src": ["s2"]
+  },
+  {
+   "id": "puerto-madero",
+   "name": "Puerto Madero",
+   "kind": "harbor",
+   "years": [1897, 1900],
+   "where": {"text": "on made ground along the river, east of the center", "near": null, "metres": null, "bearing": null},
+   "size": {"width": null, "depth": null, "height": null},
+   "made_of": null,
+   "look": "New docks on land won from the river",
+   "sure": {"level": "documented", "why": "Year from the timeline; the ground is reclaimed"},
+   "src": ["s1", "s2"]
+  }
+ ],
+ "open": [
+  "How many people lived here before 1869?",
+  "Size and shape of the fort, the Cabildo and the cathedral",
+  "What was eaten and worn in the colonial town?",
+  "What did the government house look like before 1898?"
+ ],
+ "sources": {
+  "s1": {"title": "Buenos Aires (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Buenos_Aires"},
+  "s2": {"title": "Timeline of Buenos Aires (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Timeline_of_Buenos_Aires"},
+  "s3": {"title": "Buenos Aires Botanical Garden (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Buenos_Aires_Botanical_Garden"},
+  "s4": {"title": "Rulers: Viceroyalty of Peru", "url": "https://www.wikidata.org/wiki/Q211435"},
+  "s5": {"title": "Rulers: Viceroyalty of the Rio de la Plata", "url": "https://www.wikidata.org/wiki/Q210551"},
+  "s6": {"title": "Rulers: Argentina", "url": "https://www.wikidata.org/wiki/Q414"}
+ }
+}

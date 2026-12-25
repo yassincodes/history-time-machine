@@ -1,0 +1,299 @@
+{
+ "id": "kashgar",
+ "name": "Kashgar",
+ "at": [39.4681, 75.9938],
+ "years": [-76, 1900],
+ "about": "An oasis city of the Silk Road, a Buddhist kingdom that became Muslim under the Karakhanids and passed through Mongol, Khoja and Qing hands.",
+ "eras": [
+  {
+   "years": [-76, 219],
+   "title": "A Silk Road oasis kingdom",
+   "state": "Kashgar kingdom, under Han power at times",
+   "leaders": null,
+   "known_people": [
+    {
+     "name": "Zhang Qian",
+     "title": "Han envoy",
+     "years": null,
+     "did": "Sent west along the northern Silk Road; an early mention of Kashgar comes with his journey.",
+     "src": ["s1"]
+    },
+    {"name": "Ptolemy", "title": "Roman geographer", "years": [90, 168], "did": "Wrote of the city as Kasi.", "src": ["s1"]}
+   ],
+   "people": {
+    "count": [{"min": 18647, "max": 18647, "year": -1}],
+    "language": "Saka, an Iranian language.",
+    "religion": "Zoroastrianism and Buddhism before Islam.",
+    "food": null,
+    "clothes": null,
+    "work": null,
+    "money": null,
+    "src": ["s1", "s2"]
+   },
+   "city": {"look": "An oasis settlement on the northern Silk Road.", "has": null, "area_km2": null},
+   "standing": [],
+   "events": [
+    {"year": -76, "what": "Han China defeated the Xiongnu and controlled Sulei, as Kashgar was called, with other Tarim states.", "src": ["s1"]},
+    {"year": 170, "what": "The count of the Later Han book runs to about this year: 21,000 households, up from 1,510.", "src": ["s1"]}
+   ],
+   "src": ["s1", "s2"]
+  },
+  {
+   "years": [220, 617],
+   "title": "Between Wei, Hephthalites and Turks",
+   "state": "Its own kings, at times under Sasanians, Hephthalites and Western Turks",
+   "leaders": null,
+   "known_people": null,
+   "people": {
+    "count": null,
+    "language": "Saka, an Iranian language.",
+    "religion": "Zoroastrianism and Buddhism.",
+    "food": null,
+    "clothes": null,
+    "work": null,
+    "money": null,
+    "src": ["s1", "s2"]
+   },
+   "city": {"look": "Seat of a kingdom with smaller dependent states.", "has": null, "area_km2": null},
+   "standing": [],
+   "events": [
+    {"year": 453, "what": "The king of Kashgar sent envoys to the Northern Wei with a relic said to be of the Buddha.", "src": ["s1"]},
+    {"year": 563, "what": "Between 563 and 567 the Western Turks overcame the Hephthalites and probably gained control of Kashgar.", "src": ["s2"]}
+   ],
+   "src": ["s1", "s2"]
+  },
+  {
+   "years": [618, 899],
+   "title": "A Buddhist kingdom between Tang and Tibet",
+   "state": "Local kings under Tang or Tibetan power",
+   "leaders": null,
+   "known_people": [
+    {"name": "Xuanzang", "title": "Buddhist scholar", "years": null, "did": "Visited in 644 and described its crops, weaving, writing and monasteries.", "src": ["s1"]},
+    {
+     "name": "Wukong",
+     "title": "Buddhist pilgrim monk",
+     "years": null,
+     "did": "Passed through in 753 and 786 and noted a Tang deputy governor beside the local king.",
+     "src": ["s1"]
+    }
+   ],
+   "people": {
+    "count": null,
+    "language": "Its own language, different from other countries, written in a script adapted from India.",
+    "religion": "Buddhism of the Sarvastivada school, with hundreds of monasteries.",
+    "food": "Crops and fruit were abundant.",
+    "clothes": null,
+    "work": "Abundant crops; weaving of fine woollen cloth and rugs.",
+    "money": null,
+    "src": ["s1"]
+   },
+   "city": {"look": "An oasis town of crops, fruit and flowers with many Buddhist monasteries.", "has": ["monasteries"], "area_km2": null},
+   "standing": ["buddhist-monasteries"],
+   "events": [
+    {"year": 644, "what": "The monk Xuanzang passed through on his way back from India.", "src": ["s1"]},
+    {"year": 676, "what": "The Tibetans began to subjugate Kashgar; Tang rule returned in 692.", "src": ["s1"]},
+    {"year": 717, "what": "Arabs took Kashgar on the way to Aksu and were then beaten by Tang forces.", "src": ["s1"]},
+    {"year": 766, "what": "The Tibetans cut communication between China and the west.", "src": ["s1"]}
+   ],
+   "src": ["s1"]
+  },
+  {
+   "years": [900, 1213],
+   "title": "Karakhanid city and the coming of Islam",
+   "state": "Karakhanid Khanate, later under the Kara Khitai",
+   "leaders": [{"name": "Satuq Bughra Khan", "title": "Karakhanid sultan", "years": null, "did": "Accepted Islam in the 10th century and captured Kashgar.", "src": ["s1"]}],
+   "known_people": [{"name": "Mahmud al-Kashgari", "title": "11th-century scholar", "years": null, "did": "A scholar of the 11th century listed among the city's people.", "src": ["s1"]}],
+   "people": {
+    "count": null,
+    "language": "A language called Kanchaki was spoken near Kashgar in the 11th century.",
+    "religion": "Islam became established; Nestorian Christians also had a metropolitan see.",
+    "food": null,
+    "clothes": null,
+    "work": null,
+    "money": null,
+    "src": ["s1", "s2"],
+    "wider": ["language"]
+   },
+   "city": {"look": "A Muslim capital and later a seat of a Nestorian metropolitan.", "has": ["mosque", "church"], "area_km2": null},
+   "standing": [],
+   "events": [
+    {"year": 970, "what": "The Buddhist kingdom of Khotan defeated the Karakhanids and captured Kashgar.", "src": ["s1"]},
+    {"year": 996, "what": "Structures later taken into the Id Kah Mosque date from this year.", "src": ["s3"]},
+    {"year": 1211, "what": "The last Karakhanid ruler of Kashgar was killed in a revolt of the city's notables.", "src": ["s1"]}
+   ],
+   "src": ["s1", "s2"]
+  },
+  {
+   "years": [1214, 1572],
+   "title": "Kuchlug, the Mongols and the Chagatai khans",
+   "state": "Kuchlug, then the Chagatai Khanate",
+   "leaders": [
+    {"name": "Kuchlug", "title": "usurper of the Kara Khitai throne", "years": null, "did": "Attacked the city until it surrendered in 1214.", "src": ["s1"]},
+    {
+     "name": "Tughlugh Timur",
+     "title": "Chagatai khan",
+     "years": null,
+     "did": "Accepted Islam in the 14th century, after which Islam regained ground in the city.",
+     "src": ["s1"]
+    }
+   ],
+   "known_people": [
+    {"name": "Marco Polo", "title": "traveller", "years": null, "did": "Visited about 1273 and called the city Cascar.", "src": ["s1"]},
+    {
+     "name": "Saqsiz Mirza",
+     "title": "builder, elder son of Amir Sayyid Ali",
+     "years": null,
+     "did": "Built the Id Kah Mosque in 1442 in memory of his ancestors.",
+     "src": ["s3"]
+    }
+   ],
+   "people": {
+    "count": null,
+    "language": null,
+    "religion": "Islam, with numerous Nestorian Christians in the 13th century.",
+    "food": null,
+    "clothes": null,
+    "work": null,
+    "money": null,
+    "src": ["s1", "s3"]
+   },
+   "city": {"look": "A trading oasis with Muslim and Christian places of worship.", "has": ["mosques", "churches"], "area_km2": null},
+   "standing": ["id-kah", "nestorian-churches"],
+   "events": [
+    {"year": 1214, "what": "The city surrendered to Kuchlug.", "src": ["s1"]},
+    {"year": 1273, "what": "Around this time Marco Polo visited and recorded many Nestorian Christians with churches.", "src": ["s1"]},
+    {"year": 1390, "what": "Around this time Tamerlane ravaged Kashgar.", "src": ["s1"]},
+    {"year": 1442, "what": "The Id Kah Mosque was built.", "src": ["s3"]}
+   ],
+   "src": ["s1", "s3"]
+  },
+  {
+   "years": [1573, 1758],
+   "title": "Time of the Khoja factions",
+   "state": "Rival White and Black Mountain Khojas, with Oirat interventions",
+   "leaders": null,
+   "known_people": [
+    {
+     "name": "Muhammad Yusuf",
+     "title": "Naqshbandi Sufi master",
+     "years": null,
+     "did": "Came to the region in the early 17th century; the mausoleum was first built as his tomb.",
+     "src": ["s4"]
+    },
+    {"name": "Afaq Khoja", "title": "Sufi master and son of Muhammad Yusuf", "years": null, "did": "Buried here in 1694.", "src": ["s4"]}
+   ],
+   "people": {
+    "count": null,
+    "language": null,
+    "religion": "Islam, with Sufi masters of the Naqshbandi line.",
+    "food": null,
+    "clothes": null,
+    "work": null,
+    "money": null,
+    "src": ["s1", "s4"]
+   },
+   "city": {"look": "An oasis city with shrines of Sufi masters outside it.", "has": ["mosques", "shrines"], "area_km2": null},
+   "standing": ["id-kah", "afaq-khoja"],
+   "events": [
+    {"year": 1640, "what": "About this year the mausoleum of the Sufi master Muhammad Yusuf was built.", "src": ["s4"]},
+    {"year": 1694, "what": "Afaq Khoja was buried in the mausoleum.", "src": ["s4"]}
+   ],
+   "src": ["s1", "s4"]
+  },
+  {
+   "years": [1759, 1900],
+   "title": "Qing rule, revolts and Yakub Beg",
+   "state": "Qing dynasty; Yakub Beg 1865 to 1877",
+   "leaders": [
+    {"name": "Changling", "title": "Qing general of Ili", "years": null, "did": "Retook the city in 1828.", "src": ["s1"]},
+    {"name": "Zahir-ud-din", "title": "local Uyghur governor", "years": null, "did": "Governed during a period of relative calm up to 1846.", "src": ["s2"]},
+    {"name": "Kath Tora", "title": "Khoja rebel", "years": null, "did": "Ruled the city harshly for 75 days in 1846.", "src": ["s2"]},
+    {"name": "Yakub Beg", "title": "ruler", "years": null, "did": "Seized Kashgar and held it until 1877.", "src": ["s1"]}
+   ],
+   "known_people": [{"name": "Adolf Schlagintweit", "title": "traveller", "years": null, "did": "Killed by Wali Khan during the 1857 revolt.", "src": ["s2"]}],
+   "people": {
+    "count": null,
+    "language": "Uyghur.",
+    "religion": "Mostly Islam.",
+    "food": null,
+    "clothes": null,
+    "work": "Manufactures, which are said to have declined after 1865.",
+    "money": null,
+    "src": ["s1", "s2"],
+    "wider": ["language"]
+   },
+   "city": {"look": "An Old City of the Uyghurs and a separate New City built by Han settlers.", "has": ["mosques", "old city", "new city", "consulate"], "area_km2": null},
+   "standing": ["id-kah", "afaq-khoja"],
+   "events": [
+    {"year": 1759, "what": "Qing forces took control of Kashgar.", "src": ["s1"]},
+    {"year": 1846, "what": "Kath Tora seized the city in a Khoja revolt and fled after 75 days.", "src": ["s1"]},
+    {"year": 1857, "what": "Wali Khan led the last Khoja revolt and killed the traveller Adolf Schlagintweit.", "src": ["s2"]},
+    {"year": 1865, "what": "Yakub Beg overthrew Chinese rule.", "src": ["s1"]},
+    {"year": 1877, "what": "Yakub Beg died and Qing forces under Zuo Zongtang took the region back.", "src": ["s1"]},
+    {"year": 1890, "what": "A British consulate was opened.", "src": ["s1"]}
+   ],
+   "src": ["s1", "s2"]
+  }
+ ],
+ "places": [
+  {
+   "id": "id-kah",
+   "name": "Id Kah Mosque",
+   "kind": "mosque",
+   "years": [1442, 1900],
+   "where": {"text": "Centre of the old city", "near": "center", "metres": 955, "bearing": 299},
+   "size": {"width": 120, "depth": 140, "height": 17, "text": "120 m by 140 m; gate 4.7 m high and 4.3 m wide, gate building about 17 m; two 18 m minarets"},
+   "made_of": ["brick"],
+   "look": "Yellow brick gate with a tall arch and two minarets of unequal placing.",
+   "changes": [{"year": 1798, "what": "Rebuilt in brick.", "src": ["s3"]}, {"year": 1838, "what": "Enlarged to its present size.", "src": ["s3"]}],
+   "sure": {"level": "documented", "why": "The mosque page gives dates and sizes."},
+   "src": ["s3"]
+  },
+  {
+   "id": "afaq-khoja",
+   "name": "Afaq Khoja Mausoleum",
+   "kind": "tomb",
+   "years": [1640, 1900],
+   "where": {"text": "About 5 km north-east of the city centre", "near": "center", "metres": 3548, "bearing": 45},
+   "size": {"width": null, "depth": null, "height": null, "text": "central dome 17 m"},
+   "made_of": ["tile", "wood"],
+   "look": "Domed tomb with four striped minarets, blue tiles, prayer halls, pond and cemetery.",
+   "changes": [],
+   "sure": {"level": "documented", "why": "The mausoleum page gives date and dome size."},
+   "src": ["s4"]
+  },
+  {
+   "id": "buddhist-monasteries",
+   "name": "Buddhist monasteries",
+   "kind": "monastery",
+   "years": [644, 766],
+   "where": {"text": "In and around the oasis; positions not given", "near": null, "metres": null, "bearing": null},
+   "size": {"width": null, "depth": null, "height": null, "text": "no size given"},
+   "made_of": null,
+   "look": "Hundreds of monasteries with over 10,000 followers were reported.",
+   "changes": [],
+   "sure": {"level": "partly", "why": "From Xuanzang's report."},
+   "src": ["s1"]
+  },
+  {
+   "id": "nestorian-churches",
+   "name": "Nestorian churches",
+   "kind": "church",
+   "years": [1273, 1300],
+   "where": {"text": "Position not given", "near": null, "metres": null, "bearing": null},
+   "size": {"width": null, "depth": null, "height": null, "text": "no size given"},
+   "made_of": null,
+   "look": "Churches of the Nestorian Christians.",
+   "changes": [],
+   "sure": {"level": "partly", "why": "Recorded by Marco Polo."},
+   "src": ["s1"]
+  }
+ ],
+ "open": ["Where did the oldest town and its walls stand?", "What did people eat and wear after the 7th century?", "What coins were used in Kashgar?"],
+ "sources": {
+  "s1": {"title": "Kashgar (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Kashgar"},
+  "s2": {"title": "History of Kashgar (Wikipedia)", "url": "https://en.wikipedia.org/wiki/History_of_Kashgar"},
+  "s3": {"title": "Id Kah Mosque (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Id_Kah_Mosque"},
+  "s4": {"title": "Afaq Khoja Mausoleum (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Afaq_Khoja_Mausoleum"}
+ }
+}

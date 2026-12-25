@@ -1,0 +1,304 @@
+{
+ "id": "buffalo",
+ "name": "Buffalo",
+ "at": [42.8864, -78.8781],
+ "years": [-1000, 1900],
+ "about": "A small creek-mouth trading place that became the western end of the Erie Canal and a great grain and rail port.",
+ "eras": [
+  {
+   "years": [-1000, 1649],
+   "title": "Iroquoian peoples at the east end of Lake Erie",
+   "state": "Wenro, Neutral, Erie",
+   "leaders": null,
+   "known_people": null,
+   "people": {
+    "count": null,
+    "language": "Iroquoian languages",
+    "religion": null,
+    "food": null,
+    "clothes": null,
+    "work": "fur trade with Europeans, beaver pelts",
+    "money": "goods traded for furs",
+    "src": ["s2"],
+    "wider": ["language", "work", "money"]
+   },
+   "city": {"look": "Small Indigenous communities along the lake shore.", "has": null, "area_km2": null},
+   "standing": [],
+   "events": [
+    {"year": -1000, "what": "About 1000 BC: The Woodland period begins in the region.", "src": ["s1"]},
+    {"year": 1609, "what": "French meet the Haudenosaunee, who become their enemies.", "src": ["s2"]},
+    {"year": 1620, "what": "The Erie Nation holds the area.", "src": ["s3"]}
+   ],
+   "src": ["s1"]
+  },
+  {
+   "years": [1650, 1757],
+   "title": "War empties the land; Seneca hold it and French explorers pass",
+   "state": "Haudenosaunee",
+   "leaders": null,
+   "known_people": [
+    {"name": "La Salle", "title": "French explorer", "years": null, "did": "Explored the region and launched the ship Le Griffon.", "src": ["s3"]},
+    {"name": "Louis Hennepin", "title": "explorer", "years": null, "did": "Explored the Niagara region in the 1670s.", "src": ["s1"]},
+    {"name": "Baron de Lahontan", "title": "traveller", "years": null, "did": "Visited the site of Buffalo.", "src": ["s1"]}
+   ],
+   "people": {
+    "count": null,
+    "language": "Seneca and other Iroquoian speech, French among visitors",
+    "religion": null,
+    "food": null,
+    "clothes": null,
+    "work": "fur trading and war",
+    "money": null,
+    "src": ["s2"],
+    "wider": ["language", "work"]
+   },
+   "city": {"look": null, "has": null, "area_km2": null},
+   "standing": [],
+   "events": [
+    {"year": 1651, "what": "The Haudenosaunee war on the Neutrals and destroy them.", "src": ["s2"]},
+    {"year": 1679, "what": "La Salle builds Fort Conti and launches Le Griffon.", "src": ["s3"]},
+    {"year": 1687, "what": "Baron de Lahontan visits the site.", "src": ["s1"]},
+    {"year": 1687, "what": "Denonville builds a fort at the river mouth.", "src": ["s3"]}
+   ],
+   "src": ["s1"]
+  },
+  {
+   "years": [1758, 1800],
+   "title": "French outpost, British control, Seneca villages and first traders",
+   "state": "French, British, then United States",
+   "leaders": null,
+   "known_people": [
+    {"name": "Cornelius Winney", "title": "Dutch trader", "years": null, "did": "Arrived to trade with the Native community.", "src": ["s1"]},
+    {"name": "Joseph Hodges", "title": "formerly enslaved man, early landowner", "years": null, "did": "Among the first landholders at the creek.", "src": ["s1"]},
+    {"name": "William Johnston", "title": "Haudenosaunee interpreter, landowner", "years": null, "did": "Early landholder by Buffalo Creek.", "src": ["s1"]}
+   ],
+   "people": {
+    "count": null,
+    "language": "Seneca and English",
+    "religion": "Seneca beliefs; missionaries later",
+    "food": null,
+    "clothes": null,
+    "work": "trading with the Native community from a log store",
+    "money": null,
+    "src": ["s1", "s2"],
+    "wider": ["religion"]
+   },
+   "city": {"look": "Seneca villages and a log store by a wooded creek mouth.", "has": null, "area_km2": null},
+   "standing": [],
+   "events": [
+    {"year": 1758, "what": "French make a short settlement at the creek mouth.", "src": ["s2"]},
+    {"year": 1780, "what": "British settle Seneca refugees along Buffalo Creek.", "src": ["s2"]},
+    {"year": 1789, "what": "Traders open a log cabin store.", "src": ["s2"]},
+    {"year": 1796, "what": "British leave Fort Niagara and Americans may settle.", "src": ["s2"]},
+    {"year": 1797, "what": "A treaty removes Haudenosaunee title to western lands.", "src": ["s2"]}
+   ],
+   "src": ["s1"]
+  },
+  {
+   "years": [1801, 1824],
+   "title": "A planned village, burnt in war and rebuilt",
+   "state": "United States",
+   "leaders": [
+    {"name": "John Adams", "title": "President", "years": [1797, 1801], "did": null, "src": ["s12"]},
+    {"name": "Thomas Jefferson", "title": "President", "years": [1801, 1809], "did": null, "src": ["s12"]},
+    {"name": "James Madison", "title": "President", "years": [1809, 1817], "did": null, "src": ["s12"]},
+    {"name": "James Monroe", "title": "President", "years": [1817, 1825], "did": null, "src": ["s12"]}
+   ],
+   "known_people": [
+    {"name": "Joseph Ellicott", "title": "surveyor and planner", "years": null, "did": "Laid out the radial street plan.", "src": ["s2"]},
+    {"name": "Red Jacket", "title": "Seneca leader", "years": null, "did": "Among Senecas who ceded land; died here.", "src": ["s2"]},
+    {"name": "Peter Buell Porter", "title": "general", "years": null, "did": "Held enslaved people at Black Rock.", "src": ["s2"]},
+    {"name": "Samuel Wilkeson", "title": "harbour builder", "years": null, "did": "Helped expand the harbour that won the canal.", "src": ["s1"]}
+   ],
+   "people": {
+    "count": [{"min": 500, "max": 500, "year": 1811}, {"min": 2095, "max": 2095, "year": 1820}],
+    "language": "English; Seneca on the reservation",
+    "religion": "Presbyterian missionaries working among the Seneca",
+    "food": null,
+    "clothes": null,
+    "work": "farming and manual labour; a newspaper",
+    "money": null,
+    "src": ["s2", "s3", "s1"]
+   },
+   "city": {"look": "Narrow radial streets around a square, woods around, a few buildings after the fire.", "has": ["courthouse", "road", "newspaper"], "area_km2": null},
+   "standing": [],
+   "events": [
+    {"year": 1801, "what": "Joseph Ellicott founds the village.", "src": ["s3"]},
+    {"year": 1802, "what": "A road to Pennsylvania is built.", "src": ["s2"]},
+    {"year": 1813, "what": "British forces burn Buffalo.", "src": ["s1"]},
+    {"year": 1815, "what": "Rebuilding is finished.", "src": ["s1"]},
+    {"year": 1821, "what": "Buffalo becomes seat of Erie County.", "src": ["s3"]}
+   ],
+   "src": ["s1"]
+  },
+  {
+   "years": [1825, 1849],
+   "title": "Canal terminus and booming port",
+   "state": "United States",
+   "leaders": [
+    {"name": "James Monroe", "title": "President", "years": [1817, 1825], "did": null, "src": ["s12"]},
+    {"name": "John Quincy Adams", "title": "President", "years": [1825, 1829], "did": null, "src": ["s12"]},
+    {"name": "Andrew Jackson", "title": "President", "years": [1829, 1837], "did": null, "src": ["s12"]},
+    {"name": "Martin Van Buren", "title": "President", "years": [1837, 1841], "did": null, "src": ["s12"]},
+    {"name": "John Tyler", "title": "President", "years": [1841, 1845], "did": null, "src": ["s12"]},
+    {"name": "James K. Polk", "title": "President", "years": [1845, 1849], "did": null, "src": ["s12"]},
+    {"name": "Zachary Taylor", "title": "President", "years": [1849, 1850], "did": null, "src": ["s12"]}
+   ],
+   "known_people": [
+    {"name": "Joseph Dart", "title": "merchant", "years": null, "did": "Built the first steam grain elevator.", "src": ["s2"]},
+    {"name": "Robert Dunbar", "title": "engineer", "years": null, "did": "Designed grain elevators in the harbour.", "src": ["s2"]},
+    {"name": "Benjamin Rathbun", "title": "businessman", "years": null, "did": "Greatly enlarged the business district.", "src": ["s1"]}
+   ],
+   "people": {
+    "count": [{"min": 18213, "max": 18213, "year": 1840}, {"min": 42261, "max": 42261, "year": 1850}],
+    "language": "English, German, and Irish immigrants' speech",
+    "religion": "Protestant, Catholic and Jewish",
+    "food": "grain, meat and whiskey shipped through",
+    "clothes": null,
+    "work": "grain transshipment, canal and lake shipping, iron",
+    "money": "dollars; reservation land about 33 cents an acre",
+    "src": ["s2", "s3", "s1"]
+   },
+   "city": {"look": "Canal boats, lake freighters and timber elevators at a crowded harbour.", "has": ["canal", "harbour", "elevators", "synagogue"], "area_km2": null},
+   "standing": [],
+   "events": [
+    {"year": 1825, "what": "The Erie Canal opens.", "src": ["s3"]},
+    {"year": 1832, "what": "Buffalo is made a city.", "src": ["s2"]},
+    {"year": 1843, "what": "Joseph Dart builds a steam grain elevator.", "src": ["s2"]},
+    {"year": 1844, "what": "A lake surge kills 78 people.", "src": ["s3"]},
+    {"year": 1847, "what": "A Catholic diocese is founded.", "src": ["s3"]},
+    {"year": 1847, "what": "The first synagogue is established.", "src": ["s1"]}
+   ],
+   "src": ["s1"]
+  },
+  {
+   "years": [1850, 1900],
+   "title": "Railway hub, industry and labour strife",
+   "state": "United States",
+   "leaders": [
+    {"name": "Zachary Taylor", "title": "President", "years": [1849, 1850], "did": null, "src": ["s12"]},
+    {"name": "Millard Fillmore", "title": "President", "years": [1850, 1853], "did": null, "src": ["s12"]},
+    {"name": "Franklin Pierce", "title": "President", "years": [1853, 1857], "did": null, "src": ["s12"]},
+    {"name": "James Buchanan", "title": "President", "years": [1857, 1861], "did": null, "src": ["s12"]},
+    {"name": "Abraham Lincoln", "title": "President", "years": [1861, 1865], "did": null, "src": ["s12"]},
+    {"name": "Andrew Johnson", "title": "President", "years": [1865, 1869], "did": null, "src": ["s12"]},
+    {"name": "Ulysses S. Grant", "title": "President", "years": [1869, 1877], "did": null, "src": ["s12"]},
+    {"name": "Rutherford B. Hayes", "title": "President", "years": [1877, 1881], "did": null, "src": ["s12"]},
+    {"name": "Chester A. Arthur", "title": "President", "years": [1881, 1885], "did": null, "src": ["s12"]},
+    {"name": "Grover Cleveland", "title": "President", "years": [1885, 1889], "did": null, "src": ["s12"]},
+    {"name": "Benjamin Harrison", "title": "President", "years": [1889, 1893], "did": null, "src": ["s12"]},
+    {"name": "Grover Cleveland", "title": "President", "years": [1893, 1897], "did": null, "src": ["s12"]},
+    {"name": "William McKinley", "title": "President", "years": [1897, 1900], "did": null, "src": ["s12"]}
+   ],
+   "known_people": [
+    {
+     "name": "Millard Fillmore",
+     "title": "politician and university chancellor",
+     "years": null,
+     "did": "Lived here; first chancellor of the university, later president.",
+     "src": ["s2"]
+    },
+    {"name": "Grover Cleveland", "title": "mayor", "years": null, "did": "Mayor of Buffalo, later president.", "src": ["s2"]},
+    {"name": "Louise Blanchard Bethune", "title": "architect", "years": null, "did": "Practised architecture in the city.", "src": ["s3"]},
+    {"name": "Andrew Jackson Warner", "title": "architect", "years": [1833, 1910], "did": "Designed the granite county and city building.", "src": ["s5"]}
+   ],
+   "people": {
+    "count": [{"min": 81129, "max": 81129, "year": 1860}, {"min": 255664, "max": 255664, "year": 1890}],
+    "language": "English, German, Irish and later Polish communities",
+    "religion": "Catholic cathedral, Protestant churches, Jewish synagogues",
+    "food": null,
+    "clothes": null,
+    "work": "grain elevators, railways, shipbuilding, iron",
+    "money": "dollars; the Ellicott Square Building cost 3.5 million",
+    "src": ["s3", "s1", "s4"]
+   },
+   "city": {"look": "Elevators, rail yards, a granite county hall and tall office blocks.", "has": ["railway", "harbour", "cathedral", "university"], "area_km2": null},
+   "standing": ["st-joseph-cathedral", "granite-city-and-county-hall", "ellicott-square-building", "metropolitan-theatre", "broadway-arsenal"],
+   "events": [
+    {"year": 1853, "what": "Railroads terminate in the city.", "src": ["s2"]},
+    {"year": 1863, "what": "St. Joseph Cathedral is consecrated.", "src": ["s3"]},
+    {"year": 1877, "what": "The great railroad strike reaches Buffalo.", "src": ["s1"]},
+    {"year": 1882, "what": "Grover Cleveland becomes mayor.", "src": ["s3"]},
+    {"year": 1896, "what": "The Ellicott Square Building is completed.", "src": ["s3"]},
+    {"year": 1899, "what": "Grain workers strike.", "src": ["s3"]}
+   ],
+   "src": ["s1"]
+  }
+ ],
+ "places": [
+  {
+   "id": "st-joseph-cathedral",
+   "name": "St. Joseph Cathedral",
+   "kind": "church",
+   "years": [1863, 1900],
+   "where": {"text": "in Buffalo", "near": null, "metres": null, "bearing": null},
+   "size": {"width": null, "depth": null, "height": null, "text": null},
+   "made_of": null,
+   "look": "Catholic cathedral",
+   "changes": [],
+   "sure": {"level": "partly", "why": "page gives consecration year"},
+   "src": ["s3"]
+  },
+  {
+   "id": "granite-city-and-county-hall",
+   "name": "Granite City and County Hall",
+   "kind": "town hall",
+   "years": [1875, 1900],
+   "where": {"text": "Niagara Square area", "near": "center", "metres": 100, "bearing": 283},
+   "size": {"width": null, "depth": null, "height": null, "text": null},
+   "made_of": ["granite"],
+   "look": "monumental granite building",
+   "changes": [],
+   "sure": {"level": "documented", "why": "page gives building years"},
+   "src": ["s5"]
+  },
+  {
+   "id": "ellicott-square-building",
+   "name": "Ellicott Square Building",
+   "kind": "office building",
+   "years": [1896, 1900],
+   "where": {"text": "295 Main Street", "near": "center", "metres": 531, "bearing": 152},
+   "size": {"width": null, "depth": null, "height": 50, "text": null},
+   "made_of": ["marble", "brass", "iron", "stone"],
+   "look": "ten-floor office block with an interior court",
+   "changes": [],
+   "sure": {"level": "documented", "why": "page gives completion and height"},
+   "src": ["s4"]
+  },
+  {
+   "id": "metropolitan-theatre",
+   "name": "Metropolitan Theatre",
+   "kind": "theatre",
+   "years": [1852, 1900],
+   "where": {"text": "in Buffalo", "near": null, "metres": null, "bearing": null},
+   "size": {"width": null, "depth": null, "height": null, "text": null},
+   "made_of": null,
+   "look": "theatre, later Academy of Music",
+   "changes": [],
+   "sure": {"level": "estimated", "why": "end year not stated"},
+   "src": ["s3"]
+  },
+  {
+   "id": "broadway-arsenal",
+   "name": "Broadway Arsenal",
+   "kind": "arsenal",
+   "years": [1858, 1900],
+   "where": {"text": "Broadway", "near": null, "metres": null, "bearing": null},
+   "size": {"width": null, "depth": null, "height": null, "text": null},
+   "made_of": null,
+   "look": "arsenal",
+   "changes": [],
+   "sure": {"level": "estimated", "why": "end year not stated"},
+   "src": ["s3"]
+  }
+ ],
+ "open": ["Where did the name Buffalo really come from?", "What did the Wenro and Neutral villages here look like?"],
+ "sources": {
+  "s1": {"title": "Buffalo, New York (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Buffalo,_New_York"},
+  "s2": {"title": "History of Buffalo, New York (Wikipedia)", "url": "https://en.wikipedia.org/wiki/History_of_Buffalo,_New_York"},
+  "s3": {"title": "Timeline of Buffalo, New York (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Timeline_of_Buffalo,_New_York"},
+  "s4": {"title": "Ellicott Square Building (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Ellicott_Square_Building"},
+  "s5": {"title": "Buffalo City Hall (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Buffalo_City_Hall"},
+  "s12": {"title": "Rulers: United States", "url": "https://www.wikidata.org/wiki/Q30"}
+ }
+}

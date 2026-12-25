@@ -1,0 +1,392 @@
+{
+ "id": "bern",
+ "name": "Bern",
+ "at": [46.9481, 7.4475],
+ "years": [-200, 1900],
+ "about": "A town on a bend of the Aare, founded by the Zaehringers about 1191, that became a powerful Swiss city-state and the federal city.",
+ "eras": [
+  {
+   "years": [-200, 211],
+   "title": "Celtic oppidum, then a Roman vicus on the Engehalbinsel",
+   "state": "Helvetian Celts, then the Roman Empire",
+   "leaders": null,
+   "known_people": null,
+   "people": {
+    "count": null,
+    "language": null,
+    "religion": "A temple district with three small Gallo-Roman temples.",
+    "food": null,
+    "clothes": null,
+    "work": "Workshops attached to houses; farms nearby.",
+    "money": null,
+    "src": ["s2", "s1"]
+   },
+   "city": {
+    "look": "A fortified settlement on a river peninsula, later with a small amphitheatre, temples, workshops and a bathing house.",
+    "has": ["temple", "baths", "walls"],
+    "area_km2": null
+   },
+   "standing": [],
+   "events": [
+    {"year": -200, "what": "The La Tene settlement north of the later city was fortified in the 2nd century BC.", "src": ["s2"]},
+    {"year": 165, "what": "The vicus on the Engehalbinsel was abandoned between 165 and 211.", "src": ["s2"]}
+   ],
+   "src": ["s1", "s2"]
+  },
+  {
+   "years": [212, 1190],
+   "title": "Farms, graveyards and a wooden castle; no town yet",
+   "state": "Frankish, Burgundian and Holy Roman rule",
+   "leaders": null,
+   "known_people": null,
+   "people": {"count": null, "language": null, "religion": null, "food": null, "clothes": null, "work": null, "money": null, "src": ["s2"]},
+   "city": {"look": "Scattered settlements such as Buempliz; no settlement is proven on the old town site before the 12th century.", "has": null, "area_km2": null},
+   "standing": [],
+   "events": [
+    {"year": 600, "what": "A large graveyard with over 300 graves was in use in the 6th and 7th centuries by the Bremgarten woods.", "src": ["s2"]},
+    {"year": 900, "what": "In the 9th or 10th century a Burgundian royal castle with wooden defences was built near the settlement.", "src": ["s2"]},
+    {"year": 1157, "what": "The Zaehringers founded Fribourg and other towns to strengthen their position.", "src": ["s2"]}
+   ],
+   "src": ["s2"]
+  },
+  {
+   "years": [1191, 1352],
+   "title": "The Zaehringer town grows into a free city",
+   "state": "Dukes of Zaehringen, then a free city in the Holy Roman Empire",
+   "leaders": [
+    {"name": "Henry VI", "title": "Emperor", "years": [1191, 1197], "did": null, "src": ["s10"]},
+    {"name": "Otto IV, Holy Roman Emperor", "title": "ruler", "years": [1209, 1215], "did": null, "src": ["s10"]},
+    {"name": "Frederick II, Holy Roman Emperor", "title": "ruler", "years": [1220, 1250], "did": null, "src": ["s10"]},
+    {"name": "William II of Holland", "title": "Emperor", "years": [1250, 1256], "did": null, "src": ["s10"]},
+    {"name": "Rudolph I of Germany", "title": "Emperor", "years": [1273, 1291], "did": null, "src": ["s10"]},
+    {"name": "Albert I of Germany", "title": "Emperor", "years": [1298, 1308], "did": null, "src": ["s10"]},
+    {"name": "Henry VII, Holy Roman Emperor", "title": "ruler", "years": [1312, 1313], "did": null, "src": ["s10"]},
+    {"name": "Louis IV of Bavaria", "title": "Emperor", "years": [1328, 1347], "did": null, "src": ["s10"]}
+   ],
+   "known_people": [
+    {"name": "Berthold V of Zaehringen", "title": "Duke and founder", "years": null, "did": "Founded the city, by tradition in 1191.", "src": ["s1"]},
+    {"name": "Ulrich Boner", "title": "Writer of fables", "years": null, "did": "Wrote fables in German in the early 14th century.", "src": ["s1"]}
+   ],
+   "people": {
+    "count": [{"min": 400, "max": 600, "year": 1191}, {"min": 3000, "max": 3000, "year": 1300}],
+    "language": null,
+    "religion": "Christian; a Romanesque church and a hospital abbey stood here. Jews are first mentioned in 1259.",
+    "food": null,
+    "clothes": null,
+    "work": "Crafts and trade on the peninsula.",
+    "money": null,
+    "src": ["s1", "s2", "s3", "s4"]
+   },
+   "city": {
+    "look": "Wooden houses along three long streets running east to west on a narrow peninsula of the Aare, closed by walls on the west.",
+    "has": ["walls", "castle", "church"],
+    "area_km2": null
+   },
+   "standing": ["zytglogge", "kaefigturm", "nydegg-castle"],
+   "events": [
+    {"year": 1191, "what": "Berthold V, Duke of Zaehringen, founded the city (traditional date).", "src": ["s1"]},
+    {"year": 1218, "what": "Bern became an imperial free city; the charter dated to this year is now mostly thought a later Bernese forgery.", "src": ["s2"]},
+    {"year": 1256, "what": "The Kaefigturm replaced the Zytglogge as the western gate.", "src": ["s2"]},
+    {"year": 1339, "what": "Battle of Laupen against Fribourg and feudal lords.", "src": ["s3"]},
+    {"year": 1348, "what": "Pogroms against the Jews followed the Black Death.", "src": ["s3"]}
+   ],
+   "src": ["s1", "s2", "s3"]
+  },
+  {
+   "years": [1353, 1527],
+   "title": "Member of the Swiss Confederacy, expanding and rebuilding",
+   "state": "Old Swiss Confederacy",
+   "leaders": [
+    {"name": "Charles IV", "title": "Emperor", "years": [1355, 1378], "did": null, "src": ["s10"]},
+    {"name": "Sigismund", "title": "Emperor", "years": [1411, 1437], "did": null, "src": ["s10"]},
+    {"name": "Albert II of Germany", "title": "Emperor", "years": [1438, 1439], "did": null, "src": ["s10"]},
+    {"name": "Frederick III, Holy Roman Emperor", "title": "ruler", "years": [1440, 1493], "did": null, "src": ["s10"]},
+    {"name": "Maximilian I", "title": "Emperor", "years": [1493, 1519], "did": null, "src": ["s10"]}
+   ],
+   "known_people": [
+    {"name": "Konrad Justinger", "title": "Chronicler", "years": null, "did": "Wrote a chronicle of the city in 1430.", "src": ["s3"]},
+    {"name": "Niklaus Manuel Deutsch", "title": "Artist, writer and Reformed politician", "years": [1484, 1530], "did": "Painted and wrote in Bern.", "src": ["s1"]},
+    {"name": "Stefan Hurder", "title": "Master mason", "years": null, "did": "Worked on the nave of the Minster.", "src": ["s4"]}
+   ],
+   "people": {
+    "count": [{"min": 5000, "max": 5000, "year": 1450}],
+    "language": "German",
+    "religion": "Catholic Christian; the Minster was dedicated to St Vincent.",
+    "food": null,
+    "clothes": null,
+    "work": "Tanning and leather exports; wealthy traders turned to government and mercenary service.",
+    "money": null,
+    "src": ["s1", "s2", "s4"]
+   },
+   "city": {
+    "look": "A city of sandstone and half-timbered houses with arcades, a rising Gothic minster and live bears kept from the 1440s.",
+    "has": ["walls", "church", "bridge", "town hall"],
+    "area_km2": null
+   },
+   "standing": ["zytglogge", "kaefigturm", "bern-minster", "untertorbruecke", "town-hall"],
+   "events": [
+    {"year": 1353, "what": "Bern joined the Swiss Confederacy.", "src": ["s1"]},
+    {"year": 1405, "what": "A great fire led to rebuilding with half-timbered and later sandstone houses.", "src": ["s2"]},
+    {"year": 1415, "what": "Bern conquered Aargau.", "src": ["s2"]},
+    {"year": 1421, "what": "Building of the Minster began.", "src": ["s4"]},
+    {"year": 1489, "what": "The Untertorbruecke bridge was built.", "src": ["s3"]}
+   ],
+   "src": ["s1", "s2", "s3", "s4"]
+  },
+  {
+   "years": [1528, 1797],
+   "title": "Reformation and a closed circle of ruling families",
+   "state": "Old Swiss Confederacy",
+   "leaders": null,
+   "known_people": [
+    {"name": "Berchtold Haller", "title": "Reformer", "years": null, "did": "Led the Reformation breakthrough in Bern in 1528.", "src": ["s7"]},
+    {"name": "Hans Gieng", "title": "Sculptor from Fribourg", "years": null, "did": "Made most of the 16th-century fountains.", "src": ["s1"]},
+    {"name": "Hans von Ruete", "title": "Dramatist and chronicler", "years": null, "did": "Wrote on the Swiss Reformation; died 1558.", "src": ["s1"]},
+    {"name": "Niklaus Schiltknecht", "title": "Architect", "years": null, "did": "Built the Church of the Holy Ghost.", "src": ["s5"]},
+    {"name": "Albrecht Stuerler", "title": "Architect", "years": null, "did": "Built the Erlacherhof mansion.", "src": ["s1"]},
+    {
+     "name": "Johann Rudolf Tschiffeli",
+     "title": "Agronomist, merchant and lawyer",
+     "years": [1716, 1780],
+     "did": "Worked in Bern on farming and economics.",
+     "src": ["s1"]
+    }
+   ],
+   "people": {
+    "count": [{"min": 14219, "max": 14219, "year": 1700}],
+    "language": "German; a French newspaper was printed from 1689.",
+    "religion": "Swiss Reformed from 1528.",
+    "food": null,
+    "clothes": null,
+    "work": "Guild crafts and commerce; glass painting sold across Europe.",
+    "money": null,
+    "src": ["s1", "s2", "s3"]
+   },
+   "city": {
+    "look": "An aristocratic city-state capital with painted stone fountains, arcaded streets and a bear pit.",
+    "has": ["walls", "church", "fountains", "printing press"],
+    "area_km2": null
+   },
+   "standing": ["zytglogge", "kaefigturm", "bern-minster", "untertorbruecke", "town-hall", "holy-ghost-church"],
+   "events": [
+    {"year": 1528, "what": "Bern adopted the Reformation; the Oberland rose against it.", "src": ["s2"]},
+    {"year": 1536, "what": "Bern conquered Vaud.", "src": ["s2"]},
+    {"year": 1605, "what": "152 families were qualified to rule; by the late 18th century only 69.", "src": ["s2"]},
+    {"year": 1726, "what": "The present Church of the Holy Ghost was begun.", "src": ["s5"]}
+   ],
+   "src": ["s1", "s2", "s4", "s5", "s7"]
+  },
+  {
+   "years": [1798, 1847],
+   "title": "French occupation, Helvetic Republic and restoration",
+   "state": "Helvetic Republic, then the Swiss Confederation",
+   "leaders": null,
+   "known_people": [
+    {"name": "Johann Rudolf Wyss", "title": "Author and folklorist", "years": [1782, 1830], "did": "Wrote the words of the former Swiss national anthem.", "src": ["s1"]},
+    {"name": "Gabriel Lory the Elder", "title": "Landscape painter", "years": [1763, 1840], "did": "Painted and illustrated landscapes.", "src": ["s1"]}
+   ],
+   "people": {
+    "count": [{"min": 12000, "max": 12000, "year": 1800}, {"min": 18997, "max": 18997, "year": 1818}, {"min": 24362, "max": 24362, "year": 1837}],
+    "language": "German",
+    "religion": null,
+    "food": null,
+    "clothes": null,
+    "work": null,
+    "money": null,
+    "src": ["s1", "s2", "s3"]
+   },
+   "city": {"look": "The old town still within its western fortifications.", "has": ["bridge", "university", "library"], "area_km2": null},
+   "standing": ["zytglogge", "kaefigturm", "bern-minster", "untertorbruecke", "town-hall", "holy-ghost-church", "nydegg-bridge"],
+   "events": [
+    {"year": 1798, "what": "French troops occupied Bern and it lost parts of its territory.", "src": ["s2"]},
+    {"year": 1803, "what": "The Act of Mediation ended the Helvetic Republic and reunited the Oberland with Bern.", "src": ["s2"]},
+    {"year": 1834, "what": "The University of Bern was established.", "src": ["s3"]},
+    {"year": 1844, "what": "The Nydeggbruecke was built.", "src": ["s3"]}
+   ],
+   "src": ["s2", "s3"]
+  },
+  {
+   "years": [1848, 1900],
+   "title": "Federal city of Switzerland",
+   "state": "Swiss Confederation",
+   "leaders": [
+    {"name": "Jonas Furrer", "title": "President", "years": [1848, 1849], "did": null, "src": ["s11"]},
+    {"name": "Bernhard Hammer", "title": "President", "years": [1888, 1889], "did": null, "src": ["s11"]}
+   ],
+   "known_people": [
+    {"name": "Jakob Friedrich Studer", "title": "Architect", "years": null, "did": "Built the first Federal Palace wing.", "src": ["s6"]},
+    {"name": "Hans Wilhelm Auer", "title": "Architect", "years": null, "did": "Built the east wing and parliament building.", "src": ["s6"]},
+    {"name": "Andre Lambert", "title": "Architect from Neuchatel", "years": null, "did": "Designed the Historical Museum.", "src": ["s8"]}
+   ],
+   "people": {
+    "count": [{"min": 29670, "max": 29670, "year": 1848}, {"min": 44087, "max": 44087, "year": 1880}, {"min": 60000, "max": 70000, "year": 1900}],
+    "language": "German",
+    "religion": null,
+    "food": "Chocolate made by Tobler from 1868.",
+    "clothes": null,
+    "work": "Federal government, and chocolate making.",
+    "money": null,
+    "src": ["s1", "s3"]
+   },
+   "city": {"look": "The old sandstone town with new federal buildings and a museum across the river.", "has": ["parliament", "museum", "university", "bridge"], "area_km2": null},
+   "standing": ["zytglogge", "kaefigturm", "bern-minster", "untertorbruecke", "town-hall", "holy-ghost-church", "nydegg-bridge", "federal-palace-west", "historical-museum"],
+   "events": [
+    {"year": 1848, "what": "Bern became the federal city of the new Swiss state.", "src": ["s2"]},
+    {"year": 1857, "what": "The west wing of the Federal Palace was finished.", "src": ["s6"]},
+    {"year": 1874, "what": "The Universal Postal Union was founded here.", "src": ["s9"]},
+    {"year": 1893, "what": "The Minster tower was completed.", "src": ["s4"]}
+   ],
+   "src": ["s2", "s4", "s6", "s3", "s9", "s8"]
+  }
+ ],
+ "places": [
+  {
+   "id": "zytglogge",
+   "name": "Zytglogge",
+   "kind": "tower",
+   "years": [1219, 1900],
+   "where": {"text": "In the old town, first western gate", "near": null, "metres": null, "bearing": null},
+   "size": {"width": null, "depth": null, "height": null, "text": null},
+   "made_of": null,
+   "look": "A gate tower that carries an astronomical clock.",
+   "changes": [{"year": 1530, "what": "An astronomical clock was installed.", "src": ["s3"]}],
+   "sure": {"level": "documented", "why": "The timeline dates the tower."},
+   "src": ["s3", "s1"]
+  },
+  {
+   "id": "kaefigturm",
+   "name": "Kaefigturm",
+   "kind": "tower",
+   "years": [1256, 1900],
+   "where": {"text": "West of the Zytglogge", "near": null, "metres": null, "bearing": null},
+   "size": {"width": null, "depth": null, "height": null, "text": null},
+   "made_of": null,
+   "look": "A gate tower marking the second extension of the old town.",
+   "changes": [],
+   "sure": {"level": "documented", "why": "Dated by the timeline and city page."},
+   "src": ["s3", "s1"]
+  },
+  {
+   "id": "nydegg-castle",
+   "name": "Nydegg Castle",
+   "kind": "castle",
+   "years": [1191, 1268],
+   "where": {"text": "East end of the peninsula by the Aare", "near": null, "metres": null, "bearing": null},
+   "size": {"width": null, "depth": null, "height": null, "text": null},
+   "made_of": null,
+   "look": "A small castle guarding the river, around which the first settlement lay.",
+   "changes": [],
+   "sure": {"level": "partly", "why": "Built in the late 12th century, demolished about 1268."},
+   "src": ["s2", "s3"]
+  },
+  {
+   "id": "bern-minster",
+   "name": "Bern Minster",
+   "kind": "church",
+   "years": [1421, 1900],
+   "where": {"text": "In the old town", "near": "center", "metres": 313, "bearing": 109},
+   "size": {"width": null, "depth": null, "height": 100.6, "text": "tower 100.6 m (completed 1893); west tympanum 4.75 m wide at the base"},
+   "made_of": null,
+   "look": "A Gothic church of grey stone with a tall west tower and carved Last Judgement portal.",
+   "changes": [{"year": 1528, "what": "Passed to the Reformation.", "src": ["s4"]}, {"year": 1893, "what": "Tower completed.", "src": ["s4"]}],
+   "sure": {"level": "documented", "why": "Its page gives dates and sizes."},
+   "src": ["s4"]
+  },
+  {
+   "id": "untertorbruecke",
+   "name": "Untertorbruecke",
+   "kind": "bridge",
+   "years": [1489, 1900],
+   "where": {"text": "Over the Aare", "near": null, "metres": null, "bearing": null},
+   "size": {"width": null, "depth": null, "height": null, "text": null},
+   "made_of": null,
+   "look": "A bridge across the Aare.",
+   "changes": [],
+   "sure": {"level": "documented", "why": "Dated by the timeline."},
+   "src": ["s3"]
+  },
+  {
+   "id": "town-hall",
+   "name": "Town Hall",
+   "kind": "town hall",
+   "years": [1417, 1900],
+   "where": {"text": "In the old town", "near": null, "metres": null, "bearing": null},
+   "size": {"width": null, "depth": null, "height": null, "text": null},
+   "made_of": null,
+   "look": "The 15th-century town hall.",
+   "changes": [],
+   "sure": {"level": "documented", "why": "The timeline dates it."},
+   "src": ["s3", "s1"]
+  },
+  {
+   "id": "holy-ghost-church",
+   "name": "Church of the Holy Ghost",
+   "kind": "church",
+   "years": [1729, 1900],
+   "where": {"text": "By the western part of the old town", "near": "center", "metres": 509, "bearing": 267},
+   "size": {"width": null, "depth": null, "height": null, "text": null},
+   "made_of": null,
+   "look": "A large Baroque Reformed church; it replaced two earlier churches.",
+   "changes": [],
+   "sure": {"level": "documented", "why": "Its page gives dates."},
+   "src": ["s5"]
+  },
+  {
+   "id": "nydegg-bridge",
+   "name": "Nydeggbruecke",
+   "kind": "bridge",
+   "years": [1844, 1900],
+   "where": {"text": "At the east end of the old town", "near": null, "metres": null, "bearing": null},
+   "size": {"width": null, "depth": null, "height": null, "text": null},
+   "made_of": null,
+   "look": "A bridge with the bear pit at its far end.",
+   "changes": [],
+   "sure": {"level": "documented", "why": "Dated by the timeline."},
+   "src": ["s3", "s1"]
+  },
+  {
+   "id": "federal-palace-west",
+   "name": "Federal Palace, west wing",
+   "kind": "parliament",
+   "years": [1857, 1900],
+   "where": {"text": "On the terrace in the city", "near": "center", "metres": 295, "bearing": 238},
+   "size": {"width": null, "depth": null, "height": null, "text": null},
+   "made_of": null,
+   "look": "The first federal government building.",
+   "changes": [],
+   "sure": {"level": "documented", "why": "Its page gives architect and dates."},
+   "src": ["s6"]
+  },
+  {
+   "id": "historical-museum",
+   "name": "Bern Historical Museum",
+   "kind": "museum",
+   "years": [1894, 1900],
+   "where": {"text": "Helvetiaplatz", "near": "center", "metres": 571, "bearing": 167},
+   "size": {"width": null, "depth": null, "height": null, "text": null},
+   "made_of": null,
+   "look": "A history museum holding tapestries and other booty taken from Charles the Bold.",
+   "changes": [],
+   "sure": {"level": "documented", "why": "Its page gives architect and year."},
+   "src": ["s8"]
+  }
+ ],
+ "open": [
+  "Was there a settlement at Nydegg before the castle was built?",
+  "What did the site look like between the Roman village and the founding?",
+  "Who held the office of Schultheiss in the medieval city?"
+ ],
+ "sources": {
+  "s1": {"title": "Bern (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Bern"},
+  "s2": {"title": "History of Bern (Wikipedia)", "url": "https://en.wikipedia.org/wiki/History_of_Bern"},
+  "s3": {"title": "Timeline of Bern (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Timeline_of_Bern"},
+  "s4": {"title": "Bern Minster (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Bern_Minster"},
+  "s5": {"title": "Church of the Holy Ghost, Bern (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Church_of_the_Holy_Ghost,_Bern"},
+  "s6": {"title": "Federal Palace of Switzerland (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Federal_Palace_of_Switzerland"},
+  "s7": {"title": "Protestant Church of Switzerland (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Protestant_Church_of_Switzerland"},
+  "s8": {"title": "Bern Historical Museum (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Bern_Historical_Museum"},
+  "s9": {"title": "Universal Postal Monument (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Universal_Postal_Monument"},
+  "s10": {"title": "Rulers: Holy Roman Empire", "url": "https://www.wikidata.org/wiki/Q12548"},
+  "s11": {"title": "Rulers: Swiss Confederation", "url": "https://www.wikidata.org/wiki/Q688230"}
+ }
+}

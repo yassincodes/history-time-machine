@@ -1,0 +1,208 @@
+{
+ "people": {
+  "duke-of-zhou": {
+   "name": "Duke of Zhou",
+   "life": null,
+   "page": "Luoyang"
+  },
+  "lu-buwei": {
+   "name": "Lu Buwei",
+   "life": null,
+   "page": "Luoyang"
+  },
+  "qin-shi-huang": {
+   "name": "Qin Shi Huang",
+   "life": null,
+   "page": "Luoyang"
+  },
+  "dong-zhuo": {
+   "name": "Dong Zhuo",
+   "life": null,
+   "page": "Luoyang"
+  },
+  "cao-cao": {
+   "name": "Cao Cao",
+   "life": null,
+   "page": "Luoyang"
+  },
+  "emperor-xian": {
+   "name": "Emperor Xian of Han",
+   "life": null,
+   "page": "Luoyang"
+  },
+  "cao-pi": {
+   "name": "Cao Pi",
+   "life": null,
+   "page": "Luoyang"
+  },
+  "gao-huan": {
+   "name": "Gao Huan",
+   "life": null,
+   "page": "Luoyang"
+  },
+  "wu-zetian": {
+   "name": "Wu Zetian",
+   "life": null,
+   "page": "Luoyang"
+  }
+ },
+ "groups": {
+  "eastern-han": {
+   "name": "Eastern Han court",
+   "kind": "throne",
+   "page": "Luoyang"
+  },
+  "regional-lords": {
+   "name": "Regional lords against Dong Zhuo",
+   "kind": "coalition of army leaders",
+   "page": "Luoyang"
+  },
+  "han-zhao": {
+   "name": "Han-Zhao",
+   "kind": "state",
+   "page": "Luoyang"
+  },
+  "jin": {
+   "name": "Jin dynasty",
+   "kind": "throne",
+   "page": "Luoyang"
+  },
+  "northern-wei": {
+   "name": "Northern Wei",
+   "kind": "state",
+   "page": "Luoyang"
+  },
+  "tang": {
+   "name": "Tang dynasty",
+   "kind": "throne",
+   "page": "Luoyang"
+  }
+ },
+ "power": [
+  {
+   "who": "lu-buwei",
+   "holds": [
+    "office"
+   ],
+   "years": null,
+   "what": "chief minister of Qin, is given Luoyang",
+   "page": "Luoyang"
+  },
+  {
+   "who": "dong-zhuo",
+   "holds": [
+    "office",
+    "army"
+   ],
+   "years": [
+    190,
+    190
+   ],
+   "what": "chancellor whose soldiers raze the capital",
+   "page": "Luoyang"
+  },
+  {
+   "who": "cao-cao",
+   "holds": [
+    "army"
+   ],
+   "years": [
+    196,
+    220
+   ],
+   "what": "holds the last Han emperor at Xuchang",
+   "page": "Luoyang"
+  }
+ ],
+ "ties": [
+  {
+   "from": "lu-buwei",
+   "tie": "serves",
+   "to": "qin-shi-huang",
+   "years": null,
+   "what": "is his chief minister",
+   "sure": "accepted",
+   "page": "Luoyang"
+  },
+  {
+   "from": "cao-cao",
+   "tie": "parent",
+   "to": "cao-pi",
+   "years": null,
+   "what": null,
+   "sure": "accepted",
+   "page": "Luoyang"
+  },
+  {
+   "from": "regional-lords",
+   "tie": "at war",
+   "to": "dong-zhuo",
+   "years": [
+    190,
+    190
+   ],
+   "what": "form a coalition against him",
+   "sure": "accepted",
+   "page": "Luoyang"
+  },
+  {
+   "from": "emperor-xian",
+   "tie": "member",
+   "to": "eastern-han",
+   "years": null,
+   "what": "last emperor of the Han",
+   "sure": "accepted",
+   "page": "Luoyang"
+  }
+ ],
+ "turns": [
+  {
+   "year": -1036,
+   "from": null,
+   "to": "duke-of-zhou",
+   "how": "settlement",
+   "what": "builds Chengzhou for the captured nobles of the Shang",
+   "page": "Luoyang"
+  },
+  {
+   "year": 190,
+   "from": "eastern-han",
+   "to": "dong-zhuo",
+   "how": "sack",
+   "what": "the chancellor razes the capital and the court goes to Chang'an",
+   "page": "Luoyang"
+  },
+  {
+   "year": 220,
+   "from": "emperor-xian",
+   "to": "cao-pi",
+   "how": "handover",
+   "what": "Cao Pi declares Luoyang the capital of his own dynasty, Wei",
+   "page": "Luoyang"
+  },
+  {
+   "year": 311,
+   "from": "jin",
+   "to": "han-zhao",
+   "how": "sack",
+   "what": "the Disaster of Yongjia",
+   "page": "Luoyang"
+  },
+  {
+   "year": 534,
+   "from": "northern-wei",
+   "to": "gao-huan",
+   "how": "conquest",
+   "what": "takes and destroys the city and moves its people to Ye",
+   "page": "Luoyang"
+  },
+  {
+   "year": 690,
+   "from": "tang",
+   "to": "wu-zetian",
+   "how": "settlement",
+   "what": "the Empress moves the capital of her own Zhou dynasty here",
+   "page": "Luoyang"
+  }
+ ]
+}

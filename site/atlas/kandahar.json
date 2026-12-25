@@ -1,0 +1,423 @@
+{
+ "id": "kandahar",
+ "name": "Kandahar",
+ "at": [31.62, 65.7158],
+ "years": [-1000, 1900],
+ "about": "A walled city of southern Afghanistan on the road between Persia and India, long fought over. It was the first capital of the Durrani Empire.",
+ "eras": [
+  {
+   "years": [-1000, -331],
+   "title": "A fortified city and Persian outpost",
+   "state": "Early fortified town, then the Achaemenid Empire (province of Arachosia)",
+   "leaders": [
+    {"name": "Cyrus the Great", "title": "King of Kings", "years": [-559, -530], "did": null, "src": ["s7"]},
+    {"name": "Cambyses II", "title": "King of Kings", "years": [-530, -522], "did": null, "src": ["s7"]},
+    {"name": "Darius I", "title": "King of Kings", "years": [-522, -486], "did": null, "src": ["s7"]},
+    {"name": "Xerxes I", "title": "King of Kings", "years": [-486, -465], "did": null, "src": ["s7"]},
+    {"name": "Artaxerxes I (Ardashir I)", "title": "King of Kings", "years": [-465, -424], "did": null, "src": ["s7"]},
+    {"name": "Darius II", "title": "King of Kings", "years": [-424, -404], "did": null, "src": ["s7"]},
+    {"name": "Artaxerxes II (Ardashir II)", "title": "King of Kings", "years": [-404, -358], "did": null, "src": ["s7"]},
+    {"name": "Artaxerxes III (Ardashir III)", "title": "King of Kings", "years": [-358, -338], "did": null, "src": ["s7"]},
+    {"name": "Artaxerxes IV", "title": "King of Kings", "years": [-338, -336], "did": null, "src": ["s7"]},
+    {"name": "Darius III", "title": "King of Kings", "years": [-336, -330], "did": null, "src": ["s7"]}
+   ],
+   "known_people": null,
+   "people": {"count": null, "language": null, "religion": null, "food": null, "clothes": null, "work": null, "money": null, "src": ["s1"]},
+   "city": {"look": "A large walled town between the Arghandab and Tarnak rivers.", "has": ["walls"], "area_km2": null},
+   "standing": [],
+   "events": [
+    {"year": -1000, "what": "A large fortified city probably stood here by about 1000 to 750 BC, judged from pottery.", "src": ["s1"]},
+    {"year": -540, "what": "In the 6th century BC it became an important outpost of the Achaemenid Empire.", "src": ["s1"]}
+   ],
+   "src": ["s1"]
+  },
+  {
+   "years": [-330, 9],
+   "title": "Alexandria in Arachosia",
+   "state": "Alexander, then Seleucids, Mauryas, Greco-Bactrians and Indo-Greeks",
+   "leaders": [
+    {"name": "Darius III", "title": "King of Kings", "years": [-336, -330], "did": null, "src": ["s7"]},
+    {"name": "Alexander the Great", "title": "King", "years": [-331, -323], "did": null, "src": ["s8"]},
+    {"name": "Philip III", "title": "King", "years": [-323, -317], "did": null, "src": ["s8"]},
+    {"name": "Alexander IV", "title": "King", "years": [-317, -305], "did": null, "src": ["s8"]},
+    {"name": "Seleucus I", "title": "King", "years": [-305, -281], "did": null, "src": ["s9"]},
+    {"name": "Antiochus I", "title": "King", "years": [-281, -261], "did": null, "src": ["s9"]},
+    {"name": "Antiochus II", "title": "King", "years": [-261, -246], "did": null, "src": ["s9"]}
+   ],
+   "known_people": [
+    {
+     "name": "Alexander the Great",
+     "title": "King of Macedon",
+     "years": null,
+     "did": "Is said to have laid out the city now called Old Kandahar and named it Alexandria.",
+     "src": ["s1", "s2"]
+    },
+    {
+     "name": "Ashoka",
+     "title": "Maurya emperor",
+     "years": null,
+     "did": "His edicts were inscribed here in Greek and in two languages; a fortress in the old city is said to be his work.",
+     "src": ["s1", "s2"]
+    },
+    {"name": "Sophytos", "title": "author of a Greek inscription", "years": null, "did": "An inscription in his name was found at Old Kandahar.", "src": ["s2"]}
+   ],
+   "people": {
+    "count": null,
+    "language": "Greek was used in inscriptions of the 3rd to 2nd century BC.",
+    "religion": "Buddhism came in the Maurya time and grew to be a major faith beside Zoroastrianism.",
+    "food": null,
+    "clothes": null,
+    "work": null,
+    "money": null,
+    "src": ["s1", "s2", "s3"]
+   },
+   "city": {"look": "A Greek-founded city with a citadel, inscriptions cut near it.", "has": ["walls", "citadel"], "area_km2": null},
+   "standing": ["old-kandahar"],
+   "events": [
+    {"year": -330, "what": "Old Kandahar is founded as Alexandria Arachosia.", "src": ["s1"]},
+    {"year": -305, "what": "Seleucus cedes Arachosia to Chandragupta Maurya after a brief conflict.", "src": ["s1"]},
+    {"year": -250, "what": "The city eventually passes to the Greco-Bactrian kingdom.", "src": ["s1"]}
+   ],
+   "src": ["s1", "s2", "s3"]
+  },
+  {
+   "years": [10, 869],
+   "title": "Scythians, Kushans, Huns and Zunbils",
+   "state": "Indo-Scythians, Indo-Parthians, Kushans, Hunnic kingdoms, then the Zunbils; Arab campaigns",
+   "leaders": [
+    {"name": "Al-Saffah", "title": "Caliph", "years": [750, 754], "did": null, "src": ["s10"]},
+    {"name": "Al-Mansur", "title": "Caliph", "years": [754, 775], "did": null, "src": ["s10"]},
+    {"name": "Al-Mahdi", "title": "Caliph", "years": [775, 785], "did": null, "src": ["s10"]},
+    {"name": "Al-Hadi", "title": "Caliph", "years": [785, 786], "did": null, "src": ["s10"]},
+    {"name": "Harun al-Rashid", "title": "Caliph", "years": [786, 809], "did": null, "src": ["s10"]},
+    {"name": "Al-Amin", "title": "Caliph", "years": [809, 813], "did": null, "src": ["s10"]},
+    {"name": "Al-Ma'mun", "title": "Caliph", "years": [813, 833], "did": null, "src": ["s10"]}
+   ],
+   "known_people": [
+    {
+     "name": "Abbad ibn Ziyad",
+     "title": "Arab governor of Sijistan",
+     "years": null,
+     "did": "Led an Arab expedition into the region while governing Sijistan between 673 and 681.",
+     "src": ["s1"]
+    }
+   ],
+   "people": {"count": null, "language": null, "religion": null, "food": null, "clothes": null, "work": null, "money": null, "src": ["s1", "s2"]},
+   "city": {"look": null, "has": ["citadel"], "area_km2": null},
+   "standing": ["old-kandahar"],
+   "events": [
+    {"year": 650, "what": "In the 7th century Arab caliphates begin to push into the region.", "src": ["s1"]},
+    {"year": 673, "what": "Abbad ibn Ziyad governs Sijistan from about this year and leads an expedition.", "src": ["s1"]}
+   ],
+   "src": ["s1", "s2"]
+  },
+  {
+   "years": [870, 1382],
+   "title": "Muslim dynasties and Mongol times",
+   "state": "Saffarids, Ghaznavids, Ghurids, Khwarazm, then Mongol and Kart overlords",
+   "leaders": [
+    {"name": "Ya'qub ibn al-Layth", "title": "Emir", "years": [867, 879], "did": null, "src": ["s7"]},
+    {"name": "Amr ibn al-Layth", "title": "Emir", "years": [879, 901], "did": null, "src": ["s7"]},
+    {"name": "Ismail Samani", "title": "Emir", "years": [892, 907], "did": null, "src": ["s7"]},
+    {"name": "Ahmad Samani", "title": "Emir", "years": [907, 914], "did": null, "src": ["s7"]},
+    {"name": "Nasr II", "title": "Emir", "years": [914, 943], "did": null, "src": ["s7"]},
+    {"name": "Nuh I", "title": "Emir", "years": [943, 954], "did": null, "src": ["s7"]},
+    {"name": "Abd al-Malik I", "title": "Emir", "years": [954, 961], "did": null, "src": ["s7"]},
+    {"name": "Mansur I", "title": "Emir", "years": [961, 976], "did": null, "src": ["s7"]},
+    {"name": "Nuh II", "title": "Emir", "years": [976, 997], "did": null, "src": ["s7"]},
+    {"name": "Sabuktigin", "title": "Sultan", "years": [977, 998], "did": null, "src": ["s7"]},
+    {"name": "Mahmud of Ghazni", "title": "Sultan", "years": [998, 1030], "did": null, "src": ["s7"]},
+    {"name": "Mas'ud I", "title": "Sultan", "years": [1030, 1040], "did": null, "src": ["s7"]},
+    {"name": "Ala al-Din Muhammad", "title": "Khwarazmshah", "years": [1200, 1220], "did": null, "src": ["s7"]},
+    {"name": "Jalal al-Din Mangburni", "title": "Khwarazmshah", "years": [1220, 1231], "did": null, "src": ["s7"]},
+    {"name": "Timur (Tamerlane)", "title": "Emir", "years": [1370, 1405], "did": null, "src": ["s7"]}
+   ],
+   "known_people": [
+    {
+     "name": "Yaqub ibn Layth Saffari",
+     "title": "Saffarid ruler",
+     "years": null,
+     "did": "Defeated the Zunbils and made Islam the official religion of the area.",
+     "src": ["s1"]
+    },
+    {"name": "Jalal al-Din Mangburni", "title": "Khwarazmian prince", "years": null, "did": "Defeated a Mongol army that besieged the city in 1221.", "src": ["s1"]},
+    {
+     "name": "Shams ad-Din Mohammad Kart",
+     "title": "Kart ruler",
+     "years": null,
+     "did": "Was granted Kandahar by the Mongol ruler Mongke in 1251, though control came only in 1281.",
+     "src": ["s1"]
+    },
+    {"name": "Ibn Battuta", "title": "traveller", "years": null, "did": "Described it in 1333 as a large, prosperous town three nights from Ghazni.", "src": ["s1"]}
+   ],
+   "people": {
+    "count": null,
+    "language": null,
+    "religion": "Islam was made the official religion in 870; some say the area had followed Zurvanism.",
+    "food": null,
+    "clothes": null,
+    "work": null,
+    "money": null,
+    "src": ["s1", "s2"]
+   },
+   "city": {"look": "In 1333 a large and prosperous town.", "has": null, "area_km2": null},
+   "standing": ["old-kandahar"],
+   "events": [
+    {"year": 870, "what": "Yaqub ibn Layth defeats the Zunbils.", "src": ["s1"]},
+    {"year": 1221, "what": "A Mongol siege is beaten off.", "src": ["s1"]},
+    {"year": 1281, "what": "The city comes under the Kart dynasty.", "src": ["s1"]},
+    {"year": 1333, "what": "Ibn Battuta describes the town.", "src": ["s1"]}
+   ],
+   "src": ["s1", "s2"]
+  },
+  {
+   "years": [1383, 1708],
+   "title": "A prize between Timurids, Mughals and Safavids",
+   "state": "Timurids and Arghuns, then the Mughal and Safavid empires in turn",
+   "leaders": [
+    {"name": "Timur (Tamerlane)", "title": "Emir", "years": [1370, 1405], "did": null, "src": ["s7"]},
+    {"name": "Shah Rukh", "title": "Emir", "years": [1405, 1447], "did": null, "src": ["s7"]},
+    {"name": "Ulugh Beg", "title": "Emir", "years": [1447, 1449], "did": null, "src": ["s7"]},
+    {"name": "Abd al-Latif", "title": "Emir", "years": [1449, 1450], "did": null, "src": ["s7"]},
+    {"name": "Abdullah", "title": "Emir", "years": [1450, 1451], "did": null, "src": ["s7"]},
+    {"name": "Abu Sa'id", "title": "Emir", "years": [1451, 1469], "did": null, "src": ["s7"]}
+   ],
+   "known_people": [
+    {"name": "Timur", "title": "conqueror", "years": null, "did": "Took the city in 1383 and later made his grandson governor of the region.", "src": ["s1"]},
+    {"name": "Pir Muhammad", "title": "Timurid prince", "years": null, "did": "Grandson of Timur, made governor of the region.", "src": ["s1"]},
+    {
+     "name": "Babur",
+     "title": "founder of the Mughal Empire",
+     "years": null,
+     "did": "Annexed the city in 1508; his conquests are recorded on the rock of Chil Zena.",
+     "src": ["s1", "s3"]
+    },
+    {"name": "Guru Nanak", "title": "founder of Sikhism", "years": null, "did": "Is believed to have visited the town about 1521.", "src": ["s1"], "depict": false},
+    {"name": "Humayun", "title": "Mughal emperor", "years": null, "did": "Apparently had the inscriptions about Babur carved at Chil Zena.", "src": ["s3"]},
+    {"name": "Daulat Khan Mayi", "title": "Mughal defender", "years": null, "did": "Defended the city in the siege of 1648 to 1649.", "src": ["s1"]}
+   ],
+   "people": {"count": null, "language": null, "religion": null, "food": null, "clothes": null, "work": null, "money": null, "src": ["s1", "s3"]},
+   "city": {"look": "A walled stronghold at a gateway between Persia and India.", "has": ["walls", "citadel"], "area_km2": null},
+   "standing": ["old-kandahar", "chil-zena"],
+   "events": [
+    {"year": 1383, "what": "Timur captures the city.", "src": ["s1"]},
+    {"year": 1508, "what": "Babur annexes it.", "src": ["s1"]},
+    {"year": 1595, "what": "Akbar recovers it by diplomacy.", "src": ["s1"]},
+    {"year": 1649, "what": "The Safavids under Abbas II take it from the Mughals.", "src": ["s1"]}
+   ],
+   "src": ["s1", "s3"]
+  },
+  {
+   "years": [1709, 1746],
+   "title": "The Hotak capital and its destruction",
+   "state": "Hotak dynasty, then Nader Shah of Persia from 1738",
+   "leaders": [
+    {
+     "name": "Mirwais Hotak",
+     "title": "Ghilji chief and ruler",
+     "years": [1709, 1715],
+     "did": "Revolted in 1709, killed the Safavid governor and made the city capital of his own state.",
+     "src": ["s1"]
+    },
+    {
+     "name": "Abdul Aziz Hotak",
+     "title": "ruler",
+     "years": null,
+     "did": "Succeeded his brother; was killed by his nephew on suspicion of giving the city back to Persia.",
+     "src": ["s1"]
+    },
+    {
+     "name": "Hussain Hotak",
+     "title": "last Hotak ruler",
+     "years": null,
+     "did": "Held out in the citadel against Nader Shah and was defeated in 1738.",
+     "src": ["s2", "s6"]
+    },
+    {
+     "name": "Nader Shah",
+     "title": "ruler of Persia",
+     "years": null,
+     "did": "Took and partly destroyed the old city, then laid out a new town called Naderabad beside it.",
+     "src": ["s1", "s6"]
+    }
+   ],
+   "known_people": null,
+   "people": {
+    "count": null,
+    "language": null,
+    "religion": "Sunni Muslim; Mirwais is said to have resisted Persian efforts to turn the people to Shia Islam.",
+    "food": null,
+    "clothes": null,
+    "work": null,
+    "money": null,
+    "src": ["s1"]
+   },
+   "city": {"look": "A walled city with guard towers and cannon, besieged for almost a year in 1737 and 1738.", "has": ["walls", "citadel", "towers"], "area_km2": null},
+   "standing": ["old-kandahar", "chil-zena"],
+   "events": [
+    {"year": 1709, "what": "Mirwais Hotak revolts and founds an independent state.", "src": ["s1"]},
+    {"year": 1737, "what": "Nader Shah begins the siege.", "src": ["s6"]},
+    {"year": 1738, "what": "The city falls; the people are moved to Naderabad.", "src": ["s2", "s6"]}
+   ],
+   "src": ["s1", "s2", "s6"]
+  },
+  {
+   "years": [1747, 1838],
+   "title": "Ahmad Shah builds a new city",
+   "state": "Durrani Empire, then Afghan rulers",
+   "leaders": [
+    {
+     "name": "Ahmad Shah Durrani",
+     "title": "founder of the Durrani Empire",
+     "years": [1747, 1772],
+     "did": "Made the city his capital in 1747, laid out a new walled town and gave the Cloak shrine its relic.",
+     "src": ["s1", "s4"]
+    },
+    {"name": "Timur Shah", "title": "son of Ahmad Shah", "years": null, "did": "Had moved the main capital from Kandahar to Kabul by 1776.", "src": ["s1"]}
+   ],
+   "known_people": [
+    {
+     "name": "Syed Ahmad Shaheed",
+     "title": "religious leader",
+     "years": null,
+     "did": "His followers came in 1826 seeking volunteers for war against the Sikhs.",
+     "src": ["s1"]
+    }
+   ],
+   "people": {"count": null, "language": null, "religion": null, "food": null, "clothes": null, "work": null, "money": null, "src": ["s1", "s4"]},
+   "city": {
+    "look": "A regular rectangle of high walls with six gates and a moat, the ruler's tomb and the shrine near the centre.",
+    "has": ["walls", "moat", "gates", "mosque", "tomb"],
+    "area_km2": null
+   },
+   "standing": ["ahmad-shah-walls", "khirka-sharif", "ahmad-shah-tomb", "chil-zena"],
+   "events": [
+    {"year": 1747, "what": "Kandahar becomes capital of Ahmad Shah's empire.", "src": ["s1"]},
+    {"year": 1772, "what": "Ahmad Shah dies.", "src": ["s1"]},
+    {"year": 1776, "what": "By now the capital has moved to Kabul.", "src": ["s1"]}
+   ],
+   "src": ["s1", "s4"]
+  },
+  {
+   "years": [1839, 1900],
+   "title": "British invasions and Afghan rule",
+   "state": "Emirate of Afghanistan, with British occupations",
+   "leaders": [
+    {"name": "Dost Mohammad Khan", "title": "Emir", "years": [1826, 1839], "did": null, "src": ["s11"]},
+    {"name": "Shah Shuja", "title": "Emir", "years": [1839, 1842], "did": null, "src": ["s11"]},
+    {"name": "Mohammad Akbar Khan", "title": "Emir", "years": [1842, 1843], "did": null, "src": ["s11"]},
+    {"name": "Dost Mohammad Khan", "title": "Emir", "years": [1843, 1863], "did": null, "src": ["s11"]},
+    {"name": "Sher Ali Khan", "title": "Emir", "years": [1863, 1866], "did": null, "src": ["s11"]},
+    {"name": "Mohammad Afzal Khan", "title": "Emir", "years": [1866, 1867], "did": null, "src": ["s11"]},
+    {"name": "Mohammad Azam Khan", "title": "Emir", "years": [1867, 1868], "did": null, "src": ["s11"]},
+    {"name": "Sher Ali Khan", "title": "Emir", "years": [1868, 1879], "did": null, "src": ["s11"]},
+    {"name": "Mohammad Yaqub Khan", "title": "Emir", "years": [1879, 1880], "did": null, "src": ["s11"]},
+    {"name": "Abdur Rahman Khan", "title": "Emir", "years": [1880, 1900], "did": null, "src": ["s11"]}
+   ],
+   "known_people": [
+    {"name": "Ayub Khan", "title": "Afghan commander", "years": null, "did": "Led the Afghan army at the battle of Kandahar in 1880 and lost.", "src": ["s5"]},
+    {
+     "name": "Frederick Roberts",
+     "title": "British general",
+     "years": null,
+     "did": "Marched from Kabul and won the battle outside the city on 1 September 1880.",
+     "src": ["s5"]
+    }
+   ],
+   "people": {"count": null, "language": null, "religion": null, "food": null, "clothes": null, "work": null, "money": null, "src": ["s1", "s5"]},
+   "city": {"look": "A walled city whose defences the British strengthened in 1880, with a citadel inside.", "has": ["walls", "citadel"], "area_km2": null},
+   "standing": ["ahmad-shah-walls", "khirka-sharif", "ahmad-shah-tomb", "chil-zena"],
+   "events": [
+    {"year": 1839, "what": "British-led Indian forces enter the city.", "src": ["s1"]},
+    {"year": 1842, "what": "They withdraw.", "src": ["s1"]},
+    {"year": 1880, "what": "After a siege, Roberts defeats Ayub Khan outside the city.", "src": ["s5"]}
+   ],
+   "src": ["s1", "s5"]
+  }
+ ],
+ "places": [
+  {
+   "id": "old-kandahar",
+   "name": "Old Kandahar and its citadel",
+   "kind": "citadel",
+   "years": [-330, 1738],
+   "where": {"text": "South-west of the present city, below a rocky ridge.", "near": "center", "metres": 5740, "bearing": 250},
+   "size": {"width": null, "depth": null, "height": null, "text": null},
+   "made_of": null,
+   "look": "A fortified old city with a citadel.",
+   "changes": [{"year": 1738, "what": "Destroyed by Nader Shah.", "src": ["s2"]}],
+   "sure": {"level": "partly", "why": "Dug by British archaeologists; its Greek founding is widely believed, not proven."},
+   "src": ["s2", "s1"]
+  },
+  {
+   "id": "ahmad-shah-walls",
+   "name": "Walls of Ahmad Shah's city",
+   "kind": "wall",
+   "years": [1747, 1900],
+   "where": {"text": "Around the new city.", "near": null, "metres": null, "bearing": null},
+   "size": {"width": null, "depth": null, "height": 8.2, "text": "Rectangle about 4.8 km round; walls 9.1 m thick at the base, 4.6 m at the top, 8.2 m high; moat 7.3 m wide."},
+   "made_of": null,
+   "look": "A regular rectangle of thick walls with six large gates and a moat.",
+   "changes": [],
+   "sure": {"level": "documented", "why": "The city page gives the measures."},
+   "src": ["s1"]
+  },
+  {
+   "id": "khirka-sharif",
+   "name": "Shrine of the Cloak (Khirka Sharif)",
+   "kind": "shrine",
+   "years": [1768, 1900],
+   "where": {"text": "In the centre of Ahmad Shah's city.", "near": "center", "metres": 740, "bearing": 267},
+   "size": {"width": null, "depth": null, "height": null, "text": null},
+   "made_of": null,
+   "look": "A shrine and Friday mosque with carved walls showing trees and leaves.",
+   "changes": [],
+   "sure": {"level": "partly", "why": "Dated only to the 18th century; the relic came about 1768."},
+   "src": ["s4"]
+  },
+  {
+   "id": "ahmad-shah-tomb",
+   "name": "Mausoleum of Ahmad Shah Durrani",
+   "kind": "tomb",
+   "years": [1772, 1900],
+   "where": {"text": "Behind the shrine of the Cloak.", "near": null, "metres": null, "bearing": null},
+   "size": {"width": null, "depth": null, "height": null, "text": null},
+   "made_of": null,
+   "look": "The founder's tomb, which dominates the new city.",
+   "changes": [],
+   "sure": {"level": "partly", "why": "The sources give no building year."},
+   "src": ["s1", "s4"]
+  },
+  {
+   "id": "chil-zena",
+   "name": "Chil Zena rock",
+   "kind": "rock chamber",
+   "years": [1526, 1900],
+   "where": {"text": "A rocky outcrop on the north side of the old citadel.", "near": "center", "metres": 4970, "bearing": 264},
+   "size": {"width": null, "depth": null, "height": null, "text": "Forty stone steps lead to the top."},
+   "made_of": ["stone"],
+   "look": "A rock height reached by forty steps, with inscriptions about Babur's conquests.",
+   "changes": [],
+   "sure": {"level": "documented", "why": "The inscriptions survive."},
+   "src": ["s3"]
+  }
+ ],
+ "open": [
+  "How old is the first fortified town? It is dated only by comparing pottery.",
+  "What became of the city between the Kushans and the Arab campaigns?",
+  "When was Ahmad Shah's mausoleum finished?"
+ ],
+ "sources": {
+  "s1": {"title": "Kandahar (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Kandahar"},
+  "s2": {"title": "Old Kandahar (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Old_Kandahar"},
+  "s3": {"title": "Chil Zena (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Chil_Zena"},
+  "s4": {"title": "Kirka Sharif (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Kirka_Sharif"},
+  "s5": {"title": "Battle of Kandahar (1880) (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Battle_of_Kandahar_(1880)"},
+  "s6": {"title": "Siege of Kandahar (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Siege_of_Kandahar"},
+  "s7": {"title": "Rulers: Achaemenid Empire", "url": "https://en.wikipedia.org/wiki/List_of_monarchs_of_Iran"},
+  "s8": {"title": "Rulers: Empire of Alexander and his first successors", "url": "https://en.wikipedia.org/wiki/List_of_kings_of_Babylon"},
+  "s9": {"title": "Rulers: Seleucid Empire", "url": "https://en.wikipedia.org/wiki/List_of_Seleucid_rulers"},
+  "s10": {"title": "Rulers: Abbasid Caliphate", "url": "https://en.wikipedia.org/wiki/List_of_caliphs"},
+  "s11": {"title": "Rulers: Emirate of Afghanistan", "url": "https://en.wikipedia.org/wiki/List_of_heads_of_state_of_Afghanistan"}
+ }
+}

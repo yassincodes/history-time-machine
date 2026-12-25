@@ -1,0 +1,476 @@
+{
+ "id": "yerevan",
+ "name": "Yerevan",
+ "at": [40.1778, 44.5128],
+ "years": [-782, 1900],
+ "about": "City on the Hrazdan river in the Ararat plain, begun as the Urartian fortress of Erebuni. It passed through many empires and was a Russian provincial capital by 1900.",
+ "eras": [
+  {
+   "years": [-782, -585],
+   "title": "Urartian fortress of Erebuni",
+   "state": "Kingdom of Urartu",
+   "leaders": [
+    {"name": "Argishti I of Urartu", "title": "King", "years": [-785, -763], "did": "Founded the fortress of Erebuni.", "src": ["s7", "s1"]},
+    {"name": "Sarduri II", "title": "King", "years": [-763, -735], "did": null, "src": ["s7"]},
+    {"name": "Rusa I", "title": "King", "years": [-735, -714], "did": null, "src": ["s7"]},
+    {"name": "Argishti II", "title": "King", "years": [-714, -680], "did": null, "src": ["s7"]},
+    {"name": "Rusa II", "title": "King", "years": [-680, -639], "did": null, "src": ["s7"]},
+    {"name": "Sarduri III", "title": "King", "years": [-639, -635], "did": null, "src": ["s7"]},
+    {"name": "Rusa IV", "title": "King", "years": [-629, -615], "did": null, "src": ["s7"]},
+    {"name": "Sarduri IV", "title": "King", "years": [-615, -595], "did": null, "src": ["s7"]}
+   ],
+   "known_people": [
+    {"name": "Argishti I", "title": "King of Urartu", "years": null, "did": "Ordered the fortress of Erebuni to be founded in 782 BC.", "src": ["s1"]},
+    {
+     "name": "Rusa II",
+     "title": "King of Urartu",
+     "years": null,
+     "did": "Built the city of Teishebaini about 7 km west of Erebuni in the mid 7th century BC.",
+     "src": ["s1"]
+    },
+    {"name": "Rusa III", "title": "King of Urartu", "years": null, "did": "In his reign the city, palace and citadel of Teishebaini were completed.", "src": ["s1"]}
+   ],
+   "people": {
+    "count": null,
+    "language": "Its first residents had mixed Proto-Armenian, Luwian and Hurrian roots and apparently brought the Proto-Armenian language.",
+    "religion": null,
+    "food": null,
+    "clothes": null,
+    "work": "Carpet fragments from the 7th century BC or earlier have been dug up around the city.",
+    "money": null,
+    "src": ["s1", "s2"]
+   },
+   "city": {"look": "A hilltop citadel guarding against attacks from the north Caucasus.", "has": ["fortress", "citadel"], "area_km2": null},
+   "standing": ["erebuni-fortress", "teishebaini"],
+   "events": [
+    {"year": -782, "what": "King Argishti I of Urartu orders the military fortress of Erebuni to be built.", "src": ["s1"]},
+    {"year": -585, "what": "Teishebaini, the Urartian city west of Erebuni, is destroyed by an alliance of Medes and Scythians.", "src": ["s1"]}
+   ],
+   "src": ["s1", "s2"]
+  },
+  {
+   "years": [-584, -332],
+   "title": "After Urartu: Erebuni as a trade centre under Persia",
+   "state": "Medes, then the Achaemenid Empire",
+   "leaders": null,
+   "known_people": null,
+   "people": {
+    "count": null,
+    "language": null,
+    "religion": null,
+    "food": null,
+    "clothes": null,
+    "work": "Trade was important at Erebuni.",
+    "money": "Coins were in use; finds in the fortress include coins dated 478 BC.",
+    "src": ["s1"]
+   },
+   "city": {"look": null, "has": ["fortress"], "area_km2": null},
+   "standing": ["erebuni-fortress"],
+   "events": [{"year": -478, "what": "Coins of this year, found in Erebuni Fortress, point to a major trade centre.", "src": ["s1"]}],
+   "src": ["s1"]
+  },
+  {
+   "years": [-331, 428],
+   "title": "Kingdom of Armenia and the coming of Christianity",
+   "state": "Kingdom of Armenia",
+   "leaders": [
+    {"name": "Antiochus III the Great", "title": "King", "years": [-223, -187], "did": null, "src": ["s8"]},
+    {"name": "Tigranes the Great", "title": "King", "years": [-95, -55], "did": null, "src": ["s9"]},
+    {"name": "Artavasdes II of Armenia", "title": "King", "years": [-55, -34], "did": null, "src": ["s9"]},
+    {"name": "Tigranes III", "title": "King", "years": [-20, -8], "did": null, "src": ["s9"]},
+    {"name": "Artavazde III", "title": "King", "years": [-5, 4], "did": null, "src": ["s9"]},
+    {"name": "Artavasdes IV", "title": "King", "years": [4, 30], "did": null, "src": ["s9"]},
+    {"name": "Artaxias II", "title": "King", "years": [30, 34], "did": null, "src": ["s9"]},
+    {"name": "Arsaces I of Armenia", "title": "King", "years": [34, 35], "did": null, "src": ["s9"]},
+    {"name": "Vologèse I of Armenia", "title": "King", "years": [117, 138], "did": null, "src": ["s9"]},
+    {"name": "Tiran of Armenia", "title": "King", "years": [338, 350], "did": null, "src": ["s9"]},
+    {"name": "Arshak II", "title": "King", "years": [350, 368], "did": null, "src": ["s9"]},
+    {"name": "Arshak III", "title": "King", "years": [378, 390], "did": null, "src": ["s9"]},
+    {"name": "Shapur IV", "title": "King", "years": [415, 420], "did": null, "src": ["s9"]},
+    {"name": "Artaxias IV", "title": "King", "years": [422, 428], "did": null, "src": ["s9"]}
+   ],
+   "known_people": [
+    {"name": "Tiridates III", "title": "Arsacid king of Armenia", "years": null, "did": "Made Christianity the state religion of the kingdom.", "src": ["s6"]},
+    {
+     "name": "Mesrop Mashtots",
+     "title": "monk and scholar",
+     "years": null,
+     "did": "Created the Armenian alphabet and translated the Bible for the Armenians.",
+     "src": ["s6"]
+    }
+   ],
+   "people": {
+    "count": null,
+    "language": "Armenian; the alphabet was created about 405.",
+    "religion": "Christianity became the state religion about 301; a 3rd century text mentions a Christian and a Manichaean community at Erebuni.",
+    "food": null,
+    "clothes": null,
+    "work": null,
+    "money": null,
+    "src": ["s1", "s6"],
+    "wider": ["language"]
+   },
+   "city": {"look": "Little is recorded of Erebuni in these centuries, while nearby cities flourished.", "has": null, "area_km2": null},
+   "standing": [],
+   "events": [
+    {"year": -331, "what": "After the battle of Gaugamela the Orontid rulers of Armenia become independent.", "src": ["s1"]},
+    {"year": -189, "what": "The Artaxiad dynasty takes power and greatly expands the kingdom.", "src": ["s1"]},
+    {"year": 301, "what": "About this time King Tiridates III makes Christianity the state religion.", "src": ["s6"]},
+    {"year": 405, "what": "About this year Mesrop Mashtots completes the Armenian alphabet.", "src": ["s6"]},
+    {"year": 428, "what": "Eastern Armenia, with Erebuni, comes wholly under Sasanian Persia.", "src": ["s1"]}
+   ],
+   "src": ["s1", "s6"]
+  },
+  {
+   "years": [429, 849],
+   "title": "Sasanian and Arab rule",
+   "state": "Sasanian Persia, then the Caliphate",
+   "leaders": null,
+   "known_people": [
+    {"name": "Daniel", "title": "priest from Yerevan", "years": null, "did": "Renounced the Chalcedonian creed at the First Council of Dvin in 607.", "src": ["s2"]},
+    {"name": "Sebeos", "title": "7th century historian", "years": null, "did": "Wrote of Yerevan and of an Arab army that could not seize its fortress.", "src": ["s2"]}
+   ],
+   "people": {
+    "count": null,
+    "language": null,
+    "religion": "Armenian Christianity, with churches in and near the town.",
+    "food": null,
+    "clothes": null,
+    "work": null,
+    "money": null,
+    "src": ["s1", "s2"]
+   },
+   "city": {"look": "A settlement with a fortress and churches; the name Yerevan was probably in use by the 7th century.", "has": ["fortress", "church"], "area_km2": null},
+   "standing": ["avan-church", "peter-paul"],
+   "events": [
+    {"year": 607, "what": "Daniel, a priest from Yerevan, gives up the Chalcedonian creed at the Council of Dvin.", "src": ["s2"]},
+    {"year": 602, "what": "The Katoghike Tsiranavor Church in Avan is completed, begun in 595.", "src": ["s1"]},
+    {"year": 658, "what": "The city is taken during the Arab conquest.", "src": ["s1"]}
+   ],
+   "src": ["s1", "s2"]
+  },
+  {
+   "years": [850, 1386],
+   "title": "Bagratid town, Seljuk, Zakarid and Mongol rule",
+   "state": "Bagratid Armenia, then Byzantines, Seljuks, Zakarids under Georgia, and the Mongol Ilkhanate",
+   "leaders": [{"name": "Tamar of Georgia", "title": "Queen", "years": [1184, 1213], "did": null, "src": ["s10"]}],
+   "known_people": [
+    {"name": "Ashot I", "title": "Bagratid prince, later king of Armenia", "years": null, "did": "Freed Yerevan in 850.", "src": ["s1"]},
+    {
+     "name": "Hovhannes Kozern",
+     "title": "11th century scholar",
+     "years": null,
+     "did": "Lived in the city for a time and was buried in an old graveyard there.",
+     "src": ["s2"]
+    },
+    {"name": "Terter Yerevantsi", "title": "poet and scribe", "years": [1290, 1350], "did": "Born in Yerevan; wrote the first known poems about the city.", "src": ["s1"]},
+    {"name": "Prince Apirat", "title": "13th century prince", "years": null, "did": "Built a water channel to Yerevan, according to Mekhitar of Ayrivank.", "src": ["s2"]},
+    {"name": "Hovhannes Draskhanakerttsi", "title": "historian", "years": null, "did": "Described fighting near Yerevan, then a village turned town.", "src": ["s2"]},
+    {"name": "Vardan the Great", "title": "13th century geographer", "years": null, "did": "Wrote that Kotayk is the city of Yerevan with its district.", "src": ["s2"]}
+   ],
+   "people": {
+    "count": null,
+    "language": "Armenian; the local Yerevan dialect probably formed in the 13th century.",
+    "religion": "Armenian Christianity, with churches in the town.",
+    "food": null,
+    "clothes": null,
+    "work": "Trade with neighbouring regions; free craftsmen and settlers; many were worked by secular and church landlords. The city had vineyards.",
+    "money": "Coins were struck in Yerevan under the Ilkhanate, in gold and silver.",
+    "src": ["s1", "s2"]
+   },
+   "city": {"look": "A small town that grew into a leading centre of the Aras valley.", "has": ["fortress", "church", "water channel"], "area_km2": null},
+   "standing": ["avan-church", "peter-paul"],
+   "events": [
+    {"year": 850, "what": "Ashot I frees Yerevan.", "src": ["s1"]},
+    {"year": 874, "what": "An inscription at Sevanavank names the town.", "src": ["s2"]},
+    {"year": 1064, "what": "Seljuk rule follows a short Byzantine one.", "src": ["s1"]},
+    {"year": 1264, "what": "An inscription on the Katoghike church records the name Yerevan.", "src": ["s2"]},
+    {"year": 1333, "what": "A gold coin of Abu Said struck at Yerevan dates from this year.", "src": ["s2"]}
+   ],
+   "src": ["s2", "s1"]
+  },
+  {
+   "years": [1387, 1603],
+   "title": "War between Timur, Turkmen, Safavids and Ottomans",
+   "state": "Turkmen confederations, then Safavid Iran and the Ottomans",
+   "leaders": null,
+   "known_people": [
+    {"name": "Shah Ismail I", "title": "founder of the Safavid dynasty", "years": null, "did": "Conquered Yerevan in the early 16th century.", "src": ["s1"]},
+    {"name": "Farhat Pasha", "title": "Ottoman commander and governor", "years": null, "did": "Built a big new fortress in 1582-1583.", "src": ["s2"]}
+   ],
+   "people": {
+    "count": null,
+    "language": null,
+    "religion": "Armenian Christians and Muslims.",
+    "food": null,
+    "clothes": null,
+    "work": null,
+    "money": null,
+    "src": ["s1", "s2"],
+    "wider": ["religion"]
+   },
+   "city": {"look": "A regional centre fought over again and again.", "has": ["fortress"], "area_km2": null},
+   "standing": ["avan-church", "peter-paul", "ottoman-fortress"],
+   "events": [
+    {"year": 1387, "what": "Yerevan is ruined in the invasion of Timur; 500 people die.", "src": ["s2"]},
+    {"year": 1441, "what": "The seat of the Armenian Church returns to Vagharshapat near Yerevan.", "src": ["s1"]},
+    {"year": 1502, "what": "Yerevan becomes the centre of the Safavid Erivan Province.", "src": ["s1"]},
+    {"year": 1583, "what": "The Ottomans under Ferhad Pasha hold the city and build a large new fortress.", "src": ["s2"]}
+   ],
+   "src": ["s1", "s2"]
+  },
+  {
+   "years": [1604, 1723],
+   "title": "Safavid city after the great deportation",
+   "state": "Safavid Iran (briefly Ottoman in 1635-1636)",
+   "leaders": [
+    {"name": "Abbas the Great", "title": "Shah", "years": [1588, 1629], "did": null, "src": ["s11"]},
+    {"name": "Safi of Persia", "title": "Shah", "years": [1629, 1642], "did": null, "src": ["s11"]},
+    {"name": "Abbas II of Persia", "title": "Shah", "years": [1642, 1666], "did": null, "src": ["s11"]},
+    {"name": "Suleiman I of Persia", "title": "Shah", "years": [1666, 1694], "did": null, "src": ["s11"]},
+    {"name": "Sultan Husayn", "title": "Shah", "years": [1694, 1722], "did": null, "src": ["s11"]}
+   ],
+   "known_people": [
+    {"name": "Shah Abbas I", "title": "shah of Iran", "years": null, "did": "Ordered the deportation of Armenians from the region, Yerevan included.", "src": ["s1"]},
+    {"name": "Amurghan Khan", "title": "Safavid official", "years": null, "did": "Was put in charge of the population of Yerevan during the deportation.", "src": ["s2"]},
+    {"name": "Arakel Davrizhetsi", "title": "historian", "years": null, "did": "Described the mass deportation to Isfahan.", "src": ["s2"]},
+    {"name": "Jean-Baptiste Tavernier", "title": "French traveller", "years": null, "did": "Visited possibly six times between 1631 and 1668.", "src": ["s1"]},
+    {
+     "name": "Jean Chardin",
+     "title": "French traveller",
+     "years": null,
+     "did": "Visited in the late 17th century and recorded the legend that Noah lived there.",
+     "src": ["s2"]
+    }
+   ],
+   "people": {
+    "count": null,
+    "language": null,
+    "religion": "Muslims became the large majority after 1604; Armenian churches were rebuilt.",
+    "food": null,
+    "clothes": null,
+    "work": "A trade centre on the caravan roads.",
+    "money": null,
+    "src": ["s1", "s2"]
+   },
+   "city": {"look": "A fortress city with mosques, churches and stone bridges over its rivers.", "has": ["fortress", "mosque", "church", "bridge"], "area_km2": null},
+   "standing": ["avan-church", "peter-paul", "ottoman-fortress", "red-bridge"],
+   "events": [
+    {"year": 1604, "what": "Shah Abbas I takes the city and deports its people into Persia.", "src": ["s2"]},
+    {"year": 1635, "what": "Sultan Murad IV takes Yerevan; Shah Safi retakes it in 1636.", "src": ["s1"]},
+    {"year": 1679, "what": "A great earthquake damages churches and the city.", "src": ["s1"]},
+    {"year": 1687, "what": "The Shir Mosque is built.", "src": ["s2"]}
+   ],
+   "src": ["s1", "s2"]
+  },
+  {
+   "years": [1724, 1827],
+   "title": "Ottoman interlude and the Erivan Khanate",
+   "state": "Ottomans, then Iran; semi-independent Erivan Khanate from 1747",
+   "leaders": null,
+   "known_people": [
+    {"name": "Abraham Yerevantsi", "title": "historian", "years": null, "did": "Described the Armenian resistance to the Ottomans.", "src": ["s2"]},
+    {"name": "Nadir Qoli Khan", "title": "commander, later shah of Iran", "years": null, "did": "Led the troops that defeated the Ottomans.", "src": ["s2"]},
+    {"name": "Ivan Paskevich", "title": "Russian general", "years": null, "did": "Took the city in 1827.", "src": ["s1"]}
+   ],
+   "people": {
+    "count": [{"min": 6000, "max": 6000, "year": 1804}, {"min": 20000, "max": 20000, "year": 1827}],
+    "language": null,
+    "religion": "Muslims and Armenian Christians; 8 or 9 mosques and seven churches.",
+    "food": null,
+    "clothes": null,
+    "work": "Crafts and trade, with Armenians prominent; dried fruit, salt, leather and copper were exported.",
+    "money": null,
+    "src": ["s2", "s1"]
+   },
+   "city": {
+    "look": "About 1,700 houses, 850 shops, mosques, churches, baths, caravanserais, squares and markets, with a walled fortress above.",
+    "has": ["fortress", "walls", "mosques", "churches", "bathhouses", "caravanserais", "markets", "schools"],
+    "area_km2": null
+   },
+   "standing": ["avan-church", "peter-paul", "ottoman-fortress", "red-bridge", "blue-mosque"],
+   "events": [
+    {"year": 1724, "what": "Ottoman rule begins, after the reconquest of the city, and lasts to the mid 1730s.", "src": ["s1"]},
+    {"year": 1747, "what": "The city becomes the centre of the semi-independent Erivan Khanate.", "src": ["s2"]},
+    {"year": 1776, "what": "The Blue Mosque is finished, according to the city history page.", "src": ["s2"]},
+    {"year": 1804, "what": "War with Russia; the population is down to 6,000.", "src": ["s2"]},
+    {"year": 1827, "what": "Russian troops under Ivan Paskevich take Yerevan.", "src": ["s1"]}
+   ],
+   "src": ["s2", "s1"]
+  },
+  {
+   "years": [1828, 1900],
+   "title": "Russian provincial capital",
+   "state": "Russian Empire",
+   "leaders": [
+    {"name": "Nicholas I of Russia", "title": "Emperor", "years": [1825, 1855], "did": null, "src": ["s12"]},
+    {"name": "Alexander II of Russia", "title": "Emperor", "years": [1855, 1881], "did": null, "src": ["s12"]},
+    {"name": "Alexander III of Russia", "title": "Emperor", "years": [1881, 1894], "did": null, "src": ["s12"]},
+    {"name": "Nicholas II of Russia", "title": "Emperor", "years": [1894, 1900], "did": null, "src": ["s12"]}
+   ],
+   "known_people": [
+    {"name": "Khachatur Abovian", "title": "writer", "years": [1809, 1848], "did": "A writer of the city, counted among its people.", "src": ["s1"]},
+    {"name": "Ivan Paskevich", "title": "Russian commander", "years": null, "did": "Ordered Russian Orthodox churches to be built in the city.", "src": ["s1"]},
+    {"name": "Komitas", "title": "composer", "years": null, "did": "Brought polyphony into Armenian church music by the end of the century.", "src": ["s1"]}
+   ],
+   "people": {
+    "count": null,
+    "language": "Armenian, in the Yerevan dialect.",
+    "religion": "Armenian Apostolic, Muslim and Russian Orthodox worship.",
+    "food": "Local industry made beer, wine and brandy.",
+    "clothes": null,
+    "work": "Crafts and trade; a brandy factory, a brick works, a few small workshops and carpet making.",
+    "money": null,
+    "src": ["s1", "s2"]
+   },
+   "city": {"look": "Mostly a town of single storey clay houses with flat roofs.", "has": ["churches", "mosque", "bridge", "schools", "brewery"], "area_km2": null},
+   "standing": ["avan-church", "peter-paul", "ottoman-fortress", "red-bridge", "blue-mosque", "saint-sarkis", "saint-nikolai"],
+   "events": [
+    {"year": 1828, "what": "Yerevan becomes the centre of the Armenian Oblast.", "src": ["s2"]},
+    {"year": 1849, "what": "It becomes the centre of the new Erivan Governorate.", "src": ["s2"]},
+    {"year": 1863, "what": "Astafyan Street is rebuilt and opened.", "src": ["s1"]},
+    {"year": 1881, "what": "A teachers seminary and a brewery open.", "src": ["s1"]},
+    {"year": 1887, "what": "A wine and brandy factory opens.", "src": ["s1"]}
+   ],
+   "src": ["s2", "s1"]
+  }
+ ],
+ "places": [
+  {
+   "id": "erebuni-fortress",
+   "name": "Erebuni Fortress (Arin Berd)",
+   "kind": "fortress",
+   "years": [-782, -332],
+   "where": {"text": "the hill of Arin Berd", "near": null, "metres": null, "bearing": null},
+   "size": {"width": null, "depth": null, "height": null, "text": null},
+   "made_of": null,
+   "look": "Urartian citadel on a hill.",
+   "changes": [],
+   "sure": {"level": "documented", "why": "Cuneiform inscription and excavation; end of use is not clear."},
+   "src": ["s1"]
+  },
+  {
+   "id": "teishebaini",
+   "name": "Teišebaini",
+   "kind": "citadel town",
+   "years": [-650, -585],
+   "where": {"text": "about 7 km west of Erebuni", "near": "erebuni-fortress", "metres": null, "bearing": null},
+   "size": {"width": null, "depth": null, "height": null, "text": null},
+   "made_of": null,
+   "look": "Urartian city with a palace and citadel.",
+   "changes": [],
+   "sure": {"level": "partly", "why": "Known from excavation; destroyed in 585 BC."},
+   "src": ["s1"]
+  },
+  {
+   "id": "avan-church",
+   "name": "Katoghike Tsiranavor Church of Avan",
+   "kind": "church",
+   "years": [602, 1900],
+   "where": {"text": "Avan district, north", "near": null, "metres": null, "bearing": null},
+   "size": {"width": null, "depth": null, "height": null, "text": null},
+   "made_of": null,
+   "look": "Old church in the north of the city.",
+   "changes": [{"year": 1679, "what": "Partly damaged by an earthquake.", "src": ["s1"]}],
+   "sure": {"level": "documented", "why": "Built 595-602; partly damaged but standing."},
+   "src": ["s1"]
+  },
+  {
+   "id": "peter-paul",
+   "name": "Saint Paul and Peter Church",
+   "kind": "church",
+   "years": [600, 1900],
+   "where": {"text": "central Yerevan", "near": "center", "metres": 584, "bearing": 42},
+   "size": {"width": null, "depth": null, "height": null, "text": null},
+   "made_of": null,
+   "look": "Single-nave basilica without a dome.",
+   "changes": [{"year": 1778, "what": "Restored.", "src": ["s3"]}, {"year": 1820, "what": "Restored with money from residents.", "src": ["s3"]}],
+   "sure": {"level": "partly", "why": "Built about the 5th to 6th or 7th century; rebuilt late 17th century."},
+   "src": ["s3", "s2"]
+  },
+  {
+   "id": "ottoman-fortress",
+   "name": "Yerevan Fortress",
+   "kind": "fortress",
+   "years": [1583, 1900],
+   "where": {"text": "high ground in the city", "near": null, "metres": null, "bearing": null},
+   "size": {"width": null, "depth": null, "height": null, "text": null},
+   "made_of": null,
+   "look": "High fortress with massive walls.",
+   "changes": [],
+   "sure": {"level": "partly", "why": "Built 1582-1583; taken in 1827. Its removal date is not in the sources."},
+   "src": ["s2"]
+  },
+  {
+   "id": "red-bridge",
+   "name": "Red Bridge over the Hrazdan",
+   "kind": "bridge",
+   "years": [1679, 1900],
+   "where": {"text": "over the Hrazdan river", "near": null, "metres": null, "bearing": null},
+   "size": {"width": null, "depth": null, "height": null, "text": null},
+   "made_of": null,
+   "look": "Stone bridge of the 17th century.",
+   "changes": [{"year": 1830, "what": "Rebuilt.", "src": ["s1"]}],
+   "sure": {"level": "documented", "why": "Named by the city page; built after the 1679 earthquake."},
+   "src": ["s1", "s2"]
+  },
+  {
+   "id": "blue-mosque",
+   "name": "Blue Mosque (Gok Jami)",
+   "kind": "mosque",
+   "years": [1768, 1900],
+   "where": {"text": "centre of the city", "near": null, "metres": null, "bearing": null},
+   "size": {"width": null, "depth": null, "height": null, "text": null},
+   "made_of": null,
+   "look": "The biggest mosque of the city.",
+   "changes": [],
+   "sure": {"level": "documented", "why": "Still standing; sources give 1764-1768 or 1776."},
+   "src": ["s1", "s2"]
+  },
+  {
+   "id": "saint-sarkis",
+   "name": "Saint Sarkis Church",
+   "kind": "church",
+   "years": [1842, 1900],
+   "where": {"text": "central Yerevan", "near": "center", "metres": 913, "bearing": 264},
+   "size": {"width": null, "depth": null, "height": null, "text": null},
+   "made_of": null,
+   "look": "Church rebuilt on an older walled monastery site.",
+   "changes": [],
+   "sure": {"level": "documented", "why": "Present building of 1835-1842."},
+   "src": ["s4"]
+  },
+  {
+   "id": "saint-nikolai",
+   "name": "Saint Nikolai Cathedral",
+   "kind": "church",
+   "years": [1850, 1900],
+   "where": {"text": "central square", "near": "center", "metres": 345, "bearing": 237},
+   "size": {"width": null, "depth": null, "height": null, "text": null},
+   "made_of": null,
+   "look": "The largest Russian church in the city.",
+   "changes": [],
+   "sure": {"level": "partly", "why": "Built in the second half of the 19th century; the start year here is approximate."},
+   "src": ["s5", "s1"]
+  }
+ ],
+ "open": [
+  "What was the size of the Erebuni Fortress and of the later Yerevan Fortress?",
+  "When was the Yerevan Fortress pulled down?",
+  "Was there continuous settlement at Erebuni between the Achaemenid period and the 7th century?"
+ ],
+ "sources": {
+  "s1": {"title": "Yerevan (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Yerevan"},
+  "s2": {"title": "History of Yerevan (Wikipedia)", "url": "https://en.wikipedia.org/wiki/History_of_Yerevan"},
+  "s3": {"title": "Saints Peter and Paul Church, Yerevan (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Saints_Peter_and_Paul_Church,_Yerevan"},
+  "s4": {"title": "Saint Sarkis Cathedral, Yerevan (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Saint_Sarkis_Cathedral,_Yerevan"},
+  "s5": {"title": "Saint Nikolai Cathedral, Yerevan (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Saint_Nikolai_Cathedral,_Yerevan"},
+  "s6": {"title": "Armenian Apostolic Church (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Armenian_Apostolic_Church"},
+  "s7": {"title": "Rulers: Kingdom of Urartu", "url": "https://www.wikidata.org/wiki/Q185068"},
+  "s8": {"title": "Rulers: Seleucid Empire", "url": "https://www.wikidata.org/wiki/Q93180"},
+  "s9": {"title": "Rulers: Kingdom of Armenia", "url": "https://www.wikidata.org/wiki/Q208404"},
+  "s10": {"title": "Rulers: Kingdom of Georgia", "url": "https://www.wikidata.org/wiki/Q154667"},
+  "s11": {"title": "Rulers: Safavid Iran", "url": "https://www.wikidata.org/wiki/Q18234383"},
+  "s12": {"title": "Rulers: Tsardom of Russia and Russian Empire", "url": "https://www.wikidata.org/wiki/Q34266"}
+ }
+}

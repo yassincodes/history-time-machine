@@ -1,0 +1,217 @@
+{
+ "id": "madurai",
+ "name": "Madurai",
+ "at": [9.92, 78.12],
+ "years": [600, 1900],
+ "about": "A temple city of the Tamil south, laid out in square rings of streets around its great temple. Painted gate towers rise above low houses.",
+ "eras": [
+  {
+   "years": [600, 1199],
+   "title": "Capital of the Pandya",
+   "state": "Pandya kings, at times the Chola",
+   "leaders": null,
+   "people": {
+    "count": null,
+    "language": null,
+    "religion": null,
+    "food": "rice with legumes and lentils, curd and buttermilk, spiced vegetables and meat, served on a leaf",
+    "clothes": "cotton cloth tied around the body: the sari for women, the dhoti for men, with a turban",
+    "work": null,
+    "money": null,
+    "src": ["s5", "s6"],
+    "wider": ["food", "clothes"]
+   },
+   "city": {"look": "A walled city around older temples that are now lost or built over", "has": ["walls", "temples"], "area_km2": null},
+   "standing": [],
+   "known_people": null,
+   "src": ["s1"]
+  },
+  {
+   "years": [1200, 1370],
+   "title": "Second Pandya empire and after",
+   "state": "Pandya kings, then the sultans of Madurai",
+   "leaders": null,
+   "people": {
+    "count": null,
+    "language": null,
+    "religion": null,
+    "food": "rice with legumes and lentils, curd and buttermilk, spiced vegetables and meat, served on a leaf",
+    "clothes": "cotton cloth tied around the body: the sari for women, the dhoti for men, with a turban",
+    "work": null,
+    "money": null,
+    "src": ["s5", "s6"],
+    "wider": ["food", "clothes"]
+   },
+   "city": {"look": "The oldest gate tower of the temple, on the east, goes up early in the 13th century", "has": ["gates", "temples", "towers"], "area_km2": null},
+   "standing": ["east-gate-tower"],
+   "known_people": null,
+   "src": ["s1", "s2"]
+  },
+  {
+   "years": [1371, 1528],
+   "title": "Under Vijayanagara",
+   "state": "Vijayanagara Empire",
+   "leaders": null,
+   "people": {
+    "count": null,
+    "language": null,
+    "religion": null,
+    "food": "rice with legumes and lentils, curd and buttermilk, spiced vegetables and meat, served on a leaf",
+    "clothes": "cotton cloth tied around the body: the sari for women, the dhoti for men, with a turban",
+    "work": null,
+    "money": null,
+    "src": ["s5", "s6"],
+    "wider": ["food", "clothes"]
+   },
+   "city": {"look": "Pillared halls are added to the temple", "has": ["temples"], "area_km2": null},
+   "standing": ["east-gate-tower"],
+   "known_people": null,
+   "src": ["s1"]
+  },
+  {
+   "years": [1529, 1735],
+   "title": "City of the Nayak kings",
+   "state": "Madurai Nayaks",
+   "leaders": [
+    {
+     "name": "Viswanatha Nayak",
+     "title": "king",
+     "years": [1529, 1529],
+     "years_are": "seen in the source, not the whole reign",
+     "did": "lays out the city anew",
+     "src": ["s1"]
+    },
+    {
+     "name": "Muthu Veerappa Nayak",
+     "title": "king",
+     "years": [1611, 1623],
+     "years_are": "seen in the source, not the whole reign",
+     "did": "finishes three halls of the temple",
+     "src": ["s4"]
+    },
+    {"name": "Tirumala Nayaka", "title": "king", "years": [1623, 1659], "did": "builds the great palace, rebuilds the temple", "src": ["s3"]}
+   ],
+   "people": {
+    "count": null,
+    "language": "Tamil",
+    "religion": "Hinduism",
+    "food": "rice, pulses, millet",
+    "clothes": "cotton cloth tied around the body: the sari for women, the dhoti for men, with a turban",
+    "work": "cotton, sugarcane",
+    "money": null,
+    "src": ["s1", "s6"],
+    "wider": ["clothes"]
+   },
+   "city": {
+    "look": "Viswanatha Nayak lays the city out anew by the old rules of architecture. The temple is rebuilt between 1623 and 1655, and a great palace with giant columns is finished in 1636",
+    "has": ["palaces", "temples"],
+    "area_km2": null
+   },
+   "standing": ["meenakshi-temple", "south-gate-tower", "east-gate-tower", "palace-of-thirumalai-nayak"],
+   "known_people": null,
+   "src": ["s1", "s3"]
+  },
+  {
+   "years": [1736, 1900],
+   "title": "Later rulers and the British",
+   "state": "local powers, then British India",
+   "leaders": null,
+   "people": {
+    "count": null,
+    "language": "Tamil",
+    "religion": "Hinduism",
+    "food": "rice, pulses, millet",
+    "clothes": "cotton cloth tied around the body: the sari for women, the dhoti for men, with a turban",
+    "work": "cotton, sugarcane",
+    "money": null,
+    "src": ["s1", "s6"],
+    "wider": ["clothes"]
+   },
+   "city": {"look": "The temple stays whole, much of the palace is taken down", "has": ["palaces", "temples"], "area_km2": null},
+   "standing": ["meenakshi-temple", "south-gate-tower", "east-gate-tower", "palace-of-thirumalai-nayak"],
+   "known_people": null,
+   "src": ["s1", "s3"]
+  }
+ ],
+ "places": [
+  {
+   "id": "meenakshi-temple",
+   "name": "Meenakshi Temple",
+   "kind": "temple",
+   "years": [1655, 1900],
+   "where": {"text": "in the middle of the square city", "near": null, "metres": null, "bearing": null},
+   "size": {
+    "width": null,
+    "depth": null,
+    "height": null,
+    "court.width": 244,
+    "court.depth": 244,
+    "pool.width": 50,
+    "pool.depth": 37,
+    "text": "main court about 244 m a side; pool about 50 by 37 m"
+   },
+   "made_of": ["stone", "gold"],
+   "look": "Square rings of high stone walls, pillared halls, a stepped pool with a golden lotus, two gilded towers over the shrines",
+   "sure": {"level": "documented", "why": "Still in use; only the outside and the open courts are to be built"},
+   "src": ["s1", "s2"]
+  },
+  {
+   "id": "south-gate-tower",
+   "name": "South gate tower",
+   "kind": "gate",
+   "years": [1590, 1900],
+   "where": {"text": "on the south side of the temple's outer wall", "near": null, "metres": null, "bearing": null},
+   "size": {"width": null, "depth": null, "height": 51.9, "text": "51.9 m high"},
+   "made_of": ["plaster"],
+   "look": "A steep nine-storey tower crowded with painted plaster figures",
+   "sure": {"level": "documented", "why": "Built late in the 16th century; today's colors are modern"},
+   "src": ["s1", "s2"]
+  },
+  {
+   "id": "east-gate-tower",
+   "name": "East gate tower",
+   "kind": "gate",
+   "years": [1220, 1900],
+   "where": {"text": "on the east side of the temple", "near": null, "metres": null, "bearing": null},
+   "size": {"width": null, "depth": null, "height": [45, 50], "text": "45 to 50 m high"},
+   "made_of": ["brick", "stone", "plaster"],
+   "look": "The oldest of the 14 towers, stone below, brick and plaster above",
+   "sure": {"level": "partly", "why": "Early 13th century; upper parts are repaired"},
+   "src": ["s1", "s2"]
+  },
+  {
+   "id": "palace-of-thirumalai-nayak",
+   "name": "Palace of Thirumalai Nayak",
+   "kind": "palace",
+   "years": [1636, 1900],
+   "where": {"text": "2 km southeast of the temple", "near": "meenakshi-temple", "metres": 2000, "bearing": 135},
+   "size": {
+    "width": 274,
+    "depth": 201,
+    "height": null,
+    "court.width": 75,
+    "court.depth": 50,
+    "column.height": 25,
+    "text": "first about 274 by 201 m; main court 75 by 50 m; columns up to 25 m high"
+   },
+   "made_of": ["brick", "plaster"],
+   "look": "Huge round brick columns covered in shining lime plaster, joined by scalloped arches around a court",
+   "changes": [{"year": 1700, "what": "Large parts are taken down from about this time. The year is an estimate"}],
+   "sure": {"level": "documented", "why": "One part still stands; the rest is known from old measurements"},
+   "src": ["s3"]
+  }
+ ],
+ "open": [
+  "What did the temple look like before the rebuilding of the 17th century?",
+  "Width of the ring streets and the kind of houses along them",
+  "When and how was the palace taken apart?"
+ ],
+ "sources": {
+  "s1": {"title": "Madurai (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Madurai"},
+  "s2": {"title": "Meenakshi Temple (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Meenakshi_Temple"},
+  "s3": {"title": "Thirumalai Nayakkar Mahal (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Thirumalai_Nayakkar_Mahal"},
+  "s4": {"title": "Meenakshi Temple, Madurai (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Meenakshi_Temple,_Madurai"},
+  "s5": {"title": "Tamil cuisine (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Tamil_cuisine"},
+  "s6": {"title": "History of clothing in the Indian subcontinent (Wikipedia)", "url": "https://en.wikipedia.org/wiki/History_of_clothing_in_the_Indian_subcontinent"}
+ }
+}

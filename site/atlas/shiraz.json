@@ -1,0 +1,666 @@
+{
+ "id": "shiraz",
+ "name": "Shiraz",
+ "at": [29.61, 52.5425],
+ "years": [-2000, 1900],
+ "about": "A city of Fars in a green plain below the Zagros Mountains, known for poets, gardens, roses and wine. The present city was laid out in 693; it was capital of the Buyids and later of Karim Khan Zand.",
+ "eras": [
+  {
+   "years": [-2000, -560],
+   "title": "A name on Elamite clay tablets",
+   "state": null,
+   "leaders": null,
+   "known_people": null,
+   "people": {"count": null, "language": null, "religion": null, "food": null, "clothes": null, "work": null, "money": null},
+   "city": {"look": null, "has": null, "area_km2": null},
+   "standing": [],
+   "events": [{"year": -2000, "what": "Clay tablets name a place called Tirazis; they were found in 1970 in the southwest of the city", "src": ["s1", "s2"]}],
+   "src": ["s1", "s2"]
+  },
+  {
+   "years": [-559, -331],
+   "title": "Workshops of the Persian kings",
+   "state": "Achaemenid Empire",
+   "leaders": [
+    {"name": "Cyrus the Great", "title": "King of Kings", "years": [-559, -530], "did": null, "src": ["s5"]},
+    {"name": "Cambyses II", "title": "King of Kings", "years": [-530, -522], "did": null, "src": ["s5"]},
+    {"name": "Darius I", "title": "King of Kings", "years": [-522, -486], "did": null, "src": ["s5"]},
+    {"name": "Xerxes I", "title": "King of Kings", "years": [-486, -465], "did": null, "src": ["s5"]},
+    {"name": "Artaxerxes I (Ardashir I)", "title": "King of Kings", "years": [-465, -424], "did": null, "src": ["s5"]},
+    {"name": "Darius II", "title": "King of Kings", "years": [-424, -404], "did": null, "src": ["s5"]},
+    {"name": "Artaxerxes II (Ardashir II)", "title": "King of Kings", "years": [-404, -358], "did": null, "src": ["s5"]},
+    {"name": "Artaxerxes III (Ardashir III)", "title": "King of Kings", "years": [-358, -338], "did": null, "src": ["s5"]},
+    {"name": "Artaxerxes IV", "title": "King of Kings", "years": [-338, -336], "did": null, "src": ["s5"]},
+    {"name": "Darius III", "title": "King of Kings", "years": [-336, -330], "did": null, "src": ["s5"]}
+   ],
+   "known_people": null,
+   "people": {
+    "count": null,
+    "language": null,
+    "religion": null,
+    "food": null,
+    "clothes": null,
+    "work": "large workshops; workers in groups of up to 490 were paid in rations",
+    "money": null,
+    "note": "From tablets of the Persepolis archive, which name Shiraz in 84 texts. Scholars disagree whether it was a big settlement or a stop on the road",
+    "src": ["s1"]
+   },
+   "city": {"look": "A township in the plain, not far from Persepolis", "has": ["workshops"], "area_km2": null},
+   "standing": [],
+   "events": [],
+   "src": ["s1"]
+  },
+  {
+   "years": [-330, 223],
+   "title": "After the Persian kings",
+   "state": "Empire of Alexander, Seleucid Empire, then the Parthian Empire",
+   "leaders": [
+    {"name": "Darius III", "title": "King of Kings", "years": [-336, -330], "did": null, "src": ["s5"]},
+    {"name": "Alexander the Great", "title": "King", "years": [-331, -323], "did": null, "src": ["s6"]},
+    {"name": "Philip III", "title": "King", "years": [-323, -317], "did": null, "src": ["s6"]},
+    {"name": "Alexander IV", "title": "King", "years": [-317, -305], "did": null, "src": ["s6"]},
+    {"name": "Seleucus I", "title": "King", "years": [-305, -281], "did": null, "src": ["s7"]},
+    {"name": "Antiochus I", "title": "King", "years": [-281, -261], "did": null, "src": ["s7"]},
+    {"name": "Antiochus II", "title": "King", "years": [-261, -246], "did": null, "src": ["s7"]},
+    {"name": "Seleucus II", "title": "King", "years": [-246, -225], "did": null, "src": ["s7"]},
+    {"name": "Seleucus III", "title": "King", "years": [-225, -223], "did": null, "src": ["s7"]},
+    {"name": "Antiochus III", "title": "King", "years": [-223, -187], "did": null, "src": ["s7"]},
+    {"name": "Seleucus IV", "title": "King", "years": [-187, -175], "did": null, "src": ["s7"]},
+    {"name": "Antiochus IV", "title": "King", "years": [-175, -164], "did": null, "src": ["s7"]},
+    {"name": "Mithridates I", "title": "King of Kings", "years": [-171, -132], "did": null, "src": ["s5"]},
+    {"name": "Antiochus V", "title": "King", "years": [-164, -162], "did": null, "src": ["s7"]},
+    {"name": "Demetrius I", "title": "King", "years": [-162, -150], "did": null, "src": ["s7"]},
+    {"name": "Alexander Balas", "title": "King", "years": [-150, -145], "did": null, "src": ["s7"]},
+    {"name": "Phraates II", "title": "King of Kings", "years": [-132, -127], "did": null, "src": ["s5"]},
+    {"name": "Artabanus I", "title": "King of Kings", "years": [-127, -123], "did": null, "src": ["s5"]},
+    {"name": "Mithridates II", "title": "King of Kings", "years": [-123, -91], "did": null, "src": ["s5"]},
+    {"name": "Gotarzes I", "title": "King of Kings", "years": [-91, -87], "did": null, "src": ["s5"]},
+    {"name": "Orodes I", "title": "King of Kings", "years": [-87, -78], "did": null, "src": ["s5"]},
+    {"name": "Sinatruces", "title": "King of Kings", "years": [-78, -70], "did": null, "src": ["s5"]},
+    {"name": "Phraates III", "title": "King of Kings", "years": [-70, -57], "did": null, "src": ["s5"]},
+    {"name": "Orodes II", "title": "King of Kings", "years": [-57, -37], "did": null, "src": ["s5"]},
+    {"name": "Phraates IV", "title": "King of Kings", "years": [-37, -2], "did": null, "src": ["s5"]},
+    {"name": "Phraates V", "title": "King of Kings", "years": [-2, 4], "did": null, "src": ["s5"]},
+    {"name": "Orodes III", "title": "King of Kings", "years": [4, 6], "did": null, "src": ["s5"]},
+    {"name": "Vonones I", "title": "King of Kings", "years": [6, 12], "did": null, "src": ["s5"]},
+    {"name": "Artabanus II", "title": "King of Kings", "years": [12, 38], "did": null, "src": ["s5"]},
+    {"name": "Gotarzes II", "title": "King of Kings", "years": [38, 51], "did": null, "src": ["s5"]},
+    {"name": "Vologases I", "title": "King of Kings", "years": [51, 78], "did": null, "src": ["s5"]},
+    {"name": "Pacorus II", "title": "King of Kings", "years": [78, 115], "did": null, "src": ["s5"]},
+    {"name": "Vologases II", "title": "King of Kings", "years": [115, 117], "did": null, "src": ["s5"]},
+    {"name": "Osroes I", "title": "King of Kings", "years": [117, 128], "did": null, "src": ["s5"]},
+    {"name": "Mithridates IV", "title": "King of Kings", "years": [128, 148], "did": null, "src": ["s5"]},
+    {"name": "Vologases III", "title": "King of Kings", "years": [148, 191], "did": null, "src": ["s5"]},
+    {"name": "Vologases IV", "title": "King of Kings", "years": [191, 207], "did": null, "src": ["s5"]},
+    {"name": "Vologases V", "title": "King of Kings", "years": [207, 213], "did": null, "src": ["s5"]},
+    {"name": "Artabanus IV", "title": "King of Kings", "years": [213, 224], "did": null, "src": ["s5"]}
+   ],
+   "known_people": null,
+   "people": {"count": null, "language": null, "religion": null, "food": null, "clothes": null, "work": null, "money": null},
+   "city": {"look": null, "has": null, "area_km2": null},
+   "standing": [],
+   "events": [],
+   "src": ["s1"]
+  },
+  {
+   "years": [224, 640],
+   "title": "Forts and fire temples of the Sasanians",
+   "state": "Sasanian Empire",
+   "leaders": [
+    {"name": "Artabanus IV", "title": "King of Kings", "years": [213, 224], "did": null, "src": ["s5"]},
+    {"name": "Artaxerxes I (Ardashir I)", "title": "King of Kings", "years": [224, 240], "did": null, "src": ["s5"]},
+    {"name": "Shapur I", "title": "King of Kings", "years": [240, 270], "did": null, "src": ["s5"]},
+    {"name": "Hormizd I", "title": "King of Kings", "years": [270, 271], "did": null, "src": ["s5"]},
+    {"name": "Bahram I", "title": "King of Kings", "years": [271, 274], "did": null, "src": ["s5"]},
+    {"name": "Bahram II", "title": "King of Kings", "years": [274, 293], "did": null, "src": ["s5"]},
+    {"name": "Narseh", "title": "King of Kings", "years": [293, 303], "did": null, "src": ["s5"]},
+    {"name": "Hormizd II", "title": "King of Kings", "years": [303, 310], "did": null, "src": ["s5"]},
+    {"name": "Shapur II", "title": "King of Kings", "years": [310, 379], "did": null, "src": ["s5"]},
+    {"name": "Artaxerxes II (Ardashir II)", "title": "King of Kings", "years": [379, 383], "did": null, "src": ["s5"]},
+    {"name": "Shapur III", "title": "King of Kings", "years": [383, 388], "did": null, "src": ["s5"]},
+    {"name": "Bahram IV", "title": "King of Kings", "years": [388, 399], "did": null, "src": ["s5"]},
+    {"name": "Yazdegerd I", "title": "King of Kings", "years": [399, 420], "did": null, "src": ["s5"]},
+    {"name": "Bahram V", "title": "King of Kings", "years": [420, 438], "did": null, "src": ["s5"]},
+    {"name": "Yazdegerd II", "title": "King of Kings", "years": [438, 457], "did": null, "src": ["s5"]},
+    {"name": "Peroz I", "title": "King of Kings", "years": [457, 484], "did": null, "src": ["s5"]},
+    {"name": "Balash", "title": "King of Kings", "years": [484, 488], "did": null, "src": ["s5"]},
+    {"name": "Kavad I", "title": "King of Kings", "years": [488, 497], "did": null, "src": ["s5"]},
+    {"name": "Jamasp", "title": "King of Kings", "years": [497, 499], "did": null, "src": ["s5"]},
+    {"name": "Kavad I", "title": "King of Kings", "years": [499, 531], "did": null, "src": ["s5"]},
+    {"name": "Khosrow I Anushirvan", "title": "King of Kings", "years": [531, 579], "did": null, "src": ["s5"]},
+    {"name": "Hormizd IV", "title": "King of Kings", "years": [579, 590], "did": null, "src": ["s5"]},
+    {"name": "Khosrow II Parviz", "title": "King of Kings", "years": [590, 628], "did": null, "src": ["s5"]},
+    {"name": "Artaxerxes III (Ardashir III)", "title": "King of Kings", "years": [628, 630], "did": null, "src": ["s5"]},
+    {"name": "Boran", "title": "Queen", "years": [630, 631], "did": null, "src": ["s5"]},
+    {"name": "Hormizd VI", "title": "King of Kings", "years": [631, 633], "did": null, "src": ["s5"]},
+    {"name": "Yazdegerd III", "title": "King of Kings", "years": [633, 651], "did": null, "src": ["s5"]}
+   ],
+   "known_people": null,
+   "people": {"count": null, "language": null, "religion": "Zoroastrian, with two fire temples", "food": null, "clothes": null, "work": null, "money": null, "src": ["s2"]},
+   "city": {
+    "look": "No large town but a fort on the east side, Qasr-e Abu Nasr, whose clay seals carry the name Shiraz, and a second fort called Shahmobad",
+    "has": ["forts", "fire temples"],
+    "area_km2": null
+   },
+   "standing": [],
+   "events": [],
+   "src": ["s1", "s2"]
+  },
+  {
+   "years": [641, 868],
+   "title": "The Arab foundation of 693",
+   "state": "Rashidun, Umayyad and Abbasid caliphates",
+   "leaders": [
+    {"name": "Yazdegerd III", "title": "King of Kings", "years": [633, 651], "did": null, "src": ["s5"]},
+    {"name": "Umar ibn al-Khattab", "title": "Caliph", "years": [634, 644], "did": null, "src": ["s8"]},
+    {"name": "Uthman ibn Affan", "title": "Caliph", "years": [644, 656], "did": null, "src": ["s8"]},
+    {"name": "Ali ibn Abi Talib", "title": "Caliph", "years": [656, 661], "did": null, "src": ["s8"]},
+    {"name": "Mu'awiya I", "title": "Caliph", "years": [661, 680], "did": null, "src": ["s8"]},
+    {"name": "Yazid I", "title": "Caliph", "years": [680, 683], "did": null, "src": ["s8"]},
+    {"name": "Mu'awiya II", "title": "Caliph", "years": [683, 684], "did": null, "src": ["s8"]},
+    {"name": "Marwan I", "title": "Caliph", "years": [684, 685], "did": null, "src": ["s8"]},
+    {"name": "Abd al-Malik", "title": "Caliph", "years": [685, 705], "did": null, "src": ["s8"]},
+    {
+     "name": "Muhammad ibn Yusuf al-Thaqafi",
+     "title": "founder of the city",
+     "years": [693, 693],
+     "did": "laid out or restored the city; some name his kinsman Muhammad ibn Qasim instead",
+     "src": ["s1"],
+     "years_are": "years when the source mentions them, not the whole reign"
+    },
+    {"name": "Al-Walid I", "title": "Caliph", "years": [705, 715], "did": null, "src": ["s8"]},
+    {"name": "Sulayman", "title": "Caliph", "years": [715, 717], "did": null, "src": ["s8"]},
+    {"name": "Umar II (Umar ibn Abd al-Aziz)", "title": "Caliph", "years": [717, 720], "did": null, "src": ["s8"]},
+    {"name": "Yazid II", "title": "Caliph", "years": [720, 724], "did": null, "src": ["s8"]},
+    {"name": "Hisham", "title": "Caliph", "years": [724, 743], "did": null, "src": ["s8"]},
+    {"name": "Al-Walid II", "title": "Caliph", "years": [743, 744], "did": null, "src": ["s8"]},
+    {"name": "Marwan II", "title": "Caliph", "years": [744, 750], "did": null, "src": ["s8"]},
+    {"name": "Al-Saffah", "title": "Caliph", "years": [750, 754], "did": null, "src": ["s8"]},
+    {"name": "Al-Mansur", "title": "Caliph", "years": [754, 775], "did": null, "src": ["s8"]},
+    {"name": "Al-Mahdi", "title": "Caliph", "years": [775, 785], "did": null, "src": ["s8"]},
+    {"name": "Al-Hadi", "title": "Caliph", "years": [785, 786], "did": null, "src": ["s8"]},
+    {"name": "Harun al-Rashid", "title": "Caliph", "years": [786, 809], "did": null, "src": ["s8"]},
+    {"name": "Al-Amin", "title": "Caliph", "years": [809, 813], "did": null, "src": ["s8"]},
+    {"name": "Al-Ma'mun", "title": "Caliph", "years": [813, 833], "did": null, "src": ["s8"]},
+    {"name": "Ya'qub ibn al-Layth", "title": "Emir", "years": [867, 879], "did": null, "src": ["s5"]}
+   ],
+   "known_people": [{"name": "Sibawayh", "title": "grammarian", "years": null, "did": "his work, dated 790 by the timeline, is the first formal grammar of Arabic", "src": ["s1", "s3"]}],
+   "people": {
+    "count": null,
+    "language": null,
+    "religion": "Islam in the new city, while most people of the region stayed Zoroastrian for a long time",
+    "food": null,
+    "clothes": null,
+    "work": null,
+    "money": null,
+    "src": ["s1"]
+   },
+   "city": {"look": "A new city planned larger than Isfahan, but slow to fill", "has": null, "area_km2": null},
+   "standing": [],
+   "events": [
+    {"year": 641, "what": "The Arabs take the area around Shiraz", "src": ["s1"]},
+    {"year": 653, "what": "Istakhr, the old capital nearby, falls", "src": ["s1"]},
+    {"year": 693, "what": "The city is founded and becomes the capital of the province", "src": ["s1", "s2"]}
+   ],
+   "src": ["s1", "s2"]
+  },
+  {
+   "years": [869, 1061],
+   "title": "Capital of the Saffarids and Buyids",
+   "state": "Saffarid dynasty, then the Buyid dynasty from 933",
+   "leaders": [
+    {"name": "Ya'qub ibn al-Layth", "title": "Emir", "years": [867, 879], "did": "made the city the capital of his state", "src": ["s5", "s1"]},
+    {"name": "Amr ibn al-Layth", "title": "Emir", "years": [879, 901], "did": "founded the first Friday mosque in 894", "src": ["s5", "s1"]},
+    {"name": "Tahir ibn Muhammad", "title": "Emir", "years": [901, 909], "did": null, "src": ["s5"]},
+    {"name": "Al-Layth ibn Ali", "title": "Emir", "years": [909, 910], "did": null, "src": ["s5"]},
+    {"name": "Muhammad ibn Ali", "title": "Emir", "years": [910, 911], "did": null, "src": ["s5"]},
+    {"name": "Al-Mu'addal ibn Ali", "title": "Emir", "years": [911, 912], "did": null, "src": ["s5"]},
+    {"name": "Imad al-Dawla", "title": "Buyid emir", "years": [934, 949], "did": "first Buyid ruler here, from 933", "src": ["s5", "s1"]},
+    {
+     "name": "Adud al-Dawla",
+     "title": "Buyid emir",
+     "years": [949, 983],
+     "did": "built a library, a hospital, mosques, bazaars, caravanserais, palaces and gardens, and an army camp in 974",
+     "src": ["s5", "s1"]
+    },
+    {"name": "Sharaf al-Dawla", "title": "Buyid emir", "years": [983, 989], "did": null, "src": ["s5"]},
+    {"name": "Samsam al-Dawla", "title": "Buyid emir", "years": [989, 998], "did": null, "src": ["s5"]},
+    {"name": "Baha al-Dawla", "title": "Buyid emir", "years": [998, 1012], "did": null, "src": ["s5"]},
+    {"name": "Sultan al-Dawla", "title": "Buyid emir", "years": [1012, 1024], "did": null, "src": ["s5"]},
+    {"name": "Abu Kalijar", "title": "Buyid emir", "years": [1024, 1048], "did": null, "src": ["s5"]},
+    {"name": "Tughril Beg", "title": "Sultan", "years": [1038, 1063], "did": null, "src": ["s5"]},
+    {"name": "Fulad Sutun", "title": "Buyid emir", "years": [1048, 1062], "did": null, "src": ["s5"]}
+   ],
+   "known_people": [{"name": "Mu'ayyad fi'l-Din al-Shirazi", "title": "scholar and poet", "years": [1000, 1078], "did": "one of the most learned men of his time", "src": ["s1"]}],
+   "people": {
+    "count": null,
+    "language": null,
+    "religion": "Islam; two fire temples for the Zoroastrians",
+    "food": "grapes and other crops of the province; wine was sent abroad from the ports of Fars",
+    "clothes": null,
+    "work": "farm trade in grapes, linen, wool and cotton, violet, rose and palm-blossom water; rug weavers and painters; study of medicine",
+    "money": "gold and silver went out through the ports",
+    "note": "One source says several hundred thousand people lived here in the 11th century; no exact number",
+    "src": ["s1"],
+    "wider": ["money"]
+   },
+   "city": {
+    "look": "Twelve quarters and eight gates, a palace of 360 rooms, many gardens, bazaars and mosques, and a walled army camp to the south",
+    "has": ["twelve quarters", "eight gates", "palaces", "library", "hospital", "bazaars", "gardens"],
+    "area_km2": null
+   },
+   "standing": ["atigh-jame-mosque", "palace-of-adud-al-dawla", "kard-fana-khusraw", "city-walls", "quran-gate"],
+   "events": [
+    {"year": 894, "what": "The first Friday mosque is founded", "src": ["s1"]},
+    {"year": 933, "what": "The Buyids drive out the Saffarids", "src": ["s1"]},
+    {"year": 974, "what": "Adud al-Dawla builds a fortified camp south of the city", "src": ["s1"]},
+    {"year": 977, "what": "He adds Iraq to his lands, and the caliph depends on the ruler of Shiraz", "src": ["s1"]},
+    {"year": 1000, "what": "About now a wall is built around the city", "src": ["s3"]}
+   ],
+   "src": ["s1", "s3"]
+  },
+  {
+   "years": [1062, 1503],
+   "title": "The city of Saadi and Hafez",
+   "state": "Seljuk Empire, Atabegs of Fars, Ilkhanate, Muzaffarids, Timurid Empire, then the Turkmen",
+   "leaders": [
+    {"name": "Tughril Beg", "title": "Sultan", "years": [1038, 1063], "did": null, "src": ["s5"]},
+    {"name": "Fulad Sutun", "title": "Buyid emir", "years": [1048, 1062], "did": null, "src": ["s5"]},
+    {"name": "Alp Arslan", "title": "Sultan", "years": [1063, 1072], "did": null, "src": ["s5"]},
+    {"name": "Malik-Shah I", "title": "Sultan", "years": [1072, 1092], "did": null, "src": ["s5"]},
+    {"name": "Berkyaruq", "title": "Sultan", "years": [1092, 1105], "did": null, "src": ["s5"]},
+    {"name": "Muhammad I Tapar", "title": "Sultan", "years": [1105, 1118], "did": null, "src": ["s5"]},
+    {"name": "Ahmad Sanjar", "title": "Sultan", "years": [1118, 1157], "did": null, "src": ["s5"]},
+    {"name": "Abubakr Sa'd ibn Zangy", "title": "atabeg of Fars", "years": [1231, 1260], "did": "kept the city at peace and honoured the poet Saadi", "src": ["s1"]},
+    {"name": "Hulagu Khan", "title": "Ilkhan", "years": [1256, 1265], "did": null, "src": ["s5"]},
+    {"name": "Abaqa Khan", "title": "Ilkhan", "years": [1265, 1282], "did": null, "src": ["s5"]},
+    {"name": "Ahmad Tekuder", "title": "Ilkhan", "years": [1282, 1284], "did": null, "src": ["s5"]},
+    {"name": "Arghun", "title": "Ilkhan", "years": [1284, 1291], "did": null, "src": ["s5"]},
+    {"name": "Gaykhatu", "title": "Ilkhan", "years": [1291, 1295], "did": null, "src": ["s5"]},
+    {"name": "Ghazan", "title": "Ilkhan", "years": [1295, 1304], "did": null, "src": ["s5"]},
+    {"name": "Oljaitu", "title": "Ilkhan", "years": [1304, 1316], "did": null, "src": ["s5"]},
+    {"name": "Abu Sa'id", "title": "Ilkhan", "years": [1316, 1335], "did": null, "src": ["s5"]},
+    {
+     "name": "Shah Shuja",
+     "title": "Muzaffarid ruler",
+     "years": [1357, 1384],
+     "did": "patron of Hafez; submitted to Timur in 1382, so the city was spared",
+     "src": ["s1", "s3"]
+    },
+    {
+     "name": "Timur (Tamerlane)",
+     "title": "Emir",
+     "years": [1370, 1405],
+     "did": "accepted the submission of the city in 1382; occupied it in 1387 and 1393",
+     "src": ["s5", "s1", "s3"]
+    },
+    {"name": "Shah Rukh", "title": "Emir", "years": [1405, 1447], "did": null, "src": ["s5"]},
+    {"name": "Jahan Shah", "title": "Sultan", "years": [1438, 1467], "did": null, "src": ["s5"]},
+    {"name": "Hasan Ali", "title": "Sultan", "years": [1467, 1469], "did": null, "src": ["s5"]},
+    {"name": "Uzun Hasan", "title": "Sultan", "years": [1469, 1478], "did": null, "src": ["s5"]},
+    {"name": "Ya'qub", "title": "Sultan", "years": [1478, 1490], "did": null, "src": ["s5"]},
+    {"name": "Baysunghur", "title": "Sultan", "years": [1490, 1492], "did": null, "src": ["s5"]},
+    {"name": "Rustam", "title": "Sultan", "years": [1492, 1497], "did": null, "src": ["s5"]},
+    {"name": "Alvand", "title": "Sultan", "years": [1497, 1500], "did": null, "src": ["s5"]},
+    {"name": "Murad", "title": "Sultan", "years": [1500, 1508], "did": null, "src": ["s5"]},
+    {"name": "Ismail I", "title": "Shah", "years": [1501, 1524], "did": null, "src": ["s5"]}
+   ],
+   "known_people": [
+    {
+     "name": "Saadi",
+     "title": "poet",
+     "years": [1210, 1291],
+     "did": "born here, returned as an old man and stayed; buried in his garden. Birth year approximate",
+     "src": ["s1", "s3"]
+    },
+    {
+     "name": "Hafez",
+     "title": "poet",
+     "years": [1310, 1380],
+     "did": "born here and settled in the Mosalla garden under Shah Shuja; the timeline also gives 1325 for his birth",
+     "src": ["s1", "s3"]
+    },
+    {"name": "Ruzbihan Baqli", "title": "mystic", "years": [1128, 1209], "did": "started his own Sufi order in the city in 1170", "src": ["s3"]},
+    {
+     "name": "Qutb al-Din al-Shirazi",
+     "title": "astronomer and physician",
+     "years": null,
+     "did": "13th century; considered whether the sun stands at the centre",
+     "src": ["s1"]
+    },
+    {"name": "Benjamin of Tudela", "title": "traveller", "years": null, "did": "reported 10,000 Jews in the city in 1170", "src": ["s1"]},
+    {"name": "Ibn Battuta", "title": "traveller", "years": null, "did": "saw a great city with gardens, streams and bazaars about 1350", "src": ["s3"]},
+    {"name": "Khwaju Kermani", "title": "poet", "years": null, "did": "his tomb is on the mountainside above the northern gate", "src": ["s1"]}
+   ],
+   "people": {
+    "count": [{"min": 60000, "max": 60000, "year": 1350}, {"min": 200000, "max": 200000, "year": 1410}],
+    "language": "Persian",
+    "religion": "Islam; Jews, Christians and Zoroastrians",
+    "food": null,
+    "clothes": "clean dress, a traveller noted",
+    "work": "trade, letters, crafts",
+    "money": null,
+    "note": "60,000 is given for the 14th century as a whole; 200,000 for about 1410 comes from the timeline and does not fit well with it",
+    "src": ["s1", "s3"]
+   },
+   "city": {
+    "look": "Gardens, streams and bazaars inside a wall with eight gates; the shrine of Shah Cheragh among the mosques",
+    "has": ["wall with eight gates", "gardens", "bazaars", "shrines", "mosques"],
+    "area_km2": null
+   },
+   "standing": ["atigh-jame-mosque", "city-walls", "quran-gate", "shah-cheragh"],
+   "events": [
+    {"year": 1062, "what": "The Seljuks take the city", "src": ["s3"]},
+    {"year": 1105, "what": "The wall is restored, with eight gates", "src": ["s3"]},
+    {"year": 1287, "what": "Drought and famine kill very many people", "src": ["s3"]},
+    {"year": 1382, "what": "The ruler submits to Timur and the city is spared", "src": ["s1"]},
+    {"year": 1393, "what": "Timur stays a month and leaves a grandson as governor", "src": ["s3"]}
+   ],
+   "src": ["s1", "s3"]
+  },
+  {
+   "years": [1504, 1761],
+   "title": "A Safavid provincial capital, then hard years",
+   "state": "Safavid Empire; Afghans and Afsharids after 1722",
+   "leaders": [
+    {"name": "Ismail I", "title": "Shah", "years": [1501, 1524], "did": "took the city; 1504 in one page, 1503 in another", "src": ["s5", "s1", "s3"]},
+    {"name": "Tahmasp I", "title": "Shah", "years": [1524, 1576], "did": null, "src": ["s5"]},
+    {"name": "Ismail II", "title": "Shah", "years": [1576, 1578], "did": null, "src": ["s5"]},
+    {"name": "Mohammad Khodabanda", "title": "Shah", "years": [1578, 1587], "did": null, "src": ["s5"]},
+    {"name": "Abbas I", "title": "Shah", "years": [1587, 1629], "did": null, "src": ["s5"]},
+    {"name": "Safi I", "title": "Shah", "years": [1629, 1642], "did": null, "src": ["s5"]},
+    {"name": "Abbas II", "title": "Shah", "years": [1642, 1667], "did": null, "src": ["s5"]},
+    {"name": "Suleiman I", "title": "Shah", "years": [1667, 1694], "did": null, "src": ["s5"]},
+    {"name": "Sultan Husayn", "title": "Shah", "years": [1694, 1722], "did": null, "src": ["s5"]},
+    {"name": "Mahmud Hotak", "title": "Emir", "years": [1717, 1725], "did": null, "src": ["s9"]},
+    {"name": "Tahmasp II", "title": "Shah", "years": [1722, 1732], "did": null, "src": ["s5"]},
+    {"name": "Ashraf Hotak", "title": "Emir", "years": [1725, 1730], "did": null, "src": ["s9"]},
+    {"name": "Abbas III", "title": "Shah", "years": [1732, 1736], "did": null, "src": ["s5"]},
+    {
+     "name": "Nader Shah",
+     "title": "Shah",
+     "years": [1736, 1747],
+     "did": "sent an army against the rebel governor; the city was besieged for months and sacked",
+     "src": ["s5", "s1"]
+    },
+    {"name": "Adel Shah", "title": "Shah", "years": [1747, 1748], "did": null, "src": ["s5"]},
+    {"name": "Shahrokh Shah", "title": "Shah", "years": [1748, 1796], "did": null, "src": ["s5"]},
+    {"name": "Karim Khan Zand", "title": "Vakil (Regent)", "years": [1751, 1779], "did": "moved to the city in the 1750s", "src": ["s5", "s3"]}
+   ],
+   "known_people": [
+    {
+     "name": "Mulla Sadra",
+     "title": "philosopher",
+     "years": [1571, 1640],
+     "did": "born here; attacked in 1634 for his opinions. Both life years are approximate",
+     "src": ["s1", "s3"]
+    }
+   ],
+   "people": {
+    "count": [{"min": 200000, "max": 200000, "year": 1550}, {"min": 50000, "max": 55000, "year": 1747}],
+    "language": null,
+    "religion": "Shia Islam spreads; a Jewish community",
+    "food": "grapes and wine",
+    "clothes": null,
+    "work": "trade with British and French merchants; crafts; grapes sent to Europe",
+    "money": null,
+    "src": ["s1", "s3"]
+   },
+   "city": {
+    "look": "Palaces and ornate buildings in the style of Isfahan; by 1747 most of the old buildings damaged or in ruins",
+    "has": ["palaces", "Khan madrasa", "gardens"],
+    "area_km2": null
+   },
+   "standing": ["atigh-jame-mosque", "city-walls", "quran-gate", "shah-cheragh", "khan-madrasa"],
+   "events": [
+    {"year": 1504, "what": "Shah Ismail takes the city", "src": ["s1"]},
+    {"year": 1630, "what": "A flood destroys large parts of the town", "src": ["s3"]},
+    {"year": 1668, "what": "Another flood", "src": ["s3"]},
+    {"year": 1724, "what": "Afghan invaders sack the city", "src": ["s3"]},
+    {"year": 1744, "what": "The army of Nader Shah takes the city and destroys much of it", "src": ["s3"]}
+   ],
+   "src": ["s1", "s3"]
+  },
+  {
+   "years": [1762, 1794],
+   "title": "Capital of Karim Khan Zand",
+   "state": "Zand dynasty",
+   "leaders": [
+    {
+     "name": "Karim Khan Zand",
+     "title": "Vakil (Regent)",
+     "years": [1751, 1779],
+     "did": "made it his capital in 1762; more than 12,000 workers built a royal quarter, citadel, mosque, covered bazaar, moat, drains and new walls",
+     "src": ["s5", "s1"]
+    },
+    {"name": "Sadeq Khan", "title": "Khan", "years": [1779, 1781], "did": null, "src": ["s5"]},
+    {"name": "Ali-Morad Khan", "title": "Khan", "years": [1781, 1785], "did": null, "src": ["s5"]},
+    {"name": "Jafar Khan", "title": "Khan", "years": [1785, 1789], "did": null, "src": ["s5"]},
+    {"name": "Lotf Ali Khan", "title": "Khan", "years": [1789, 1794], "did": null, "src": ["s5"]}
+   ],
+   "known_people": null,
+   "people": {
+    "count": null,
+    "language": null,
+    "religion": "Islam, with one Jewish quarter",
+    "food": null,
+    "clothes": null,
+    "work": "building, trade, crafts",
+    "money": null,
+    "src": ["s3"]
+   },
+   "city": {
+    "look": "A rebuilt city of eleven quarters inside a wall and a huge moat with six gates; a royal quarter with a citadel and a covered bazaar",
+    "has": ["walls and moat with six gates", "royal quarter", "covered bazaar", "eleven quarters"],
+    "area_km2": null
+   },
+   "standing": ["atigh-jame-mosque", "city-walls", "quran-gate", "shah-cheragh", "khan-madrasa", "arg-of-karim-khan", "vakil-bazaar"],
+   "events": [
+    {"year": 1762, "what": "Karim Khan makes Shiraz his capital", "src": ["s1"]},
+    {"year": 1794, "what": "Agha Mohammad Khan Qajar takes and plunders the city and ends the Zand dynasty", "src": ["s3"]}
+   ],
+   "src": ["s1", "s3"]
+  },
+  {
+   "years": [1795, 1900],
+   "title": "A provincial city of gardens under the Qajars",
+   "state": "Qajar dynasty",
+   "leaders": [
+    {
+     "name": "Agha Mohammad Khan",
+     "title": "Shah",
+     "years": [1789, 1797],
+     "did": "destroyed the walls and the Lak quarter and moved the capital away",
+     "src": ["s5", "s1"]
+    },
+    {"name": "Fath-Ali Shah", "title": "Shah", "years": [1797, 1834], "did": null, "src": ["s5"]},
+    {"name": "Mohammad Shah", "title": "Shah", "years": [1834, 1848], "did": null, "src": ["s5"]},
+    {"name": "Naser al-Din Shah", "title": "Shah", "years": [1848, 1896], "did": null, "src": ["s5"]},
+    {"name": "Mozaffar al-Din Shah", "title": "Shah", "years": [1896, 1900], "did": null, "src": ["s5"]}
+   ],
+   "known_people": [
+    {
+     "name": "Siyyid 'Ali Muhammad, the Bab",
+     "title": "founder of the Babi faith",
+     "years": [1819, 1850],
+     "did": "born here; declared his mission in the city on 22 May 1844",
+     "src": ["s1"],
+     "depict": false
+    },
+    {"name": "Mirza Shirazi", "title": "Shia scholar", "years": [1815, 1895], "did": "leader of the Tobacco Protest", "src": ["s1"]},
+    {"name": "Moshtari Khanum", "title": "dancer", "years": [1786, 1883], "did": "a dancer of the Qajar time; birth year approximate", "src": ["s1"]},
+    {"name": "Muhammad Hasan", "title": "architect", "years": null, "did": "rebuilt the pavilion of the Eram Garden", "src": ["s4"]}
+   ],
+   "people": {
+    "count": [{"min": 19000, "max": 19000, "year": 1830}, {"min": 53607, "max": 53607, "year": 1883}],
+    "language": null,
+    "religion": "Shia Islam, with Jews and Babis",
+    "food": null,
+    "clothes": null,
+    "work": "trade towards the Persian Gulf; opium poppy, tobacco and cotton for export after 1869",
+    "money": null,
+    "src": ["s1", "s3"]
+   },
+   "city": {
+    "look": "No strong walls any more; garden houses with pavilions, Eram among them, the covered bazaar and the citadel of Karim Khan",
+    "has": ["gardens", "covered bazaar", "citadel"],
+    "area_km2": null
+   },
+   "standing": ["atigh-jame-mosque", "quran-gate", "shah-cheragh", "khan-madrasa", "arg-of-karim-khan", "vakil-bazaar", "eram-garden"],
+   "events": [
+    {"year": 1822, "what": "Plague and cholera kill thousands", "src": ["s3"]},
+    {"year": 1824, "what": "An earthquake destroys parts of the town", "src": ["s3"]},
+    {"year": 1853, "what": "Another great earthquake", "src": ["s3"]},
+    {"year": 1869, "what": "The Suez Canal opens and cheap European goods come in", "src": ["s1"]},
+    {"year": 1872, "what": "The newspaper Fars begins", "src": ["s3"]},
+    {"year": 1883, "what": "First official count of the people", "src": ["s3"]}
+   ],
+   "src": ["s1", "s3", "s4"]
+  }
+ ],
+ "places": [
+  {
+   "id": "atigh-jame-mosque",
+   "name": "Atigh Jame' Mosque",
+   "kind": "mosque",
+   "years": [894, 1900],
+   "where": {"text": "in the old city", "near": null, "metres": null, "bearing": null},
+   "size": {"width": null, "depth": null, "height": null},
+   "made_of": null,
+   "look": "The oldest mosque of the city",
+   "sure": {"level": "documented", "why": "Dated by the page and still standing"},
+   "src": ["s1"]
+  },
+  {
+   "id": "palace-of-adud-al-dawla",
+   "name": "Palace of Adud al-Dawla",
+   "kind": "palace",
+   "years": [949, 983],
+   "where": {"text": "not given", "near": null, "metres": null, "bearing": null},
+   "size": {"width": null, "depth": null, "height": null, "length": 4828, "text": "nearly three miles long, 360 rooms"},
+   "made_of": null,
+   "look": "A palace of 360 rooms stretching along for nearly three miles",
+   "sure": {"level": "estimated", "why": "Known from texts. The years are those of the ruler who built it; its end is not on the page"},
+   "src": ["s1"]
+  },
+  {
+   "id": "kard-fana-khusraw",
+   "name": "Kard Fana Khusraw",
+   "kind": "military camp",
+   "years": [974, 983],
+   "where": {"text": "south of the city", "near": "center", "metres": null, "bearing": 180},
+   "size": {"width": null, "depth": null, "height": null},
+   "made_of": null,
+   "look": "A fortified camp for the army",
+   "sure": {"level": "estimated", "why": "Built in 974; the end is not on the page, so the last year of its builder is used"},
+   "src": ["s1"]
+  },
+  {
+   "id": "city-walls",
+   "name": "City walls of Shiraz",
+   "kind": "wall",
+   "years": [1000, 1794],
+   "where": {"text": "around the old city", "near": null, "metres": null, "bearing": null},
+   "size": {"width": null, "depth": null, "height": null},
+   "made_of": null,
+   "look": "A wall with eight gates, later rebuilt with a wide moat and six gates",
+   "changes": [{"year": 1105, "what": "restored with eight gates"}],
+   "sure": {"level": "partly", "why": "First year approximate; the later wall was pulled down after the fall of the Zands"},
+   "src": ["s1", "s3"]
+  },
+  {
+   "id": "quran-gate",
+   "name": "Qur'an Gate",
+   "kind": "gate",
+   "years": [1000, 1900],
+   "where": {"text": "near the Allahu Akbar gorge, at the entrance to the city, between two mountains", "near": null, "metres": null, "bearing": null},
+   "size": {"width": null, "depth": null, "height": null},
+   "made_of": null,
+   "look": "A gateway with a room above the arch that held two handwritten books",
+   "sure": {"level": "partly", "why": "The page calls it part of the great wall of the Buyid time; the year is the approximate year of the wall"},
+   "src": ["s1", "s3"]
+  },
+  {
+   "id": "shah-cheragh",
+   "name": "Shah Cheragh",
+   "kind": "shrine",
+   "years": [1282, 1900],
+   "where": {"text": "in the old city", "near": null, "metres": null, "bearing": null},
+   "size": {"width": null, "depth": null, "height": null},
+   "made_of": null,
+   "look": "A shrine over the grave of a brother of an imam, called the holiest Muslim site of the city",
+   "sure": {"level": "partly", "why": "The year comes from the timeline; it has been changed often since"},
+   "src": ["s1", "s3"]
+  },
+  {
+   "id": "khan-madrasa",
+   "name": "Madrasa-e-Khan",
+   "kind": "school",
+   "years": [1627, 1900],
+   "where": {"text": "in the old city", "near": null, "metres": null, "bearing": null},
+   "size": {"width": null, "depth": null, "height": null},
+   "made_of": ["tile"],
+   "look": "A theological school with tile-covered buildings",
+   "sure": {"level": "documented", "why": "Dated by the page and still standing"},
+   "src": ["s1"]
+  },
+  {
+   "id": "arg-of-karim-khan",
+   "name": "Arg of Karim Khan",
+   "kind": "citadel",
+   "years": [1762, 1900],
+   "where": {"text": "in the centre, beside the Vakil bazaar and bath", "near": "vakil-bazaar", "metres": null, "bearing": null},
+   "size": {"width": null, "depth": null, "height": null},
+   "made_of": null,
+   "look": "The citadel of the royal quarter",
+   "sure": {"level": "partly", "why": "Still standing; the year is when Karim Khan made the city his capital, the building year is not on the page"},
+   "src": ["s1"]
+  },
+  {
+   "id": "vakil-bazaar",
+   "name": "Vakil Bazaar",
+   "kind": "market",
+   "years": [1762, 1900],
+   "where": {"text": "in the centre, beside the citadel", "near": null, "metres": null, "bearing": null},
+   "size": {"width": null, "depth": null, "height": null},
+   "made_of": null,
+   "look": "One of the finest covered bazaars of Iran",
+   "sure": {"level": "partly", "why": "Still standing; the year is when Karim Khan made the city his capital"},
+   "src": ["s1"]
+  },
+  {
+   "id": "eram-garden",
+   "name": "Eram Garden",
+   "kind": "garden",
+   "years": [1824, 1900],
+   "where": {"text": "north bank of the Khoshk River", "near": "center", "metres": 3316, "bearing": 330},
+   "size": {"width": null, "depth": null, "height": null, "area_m2": 127000, "text": "12.7 hectares today"},
+   "made_of": null,
+   "look": "A garden with a three-storey pavilion, its front porch on two columns; the pavilion was rebuilt between 1875 and 1897",
+   "changes": [{"year": 1875, "what": "the pavilion is rebuilt, finished by 1897"}],
+   "sure": {"level": "documented", "why": "Dated and still there"},
+   "src": ["s4"]
+  }
+ ],
+ "leaders_without_years": [
+  {"name": "Imam Quli Khan", "title": "Safavid governor of Fars", "years": null, "did": "built palaces and ornate buildings in the time of Abbas I", "src": ["s2"]},
+  {"name": "Absh Khatun", "title": "ruler", "years": null, "did": "ruled in the 13th century", "src": ["s1"]}
+ ],
+ "open": [
+  "Length and height of the walls of Karim Khan, and where the six gates stood",
+  "What did the palace of Adud al-Dawla look like, and where was it?",
+  "Why do the pages give 60,000 people for the 14th century and 200,000 for 1410?",
+  "Building years of the citadel, bazaar and mosque of Karim Khan"
+ ],
+ "sources": {
+  "s1": {"title": "Shiraz (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Shiraz"},
+  "s2": {"title": "History of Shiraz (Wikipedia)", "url": "https://en.wikipedia.org/wiki/History_of_Shiraz"},
+  "s3": {"title": "Timeline of Shiraz (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Timeline_of_Shiraz"},
+  "s4": {"title": "Eram Garden (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Eram_Garden"},
+  "s5": {"title": "Rulers: Achaemenid Empire", "url": "https://en.wikipedia.org/wiki/List_of_monarchs_of_Iran"},
+  "s6": {"title": "Rulers: Empire of Alexander and his first successors", "url": "https://en.wikipedia.org/wiki/List_of_kings_of_Babylon"},
+  "s7": {"title": "Rulers: Seleucid Empire", "url": "https://en.wikipedia.org/wiki/List_of_Seleucid_rulers"},
+  "s8": {"title": "Rulers: Rashidun Caliphate", "url": "https://en.wikipedia.org/wiki/List_of_caliphs"},
+  "s9": {"title": "Rulers: Hotak emirate", "url": "https://en.wikipedia.org/wiki/List_of_heads_of_state_of_Afghanistan"}
+ }
+}

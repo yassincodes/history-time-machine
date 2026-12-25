@@ -1,0 +1,230 @@
+{
+ "people": {
+  "sergius-iv": {
+   "name": "Sergius IV",
+   "life": null,
+   "page": "History of Naples"
+  },
+  "sergius-vii": {
+   "name": "Sergius VII",
+   "life": null,
+   "page": "History of Naples"
+  },
+  "roger-ii": {
+   "name": "Roger II of Sicily",
+   "life": null,
+   "page": "History of Naples"
+  },
+  "robert": {
+   "name": "Robert the Wise",
+   "life": [
+    1275,
+    1343
+   ],
+   "page": "Capetian House of Anjou"
+  },
+  "joanna-i": {
+   "name": "Joanna I",
+   "life": [
+    1326,
+    1382
+   ],
+   "page": "Capetian House of Anjou"
+  },
+  "andrew": {
+   "name": "Andrew, Duke of Calabria",
+   "life": [
+    1327,
+    1345
+   ],
+   "page": "Capetian House of Anjou"
+  },
+  "louis": {
+   "name": "Louis I of Hungary",
+   "life": [
+    1326,
+    1382
+   ],
+   "page": "Capetian House of Anjou"
+  },
+  "rene": {
+   "name": "Rene of Anjou",
+   "life": null,
+   "page": "History of Naples"
+  },
+  "alfonso": {
+   "name": "Alfonso V of Aragon",
+   "life": null,
+   "page": "History of Naples"
+  },
+  "masaniello": {
+   "name": "Masaniello",
+   "life": null,
+   "page": "History of Naples"
+  }
+ },
+ "groups": {
+  "normans": {
+   "name": "Norman mercenaries of Rainulf Drengot",
+   "kind": "army",
+   "page": "History of Naples"
+  },
+  "spain": {
+   "name": "Spanish viceroys",
+   "kind": "office",
+   "page": "History of Naples"
+  },
+  "lazzari": {
+   "name": "Lazzari",
+   "kind": "the poor of the city",
+   "page": "History of Naples"
+  },
+  "republic": {
+   "name": "Neapolitan Republic",
+   "kind": "government",
+   "page": "History of Naples"
+  }
+ },
+ "power": [
+  {
+   "who": "masaniello",
+   "holds": [
+    "people"
+   ],
+   "years": [
+    1647,
+    1647
+   ],
+   "what": "the crowd follows him against the taxes and the Spanish",
+   "page": "History of Naples"
+  },
+  {
+   "who": "lazzari",
+   "holds": [
+    "people"
+   ],
+   "years": [
+    1799,
+    1799
+   ],
+   "what": "poor, devout and royalist; they fight the French",
+   "page": "History of Naples"
+  },
+  {
+   "who": "spain",
+   "holds": [
+    "office",
+    "tax"
+   ],
+   "years": [
+    1503,
+    1707
+   ],
+   "what": "govern for the king of Spain",
+   "page": "History of Naples"
+  }
+ ],
+ "ties": [
+  {
+   "from": "normans",
+   "tie": "serves",
+   "to": "sergius-iv",
+   "years": [
+    1027,
+    1027
+   ],
+   "what": "paid with the county of Aversa",
+   "sure": "accepted",
+   "page": "History of Naples"
+  },
+  {
+   "from": "joanna-i",
+   "tie": "spouse",
+   "to": "andrew",
+   "years": null,
+   "what": null,
+   "sure": "accepted",
+   "page": "Capetian House of Anjou"
+  },
+  {
+   "from": "andrew",
+   "tie": "sibling",
+   "to": "louis",
+   "years": null,
+   "what": null,
+   "sure": "accepted",
+   "page": "Capetian House of Anjou"
+  },
+  {
+   "from": "louis",
+   "tie": "at war",
+   "to": "joanna-i",
+   "years": [
+    1347,
+    1348
+   ],
+   "what": "he comes after his brother was murdered",
+   "sure": "accepted",
+   "page": "Capetian House of Anjou"
+  },
+  {
+   "from": "robert",
+   "tie": "patron",
+   "to": "andrew",
+   "years": null,
+   "what": "guardian of the boy at his court",
+   "sure": "accepted",
+   "page": "Capetian House of Anjou"
+  },
+  {
+   "from": "masaniello",
+   "tie": "rival",
+   "to": "spain",
+   "years": [
+    1647,
+    1647
+   ],
+   "what": "leads the revolt",
+   "sure": "accepted",
+   "page": "History of Naples"
+  },
+  {
+   "from": "lazzari",
+   "tie": "rival",
+   "to": "republic",
+   "years": [
+    1799,
+    1799
+   ],
+   "what": null,
+   "sure": "accepted",
+   "page": "History of Naples"
+  }
+ ],
+ "turns": [
+  {
+   "year": 1137,
+   "from": "sergius-vii",
+   "to": "roger-ii",
+   "how": "surrender",
+   "what": "End of the independent duchy",
+   "page": "History of Naples"
+  },
+  {
+   "year": 1442,
+   "from": "rene",
+   "to": "alfonso",
+   "how": "conquest",
+   "what": "End of the Anjou kings",
+   "page": "History of Naples"
+  },
+  {
+   "year": 1647,
+   "from": "spain",
+   "to": "masaniello",
+   "how": "revolt",
+   "what": "A revolt over taxes; a republic lasts until April 1648",
+   "page": "History of Naples"
+  }
+ ]
+}

@@ -1,0 +1,219 @@
+{
+ "id": "ayutthaya",
+ "name": "Ayutthaya",
+ "at": [14.35, 100.57],
+ "years": [1351, 1900],
+ "about": "Capital of Siam on an island between three rivers, with canals for streets. Merchants from many lands lived here until a Burmese army burned it in 1767.",
+ "eras": [
+  {
+   "years": [1351, 1447],
+   "title": "New capital",
+   "state": "Ayutthaya Kingdom",
+   "leaders": [
+    {
+     "name": "Ramathibodi I (Uthong)",
+     "title": "king",
+     "years": [1351, 1351],
+     "years_are": "seen in the source, not the whole reign",
+     "did": "founds the city and the palace",
+     "src": ["s8", "s2", "s3"]
+    },
+    {
+     "name": "Borommaracha I",
+     "title": "king",
+     "years": [1374, 1374],
+     "years_are": "seen in the source, not the whole reign",
+     "did": "builds Wat Mahathat",
+     "src": ["s5"]
+    }
+   ],
+   "people": {
+    "count": null,
+    "language": null,
+    "religion": null,
+    "food": "rice with fish, vegetables and curries",
+    "clothes": "men and women wear a wrapped lower cloth, the chong kraben, cotton for commoners and silk for the court; nobles add a silk robe and a tall pointed hat",
+    "work": null,
+    "money": null,
+    "src": ["s12", "s13"],
+    "wider": ["clothes", "food"]
+   },
+   "city": {"look": "A wooden palace, then the first great towers. People had already lived here before 1351", "has": ["palaces", "towers"], "area_km2": null},
+   "standing": ["wooden-royal-palace", "wat-mahathat", "wat-ratchaburana"],
+   "known_people": null,
+   "src": ["s1", "s2", "s3", "s5"]
+  },
+  {
+   "years": [1448, 1599],
+   "title": "Growing kingdom",
+   "state": "Ayutthaya Kingdom",
+   "leaders": [
+    {
+     "name": "Borommatrailokkanat",
+     "title": "king",
+     "years": [1448, 1448],
+     "years_are": "seen in the source, not the whole reign",
+     "did": "moves the palace north and gives the ground to a temple",
+     "src": ["s3"]
+    },
+    {
+     "name": "Ramathibodi II",
+     "title": "king",
+     "years": [1492, 1492],
+     "years_are": "seen in the source, not the whole reign",
+     "did": "adds two of the bell towers",
+     "src": ["s3"]
+    }
+   ],
+   "people": {
+    "count": [{"min": 300000, "max": 300000, "year": 1600}],
+    "language": null,
+    "religion": null,
+    "food": "rice with fish, vegetables and curries",
+    "clothes": "men and women wear a wrapped lower cloth, the chong kraben, cotton for commoners and silk for the court; nobles add a silk robe and a tall pointed hat",
+    "work": null,
+    "money": null,
+    "note": "about 300,000 near 1600",
+    "src": ["s12", "s13"],
+    "wider": ["clothes", "food"]
+   },
+   "city": {"look": "The king moves his palace north and gives the old ground to a royal temple", "has": ["palaces", "temples"], "area_km2": null},
+   "standing": ["wat-phra-si-sanphet", "wat-mahathat", "wat-ratchaburana"],
+   "known_people": null,
+   "src": ["s1", "s3"]
+  },
+  {
+   "years": [1600, 1766],
+   "title": "City of the world",
+   "state": "Ayutthaya Kingdom",
+   "leaders": [{"name": "Narai", "title": "king", "years": [1656, 1688], "did": "great age of writing; first Thai textbook", "src": ["s8"]}],
+   "people": {
+    "count": [{"min": 1000000, "max": 1000000, "year": 1700}],
+    "language": "Thai",
+    "religion": "Buddhism",
+    "food": "rice with fish, vegetables and curries",
+    "clothes": "men and women wear a wrapped lower cloth, the chong kraben, cotton for commoners and silk for the court; nobles add a silk robe and a tall pointed hat",
+    "work": "foreign merchants and craftsmen, a Chinese quarter, sea markets by the fort",
+    "money": null,
+    "note": "perhaps 1,000,000 near 1700, an uncertain number",
+    "src": ["s8", "s12", "s13"],
+    "wider": ["clothes", "food"]
+   },
+   "city": {"look": "A strict grid of roads, canals and moats, gilded temples, foreign traders and ambassadors", "has": ["grid", "moat", "canals", "temples"], "area_km2": null},
+   "standing": ["wat-phra-si-sanphet", "wat-mahathat", "wat-ratchaburana", "wat-chaiwatthanaram"],
+   "known_people": [
+    {"name": "Yamada Nagamasa", "title": "Japanese adventurer", "years": [1590, 1630], "did": "leads the Japanese quarter", "src": ["s9"]},
+    {"name": "Constantine Phaulkon", "title": "minister", "years": [1647, 1688], "did": "Greek adviser of King Narai", "src": ["s10"]},
+    {"name": "Maria Guyomar de Pinha", "title": "cook", "years": [1664, 1728], "did": "makes sweets that Thai people still eat", "src": ["s11"]}
+   ],
+   "src": ["s1", "s7"]
+  },
+  {
+   "years": [1767, 1900],
+   "title": "Burned ruins",
+   "state": "Siam, now ruled from Bangkok",
+   "leaders": null,
+   "people": {
+    "count": null,
+    "language": "Thai",
+    "religion": "Buddhism",
+    "food": "rice with fish, vegetables and curries",
+    "clothes": null,
+    "work": "foreign merchants and craftsmen, a Chinese quarter, sea markets by the fort",
+    "money": null,
+    "src": ["s8", "s13"],
+    "wider": ["food"]
+   },
+   "city": {"look": "Bare brick towers and broken walls in the trees, with a provincial town growing beside them", "has": ["walls", "towers"], "area_km2": null},
+   "standing": ["wat-phra-si-sanphet", "wat-mahathat", "wat-ratchaburana", "wat-chaiwatthanaram"],
+   "known_people": null,
+   "events": [{"year": 1767, "what": "A Burmese army takes the city, burns it and drives the people out", "src": ["s1", "s7"]}],
+   "src": ["s1", "s7"]
+  }
+ ],
+ "places": [
+  {
+   "id": "wat-phra-si-sanphet",
+   "name": "Wat Phra Si Sanphet",
+   "kind": "temple",
+   "years": [1492, 1900],
+   "where": {"text": "next to the royal palace in the north of the island", "near": null, "metres": null, "bearing": null},
+   "size": {"width": null, "depth": null, "height": null, "text": "hall held a gold covered Buddha 16 m high"},
+   "made_of": null,
+   "look": "The holiest temple of the king, with bell-shaped towers in a row and a great hall",
+   "changes": [{"year": 1767, "what": "Burned by the Burmese army; brick towers and pillars are left"}],
+   "sure": {"level": "partly", "why": "The ground became holy in 1448 and the hall dates from 1499. The year of the towers is an estimate"},
+   "src": ["s3"]
+  },
+  {
+   "id": "wooden-royal-palace",
+   "name": "Wooden royal palace",
+   "kind": "palace",
+   "years": [1351, 1447],
+   "where": {"text": "where Wat Phra Si Sanphet stands later", "near": "wat-phra-si-sanphet", "metres": null, "bearing": null},
+   "size": {"width": null, "depth": null, "height": null},
+   "made_of": ["wood"],
+   "look": "Three wooden halls",
+   "sure": {"level": "estimated", "why": "Known from the chronicles, nothing is left"},
+   "src": ["s3"]
+  },
+  {
+   "id": "wat-mahathat",
+   "name": "Wat Mahathat",
+   "kind": "temple",
+   "years": [1374, 1900],
+   "where": {"text": "east of the palace", "near": null, "metres": null, "bearing": null},
+   "size": {"width": null, "depth": null, "height": null, "tower.height": 50, "text": "tower about 50 m high with a metal spire of 6 m"},
+   "made_of": null,
+   "look": "A tall ribbed tower in the middle of the city, with halls and smaller towers around it",
+   "changes": [{"year": 1767, "what": "Damaged in the fire but still largely standing"}],
+   "sure": {"level": "partly", "why": "The height comes from a royal chronicle"},
+   "src": ["s5"]
+  },
+  {
+   "id": "wat-ratchaburana",
+   "name": "Wat Ratchaburana",
+   "kind": "temple",
+   "years": [1424, 1900],
+   "where": {"text": "next to Wat Mahathat", "near": "wat-mahathat", "metres": null, "bearing": null},
+   "size": {"width": null, "depth": null, "height": null},
+   "made_of": ["gold"],
+   "look": "A tower over a hidden room filled with gold, built for two princes who killed each other in a duel on elephants",
+   "sure": {"level": "partly", "why": "The ruin stands. No height in the page read"},
+   "src": ["s6"]
+  },
+  {
+   "id": "wat-chaiwatthanaram",
+   "name": "Wat Chaiwatthanaram",
+   "kind": "temple",
+   "years": [1630, 1900],
+   "where": {"text": "on the west bank of the river, across from the island", "near": null, "metres": null, "bearing": null},
+   "size": {"width": null, "depth": null, "height": null, "tower.height": 35, "text": "main tower 35 m high"},
+   "made_of": ["gold"],
+   "look": "A great tower with four smaller ones around it, and 120 seated Buddhas along the wall, probably black and gold",
+   "changes": [{"year": 1767, "what": "The temple is left empty"}],
+   "sure": {"level": "partly", "why": "The ruin stands; the first year is an estimate"},
+   "src": ["s4"]
+  }
+ ],
+ "open": [
+  "Course and height of the city walls and forts around the island",
+  "What did the houses on the canals and the quarters of foreign traders look like?",
+  "Ground plans of the towers in metres"
+ ],
+ "sources": {
+  "s1": {"title": "Phra Nakhon Si Ayutthaya (city) (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Phra_Nakhon_Si_Ayutthaya_(city)"},
+  "s2": {"title": "Ayutthaya Historical Park (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Ayutthaya_Historical_Park"},
+  "s3": {"title": "Wat Phra Si Sanphet (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Wat_Phra_Si_Sanphet"},
+  "s4": {"title": "Wat Chaiwatthanaram (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Wat_Chaiwatthanaram"},
+  "s5": {"title": "Wat Mahathat (Ayutthaya) (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Wat_Mahathat_(Ayutthaya)"},
+  "s6": {"title": "Wat Ratchaburana, Ayutthaya (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Wat_Ratchaburana,_Ayutthaya"},
+  "s7": {"title": "UNESCO World Heritage: Historic City of Ayutthaya", "url": "https://whc.unesco.org/en/list/576/"},
+  "s8": {"title": "Ayutthaya (city) (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Ayutthaya_(city)"},
+  "s9": {"title": "Yamada Nagamasa (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Yamada_Nagamasa"},
+  "s10": {"title": "Constantine Phaulkon (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Constantine_Phaulkon"},
+  "s11": {"title": "Maria Guyomar de Pinha (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Maria_Guyomar_de_Pinha"},
+  "s12": {"title": "Chut thai (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Chut_thai"},
+  "s13": {"title": "Thai cuisine (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Thai_cuisine"}
+ }
+}

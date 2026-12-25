@@ -1,0 +1,283 @@
+{
+ "id": "toronto",
+ "name": "Toronto",
+ "at": [43.6525, -79.3817],
+ "years": [-1000, 1900],
+ "about": "Land of Wendat, Seneca and Mississauga villages that became the British town of York and then the city of Toronto.",
+ "eras": [
+  {
+   "years": [-1000, 1299],
+   "title": "Fishing camps and then farming villages",
+   "state": "First Nations",
+   "leaders": null,
+   "known_people": null,
+   "people": {
+    "count": null,
+    "language": "Iroquoian speech in the later villages",
+    "religion": null,
+    "food": "Fish, game, corn",
+    "clothes": null,
+    "work": "Fishing, hunting, gathering; later farming",
+    "money": null,
+    "src": ["s2", "s1"],
+    "wider": ["language"]
+   },
+   "city": {"look": null, "has": null, "area_km2": null},
+   "standing": [],
+   "events": [
+    {"year": 500, "what": "Up to 500 people live along each of three rivers.", "src": ["s2"]},
+    {"year": 600, "what": "About 600: Corn, sunflowers and tobacco arrive from the south.", "src": ["s2"]},
+    {"year": 900, "what": "The earliest known semi-permanent Iroquoian village dates from about now.", "src": ["s2"]}
+   ],
+   "src": ["s1"]
+  },
+  {
+   "years": [1300, 1649],
+   "title": "Iroquoian villages join the Huron-Wendat world",
+   "state": "Huron-Wendat",
+   "leaders": null,
+   "known_people": [{"name": "Etienne Brule", "title": "French explorer", "years": null, "did": "Perhaps first European here; disputed.", "src": ["s2"]}],
+   "people": {
+    "count": null,
+    "language": "Wendat, an Iroquoian language",
+    "religion": null,
+    "food": "Corn and fish",
+    "clothes": null,
+    "work": "Farming, hunting, fishing and trade",
+    "money": null,
+    "src": ["s1", "s2"]
+   },
+   "city": {"look": "Fortified villages on high ground near water.", "has": null, "area_km2": null},
+   "standing": [],
+   "events": [
+    {"year": 1350, "what": "In the 14th century: Burial mounds known as Taber Hill are made.", "src": ["s2"]},
+    {"year": 1550, "what": "In the 16th century: European goods begin to reach the region.", "src": ["s2"]},
+    {"year": 1615, "what": "Etienne Brule may pass through.", "src": ["s2"]},
+    {"year": 1648, "what": "The Haudenosaunee invade and drive out the Wendat.", "src": ["s1"]}
+   ],
+   "src": ["s1"]
+  },
+  {
+   "years": [1650, 1749],
+   "title": "Seneca villages, then the Mississaugas, and French fur trade",
+   "state": "Haudenosaunee, then Mississaugas",
+   "leaders": null,
+   "known_people": null,
+   "people": {
+    "count": null,
+    "language": "Iroquoian, then the Mississaugas' own speech, and French traders",
+    "religion": "Native peoples, visited by Catholic missionaries",
+    "food": null,
+    "clothes": null,
+    "work": "Fur trade along the Toronto Carrying-Place",
+    "money": null,
+    "src": ["s2"],
+    "wider": ["language"]
+   },
+   "city": {"look": null, "has": null, "area_km2": null},
+   "standing": [],
+   "events": [
+    {"year": 1670, "what": "Catholic missionaries visit the villages.", "src": ["s2"]},
+    {"year": 1687, "what": "The two Seneca villages are abandoned.", "src": ["s2"]},
+    {"year": 1726, "what": "The French leave their first trading post.", "src": ["s2"]}
+   ],
+   "src": ["s1"]
+  },
+  {
+   "years": [1750, 1792],
+   "title": "French posts, then British purchase",
+   "state": "French, then British",
+   "leaders": [{"name": "George III of Great Britain", "title": "King", "years": [1763, 1820], "did": null, "src": ["s11"]}],
+   "known_people": [
+    {"name": "Gother Mann", "title": "army captain", "years": null, "did": "Surveyed the town site.", "src": ["s2"]},
+    {"name": "Robert Rogers", "title": "ranger officer", "years": null, "did": "Came with 200 men to secure the area.", "src": ["s2"]}
+   ],
+   "people": {
+    "count": null,
+    "language": "French, then English, beside Native languages",
+    "religion": "Native peoples, French Catholics and British Protestants",
+    "food": null,
+    "clothes": null,
+    "work": "Fur trading",
+    "money": null,
+    "src": ["s2"],
+    "wider": ["language", "religion"]
+   },
+   "city": {"look": "A small wooden fort of five buildings.", "has": null, "area_km2": null},
+   "standing": ["fort-rouille"],
+   "events": [
+    {"year": 1750, "what": "The French open a post on the Humber.", "src": ["s2"]},
+    {"year": 1751, "what": "Fort Rouille is built.", "src": ["s2"]},
+    {"year": 1763, "what": "New France passes to Britain.", "src": ["s2"]},
+    {"year": 1788, "what": "A town site is surveyed by Gother Mann.", "src": ["s2"]}
+   ],
+   "src": ["s1"]
+  },
+  {
+   "years": [1793, 1833],
+   "title": "York, capital of Upper Canada",
+   "state": "British North America",
+   "leaders": [
+    {"name": "George III of Great Britain", "title": "King", "years": [1763, 1820], "did": null, "src": ["s11"]},
+    {"name": "George IV of the United Kingdom", "title": "King", "years": [1820, 1830], "did": null, "src": ["s11"]},
+    {"name": "William IV", "title": "King", "years": [1830, 1837], "did": null, "src": ["s11"]}
+   ],
+   "known_people": [
+    {"name": "John Graves Simcoe", "title": "governor", "years": null, "did": "Moved against slavery; left in 1796.", "src": ["s2"]},
+    {"name": "Peter Russell", "title": "administrator", "years": null, "did": "Enlarged the town north and west.", "src": ["s2"]}
+   ],
+   "people": {
+    "count": [{"min": 240, "max": 240, "year": 1796}, {"min": 500, "max": 500, "year": 1808}],
+    "language": "English",
+    "religion": "Christian, chiefly Protestant",
+    "food": null,
+    "clothes": null,
+    "work": "Government, garrison and market trade",
+    "money": null,
+    "src": ["s2", "s1"]
+   },
+   "city": {"look": null, "has": null, "area_km2": null},
+   "standing": ["fort-york", "first-st-lawrence-market"],
+   "events": [
+    {"year": 1793, "what": "York is founded and made the capital.", "src": ["s1"]},
+    {"year": 1803, "what": "The first St. Lawrence Market is built.", "src": ["s2"]},
+    {"year": 1812, "what": "Americans attack the village and garrison.", "src": ["s2"]},
+    {"year": 1827, "what": "King's College, later the university, is established.", "src": ["s1"]}
+   ],
+   "src": ["s1"]
+  },
+  {
+   "years": [1834, 1866],
+   "title": "The City of Toronto grows with immigrants and rail",
+   "state": "British North America",
+   "leaders": [
+    {"name": "William IV", "title": "King", "years": [1830, 1837], "did": null, "src": ["s11"]},
+    {"name": "Victoria", "title": "Queen", "years": [1837, 1867], "did": null, "src": ["s11"]}
+   ],
+   "known_people": [
+    {"name": "William Lyon Mackenzie", "title": "reformer and rebel", "years": null, "did": "Called public meetings and led the 1837 rising.", "src": ["s2"]},
+    {"name": "Bloxom", "title": "eating-house keeper", "years": null, "did": "Black proprietor at Frederick and King.", "src": ["s1"]},
+    {"name": "William H. Draper", "title": "politician", "years": null, "did": "Headed the British Constitutional Society.", "src": ["s2"]},
+    {"name": "Charles Dickens", "title": "author", "years": null, "did": "Visited the city in 1842.", "src": ["s2"]}
+   ],
+   "people": {
+    "count": [{"min": 30000, "max": 30000, "year": 1851}],
+    "language": "English",
+    "religion": "Protestant majority; many Irish Catholics",
+    "food": null,
+    "clothes": null,
+    "work": "Trade, crafts and port work",
+    "money": null,
+    "src": ["s2", "s1"]
+   },
+   "city": {"look": null, "has": null, "area_km2": null},
+   "standing": ["fort-york", "first-st-lawrence-market", "gooderham-and-worts-distillery"],
+   "events": [
+    {"year": 1834, "what": "York becomes the City of Toronto.", "src": ["s1"]},
+    {"year": 1837, "what": "Mackenzie leads an unsuccessful rebellion.", "src": ["s1"]},
+    {"year": 1849, "what": "Fire destroys the market block and cathedral.", "src": ["s2"]},
+    {"year": 1854, "what": "A railway reaches the Upper Great Lakes.", "src": ["s1"]},
+    {"year": 1858, "what": "Catholic and Protestant riots run to 1878.", "src": ["s2"]}
+   ],
+   "src": ["s1"]
+  },
+  {
+   "years": [1867, 1900],
+   "title": "Capital of Ontario and industrial centre",
+   "state": "Dominion of Canada",
+   "leaders": [
+    {"name": "Victoria", "title": "Queen", "years": [1837, 1867], "did": null, "src": ["s11"]},
+    {"name": "Charles Monck, 4th Viscount Monck", "title": "Governor General", "years": [1867, 1868], "did": null, "src": ["s12"]},
+    {"name": "John Young, 1st Baron Lisgar", "title": "Governor General", "years": [1868, 1872], "did": null, "src": ["s12"]},
+    {"name": "Frederick Hamilton-Temple-Blackwood, 1st Marquess of Dufferin and Ava", "title": "Governor General", "years": [1872, 1878], "did": null, "src": ["s12"]},
+    {"name": "John Campbell, 9th Duke of Argyll", "title": "Governor General", "years": [1878, 1883], "did": null, "src": ["s12"]},
+    {"name": "Henry Petty-Fitzmaurice, 5th Marquess of Lansdowne", "title": "Governor General", "years": [1883, 1888], "did": null, "src": ["s12"]},
+    {"name": "Frederick Stanley, 16th Earl of Derby", "title": "Governor General", "years": [1888, 1893], "did": null, "src": ["s12"]},
+    {"name": "John Hamilton-Gordon, 1st Marquess of Aberdeen and Temair", "title": "Governor General", "years": [1893, 1898], "did": null, "src": ["s12"]},
+    {"name": "Gilbert Elliot-Murray-Kynynmound, 4th Earl of Minto", "title": "Governor General", "years": [1898, 1900], "did": null, "src": ["s12"]}
+   ],
+   "known_people": null,
+   "people": {
+    "count": [{"min": 56000, "max": 56000, "year": 1871}, {"min": 181000, "max": 181000, "year": 1891}],
+    "language": "English, with newer German, Italian and other speakers",
+    "religion": "Protestants, Catholics and Jews",
+    "food": "Spirits distilled in great quantity",
+    "clothes": null,
+    "work": "Distilling, port, rail, timber and coal trade",
+    "money": null,
+    "src": ["s2", "s1"]
+   },
+   "city": {"look": null, "has": null, "area_km2": null},
+   "standing": ["fort-york", "gooderham-and-worts-distillery"],
+   "events": [
+    {"year": 1867, "what": "It becomes capital of Ontario.", "src": ["s1"]},
+    {"year": 1891, "what": "Electric streetcars replace horse cars.", "src": ["s1"]},
+    {"year": 1893, "what": "The legislature moves to Queen's Park.", "src": ["s1"]}
+   ],
+   "src": ["s1"]
+  }
+ ],
+ "places": [
+  {
+   "id": "fort-rouille",
+   "name": "Fort Rouille",
+   "kind": "fort",
+   "years": [1751, 1759],
+   "where": {"text": "present Exhibition Place", "near": "center", "metres": 4159, "bearing": 234},
+   "size": {"width": 55, "depth": 55, "height": null, "text": null},
+   "made_of": ["wood"],
+   "look": "five buildings inside",
+   "changes": [],
+   "sure": {"level": "documented", "why": "built 1750-51, destroyed 1759"},
+   "src": ["s8"]
+  },
+  {
+   "id": "fort-york",
+   "name": "Fort York",
+   "kind": "fort",
+   "years": [1793, 1900],
+   "where": {"text": "by the harbour", "near": "center", "metres": 2322, "bearing": 229},
+   "size": {"width": null, "depth": null, "height": null, "text": null},
+   "made_of": ["brick", "stone"],
+   "look": "blockhouses and barracks",
+   "changes": [],
+   "sure": {"level": "documented", "why": "built 1793, rebuilt 1813-15"},
+   "src": ["s9"]
+  },
+  {
+   "id": "first-st-lawrence-market",
+   "name": "First St. Lawrence Market",
+   "kind": "market",
+   "years": [1803, 1849],
+   "where": {"text": "Old Town", "near": null, "metres": null, "bearing": null},
+   "size": {"width": null, "depth": null, "height": null, "text": null},
+   "made_of": null,
+   "look": "town market",
+   "changes": [{"year": 1849, "what": "The Cathedral Fire destroys the market block and the cathedral.", "src": ["s2"]}],
+   "sure": {"level": "partly", "why": "the page gives building and the fire"},
+   "src": ["s2"]
+  },
+  {
+   "id": "gooderham-and-worts-distillery",
+   "name": "Gooderham and Worts Distillery",
+   "kind": "distillery",
+   "years": [1859, 1900],
+   "where": {"text": "waterfront", "near": "center", "metres": 0, "bearing": 0},
+   "size": {"width": null, "depth": null, "height": null, "text": null},
+   "made_of": null,
+   "look": "large whisky factory",
+   "changes": [],
+   "sure": {"level": "documented", "why": "built 1859 to 1861"},
+   "src": ["s1"]
+  }
+ ],
+ "open": ["Did Etienne Brule really reach Toronto in 1615?", "What names did the early villagers give their own settlements?"],
+ "sources": {
+  "s1": {"title": "Toronto (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Toronto"},
+  "s2": {"title": "History of Toronto (Wikipedia)", "url": "https://en.wikipedia.org/wiki/History_of_Toronto"},
+  "s8": {"title": "Fort Rouillé (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Fort_Rouill%C3%A9"},
+  "s9": {"title": "Fort York (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Fort_York"},
+  "s11": {"title": "Rulers: British North America", "url": "https://www.wikidata.org/wiki/Q248452"},
+  "s12": {"title": "Rulers: Dominion of Canada", "url": "https://www.wikidata.org/wiki/Q1121436"}
+ }
+}

@@ -1,0 +1,289 @@
+{
+ "id": "casablanca",
+ "name": "Casablanca",
+ "at": [33.6, -7.6333],
+ "years": [-600, 1900],
+ "about": "An Atlantic port, known as Anfa until it was ruined, rebuilt by a sultan in the 18th century as ad-Dar al-Bayda and grown large on 19th-century trade.",
+ "eras": [
+  {
+   "years": [-600, 743],
+   "title": "Berber settlement and Roman-age port",
+   "state": "Berber and Roman-allied rulers",
+   "leaders": null,
+   "known_people": null,
+   "people": {
+    "count": null,
+    "language": "Berber",
+    "religion": "probably a small Christian community until the 5th or 6th century",
+    "food": null,
+    "clothes": null,
+    "work": "port trade, oil",
+    "money": "Roman silver coins; a 2nd-century wreck held 169 of them",
+    "src": ["s2", "s1"]
+   },
+   "city": {"look": "A small port on a hill by the Atlantic.", "has": ["harbour"], "area_km2": null},
+   "standing": [],
+   "events": [
+    {"year": -15, "what": "Romans occupy the area and make a trading port.", "src": ["s2"]},
+    {"year": 250, "what": "In the 3rd century oil is traded with Volubilis and Tingis.", "src": ["s2"]}
+   ],
+   "src": ["s1"]
+  },
+  {
+   "years": [744, 1067],
+   "title": "A city of the Barghawata kingdom",
+   "state": "Barghawata",
+   "leaders": null,
+   "known_people": null,
+   "people": {
+    "count": null,
+    "language": "Berber",
+    "religion": null,
+    "food": null,
+    "clothes": null,
+    "work": "farming on fertile land and seaborne trade",
+    "money": null,
+    "src": ["s1"]
+   },
+   "city": {"look": "A port town called Anfa.", "has": ["harbour"], "area_km2": null},
+   "standing": [],
+   "events": [{"year": 744, "what": "Barghawata becomes an independent kingdom.", "src": ["s1"]}],
+   "src": ["s1"]
+  },
+  {
+   "years": [1068, 1467],
+   "title": "Port of the sultanates, then independent",
+   "state": "Almoravids, Almohads, Marinids",
+   "leaders": [
+    {"name": "Abu Bakr ibn Umar", "title": "Emir", "years": [1060, 1087], "did": null, "src": ["s6"]},
+    {"name": "Youssef ibn Tashfin", "title": "Emir", "years": [1087, 1106], "did": null, "src": ["s6"]},
+    {"name": "Ali ibn Yusuf", "title": "Emir", "years": [1106, 1143], "did": null, "src": ["s6"]},
+    {"name": "Tashfin ibn Ali", "title": "Emir", "years": [1143, 1145], "did": null, "src": ["s6"]},
+    {"name": "Ibrahim ibn Tashfin", "title": "Emir", "years": [1146, 1147], "did": null, "src": ["s6"]},
+    {"name": "Abd al-Mu'min", "title": "Caliph", "years": [1147, 1163], "did": null, "src": ["s7"]},
+    {"name": "Abu Yaqub Yusuf I", "title": "Caliph", "years": [1163, 1184], "did": null, "src": ["s7"]},
+    {"name": "Abu Yusuf Yaqub al-Mansur", "title": "Caliph", "years": [1184, 1199], "did": null, "src": ["s7"]},
+    {"name": "Muhammad al-Nasir", "title": "Caliph", "years": [1199, 1213], "did": null, "src": ["s7"]},
+    {"name": "Yusuf II al-Mustansir", "title": "Caliph", "years": [1213, 1224], "did": null, "src": ["s7"]},
+    {"name": "Abdallah al-Adil", "title": "Caliph", "years": [1224, 1227], "did": null, "src": ["s7"]},
+    {"name": "Yahya, Almohad Caliph", "title": "Caliph", "years": [1227, 1229], "did": null, "src": ["s7"]},
+    {"name": "Idris al-Ma'mun", "title": "Caliph", "years": [1229, 1232], "did": null, "src": ["s7"]},
+    {"name": "Abd al-Wahid II", "title": "Caliph", "years": [1232, 1242], "did": null, "src": ["s7"]},
+    {"name": "Abu al-Hasan as-Said al-Mutadid", "title": "Caliph", "years": [1242, 1248], "did": null, "src": ["s7"]},
+    {"name": "Abu Yahya ibn Abd al-Haqq", "title": "Sultan", "years": [1244, 1258], "did": null, "src": ["s8"]},
+    {"name": "Abu Hafs Umar al-Murtada", "title": "Caliph", "years": [1248, 1266], "did": null, "src": ["s7"]},
+    {"name": "Abu Yusuf Yaqub ibn Abd Al-Haqq", "title": "Sultan", "years": [1259, 1286], "did": null, "src": ["s8"]},
+    {"name": "Idris II", "title": "Caliph", "years": [1266, 1269], "did": null, "src": ["s7"]},
+    {"name": "Abu Yaqub Yusuf an-Nasr", "title": "Sultan", "years": [1286, 1307], "did": null, "src": ["s8"]},
+    {"name": "Abu Thabit Amir", "title": "Sultan", "years": [1307, 1308], "did": null, "src": ["s8"]},
+    {"name": "Abu al-Rabi Sulayman", "title": "Sultan", "years": [1308, 1310], "did": null, "src": ["s8"]},
+    {"name": "Abu Sa'id Uthman II", "title": "Sultan", "years": [1310, 1331], "did": null, "src": ["s8"]},
+    {"name": "Abu al-Hasan Ali ibn Uthman", "title": "Sultan", "years": [1331, 1348], "did": null, "src": ["s8"]},
+    {"name": "Abu Inan Faris", "title": "Sultan", "years": [1348, 1358], "did": null, "src": ["s8"]},
+    {"name": "Abu Bakr ibn Faris", "title": "Sultan", "years": [1358, 1359], "did": null, "src": ["s8"]},
+    {"name": "Abu al-Salim al-Marini", "title": "Sultan", "years": [1359, 1361], "did": null, "src": ["s8"]},
+    {"name": "Tashfin ibn Ali", "title": "Sultan", "years": [1361, 1362], "did": null, "src": ["s8"]},
+    {"name": "Muhammad ben Yaqub", "title": "Sultan", "years": [1362, 1366], "did": null, "src": ["s8"]},
+    {"name": "Abu Faris Abdul Aziz I al-Marini", "title": "Sultan", "years": [1366, 1372], "did": null, "src": ["s8"]},
+    {"name": "Muhammad III ibn Abd al-Aziz", "title": "Sultan", "years": [1372, 1374], "did": null, "src": ["s8"]},
+    {"name": "Ahmad ibn Ibrahim, al-Mustansir", "title": "Sultan", "years": [1374, 1384], "did": null, "src": ["s8"]},
+    {"name": "Musa ibn Faris al-Mutawakkil", "title": "Sultan", "years": [1384, 1386], "did": null, "src": ["s8"]},
+    {"name": "Abu Zayyan Muhammad V ibn Ali", "title": "Sultan", "years": [1386, 1387], "did": null, "src": ["s8"]},
+    {"name": "Ahmad ibn Ibrahim, al-Mustansir", "title": "Sultan", "years": [1387, 1393], "did": null, "src": ["s8"]},
+    {"name": "Abu Faris Abd al-Aziz ben Ahmad", "title": "Sultan", "years": [1393, 1396], "did": null, "src": ["s8"]},
+    {"name": "Abdallah ibn Ahmad II", "title": "Sultan", "years": [1396, 1398], "did": null, "src": ["s8"]},
+    {"name": "Abu Said Uthman III", "title": "Sultan", "years": [1398, 1420], "did": null, "src": ["s8"]},
+    {"name": "Abd al-Haqq II", "title": "Sultan", "years": [1420, 1465], "did": null, "src": ["s8"]}
+   ],
+   "known_people": null,
+   "people": {
+    "count": null,
+    "language": "Berber, with Arabic spreading after Arab tribes settle in the 12th century",
+    "religion": "Muslim, with a Sephardic Jewish community",
+    "food": null,
+    "clothes": null,
+    "work": "port trade, privateering",
+    "money": null,
+    "src": ["s1"]
+   },
+   "city": {"look": "A walled port with ships of corsairs.", "has": ["harbour"], "area_km2": null},
+   "standing": [],
+   "events": [
+    {"year": 1068, "what": "The Almoravids conquer the Barghawata.", "src": ["s1"]},
+    {"year": 1350, "what": "In the 14th century Anfa rises as a port.", "src": ["s1"]},
+    {"year": 1420, "what": "In the early 15th century the town is independent, a harbour for privateers.", "src": ["s1"]}
+   ],
+   "src": ["s1"]
+  },
+  {
+   "years": [1468, 1754],
+   "title": "Ruined by the Portuguese, later their outpost",
+   "state": "Portugal",
+   "leaders": null,
+   "known_people": [
+    {"name": "Duarte Pacheco", "title": "Portuguese cartographer", "years": null, "did": "Wrote that the town could be known by a tower.", "src": ["s1"]},
+    {"name": "Leo Africanus", "title": "traveller and writer", "years": null, "did": "Described Anfa as a once prosperous city.", "src": ["s1"]}
+   ],
+   "people": {"count": null, "language": null, "religion": "Christian garrison; Jews slowly return", "food": null, "clothes": null, "work": null, "money": null, "src": ["s1"]},
+   "city": {"look": "Ruins with a white tower seen from the sea.", "has": ["walls", "harbour"], "area_km2": null},
+   "standing": ["rabbi-elijah-synagogue", "portuguese-fortress"],
+   "events": [
+    {"year": 1468, "what": "The Portuguese bombard the town into ruins.", "src": ["s1"]},
+    {"year": 1515, "what": "The Portuguese build a fortress from the ruins.", "src": ["s2"]},
+    {"year": 1750, "what": "The Rabbi Elijah synagogue is built, by this year.", "src": ["s1"]}
+   ],
+   "src": ["s1"]
+  },
+  {
+   "years": [1755, 1859],
+   "title": "Rebuilt by Sultan Mohammed ben Abdallah",
+   "state": "Alaouite Sultanate of Morocco",
+   "leaders": [
+    {"name": "Abdallah of Morocco", "title": "Sultan", "years": [1748, 1757], "did": null, "src": ["s9"]},
+    {"name": "Mohammed ben Abdallah", "title": "Sultan", "years": [1757, 1790], "did": null, "src": ["s9"]},
+    {"name": "Yazid of Morocco", "title": "Sultan", "years": [1790, 1792], "did": null, "src": ["s9"]},
+    {"name": "Slimane of Morocco", "title": "Sultan", "years": [1792, 1822], "did": null, "src": ["s9"]},
+    {"name": "Abd al-Rahman of Morocco", "title": "Sultan", "years": [1822, 1859], "did": null, "src": ["s9"]},
+    {"name": "Muhammad IV of Morocco", "title": "Sultan", "years": [1859, 1873], "did": null, "src": ["s9"]}
+   ],
+   "known_people": [
+    {"name": "Mohammed ben Abdallah", "title": "sultan", "years": [1710, 1790], "did": "Rebuilt the town, its port and mosques.", "src": ["s1"]},
+    {
+     "name": "Allal al-Qairawani",
+     "title": "Sufi saint and merchant",
+     "years": null,
+     "did": "A legend says he came from Tunisia and settled here with his wife.",
+     "src": ["s1"]
+    },
+    {"name": "Lalla al-Baida", "title": "woman of the legend", "years": null, "did": "Her name, White Lady, is linked to the town's name.", "src": ["s1"]}
+   ],
+   "people": {"count": null, "language": "Arabic and Berber", "religion": "Muslim and Jewish", "food": null, "clothes": null, "work": "port trade", "money": null, "src": ["s1"]},
+   "city": {"look": "A new walled medina with mosques beside the port.", "has": ["walls", "harbour", "market"], "area_km2": null},
+   "standing": ["dar-al-makhzen-mosque", "ould-el-hamra-mosque", "rabbi-elijah-synagogue", "portuguese-fortress"],
+   "events": [
+    {"year": 1755, "what": "An earthquake destroys the town and the Portuguese leave.", "src": ["s2"]},
+    {"year": 1770, "what": "The new medina is founded.", "src": ["s2"]},
+    {"year": 1786, "what": "The Makhzen mosque is built, 1786-87.", "src": ["s3"]},
+    {"year": 1789, "what": "The Ould el-Hamra Mosque is erected.", "src": ["s5"]}
+   ],
+   "src": ["s1"]
+  },
+  {
+   "years": [1860, 1900],
+   "title": "Wool port open to Europe",
+   "state": "Alaouite Sultanate of Morocco",
+   "leaders": [
+    {"name": "Muhammad IV of Morocco", "title": "Sultan", "years": [1859, 1873], "did": null, "src": ["s9"]},
+    {"name": "Hassan I of Morocco", "title": "Sultan", "years": [1873, 1894], "did": null, "src": ["s9"]},
+    {"name": "Abdelaziz of Morocco", "title": "Sultan", "years": [1894, 1900], "did": null, "src": ["s9"]}
+   ],
+   "known_people": [
+    {"name": "Hassan I", "title": "sultan", "years": null, "did": "Enlarged the Makhzen mosque and granted land for a Spanish church.", "src": ["s3"]},
+    {"name": "Moses Montefiore", "title": "visitor to Morocco", "years": null, "did": "His 1864 mission was followed by Jewish migration to the port.", "src": ["s2"]},
+    {"name": "F. Weisgerber", "title": "writer", "years": null, "did": "Described palms, white minarets and steamboats in the harbour.", "src": ["s2"]}
+   ],
+   "people": {
+    "count": [{"min": 5000, "max": 5000, "year": 1865}, {"min": 10000, "max": 10000, "year": 1888}],
+    "language": "Moroccan Arabic, with Berber and Spanish",
+    "religion": "Muslim, Jewish, and a few Catholics",
+    "food": "green gunpowder tea imported from Britain, drunk with mint",
+    "clothes": "wool was the chief export",
+    "work": "wool exports to Britain, shipping",
+    "money": "European trade undercut inland crafts",
+    "src": ["s1"],
+    "wider": ["clothes", "money"]
+   },
+   "city": {"look": "Crenelated walls, flat roofs, white minarets and steamboats off the shore.", "has": ["walls", "harbour", "market"], "area_km2": null},
+   "standing": ["dar-al-makhzen-mosque", "ould-el-hamra-mosque", "church-of-san-buenaventura"],
+   "events": [
+    {"year": 1864, "what": "Jewish migrants from inland arrive in numbers after Montefiore's mission.", "src": ["s2"]},
+    {"year": 1890, "what": "Franciscans found the Church of San Buenaventura.", "src": ["s4"]},
+    {"year": 1892, "what": "The Ould el-Hamra Mosque is renovated.", "src": ["s5"]}
+   ],
+   "src": ["s1"]
+  }
+ ],
+ "places": [
+  {
+   "id": "dar-al-makhzen-mosque",
+   "name": "Dar al-Makhzen Mosque",
+   "kind": "mosque",
+   "years": [1786, 1900],
+   "where": {"text": "medina", "near": "center", "metres": 1548, "bearing": 97},
+   "size": {"width": null, "depth": null, "height": null, "text": null},
+   "made_of": null,
+   "look": "the oldest standing mosque",
+   "changes": [],
+   "sure": {"level": "documented", "why": "years on the page"},
+   "src": ["s3"]
+  },
+  {
+   "id": "ould-el-hamra-mosque",
+   "name": "Ould el-Hamra Mosque",
+   "kind": "mosque",
+   "years": [1789, 1900],
+   "where": {"text": "medina", "near": "center", "metres": 1399, "bearing": 83},
+   "size": {"width": null, "depth": null, "height": null, "text": null},
+   "made_of": null,
+   "look": "Moorish mosque",
+   "changes": [{"year": 1892, "what": "Renovated under Sultan Hassan I.", "src": ["s5"]}],
+   "sure": {"level": "documented", "why": "year on the page"},
+   "src": ["s5"]
+  },
+  {
+   "id": "church-of-san-buenaventura",
+   "name": "Church of San Buenaventura",
+   "kind": "church",
+   "years": [1890, 1900],
+   "where": {"text": "Tangier Street in the medina", "near": "center", "metres": 1235, "bearing": 82},
+   "size": {"width": null, "depth": null, "height": null, "text": null},
+   "made_of": null,
+   "look": "Spanish Franciscan church",
+   "changes": [],
+   "sure": {"level": "documented", "why": "about 1890"},
+   "src": ["s4"]
+  },
+  {
+   "id": "rabbi-elijah-synagogue",
+   "name": "Rabbi Elijah Synagogue",
+   "kind": "synagogue",
+   "years": [1750, 1755],
+   "where": {"text": "the town", "near": null, "metres": null, "bearing": null},
+   "size": {"width": null, "depth": null, "height": null, "text": null},
+   "made_of": null,
+   "look": "the first synagogue",
+   "changes": [{"year": 1755, "what": "Destroyed with much of the town.", "src": ["s1"]}],
+   "sure": {"level": "partly", "why": "destroyed in the earthquake"},
+   "src": ["s1"]
+  },
+  {
+   "id": "portuguese-fortress",
+   "name": "Portuguese fortress",
+   "kind": "fortress",
+   "years": [1515, 1755],
+   "where": {"text": "on the ruins of Anfa", "near": null, "metres": null, "bearing": null},
+   "size": {"width": null, "depth": null, "height": null, "text": null},
+   "made_of": null,
+   "look": "military fort",
+   "changes": [],
+   "sure": {"level": "partly", "why": "named on the page"},
+   "src": ["s2"]
+  }
+ ],
+ "open": [
+  "Who founded the first settlement, and when?",
+  "How did the legend of the White Lady and the white tower begin?",
+  "What was the size of the main buildings? The pages read give none."
+ ],
+ "sources": {
+  "s1": {"title": "Casablanca (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Casablanca"},
+  "s2": {"title": "History of Casablanca (Wikipedia)", "url": "https://en.wikipedia.org/wiki/History_of_Casablanca"},
+  "s3": {"title": "Dar al-Makhzen Mosque (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Dar_al-Makhzen_Mosque"},
+  "s4": {"title": "Church of San Buenaventura (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Church_of_San_Buenaventura"},
+  "s5": {"title": "Ould el-Hamra Mosque (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Ould_el-Hamra_Mosque"},
+  "s6": {"title": "Rulers: Almoravid Empire", "url": "https://www.wikidata.org/wiki/Q75613"},
+  "s7": {"title": "Rulers: Almohad Caliphate", "url": "https://www.wikidata.org/wiki/Q199688"},
+  "s8": {"title": "Rulers: Marinid Sultanate", "url": "https://www.wikidata.org/wiki/Q582861"},
+  "s9": {"title": "Rulers: Alaouite Sultanate of Morocco", "url": "https://www.wikidata.org/wiki/Q14566713"}
+ }
+}

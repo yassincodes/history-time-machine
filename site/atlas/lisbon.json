@@ -1,0 +1,709 @@
+{
+ "id": "lisbon",
+ "name": "Lisbon",
+ "at": [38.7253, -9.15],
+ "years": [-1200, 1900],
+ "about": "Port city on the hills above the Tagus mouth: a Phoenician trading post, a Roman town, a Muslim city, then the capital of Portugal. The earthquake of 1755 destroyed most of it and the centre was rebuilt on a straight grid.",
+ "eras": [
+  {
+   "years": [-1200, -206],
+   "title": "Phoenician trading post",
+   "state": null,
+   "leaders": null,
+   "people": {
+    "count": null,
+    "language": null,
+    "religion": null,
+    "food": "salted fish",
+    "clothes": null,
+    "work": "trade: goods from the Phoenicians against metals, salted fish and salt from inland tribes",
+    "money": null,
+    "src": ["s2"]
+   },
+   "city": {"look": "A small settlement on the south slope of the Castle hill, running down to the Tagus", "has": ["port"], "area_km2": null},
+   "standing": [],
+   "known_people": null,
+   "events": [{"year": -1200, "what": "Phoenician finds near the castle and the cathedral are dated from about this time", "src": ["s2"]}],
+   "src": ["s1", "s2"]
+  },
+  {
+   "years": [-205, 408],
+   "title": "Roman Olisipo",
+   "state": "Roman Republic, then Roman Empire",
+   "leaders": [
+    {"name": "Augustus", "title": "Emperor", "years": [-27, 14], "did": null, "src": ["s5"]},
+    {"name": "Tiberius", "title": "Emperor", "years": [14, 37], "did": null, "src": ["s5"]},
+    {"name": "Caligula", "title": "Emperor", "years": [37, 41], "did": null, "src": ["s5"]},
+    {"name": "Claudius", "title": "Emperor", "years": [41, 54], "did": null, "src": ["s5"]},
+    {"name": "Nero", "title": "Emperor", "years": [54, 68], "did": null, "src": ["s5"]},
+    {"name": "Galba", "title": "Emperor", "years": [68, 69], "did": null, "src": ["s5"]},
+    {"name": "Vespasian", "title": "Emperor", "years": [69, 79], "did": null, "src": ["s5"]},
+    {"name": "Titus", "title": "Emperor", "years": [79, 81], "did": null, "src": ["s5"]},
+    {"name": "Domitian", "title": "Emperor", "years": [81, 96], "did": null, "src": ["s5"]},
+    {"name": "Nerva", "title": "Emperor", "years": [96, 98], "did": null, "src": ["s5"]},
+    {"name": "Trajan", "title": "Emperor", "years": [98, 117], "did": null, "src": ["s5"]},
+    {"name": "Hadrian", "title": "Emperor", "years": [117, 138], "did": null, "src": ["s5"]},
+    {"name": "Antoninus Pius", "title": "Emperor", "years": [138, 161], "did": null, "src": ["s5"]},
+    {"name": "Marcus Aurelius", "title": "Emperor", "years": [161, 180], "did": null, "src": ["s5"]},
+    {"name": "Commodus", "title": "Emperor", "years": [180, 192], "did": null, "src": ["s5"]},
+    {"name": "Pertinax", "title": "Emperor", "years": [192, 193], "did": null, "src": ["s5"]},
+    {"name": "Septimius Severus", "title": "Emperor", "years": [193, 211], "did": null, "src": ["s5"]},
+    {"name": "Caracalla", "title": "Emperor", "years": [211, 217], "did": null, "src": ["s5"]},
+    {"name": "Macrinus", "title": "Emperor", "years": [217, 218], "did": null, "src": ["s5"]},
+    {"name": "Elagabalus", "title": "Emperor", "years": [218, 222], "did": null, "src": ["s5"]},
+    {"name": "Severus Alexander", "title": "Emperor", "years": [222, 235], "did": null, "src": ["s5"]},
+    {"name": "Maximinus Thrax", "title": "Emperor", "years": [235, 238], "did": null, "src": ["s5"]},
+    {"name": "Gordian III", "title": "Emperor", "years": [238, 244], "did": null, "src": ["s5"]},
+    {"name": "Philip the Arab", "title": "Emperor", "years": [244, 249], "did": null, "src": ["s5"]},
+    {"name": "Decius", "title": "Emperor", "years": [249, 251], "did": null, "src": ["s5"]},
+    {"name": "Trebonianus Gallus", "title": "Emperor", "years": [251, 253], "did": null, "src": ["s5"]},
+    {"name": "Valerian", "title": "Emperor", "years": [253, 260], "did": null, "src": ["s5"]},
+    {"name": "Gallienus", "title": "Emperor", "years": [260, 268], "did": null, "src": ["s5"]},
+    {"name": "Claudius Gothicus", "title": "Emperor", "years": [268, 270], "did": null, "src": ["s5"]},
+    {"name": "Aurelian", "title": "Emperor", "years": [270, 275], "did": null, "src": ["s5"]},
+    {"name": "Tacitus", "title": "Emperor", "years": [275, 276], "did": null, "src": ["s5"]},
+    {"name": "Probus", "title": "Emperor", "years": [276, 282], "did": null, "src": ["s5"]},
+    {"name": "Carus", "title": "Emperor", "years": [282, 283], "did": null, "src": ["s5"]},
+    {"name": "Numerian", "title": "Emperor", "years": [283, 284], "did": null, "src": ["s5"]},
+    {"name": "Carinus", "title": "Emperor", "years": [284, 285], "did": null, "src": ["s5"]},
+    {"name": "Diocletian", "title": "Emperor", "years": [285, 305], "did": null, "src": ["s5"]},
+    {"name": "Constantius Chlorus", "title": "Emperor", "years": [305, 306], "did": null, "src": ["s5"]},
+    {"name": "Galerius", "title": "Emperor", "years": [306, 311], "did": null, "src": ["s5"]},
+    {"name": "Maxentius", "title": "Emperor", "years": [311, 312], "did": null, "src": ["s5"]},
+    {"name": "Constantine the Great", "title": "Emperor", "years": [312, 337], "did": null, "src": ["s5"]},
+    {"name": "Constantine II", "title": "Emperor", "years": [337, 340], "did": null, "src": ["s5"]},
+    {"name": "Constans", "title": "Emperor", "years": [340, 350], "did": null, "src": ["s5"]},
+    {"name": "Constantius II", "title": "Emperor", "years": [350, 361], "did": null, "src": ["s5"]},
+    {"name": "Julian", "title": "Emperor", "years": [361, 363], "did": null, "src": ["s5"]},
+    {"name": "Jovian", "title": "Emperor", "years": [363, 364], "did": null, "src": ["s5"]},
+    {"name": "Valentinian I", "title": "Emperor", "years": [364, 375], "did": null, "src": ["s5"]},
+    {"name": "Valens", "title": "Emperor", "years": [375, 378], "did": null, "src": ["s5"]},
+    {"name": "Gratian", "title": "Emperor", "years": [378, 383], "did": null, "src": ["s5"]},
+    {"name": "Valentinian II", "title": "Emperor", "years": [383, 392], "did": null, "src": ["s5"]},
+    {"name": "Theodosius I", "title": "Emperor", "years": [392, 395], "did": null, "src": ["s5"]},
+    {"name": "Honorius", "title": "Emperor", "years": [395, 423], "did": null, "src": ["s5"]}
+   ],
+   "people": {
+    "count": null,
+    "language": "Latin; many Greek traders and slaves",
+    "religion": "Roman and Lusitanian gods; Christian by the 4th century",
+    "food": "fish, garum fish sauce, wine, salt",
+    "clothes": null,
+    "work": "fish sauce, salt, wine, horse breeding, sea trade",
+    "money": null,
+    "src": ["s1", "s2"],
+    "note": "About 30,000 people in the Roman town, says the page, without a year"
+   },
+   "city": {
+    "look": "A walled town between the Castle hill and the low ground of the Baixa, much of it still under the river; a theatre from 57",
+    "has": ["walls", "port", "theatre"],
+    "area_km2": null
+   },
+   "standing": [],
+   "known_people": [
+    {
+     "name": "Potamius",
+     "title": "bishop",
+     "years": [356, 356],
+     "did": "first attested bishop of the city",
+     "src": ["s1"],
+     "years_are": "seen in the source, not the whole reign"
+    }
+   ],
+   "events": [
+    {"year": -205, "what": "Roman armies occupy the city", "src": ["s2"]},
+    {"year": -138, "what": "The consul Decimus Junius Brutus wins the alliance of the town and builds walls", "src": ["s2"]},
+    {"year": 57, "what": "Theatre built", "src": ["s3"]},
+    {"year": 382, "what": "A strong earthquake", "src": ["s2"]}
+   ],
+   "src": ["s1", "s2", "s3"]
+  },
+  {
+   "years": [409, 710],
+   "title": "Germanic kings",
+   "state": "Suebi, then Visigothic Kingdom",
+   "leaders": [
+    {"name": "Liuvigild", "title": "King", "years": [572, 586], "did": null, "src": ["s6"]},
+    {"name": "Reccared I", "title": "King", "years": [586, 601], "did": null, "src": ["s6"]},
+    {"name": "Liuva II", "title": "King", "years": [601, 603], "did": null, "src": ["s6"]},
+    {"name": "Witteric", "title": "King", "years": [603, 610], "did": null, "src": ["s6"]},
+    {"name": "Gundemar", "title": "King", "years": [610, 612], "did": null, "src": ["s6"]},
+    {"name": "Sisebut", "title": "King", "years": [612, 621], "did": null, "src": ["s6"]},
+    {"name": "Suintila", "title": "King", "years": [621, 631], "did": null, "src": ["s6"]},
+    {"name": "Sisenand", "title": "King", "years": [631, 636], "did": null, "src": ["s6"]},
+    {"name": "Chintila", "title": "King", "years": [636, 639], "did": null, "src": ["s6"]},
+    {"name": "Tulga", "title": "King", "years": [639, 642], "did": null, "src": ["s6"]},
+    {"name": "Chindasuinth", "title": "King", "years": [642, 653], "did": null, "src": ["s6"]},
+    {"name": "Recceswinth", "title": "King", "years": [653, 672], "did": null, "src": ["s6"]},
+    {"name": "Wamba", "title": "King", "years": [672, 680], "did": null, "src": ["s6"]},
+    {"name": "Erwig", "title": "King", "years": [680, 687], "did": null, "src": ["s6"]},
+    {"name": "Egica", "title": "King", "years": [687, 702], "did": null, "src": ["s6"]},
+    {"name": "Wittiza", "title": "King", "years": [702, 710], "did": null, "src": ["s6"]},
+    {"name": "Roderic", "title": "King", "years": [710, 711], "did": null, "src": ["s6"]}
+   ],
+   "people": {
+    "count": null,
+    "language": null,
+    "religion": "Christian; also Jews",
+    "food": null,
+    "clothes": null,
+    "work": "trade with the Byzantine Empire and the East by Greeks, Syrians and Jews",
+    "money": null,
+    "src": ["s2"]
+   },
+   "city": {"look": null, "has": ["port"], "area_km2": null},
+   "standing": [],
+   "known_people": [
+    {
+     "name": "Remismund",
+     "title": "king of the Suebi",
+     "years": [468, 469],
+     "did": "takes the city in 468 with the help of Lusidius",
+     "src": ["s2"],
+     "years_are": "seen in the source, not the whole reign"
+    },
+    {
+     "name": "Lusidius",
+     "title": "Hispano-Roman of the city",
+     "years": [468, 468],
+     "did": "helps the Suebi take the city",
+     "src": ["s2"],
+     "years_are": "seen in the source, not the whole reign"
+    }
+   ],
+   "events": [
+    {"year": 419, "what": "The Visigoth king Walia plunders and burns the city", "src": ["s2"]},
+    {"year": 468, "what": "Remismund, king of the Suebi, takes the city", "src": ["s2"]},
+    {"year": 585, "what": "The Suebi kingdom, Lisbon with it, becomes part of the Visigothic Kingdom", "src": ["s1"]}
+   ],
+   "src": ["s1", "s2", "s3"]
+  },
+  {
+   "years": [711, 1146],
+   "title": "Muslim city",
+   "state": "Umayyads, then Cordoba, Badajoz and the Almoravids",
+   "leaders": [
+    {"name": "Al-Walid I", "title": "Caliph", "years": [711, 715], "did": null, "src": ["s7"]},
+    {"name": "Sulayman ibn Abd al-Malik", "title": "Caliph", "years": [715, 717], "did": null, "src": ["s7"]},
+    {"name": "Umar II", "title": "Caliph", "years": [717, 720], "did": null, "src": ["s7"]},
+    {"name": "Yazid II", "title": "Caliph", "years": [720, 724], "did": null, "src": ["s7"]},
+    {"name": "Hisham ibn Abd al-Malik", "title": "Caliph", "years": [724, 743], "did": null, "src": ["s7"]},
+    {"name": "Al-Walid II", "title": "Caliph", "years": [743, 744], "did": null, "src": ["s7"]},
+    {"name": "Marwan II", "title": "Caliph", "years": [744, 750], "did": null, "src": ["s7"]},
+    {"name": "Abd ar-Rahman I", "title": "Emir", "years": [756, 788], "did": null, "src": ["s8"]},
+    {"name": "Hisham I of Córdoba", "title": "Emir", "years": [788, 796], "did": null, "src": ["s8"]},
+    {"name": "Al-Hakam I", "title": "Emir", "years": [796, 822], "did": null, "src": ["s8"]},
+    {"name": "Abd ar-Rahman II", "title": "Emir", "years": [822, 852], "did": null, "src": ["s8"]},
+    {"name": "Muhammad I of Córdoba", "title": "Emir", "years": [852, 886], "did": null, "src": ["s8"]},
+    {"name": "Al-Mundhir of Córdoba", "title": "Emir", "years": [886, 888], "did": null, "src": ["s8"]},
+    {"name": "Abdullah ibn Muhammad al-Umawi", "title": "Emir", "years": [888, 912], "did": null, "src": ["s8"]},
+    {"name": "Abd-ar-Rahman III", "title": "Emir", "years": [912, 929], "did": null, "src": ["s8"]},
+    {"name": "Abd-ar-Rahman III", "title": "Caliph", "years": [929, 961], "did": null, "src": ["s9"]},
+    {"name": "Al-Hakam II", "title": "Caliph", "years": [961, 976], "did": null, "src": ["s9"]},
+    {"name": "Hisham II", "title": "Caliph", "years": [976, 1009], "did": null, "src": ["s9"]},
+    {"name": "Sulayman ibn al-Hakam", "title": "Caliph", "years": [1009, 1010], "did": null, "src": ["s9"]},
+    {"name": "Hisham II", "title": "Caliph", "years": [1010, 1013], "did": null, "src": ["s9"]},
+    {"name": "Sulayman ibn al-Hakam", "title": "Caliph", "years": [1013, 1016], "did": null, "src": ["s9"]},
+    {"name": "Ali ibn Hammud al-Nasir", "title": "Caliph", "years": [1016, 1018], "did": null, "src": ["s9"]},
+    {"name": "Al-Qasim al-Ma'mun", "title": "Caliph", "years": [1018, 1021], "did": null, "src": ["s9"]},
+    {"name": "Yahya ibn Ali ibn Hammud al-Mu'tali", "title": "Caliph", "years": [1021, 1023], "did": null, "src": ["s9"]},
+    {"name": "Abd ar-Rahman V", "title": "Caliph", "years": [1023, 1024], "did": null, "src": ["s9"]},
+    {"name": "Muhammad III of Córdoba", "title": "Caliph", "years": [1024, 1025], "did": null, "src": ["s9"]},
+    {"name": "Yahya ibn Ali ibn Hammud al-Mu'tali", "title": "Caliph", "years": [1025, 1026], "did": null, "src": ["s9"]},
+    {"name": "Hisham III of Córdoba", "title": "Caliph", "years": [1026, 1031], "did": null, "src": ["s9"]},
+    {"name": "Youssef ibn Tashfin", "title": "Emir", "years": [1091, 1106], "did": null, "src": ["s10"]},
+    {"name": "Ali ibn Yusuf", "title": "Emir", "years": [1106, 1143], "did": null, "src": ["s10"]},
+    {"name": "Tashfin ibn Ali", "title": "Emir", "years": [1143, 1145], "did": null, "src": ["s10"]},
+    {"name": "Ibrahim ibn Tashfin", "title": "Emir", "years": [1146, 1147], "did": null, "src": ["s10"]}
+   ],
+   "people": {
+    "count": null,
+    "language": "Arabic; Mozarabic Romance among Christians",
+    "religion": "Islam; Christians with their own bishop, and Jews",
+    "food": "fish, dried fruit, honey, spices",
+    "clothes": null,
+    "work": "trade in salt, fish, horses, spices, medicinal herbs, dried fruit, honey and furs",
+    "money": null,
+    "src": ["s1", "s2"]
+   },
+   "city": {
+    "look": "High walls, a castle on the hilltop, a fortress palace for the governor, a large mosque, and a dense town of narrow winding streets",
+    "has": ["walls", "castle", "mosques", "port"],
+    "area_km2": null
+   },
+   "standing": [],
+   "known_people": [
+    {
+     "name": "Wahb Allah ibn Hazm",
+     "title": "governor",
+     "years": [844, 844],
+     "did": "leads the resistance to the Norse raid",
+     "src": ["s2", "s3"],
+     "years_are": "seen in the source, not the whole reign"
+    }
+   ],
+   "events": [
+    {"year": 711, "what": "Taken by the forces of the Umayyad Caliphate; another account says 714", "src": ["s1", "s2"]},
+    {"year": 844, "what": "Norsemen hold the city, then leave after resistance by the townspeople", "src": ["s2", "s3"]},
+    {"year": 1022, "what": "A short independent Taifa of Lisbon, until 1034, then Badajoz", "src": ["s1"]},
+    {"year": 1108, "what": "Norwegian crusaders under Sigurd I take the city", "src": ["s1", "s3"]},
+    {"year": 1111, "what": "The Almoravids take it", "src": ["s1", "s2"]}
+   ],
+   "src": ["s1", "s2"]
+  },
+  {
+   "years": [1147, 1497],
+   "title": "Portuguese conquest, then capital",
+   "state": "Kingdom of Portugal",
+   "leaders": [
+    {
+     "name": "Afonso I of Portugal",
+     "title": "King",
+     "years": [1139, 1185],
+     "did": "takes the city in 1147, founds the cathedral, gives a charter in 1179",
+     "src": ["s11", "s2"]
+    },
+    {"name": "Sancho I of Portugal", "title": "King", "years": [1185, 1211], "did": null, "src": ["s11"]},
+    {"name": "Afonso II of Portugal", "title": "King", "years": [1211, 1223], "did": null, "src": ["s11"]},
+    {"name": "Sancho II of Portugal", "title": "King", "years": [1223, 1247], "did": null, "src": ["s11"]},
+    {
+     "name": "Afonso III of Portugal",
+     "title": "King",
+     "years": [1248, 1279],
+     "did": "moves court, archives and treasury here from Coimbra in 1256",
+     "src": ["s11", "s2"]
+    },
+    {
+     "name": "Denis I of Portugal",
+     "title": "King",
+     "years": [1279, 1325],
+     "did": "founds the university in 1290, builds a river wall against pirates",
+     "src": ["s11", "s2"]
+    },
+    {"name": "Afonso IV of Portugal", "title": "King", "years": [1325, 1357], "did": null, "src": ["s11"]},
+    {"name": "Peter I of Portugal", "title": "King", "years": [1357, 1367], "did": null, "src": ["s11"]},
+    {"name": "Ferdinand I of Portugal", "title": "King", "years": [1367, 1383], "did": null, "src": ["s11"]},
+    {
+     "name": "John I of Portugal",
+     "title": "King",
+     "years": [1385, 1433],
+     "did": "acclaimed king with the support of the merchants after the siege of 1384",
+     "src": ["s11", "s2"]
+    },
+    {"name": "Edward I of Portugal", "title": "King", "years": [1433, 1438], "did": null, "src": ["s11"]},
+    {"name": "Afonso V of Portugal", "title": "King", "years": [1438, 1481], "did": null, "src": ["s11"]},
+    {"name": "John II of Portugal", "title": "King", "years": [1481, 1495], "did": null, "src": ["s11"]},
+    {"name": "Manuel I of Portugal", "title": "King", "years": [1495, 1521], "did": null, "src": ["s11"]}
+   ],
+   "people": {
+    "count": [{"min": 154000, "max": 154000, "year": 1147}, {"min": 35000, "max": 35000, "year": 1300}],
+    "language": "Portuguese; Arabic soon disappears after the conquest",
+    "religion": "mostly Christian; a Jewish quarter and a Muslim quarter",
+    "food": "olive oil, wine, honey, fish, vegetables from gardens",
+    "clothes": "Jews are forced to wear distinctive clothes",
+    "work": "sea trade, shipbuilding, crafts in guilds by street, fishing, market gardens",
+    "money": null,
+    "src": ["s1", "s2"],
+    "note": "The two counts come from the same page and are hard to reconcile"
+   },
+   "city": {
+    "look": "Castle and cathedral above winding, mostly unpaved streets, houses among gardens and orchards; the Rossio square becomes the centre, and a new wall goes up after the sack of 1373",
+    "has": ["castle", "walls", "churches", "squares", "port"],
+    "area_km2": null
+   },
+   "standing": ["castle", "cathedral", "fernandine-wall"],
+   "known_people": [
+    {
+     "name": "Fernao Gomes",
+     "title": "merchant",
+     "years": [1469, 1469],
+     "did": "gets the monopoly of the Guinea trade",
+     "src": ["s2"],
+     "years_are": "seen in the source, not the whole reign"
+    }
+   ],
+   "events": [
+    {"year": 1147, "what": "After a siege of four months Afonso I and crusaders take the city", "src": ["s1", "s2"]},
+    {"year": 1256, "what": "Capital of Portugal; the city page says 1255", "src": ["s1", "s2"]},
+    {"year": 1290, "what": "University founded; an earthquake kills thousands", "src": ["s2"]},
+    {"year": 1344, "what": "Earthquake breaks part of the cathedral and the old palace", "src": ["s2"]},
+    {"year": 1373, "what": "The Castilians take and sack the city", "src": ["s2", "s3"]},
+    {"year": 1384, "what": "Siege by Juan I of Castile", "src": ["s1"]}
+   ],
+   "src": ["s1", "s2", "s3"]
+  },
+  {
+   "years": [1498, 1579],
+   "title": "Spice trade capital",
+   "state": "Kingdom of Portugal",
+   "leaders": [
+    {
+     "name": "Manuel I of Portugal",
+     "title": "King",
+     "years": [1495, 1521],
+     "did": "holds parades with elephants; the riverside palace is raised in his time",
+     "src": ["s11", "s2", "s3"]
+    },
+    {"name": "John III of Portugal", "title": "King", "years": [1521, 1557], "did": null, "src": ["s11"]},
+    {"name": "Sebastian of Portugal", "title": "King", "years": [1557, 1578], "did": "leaves for Morocco and is killed at Alcacer Quibir in 1578", "src": ["s11", "s2"]},
+    {"name": "Henry I of Portugal", "title": "King", "years": [1578, 1580], "did": null, "src": ["s11"]}
+   ],
+   "people": {
+    "count": null,
+    "language": null,
+    "religion": "Christian; Jews forced to convert in 1497, Inquisition courts",
+    "food": "salted cod, dried fruit, wine, sugar, spices",
+    "clothes": null,
+    "work": "trade with Africa, India and Brazil; heavy labour by enslaved Africans and by Galicians",
+    "money": null,
+    "src": ["s1", "s2"],
+    "note": "Nearly 200,000 people as the city grew, year not given; in the 16th century; one tenth of African descent"
+   },
+   "city": {
+    "look": "A new royal palace and an open square on the river, trading houses for India and Guinea, merchants' mansions, and at Belem a rich monastery and a river tower",
+    "has": ["palaces", "port", "squares", "churches", "walls"],
+    "area_km2": null
+   },
+   "standing": ["castle", "cathedral", "fernandine-wall", "jeronimos", "ribeira-palace", "belem-tower"],
+   "known_people": [
+    {"name": "Vasco da Gama", "title": "navigator", "years": null, "did": "sails from here in 1497 and reaches India in 1498", "src": ["s1", "s2", "s3"]},
+    {"name": "Damiao de Gois", "title": "humanist", "years": null, "did": "lives here; publishes a description of the city in 1554", "src": ["s1", "s2", "s3"]},
+    {"name": "Luis de Camoes", "title": "poet", "years": null, "did": "lives in the city", "src": ["s2"]},
+    {"name": "Gil Vicente", "title": "playwright", "years": null, "did": "lives in the city", "src": ["s2"]},
+    {"name": "Pedro Nunes", "title": "mathematician", "years": null, "did": "lives in the city", "src": ["s2"]}
+   ],
+   "events": [
+    {"year": 1504, "what": "Royal Hospital of All Saints built", "src": ["s3"]},
+    {"year": 1506, "what": "A riot of four days kills 1,000 to 4,000 New Christians", "src": ["s1"]},
+    {"year": 1531, "what": "Earthquake destroys 1,500 houses", "src": ["s1", "s3"]},
+    {"year": 1540, "what": "First burning by the Inquisition on the Palace Square", "src": ["s2"]},
+    {"year": 1569, "what": "Plague kills 50,000", "src": ["s2"]}
+   ],
+   "src": ["s1", "s2", "s3"]
+  },
+  {
+   "years": [1580, 1639],
+   "title": "Under the kings of Spain",
+   "state": "Kingdom of Portugal, in union with Spain",
+   "leaders": [
+    {
+     "name": "Philip II of Spain",
+     "title": "King",
+     "years": [1580, 1598],
+     "did": "lives here from 1580 to 1583 and rebuilds the riverside palace in a stern new style",
+     "src": ["s11", "s2"]
+    },
+    {"name": "Philip III of Spain", "title": "King", "years": [1598, 1621], "did": null, "src": ["s11"]},
+    {"name": "Philip IV of Spain", "title": "King", "years": [1621, 1640], "did": null, "src": ["s11"]}
+   ],
+   "people": {
+    "count": [{"min": 150000, "max": 150000, "year": 1600}],
+    "language": null,
+    "religion": "Catholic, under the Inquisition",
+    "food": null,
+    "clothes": null,
+    "work": "port and overseas trade, now shrinking",
+    "money": null,
+    "src": ["s1", "s2"]
+   },
+   "city": {
+    "look": "The riverside palace gets a five-storey tower with an observatory and library; the great church of Sao Vicente is rebuilt, new forts guard the river",
+    "has": ["palaces", "churches", "forts", "port"],
+    "area_km2": null
+   },
+   "standing": ["castle", "cathedral", "fernandine-wall", "jeronimos", "ribeira-palace", "belem-tower"],
+   "known_people": [
+    {"name": "Filippo Terzi", "title": "architect", "years": null, "did": "directs the rebuilding of Ribeira Palace", "src": ["s2"]},
+    {
+     "name": "Pedro Teixeira Albernaz",
+     "title": "cartographer",
+     "years": [1622, 1622],
+     "did": "surveys the coasts and describes the port",
+     "src": ["s2"],
+     "years_are": "seen in the source, not the whole reign"
+    }
+   ],
+   "events": [
+    {"year": 1588, "what": "The Spanish Armada sails from here against England", "src": ["s2", "s3"]},
+    {"year": 1589, "what": "An English fleet under Francis Drake attacks and fails", "src": ["s1"]},
+    {"year": 1597, "what": "Earthquake; three streets vanish", "src": ["s1", "s3"]},
+    {"year": 1629, "what": "Sao Vicente de Fora completed", "src": ["s3"]}
+   ],
+   "src": ["s1", "s2", "s3"]
+  },
+  {
+   "years": [1640, 1754],
+   "title": "Braganza capital and Brazilian gold",
+   "state": "Kingdom of Portugal",
+   "leaders": [
+    {"name": "John IV of Portugal", "title": "King", "years": [1640, 1656], "did": "acclaimed king in the city on 1 December 1640", "src": ["s11", "s2"]},
+    {"name": "Afonso VI of Portugal", "title": "King", "years": [1656, 1683], "did": null, "src": ["s11"]},
+    {"name": "Peter II of Portugal", "title": "King", "years": [1683, 1706], "did": null, "src": ["s11"]},
+    {"name": "John V of Portugal", "title": "King", "years": [1706, 1750], "did": "orders the great aqueduct", "src": ["s11", "s2"]},
+    {"name": "José I of Portugal", "title": "King", "years": [1750, 1777], "did": null, "src": ["s11"]}
+   ],
+   "people": {
+    "count": [{"min": null, "max": 200000, "year": 1700}],
+    "language": null,
+    "religion": "Catholic, under the Inquisition",
+    "food": null,
+    "clothes": null,
+    "work": "trade with Brazil in cloth, metal wares, spices, porcelain and silk; trade in enslaved Africans",
+    "money": "gold from Brazil, one fifth of it taken as tax",
+    "src": ["s1", "s2"],
+    "note": "Almost 200,000 in 1700"
+   },
+   "city": {
+    "look": "Baroque palaces and churches rise among the old narrow streets; an aqueduct on tall arches brings water",
+    "has": ["palaces", "churches", "aqueduct", "port"],
+    "area_km2": null
+   },
+   "standing": ["castle", "cathedral", "fernandine-wall", "jeronimos", "ribeira-palace", "belem-tower", "aqueduct"],
+   "known_people": null,
+   "events": [
+    {"year": 1640, "what": "Conspirators storm the palace and end the rule of the Spanish kings", "src": ["s1", "s2"]},
+    {"year": 1668, "what": "Peace with Spain signed in the city", "src": ["s1", "s3"]},
+    {"year": 1699, "what": "The royal fifth of Brazilian gold begins to arrive", "src": ["s2"]},
+    {"year": 1715, "what": "The Gazeta de Lisboa begins", "src": ["s3"]},
+    {"year": 1748, "what": "The aqueduct begins to work", "src": ["s2", "s3"]}
+   ],
+   "src": ["s1", "s2", "s3"]
+  },
+  {
+   "years": [1755, 1806],
+   "title": "Earthquake and new city",
+   "state": "Kingdom of Portugal",
+   "leaders": [
+    {"name": "José I of Portugal", "title": "King", "years": [1750, 1777], "did": "lives in tents and barracks at Ajuda after the earthquake", "src": ["s11", "s2"]},
+    {"name": "Maria I of Portugal", "title": "Queen", "years": [1777, 1816], "did": null, "src": ["s11"]}
+   ],
+   "people": {
+    "count": [{"min": 180000, "max": 275000, "year": 1755}],
+    "language": null,
+    "religion": "Catholic; the Jesuits are expelled",
+    "food": null,
+    "clothes": null,
+    "work": "rebuilding, silk and ceramics factories, overseas trade",
+    "money": null,
+    "src": ["s1", "s2"],
+    "note": "The History page gives 180,000 before the earthquake, the city page 200,000 to 275,000"
+   },
+   "city": {
+    "look": "Ruins and tents, then a grid of wide straight streets with equal houses on hidden timber frames, between the Rossio and a great square open to the river",
+    "has": ["squares", "palaces", "churches", "port"],
+    "area_km2": null
+   },
+   "standing": ["castle", "cathedral", "fernandine-wall", "jeronimos", "ribeira-palace", "belem-tower", "aqueduct", "sao-carlos", "baixa"],
+   "known_people": [
+    {"name": "Marquis of Pombal", "title": "minister", "years": null, "did": "rules in fact for the king and directs the rebuilding", "src": ["s1", "s2"]},
+    {"name": "Manuel da Maia", "title": "chief engineer", "years": [1672, 1768], "did": "leads the engineers of the rebuilding", "src": ["s2"]},
+    {"name": "Carlos Mardel", "title": "architect", "years": [1695, 1763], "did": "designs the new centre with Eugenio dos Santos", "src": ["s2"]},
+    {"name": "Eugenio dos Santos", "title": "architect", "years": [1711, 1760], "did": "designs the new centre with Carlos Mardel", "src": ["s2"]}
+   ],
+   "events": [
+    {"year": 1755, "what": "On 1 November an earthquake, a tsunami and fire destroy most of the city", "src": ["s1", "s2", "s3"]},
+    {"year": 1759, "what": "Members of the Tavora family are executed", "src": ["s2"]},
+    {"year": 1775, "what": "Statue of Jose I set up on the river square", "src": ["s3"]},
+    {"year": 1780, "what": "Street lighting installed and a police force created", "src": ["s2", "s3"]},
+    {"year": 1793, "what": "Sao Carlos opera house opens", "src": ["s2", "s3"]}
+   ],
+   "src": ["s1", "s2", "s3"]
+  },
+  {
+   "years": [1807, 1900],
+   "title": "French invasion, civil war, modern city",
+   "state": "Kingdom of Portugal",
+   "leaders": [
+    {"name": "Maria I of Portugal", "title": "Queen", "years": [1777, 1816], "did": null, "src": ["s11"]},
+    {"name": "John VI of Portugal", "title": "King", "years": [1816, 1826], "did": null, "src": ["s11"]},
+    {"name": "Maria II of Portugal", "title": "Queen", "years": [1826, 1828], "did": null, "src": ["s11"]},
+    {"name": "Miguel I of Portugal", "title": "King", "years": [1828, 1834], "did": "returns in 1828 to rule without a constitution", "src": ["s11", "s2"]},
+    {"name": "Maria II of Portugal", "title": "Queen", "years": [1834, 1853], "did": null, "src": ["s11"]},
+    {"name": "Pedro V of Portugal", "title": "King", "years": [1853, 1861], "did": null, "src": ["s11"]},
+    {"name": "Luís I of Portugal", "title": "King", "years": [1861, 1889], "did": null, "src": ["s11"]},
+    {"name": "Carlos I of Portugal", "title": "King", "years": [1889, 1900], "did": null, "src": ["s11"]}
+   ],
+   "people": {
+    "count": [
+     {"min": 190311, "max": 190311, "year": 1864},
+     {"min": 246343, "max": 246343, "year": 1878},
+     {"min": 300964, "max": 300964, "year": 1890},
+     {"min": 351210, "max": 351210, "year": 1900}
+    ],
+    "language": null,
+    "religion": null,
+    "food": null,
+    "clothes": "shops sell the latest Paris fashions",
+    "work": "industry, port, shops and government",
+    "money": null,
+    "src": ["s2", "s3"]
+   },
+   "city": {
+    "look": "Tiled house fronts, cobbled pavements, gas lamps from 1848, a broad new avenue running north from the old centre, horse trams, funiculars and railway stations",
+    "has": ["squares", "avenues", "theatres", "railway", "port"],
+    "area_km2": null
+   },
+   "standing": ["castle", "cathedral", "fernandine-wall", "jeronimos", "belem-tower", "aqueduct", "sao-carlos", "baixa", "rua-augusta-arch"],
+   "known_people": [
+    {"name": "Almeida Garrett", "title": "writer", "years": null, "did": "co-founds the literary club in the Chiado", "src": ["s2"]},
+    {"name": "Alexandre Herculano", "title": "writer", "years": null, "did": "co-founds the literary club in the Chiado", "src": ["s2"]},
+    {"name": "Frederico Ressano Garcia", "title": "engineer", "years": null, "did": "designs the Avenida da Liberdade", "src": ["s2"]}
+   ],
+   "events": [
+    {"year": 1807, "what": "French troops under Junot enter; the court has sailed for Brazil the day before", "src": ["s2", "s3"]},
+    {"year": 1808, "what": "British troops replace the French", "src": ["s2", "s3"]},
+    {"year": 1834, "what": "End of the civil war", "src": ["s2"]},
+    {"year": 1856, "what": "First railway, from Lisbon to Carregado", "src": ["s2"]},
+    {"year": 1873, "what": "Horse trams begin; the arch on Rua Augusta is finished", "src": ["s2", "s3"]},
+    {"year": 1886, "what": "Avenida da Liberdade opens", "src": ["s2", "s3"]}
+   ],
+   "src": ["s1", "s2", "s3"]
+  }
+ ],
+ "places": [
+  {
+   "id": "castle",
+   "name": "Castle of Sao Jorge",
+   "kind": "castle",
+   "years": [1147, 1900],
+   "where": {"text": "on the highest hill of the old city", "near": null, "metres": null, "bearing": null},
+   "size": {"width": null, "depth": null, "height": null},
+   "made_of": null,
+   "look": "A walled castle on the hilltop above the old quarter of Alfama",
+   "changes": [{"year": 1300, "what": "renovated, about this year"}],
+   "sure": {"level": "partly", "why": "A castle already stood in the Muslim city; 1147 is the conquest, not a building date"},
+   "src": ["s2", "s3"]
+  },
+  {
+   "id": "cathedral",
+   "name": "Lisbon Cathedral",
+   "kind": "church",
+   "years": [1150, 1900],
+   "where": {"text": "on the site of the great mosque, on the slope of the castle hill", "near": null, "metres": null, "bearing": null},
+   "size": {"width": null, "depth": null, "height": null},
+   "made_of": null,
+   "look": null,
+   "changes": [{"year": 1344, "what": "part falls in an earthquake"}, {"year": 1356, "what": "another part falls"}],
+   "sure": {"level": "documented", "why": "Two pages differ: begun 1147 or built 1150"},
+   "src": ["s2", "s3"]
+  },
+  {
+   "id": "fernandine-wall",
+   "name": "Fernandine Wall (Cerca Nova)",
+   "kind": "wall",
+   "years": [1375, 1900],
+   "where": {"text": "around the grown city, outside the old Moorish wall", "near": null, "metres": null, "bearing": null},
+   "size": {"width": null, "depth": null, "height": null},
+   "made_of": null,
+   "look": null,
+   "sure": {"level": "partly", "why": "The building year is given; how long it stood whole is not"},
+   "src": ["s2", "s3"]
+  },
+  {
+   "id": "jeronimos",
+   "name": "Jeronimos Monastery",
+   "kind": "monastery",
+   "years": [1501, 1900],
+   "where": {"text": "at Belem, west of the city, near the river", "near": "center", "metres": 5842, "bearing": 238},
+   "size": {"width": null, "depth": null, "height": null},
+   "made_of": null,
+   "look": "A monastery in the rich Manueline style, paid for by the spice trade",
+   "changes": [{"year": 1601, "what": "finished"}],
+   "sure": {"level": "documented", "why": "Begun in 1501, built by 1601; position is that of the museum in its western wing"},
+   "src": ["s2", "s3", "s4"]
+  },
+  {
+   "id": "ribeira-palace",
+   "name": "Ribeira Palace",
+   "kind": "palace",
+   "years": [1511, 1755],
+   "where": {"text": "on the river, beside the palace square", "near": null, "metres": null, "bearing": null},
+   "size": {"width": null, "depth": null, "height": null},
+   "made_of": null,
+   "look": "A royal palace on the waterfront; under Philip II a large severe complex with a tower of five storeys",
+   "changes": [{"year": 1580, "what": "rebuilding under Filippo Terzi begins, with a tower of five storeys"}, {"year": 1755, "what": "destroyed by the earthquake"}],
+   "sure": {"level": "partly", "why": "The page calls 1511 approximate; nothing of it stands"},
+   "src": ["s2", "s3"]
+  },
+  {
+   "id": "belem-tower",
+   "name": "Belem Tower",
+   "kind": "tower",
+   "years": [1519, 1900],
+   "where": {"text": "at Belem, on the river, west of the city", "near": null, "metres": null, "bearing": null},
+   "size": {"width": null, "depth": null, "height": null},
+   "made_of": null,
+   "look": "A fortified river tower in the Manueline style, built to guard the port",
+   "sure": {"level": "documented", "why": "Still standing; built 1515 to 1520 on the city page, 1519 in the timeline"},
+   "src": ["s1", "s2", "s3"]
+  },
+  {
+   "id": "aqueduct",
+   "name": "Aguas Livres Aqueduct",
+   "kind": "aqueduct",
+   "years": [1748, 1900],
+   "where": {"text": "across the Alcantara valley, west of the centre", "near": null, "metres": null, "bearing": null},
+   "size": {"width": null, "depth": null, "height": 65, "arches": 127, "text": "127 arches, the highest 65 m"},
+   "made_of": ["stone"],
+   "look": "A line of tall masonry arches across a valley",
+   "sure": {"level": "documented", "why": "Unharmed in 1755, still standing"},
+   "src": ["s2", "s3"]
+  },
+  {
+   "id": "sao-carlos",
+   "name": "Sao Carlos Theatre",
+   "kind": "theatre",
+   "years": [1793, 1900],
+   "where": {"text": "in the Chiado", "near": null, "metres": null, "bearing": null},
+   "size": {"width": null, "depth": null, "height": null},
+   "made_of": null,
+   "look": null,
+   "sure": {"level": "documented", "why": "Opening year is given"},
+   "src": ["s2", "s3"]
+  },
+  {
+   "id": "baixa",
+   "name": "Baixa, the Pombaline grid",
+   "kind": "quarter",
+   "years": [1755, 1900],
+   "where": {"text": "between the Rossio and the river square", "near": null, "metres": null, "bearing": null},
+   "size": {"width": null, "depth": null, "height": null},
+   "made_of": ["stone", "wood"],
+   "look": "Wide straight streets at right angles, equal houses with shops below, timber cage frames inside and fire walls above the roofs",
+   "changes": [{"year": 1806, "what": "rebuilding completed"}],
+   "sure": {"level": "documented", "why": "Planned from 1755; the rebuilding ended in 1806"},
+   "src": ["s1", "s2", "s3"]
+  },
+  {
+   "id": "rua-augusta-arch",
+   "name": "Rua Augusta Arch",
+   "kind": "gate",
+   "years": [1873, 1900],
+   "where": {"text": "where Rua Augusta opens on the river square", "near": null, "metres": null, "bearing": null},
+   "size": {"width": null, "depth": null, "height": null},
+   "made_of": null,
+   "look": "A triumphal arch between the main street of the grid and the square",
+   "sure": {"level": "documented", "why": "Still standing"},
+   "src": ["s1", "s2", "s3"]
+  }
+ ],
+ "open": [
+  "How can 154,000 people in 1147 and 35,000 in 1300 both be right?",
+  "What did the great mosque under the cathedral look like?",
+  "Size and plan of the lost Ribeira Palace",
+  "Course and height of the Fernandine wall, and when it was taken down"
+ ],
+ "sources": {
+  "s1": {"title": "Lisbon (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Lisbon"},
+  "s2": {"title": "History of Lisbon (Wikipedia)", "url": "https://en.wikipedia.org/wiki/History_of_Lisbon"},
+  "s3": {"title": "Timeline of Lisbon (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Timeline_of_Lisbon"},
+  "s4": {"title": "National Museum of Archaeology, Lisbon (Wikipedia)", "url": "https://en.wikipedia.org/wiki/National_Museum_of_Archaeology,_Lisbon"},
+  "s5": {"title": "Rulers: Roman Empire", "url": "https://www.wikidata.org/wiki/Q2277"},
+  "s6": {"title": "Rulers: Visigothic Kingdom", "url": "https://www.wikidata.org/wiki/Q126936"},
+  "s7": {"title": "Rulers: Umayyad Caliphate", "url": "https://www.wikidata.org/wiki/Q8575586"},
+  "s8": {"title": "Rulers: Emirate of Cordoba", "url": "https://www.wikidata.org/wiki/Q1337854"},
+  "s9": {"title": "Rulers: Caliphate of Cordoba", "url": "https://www.wikidata.org/wiki/Q171740"},
+  "s10": {"title": "Rulers: Almoravid Empire", "url": "https://www.wikidata.org/wiki/Q75613"},
+  "s11": {"title": "Rulers: Kingdom of Portugal", "url": "https://www.wikidata.org/wiki/Q45670"}
+ }
+}

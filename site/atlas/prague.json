@@ -1,0 +1,648 @@
+{
+ "id": "prague",
+ "name": "Prague",
+ "at": [50.0875, 14.4214],
+ "years": [880, 1900],
+ "about": "A castle hill and trading towns on the Vltava, capital of Bohemia and twice the residence of the Holy Roman Emperor.",
+ "eras": [
+  {
+   "years": [880, 1084],
+   "title": "Castle and market of the Bohemian dukes",
+   "state": "Duchy of Bohemia",
+   "leaders": [
+    {
+     "name": "Bořivoj",
+     "title": "duke",
+     "years": [880, 880],
+     "did": "moved his seat from Levy Hradec and built the first castle; baptised with his wife Ludmila",
+     "src": ["s2"],
+     "years_are": "seen in the source, not the whole reign"
+    },
+    {
+     "name": "Wenceslas",
+     "title": "duke",
+     "years": [935, 935],
+     "did": "founded the rotunda of St. Vitus; assassinated on 28 September 935, later the patron saint of Bohemia",
+     "src": ["s2"],
+     "years_are": "seen in the source, not the whole reign"
+    },
+    {
+     "name": "Boleslav",
+     "title": "duke",
+     "years": [935, 950],
+     "did": "opposed his brother Wenceslas and had to accept the supremacy of Otto I in 950",
+     "src": ["s2"],
+     "years_are": "seen in the source, not the whole reign"
+    },
+    {
+     "name": "Boleslaus II the Pious",
+     "title": "duke",
+     "years": [973, 973],
+     "did": "the bishopric was founded in his time",
+     "src": ["s1"],
+     "years_are": "seen in the source, not the whole reign"
+    }
+   ],
+   "known_people": [
+    {
+     "name": "Ibrahim ibn Ya'qub",
+     "title": "Arab merchant and traveller",
+     "years": [965, 965],
+     "did": "described the city as built of stone and lime and the biggest centre of trade",
+     "src": ["s2"],
+     "years_are": "seen in the source, not the whole life"
+    },
+    {"name": "St Adalbert", "title": "bishop", "years": null, "did": "Vojtech, of the Slavnik family, the first Czech bishop", "src": ["s2"]}
+   ],
+   "people": {
+    "count": null,
+    "language": "Czech",
+    "religion": "Christianity spreading; Jews from the end of the 10th century",
+    "food": "a good supply from fertile land; beer brewed in Brevnov Monastery from 993",
+    "clothes": null,
+    "work": "trade with merchants from all over Europe, including a slave market",
+    "money": null,
+    "src": ["s1", "s2"]
+   },
+   "city": {
+    "look": "A fortified hill with a round church over the river, and below it a market of stone and lime houses",
+    "has": ["castle", "market", "round church", "Vysehrad fort"],
+    "area_km2": null
+   },
+   "standing": ["prague-castle", "petrin"],
+   "events": [
+    {"year": 880, "what": "The first castle is built about this year", "src": ["s2"]},
+    {"year": 935, "what": "Wenceslas is assassinated on 28 September", "src": ["s2"]},
+    {"year": 965, "what": "Ibrahim ibn Ya'qub describes the city", "src": ["s1", "s2"]},
+    {"year": 973, "what": "A bishopric is founded", "src": ["s1", "s2"]},
+    {"year": 993, "what": "Beer is brewed at Brevnov Monastery", "src": ["s1"]}
+   ],
+   "src": ["s1", "s2"]
+  },
+  {
+   "years": [1085, 1229],
+   "title": "Seat of the first kings",
+   "state": "Kingdom of Bohemia",
+   "leaders": [
+    {
+     "name": "Vratislaus II of Bohemia",
+     "title": "King",
+     "years": [1085, 1092],
+     "did": "rose to king in 1085 and moved the seat to Vysehrad for a time",
+     "src": ["s3", "s2"]
+    },
+    {
+     "name": "Vladislaus II of Bohemia",
+     "title": "King",
+     "years": [1158, 1172],
+     "did": "many monasteries and churches were built; had the first stone bridge, the Judith Bridge, built",
+     "src": ["s3", "s1", "s2"]
+    },
+    {"name": "Ottokar I of Bohemia", "title": "King", "years": [1198, 1230], "did": null, "src": ["s3"]}
+   ],
+   "known_people": null,
+   "people": {
+    "count": null,
+    "language": "Czech; German with settlers in the towns",
+    "religion": "Catholic Christianity; a Jewish community",
+    "food": null,
+    "clothes": null,
+    "work": "trade; settlers invited from Germany under Premysl Otakar I",
+    "money": null,
+    "src": ["s1", "s2"]
+   },
+   "city": {
+    "look": "Two forts on two hills, the castle and Vysehrad, stone churches between them and one stone bridge",
+    "has": ["castle", "Vysehrad", "Judith Bridge", "monasteries"],
+    "area_km2": null
+   },
+   "standing": ["prague-castle", "petrin"],
+   "events": [
+    {"year": 1085, "what": "Vratislav II becomes king", "src": ["s2"]},
+    {"year": 1142, "what": "Strahov Monastery is founded, by the history page; the city page says 1149", "src": ["s2"]},
+    {"year": 1170, "what": "The Judith Bridge, first stone bridge over the Vltava", "src": ["s1", "s2"]},
+    {"year": 1212, "what": "Bohemia becomes a hereditary kingdom", "src": ["s2"]}
+   ],
+   "src": ["s1", "s2"]
+  },
+  {
+   "years": [1230, 1345],
+   "title": "The Old Town and the Lesser Town",
+   "state": "Kingdom of Bohemia",
+   "leaders": [
+    {"name": "Ottokar I of Bohemia", "title": "King", "years": [1198, 1230], "did": null, "src": ["s3"]},
+    {"name": "Wenceslaus I of Bohemia", "title": "King", "years": [1230, 1253], "did": null, "src": ["s3"]},
+    {"name": "Ottokar II of Bohemia", "title": "King", "years": [1253, 1278], "did": "founded the Lesser Town below the castle in 1257", "src": ["s3", "s1", "s2"]},
+    {"name": "Wenceslaus II of Bohemia", "title": "King", "years": [1278, 1305], "did": null, "src": ["s3"]},
+    {"name": "Wenceslaus III of Bohemia", "title": "King", "years": [1305, 1306], "did": null, "src": ["s3"]},
+    {"name": "Rudolf I of Bohemia", "title": "King", "years": [1306, 1307], "did": null, "src": ["s3"]},
+    {"name": "Henry of Bohemia", "title": "King", "years": [1307, 1310], "did": null, "src": ["s3"]},
+    {
+     "name": "John of Bohemia",
+     "title": "King",
+     "years": [1310, 1346],
+     "did": "took the crown in 1311; the cathedral of St. Vitus was begun in his time",
+     "src": ["s3", "s1", "s2"]
+    }
+   ],
+   "known_people": [
+    {"name": "Agnes", "title": "princess and nun", "years": null, "did": "refused to marry Emperor Frederick II and entered a convent; later a saint", "src": ["s2"]},
+    {
+     "name": "Arnost of Pardubice",
+     "title": "archbishop",
+     "years": [1344, 1344],
+     "did": "first archbishop of Prague and adviser to Charles",
+     "src": ["s2"],
+     "years_are": "seen in the source, not the whole life"
+    }
+   ],
+   "people": {
+    "count": [{"min": 4000, "max": 4000, "year": 1230}, {"min": 4000, "max": 4000, "year": 1250}, {"min": 10000, "max": 10000, "year": 1300}],
+    "language": "Czech and German",
+    "religion": "Catholic Christianity; a Jewish quarter with its own synagogue",
+    "food": null,
+    "clothes": null,
+    "work": "trade and crafts under town law",
+    "money": null,
+    "src": ["s1", "s2"]
+   },
+   "city": {
+    "look": "A walled Old Town facing a new town on the slope under the castle, joined by a stone bridge until the flood of 1342",
+    "has": ["castle", "Old Town with walls", "Lesser Town", "Jewish quarter"],
+    "area_km2": null
+   },
+   "standing": ["prague-castle", "petrin", "old-new-synagogue"],
+   "events": [
+    {"year": 1230, "what": "The Old Town receives town rights", "src": ["s2"]},
+    {"year": 1257, "what": "The Lesser Town is founded", "src": ["s1", "s2"]},
+    {"year": 1306, "what": "The Premyslid dynasty ends with the killing of Wenceslaus III", "src": ["s2"]},
+    {"year": 1311, "what": "John of Luxembourg is crowned", "src": ["s2"]},
+    {"year": 1342, "what": "A flood destroys the Judith Bridge", "src": ["s1", "s2"]},
+    {"year": 1344, "what": "Prague becomes an archbishopric and the cathedral is begun", "src": ["s1", "s2"]}
+   ],
+   "src": ["s1", "s2"]
+  },
+  {
+   "years": [1346, 1418],
+   "title": "Imperial capital of Charles IV",
+   "state": "Kingdom of Bohemia, Holy Roman Empire",
+   "leaders": [
+    {"name": "John of Bohemia", "title": "King", "years": [1310, 1346], "did": null, "src": ["s3"]},
+    {
+     "name": "Charles IV",
+     "title": "King",
+     "years": [1346, 1378],
+     "did": "founded the university and the New Town, rebuilt the castle and had the Charles Bridge built",
+     "src": ["s3", "s1", "s2"]
+    },
+    {"name": "Wenceslaus IV of Bohemia", "title": "King", "years": [1378, 1419], "did": "his reign saw growing unrest over church reform", "src": ["s3", "s1", "s2"]}
+   ],
+   "known_people": [
+    {
+     "name": "Jan Hus",
+     "title": "preacher and rector of the university",
+     "years": [1402, 1415],
+     "did": "preached reform in Czech in the Bethlehem Chapel; burned at Konstanz in 1415",
+     "src": ["s1", "s2"],
+     "years_are": "seen in the source, not the whole life"
+    }
+   ],
+   "people": {
+    "count": [{"min": 40000, "max": 40000, "year": 1370}, {"min": 40000, "max": 40000, "year": 1378}],
+    "language": "Czech and German, Latin at the university",
+    "religion": "Catholic Christianity with a reform movement; a Jewish quarter",
+    "food": null,
+    "clothes": null,
+    "work": "crafts in strong guilds, German and Italian bankers and merchants, large building sites",
+    "money": "a mint in the city",
+    "src": ["s1", "s2"]
+   },
+   "city": {
+    "look": "A Gothic city on both banks with a large planned New Town, a long new bridge, a cathedral rising inside the castle and a new wall over the hill",
+    "has": ["castle and cathedral", "Old Town", "New Town", "Lesser Town", "Charles Bridge", "Hunger Wall", "university"],
+    "area_km2": null
+   },
+   "standing": ["prague-castle", "petrin", "old-new-synagogue", "charles-bridge", "hunger-wall", "astronomical-clock"],
+   "events": [
+    {"year": 1348, "what": "Charles IV founds the university and the New Town", "src": ["s2"]},
+    {"year": 1355, "what": "Charles is crowned emperor and Prague becomes the capital of the empire", "src": ["s2"]},
+    {"year": 1357, "what": "The Charles Bridge is begun", "src": ["s2"]},
+    {"year": 1389, "what": "A mob kills nearly the whole Jewish population, about 750 people", "src": ["s1"]},
+    {"year": 1402, "what": "Jan Hus begins to preach in the Bethlehem Chapel", "src": ["s1"]}
+   ],
+   "src": ["s1", "s2"]
+  },
+  {
+   "years": [1419, 1525],
+   "title": "Hussite city",
+   "state": "Kingdom of Bohemia",
+   "leaders": [
+    {"name": "Wenceslaus IV of Bohemia", "title": "King", "years": [1378, 1419], "did": null, "src": ["s3"]},
+    {"name": "Sigismund", "title": "King", "years": [1419, 1437], "did": "came with 30,000 crusaders and was beaten at Vitkov in 1420", "src": ["s3", "s1", "s2"]},
+    {"name": "Albert II of Germany", "title": "King", "years": [1438, 1439], "did": null, "src": ["s3"]},
+    {"name": "Ladislaus the Posthumous", "title": "King", "years": [1453, 1457], "did": null, "src": ["s3"]},
+    {
+     "name": "George of Poděbrady",
+     "title": "King",
+     "years": [1458, 1471],
+     "did": "kept peace between Catholics and Hussites, called the king of two peoples",
+     "src": ["s3", "s2"]
+    },
+    {"name": "Vladislaus II of Bohemia and Hungary", "title": "King", "years": [1471, 1516], "did": null, "src": ["s3"]},
+    {"name": "Louis II of Hungary", "title": "King", "years": [1516, 1526], "did": null, "src": ["s3"]}
+   ],
+   "known_people": [
+    {
+     "name": "Jan Želivský",
+     "title": "priest",
+     "years": [1419, 1419],
+     "did": "led the crowd that threw the councillors from the New Town Hall",
+     "src": ["s1", "s2"],
+     "years_are": "seen in the source, not the whole life"
+    },
+    {
+     "name": "Jan Žižka",
+     "title": "general",
+     "years": [1420, 1420],
+     "did": "beat Sigismund's army at Vitkov",
+     "src": ["s1", "s2"],
+     "years_are": "seen in the source, not the whole life"
+    }
+   ],
+   "people": {
+    "count": [{"min": 70000, "max": 70000, "year": 1475}, {"min": 25000, "max": 25000, "year": 1500}],
+    "language": "Czech and German",
+    "religion": "Hussite and Catholic Christians; Jews",
+    "food": null,
+    "clothes": null,
+    "work": "trade and crafts",
+    "money": null,
+    "note": "The page gives 70,000 for the 1470s and its table 25,000 for 1500; they do not agree. 1475 stands for the 1470s",
+    "src": ["s1", "s2"]
+   },
+   "city": {
+    "look": "A Gothic city of 360 hectares with new churches, the militia marching under a red banner with small white lilies",
+    "has": ["castle", "Old Town", "New Town", "Lesser Town", "town halls"],
+    "area_km2": 3.6
+   },
+   "standing": ["prague-castle", "petrin", "old-new-synagogue", "charles-bridge", "hunger-wall", "astronomical-clock", "powder-tower"],
+   "events": [
+    {"year": 1419, "what": "First defenestration: councillors are thrown from the New Town Hall", "src": ["s2"]},
+    {"year": 1420, "what": "Battle of Vitkov Hill", "src": ["s1", "s2"]},
+    {"year": 1434, "what": "The radical Hussites are beaten at Lipany", "src": ["s2"]},
+    {"year": 1458, "what": "George of Podebrady is chosen king", "src": ["s2"]}
+   ],
+   "src": ["s1", "s2"]
+  },
+  {
+   "years": [1526, 1647],
+   "title": "Habsburg crown, Rudolf II and the war",
+   "state": "Kingdom of Bohemia under the Habsburgs",
+   "leaders": [
+    {"name": "Ferdinand I, Holy Roman Emperor", "title": "ruler", "years": [1556, 1564], "did": "elected king by the Bohemian estates in 1526", "src": ["s4", "s1"]},
+    {"name": "Maximilian II, Holy Roman Emperor", "title": "ruler", "years": [1564, 1576], "did": null, "src": ["s4"]},
+    {
+     "name": "Emperor Rudolf II",
+     "title": "ruler",
+     "years": [1576, 1612],
+     "did": "lived in the castle and drew scientists and artists to his court",
+     "src": ["s4", "s1", "s2"]
+    },
+    {"name": "Matthias, Holy Roman Emperor", "title": "ruler", "years": [1612, 1619], "did": null, "src": ["s4"]},
+    {
+     "name": "Ferdinand II, Holy Roman Emperor",
+     "title": "ruler",
+     "years": [1619, 1637],
+     "did": "won at White Mountain in 1620 and made the land Catholic again",
+     "src": ["s4", "s2"]
+    },
+    {"name": "Ferdinand III, Holy Roman Emperor", "title": "ruler", "years": [1637, 1657], "did": null, "src": ["s4"]},
+    {
+     "name": "Frederick V of the Palatinate",
+     "title": "king of Bohemia",
+     "years": [1619, 1620],
+     "did": "chosen by the Protestant estates, fled after the Battle of White Mountain",
+     "src": ["s2"],
+     "years_are": "seen in the source, not the whole reign"
+    }
+   ],
+   "known_people": [
+    {"name": "Tycho Brahe", "title": "astronomer", "years": null, "did": "worked at the court of Rudolf II", "src": ["s1", "s2"]},
+    {"name": "Johannes Kepler", "title": "astronomer", "years": null, "did": "worked at the court of Rudolf II", "src": ["s1", "s2"]},
+    {"name": "Giuseppe Arcimboldo", "title": "painter", "years": null, "did": "worked at the court of Rudolf II", "src": ["s2"]},
+    {"name": "Elizabeth Jane Weston", "title": "poet", "years": null, "did": "lived in the city", "src": ["s1"]},
+    {
+     "name": "Judah Loew ben Bezalel",
+     "title": "rabbi",
+     "years": [1597, 1609],
+     "did": "the Maharal, chief rabbi of Prague",
+     "src": ["s2"],
+     "years_are": "seen in the source, not the whole life"
+    },
+    {
+     "name": "Jan Jesenius",
+     "title": "rector of the university",
+     "years": [1621, 1621],
+     "did": "executed with 26 others in the Old Town Square",
+     "src": ["s2"],
+     "years_are": "seen in the source, not the whole life"
+    }
+   ],
+   "people": {
+    "count": [{"min": 60000, "max": 60000, "year": 1600}, {"min": 60000, "max": 60000, "year": 1610}],
+    "language": "Czech and German, given equal status after 1620",
+    "religion": "Protestant, Catholic and Jewish; only Catholic worship was allowed after 1620",
+    "food": null,
+    "clothes": null,
+    "work": "court arts and sciences, trade",
+    "money": null,
+    "src": ["s1", "s2"]
+   },
+   "city": {
+    "look": "Court life on the castle hill above a merchant city; after 1620 damage, exile and decline",
+    "has": ["castle", "Old Town Square", "New Town", "Jewish quarter"],
+    "area_km2": null
+   },
+   "standing": ["prague-castle", "petrin", "old-new-synagogue", "charles-bridge", "hunger-wall", "astronomical-clock", "powder-tower"],
+   "events": [
+    {"year": 1526, "what": "The estates elect Ferdinand I of Habsburg", "src": ["s1"]},
+    {"year": 1609, "what": "Rudolf II grants wide freedom of religion", "src": ["s2"]},
+    {"year": 1618, "what": "Governors are thrown from a castle window; the Thirty Years' War begins", "src": ["s1", "s2"]},
+    {"year": 1620, "what": "Battle of White Mountain near the city", "src": ["s1", "s2"]},
+    {"year": 1621, "what": "27 Protestant leaders are executed in the Old Town Square", "src": ["s1", "s2"]},
+    {"year": 1631, "what": "Attack by Saxony", "src": ["s1"]}
+   ],
+   "src": ["s1", "s2"]
+  },
+  {
+   "years": [1648, 1783],
+   "title": "Baroque rebuilding",
+   "state": "Bohemia in the Habsburg Monarchy",
+   "leaders": [
+    {"name": "Ferdinand III, Holy Roman Emperor", "title": "ruler", "years": [1637, 1657], "did": null, "src": ["s4"]},
+    {"name": "Leopold I, Holy Roman Emperor", "title": "ruler", "years": [1658, 1705], "did": null, "src": ["s4"]},
+    {"name": "Joseph I, Holy Roman Emperor", "title": "ruler", "years": [1705, 1711], "did": null, "src": ["s4"]},
+    {"name": "Charles VI, Holy Roman Emperor", "title": "ruler", "years": [1711, 1740], "did": null, "src": ["s4"]},
+    {
+     "name": "Maria Theresa of Austria",
+     "title": "Archduchess",
+     "years": [1740, 1780],
+     "did": "expelled the Jews in 1745 and let them return in 1748",
+     "src": ["s4", "s1", "s2"]
+    },
+    {"name": "Joseph II, Holy Roman Emperor", "title": "ruler", "years": [1780, 1790], "did": null, "src": ["s4"]}
+   ],
+   "known_people": [
+    {
+     "name": "Frederick the Great",
+     "title": "king of Prussia",
+     "years": [1744, 1757],
+     "did": "took the city in 1744 after a siege and shelled it in 1757",
+     "src": ["s1"],
+     "years_are": "seen in the source, not the whole life"
+    }
+   ],
+   "people": {
+    "count": [{"min": 20000, "max": 20000, "year": 1648}, {"min": 80000, "max": 80000, "year": 1771}],
+    "language": "German and Czech",
+    "religion": "Catholic; Jews were about a quarter of the people in 1708",
+    "food": null,
+    "clothes": null,
+    "work": "rich merchants and nobles build; crafts",
+    "money": null,
+    "note": "20,000 is the low point after the war, given without a year",
+    "src": ["s1", "s2"]
+   },
+   "city": {
+    "look": "Palaces, churches and gardens in the baroque style on both banks, with a crowded Jewish quarter",
+    "has": ["castle", "baroque palaces and gardens", "Old Town", "Jewish quarter"],
+    "area_km2": null
+   },
+   "standing": ["prague-castle", "petrin", "old-new-synagogue", "charles-bridge", "hunger-wall", "astronomical-clock", "powder-tower", "estates-theatre"],
+   "events": [
+    {"year": 1648, "what": "The Swedes take the west bank but not the east", "src": ["s1"]},
+    {"year": 1689, "what": "A great fire, then rebuilding", "src": ["s1", "s2"]},
+    {"year": 1713, "what": "Last great plague kills 12,000 to 13,000", "src": ["s1"]},
+    {"year": 1741, "what": "French troops occupy the city until December 1742", "src": ["s1"]},
+    {"year": 1744, "what": "Frederick the Great takes the city after a siege", "src": ["s1"]},
+    {"year": 1757, "what": "Prussian guns destroy more than a quarter of the city", "src": ["s1"]}
+   ],
+   "src": ["s1", "s2"]
+  },
+  {
+   "years": [1784, 1900],
+   "title": "One city, industry and the Czech revival",
+   "state": "Bohemia in the Austrian Empire, from 1867 Austria-Hungary",
+   "leaders": [
+    {"name": "Joseph II, Holy Roman Emperor", "title": "ruler", "years": [1780, 1790], "did": "joined the four towns into one city in 1784", "src": ["s4", "s1", "s2"]},
+    {"name": "Leopold II, Holy Roman Emperor", "title": "ruler", "years": [1790, 1792], "did": null, "src": ["s4"]},
+    {"name": "Francis II, Holy Roman Emperor", "title": "ruler", "years": [1792, 1835], "did": null, "src": ["s4"]},
+    {"name": "Ferdinand I of Austria", "title": "Emperor", "years": [1835, 1848], "did": null, "src": ["s4"]},
+    {"name": "Franz Joseph I of Austria", "title": "Emperor", "years": [1848, 1900], "did": null, "src": ["s4"]}
+   ],
+   "known_people": [{"name": "Bernard Bolzano", "title": "mathematician", "years": null, "did": "counted a hundred spires in the city", "src": ["s1"]}],
+   "people": {
+    "count": [
+     {"min": 79000, "max": 79000, "year": 1798},
+     {"min": 90000, "max": 90000, "year": 1804},
+     {"min": 105500, "max": 105500, "year": 1837},
+     {"min": 118000, "max": 118000, "year": 1850},
+     {"min": 162000, "max": 162000, "year": 1880},
+     {"min": 201600, "max": 201600, "year": 1900},
+     {"min": 559433, "max": 559433, "year": 1900}
+    ],
+    "language": "Czech and German; German speakers fell to about 14 percent by 1880",
+    "religion": "Mostly Catholic; a Jewish community",
+    "food": "Czech beer, Prague ham",
+    "clothes": null,
+    "work": "factories using nearby coal and iron",
+    "money": null,
+    "note": "Two tables: the smaller numbers are for the city of the time, 559,433 is for the area of the present city",
+    "src": ["s1", "s2"],
+    "wider": ["food"]
+   },
+   "city": {
+    "look": "A city of many spires with factory suburbs, a railway and, at the very end, the clearing of the old Jewish quarter",
+    "has": ["castle", "Old Town", "New Town", "Josefov", "Karlin and other suburbs", "railway"],
+    "area_km2": null
+   },
+   "standing": [
+    "prague-castle",
+    "petrin",
+    "old-new-synagogue",
+    "charles-bridge",
+    "hunger-wall",
+    "astronomical-clock",
+    "powder-tower",
+    "estates-theatre",
+    "national-theatre",
+    "national-museum",
+    "city-of-prague-museum"
+   ],
+   "events": [
+    {"year": 1784, "what": "The four towns become one city", "src": ["s1", "s2"]},
+    {"year": 1817, "what": "Karlin, the first suburb", "src": ["s1", "s2"]},
+    {"year": 1842, "what": "First railway", "src": ["s2"]},
+    {"year": 1848, "what": "A revolt is put down; the ghetto gates are opened", "src": ["s1", "s2"]},
+    {"year": 1850, "what": "The Jewish quarter joins the city as Josefov", "src": ["s1", "s2"]},
+    {"year": 1861, "what": "A Czech majority in the town council", "src": ["s1", "s2"]}
+   ],
+   "src": ["s1", "s2"]
+  }
+ ],
+ "places": [
+  {
+   "id": "prague-castle",
+   "name": "Prague Castle",
+   "kind": "castle",
+   "years": [885, 1900],
+   "where": {"text": "Beside Mala Strana", "near": null, "metres": null, "bearing": null},
+   "size": {"width": null, "depth": null, "height": null},
+   "made_of": ["masonry"],
+   "look": "Fortified settlement that became a castle with courts and a Gothic cathedral inside.",
+   "changes": [{"year": 1344, "what": "St. Vitus Cathedral is begun"}],
+   "sure": {"level": "partly", "why": "The page dates the first masonry to 885 at the latest; the settlement is older"},
+   "src": ["s1"]
+  },
+  {
+   "id": "petrin",
+   "name": "Petřín",
+   "kind": "hill",
+   "years": [880, 1900],
+   "where": {"text": "In the centre of the city", "near": null, "metres": null, "bearing": null},
+   "size": {"width": null, "depth": null, "height": null, "altitude": 327, "text": "The top is 327 m above sea level, not above the city"},
+   "made_of": null,
+   "look": null,
+   "sure": {"level": "partly", "why": "Only its height above the sea is given"},
+   "src": ["s1"]
+  },
+  {
+   "id": "old-new-synagogue",
+   "name": "Old New Synagogue",
+   "kind": "synagogue",
+   "years": [1270, 1900],
+   "where": {"text": "In the Jewish quarter", "near": null, "metres": null, "bearing": null},
+   "size": {"width": null, "depth": null, "height": null},
+   "made_of": null,
+   "look": null,
+   "sure": {"level": "documented", "why": "The year is in the city page"},
+   "src": ["s1"]
+  },
+  {
+   "id": "charles-bridge",
+   "name": "Charles Bridge",
+   "kind": "bridge",
+   "years": [1357, 1900],
+   "where": {"text": "Over the Vltava, from the Old Town to Mala Strana", "near": null, "metres": null, "bearing": null},
+   "size": {"width": null, "depth": null, "height": null},
+   "made_of": null,
+   "look": "The one great bridge between the two halves of the city.",
+   "changes": [{"year": 1503, "what": "Finished about this time, by the timeline"}],
+   "sure": {"level": "partly", "why": "The start is given in the pages; the timeline gives 1503 for the building"},
+   "src": ["s1", "s2", "s5"]
+  },
+  {
+   "id": "hunger-wall",
+   "name": "Hunger Wall",
+   "kind": "city wall",
+   "years": [1360, 1900],
+   "where": {"text": "South of Mala Strana and the castle", "near": null, "metres": null, "bearing": null},
+   "size": {"width": null, "depth": null, "height": null},
+   "made_of": null,
+   "look": "A strong wall built in a famine.",
+   "sure": {"level": "partly", "why": "The page says only the 1360s"},
+   "src": ["s1"]
+  },
+  {
+   "id": "astronomical-clock",
+   "name": "Astronomical clock",
+   "kind": "clock",
+   "years": [1410, 1900],
+   "where": {"text": "On the Old Town Hall", "near": null, "metres": null, "bearing": null},
+   "size": {"width": null, "depth": null, "height": null},
+   "made_of": null,
+   "look": null,
+   "sure": {"level": "documented", "why": "The timeline gives the year"},
+   "src": ["s5"]
+  },
+  {
+   "id": "powder-tower",
+   "name": "Powder Tower",
+   "kind": "gate tower",
+   "years": [1475, 1900],
+   "where": {"text": "At the edge of the Old Town", "near": null, "metres": null, "bearing": null},
+   "size": {"width": null, "depth": null, "height": null},
+   "made_of": null,
+   "look": null,
+   "sure": {"level": "documented", "why": "The timeline gives the year"},
+   "src": ["s5"]
+  },
+  {
+   "id": "estates-theatre",
+   "name": "Estates Theatre",
+   "kind": "theatre",
+   "years": [1783, 1900],
+   "where": {"text": "In the Old Town", "near": "center", "metres": 237, "bearing": 131},
+   "size": {"width": null, "depth": null, "height": null},
+   "made_of": null,
+   "look": "Neoclassical theatre with a Latin motto over the front.",
+   "changes": [{"year": 1798, "what": "Bought by the Bohemian Estates and renamed"}, {"year": 1862, "what": "The Czech players leave; only German is played"}],
+   "sure": {"level": "documented", "why": "Dated by the building page"},
+   "src": ["s6"]
+  },
+  {
+   "id": "national-theatre",
+   "name": "National Theatre",
+   "kind": "theatre",
+   "years": [1881, 1900],
+   "where": {"text": "On the bank of the Vltava, facing the castle", "near": "center", "metres": 903, "bearing": 218},
+   "size": {"width": null, "depth": null, "height": null},
+   "made_of": null,
+   "look": "Large theatre in new Renaissance style with a three-horse chariot and statues on the outside.",
+   "changes": [{"year": 1883, "what": "Opened again on 18 November"}],
+   "sure": {"level": "documented", "why": "Dated by the building page"},
+   "src": ["s7"]
+  },
+  {
+   "id": "national-museum",
+   "name": "National Museum",
+   "kind": "museum",
+   "years": [1891, 1900],
+   "where": {"text": "At the upper end of Wenceslas Square", "near": "center", "metres": 1177, "bearing": 145},
+   "size": {"width": null, "depth": null, "height": null},
+   "made_of": ["sandstone columns"],
+   "look": "Broad new Renaissance building that closes the top of the square.",
+   "sure": {"level": "documented", "why": "Dated by the building page"},
+   "src": ["s8"]
+  },
+  {
+   "id": "city-of-prague-museum",
+   "name": "City of Prague Museum",
+   "kind": "museum",
+   "years": [1898, 1900],
+   "where": {"text": "At Florenc, on Na Porici street", "near": "center", "metres": 1261, "bearing": 77},
+   "size": {"width": null, "depth": null, "height": null},
+   "made_of": null,
+   "look": "Two-storey building with two equal wings and a raised centre with a carved gable.",
+   "changes": [{"year": 1900, "what": "Opened on 27 September"}],
+   "sure": {"level": "documented", "why": "Dated by the building page"},
+   "src": ["s9"]
+  }
+ ],
+ "open": [
+  "Was the Strahov monastery founded in 1142 or 1149? The pages differ.",
+  "Did the city have 70,000 people in the 1470s, or far fewer as the table for 1500 says?",
+  "Why was the great bridge finished only after more than a century?"
+ ],
+ "sources": {
+  "s1": {"title": "Prague (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Prague"},
+  "s2": {"title": "History of Prague (Wikipedia)", "url": "https://en.wikipedia.org/wiki/History_of_Prague"},
+  "s3": {"title": "Rulers: Kingdom of Bohemia", "url": "https://www.wikidata.org/wiki/Q42585"},
+  "s4": {"title": "Rulers: Habsburg Monarchy and Austrian Empire", "url": "https://www.wikidata.org/wiki/Q153136"},
+  "s5": {"title": "Timeline of Prague (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Timeline_of_Prague"},
+  "s6": {"title": "Estates Theatre (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Estates_Theatre"},
+  "s7": {"title": "National Theatre (Prague) (Wikipedia)", "url": "https://en.wikipedia.org/wiki/National_Theatre_(Prague)"},
+  "s8": {"title": "National Museum (Prague) (Wikipedia)", "url": "https://en.wikipedia.org/wiki/National_Museum_(Prague)"},
+  "s9": {"title": "City of Prague Museum (Wikipedia)", "url": "https://en.wikipedia.org/wiki/City_of_Prague_Museum"}
+ }
+}

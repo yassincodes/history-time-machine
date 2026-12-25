@@ -1,0 +1,235 @@
+{
+ "people": {
+  "bela4": {
+   "name": "Béla IV",
+   "life": null,
+   "page": "Budapest"
+  },
+  "matthias": {
+   "name": "Matthias Corvinus",
+   "life": null,
+   "page": "History of Budapest"
+  },
+  "beatrice": {
+   "name": "Beatrice of Naples",
+   "life": null,
+   "page": "History of Budapest"
+  },
+  "suleiman": {
+   "name": "Suleiman the Magnificent",
+   "life": null,
+   "page": "History of Budapest"
+  },
+  "szechenyi": {
+   "name": "István Széchenyi",
+   "life": null,
+   "page": "History of Budapest"
+  },
+  "kossuth": {
+   "name": "Lajos Kossuth",
+   "life": [
+    1802,
+    1894
+   ],
+   "page": "History of Budapest"
+  },
+  "petofi": {
+   "name": "Sándor Petőfi",
+   "life": [
+    1823,
+    1849
+   ],
+   "page": "History of Budapest"
+  },
+  "batthyany": {
+   "name": "Lajos Batthyány",
+   "life": null,
+   "page": "Timeline of Budapest"
+  },
+  "andrassy": {
+   "name": "Gyula Andrássy",
+   "life": null,
+   "page": "History of Budapest"
+  },
+  "podmaniczky": {
+   "name": "Frigyes Podmaniczky",
+   "life": null,
+   "page": "History of Budapest"
+  }
+ },
+ "groups": {
+  "habsburgs": {
+   "name": "Habsburg government",
+   "kind": "ruling house",
+   "page": "History of Budapest"
+  },
+  "league": {
+   "name": "Holy League army",
+   "kind": "allied army",
+   "page": "Budapest"
+  },
+  "ottomans": {
+   "name": "Ottoman government of Buda",
+   "kind": "provincial government",
+   "page": "Budapest"
+  },
+  "works": {
+   "name": "Metropolitan Board of Public Works",
+   "kind": "planning office",
+   "page": "History of Budapest"
+  },
+  "kingdom": {
+   "name": "Kingdom of Hungary",
+   "kind": "state",
+   "page": "History of Budapest"
+  },
+  "rebels": {
+   "name": "Revolutionaries of 1848",
+   "kind": "political movement",
+   "page": "History of Budapest"
+  }
+ },
+ "power": [
+  {
+   "who": "bela4",
+   "holds": [
+    "office",
+    "army"
+   ],
+   "years": [
+    1241,
+    1248
+   ],
+   "what": "walls the towns and builds the first castle on the hill",
+   "page": "Budapest"
+  },
+  {
+   "who": "works",
+   "holds": [
+    "office",
+    "money"
+   ],
+   "years": [
+    1870,
+    1900
+   ],
+   "what": "plans the boulevards and sets building rules",
+   "page": "History of Budapest"
+  },
+  {
+   "who": "szechenyi",
+   "holds": [
+    "people"
+   ],
+   "years": [
+    1825,
+    1849
+   ],
+   "what": "leads the reform movement; the Chain Bridge is his mark",
+   "page": "History of Budapest"
+  }
+ ],
+ "ties": [
+  {
+   "from": "matthias",
+   "tie": "spouse",
+   "to": "beatrice",
+   "years": null,
+   "what": null,
+   "sure": "accepted",
+   "page": "History of Budapest"
+  },
+  {
+   "from": "kossuth",
+   "tie": "member",
+   "to": "rebels",
+   "years": [
+    1848,
+    1849
+   ],
+   "what": null,
+   "sure": "accepted",
+   "page": "History of Budapest"
+  },
+  {
+   "from": "petofi",
+   "tie": "member",
+   "to": "rebels",
+   "years": [
+    1848,
+    1849
+   ],
+   "what": null,
+   "sure": "accepted",
+   "page": "History of Budapest"
+  },
+  {
+   "from": "rebels",
+   "tie": "at war",
+   "to": "habsburgs",
+   "years": [
+    1848,
+    1849
+   ],
+   "what": null,
+   "sure": "accepted",
+   "page": "History of Budapest"
+  },
+  {
+   "from": "andrassy",
+   "tie": "member",
+   "to": "works",
+   "years": null,
+   "what": "the board was created under him as prime minister",
+   "sure": "accepted",
+   "page": "History of Budapest"
+  },
+  {
+   "from": "podmaniczky",
+   "tie": "member",
+   "to": "works",
+   "years": null,
+   "what": null,
+   "sure": "accepted",
+   "page": "History of Budapest"
+  },
+  {
+   "from": "batthyany",
+   "tie": "rival",
+   "to": "habsburgs",
+   "years": [
+    1849,
+    1849
+   ],
+   "what": "first Hungarian prime minister, executed on 6 October",
+   "sure": "accepted",
+   "page": "Timeline of Budapest"
+  }
+ ],
+ "turns": [
+  {
+   "year": 1541,
+   "from": "kingdom",
+   "to": "suleiman",
+   "how": "conquest",
+   "what": "start of about 145 years of Ottoman rule",
+   "page": "Budapest"
+  },
+  {
+   "year": 1686,
+   "from": "ottomans",
+   "to": "league",
+   "how": "conquest",
+   "what": "after a siege of six weeks",
+   "page": "History of Budapest"
+  },
+  {
+   "year": 1849,
+   "from": "rebels",
+   "to": "habsburgs",
+   "how": "conquest",
+   "what": "the city changes hands three times in the year",
+   "page": "Timeline of Budapest"
+  }
+ ]
+}
