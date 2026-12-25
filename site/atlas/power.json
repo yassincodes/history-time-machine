@@ -1,5 +1,5 @@
 {
- "about": "Who stood by whom, who held what, and how power moved. Written so far for 49 cities.",
+ "about": "Who stood by whom, who held what, and how power moved. Written so far for 54 cities.",
  "cities": [
   "baghdad",
   "rome",
@@ -49,7 +49,12 @@
   "tlemcen",
   "toledo",
   "varanasi",
-  "vienna"
+  "vienna",
+  "amman",
+  "rabat",
+  "peshawar",
+  "tashkent",
+  "cape-town"
  ],
  "kinds_of_tie": {
   "parent": "from is the mother or father of to",
@@ -1025,7 +1030,29 @@
   "frederick3": {"name": "Frederick III", "life": null, "city": ["vienna"], "src": ["s254"], "ruled_or_lived_in": null},
   "sobieski": {"name": "John III Sobieski", "life": null, "city": ["vienna"], "src": ["s254"], "ruled_or_lived_in": null},
   "metternich": {"name": "Metternich", "life": null, "city": ["vienna"], "src": ["s254"], "ruled_or_lived_in": null},
-  "ferdinand1": {"name": "Ferdinand I", "life": null, "city": ["vienna"], "src": ["s254"], "ruled_or_lived_in": null}
+  "ferdinand1": {"name": "Ferdinand I", "life": null, "city": ["vienna"], "src": ["s254"], "ruled_or_lived_in": null},
+  "ptolemy": {"name": "Ptolemy II Philadelphus", "life": null, "city": ["amman"], "src": ["s256"], "ruled_or_lived_in": null},
+  "sirg": {"name": "Sirghitmish", "life": null, "city": ["amman"], "src": ["s256"], "ruled_or_lived_in": null},
+  "bay": {"name": "Baydamur al-Khwarazmi", "life": null, "city": ["amman"], "src": ["s256"], "ruled_or_lived_in": null},
+  "mumin-rabat": {"name": "Abd al-Mu'min", "life": null, "city": ["rabat"], "src": ["s257"], "ruled_or_lived_in": null},
+  "mansur": {"name": "Ya'qub al-Mansur", "life": null, "city": ["rabat"], "src": ["s257"], "ruled_or_lived_in": null},
+  "tash": {"name": "Tashfin ibn Ali", "life": null, "city": ["rabat"], "src": ["s257"], "ruled_or_lived_in": null},
+  "rashid": {"name": "al-Rashid", "life": null, "city": ["rabat"], "src": ["s257"], "ruled_or_lived_in": null},
+  "slim": {"name": "Moulay Slimane", "life": null, "city": ["rabat"], "src": ["s257"], "ruled_or_lived_in": null},
+  "kan": {"name": "Kanishka", "life": null, "city": ["peshawar"], "src": ["s258"], "ruled_or_lived_in": null},
+  "mah": {"name": "Mahmud Shah", "life": null, "city": ["peshawar"], "src": ["s258"], "ruled_or_lived_in": null},
+  "ranjit-peshawar": {"name": "Ranjit Singh", "life": null, "city": ["peshawar"], "src": ["s258"], "ruled_or_lived_in": null},
+  "avi": {"name": "Paolo Avitabile", "life": null, "city": ["peshawar"], "src": ["s258"], "ruled_or_lived_in": null},
+  "ahmad": {"name": "Ahmad Shah Durrani", "life": null, "city": ["peshawar"], "src": ["s258"], "ruled_or_lived_in": null},
+  "gk": {"name": "Genghis Khan", "life": null, "city": ["tashkent"], "src": ["s259"], "ruled_or_lived_in": null},
+  "yunus": {"name": "Yunus Khoja", "life": null, "city": ["tashkent"], "src": ["s259"], "ruled_or_lived_in": null},
+  "cher": {"name": "Mikhail Chernyayev", "life": null, "city": ["tashkent"], "src": ["s259"], "ruled_or_lived_in": null},
+  "alim": {"name": "Alimqul", "life": null, "city": ["tashkent"], "src": ["s259"], "ruled_or_lived_in": null},
+  "vr": {"name": "Van Riebeeck", "life": null, "city": ["cape-town"], "src": ["s260"], "ruled_or_lived_in": null},
+  "vds": {"name": "Simon van der Stel", "life": null, "city": ["cape-town"], "src": ["s260"], "ruled_or_lived_in": null},
+  "alm-cape-town": {"name": "Francisco de Almeida", "life": null, "city": ["cape-town"], "src": ["s260"], "ruled_or_lived_in": null},
+  "doman": {"name": "Nommoa (Doman)", "life": null, "city": ["cape-town"], "src": ["s260"], "ruled_or_lived_in": null},
+  "tuan": {"name": "Tuan Guru", "life": null, "city": ["cape-town"], "src": ["s261"], "ruled_or_lived_in": null}
  },
  "groups": {
   "barmakids": {"name": "The Barmakids", "kind": "family of viziers", "city": ["baghdad"], "src": ["s48"]},
@@ -1235,7 +1262,20 @@
   "ottomans-vienna": {"name": "Ottoman army", "kind": "foreign army", "city": ["vienna"], "src": ["s254"]},
   "french": {"name": "French army", "kind": "foreign army", "city": ["vienna"], "src": ["s254"]},
   "rothschild": {"name": "Rothschild bank", "kind": "banking family", "city": ["vienna"], "src": ["s254"]},
-  "crowd": {"name": "People of March 1848", "kind": "crowd", "city": ["vienna"], "src": ["s254"]}
+  "crowd": {"name": "People of March 1848", "kind": "crowd", "city": ["vienna"], "src": ["s254"]},
+  "city-amman": {"name": "People of Amman", "kind": "city", "city": ["amman"], "src": ["s256"]},
+  "desc": {"name": "Descendants of Sirghitmish", "kind": "family", "city": ["amman"], "src": ["s256"]},
+  "circ": {"name": "Circassian settlers", "kind": "people", "city": ["amman"], "src": ["s256"]},
+  "alm": {"name": "Almohads", "kind": "dynasty", "city": ["rabat"], "src": ["s257"]},
+  "rep": {"name": "Republic of Bou Regreg", "kind": "republic", "city": ["rabat"], "src": ["s257"]},
+  "kush-peshawar": {"name": "Kushans", "kind": "dynasty", "city": ["peshawar"], "src": ["s258"]},
+  "sikh": {"name": "Sikh Empire", "kind": "state", "city": ["peshawar"], "src": ["s258"]},
+  "mar": {"name": "Marathas", "kind": "state", "city": ["peshawar"], "src": ["s258"]},
+  "city-tashkent": {"name": "People of Tashkent", "kind": "city", "city": ["tashkent"], "src": ["s259"]},
+  "kok": {"name": "Khanate of Kokand", "kind": "state", "city": ["tashkent"], "src": ["s259"]},
+  "voc": {"name": "Dutch East India Company (VOC)", "kind": "company", "city": ["cape-town"], "src": ["s260"]},
+  "khoe": {"name": "Goringhaiqua Khoekhoe", "kind": "clan", "city": ["cape-town"], "src": ["s260"]},
+  "mosq": {"name": "Auwal congregation", "kind": "congregation", "city": ["cape-town"], "src": ["s261"]}
  },
  "power": [
   {"who": "yahya-the-barmakid", "holds": ["office"], "city": "baghdad", "years": [786, 803], "what": "chief minister of Harun", "src": ["s7"]},
@@ -1649,7 +1689,15 @@
    "what": "one of the great banks of Europe, with a barons title from 1823",
    "src": ["s254"]
   },
-  {"who": "metternich", "holds": ["office"], "city": "vienna", "years": [null, 1848], "what": "long-serving chancellor", "src": ["s254"]}
+  {"who": "metternich", "holds": ["office"], "city": "vienna", "years": [null, 1848], "what": "long-serving chancellor", "src": ["s254"]},
+  {"who": "ptolemy", "holds": ["office"], "city": "amman", "years": [-283, -246], "what": "Ruled the Ptolemaic Kingdom and renamed the city.", "src": ["s256"]},
+  {"who": "sirg", "holds": ["money"], "city": "amman", "years": [1357, 1358], "what": "Owned the city.", "src": ["s256"]},
+  {"who": "mansur", "holds": ["office"], "city": "rabat", "years": [1184, 1199], "what": "Almohad caliph, builder of the new capital.", "src": ["s257"]},
+  {"who": "slim", "holds": ["office"], "city": "rabat", "years": [1792, 1822], "what": "Alawi sultan.", "src": ["s257"]},
+  {"who": "ranjit-peshawar", "holds": ["army", "tax"], "city": "peshawar", "years": [1818, 1834], "what": "Took tribute and then annexed the city.", "src": ["s258"]},
+  {"who": "yunus", "holds": ["office"], "city": "tashkent", "years": null, "what": "Ruled the independent city state.", "src": ["s259"]},
+  {"who": "cher", "holds": ["army", "office"], "city": "tashkent", "years": null, "what": "Military governor.", "src": ["s259"]},
+  {"who": "vds", "holds": ["office"], "city": "cape-town", "years": null, "what": "Governor of the Cape, founder of its wine industry.", "src": ["s260"]}
  ],
  "ties": [
   {
@@ -4216,7 +4264,19 @@
    "sure": "accepted",
    "src": ["s254"]
   },
-  {"from": "rudolf1", "tie": "member", "to": "habsburg", "city": "vienna", "years": null, "what": null, "sure": "accepted", "src": ["s254"]}
+  {"from": "rudolf1", "tie": "member", "to": "habsburg", "city": "vienna", "years": null, "what": null, "sure": "accepted", "src": ["s254"]},
+  {"from": "desc", "tie": "member", "to": "sirg", "city": "amman", "years": null, "what": "Inherited the city", "sure": "accepted", "src": ["s256"]},
+  {"from": "mumin-rabat", "tie": "member", "to": "alm", "city": "rabat", "years": null, "what": null, "sure": "accepted", "src": ["s257"]},
+  {"from": "mansur", "tie": "member", "to": "alm", "city": "rabat", "years": null, "what": null, "sure": "accepted", "src": ["s257"]},
+  {"from": "tash", "tie": "at war", "to": "alm", "city": "rabat", "years": null, "what": "Built a ribat to hold them back", "sure": "accepted", "src": ["s257"]},
+  {"from": "kan", "tie": "member", "to": "kush-peshawar", "city": "peshawar", "years": null, "what": null, "sure": "accepted", "src": ["s258"]},
+  {"from": "avi", "tie": "serves", "to": "sikh", "city": "peshawar", "years": null, "what": "Ran the city for them", "sure": "accepted", "src": ["s258"]},
+  {"from": "alim", "tie": "member", "to": "kok", "city": "tashkent", "years": null, "what": "Its ruler", "sure": "accepted", "src": ["s259"]},
+  {"from": "cher", "tie": "at war", "to": "alim", "city": "tashkent", "years": null, "what": null, "sure": "accepted", "src": ["s259"]},
+  {"from": "vr", "tie": "serves", "to": "voc", "city": "cape-town", "years": null, "what": null, "sure": "accepted", "src": ["s260"]},
+  {"from": "vds", "tie": "serves", "to": "voc", "city": "cape-town", "years": null, "what": null, "sure": "accepted", "src": ["s260"]},
+  {"from": "doman", "tie": "at war", "to": "voc", "city": "cape-town", "years": null, "what": null, "sure": "accepted", "src": ["s260"]},
+  {"from": "tuan", "tie": "teaches", "to": "mosq", "city": "cape-town", "years": null, "what": null, "sure": "accepted", "src": ["s261"]}
  ],
  "turns": [
   {
@@ -5118,7 +5178,15 @@
    "how": "occupation",
    "what": "the French enter without a battle; they come again in 1809",
    "src": ["s254"]
-  }
+  },
+  {"year": 1395, "city": "amman", "from": "desc", "to": "bay", "how": "sale", "what": "The city is sold.", "src": ["s256"]},
+  {"year": 1878, "city": "amman", "from": "circ", "to": "city-amman", "how": "settlement", "what": "Refugees resettle the abandoned site.", "src": ["s256"]},
+  {"year": 1666, "city": "rabat", "from": "rashid", "to": "rep", "how": "conquest", "what": "Ends the autonomy of the corsair city.", "src": ["s257"]},
+  {"year": 1759, "city": "peshawar", "from": "ahmad", "to": "mar", "how": "conquest", "what": "Retakes Peshawar.", "src": ["s258"]},
+  {"year": 1818, "city": "peshawar", "from": "ranjit-peshawar", "to": "mah", "how": "conquest", "what": "Takes the city from Afghan rule.", "src": ["s258"]},
+  {"year": 1219, "city": "tashkent", "from": "gk", "to": "city-tashkent", "how": "conquest", "what": "Destroys the city.", "src": ["s259"]},
+  {"year": 1865, "city": "tashkent", "from": "cher", "to": "city-tashkent", "how": "conquest", "what": "Takes the city from Kokand.", "src": ["s259"]},
+  {"year": 1510, "city": "cape-town", "from": "khoe", "to": "alm-cape-town", "how": "battle", "what": "A Portuguese force is defeated at Salt River.", "src": ["s260"]}
  ],
  "sources": {
   "s1": {"title": "Al-Mansur (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Al-Mansur"},
@@ -5378,6 +5446,12 @@
   "s252": {"title": "Varanasi (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Varanasi"},
   "s253": {"title": "Kashi Vishwanath Temple (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Kashi_Vishwanath_Temple"},
   "s254": {"title": "History of Vienna (Wikipedia)", "url": "https://en.wikipedia.org/wiki/History_of_Vienna"},
-  "s255": {"title": "Vienna (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Vienna"}
+  "s255": {"title": "Vienna (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Vienna"},
+  "s256": {"title": "Amman (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Amman"},
+  "s257": {"title": "Rabat (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Rabat"},
+  "s258": {"title": "History of Peshawar (Wikipedia)", "url": "https://en.wikipedia.org/wiki/History_of_Peshawar"},
+  "s259": {"title": "Tashkent (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Tashkent"},
+  "s260": {"title": "History of Cape Town (Wikipedia)", "url": "https://en.wikipedia.org/wiki/History_of_Cape_Town"},
+  "s261": {"title": "Auwal Mosque (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Auwal_Mosque"}
  }
 }

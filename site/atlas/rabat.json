@@ -1,0 +1,308 @@
+{
+ "id": "rabat",
+ "name": "Rabat",
+ "at": [34.0211, -6.8414],
+ "years": [-330, 1900],
+ "about": "Atlantic port at the mouth of the Bou Regreg, beside ancient Sala. The Almohads made it a great walled city that was left unfinished, and later it was a corsair base.",
+ "eras": [
+  {
+   "years": [-330, 429],
+   "title": "Sala, a Mauretanian then Roman town",
+   "state": "Mauretanian Kingdom, then Rome",
+   "leaders": null,
+   "known_people": null,
+   "people": {
+    "count": null,
+    "language": "Local people still wrote neo-Punic in the 1st century BC.",
+    "religion": null,
+    "food": null,
+    "clothes": null,
+    "work": null,
+    "money": null,
+    "src": ["s1"]
+   },
+   "city": {"look": "The town of Sala Colonia on the site now called Chellah, south of the later walls.", "has": null, "area_km2": null},
+   "standing": [],
+   "events": [
+    {"year": -100, "what": "By the 1st century BC the area was coming under Roman influence.", "src": ["s1"]},
+    {"year": 429, "what": "In the 5th century Sala begins to be abandoned.", "src": ["s1"]}
+   ],
+   "src": ["s1"]
+  },
+  {
+   "years": [430, 1149],
+   "title": "Sala in ruins, then a frontier ribat",
+   "state": "Local powers; ribats of the Cordoban Umayyads and Almoravids",
+   "leaders": null,
+   "known_people": null,
+   "people": {
+    "count": null,
+    "language": null,
+    "religion": "Islamic influence came with the Muslim Arabs in the 7th century.",
+    "food": null,
+    "clothes": null,
+    "work": null,
+    "money": null,
+    "src": ["s1"]
+   },
+   "city": {"look": "Ruins at Sala and a fortified ribat by the river mouth.", "has": ["ribat"], "area_km2": null},
+   "standing": [],
+   "events": [
+    {"year": 650, "what": "Sala is mostly in ruins when the Muslim Arabs arrive in the 7th century.", "src": ["s1"]},
+    {"year": 950, "what": "In the 10th century a ribat is founded against the Barghawata.", "src": ["s1"]},
+    {"year": 1145, "what": "By this year the Almoravid emir Tashfin ibn Ali had built a new ribat.", "src": ["s1"]}
+   ],
+   "src": ["s1"]
+  },
+  {
+   "years": [1150, 1199],
+   "title": "Almohad kasbah and planned capital",
+   "state": "Almohad Caliphate",
+   "leaders": [
+    {"name": "Abd al-Mu'min", "title": "Caliph", "years": [1147, 1163], "did": "Built a new kasbah with a palace and mosque and a water canal.", "src": ["s5", "s1"]},
+    {"name": "Abu Yaqub Yusuf I", "title": "Caliph", "years": [1163, 1184], "did": null, "src": ["s5"]},
+    {"name": "Abu Yusuf Yaqub al-Mansur", "title": "Caliph", "years": [1184, 1199], "did": "Began a walled capital, great gates and a huge mosque.", "src": ["s5", "s1"]},
+    {"name": "Muhammad al-Nasir", "title": "Caliph", "years": [1199, 1213], "did": null, "src": ["s5"]}
+   ],
+   "known_people": null,
+   "people": {"count": null, "language": null, "religion": null, "food": null, "clothes": null, "work": null, "money": null, "src": ["s1"]},
+   "city": {"look": "New long walls and gates and a giant mosque under construction.", "has": ["walls", "kasbah", "mosque", "palace"], "area_km2": null},
+   "standing": ["kasbah-of-the-udayas", "almohad-walls", "hassan-tower"],
+   "events": [
+    {"year": 1150, "what": "A new kasbah is built, in 1150 or 1151.", "src": ["s1"]},
+    {"year": 1170, "what": "The Almohads make the place a naval base.", "src": ["s1"]},
+    {"year": 1197, "what": "The city walls are completed.", "src": ["s1"]},
+    {"year": 1199, "what": "Al-Mansur dies and the mosque and capital stay unfinished.", "src": ["s1"]}
+   ],
+   "src": ["s1"]
+  },
+  {
+   "years": [1200, 1608],
+   "title": "Unfinished capital in decline",
+   "state": "Almohad, Marinid, Wattasid and Saadi rule",
+   "leaders": [
+    {"name": "Muhammad al-Nasir", "title": "Caliph", "years": [1199, 1213], "did": null, "src": ["s5"]},
+    {"name": "Yusuf II al-Mustansir", "title": "Caliph", "years": [1213, 1224], "did": null, "src": ["s5"]},
+    {"name": "Abdallah al-Adil", "title": "Caliph", "years": [1224, 1227], "did": null, "src": ["s5"]},
+    {"name": "Yahya, Almohad Caliph", "title": "Caliph", "years": [1227, 1229], "did": null, "src": ["s5"]},
+    {"name": "Idris al-Ma'mun", "title": "Caliph", "years": [1229, 1232], "did": null, "src": ["s5"]},
+    {"name": "Abd al-Wahid II", "title": "Caliph", "years": [1232, 1242], "did": null, "src": ["s5"]},
+    {"name": "Abu al-Hasan as-Said al-Mutadid", "title": "Caliph", "years": [1242, 1248], "did": null, "src": ["s5"]},
+    {"name": "Abu Yahya ibn Abd al-Haqq", "title": "Sultan", "years": [1244, 1258], "did": null, "src": ["s6"]},
+    {"name": "Abu Hafs Umar al-Murtada", "title": "Caliph", "years": [1248, 1266], "did": null, "src": ["s5"]},
+    {"name": "Abu Yusuf Yaqub ibn Abd Al-Haqq", "title": "Sultan", "years": [1259, 1286], "did": null, "src": ["s6"]},
+    {"name": "Idris II", "title": "Caliph", "years": [1266, 1269], "did": null, "src": ["s5"]},
+    {"name": "Abu Yaqub Yusuf an-Nasr", "title": "Sultan", "years": [1286, 1307], "did": null, "src": ["s6"]},
+    {"name": "Abu Thabit Amir", "title": "Sultan", "years": [1307, 1308], "did": null, "src": ["s6"]},
+    {"name": "Abu al-Rabi Sulayman", "title": "Sultan", "years": [1308, 1310], "did": null, "src": ["s6"]},
+    {"name": "Abu Sa'id Uthman II", "title": "Sultan", "years": [1310, 1331], "did": null, "src": ["s6"]},
+    {"name": "Abu al-Hasan Ali ibn Uthman", "title": "Sultan", "years": [1331, 1348], "did": null, "src": ["s6"]},
+    {"name": "Abu Inan Faris", "title": "Sultan", "years": [1348, 1358], "did": null, "src": ["s6"]},
+    {"name": "Abu Bakr ibn Faris", "title": "Sultan", "years": [1358, 1359], "did": null, "src": ["s6"]},
+    {"name": "Abu al-Salim al-Marini", "title": "Sultan", "years": [1359, 1361], "did": null, "src": ["s6"]},
+    {"name": "Tashfin ibn Ali", "title": "Sultan", "years": [1361, 1362], "did": null, "src": ["s6"]},
+    {"name": "Muhammad ben Yaqub", "title": "Sultan", "years": [1362, 1366], "did": null, "src": ["s6"]},
+    {"name": "Abu Faris Abdul Aziz I al-Marini", "title": "Sultan", "years": [1366, 1372], "did": null, "src": ["s6"]},
+    {"name": "Muhammad III ibn Abd al-Aziz", "title": "Sultan", "years": [1372, 1374], "did": null, "src": ["s6"]},
+    {"name": "Ahmad ibn Ibrahim, al-Mustansir", "title": "Sultan", "years": [1374, 1384], "did": null, "src": ["s6"]},
+    {"name": "Musa ibn Faris al-Mutawakkil", "title": "Sultan", "years": [1384, 1386], "did": null, "src": ["s6"]},
+    {"name": "Abu Zayyan Muhammad V ibn Ali", "title": "Sultan", "years": [1386, 1387], "did": null, "src": ["s6"]},
+    {"name": "Ahmad ibn Ibrahim, al-Mustansir", "title": "Sultan", "years": [1387, 1393], "did": null, "src": ["s6"]},
+    {"name": "Abu Faris Abd al-Aziz ben Ahmad", "title": "Sultan", "years": [1393, 1396], "did": null, "src": ["s6"]},
+    {"name": "Abdallah ibn Ahmad II", "title": "Sultan", "years": [1396, 1398], "did": null, "src": ["s6"]},
+    {"name": "Abu Said Uthman III", "title": "Sultan", "years": [1398, 1420], "did": null, "src": ["s6"]},
+    {"name": "Abd al-Haqq II", "title": "Sultan", "years": [1420, 1465], "did": null, "src": ["s6"]},
+    {"name": "Muhammad asch-Schaich al-Mahdi", "title": "Sultan", "years": [1472, 1504], "did": null, "src": ["s7"]},
+    {"name": "Abu Abd Allah al-Burtuqali Muhammad ibn Muhammad", "title": "Sultan", "years": [1504, 1526], "did": null, "src": ["s7"]},
+    {"name": "Abu al-Abbas Ahmad ibn Muhammad", "title": "Sultan", "years": [1526, 1545], "did": null, "src": ["s7"]},
+    {"name": "Nasir ad-Din al-Qasri Muhammad ibn Ahmad", "title": "Sultan", "years": [1545, 1547], "did": null, "src": ["s7"]},
+    {"name": "Abu al-Abbas Ahmad ibn Muhammad", "title": "Sultan", "years": [1547, 1549], "did": null, "src": ["s7"]},
+    {"name": "Muhammad al-Shaykh", "title": "Sultan", "years": [1549, 1557], "did": null, "src": ["s8"]},
+    {"name": "Abdallah al-Ghalib", "title": "Sultan", "years": [1557, 1574], "did": null, "src": ["s8"]},
+    {"name": "Abu Abdallah Mohammed II Saadi", "title": "Sultan", "years": [1574, 1576], "did": null, "src": ["s8"]},
+    {"name": "Abu Marwan Abd al-Malik I Saadi", "title": "Sultan", "years": [1576, 1578], "did": null, "src": ["s8"]},
+    {"name": "Ahmad al-Mansur", "title": "Sultan", "years": [1578, 1603], "did": null, "src": ["s8"]},
+    {"name": "Abu Faris Abdallah", "title": "Sultan", "years": [1603, 1608], "did": null, "src": ["s8"]},
+    {"name": "Zidan al-Nasir", "title": "Sultan", "years": [1608, 1627], "did": null, "src": ["s8"]}
+   ],
+   "known_people": null,
+   "people": {"count": null, "language": null, "religion": null, "food": null, "clothes": null, "work": null, "money": null, "src": ["s1", "s2"]},
+   "city": {"look": "Vast walls around a shrinking town; the great mosque left unfinished.", "has": ["walls"], "area_km2": null},
+   "standing": ["kasbah-of-the-udayas", "almohad-walls", "hassan-tower", "great-mosque"],
+   "events": [
+    {"year": 1300, "what": "In the late 13th or early 14th century the Great Mosque is built.", "src": ["s3"]},
+    {"year": 1515, "what": "Leo Africanus reports only 100 inhabited houses.", "src": ["s1", "s2"]}
+   ],
+   "src": ["s1", "s2"]
+  },
+  {
+   "years": [1609, 1665],
+   "title": "Morisco refuge and corsair republic",
+   "state": "Republic of Bou Regreg",
+   "leaders": null,
+   "known_people": null,
+   "people": {"count": null, "language": null, "religion": null, "food": null, "clothes": null, "work": "Corsairs preyed on merchant ships.", "money": null, "src": ["s1", "s4"]},
+   "city": {"look": "A new Andalusian Wall closed off the northern quarter, where the refugees lived.", "has": ["walls"], "area_km2": null},
+   "standing": ["kasbah-of-the-udayas", "almohad-walls", "hassan-tower", "great-mosque", "andalusian-wall"],
+   "events": [
+    {"year": 1609, "what": "Moriscos expelled from Spain begin to settle here.", "src": ["s4"]},
+    {"year": 1627, "what": "Rabat and Sale unite as the Republic of Bou Regreg.", "src": ["s1", "s4"]},
+    {"year": 1637, "what": "The English bombard the city.", "src": ["s4"]}
+   ],
+   "src": ["s1", "s4"]
+  },
+  {
+   "years": [1666, 1829],
+   "title": "Under the Alawi sultans, corsairs continue",
+   "state": "Alaouite Sultanate",
+   "leaders": [
+    {"name": "Al-Rashid of Morocco", "title": "Sultan", "years": [1666, 1672], "did": null, "src": ["s8"]},
+    {"name": "Ismail Ibn Sharif", "title": "Sultan", "years": [1672, 1727], "did": "Extended the kasbah and built a residence in it.", "src": ["s8", "s1"]},
+    {"name": "Abu'l Abbas Ahmad of Morocco", "title": "Sultan", "years": [1727, 1729], "did": null, "src": ["s8"]},
+    {"name": "Abdallah of Morocco", "title": "Sultan", "years": [1729, 1734], "did": null, "src": ["s8"]},
+    {"name": "Ali of Morocco", "title": "Sultan", "years": [1734, 1736], "did": null, "src": ["s8"]},
+    {"name": "Mohammed II of Morocco", "title": "Sultan", "years": [1736, 1738], "did": null, "src": ["s8"]},
+    {"name": "Al-Mostadi of Morocco", "title": "Sultan", "years": [1738, 1740], "did": null, "src": ["s8"]},
+    {"name": "Abdallah of Morocco", "title": "Sultan", "years": [1740, 1742], "did": null, "src": ["s8"]},
+    {"name": "Al-Mostadi of Morocco", "title": "Sultan", "years": [1742, 1743], "did": null, "src": ["s8"]},
+    {"name": "Abdallah of Morocco", "title": "Sultan", "years": [1743, 1747], "did": null, "src": ["s8"]},
+    {"name": "Al-Mostadi of Morocco", "title": "Sultan", "years": [1747, 1748], "did": null, "src": ["s8"]},
+    {"name": "Abdallah of Morocco", "title": "Sultan", "years": [1748, 1757], "did": null, "src": ["s8"]},
+    {"name": "Mohammed ben Abdallah", "title": "Sultan", "years": [1757, 1790], "did": "Established a new royal palace.", "src": ["s8", "s1"]},
+    {"name": "Yazid of Morocco", "title": "Sultan", "years": [1790, 1792], "did": null, "src": ["s8"]},
+    {
+     "name": "Slimane of Morocco",
+     "title": "Sultan",
+     "years": [1792, 1822],
+     "did": "Built a seaside palace and mosques and ordered a Jewish quarter.",
+     "src": ["s8", "s1"]
+    },
+    {"name": "Abd al-Rahman of Morocco", "title": "Sultan", "years": [1822, 1859], "did": null, "src": ["s8"]}
+   ],
+   "known_people": null,
+   "people": {
+    "count": null,
+    "language": null,
+    "religion": null,
+    "food": null,
+    "clothes": null,
+    "work": "Piracy was allowed to continue into the early 19th century.",
+    "money": null,
+    "src": ["s1"]
+   },
+   "city": {
+    "look": "Medina behind the Andalusian Wall, kasbah, new palaces and open land inside the old walls.",
+    "has": ["walls", "kasbah", "palace", "mosques"],
+    "area_km2": null
+   },
+   "standing": ["kasbah-of-the-udayas", "almohad-walls", "hassan-tower", "great-mosque", "andalusian-wall"],
+   "events": [
+    {"year": 1666, "what": "Al-Rashid conquers the city.", "src": ["s1"]},
+    {"year": 1755, "what": "The Lisbon earthquake damages the unfinished mosque.", "src": ["s2"]},
+    {"year": 1829, "what": "Austria shells the city after losing a ship to pirates.", "src": ["s1"]}
+   ],
+   "src": ["s1"]
+  },
+  {
+   "years": [1830, 1900],
+   "title": "A walled royal city after the corsairs",
+   "state": "Alaouite Sultanate",
+   "leaders": [
+    {
+     "name": "Abd al-Rahman of Morocco",
+     "title": "Sultan",
+     "years": [1822, 1859],
+     "did": "Developed and completed the Dar al-Makhzen palace in the 1850s.",
+     "src": ["s8", "s1"]
+    },
+    {"name": "Muhammad IV of Morocco", "title": "Sultan", "years": [1859, 1873], "did": null, "src": ["s8"]},
+    {"name": "Hassan I of Morocco", "title": "Sultan", "years": [1873, 1894], "did": null, "src": ["s8"]},
+    {"name": "Abdelaziz of Morocco", "title": "Sultan", "years": [1894, 1900], "did": null, "src": ["s8"]}
+   ],
+   "known_people": null,
+   "people": {"count": [{"min": 20000, "max": 25000, "year": 1900}], "language": null, "religion": null, "food": null, "clothes": null, "work": null, "money": null, "src": ["s1"]},
+   "city": {"look": "Walls extended southwest; most people in the northern medina, the palace in the southwest.", "has": ["walls", "palace"], "area_km2": 8.4},
+   "standing": ["kasbah-of-the-udayas", "almohad-walls", "hassan-tower", "great-mosque", "andalusian-wall"],
+   "events": [{"year": 1855, "what": "In the 1850s the royal palace is completed.", "src": ["s1"]}],
+   "src": ["s1"]
+  }
+ ],
+ "places": [
+  {
+   "id": "kasbah-of-the-udayas",
+   "name": "Kasbah of the Udayas",
+   "kind": "fort",
+   "years": [1150, 1900],
+   "where": {"text": "Above the river mouth", "near": null, "metres": null, "bearing": null},
+   "size": {"width": null, "depth": null, "height": null, "text": ""},
+   "made_of": null,
+   "look": "A walled citadel with houses, mosque and palace.",
+   "changes": [{"year": 1690, "what": "Extended south under Moulay Isma'il in the late 17th century.", "src": ["s1"]}],
+   "sure": {"level": "documented", "why": "Dated on the city page."},
+   "src": ["s1"]
+  },
+  {
+   "id": "almohad-walls",
+   "name": "Almohad city walls",
+   "kind": "wall",
+   "years": [1197, 1900],
+   "where": {"text": "Around the old city", "near": null, "metres": null, "bearing": null},
+   "size": {"width": null, "depth": null, "height": null, "text": ""},
+   "made_of": null,
+   "look": "Long walls with monumental gates such as Bab er-Rouah.",
+   "changes": [{"year": 1800, "what": "Extended to the southwest about the start of the 19th century.", "src": ["s1"]}],
+   "sure": {"level": "documented", "why": "Completion year given."},
+   "src": ["s1"]
+  },
+  {
+   "id": "hassan-tower",
+   "name": "Hassan Tower",
+   "kind": "tower",
+   "years": [1191, 1900],
+   "where": {"text": "Overlooking the river", "near": "center", "metres": 1749, "bearing": 79},
+   "size": {"width": null, "depth": null, "height": 44, "text": "Tower 44 m tall; mosque 183 by 139 m."},
+   "made_of": ["sandstone"],
+   "look": "A huge unfinished sandstone minaret beside the beginnings of a mosque with rows of columns.",
+   "changes": [{"year": 1755, "what": "Damaged by the Lisbon earthquake.", "src": ["s2", "s1"]}],
+   "sure": {"level": "documented", "why": "Construction dates are given."},
+   "src": ["s2", "s1"]
+  },
+  {
+   "id": "great-mosque",
+   "name": "Great Mosque of Rabat",
+   "kind": "mosque",
+   "years": [1300, 1900],
+   "where": {"text": "Souk Sebbat and Rue Bab Chellah", "near": "center", "metres": 881, "bearing": 54},
+   "size": {"width": null, "depth": null, "height": 33.15, "text": "About 1800 square metres; minaret 33.15 m."},
+   "made_of": null,
+   "look": "The main Friday mosque of the medina, with a tall minaret.",
+   "changes": [],
+   "sure": {"level": "partly", "why": "Built late 13th or early 14th century, often rebuilt; the measures are of today's building."},
+   "src": ["s3"]
+  },
+  {
+   "id": "andalusian-wall",
+   "name": "Andalusian Wall",
+   "kind": "wall",
+   "years": [1610, 1900],
+   "where": {"text": "Southern edge of the medina", "near": "center", "metres": 835, "bearing": 66},
+   "size": {"width": 1400, "depth": 1.65, "height": 5.5, "text": "Over 1.4 km long, 4.9 to 5.5 m high, about 1.65 m thick."},
+   "made_of": null,
+   "look": "A wall with gates and bastions on the south side of the medina.",
+   "changes": [],
+   "sure": {"level": "partly", "why": "Built at the start of the 17th century."},
+   "src": ["s4"]
+  }
+ ],
+ "open": ["Was there a Phoenician settlement here before Sala Colonia?", "How did the town live between 1199 and 1609?", "How many people lived here in the corsair years?"],
+ "sources": {
+  "s1": {"title": "Rabat (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Rabat"},
+  "s2": {"title": "Hassan Tower (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Hassan_Tower"},
+  "s3": {"title": "Great Mosque, Rabat (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Great_Mosque,_Rabat"},
+  "s4": {"title": "Andalusian wall of Rabat (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Andalusian_wall_of_Rabat"},
+  "s5": {"title": "Rulers: Almohad Caliphate", "url": "https://www.wikidata.org/wiki/Q199688"},
+  "s6": {"title": "Rulers: Marinid Sultanate", "url": "https://www.wikidata.org/wiki/Q582861"},
+  "s7": {"title": "Rulers: Wattasid Sultanate", "url": "https://www.wikidata.org/wiki/Q970799"},
+  "s8": {"title": "Rulers: Saadi Sultanate", "url": "https://www.wikidata.org/wiki/Q14566713"}
+ }
+}

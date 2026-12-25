@@ -1,0 +1,268 @@
+{
+ "id": "cape-town",
+ "name": "Cape Town",
+ "at": [-33.93, 18.42],
+ "years": [1652, 1900],
+ "about": "Port below Table Mountain, founded as a Dutch supply station on land of Khoe and San peoples. It became the capital of the British Cape Colony.",
+ "eras": [
+  {
+   "years": [1652, 1678],
+   "title": "Dutch supply station founded",
+   "state": "Dutch East India Company",
+   "leaders": [{"name": "Jan van Riebeeck", "title": "Commander", "years": [1652, 1662], "did": null, "src": ["s6"]}],
+   "known_people": null,
+   "people": {
+    "count": null,
+    "language": null,
+    "religion": "Asians arriving from 1654 brought Islam to the Cape.",
+    "food": "Vegetables and fruit from gardens; meat traded with Khoe people.",
+    "clothes": null,
+    "work": "Gardening, farming and supplying ships; enslaved labour.",
+    "money": null,
+    "src": ["s1"]
+   },
+   "city": {"look": "Shelters, gardens, canals from the mountain stream, a wooden fort and then a castle being built.", "has": ["fort", "canals", "gardens"], "area_km2": null},
+   "standing": ["castle-of-good-hope", "companys-garden"],
+   "events": [
+    {"year": 1652, "what": "Van Riebeeck's three ships land on 6 April.", "src": ["s1"]},
+    {"year": 1658, "what": "A large group of enslaved people is brought from Benin and Angola.", "src": ["s1"]},
+    {"year": 1659, "what": "Khoekhoe groups resist the settlers' farms along the Liesbeek.", "src": ["s1"]},
+    {"year": 1666, "what": "Work begins on the Castle of Good Hope.", "src": ["s1"]}
+   ],
+   "src": ["s1"]
+  },
+  {
+   "years": [1679, 1794],
+   "title": "A growing Company town",
+   "state": "Dutch East India Company",
+   "leaders": null,
+   "known_people": null,
+   "people": {
+    "count": null,
+    "language": null,
+    "religion": null,
+    "food": null,
+    "clothes": null,
+    "work": "Wine farming grows; slave trading is significant.",
+    "money": null,
+    "src": ["s1", "s2"]
+   },
+   "city": {"look": "A stone castle, canals, gardens and farms around the town.", "has": ["castle", "canals", "gardens", "church"], "area_km2": null},
+   "standing": ["castle-of-good-hope", "auwal-mosque", "companys-garden", "lutheran-church"],
+   "events": [
+    {"year": 1679, "what": "The castle is completed and Simon van der Stel arrives as governor.", "src": ["s1", "s2"]},
+    {"year": 1688, "what": "French Huguenot refugees begin arriving.", "src": ["s1", "s2"]},
+    {"year": 1754, "what": "The settlement counts 5,510 Europeans and 6,729 enslaved people.", "src": ["s1", "s2"]},
+    {"year": 1780, "what": "A Lutheran church is built.", "src": ["s2"]},
+    {"year": 1794, "what": "The first mosque is built.", "src": ["s3"]}
+   ],
+   "src": ["s1", "s2"]
+  },
+  {
+   "years": [1795, 1833],
+   "title": "British take the Cape",
+   "state": "British, then briefly Dutch, then British rule",
+   "leaders": [
+    {"name": "George III of Great Britain", "title": "King", "years": [1795, 1820], "did": null, "src": ["s7"]},
+    {"name": "George IV of the United Kingdom", "title": "King", "years": [1820, 1830], "did": null, "src": ["s7"]},
+    {"name": "William IV", "title": "King", "years": [1830, 1837], "did": null, "src": ["s7"]}
+   ],
+   "known_people": null,
+   "people": {
+    "count": [{"min": 15500, "max": 15500, "year": 1823}],
+    "language": null,
+    "religion": "The first mosque taught Cape Muslim traditions and Arabic-Afrikaans.",
+    "food": null,
+    "clothes": null,
+    "work": null,
+    "money": null,
+    "src": ["s1", "s2", "s3"]
+   },
+   "city": {"look": "A port town with taps and iron pipes along main streets and a mosque in the Bo-Kaap.", "has": ["castle", "mosque", "water pipes"], "area_km2": null},
+   "standing": ["castle-of-good-hope", "auwal-mosque", "companys-garden", "lutheran-church"],
+   "events": [
+    {"year": 1795, "what": "Britain captures Cape Town.", "src": ["s4"]},
+    {"year": 1803, "what": "The Dutch regain the Cape.", "src": ["s2"]},
+    {"year": 1806, "what": "The British return after the Battle of Blaauwberg.", "src": ["s1", "s2", "s3"]},
+    {"year": 1814, "what": "The Cape is ceded to Britain by treaty.", "src": ["s1", "s2", "s3"]},
+    {"year": 1820, "what": "The Royal Observatory is founded.", "src": ["s2"]}
+   ],
+   "src": ["s1", "s2", "s3"]
+  },
+  {
+   "years": [1834, 1858],
+   "title": "Freedom from slavery and local government",
+   "state": "British Cape Colony",
+   "leaders": [
+    {"name": "William IV", "title": "King", "years": [1830, 1837], "did": null, "src": ["s7"]},
+    {"name": "Victoria", "title": "Queen", "years": [1837, 1900], "did": null, "src": ["s7"]}
+   ],
+   "known_people": null,
+   "people": {
+    "count": [{"min": 20016, "max": 20016, "year": 1840}],
+    "language": null,
+    "religion": null,
+    "food": null,
+    "clothes": null,
+    "work": null,
+    "money": null,
+    "src": ["s1", "s4"]
+   },
+   "city": {"look": "A colonial capital with a museum, newspapers and new institutions.", "has": ["castle", "mosque", "synagogue congregation"], "area_km2": null},
+   "standing": ["castle-of-good-hope", "auwal-mosque", "companys-garden", "lutheran-church"],
+   "events": [
+    {"year": 1834, "what": "Enslaved people are emancipated.", "src": ["s1", "s4"]},
+    {"year": 1840, "what": "The Cape Town Municipality is formed.", "src": ["s1", "s4"]},
+    {"year": 1849, "what": "A plan for a penal colony sparks the Convict crisis.", "src": ["s1", "s4"]},
+    {"year": 1854, "what": "The Cape gets its own parliament.", "src": ["s4"]}
+   ],
+   "src": ["s1", "s4"]
+  },
+  {
+   "years": [1859, 1885],
+   "title": "Railways and a new harbour basin",
+   "state": "British Cape Colony",
+   "leaders": [{"name": "Victoria", "title": "Queen", "years": [1837, 1900], "did": null, "src": ["s7"]}],
+   "known_people": null,
+   "people": {
+    "count": [{"min": 22543, "max": 22543, "year": 1868}],
+    "language": null,
+    "religion": null,
+    "food": null,
+    "clothes": null,
+    "work": null,
+    "money": null,
+    "src": ["s4", "s2", "s1"]
+   },
+   "city": {"look": "A railway line, a new dock basin and District Six.", "has": ["railway", "harbour"], "area_km2": null},
+   "standing": ["castle-of-good-hope", "auwal-mosque", "companys-garden", "old-shul", "lutheran-church", "docks-railway-line"],
+   "events": [
+    {"year": 1859, "what": "The first railway line is built.", "src": ["s4", "s2", "s1"]},
+    {"year": 1867, "what": "District Six is formed.", "src": ["s2"]},
+    {"year": 1870, "what": "The Alfred Basin is built.", "src": ["s2"]},
+    {"year": 1872, "what": "The Cape gets a locally accountable prime minister.", "src": ["s4", "s2", "s1"]}
+   ],
+   "src": ["s4", "s2", "s1"]
+  },
+  {
+   "years": [1886, 1900],
+   "title": "Fast growth at the end of the century",
+   "state": "British Cape Colony",
+   "leaders": [{"name": "Victoria", "title": "Queen", "years": [1837, 1900], "did": null, "src": ["s7"]}],
+   "known_people": null,
+   "people": {
+    "count": [{"min": 67000, "max": 67000, "year": 1891}],
+    "language": null,
+    "religion": null,
+    "food": null,
+    "clothes": null,
+    "work": null,
+    "money": null,
+    "src": ["s4", "s2"]
+   },
+   "city": {
+    "look": "Houses of Parliament, electric power and trams; a fast growing city.",
+    "has": ["parliament", "power station", "trams", "harbour", "railway"],
+    "area_km2": null
+   },
+   "standing": ["castle-of-good-hope", "auwal-mosque", "companys-garden", "old-shul", "lutheran-church", "docks-railway-line"],
+   "events": [
+    {"year": 1886, "what": "The Houses of Parliament are built.", "src": ["s2"]},
+    {"year": 1895, "what": "The first public power station opens.", "src": ["s4", "s2"]},
+    {"year": 1896, "what": "About this year electric trams begin running.", "src": ["s2"]},
+    {"year": 1899, "what": "The Second Boer War begins.", "src": ["s4", "s2"]}
+   ],
+   "src": ["s4", "s2"]
+  }
+ ],
+ "places": [
+  {
+   "id": "castle-of-good-hope",
+   "name": "Castle of Good Hope",
+   "kind": "fort",
+   "years": [1666, 1900],
+   "where": {"text": "", "near": null, "metres": null, "bearing": null},
+   "size": {"width": null, "depth": null, "height": null, "text": "no size in the source"},
+   "made_of": null,
+   "look": "A stone castle replacing an earlier wooden fort.",
+   "changes": [{"year": 1679, "what": "Completed.", "src": ["s1"]}],
+   "sure": {"level": "documented", "why": "Start and finish dates given."},
+   "src": ["s1"]
+  },
+  {
+   "id": "auwal-mosque",
+   "name": "Auwal Mosque",
+   "kind": "mosque",
+   "years": [1794, 1900],
+   "where": {"text": "Bo-Kaap", "near": "center", "metres": 982, "bearing": 332},
+   "size": {"width": null, "depth": null, "height": null, "text": ""},
+   "made_of": null,
+   "look": "A mosque with a school, on land of a freed Black Muslim.",
+   "changes": [],
+   "sure": {"level": "documented", "why": "Built 1794; later renovations were after 1900."},
+   "src": ["s3"]
+  },
+  {
+   "id": "companys-garden",
+   "name": "Company's Garden",
+   "kind": "garden",
+   "years": [1652, 1900],
+   "where": {"text": "", "near": null, "metres": null, "bearing": null},
+   "size": {"width": null, "depth": null, "height": null, "text": ""},
+   "made_of": null,
+   "look": "Vegetable gardens and orchards watered by canals.",
+   "changes": [],
+   "sure": {"level": "documented", "why": "Laid out by the first settlers."},
+   "src": ["s1"]
+  },
+  {
+   "id": "old-shul",
+   "name": "Old Shul",
+   "kind": "synagogue",
+   "years": [1863, 1900],
+   "where": {"text": "Gardens", "near": "center", "metres": 314, "bearing": 274},
+   "size": {"width": null, "depth": null, "height": null, "text": ""},
+   "made_of": null,
+   "look": "A synagogue building of the first Jewish congregation.",
+   "changes": [],
+   "sure": {"level": "documented", "why": "Moved into in 1863."},
+   "src": ["s5"]
+  },
+  {
+   "id": "lutheran-church",
+   "name": "Lutheran Church in Strand Street",
+   "kind": "church",
+   "years": [1792, 1900],
+   "where": {"text": "Strand Street", "near": null, "metres": null, "bearing": null},
+   "size": {"width": null, "depth": null, "height": null, "text": ""},
+   "made_of": null,
+   "look": "A Lutheran church in the town.",
+   "changes": [],
+   "sure": {"level": "documented", "why": "Listed in the timeline."},
+   "src": ["s2"]
+  },
+  {
+   "id": "docks-railway-line",
+   "name": "Cape Town Docks railway line",
+   "kind": "railway",
+   "years": [1875, 1900],
+   "where": {"text": "From Cape Town Docks", "near": null, "metres": null, "bearing": null},
+   "size": {"width": 11300, "depth": null, "height": null, "text": "7 miles 1 chain (11.3 km) long."},
+   "made_of": null,
+   "look": "A railway line from the docks to a junction with the main line.",
+   "changes": [],
+   "sure": {"level": "documented", "why": "Opening date and length given."},
+   "src": ["s2"]
+  }
+ ],
+ "open": ["How large was the Castle of Good Hope?", "How did the Khoe and San live around Table Bay after 1660?", "How many people lived in the city in 1900?"],
+ "sources": {
+  "s1": {"title": "History of Cape Town (Wikipedia)", "url": "https://en.wikipedia.org/wiki/History_of_Cape_Town"},
+  "s2": {"title": "Timeline of Cape Town (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Timeline_of_Cape_Town"},
+  "s3": {"title": "Auwal Mosque (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Auwal_Mosque"},
+  "s4": {"title": "Cape Town (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Cape_Town"},
+  "s5": {"title": "Gardens Shul (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Gardens_Shul"},
+  "s6": {"title": "Rulers: Dutch Cape Colony", "url": "https://www.wikidata.org/wiki/Q4807130"},
+  "s7": {"title": "Rulers: British Cape Colony", "url": "https://www.wikidata.org/wiki/Q370736"}
+ }
+}
