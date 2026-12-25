@@ -1,0 +1,242 @@
+{
+ "id": "surabaya",
+ "name": "Surabaya",
+ "at": [-7.2458, 112.7378],
+ "years": [1037, 1900],
+ "about": "A river-mouth port of eastern Java that passed from Javanese kingdoms to Mataram and then the Dutch.",
+ "eras": [
+  {
+   "years": [1037, 1292],
+   "title": "A harbour of the kingdoms of Janggala and Singhasari",
+   "state": "Javanese kingdoms",
+   "leaders": null,
+   "known_people": [
+    {"name": "Airlangga", "title": "king", "years": null, "did": "Built Brantas dams and developed the port of Hujung Galuh.", "src": ["s2"]},
+    {"name": "Kertanegara", "title": "king of Singhasari", "years": null, "did": "By some accounts founded Surabaya.", "src": ["s2"]}
+   ],
+   "people": {
+    "count": null,
+    "language": "Javanese",
+    "religion": "Hinduism",
+    "food": null,
+    "clothes": null,
+    "work": "river harbour trade",
+    "money": null,
+    "src": ["s1", "s2"],
+    "wider": ["language"]
+   },
+   "city": {"look": null, "has": ["harbour"], "area_km2": null},
+   "standing": [],
+   "events": [
+    {"year": 1037, "what": "An inscription records work on the port of Hujung Galuh.", "src": ["s2"]},
+    {"year": 1045, "what": "Janggala forms when Airlangga divides his kingdom.", "src": ["s1"]}
+   ],
+   "src": ["s1"]
+  },
+  {
+   "years": [1293, 1529],
+   "title": "Sea gateway to Majapahit where Islam takes root",
+   "state": "Majapahit",
+   "leaders": [{"name": "Suraprabhawa", "title": "King", "years": [1466, 1468], "did": null, "src": ["s8"]}],
+   "known_people": [
+    {"name": "Raden Wijaya", "title": "Javanese leader", "years": null, "did": "Defeated Mongol soldiers in a battle.", "src": ["s2"]},
+    {"name": "Sunan Ampel", "title": "Muslim saint", "years": null, "did": "Built the Ampel Mosque, where his tomb lies.", "src": ["s6"]},
+    {"name": "Ma Huan", "title": "chronicler", "years": null, "did": "Recorded a visit of Zheng He's fleet.", "src": ["s1"]},
+    {"name": "Tomé Pires", "title": "Portuguese writer", "years": null, "did": "Noted a Muslim lord in power in Surabaya.", "src": ["s1"]}
+   ],
+   "people": {
+    "count": null,
+    "language": "Javanese",
+    "religion": "Hinduism and Buddhism, with Islam taking root",
+    "food": null,
+    "clothes": null,
+    "work": "sea and river trade",
+    "money": null,
+    "src": ["s1"],
+    "wider": ["language"]
+   },
+   "city": {"look": null, "has": ["harbour", "mosque"], "area_km2": null},
+   "standing": ["ampel-mosque"],
+   "events": [
+    {"year": 1293, "what": "Raden Wijaya's army defeats Mongol soldiers.", "src": ["s2"]},
+    {"year": 1421, "what": "Sunan Ampel builds a mosque.", "src": ["s6"]},
+    {"year": 1513, "what": "A Muslim lord holds power, likely still under Majapahit.", "src": ["s1"]}
+   ],
+   "src": ["s1"]
+  },
+  {
+   "years": [1530, 1624],
+   "title": "A Muslim lordship under Demak, then independent and rich",
+   "state": "local lords",
+   "leaders": null,
+   "known_people": [{"name": "Panembahan Senopati", "title": "Mataram ruler", "years": null, "did": "Conquered Surabaya in 1598.", "src": ["s1"]}],
+   "people": {"count": null, "language": "Javanese", "religion": "Islam", "food": null, "clothes": null, "work": "port trade", "money": null, "src": ["s1"], "wider": ["language"]},
+   "city": {"look": null, "has": null, "area_km2": null},
+   "standing": ["ampel-mosque"],
+   "events": [
+    {"year": 1530, "what": "Surabaya submits to the Demak Sultanate.", "src": ["s1"]},
+    {"year": 1546, "what": "It becomes independent after Sultan Trenggana dies.", "src": ["s1"]},
+    {"year": 1617, "what": "The Dutch East India Company sets up a lodge.", "src": ["s2"]}
+   ],
+   "src": ["s1"]
+  },
+  {
+   "years": [1625, 1742],
+   "title": "Under Mataram, with Dutch attacks and revolts",
+   "state": "Mataram",
+   "leaders": [{"name": "Sultan Agung of Mataram", "title": "Sultan", "years": [1613, 1646], "did": null, "src": ["s9"]}],
+   "known_people": [
+    {"name": "Sultan Agung", "title": "Mataram ruler", "years": null, "did": "Captured Surabaya.", "src": ["s1"]},
+    {"name": "Ngabehi Soero Pernollo", "title": "regional magnate", "years": [1720, 1776], "did": "Worked with the Dutch to control Surabaya.", "src": ["s1"]}
+   ],
+   "people": {"count": null, "language": "Javanese", "religion": "Islam", "food": null, "clothes": null, "work": "port trade", "money": null, "src": ["s1"], "wider": ["language"]},
+   "city": {"look": null, "has": null, "area_km2": null},
+   "standing": ["ampel-mosque"],
+   "events": [
+    {"year": 1625, "what": "Mataram captures Surabaya.", "src": ["s1"]},
+    {"year": 1677, "what": "Dutch forces take the city in the Trunajaya rebellion.", "src": ["s2"]},
+    {"year": 1741, "what": "Chinese residents are massacred.", "src": ["s2"]}
+   ],
+   "src": ["s1"]
+  },
+  {
+   "years": [1743, 1870],
+   "title": "Dutch company and colony make it the chief trading hub",
+   "state": "Dutch",
+   "leaders": [
+    {"name": "Petrus Albertus van der Parra", "title": "Governor-General", "years": [1761, 1775], "did": null, "src": ["s10"]},
+    {"name": "Reynier de Klerck", "title": "Governor-General", "years": [1778, 1780], "did": null, "src": ["s10"]},
+    {"name": "Leonard du Bus de Gisignies", "title": "Governor-General", "years": [1826, 1830], "did": null, "src": ["s10"]},
+    {"name": "Johannes van den Bosch", "title": "Governor-General", "years": [1830, 1833], "did": null, "src": ["s10"]},
+    {"name": "Carel Sirardus Willem van Hogendorp", "title": "Governor-General", "years": [1840, 1841], "did": null, "src": ["s10"]},
+    {"name": "Pieter Merkus", "title": "Governor-General", "years": [1841, 1844], "did": null, "src": ["s10"]},
+    {"name": "Albertus Jacobus Duymaer van Twist", "title": "Governor-General", "years": [1851, 1856], "did": null, "src": ["s10"]}
+   ],
+   "known_people": [
+    {"name": "Han Bwee Kong", "title": "Chinese captain", "years": [1727, 1778], "did": "A Han family magnate working with the Dutch.", "src": ["s1"]},
+    {"name": "Han Chan Piet", "title": "Chinese major", "years": [1759, 1827], "did": "A Han family magnate working with the Dutch.", "src": ["s1"]},
+    {"name": "Herman Willem Daendels", "title": "governor-general", "years": null, "did": "Set up an arms factory here.", "src": ["s2"]}
+   ],
+   "people": {
+    "count": null,
+    "language": "Javanese and Dutch",
+    "religion": "Islam, with a first church from 1815",
+    "food": null,
+    "clothes": null,
+    "work": "main trading hub of the archipelago; arms making [1]",
+    "money": null,
+    "src": ["s1", "s2"],
+    "wider": ["language"]
+   },
+   "city": {"look": "A walled port city.", "has": ["harbour", "walls", "fort", "church"], "area_km2": null},
+   "standing": ["ampel-mosque", "old-church-of-the-birth-of-our-lady", "prins-hendrik-fort"],
+   "events": [
+    {"year": 1743, "what": "The Dutch East India Company takes over the city.", "src": ["s1"]},
+    {"year": 1808, "what": "An arms factory is established.", "src": ["s2"]},
+    {"year": 1836, "what": "The first newspaper appears.", "src": ["s2"]},
+    {"year": 1845, "what": "Prins Hendrik Fort is completed.", "src": ["s2"]}
+   ],
+   "src": ["s1"]
+  },
+  {
+   "years": [1871, 1900],
+   "title": "Walls come down; railway, trams and a larger church",
+   "state": "Dutch East Indies",
+   "leaders": [
+    {"name": "James Loudon", "title": "Governor-General", "years": [1872, 1874], "did": null, "src": ["s10"]},
+    {"name": "Frederik s'Jacob", "title": "Governor-General", "years": [1881, 1884], "did": null, "src": ["s10"]},
+    {"name": "Otto van Rees", "title": "Governor-General", "years": [1884, 1888], "did": null, "src": ["s10"]},
+    {"name": "Carel Herman Aart van der Wijck", "title": "Governor-General", "years": [1893, 1899], "did": null, "src": ["s10"]},
+    {"name": "Jo van Heutsz", "title": "Governor-General", "years": [1899, 1900], "did": null, "src": ["s10"]}
+   ],
+   "known_people": [
+    {"name": "C.W.J. Wenneker", "title": "pastor", "years": null, "did": "Bought land for the new church.", "src": ["s4"]},
+    {"name": "Edmundus Luypen", "title": "archbishop of Batavia", "years": null, "did": "Consecrated the new church.", "src": ["s4"]},
+    {"name": "John Edgar", "title": "student", "years": null, "did": "Founded the Victoria football club.", "src": ["s1"]}
+   ],
+   "people": {
+    "count": null,
+    "language": "Javanese and Dutch",
+    "religion": "Islam and Christianity, with Chinese faiths",
+    "food": null,
+    "clothes": null,
+    "work": "trade through the port",
+    "money": "guilders",
+    "src": ["s1", "s4"],
+    "wider": ["language"]
+   },
+   "city": {"look": null, "has": ["harbour", "railway", "fort", "church"], "area_km2": null},
+   "standing": ["ampel-mosque", "old-church-of-the-birth-of-our-lady", "prins-hendrik-fort", "church-of-the-birth-of-our-lady"],
+   "events": [
+    {"year": 1871, "what": "The city walls are demolished to allow growth.", "src": ["s2"]},
+    {"year": 1878, "what": "A 115 km railway to Pasuruan opens.", "src": ["s2"]},
+    {"year": 1900, "what": "The new Church of the Birth of Our Lady is completed.", "src": ["s4"]}
+   ],
+   "src": ["s1"]
+  }
+ ],
+ "places": [
+  {
+   "id": "ampel-mosque",
+   "name": "Ampel Mosque",
+   "kind": "mosque",
+   "years": [1421, 1900],
+   "where": {"text": "Ampel quarter", "near": "center", "metres": 1813, "bearing": 18},
+   "size": {"width": 120, "depth": 180, "height": null, "text": null},
+   "made_of": null,
+   "look": "mosque with a walled tomb court and gateways",
+   "changes": [],
+   "sure": {"level": "documented", "why": "the page gives 1421"},
+   "src": ["s6"]
+  },
+  {
+   "id": "old-church-of-the-birth-of-our-lady",
+   "name": "Old Church of the Birth of Our Lady",
+   "kind": "church",
+   "years": [1815, 1900],
+   "where": {"text": "Kepanjen", "near": "center", "metres": 0, "bearing": 0},
+   "size": {"width": null, "depth": null, "height": null, "text": null},
+   "made_of": null,
+   "look": "first church of the city",
+   "changes": [],
+   "sure": {"level": "estimated", "why": "end of the old building not stated"},
+   "src": ["s1"]
+  },
+  {
+   "id": "prins-hendrik-fort",
+   "name": "Prins Hendrik Fort",
+   "kind": "fort",
+   "years": [1845, 1900],
+   "where": {"text": "Surabaya", "near": null, "metres": null, "bearing": null},
+   "size": {"width": null, "depth": null, "height": null, "text": null},
+   "made_of": null,
+   "look": "Dutch fort to defend the city",
+   "changes": [],
+   "sure": {"level": "estimated", "why": "completion year given, end not"},
+   "src": ["s2"]
+  },
+  {
+   "id": "church-of-the-birth-of-our-lady",
+   "name": "Church of the Birth of Our Lady",
+   "kind": "church",
+   "years": [1900, 1900],
+   "where": {"text": "Jalan Kepanjen", "near": "center", "metres": 422, "bearing": 342},
+   "size": {"width": null, "depth": null, "height": null, "text": null},
+   "made_of": null,
+   "look": "church on deep galam wood piles",
+   "changes": [],
+   "sure": {"level": "documented", "why": "completion date given"},
+   "src": ["s4"]
+  }
+ ],
+ "open": ["When was Surabaya founded, and by whom?", "How many people lived there before the Dutch took it?"],
+ "sources": {
+  "s1": {"title": "Surabaya (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Surabaya"},
+  "s2": {"title": "Timeline of Surabaya (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Timeline_of_Surabaya"},
+  "s4": {"title": "Church of the Birth of Our Lady, Surabaya (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Church_of_the_Birth_of_Our_Lady,_Surabaya"},
+  "s6": {"title": "Ampel Mosque (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Ampel_Mosque"},
+  "s8": {"title": "Rulers: Majapahit", "url": "https://www.wikidata.org/wiki/Q49326"},
+  "s9": {"title": "Rulers: Mataram Sultanate", "url": "https://www.wikidata.org/wiki/Q402145"},
+  "s10": {"title": "Rulers: Dutch East Indies", "url": "https://www.wikidata.org/wiki/Q188161"}
+ }
+}

@@ -1,0 +1,253 @@
+{
+ "id": "nagasaki",
+ "name": "Nagasaki",
+ "at": [32.7447, 129.8736],
+ "years": [1549, 1900],
+ "about": "A harbour village that became Japan's port for foreign trade and a centre of Christianity.",
+ "eras": [
+  {
+   "years": [1549, 1602],
+   "title": "A small harbour becomes a Jesuit port of call",
+   "state": "Japanese lords, then Hideyoshi",
+   "leaders": [
+    {"name": "Ashikaga Yoshiteru", "title": "Shogun", "years": [1547, 1565], "did": null, "src": ["s8"]},
+    {"name": "Ashikaga Yoshiaki", "title": "Shogun", "years": [1568, 1573], "did": null, "src": ["s8"]},
+    {"name": "Ōgimachi", "title": "Emperor", "years": [1573, 1586], "did": null, "src": ["s9"]},
+    {"name": "Go-Yōzei", "title": "Emperor", "years": [1586, 1603], "did": null, "src": ["s9"]}
+   ],
+   "known_people": [
+    {"name": "Francis Xavier", "title": "Jesuit missionary", "years": null, "did": "Began the Jesuit mission in Japan from Kagoshima.", "src": ["s1"]},
+    {"name": "Toyotomi Hideyoshi", "title": "ruler", "years": null, "did": "Ordered missionaries out and took direct control.", "src": ["s1"]}
+   ],
+   "people": {
+    "count": null,
+    "language": "Japanese; Portuguese among traders",
+    "religion": "Catholic Christianity, Buddhism and Shinto",
+    "food": "bread, castella sponge cake and tempura",
+    "clothes": null,
+    "work": "trade with the Portuguese",
+    "money": "cruzados in trade values",
+    "src": ["s1"],
+    "wider": ["language"]
+   },
+   "city": {"look": null, "has": ["harbour"], "area_km2": null},
+   "standing": [],
+   "events": [{"year": 1549, "what": "Francis Xavier arrives in Kagoshima.", "src": ["s1"]}, {"year": 1552, "what": "Xavier leaves Japan for China.", "src": ["s1"]}],
+   "src": ["s1"]
+  },
+  {
+   "years": [1603, 1638],
+   "title": "Persecution of Christians and the Shimabara revolt",
+   "state": "Tokugawa shoguns",
+   "leaders": [
+    {"name": "Go-Yōzei", "title": "Emperor", "years": [1586, 1603], "did": null, "src": ["s9"]},
+    {"name": "Tokugawa Ieyasu", "title": "Shogun", "years": [1603, 1605], "did": null, "src": ["s10"]},
+    {"name": "Tokugawa Hidetada", "title": "Shogun", "years": [1605, 1623], "did": null, "src": ["s10"]},
+    {"name": "Tokugawa Iemitsu", "title": "Shogun", "years": [1623, 1651], "did": null, "src": ["s10"]}
+   ],
+   "known_people": [{"name": "Mokusunyoujo", "title": "Chinese monk", "years": null, "did": "Built the Megane stone bridge.", "src": ["s5"]}],
+   "people": {
+    "count": null,
+    "language": "Japanese; Chinese and Portuguese",
+    "religion": "Catholics persecuted; Buddhist temples",
+    "food": null,
+    "clothes": null,
+    "work": "foreign trade",
+    "money": null,
+    "src": ["s1"],
+    "wider": ["language"]
+   },
+   "city": {"look": null, "has": ["harbour", "bridge"], "area_km2": null},
+   "standing": ["megane-bridge", "kofuku-temple"],
+   "events": [
+    {"year": 1634, "what": "A Chinese monk builds the Megane Bridge.", "src": ["s5"]},
+    {"year": 1637, "what": "Portuguese exports are valued very high.", "src": ["s1"]},
+    {"year": 1637, "what": "The Shimabara Rebellion breaks out nearby.", "src": ["s1"]}
+   ],
+   "src": ["s1"]
+  },
+  {
+   "years": [1639, 1858],
+   "title": "Seclusion, with Dutch and Chinese traders kept apart",
+   "state": "Tokugawa shoguns",
+   "leaders": [
+    {"name": "Tokugawa Iemitsu", "title": "Shogun", "years": [1623, 1651], "did": null, "src": ["s10"]},
+    {"name": "Tokugawa Ietsuna", "title": "Shogun", "years": [1651, 1680], "did": null, "src": ["s10"]},
+    {"name": "Tokugawa Tsunayoshi", "title": "Shogun", "years": [1680, 1709], "did": null, "src": ["s10"]},
+    {"name": "Tokugawa Ienobu", "title": "Shogun", "years": [1709, 1712], "did": null, "src": ["s10"]},
+    {"name": "Tokugawa Ietsugu", "title": "Shogun", "years": [1713, 1716], "did": null, "src": ["s10"]},
+    {"name": "Tokugawa Yoshimune", "title": "Shogun", "years": [1716, 1745], "did": null, "src": ["s10"]},
+    {"name": "Tokugawa Ieshige", "title": "Shogun", "years": [1745, 1760], "did": null, "src": ["s10"]},
+    {"name": "Tokugawa Ieharu", "title": "Shogun", "years": [1760, 1786], "did": null, "src": ["s10"]},
+    {"name": "Tokugawa Ienari", "title": "Shogun", "years": [1787, 1837], "did": null, "src": ["s10"]},
+    {"name": "Tokugawa Ieyoshi", "title": "Shogun", "years": [1837, 1853], "did": null, "src": ["s10"]},
+    {"name": "Tokugawa Iesada", "title": "Shogun", "years": [1853, 1858], "did": null, "src": ["s10"]},
+    {"name": "Tokugawa Iemochi", "title": "Shogun", "years": [1858, 1866], "did": null, "src": ["s10"]}
+   ],
+   "known_people": [
+    {"name": "Yi Hai", "title": "Chinese merchant and artist", "years": null, "did": "Traded and painted between China and Nagasaki.", "src": ["s1"]},
+    {"name": "Koumu Hirado", "title": "builder", "years": null, "did": "Rebuilt the Megane Bridge after a flood.", "src": ["s5"]}
+   ],
+   "people": {
+    "count": null,
+    "language": "Japanese; Chinese and Dutch",
+    "religion": "Buddhism and Shinto; Mazu shrine of Chinese sailors; hidden Christians",
+    "food": null,
+    "clothes": null,
+    "work": "trade with China and the Dutch",
+    "money": null,
+    "src": ["s1"],
+    "wider": ["language"]
+   },
+   "city": {"look": "A walled Chinese compound near Dejima island.", "has": ["harbour", "temples"], "area_km2": null},
+   "standing": ["megane-bridge", "kofuku-temple"],
+   "events": [{"year": 1663, "what": "A great fire destroys much of the city.", "src": ["s1"]}],
+   "src": ["s1"]
+  },
+  {
+   "years": [1859, 1888],
+   "title": "A treaty port that modernises",
+   "state": "Shogunate, then Empire of Japan",
+   "leaders": [
+    {"name": "Tokugawa Iemochi", "title": "Shogun", "years": [1858, 1866], "did": null, "src": ["s10"]},
+    {"name": "Tokugawa Yoshinobu", "title": "Shogun", "years": [1866, 1868], "did": null, "src": ["s10"]},
+    {"name": "Emperor Meiji", "title": "ruler", "years": [1868, 1900], "did": null, "src": ["s11"]}
+   ],
+   "known_people": [
+    {"name": "Petitjean", "title": "priest", "years": null, "did": "Met hidden Christians from Urakami.", "src": ["s2"]},
+    {"name": "Hidenoshin Koyama", "title": "builder", "years": null, "did": "Built a house later in Glover Garden.", "src": ["s4"]},
+    {"name": "Frederick Ringer", "title": "resident", "years": null, "did": "Ringer House was built for him.", "src": ["s4"]}
+   ],
+   "people": {
+    "count": null,
+    "language": "Japanese; foreign tongues of the port",
+    "religion": "Buddhism, Shinto and returning Catholic Christianity",
+    "food": null,
+    "clothes": null,
+    "work": "foreign trade and industry",
+    "money": null,
+    "src": ["s1"],
+    "wider": ["language"]
+   },
+   "city": {"look": null, "has": ["harbour", "church"], "area_km2": null},
+   "standing": ["megane-bridge", "oura-church", "glover-house", "kofuku-temple"],
+   "events": [
+    {"year": 1859, "what": "Nagasaki becomes a treaty port.", "src": ["s1"]},
+    {"year": 1863, "what": "French priests arrive and the Oura church follows.", "src": ["s2"]},
+    {"year": 1869, "what": "Thousands of Urakami villagers are banished.", "src": ["s6"]},
+    {"year": 1885, "what": "A Masonic lodge is inaugurated at Oura.", "src": ["s4"]}
+   ],
+   "src": ["s1"]
+  },
+  {
+   "years": [1889, 1900],
+   "title": "A city with Chinese shrine and new cathedral",
+   "state": "Empire of Japan",
+   "leaders": [{"name": "Emperor Meiji", "title": "ruler", "years": [1868, 1900], "did": null, "src": ["s11"]}],
+   "known_people": null,
+   "people": {
+    "count": null,
+    "language": "Japanese; Chinese",
+    "religion": "Catholics, Confucians, Buddhists and Shinto [1]",
+    "food": null,
+    "clothes": null,
+    "work": "shipbuilding and foreign trade",
+    "money": null,
+    "src": ["s1", "s3"],
+    "wider": ["language", "work"]
+   },
+   "city": {"look": null, "has": ["harbour", "church", "shrine"], "area_km2": null},
+   "standing": ["megane-bridge", "oura-church", "glover-house", "confucius-shrine", "kofuku-temple"],
+   "events": [
+    {"year": 1889, "what": "Nagasaki is officially proclaimed a city.", "src": ["s1"]},
+    {"year": 1893, "what": "Chinese residents build a Confucius shrine.", "src": ["s3"]},
+    {"year": 1895, "what": "Building of Urakami Cathedral begins.", "src": ["s6"]}
+   ],
+   "src": ["s1"]
+  }
+ ],
+ "places": [
+  {
+   "id": "megane-bridge",
+   "name": "Megane Bridge",
+   "kind": "bridge",
+   "years": [1634, 1900],
+   "where": {"text": "over the Nakashima River", "near": "center", "metres": 668, "bearing": 65},
+   "size": {"width": null, "depth": null, "height": null, "text": null},
+   "made_of": ["stone"],
+   "look": "double arch bridge, rebuilt after a flood",
+   "changes": [],
+   "sure": {"level": "documented", "why": "the page gives 1634"},
+   "src": ["s5"]
+  },
+  {
+   "id": "oura-church",
+   "name": "Oura Church",
+   "kind": "church",
+   "years": [1863, 1900],
+   "where": {"text": "Oura", "near": "center", "metres": 1221, "bearing": 195},
+   "size": {"width": null, "depth": null, "height": null, "text": null},
+   "made_of": ["brick"],
+   "look": "enlarged Gothic church",
+   "changes": [{"year": 1875, "what": "It is enlarged with brick outer walls.", "src": ["s2"]}],
+   "sure": {"level": "documented", "why": "finished 1864"},
+   "src": ["s2"]
+  },
+  {
+   "id": "glover-house",
+   "name": "Glover House",
+   "kind": "house",
+   "years": [1863, 1900],
+   "where": {"text": "Glover Garden", "near": "center", "metres": 1301, "bearing": 198},
+   "size": {"width": null, "depth": null, "height": null, "text": null},
+   "made_of": null,
+   "look": "house of the foreign settlement",
+   "changes": [],
+   "sure": {"level": "documented", "why": "completed 1863"},
+   "src": ["s4"]
+  },
+  {
+   "id": "confucius-shrine",
+   "name": "Confucius Shrine",
+   "kind": "shrine",
+   "years": [1893, 1900],
+   "where": {"text": "Oura area", "near": "center", "metres": 1026, "bearing": 185},
+   "size": {"width": null, "depth": null, "height": null, "text": null},
+   "made_of": null,
+   "look": "Confucian sanctuary with a school",
+   "changes": [],
+   "sure": {"level": "documented", "why": "first built 1893"},
+   "src": ["s3"]
+  },
+  {
+   "id": "kofuku-temple",
+   "name": "Kofuku Temple",
+   "kind": "temple",
+   "years": [1620, 1900],
+   "where": {"text": "Nagasaki", "near": null, "metres": null, "bearing": null},
+   "size": {"width": null, "depth": null, "height": null, "text": null},
+   "made_of": null,
+   "look": "temple patronised by Chinese sailors",
+   "changes": [],
+   "sure": {"level": "estimated", "why": "monks lived there by 1634"},
+   "src": ["s1"]
+  }
+ ],
+ "open": [
+  "What was the harbour village called and how large was it before foreign ships came?",
+  "How many people lived here in the seclusion years?",
+  "What was the size of the main buildings? The pages read give none."
+ ],
+ "sources": {
+  "s1": {"title": "Nagasaki (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Nagasaki"},
+  "s2": {"title": "Oura Church (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Oura_Church"},
+  "s3": {"title": "Confucius Shrine, Nagasaki (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Confucius_Shrine,_Nagasaki"},
+  "s4": {"title": "Glover Garden (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Glover_Garden"},
+  "s5": {"title": "Megane Bridge (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Megane_Bridge"},
+  "s6": {"title": "Immaculate Conception Cathedral, Nagasaki (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Immaculate_Conception_Cathedral,_Nagasaki"},
+  "s8": {"title": "Rulers: Ashikaga Shogunate", "url": "https://www.wikidata.org/wiki/Q1154406"},
+  "s9": {"title": "Rulers: Japan in the Azuchi-Momoyama period", "url": "https://www.wikidata.org/wiki/Q319531"},
+  "s10": {"title": "Rulers: Tokugawa Shogunate", "url": "https://www.wikidata.org/wiki/Q205662"},
+  "s11": {"title": "Rulers: Empire of Japan", "url": "https://www.wikidata.org/wiki/Q188712"}
+ }
+}

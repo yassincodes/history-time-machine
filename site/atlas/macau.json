@@ -1,0 +1,248 @@
+{
+ "id": "macau",
+ "name": "Macau",
+ "at": [22.19, 113.54],
+ "years": [-221, 1900],
+ "about": "A harbour on the Pearl River estuary that China leased to Portugal as a trading post.",
+ "eras": [
+  {
+   "years": [-221, 1151],
+   "title": "A coastal spot under Chinese counties and a port of refuge",
+   "state": "Chinese empires",
+   "leaders": null,
+   "known_people": null,
+   "people": {
+    "count": null,
+    "language": "Chinese speech of Guangdong",
+    "religion": "Chinese religion",
+    "food": null,
+    "clothes": null,
+    "work": "supplying passing merchant ships with water and food",
+    "money": null,
+    "src": ["s1", "s2"],
+    "wider": ["language", "religion"]
+   },
+   "city": {"look": null, "has": null, "area_km2": null},
+   "standing": [],
+   "events": [
+    {"year": -221, "what": "About 221 BC: The region lies under Panyu County of Nanhai Prefecture.", "src": ["s2"]},
+    {"year": 450, "what": "In the 5th century: Ships to Guangzhou use the place for refuge, water and food.", "src": ["s2"]}
+   ],
+   "src": ["s1"]
+  },
+  {
+   "years": [1152, 1556],
+   "title": "Xiangshan County rules; fishermen settle and Portuguese arrive",
+   "state": "Song to Ming China",
+   "leaders": null,
+   "known_people": [
+    {"name": "Jorge Álvares", "title": "explorer", "years": null, "did": "Reached China by sea and landed at Lintin Island. [1]", "src": ["s2"]},
+    {"name": "Rafael Perestrello", "title": "merchant", "years": null, "did": "Sent to China to open trade with Guangzhou.", "src": ["s2"]},
+    {"name": "Tomé Pires", "title": "envoy", "years": null, "did": "Headed a Portuguese trade mission to Guangzhou.", "src": ["s2"]},
+    {"name": "Leonel de Sousa", "title": "merchant", "years": null, "did": "Offered payment to Wang Bo for Portuguese settlement.", "src": ["s2"]},
+    {"name": "Wang Bo", "title": "vice-commissioner for maritime defence", "years": null, "did": "Agreed to let the Portuguese settle in Macau.", "src": ["s2"]}
+   ],
+   "people": {
+    "count": null,
+    "language": "Chinese speech of Guangdong and Fujian",
+    "religion": "worship of the sea goddess Matsu, called A-Ma [1]",
+    "food": null,
+    "clothes": null,
+    "work": "fishing and trade",
+    "money": null,
+    "src": ["s1", "s2"],
+    "wider": ["language"]
+   },
+   "city": {"look": "A temple by the harbour; no major settlement yet.", "has": ["harbour"], "area_km2": null},
+   "standing": ["a-ma-temple"],
+   "events": [
+    {"year": 1152, "what": "The area comes under the new Xiangshan County.", "src": ["s2"]},
+    {"year": 1368, "what": "About 1368: Fishermen from Guangdong and Fujian settle and build A-Ma Temple.", "src": ["s2"]},
+    {"year": 1554, "what": "Luso-Canton trade relations are formally restored.", "src": ["s1"]},
+    {"year": 1555, "what": "A letter first records the name of Macau.", "src": ["s1"]}
+   ],
+   "src": ["s1"]
+  },
+  {
+   "years": [1557, 1639],
+   "title": "Leased walled Portuguese trading town in its golden age",
+   "state": "Portugal, by lease from Ming China",
+   "leaders": [
+    {"name": "Sebastian of Portugal", "title": "King of Portugal", "years": [1557, 1578], "did": null, "src": ["s10"]},
+    {"name": "Henry I of Portugal", "title": "King of Portugal", "years": [1578, 1580], "did": null, "src": ["s10"]}
+   ],
+   "known_people": [
+    {"name": "Diogo Pereira", "title": "ambassador", "years": null, "did": "Arrived to normalize relations with China.", "src": ["s2"]},
+    {"name": "Chen Rui", "title": "governor of Guangdong", "years": null, "did": "Was paid so that the Portuguese could stay.", "src": ["s2"]}
+   ],
+   "people": {
+    "count": [{"min": 900, "max": 900, "year": 1583}],
+    "language": "Portuguese and Cantonese",
+    "religion": "Catholic mission centre with Jesuits and Dominicans; Chinese temples [1]",
+    "food": null,
+    "clothes": null,
+    "work": "carrying Chinese silk to Japan and Japanese silver to China",
+    "money": "silver; ground rent of 500 taels a year",
+    "src": ["s2", "s1"],
+    "wider": ["language"]
+   },
+   "city": {"look": "Rudimentary stone houses around the Nam Van area.", "has": ["walls", "harbour"], "area_km2": null},
+   "standing": ["a-ma-temple", "guia-fortress-and-chapel", "portas-do-cerco"],
+   "events": [
+    {"year": 1557, "what": "The Portuguese settle permanently and build a walled village.", "src": ["s2"]},
+    {"year": 1574, "what": "Chinese authorities build the Portas do Cerco across the isthmus.", "src": ["s2"]},
+    {"year": 1576, "what": "The Roman Catholic Diocese of Macau is created.", "src": ["s1"]},
+    {"year": 1622, "what": "A Dutch invasion with 800 attackers is repelled.", "src": ["s2"]},
+    {"year": 1639, "what": "Japan halts trade, a heavy blow to the port.", "src": ["s1"]}
+   ],
+   "src": ["s1"]
+  },
+  {
+   "years": [1640, 1843],
+   "title": "Decline after Japan and Malacca are lost; Qing controls tighten",
+   "state": "Portugal, with Qing oversight",
+   "leaders": [
+    {"name": "John IV of Portugal", "title": "King of Portugal", "years": [1640, 1656], "did": null, "src": ["s10"]},
+    {"name": "Afonso VI of Portugal", "title": "King of Portugal", "years": [1656, 1683], "did": null, "src": ["s10"]},
+    {"name": "Peter II of Portugal", "title": "King of Portugal", "years": [1683, 1706], "did": null, "src": ["s10"]},
+    {"name": "John V of Portugal", "title": "King of Portugal", "years": [1706, 1750], "did": null, "src": ["s10"]},
+    {"name": "José I of Portugal", "title": "King of Portugal", "years": [1750, 1777], "did": null, "src": ["s10"]},
+    {"name": "Maria I of Portugal", "title": "Queen of Portugal", "years": [1777, 1816], "did": null, "src": ["s10"]},
+    {"name": "John VI of Portugal", "title": "King of Portugal", "years": [1816, 1826], "did": null, "src": ["s10"]},
+    {"name": "Maria II of Portugal", "title": "Queen of Portugal", "years": [1826, 1828], "did": null, "src": ["s10"]},
+    {"name": "Miguel I of Portugal", "title": "King of Portugal", "years": [1828, 1834], "did": null, "src": ["s10"]},
+    {"name": "Maria II of Portugal", "title": "Queen of Portugal", "years": [1834, 1853], "did": null, "src": ["s10"]}
+   ],
+   "known_people": null,
+   "people": {
+    "count": [{"min": 26000, "max": 26000, "year": 1640}],
+    "language": "Portuguese and Cantonese",
+    "religion": "Catholic Christians and Chinese temples",
+    "food": null,
+    "clothes": null,
+    "work": "port trade, later a stopping point in the opium trade",
+    "money": null,
+    "src": ["s2", "s1"],
+    "wider": ["language"]
+   },
+   "city": {"look": "Chinese residents answer to Qing courts; new buildings need a mandarin's approval.", "has": ["harbour"], "area_km2": null},
+   "standing": ["a-ma-temple", "guia-fortress-and-chapel", "portas-do-cerco"],
+   "events": [
+    {"year": 1644, "what": "The Qing conquest brings a ban on maritime trade.", "src": ["s1"]},
+    {"year": 1684, "what": "The Kangxi Emperor lifts the ban on sea trade.", "src": ["s1"]},
+    {"year": 1799, "what": "A French and Spanish squadron challenges British trade at Macau.", "src": ["s2"]}
+   ],
+   "src": ["s1"]
+  },
+  {
+   "years": [1844, 1900],
+   "title": "Portugal stops paying rent, takes the islands and wins treaty recognition",
+   "state": "Portugal",
+   "leaders": [
+    {"name": "Maria II of Portugal", "title": "Queen of Portugal", "years": [1834, 1853], "did": null, "src": ["s10"]},
+    {"name": "Pedro V of Portugal", "title": "King of Portugal", "years": [1853, 1861], "did": null, "src": ["s10"]},
+    {"name": "Luís I of Portugal", "title": "King of Portugal", "years": [1861, 1889], "did": null, "src": ["s10"]},
+    {"name": "Carlos I of Portugal", "title": "King of Portugal", "years": [1889, 1900], "did": null, "src": ["s10"]}
+   ],
+   "known_people": [
+    {"name": "Amaral", "title": "colonial leader", "years": null, "did": "Was ambushed and killed by villagers outside the gates.", "src": ["s2"]},
+    {"name": "Sun Yat-sen", "title": "doctor", "years": null, "did": "Brought Western medicine to the hospital.", "src": ["s2"]}
+   ],
+   "people": {
+    "count": null,
+    "language": "Portuguese officially; Cantonese",
+    "religion": "Catholic Christians, Buddhists and followers of Chinese religion",
+    "food": null,
+    "clothes": null,
+    "work": "firecrackers, incense, tea and tobacco processing, coolie trade [1]",
+    "money": null,
+    "src": ["s2"],
+    "wider": ["language"]
+   },
+   "city": {"look": "A lighthouse on Guia Hill above the town.", "has": ["harbour", "lighthouse"], "area_km2": null},
+   "standing": ["a-ma-temple", "guia-fortress-and-chapel", "guia-lighthouse", "portas-do-cerco", "kun-iam-temple"],
+   "events": [
+    {"year": 1844, "what": "China and the United States sign a treaty in Kun Iam Temple.", "src": ["s2"]},
+    {"year": 1848, "what": "Macau becomes a transit port for Chinese coolie labourers.", "src": ["s2"]},
+    {"year": 1851, "what": "Portugal begins taking control of Taipa and Coloane.", "src": ["s2"]},
+    {"year": 1887, "what": "Treaties confirm Portuguese perpetual occupation of Macau.", "src": ["s2"]}
+   ],
+   "src": ["s1"]
+  }
+ ],
+ "places": [
+  {
+   "id": "a-ma-temple",
+   "name": "A-Ma Temple",
+   "kind": "temple",
+   "years": [1488, 1900],
+   "where": {"text": "Barra", "near": "center", "metres": 1014, "bearing": 245},
+   "size": {"width": null, "depth": null, "height": null, "text": null},
+   "made_of": null,
+   "look": "halls and pavilions for Matsu and Guanyin",
+   "changes": [],
+   "sure": {"level": "documented", "why": "the page gives the completion date"},
+   "src": ["s5"]
+  },
+  {
+   "id": "guia-fortress-and-chapel",
+   "name": "Guia Fortress and Chapel",
+   "kind": "fort",
+   "years": [1622, 1900],
+   "where": {"text": "Guia Hill", "near": "center", "metres": 1258, "bearing": 55},
+   "size": {"width": null, "depth": null, "height": null, "text": null},
+   "made_of": null,
+   "look": "military fort with a chapel",
+   "changes": [],
+   "sure": {"level": "documented", "why": "the page dates its building"},
+   "src": ["s4"]
+  },
+  {
+   "id": "guia-lighthouse",
+   "name": "Guia Lighthouse",
+   "kind": "lighthouse",
+   "years": [1864, 1900],
+   "where": {"text": "inside Guia Fortress", "near": "center", "metres": 1258, "bearing": 55},
+   "size": {"width": null, "depth": null, "height": 13.5, "text": null},
+   "made_of": ["concrete"],
+   "look": "white round tower, red lantern roof",
+   "changes": [],
+   "sure": {"level": "documented", "why": "the page gives the years"},
+   "src": ["s4"]
+  },
+  {
+   "id": "portas-do-cerco",
+   "name": "Portas do Cerco",
+   "kind": "gate",
+   "years": [1574, 1900],
+   "where": {"text": "on the isthmus to the mainland", "near": null, "metres": null, "bearing": null},
+   "size": {"width": null, "depth": null, "height": null, "text": null},
+   "made_of": null,
+   "look": "barrier gate across the neck of land",
+   "changes": [],
+   "sure": {"level": "estimated", "why": "built 1574, end not stated"},
+   "src": ["s2"]
+  },
+  {
+   "id": "kun-iam-temple",
+   "name": "Kun Iam Temple",
+   "kind": "temple",
+   "years": [1844, 1900],
+   "where": {"text": "Macau", "near": null, "metres": null, "bearing": null},
+   "size": {"width": null, "depth": null, "height": null, "text": null},
+   "made_of": null,
+   "look": "Chinese temple",
+   "changes": [],
+   "sure": {"level": "estimated", "why": "in use in 1844"},
+   "src": ["s2"]
+  }
+ ],
+ "open": ["How many people lived at the harbour before the Portuguese came?", "What exactly did the 1557 lease agreement allow?"],
+ "sources": {
+  "s1": {"title": "Macau (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Macau"},
+  "s2": {"title": "History of Macau (Wikipedia)", "url": "https://en.wikipedia.org/wiki/History_of_Macau"},
+  "s4": {"title": "Guia Fortress (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Guia_Fortress"},
+  "s5": {"title": "A-Ma Temple (Wikipedia)", "url": "https://en.wikipedia.org/wiki/A-Ma_Temple"},
+  "s10": {"title": "Rulers: Portuguese Macau", "url": "https://www.wikidata.org/wiki/Q3916279"}
+ }
+}

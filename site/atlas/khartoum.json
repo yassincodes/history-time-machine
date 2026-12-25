@@ -1,0 +1,222 @@
+{
+ "id": "khartoum",
+ "name": "Khartoum",
+ "at": [15.6, 32.5],
+ "years": [1821, 1900],
+ "about": "A garrison founded at the meeting of the Niles that grew into Sudan's capital.",
+ "eras": [
+  {
+   "years": [1821, 1829],
+   "title": "A new military centre",
+   "state": "Egypt under Muhammad Ali",
+   "leaders": [{"name": "Badi VII", "title": "Sultan", "years": [1805, 1821], "did": null, "src": ["s10"]}],
+   "known_people": [
+    {"name": "Muhammad Ali Pasha", "title": "ruler of Egypt", "years": null, "did": "The city was founded under his rule.", "src": ["s1"]},
+    {"name": "Ibrahim Pasha", "title": "Egyptian leader", "years": null, "did": "Established the settlement.", "src": ["s2"]},
+    {"name": "Uthman Bey", "title": "Egyptian governor", "years": null, "did": "Made Khartoum a military centre.", "src": ["s2"]}
+   ],
+   "people": {
+    "count": null,
+    "language": "Arabic",
+    "religion": "Islam",
+    "food": null,
+    "clothes": null,
+    "work": null,
+    "money": null,
+    "src": ["s1"],
+    "wider": ["language", "religion"]
+   },
+   "city": {"look": null, "has": null, "area_km2": null},
+   "standing": ["hakimadaria-palace"],
+   "events": [
+    {"year": 1821, "what": "Khartoum is founded north of ancient Soba.", "src": ["s1"]},
+    {"year": 1824, "what": "It becomes a military centre.", "src": ["s2"]},
+    {"year": 1826, "what": "Ali Khurshid Pasha takes power.", "src": ["s2"]}
+   ],
+   "src": ["s1"]
+  },
+  {
+   "years": [1830, 1855],
+   "title": "Capital and caravan market",
+   "state": "Egypt under Muhammad Ali's house",
+   "leaders": [{"name": "Abbas I of Egypt", "title": "Wali", "years": [1849, 1854], "did": null, "src": ["s11"]}],
+   "known_people": [
+    {"name": "Ali Khurshid Pasha", "title": "governor", "years": null, "did": "Held power here.", "src": ["s2"]},
+    {"name": "Muhammad Sa'id Pasha", "title": "ruler of Egypt", "years": null, "did": "In power when the slave market closed.", "src": ["s2"]}
+   ],
+   "people": {
+    "count": null,
+    "language": "Arabic",
+    "religion": "Muslims, with a Catholic mission",
+    "food": null,
+    "clothes": null,
+    "work": "caravan trade and the slave trade",
+    "money": null,
+    "src": ["s1", "s9"],
+    "wider": ["language"]
+   },
+   "city": {"look": null, "has": ["market"], "area_km2": null},
+   "standing": ["hakimadaria-palace", "first-catholic-cathedral", "public-slave-market"],
+   "events": [
+    {"year": 1830, "what": "The town becomes capital of Egypt's Sudan.", "src": ["s2"]},
+    {"year": 1838, "what": "Disease moves the capital to Shendi for a time.", "src": ["s2"]},
+    {"year": 1846, "what": "A Catholic vicariate for Sudan is set up here.", "src": ["s9"]},
+    {"year": 1854, "what": "The public slave market is closed, though trade continues.", "src": ["s1"]}
+   ],
+   "src": ["s1"]
+  },
+  {
+   "years": [1856, 1883],
+   "title": "Trading town with consulates and slave traffic",
+   "state": "Egypt under Muhammad Ali's house",
+   "leaders": [
+    {"name": "Isma'il Pasha", "title": "Khedive", "years": [1863, 1879], "did": null, "src": ["s11"]},
+    {"name": "Tevfik Paşa", "title": "Khedive", "years": [1879, 1892], "did": null, "src": ["s11"]}
+   ],
+   "known_people": [
+    {"name": "J. A. Grant", "title": "explorer", "years": null, "did": "Reached the town with Speke's expedition.", "src": ["s1"]},
+    {"name": "Samuel Baker", "title": "explorer", "years": null, "did": "Visited and said slavery kept the town going.", "src": ["s1"]},
+    {"name": "Daniel Comboni", "title": "apostolic vicar", "years": null, "did": "Led the Catholic mission.", "src": ["s9"]},
+    {"name": "Charles Gordon", "title": "governor-general", "years": null, "did": "Held the city and moved his office downstairs.", "src": ["s6"]}
+   ],
+   "people": {
+    "count": null,
+    "language": "Arabic",
+    "religion": "Muslims and Christians",
+    "food": null,
+    "clothes": null,
+    "work": "slave trade, caravan trade and commerce",
+    "money": null,
+    "src": ["s1", "s9"],
+    "wider": ["language"]
+   },
+   "city": {"look": "Mud and stone houses replacing thatch and straw.", "has": ["market"], "area_km2": null},
+   "standing": ["hakimadaria-palace", "first-catholic-cathedral"],
+   "events": [
+    {"year": 1862, "what": "A Chamber of Commerce is established.", "src": ["s2"]},
+    {"year": 1866, "what": "Several European and Persian consulates open.", "src": ["s2"]}
+   ],
+   "src": ["s1"]
+  },
+  {
+   "years": [1884, 1897],
+   "title": "Mahdist capture; the city left in ruins",
+   "state": "Mahdist State",
+   "leaders": null,
+   "known_people": null,
+   "people": {
+    "count": null,
+    "language": "Arabic",
+    "religion": "Islam",
+    "food": null,
+    "clothes": null,
+    "work": null,
+    "money": null,
+    "src": ["s1"],
+    "wider": ["language", "religion"]
+   },
+   "city": {"look": "Largely destroyed and abandoned town.", "has": null, "area_km2": null},
+   "standing": ["hakimadaria-palace", "first-catholic-cathedral", "city-fortifications"],
+   "events": [{"year": 1884, "what": "The siege of Khartoum begins.", "src": ["s2"]}, {"year": 1885, "what": "The Mahdists take the city and destroy much of it.", "src": ["s1"]}],
+   "src": ["s1"]
+  },
+  {
+   "years": [1898, 1900],
+   "title": "Rebuilding under British rule",
+   "state": "British and Egyptian rule",
+   "leaders": [{"name": "Herbert Kitchener", "title": "governor-general", "years": [1898, 1899], "did": ["rebuilt the city, mosques and palace"], "src": ["s1"]}],
+   "known_people": [{"name": "Herbert Kitchener", "title": "governor-general", "years": null, "did": "Rebuilt the city on a new street plan.", "src": ["s1"]}],
+   "people": {
+    "count": null,
+    "language": "Arabic and English",
+    "religion": "freedom of religion; mosques rebuilt",
+    "food": null,
+    "clothes": null,
+    "work": null,
+    "money": null,
+    "src": ["s1"],
+    "wider": ["language"]
+   },
+   "city": {"look": null, "has": null, "area_km2": null},
+   "standing": ["governor-general-s-palace"],
+   "events": [{"year": 1898, "what": "British forces reoccupy the city.", "src": ["s1"]}, {"year": 1898, "what": "The palace is rebuilt on the old stones.", "src": ["s6"]}],
+   "src": ["s1"]
+  }
+ ],
+ "places": [
+  {
+   "id": "hakimadaria-palace",
+   "name": "Hakimadaria Palace",
+   "kind": "palace",
+   "years": [1828, 1885],
+   "where": {"text": "by the Blue Nile, Nile Street", "near": "center", "metres": 3148, "bearing": 71},
+   "size": {"width": null, "depth": null, "height": null, "text": null},
+   "made_of": null,
+   "look": "governors' residence of two floors",
+   "changes": [],
+   "sure": {"level": "documented", "why": "page gives 1828 to 1885"},
+   "src": ["s6"]
+  },
+  {
+   "id": "first-catholic-cathedral",
+   "name": "First Catholic cathedral",
+   "kind": "church",
+   "years": [1847, 1885],
+   "where": {"text": "Khartoum", "near": "center", "metres": 3814, "bearing": 72},
+   "size": {"width": null, "depth": null, "height": null, "text": null},
+   "made_of": null,
+   "look": "small church",
+   "changes": [],
+   "sure": {"level": "estimated", "why": "built 1847, end unknown"},
+   "src": ["s9"]
+  },
+  {
+   "id": "public-slave-market",
+   "name": "Public slave market",
+   "kind": "market",
+   "years": [1830, 1854],
+   "where": {"text": "Khartoum", "near": "center", "metres": 0, "bearing": 0},
+   "size": {"width": null, "depth": null, "height": null, "text": null},
+   "made_of": null,
+   "look": "open slave market",
+   "changes": [],
+   "sure": {"level": "estimated", "why": "start unknown, closed 1854"},
+   "src": ["s1"]
+  },
+  {
+   "id": "city-fortifications",
+   "name": "City fortifications",
+   "kind": "defences",
+   "years": [1884, 1885],
+   "where": {"text": "between the Blue and White Niles", "near": "center", "metres": 0, "bearing": 0},
+   "size": {"width": null, "depth": null, "height": null, "text": null},
+   "made_of": ["earth"],
+   "look": "wall and trenches from river to river",
+   "changes": [],
+   "sure": {"level": "estimated", "why": "stood at the siege"},
+   "src": ["s1"]
+  },
+  {
+   "id": "governor-general-s-palace",
+   "name": "Governor-General's Palace",
+   "kind": "palace",
+   "years": [1898, 1900],
+   "where": {"text": "Nile Street", "near": "center", "metres": 3148, "bearing": 71},
+   "size": {"width": null, "depth": null, "height": null, "text": null},
+   "made_of": ["stone"],
+   "look": "palace on the old palace's stones",
+   "changes": [],
+   "sure": {"level": "documented", "why": "rebuilt 1899"},
+   "src": ["s6"]
+  }
+ ],
+ "open": ["How many people lived here before 1885?", "What stood on the site before 1821?", "What was the size of the main buildings? The pages read give none."],
+ "sources": {
+  "s1": {"title": "Khartoum (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Khartoum"},
+  "s2": {"title": "Timeline of Khartoum (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Timeline_of_Khartoum"},
+  "s6": {"title": "Republican Palace, Khartoum (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Republican_Palace,_Khartoum"},
+  "s9": {"title": "St. Matthew's Cathedral, Khartoum (Wikipedia)", "url": "https://en.wikipedia.org/wiki/St._Matthew%27s_Cathedral,_Khartoum"},
+  "s10": {"title": "Rulers: Sultanate of Sennar", "url": "https://www.wikidata.org/wiki/Q14954314"},
+  "s11": {"title": "Rulers: Egypt under the Muhammad Ali dynasty", "url": "https://www.wikidata.org/wiki/Q127861"}
+ }
+}

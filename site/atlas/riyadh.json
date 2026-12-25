@@ -1,0 +1,222 @@
+{
+ "id": "riyadh",
+ "name": "Riyadh",
+ "at": [24.64, 46.72],
+ "years": [866, 1900],
+ "about": "An oasis of dates and wheat, earlier centred on Hajr, that became a walled town and the Saudi capital.",
+ "eras": [
+  {
+   "years": [866, 1349],
+   "title": "Al-Yamama breaks from the Abbasids and the capital leaves Hajr",
+   "state": "Banu Ukhaidhir and later",
+   "leaders": null,
+   "known_people": null,
+   "people": {
+    "count": null,
+    "language": "Arabic",
+    "religion": "Islam",
+    "food": null,
+    "clothes": null,
+    "work": "date farming",
+    "money": null,
+    "src": ["s1"],
+    "wider": ["language", "religion", "work"]
+   },
+   "city": {"look": null, "has": null, "area_km2": null},
+   "standing": [],
+   "events": [{"year": 866, "what": "Al-Yamama breaks away and the Banu Ukhaidhir move the capital to Al-Kharj.", "src": ["s1"]}],
+   "src": ["s1"]
+  },
+  {
+   "years": [1350, 1589],
+   "title": "Hajr, a town of canals and trees, as Ibn Battuta saw it",
+   "state": "Banu Hanifa leaders",
+   "leaders": null,
+   "known_people": [{"name": "Ibn Battuta", "title": "traveller", "years": null, "did": "Visited Hajr and described its canals and trees.", "src": ["s1"]}],
+   "people": {
+    "count": null,
+    "language": "Arabic",
+    "religion": "Muslim; the local leader went on pilgrimage to Mecca",
+    "food": "dates",
+    "clothes": null,
+    "work": "farming with canals",
+    "money": null,
+    "src": ["s1"],
+    "wider": ["language", "food"]
+   },
+   "city": {"look": "A town with canals and trees.", "has": ["canals"], "area_km2": null},
+   "standing": ["margab-fort"],
+   "events": [
+    {"year": 1350, "what": "In the 14th century: Ibn Battuta describes Hajr as the main city of Al-Yamama.", "src": ["s1"]},
+    {"year": 1550, "what": "In the 16th century: Margab Fort is perhaps first built.", "src": ["s9"]}
+   ],
+   "src": ["s1"]
+  },
+  {
+   "years": [1590, 1739],
+   "title": "Oasis towns, first recorded under the name Riyadh",
+   "state": "local rulers",
+   "leaders": null,
+   "known_people": null,
+   "people": {
+    "count": null,
+    "language": "Arabic",
+    "religion": "Islam",
+    "food": "dates and wheat",
+    "clothes": null,
+    "work": "growing dates, wheat and other crops",
+    "money": null,
+    "src": ["s1"],
+    "wider": ["language", "religion"]
+   },
+   "city": {"look": "Separate oasis towns among fertile, watered land.", "has": null, "area_km2": null},
+   "standing": ["margab-fort"],
+   "events": [{"year": 1590, "what": "The name Riyadh is first recorded for the area.", "src": ["s1"]}],
+   "src": ["s1"]
+  },
+  {
+   "years": [1740, 1823],
+   "title": "Dahham walls the town; the First Saudi State rises and falls",
+   "state": "Dahham ibn Dawwas, then the Saudi state",
+   "leaders": [{"name": "Dahham ibn Dawwas", "title": "ruler of Riyadh", "years": null, "did": ["walled the town and built a mud-brick palace [1]"], "src": ["s3"]}],
+   "known_people": [{"name": "Muhammad bin Saud", "title": "founder of the First Saudi State", "years": null, "did": "Founded the Emirate of Diriyah nearby.", "src": ["s6"]}],
+   "people": {
+    "count": null,
+    "language": "Arabic",
+    "religion": "Islam, with Salafism expanding",
+    "food": "dates and wheat",
+    "clothes": null,
+    "work": "farming of dates and wheat",
+    "money": null,
+    "src": ["s1", "s6"],
+    "wider": ["language"]
+   },
+   "city": {"look": "A mud-brick walled town with watchtowers and gates.", "has": ["walls", "gates", "palace", "orchards"], "area_km2": null},
+   "standing": ["riyadh-city-wall", "al-hukm-palace", "margab-fort"],
+   "events": [
+    {"year": 1740, "what": "Dahham raises mud walls with towers and gates.", "src": ["s3"]},
+    {"year": 1747, "what": "A palace is built beside the wall.", "src": ["s8"]},
+    {"year": 1818, "what": "The First Saudi State collapses.", "src": ["s1"]}
+   ],
+   "src": ["s1"]
+  },
+  {
+   "years": [1824, 1890],
+   "title": "Capital of the Second Saudi State",
+   "state": "House of Saud",
+   "leaders": null,
+   "known_people": [
+    {"name": "Turki ibn Abdullah", "title": "ruler", "years": null, "did": "Made Riyadh his capital and restored its palace. [1]", "src": ["s8"]},
+    {"name": "Faisal", "title": "ruler", "years": null, "did": "Returned from captivity and consolidated Saud rule.", "src": ["s1"]},
+    {"name": "Abdullah bin Faisal", "title": "emir of Najd", "years": null, "did": "Began Masmak fort.", "src": ["s4"]}
+   ],
+   "people": {
+    "count": null,
+    "language": "Arabic",
+    "religion": "Islam; adobe mosques in the quarters",
+    "food": "dates",
+    "clothes": null,
+    "work": "date orchards and market trade",
+    "money": null,
+    "src": ["s1"],
+    "wider": ["language"]
+   },
+   "city": {"look": "A walled town with a central square, market, mosques and adobe courtyard houses.", "has": ["walls", "market", "mosques", "orchards"], "area_km2": null},
+   "standing": ["riyadh-city-wall", "al-hukm-palace", "masmak-fort", "margab-fort"],
+   "events": [
+    {"year": 1824, "what": "Riyadh becomes the seat of the Second Saudi State.", "src": ["s1"]},
+    {"year": 1865, "what": "Construction of Masmak fort starts.", "src": ["s4"]},
+    {"year": 1871, "what": "Rivalry among Faisal's sons lets Muhammad bin Rashid take much of Najd.", "src": ["s1"]}
+   ],
+   "src": ["s1"]
+  },
+  {
+   "years": [1891, 1900],
+   "title": "The House of Rashid of Hail takes the town",
+   "state": "Rashidi emirate",
+   "leaders": null,
+   "known_people": [
+    {"name": "Abdul Rahman al-Saud", "title": "last leader of the Second Saudi State", "years": null, "did": "Was exiled with his family to Kuwait.", "src": ["s8"]},
+    {"name": "Abdurrahman ibn Sulaiman", "title": "emir of Riyadh", "years": null, "did": "Completed Masmak fort under Rashidi rule.", "src": ["s4"]}
+   ],
+   "people": {
+    "count": null,
+    "language": "Arabic",
+    "religion": "Islam",
+    "food": "dates",
+    "clothes": null,
+    "work": "date farming",
+    "money": null,
+    "src": ["s1"],
+    "wider": ["language", "work"]
+   },
+   "city": {"look": null, "has": ["walls", "market", "fort"], "area_km2": null},
+   "standing": ["riyadh-city-wall", "al-hukm-palace", "masmak-fort", "margab-fort"],
+   "events": [{"year": 1891, "what": "The Rashidis depose the House of Saud.", "src": ["s8"]}, {"year": 1895, "what": "Masmak fort is completed.", "src": ["s4"]}],
+   "src": ["s1"]
+  }
+ ],
+ "places": [
+  {
+   "id": "riyadh-city-wall",
+   "name": "Riyadh city wall",
+   "kind": "wall",
+   "years": [1740, 1900],
+   "where": {"text": "around the old town", "near": null, "metres": null, "bearing": null},
+   "size": {"width": null, "depth": null, "height": null, "text": null},
+   "made_of": ["mud brick"],
+   "look": "earth walls with watchtowers and gates",
+   "changes": [],
+   "sure": {"level": "documented", "why": "the page gives the decade"},
+   "src": ["s3"]
+  },
+  {
+   "id": "al-hukm-palace",
+   "name": "Al-Hukm Palace",
+   "kind": "palace",
+   "years": [1747, 1900],
+   "where": {"text": "in the old town", "near": "center", "metres": 1449, "bearing": 220},
+   "size": {"width": null, "depth": null, "height": null, "text": null},
+   "made_of": null,
+   "look": "ruler's palace by the wall",
+   "changes": [],
+   "sure": {"level": "documented", "why": "the page gives the year"},
+   "src": ["s8"]
+  },
+  {
+   "id": "masmak-fort",
+   "name": "Masmak Fort",
+   "kind": "fort",
+   "years": [1865, 1900],
+   "where": {"text": "Dirah quarter", "near": "center", "metres": 1199, "bearing": 214},
+   "size": {"width": null, "depth": null, "height": null, "text": null},
+   "made_of": ["mud brick"],
+   "look": "thick towers and a western gate 3.6 m high",
+   "changes": [],
+   "sure": {"level": "documented", "why": "begun 1865, done 1895"},
+   "src": ["s4"]
+  },
+  {
+   "id": "margab-fort",
+   "name": "Margab Fort",
+   "kind": "fort",
+   "years": [1550, 1900],
+   "where": {"text": "eastern outskirts", "near": "center", "metres": 590, "bearing": 183},
+   "size": {"width": null, "depth": null, "height": null, "text": null},
+   "made_of": null,
+   "look": "citadel that checked travellers",
+   "changes": [],
+   "sure": {"level": "estimated", "why": "built as early as the 16th century"},
+   "src": ["s9"]
+  }
+ ],
+ "open": ["When did the oasis towns come to be called Riyadh?", "How many people lived inside the walls?", "What was the size of the main buildings? The pages read give none."],
+ "sources": {
+  "s1": {"title": "Riyadh (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Riyadh"},
+  "s3": {"title": "Riyadh city fortifications (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Riyadh_city_fortifications"},
+  "s4": {"title": "Al Masmak Palace (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Al_Masmak_Palace"},
+  "s6": {"title": "House of Saud (Wikipedia)", "url": "https://en.wikipedia.org/wiki/House_of_Saud"},
+  "s8": {"title": "Qasr Al-Hukm (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Qasr_Al-Hukm"},
+  "s9": {"title": "Margab Fort (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Margab_Fort"}
+ }
+}

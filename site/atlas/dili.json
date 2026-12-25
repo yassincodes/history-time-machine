@@ -1,0 +1,272 @@
+{
+ "id": "dili",
+ "name": "Dili",
+ "at": [-8.5536, 125.5783],
+ "years": [1450, 1900],
+ "about": "A port on Timor that became the capital of Portuguese Timor in 1769.",
+ "eras": [
+  {
+   "years": [1450, 1768],
+   "title": "Sandalwood island; Portuguese trade and rivals, before the colonial town",
+   "state": "Timorese rulers, Portuguese on the island",
+   "leaders": null,
+   "known_people": null,
+   "people": {
+    "count": null,
+    "language": "Papuan and Austronesian languages were probably spoken in the region",
+    "religion": "Local sacred places; Catholic missionaries with a seminary at Manatuto",
+    "food": null,
+    "clothes": null,
+    "work": "sandalwood export from the island",
+    "money": null,
+    "src": ["s2", "s1"],
+    "wider": ["language", "religion", "work"]
+   },
+   "city": {"look": null, "has": null, "area_km2": null},
+   "standing": [],
+   "events": [
+    {"year": 1520, "what": "Portuguese reach the Bay of Dili, by one account.", "src": ["s2"]},
+    {"year": 1524, "what": "Regular Portuguese trade with Timor is established.", "src": ["s1"]},
+    {"year": 1629, "what": "A rebellion forces the Portuguese off the island for three years.", "src": ["s1"]}
+   ],
+   "src": ["s1"]
+  },
+  {
+   "years": [1769, 1833],
+   "title": "The capital moves to Dili: wooden huts, an earth wall and a church",
+   "state": "Portuguese Timor",
+   "leaders": [
+    {"name": "António José Teles de Meneses", "title": "governor", "years": [1769, 1769], "did": ["Began to build Dili after leaving Lifau."], "src": ["s2"]},
+    {"name": "João Baptista Verquaim", "title": "governor", "years": [1794, 1800], "did": ["Began the first stone fortress."], "src": ["s2"]},
+    {"name": "José Joaquim de Sousa", "title": "governor", "years": [1800, 1803], "did": ["Equipped the fortress with cannons."], "src": ["s2"]}
+   ],
+   "known_people": [{"name": "Dom Alexandre", "title": "local ally", "years": null, "did": "Promised timber, men and horses for the settlement's defence.", "src": ["s2"]}],
+   "people": {
+    "count": [{"min": 750, "max": 750, "year": 1772}, {"min": 1768, "max": 1768, "year": 1813}],
+    "language": "Tetum locally, Portuguese among officials",
+    "religion": "Catholic, with a church of St. Anthony",
+    "food": null,
+    "clothes": null,
+    "work": "port trade; rice grown in the nearby wetlands; slaves held [1]",
+    "money": null,
+    "src": ["s2", "s1"],
+    "wider": ["language"]
+   },
+   "city": {"look": "Wooden huts, an earth wall and a church by wetlands.", "has": ["harbour", "earthen wall", "church"], "area_km2": null},
+   "standing": ["church-of-st-anthony", "dili-fortress"],
+   "events": [
+    {"year": 1769, "what": "Governor Meneses begins to build Dili after losing Lifau.", "src": ["s2"]},
+    {"year": 1769, "what": "Dili is granted the rank of a small town.", "src": ["s2"]},
+    {"year": 1788, "what": "Civil war between the Dili governor and an official at Manatuto.", "src": ["s1"]},
+    {"year": 1796, "what": "Work starts on the first stone fortress.", "src": ["s2"]},
+    {"year": 1818, "what": "A permanent military force is set up against Dutch provocations.", "src": ["s1"]}
+   ],
+   "src": ["s1"]
+  },
+  {
+   "years": [1834, 1860],
+   "title": "Governor Marques rebuilds the settlement on a grid",
+   "state": "Portuguese Timor",
+   "leaders": [{"name": "José Maria Marques", "title": "governor", "years": null, "did": ["Rebuilt Dili on a grid and developed it into a town."], "src": ["s1"]}],
+   "known_people": null,
+   "people": {
+    "count": null,
+    "language": "Tetum locally, Portuguese among officials",
+    "religion": "Catholic",
+    "food": null,
+    "clothes": null,
+    "work": "port trade",
+    "money": null,
+    "src": ["s1", "s2"],
+    "wider": ["language"]
+   },
+   "city": {"look": null, "has": null, "area_km2": null},
+   "standing": ["church-of-st-anthony", "dili-fortress"],
+   "events": [
+    {"year": 1834, "what": "Governor Marques arrives and rebuilds the town along a grid.", "src": ["s1"]},
+    {"year": 1844, "what": "Timor leaves Portuguese India to form a new province.", "src": ["s1"]},
+    {"year": 1850, "what": "Portuguese Timor is removed from Macau's jurisdiction.", "src": ["s1"]}
+   ],
+   "src": ["s1"]
+  },
+  {
+   "years": [1861, 1873],
+   "title": "Revolt, fever and ruin; a small swampy capital",
+   "state": "Portuguese Timor",
+   "leaders": [
+    {"name": "Afonso de Castro", "title": "governor", "years": [1861, 1863], "did": ["Declared emergency and armed civilians in the 1861 rebellion."], "src": ["s2"]},
+    {
+     "name": "José Manuel Pereira de Almeida",
+     "title": "governor",
+     "years": [1863, 1864],
+     "did": ["Upgraded the fortress, built barracks and enlarged the residence."],
+     "src": ["s2"]
+    },
+    {"name": "João Clímaco de Carvalho", "title": "governor", "years": [1870, 1871], "did": ["Considered moving the capital to Lahane."], "src": ["s2"]}
+   ],
+   "known_people": [{"name": "Alfred Russel Wallace", "title": "British explorer", "years": null, "did": "Visited in 1861 and described a poor, feverish town.", "src": ["s2"]}],
+   "people": {
+    "count": null,
+    "language": "Tetum locally, Portuguese among officials",
+    "religion": "Catholic",
+    "food": null,
+    "clothes": null,
+    "work": "port trade, with Chinese townspeople [1]",
+    "money": null,
+    "src": ["s2", "s1"],
+    "wider": ["language"]
+   },
+   "city": {"look": "Mud and thatch houses, swamps, a whitewashed governor's cottage.", "has": ["harbour", "fortress"], "area_km2": null},
+   "standing": ["church-of-st-anthony", "dili-fortress"],
+   "events": [
+    {"year": 1861, "what": "Wallace visits; only the governor's house is of stone.", "src": ["s2"]},
+    {"year": 1861, "what": "A revolt to the east isolates the town and is defeated.", "src": ["s1"]},
+    {"year": 1864, "what": "Dili is raised to the rank of city.", "src": ["s2"]},
+    {"year": 1866, "what": "The territory is again put under Macau.", "src": ["s1"]}
+   ],
+   "src": ["s1"]
+  },
+  {
+   "years": [1874, 1890],
+   "title": "New palace, new church, street lights and permanent houses",
+   "state": "Portuguese Timor",
+   "leaders": [{"name": "Rafael Jácome Lopes de Andrade", "title": "governor", "years": [1888, 1890], "did": ["Roads, water supply and a new lighthouse."], "src": ["s2"]}],
+   "known_people": null,
+   "people": {
+    "count": [{"min": 4114, "max": 4114, "year": 1879}],
+    "language": "Tetum locally, Portuguese among officials",
+    "religion": "Catholic for over half the people in 1879",
+    "food": "wheat bread, imported tea, sugar cane spirit and palm wine",
+    "clothes": null,
+    "work": "trade; Chinese trading houses on the main streets",
+    "money": "patacas",
+    "src": ["s2", "s1"],
+    "wider": ["language"]
+   },
+   "city": {"look": null, "has": null, "area_km2": null},
+   "standing": ["church-of-st-anthony", "dili-fortress", "governor-s-palace", "services-building", "finance-building", "dili-harbor-lighthouse"],
+   "events": [
+    {"year": 1874, "what": "Rebuilding of the governor's palace begins.", "src": ["s2"]},
+    {"year": 1877, "what": "The rebuilt main church; consecrated in 1879.", "src": ["s2"]},
+    {"year": 1884, "what": "Street lighting arrives, burning oil from Laclubar.", "src": ["s2"]},
+    {"year": 1889, "what": "Construction of the present lighthouse begins.", "src": ["s7"]}
+   ],
+   "src": ["s1"]
+  },
+  {
+   "years": [1891, 1900],
+   "title": "A boom under Governor Celestino da Silva",
+   "state": "Portuguese Timor",
+   "leaders": [{"name": "José Celestino da Silva", "title": "governor", "years": [1891, 1908], "did": ["Led a boom with new streets and schools."], "src": ["s2"]}],
+   "known_people": null,
+   "people": {
+    "count": null,
+    "language": "Tetum and Portuguese",
+    "religion": "Catholic",
+    "food": null,
+    "clothes": null,
+    "work": "port trade",
+    "money": null,
+    "src": ["s2", "s1"],
+    "wider": ["language"]
+   },
+   "city": {"look": "Colonial-style houses and government buildings beyond the malarial lowlands.", "has": ["harbour", "lighthouse"], "area_km2": null},
+   "standing": ["church-of-st-anthony", "dili-fortress", "governor-s-palace", "services-building", "finance-building", "dili-harbor-lighthouse"],
+   "events": [
+    {"year": 1891, "what": "About 1891: A boom begins under Governor Celestino da Silva.", "src": ["s2"]},
+    {"year": 1893, "what": "Cholera ravages the colony.", "src": ["s2"]}
+   ],
+   "src": ["s1"]
+  }
+ ],
+ "places": [
+  {
+   "id": "church-of-st-anthony",
+   "name": "Church of St. Anthony",
+   "kind": "church",
+   "years": [1772, 1900],
+   "where": {"text": "in the early town", "near": null, "metres": null, "bearing": null},
+   "size": {"width": null, "depth": null, "height": null, "text": null},
+   "made_of": null,
+   "look": "Church of the first wooden settlement.",
+   "changes": [],
+   "sure": {"level": "partly", "why": "only the early church is mentioned"},
+   "src": ["s1"]
+  },
+  {
+   "id": "dili-fortress",
+   "name": "Dili fortress",
+   "kind": "fortress",
+   "years": [1796, 1900],
+   "where": {"text": "in the town", "near": null, "metres": null, "bearing": null},
+   "size": {"width": null, "depth": null, "height": null, "text": null},
+   "made_of": ["stone"],
+   "look": "Stone fort with cannons, barracks added later.",
+   "changes": [{"year": 1863, "what": "Fortifications upgraded and barracks built.", "src": ["s2"]}],
+   "sure": {"level": "partly", "why": "start of building is given"},
+   "src": ["s1"]
+  },
+  {
+   "id": "governor-s-palace",
+   "name": "Governor's palace",
+   "kind": "palace",
+   "years": [1874, 1900],
+   "where": {"text": "Colmera", "near": null, "metres": null, "bearing": null},
+   "size": {"width": null, "depth": null, "height": null, "text": null},
+   "made_of": null,
+   "look": "Official residence of the colonial governor.",
+   "changes": [],
+   "sure": {"level": "documented", "why": "building years given"},
+   "src": ["s1"]
+  },
+  {
+   "id": "services-building",
+   "name": "Services building",
+   "kind": "government building",
+   "years": [1882, 1900],
+   "where": {"text": "by the palace", "near": null, "metres": null, "bearing": null},
+   "size": {"width": null, "depth": null, "height": null, "text": null},
+   "made_of": null,
+   "look": "Very large block for Public Works and post office.",
+   "changes": [],
+   "sure": {"level": "documented", "why": "building years given"},
+   "src": ["s1"]
+  },
+  {
+   "id": "finance-building",
+   "name": "Finance building",
+   "kind": "government building",
+   "years": [1890, 1900],
+   "where": {"text": "by the palace", "near": null, "metres": null, "bearing": null},
+   "size": {"width": null, "depth": null, "height": null, "text": null},
+   "made_of": null,
+   "look": "Plain single-storey building, used as a hospital.",
+   "changes": [],
+   "sure": {"level": "documented", "why": "year given"},
+   "src": ["s1"]
+  },
+  {
+   "id": "dili-harbor-lighthouse",
+   "name": "Dili Harbor Lighthouse",
+   "kind": "lighthouse",
+   "years": [1889, 1900],
+   "where": {"text": "at the port", "near": null, "metres": null, "bearing": null},
+   "size": {"width": null, "depth": null, "height": null, "text": null},
+   "made_of": ["metal", "masonry"],
+   "look": "Octagonal metal tower on masonry foundation.",
+   "changes": [],
+   "sure": {"level": "partly", "why": "begun 1889, on maps by 1892"},
+   "src": ["s1"]
+  }
+ ],
+ "open": [
+  "What was the Bay of Dili like before the Portuguese arrived?",
+  "How many of the indigenous townspeople lived in early Dili?",
+  "What was the size of the main buildings? The pages read give none."
+ ],
+ "sources": {
+  "s1": {"title": "Dili (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Dili"},
+  "s2": {"title": "History of Dili (Wikipedia)", "url": "https://en.wikipedia.org/wiki/History_of_Dili"},
+  "s7": {"title": "Dili Harbor Lighthouse (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Dili_Harbor_Lighthouse"}
+ }
+}

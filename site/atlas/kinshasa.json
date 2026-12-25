@@ -1,0 +1,188 @@
+{
+ "id": "kinshasa",
+ "name": "Kinshasa",
+ "at": [-4.3219, 15.3119],
+ "years": [1500, 1900],
+ "about": "River villages at Pool Malebo where Stanley set up the post that became Léopoldville.",
+ "eras": [
+  {
+   "years": [1500, 1699],
+   "title": "The Pool is a hub between the river and the coast",
+   "state": "local Humbu and Teke peoples",
+   "leaders": null,
+   "known_people": null,
+   "people": {
+    "count": null,
+    "language": "Teke and other local languages",
+    "religion": "local beliefs, not described",
+    "food": null,
+    "clothes": null,
+    "work": "river and coast trade, including slaves; American vegetables introduced",
+    "money": null,
+    "src": ["s1", "s2"],
+    "wider": ["language", "religion"]
+   },
+   "city": {"look": null, "has": null, "area_km2": null},
+   "standing": [],
+   "events": [{"year": 1650, "what": "In the 17th century: The Pool region becomes an important trading hub.", "src": ["s2"]}],
+   "src": ["s1"]
+  },
+  {
+   "years": [1700, 1880],
+   "title": "Teke fishermen and traders set up markets and villages",
+   "state": "village peoples of the Pool",
+   "leaders": null,
+   "known_people": null,
+   "people": {
+    "count": null,
+    "language": "Teke, Humbu and river trading peoples' languages",
+    "religion": "local beliefs, not described",
+    "food": null,
+    "clothes": null,
+    "work": "fishing, trading; palm oil, peanuts, sesame, ivory and slaves at market",
+    "money": null,
+    "src": ["s1", "s2"],
+    "wider": ["language", "religion"]
+   },
+   "city": {"look": "Villages: Nsasa about 5,000 people, Ntambo under 3,000, Lemba a market.", "has": ["villages", "markets"], "area_km2": null},
+   "standing": [],
+   "events": [],
+   "src": ["s1"]
+  },
+  {
+   "years": [1881, 1884],
+   "title": "Stanley founds a fortified trading post",
+   "state": "International Association of the Congo",
+   "leaders": null,
+   "known_people": [{"name": "Henry Morton Stanley", "title": "explorer", "years": null, "did": "Set up the trading post and named it Léopoldville.", "src": ["s2"]}],
+   "people": {
+    "count": null,
+    "language": "Lingala and local languages",
+    "religion": "local beliefs; missionaries not yet described",
+    "food": null,
+    "clothes": null,
+    "work": "river port trade",
+    "money": null,
+    "src": ["s2", "s1"],
+    "wider": ["language", "religion"]
+   },
+   "city": {"look": null, "has": ["wooden fortification"], "area_km2": null},
+   "standing": ["stanley-s-trading-post"],
+   "events": [
+    {"year": 1881, "what": "Stanley sets up a trading post by Ngaliema Bay.", "src": ["s2"]},
+    {"year": 1882, "what": "The post is a wooden fort and small village.", "src": ["s2"]}
+   ],
+   "src": ["s1"]
+  },
+  {
+   "years": [1885, 1897],
+   "title": "Part of the Congo Free State; goods carried by porters around the rapids",
+   "state": "Congo Free State",
+   "leaders": [{"name": "Leopold II of Belgium", "title": "Sovereign", "years": [1885, 1900], "did": null, "src": ["s8"]}],
+   "known_people": [{"name": "Aaron Sims", "title": "Baptist missionary", "years": null, "did": "Built the city's first Christian building.", "src": ["s1"]}],
+   "people": {
+    "count": [{"min": 5000, "max": 5000, "year": 1889}],
+    "language": "Lingala spreading as common language among a mixed population",
+    "religion": "Christianity arrives with missions",
+    "food": null,
+    "clothes": null,
+    "work": "river port; porters carrying goods to and from Matadi",
+    "money": null,
+    "src": ["s1", "s2"]
+   },
+   "city": {"look": null, "has": ["river port", "chapel"], "area_km2": null},
+   "standing": ["stanley-s-trading-post", "sims-chapel"],
+   "events": [
+    {"year": 1885, "what": "The town becomes part of the Congo Free State.", "src": ["s3"]},
+    {"year": 1890, "what": "Work begins on the railway from Matadi.", "src": ["s1"]},
+    {"year": 1891, "what": "Sims Chapel is built.", "src": ["s1"]}
+   ],
+   "src": ["s1"]
+  },
+  {
+   "years": [1898, 1900],
+   "title": "The railway from Matadi arrives and growth quickens",
+   "state": "Congo Free State",
+   "leaders": [{"name": "Leopold II of Belgium", "title": "Sovereign", "years": [1885, 1900], "did": null, "src": ["s8"]}],
+   "known_people": null,
+   "people": {
+    "count": null,
+    "language": "Lingala as lingua franca, French among colonisers [2]",
+    "religion": "Christian missions, Baptist and Catholic",
+    "food": null,
+    "clothes": null,
+    "work": "river port and rail transshipment",
+    "money": null,
+    "src": ["s1", "s2"]
+   },
+   "city": {"look": "Prefabricated Danish houses around the station replace tents.", "has": ["river port", "railway"], "area_km2": null},
+   "standing": ["stanley-s-trading-post", "sims-chapel", "matadi-to-leopoldville-railway", "danish-houses"],
+   "events": [
+    {"year": 1898, "what": "The portage railway from Matadi is finished.", "src": ["s2"]},
+    {"year": 1899, "what": "Saint-Léopold Catholic parish is founded.", "src": ["s1"]}
+   ],
+   "src": ["s1"]
+  }
+ ],
+ "places": [
+  {
+   "id": "stanley-s-trading-post",
+   "name": "Stanley's trading post",
+   "kind": "fort",
+   "years": [1881, 1900],
+   "where": {"text": "hill near Ngaliema Bay", "near": null, "metres": null, "bearing": null},
+   "size": {"width": null, "depth": null, "height": null, "text": null},
+   "made_of": ["wood"],
+   "look": "Wooden fortification with a small village.",
+   "changes": [],
+   "sure": {"level": "documented", "why": "page gives year and material"},
+   "src": ["s1"]
+  },
+  {
+   "id": "sims-chapel",
+   "name": "Sims Chapel",
+   "kind": "chapel",
+   "years": [1891, 1900],
+   "where": {"text": "in Léopoldville", "near": "center", "metres": 0, "bearing": 0},
+   "size": {"width": null, "depth": null, "height": null, "text": null},
+   "made_of": null,
+   "look": "First Christian building of the city.",
+   "changes": [],
+   "sure": {"level": "documented", "why": "year given"},
+   "src": ["s1"]
+  },
+  {
+   "id": "matadi-to-leopoldville-railway",
+   "name": "Matadi to Léopoldville railway",
+   "kind": "railway",
+   "years": [1898, 1900],
+   "where": {"text": "ends at Léopoldville", "near": null, "metres": null, "bearing": null},
+   "size": {"width": null, "depth": null, "height": null, "text": null},
+   "made_of": null,
+   "look": "Portage railway around the rapids.",
+   "changes": [],
+   "sure": {"level": "documented", "why": "completion year given"},
+   "src": ["s1"]
+  },
+  {
+   "id": "danish-houses",
+   "name": "Danish houses",
+   "kind": "houses",
+   "years": [1898, 1900],
+   "where": {"text": "around the station", "near": "center", "metres": 0, "bearing": 0},
+   "size": {"width": null, "depth": null, "height": null, "text": null},
+   "made_of": ["prefabricated"],
+   "look": "Imported Belgian prefabs replacing tents.",
+   "changes": [],
+   "sure": {"level": "estimated", "why": "after the railway, years uncertain"},
+   "src": ["s1"]
+  }
+ ],
+ "open": ["How did the villagers regard Stanley's post?", "What was the largest village before 1700?", "What was the size of the main buildings? The pages read give none."],
+ "sources": {
+  "s1": {"title": "Kinshasa (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Kinshasa"},
+  "s2": {"title": "History of Kinshasa (Wikipedia)", "url": "https://en.wikipedia.org/wiki/History_of_Kinshasa"},
+  "s3": {"title": "Timeline of Kinshasa (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Timeline_of_Kinshasa"},
+  "s8": {"title": "Rulers: Congo Free State", "url": "https://www.wikidata.org/wiki/Q76048"}
+ }
+}

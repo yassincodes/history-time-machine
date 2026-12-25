@@ -1,0 +1,401 @@
+{
+ "id": "aden",
+ "name": "Aden",
+ "at": [12.8, 45.0333],
+ "years": [-750, 1900],
+ "about": "A harbour on a small peninsula near the Red Sea's mouth, on the route between Egypt and India.",
+ "eras": [
+  {
+   "years": [-750, 274],
+   "title": "Port of Awsan, then of Saba and Qataban",
+   "state": "South Arabian kingdoms",
+   "leaders": [{"name": "Karibʾil Watar", "title": "king of Sheba", "years": null, "did": ["Campaigned against the kingdom of Awsan."], "src": ["s1"]}],
+   "known_people": null,
+   "people": {
+    "count": null,
+    "language": "South Arabian",
+    "religion": "South Arabian gods such as Almaqah",
+    "food": null,
+    "clothes": null,
+    "work": "transshipment trade between Egypt and India",
+    "money": null,
+    "src": ["s1"],
+    "wider": ["language", "religion"]
+   },
+   "city": {"look": null, "has": ["harbour"], "area_km2": null},
+   "standing": [],
+   "events": [
+    {"year": -750, "what": "In the 8th century BC: The Kingdom of Awsan emerges at Aden.", "src": ["s2"]},
+    {"year": -550, "what": "In the 6th century BC: Awsan falls to the Qataban and Saba alliance.", "src": ["s2"]},
+    {"year": -50, "what": "In the 1st century BC: Known as Eudaemon, a transshipping point for Red Sea trade.", "src": ["s1"]}
+   ],
+   "src": ["s1"]
+  },
+  {
+   "years": [275, 570],
+   "title": "The Himyarites hold the port",
+   "state": "Himyarite Kingdom",
+   "leaders": null,
+   "known_people": null,
+   "people": {
+    "count": null,
+    "language": "South Arabian",
+    "religion": "Judaism among Himyarites",
+    "food": null,
+    "clothes": null,
+    "work": "sea trade",
+    "money": null,
+    "src": ["s1"],
+    "wider": ["language", "religion", "work"]
+   },
+   "city": {"look": "Great rock cisterns storing rainwater, probably Himyarite.", "has": ["harbour", "cisterns"], "area_km2": null},
+   "standing": ["cisterns-of-tawila"],
+   "events": [{"year": 275, "what": "The Himyarites overthrow Saba and take Aden.", "src": ["s1"]}],
+   "src": ["s1"]
+  },
+  {
+   "years": [571, 818],
+   "title": "Sasanian, then caliphal rule; a time of stagnation",
+   "state": "Sasanian Empire, then the caliphates",
+   "leaders": [
+    {"name": "Khosrow I Anushirvan", "title": "King of Kings", "years": [531, 579], "did": null, "src": ["s5"]},
+    {"name": "Hormizd IV", "title": "King of Kings", "years": [579, 590], "did": null, "src": ["s5"]},
+    {"name": "Khosrow II Parviz", "title": "King of Kings", "years": [590, 628], "did": null, "src": ["s5"]},
+    {"name": "Artaxerxes III (Ardashir III)", "title": "King of Kings", "years": [628, 630], "did": null, "src": ["s5"]},
+    {"name": "Abu Bakr", "title": "Caliph", "years": [632, 634], "did": null, "src": ["s6"]},
+    {"name": "Umar ibn al-Khattab", "title": "Caliph", "years": [634, 644], "did": null, "src": ["s6"]},
+    {"name": "Uthman ibn Affan", "title": "Caliph", "years": [644, 656], "did": null, "src": ["s6"]},
+    {"name": "Ali ibn Abi Talib", "title": "Caliph", "years": [656, 661], "did": null, "src": ["s6"]},
+    {"name": "Mu'awiya I", "title": "Caliph", "years": [661, 680], "did": null, "src": ["s6"]},
+    {"name": "Yazid I", "title": "Caliph", "years": [680, 683], "did": null, "src": ["s6"]},
+    {"name": "Mu'awiya II", "title": "Caliph", "years": [683, 684], "did": null, "src": ["s6"]},
+    {"name": "Marwan I", "title": "Caliph", "years": [684, 685], "did": null, "src": ["s6"]},
+    {"name": "Abd al-Malik", "title": "Caliph", "years": [685, 705], "did": null, "src": ["s6"]},
+    {"name": "Al-Walid I", "title": "Caliph", "years": [705, 715], "did": null, "src": ["s6"]},
+    {"name": "Sulayman", "title": "Caliph", "years": [715, 717], "did": null, "src": ["s6"]},
+    {"name": "Umar II (Umar ibn Abd al-Aziz)", "title": "Caliph", "years": [717, 720], "did": null, "src": ["s6"]},
+    {"name": "Yazid II", "title": "Caliph", "years": [720, 724], "did": null, "src": ["s6"]},
+    {"name": "Hisham", "title": "Caliph", "years": [724, 743], "did": null, "src": ["s6"]},
+    {"name": "Al-Walid II", "title": "Caliph", "years": [743, 744], "did": null, "src": ["s6"]},
+    {"name": "Marwan II", "title": "Caliph", "years": [744, 750], "did": null, "src": ["s6"]},
+    {"name": "Al-Saffah", "title": "Caliph", "years": [750, 754], "did": null, "src": ["s6"]},
+    {"name": "Al-Mansur", "title": "Caliph", "years": [754, 775], "did": null, "src": ["s6"]},
+    {"name": "Al-Mahdi", "title": "Caliph", "years": [775, 785], "did": null, "src": ["s6"]},
+    {"name": "Al-Hadi", "title": "Caliph", "years": [785, 786], "did": null, "src": ["s6"]},
+    {"name": "Harun al-Rashid", "title": "Caliph", "years": [786, 809], "did": null, "src": ["s6"]},
+    {"name": "Al-Amin", "title": "Caliph", "years": [809, 813], "did": null, "src": ["s6"]},
+    {"name": "Al-Ma'mun", "title": "Caliph", "years": [813, 833], "did": null, "src": ["s6"]}
+   ],
+   "known_people": null,
+   "people": {
+    "count": null,
+    "language": "Arabic",
+    "religion": "Islam from the seventh century",
+    "food": null,
+    "clothes": null,
+    "work": "a port in stagnation",
+    "money": null,
+    "src": ["s1"],
+    "wider": ["language", "religion", "work"]
+   },
+   "city": {"look": null, "has": null, "area_km2": null},
+   "standing": ["cisterns-of-tawila"],
+   "events": [
+    {"year": 571, "what": "The Sasanians take control of the city.", "src": ["s1"]},
+    {"year": 632, "what": "Islam enters Yemen under the Rashidun Caliphate.", "src": ["s2"]}
+   ],
+   "src": ["s1"]
+  },
+  {
+   "years": [819, 1172],
+   "title": "Local dynasties; Persians are the majority in the 10th century",
+   "state": "Banu Ziyad, Banu Ma'an, Banu Zuray",
+   "leaders": [
+    {"name": "Banu Ma'an", "title": "dynasty", "years": [1021, 1067], "did": ["Held independence from the Ziyadids."], "src": ["s2"]},
+    {"name": "Banu Zuray", "title": "dynasty", "years": [1067, 1173], "did": ["Rulers of Aden."], "src": ["s2"]}
+   ],
+   "known_people": [{"name": "al-Muqaddasi", "title": "geographer", "years": null, "did": "Reported that Persians were most of the townspeople.", "src": ["s1"]}],
+   "people": {
+    "count": null,
+    "language": "Arabic; Persian among many townspeople",
+    "religion": "Islam",
+    "food": null,
+    "clothes": null,
+    "work": "sea trade",
+    "money": null,
+    "src": ["s1"],
+    "wider": ["language"]
+   },
+   "city": {"look": null, "has": null, "area_km2": null},
+   "standing": ["cisterns-of-tawila", "sira-fortress"],
+   "events": [
+    {"year": 819, "what": "Banu Ziyad break from the Abbasids.", "src": ["s2"]},
+    {"year": 1021, "what": "The Banu Ma'an become independent.", "src": ["s2"]},
+    {"year": 1067, "what": "The Banu Zuray take power in Aden.", "src": ["s2"]}
+   ],
+   "src": ["s1"]
+  },
+  {
+   "years": [1173, 1453],
+   "title": "Ayyubids and Rasulids rebuild a great merchant city",
+   "state": "Ayyubids, then Rasulids",
+   "leaders": [
+    {"name": "Saladin", "title": "Sultan in Damascus", "years": [1174, 1193], "did": null, "src": ["s7"]},
+    {"name": "Al-Afdal Ali", "title": "Sultan in Damascus", "years": [1193, 1196], "did": null, "src": ["s7"]},
+    {"name": "Al-Adil I", "title": "Sultan in Damascus", "years": [1196, 1218], "did": null, "src": ["s7"]},
+    {"name": "Al-Mu'azzam Isa", "title": "Sultan in Damascus", "years": [1218, 1227], "did": null, "src": ["s7"]},
+    {"name": "Al-Nasir Dawud", "title": "Sultan in Damascus", "years": [1227, 1229], "did": null, "src": ["s7"]},
+    {"name": "Al-Ashraf Musa", "title": "Sultan in Damascus", "years": [1229, 1238], "did": null, "src": ["s7"]}
+   ],
+   "known_people": [
+    {"name": "Ibn Battuta", "title": "Moroccan traveller", "years": null, "did": "Visited and described the rain cisterns.", "src": ["s1"]},
+    {"name": "Othman al-Zangabili", "title": "Turkish ruler of Aden", "years": null, "did": "May have begun the Sira fortress.", "src": ["s3"]},
+    {"name": "Zheng He", "title": "Chinese explorer", "years": null, "did": "Visited Aden with his fleet.", "src": ["s2"]}
+   ],
+   "people": {
+    "count": null,
+    "language": "Arabic",
+    "religion": "Islam",
+    "food": null,
+    "clothes": null,
+    "work": "merchant port with Egypt, Sindh, Gujarat, East Africa, China",
+    "money": null,
+    "src": ["s1"],
+    "wider": ["language"]
+   },
+   "city": {"look": null, "has": ["harbour", "cisterns"], "area_km2": null},
+   "standing": ["cisterns-of-tawila", "sira-fortress"],
+   "events": [
+    {"year": 1173, "what": "The Ayyubids take power.", "src": ["s2"]},
+    {"year": 1175, "what": "Rebuilding in solid form begins; sailors and merchants come.", "src": ["s1"]},
+    {"year": 1229, "what": "The Rasulids take power.", "src": ["s2"]},
+    {"year": 1330, "what": "Ibn Battuta visits.", "src": ["s2"]},
+    {"year": 1421, "what": "A Ming mission brings robes for the king of Aden.", "src": ["s1"]}
+   ],
+   "src": ["s1"]
+  },
+  {
+   "years": [1454, 1537],
+   "title": "Tahirid rule; Portuguese attacks",
+   "state": "Tahirids",
+   "leaders": [{"name": "Tahirids", "title": "dynasty", "years": [1454, 1538], "did": ["Ruled the port."], "src": ["s2"]}],
+   "known_people": [{"name": "Ludovico di Varthema", "title": "Italian traveller", "years": null, "did": "Visited Aden.", "src": ["s2"]}],
+   "people": {
+    "count": null,
+    "language": "Arabic",
+    "religion": "Islam [1]",
+    "food": null,
+    "clothes": null,
+    "work": "sea trade",
+    "money": null,
+    "src": ["s1", "s4"],
+    "wider": ["language", "work"]
+   },
+   "city": {"look": null, "has": ["harbour", "aqueduct", "fortress"], "area_km2": null},
+   "standing": ["cisterns-of-tawila", "sira-fortress"],
+   "events": [
+    {"year": 1454, "what": "The Tahirids take power.", "src": ["s2"]},
+    {"year": 1500, "what": "An aqueduct is built from Bir Mahait.", "src": ["s2"]},
+    {"year": 1513, "what": "Albuquerque's Portuguese attack without success.", "src": ["s2"]}
+   ],
+   "src": ["s1"]
+  },
+  {
+   "years": [1538, 1734],
+   "title": "Ottoman then Zaydi rule; the city shrinks",
+   "state": "Ottomans, then Zaydi Imamate",
+   "leaders": [
+    {"name": "Suleiman the Magnificent", "title": "Sultan", "years": [1520, 1566], "did": null, "src": ["s8"]},
+    {"name": "Selim II", "title": "Sultan", "years": [1566, 1574], "did": null, "src": ["s8"]},
+    {"name": "Murad III", "title": "Sultan", "years": [1574, 1595], "did": null, "src": ["s8"]},
+    {"name": "Mehmed III", "title": "Sultan", "years": [1595, 1603], "did": null, "src": ["s8"]},
+    {"name": "Ahmed I", "title": "Sultan", "years": [1603, 1617], "did": null, "src": ["s8"]},
+    {"name": "Mustafa I", "title": "Sultan", "years": [1617, 1618], "did": null, "src": ["s8"]},
+    {"name": "Osman II", "title": "Sultan", "years": [1618, 1622], "did": null, "src": ["s8"]},
+    {"name": "Al-Mu'ayyad Muhammad", "title": "Imam", "years": [1620, 1644], "did": null, "src": ["s9"]},
+    {"name": "Mustafa I", "title": "Sultan", "years": [1622, 1623], "did": null, "src": ["s8"]},
+    {"name": "Murad IV", "title": "Sultan", "years": [1623, 1640], "did": null, "src": ["s8"]},
+    {"name": "Al-Mutawakkil Isma'il", "title": "Imam", "years": [1644, 1676], "did": null, "src": ["s9"]},
+    {"name": "Al-Mahdi Ahmad ibn al-Hasan", "title": "Imam", "years": [1676, 1681], "did": null, "src": ["s9"]},
+    {"name": "Al-Mu'ayyad Muhammad ibn Isma'il", "title": "Imam", "years": [1681, 1687], "did": null, "src": ["s9"]},
+    {"name": "Al-Mahdi Muhammad", "title": "Imam", "years": [1687, 1718], "did": null, "src": ["s9"]},
+    {"name": "Al-Mutawakkil al-Qasim", "title": "Imam", "years": [1718, 1727], "did": null, "src": ["s9"]},
+    {"name": "Al-Mansur al-Husayn", "title": "Imam", "years": [1727, 1748], "did": null, "src": ["s9"]}
+   ],
+   "known_people": null,
+   "people": {
+    "count": null,
+    "language": "Arabic",
+    "religion": "Islam",
+    "food": null,
+    "clothes": null,
+    "work": "a diminished port",
+    "money": null,
+    "src": ["s1"],
+    "wider": ["language", "religion", "work"]
+   },
+   "city": {"look": null, "has": null, "area_km2": null},
+   "standing": ["cisterns-of-tawila", "sira-fortress"],
+   "events": [{"year": 1538, "what": "The Ottomans take the city.", "src": ["s1"]}],
+   "src": ["s1"]
+  },
+  {
+   "years": [1735, 1838],
+   "title": "A village under the Sultan of Lahej",
+   "state": "Sultanate of Lahej",
+   "leaders": null,
+   "known_people": [
+    {"name": "Sir Home Popham", "title": "British admiral", "years": null, "did": "Made a treaty with the Sultan.", "src": ["s1"]},
+    {"name": "Sir Robert Grant", "title": "governor of Bombay", "years": null, "did": "Urged seizing strong places to protect India.", "src": ["s1"]}
+   ],
+   "people": {
+    "count": [{"min": 600, "max": 600, "year": 1800}],
+    "language": "Arabic, with Somalis and Indians among the people",
+    "religion": "Muslims, Jews and others",
+    "food": null,
+    "clothes": null,
+    "work": "small port",
+    "money": null,
+    "src": ["s1"],
+    "wider": ["language", "work"]
+   },
+   "city": {"look": "Reed-mat huts among the ruins of former wealth.", "has": null, "area_km2": null},
+   "standing": ["cisterns-of-tawila", "sira-fortress"],
+   "events": [{"year": 1735, "what": "The Sultan of Lahej is in power.", "src": ["s2"]}, {"year": 1802, "what": "A treaty is made with the British.", "src": ["s1"]}],
+   "src": ["s1"]
+  },
+  {
+   "years": [1839, 1900],
+   "title": "British free port, churches, a synagogue and the Suez route",
+   "state": "British Empire",
+   "leaders": [{"name": "British Empire", "title": "colonial power", "years": [1839, 1967], "did": ["Held Aden as a port and garrison."], "src": ["s1"]}],
+   "known_people": [{"name": "Arthur Rimbaud", "title": "French poet", "years": null, "did": "Lived in Aden from 1880 to 1891.", "src": ["s1"]}],
+   "people": {
+    "count": null,
+    "language": "Arabic, with English among rulers",
+    "religion": "Muslims, Jews, Catholics and Protestants [1]",
+    "food": null,
+    "clothes": null,
+    "work": "free port and shipping",
+    "money": null,
+    "src": ["s1", "s2"]
+   },
+   "city": {"look": null, "has": ["harbour", "fortress", "churches", "synagogue"], "area_km2": null},
+   "standing": ["cisterns-of-tawila", "sira-fortress", "aidrus-mosque", "catholic-church", "grand-synagogue-of-aden", "protestant-church", "big-ben-aden"],
+   "events": [
+    {"year": 1839, "what": "The British take Aden.", "src": ["s1"]},
+    {"year": 1850, "what": "Aden becomes a free port.", "src": ["s2"]},
+    {"year": 1858, "what": "The Grand Synagogue is built.", "src": ["s2"]},
+    {"year": 1868, "what": "The Sultan of Lahej sells Jebel Ihsan and Sirah island.", "src": ["s2"]},
+    {"year": 1869, "what": "The Suez Canal opens and affects the port.", "src": ["s2"]},
+    {"year": 1889, "what": "A port trust is set up.", "src": ["s2"]}
+   ],
+   "src": ["s1"]
+  }
+ ],
+ "places": [
+  {
+   "id": "cisterns-of-tawila",
+   "name": "Cisterns of Tawila",
+   "kind": "cisterns",
+   "years": [275, 1900],
+   "where": {"text": "Aden, Tawila", "near": "center", "metres": 0, "bearing": 0},
+   "size": {"width": null, "depth": null, "height": null, "text": null},
+   "made_of": ["rock"],
+   "look": "Rainwater reservoirs for the town's drinking water.",
+   "changes": [],
+   "sure": {"level": "estimated", "why": "probably Himyarite, date unknown"},
+   "src": ["s1"]
+  },
+  {
+   "id": "sira-fortress",
+   "name": "Sira Fortress",
+   "kind": "fortress",
+   "years": [1050, 1900],
+   "where": {"text": "Sira", "near": "center", "metres": 2854, "bearing": 141},
+   "size": {"width": null, "depth": null, "height": null, "text": null},
+   "made_of": null,
+   "look": "Fort guarding the harbour, garrisoned by the British.",
+   "changes": [],
+   "sure": {"level": "partly", "why": "11th century origin"},
+   "src": ["s1"]
+  },
+  {
+   "id": "aidrus-mosque",
+   "name": "Aidrus Mosque",
+   "kind": "mosque",
+   "years": [1859, 1900],
+   "where": {"text": "Crater", "near": "center", "metres": 3087, "bearing": 174},
+   "size": {"width": null, "depth": null, "height": null, "text": null},
+   "made_of": null,
+   "look": "Sufi mosque of al-Aydarus, rebuilt in 1859.",
+   "changes": [{"year": 1859, "what": "Destroyed and then rebuilt.", "src": ["s4"]}],
+   "sure": {"level": "partly", "why": "late 15th or early 16th century"},
+   "src": ["s1"]
+  },
+  {
+   "id": "catholic-church",
+   "name": "Catholic church",
+   "kind": "church",
+   "years": [1852, 1900],
+   "where": {"text": "Aden", "near": null, "metres": null, "bearing": null},
+   "size": {"width": null, "depth": null, "height": null, "text": null},
+   "made_of": null,
+   "look": "Catholic church.",
+   "changes": [],
+   "sure": {"level": "documented", "why": "year given"},
+   "src": ["s1"]
+  },
+  {
+   "id": "grand-synagogue-of-aden",
+   "name": "Grand Synagogue of Aden",
+   "kind": "synagogue",
+   "years": [1858, 1900],
+   "where": {"text": "Aden", "near": null, "metres": null, "bearing": null},
+   "size": {"width": null, "depth": null, "height": null, "text": null},
+   "made_of": null,
+   "look": "Synagogue of the Jewish community.",
+   "changes": [],
+   "sure": {"level": "documented", "why": "year given"},
+   "src": ["s1"]
+  },
+  {
+   "id": "protestant-church",
+   "name": "Protestant church",
+   "kind": "church",
+   "years": [1871, 1900],
+   "where": {"text": "Aden", "near": null, "metres": null, "bearing": null},
+   "size": {"width": null, "depth": null, "height": null, "text": null},
+   "made_of": null,
+   "look": "Protestant church.",
+   "changes": [],
+   "sure": {"level": "documented", "why": "year given"},
+   "src": ["s1"]
+  },
+  {
+   "id": "big-ben-aden",
+   "name": "Big Ben Aden",
+   "kind": "clock tower",
+   "years": [1890, 1900],
+   "where": {"text": "above Steamer Point", "near": null, "metres": null, "bearing": null},
+   "size": {"width": null, "depth": null, "height": null, "text": null},
+   "made_of": null,
+   "look": "Small copy of London's clock tower.",
+   "changes": [],
+   "sure": {"level": "documented", "why": "year given"},
+   "src": ["s1"]
+  }
+ ],
+ "open": ["Who first built the great cisterns of Tawila?", "When was the first mosque of Aden built?", "What was the size of the main buildings? The pages read give none."],
+ "sources": {
+  "s1": {"title": "Aden (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Aden"},
+  "s2": {"title": "Timeline of Aden (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Timeline_of_Aden"},
+  "s3": {"title": "Sira Fortress (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Sira_Fortress"},
+  "s4": {"title": "Aidrus Mosque (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Aidrus_Mosque"},
+  "s5": {"title": "Rulers: Sasanian Empire", "url": "https://en.wikipedia.org/wiki/List_of_monarchs_of_Iran"},
+  "s6": {"title": "Rulers: Rashidun Caliphate", "url": "https://en.wikipedia.org/wiki/List_of_caliphs"},
+  "s7": {"title": "Rulers: Ayyubid dynasty", "url": "https://en.wikipedia.org/wiki/List_of_Ayyubid_rulers"},
+  "s8": {"title": "Rulers: Ottoman Empire", "url": "https://en.wikipedia.org/wiki/List_of_sultans_of_the_Ottoman_Empire"},
+  "s9": {"title": "Rulers: Zaydi Imamate of Yemen", "url": "https://en.wikipedia.org/wiki/Imams_of_Yemen"}
+ }
+}

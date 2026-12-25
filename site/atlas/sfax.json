@@ -1,0 +1,380 @@
+{
+ "id": "sfax",
+ "name": "Sfax",
+ "at": [34.74, 10.76],
+ "years": [849, 1900],
+ "about": "A Mediterranean port founded in 849 on the ruins of Taparura.",
+ "eras": [
+  {
+   "years": [849, 971],
+   "title": "The Aghlabids found a walled town with a great mosque",
+   "state": "Aghlabids, then Fatimids",
+   "leaders": [
+    {"name": "Muhammad I Abu 'l-Abbas", "title": "Emir", "years": [841, 856], "did": null, "src": ["s8"]},
+    {"name": "Abu Ibrahim Ahmad", "title": "Emir", "years": [856, 864], "did": null, "src": ["s8"]},
+    {"name": "Muhammad II of Ifriqiya", "title": "Emir", "years": [864, 875], "did": null, "src": ["s8"]},
+    {"name": "Ibn al-Aghlab", "title": "Emir", "years": [875, 902], "did": null, "src": ["s8"]},
+    {"name": "Ziyadat Allah III of Ifriqiya", "title": "Emir", "years": [903, 909], "did": null, "src": ["s8"]},
+    {"name": "Abdullah al-Mahdi Billah", "title": "Caliph", "years": [909, 934], "did": null, "src": ["s9"]},
+    {"name": "Al-Qa'im Bi-Amrillah", "title": "Caliph", "years": [934, 946], "did": null, "src": ["s9"]},
+    {"name": "Al-Mansur Billah", "title": "Caliph", "years": [946, 953], "did": null, "src": ["s9"]},
+    {"name": "Al-Mu'izz li-Din Allah", "title": "Caliph", "years": [953, 975], "did": null, "src": ["s9"]}
+   ],
+   "known_people": [
+    {"name": "Abu Abbas Muhammad", "title": "Aghlabid prince", "years": null, "did": "Built the medina between 849 and 851.", "src": ["s1"]},
+    {"name": "Mohammed Al Kotti", "title": "mason", "years": null, "did": "Named as builder of Bou Chouaicha Mosque.", "src": ["s5"]}
+   ],
+   "people": {"count": null, "language": "Arabic", "religion": "Islam", "food": null, "clothes": null, "work": "port trade", "money": null, "src": ["s1"], "wider": ["language"]},
+   "city": {"look": null, "has": ["walls", "mosque", "harbour"], "area_km2": null},
+   "standing": ["great-mosque-of-sfax", "medina-walls"],
+   "events": [
+    {"year": 849, "what": "The Aghlabids found Sfax on the site of Taparura.", "src": ["s1"]},
+    {"year": 950, "what": "Sfax is an independent city-state by the century's end.", "src": ["s1"]}
+   ],
+   "src": ["s1"]
+  },
+  {
+   "years": [972, 1147],
+   "title": "An independent town and then Zirid times",
+   "state": "Zirids",
+   "leaders": [
+    {"name": "Al-Mu'izz li-Din Allah", "title": "Caliph", "years": [953, 975], "did": null, "src": ["s9"]},
+    {"name": "Badis ibn Mansur", "title": "Emir", "years": [995, 1016], "did": null, "src": ["s10"]},
+    {"name": "Al-Mu'izz ibn Badis", "title": "Emir", "years": [1016, 1062], "did": null, "src": ["s10"]},
+    {"name": "Tamim ibn al-Mu'izz", "title": "Emir", "years": [1062, 1108], "did": null, "src": ["s10"]},
+    {"name": "Yahya ibn Tamim", "title": "Emir", "years": [1108, 1116], "did": null, "src": ["s10"]},
+    {"name": "Ali ibn Yahya", "title": "Emir", "years": [1116, 1121], "did": null, "src": ["s10"]}
+   ],
+   "known_people": [
+    {"name": "Sidi Belhassan El Lakhmi", "title": "scholar", "years": null, "did": "Built a mosque that became a training centre.", "src": ["s6"]},
+    {"name": "al-Idrisi", "title": "geographer", "years": null, "did": "Described a thriving walled city with many markets.", "src": ["s1"]}
+   ],
+   "people": {
+    "count": null,
+    "language": "Arabic",
+    "religion": "Islam",
+    "food": null,
+    "clothes": null,
+    "work": "markets, fishing with fish enclosures, fruit from Gabes",
+    "money": null,
+    "src": ["s1", "s6"],
+    "wider": ["language"]
+   },
+   "city": {"look": "Stone wall, iron-plated gates, watchtowers, cisterns.", "has": ["walls", "gates", "markets", "cisterns"], "area_km2": null},
+   "standing": ["great-mosque-of-sfax", "medina-walls", "driba-mosque"],
+   "events": [{"year": 1050, "what": "In the 11th century: El Lakhmi comes from Kairouan and builds a mosque.", "src": ["s6"]}],
+   "src": ["s1"]
+  },
+  {
+   "years": [1148, 1158],
+   "title": "Sicilian occupation and revolt",
+   "state": "Kingdom of Sicily",
+   "leaders": [{"name": "Roger II of Sicily", "title": "king", "years": [1148, 1156], "did": ["Conquered and held the city."], "src": ["s1"]}],
+   "known_people": null,
+   "people": {
+    "count": null,
+    "language": "Arabic",
+    "religion": "Islam; Christian rulers",
+    "food": null,
+    "clothes": null,
+    "work": "port trade",
+    "money": null,
+    "src": ["s1"],
+    "wider": ["language", "religion", "work"]
+   },
+   "city": {"look": null, "has": null, "area_km2": null},
+   "standing": ["great-mosque-of-sfax", "medina-walls", "driba-mosque"],
+   "events": [
+    {"year": 1148, "what": "Roger II of Sicily conquers Sfax.", "src": ["s1"]},
+    {"year": 1156, "what": "A revolt frees the city, which passes to the Almohads.", "src": ["s1"]}
+   ],
+   "src": ["s1"]
+  },
+  {
+   "years": [1159, 1573],
+   "title": "Almohad and Hafsid rule; a base of corsairs",
+   "state": "Almohads, then Hafsids",
+   "leaders": [
+    {"name": "Abd al-Mu'min", "title": "Caliph", "years": [1147, 1163], "did": null, "src": ["s11"]},
+    {"name": "Abou Yahya Abou Bekr", "title": "Hafsid ruler", "years": null, "did": ["Restored unity and retook Kerkennah."], "src": ["s1"]},
+    {"name": "Abu Yaqub Yusuf I", "title": "Caliph", "years": [1163, 1184], "did": null, "src": ["s11"]},
+    {"name": "Abu Yusuf Yaqub al-Mansur", "title": "Caliph", "years": [1184, 1199], "did": null, "src": ["s11"]},
+    {"name": "Muhammad al-Nasir", "title": "Caliph", "years": [1199, 1213], "did": null, "src": ["s11"]},
+    {"name": "Yusuf II al-Mustansir", "title": "Caliph", "years": [1213, 1224], "did": null, "src": ["s11"]},
+    {"name": "Abdallah al-Adil", "title": "Caliph", "years": [1224, 1227], "did": null, "src": ["s11"]},
+    {"name": "Yahya, Almohad Caliph", "title": "Caliph", "years": [1227, 1229], "did": null, "src": ["s11"]},
+    {"name": "Idris al-Ma'mun", "title": "Caliph", "years": [1229, 1232], "did": null, "src": ["s11"]},
+    {"name": "Mohammad Abu Zakariya Yahya", "title": "Sultan", "years": [1229, 1249], "did": null, "src": ["s12"]},
+    {"name": "Muhammad I al-Mustansir", "title": "Sultan", "years": [1249, 1277], "did": null, "src": ["s12"]},
+    {"name": "Yahya II al-Wàthiq", "title": "Sultan", "years": [1277, 1279], "did": null, "src": ["s12"]},
+    {"name": "Abu-Ishaq Ibrahim", "title": "Sultan", "years": [1279, 1283], "did": null, "src": ["s12"]},
+    {"name": "Ibn Abi-Umara", "title": "Sultan", "years": [1283, 1284], "did": null, "src": ["s12"]},
+    {"name": "Abu Hafs Umar I", "title": "Sultan", "years": [1284, 1295], "did": null, "src": ["s12"]},
+    {"name": "Abu-Zakariyyà Yahya III", "title": "Sultan", "years": [1295, 1301], "did": null, "src": ["s12"]},
+    {"name": "Abu-Assida Muhàmmad", "title": "Sultan", "years": [1301, 1309], "did": null, "src": ["s12"]},
+    {"name": "Abu-l-Baqà Khàlid", "title": "Sultan", "years": [1309, 1311], "did": null, "src": ["s12"]},
+    {"name": "Abu-Yahya Abu-Bakr", "title": "Sultan", "years": [1318, 1350], "did": null, "src": ["s12"]},
+    {"name": "Abu-Ishaq Ibrahim II", "title": "Sultan", "years": [1350, 1369], "did": null, "src": ["s12"]},
+    {"name": "Abu-l-Baqà Khàlid", "title": "Sultan", "years": [1369, 1371], "did": null, "src": ["s12"]},
+    {"name": "Abu al-Abbas Ahmad II", "title": "Sultan", "years": [1371, 1394], "did": null, "src": ["s12"]},
+    {"name": "Uthman", "title": "Sultan", "years": [1435, 1488], "did": null, "src": ["s12"]},
+    {"name": "Abu Zakariya Yahya IV", "title": "Sultan", "years": [1488, 1489], "did": null, "src": ["s12"]},
+    {"name": "Abd-al-Mumin ibn Ibrahim", "title": "Sultan", "years": [1489, 1490], "did": null, "src": ["s12"]},
+    {"name": "Abu Yahya Zakariya", "title": "Sultan", "years": [1490, 1494], "did": null, "src": ["s12"]},
+    {"name": "Abû `Abd Allâh Muhammad IV al-Mutawakkil", "title": "Sultan", "years": [1494, 1526], "did": null, "src": ["s12"]},
+    {"name": "Mulay Hassan", "title": "Sultan", "years": [1526, 1543], "did": null, "src": ["s12"]},
+    {"name": "Mulay Ahmad", "title": "Sultan", "years": [1543, 1573], "did": null, "src": ["s12"]},
+    {"name": "Abû `Abd Allâh Muhammad", "title": "Sultan", "years": [1573, 1574], "did": null, "src": ["s12"]}
+   ],
+   "known_people": null,
+   "people": {
+    "count": null,
+    "language": "Arabic",
+    "religion": "Islam",
+    "food": null,
+    "clothes": null,
+    "work": "seafaring, corsairing and port trade",
+    "money": null,
+    "src": ["s1", "s7"],
+    "wider": ["language"]
+   },
+   "city": {"look": null, "has": ["walls"], "area_km2": null},
+   "standing": ["great-mosque-of-sfax", "medina-walls", "driba-mosque", "sidi-elyes-mosque"],
+   "events": [
+    {"year": 1185, "what": "Venice attacks the corsair base without success.", "src": ["s1"]},
+    {"year": 1306, "what": "The medina walls keep their form from this time.", "src": ["s1"]},
+    {"year": 1335, "what": "The Kerkennah Islands are retaken from Christians.", "src": ["s1"]},
+    {"year": 1485, "what": "Sidi Elyes Mosque's minaret is restored.", "src": ["s7"]}
+   ],
+   "src": ["s1"]
+  },
+  {
+   "years": [1574, 1704],
+   "title": "Ottoman Tunis; shrines and saints",
+   "state": "Regency of Tunis",
+   "leaders": [
+    {"name": "Abû `Abd Allâh Muhammad", "title": "Sultan", "years": [1573, 1574], "did": null, "src": ["s12"]},
+    {"name": "Hammouda Pacha Bey", "title": "Bey", "years": [1631, 1666], "did": null, "src": ["s13"]},
+    {"name": "Mohamed Bey El Mouradi", "title": "Bey", "years": [1675, 1696], "did": null, "src": ["s13"]},
+    {"name": "Romdhane Bey", "title": "Bey", "years": [1696, 1699], "did": null, "src": ["s13"]},
+    {"name": "Ibrahim Sharif", "title": "Bey", "years": [1702, 1705], "did": null, "src": ["s13"]}
+   ],
+   "known_people": [
+    {"name": "Sidi Ali Ennouri", "title": "saint", "years": [1643, 1706], "did": "Sfaxian saint whose home became his shrine.", "src": ["s3"]},
+    {"name": "Sidi Amar Kammoun", "title": "holy man", "years": null, "did": "Paid for the minaret of his mausoleum.", "src": ["s2"]},
+    {"name": "Murad II Bey", "title": "bey", "years": null, "did": "Founded the mausoleum in thanks for a cure.", "src": ["s2"]}
+   ],
+   "people": {
+    "count": null,
+    "language": "Arabic",
+    "religion": "Islam, with veneration of saints [2]",
+    "food": null,
+    "clothes": null,
+    "work": "port and craft trades",
+    "money": null,
+    "src": ["s1", "s3"],
+    "wider": ["language", "work"]
+   },
+   "city": {"look": null, "has": null, "area_km2": null},
+   "standing": ["great-mosque-of-sfax", "medina-walls", "sidi-amar-kammoun-mausoleum", "sidi-ali-ennouri-mausoleum", "driba-mosque", "sidi-elyes-mosque"],
+   "events": [
+    {"year": 1636, "what": "Sidi Amar Kammoun's minaret is built.", "src": ["s2"]},
+    {"year": 1643, "what": "About 1643: Sidi Ali Ennouri is born, later a saint of Sfax.", "src": ["s3"]}
+   ],
+   "src": ["s1"]
+  },
+  {
+   "years": [1705, 1880],
+   "title": "Husainid beys; Frankish quarter and Venetian bombardment",
+   "state": "Beylik of Tunis",
+   "leaders": [
+    {"name": "Ibrahim Sharif", "title": "Bey", "years": [1702, 1705], "did": null, "src": ["s13"]},
+    {"name": "Al-Husayn I ibn Ali", "title": "Bey", "years": [1705, 1735], "did": null, "src": ["s14"]},
+    {"name": "Abu l-Hasan Ali I", "title": "Bey", "years": [1735, 1756], "did": null, "src": ["s14"]},
+    {"name": "Muhammad I ar-Rashid", "title": "Bey", "years": [1756, 1759], "did": null, "src": ["s14"]},
+    {"name": "Ali II ibn Hussein", "title": "Bey", "years": [1759, 1782], "did": null, "src": ["s14"]},
+    {"name": "Hammuda Pasha Bey", "title": "Bey", "years": [1782, 1814], "did": null, "src": ["s14"]},
+    {"name": "Mahmud ibn Muhammad", "title": "Bey", "years": [1814, 1824], "did": null, "src": ["s14"]},
+    {"name": "Al-Husayn II ibn Mahmud", "title": "Bey", "years": [1824, 1835], "did": null, "src": ["s14"]},
+    {"name": "Mustafa I of Tunisia", "title": "Bey", "years": [1835, 1837], "did": null, "src": ["s14"]},
+    {"name": "Ahmad I ibn Mustafa", "title": "Bey", "years": [1837, 1855], "did": null, "src": ["s14"]},
+    {"name": "Muhammad II ibn al-Husayn", "title": "Bey", "years": [1855, 1859], "did": null, "src": ["s14"]},
+    {"name": "Muhammad III as-Sadiq", "title": "Bey", "years": [1859, 1881], "did": null, "src": ["s14"]}
+   ],
+   "known_people": [{"name": "Mohamed Menif", "title": "builder", "years": null, "did": "Built the Sidi Belhassen Karray zaouia.", "src": ["s4"]}],
+   "people": {
+    "count": null,
+    "language": "Arabic",
+    "religion": "Muslims, Jews and Christians",
+    "food": null,
+    "clothes": null,
+    "work": "maritime trade",
+    "money": null,
+    "src": ["s1"],
+    "wider": ["language"]
+   },
+   "city": {"look": null, "has": ["walls", "Frankish quarter"], "area_km2": null},
+   "standing": [
+    "great-mosque-of-sfax",
+    "medina-walls",
+    "sidi-amar-kammoun-mausoleum",
+    "sidi-ali-ennouri-mausoleum",
+    "driba-mosque",
+    "sidi-elyes-mosque",
+    "sidi-belhassen-karray-mausoleum"
+   ],
+   "events": [
+    {"year": 1776, "what": "The Frankish quarter is built for Jews and Christians.", "src": ["s1"]},
+    {"year": 1783, "what": "The Great Mosque's enlargement is finished.", "src": ["s1"]},
+    {"year": 1785, "what": "Venetians bombard Sfax repeatedly.", "src": ["s1"]},
+    {"year": 1830, "what": "The Frankish quarter is walled.", "src": ["s1"]}
+   ],
+   "src": ["s1"]
+  },
+  {
+   "years": [1881, 1900],
+   "title": "French protectorate after a bombardment",
+   "state": "French Protectorate of Tunisia",
+   "leaders": [
+    {"name": "Muhammad III as-Sadiq", "title": "Bey", "years": [1859, 1881], "did": null, "src": ["s14"]},
+    {"name": "Muhammad III as-Sadiq", "title": "Bey", "years": [1881, 1882], "did": null, "src": ["s15"]},
+    {"name": "Ali III ibn al-Husayn", "title": "Bey", "years": [1882, 1900], "did": null, "src": ["s15"]}
+   ],
+   "known_people": null,
+   "people": {
+    "count": null,
+    "language": "Arabic, French among rulers",
+    "religion": "Muslims, Jews and Christians",
+    "food": null,
+    "clothes": null,
+    "work": "olives, fishing, leather and wool",
+    "money": null,
+    "src": ["s1"],
+    "wider": ["language", "work"]
+   },
+   "city": {"look": null, "has": ["walls"], "area_km2": null},
+   "standing": [
+    "great-mosque-of-sfax",
+    "medina-walls",
+    "sidi-amar-kammoun-mausoleum",
+    "sidi-ali-ennouri-mausoleum",
+    "driba-mosque",
+    "sidi-elyes-mosque",
+    "sidi-belhassen-karray-mausoleum"
+   ],
+   "events": [{"year": 1881, "what": "French authorities report on bombed monuments.", "src": ["s5"]}],
+   "src": ["s1"]
+  }
+ ],
+ "places": [
+  {
+   "id": "great-mosque-of-sfax",
+   "name": "Great Mosque of Sfax",
+   "kind": "mosque",
+   "years": [849, 1900],
+   "where": {"text": "medina", "near": "center", "metres": 0, "bearing": 0},
+   "size": {"width": null, "depth": null, "height": null, "text": null},
+   "made_of": null,
+   "look": "Congregational mosque, enlarged by 1783.",
+   "changes": [{"year": 1783, "what": "Enlargement completed with a new mihrab.", "src": ["s1"]}],
+   "sure": {"level": "estimated", "why": "built with the medina"},
+   "src": ["s1"]
+  },
+  {
+   "id": "medina-walls",
+   "name": "Medina walls",
+   "kind": "walls",
+   "years": [849, 1900],
+   "where": {"text": "around the medina", "near": "center", "metres": 0, "bearing": 0},
+   "size": {"width": 2750, "depth": null, "height": null, "text": null},
+   "made_of": ["stone"],
+   "look": "Walls with towers, about 2,750 m long.",
+   "changes": [],
+   "sure": {"level": "documented", "why": "building years given"},
+   "src": ["s1"]
+  },
+  {
+   "id": "sidi-amar-kammoun-mausoleum",
+   "name": "Sidi Amar Kammoun Mausoleum",
+   "kind": "mausoleum",
+   "years": [1636, 1900],
+   "where": {"text": "Borj Ennar street", "near": "center", "metres": 599, "bearing": 151},
+   "size": {"width": null, "depth": null, "height": 9.3, "text": null},
+   "made_of": null,
+   "look": "Shrine with a square minaret 9.3 m high.",
+   "changes": [],
+   "sure": {"level": "partly", "why": "founding date unclear"},
+   "src": ["s1"]
+  },
+  {
+   "id": "sidi-ali-ennouri-mausoleum",
+   "name": "Sidi Ali Ennouri Mausoleum",
+   "kind": "mausoleum",
+   "years": [1650, 1900],
+   "where": {"text": "Ali Ennouri Street", "near": null, "metres": null, "bearing": null},
+   "size": {"width": null, "depth": null, "height": null, "text": null},
+   "made_of": null,
+   "look": "Saint's home turned shrine.",
+   "changes": [],
+   "sure": {"level": "estimated", "why": "second half of 17th century"},
+   "src": ["s1"]
+  },
+  {
+   "id": "driba-mosque",
+   "name": "Driba Mosque",
+   "kind": "mosque",
+   "years": [1050, 1900],
+   "where": {"text": "Driba Street", "near": "center", "metres": 476, "bearing": 153},
+   "size": {"width": null, "depth": null, "height": null, "text": null},
+   "made_of": null,
+   "look": "Small mosque of 320 square metres.",
+   "changes": [],
+   "sure": {"level": "partly", "why": "11th century"},
+   "src": ["s1"]
+  },
+  {
+   "id": "sidi-elyes-mosque",
+   "name": "Sidi Elyes Mosque",
+   "kind": "mosque",
+   "years": [1450, 1900],
+   "where": {"text": "by the Kasbah square", "near": "center", "metres": 684, "bearing": 188},
+   "size": {"width": null, "depth": null, "height": null, "text": null},
+   "made_of": null,
+   "look": "Mosque with an inscribed minaret.",
+   "changes": [],
+   "sure": {"level": "estimated", "why": "existed in the 15th century"},
+   "src": ["s1"]
+  },
+  {
+   "id": "sidi-belhassen-karray-mausoleum",
+   "name": "Sidi Belhassen Karray Mausoleum",
+   "kind": "zaouia",
+   "years": [1850, 1900],
+   "where": {"text": "eastern medina", "near": null, "metres": null, "bearing": null},
+   "size": {"width": null, "depth": null, "height": null, "text": null},
+   "made_of": null,
+   "look": "Zaouia in the medina.",
+   "changes": [],
+   "sure": {"level": "partly", "why": "19th century"},
+   "src": ["s1"]
+  }
+ ],
+ "open": ["What was left of Taparura when Sfax was founded?", "How did the townspeople fare under Sicilian rule?"],
+ "sources": {
+  "s1": {"title": "Sfax (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Sfax"},
+  "s2": {"title": "Sidi Amar Kammoun Mausoleum (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Sidi_Amar_Kammoun_Mausoleum"},
+  "s3": {"title": "Sidi Ali Ennouri Mausoleum (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Sidi_Ali_Ennouri_Mausoleum"},
+  "s4": {"title": "Sidi Belhassen Karray Mausoleum (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Sidi_Belhassen_Karray_Mausoleum"},
+  "s5": {"title": "Bou Chouaicha Mosque (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Bou_Chouaicha_Mosque"},
+  "s6": {"title": "Driba Mosque (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Driba_Mosque"},
+  "s7": {"title": "Sidi Elyes Mosque (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Sidi_Elyes_Mosque"},
+  "s8": {"title": "Rulers: Aghlabid Emirate of Ifriqiya", "url": "https://www.wikidata.org/wiki/Q207600"},
+  "s9": {"title": "Rulers: Fatimid Caliphate", "url": "https://www.wikidata.org/wiki/Q160307"},
+  "s10": {"title": "Rulers: Zirid Emirate of Ifriqiya", "url": "https://www.wikidata.org/wiki/Q205718"},
+  "s11": {"title": "Rulers: Almohad Caliphate", "url": "https://www.wikidata.org/wiki/Q199688"},
+  "s12": {"title": "Rulers: Hafsid Sultanate", "url": "https://www.wikidata.org/wiki/Q752662"},
+  "s13": {"title": "Rulers: Regency of Tunis (Ottoman)", "url": "https://www.wikidata.org/wiki/Q2477859"},
+  "s14": {"title": "Rulers: Beylik of Tunis (Husainid)", "url": "https://www.wikidata.org/wiki/Q4899891"},
+  "s15": {"title": "Rulers: French Protectorate of Tunisia", "url": "https://www.wikidata.org/wiki/Q2017684"}
+ }
+}
