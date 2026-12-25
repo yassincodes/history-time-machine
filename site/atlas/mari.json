@@ -1,0 +1,263 @@
+{
+ "id": "mari",
+ "name": "Mari",
+ "at": [34.5494, 40.89],
+ "years": [-2900, -300],
+ "about": "A planned trading city on the Euphrates with a great palace and thousands of clay tablets.",
+ "eras": [
+  {
+   "years": [-2900, -2501],
+   "title": "A new city founded to watch the river trade",
+   "state": "First kingdom of Mari",
+   "leaders": null,
+   "known_people": null,
+   "people": {
+    "count": null,
+    "language": "Founders Sumerians or East Semitic speakers",
+    "religion": null,
+    "food": null,
+    "clothes": null,
+    "work": "river trade, smelting, dyeing and pottery",
+    "money": null,
+    "src": ["s1"]
+   },
+   "city": {"look": "A round city with an embankment, rampart, towers, canal and craft quarters.", "has": null, "area_km2": null},
+   "standing": ["city-rampart"],
+   "events": [
+    {"year": -2900, "what": "About 2900 BC: Mari is founded as a new city on the Euphrates trade routes.", "src": ["s1"]},
+    {"year": -2550, "what": "About 2550 BC: The city is abandoned for unknown reasons.", "src": ["s1"]}
+   ],
+   "src": ["s1"]
+  },
+  {
+   "years": [-2500, -2267],
+   "title": "The rebuilt hegemonic kingdom, destroyed by Akkad",
+   "state": "Second kingdom of Mari",
+   "leaders": [{"name": "Ishtup-Ishar", "title": "king", "years": null, "did": ["Conquered Emar in the war with Ebla."], "src": ["s1"]}],
+   "known_people": [{"name": "Kun-Damu", "title": "king of Ebla", "years": null, "did": "Defeated Mari.", "src": ["s1"]}],
+   "people": {
+    "count": null,
+    "language": "East Semitic dialect close to Eblaite",
+    "religion": "Temples of Ishtar, Ishtarat, Ninhursag, Shamash and Ninni-Zaza",
+    "food": null,
+    "clothes": null,
+    "work": "trade and craft",
+    "money": null,
+    "src": ["s1"]
+   },
+   "city": {"look": null, "has": null, "area_km2": null},
+   "standing": ["royal-palace-of-mari", "city-rampart", "temple-of-ishtar", "temple-of-ninhursag", "massif-rouge"],
+   "events": [{"year": -2500, "what": "Mari is rebuilt and leads an East Semitic state.", "src": ["s1"]}],
+   "src": ["s1"]
+  },
+  {
+   "years": [-2266, -1831],
+   "title": "Ruled by the Shakkanakku governors",
+   "state": "Akkad, then Shakkanakku rulers",
+   "leaders": null,
+   "known_people": null,
+   "people": {
+    "count": null,
+    "language": "Akkadian",
+    "religion": "The sacred enclosure and Ninhursag's temple are kept",
+    "food": null,
+    "clothes": null,
+    "work": "river trade",
+    "money": null,
+    "src": ["s1"],
+    "wider": ["work"]
+   },
+   "city": {"look": "Rebuilt ramparts, a wall 10 m wide and a new palace.", "has": null, "area_km2": null},
+   "standing": ["royal-palace-of-mari", "city-rampart", "temple-of-ishtar", "temple-of-ninhursag", "massif-rouge"],
+   "events": [{"year": -1850, "what": "In the 19th century BC: The Shakkanakku dynasty collapses.", "src": ["s1"]}],
+   "src": ["s1"]
+  },
+  {
+   "years": [-1830, -1797],
+   "title": "Amorite kings of the Lim family",
+   "state": "Lim dynasty of Mari",
+   "leaders": [
+    {"name": "Yaggid-Lim", "title": "king", "years": null, "did": ["Made Mari seat of the Lim dynasty."], "src": ["s1"]},
+    {"name": "Sumu-Yamam", "title": "king", "years": null, "did": ["Assassinated after two years."], "src": ["s1"]},
+    {"name": "Yahdun-Lim", "title": "king", "years": [-1820, -1798], "did": ["Ruled Mari until assassinated."], "src": ["s1"]}
+   ],
+   "known_people": null,
+   "people": {
+    "count": null,
+    "language": "Amorite spoken; Akkadian written",
+    "religion": "Temples of Dagan and Ishtar",
+    "food": null,
+    "clothes": null,
+    "work": "trade on the Euphrates",
+    "money": null,
+    "src": ["s1"],
+    "wider": ["religion"]
+   },
+   "city": {"look": null, "has": null, "area_km2": null},
+   "standing": ["royal-palace-of-mari", "city-rampart", "temple-of-ishtar", "temple-of-ninhursag", "massif-rouge"],
+   "events": [
+    {"year": -1830, "what": "About 1830 BC: Mari becomes the seat of the Amorite Lim dynasty.", "src": ["s1"]},
+    {"year": -1798, "what": "About 1798 BC: Yahdun-Lim is assassinated after a lost war.", "src": ["s1"]}
+   ],
+   "src": ["s1"]
+  },
+  {
+   "years": [-1796, -1777],
+   "title": "Annexed to Upper Mesopotamia",
+   "state": "Kingdom of Upper Mesopotamia",
+   "leaders": [
+    {"name": "Shamshi-Adad I", "title": "king", "years": [-1809, -1776], "did": ["Annexed Mari and set his son on its throne."], "src": ["s1"]},
+    {"name": "Yasmah-Adad", "title": "king", "years": null, "did": ["Ruled Mari for his father; overthrown."], "src": ["s1"]}
+   ],
+   "known_people": [{"name": "Shibtu", "title": "princess of Yamhad", "years": null, "did": "Married Zimri-Lim.", "src": ["s1"]}],
+   "people": {
+    "count": null,
+    "language": "Amorite and Akkadian",
+    "religion": "Temples of the city, with the palace also a temple",
+    "food": null,
+    "clothes": null,
+    "work": "administration kept on tablets",
+    "money": null,
+    "src": ["s1"],
+    "wider": ["religion"]
+   },
+   "city": {"look": null, "has": null, "area_km2": null},
+   "standing": ["royal-palace-of-mari", "city-rampart", "temple-of-ishtar", "temple-of-ninhursag", "massif-rouge"],
+   "events": [],
+   "src": ["s1"]
+  },
+  {
+   "years": [-1776, -1760],
+   "title": "Zimri-Lim's prosperous palace city",
+   "state": "Lim dynasty of Mari",
+   "leaders": [{"name": "Zimri-Lim", "title": "king", "years": [-1776, -1761], "did": ["Secured the region and lived in the great palace."], "src": ["s1"]}],
+   "known_people": [
+    {"name": "Qarni-Lim", "title": "king of Andarig", "years": null, "did": "Defeated by Zimri-Lim.", "src": ["s1"]},
+    {"name": "Yarim-Lim I", "title": "king of Yamhad", "years": null, "did": "Backed Zimri-Lim and gave him his daughter.", "src": ["s1"]},
+    {"name": "Hammurabi", "title": "king of Babylon", "years": null, "did": "Conquered and then razed the city.", "src": ["s2"]}
+   ],
+   "people": {
+    "count": null,
+    "language": "Amorite spoken; Akkadian written; some Hurrian",
+    "religion": "Temples; the palace also served as a temple",
+    "food": null,
+    "clothes": null,
+    "work": "wide trade from Afghanistan to Crete; metals and textiles",
+    "money": null,
+    "src": ["s1"]
+   },
+   "city": {"look": "A great palace at the heart of the city.", "has": null, "area_km2": null},
+   "standing": ["royal-palace-of-mari", "city-rampart", "temple-of-ishtar", "temple-of-ninhursag", "massif-rouge"],
+   "events": [
+    {"year": -1776, "what": "About 1776 BC: A Sim'alite leader overthrows Yasmah-Adad.", "src": ["s1"]},
+    {"year": -1771, "what": "About 1771 BC: Zimri-Lim defeats Andarig and Mari prospers.", "src": ["s1"]},
+    {"year": -1761, "what": "Babylon conquers Mari.", "src": ["s2"]}
+   ],
+   "src": ["s1"]
+  },
+  {
+   "years": [-1759, -300],
+   "title": "A small settlement until it vanishes",
+   "state": "Babylonian, Assyrian and later rule",
+   "leaders": null,
+   "known_people": [
+    {"name": "Nergal-Erish", "title": "Assyrian governor", "years": null, "did": "Given Mari to govern.", "src": ["s1"]},
+    {"name": "Shamash-Risha-Usur", "title": "administrator", "years": null, "did": "Styled himself governor of Suhu and Mari.", "src": ["s1"]},
+    {"name": "Tukulti-Mer", "title": "king of Hana", "years": null, "did": "Took the title king of Mari against Assyria.", "src": ["s1"]}
+   ],
+   "people": {
+    "count": null,
+    "language": "Akkadian",
+    "religion": null,
+    "food": null,
+    "clothes": null,
+    "work": "a small settlement",
+    "money": null,
+    "src": ["s1"],
+    "wider": ["work", "language"]
+   },
+   "city": {"look": null, "has": ["walls", "gates", "palace", "temples", "canal"], "area_km2": null},
+   "standing": ["royal-palace-of-mari", "city-rampart", "temple-of-ishtar", "temple-of-ninhursag", "massif-rouge"],
+   "events": [
+    {"year": -1759, "what": "The city and its palace are destroyed.", "src": ["s2"]},
+    {"year": -1243, "what": "About 1243 BC: Mari is listed among Assyria's conquests.", "src": ["s1"]},
+    {"year": -1074, "what": "About 1074 BC: Tukulti-Mer rebels against Assyria.", "src": ["s1"]},
+    {"year": -810, "what": "About 810 BC: Mari is given to the governor Nergal-Erish.", "src": ["s1"]},
+    {"year": -323, "what": "Mari disappears from records in Hellenistic times.", "src": ["s1"]}
+   ],
+   "src": ["s1"]
+  }
+ ],
+ "places": [
+  {
+   "id": "royal-palace-of-mari",
+   "name": "Royal Palace of Mari",
+   "kind": "palace",
+   "years": [-2500, -1759],
+   "where": {"text": "heart of the city", "near": "center", "metres": 261, "bearing": 328},
+   "size": {"width": null, "depth": null, "height": null, "text": null},
+   "made_of": ["stone", "mudbrick"],
+   "look": "2.5 ha palace with courts and shrine",
+   "changes": [{"year": -1759, "what": "Babylon destroys the palace.", "src": ["s2"]}],
+   "sure": {"level": "partly", "why": "several palaces in one place"},
+   "src": ["s2"]
+  },
+  {
+   "id": "city-rampart",
+   "name": "City rampart",
+   "kind": "wall",
+   "years": [-2900, -1759],
+   "where": {"text": "around the city", "near": "center", "metres": 0, "bearing": 0},
+   "size": {"width": null, "depth": 6.7, "height": 10, "text": null},
+   "made_of": ["earth"],
+   "look": "circular rampart with towers",
+   "changes": [],
+   "sure": {"level": "partly", "why": "years follow the city"},
+   "src": ["s1"]
+  },
+  {
+   "id": "temple-of-ishtar",
+   "name": "Temple of Ishtar",
+   "kind": "temple",
+   "years": [-2500, -1759],
+   "where": {"text": "west side of the city", "near": "center", "metres": 0, "bearing": 0},
+   "size": {"width": null, "depth": null, "height": null, "text": null},
+   "made_of": ["mudbrick"],
+   "look": "temple outside the central group",
+   "changes": [],
+   "sure": {"level": "estimated", "why": "years not given"},
+   "src": ["s1"]
+  },
+  {
+   "id": "temple-of-ninhursag",
+   "name": "Temple of Ninhursag",
+   "kind": "temple",
+   "years": [-2500, -1759],
+   "where": {"text": "city centre", "near": "center", "metres": 0, "bearing": 0},
+   "size": {"width": null, "depth": null, "height": null, "text": null},
+   "made_of": ["mudbrick"],
+   "look": "temple kept through later periods",
+   "changes": [],
+   "sure": {"level": "estimated", "why": "years not given"},
+   "src": ["s1"]
+  },
+  {
+   "id": "massif-rouge",
+   "name": "Massif Rouge",
+   "kind": "temple",
+   "years": [-2500, -1759],
+   "where": {"text": "city centre", "near": "center", "metres": 0, "bearing": 0},
+   "size": {"width": null, "depth": null, "height": null, "text": null},
+   "made_of": ["mudbrick"],
+   "look": "temple of an unknown god",
+   "changes": [],
+   "sure": {"level": "estimated", "why": "years not given"},
+   "src": ["s1"]
+  }
+ ],
+ "open": ["Why did the Shakkanakku dynasty collapse?", "Who were the gods of the sacred enclosure and the red temple?"],
+ "sources": {
+  "s1": {"title": "Mari, Syria (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Mari,_Syria"},
+  "s2": {"title": "Royal Palace of Mari (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Royal_Palace_of_Mari"}
+ }
+}

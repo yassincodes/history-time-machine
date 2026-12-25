@@ -59,6 +59,9 @@ def when(t):
     y = d.year(t); m = re.search(r'(?<![\d,.–-])(1[0-8]\d\d|[5-9]\d\d)[–-](\d\d\d?\d?)(?!\d)(?! ?BC)', t)
     if m and y and y[0] > 0 and str(y[0]) in t[m.end():] and str(y[0]) not in t[:m.end()]: y = int(m[1]), False   # "1820–1870 ... from 500 to 1500 students"
     if y and re.search(r'\bbetween the years? 1[89]\d\d and 19', t, re.I): return None
+    if y and not y[1]:   # "Karna (1072–1094) defeated ...": the years of a reign or a life, not of the event
+        m = re.search(r'\((?:[^()]*?[;,] ?)?(r\. ?|reigned |ruled )?(?:c\. ?)?' + str(abs(y[0])) + r'\s?[–-]\s?(\d{2,4})', t)
+        if m and (m[1] or len(m[2]) == len(str(abs(y[0]))) and abs(int(m[2]) - abs(y[0])) >= 8): y = (y[0], True)
     if y: return (*y, '')
     if d.LATE.search(t) or re.search(r'\b(?:19|20)\d\d\b', t): return None
     m = re.search(r'\b(\d{1,2})(?:st|nd|rd|th)[ -]centur(?:y|ies)( BCE?)?', t)

@@ -71,4 +71,17 @@ def digest(i):
         t = pick(s.text(r), 700, seen, True)
         if not AGE.search(LATE.sub('', t + s.box(r))): continue   # nothing on it before 1900
         shown += 1; print(f'\n=== PLACE "{n}"' + (f' {m[0]} m from the center' if m else '') + '\n' + '\n'.join(s.box(r).split('\n')[:14])[:420] + '\n' + t)
+    if shown < 4:   # an old site: its buildings are described on its own page, often without a year
+        rows = []; used = 0
+        for f in main:
+            n, _, r = open(os.path.join(s.CACHE, f), encoding='utf8').read().partition('\n'); head = ''
+            for l in s.text(r).split('\n'):
+                if l.startswith('## '): head = l[3:]; continue
+                for x in cuts(l):
+                    if 40 < len(x) and s.fold(x)[:90] not in seen and re.search(r'\b(?:temple|palace|wall|gate|ziggurat|tomb|house|court|room|precinct|mosque|church|theatre|sanctuary|pyramid|platform|street|canal|citadel|tower|hall|bath|fresco|brick|stone|stupa|shrine|pottery|tablet)s?\b', x, re.I) and not re.search(r'UNESCO|museum|tourist|visitor', x):
+                        rows.append((2 * bool(SIZE.search(x)) + len(set(re.findall(r'temple|palace|wall|gate|ziggurat|tomb|house|court|precinct|mosque|theatre|citadel|brick|stone|plaster|painted|column|roof', x, re.I))) - 2 * bool(re.search(r'excavat|expedition|archaeologist|season', x)), len(rows), n.replace('_', ' '), x[:340]))
+        keep = []
+        for q in sorted(rows, key=lambda q: (-q[0], q[1])):
+            if used + len(q[3]) < 4500: used += len(q[3]); keep.append(q)
+        if keep: print('\n=== REMAINS: what stood here (places can come from this)'); [print(f'({q[2]}) {q[3]}') for q in sorted(keep, key=lambda q: q[1])]
 if __name__ == '__main__': digest(sys.argv[1])

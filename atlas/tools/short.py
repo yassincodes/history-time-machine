@@ -21,6 +21,7 @@ Network, last:
 import json, os, re, sys, unicodedata, urllib.parse
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__))); import draft as d, source, check, net, finish, tidy
 slug = lambda n: re.sub(r'[^a-z0-9]+', '-', unicodedata.normalize('NFKD', n).encode('ascii', 'ignore').decode().lower()).strip('-') or 'x'
+PLAIN = set('coin coins silver gold copper bronze money trade local region regional with from then also later among under their other goods sold made early late many some used paid'.split())
 LIFE = dict(LANG='language', REL='religion', FOOD='food', CLOTHES='clothes', WORK='work', MONEY='money')
 def ys(t):
     n = [int(x) for x in re.findall(r'(?<![\d])-?\d+', t.replace('–', ' ').replace(' to ', ' ')) if int(x)]
@@ -30,6 +31,7 @@ def life(t):
     v = [int(x) if re.fullmatch(r'-?\d+', x) else None for x in t[:2]]
     return v if len(v) == 2 and None not in v and v[0] <= v[1] else None
 def expand(i, text, T):
+    PAGES = source.fold(' '.join(open(os.path.join(source.CACHE, f), encoding='utf8').read() for f in source.mine(i)))   # to see that a word was not written from memory
     r = d.ROSTER[i]; bad = []; page = open(os.path.join(source.CACHE, i + '.txt'), encoding='utf8').readline().strip().replace('_', ' ')
     url = lambda t: 'https://en.wikipedia.org/wiki/' + urllib.parse.quote(t.replace(' ', '_'), safe='(),_')
     S = {'s1': {'title': page + ' (Wikipedia)', 'url': url(page)}}
@@ -56,7 +58,7 @@ def expand(i, text, T):
         if f in made: return made[f]
         hit = next((k for k in known if f == k or f in k.split(' / ')[0]), None); k = slug(n); made[f] = k
         N['people'][k] = {'name': known[hit][0] if hit else n, 'life': known[hit][1] if hit else None, 'page': known[hit][2] if hit else page}; return k
-    for raw in text.split('\n'):
+    for raw in sorted(text.split('\n'), key=lambda l: not l.startswith('G ')):   # groups first, so a tie may name one that is written lower down
         l = raw.strip()
         if not l or l[0] in '#`': continue
         w, _, rest = l.partition(' ')
@@ -82,6 +84,7 @@ def expand(i, text, T):
             elif w in LIFE:
                 t = rest.strip()
                 if t in ('', '?', '-', 'null'): continue
+                if '~' in t and w in ('MONEY', 'FOOD', 'CLOTHES') and not any(k.rstrip('s') in PAGES for k in re.findall(r'[a-z]{4,}', source.fold(t)) if k not in PLAIN): bad.append(f'{w} {t}: no word of it is on the pages, left out'); continue
                 if '~' in t: t = ' '.join(t.replace('~', ' ').split()); era['people'].setdefault('wider', []).append(LIFE[w])
                 era['people'][LIFE[w]] = t; era['people']['src'] += c
             elif w == 'LOOK': era['city']['look'] = rest

@@ -1,0 +1,364 @@
+{
+ "id": "cologne",
+ "name": "Cologne",
+ "at": [50.9364, 6.9528],
+ "years": [-38, 1900],
+ "about": "A Rhine city founded among the Ubii, Roman capital, archbishop's see and great trading town.",
+ "eras": [
+  {
+   "years": [-38, 461],
+   "title": "Ubian settlement becomes a Roman colony and provincial capital",
+   "state": "Roman Empire",
+   "leaders": [{"name": "Postumus", "title": "emperor of the Gallic Empire", "years": [260, 271], "did": ["Made Cologne capital of his Gallic Empire."], "src": ["s1"]}],
+   "known_people": [
+    {"name": "Marcus Vipsanius Agrippa", "title": "Roman general", "years": null, "did": "Agreed terms under which the Ubii settled here.", "src": ["s2"]},
+    {
+     "name": "Agrippina the Younger",
+     "title": "wife of Emperor Claudius, born here",
+     "years": null,
+     "did": "Asked for her home village to become a colonia.",
+     "src": ["s2"]
+    }
+   ],
+   "people": {
+    "count": [{"min": 45000, "max": 45000, "year": 90}, {"min": 20000, "max": 20000, "year": 250}],
+    "language": "Latin under Rome, among a Germanic population",
+    "religion": "Roman colony with a Jewish community documented in 321; Christians too [1]",
+    "food": null,
+    "clothes": null,
+    "work": "River and road trade where five Roman roads met the Rhine",
+    "money": "Roman coin",
+    "src": ["s3", "s2", "s1"],
+    "wider": ["language", "money"]
+   },
+   "city": {"look": "A walled Roman town on the left bank, with a bridge to a fort across the river.", "has": ["walls", "bridge", "aqueduct", "sewers"], "area_km2": null},
+   "standing": ["st-gereon-s-basilica", "bridge-over-the-rhine"],
+   "events": [
+    {"year": -38, "what": "The Ubii found Oppidum Ubiorum.", "src": ["s1"]},
+    {"year": 50, "what": "Romans establish the colony.", "src": ["s3"]},
+    {"year": 80, "what": "The Eifel aqueduct is built.", "src": ["s3"]},
+    {"year": 355, "what": "The Alemanni besiege and plunder the town.", "src": ["s2"]}
+   ],
+   "src": ["s1"]
+  },
+  {
+   "years": [462, 924],
+   "title": "Frankish town, then an archbishopric",
+   "state": "Frankish Kingdom and East Francia",
+   "leaders": [
+    {"name": "Clovis I", "title": "King", "years": [481, 511], "did": null, "src": ["s11"]},
+    {"name": "Childeric II", "title": "King", "years": [662, 675], "did": ["Had his residence here."], "src": ["s11", "s3"]},
+    {"name": "Theuderic III", "title": "King", "years": [675, 691], "did": null, "src": ["s11"]},
+    {"name": "Clovis IV", "title": "King", "years": [691, 695], "did": null, "src": ["s11"]},
+    {"name": "Childebert III", "title": "King", "years": [695, 711], "did": null, "src": ["s11"]},
+    {"name": "Dagobert III", "title": "King", "years": [711, 715], "did": null, "src": ["s11"]},
+    {"name": "Chilperic II", "title": "King", "years": [715, 721], "did": null, "src": ["s11"]},
+    {"name": "Theuderic IV", "title": "King", "years": [721, 737], "did": null, "src": ["s11"]},
+    {"name": "Childeric III", "title": "King", "years": [743, 751], "did": null, "src": ["s11"]},
+    {"name": "Pepin the Short", "title": "King", "years": [751, 768], "did": null, "src": ["s11"]},
+    {"name": "Louis the Pious", "title": "King", "years": [814, 840], "did": null, "src": ["s11"]},
+    {"name": "Louis the German", "title": "King", "years": [843, 876], "did": null, "src": ["s12"]},
+    {"name": "Louis III the Younger", "title": "King", "years": [876, 882], "did": null, "src": ["s12"]},
+    {"name": "Charles the Fat", "title": "King", "years": [882, 887], "did": null, "src": ["s12"]},
+    {"name": "Arnulf of Carinthia", "title": "King", "years": [887, 899], "did": null, "src": ["s12"]},
+    {"name": "Louis the Child", "title": "King", "years": [900, 911], "did": null, "src": ["s12"]},
+    {"name": "Conrad I of Germany", "title": "King", "years": [911, 918], "did": null, "src": ["s12"]},
+    {"name": "Henry I the Fowler", "title": "King", "years": [919, 936], "did": null, "src": ["s12"]}
+   ],
+   "known_people": [
+    {"name": "Hildebold", "title": "chaplain to Charlemagne, archbishop", "years": null, "did": "First archbishop, enlarged St Gereon's.", "src": ["s2"]},
+    {"name": "Gunther", "title": "archbishop", "years": null, "did": "Excommunicated for backing Lothair II's remarriage.", "src": ["s2"]}
+   ],
+   "people": {
+    "count": null,
+    "language": "Frankish speech, Latin in the church",
+    "religion": "Christian; the Merovingian kings built an episcopal church",
+    "food": null,
+    "clothes": null,
+    "work": "Trade on the Rhine",
+    "money": null,
+    "src": ["s1", "s8", "s2"],
+    "wider": ["language"]
+   },
+   "city": {"look": "A much shrunken town inside the old Roman one.", "has": ["church", "walls"], "area_km2": null},
+   "standing": ["old-cathedral", "st-gereon-s-basilica", "bridge-over-the-rhine"],
+   "events": [
+    {"year": 462, "what": "The town falls to the Ripuarian Franks.", "src": ["s2"]},
+    {"year": 795, "what": "Hildebold is raised to archbishop.", "src": ["s2"]},
+    {"year": 873, "what": "Wilbert consecrates the Old Cathedral.", "src": ["s2"]}
+   ],
+   "src": ["s1"]
+  },
+  {
+   "years": [925, 1287],
+   "title": "Great church building and growth under the archbishops",
+   "state": "Holy Roman Empire",
+   "leaders": [
+    {"name": "Henry I the Fowler", "title": "King", "years": [919, 936], "did": null, "src": ["s12"]},
+    {"name": "Otto I the Great", "title": "King", "years": [936, 962], "did": null, "src": ["s12"]},
+    {"name": "Otto I the Great", "title": "Emperor", "years": [962, 973], "did": null, "src": ["s13"]},
+    {"name": "Otto II", "title": "Emperor", "years": [973, 983], "did": null, "src": ["s13"]},
+    {"name": "Otto III", "title": "Emperor", "years": [996, 1002], "did": null, "src": ["s13"]},
+    {"name": "Henry II, Holy Roman Emperor", "title": "ruler", "years": [1014, 1024], "did": null, "src": ["s13"]},
+    {"name": "Conrad II", "title": "Emperor", "years": [1027, 1039], "did": null, "src": ["s13"]},
+    {"name": "Henry III", "title": "Emperor", "years": [1046, 1056], "did": null, "src": ["s13"]},
+    {"name": "Henry IV", "title": "Emperor", "years": [1084, 1106], "did": null, "src": ["s13"]},
+    {"name": "Henry V", "title": "Emperor", "years": [1106, 1125], "did": null, "src": ["s13"]},
+    {"name": "Lothair III", "title": "Emperor", "years": [1133, 1137], "did": null, "src": ["s13"]},
+    {"name": "Conrad III of Germany", "title": "Emperor", "years": [1138, 1152], "did": null, "src": ["s13"]},
+    {"name": "Frederick Barbarossa", "title": "Emperor", "years": [1152, 1190], "did": null, "src": ["s13"]},
+    {"name": "Henry VI", "title": "Emperor", "years": [1191, 1197], "did": null, "src": ["s13"]},
+    {"name": "Otto IV, Holy Roman Emperor", "title": "ruler", "years": [1209, 1215], "did": null, "src": ["s13"]},
+    {"name": "Frederick II, Holy Roman Emperor", "title": "ruler", "years": [1220, 1250], "did": null, "src": ["s13"]},
+    {"name": "William II of Holland", "title": "Emperor", "years": [1250, 1256], "did": null, "src": ["s13"]},
+    {"name": "Rudolph I of Germany", "title": "Emperor", "years": [1273, 1291], "did": null, "src": ["s13"]}
+   ],
+   "known_people": [
+    {"name": "Bruno I", "title": "archbishop, brother of Otto I", "years": [925, 965], "did": "Founded several monasteries here.", "src": ["s2"]},
+    {"name": "Rainald of Dassel", "title": "archbishop", "years": null, "did": "Gave the relics of the Three Wise Men to the cathedral.", "src": ["s1"]},
+    {"name": "Phillip von Heinsberg", "title": "archbishop", "years": null, "did": "Enclosed the city with walls; commissioned the Three Kings shrine.", "src": ["s1"]},
+    {"name": "Engelbert", "title": "archbishop", "years": null, "did": "Fought for the see's power; murdered in 1225.", "src": ["s2"]},
+    {"name": "Konrad von Hochstaden", "title": "archbishop", "years": null, "did": "Began the Gothic cathedral.", "src": ["s2"]}
+   ],
+   "people": {
+    "count": [{"min": 40000, "max": 40000, "year": 1000}, {"min": 50000, "max": 50000, "year": 1200}],
+    "language": "German dialect of the Rhineland, Latin in church",
+    "religion": "Catholic, with a Jewish community and great pilgrimage",
+    "food": null,
+    "clothes": "Merchants known for a luxurious standard of living",
+    "work": "Long-distance trade; merchants known for prosperity",
+    "money": null,
+    "src": ["s2", "s1"],
+    "wider": ["language"]
+   },
+   "city": {"look": "Romanesque churches rising inside new walls and suburbs.", "has": ["walls", "churches", "market", "harbour"], "area_km2": null},
+   "standing": ["cologne-cathedral", "old-cathedral", "basilica-of-st-cunibert", "st-gereon-s-basilica"],
+   "events": [
+    {"year": 1164, "what": "Relics of the Three Wise Men make the city a pilgrimage centre.", "src": ["s1"]},
+    {"year": 1201, "what": "The city joins the Hanseatic League.", "src": ["s3"]},
+    {"year": 1248, "what": "Work starts on the Gothic cathedral.", "src": ["s2"]}
+   ],
+   "src": ["s1"]
+  },
+  {
+   "years": [1288, 1474],
+   "title": "A free city in all but name",
+   "state": "Holy Roman Empire",
+   "leaders": [
+    {"name": "Rudolph I of Germany", "title": "Emperor", "years": [1273, 1291], "did": null, "src": ["s13"]},
+    {"name": "Albert I of Germany", "title": "Emperor", "years": [1298, 1308], "did": null, "src": ["s13"]},
+    {"name": "Henry VII, Holy Roman Emperor", "title": "ruler", "years": [1312, 1313], "did": null, "src": ["s13"]},
+    {"name": "Louis IV of Bavaria", "title": "Emperor", "years": [1328, 1347], "did": null, "src": ["s13"]},
+    {"name": "Charles IV", "title": "Emperor", "years": [1355, 1378], "did": null, "src": ["s13"]},
+    {"name": "Sigismund", "title": "Emperor", "years": [1411, 1437], "did": null, "src": ["s13"]},
+    {"name": "Albert II of Germany", "title": "Emperor", "years": [1438, 1439], "did": null, "src": ["s13"]},
+    {"name": "Frederick III, Holy Roman Emperor", "title": "ruler", "years": [1440, 1493], "did": null, "src": ["s13"]}
+   ],
+   "known_people": [
+    {"name": "Thomas Aquinas", "title": "theologian", "years": null, "did": "Studied here under Albertus Magnus.", "src": ["s1"]},
+    {"name": "Albertus Magnus", "title": "scholar", "years": null, "did": "Taught Thomas Aquinas here.", "src": ["s1"]},
+    {"name": "Ulrich Zell", "title": "printer", "years": null, "did": "Set up a printing press.", "src": ["s3"]}
+   ],
+   "people": {
+    "count": [{"min": 50000, "max": 55000, "year": 1300}],
+    "language": "Rhineland German, Latin at the university",
+    "religion": "Catholic; the Jews suffered a pogrom in 1349",
+    "food": null,
+    "clothes": null,
+    "work": "Trade in wine to England, cloth, printing; guilds, some of women only [1]",
+    "money": null,
+    "src": ["s1", "s2"],
+    "wider": ["language"]
+   },
+   "city": {"look": "City hall, walls and the unfinished cathedral choir with its crane-high works.", "has": ["walls", "city hall", "university", "harbour"], "area_km2": null},
+   "standing": ["cologne-cathedral", "basilica-of-st-cunibert", "st-gereon-s-basilica", "cologne-city-hall"],
+   "events": [
+    {"year": 1288, "what": "At Worringen citizens and Brabant defeat the archbishop.", "src": ["s2"]},
+    {"year": 1349, "what": "Pogrom against the Jews during the Black Death.", "src": ["s2"]},
+    {"year": 1388, "what": "The university is founded.", "src": ["s3"]},
+    {"year": 1396, "what": "The Verbundbrief constitution takes effect.", "src": ["s3"]},
+    {"year": 1471, "what": "The city is excluded from the Hanseatic League.", "src": ["s2"]}
+   ],
+   "src": ["s1"]
+  },
+  {
+   "years": [1475, 1793],
+   "title": "Free imperial city losing ground to sea trade",
+   "state": "Holy Roman Empire",
+   "leaders": [
+    {"name": "Frederick III, Holy Roman Emperor", "title": "ruler", "years": [1440, 1493], "did": null, "src": ["s13"]},
+    {"name": "Maximilian I", "title": "Emperor", "years": [1493, 1519], "did": null, "src": ["s13"]},
+    {"name": "Charles V, Holy Roman Emperor", "title": "ruler", "years": [1519, 1556], "did": null, "src": ["s13"]},
+    {"name": "Ferdinand I, Holy Roman Emperor", "title": "ruler", "years": [1556, 1564], "did": null, "src": ["s13"]},
+    {"name": "Maximilian II, Holy Roman Emperor", "title": "ruler", "years": [1564, 1576], "did": null, "src": ["s13"]},
+    {"name": "Emperor Rudolf II", "title": "ruler", "years": [1576, 1612], "did": null, "src": ["s13"]},
+    {"name": "Matthias, Holy Roman Emperor", "title": "ruler", "years": [1612, 1619], "did": null, "src": ["s13"]},
+    {"name": "Ferdinand II, Holy Roman Emperor", "title": "ruler", "years": [1619, 1637], "did": null, "src": ["s13"]},
+    {"name": "Ferdinand III, Holy Roman Emperor", "title": "ruler", "years": [1637, 1657], "did": null, "src": ["s13"]},
+    {"name": "Leopold I, Holy Roman Emperor", "title": "ruler", "years": [1658, 1705], "did": null, "src": ["s13"]},
+    {"name": "Joseph I, Holy Roman Emperor", "title": "ruler", "years": [1705, 1711], "did": null, "src": ["s13"]},
+    {"name": "Charles VI, Holy Roman Emperor", "title": "ruler", "years": [1711, 1740], "did": null, "src": ["s13"]},
+    {"name": "Charles VII, Holy Roman Emperor", "title": "ruler", "years": [1742, 1745], "did": null, "src": ["s13"]},
+    {"name": "Francis I, Holy Roman Emperor", "title": "ruler", "years": [1745, 1765], "did": null, "src": ["s13"]},
+    {"name": "Joseph II, Holy Roman Emperor", "title": "ruler", "years": [1765, 1790], "did": null, "src": ["s13"]},
+    {"name": "Leopold II, Holy Roman Emperor", "title": "ruler", "years": [1790, 1792], "did": null, "src": ["s13"]},
+    {"name": "Francis II, Holy Roman Emperor", "title": "ruler", "years": [1792, 1806], "did": null, "src": ["s13"]}
+   ],
+   "known_people": [
+    {"name": "Cornelis Floris", "title": "Antwerp sculptor", "years": null, "did": "Made two archbishops' epitaphs for the cathedral.", "src": ["s2"]},
+    {"name": "Giovanni Maria Farina", "title": "perfumer", "years": null, "did": "Launched Eau de Cologne.", "src": ["s3"]}
+   ],
+   "people": {
+    "count": [{"min": 40000, "max": 40000, "year": 1750}, {"min": 40000, "max": 40000, "year": 1794}],
+    "language": "German",
+    "religion": "Catholic; Lutherans and Protestants banished [2]",
+    "food": "Wine traded in quantity",
+    "clothes": "Silk braid and embroidery made here",
+    "work": "Silk weaving by putting-out, printing, wine and cloth trade, Eau de Cologne [2]",
+    "money": null,
+    "src": ["s2", "s3", "s1"]
+   },
+   "city": {"look": "Walled city with churches and a Renaissance loggia on the city hall.", "has": ["walls", "harbour", "market", "city hall"], "area_km2": null},
+   "standing": ["cologne-cathedral", "basilica-of-st-cunibert", "st-gereon-s-basilica", "cologne-city-hall"],
+   "events": [
+    {"year": 1475, "what": "Cologne becomes a free imperial city.", "src": ["s3"]},
+    {"year": 1527, "what": "The council decides to banish all Lutherans.", "src": ["s2"]},
+    {"year": 1558, "what": "A new stacking house is built to hold Rhine trade.", "src": ["s2"]},
+    {"year": 1608, "what": "Protestants are banished.", "src": ["s3"]}
+   ],
+   "src": ["s1"]
+  },
+  {
+   "years": [1794, 1900],
+   "title": "French, then Prussian; industry and the finished cathedral",
+   "state": "France, then Prussia and the German Empire",
+   "leaders": [
+    {"name": "Francis II, Holy Roman Emperor", "title": "ruler", "years": [1792, 1806], "did": null, "src": ["s13"]},
+    {"name": "Napoleon", "title": "ruler of France", "years": null, "did": ["Secularisation closed monasteries in his reign."], "src": ["s9"]},
+    {"name": "Frederick William III of Prussia", "title": "King", "years": [1797, 1840], "did": null, "src": ["s14"]},
+    {"name": "Frederick William IV of Prussia", "title": "King", "years": [1840, 1861], "did": null, "src": ["s14"]},
+    {"name": "Wilhelm I", "title": "King", "years": [1861, 1871], "did": null, "src": ["s14"]},
+    {"name": "Wilhelm I", "title": "Emperor", "years": [1871, 1888], "did": null, "src": ["s15"]},
+    {"name": "Wilhelm II", "title": "Emperor", "years": [1888, 1900], "did": null, "src": ["s15"]}
+   ],
+   "known_people": null,
+   "people": {
+    "count": [{"min": 45000, "max": 45000, "year": 1810}, {"min": 94789, "max": 94789, "year": 1849}, {"min": 370685, "max": 370685, "year": 1900}],
+    "language": "German",
+    "religion": "Catholic majority at odds with Protestant Berlin",
+    "food": "Chocolate and sweets from Stollwerck",
+    "clothes": null,
+    "work": "Industry, confectionery, newspapers, Eau de Cologne",
+    "money": "francs, then Prussian thalers and marks",
+    "src": ["s2", "s3", "s1"],
+    "wider": ["money"]
+   },
+   "city": {"look": "Twin-spired cathedral over a growing industrial city; old walls being demolished.", "has": ["railway-age industry", "cathedral", "sewers"], "area_km2": null},
+   "standing": ["cologne-cathedral", "basilica-of-st-cunibert", "st-gereon-s-basilica", "cologne-city-hall"],
+   "events": [
+    {"year": 1796, "what": "The city is annexed by France.", "src": ["s3"]},
+    {"year": 1815, "what": "Prussia takes over.", "src": ["s3"]},
+    {"year": 1823, "what": "The Rosenmontag carnival begins.", "src": ["s3"]},
+    {"year": 1880, "what": "The cathedral is finished, then the world's tallest building.", "src": ["s1"]}
+   ],
+   "src": ["s1"]
+  }
+ ],
+ "places": [
+  {
+   "id": "cologne-cathedral",
+   "name": "Cologne Cathedral",
+   "kind": "church",
+   "years": [1248, 1900],
+   "where": {"text": "city centre", "near": "center", "metres": 676, "bearing": 35},
+   "size": {"width": null, "depth": null, "height": 157, "text": null},
+   "made_of": ["stone"],
+   "look": "Gothic church; towers finished 1880",
+   "changes": [{"year": 1880, "what": "Towers completed.", "src": ["s1"]}],
+   "sure": {"level": "documented", "why": "the page gives start and completion"},
+   "src": ["s1"]
+  },
+  {
+   "id": "old-cathedral",
+   "name": "Old Cathedral",
+   "kind": "church",
+   "years": [873, 1248],
+   "where": {"text": "on the cathedral site", "near": null, "metres": null, "bearing": null},
+   "size": {"width": null, "depth": null, "height": null, "text": null},
+   "made_of": ["stone"],
+   "look": "predecessor of the Gothic cathedral",
+   "changes": [],
+   "sure": {"level": "partly", "why": "end taken as the Gothic start"},
+   "src": ["s2"]
+  },
+  {
+   "id": "basilica-of-st-cunibert",
+   "name": "Basilica of St. Cunibert",
+   "kind": "church",
+   "years": [1247, 1900],
+   "where": {"text": "north of the centre", "near": "center", "metres": 1332, "bearing": 31},
+   "size": {"width": null, "depth": null, "height": null, "text": null},
+   "made_of": ["stone"],
+   "look": "Romanesque church with medieval windows",
+   "changes": [],
+   "sure": {"level": "documented", "why": "consecration year"},
+   "src": ["s9"]
+  },
+  {
+   "id": "st-gereon-s-basilica",
+   "name": "St. Gereon's Basilica",
+   "kind": "church",
+   "years": [350, 1900],
+   "where": {"text": "west of the old centre", "near": "center", "metres": 911, "bearing": 327},
+   "size": {"width": null, "depth": null, "height": null, "text": null},
+   "made_of": ["stone"],
+   "look": "oval Roman core with later choir and apse",
+   "changes": [{"year": 800, "what": "Hildebold adds a rectangular choir.", "src": ["s10"]}],
+   "sure": {"level": "partly", "why": "core dated by finds"},
+   "src": ["s10"]
+  },
+  {
+   "id": "cologne-city-hall",
+   "name": "Cologne City Hall",
+   "kind": "civic",
+   "years": [1330, 1900],
+   "where": {"text": "old town", "near": "center", "metres": 0, "bearing": 0},
+   "size": {"width": null, "depth": null, "height": null, "text": null},
+   "made_of": ["stone"],
+   "look": "town hall with Renaissance loggia and tower",
+   "changes": [{"year": 1569, "what": "The building is expanded.", "src": ["s3"]}],
+   "sure": {"level": "documented", "why": "completion year"},
+   "src": ["s1"]
+  },
+  {
+   "id": "bridge-over-the-rhine",
+   "name": "Bridge over the Rhine",
+   "kind": "bridge",
+   "years": [310, 462],
+   "where": {"text": "across the Rhine to Divitia", "near": null, "metres": null, "bearing": null},
+   "size": {"width": null, "depth": null, "height": null, "text": null},
+   "made_of": null,
+   "look": "bridge guarded by a fort",
+   "changes": [],
+   "sure": {"level": "estimated", "why": "end of its use is not given"},
+   "src": ["s2"]
+  }
+ ],
+ "open": [
+  "What happened to daily life in the town between the Frankish capture and Charlemagne?",
+  "How many of the Jewish community survived the pogrom of 1349 and where did they go?"
+ ],
+ "sources": {
+  "s1": {"title": "Cologne (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Cologne"},
+  "s2": {"title": "History of Cologne (Wikipedia)", "url": "https://en.wikipedia.org/wiki/History_of_Cologne"},
+  "s3": {"title": "Timeline of Cologne (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Timeline_of_Cologne"},
+  "s8": {"title": "Cologne Cathedral (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Cologne_Cathedral"},
+  "s9": {"title": "Basilica of St. Cunibert, Cologne (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Basilica_of_St._Cunibert,_Cologne"},
+  "s10": {"title": "St. Gereon's Basilica, Cologne (Wikipedia)", "url": "https://en.wikipedia.org/wiki/St._Gereon%27s_Basilica,_Cologne"},
+  "s11": {"title": "Rulers: Frankish Kingdom", "url": "https://www.wikidata.org/wiki/Q146246"},
+  "s12": {"title": "Rulers: East Francia", "url": "https://www.wikidata.org/wiki/Q153080"},
+  "s13": {"title": "Rulers: Holy Roman Empire", "url": "https://www.wikidata.org/wiki/Q12548"},
+  "s14": {"title": "Rulers: Brandenburg and Prussia", "url": "https://www.wikidata.org/wiki/Q38872"},
+  "s15": {"title": "Rulers: German Empire", "url": "https://www.wikidata.org/wiki/Q43287"}
+ }
+}

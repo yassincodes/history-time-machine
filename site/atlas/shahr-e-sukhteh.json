@@ -1,0 +1,184 @@
+{
+ "id": "shahr-e-sukhteh",
+ "name": "Shahr-e Sukhteh",
+ "at": [30.5953, 61.3264],
+ "years": [-3550, -2000],
+ "about": "A large Bronze Age town in Sistan, linked with the Helmand culture, later abandoned.",
+ "eras": [
+  {
+   "years": [-3550, -3001],
+   "title": "The town appears and trades widely",
+   "state": "unknown",
+   "leaders": null,
+   "known_people": null,
+   "people": {
+    "count": null,
+    "language": null,
+    "religion": null,
+    "food": null,
+    "clothes": null,
+    "work": "pottery, with exchange reaching Turkmenistan, Kandahar and Baluchistan",
+    "money": null,
+    "src": ["s1"]
+   },
+   "city": {"look": "A growing town with pale pottery, mostly burnt around 3000 BC.", "has": ["houses"], "area_km2": null},
+   "standing": [],
+   "events": [{"year": -3200, "what": "The town's civilisation flourishes from about this time.", "src": ["s1"]}],
+   "src": ["s1"]
+  },
+  {
+   "years": [-3000, -2601],
+   "title": "Rebuilding after fire and growth",
+   "state": "unknown",
+   "leaders": null,
+   "known_people": [{"name": "Woman with the artificial eye", "title": "unnamed resident", "years": null, "did": "Buried here with an artificial eye; unusually tall.", "src": ["s1"]}],
+   "people": {
+    "count": null,
+    "language": null,
+    "religion": "burial with grave goods",
+    "food": null,
+    "clothes": null,
+    "work": "pottery with finer clays and firing; Indus contacts",
+    "money": null,
+    "src": ["s1"],
+    "wider": ["religion"]
+   },
+   "city": {"look": "Rebuilt houses and large walled buildings.", "has": ["houses", "walls", "kilns"], "area_km2": null},
+   "standing": ["house-of-the-architect", "eastern-building", "house-of-the-courts"],
+   "events": [
+    {"year": -2900, "what": "A woman with an artificial eye is buried.", "src": ["s1"]},
+    {"year": -2850, "what": "The House of the Architect and Eastern Building are in use.", "src": ["s1"]},
+    {"year": -2850, "what": "The House of the Courts stands.", "src": ["s1"]}
+   ],
+   "src": ["s1"]
+  },
+  {
+   "years": [-2600, -2401],
+   "title": "Large walled buildings and sharper social ranks",
+   "state": "unknown",
+   "leaders": null,
+   "known_people": null,
+   "people": {
+    "count": null,
+    "language": null,
+    "religion": "Painted pottery in graves, apparently for religious rites",
+    "food": null,
+    "clothes": null,
+    "work": "standardised pottery made mostly outside the town",
+    "money": null,
+    "src": ["s1"]
+   },
+   "city": {"look": "Massive encircling walls and rich and poor graves.", "has": ["walls", "graveyard", "kilns"], "area_km2": null},
+   "standing": ["house-of-the-architect", "building-33"],
+   "events": [
+    {"year": -2600, "what": "About 2600 BC: Large buildings with massive walls go on being built.", "src": ["s1"]},
+    {"year": -2600, "what": "Building 33 is in use.", "src": ["s1"]},
+    {"year": -2450, "what": "Part of the town is abandoned for a time.", "src": ["s1"]}
+   ],
+   "src": ["s1"]
+  },
+  {
+   "years": [-2400, -2301],
+   "title": "A narrower network before abandonment",
+   "state": "unknown",
+   "leaders": null,
+   "known_people": null,
+   "people": {"count": null, "language": null, "religion": null, "food": null, "clothes": null, "work": "pottery of Bampur styles", "money": null, "src": ["s1"]},
+   "city": {"look": "A palatial compound with semi-columns.", "has": ["palace"], "area_km2": null},
+   "standing": ["house-of-the-architect", "burnt-building"],
+   "events": [
+    {"year": -2400, "what": "The Burnt Palace shows contacts mainly with Bampur and Kandahar.", "src": ["s1"]},
+    {"year": -2350, "what": "About 2350 BC: The wider Helmand culture and a site close by come to an end by radiocarbon dates.", "src": ["s2"]},
+    {"year": -2350, "what": "The Burnt Building is occupied again, perhaps a lone survival.", "src": ["s1"]}
+   ],
+   "src": ["s1"]
+  },
+  {
+   "years": [-2300, -2000],
+   "title": "Little remaining occupation",
+   "state": "unknown",
+   "leaders": null,
+   "known_people": null,
+   "people": {"count": null, "language": null, "religion": null, "food": null, "clothes": null, "work": null, "money": null},
+   "city": {"look": "A largely deserted town with one building in use.", "has": null, "area_km2": null},
+   "standing": ["house-of-the-architect", "burnt-building"],
+   "events": [
+    {"year": -2300, "what": "The town is abandoned around 2300 BC.", "src": ["s1"]},
+    {"year": -2000, "what": "About 2000 BC: The Burnt Building is destroyed by fire.", "src": ["s1"]}
+   ],
+   "src": ["s1"]
+  }
+ ],
+ "places": [
+  {
+   "id": "house-of-the-architect",
+   "name": "House of the Architect",
+   "kind": "house",
+   "years": [-2850, -2000],
+   "where": {"text": "Area 33", "near": "center", "metres": 0, "bearing": 0},
+   "size": {"width": null, "depth": null, "height": null, "text": null},
+   "made_of": null,
+   "look": "excavated house",
+   "changes": [],
+   "sure": {"level": "documented", "why": "radiocarbon dated"},
+   "src": ["s1"]
+  },
+  {
+   "id": "eastern-building",
+   "name": "Eastern Building",
+   "kind": "building",
+   "years": [-3000, -2850],
+   "where": {"text": "Area 33", "near": "center", "metres": 0, "bearing": 0},
+   "size": {"width": null, "depth": null, "height": null, "text": null},
+   "made_of": null,
+   "look": "excavated building",
+   "changes": [],
+   "sure": {"level": "documented", "why": "radiocarbon dated"},
+   "src": ["s1"]
+  },
+  {
+   "id": "house-of-the-courts",
+   "name": "House of the Courts",
+   "kind": "building",
+   "years": [-2850, -2620],
+   "where": {"text": "Area 33", "near": "center", "metres": 0, "bearing": 0},
+   "size": {"width": null, "depth": null, "height": null, "text": null},
+   "made_of": null,
+   "look": "building with courts",
+   "changes": [],
+   "sure": {"level": "documented", "why": "radiocarbon dated"},
+   "src": ["s1"]
+  },
+  {
+   "id": "building-33",
+   "name": "Building 33",
+   "kind": "building",
+   "years": [-2600, -2450],
+   "where": {"text": "between Central Quarters and Monumental Area", "near": "center", "metres": 0, "bearing": 0},
+   "size": {"width": null, "depth": null, "height": null, "text": null},
+   "made_of": null,
+   "look": "excavated building",
+   "changes": [],
+   "sure": {"level": "documented", "why": "radiocarbon dated"},
+   "src": ["s1"]
+  },
+  {
+   "id": "burnt-building",
+   "name": "Burnt Building",
+   "kind": "palace",
+   "years": [-2400, -2000],
+   "where": {"text": "Eastern Residential Area", "near": "center", "metres": 0, "bearing": 0},
+   "size": {"width": null, "depth": null, "height": null, "text": null},
+   "made_of": null,
+   "look": "large building destroyed by fire",
+   "changes": [{"year": -2000, "what": "About 2000 BC: It is destroyed by a ruinous fire.", "src": ["s1"]}],
+   "sure": {"level": "partly", "why": "dates debated"},
+   "src": ["s1"]
+  }
+ ],
+ "open": ["What language did the people speak?", "Why was the town abandoned?", "What was the size of the main buildings? The pages read give none."],
+ "sources": {
+  "s1": {"title": "Shahr-e Sukhteh (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Shahr-e_Sukhteh"},
+  "s2": {"title": "Helmand Civilization (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Helmand_Civilization"}
+ }
+}
