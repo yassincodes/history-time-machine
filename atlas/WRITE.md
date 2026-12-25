@@ -40,3 +40,6 @@ W #17 | Kingdom of Example > Hanseatic League | conquest | The town changes hand
 - Network: 3 to 8 names from the city's own story, 2 to 5 T, 1 to 4 W. The tie word must be exactly one of these: parent, in-law, sibling, spouse, adopts, teaches, member, serves, advises, appoints, patron, allied, rival, at war, dismissed, overthrew, killed. H holds: office, army, tax, money, court, birth, people. Years in T and H must stand on the page named, else leave them out. W reads "loser > winner": who had the city > who has it after.
 - A person known only as "born here" is worth a line only when the city has fewer than 6 others.
 - Eight towns wait in `atlas/thin/` because their pages hold fewer than four old buildings. If yours is like that, do not invent: say so.
+- Write four or five cities in one go, not nine, and check them at once: it is cheaper and mends sooner.
+- When a sentence says "he", look who it is or leave the name out. No first name, material or colour from memory.
+- Fewer than four real places before 1900: do not pad. Say so and leave the city.
