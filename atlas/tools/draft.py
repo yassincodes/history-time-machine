@@ -29,6 +29,7 @@ def words(t):
 
 def where(t):
     """the place a page is about, as decimal degrees"""
+    t = re.sub(r'\{\{\s*maplink(?:[^{}]|\{\{[^{}]*\}\})*\}\}', '', t, flags=re.I)   # the middle of a map is not the place
     M = list(re.finditer(r'\{\{\s*coord\s*\|([^{}]*)\}\}', t, re.I)); M.sort(key=lambda m: not re.search(r'display\s*=[^|]*(?:title|\bit\b)', m[1], re.I))   # the position in the page's title first, then map markers
     for m in M:
         a = [x.strip() for x in m[1].split('|')]; n = []; out = []
@@ -57,6 +58,7 @@ def same_place(t, r):
     m = re.search(r'\{\{\s*coord[^{}]*region:([A-Z]{2})', t, re.I)  # Wikipedia keeps some positions elsewhere: then the country has to agree
     if m and m[1].upper() == r['country']: return [float(r['lat']), float(r['lon'])], None
     if not m and re.search(r'\{\{\s*coord', t, re.I) and title.split(',')[0] == r['name'].split(',')[0] and any(c and c in words(plain(t[:12000]))[:1500] for c in LANDS.get(r['country'], '').split('|')): return [float(r['lat']), float(r['lon'])], None
+    if r['page'] == title and title.split(',')[0].split(' (')[0] == r['name'].split(',')[0].split(' (')[0] and any(c and c in words(plain(t[:15000]))[:2500] for c in LANDS.get(r['country'], '').split('|')): return [float(r['lat']), float(r['lon'])], None   # the list names this very page, and it speaks of the right country
     return None, 'no position on the page: ' + title
 def other_titles(i, cache):
     r = ROSTER[i]; f = os.path.join(cache, i + '.txt'); C = LANDS.get(r['country'], '').split('|'); n = r['name'].split(',')[0]; T = [n + ', ' + c for c in C if c] + [n + ' (city)', 'Ancient ' + n]
