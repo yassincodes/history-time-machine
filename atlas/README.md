@@ -2,7 +2,7 @@
 
 The files are in `../site/atlas/`, one JSON file for each city. The format and the rules are in `../site/atlas/README.md`; the page serves the same files.
 
-- `roster.tsv`: the 2,552 places the percentage counts, with the Wikipedia page of each. 1,306 come from the project's data (`roster.py`), the rest from Wikipedia's own list of cities (`wiki-list.tsv`, `widen.py`).
+- `roster.tsv`: the 2,543 places the percentage counts, with the Wikipedia page of each. 1,306 come from the project's data (`roster.py`), the rest from Wikipedia's own list of cities (`wiki-list.tsv`, `widen.py`).
 - `tools/check.py`: accepts or refuses, counts, and writes `../site/atlas/index.json`.
 
       python3 atlas/tools/check.py                    everything, and the percentage
@@ -24,3 +24,5 @@ Tools for new cities, all working from a local cache of Wikipedia pages (`RESIM_
 
 ## Writing many cities cheaply
 `digest.py` picks the useful sentences of a city's Wikipedia pages; a writer turns them into short lines; `short.py` makes the full city file and its network from the lines, fills in rulers, sources, positions and what stood when, mends small slips and checks the result. The form of the lines is at the top of `short.py`. Most of the cost of a writer is reading its own conversation again at every step, so: few steps, a few cities each.
+
+`job.py` is the one door to all of this: it says which cities wait, fetches the pages of one city, tells how to write it (`WRITE.md`) and takes the finished lines in. It numbers every dated sentence, so a year is never copied by hand.

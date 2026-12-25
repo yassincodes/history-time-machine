@@ -1,22 +1,23 @@
 #!/usr/bin/env python3
 """The short way to write a city. A writer types lines, this makes the full file (and the city's network), mends what a script can mend,
 and prints only what still needs a reader.    short.py <folder of short files> <folder for networks> <id> ...    (RESIM_CACHE as for source.py)
-One fact a line, parts divided by " | ", an empty part is unknown. [2] at the end of a line = source 2, none = source 1, the city's own page.
+One fact a line, parts divided by " | ", an empty part is unknown. [2] at the end of a line = page 2 of your reading, none = page 1, the city's own.
   ABOUT one or two sentences                     OPEN a question nobody answers
-  SRC 2 | Wikipedia title                        ERA 1100 1265 | what changed | who held it
+  ERA 1100 1265 | what changed | who held it
 Under an ERA:
   RULERS none      only when the state's rulers from the list do not fit here
   R name | title | from to | what they did here   a ruler: adds the deed to the one in the list, or is new
   P name | who | born died | what they did here   a person of the city
-  E 1187 | what happened                          N 1890 | 10000            or  N 1890 | 8000-10000
+  E #12 | what happened                           the year and the source come from sentence #12. E #12 1207 | ... takes another year of that same sentence
+  N #12 | 10000   or  N #12 | 8000-10000          people counted in the city
   LANG  REL  FOOD  CLOTHES  WORK  MONEY  text      "~" before the text: true of the region, not only the city
   LOOK what one would see                         HAS walls, market, harbour
 Places, anywhere after the eras:
-  B name | kind | from to | where | wide x deep x high in metres, "?" unknown | made of, made of | look | documented or partly or estimated: why | page title
-  C 1759 | what changed (of the place above)
+  B name | kind | from to (years, or #12 for the year of a sentence) | where | wide x deep x high in metres, "?" unknown | made of, made of | look | documented or partly or estimated: why | page title
+  C #12 | what changed (of the place above)
 Network, last:
   G name | kind                                   a group or state
-  T name > rival > name | from to | what          H name | army, court | from to | what          W 1187 | loser > winner | conquest | what"""
+  T name > rival > name | from to | what          H name | army, court | from to | what          W #12 | loser > winner | conquest | what"""
 import json, os, re, sys, unicodedata, urllib.parse
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__))); import draft as d, source, check, net, finish, tidy
 slug = lambda n: re.sub(r'[^a-z0-9]+', '-', unicodedata.normalize('NFKD', n).encode('ascii', 'ignore').decode().lower()).strip('-') or 'x'
@@ -32,6 +33,19 @@ def expand(i, text, T):
     r = d.ROSTER[i]; bad = []; page = open(os.path.join(source.CACHE, i + '.txt'), encoding='utf8').readline().strip().replace('_', ' ')
     url = lambda t: 'https://en.wikipedia.org/wiki/' + urllib.parse.quote(t.replace(' ', '_'), safe='(),_')
     S = {'s1': {'title': page + ' (Wikipedia)', 'url': url(page)}}
+    q = os.path.join(source.CACHE, 'facts', i + '.json'); K = json.load(open(q, encoding='utf8')) if os.path.exists(q) else {'pages': {}, 'facts': {}}
+    if not re.search(r'^SRC ', text, re.M): S.update({f's{k}': {'title': t + ' (Wikipedia)', 'url': url(t)} for t, k in K['pages'].items() if k > 1})
+    def num(l, w):
+        """#12 -> the year and page of that sentence"""
+        m = re.match(r'#(\d+)(?: +(-?\d+))? *\|', l)
+        if not m: return l
+        y, about, cen, p, t = K['facts'][m[1]]; rest = l[m.end():].strip()
+        if m[2] and int(m[2]) != y:
+            if re.search(r'(?<!\d)' + m[2].lstrip('-') + r'(?!\d)', t): y = int(m[2]); about = False; cen = ''
+            else: bad.append(f'#{m[1]} does not say {m[2]}, so {y} was taken: {t[:90]}')
+        if w in 'EC' and cen and 'century' not in rest: rest = f'In the {cen}: ' + rest
+        elif w in 'EC' and about and not re.search(r'\b(?:about|around|century)\b', rest, re.I): rest = f"About {abs(y)}{' BC' if y < 0 else ''}: " + rest
+        return f'{y} | {rest}' + ('' if re.search(r'\[[\d, ]+\]$', rest) else f' [{p}]')
     o = {'id': i, 'name': r['name'], 'at': [float(r['lat']), float(r['lon'])], 'years': None, 'about': '', 'eras': [], 'places': [], 'open': [], 'sources': S}
     N = {'people': {}, 'groups': {}, 'power': [], 'ties': [], 'turns': []}; era = place = None; made = {}; known = {}
     def src(l):
@@ -45,7 +59,10 @@ def expand(i, text, T):
     for raw in text.split('\n'):
         l = raw.strip()
         if not l or l[0] in '#`': continue
-        w, _, rest = l.partition(' '); rest, c = src(rest) if w not in ('SRC', 'OPEN', 'ABOUT') else (rest, ['s1']); f = [x.strip() for x in rest.split('|')]; g = lambda n: (f[n] if len(f) > n and f[n] not in ('', '?', '-', 'null') else None)
+        w, _, rest = l.partition(' ')
+        try: rest = num(rest, w)
+        except KeyError: bad.append('no sentence with that number: ' + l[:70]); continue
+        rest, c = src(rest) if w not in ('SRC', 'OPEN', 'ABOUT') else (rest, ['s1']); f = [x.strip() for x in rest.split('|')]; g = lambda n: (f[n] if len(f) > n and f[n] not in ('', '?', '-', 'null') else None)
         try:
             if w == 'ABOUT': o['about'] = rest
             elif w == 'OPEN': o['open'].append(rest)
@@ -55,7 +72,8 @@ def expand(i, text, T):
                 S['s' + g(0).strip('s ')] = {'title': t + ' (Wikipedia)', 'url': url(t)}
             elif w == 'ERA':
                 era = {'years': ys(f[0]), 'title': g(1), 'state': g(2), 'leaders': 'auto', 'did': {}, 'known_people': None, 'people': dict({'count': None}, **{k: None for k in LIFE.values()}, src=[]), 'city': {'look': None, 'has': None, 'area_km2': None}, 'standing': [], 'events': [], 'src': c}; era['_new'] = []; o['eras'].append(era)
-            elif w == 'RULERS': era['leaders'] = None
+            elif w == 'RULERS':
+                if era: era['leaders'] = None
             elif w == 'R': era['_new'].append({'name': f[0], 'title': g(1) or 'ruler', 'years': life(g(2) or ''), 'did': [g(3)] if g(3) else None, 'src': c}); known[source.fold(f[0])] = (f[0], None, S[c[0]]['title'][:-12])
             elif w == 'P': era['known_people'] = (era['known_people'] or []) + [{'name': f[0], 'title': g(1) or 'known here', 'years': life(g(2) or ''), 'did': g(3) or g(1), 'src': c}]; known[source.fold(f[0])] = (f[0], life(g(2) or ''), S[c[0]]['title'][:-12])
             elif w == 'E': era['events'].append({'year': ys(f[0])[0], 'what': g(1), 'src': c})
@@ -69,6 +87,7 @@ def expand(i, text, T):
             elif w == 'LOOK': era['city']['look'] = rest
             elif w == 'HAS': era['city']['has'] = [x.strip() for x in rest.split(',') if x.strip()] or None
             elif w == 'B':
+                if len(f) > 2: f[2] = re.sub(r'#(\d+)', lambda m: str(K['facts'][m[1]][0]), f[2])
                 z = [float(x) if re.fullmatch(r'[\d.]+', x.strip()) else None for x in re.split(r'[x×]', g(4) or '')]; z = [int(x) if x and x == int(x) else x for x in (z + [None] * 3)[:3]]; v = (g(7) or 'partly: from the page named').split(':', 1)
                 k = slug(f[0]); 
                 while k in [p['id'] for p in o['places']]: k += '-2'
@@ -135,7 +154,7 @@ if __name__ == '__main__':
     for i in sys.argv[3:]:
         f = os.path.join(d.R, 'site/atlas', i + '.json'); o, N, bad = expand(i, open(os.path.join(A, i + '.txt'), encoding='utf8').read(), T)
         if o['years'] is None: print(f'== {i}: NOT MADE', *bad, sep='\n  '); continue
-        json.dump(o, open(f, 'w', encoding='utf8'), ensure_ascii=False); note = finish.finish(i); o = json.load(open(f, encoding='utf8')); clean(o); open(f, 'w', encoding='utf8').write(finish.dump(o) + '\n'); tidy.run(i, True); o = json.load(open(f, encoding='utf8'))
+        json.dump(o, open(f, 'w', encoding='utf8'), ensure_ascii=False); note = finish.finish(i); o = json.load(open(f, encoding='utf8')); clean(o); save = lambda: open(f, 'w', encoding='utf8').write(finish.dump(o) + '\n'); save(); tidy.run(i, True); o = json.load(open(f, encoding='utf8')); clean(o); save()
         bad += [n for n in note if 'no position' not in n]; json.dump(network(N), open(os.path.join(B, i + '.json'), 'w', encoding='utf8'), ensure_ascii=False)
         try: E, _ = check.check(i, o)
         except Exception as x: E = [repr(x)]

@@ -29,7 +29,8 @@ def words(t):
 
 def where(t):
     """the place a page is about, as decimal degrees"""
-    for m in re.finditer(r'\{\{\s*coord\s*\|([^{}]*)\}\}', t, re.I):
+    M = list(re.finditer(r'\{\{\s*coord\s*\|([^{}]*)\}\}', t, re.I)); M.sort(key=lambda m: not re.search(r'display\s*=[^|]*(?:title|\bit\b)', m[1], re.I))   # the position in the page's title first, then map markers
+    for m in M:
         a = [x.strip() for x in m[1].split('|')]; n = []; out = []
         for x in a:
             if re.fullmatch(r'-?\d+(\.\d+)?', x): n.append(float(x))
@@ -162,6 +163,7 @@ def draft(i, cache):
         if not part:
             at, why = same_place(title + '\n' + t, r)
             if not at: return None, why
+        elif not src: return None, 'no page of its own'
         elif title == src['s1']['title']: continue
         elif title.replace('History of ', '').replace('Timeline of ', '').split(',')[0].split(' (')[0].lower() not in (r['name'].split(',')[0].lower(), src['s1']['title'].split(',')[0].split(' (')[0].lower()): continue
         k = 's%d' % (len(src) + 1); src[k] = {'title': title, 'url': 'https://en.wikipedia.org/wiki/' + urllib.parse.quote(title.replace(' ', '_'), safe='(),')}

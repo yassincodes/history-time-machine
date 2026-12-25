@@ -1,0 +1,245 @@
+{
+ "id": "dijon",
+ "name": "Dijon",
+ "at": [47.3167, 5.0167],
+ "years": [200, 1900],
+ "about": "The old capital of the Dukes of Burgundy, a centre of art and learning among famous vineyards. Later a French provincial city known for mustard and cassis.",
+ "eras": [
+  {
+   "years": [200, 1000],
+   "title": "A shrine and abbey grow over a saint's tomb",
+   "state": "Roman Empire; Frankish Kingdom",
+   "leaders": null,
+   "known_people": [
+    {"name": "Saint Benignus", "title": "missionary and patron saint", "years": null, "did": "Said to have brought Christianity and been martyred here.", "src": ["s1"]},
+    {"name": "Gregory of Langres", "title": "bishop", "years": null, "did": "Built a crypt for the saint's sarcophagus.", "src": ["s2"]},
+    {"name": "Isaac of Langres", "title": "bishop", "years": null, "did": "Re-founded the church as a Benedictine abbey.", "src": ["s2"]}
+   ],
+   "people": {
+    "count": null,
+    "language": null,
+    "religion": "Christian, with veneration of Saint Benignus",
+    "food": null,
+    "clothes": null,
+    "work": null,
+    "money": null,
+    "src": ["s1"]
+   },
+   "city": {"look": null, "has": ["shrine", "basilica", "abbey"], "area_km2": null},
+   "standing": [],
+   "events": [
+    {"year": 535, "what": "A basilica over the saint's crypt is completed.", "src": ["s2"]},
+    {"year": 869, "what": "Bishop Isaac re-founds it as a Benedictine abbey.", "src": ["s2"]}
+   ],
+   "src": ["s1"]
+  },
+  {
+   "years": [1001, 1362],
+   "title": "Seat of the early Dukes of Burgundy",
+   "state": "Duchy of Burgundy",
+   "leaders": null,
+   "known_people": [
+    {"name": "William of Volpiano", "title": "abbot", "years": null, "did": "Appointed abbot of the city's abbey in 990.", "src": ["s2"]},
+    {"name": "Henry of Burgundy", "title": "count", "years": [1066, 1112], "did": "Born here; became Count of Portugal.", "src": ["s1"]}
+   ],
+   "people": {"count": null, "language": null, "religion": "Catholic; a Benedictine abbey of influence", "food": null, "clothes": null, "work": null, "money": null, "src": ["s2"]},
+   "city": {"look": null, "has": null, "area_km2": null},
+   "standing": ["dijon-cathedral-saint-benignus"],
+   "events": [{"year": 1147, "what": "Pope Eugene III consecrates the repaired abbey church.", "src": ["s2"]}],
+   "src": ["s1"]
+  },
+  {
+   "years": [1363, 1477],
+   "title": "A brilliant court of the Valois dukes",
+   "state": "Duchy of Burgundy",
+   "leaders": [
+    {"name": "Philip the Bold", "title": "duke", "years": [1363, 1404], "did": ["Began the medieval ducal palace."], "src": ["s3"]},
+    {"name": "John the Fearless", "title": "duke", "years": [1404, 1419], "did": ["Duke of Burgundy."], "src": ["s3"]},
+    {"name": "Philip the Good", "title": "duke", "years": [1419, 1467], "did": ["Duke of Burgundy, born here."], "src": ["s1"]},
+    {"name": "Charles the Bold", "title": "duke", "years": [1467, 1477], "did": ["Last of the dukes, born here."], "src": ["s1"]}
+   ],
+   "known_people": [{"name": "Isabella of Portugal", "title": "duchess", "years": [1397, 1471], "did": "Duchess of Burgundy.", "src": ["s1"]}],
+   "people": {"count": null, "language": null, "religion": null, "food": null, "clothes": null, "work": "court life, art and learning", "money": null, "src": ["s1"]},
+   "city": {"look": "Half-timbered houses in the old core, a ducal palace.", "has": ["palace", "abbey"], "area_km2": null},
+   "standing": ["dijon-cathedral-saint-benignus", "palace-of-the-dukes-of-burgundy"],
+   "events": [{"year": 1371, "what": "John the Fearless, later duke, is born.", "src": ["s3"]}, {"year": 1433, "what": "Charles the Bold, later duke, is born.", "src": ["s3"]}],
+   "src": ["s1"]
+  },
+  {
+   "years": [1478, 1649],
+   "title": "A frontier town of the French crown",
+   "state": "Kingdom of France",
+   "leaders": [
+    {"name": "Charles VIII of France", "title": "King", "years": [1483, 1498], "did": null, "src": ["s4"]},
+    {"name": "Louis XII of France", "title": "King", "years": [1498, 1515], "did": null, "src": ["s4"]},
+    {"name": "Francis I of France", "title": "King", "years": [1515, 1547], "did": null, "src": ["s4"]},
+    {"name": "Henry II of France", "title": "King", "years": [1547, 1559], "did": null, "src": ["s4"]},
+    {"name": "Francis II of France", "title": "King", "years": [1559, 1560], "did": null, "src": ["s4"]},
+    {"name": "Charles IX of France", "title": "King", "years": [1560, 1574], "did": null, "src": ["s4"]},
+    {"name": "Henry III of France", "title": "King", "years": [1574, 1589], "did": null, "src": ["s4"]},
+    {"name": "Henry IV of France", "title": "King", "years": [1589, 1610], "did": null, "src": ["s4"]},
+    {"name": "Louis XIII of France", "title": "King", "years": [1610, 1643], "did": null, "src": ["s4"]},
+    {"name": "Louis XIV of France", "title": "King", "years": [1643, 1715], "did": null, "src": ["s4"]}
+   ],
+   "known_people": [
+    {"name": "Jane Frances de Chantal", "title": "religious founder", "years": [1572, 1641], "did": "Born here; founded the Visitation Order.", "src": ["s1"]},
+    {"name": "Jean Le Fèvre", "title": "canon and lexicographer", "years": [1493, 1565], "did": "A noted person of the city.", "src": ["s1"]},
+    {"name": "Nicolas Quentin", "title": "painter", "years": null, "did": "Historical painter of the city.", "src": ["s1"]}
+   ],
+   "people": {
+    "count": null,
+    "language": null,
+    "religion": "Catholic; Our Lady of Good Hope venerated after the siege",
+    "food": null,
+    "clothes": null,
+    "work": null,
+    "money": null,
+    "src": ["s1"]
+   },
+   "city": {"look": null, "has": null, "area_km2": null},
+   "standing": ["dijon-cathedral-saint-benignus", "palace-of-the-dukes-of-burgundy", "ducal-palace-chapel"],
+   "events": [
+    {"year": 1503, "what": "The palace chapel is restored after a major fire.", "src": ["s3"]},
+    {"year": 1513, "what": "A siege damages parts of the town.", "src": ["s1"]},
+    {"year": 1548, "what": "It is rebuilt for the visit of Henry II.", "src": ["s3"]}
+   ],
+   "src": ["s1"]
+  },
+  {
+   "years": [1650, 1791],
+   "title": "An estates capital with new classical buildings",
+   "state": "Kingdom of France",
+   "leaders": [
+    {"name": "Louis XIV of France", "title": "King", "years": [1643, 1715], "did": null, "src": ["s4"]},
+    {"name": "Louis XV of France", "title": "King", "years": [1715, 1774], "did": null, "src": ["s4"]},
+    {"name": "Louis XVI of France", "title": "King", "years": [1774, 1792], "did": null, "src": ["s4"]}
+   ],
+   "known_people": [
+    {"name": "Jacques-Bénigne Bossuet", "title": "bishop and theologian", "years": [1627, 1704], "did": "A noted person born in the city.", "src": ["s1"]},
+    {"name": "Jean-Philippe Rameau", "title": "composer", "years": [1683, 1764], "did": "A noted person of the city.", "src": ["s1"]},
+    {"name": "Jacques Cellerier", "title": "architect", "years": [1742, 1814], "did": "Born here; designed the Grand Théâtre.", "src": ["s1"]},
+    {"name": "Louis-Bernard Guyton de Morveau", "title": "chemist and politician", "years": [1737, 1816], "did": "Helped set modern chemical names.", "src": ["s1"]}
+   ],
+   "people": {"count": null, "language": null, "religion": null, "food": null, "clothes": null, "work": null, "money": null},
+   "city": {"look": "Stone townhouses and classical palace wings.", "has": null, "area_km2": null},
+   "standing": ["dijon-cathedral-saint-benignus", "palace-of-the-dukes-of-burgundy", "ducal-palace-chapel"],
+   "events": [
+    {"year": 1733, "what": "The western wing of the Estates palace is completed.", "src": ["s3"]},
+    {"year": 1784, "what": "The central courtyard of the palace is completed.", "src": ["s3"]}
+   ],
+   "src": ["s1"]
+  },
+  {
+   "years": [1792, 1900],
+   "title": "A provincial city of revolution, industry and engineers",
+   "state": "France",
+   "leaders": [
+    {"name": "Louis XVI of France", "title": "King", "years": [1774, 1792], "did": null, "src": ["s4"]},
+    {"name": "Napoleon", "title": "Emperor", "years": [1804, 1814], "did": null, "src": ["s5"]},
+    {"name": "Louis XVIII of France", "title": "King", "years": [1814, 1824], "did": null, "src": ["s5"]},
+    {"name": "Charles X of France", "title": "King", "years": [1824, 1830], "did": null, "src": ["s5"]},
+    {"name": "Louis-Philippe I", "title": "King", "years": [1830, 1848], "did": null, "src": ["s5"]},
+    {"name": "Napoleon III", "title": "President", "years": [1848, 1852], "did": null, "src": ["s5"]},
+    {"name": "Napoleon III", "title": "Emperor", "years": [1852, 1870], "did": null, "src": ["s5"]},
+    {"name": "Louis Jules Trochu", "title": "President", "years": [1870, 1871], "did": null, "src": ["s5"]},
+    {"name": "Adolphe Thiers", "title": "President", "years": [1871, 1873], "did": null, "src": ["s5"]},
+    {"name": "Patrice de MacMahon", "title": "President", "years": [1873, 1879], "did": null, "src": ["s5"]},
+    {"name": "Jules Grévy", "title": "President", "years": [1879, 1887], "did": null, "src": ["s5"]},
+    {"name": "Sadi Carnot", "title": "President", "years": [1887, 1894], "did": null, "src": ["s5"]},
+    {"name": "Jean Casimir-Perier", "title": "President", "years": [1894, 1895], "did": null, "src": ["s5"]},
+    {"name": "Félix Faure", "title": "President", "years": [1895, 1899], "did": null, "src": ["s5"]},
+    {"name": "Émile Loubet", "title": "President", "years": [1899, 1900], "did": null, "src": ["s5"]}
+   ],
+   "known_people": [
+    {"name": "Bernard Courtois", "title": "chemist", "years": [1777, 1838], "did": "Born here; discovered iodine.", "src": ["s1"]},
+    {"name": "François Rude", "title": "sculptor", "years": [1784, 1855], "did": "A noted person of the city.", "src": ["s1"]},
+    {"name": "Henry Darcy", "title": "engineer", "years": [1803, 1858], "did": "A noted person of the city.", "src": ["s1"]},
+    {"name": "Gustave Eiffel", "title": "engineer", "years": [1832, 1923], "did": "Born here.", "src": ["s1"]}
+   ],
+   "people": {
+    "count": null,
+    "language": null,
+    "religion": null,
+    "food": "mustard, gingerbread, cassis liqueur, Burgundy wine",
+    "clothes": null,
+    "work": "food processing, wine trade",
+    "money": null,
+    "src": ["s1"]
+   },
+   "city": {"look": null, "has": ["theatre", "museum"], "area_km2": null},
+   "standing": ["dijon-cathedral-saint-benignus", "palace-of-the-dukes-of-burgundy", "ducal-palace-chapel", "grand-theatre-de-dijon"],
+   "events": [
+    {"year": 1814, "what": "The city is occupied by the coalition against Napoleon.", "src": ["s1"]},
+    {"year": 1828, "what": "The Grand Théâtre is built.", "src": ["s1"]},
+    {"year": 1870, "what": "The Prussian army occupies the city in 1870 and 1871.", "src": ["s1"]}
+   ],
+   "src": ["s1"]
+  }
+ ],
+ "places": [
+  {
+   "id": "dijon-cathedral-saint-benignus",
+   "name": "Dijon Cathedral (Saint Benignus)",
+   "kind": "church",
+   "years": [1147, 1900],
+   "where": {"text": "in the city", "near": "center", "metres": 1433, "bearing": 69},
+   "size": {"width": null, "depth": null, "height": null, "text": null},
+   "made_of": ["stone"],
+   "look": "Abbey church over the saint's crypt, later the cathedral.",
+   "changes": [{"year": 990, "what": "William of Volpiano takes charge of the abbey.", "src": ["s2"]}],
+   "sure": {"level": "partly", "why": "page gives consecration, not the fabric"},
+   "src": ["s1"]
+  },
+  {
+   "id": "palace-of-the-dukes-of-burgundy",
+   "name": "Palace of the Dukes of Burgundy",
+   "kind": "palace",
+   "years": [1364, 1900],
+   "where": {"text": "centre of the city", "near": "center", "metres": 1965, "bearing": 74},
+   "size": {"width": null, "depth": null, "height": null, "text": null},
+   "made_of": ["stone"],
+   "look": "Gothic ducal palace with later classical Estates wings.",
+   "changes": [{"year": 1784, "what": "The central courtyard of the classical part is finished.", "src": ["s3"]}],
+   "sure": {"level": "documented", "why": "page gives building years"},
+   "src": ["s1"]
+  },
+  {
+   "id": "ducal-palace-chapel",
+   "name": "Ducal palace chapel",
+   "kind": "chapel",
+   "years": [1500, 1803],
+   "where": {"text": "in the ducal palace", "near": "center", "metres": 1965, "bearing": 74},
+   "size": {"width": null, "depth": null, "height": null, "text": null},
+   "made_of": null,
+   "look": "Chapel later replaced by the eastern wing.",
+   "changes": [{"year": 1503, "what": "A major fire; the chapel is restored.", "src": ["s3"]}],
+   "sure": {"level": "estimated", "why": "end year is only early 19th century"},
+   "src": ["s1"]
+  },
+  {
+   "id": "grand-theatre-de-dijon",
+   "name": "Grand Théâtre de Dijon",
+   "kind": "theatre",
+   "years": [1828, 1900],
+   "where": {"text": "in the city", "near": "center", "metres": 0, "bearing": 0},
+   "size": {"width": null, "depth": null, "height": null, "text": null},
+   "made_of": null,
+   "look": "Neo-classical theatre with an Italian-style interior.",
+   "changes": [],
+   "sure": {"level": "documented", "why": "page gives the year built"},
+   "src": ["s1"]
+  }
+ ],
+ "open": [
+  "Did Saint Benignus, the reputed apostle of the city, really exist?",
+  "How large was Dijon in the time of the dukes?",
+  "What was the size of the main buildings? The pages read give none."
+ ],
+ "sources": {
+  "s1": {"title": "Dijon (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Dijon"},
+  "s2": {"title": "Dijon Cathedral (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Dijon_Cathedral"},
+  "s3": {"title": "Palace of the Dukes of Burgundy (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Palace_of_the_Dukes_of_Burgundy"},
+  "s4": {"title": "Rulers: Kingdom of France", "url": "https://www.wikidata.org/wiki/Q70972"},
+  "s5": {"title": "Rulers: France", "url": "https://www.wikidata.org/wiki/Q5373953"}
+ }
+}
