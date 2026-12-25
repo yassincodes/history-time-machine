@@ -24,7 +24,10 @@
    },
    "city": {"look": "Foggy hills and shore with native settlements, no town.", "has": null, "area_km2": null},
    "standing": [],
-   "events": [{"year": 1565, "what": "Manila galleons begin passing the bay without seeing it.", "src": ["s2"]}],
+   "events": [
+    {"year": 1550, "what": "In the 16th century: European voyages along the coast miss the Golden Gate.", "src": ["s10"]},
+    {"year": 1565, "what": "Manila galleons begin passing the bay without seeing it.", "src": ["s2"]}
+   ],
    "src": ["s1"]
   },
   {
@@ -253,7 +256,7 @@
    "made_of": null,
    "look": "mission church of San Francisco de Asis",
    "changes": [],
-   "sure": {"level": "documented", "why": "dedication 1791"},
+   "sure": {"level": "estimated", "why": "year not confirmed in the text of the named page"},
    "src": ["s1"]
   },
   {
@@ -266,7 +269,7 @@
    "made_of": null,
    "look": "US army fortification at the strait",
    "changes": [],
-   "sure": {"level": "documented", "why": "work begun 1853"},
+   "sure": {"level": "estimated", "why": "year not confirmed in the text of the named page"},
    "src": ["s1"]
   },
   {
@@ -279,7 +282,7 @@
    "made_of": null,
    "look": "Queen Anne style family house",
    "changes": [],
-   "sure": {"level": "documented", "why": "built 1886"},
+   "sure": {"level": "estimated", "why": "year not confirmed in the text of the named page"},
    "src": ["s1"]
   },
   {
@@ -307,6 +310,7 @@
   "s3": {"title": "Timeline of San Francisco (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Timeline_of_San_Francisco"},
   "s7": {"title": "Haas–Lilienthal House (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Haas%E2%80%93Lilienthal_House"},
   "s9": {"title": "Fort Point National Historic Site (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Fort_Point_National_Historic_Site"},
+  "s10": {"title": "Golden Gate (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Golden_Gate"},
   "s11": {"title": "Rulers: New Spain", "url": "https://www.wikidata.org/wiki/Q170603"},
   "s12": {"title": "Rulers: Mexico", "url": "https://www.wikidata.org/wiki/Q96"},
   "s13": {"title": "Rulers: United States", "url": "https://www.wikidata.org/wiki/Q30"}

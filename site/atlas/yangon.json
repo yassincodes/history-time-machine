@@ -75,7 +75,7 @@
     "src": ["s1"]
    },
    "city": {"look": "A gilded stupa 40 m high and a palace beside it.", "has": ["pagoda", "palace"], "area_km2": null},
-   "standing": ["shwedagon-pagoda", "sule-pagoda", "shin-sawbu-s-palace"],
+   "standing": ["shwedagon-pagoda", "sule-pagoda", "queen-saw-pu-s-palace"],
    "events": [
     {"year": 1362, "what": "King Binnya U raises the Shwedagon Pagoda.", "src": ["s2"]},
     {"year": 1364, "what": "Princess Maha Dewi becomes governor.", "src": ["s2"]},
@@ -117,7 +117,7 @@
    },
    "city": {"look": "A pagoda town near the river.", "has": null, "area_km2": null},
    "standing": ["shwedagon-pagoda", "sule-pagoda"],
-   "events": [{"year": 1583, "what": "Italian merchant Gasparo Balbi visits.", "src": ["s2"]}, {"year": 1583, "what": "A foreign merchant records the town.", "src": ["s2"]}],
+   "events": [{"year": 1583, "what": "Italian merchant Gasparo Balbi visits.", "src": ["s2"]}],
    "src": ["s1"]
   },
   {
@@ -173,9 +173,8 @@
     "food": null,
     "clothes": null,
     "work": "port, river steamers, trade",
-    "money": "rupees under British rule; not stated",
-    "src": ["s2", "s1"],
-    "wider": ["money"]
+    "money": null,
+    "src": ["s2", "s1"]
    },
    "city": {"look": "Straight streets along the river and a wide Strand Road.", "has": ["harbour", "pagoda", "market"], "area_km2": null},
    "standing": ["shwedagon-pagoda", "sule-pagoda"],
@@ -228,8 +227,8 @@
    "size": {"width": null, "depth": null, "height": 99, "text": null},
    "made_of": null,
    "look": "gilded stupa with crown umbrella",
-   "changes": [],
-   "sure": {"level": "documented", "why": "raised many times"},
+   "changes": [{"year": 1775, "what": "The pagoda is raised again to 99 m.", "src": ["s3"]}],
+   "sure": {"level": "estimated", "why": "year not confirmed in the text of the named page"},
    "src": ["s1"]
   },
   {
@@ -246,8 +245,8 @@
    "src": ["s1"]
   },
   {
-   "id": "shin-sawbu-s-palace",
-   "name": "Shin Sawbu's Palace",
+   "id": "queen-saw-pu-s-palace",
+   "name": "Queen Saw Pu's Palace",
    "kind": "palace",
    "years": [1460, 1500],
    "where": {"text": "beside Shwedagon", "near": "center", "metres": 0, "bearing": 0},
@@ -267,8 +266,8 @@
    "size": {"width": 30.8, "depth": 88.7, "height": null, "text": null},
    "made_of": null,
    "look": "Gothic Revival cathedral",
-   "changes": [{"year": 1775, "what": "The pagoda is raised again to 99 m.", "src": ["s3"]}],
-   "sure": {"level": "documented", "why": "built 1895-1899"},
+   "changes": [],
+   "sure": {"level": "estimated", "why": "year not confirmed in the text of the named page"},
    "src": ["s1"]
   }
  ],

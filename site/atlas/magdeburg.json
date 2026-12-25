@@ -124,6 +124,7 @@
     {"year": 1188, "what": "The town burns.", "src": ["s1"]},
     {"year": 1207, "what": "Fire burns much of the city and cathedral.", "src": ["s1"]},
     {"year": 1294, "what": "Magdeburg law is in effect.", "src": ["s2"]},
+    {"year": 1450, "what": "In the 15th century: The citizens become nearly independent.", "src": ["s1"]},
     {"year": 1520, "what": "The cathedral towers are completed.", "src": ["s2"]}
    ],
    "src": ["s1"]
@@ -264,7 +265,7 @@
    "size": {"width": null, "depth": null, "height": 104, "text": null},
    "made_of": ["stone"],
    "look": "tall towers, rebuilt after fire",
-   "changes": [],
+   "changes": [{"year": 1207, "what": "The old St. Maurice church burns.", "src": ["s1"]}],
    "sure": {"level": "partly", "why": "rebuilding after 1207, towers 1520"},
    "src": ["s1"]
   },
@@ -303,7 +304,7 @@
    "size": {"width": null, "depth": null, "height": null, "text": null},
    "made_of": null,
    "look": "Renaissance style",
-   "changes": [],
+   "changes": [{"year": 1866, "what": "The town hall is enlarged.", "src": ["s2"]}],
    "sure": {"level": "documented", "why": "completed 1698"},
    "src": ["s1"]
   },
@@ -329,7 +330,7 @@
    "size": {"width": null, "depth": null, "height": null, "text": null},
    "made_of": null,
    "look": null,
-   "changes": [{"year": 1207, "what": "The old St. Maurice church burns.", "src": ["s1"]}, {"year": 1866, "what": "The town hall is enlarged.", "src": ["s2"]}],
+   "changes": [],
    "sure": {"level": "documented", "why": "built 1851"},
    "src": ["s2"]
   }

@@ -25,7 +25,7 @@
    "city": {"look": "River rapids, with no standing town.", "has": null, "area_km2": null},
    "standing": [],
    "events": [
-    {"year": 1650, "what": "About 1650: Fort Ancient and Mississippian sites are active in the county.", "src": ["s2"]},
+    {"year": 1650, "what": "Fort Ancient and Mississippian cultures remain active until about now.", "src": ["s2"]},
     {"year": 1650, "what": "The Beaver Wars empty much of the Ohio region.", "src": ["s2"]},
     {"year": 1773, "what": "Captain Thomas Bullitt surveys the land.", "src": ["s3"]}
    ],
@@ -58,7 +58,7 @@
     "wider": ["language"]
    },
    "city": {"look": "Log cabins and clapboard houses around an earth and timber fort.", "has": ["fort", "courthouse"], "area_km2": null},
-   "standing": ["fort-nelson", "first-courthouse"],
+   "standing": ["fort-nelson", "courthouse"],
    "events": [
     {"year": 1778, "what": "Settlers land on Corn Island.", "src": ["s1"]},
     {"year": 1780, "what": "The town is chartered and named for Louis XVI.", "src": ["s2"]},
@@ -231,12 +231,12 @@
    "made_of": null,
    "look": "fort covering nearly an acre",
    "changes": [],
-   "sure": {"level": "documented", "why": "built 1781, abandoned by late 1780s"},
+   "sure": {"level": "estimated", "why": "year not confirmed in the text of the named page"},
    "src": ["s1"]
   },
   {
-   "id": "first-courthouse",
-   "name": "First Courthouse",
+   "id": "courthouse",
+   "name": "Courthouse",
    "kind": "courthouse",
    "years": [1784, 1800],
    "where": {"text": "frontier town", "near": null, "metres": null, "bearing": null},
@@ -270,7 +270,7 @@
    "made_of": null,
    "look": "Gothic Revival church with spire",
    "changes": [],
-   "sure": {"level": "documented", "why": "built 1852"},
+   "sure": {"level": "estimated", "why": "year not confirmed in the text of the named page"},
    "src": ["s1"]
   },
   {

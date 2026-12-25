@@ -90,9 +90,8 @@
    "standing": [],
    "events": [
     {"year": -187, "what": "The Via Aemilia is built.", "src": ["s1"]},
-    {"year": 6, "what": "Ambrose counts Reggio among ruined cities.", "src": ["s1"]},
-    {"year": 30, "what": "About this time: Jews begin to arrive, fleeing persecution.", "src": ["s1"]},
     {"year": 313, "what": "A bishopric is attested.", "src": ["s1"]},
+    {"year": 350, "what": "In the 4th century: Ambrose counts Reggio among ruined cities.", "src": ["s1"]},
     {"year": 409, "what": "Goths sack Reggio.", "src": ["s2"]}
    ],
    "src": ["s1"]
@@ -139,7 +138,7 @@
     "wider": ["language"]
    },
    "city": {"look": "New walls and a castle in the centre.", "has": ["walls", "castle"], "area_km2": null},
-   "standing": ["reggio-emilia-cathedral", "basilica-of-san-prospero"],
+   "standing": ["basilica-of-san-prospero"],
    "events": [
     {"year": 489, "what": "The Ostrogoths take control.", "src": ["s1"]},
     {"year": 781, "what": "The bishop gets royal authority; new walls follow.", "src": ["s1"]},
@@ -171,7 +170,7 @@
     "wider": ["language"]
    },
    "city": {"look": "The Captain's palace of the people, a citadel.", "has": ["walls", "castle"], "area_km2": null},
-   "standing": ["reggio-emilia-cathedral", "basilica-of-san-prospero", "palazzo-del-capitano-del-popolo"],
+   "standing": ["basilica-of-san-prospero", "palazzo-del-capitano-del-popolo"],
    "events": [
     {"year": 1168, "what": "Reggio joins the Lombard League.", "src": ["s2"]},
     {"year": 1183, "what": "The peace of Constance is signed.", "src": ["s1"]},
@@ -204,8 +203,9 @@
     "wider": ["language"]
    },
    "city": {"look": "Rebuilt walls, Baroque churches and a ghetto.", "has": ["walls"], "area_km2": null},
-   "standing": ["reggio-emilia-cathedral", "basilica-of-san-prospero", "basilica-della-ghiara", "palazzo-del-capitano-del-popolo", "torre-del-bordello", "synagogue-of-reggio-emilia"],
+   "standing": ["basilica-of-san-prospero", "basilica-della-ghiara", "palazzo-del-capitano-del-popolo", "torre-del-bordello", "synagogue-of-reggio-emilia"],
    "events": [
+    {"year": 1450, "what": "In the 15th century: Jews begin to arrive, fleeing persecution.", "src": ["s1"]},
     {"year": 1452, "what": "The Duchy of Reggio is set up.", "src": ["s2"]},
     {"year": 1480, "what": "A printing press works.", "src": ["s2"]},
     {"year": 1597, "what": "The Ghiara basilica is begun.", "src": ["s2"]},
@@ -226,15 +226,7 @@
    ],
    "people": {"count": null, "language": "Italian", "religion": "Catholic and Jewish", "food": null, "clothes": null, "work": null, "money": null, "src": ["s1", "s5"]},
    "city": {"look": "Theatre and a new neoclassical synagogue.", "has": ["walls"], "area_km2": null},
-   "standing": [
-    "reggio-emilia-cathedral",
-    "basilica-of-san-prospero",
-    "basilica-della-ghiara",
-    "palazzo-del-capitano-del-popolo",
-    "torre-del-bordello",
-    "synagogue-of-reggio-emilia",
-    "teatro-municipale"
-   ],
+   "standing": ["basilica-of-san-prospero", "basilica-della-ghiara", "palazzo-del-capitano-del-popolo", "torre-del-bordello", "synagogue-of-reggio-emilia", "teatro-municipale"],
    "events": [
     {"year": 1796, "what": "The garrison is driven out; the Senate rules.", "src": ["s1"]},
     {"year": 1797, "what": "The tricolour is adopted at Reggio.", "src": ["s6"]},
@@ -263,15 +255,7 @@
     "src": ["s2", "s1"]
    },
    "city": {"look": "Walls being dismantled, new railway lines.", "has": ["railway"], "area_km2": null},
-   "standing": [
-    "reggio-emilia-cathedral",
-    "basilica-of-san-prospero",
-    "basilica-della-ghiara",
-    "palazzo-del-capitano-del-popolo",
-    "torre-del-bordello",
-    "synagogue-of-reggio-emilia",
-    "teatro-municipale"
-   ],
+   "standing": ["basilica-of-san-prospero", "basilica-della-ghiara", "palazzo-del-capitano-del-popolo", "torre-del-bordello", "synagogue-of-reggio-emilia", "teatro-municipale"],
    "events": [
     {"year": 1861, "what": "Reggio joins the Kingdom of Italy.", "src": ["s2"]},
     {"year": 1873, "what": "The walls begin to come down.", "src": ["s2"]},
@@ -281,19 +265,6 @@
   }
  ],
  "places": [
-  {
-   "id": "reggio-emilia-cathedral",
-   "name": "Reggio Emilia Cathedral",
-   "kind": "cathedral",
-   "years": [857, 1900],
-   "where": {"text": "city centre", "near": "center", "metres": 341, "bearing": 215},
-   "size": {"width": null, "depth": null, "height": null, "text": null},
-   "made_of": null,
-   "look": "Romanesque, then Renaissance front left unfinished.",
-   "changes": [],
-   "sure": {"level": "estimated", "why": "first year not given"},
-   "src": ["s4"]
-  },
   {
    "id": "basilica-of-san-prospero",
    "name": "Basilica of San Prospero",
@@ -378,7 +349,6 @@
   "s1": {"title": "Reggio Emilia (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Reggio_Emilia"},
   "s2": {"title": "Timeline of Reggio Emilia (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Timeline_of_Reggio_Emilia"},
   "s3": {"title": "Basilica della Ghiara (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Basilica_della_Ghiara"},
-  "s4": {"title": "Reggio Emilia Cathedral (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Reggio_Emilia_Cathedral"},
   "s5": {"title": "Synagogue of Reggio Emilia (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Synagogue_of_Reggio_Emilia"},
   "s6": {"title": "Tricolour Flag Museum (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Tricolour_Flag_Museum"},
   "s8": {"title": "Rulers: Roman Empire", "url": "https://www.wikidata.org/wiki/Q2277"},

@@ -53,14 +53,14 @@
    "known_people": [{"name": "Tura-Ammu", "title": "ruler of Acre", "years": null, "did": "Named in Egyptian execration texts.", "src": ["s1"]}],
    "people": {
     "count": null,
-    "language": "Canaanite and Phoenician speech",
+    "language": null,
     "religion": "local gods of the Levant; not described",
     "food": null,
     "clothes": null,
     "work": "pottery, metal and trade goods; port",
     "money": null,
     "src": ["s1"],
-    "wider": ["language", "religion"]
+    "wider": ["religion"]
    },
    "city": {"look": "A walled mound east of today's city, near a river.", "has": ["harbour"], "area_km2": null},
    "standing": [],
@@ -300,8 +300,8 @@
     {"name": "Joan of Acre", "title": "English princess", "years": [1272, 1307], "did": "Born in the city.", "src": ["s1"]}
    ],
    "people": {
-    "count": [{"min": 25000, "max": 25000, "year": 25000}],
-    "language": "French and Italian of the Franks, Arabic",
+    "count": null,
+    "language": "Arabic",
     "religion": "Catholic Latin rule; Muslims and Jews",
     "food": null,
     "clothes": null,
@@ -439,7 +439,7 @@
     "src": ["s1", "s5"]
    },
    "city": {"look": "Strong sea walls, a domed mosque and minaret, covered bazaars.", "has": ["walls", "market", "mosque", "khan", "citadel"], "area_km2": null},
-   "standing": ["saint-george-greek-orthodox-cathedral", "khan-al-ifranj", "suq-al-abiad", "al-muallaq-mosque", "saint-andrew-s-church", "el-jazzar-mosque", "citadel-of-acre"],
+   "standing": ["saint-george-greek-orthodox-cathedral", "khan-al-ifranj", "suq-al-abiad", "al-muallaq-mosque", "st-andrew-s-church", "el-jazzar-mosque", "citadel-of-acre"],
    "events": [
     {"year": 1743, "what": "Rabbi Ramchal settles in Acre.", "src": ["s1"]},
     {"year": 1758, "what": "Daher al-Umar turns a former synagogue into a mosque.", "src": ["s7"]},
@@ -504,8 +504,8 @@
    "src": ["s1"]
   },
   {
-   "id": "saint-andrew-s-church",
-   "name": "Saint Andrew's Church",
+   "id": "st-andrew-s-church",
+   "name": "St. Andrew's Church",
    "kind": "church",
    "years": [1765, 1900],
    "where": {"text": "on a Crusader church site", "near": "center", "metres": 1572, "bearing": 239},
@@ -513,7 +513,7 @@
    "made_of": null,
    "look": "Greek Catholic church",
    "changes": [],
-   "sure": {"level": "documented", "why": "built 1765"},
+   "sure": {"level": "estimated", "why": "year not confirmed in the text of the named page"},
    "src": ["s1"]
   },
   {

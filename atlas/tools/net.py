@@ -28,12 +28,22 @@ def join(o, i, n):
     for x in n.get('ties', []): o['ties'].append({'from': new[x['from']], 'tie': x['tie'], 'to': new[x['to']], 'city': i, 'years': Y(x.get('years')), 'what': x.get('what'), 'sure': x.get('sure', 'accepted'), 'src': src(x['page'])})
     for x in n.get('turns', []): o['turns'].append({'year': x['year'], 'city': i, 'from': new[x['from']], 'to': new[x['to']], 'how': x['how'], 'what': x['what'], 'src': src(x['page'])})
     o['cities'].append(i); return o
+def leave(o, i):
+    """takes a city's own lines out again, so that its mended network can come in"""
+    if i not in o['cities']: return o
+    for k in ('power', 'ties', 'turns'): o[k] = [x for x in o[k] if x['city'] != i]
+    used = {x[k] for g in ('ties', 'turns') for x in o[g] for k in ('from', 'to')} | {x['who'] for x in o['power']}
+    for g in ('people', 'groups'):
+        for k, v in list(o[g].items()):
+            if i in v['city'] and len(v['city']) > 1: v['city'].remove(i)
+            elif v['city'] == [i] and k not in used: del o[g][k]
+    o['cities'].remove(i); return o
 if __name__ == '__main__':
     o = json.load(open(F, encoding='utf8')); T = source.files()
     dry = '--try' in sys.argv
     for f in [a for a in sys.argv[1:] if a != '--try']:
         i = os.path.basename(f)[:-5]
-        if i in o['cities']: print(i, 'is already in'); continue
+        was = json.loads(json.dumps(o)); o = leave(o, i)   # written before: the new one takes its place
         try:
             n = json.load(open(f, encoding='utf8')); t = join(json.loads(json.dumps(o)), i, n); E = [e for e in check.check_power(t) if e not in check.check_power(o)]
             for x in [*n.get('people', {}).values(), *n.get('groups', {}).values(), *n.get('ties', []), *n.get('turns', []), *n.get('power', [])]:
@@ -42,8 +52,8 @@ if __name__ == '__main__':
                 b = source.fold(r); ys = [x['year']] if 'year' in x else [y for y in x.get('life') or x.get('years') or [] if y]
                 E += [f"year {y} is not on {x['page']}: {x.get('name') or x.get('what') or x.get('tie')}" for y in ys if str(abs(y)) not in b.split() and str(abs(y)) not in r]
         except (KeyError, ValueError, TypeError) as x: E = [repr(x)]
-        if E: print('REFUSED', i, *E, sep='\n   ')
-        elif dry: print(i, 'is good')
+        if E: print('REFUSED', i, *E, sep='\n   '); o = was
+        elif dry: print(i, 'is good'); o = was
         else: o = t; print(i, 'joined')
     if dry: sys.exit()
     o['about'] = f"Who stood by whom, who held what, and how power moved. Written so far for {len(o['cities'])} cities."

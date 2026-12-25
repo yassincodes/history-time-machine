@@ -78,8 +78,7 @@
    "events": [
     {"year": -672, "what": "A vassal polity called Lidir is named.", "src": ["s1"]},
     {"year": -330, "what": "Ledra is a small town of little note.", "src": ["s1"]},
-    {"year": 1, "what": "Nicosia is the capital of Cyprus from about now.", "src": ["s1"]},
-    {"year": 7, "what": "It is the seat of a bishop.", "src": ["s1"]}
+    {"year": 350, "what": "In the 4th century: It is the seat of a bishop.", "src": ["s1"]}
    ],
    "src": ["s1"]
   },
@@ -165,6 +164,7 @@
    "city": {"look": null, "has": null, "area_km2": null},
    "standing": [],
    "events": [
+    {"year": 950, "what": "In the 10th century: Nicosia is the capital of Cyprus from about now.", "src": ["s1"]},
     {"year": 1183, "what": "Isaac Komnenos rules the island as self-declared emperor.", "src": ["s1"]},
     {"year": 1187, "what": "Forces of Richard I besiege the city.", "src": ["s2"]}
    ],
@@ -346,7 +346,7 @@
    "size": {"width": null, "depth": null, "height": null, "text": null},
    "made_of": null,
    "look": "star of eleven bastions",
-   "changes": [],
+   "changes": [{"year": 1821, "what": "Ottomans repair Kyrenia Gate and add a guardhouse.", "src": ["s6"]}],
    "sure": {"level": "documented", "why": "built 1567"},
    "src": ["s9"]
   },
@@ -398,7 +398,7 @@
    "size": {"width": null, "depth": null, "height": null, "text": null},
    "made_of": ["stone"],
    "look": "largest church inside the walls",
-   "changes": [{"year": 1821, "what": "Ottomans repair Kyrenia Gate and add a guardhouse.", "src": ["s6"]}],
+   "changes": [],
    "sure": {"level": "documented", "why": "built 1872"},
    "src": ["s3"]
   }

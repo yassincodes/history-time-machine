@@ -2,11 +2,11 @@
  "id": "arles",
  "name": "Arles",
  "at": [43.6767, 4.6278],
- "years": [-550, 1900],
+ "years": [-800, 1900],
  "about": "A Rhone port that was a great Roman and Christian city, then a self-governing town.",
  "eras": [
   {
-   "years": [-550, -124],
+   "years": [-800, -124],
    "title": "Greek merchants reach a Ligurian hill",
    "state": "Ligures and Greek traders",
    "leaders": null,
@@ -24,7 +24,10 @@
    },
    "city": {"look": "A hill surrounded by marshes beside the river.", "has": null, "area_km2": null},
    "standing": [],
-   "events": [{"year": -550, "what": "In the 6th century BC: Greek merchants sail up and find a Ligurian tribe.", "src": ["s1"]}],
+   "events": [
+    {"year": -800, "what": "About 800 BC: Ligurians had been in the area for centuries.", "src": ["s1"]},
+    {"year": -550, "what": "In the 6th century BC: Greek merchants sail up and find a Ligurian tribe.", "src": ["s1"]}
+   ],
    "src": ["s1"]
   },
   {
@@ -276,7 +279,7 @@
    ],
    "known_people": [
     {"name": "Prosper Merimee", "title": "writer", "years": null, "did": "Began making the arena a historic monument.", "src": ["s4"]},
-    {"name": "Vincent van Gogh", "title": "Dutch painter", "years": [1853, 1890], "did": "Lived here 1888-89 and painted over 300 works.", "src": ["s1"]}
+    {"name": "Vincent van Gogh", "title": "Dutch painter", "years": null, "did": "Lived here 1888-89 and painted over 300 works.", "src": ["s1"]}
    ],
    "people": {
     "count": null,
@@ -362,7 +365,7 @@
    "made_of": ["stone"],
    "look": "mill complex fed by two aqueducts",
    "changes": [],
-   "sure": {"level": "documented", "why": "working dates given"},
+   "sure": {"level": "estimated", "why": "only centuries are given"},
    "src": ["s5"]
   },
   {
@@ -372,7 +375,7 @@
    "years": [1850, 1900],
    "where": {"text": "canal south of the city", "near": "center", "metres": 2267, "bearing": 194},
    "size": {"width": null, "depth": null, "height": null, "text": null},
-   "made_of": ["wood"],
+   "made_of": null,
    "look": "double-beam drawbridge painted by Van Gogh",
    "changes": [],
    "sure": {"level": "estimated", "why": "building year not given"},

@@ -88,9 +88,7 @@
    "city": {"look": null, "has": null, "area_km2": null},
    "standing": [],
    "events": [
-    {"year": 1, "what": "Etruscans of the Saina tribe settle here.", "src": ["s1"]},
-    {"year": 9, "what": "The cathedral is begun.", "src": ["s1"]},
-    {"year": 15, "what": "Palazzo Tolomei is built.", "src": ["s1"]},
+    {"year": -900, "what": "About 900 BC: Etruscans of the Saina tribe settle here.", "src": ["s1"]},
     {"year": 70, "what": "A Roman senator reports being mocked in Saena Julia.", "src": ["s1"]}
    ],
    "src": ["s1"]
@@ -152,6 +150,8 @@
    "standing": ["siena-cathedral"],
    "events": [
     {"year": 1115, "what": "Matilda's death breaks up the march of Tuscany.", "src": ["s1"]},
+    {"year": 1150, "what": "In the 12th century: The cathedral is begun.", "src": ["s1"]},
+    {"year": 1205, "what": "Palazzo Tolomei is built.", "src": ["s2"]},
     {"year": 1233, "what": "The people rise against the nobles.", "src": ["s2"]},
     {"year": 1240, "what": "The university is established.", "src": ["s2"]}
    ],
@@ -194,7 +194,7 @@
    "state": "Republic of Siena",
    "leaders": null,
    "known_people": [
-    {"name": "Saint Bernardino", "title": "friar", "years": null, "did": "Began the Osservanza church.", "src": ["s8"]},
+    {"name": "San Bernardino of Siena", "title": "friar", "years": null, "did": "Began the Osservanza church.", "src": ["s8"]},
     {"name": "Domenico di Bartolo", "title": "painter", "years": null, "did": "Frescoed the hospital's pilgrim hall.", "src": ["s4"]},
     {"name": "Pandolfo Petrucci", "title": "magnate", "years": null, "did": "Paid to enlarge the Osservanza.", "src": ["s8"]},
     {"name": "Domenico Beccafumi", "title": "painter", "years": [1486, 1551], "did": "Worked and died in the city.", "src": ["s3"]}
@@ -291,7 +291,7 @@
    "size": {"width": null, "depth": null, "height": null, "text": null},
    "made_of": ["marble"],
    "look": "Romanesque-Gothic, facade done 1380",
-   "changes": [],
+   "changes": [{"year": 1380, "what": "The cathedral's main facade is completed.", "src": ["s1"]}],
    "sure": {"level": "partly", "why": "begun 12th century"},
    "src": ["s1"]
   },
@@ -356,7 +356,7 @@
    "size": {"width": null, "depth": null, "height": null, "text": null},
    "made_of": null,
    "look": "open arcade",
-   "changes": [{"year": 1380, "what": "The cathedral's main facade is completed.", "src": ["s1"]}],
+   "changes": [],
    "sure": {"level": "documented", "why": "erected 1462"},
    "src": ["s2"]
   }

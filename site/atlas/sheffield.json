@@ -107,6 +107,7 @@
    "city": {"look": "A castle at the river meeting and a church at the other end.", "has": ["castle", "church"], "area_km2": null},
    "standing": ["sheffield-castle", "sheffield-parish-church"],
    "events": [
+    {"year": 1150, "what": "In the 12th century: William de Lovetot founds the parish church.", "src": ["s2"]},
     {"year": 1204, "what": "The town passes by marriage to the Furnival family.", "src": ["s7"]},
     {"year": 1266, "what": "Barons destroy town, church and castle.", "src": ["s2"]},
     {"year": 1270, "what": "A stone castle is begun.", "src": ["s7"]},
@@ -289,7 +290,7 @@
    "made_of": ["stone"],
    "look": "stone castle rebuilt after 1266",
    "changes": [],
-   "sure": {"level": "documented", "why": "begun 1270, slighted 1648"},
+   "sure": {"level": "estimated", "why": "year not confirmed in the text of the named page"},
    "src": ["s1"]
   },
   {
@@ -301,8 +302,8 @@
    "size": {"width": null, "depth": null, "height": null, "text": null},
    "made_of": null,
    "look": "parish church rebuilt about 1430",
-   "changes": [],
-   "sure": {"level": "documented", "why": "consecrated about 1280"},
+   "changes": [{"year": 1430, "what": "The parish church is replaced.", "src": ["s2"]}],
+   "sure": {"level": "estimated", "why": "year not confirmed in the text of the named page"},
    "src": ["s1"]
   },
   {
@@ -353,7 +354,7 @@
    "size": {"width": null, "depth": null, "height": null, "text": null},
    "made_of": null,
    "look": "neat church with graceful spire",
-   "changes": [{"year": 1430, "what": "The parish church is replaced.", "src": ["s2"]}],
+   "changes": [],
    "sure": {"level": "partly", "why": "stone laid 1854"},
    "src": ["s1"]
   }

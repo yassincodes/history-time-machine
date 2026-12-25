@@ -35,6 +35,7 @@
    "city": {"look": null, "has": null, "area_km2": null},
    "standing": ["meaux-abbey"],
    "events": [
+    {"year": 1150, "what": "In the 12th century: Monks of Meaux found Wyke to ship wool.", "src": ["s1"]},
     {"year": 1275, "what": "Wyke becomes head customs port of the north.", "src": ["s2"]},
     {"year": 1282, "what": "Fresh water is brought from Anlaby.", "src": ["s2"]},
     {"year": 1293, "what": "Edward I buys Wyke from the abbey.", "src": ["s8"]}
@@ -242,7 +243,7 @@
    "size": {"width": null, "depth": null, "height": null, "text": null},
    "made_of": null,
    "look": "parish church with tower of 1697",
-   "changes": [],
+   "changes": [{"year": 1861, "what": "Scott restores St Mary's Church.", "src": ["s9"]}, {"year": 1697, "what": "A tower is added to St Mary's.", "src": ["s9"]}],
    "sure": {"level": "estimated", "why": "15th century"},
    "src": ["s9"]
   },
@@ -294,7 +295,7 @@
    "size": {"width": null, "depth": null, "height": null, "text": null},
    "made_of": null,
    "look": "grand Victorian offices",
-   "changes": [{"year": 1697, "what": "A tower is added to St Mary's.", "src": ["s9"]}, {"year": 1861, "what": "Scott restores St Mary's Church.", "src": ["s9"]}],
+   "changes": [],
    "sure": {"level": "documented", "why": "built 1867-1871"},
    "src": ["s6"]
   }

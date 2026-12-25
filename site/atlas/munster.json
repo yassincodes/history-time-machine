@@ -109,14 +109,14 @@
    ],
    "known_people": [{"name": "Johannes Veghe", "title": "religious writer", "years": [1435, 1504], "did": "A writer of the city.", "src": ["s1"]}],
    "people": {
-    "count": [{"min": 15000, "max": 15000, "year": 1450}],
+    "count": [{"min": 15000, "max": 15000, "year": 1500}],
     "language": "German",
     "religion": "Roman Catholic",
     "food": "beer, once from many breweries",
     "clothes": null,
     "work": "cloth trade and printing",
     "money": null,
-    "src": ["s3", "s1", "s2"]
+    "src": ["s2", "s1", "s3"]
    },
    "city": {"look": null, "has": ["walls", "market"], "area_km2": null},
    "standing": ["munster-cathedral", "munster-town-hall", "st-lambert-s-church"],
@@ -145,19 +145,19 @@
     {"name": "Bernt Rothmann", "title": "former Lutheran preacher", "years": null, "did": "Led the radicals who took the churches.", "src": ["s2"]},
     {"name": "Bernhard Knipperdolling", "title": "cloth merchant and magistrate", "years": null, "did": "Led the radicals; executed 1536.", "src": ["s2"]},
     {"name": "Jan Matthys", "title": "Anabaptist leader", "years": null, "did": "Led the takeover in 1534.", "src": ["s2"]},
-    {"name": "Jan van Leiden", "title": "Anabaptist leader", "years": null, "did": "Led the New Jerusalem; executed 1536.", "src": ["s2"]},
+    {"name": "Jan van Leiden", "title": "Anabaptist leader", "years": null, "did": "Led the New Jerusalem; executed 1536.", "src": ["s1"]},
     {"name": "Franz von Waldeck", "title": "bishop", "years": null, "did": "Retook the town after a long siege.", "src": ["s2"]},
     {"name": "Hermann Berens", "title": "merchant banker", "years": null, "did": "Founded Berens Bank in 1630.", "src": ["s1"]}
    ],
    "people": {
-    "count": [{"min": 15000, "max": 15000, "year": 1450}],
+    "count": null,
     "language": "German",
     "religion": "Catholic, Lutheran and Anabaptist strife",
     "food": null,
     "clothes": null,
     "work": "cloth and banking",
     "money": null,
-    "src": ["s3", "s1", "s2"]
+    "src": ["s1", "s2"]
    },
    "city": {"look": "Cages of the dead hung on St Lambert's tower.", "has": ["walls", "market"], "area_km2": null},
    "standing": ["munster-cathedral", "munster-town-hall", "st-lambert-s-church"],
@@ -261,7 +261,7 @@
    "made_of": ["stone"],
    "look": "Romanesque and Gothic third cathedral",
    "changes": [],
-   "sure": {"level": "documented", "why": "built 1225-1264"},
+   "sure": {"level": "estimated", "why": "year as given in the pages read; built 1225-1264"},
    "src": ["s1"]
   },
   {
@@ -274,7 +274,7 @@
    "made_of": ["stone"],
    "look": "Gothic gabled front with arches",
    "changes": [{"year": 1395, "what": "The front with four arches is added.", "src": ["s5"]}],
-   "sure": {"level": "documented", "why": "stone hall about 1200"},
+   "sure": {"level": "estimated", "why": "year as given in the pages read; stone hall about 1200"},
    "src": ["s1"]
   },
   {
@@ -300,7 +300,7 @@
    "made_of": null,
    "look": "baroque prince-bishop's palace",
    "changes": [],
-   "sure": {"level": "documented", "why": "built 1767-1787"},
+   "sure": {"level": "estimated", "why": "year as given in the pages read; built 1767-1787"},
    "src": ["s1"]
   },
   {
@@ -313,7 +313,7 @@
    "made_of": null,
    "look": "baroque noble palace",
    "changes": [],
-   "sure": {"level": "documented", "why": "built 1753-1757"},
+   "sure": {"level": "estimated", "why": "year as given in the pages read; built 1753-1757"},
    "src": ["s1"]
   }
  ],

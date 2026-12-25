@@ -126,7 +126,7 @@
    ],
    "people": {
     "count": null,
-    "language": "English, with Norman French among rulers",
+    "language": "English",
     "religion": "Christian; an important Jewish community",
     "food": null,
     "clothes": null,
@@ -182,7 +182,7 @@
     "wider": ["language"]
    },
    "city": {"look": "Stone bridge, quays on a straightened Frome, tall Redcliffe church.", "has": ["castle", "harbour", "bridge", "walls"], "area_km2": null},
-   "standing": ["bristol-castle", "bristol-cathedral", "saint-mary-redcliffe"],
+   "standing": ["bristol-castle", "bristol-cathedral", "st-mary-redcliffe"],
    "events": [
     {"year": 1247, "what": "A stone bridge is built over the Avon.", "src": ["s1"]},
     {"year": 1348, "what": "The Black Death strikes a town of 15,000 to 20,000.", "src": ["s2"]},
@@ -221,7 +221,7 @@
     "wider": ["language"]
    },
    "city": {"look": "Walls and gates, busy quays, former abbey now cathedral.", "has": ["harbour", "walls", "market"], "area_km2": null},
-   "standing": ["bristol-castle", "bristol-cathedral", "saint-mary-redcliffe"],
+   "standing": ["bristol-castle", "bristol-cathedral", "st-mary-redcliffe"],
    "events": [
     {"year": 1497, "what": "John Cabot sails from Bristol and lands in North America.", "src": ["s1"]},
     {"year": 1499, "what": "William Weston leads expeditions to the New Found Land.", "src": ["s2"]},
@@ -265,7 +265,7 @@
     "wider": ["language"]
    },
    "city": {"look": "New squares and a merchants' exchange beside crowded docks.", "has": ["harbour", "exchange", "market"], "area_km2": null},
-   "standing": ["bristol-castle", "bristol-cathedral", "saint-mary-redcliffe", "new-room", "the-exchange"],
+   "standing": ["bristol-castle", "bristol-cathedral", "st-mary-redcliffe", "new-room", "the-exchange"],
    "events": [
     {"year": 1643, "what": "Royalists under Prince Rupert take the city.", "src": ["s3"]},
     {"year": 1645, "what": "Cromwell's forces take it back.", "src": ["s3"]},
@@ -298,13 +298,13 @@
     "religion": "Church of England, Methodists, Quakers, Catholics",
     "food": "sherry imported by Harvey's",
     "clothes": null,
-    "work": "port, sherry, porcelain, sugar of colonial trade unstated",
+    "work": "port, sherry, porcelain",
     "money": null,
     "src": ["s1", "s3"],
     "wider": ["language"]
    },
    "city": {"look": "A dammed harbour of ships and a new stone bridge.", "has": ["harbour", "bridge", "theatre"], "area_km2": null},
-   "standing": ["bristol-cathedral", "saint-mary-redcliffe", "new-room", "the-exchange", "bristol-bridge"],
+   "standing": ["bristol-cathedral", "st-mary-redcliffe", "new-room", "the-exchange", "bristol-bridge"],
    "events": [
     {"year": 1768, "what": "The new Bristol Bridge is finished.", "src": ["s3"]},
     {"year": 1792, "what": "A Bristol slaver captain is tried after a speech in Parliament.", "src": ["s1"]},
@@ -339,7 +339,7 @@
     "wider": ["language"]
    },
    "city": {"look": "Gothic revival buildings and suburbs of Clifton and Cotham.", "has": ["harbour", "bridge", "university"], "area_km2": null},
-   "standing": ["bristol-cathedral", "saint-mary-redcliffe", "new-room", "the-exchange", "bristol-bridge", "buckingham-baptist-chapel"],
+   "standing": ["bristol-cathedral", "st-mary-redcliffe", "new-room", "the-exchange", "bristol-bridge", "buckingham-baptist-chapel"],
    "events": [
     {"year": 1832, "what": "The Reform Act widens the city boundary.", "src": ["s2"]},
     {"year": 1859, "what": "A Presbyterian church is built.", "src": ["s7"]},
@@ -361,7 +361,7 @@
    "made_of": null,
    "look": "great Norman castle, thought impregnable",
    "changes": [],
-   "sure": {"level": "documented", "why": "demolished 1656"},
+   "sure": {"level": "estimated", "why": "year not confirmed in the text of the named page"},
    "src": ["s1"]
   },
   {
@@ -374,12 +374,12 @@
    "made_of": null,
    "look": "Augustinian abbey church, cathedral from 1542",
    "changes": [],
-   "sure": {"level": "documented", "why": "dedicated 1148"},
+   "sure": {"level": "estimated", "why": "year not confirmed in the text of the named page"},
    "src": ["s1"]
   },
   {
-   "id": "saint-mary-redcliffe",
-   "name": "Saint Mary Redcliffe",
+   "id": "st-mary-redcliffe",
+   "name": "St Mary Redcliffe",
    "kind": "church",
    "years": [1292, 1900],
    "where": {"text": "Redcliffe", "near": "center", "metres": 1062, "bearing": 112},
@@ -426,7 +426,7 @@
    "made_of": ["stone"],
    "look": "replacement of the medieval stone bridge",
    "changes": [],
-   "sure": {"level": "documented", "why": "rebuilt 1764-1768"},
+   "sure": {"level": "estimated", "why": "year not confirmed in the text of the named page"},
    "src": ["s1"]
   },
   {
@@ -439,7 +439,7 @@
    "made_of": null,
    "look": "Gothic Revival chapel",
    "changes": [],
-   "sure": {"level": "documented", "why": "built 1842"},
+   "sure": {"level": "estimated", "why": "year not confirmed in the text of the named page"},
    "src": ["s1"]
   }
  ],

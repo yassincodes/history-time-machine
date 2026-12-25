@@ -41,7 +41,8 @@
    "events": [
     {"year": 1030, "what": "The castle is built.", "src": ["s2"]},
     {"year": 1137, "what": "Conrad III creates the burgraviate.", "src": ["s1"]},
-    {"year": 1140, "what": "St Egidius monastery is founded.", "src": ["s2"]}
+    {"year": 1140, "what": "St Egidius monastery is founded.", "src": ["s2"]},
+    {"year": 1189, "what": "About 1189: The burgraviate passes to the Hohenzollerns.", "src": ["s1"]}
    ],
    "src": ["s1"]
   },
@@ -70,7 +71,7 @@
     "wider": ["language"]
    },
    "city": {"look": "Two town halves on the Pegnitz, a rising church.", "has": ["castle", "market"], "area_km2": null},
-   "standing": ["nuremberg-castle", "st-sebaldus-church", "medieval-synagogue"],
+   "standing": ["nuremberg-castle", "st-sebaldus-church"],
    "events": [
     {"year": 1219, "what": "The charter gives town rights and a mint.", "src": ["s1"]},
     {"year": 1225, "what": "St Sebaldus is begun.", "src": ["s3"]},
@@ -110,7 +111,7 @@
     "src": ["s2", "s8", "s1"]
    },
    "city": {"look": "Walls, castle, timber-framed houses on sandstone.", "has": ["walls", "castle", "market"], "area_km2": null},
-   "standing": ["nuremberg-castle", "st-sebaldus-church", "frauenkirche", "albrecht-durer-s-house", "nuremberg-charterhouse", "medieval-synagogue"],
+   "standing": ["nuremberg-castle", "st-sebaldus-church", "frauenkirche", "albrecht-durer-s-house", "nuremberg-charterhouse"],
    "events": [
     {"year": 1349, "what": "Craftsmen rise against the patricians and fail.", "src": ["s1"]},
     {"year": 1349, "what": "A pogrom destroys the synagogue.", "src": ["s8"]},
@@ -261,7 +262,7 @@
    "id": "frauenkirche",
    "name": "Frauenkirche",
    "kind": "church",
-   "years": [1361, 1900],
+   "years": [1362, 1900],
    "where": {"text": "Hauptmarkt", "near": "center", "metres": 0, "bearing": 0},
    "size": {"width": null, "depth": null, "height": null, "text": null},
    "made_of": null,
@@ -294,7 +295,7 @@
    "look": "Carthusian house, later secular use and museum.",
    "changes": [],
    "sure": {"level": "documented", "why": "founded 1380"},
-   "src": ["s4"]
+   "src": ["s2"]
   },
   {
    "id": "grand-synagogue",
@@ -308,19 +309,6 @@
    "changes": [],
    "sure": {"level": "documented", "why": "from 1874"},
    "src": ["s8"]
-  },
-  {
-   "id": "medieval-synagogue",
-   "name": "Medieval synagogue",
-   "kind": "synagogue",
-   "years": [1300, 1349],
-   "where": {"text": "Hauptmarkt", "near": "center", "metres": 172, "bearing": 113},
-   "size": {"width": null, "depth": null, "height": null, "text": null},
-   "made_of": null,
-   "look": "First synagogue, on the later Frauenkirche site.",
-   "changes": [],
-   "sure": {"level": "estimated", "why": "building year unknown"},
-   "src": ["s8"]
   }
  ],
  "open": [
@@ -332,7 +320,6 @@
   "s1": {"title": "Nuremberg (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Nuremberg"},
   "s2": {"title": "Timeline of Nuremberg (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Timeline_of_Nuremberg"},
   "s3": {"title": "St. Sebaldus Church, Nuremberg (Wikipedia)", "url": "https://en.wikipedia.org/wiki/St._Sebaldus_Church,_Nuremberg"},
-  "s4": {"title": "Germanisches Nationalmuseum (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Germanisches_Nationalmuseum"},
   "s5": {"title": "Albrecht Dürer's House (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Albrecht_D%C3%BCrer%27s_House"},
   "s8": {"title": "Grand Synagogue of Nuremberg (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Grand_Synagogue_of_Nuremberg"},
   "s10": {"title": "Rulers: Holy Roman Empire", "url": "https://www.wikidata.org/wiki/Q12548"},
