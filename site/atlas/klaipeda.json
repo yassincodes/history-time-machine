@@ -1,0 +1,293 @@
+{
+ "id": "klaipeda",
+ "name": "Klaipėda",
+ "at": [55.7125, 21.135],
+ "years": [1252, 1900],
+ "about": "A Baltic port near the mouth of the Neman, long officially called Memel. Founded as a castle of the Teutonic Order, it later served Prussia as a fortress and timber port.",
+ "eras": [
+  {
+   "years": [1252, 1453],
+   "title": "Castle town of the Order",
+   "state": "Teutonic Order",
+   "leaders": null,
+   "known_people": [
+    {"name": "Eberhard", "title": "officer who signed the founding", "years": null, "did": "Signed the founding documents in 1252.", "src": ["s1"]},
+    {"name": "Heinrich von Lutzelburg", "title": "bishop of Courland", "years": null, "did": "Signed the founding documents in 1252.", "src": ["s1"]},
+    {"name": "Gediminas", "title": "grand duke of Lithuania", "years": null, "did": "Besieged the castle in 1323.", "src": ["s1"]},
+    {
+     "name": "Ulrich von Jungingen",
+     "title": "grand master",
+     "years": null,
+     "did": "Came with engineers to finish the castle upgrade around 1408 and 1409.",
+     "src": ["s2"]
+    }
+   ],
+   "people": {
+    "count": null,
+    "language": "German names in the records; Curonians lived nearby",
+    "religion": "Latin Christianity brought by the crusading Order",
+    "food": null,
+    "clothes": null,
+    "work": "Town life slowed by repeated attacks",
+    "money": null,
+    "src": ["s1"]
+   },
+   "city": {"look": "A brick castle by the river Dane with earth ramparts and a small town often burnt.", "has": ["castle", "ramparts", "church"], "area_km2": null},
+   "standing": ["castle", "st-john"],
+   "events": [
+    {"year": 1252, "what": "A fort called Memele castrum was founded.", "src": ["s1", "s2"]},
+    {"year": 1255, "what": "The Sambians besieged the town without success.", "src": ["s1"]},
+    {"year": 1323, "what": "Gediminas besieged the castle.", "src": ["s1"]},
+    {"year": 1379, "what": "Samogitians and Lithuanians destroyed the castle and town.", "src": ["s2", "s1"]},
+    {"year": 1422, "what": "The Treaty of Melno fixed the border with Lithuania.", "src": ["s1"]}
+   ],
+   "src": ["s1", "s2"]
+  },
+  {
+   "years": [1454, 1524],
+   "title": "War and new city law",
+   "state": "Teutonic Order, as a fief of the Polish Crown from 1466",
+   "leaders": null,
+   "known_people": null,
+   "people": {"count": null, "language": null, "religion": "Catholic", "food": null, "clothes": null, "work": null, "money": null, "src": ["s1"]},
+   "city": {"look": "A castle strengthened against firearms, with the town moving onto the peninsula by the river.", "has": ["castle", "ramparts"], "area_km2": null},
+   "standing": ["castle", "st-john"],
+   "events": [
+    {"year": 1466, "what": "After the Thirteen Years' War the Order held the city as a fief of the Polish Crown.", "src": ["s1"]},
+    {"year": 1475, "what": "The rebuilt town received Kulm city rights.", "src": ["s1"]}
+   ],
+   "src": ["s1", "s2"]
+  },
+  {
+   "years": [1525, 1628],
+   "title": "Lutheran town of the Duchy of Prussia",
+   "state": "Duchy of Prussia",
+   "leaders": null,
+   "known_people": [
+    {"name": "Eric of Brunswick-Wolfenbuttel", "title": "governor and commander", "years": null, "did": "Opposed the town's turn to Lutheranism.", "src": ["s1"]},
+    {"name": "Albert of Prussia", "title": "grand master, then duke", "years": null, "did": "His conversion brought the change of faith.", "src": ["s1"]}
+   ],
+   "people": {
+    "count": null,
+    "language": "German in town, with Lithuanians and Curonians alongside",
+    "religion": "Lutheran",
+    "food": null,
+    "clothes": null,
+    "work": null,
+    "money": null,
+    "src": ["s1"]
+   },
+   "city": {"look": "A port town with a bastion fortress.", "has": ["castle", "bastions", "church"], "area_km2": null},
+   "standing": ["castle", "st-john"],
+   "events": [
+    {"year": 1525, "what": "The town adopted Lutheranism as the Duchy of Prussia was formed, against its commander's wishes.", "src": ["s1"]},
+    {"year": 1540, "what": "A tax payer was recorded as living with a teacher.", "src": ["s1"]},
+    {"year": 1618, "what": "The Brandenburg electors inherited the duchy.", "src": ["s1"]}
+   ],
+   "src": ["s1", "s2"]
+  },
+  {
+   "years": [1629, 1700],
+   "title": "Swedes, fire and new churches",
+   "state": "Duchy of Prussia under Brandenburg",
+   "leaders": null,
+   "known_people": [
+    {"name": "Simon Dach", "title": "poet", "years": [1605, 1659], "did": "Writer of the song Annchen von Tharau, listed among the town's people.", "src": ["s1"]},
+    {"name": "Boguslaw Radziwill", "title": "prince", "years": null, "did": "Invited a Reformed preacher in 1667.", "src": ["s3"]},
+    {"name": "Johann Wendelin de Rodem", "title": "chaplain and teacher", "years": null, "did": "Served the Reformed Scottish families until 1666.", "src": ["s3"]}
+   ],
+   "people": {
+    "count": null,
+    "language": null,
+    "religion": "Lutheran, with a small Reformed community including Scottish merchants",
+    "food": null,
+    "clothes": null,
+    "work": "Harbour trade",
+    "money": null,
+    "src": ["s1", "s3"]
+   },
+   "city": {"look": "A fortified port with Lutheran and Reformed churches.", "has": ["fortress", "harbour", "churches"], "area_km2": null},
+   "standing": ["castle", "st-john", "st-jacob", "reformed"],
+   "events": [
+    {"year": 1629, "what": "Sweden occupied the town for periods up to 1635.", "src": ["s1"]},
+    {"year": 1656, "what": "The harbour was opened to Sweden, which shared its revenue.", "src": ["s1"]},
+    {"year": 1678, "what": "A great fire burned the town, and a Swedish army failed to take the fortress.", "src": ["s3", "s1"]},
+    {"year": 1683, "what": "A new brick Reformed church was consecrated.", "src": ["s3"]}
+   ],
+   "src": ["s1", "s3", "s4"]
+  },
+  {
+   "years": [1701, 1763],
+   "title": "Royal Prussian fortress, plague and war",
+   "state": "Kingdom of Prussia; held by Russia 1757 to 1762",
+   "leaders": null,
+   "known_people": [
+    {
+     "name": "Michael Wohlfahrt",
+     "title": "religious leader",
+     "years": [1687, 1741],
+     "did": "Born here, according to the list of its people, and later led in Pennsylvania.",
+     "src": ["s1"]
+    }
+   ],
+   "people": {
+    "count": null,
+    "language": "German in town; Lithuanian in the countryside",
+    "religion": "Lutheran, with services in German and Lithuanian",
+    "food": null,
+    "clothes": null,
+    "work": null,
+    "money": null,
+    "src": ["s1", "s5"]
+   },
+   "city": {"look": "One of Prussia's strongest fortresses beside the harbour.", "has": ["fortress", "harbour", "churches"], "area_km2": null},
+   "standing": ["castle", "st-john", "st-jacob", "reformed"],
+   "events": [
+    {"year": 1701, "what": "The town became part of the Kingdom of Prussia.", "src": ["s1"]},
+    {"year": 1709, "what": "Plague struck Lithuania Minor, killing about half the people.", "src": ["s5"]},
+    {"year": 1757, "what": "The Russian Empire took control until 1762.", "src": ["s1"]}
+   ],
+   "src": ["s1", "s5"]
+  },
+  {
+   "years": [1764, 1853],
+   "title": "Timber port",
+   "state": "Kingdom of Prussia",
+   "leaders": null,
+   "known_people": [
+    {"name": "Frederick William III", "title": "king of Prussia", "years": null, "did": "Lived here in 1807 to 1808 and signed the October Edict.", "src": ["s1"]},
+    {"name": "Queen Louise", "title": "queen consort", "years": null, "did": "Lived here with the court in 1807 to 1808.", "src": ["s1"]},
+    {"name": "Friedrich Wilhelm Argelander", "title": "astronomer", "years": [1799, 1875], "did": "An astronomer listed among the town's people.", "src": ["s1"]}
+   ],
+   "people": {
+    "count": [{"min": 5500, "max": 5500, "year": 1782}, {"min": 6300, "max": 6300, "year": 1790}],
+    "language": null,
+    "religion": "Lutheran; 15,600 Lithuanian parishioners in 1848",
+    "food": "Grain was shipped out and salt and herrings brought in",
+    "clothes": null,
+    "work": "Sawmills and the export of timber, corn, hemp and flax",
+    "money": null,
+    "src": ["s1"]
+   },
+   "city": {"look": "A busy harbour with sawmills and stacks of timber.", "has": ["harbour", "sawmills", "churches"], "area_km2": null},
+   "standing": ["castle", "st-john", "st-jacob", "reformed"],
+   "events": [
+    {"year": 1784, "what": "996 ships arrived, 500 of them English.", "src": ["s1"]},
+    {"year": 1792, "what": "756 British ships came to load timber.", "src": ["s1"]},
+    {"year": 1807, "what": "The king and court lived here; the October Edict abolished serfdom.", "src": ["s1"]}
+   ],
+   "src": ["s1"]
+  },
+  {
+   "years": [1854, 1900],
+   "title": "Rebuilt after fire in the German age",
+   "state": "Kingdom of Prussia and German Empire",
+   "leaders": null,
+   "known_people": [
+    {"name": "Friedrich August Stuler", "title": "architect", "years": null, "did": "Planned the rebuilding of churches after the fire.", "src": ["s4", "s6"]},
+    {"name": "Karl Rudolf Jacobi", "title": "pastor", "years": null, "did": "Served St Jacob's from 1859 to 1881.", "src": ["s4", "s1"]},
+    {"name": "Yisrael Salanter", "title": "founder of the Musar movement", "years": [1810, 1883], "did": "Listed among the town's people.", "src": ["s1"]}
+   ],
+   "people": {
+    "count": [{"min": 17000, "max": null, "year": 1855}, {"min": 20000, "max": 20000, "year": 1875}],
+    "language": "German predominant in town, Lithuanian in the villages; books in Latin-letter Lithuanian were printed here",
+    "religion": "Mostly Protestant; 282 Reformed in 1900",
+    "food": null,
+    "clothes": null,
+    "work": "Timber trade and wood making, a gas works and fertiliser and pulp factories",
+    "money": null,
+    "src": ["s1", "s3"]
+   },
+   "city": {
+    "look": "A port of brick and half-timbered warehouses with neo-Gothic churches and new public buildings.",
+    "has": ["harbour", "warehouses", "railway", "churches", "post office"],
+    "area_km2": null
+   },
+   "standing": ["castle", "st-john", "st-jacob", "reformed", "station"],
+   "events": [
+    {"year": 1854, "what": "A great fire burned much of the town.", "src": ["s4"]},
+    {"year": 1855, "what": "Vite was added to the town.", "src": ["s1"]},
+    {"year": 1856, "what": "St Jacob's church was rebuilt.", "src": ["s4"]},
+    {"year": 1858, "what": "St John's was finished with a 75 m tower.", "src": ["s6"]},
+    {"year": 1875, "what": "The railway station was built.", "src": ["s1"]}
+   ],
+   "src": ["s1", "s4", "s6", "s3"]
+  }
+ ],
+ "places": [
+  {
+   "id": "castle",
+   "name": "Klaipėda Castle",
+   "kind": "castle",
+   "years": [1252, 1874],
+   "where": {"text": "On the river Danė.", "near": "center", "metres": 857, "bearing": 206},
+   "size": {"width": 15, "depth": null, "height": 7, "text": "ramparts reached 7 m high; the main tower was about 15 m across with probably six floors"},
+   "made_of": ["brick", "stone"],
+   "look": "A brick Gothic castle later given bastions.",
+   "changes": [{"year": 1409, "what": "Rebuilt castle completed.", "src": ["s2", "s1"]}, {"year": 1874, "what": "Last buildings demolished.", "src": ["s2"]}],
+   "sure": {"level": "documented", "why": "Dated on its page."},
+   "src": ["s2", "s1"]
+  },
+  {
+   "id": "st-john",
+   "name": "Church of St. John",
+   "kind": "church",
+   "years": [1258, 1900],
+   "where": {"text": "In the Old Town.", "near": "center", "metres": 348, "bearing": 163},
+   "size": {"width": null, "depth": null, "height": 75, "text": "a tower of 75 m after 1858"},
+   "made_of": null,
+   "look": "A church rebuilt in Gothic Revival style with a clock tower.",
+   "changes": [{"year": 1858, "what": "Last reconstruction completed.", "src": ["s6"]}],
+   "sure": {"level": "partly", "why": "First built 1258 on its page; rebuilt several times."},
+   "src": ["s6"]
+  },
+  {
+   "id": "st-jacob",
+   "name": "Church of St. Jacob",
+   "kind": "church",
+   "years": [1687, 1900],
+   "where": {"text": "At Tiltu street in the Old Town.", "near": "center", "metres": 531, "bearing": 170},
+   "size": {"width": null, "depth": null, "height": null, "text": null},
+   "made_of": null,
+   "look": "The Lithuanian Lutheran church, later with neo-Gothic turrets.",
+   "changes": [{"year": 1856, "what": "Rebuilt after the fire.", "src": ["s4"]}],
+   "sure": {"level": "documented", "why": "Dated on its page."},
+   "src": ["s4"]
+  },
+  {
+   "id": "reformed",
+   "name": "Evangelical Reformed Church",
+   "kind": "church",
+   "years": [1683, 1900],
+   "where": {"text": "In the Old Town.", "near": null, "metres": null, "bearing": null},
+   "size": {"width": null, "depth": null, "height": null, "text": null},
+   "made_of": ["brick"],
+   "look": "A small brick church with a little tower.",
+   "changes": [],
+   "sure": {"level": "documented", "why": "Cornerstone 1681, consecrated 1683."},
+   "src": ["s3"]
+  },
+  {
+   "id": "station",
+   "name": "Railway station",
+   "kind": "station",
+   "years": [1875, 1900],
+   "where": {"text": "In the New Town.", "near": null, "metres": null, "bearing": null},
+   "size": {"width": null, "depth": null, "height": null, "text": null},
+   "made_of": null,
+   "look": "The town's railway station.",
+   "changes": [],
+   "sure": {"level": "documented", "why": "Dated on the city page."},
+   "src": ["s1"]
+  }
+ ],
+ "open": ["What did townspeople wear in the Duchy of Prussia?", "How large was the town before 1782?"],
+ "sources": {
+  "s1": {"title": "Klaipėda (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Klaip%C4%97da"},
+  "s2": {"title": "Klaipėda Castle (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Klaip%C4%97da_Castle"},
+  "s3": {"title": "Evangelical Reformed Church, Klaipėda (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Evangelical_Reformed_Church,_Klaip%C4%97da"},
+  "s4": {"title": "Church of St. Jacob, Klaipėda (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Church_of_St._Jacob,_Klaip%C4%97da"},
+  "s5": {"title": "Evangelical Lutheran Church in Lithuania (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Evangelical_Lutheran_Church_in_Lithuania"},
+  "s6": {"title": "Church of St. John, Klaipėda (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Church_of_St._John,_Klaip%C4%97da"}
+ }
+}

@@ -1,0 +1,362 @@
+{
+ "id": "sparta",
+ "name": "Sparta",
+ "at": [37.08, 22.42],
+ "years": [-900, 400],
+ "about": "A Doric Greek city in Laconia, famous for its army and its unusual way of life, later a free city under Rome.",
+ "eras": [
+  {
+   "years": [-900, -700],
+   "title": "Villages grow into a state and take Laconia",
+   "state": "The Spartan city-state",
+   "leaders": null,
+   "known_people": [{"name": "Lycurgus", "title": "lawgiver", "years": null, "did": "A semi-mythical figure to whom the Spartans later attributed their reforms.", "src": ["s2"]}],
+   "people": {
+    "count": null,
+    "language": null,
+    "religion": null,
+    "food": null,
+    "clothes": null,
+    "work": "farming by helots; land said to be divided into 9,000 shares",
+    "money": null,
+    "src": ["s1", "s2"]
+   },
+   "city": {"look": "A group of open villages of small houses with stone bases and clay walls.", "has": ["villages", "sanctuaries"], "area_km2": null},
+   "standing": ["artemis-orthia", "menelaion"],
+   "events": [
+    {"year": -750, "what": "Amyklai probably falls to Sparta about this time.", "src": ["s1"]},
+    {"year": -700, "what": "Around the end of the 8th century a great war is fought, if the tradition is taken literally.", "src": ["s1"]}
+   ],
+   "src": ["s1", "s2"]
+  },
+  {
+   "years": [-699, -491],
+   "title": "Leading power of the Peloponnese",
+   "state": "The Spartan city-state and its Peloponnesian League",
+   "leaders": [
+    {"name": "Leon", "title": "king", "years": null, "did": "Attacked Tegea with Agasicles early in the 6th century.", "src": ["s1"]},
+    {"name": "Agasicles", "title": "king", "years": null, "did": "Attacked Tegea with Leon.", "src": ["s1"]},
+    {"name": "Cleomenes I", "title": "king", "years": null, "did": "Led the invasion against Argos in 494 BC.", "src": ["s1"]}
+   ],
+   "known_people": [
+    {"name": "Tyrtaeus", "title": "poet", "years": null, "did": "Wrote of the Spartan war dead and the origin of the Spartans.", "src": ["s2"]},
+    {"name": "Chilon", "title": "philosopher", "years": null, "did": "Listed among the notable Spartans.", "src": ["s2"]}
+   ],
+   "people": {
+    "count": null,
+    "language": null,
+    "religion": "Greek gods; sanctuaries of Artemis Orthia and of Menelaus",
+    "food": null,
+    "clothes": "women wore a dress slit at the side",
+    "work": "soldiering by citizens, farm labour by helots",
+    "money": "said to be iron bars, with gold and silver coins forbidden",
+    "src": ["s1", "s2"]
+   },
+   "city": {"look": null, "has": ["sanctuaries", "villages"], "area_km2": null},
+   "standing": ["artemis-orthia", "menelaion"],
+   "events": [
+    {"year": -546, "what": "The Battle of the Champions gives Sparta the borderland of Cynuria about this time.", "src": ["s1"]},
+    {"year": -510, "what": "Sparta helps overthrow the Athenian tyrant Hippias.", "src": ["s1"]},
+    {"year": -494, "what": "King Cleomenes I invades the lands of Argos.", "src": ["s1"]}
+   ],
+   "src": ["s1", "s2"]
+  },
+  {
+   "years": [-490, -405],
+   "title": "Persian and Peloponnesian wars",
+   "state": "The Spartan city-state",
+   "leaders": [
+    {"name": "Leonidas", "title": "king", "years": null, "did": "Led the last stand at Thermopylae.", "src": ["s1"]},
+    {"name": "Leotychidas", "title": "king", "years": null, "did": "Commanded the Greek fleet at Mycale.", "src": ["s1"]},
+    {"name": "Archidamus II", "title": "king", "years": null, "did": "Invaded Attica at the start of the war.", "src": ["s1"]}
+   ],
+   "known_people": [
+    {"name": "Gorgo", "title": "queen", "years": null, "did": "Wife of Leonidas, remembered for her sharp sayings and political sense.", "src": ["s2"]},
+    {"name": "Pausanias", "title": "general and regent", "years": null, "did": "Commanded at Plataea and led the fleet afterwards.", "src": ["s1"]},
+    {"name": "Brasidas", "title": "commander", "years": null, "did": "Led an expedition to Thrace that helped bring a truce.", "src": ["s1"]}
+   ],
+   "people": {
+    "count": [{"min": 40000, "max": 50000, "year": -500}],
+    "language": "Doric Greek",
+    "religion": "Greek gods",
+    "food": null,
+    "clothes": "women wore a slit dress; soldiers wore bronze armour",
+    "work": "citizens trained for war; helots farmed",
+    "money": "said to be iron bars",
+    "src": ["s1", "s2"]
+   },
+   "city": {"look": "Not built as one continuous town but like a group of villages, without splendid temples.", "has": ["villages", "temples"], "area_km2": null},
+   "standing": ["artemis-orthia", "menelaion"],
+   "events": [
+    {"year": -480, "what": "King Leonidas falls with his force at Thermopylae.", "src": ["s1"]},
+    {"year": -479, "what": "Sparta leads the Greeks to victory over the Persians at Plataea.", "src": ["s2"]},
+    {"year": -464, "what": "An earthquake destroys much of Sparta, and a helot revolt follows.", "src": ["s1"]},
+    {"year": -431, "what": "The long Peloponnesian War with Athens begins.", "src": ["s1"]}
+   ],
+   "src": ["s1", "s2"]
+  },
+  {
+   "years": [-404, -371],
+   "title": "Supremacy over Greece",
+   "state": "The Spartan city-state",
+   "leaders": [{"name": "Agesilaus II", "title": "king", "years": null, "did": "Led Sparta's wars in this period.", "src": ["s2"]}],
+   "known_people": [
+    {"name": "Lysander", "title": "admiral", "years": null, "did": "Destroyed the Athenian fleet in the last year of the war.", "src": ["s1"]},
+    {"name": "Cynisca", "title": "princess and athlete", "years": null, "did": "Sister of King Agesilaus; won Olympic chariot races.", "src": ["s2"]}
+   ],
+   "people": {
+    "count": null,
+    "language": "Doric Greek",
+    "religion": "Greek gods",
+    "food": null,
+    "clothes": null,
+    "work": "war and helot farming",
+    "money": null,
+    "src": ["s1", "s2"]
+   },
+   "city": {"look": null, "has": ["villages", "temples"], "area_km2": null},
+   "standing": ["artemis-orthia", "menelaion"],
+   "events": [
+    {"year": -404, "what": "Athens surrenders after Lysander's victory at Aegospotami.", "src": ["s1"]},
+    {"year": -396, "what": "Cynisca becomes the first woman to win an Olympic chariot race.", "src": ["s2"]},
+    {"year": -387, "what": "Sparta makes the Peace of Antalcidas with Persia.", "src": ["s1"]},
+    {"year": -371, "what": "Defeat at Leuctra breaks Spartan supremacy.", "src": ["s1"]}
+   ],
+   "src": ["s1", "s2"]
+  },
+  {
+   "years": [-370, -193],
+   "title": "A lesser power seeking recovery",
+   "state": "The Spartan city-state",
+   "leaders": [
+    {"name": "Agis III", "title": "king", "years": null, "did": "Led the fight against Macedon and besieged Megalopolis.", "src": ["s1"]},
+    {"name": "Areus", "title": "king", "years": null, "did": "Led an army north toward Delphi.", "src": ["s1"]},
+    {"name": "Cleomenes III", "title": "king", "years": null, "did": "Tried to make Sparta the leading power again.", "src": ["s2"]},
+    {"name": "Nabis", "title": "last king", "years": null, "did": "Took power in 207 BC and tried to regain the coast.", "src": ["s1"]}
+   ],
+   "known_people": [
+    {"name": "Archidamus IV", "title": "king", "years": null, "did": "Resisted the invasion of Demetrius in 294 BC.", "src": ["s1"]},
+    {"name": "Cleonymus", "title": "Spartan commander", "years": null, "did": "Persuaded Pyrrhus to invade after losing the kingship.", "src": ["s1"]}
+   ],
+   "people": {
+    "count": null,
+    "language": null,
+    "religion": "Greek gods",
+    "food": null,
+    "clothes": null,
+    "work": "wealth gathered in about 100 families",
+    "money": null,
+    "src": ["s1", "s2"]
+   },
+   "city": {"look": "A city that now began to enclose itself with a long wall.", "has": ["city wall", "temples", "theatre"], "area_km2": null},
+   "standing": ["artemis-orthia", "menelaion", "city-wall"],
+   "events": [
+    {"year": -338, "what": "Philip II of Macedon lays waste much of Laconia but does not seize Sparta.", "src": ["s2"]},
+    {"year": -272, "what": "Pyrrhus of Epirus fails to take the city.", "src": ["s2"]},
+    {"year": -244, "what": "Citizens with full rights have fallen to about 700.", "src": ["s2"]},
+    {"year": -222, "what": "Cleomenes III is defeated at Sellasia.", "src": ["s2"]}
+   ],
+   "src": ["s1", "s2"]
+  },
+  {
+   "years": [-192, -147],
+   "title": "Forced into the Achaean League",
+   "state": "Achaean League",
+   "leaders": null,
+   "known_people": [{"name": "Philopoemen", "title": "Achaean general", "years": null, "did": "Forced Sparta into the Achaean League.", "src": ["s2"]}],
+   "people": {"count": null, "language": "Doric Greek", "religion": "Greek gods", "food": null, "clothes": null, "work": null, "money": null, "src": ["s2"]},
+   "city": {"look": null, "has": ["city wall", "temples"], "area_km2": null},
+   "standing": ["artemis-orthia", "menelaion", "city-wall"],
+   "events": [
+    {"year": -192, "what": "Nabis is overthrown and Sparta is forced into the Achaean League.", "src": ["s2"]},
+    {"year": -184, "what": "After this year a wall around the city is finished.", "src": ["s2"]}
+   ],
+   "src": ["s2"]
+  },
+  {
+   "years": [-146, 262],
+   "title": "A free city under Rome",
+   "state": "Roman Republic, then Roman Empire",
+   "leaders": [
+    {"name": "Augustus", "title": "Emperor", "years": [-27, 14], "did": null, "src": ["s3"]},
+    {"name": "Tiberius", "title": "Emperor", "years": [14, 37], "did": null, "src": ["s3"]},
+    {"name": "Caligula", "title": "Emperor", "years": [37, 41], "did": null, "src": ["s3"]},
+    {"name": "Claudius", "title": "Emperor", "years": [41, 54], "did": null, "src": ["s3"]},
+    {"name": "Nero", "title": "Emperor", "years": [54, 68], "did": null, "src": ["s3"]},
+    {"name": "Galba", "title": "Emperor", "years": [68, 69], "did": null, "src": ["s3"]},
+    {"name": "Vespasian", "title": "Emperor", "years": [69, 79], "did": null, "src": ["s3"]},
+    {"name": "Titus", "title": "Emperor", "years": [79, 81], "did": null, "src": ["s3"]},
+    {"name": "Domitian", "title": "Emperor", "years": [81, 96], "did": null, "src": ["s3"]},
+    {"name": "Nerva", "title": "Emperor", "years": [96, 98], "did": null, "src": ["s3"]},
+    {"name": "Trajan", "title": "Emperor", "years": [98, 117], "did": null, "src": ["s3"]},
+    {"name": "Hadrian", "title": "Emperor", "years": [117, 138], "did": null, "src": ["s3"]},
+    {"name": "Antoninus Pius", "title": "Emperor", "years": [138, 161], "did": null, "src": ["s3"]},
+    {"name": "Marcus Aurelius", "title": "Emperor", "years": [161, 180], "did": null, "src": ["s3"]},
+    {"name": "Commodus", "title": "Emperor", "years": [180, 192], "did": null, "src": ["s3"]},
+    {"name": "Pertinax", "title": "Emperor", "years": [192, 193], "did": null, "src": ["s3"]},
+    {"name": "Septimius Severus", "title": "Emperor", "years": [193, 211], "did": null, "src": ["s3"]},
+    {"name": "Caracalla", "title": "Emperor", "years": [211, 217], "did": null, "src": ["s3"]},
+    {"name": "Macrinus", "title": "Emperor", "years": [217, 218], "did": null, "src": ["s3"]},
+    {"name": "Elagabalus", "title": "Emperor", "years": [218, 222], "did": null, "src": ["s3"]},
+    {"name": "Severus Alexander", "title": "Emperor", "years": [222, 235], "did": null, "src": ["s3"]},
+    {"name": "Maximinus Thrax", "title": "Emperor", "years": [235, 238], "did": null, "src": ["s3"]},
+    {"name": "Gordian III", "title": "Emperor", "years": [238, 244], "did": null, "src": ["s3"]},
+    {"name": "Philip the Arab", "title": "Emperor", "years": [244, 249], "did": null, "src": ["s3"]},
+    {"name": "Decius", "title": "Emperor", "years": [249, 251], "did": null, "src": ["s3"]},
+    {"name": "Trebonianus Gallus", "title": "Emperor", "years": [251, 253], "did": null, "src": ["s3"]},
+    {"name": "Valerian", "title": "Emperor", "years": [253, 260], "did": null, "src": ["s3"]},
+    {"name": "Gallienus", "title": "Emperor", "years": [260, 268], "did": null, "src": ["s3"]}
+   ],
+   "known_people": [{"name": "Livia", "title": "wife of Octavian", "years": null, "did": "Her family ties may explain why Sparta backed Octavian.", "src": ["s1"]}],
+   "people": {
+    "count": null,
+    "language": null,
+    "religion": "Greek gods; rites at the altar of Artemis Orthia",
+    "food": null,
+    "clothes": null,
+    "work": "visitors came to see Spartan customs",
+    "money": null,
+    "src": ["s1", "s2"]
+   },
+   "city": {"look": "A prospering city that Roman visitors came to see.", "has": ["theatre", "temples", "aqueduct", "city wall"], "area_km2": null},
+   "standing": ["artemis-orthia", "menelaion", "city-wall", "aqueduct", "acropolis-wall"],
+   "events": [
+    {"year": -146, "what": "After the Roman conquest of Greece, Sparta regains some self-rule.", "src": ["s2"]},
+    {"year": -42, "what": "Sparta backs Octavian in the war against Brutus and Cassius.", "src": ["s1"]},
+    {"year": 214, "what": "Emperor Caracalla recruits a unit of 500 Spartans.", "src": ["s2"]}
+   ],
+   "src": ["s1", "s2"]
+  },
+  {
+   "years": [263, 400],
+   "title": "Late Roman city and the Gothic sack",
+   "state": "Roman Empire, then the Eastern Roman Empire",
+   "leaders": [
+    {"name": "Gallienus", "title": "Emperor", "years": [260, 268], "did": null, "src": ["s3"]},
+    {"name": "Claudius Gothicus", "title": "Emperor", "years": [268, 270], "did": null, "src": ["s3"]},
+    {"name": "Aurelian", "title": "Emperor", "years": [270, 275], "did": null, "src": ["s3"]},
+    {"name": "Tacitus", "title": "Emperor", "years": [275, 276], "did": null, "src": ["s3"]},
+    {"name": "Probus", "title": "Emperor", "years": [276, 282], "did": null, "src": ["s3"]},
+    {"name": "Carus", "title": "Emperor", "years": [282, 283], "did": null, "src": ["s3"]},
+    {"name": "Numerian", "title": "Emperor", "years": [283, 284], "did": null, "src": ["s3"]},
+    {"name": "Carinus", "title": "Emperor", "years": [284, 285], "did": null, "src": ["s3"]},
+    {"name": "Diocletian", "title": "Emperor", "years": [285, 305], "did": null, "src": ["s3"]},
+    {"name": "Constantius Chlorus", "title": "Emperor", "years": [305, 306], "did": null, "src": ["s3"]},
+    {"name": "Galerius", "title": "Emperor", "years": [306, 311], "did": null, "src": ["s3"]},
+    {"name": "Maxentius", "title": "Emperor", "years": [311, 312], "did": null, "src": ["s3"]},
+    {"name": "Constantine the Great", "title": "Emperor", "years": [312, 337], "did": null, "src": ["s3"]},
+    {"name": "Constantine II", "title": "Emperor", "years": [337, 340], "did": null, "src": ["s3"]},
+    {"name": "Constans", "title": "Emperor", "years": [340, 350], "did": null, "src": ["s3"]},
+    {"name": "Constantius II", "title": "Emperor", "years": [350, 361], "did": null, "src": ["s3"]},
+    {"name": "Julian", "title": "Emperor", "years": [361, 363], "did": null, "src": ["s3"]},
+    {"name": "Jovian", "title": "Emperor", "years": [363, 364], "did": null, "src": ["s3"]},
+    {"name": "Valentinian I", "title": "Emperor", "years": [364, 375], "did": null, "src": ["s3"]},
+    {"name": "Valens", "title": "Emperor", "years": [375, 378], "did": null, "src": ["s3"]},
+    {"name": "Gratian", "title": "Emperor", "years": [378, 383], "did": null, "src": ["s3"]},
+    {"name": "Valentinian II", "title": "Emperor", "years": [383, 392], "did": null, "src": ["s3"]},
+    {"name": "Theodosius I", "title": "Emperor", "years": [392, 395], "did": null, "src": ["s3"]},
+    {"name": "Arcadius", "title": "Emperor", "years": [395, 408], "did": null, "src": ["s4"]}
+   ],
+   "known_people": [
+    {"name": "Libanius", "title": "writer and teacher", "years": null, "did": "His letters show Sparta as a minor centre of higher study.", "src": ["s1"]},
+    {"name": "Alaric", "title": "king of the Visigoths", "years": null, "did": "Sacked the city in 396.", "src": ["s1"]}
+   ],
+   "people": {
+    "count": null,
+    "language": null,
+    "religion": "Pagan worship survived in parts of Laconia for centuries after",
+    "food": null,
+    "clothes": null,
+    "work": null,
+    "money": null,
+    "src": ["s2"],
+    "wider": ["religion"]
+   },
+   "city": {"look": null, "has": ["acropolis wall", "theatre", "aqueduct"], "area_km2": null},
+   "standing": ["artemis-orthia", "menelaion", "city-wall", "aqueduct", "acropolis-wall"],
+   "events": [
+    {"year": 300, "what": "In the 4th century prosperity returns and the city becomes a small centre of study.", "src": ["s1"]},
+    {"year": 396, "what": "Alaric's Goths sack Sparta; the rebuilt city is much smaller.", "src": ["s1"]}
+   ],
+   "src": ["s1", "s2"]
+  }
+ ],
+ "places": [
+  {
+   "id": "artemis-orthia",
+   "name": "Sanctuary of Artemis Orthia",
+   "kind": "temple",
+   "years": [-850, 400],
+   "where": {"text": "at Sparta by the altar of Artemis", "near": null, "metres": null, "bearing": null},
+   "size": {"width": null, "depth": null, "height": null, "text": null},
+   "made_of": null,
+   "look": "A temple rebuilt several times on the same spot, later faced by a theatre-like stand.",
+   "changes": [{"year": 200, "what": "Theatre-like building put up around the altar soon after this year.", "src": ["s2"]}],
+   "sure": {"level": "partly", "why": "earliest temple dated to the 9th or 10th century BC"},
+   "src": ["s2"]
+  },
+  {
+   "id": "menelaion",
+   "name": "Menelaion",
+   "kind": "shrine",
+   "years": [-700, 400],
+   "where": {"text": "near Sparta", "near": null, "metres": null, "bearing": null},
+   "size": {"width": null, "depth": null, "height": null, "text": null},
+   "made_of": null,
+   "look": "A shrine the Spartans believed had been the home of Menelaus.",
+   "changes": [],
+   "sure": {"level": "partly", "why": "built about the early 8th century; end date not given"},
+   "src": ["s2"]
+  },
+  {
+   "id": "city-wall",
+   "name": "City wall",
+   "kind": "wall",
+   "years": [-300, 400],
+   "where": {"text": "around the city", "near": null, "metres": null, "bearing": null},
+   "size": {"width": null, "depth": null, "height": null, "text": "circuit nearly 10 km"},
+   "made_of": null,
+   "look": "A long wall built in stages from the 4th to the 2nd century BC.",
+   "changes": [],
+   "sure": {"level": "estimated", "why": "built in stages over three centuries"},
+   "src": ["s2"]
+  },
+  {
+   "id": "aqueduct",
+   "name": "Roman aqueduct",
+   "kind": "aqueduct",
+   "years": [150, 400],
+   "where": {"text": "leading to the city", "near": null, "metres": null, "bearing": null},
+   "size": {"width": null, "depth": null, "height": null, "text": "12 km long"},
+   "made_of": null,
+   "look": "A Roman aqueduct.",
+   "changes": [],
+   "sure": {"level": "partly", "why": "dated to the 2nd century AD"},
+   "src": ["s1"]
+  },
+  {
+   "id": "acropolis-wall",
+   "name": "Late Roman acropolis wall",
+   "kind": "wall",
+   "years": [262, 400],
+   "where": {"text": "around the acropolis", "near": null, "metres": null, "bearing": null},
+   "size": {"width": null, "depth": null, "height": null, "text": null},
+   "made_of": null,
+   "look": "A wall enclosing the acropolis, partly from the years after a Gothic raid.",
+   "changes": [],
+   "sure": {"level": "partly", "why": "part probably after 262"},
+   "src": ["s2"]
+  }
+ ],
+ "open": [
+  "What did ordinary Spartans and helots eat?",
+  "What was the size of the sanctuaries and the height of the walls?",
+  "What was life in Sparta like between the Gothic sack and the move to Mystras?"
+ ],
+ "sources": {
+  "s1": {"title": "History of Sparta (Wikipedia)", "url": "https://en.wikipedia.org/wiki/History_of_Sparta"},
+  "s2": {"title": "Sparta (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Sparta"},
+  "s3": {"title": "Rulers: Roman Empire", "url": "https://www.wikidata.org/wiki/Q2277"},
+  "s4": {"title": "Rulers: Eastern Roman (Byzantine) Empire", "url": "https://www.wikidata.org/wiki/Q12544"}
+ }
+}

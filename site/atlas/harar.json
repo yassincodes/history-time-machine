@@ -1,0 +1,384 @@
+{
+ "id": "harar",
+ "name": "Harar",
+ "at": [9.3111, 42.1278],
+ "years": [900, 1900],
+ "about": "A walled hill city in eastern Ethiopia, a centre of Muslim learning and trade, capital of Adal and later of its own emirate.",
+ "eras": [
+  {
+   "years": [900, 1414],
+   "title": "An early Muslim town on the plateau",
+   "state": "Local communities; rulers unknown",
+   "leaders": null,
+   "known_people": [
+    {
+     "name": "Abadir Umar ar-Rida",
+     "title": "Saint, by tradition founder of the city",
+     "years": null,
+     "did": "According to a semi-legendary text he settled on the Harar plateau around 1216 with other holy men and founded the city.",
+     "src": ["s1"]
+    },
+    {
+     "name": "Benjamin of Tudela",
+     "title": "Jewish traveller, 12th century",
+     "years": null,
+     "did": "Wrote of the land around Zeila, the coast that traded with the plateau; he is not said to have seen the town.",
+     "src": ["s1"]
+    }
+   ],
+   "people": {
+    "count": null,
+    "language": null,
+    "religion": "Islam spread through trade with Zeila and was predominant in the region by the 13th century.",
+    "food": null,
+    "clothes": null,
+    "work": "Trade with the coast at Zeila.",
+    "money": null,
+    "src": ["s1"],
+    "wider": ["religion", "work"]
+   },
+   "city": {"look": "A hilltop settlement in the eastern highlands, perhaps of the Harla people.", "has": ["mosques"], "area_km2": null},
+   "standing": ["jamia-mosque"],
+   "events": [
+    {"year": 1216, "what": "By tradition Abadir Umar ar-Rida and other holy men settle on the Harar plateau.", "src": ["s1"]},
+    {"year": 1332, "what": "Harar, called Get, sends three governors to help against the Ethiopian emperor at the Battle of Das.", "src": ["s1"]}
+   ],
+   "src": ["s1"]
+  },
+  {
+   "years": [1415, 1519],
+   "title": "Within the new Adal Sultanate",
+   "state": "Adal Sultanate",
+   "leaders": null,
+   "known_people": null,
+   "people": {
+    "count": null,
+    "language": null,
+    "religion": "Islam.",
+    "food": null,
+    "clothes": null,
+    "work": "Trade with the coast.",
+    "money": null,
+    "src": ["s1"],
+    "wider": ["work"]
+   },
+   "city": {"look": "A Muslim hill town that was not yet the sultanate's capital.", "has": ["mosques"], "area_km2": null},
+   "standing": ["jamia-mosque"],
+   "events": [{"year": 1415, "what": "The Walashma return from Yemen and found the Adal Sultanate with this region as base.", "src": ["s1"]}],
+   "src": ["s1"]
+  },
+  {
+   "years": [1520, 1576],
+   "title": "Capital of Adal and the wars of jihad",
+   "state": "Adal Sultanate",
+   "leaders": [
+    {"name": "Abu Bakr ibn Muhammad", "title": "Sultan", "years": [1520, 1525], "did": "Made the city his capital.", "src": ["s1"]},
+    {"name": "Ahmad ibn Ibrahim al-Ghazi", "title": "Imam", "years": null, "did": "Held real power and led campaigns from the city.", "src": ["s1"]},
+    {"name": "Nur ibn Mujahid", "title": "Emir", "years": null, "did": "Walled the city.", "src": ["s1"]},
+    {"name": "Barakat ibn Umar Din", "title": "Last Walashma sultan", "years": null, "did": "Killed when the city was breached in 1559.", "src": ["s1"]}
+   ],
+   "known_people": [
+    {
+     "name": "Ahmad ibn Ibrahim al-Ghazi",
+     "title": "Imam and war leader",
+     "years": null,
+     "did": "Made Harar the centre of his campaigns into Christian Ethiopia; the great mosque was probably remodelled in his time.",
+     "src": ["s1"]
+    },
+    {
+     "name": "Bati del Wambara",
+     "title": "Widow of the Imam",
+     "years": null,
+     "did": "Took up the jihad after her husband and married Nur ibn Mujahid in 1551.",
+     "src": ["s1"]
+    },
+    {"name": "Nur ibn Mujahid", "title": "Emir", "years": null, "did": "Built a large wall around the city that held off the Oromo.", "src": ["s1"]},
+    {
+     "name": "Uthman the Abyssinian",
+     "title": "Successor of Nur",
+     "years": null,
+     "did": "Came into conflict with the religious scholars over sharia and a peace with the Oromo.",
+     "src": ["s1"]
+    }
+   ],
+   "people": {
+    "count": null,
+    "language": null,
+    "religion": "Islam.",
+    "food": "Sorghum, salt and cattle are named; prices rose sharply in times of war.",
+    "clothes": null,
+    "work": "Farming and herding around the walls, trade, war.",
+    "money": "Prices counted in ashrafis.",
+    "src": ["s1"]
+   },
+   "city": {"look": "A walled hill city, capital of the sultanate, with a great mosque of two minarets.", "has": ["walls", "gates", "great mosque", "mosques"], "area_km2": null},
+   "standing": ["jamia-mosque", "harar-wall"],
+   "events": [
+    {"year": 1520, "what": "Sultan Abu Bakr ibn Muhammad makes Harar the capital of the Adal Sultanate.", "src": ["s1"]},
+    {"year": 1525, "what": "Imam Ahmad defeats and kills the sultan.", "src": ["s1"]},
+    {"year": 1559, "what": "While Nur is away, Ethiopians under Ras Hamalmal break into the city and kill the last Walashma sultan.", "src": ["s1"]},
+    {"year": 1551, "what": "Nur ibn Mujahid marries Bati del Wambara and takes power.", "src": ["s1"]}
+   ],
+   "src": ["s1"]
+  },
+  {
+   "years": [1577, 1646],
+   "title": "Ruled by wazirs after the capital left for Aussa",
+   "state": "Imamate of Aussa",
+   "leaders": [
+    {"name": "Muhammad Gasa II", "title": "Wazir", "years": null, "did": "First to govern the city under the Imamate of Aussa.", "src": ["s1"]},
+    {"name": "Sabraddin ibn Adam", "title": "Ruler", "years": null, "did": "Named among the rulers of the city in the 1620s.", "src": ["s1"]},
+    {"name": "Sadiq", "title": "Ruler", "years": null, "did": "Named among the rulers of the city.", "src": ["s1"]}
+   ],
+   "known_people": null,
+   "people": {"count": null, "language": null, "religion": "Islam.", "food": null, "clothes": null, "work": "Farming and trade.", "money": null, "src": ["s1"]},
+   "city": {"look": "The walled city, now a provincial seat under a local wazir.", "has": ["walls", "mosques"], "area_km2": null},
+   "standing": ["jamia-mosque", "harar-wall"],
+   "events": [
+    {"year": 1584, "what": "Muhammad Gasa moved the capital to Aussa and left the city to a wazir; this had happened by now.", "src": ["s1"]},
+    {"year": 1584, "what": "Muhammad Gasa II, first wazir of Harar, becomes imam at Aussa.", "src": ["s1"]}
+   ],
+   "src": ["s1"]
+  },
+  {
+   "years": [1647, 1874],
+   "title": "The independent Emirate of Harar",
+   "state": "Emirate of Harar",
+   "leaders": [
+    {
+     "name": "Ali ibn Da'ud",
+     "title": "Emir, founder of the dynasty",
+     "years": null,
+     "did": "Declared independence and founded a dynasty that ruled for two centuries.",
+     "src": ["s1"]
+    },
+    {"name": "Ahmad I ibn Abi Bakr", "title": "Emir", "years": null, "did": "Built the minaret of the great mosque in 1761.", "src": ["s1"]},
+    {"name": "Ahmad III ibn Abu Bakr", "title": "Emir", "years": null, "did": "Let Oromo merchants enter armed to end an 18 month siege.", "src": ["s1"]},
+    {"name": "Muhammad ibn Ali", "title": "Emir", "years": null, "did": "Tried to convert the Oromo and draw them into commercial farming.", "src": ["s1"]}
+   ],
+   "known_people": [
+    {
+     "name": "Richard Francis Burton",
+     "title": "British traveller",
+     "years": null,
+     "did": "Visited in 1855 and described the city; he reported that only the emir's house was whitewashed.",
+     "src": ["s1"]
+    },
+    {"name": "William Cornwallis Harris", "title": "British diplomat", "years": null, "did": "Described the great mosque in the early 19th century.", "src": ["s3"]},
+    {"name": "Sharmarke Ali Saleh", "title": "Power on the Somali coast", "years": null, "did": "The city built trade ties with him up to the 1840s.", "src": ["s1"]}
+   ],
+   "people": {
+    "count": [{"min": 8000, "max": 8000, "year": 1855}],
+    "language": null,
+    "religion": "Islam; the city was a major religious centre from which Islam was preached to the Oromo around it.",
+    "food": "Rice and dates were reserved for rulers under Emir Muhammad, according to Pankhurst.",
+    "clothes": null,
+    "work": "Markets, caravan trade, commercial farming around the city; people from Sidama and Gurage were sold as slaves toward the coast.",
+    "money": "The emirate minted its own coins, certainly by 1789.",
+    "src": ["s1"]
+   },
+   "city": {
+    "look": "A walled city of flat-roofed stone houses in shared compounds, plastered with stone and clay, around mosques and markets.",
+    "has": ["walls", "gates", "great mosque", "mosques", "shrines", "market"],
+    "area_km2": null
+   },
+   "standing": ["jamia-mosque", "harar-wall", "feres-magala", "harari-houses"],
+   "events": [
+    {"year": 1647, "what": "The people of Harar refuse Imam Umardin Adam as ruler and the emirate is founded.", "src": ["s2"]},
+    {"year": 1662, "what": "An Oromo raid reaches the Asmadin gate and kills the son of Emir Ali.", "src": ["s1"]},
+    {"year": 1761, "what": "Emir Ahmad I builds the minaret of the great mosque.", "src": ["s1"]},
+    {"year": 1789, "what": "First coins that are definitely dated are issued by this year.", "src": ["s1"]},
+    {"year": 1855, "what": "Richard Francis Burton visits and counts about 8,000 inhabitants.", "src": ["s1"]}
+   ],
+   "src": ["s1"]
+  },
+  {
+   "years": [1875, 1884],
+   "title": "Egyptian occupation",
+   "state": "Khedivate of Egypt",
+   "leaders": [
+    {"name": "Muhammad Rauf Pasha", "title": "Egyptian governor", "years": [1875, 1884], "did": "Seized the city and taxed it heavily.", "src": ["s1"]},
+    {"name": "Nadi Pasha", "title": "Egyptian governor", "years": null, "did": "Raised the height of the walls.", "src": ["s1"]},
+    {"name": "Ridwan Pasha", "title": "Egyptian governor", "years": null, "did": "Built a hospital near the south western gate.", "src": ["s1"]}
+   ],
+   "known_people": [
+    {"name": "Arthur Rimbaud", "title": "French poet and trader", "years": null, "did": "Lived in the city as agent of trading firms based in Aden.", "src": ["s1"]},
+    {
+     "name": "Charles George Gordon",
+     "title": "British administrator",
+     "years": null,
+     "did": "Stepped in in 1884 to remove Governor Rauf Pasha after protests over taxes.",
+     "src": ["s1"]
+    }
+   ],
+   "people": {
+    "count": null,
+    "language": null,
+    "religion": "Islam.",
+    "food": null,
+    "clothes": null,
+    "work": "Trade in coffee, musk and skins; attempts to farm the surrounding land.",
+    "money": null,
+    "src": ["s1"]
+   },
+   "city": {
+    "look": "The walled city with a large garrison, raised walls, a two-storey governor's house over the market and a new hospital.",
+    "has": ["walls", "gates", "governor's house", "hospital", "market", "mosques"],
+    "area_km2": null
+   },
+   "standing": ["jamia-mosque", "harar-wall", "feres-magala", "harari-houses", "governors-house", "egyptian-hospital"],
+   "events": [
+    {"year": 1875, "what": "On 11 October an Egyptian force under Muhammad Rauf Pasha takes the city.", "src": ["s1"]},
+    {"year": 1884, "what": "Pay to the garrison stops and soldiers raid the Oromo and Somali for food.", "src": ["s1"]},
+    {"year": 1880, "what": "Arthur Rimbaud settles in the city as a trader.", "src": ["s2"]}
+   ],
+   "src": ["s1"]
+  },
+  {
+   "years": [1885, 1886],
+   "title": "The emirate restored",
+   "state": "Emirate of Harar",
+   "leaders": [{"name": "Abdullahi", "title": "Emir", "years": [1885, 1887], "did": "Restored the emirate.", "src": ["s2"]}],
+   "known_people": null,
+   "people": {"count": null, "language": null, "religion": "Islam.", "food": null, "clothes": null, "work": "Trade.", "money": null, "src": ["s1"]},
+   "city": {"look": "The walled city again under its own emir.", "has": ["walls", "gates", "mosques", "market"], "area_km2": null},
+   "standing": ["jamia-mosque", "harar-wall", "feres-magala", "harari-houses", "governors-house", "egyptian-hospital"],
+   "events": [
+    {"year": 1885, "what": "Harar regains independence under Emir Abdullahi.", "src": ["s2"]},
+    {"year": 1886, "what": "Harari troops defeat an army of Menelik II at Hirna.", "src": ["s2"]}
+   ],
+   "src": ["s1"]
+  },
+  {
+   "years": [1887, 1900],
+   "title": "Conquest and Ethiopian rule",
+   "state": "Ethiopian Empire",
+   "leaders": [
+    {"name": "Menelik II", "title": "Emperor", "years": null, "did": "Conquered the city in 1887.", "src": ["s1"]},
+    {"name": "Makonnen", "title": "Governor (Ras)", "years": null, "did": "Governed the city for the emperor.", "src": ["s1"]}
+   ],
+   "known_people": [
+    {
+     "name": "Ras Makonnen",
+     "title": "Governor and nephew of Menelik II",
+     "years": null,
+     "did": "Governed the city after 1887, kept the existing offices and archives, and had the main mosque replaced by an Orthodox church.",
+     "src": ["s1"]
+    },
+    {"name": "Arthur Rimbaud", "title": "French poet and trader", "years": null, "did": "Returned in 1888 to trade in coffee, musk and skins.", "src": ["s1"]}
+   ],
+   "people": {
+    "count": null,
+    "language": null,
+    "religion": "Islam, and now also Orthodox Christianity of the new rulers.",
+    "food": null,
+    "clothes": null,
+    "work": "Trade in coffee, musk and skins.",
+    "money": null,
+    "src": ["s1"]
+   },
+   "city": {
+    "look": "The walled city with a church on the site of the main mosque and a further gate in the wall.",
+    "has": ["walls", "gates", "church", "mosques", "market"],
+    "area_km2": null
+   },
+   "standing": ["jamia-mosque", "harar-wall", "feres-magala", "harari-houses", "governors-house", "egyptian-hospital"],
+   "events": [
+    {"year": 1887, "what": "Menelik II defeats Emir Abdullahi at Chelenqo and takes the city.", "src": ["s1"]},
+    {"year": 1888, "what": "Rimbaud returns to resume trading.", "src": ["s1"]}
+   ],
+   "src": ["s1"]
+  }
+ ],
+ "places": [
+  {
+   "id": "jamia-mosque",
+   "name": "Jamia Mosque",
+   "kind": "mosque",
+   "years": [1216, 1900],
+   "where": {"text": "Inside the old walled city", "near": "center", "metres": 1218, "bearing": 90},
+   "size": {"width": null, "depth": null, "height": null, "text": null},
+   "made_of": null,
+   "look": "The Friday mosque, extended with a second minaret in the 16th century.",
+   "changes": [{"year": 1761, "what": "A minaret is built by Emir Ahmad I.", "src": ["s1"]}],
+   "sure": {"level": "partly", "why": "1216 is a tradition; the mosque itself is not securely dated, and the page on Harar says the main mosque was torn down after 1887"},
+   "src": ["s3", "s1"]
+  },
+  {
+   "id": "harar-wall",
+   "name": "City wall and gates",
+   "kind": "wall",
+   "years": [1560, 1900],
+   "where": {"text": "Around the old city (Jugol)", "near": null, "metres": null, "bearing": null},
+   "size": {"width": null, "depth": null, "height": null, "text": null},
+   "made_of": ["stone"],
+   "look": "A stone wall with five great gates around the hill city.",
+   "changes": [{"year": 1875, "what": "The Egyptians increased the height of the walls.", "src": ["s1"]}],
+   "sure": {"level": "estimated", "why": "the first year is an estimate; built under Nur ibn Mujahid, after 1551"},
+   "src": ["s1"]
+  },
+  {
+   "id": "feres-magala",
+   "name": "Ferez Magala square",
+   "kind": "square",
+   "years": [1647, 1900],
+   "where": {"text": "Centre of the old city", "near": null, "metres": null, "bearing": null},
+   "size": {"width": null, "depth": null, "height": null, "text": null},
+   "made_of": null,
+   "look": "The central square with mosques and shrines around it.",
+   "changes": [],
+   "sure": {"level": "estimated", "why": "the page does not date the square"},
+   "src": ["s1"]
+  },
+  {
+   "id": "harari-houses",
+   "name": "Harari houses",
+   "kind": "house",
+   "years": [1754, 1900],
+   "where": {"text": "Inside the walls", "near": null, "metres": null, "bearing": null},
+   "size": {"width": null, "depth": null, "height": null, "text": null},
+   "made_of": ["stone", "clay"],
+   "look": "Walled compounds of stone houses, plastered and whitewashed, with painted outer gates.",
+   "changes": [],
+   "sure": {"level": "documented", "why": "the page dates the layout to 1754"},
+   "src": ["s1"]
+  },
+  {
+   "id": "governors-house",
+   "name": "Egyptian governor's house",
+   "kind": "palace",
+   "years": [1875, 1900],
+   "where": {"text": "Overlooking the marketplace, on the site of the old palace of the emirs", "near": null, "metres": null, "bearing": null},
+   "size": {"width": null, "depth": null, "height": null, "text": null},
+   "made_of": null,
+   "look": "A two-storey house that dominated the settlement.",
+   "changes": [],
+   "sure": {"level": "partly", "why": "built in the Egyptian period; fate after it not stated"},
+   "src": ["s1"]
+  },
+  {
+   "id": "egyptian-hospital",
+   "name": "Egyptian hospital",
+   "kind": "hospital",
+   "years": [1875, 1900],
+   "where": {"text": "Near the south western gate", "near": null, "metres": null, "bearing": null},
+   "size": {"width": null, "depth": null, "height": null, "text": null},
+   "made_of": null,
+   "look": "A hospital built under Ridwan Pasha.",
+   "changes": [],
+   "sure": {"level": "partly", "why": "later history not stated"},
+   "src": ["s1"]
+  }
+ ],
+ "open": [
+  "When was Harar founded?",
+  "What did people in the city wear?",
+  "What was the size of the city wall, the great mosque and the houses?",
+  "Was the great mosque fully torn down after 1887?"
+ ],
+ "sources": {
+  "s1": {"title": "Harar (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Harar"},
+  "s2": {"title": "Timeline of Harar (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Timeline_of_Harar"},
+  "s3": {"title": "Jamia Mosque, Harar (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Jamia_Mosque,_Harar"}
+ }
+}

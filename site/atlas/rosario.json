@@ -1,0 +1,243 @@
+{
+ "id": "rosario",
+ "name": "Rosario",
+ "at": [-32.9575, -60.6394],
+ "years": [1724, 1900],
+ "about": "River port on the Parana that grew from a rural settlement into a major export city in the 19th century.",
+ "eras": [
+  {
+   "years": [1724, 1792],
+   "title": "A rural settlement by the Parana",
+   "state": "Spanish Empire",
+   "leaders": null,
+   "known_people": [
+    {
+     "name": "Santiago de Montenegro",
+     "title": "settler and later mayor",
+     "years": null,
+     "did": "Set up a mill, drew plans for the town, built a chapel and was made mayor in 1751.",
+     "src": ["s2", "s1"]
+    },
+    {
+     "name": "Romero de Pineda",
+     "title": "landholder",
+     "years": null,
+     "did": "Set up the first permanent settlement, a farming estate, in the 17th century.",
+     "src": ["s2"]
+    }
+   ],
+   "people": {
+    "count": null,
+    "language": null,
+    "religion": "Catholic; a chapel was built.",
+    "food": null,
+    "clothes": null,
+    "work": "Farming on estates and milling.",
+    "money": null,
+    "src": ["s1", "s2"]
+   },
+   "city": {"look": "Farmland with a mill and a chapel near the river.", "has": ["river", "chapel", "mill"], "area_km2": null},
+   "standing": ["chapel", "mill"],
+   "events": [
+    {"year": 1724, "what": "Santiago de Montenegro starts a settlement with a mill and a chapel.", "src": ["s2"]},
+    {"year": 1751, "what": "Montenegro is appointed mayor.", "src": ["s2"]},
+    {"year": 1784, "what": "The area of the local government is divided into two jurisdictions.", "src": ["s2"]}
+   ],
+   "src": ["s1", "s2"]
+  },
+  {
+   "years": [1793, 1822],
+   "title": "Village of the streams",
+   "state": "Spain, then Argentina",
+   "leaders": null,
+   "known_people": [
+    {
+     "name": "Manuel Belgrano",
+     "title": "general and creator of the flag",
+     "years": null,
+     "did": "Raised the Argentine flag here on 27 February 1812.",
+     "src": ["s2", "s1"]
+    }
+   ],
+   "people": {
+    "count": [{"min": 457, "max": 457, "year": 1793}],
+    "language": null,
+    "religion": "Catholic.",
+    "food": null,
+    "clothes": null,
+    "work": null,
+    "money": null,
+    "src": ["s1", "s2"]
+   },
+   "city": {"look": "A small village on the west bank of the Parana.", "has": ["river", "chapel"], "area_km2": null},
+   "standing": ["chapel", "mill", "port"],
+   "events": [
+    {"year": 1793, "what": "Date most commentators give for the founding, with 457 inhabitants.", "src": ["s1"]},
+    {"year": 1812, "what": "Manuel Belgrano raises the new Argentine flag for the first time on the river.", "src": ["s2"]},
+    {"year": 1820, "what": "Civil war begins to afflict the province of Santa Fe.", "src": ["s2", "s1"]}
+   ],
+   "src": ["s1", "s2"]
+  },
+  {
+   "years": [1823, 1851],
+   "title": "Villa in the civil wars",
+   "state": "Argentina (province of Santa Fe)",
+   "leaders": null,
+   "known_people": [
+    {"name": "Charles Darwin", "title": "English naturalist", "years": null, "did": "Travelled through in 1832 and described the town.", "src": ["s2"]},
+    {"name": "Juan Manuel de Rosas", "title": "Governor of Buenos Aires", "years": null, "did": "Closed the river to foreign ships in 1841.", "src": ["s2"]}
+   ],
+   "people": {
+    "count": [{"min": 2000, "max": 2000, "year": 1832}],
+    "language": null,
+    "religion": null,
+    "food": null,
+    "clothes": null,
+    "work": null,
+    "money": null,
+    "src": ["s2", "s1"]
+   },
+   "city": {"look": "A large town by the river, with its port closed to foreigners after 1841.", "has": ["river", "port"], "area_km2": null},
+   "standing": ["chapel", "mill", "port"],
+   "events": [
+    {"year": 1823, "what": "Rosario is raised to the rank of village (villa).", "src": ["s2"]},
+    {"year": 1832, "what": "Charles Darwin passes and calls it a large town of about 2,000 people.", "src": ["s2"]},
+    {"year": 1841, "what": "Rosas bans non-Argentine shipping on the river, shutting the port to foreign trade.", "src": ["s2"]},
+    {"year": 1851, "what": "Locals and the guard declare for Urquiza.", "src": ["s2"]}
+   ],
+   "src": ["s2", "s1"]
+  },
+  {
+   "years": [1852, 1879],
+   "title": "City and fast-growing river port",
+   "state": "Argentina",
+   "leaders": [
+    {"name": "Justo José de Urquiza", "title": "President", "years": [1854, 1860], "did": null, "src": ["s5"]},
+    {"name": "Santiago Derqui", "title": "President", "years": [1860, 1861], "did": null, "src": ["s5"]},
+    {"name": "Bartolomé Mitre", "title": "President", "years": [1862, 1868], "did": null, "src": ["s5"]},
+    {"name": "Domingo Faustino Sarmiento", "title": "President", "years": [1868, 1874], "did": null, "src": ["s5"]},
+    {"name": "Nicolás Avellaneda", "title": "President", "years": [1874, 1880], "did": null, "src": ["s5"]}
+   ],
+   "known_people": [
+    {
+     "name": "Justo Jose de Urquiza",
+     "title": "caudillo and victor of Caseros",
+     "years": null,
+     "did": "Asked in 1852 for the town to be made a city as a reward for its support.",
+     "src": ["s2"]
+    }
+   ],
+   "people": {"count": null, "language": null, "religion": null, "food": null, "clothes": null, "work": "River trade through the port.", "money": null, "src": ["s1", "s2"]},
+   "city": {"look": "A port growing quickly.", "has": ["port", "newspaper"], "area_km2": null},
+   "standing": ["chapel", "mill", "port"],
+   "events": [
+    {"year": 1852, "what": "Rosario is officially declared a city on 3 August.", "src": ["s1"]},
+    {"year": 1867, "what": "The newspaper La Capital is founded.", "src": ["s1"]}
+   ],
+   "src": ["s1", "s2"]
+  },
+  {
+   "years": [1880, 1900],
+   "title": "Export port and immigrant city",
+   "state": "Argentina",
+   "leaders": [
+    {"name": "Nicolás Avellaneda", "title": "President", "years": [1874, 1880], "did": null, "src": ["s5"]},
+    {"name": "Julio Argentino Roca", "title": "President", "years": [1880, 1886], "did": null, "src": ["s5"]},
+    {"name": "Miguel Ángel Juárez Celman", "title": "President", "years": [1886, 1890], "did": null, "src": ["s5"]},
+    {"name": "Carlos Pellegrini", "title": "President", "years": [1890, 1892], "did": null, "src": ["s5"]},
+    {"name": "Luis Sáenz-Peña", "title": "President", "years": [1892, 1895], "did": null, "src": ["s5"]},
+    {"name": "José Evaristo Uriburu", "title": "President", "years": [1895, 1898], "did": null, "src": ["s5"]},
+    {"name": "Julio Argentino Roca", "title": "President", "years": [1898, 1900], "did": null, "src": ["s5"]}
+   ],
+   "known_people": [
+    {"name": "Floduardo Grandoli", "title": "mayor", "years": null, "did": "Proposed a municipal bank in 1893 against usury.", "src": ["s1"]},
+    {"name": "Emilio O. Schiffner", "title": "theatre promoter", "years": null, "did": "Developed the lyric theatre project from 1889.", "src": ["s3"]}
+   ],
+   "people": {
+    "count": [{"min": 50000, "max": 50000, "year": 1887}, {"min": 92000, "max": 92000, "year": 1896}],
+    "language": "Spanish, with many European immigrants.",
+    "religion": "Catholic and Jewish communities.",
+    "food": "Flour, sugar and meat products were made and wheat and corn shipped.",
+    "clothes": null,
+    "work": "Port work and trade in wheat, wool, hides and meat.",
+    "money": "Loans from a provincial bank and, from 1896, a municipal bank.",
+    "src": ["s1"],
+    "wider": ["food", "religion"]
+   },
+   "city": {"look": "A busy, politically progressive port city.", "has": ["port", "bank", "newspaper", "university building"], "area_km2": null},
+   "standing": ["chapel", "mill", "port", "law-school"],
+   "events": [
+    {"year": 1880, "what": "Rosario has become the first export outlet of Argentina.", "src": ["s2"]},
+    {"year": 1889, "what": "The Law School building dates from this year.", "src": ["s4"]},
+    {"year": 1889, "what": "Schiffner buys the society for a lyric theatre.", "src": ["s3"]},
+    {"year": 1896, "what": "The Municipal Bank opens.", "src": ["s1"]}
+   ],
+   "src": ["s1", "s2", "s3", "s4"]
+  }
+ ],
+ "places": [
+  {
+   "id": "chapel",
+   "name": "Montenegro's chapel",
+   "kind": "church",
+   "years": [1724, 1900],
+   "where": {"text": "The early settlement", "near": null, "metres": null, "bearing": null},
+   "size": {"width": null, "depth": null, "height": null, "text": "The source gives no size."},
+   "made_of": null,
+   "look": "A chapel built by the founder of the settlement.",
+   "changes": [],
+   "sure": {"level": "estimated", "why": "the source gives its building but not how long it stood"},
+   "src": ["s2"]
+  },
+  {
+   "id": "mill",
+   "name": "Montenegro's mill",
+   "kind": "mill",
+   "years": [1724, 1900],
+   "where": {"text": "The early settlement", "near": null, "metres": null, "bearing": null},
+   "size": {"width": null, "depth": null, "height": null, "text": "The source gives no size."},
+   "made_of": null,
+   "look": "A mill set up with the first settlement.",
+   "changes": [],
+   "sure": {"level": "estimated", "why": "the source does not say how long it worked"},
+   "src": ["s2"]
+  },
+  {
+   "id": "port",
+   "name": "River port on the Parana",
+   "kind": "port",
+   "years": [1793, 1900],
+   "where": {"text": "West bank of the Parana", "near": null, "metres": null, "bearing": null},
+   "size": {"width": null, "depth": null, "height": null, "text": "The source gives no size."},
+   "made_of": null,
+   "look": "The landing and port on the river, the city's outlet for trade.",
+   "changes": [],
+   "sure": {"level": "partly", "why": "the port is documented in the 19th century; its early extent is not"},
+   "src": ["s1", "s2"]
+  },
+  {
+   "id": "law-school",
+   "name": "Law School building",
+   "kind": "school",
+   "years": [1889, 1900],
+   "where": {"text": "Rosario", "near": null, "metres": null, "bearing": null},
+   "size": {"width": null, "depth": null, "height": null, "text": "The source gives no size."},
+   "made_of": null,
+   "look": "A building later listed as a national historic monument.",
+   "changes": [],
+   "sure": {"level": "documented", "why": "named and dated in the source"},
+   "src": ["s4"]
+  }
+ ],
+ "open": ["What was the size of the chapel, the port and the other buildings?", "Did Montenegro's chapel and mill survive?", "What did the town look like before 1852?"],
+ "sources": {
+  "s1": {"title": "Rosario (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Rosario"},
+  "s2": {"title": "History of Rosario (Wikipedia)", "url": "https://en.wikipedia.org/wiki/History_of_Rosario"},
+  "s3": {"title": "Teatro El Círculo (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Teatro_El_Círculo"},
+  "s4": {
+   "title": "Dr. Ángel Gallardo Provincial Natural Sciences Museum (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Dr._Ángel_Gallardo_Provincial_Natural_Sciences_Museum"
+  },
+  "s5": {"title": "Rulers: Argentina", "url": "https://www.wikidata.org/wiki/Q414"}
+ }
+}

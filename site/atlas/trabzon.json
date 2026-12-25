@@ -1,0 +1,485 @@
+{
+ "id": "trabzon",
+ "name": "Trabzon",
+ "at": [41.005, 39.7225],
+ "years": [-756, 1900],
+ "about": "A Black Sea port founded by Greek traders, later capital of the Empire of Trebizond and then an Ottoman provincial centre.",
+ "eras": [
+  {
+   "years": [-756, -66],
+   "title": "Greek colony and Pontic port",
+   "state": "Greek colony, later Persian and then Pontic rule",
+   "leaders": null,
+   "known_people": [
+    {
+     "name": "Xenophon",
+     "title": "soldier and writer",
+     "years": null,
+     "did": "reached the city with the Ten Thousand on the way out of Persia and mentioned its walls",
+     "src": ["s1", "s2"]
+    },
+    {"name": "Pharnaces I", "title": "king of Pontus", "years": null, "did": "added the city and its harbours to his kingdom", "src": ["s1"]},
+    {"name": "Mithridates VI Eupator", "title": "king of Pontus", "years": null, "did": "made the city the home port of his fleet against Rome", "src": ["s1"]}
+   ],
+   "people": {
+    "count": null,
+    "language": "Greek",
+    "religion": null,
+    "food": null,
+    "clothes": null,
+    "work": "Sea trade from natural harbours",
+    "money": "Trade and money-changing; a silver drachma of the city points to banking in the 4th century BC",
+    "src": ["s1"]
+   },
+   "city": {"look": "A Greek port town with city walls above natural harbours", "has": ["walls", "harbour"], "area_km2": null},
+   "standing": ["walls"],
+   "events": [
+    {"year": -756, "what": "Milesian traders from Sinope found Trapezous, according to tradition", "src": ["s1"]},
+    {"year": -66, "what": "Mithridates is defeated and the city is handed to the Galatians, then soon to his grandson", "src": ["s1"]}
+   ],
+   "src": ["s1"]
+  },
+  {
+   "years": [-65, 395],
+   "title": "Roman free city",
+   "state": "Kingdom of Pontus as a Roman client, then the Roman Empire",
+   "leaders": null,
+   "known_people": [
+    {"name": "Hadrian", "title": "Roman emperor", "years": null, "did": "visited in 129 and ordered a better harbour", "src": ["s1"]},
+    {"name": "Eugenius", "title": "Christian martyr", "years": null, "did": "died for his faith with companions in the reign of Diocletian", "src": ["s1"]}
+   ],
+   "people": {
+    "count": null,
+    "language": "Greek",
+    "religion": "Christianity had reached the city by the 3rd century",
+    "food": null,
+    "clothes": null,
+    "work": "Port and sea trade",
+    "money": "The city had the right to strike its own coin",
+    "src": ["s1"]
+   },
+   "city": {"look": "A walled port with an improved harbour", "has": ["walls", "harbour", "mint"], "area_km2": null},
+   "standing": ["walls"],
+   "events": [
+    {"year": 129, "what": "Hadrian inspects the eastern frontier and visits the city", "src": ["s1"]},
+    {"year": 257, "what": "Goths pillage the city despite two bands of walls", "src": ["s1"]},
+    {"year": 386, "what": "Sumela Monastery is founded in the mountains to the south, by the ministry's dating", "src": ["s7"]}
+   ],
+   "src": ["s1"]
+  },
+  {
+   "years": [396, 1203],
+   "title": "Byzantine fortress and silk port",
+   "state": "Eastern Roman (Byzantine) Empire",
+   "leaders": [
+    {"name": "Arcadius", "title": "Emperor", "years": [395, 408], "did": null, "src": ["s10"]},
+    {"name": "Theodosius II", "title": "Emperor", "years": [408, 450], "did": null, "src": ["s10"]},
+    {"name": "Marcian", "title": "Emperor", "years": [450, 457], "did": null, "src": ["s10"]},
+    {"name": "Leo I", "title": "Emperor", "years": [457, 474], "did": null, "src": ["s10"]},
+    {"name": "Zeno", "title": "Emperor", "years": [474, 475], "did": null, "src": ["s10"]},
+    {"name": "Basiliscus", "title": "Emperor", "years": [475, 476], "did": null, "src": ["s10"]},
+    {"name": "Zeno", "title": "Emperor", "years": [476, 491], "did": null, "src": ["s10"]},
+    {"name": "Anastasius I", "title": "Emperor", "years": [491, 518], "did": null, "src": ["s10"]},
+    {"name": "Justin I", "title": "Emperor", "years": [518, 527], "did": null, "src": ["s10"]},
+    {"name": "Justinian I", "title": "Emperor", "years": [527, 565], "did": null, "src": ["s10"]},
+    {"name": "Justin II", "title": "Emperor", "years": [565, 574], "did": null, "src": ["s10"]},
+    {"name": "Tiberius II Constantine", "title": "Emperor", "years": [574, 582], "did": null, "src": ["s10"]},
+    {"name": "Maurice", "title": "Emperor", "years": [582, 602], "did": null, "src": ["s10"]},
+    {"name": "Phocas", "title": "Emperor", "years": [602, 610], "did": null, "src": ["s10"]},
+    {"name": "Heraclius", "title": "Emperor", "years": [610, 641], "did": null, "src": ["s10"]},
+    {"name": "Constans II", "title": "Emperor", "years": [641, 668], "did": null, "src": ["s10"]},
+    {"name": "Constantine IV", "title": "Emperor", "years": [668, 685], "did": null, "src": ["s10"]},
+    {"name": "Justinian II", "title": "Emperor", "years": [685, 695], "did": null, "src": ["s10"]},
+    {"name": "Leontius", "title": "Emperor", "years": [695, 698], "did": null, "src": ["s10"]},
+    {"name": "Tiberios III", "title": "Emperor", "years": [698, 705], "did": null, "src": ["s10"]},
+    {"name": "Justinian II", "title": "Emperor", "years": [705, 711], "did": null, "src": ["s10"]},
+    {"name": "Philippikos Bardanes", "title": "Emperor", "years": [711, 713], "did": null, "src": ["s10"]},
+    {"name": "Anastasios II", "title": "Emperor", "years": [713, 715], "did": null, "src": ["s10"]},
+    {"name": "Theodosios III", "title": "Emperor", "years": [715, 717], "did": null, "src": ["s10"]},
+    {"name": "Leo III the Syrian", "title": "Emperor", "years": [717, 741], "did": null, "src": ["s10"]},
+    {"name": "Konstantinos V", "title": "Emperor", "years": [741, 775], "did": null, "src": ["s10"]},
+    {"name": "Leo IV the Khazar", "title": "Emperor", "years": [775, 780], "did": null, "src": ["s10"]},
+    {"name": "Konstantinos VI", "title": "Emperor", "years": [780, 797], "did": null, "src": ["s10"]},
+    {"name": "Irene of Athens", "title": "Empress", "years": [797, 802], "did": null, "src": ["s10"]},
+    {"name": "Nikephoros I", "title": "Emperor", "years": [802, 811], "did": null, "src": ["s10"]},
+    {"name": "Staurakios", "title": "Emperor", "years": [811, 813], "did": null, "src": ["s10"]},
+    {"name": "Leo V the Armenian", "title": "Emperor", "years": [813, 820], "did": null, "src": ["s10"]},
+    {"name": "Michael II", "title": "Emperor", "years": [820, 829], "did": null, "src": ["s10"]},
+    {"name": "Theophilos", "title": "Emperor", "years": [829, 842], "did": null, "src": ["s10"]},
+    {"name": "Michael III", "title": "Emperor", "years": [842, 867], "did": null, "src": ["s10"]},
+    {"name": "Basil I", "title": "Emperor", "years": [867, 886], "did": null, "src": ["s10"]},
+    {"name": "Leo VI the Wise", "title": "Emperor", "years": [886, 912], "did": null, "src": ["s10"]},
+    {"name": "Alexander", "title": "Emperor", "years": [912, 913], "did": null, "src": ["s10"]},
+    {"name": "Konstantinos VII", "title": "Emperor", "years": [913, 959], "did": null, "src": ["s10"]},
+    {"name": "Romanos II", "title": "Emperor", "years": [959, 963], "did": null, "src": ["s10"]},
+    {"name": "Nikephoros II Phokas", "title": "Emperor", "years": [963, 969], "did": null, "src": ["s10"]},
+    {"name": "John I Tzimiskes", "title": "Emperor", "years": [969, 976], "did": null, "src": ["s10"]},
+    {"name": "Basil II", "title": "Emperor", "years": [976, 1025], "did": null, "src": ["s10"]},
+    {"name": "Konstantinos VIII", "title": "Emperor", "years": [1025, 1028], "did": null, "src": ["s10"]},
+    {"name": "Romanos III Argyros", "title": "Emperor", "years": [1028, 1034], "did": null, "src": ["s10"]},
+    {"name": "Michael IV the Paphlagonian", "title": "Emperor", "years": [1034, 1041], "did": null, "src": ["s10"]},
+    {"name": "Michael V Kalaphates", "title": "Emperor", "years": [1041, 1042], "did": null, "src": ["s10"]},
+    {"name": "Konstantinos IX Monomachos", "title": "Emperor", "years": [1042, 1055], "did": null, "src": ["s10"]},
+    {"name": "Theodora Porphyrogenita", "title": "Empress", "years": [1055, 1056], "did": null, "src": ["s10"]},
+    {"name": "Michael VI Bringas", "title": "Emperor", "years": [1056, 1057], "did": null, "src": ["s10"]},
+    {"name": "Isaac I Komnenos", "title": "Emperor", "years": [1057, 1059], "did": null, "src": ["s10"]},
+    {"name": "Konstantinos X Doukas", "title": "Emperor", "years": [1059, 1067], "did": null, "src": ["s10"]},
+    {"name": "Michael VII Doukas", "title": "Emperor", "years": [1067, 1078], "did": null, "src": ["s10"]},
+    {"name": "Suleiman ibn Qutulmish", "title": "Sultan", "years": [1077, 1086], "did": null, "src": ["s11"]},
+    {"name": "Kilij Arslan I", "title": "Sultan", "years": [1092, 1107], "did": null, "src": ["s11"]},
+    {"name": "Malik Shah", "title": "Sultan", "years": [1107, 1116], "did": null, "src": ["s11"]},
+    {"name": "Mesud", "title": "Sultan", "years": [1116, 1156], "did": null, "src": ["s11"]},
+    {"name": "Kilij Arslan II", "title": "Sultan", "years": [1156, 1192], "did": null, "src": ["s11"]},
+    {"name": "Kaykhusraw I", "title": "Sultan", "years": [1192, 1196], "did": null, "src": ["s11"]},
+    {"name": "Suleiman II", "title": "Sultan", "years": [1196, 1204], "did": null, "src": ["s11"]}
+   ],
+   "known_people": [
+    {
+     "name": "Belisarius",
+     "title": "Byzantine general",
+     "years": null,
+     "did": "restored and enlarged Sumela for Justinian; his portrait long hung in the church of St. Basil",
+     "src": ["s1", "s7"]
+    },
+    {
+     "name": "Justinian I",
+     "title": "emperor",
+     "years": null,
+     "did": "used the city as a base against Persia and paid to rebuild its walls after an earthquake",
+     "src": ["s1"]
+    }
+   ],
+   "people": {
+    "count": null,
+    "language": "Greek; an Armenian community from the 7th century",
+    "religion": "Christian; bishop's seat; Muslim merchants visited",
+    "food": null,
+    "clothes": null,
+    "work": "Transshipping Byzantine silk to Muslim lands; caravan and ship trade",
+    "money": null,
+    "src": ["s1"]
+   },
+   "city": {"look": "A walled port city with churches", "has": ["walls", "harbour", "churches", "school"], "area_km2": null},
+   "standing": ["walls", "st-anne", "fatih-mosque"],
+   "events": [{"year": 884, "what": "An inscription records the restoration of St. Anne's church under Basil I, Leo VI and Alexander", "src": ["s3"]}],
+   "src": ["s1"]
+  },
+  {
+   "years": [1204, 1460],
+   "title": "Capital of the Empire of Trebizond",
+   "state": "Empire of Trebizond",
+   "leaders": [
+    {"name": "Suleiman II", "title": "Sultan", "years": [1196, 1204], "did": null, "src": ["s11"]},
+    {"name": "David I of Trebizond", "title": "Emperor", "years": [1204, 1212], "did": null, "src": ["s12"]},
+    {"name": "Tughril ibn Kılıç Arslan II", "title": "Sultan", "years": [1204, 1225], "did": null, "src": ["s11"]},
+    {"name": "Alexios I of Trebizond", "title": "Emperor", "years": [1212, 1222], "did": null, "src": ["s12"]},
+    {"name": "Andronikos I of Trebizond", "title": "Emperor", "years": [1222, 1235], "did": null, "src": ["s12"]},
+    {"name": "Kayqubad baraa I", "title": "Sultan", "years": [1225, 1237], "did": null, "src": ["s11"]},
+    {"name": "John I of Trebizond", "title": "Emperor", "years": [1235, 1238], "did": null, "src": ["s12"]},
+    {"name": "Kaykhusraw II", "title": "Sultan", "years": [1237, 1246], "did": null, "src": ["s11"]},
+    {"name": "Manuel I of Trebizond", "title": "Emperor", "years": [1238, 1263], "did": null, "src": ["s12"]},
+    {"name": "Kaykaus II", "title": "Sultan", "years": [1246, 1262], "did": null, "src": ["s11"]},
+    {"name": "Kilij Arslan IV", "title": "Sultan", "years": [1262, 1266], "did": null, "src": ["s11"]},
+    {"name": "Andronikos II of Trebizond", "title": "Emperor", "years": [1263, 1266], "did": null, "src": ["s12"]},
+    {"name": "George, Emperor of Trebizond", "title": "ruler", "years": [1266, 1280], "did": null, "src": ["s12"]},
+    {"name": "Kaykhusraw III", "title": "Sultan", "years": [1266, 1284], "did": null, "src": ["s11"]},
+    {"name": "John II of Trebizond", "title": "Emperor", "years": [1280, 1297], "did": null, "src": ["s12"]},
+    {"name": "Mesud II", "title": "Sultan", "years": [1284, 1297], "did": null, "src": ["s11"]},
+    {"name": "Kayqubad III", "title": "Sultan", "years": [1297, 1303], "did": null, "src": ["s11"]},
+    {"name": "Alexios II of Trebizond", "title": "Emperor", "years": [1297, 1330], "did": "built the walls of the Middle Town", "src": ["s12", "s2"]},
+    {"name": "Mesud II", "title": "Sultan", "years": [1303, 1306], "did": null, "src": ["s11"]},
+    {"name": "Mesud III", "title": "Sultan", "years": [1307, 1308], "did": null, "src": ["s11"]},
+    {"name": "Andronikos III of Trebizond", "title": "Emperor", "years": [1330, 1332], "did": null, "src": ["s12"]},
+    {"name": "Basil of Trebizond", "title": "Emperor", "years": [1332, 1340], "did": null, "src": ["s12"]},
+    {"name": "John III of Trebizond", "title": "Emperor", "years": [1342, 1344], "did": null, "src": ["s12"]},
+    {"name": "Michael of Trebizond", "title": "Emperor", "years": [1344, 1349], "did": null, "src": ["s12"]},
+    {
+     "name": "Alexios III of Trebizond",
+     "title": "Emperor",
+     "years": [1349, 1390],
+     "did": "richly endowed Sumela; the Theoskepastos monastery was founded in his reign",
+     "src": ["s12", "s7"]
+    },
+    {"name": "Manuel III of Trebizond", "title": "Emperor", "years": [1390, 1417], "did": null, "src": ["s12"]},
+    {"name": "Alexios IV of Trebizond", "title": "Emperor", "years": [1417, 1429], "did": null, "src": ["s12"]},
+    {"name": "John IV of Trebizond", "title": "Emperor", "years": [1429, 1460], "did": null, "src": ["s12"]},
+    {"name": "Mehmed II", "title": "Sultan", "years": [1451, 1481], "did": null, "src": ["s13"]},
+    {"name": "David II of Trebizond", "title": "Emperor", "years": [1460, 1461], "did": null, "src": ["s12"]}
+   ],
+   "known_people": [
+    {"name": "Marco Polo", "title": "Venetian traveller", "years": null, "did": "ended his overland return journey at the port and sailed home", "src": ["s1"]},
+    {"name": "Niphon", "title": "metropolitan", "years": null, "did": "was buried in the church that is now the Fatih Mosque", "src": ["s4"]},
+    {"name": "Stephanos Shemsedin", "title": "Armenian prince", "years": null, "did": "built a chapel at the Kaymakli monastery in 1424", "src": ["s8"]},
+    {
+     "name": "Bessarion",
+     "title": "scholar and churchman, linked to Trebizond",
+     "years": null,
+     "did": "went to Italy, where he taught and wrote on Plato and Aristotle",
+     "src": ["s1"]
+    },
+    {"name": "George of Trebizond", "title": "scholar", "years": null, "did": "went to Italy, where he taught and wrote on Plato and Aristotle", "src": ["s1"]}
+   ],
+   "people": {
+    "count": null,
+    "language": "Greek; Armenian among Armenians",
+    "religion": "Greek Orthodox majority, Armenian Apostolic community",
+    "food": null,
+    "clothes": null,
+    "work": "Caravan goods shipped to Europe; Italian merchants",
+    "money": null,
+    "src": ["s1"]
+   },
+   "city": {
+    "look": "A walled capital on the sea with upper, middle and lower towns, palace, churches and monasteries around it",
+    "has": ["walls", "palace", "harbour", "churches", "monasteries"],
+    "area_km2": null
+   },
+   "standing": ["walls", "st-anne", "fatih-mosque", "new-friday-mosque", "kaymakli", "theoskepastos"],
+   "events": [
+    {"year": 1204, "what": "Alexios Komnenos founds the empire after a Georgian expedition", "src": ["s1"]},
+    {"year": 1258, "what": "The Mongol siege of Baghdad turns more caravans towards the city", "src": ["s1"]},
+    {"year": 1306, "what": "The Genoese buy the fort of Leonkastron west of the winter harbour", "src": ["s1"]},
+    {"year": 1341, "what": "A fire set by raiders burns the town", "src": ["s4"]}
+   ],
+   "src": ["s1"]
+  },
+  {
+   "years": [1461, 1597],
+   "title": "Ottoman conquest and district town",
+   "state": "Ottoman Empire",
+   "leaders": [
+    {"name": "Mehmed II", "title": "Sultan", "years": [1451, 1481], "did": "took the city's surrender in 1461", "src": ["s13", "s1"]},
+    {"name": "David II of Trebizond", "title": "Emperor", "years": [1460, 1461], "did": null, "src": ["s12"]},
+    {"name": "Bayezid II", "title": "Sultan", "years": [1481, 1512], "did": null, "src": ["s13"]},
+    {"name": "Selim I", "title": "Sultan", "years": [1512, 1520], "did": null, "src": ["s13"]},
+    {"name": "Suleiman the Magnificent", "title": "Sultan", "years": [1520, 1566], "did": null, "src": ["s13"]},
+    {"name": "Selim II", "title": "Sultan", "years": [1566, 1574], "did": null, "src": ["s13"]},
+    {"name": "Murad III", "title": "Sultan", "years": [1574, 1595], "did": null, "src": ["s13"]},
+    {"name": "Mehmed III", "title": "Sultan", "years": [1595, 1603], "did": null, "src": ["s13"]}
+   ],
+   "known_people": [
+    {"name": "David", "title": "last emperor of Trebizond", "years": null, "did": "surrendered the city to Mehmed II in 1461", "src": ["s1"]},
+    {"name": "Selim I", "title": "prince and district governor", "years": null, "did": "governed Trabzon in the reign of his father Bayezid II", "src": ["s1"]},
+    {"name": "Suleiman the Magnificent", "title": "sultan", "years": null, "did": "was born in Trabzon in 1494", "src": ["s1"]}
+   ],
+   "people": {
+    "count": null,
+    "language": "Greek, Armenian and growing use of Turkish",
+    "religion": "About 85% Christian and 15% Muslim in the 1523 tax count; mosques and dervish lodges built",
+    "food": null,
+    "clothes": null,
+    "work": "Port town; a regional administrative centre",
+    "money": null,
+    "src": ["s1"]
+   },
+   "city": {"look": "The walled city with several churches turned into mosques", "has": ["walls", "mosques", "churches", "harbour"], "area_km2": null},
+   "standing": ["walls", "st-anne", "fatih-mosque", "new-friday-mosque", "iskender-pasha-mosque", "kaymakli", "theoskepastos"],
+   "events": [
+    {"year": 1461, "what": "Emperor David surrenders the city", "src": ["s1"]},
+    {"year": 1523, "what": "Tax books list 1,473 adult male householders", "src": ["s1"]},
+    {"year": 1559, "what": "Iskender Pasha Mosque is built", "src": ["s6"]}
+   ],
+   "src": ["s1"]
+  },
+  {
+   "years": [1598, 1799],
+   "title": "Capital of its own province",
+   "state": "Ottoman Empire",
+   "leaders": [
+    {"name": "Mehmed III", "title": "Sultan", "years": [1595, 1603], "did": null, "src": ["s13"]},
+    {"name": "Ahmed I", "title": "Sultan", "years": [1603, 1617], "did": null, "src": ["s13"]},
+    {"name": "Mustafa I", "title": "Sultan", "years": [1617, 1618], "did": null, "src": ["s13"]},
+    {"name": "Osman II", "title": "Sultan", "years": [1618, 1622], "did": null, "src": ["s13"]},
+    {"name": "Mustafa I", "title": "Sultan", "years": [1622, 1623], "did": null, "src": ["s13"]},
+    {"name": "Murad IV", "title": "Sultan", "years": [1623, 1640], "did": null, "src": ["s13"]},
+    {"name": "Ibrahim I", "title": "Sultan", "years": [1640, 1648], "did": null, "src": ["s13"]},
+    {"name": "Mehmed IV", "title": "Sultan", "years": [1648, 1687], "did": null, "src": ["s13"]},
+    {"name": "Suleiman II", "title": "Sultan", "years": [1687, 1691], "did": null, "src": ["s13"]},
+    {"name": "Ahmed II", "title": "Sultan", "years": [1691, 1695], "did": null, "src": ["s13"]},
+    {"name": "Mustafa II", "title": "Sultan", "years": [1695, 1703], "did": null, "src": ["s13"]},
+    {"name": "Ahmed III", "title": "Sultan", "years": [1703, 1730], "did": null, "src": ["s13"]},
+    {"name": "Mahmud I", "title": "Sultan", "years": [1730, 1754], "did": null, "src": ["s13"]},
+    {"name": "Osman III", "title": "Sultan", "years": [1754, 1757], "did": null, "src": ["s13"]},
+    {"name": "Mustafa III", "title": "Sultan", "years": [1757, 1774], "did": null, "src": ["s13"]},
+    {"name": "Abdul Hamid I", "title": "Sultan", "years": [1774, 1789], "did": null, "src": ["s13"]},
+    {"name": "Selim III", "title": "Sultan", "years": [1789, 1807], "did": null, "src": ["s13"]}
+   ],
+   "known_people": [{"name": "Evliya Celebi", "title": "Ottoman traveller", "years": null, "did": "wrote down a local legend about why the city had no Jewish community", "src": ["s1"]}],
+   "people": {
+    "count": null,
+    "language": "Greek, Armenian, Turkish",
+    "religion": "Christians and Muslims; many Christians, above all outside the city, had turned Muslim by the end of the 17th century",
+    "food": null,
+    "clothes": null,
+    "work": null,
+    "money": null,
+    "src": ["s1"]
+   },
+   "city": {"look": "A walled provincial capital with mosques and churches", "has": ["walls", "mosques", "churches", "harbour"], "area_km2": null},
+   "standing": ["walls", "st-anne", "fatih-mosque", "new-friday-mosque", "iskender-pasha-mosque", "kaymakli", "theoskepastos"],
+   "events": [
+    {"year": 1598, "what": "Trabzon becomes capital of its own province", "src": ["s1"]},
+    {"year": 1682, "what": "Sumela begins to house a well-known Greek school", "src": ["s7"]}
+   ],
+   "src": ["s1"]
+  },
+  {
+   "years": [1800, 1900],
+   "title": "Boom port for Persia, schools and migration",
+   "state": "Ottoman Empire",
+   "leaders": [
+    {"name": "Selim III", "title": "Sultan", "years": [1789, 1807], "did": null, "src": ["s13"]},
+    {"name": "Mustafa IV", "title": "Sultan", "years": [1807, 1808], "did": null, "src": ["s13"]},
+    {"name": "Mahmud II", "title": "Sultan", "years": [1808, 1839], "did": null, "src": ["s13"]},
+    {"name": "Abdülmecid I", "title": "Sultan", "years": [1839, 1861], "did": null, "src": ["s13"]},
+    {"name": "Abdülaziz", "title": "Sultan", "years": [1861, 1876], "did": null, "src": ["s13"]},
+    {"name": "Abdul Hamid II", "title": "Sultan", "years": [1876, 1900], "did": null, "src": ["s13"]}
+   ],
+   "known_people": [
+    {
+     "name": "Jakob Philipp Fallmerayer",
+     "title": "traveller and historian",
+     "years": null,
+     "did": "visited and saw paintings of the emperors in the church turned New Friday Mosque",
+     "src": ["s5"]
+    }
+   ],
+   "people": {
+    "count": null,
+    "language": "Greek, Turkish, Armenian",
+    "religion": "Muslims and Greek and Armenian Christians; a Protestant mission",
+    "food": null,
+    "clothes": null,
+    "work": "Main port for Persian exports in the first half of the century; banks, printing houses, merchants",
+    "money": null,
+    "src": ["s1"]
+   },
+   "city": {
+    "look": "A busy port with camel caravans, schools, new churches and mosques, a theatre, banks and photo studios",
+    "has": ["walls", "harbour", "schools", "theatre", "banks", "post office"],
+    "area_km2": null
+   },
+   "standing": ["walls", "st-anne", "fatih-mosque", "new-friday-mosque", "iskender-pasha-mosque", "kaymakli", "theoskepastos"],
+   "events": [
+    {"year": 1835, "what": "The American mission board opens its Trebizond station", "src": ["s1"]},
+    {"year": 1845, "what": "The city gets a post office", "src": ["s1"]},
+    {"year": 1867, "what": "The province becomes the Vilayet of Trebizond", "src": ["s1"]},
+    {"year": 1895, "what": "Many Armenians of the province are killed in the Hamidian massacres, believed one to two thousand", "src": ["s1"]}
+   ],
+   "src": ["s1"]
+  }
+ ],
+ "places": [
+  {
+   "id": "walls",
+   "name": "Walls of Trabzon",
+   "kind": "wall",
+   "years": [-400, 1900],
+   "where": {"text": "", "near": "center", "metres": 269, "bearing": 237},
+   "size": {"width": null, "depth": null, "height": null, "text": "Higher and thicker on the south side; no figures given"},
+   "made_of": ["stone"],
+   "look": "Walls around the old town in upper, middle and lower parts, with gates; higher and thicker with towers on the south",
+   "changes": [],
+   "sure": {"level": "partly", "why": "Xenophon mentions walls; oldest standing parts are Roman; origin is uncertain"},
+   "src": ["s2"]
+  },
+  {
+   "id": "st-anne",
+   "name": "Church of Saint Anne",
+   "kind": "church",
+   "years": [650, 1900],
+   "where": {"text": "", "near": "center", "metres": 140, "bearing": 29},
+   "size": {"width": null, "depth": null, "height": null, "text": null},
+   "made_of": null,
+   "look": "Small church with an inscribed relief slab above the south door",
+   "changes": [{"year": 884, "what": "Restored under Basil I, Leo VI and Alexander", "src": ["s3"]}],
+   "sure": {"level": "partly", "why": "Dated to the 6th or 7th century by its page"},
+   "src": ["s3"]
+  },
+  {
+   "id": "fatih-mosque",
+   "name": "Fatih Mosque, former church",
+   "kind": "church and mosque",
+   "years": [1000, 1900],
+   "where": {"text": "", "near": "center", "metres": 256, "bearing": 260},
+   "size": {"width": null, "depth": null, "height": null, "text": null},
+   "made_of": null,
+   "look": "A basilica-plan church with a dome, turned into a mosque after 1461 with one minaret",
+   "changes": [{"year": 1461, "what": "Becomes a mosque", "src": ["s4"]}],
+   "sure": {"level": "partly", "why": "Built in the 10th or 11th century on stylistic grounds"},
+   "src": ["s4"]
+  },
+  {
+   "id": "new-friday-mosque",
+   "name": "New Friday Mosque",
+   "kind": "church and mosque",
+   "years": [1225, 1900],
+   "where": {"text": "", "near": "center", "metres": 434, "bearing": 180},
+   "size": {"width": null, "depth": null, "height": null, "text": null},
+   "made_of": ["stone"],
+   "look": "A church turned mosque with a minaret by the north door, a stone mihrab and a plain wooden pulpit",
+   "changes": [{"year": 1461, "what": "Turned into a mosque", "src": ["s5"]}],
+   "sure": {"level": "partly", "why": "The present building is likely from just after 1222"},
+   "src": ["s5"]
+  },
+  {
+   "id": "iskender-pasha-mosque",
+   "name": "Iskender Pasha Mosque",
+   "kind": "mosque",
+   "years": [1559, 1900],
+   "where": {"text": "", "near": "center", "metres": 555, "bearing": 80},
+   "size": {"width": null, "depth": null, "height": null, "text": null},
+   "made_of": ["stone", "brick"],
+   "look": "Stone mosque with a minaret of alternating brick and coloured stone courses",
+   "changes": [{"year": 1882, "what": "Restored to its present form", "src": ["s6"]}],
+   "sure": {"level": "documented", "why": "Inscriptions give 1559 and 1882"},
+   "src": ["s6"]
+  },
+  {
+   "id": "kaymakli",
+   "name": "Kaymakli Monastery of the All-Saviour",
+   "kind": "monastery",
+   "years": [1424, 1900],
+   "where": {"text": "", "near": "center", "metres": 3178, "bearing": 144},
+   "size": {"width": 30, "depth": 40, "height": null, "text": "Terrace enclosed by a wall 30 by 40 m"},
+   "made_of": ["stone", "timber"],
+   "look": "Armenian monastery on a walled terrace with a timber-roofed church, a chapel with reused cross stones and frescoes",
+   "changes": [{"year": 1461, "what": "Pillaged and destroyed, later rebuilt", "src": ["s8"]}],
+   "sure": {"level": "documented", "why": "Oldest structure dated 1424"},
+   "src": ["s8"]
+  },
+  {
+   "id": "theoskepastos",
+   "name": "Panagia Theoskepastos Monastery",
+   "kind": "monastery",
+   "years": [1349, 1900],
+   "where": {"text": "", "near": "center", "metres": 905, "bearing": 143},
+   "size": {"width": null, "depth": null, "height": null, "text": null},
+   "made_of": null,
+   "look": "Monastery on two terraces inside a high wall",
+   "changes": [],
+   "sure": {"level": "documented", "why": "Founded in the reign of Alexios III"},
+   "src": ["s9"]
+  }
+ ],
+ "open": [
+  "How high and thick were the walls, and what was the size of the main churches?",
+  "How many people lived in the city in each period?",
+  "What did people in the city eat and wear before modern times?"
+ ],
+ "sources": {
+  "s1": {"title": "Trabzon (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Trabzon"},
+  "s2": {"title": "Walls of Trabzon (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Walls_of_Trabzon"},
+  "s3": {"title": "Saint Anne Church, Trabzon (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Saint_Anne_Church,_Trabzon"},
+  "s4": {"title": "Fatih Mosque, Trabzon (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Fatih_Mosque,_Trabzon"},
+  "s5": {"title": "New Friday Mosque (Wikipedia)", "url": "https://en.wikipedia.org/wiki/New_Friday_Mosque"},
+  "s6": {"title": "İskender Pasha Mosque, Trabzon (Wikipedia)", "url": "https://en.wikipedia.org/wiki/%C4%B0skender_Pasha_Mosque,_Trabzon"},
+  "s7": {"title": "Sumela Monastery (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Sumela_Monastery"},
+  "s8": {"title": "Kaymaklı Monastery (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Kaymakl%C4%B1_Monastery"},
+  "s9": {"title": "Panagia Theoskepastos Monastery (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Panagia_Theoskepastos_Monastery"},
+  "s10": {"title": "Rulers: Eastern Roman (Byzantine) Empire", "url": "https://www.wikidata.org/wiki/Q12544"},
+  "s11": {"title": "Rulers: Sultanate of Rum", "url": "https://www.wikidata.org/wiki/Q975405"},
+  "s12": {"title": "Rulers: Empire of Trebizond", "url": "https://www.wikidata.org/wiki/Q178913"},
+  "s13": {"title": "Rulers: Ottoman Empire", "url": "https://www.wikidata.org/wiki/Q12560"}
+ }
+}

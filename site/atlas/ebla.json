@@ -1,0 +1,234 @@
+{
+ "id": "ebla",
+ "name": "Ebla",
+ "at": [35.798, 36.798],
+ "years": [-2950, -1600],
+ "about": "A city southwest of Aleppo that led much of northern Syria in the 3rd millennium BC. Its palace archive of cuneiform tablets survived a fire.",
+ "eras": [
+  {
+   "years": [-2950, -2401],
+   "title": "The first kingdom rises",
+   "state": "Kingdom of Ebla (first kingdom)",
+   "leaders": [{"name": "Kun-Damu", "title": "king", "years": null, "did": "Defeated Mari in the mid-25th century BC.", "src": ["s1"]}],
+   "known_people": null,
+   "people": {
+    "count": null,
+    "language": null,
+    "religion": "Local gods; the god Kura was unique to Ebla.",
+    "food": null,
+    "clothes": null,
+    "work": "Trade, probably fed by Sumer's demand for wool; many farming settlements around the city supported it.",
+    "money": null,
+    "src": ["s1"],
+    "wider": ["religion"]
+   },
+   "city": {"look": "A growing city with a royal palace on its acropolis.", "has": ["palace"], "area_km2": null},
+   "standing": ["palace-g"],
+   "events": [
+    {"year": -2700, "what": "A royal palace, part of building G2, is apparently built about this time.", "src": ["s1"]},
+    {"year": -2450, "what": "King Kun-Damu defeats Mari in the mid-25th century BC; the state declines after his reign.", "src": ["s1"]}
+   ],
+   "src": ["s1"]
+  },
+  {
+   "years": [-2400, -2301],
+   "title": "The age of the archives",
+   "state": "Kingdom of Ebla (first kingdom)",
+   "leaders": [
+    {"name": "Irkab-Damu", "title": "king", "years": null, "did": "Made the city prosperous again about 2340 BC and struck back at Mari.", "src": ["s1"]},
+    {"name": "Isar-Damu", "title": "king", "years": null, "did": "Fought Mari, allied with Nagar and Kish.", "src": ["s1"]}
+   ],
+   "known_people": [
+    {"name": "Ibrium", "title": "vizier", "years": null, "did": "The most powerful vizier; held office 18 years and campaigned against Abarsal.", "src": ["s1"]},
+    {"name": "Ibbi-Sipish", "title": "vizier", "years": null, "did": "Led the allied armies to victory near Terqa.", "src": ["s1"]},
+    {"name": "Enzi-Malik", "title": "governor of Armi", "years": null, "did": "Son of Ibbi-Sipish, left as governor after the alliance took Armi.", "src": ["s1"]}
+   ],
+   "people": {
+    "count": [{"min": 40000, "max": 40000, "year": -2350}],
+    "language": "Eblaite, a Semitic language; records written in Sumerian and Eblaite in cuneiform.",
+    "religion": "Gods such as Kura and Barama, Hadad, Ishara, Rasap and Shipish; the queen had a major place in religious affairs.",
+    "food": null,
+    "clothes": "Linen was accounted for every month.",
+    "work": "Trade, palace record-keeping and metal and linen accounts; farming villages fed the city.",
+    "money": null,
+    "src": ["s1"]
+   },
+   "city": {
+    "look": "A city of about 56 hectares inside mud-brick fortifications, four districts each with its own gate, a royal palace and temples.",
+    "has": ["walls", "gates", "palace", "temples", "archive"],
+    "area_km2": 0.56
+   },
+   "standing": ["palace-g", "temple-of-the-rock", "city-ramparts", "royal-tomb-g4"],
+   "events": [{"year": -2340, "what": "The city recovers under King Irkab-Damu and counter-attacks Mari.", "src": ["s1"]}],
+   "src": ["s1"]
+  },
+  {
+   "years": [-2300, -2001],
+   "title": "The second kingdom",
+   "state": "Kingdom of Ebla (second kingdom)",
+   "leaders": null,
+   "known_people": null,
+   "people": {
+    "count": null,
+    "language": null,
+    "religion": "The sacred places of the first kingdom stayed holy.",
+    "food": null,
+    "clothes": null,
+    "work": null,
+    "money": null,
+    "src": ["s1"]
+   },
+   "city": {"look": "A rebuilt city that kept the earlier style of building.", "has": ["temples", "palace", "walls"], "area_km2": null},
+   "standing": ["palace-g", "temple-of-the-rock", "city-ramparts", "royal-tomb-g4"],
+   "events": [
+    {"year": -2300, "what": "About 2300 BC Palace G burns and the fire preserves the clay archive; who did it and exactly when are disputed.", "src": ["s1"]},
+    {"year": -2040, "what": "A messenger of Ebla's governor is recorded in texts of the Ur III ruler Amar-Sin.", "src": ["s1"]},
+    {"year": -2001, "what": "Around 2000 BC (between 2050 and 1950) the city is burned again, possibly after a Hurrian invasion.", "src": ["s1"]}
+   ],
+   "src": ["s1"]
+  },
+  {
+   "years": [-2000, -1801],
+   "title": "Rebuilt by an Amorite dynasty",
+   "state": "Kingdom of Ebla (third kingdom)",
+   "leaders": [
+    {"name": "Ibbit-Lim", "title": "king", "years": null, "did": "A statue he dedicated to Ishtar names him king of Ebla.", "src": ["s1"]},
+    {"name": "Immeya", "title": "king", "years": null, "did": "Received gifts from the Egyptian pharaoh Hotepibre.", "src": ["s1"]}
+   ],
+   "known_people": null,
+   "people": {
+    "count": null,
+    "language": null,
+    "religion": "Hadad and Ishtar became the city's most important gods.",
+    "food": null,
+    "clothes": null,
+    "work": "Trade.",
+    "money": null,
+    "src": ["s1"]
+   },
+   "city": {
+    "look": "A large city of nearly 60 hectares behind a fortified rampart with double chambered gates, with new palaces and temples.",
+    "has": ["walls", "gates", "palaces", "temples"],
+    "area_km2": 0.6
+   },
+   "standing": ["temple-of-the-rock", "city-ramparts", "royal-tomb-g4", "western-palace"],
+   "events": [
+    {"year": -2000, "what": "The city is rebuilt; its people were probably mostly Amorites.", "src": ["s1"]},
+    {"year": -1850, "what": "In the 19th century BC royal tombs begin to be cut in caves under the western palace.", "src": ["s1"]}
+   ],
+   "src": ["s1"]
+  },
+  {
+   "years": [-1800, -1600],
+   "title": "Ally and subject of Yamhad",
+   "state": "Kingdom of Ebla, subject and ally of Yamhad",
+   "leaders": [{"name": "Indilimma", "title": "king", "years": null, "did": "Probably the last king of Ebla.", "src": ["s1"]}],
+   "known_people": [
+    {"name": "Maratewari", "title": "crown prince", "years": null, "did": "His seal was found in the western palace.", "src": ["s1"]},
+    {"name": "Eblaite princess", "title": "princess", "years": null, "did": "Married a son of King Ammitaqum of Alalakh.", "src": ["s1"]}
+   ],
+   "people": {
+    "count": null,
+    "language": null,
+    "religion": "Hadad and Ishtar; Yamhad's deities were held to give kingship.",
+    "food": null,
+    "clothes": null,
+    "work": "A flourishing trade centre.",
+    "money": null,
+    "src": ["s1"]
+   },
+   "city": {"look": "A walled city with a new royal palace on the acropolis and a temple of Ishtar.", "has": ["walls", "palaces", "temples"], "area_km2": null},
+   "standing": ["city-ramparts", "royal-tomb-g4", "palace-e", "western-palace"],
+   "events": [
+    {"year": -1800, "what": "About this time the princess's tomb, the oldest of the royal tombs found, is made.", "src": ["s1"]},
+    {"year": -1600, "what": "The Hittite king Mursili I destroys the city about 1600 BC; only a small village remains.", "src": ["s1"]}
+   ],
+   "src": ["s1"]
+  }
+ ],
+ "places": [
+  {
+   "id": "palace-g",
+   "name": "Royal Palace G",
+   "kind": "palace",
+   "years": [-2500, -2300],
+   "where": {"text": "On the acropolis", "near": null, "metres": null, "bearing": null},
+   "size": {"width": null, "depth": null, "height": null, "text": null},
+   "made_of": null,
+   "look": "The king's palace, which held the archive of clay tablets.",
+   "changes": [{"year": -2300, "what": "Burned.", "src": ["s1"]}],
+   "sure": {"level": "documented", "why": "Excavated."},
+   "src": ["s1"]
+  },
+  {
+   "id": "temple-of-the-rock",
+   "name": "Temple of the Rock",
+   "kind": "temple",
+   "years": [-2400, -2000],
+   "where": {"text": "Southeast of the lower city", "near": null, "metres": null, "bearing": null},
+   "size": {"width": null, "depth": null, "height": null, "text": null},
+   "made_of": null,
+   "look": "The second temple of the god Kura.",
+   "changes": [],
+   "sure": {"level": "partly", "why": "Excavated; dates approximate."},
+   "src": ["s1"]
+  },
+  {
+   "id": "city-ramparts",
+   "name": "City rampart and gates",
+   "kind": "wall",
+   "years": [-2400, -1600],
+   "where": {"text": "Around the city", "near": null, "metres": null, "bearing": null},
+   "size": {"width": null, "depth": null, "height": null, "text": null},
+   "made_of": ["mud brick"],
+   "look": "Mud-brick fortifications with four gates named for Dagan, Hadda, Rasap and Utu; later a rampart with double chambered gates.",
+   "changes": [],
+   "sure": {"level": "documented", "why": "Excavated."},
+   "src": ["s1"]
+  },
+  {
+   "id": "royal-tomb-g4",
+   "name": "Hypogeum G4",
+   "kind": "tomb",
+   "years": [-2400, -1600],
+   "where": {"text": "Under royal palace G", "near": null, "metres": null, "bearing": null},
+   "size": {"width": 4, "depth": 5.2, "height": null, "text": "Western room 5.2 m by 4 m; eastern room 4 m wide and more than 3.5 m long."},
+   "made_of": ["limestone"],
+   "look": "A two-room limestone tomb, probably once roofed by a corbelled vault: courses of stone each set further in until they meet.",
+   "changes": [],
+   "sure": {"level": "partly", "why": "Heavily damaged."},
+   "src": ["s1", "s2"]
+  },
+  {
+   "id": "palace-e",
+   "name": "Royal Palace E",
+   "kind": "palace",
+   "years": [-1800, -1600],
+   "where": {"text": "On the acropolis", "near": null, "metres": null, "bearing": null},
+   "size": {"width": null, "depth": null, "height": null, "text": null},
+   "made_of": null,
+   "look": "The new royal palace of the last kingdom.",
+   "changes": [],
+   "sure": {"level": "partly", "why": "Excavated."},
+   "src": ["s1"]
+  },
+  {
+   "id": "western-palace",
+   "name": "Western Palace",
+   "kind": "palace",
+   "years": [-2000, -1600],
+   "where": {"text": "In the lower city, area Q", "near": null, "metres": null, "bearing": null},
+   "size": {"width": null, "depth": null, "height": null, "text": null},
+   "made_of": null,
+   "look": "A palace with royal tombs in caves beneath it.",
+   "changes": [],
+   "sure": {"level": "partly", "why": "Excavated; build date approximate."},
+   "src": ["s1"]
+  }
+ ],
+ "open": ["Who destroyed the first city: Mesopotamian kings, Akkad or Mari?", "Who ruled Ebla during the second kingdom?", "How large were Palace G and the temples?"],
+ "sources": {
+  "s1": {"title": "Ebla (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Ebla"},
+  "s2": {"title": "Corbel arch (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Corbel_arch"}
+ }
+}

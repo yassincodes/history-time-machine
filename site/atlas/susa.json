@@ -1,0 +1,432 @@
+{
+ "id": "susa",
+ "name": "Susa",
+ "at": [32.1906, 48.2578],
+ "years": [-4200, 1900],
+ "about": "One of the oldest cities of the lowland below the Zagros, a capital of Elam and a royal city of the Persians. After the 15th century it dwindled, remembered for the tomb of Daniel.",
+ "eras": [
+  {
+   "years": [-4200, -2701],
+   "title": "Founding, a great platform and Proto-Elamite times",
+   "state": "Local communities; Uruk influence; Proto-Elamite culture",
+   "leaders": null,
+   "known_people": null,
+   "people": {
+    "count": null,
+    "language": null,
+    "religion": null,
+    "food": "Grave vessels suggest three kinds of food and drink.",
+    "clothes": null,
+    "work": "Fine painted pottery made by hand, and metal work.",
+    "money": null,
+    "src": ["s1"]
+   },
+   "city": {"look": "A monumental platform rising over flat country, with graves near its base.", "has": ["platform", "cemetery"], "area_km2": null},
+   "standing": ["platform"],
+   "events": [
+    {"year": -4200, "what": "A settlement is founded, by calibrated radiocarbon dating.", "src": ["s1"]},
+    {"year": -3800, "what": "Influence from Uruk begins to spread.", "src": ["s1"]},
+    {"year": -3100, "what": "The Proto-Elamite period begins.", "src": ["s1"]}
+   ],
+   "src": ["s1"]
+  },
+  {
+   "years": [-2700, -1501],
+   "title": "Old Elamite city between Elam and Mesopotamia",
+   "state": "Elamite dynasties, at times Akkad and the Third Dynasty of Ur",
+   "leaders": null,
+   "known_people": [
+    {"name": "Sargon of Akkad", "title": "king of Akkad", "years": null, "did": "Brought Susiana into his empire.", "src": ["s1"]},
+    {
+     "name": "Kutik-Inshushinak",
+     "title": "governor, then independent ruler",
+     "years": null,
+     "did": "Rebelled against Akkad and made the city a literary centre.",
+     "src": ["s1"]
+    },
+    {"name": "Kindattu", "title": "Elamite ruler", "years": null, "did": "Led the Elamites who ended the rule of Ur.", "src": ["s1"]}
+   ],
+   "people": {"count": null, "language": "Akkadian was used for most writing.", "religion": null, "food": null, "clothes": null, "work": null, "money": null, "src": ["s1"]},
+   "city": {"look": "A provincial capital and then an independent city.", "has": null, "area_km2": null},
+   "standing": [],
+   "events": [
+    {"year": -2700, "what": "Kish defeats Elam in a recorded battle with Susa.", "src": ["s1"]},
+    {"year": -2330, "what": "About this time Sargon takes the region into the Akkadian Empire.", "src": ["s1"]},
+    {"year": -2100, "what": "About this time the governor Kutik-Inshushinak rebels and makes Susa independent.", "src": ["s1"]},
+    {"year": -2004, "what": "About this time the Elamites under Kindattu end the rule of Ur.", "src": ["s1"]}
+   ],
+   "src": ["s1"]
+  },
+  {
+   "years": [-1500, -648],
+   "title": "Middle and later Elamite city",
+   "state": "Elamite kingdom",
+   "leaders": null,
+   "known_people": [
+    {
+     "name": "Shutruk-Nahhunte",
+     "title": "Elamite king",
+     "years": null,
+     "did": "Brought plundered monuments, the law stele of Hammurabi among them, to Susa.",
+     "src": ["s1"]
+    },
+    {"name": "Napir-Asu", "title": "queen", "years": null, "did": "A bronze statue of her was found in the city.", "src": ["s1"]}
+   ],
+   "people": {
+    "count": null,
+    "language": "Elamite grew in importance beside Akkadian.",
+    "religion": "Elamite gods and temples.",
+    "food": null,
+    "clothes": null,
+    "work": null,
+    "money": null,
+    "src": ["s1"]
+   },
+   "city": {"look": null, "has": ["temples"], "area_km2": null},
+   "standing": [],
+   "events": [
+    {"year": -1400, "what": "The Igihalkid kings try to write in Elamite.", "src": ["s1"]},
+    {"year": -1175, "what": "About this time Shutruk-Nahhunte brings the law stele of Hammurabi to Susa as plunder.", "src": ["s1"]}
+   ],
+   "src": ["s1"]
+  },
+  {
+   "years": [-647, -541],
+   "title": "Assyrian destruction and Median rule",
+   "state": "Neo-Assyrian Empire, then Medes and others",
+   "leaders": null,
+   "known_people": [{"name": "Ashurbanipal", "title": "king of Assyria", "years": null, "did": "Levelled the city and scattered its gods.", "src": ["s1"]}],
+   "people": {"count": null, "language": null, "religion": null, "food": null, "clothes": null, "work": null, "money": null, "src": ["s1"]},
+   "city": {"look": "A city that had been levelled.", "has": null, "area_km2": null},
+   "standing": [],
+   "events": [{"year": -647, "what": "Ashurbanipal of Assyria levels the city.", "src": ["s1"]}, {"year": -617, "what": "The Medes take Susa.", "src": ["s1"]}],
+   "src": ["s1"]
+  },
+  {
+   "years": [-540, -330],
+   "title": "Royal city of the Achaemenid Persians",
+   "state": "Achaemenid Empire",
+   "leaders": [
+    {"name": "Cyrus the Great", "title": "King of Kings", "years": [-559, -530], "did": null, "src": ["s5"]},
+    {"name": "Cambyses II", "title": "King of Kings", "years": [-530, -522], "did": null, "src": ["s5"]},
+    {"name": "Darius I", "title": "King of Kings", "years": [-522, -486], "did": null, "src": ["s5"]},
+    {"name": "Xerxes I", "title": "King of Kings", "years": [-486, -465], "did": null, "src": ["s5"]},
+    {"name": "Artaxerxes I (Ardashir I)", "title": "King of Kings", "years": [-465, -424], "did": null, "src": ["s5"]},
+    {"name": "Darius II", "title": "King of Kings", "years": [-424, -404], "did": null, "src": ["s5"]},
+    {"name": "Artaxerxes II (Ardashir II)", "title": "King of Kings", "years": [-404, -358], "did": null, "src": ["s5"]},
+    {"name": "Artaxerxes III (Ardashir III)", "title": "King of Kings", "years": [-358, -338], "did": null, "src": ["s5"]},
+    {"name": "Artaxerxes IV", "title": "King of Kings", "years": [-338, -336], "did": null, "src": ["s5"]},
+    {"name": "Darius III", "title": "King of Kings", "years": [-336, -330], "did": null, "src": ["s5"]},
+    {"name": "Alexander the Great", "title": "King", "years": [-331, -323], "did": null, "src": ["s6"]}
+   ],
+   "known_people": [
+    {"name": "Cyrus the Great", "title": "king of Persia", "years": null, "did": "Took the city.", "src": ["s1"]},
+    {"name": "Darius I", "title": "king of Persia", "years": null, "did": "Built the palace.", "src": ["s2"]},
+    {"name": "Xerxes I", "title": "king of Persia", "years": null, "did": "Continued the building work.", "src": ["s2"]},
+    {"name": "Artaxerxes II", "title": "king of Persia", "years": null, "did": "Partly restored the palace after a fire.", "src": ["s2"]},
+    {"name": "Aeschylus", "title": "Athenian playwright", "years": null, "did": "Set his tragedy The Persians in the city.", "src": ["s1"]}
+   ],
+   "people": {
+    "count": null,
+    "language": null,
+    "religion": null,
+    "food": null,
+    "clothes": null,
+    "work": "Palace building with craftsmen and materials from across the empire.",
+    "money": null,
+    "src": ["s2", "s1"]
+   },
+   "city": {"look": "A palace with audience hall and great gate on a raised platform.", "has": ["palace", "audience hall", "gate"], "area_km2": null},
+   "standing": ["darius-palace"],
+   "events": [
+    {"year": -539, "what": "Cyrus the Great has taken Susa during his conquest of Elam.", "src": ["s1"]},
+    {"year": -520, "what": "Darius I builds a palace on a high platform, in the 6th century BC.", "src": ["s2"]},
+    {"year": -472, "what": "Aeschylus sets his play The Persians in the city.", "src": ["s1"]},
+    {"year": -330, "what": "The Macedonians under Alexander plunder the palace.", "src": ["s2"]}
+   ],
+   "src": ["s2", "s1"]
+  },
+  {
+   "years": [-329, 223],
+   "title": "Seleucid and Parthian Susa",
+   "state": "Seleucids, Parthians and at times Elymais",
+   "leaders": [
+    {"name": "Alexander the Great", "title": "King", "years": [-331, -323], "did": null, "src": ["s6"]},
+    {"name": "Philip III", "title": "King", "years": [-323, -317], "did": null, "src": ["s6"]},
+    {"name": "Alexander IV", "title": "King", "years": [-317, -305], "did": null, "src": ["s6"]},
+    {"name": "Seleucus I", "title": "King", "years": [-305, -281], "did": null, "src": ["s7"]},
+    {"name": "Antiochus I", "title": "King", "years": [-281, -261], "did": null, "src": ["s7"]},
+    {"name": "Antiochus II", "title": "King", "years": [-261, -246], "did": null, "src": ["s7"]},
+    {"name": "Seleucus II", "title": "King", "years": [-246, -225], "did": null, "src": ["s7"]},
+    {"name": "Seleucus III", "title": "King", "years": [-225, -223], "did": null, "src": ["s7"]},
+    {"name": "Antiochus III", "title": "King", "years": [-223, -187], "did": null, "src": ["s7"]},
+    {"name": "Seleucus IV", "title": "King", "years": [-187, -175], "did": null, "src": ["s7"]},
+    {"name": "Antiochus IV", "title": "King", "years": [-175, -164], "did": null, "src": ["s7"]},
+    {"name": "Mithridates I", "title": "King of Kings", "years": [-171, -132], "did": null, "src": ["s5"]},
+    {"name": "Antiochus V", "title": "King", "years": [-164, -162], "did": null, "src": ["s7"]},
+    {"name": "Demetrius I", "title": "King", "years": [-162, -150], "did": null, "src": ["s7"]},
+    {"name": "Alexander Balas", "title": "King", "years": [-150, -145], "did": null, "src": ["s7"]},
+    {"name": "Phraates II", "title": "King of Kings", "years": [-132, -127], "did": null, "src": ["s5"]},
+    {"name": "Artabanus I", "title": "King of Kings", "years": [-127, -123], "did": null, "src": ["s5"]},
+    {"name": "Mithridates II", "title": "King of Kings", "years": [-123, -91], "did": null, "src": ["s5"]},
+    {"name": "Gotarzes I", "title": "King of Kings", "years": [-91, -87], "did": null, "src": ["s5"]},
+    {"name": "Orodes I", "title": "King of Kings", "years": [-87, -78], "did": null, "src": ["s5"]},
+    {"name": "Sinatruces", "title": "King of Kings", "years": [-78, -70], "did": null, "src": ["s5"]},
+    {"name": "Phraates III", "title": "King of Kings", "years": [-70, -57], "did": null, "src": ["s5"]},
+    {"name": "Orodes II", "title": "King of Kings", "years": [-57, -37], "did": null, "src": ["s5"]},
+    {"name": "Phraates IV", "title": "King of Kings", "years": [-37, -2], "did": null, "src": ["s5"]},
+    {"name": "Phraates V", "title": "King of Kings", "years": [-2, 4], "did": null, "src": ["s5"]},
+    {"name": "Orodes III", "title": "King of Kings", "years": [4, 6], "did": null, "src": ["s5"]},
+    {"name": "Vonones I", "title": "King of Kings", "years": [6, 12], "did": null, "src": ["s5"]},
+    {"name": "Artabanus II", "title": "King of Kings", "years": [12, 38], "did": null, "src": ["s5"]},
+    {"name": "Gotarzes II", "title": "King of Kings", "years": [38, 51], "did": null, "src": ["s5"]},
+    {"name": "Vologases I", "title": "King of Kings", "years": [51, 78], "did": null, "src": ["s5"]},
+    {"name": "Pacorus II", "title": "King of Kings", "years": [78, 115], "did": null, "src": ["s5"]},
+    {"name": "Vologases II", "title": "King of Kings", "years": [115, 117], "did": null, "src": ["s5"]},
+    {"name": "Osroes I", "title": "King of Kings", "years": [117, 128], "did": null, "src": ["s5"]},
+    {"name": "Mithridates IV", "title": "King of Kings", "years": [128, 148], "did": null, "src": ["s5"]},
+    {"name": "Vologases III", "title": "King of Kings", "years": [148, 191], "did": null, "src": ["s5"]},
+    {"name": "Vologases IV", "title": "King of Kings", "years": [191, 207], "did": null, "src": ["s5"]},
+    {"name": "Vologases V", "title": "King of Kings", "years": [207, 213], "did": null, "src": ["s5"]},
+    {"name": "Artabanus IV", "title": "King of Kings", "years": [213, 224], "did": null, "src": ["s5"]}
+   ],
+   "known_people": [
+    {"name": "Nearchus", "title": "commander and explorer", "years": null, "did": "Met Alexander here after sailing back from the Indus.", "src": ["s1"]},
+    {"name": "Seleucus I Nicator", "title": "king", "years": null, "did": "Minted many coins in the city.", "src": ["s1"]},
+    {"name": "Trajan", "title": "Roman emperor", "years": null, "did": "Briefly captured the city.", "src": ["s1"]}
+   ],
+   "people": {
+    "count": null,
+    "language": null,
+    "religion": null,
+    "food": null,
+    "clothes": null,
+    "work": null,
+    "money": "Coins were minted in the city by Seleucid, Elymaean and Parthian rulers.",
+    "src": ["s1"]
+   },
+   "city": {"look": "A city renamed Seleucia on the Eulaeus.", "has": null, "area_km2": null},
+   "standing": [],
+   "events": [
+    {"year": -324, "what": "Alexander meets his admiral Nearchus here.", "src": ["s1"]},
+    {"year": -147, "what": "About this time Susa breaks free from the Seleucids.", "src": ["s1"]},
+    {"year": 116, "what": "The Roman emperor Trajan briefly takes the city.", "src": ["s1"]},
+    {"year": 215, "what": "The city becomes Parthian again.", "src": ["s1"]}
+   ],
+   "src": ["s1"]
+  },
+  {
+   "years": [224, 637],
+   "title": "Sasanian city with a Christian quarter",
+   "state": "Sasanian Empire",
+   "leaders": [
+    {"name": "Artabanus IV", "title": "King of Kings", "years": [213, 224], "did": null, "src": ["s5"]},
+    {"name": "Artaxerxes I (Ardashir I)", "title": "King of Kings", "years": [224, 240], "did": null, "src": ["s5"]},
+    {"name": "Shapur I", "title": "King of Kings", "years": [240, 270], "did": null, "src": ["s5"]},
+    {"name": "Hormizd I", "title": "King of Kings", "years": [270, 271], "did": null, "src": ["s5"]},
+    {"name": "Bahram I", "title": "King of Kings", "years": [271, 274], "did": null, "src": ["s5"]},
+    {"name": "Bahram II", "title": "King of Kings", "years": [274, 293], "did": null, "src": ["s5"]},
+    {"name": "Narseh", "title": "King of Kings", "years": [293, 303], "did": null, "src": ["s5"]},
+    {"name": "Hormizd II", "title": "King of Kings", "years": [303, 310], "did": null, "src": ["s5"]},
+    {"name": "Shapur II", "title": "King of Kings", "years": [310, 379], "did": "Destroyed the city in 339 and later rebuilt it.", "src": ["s5", "s1"]},
+    {"name": "Artaxerxes II (Ardashir II)", "title": "King of Kings", "years": [379, 383], "did": null, "src": ["s5"]},
+    {"name": "Shapur III", "title": "King of Kings", "years": [383, 388], "did": null, "src": ["s5"]},
+    {"name": "Bahram IV", "title": "King of Kings", "years": [388, 399], "did": null, "src": ["s5"]},
+    {"name": "Yazdegerd I", "title": "King of Kings", "years": [399, 420], "did": null, "src": ["s5"]},
+    {"name": "Bahram V", "title": "King of Kings", "years": [420, 438], "did": null, "src": ["s5"]},
+    {"name": "Yazdegerd II", "title": "King of Kings", "years": [438, 457], "did": null, "src": ["s5"]},
+    {"name": "Peroz I", "title": "King of Kings", "years": [457, 484], "did": null, "src": ["s5"]},
+    {"name": "Balash", "title": "King of Kings", "years": [484, 488], "did": null, "src": ["s5"]},
+    {"name": "Kavad I", "title": "King of Kings", "years": [488, 497], "did": null, "src": ["s5"]},
+    {"name": "Jamasp", "title": "King of Kings", "years": [497, 499], "did": null, "src": ["s5"]},
+    {"name": "Kavad I", "title": "King of Kings", "years": [499, 531], "did": null, "src": ["s5"]},
+    {"name": "Khosrow I Anushirvan", "title": "King of Kings", "years": [531, 579], "did": null, "src": ["s5"]},
+    {"name": "Hormizd IV", "title": "King of Kings", "years": [579, 590], "did": null, "src": ["s5"]},
+    {"name": "Khosrow II Parviz", "title": "King of Kings", "years": [590, 628], "did": null, "src": ["s5"]},
+    {"name": "Artaxerxes III (Ardashir III)", "title": "King of Kings", "years": [628, 630], "did": null, "src": ["s5"]},
+    {"name": "Boran", "title": "Queen", "years": [630, 631], "did": null, "src": ["s5"]},
+    {"name": "Hormizd VI", "title": "King of Kings", "years": [631, 633], "did": null, "src": ["s5"]},
+    {"name": "Yazdegerd III", "title": "King of Kings", "years": [633, 651], "did": null, "src": ["s5"]}
+   ],
+   "known_people": [
+    {"name": "Ardashir I", "title": "shah", "years": null, "did": "Destroyed and rebuilt the city.", "src": ["s1"]},
+    {"name": "Shapur II", "title": "shah", "years": null, "did": "Destroyed the city, then rebuilt and resettled it.", "src": ["s1"]}
+   ],
+   "people": {
+    "count": null,
+    "language": null,
+    "religion": "A goddess, Nanaya, had a major temple; Christians lived in a separate district with a Nestorian bishop.",
+    "food": null,
+    "clothes": null,
+    "work": "Weavers made silk brocade.",
+    "money": null,
+    "src": ["s1"]
+   },
+   "city": {"look": "A city spread over 400 hectares, less dense than before.", "has": ["houses"], "area_km2": 4.0},
+   "standing": ["nanaya-temple"],
+   "events": [
+    {"year": 224, "what": "Ardashir I destroys the city and rebuilds it at once.", "src": ["s1"]},
+    {"year": 339, "what": "Shapur II destroys it after a Christian rebellion.", "src": ["s1"]},
+    {"year": 359, "what": "After about this year it is rebuilt and resettled with prisoners and weavers.", "src": ["s1"]}
+   ],
+   "src": ["s1"]
+  },
+  {
+   "years": [638, 1400],
+   "title": "Islamic regional centre and pilgrimage town",
+   "state": "Caliphates and later dynasties",
+   "leaders": null,
+   "known_people": [
+    {"name": "Abu Musa al-Ashari", "title": "Arab commander", "years": null, "did": "Took the city.", "src": ["s3"]},
+    {"name": "Siyah", "title": "Persian general", "years": null, "did": "Went over to the Arab side; one account credits him with opening the gate.", "src": ["s1"]},
+    {"name": "Daniel", "title": "prophet", "years": null, "did": "A tomb in the city is held to be his.", "src": ["s3"], "depict": false},
+    {"name": "Benjamin of Tudela", "title": "traveller", "years": null, "did": "Visited between 1160 and 1163 and wrote of the tomb.", "src": ["s3"]},
+    {"name": "Al-Baladhuri", "title": "9th century historian", "years": null, "did": "Wrote of the finding of a coffin of Daniel at Susa.", "src": ["s3"]}
+   ],
+   "people": {
+    "count": null,
+    "language": null,
+    "religion": "Muslims with a mosque, Nestorian Christians and Jews with a synagogue; the tomb of Daniel drew pilgrims.",
+    "food": null,
+    "clothes": null,
+    "work": null,
+    "money": null,
+    "src": ["s1", "s3"]
+   },
+   "city": {"look": "A centre of more than 400 hectares with a mosque and synagogue.", "has": ["mosque", "synagogue", "tomb"], "area_km2": 4.0},
+   "standing": ["mosque", "daniel-tomb"],
+   "events": [
+    {"year": 638, "what": "Abu Musa al-Ashari takes Susa; Muslim accounts differ on the story.", "src": ["s3"]},
+    {"year": 1163, "what": "By this year Benjamin of Tudela has visited and described the tomb of Daniel.", "src": ["s3"]},
+    {"year": 1265, "what": "The last known Nestorian bishop of the city is recorded.", "src": ["s1"]}
+   ],
+   "src": ["s1", "s3"]
+  },
+  {
+   "years": [1401, 1900],
+   "title": "Decline, the tomb town and the excavators",
+   "state": "Successive Iranian states, the Qajars at the end",
+   "leaders": null,
+   "known_people": [
+    {"name": "Sheikh Jafar Shooshtari", "title": "Shia scholar", "years": null, "did": "Ordered the repair of the tomb of Daniel.", "src": ["s3"]},
+    {"name": "Haj Mulla Hassan Memar", "title": "builder", "years": null, "did": "Carried out the repair of the tomb.", "src": ["s3"]},
+    {"name": "Jane Dieulafoy", "title": "excavator", "years": null, "did": "Led the first French digs with Marcel Dieulafoy.", "src": ["s1"]},
+    {"name": "Henry Rawlinson", "title": "scholar", "years": null, "did": "Examined the site in 1836.", "src": ["s1"]},
+    {"name": "Jacques de Morgan", "title": "French archaeologist", "years": null, "did": "Excavated the mounds and built a castle there.", "src": ["s1"]}
+   ],
+   "people": {
+    "count": null,
+    "language": null,
+    "religion": "The tomb of Daniel remained a holy place.",
+    "food": null,
+    "clothes": null,
+    "work": null,
+    "money": null,
+    "src": ["s1", "s3"]
+   },
+   "city": {"look": "Ancient mounds, the tomb of Daniel and, at the end, the excavators castle.", "has": ["tomb", "castle"], "area_km2": null},
+   "standing": ["daniel-tomb", "shush-castle"],
+   "events": [
+    {"year": 1450, "what": "In the 15th century most of the people move to Dezful.", "src": ["s1"]},
+    {"year": 1870, "what": "The tomb of Daniel is repaired by order of Sheikh Jafar Shooshtari.", "src": ["s3"]},
+    {"year": 1885, "what": "Marcel and Jane Dieulafoy begin French excavations.", "src": ["s1"]},
+    {"year": 1897, "what": "Jacques de Morgan begins large excavations.", "src": ["s1"]}
+   ],
+   "src": ["s1", "s3"]
+  }
+ ],
+ "places": [
+  {
+   "id": "platform",
+   "name": "Early monumental platform",
+   "kind": "platform",
+   "years": [-4000, -3100],
+   "where": {"text": null, "near": null, "metres": null, "bearing": null},
+   "size": {"width": null, "depth": null, "height": null, "text": null},
+   "made_of": null,
+   "look": "Raised platform over the flat land.",
+   "changes": [],
+   "sure": {"level": "partly", "why": "Excavated; end date estimated."},
+   "src": ["s1"]
+  },
+  {
+   "id": "nanaya-temple",
+   "name": "Temple of Nanaya",
+   "kind": "temple",
+   "years": [224, 637],
+   "where": {"text": null, "near": null, "metres": null, "bearing": null},
+   "size": {"width": null, "depth": null, "height": null, "text": null},
+   "made_of": null,
+   "look": "Major temple of the city goddess.",
+   "changes": [],
+   "sure": {"level": "estimated", "why": "Named in the city page; its dates are not given and are estimated."},
+   "src": ["s1"]
+  },
+  {
+   "id": "darius-palace",
+   "name": "Palace of Darius",
+   "kind": "palace",
+   "years": [-520, -330],
+   "where": {"text": null, "near": "center", "metres": 872, "bearing": 281},
+   "size": {"width": null, "depth": null, "height": 15, "text": "platform 15 m high covering 100 hectares"},
+   "made_of": ["stone", "mudbrick", "wood"],
+   "look": "Residence, audience hall and gate on an artificial platform.",
+   "changes": [],
+   "sure": {"level": "documented", "why": "Excavated remains; built in the 6th century BC and partly restored by Artaxerxes II."},
+   "src": ["s2"]
+  },
+  {
+   "id": "mosque",
+   "name": "Early mosque of Susa",
+   "kind": "mosque",
+   "years": [650, 1400],
+   "where": {"text": null, "near": null, "metres": null, "bearing": null},
+   "size": {"width": null, "depth": null, "height": null, "text": null},
+   "made_of": null,
+   "look": "Mosque built after the conquest.",
+   "changes": [],
+   "sure": {"level": "estimated", "why": "Mentioned without date or form."},
+   "src": ["s1"]
+  },
+  {
+   "id": "daniel-tomb",
+   "name": "Tomb of Daniel",
+   "kind": "tomb",
+   "years": [640, 1900],
+   "where": {"text": null, "near": "center", "metres": 1337, "bearing": 269},
+   "size": {"width": null, "depth": null, "height": null, "text": null},
+   "made_of": null,
+   "look": "Shrine tomb beside the ancient mounds.",
+   "changes": [{"year": 1870, "what": "Renovated and repaired.", "src": ["s3"]}],
+   "sure": {"level": "documented", "why": "Recorded by travellers and historians."},
+   "src": ["s3", "s1"]
+  },
+  {
+   "id": "shush-castle",
+   "name": "Shush Castle",
+   "kind": "castle",
+   "years": [1898, 1900],
+   "where": {"text": "north edge of the Acropole mound", "near": "center", "metres": 1045, "bearing": 268},
+   "size": {"width": null, "depth": null, "height": null, "text": null},
+   "made_of": ["brick"],
+   "look": "European style fort of reused ancient bricks.",
+   "changes": [],
+   "sure": {"level": "documented", "why": "Built in the late 1890s; exact year estimated."},
+   "src": ["s4", "s1"]
+  }
+ ],
+ "open": [
+  "How many people lived at Susa between the 15th century and 1900?",
+  "Where did the temple of Nanaya and the early mosque stand?",
+  "When did the early platform go out of use?"
+ ],
+ "sources": {
+  "s1": {"title": "Susa (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Susa"},
+  "s2": {"title": "Palace of Darius in Susa (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Palace_of_Darius_in_Susa"},
+  "s3": {"title": "Tomb of Daniel (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Tomb_of_Daniel"},
+  "s4": {"title": "Shoush Castle (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Shoush_Castle"},
+  "s5": {"title": "Rulers: Achaemenid Empire", "url": "https://en.wikipedia.org/wiki/List_of_monarchs_of_Iran"},
+  "s6": {"title": "Rulers: Empire of Alexander and his first successors", "url": "https://en.wikipedia.org/wiki/List_of_kings_of_Babylon"},
+  "s7": {"title": "Rulers: Seleucid Empire", "url": "https://en.wikipedia.org/wiki/List_of_Seleucid_rulers"}
+ }
+}

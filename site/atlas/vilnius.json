@@ -1,0 +1,426 @@
+{
+ "id": "vilnius",
+ "name": "Vilnius",
+ "at": [54.69, 25.28],
+ "years": [1000, 1900],
+ "about": "City where the Vilnia meets the Neris, capital of the Grand Duchy of Lithuania and a place of many peoples and faiths.",
+ "eras": [
+  {
+   "years": [1000, 1322],
+   "title": "A hill settlement becomes a grand duke's seat",
+   "state": "Early Lithuania, then Grand Duchy of Lithuania",
+   "leaders": [
+    {"name": "Mindaugas", "title": "Grand Duke", "years": [1236, 1253], "did": null, "src": ["s9"]},
+    {"name": "Treniota", "title": "Grand Duke", "years": [1263, 1264], "did": null, "src": ["s9"]},
+    {"name": "Wojsiełk", "title": "Grand Duke", "years": [1264, 1267], "did": null, "src": ["s9"]},
+    {"name": "Shvarn", "title": "Grand Duke", "years": [1267, 1269], "did": null, "src": ["s9"]},
+    {"name": "Traidenis", "title": "Grand Duke", "years": [1269, 1282], "did": null, "src": ["s9"]},
+    {"name": "Butigeidis", "title": "Grand Duke", "years": [1282, 1292], "did": null, "src": ["s9"]},
+    {"name": "Butvydas", "title": "Grand Duke", "years": [1292, 1296], "did": null, "src": ["s9"]},
+    {"name": "Vytenis", "title": "Grand Duke", "years": [1296, 1316], "did": null, "src": ["s9"]}
+   ],
+   "known_people": null,
+   "people": {
+    "count": null,
+    "language": null,
+    "religion": "Lithuanian gods; an Orthodox presence since the 12th century",
+    "food": null,
+    "clothes": null,
+    "work": "Metalwork, glass and silver jewellery were made in the Lithuanian lands",
+    "money": null,
+    "src": ["s1", "s2"],
+    "wider": ["work"]
+   },
+   "city": {"look": "A wooden castle on a hill where the Vilnia meets the Neris", "has": ["castle"], "area_km2": null},
+   "standing": [],
+   "events": [
+    {"year": 1321, "what": "Gediminas is said to have founded the first Dominican monastery.", "src": ["s1"]},
+    {"year": 1000, "what": "About this year a wooden castle was built at the meeting of the rivers to fortify the hill.", "src": ["s2"]}
+   ],
+   "src": ["s1", "s2"]
+  },
+  {
+   "years": [1323, 1386],
+   "title": "Capital of Gediminas, raided by the Teutonic Order",
+   "state": "Grand Duchy of Lithuania",
+   "leaders": [
+    {"name": "Jaunutis", "title": "Grand Duke", "years": [1341, 1345], "did": null, "src": ["s9"]},
+    {"name": "Algirdas", "title": "Grand Duke", "years": [1345, 1377], "did": null, "src": ["s9"]},
+    {"name": "Kęstutis", "title": "Grand Duke", "years": [1381, 1382], "did": null, "src": ["s9"]}
+   ],
+   "known_people": [{"name": "Gediminas", "title": "grand duke", "years": [1275, 1341], "did": "Wrote from the city in 1323, built a wooden castle and invited settlers.", "src": ["s2"]}],
+   "people": {
+    "count": null,
+    "language": "Lithuanian, with German and other settlers",
+    "religion": "Lithuanian gods, with Catholic friars and Orthodox churches",
+    "food": null,
+    "clothes": null,
+    "work": "Craftsmen and merchants of several nations settled",
+    "money": null,
+    "src": ["s1", "s2", "s3"]
+   },
+   "city": {
+    "look": "A mostly wooden town; stone buildings only below the castle hill and around German Street",
+    "has": ["castle", "churches", "German quarter"],
+    "area_km2": null
+   },
+   "standing": ["castle-tower"],
+   "events": [
+    {"year": 1323, "what": "Letters of Gediminas first mention the city as his capital and invite Jews and Germans to settle.", "src": ["s1"]},
+    {"year": 1345, "what": "The Orthodox church of St. Paraskeva was built.", "src": ["s3"]},
+    {"year": 1365, "what": "Teutonic raiders burned large parts of the town.", "src": ["s1"]},
+    {"year": 1383, "what": "The town was burned again, though the castle was never taken.", "src": ["s1"]}
+   ],
+   "src": ["s1", "s2", "s3"]
+  },
+  {
+   "years": [1387, 1502],
+   "title": "City rights and a Christian capital",
+   "state": "Grand Duchy of Lithuania",
+   "leaders": [
+    {"name": "Vytautas", "title": "Grand Duke", "years": [1392, 1430], "did": null, "src": ["s9"]},
+    {"name": "Švitrigaila / Svidrigiello", "title": "Grand Duke", "years": [1430, 1432], "did": null, "src": ["s9"]},
+    {"name": "Sigismund Kęstutaitis", "title": "Grand Duke", "years": [1432, 1440], "did": null, "src": ["s9"]},
+    {"name": "Casimir IV Jagiellon", "title": "Grand Duke", "years": [1440, 1492], "did": null, "src": ["s9"]}
+   ],
+   "known_people": [
+    {
+     "name": "Henry Bolingbroke",
+     "title": "English noble, later King Henry IV",
+     "years": null,
+     "did": "Spent 1390 supporting the Teutonic siege of the city.",
+     "src": ["s1"]
+    },
+    {"name": "Vytautas", "title": "grand duke", "years": null, "did": "Was buried in the cathedral in 1430.", "src": ["s4"]},
+    {"name": "Saint Casimir", "title": "prince", "years": null, "did": "Was buried in the cathedral in 1484.", "src": ["s4"]}
+   ],
+   "people": {
+    "count": null,
+    "language": "Ruthenian was the main language of the chancery; Polish settlers arrived",
+    "religion": "Catholic after 1387, alongside Eastern Orthodoxy and a growing Judaism",
+    "food": null,
+    "clothes": null,
+    "work": "Weaving, shoemaking, fur work and other specialised crafts with workshops",
+    "money": "The Vilnius mint struck coins from 1387",
+    "src": ["s1", "s2", "s8"]
+   },
+   "city": {"look": "A growing town with brick churches beside wooden houses", "has": ["castle", "mint", "churches", "workshops"], "area_km2": null},
+   "standing": ["castle-tower", "cathedral", "palace", "st-nicholas", "bernardine"],
+   "events": [
+    {"year": 1387, "what": "The city received city rights after the Christianization of Lithuania.", "src": ["s2"]},
+    {"year": 1390, "what": "Teutonic Knights besieged the city with English help, without success.", "src": ["s1"]},
+    {"year": 1419, "what": "A major fire struck, after which a stone palace was apparently built.", "src": ["s8"]},
+    {"year": 1500, "what": "St. Anne's Church was consecrated.", "src": ["s1"]}
+   ],
+   "src": ["s1", "s2", "s8"]
+  },
+  {
+   "years": [1503, 1568],
+   "title": "Walls and the Renaissance court",
+   "state": "Grand Duchy of Lithuania",
+   "leaders": null,
+   "known_people": [
+    {
+     "name": "Bona Sforza",
+     "title": "queen and grand duchess",
+     "years": null,
+     "did": "Spent much time in the palace and strengthened Italian culture in the city.",
+     "src": ["s2"]
+    },
+    {
+     "name": "Sigismund II Augustus",
+     "title": "grand duke and king",
+     "years": null,
+     "did": "Lived in the city and gave craft statutes to the magistrates in 1552.",
+     "src": ["s1"]
+    },
+    {"name": "Francysk Skaryna", "title": "printer", "years": null, "did": "Printed the Little Traveller's Book in 1522.", "src": ["s2"]},
+    {"name": "Balint Bakfark", "title": "lutenist", "years": null, "did": "Lived in the city as a famed player.", "src": ["s2"]}
+   ],
+   "people": {
+    "count": null,
+    "language": "Ruthenian, Lithuanian, Polish, German and others",
+    "religion": "Catholic, Orthodox, Lutheran and Jewish communities",
+    "food": null,
+    "clothes": "Wives of merchants and craftsmen wore rings set with gems",
+    "work": "Crafts such as glass, goldsmithing, pottery and weaving; trade",
+    "money": "Coins of the Vilnius mint",
+    "src": ["s1", "s2"]
+   },
+   "city": {"look": "A walled town, Orthodox people mostly in the east and Germans and Jews in the west", "has": ["walls", "nine gates", "palace", "cathedral"], "area_km2": null},
+   "standing": ["castle-tower", "cathedral", "palace", "st-nicholas", "walls", "bernardine"],
+   "events": [
+    {"year": 1503, "what": "Building of defensive walls with nine gates began, finished by 1522.", "src": ["s1"]},
+    {"year": 1522, "what": "Skaryna published the first printed book of the Grand Duchy here.", "src": ["s2"]},
+    {"year": 1544, "what": "Sigismund II Augustus moved his court to the city.", "src": ["s1"]},
+    {"year": 1548, "what": "The Renaissance rebuilding of the grand dukes' palace was finished.", "src": ["s1"]}
+   ],
+   "src": ["s1", "s2"]
+  },
+  {
+   "years": [1569, 1654],
+   "title": "University city of the Commonwealth",
+   "state": "Polish-Lithuanian Commonwealth",
+   "leaders": [
+    {"name": "Sigismund II Augustus", "title": "King", "years": [1548, 1572], "did": null, "src": ["s10"]},
+    {"name": "Henry III of France", "title": "King", "years": [1573, 1574], "did": null, "src": ["s10"]},
+    {"name": "Stephen Báthory", "title": "King", "years": [1576, 1586], "did": null, "src": ["s10"]},
+    {"name": "Sigismund III Vasa", "title": "King", "years": [1587, 1632], "did": null, "src": ["s10"]},
+    {"name": "Władysław IV Vasa", "title": "King", "years": [1632, 1648], "did": null, "src": ["s10"]},
+    {"name": "John II Casimir Vasa", "title": "King", "years": [1648, 1668], "did": null, "src": ["s10"]}
+   ],
+   "known_people": [
+    {"name": "Stephen Bathory", "title": "king and grand duke", "years": null, "did": "Founded the university in 1579.", "src": ["s2"]},
+    {
+     "name": "Lew Sapieha",
+     "title": "grand chancellor",
+     "years": null,
+     "did": "Ordered the state archive recopied and built St. Michael's as a family mausoleum.",
+     "src": ["s2", "s7"]
+    },
+    {"name": "Wladyslaw IV Vasa", "title": "king and grand duke", "years": null, "did": "Commissioned an opera for the palace.", "src": ["s2"]}
+   ],
+   "people": {
+    "count": null,
+    "language": "Polish came to dominate; most townspeople's deeds were in Polish by mid century",
+    "religion": "Many faiths: Catholic, Orthodox, Jewish and Protestant",
+    "food": null,
+    "clothes": null,
+    "work": "Crafts, trade and learning prospered",
+    "money": "Coins of the Vilnius mint",
+    "src": ["s1", "s2", "s3", "s4", "s8"]
+   },
+   "city": {"look": "A town of many churches, a synagogue, a university and a royal palace", "has": ["walls", "university", "palace", "synagogue", "churches"], "area_km2": null},
+   "standing": ["castle-tower", "cathedral", "palace", "st-nicholas", "walls", "bernardine", "st-michael", "great-synagogue"],
+   "events": [
+    {"year": 1579, "what": "Stephen Bathory established the university.", "src": ["s2"]},
+    {"year": 1594, "what": "Lew Sapieha had the state archive recopied and began St. Michael's church.", "src": ["s2"]},
+    {"year": 1610, "what": "Fire destroyed the cathedral interior.", "src": ["s4"]},
+    {"year": 1633, "what": "The Great Synagogue was built.", "src": ["s3"]},
+    {"year": 1634, "what": "The first opera in Lithuania was staged in the palace.", "src": ["s8"]}
+   ],
+   "src": ["s1", "s2", "s3", "s4", "s8"]
+  },
+  {
+   "years": [1655, 1794],
+   "title": "War, ruin and slow recovery",
+   "state": "Polish-Lithuanian Commonwealth",
+   "leaders": [
+    {"name": "John II Casimir Vasa", "title": "King", "years": [1648, 1668], "did": null, "src": ["s10"]},
+    {"name": "Michał Korybut Wiśniowiecki", "title": "King", "years": [1669, 1673], "did": null, "src": ["s10"]},
+    {"name": "John III Sobieski", "title": "King", "years": [1674, 1696], "did": null, "src": ["s10"]},
+    {"name": "Augustus II the Strong", "title": "King", "years": [1697, 1706], "did": null, "src": ["s10"]},
+    {"name": "Stanisław Leszczyński", "title": "King", "years": [1706, 1709], "did": null, "src": ["s10"]},
+    {"name": "Augustus II the Strong", "title": "King", "years": [1709, 1733], "did": null, "src": ["s10"]},
+    {"name": "Stanisław Leszczyński", "title": "King", "years": [1733, 1736], "did": null, "src": ["s10"]},
+    {"name": "Augustus III of Poland", "title": "King", "years": [1736, 1763], "did": null, "src": ["s10"]},
+    {"name": "Stanisław August Poniatowski", "title": "King", "years": [1764, 1795], "did": null, "src": ["s10"]}
+   ],
+   "known_people": [
+    {"name": "Marcin Poczobutt", "title": "astronomer", "years": null, "did": "Led the rebuilding of the university observatory from 1770.", "src": ["s2"]},
+    {
+     "name": "Rabbi Eliyahu Kremer, the Vilna Gaon",
+     "title": "scholar of Judaism",
+     "years": null,
+     "did": "His writings from the city deeply influenced Orthodox Jews.",
+     "src": ["s2"]
+    }
+   ],
+   "people": {
+    "count": null,
+    "language": "Polish dominated the townspeople",
+    "religion": "Catholic, Orthodox and a great centre of Jewish Torah study",
+    "food": null,
+    "clothes": "Late in the 18th century men were shaven and wore open tailcoats and light trousers; women followed West European styles",
+    "work": "Crafts declined after the war and revived from the later 18th century",
+    "money": "The mint stopped in 1666",
+    "src": ["s1", "s2", "s3"]
+   },
+   "city": {
+    "look": "Rebuilt churches and new palaces; the old royal palace stood abandoned",
+    "has": ["walls", "university", "observatory", "churches", "synagogue"],
+    "area_km2": null
+   },
+   "standing": ["castle-tower", "cathedral", "palace", "st-nicholas", "walls", "bernardine", "st-michael", "great-synagogue"],
+   "events": [
+    {"year": 1655, "what": "Russian forces captured, pillaged and burned the city and massacred people.", "src": ["s1"]},
+    {"year": 1661, "what": "The city was taken back from Muscovite occupation.", "src": ["s3"]},
+    {"year": 1702, "what": "Swedish forces occupied the city.", "src": ["s3"]},
+    {"year": 1794, "what": "An uprising broke out in the city.", "src": ["s3"]}
+   ],
+   "src": ["s1", "s2", "s3"]
+  },
+  {
+   "years": [1795, 1900],
+   "title": "Under the Russian Empire",
+   "state": "Russian Empire",
+   "leaders": [
+    {"name": "Catherine II of Russia", "title": "Empress", "years": [1762, 1796], "did": null, "src": ["s11"]},
+    {"name": "Stanisław August Poniatowski", "title": "King", "years": [1764, 1795], "did": null, "src": ["s10"]},
+    {"name": "Paul I of Russia", "title": "Emperor", "years": [1796, 1801], "did": null, "src": ["s11"]},
+    {"name": "Alexander I of Russia", "title": "Emperor", "years": [1801, 1825], "did": null, "src": ["s11"]},
+    {"name": "Nicholas I of Russia", "title": "Emperor", "years": [1825, 1855], "did": null, "src": ["s11"]},
+    {"name": "Alexander II of Russia", "title": "Emperor", "years": [1855, 1881], "did": null, "src": ["s11"]},
+    {"name": "Alexander III of Russia", "title": "Emperor", "years": [1881, 1894], "did": null, "src": ["s11"]},
+    {"name": "Nicholas II of Russia", "title": "Emperor", "years": [1894, 1900], "did": null, "src": ["s11"]}
+   ],
+   "known_people": [
+    {"name": "Napoleon", "title": "emperor", "years": null, "did": "Passed through in 1812 and is said to have called it the Jerusalem of the North.", "src": ["s2"]},
+    {"name": "Adam Mickiewicz", "title": "poet", "years": null, "did": "His first book of poetry appeared in 1822.", "src": ["s2"]},
+    {"name": "Mikhail Muravyov", "title": "Russian governor", "years": null, "did": "Put down the 1863 uprising with many executions.", "src": ["s1"]}
+   ],
+   "people": {
+    "count": null,
+    "language": "In 1897 by mother tongue 40% Jewish, 31% Polish, 20% Russian, 4.2% Belarusian, 2.1% Lithuanian",
+    "religion": "Catholic, Orthodox and Jewish, with a large Jewish population",
+    "food": null,
+    "clothes": null,
+    "work": "Clothing, goldsmithing, woodworking and food trades",
+    "money": null,
+    "src": ["s1", "s2", "s3", "s8"]
+   },
+   "city": {
+    "look": "Walls pulled down except the Gate of Dawn; a new avenue laid out and the railway arrived",
+    "has": ["railway", "churches", "synagogue", "public library", "museum"],
+    "area_km2": null
+   },
+   "standing": ["castle-tower", "cathedral", "palace", "st-nicholas", "walls", "bernardine", "st-michael", "great-synagogue"],
+   "events": [
+    {"year": 1801, "what": "The old grand dukes' palace was demolished.", "src": ["s8"]},
+    {"year": 1803, "what": "Alexander I re-established the Polish-language university.", "src": ["s1"]},
+    {"year": 1832, "what": "The university was closed.", "src": ["s3"]},
+    {"year": 1860, "what": "The first train arrived.", "src": ["s1"]},
+    {"year": 1863, "what": "Fighting of the January Uprising was brutally put down.", "src": ["s1"]}
+   ],
+   "src": ["s1", "s2", "s3", "s8"]
+  }
+ ],
+ "places": [
+  {
+   "id": "castle-tower",
+   "name": "Gediminas castle and tower",
+   "kind": "castle",
+   "years": [1323, 1900],
+   "where": {"text": "On the hill by the meeting of the Vilnia and Neris", "near": null, "metres": null, "bearing": null},
+   "size": {"width": null, "depth": null, "height": null, "text": null},
+   "made_of": null,
+   "look": "Castle on the hill, first of wood, later with a tower",
+   "changes": [{"year": 1409, "what": "Gediminas' Tower was built.", "src": ["s3"]}],
+   "sure": {"level": "partly", "why": "First written mention 1323; earlier wooden works are dated loosely"},
+   "src": ["s2", "s3"]
+  },
+  {
+   "id": "cathedral",
+   "name": "Vilnius Cathedral",
+   "kind": "church",
+   "years": [1387, 1900],
+   "where": {"text": "Cathedral Square below the castle hill", "near": "center", "metres": 685, "bearing": 133},
+   "size": {"width": null, "depth": null, "height": null, "text": null},
+   "made_of": null,
+   "look": "Catholic cathedral with crypts holding rulers",
+   "changes": [{"year": 1557, "what": "Rebuilt.", "src": ["s3"]}, {"year": 1610, "what": "Interior destroyed by fire.", "src": ["s4"]}],
+   "sure": {"level": "documented", "why": "Founding year given"},
+   "src": ["s4", "s3"]
+  },
+  {
+   "id": "palace",
+   "name": "Palace of the Grand Dukes",
+   "kind": "palace",
+   "years": [1420, 1801],
+   "where": {"text": "Beside the cathedral", "near": "center", "metres": 716, "bearing": 126},
+   "size": {"width": null, "depth": null, "height": null, "text": null},
+   "made_of": null,
+   "look": "Stone palace remodelled in Renaissance style",
+   "changes": [
+    {"year": 1548, "what": "Renaissance rebuilding finished.", "src": ["s1"]},
+    {"year": 1661, "what": "Abandoned as a residence after war.", "src": ["s8"]},
+    {"year": 1801, "what": "Almost completely demolished.", "src": ["s8"]}
+   ],
+   "sure": {"level": "partly", "why": "Stone palace apparently built after the 1419 fire"},
+   "src": ["s8", "s1"]
+  },
+  {
+   "id": "st-nicholas",
+   "name": "Church of St. Nicholas",
+   "kind": "church",
+   "years": [1387, 1900],
+   "where": {"text": "Near German Street", "near": "center", "metres": 1313, "bearing": 172},
+   "size": {"width": null, "depth": null, "height": null, "text": null},
+   "made_of": ["brick"],
+   "look": "Brick Gothic church of German craftsmen and merchants, with a later Baroque belfry",
+   "changes": [],
+   "sure": {"level": "documented", "why": "Mentioned in 1387"},
+   "src": ["s6"]
+  },
+  {
+   "id": "walls",
+   "name": "City walls and Gate of Dawn",
+   "kind": "wall",
+   "years": [1503, 1900],
+   "where": {"text": "Around the old town", "near": null, "metres": null, "bearing": null},
+   "size": {"width": null, "depth": null, "height": null, "text": "Nine gates and three towers"},
+   "made_of": null,
+   "look": "Defensive wall with nine gates and three towers; only the Gate of Dawn survived",
+   "changes": [{"year": 1799, "what": "Pulling down of the walls began, sparing the Gate of Dawn.", "src": ["s1"]}],
+   "sure": {"level": "documented", "why": "Building years given"},
+   "src": ["s1"]
+  },
+  {
+   "id": "bernardine",
+   "name": "Church of St. Francis and St. Bernardino",
+   "kind": "church",
+   "years": [1500, 1900],
+   "where": {"text": "Old Town, built into the wall", "near": "center", "metres": 1178, "bearing": 131},
+   "size": {"width": null, "depth": null, "height": null, "text": null},
+   "made_of": ["brick"],
+   "look": "Late Gothic brick church with loopholes and wall paintings",
+   "changes": [{"year": 1655, "what": "Ravaged in the war with Moscow and later repaired.", "src": ["s5"]}],
+   "sure": {"level": "partly", "why": "Brick church dated to the end of the 15th century"},
+   "src": ["s5"]
+  },
+  {
+   "id": "st-michael",
+   "name": "Church of St. Michael",
+   "kind": "church",
+   "years": [1604, 1900],
+   "where": {"text": "Old Town", "near": "center", "metres": 1121, "bearing": 136},
+   "size": {"width": null, "depth": null, "height": null, "text": null},
+   "made_of": null,
+   "look": "Plastered church built as the Sapieha mausoleum",
+   "changes": [{"year": 1663, "what": "Renovation after war damage, to 1673.", "src": ["s7"]}],
+   "sure": {"level": "documented", "why": "Construction dates given"},
+   "src": ["s7"]
+  },
+  {
+   "id": "great-synagogue",
+   "name": "Great Synagogue",
+   "kind": "synagogue",
+   "years": [1633, 1900],
+   "where": {"text": "Jewish quarter of the old town", "near": null, "metres": null, "bearing": null},
+   "size": {"width": null, "depth": null, "height": null, "text": null},
+   "made_of": null,
+   "look": "The main synagogue of the city's Jews",
+   "changes": [],
+   "sure": {"level": "documented", "why": "Year of building given"},
+   "src": ["s3"]
+  }
+ ],
+ "open": [
+  "What was the size of the castle, the cathedral and the city walls?",
+  "When exactly did settlement on the castle hill become a town?",
+  "How did ordinary townspeople eat and dress before the 18th century?"
+ ],
+ "sources": {
+  "s1": {"title": "History of Vilnius (Wikipedia)", "url": "https://en.wikipedia.org/wiki/History_of_Vilnius"},
+  "s2": {"title": "Vilnius (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Vilnius"},
+  "s3": {"title": "Timeline of Vilnius (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Timeline_of_Vilnius"},
+  "s4": {"title": "Vilnius Cathedral (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Vilnius_Cathedral"},
+  "s5": {"title": "Church of St. Francis and St. Bernardino, Vilnius (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Church_of_St._Francis_and_St._Bernardino,_Vilnius"},
+  "s6": {"title": "Church of Saint Nicholas, Vilnius (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Church_of_Saint_Nicholas,_Vilnius"},
+  "s7": {"title": "Church of St. Michael, Vilnius (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Church_of_St._Michael,_Vilnius"},
+  "s8": {"title": "Palace of the Grand Dukes of Lithuania (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Palace_of_the_Grand_Dukes_of_Lithuania"},
+  "s9": {"title": "Rulers: Grand Duchy of Lithuania", "url": "https://www.wikidata.org/wiki/Q49683"},
+  "s10": {"title": "Rulers: Kingdom of Poland and Commonwealth", "url": "https://www.wikidata.org/wiki/Q172107"},
+  "s11": {"title": "Rulers: Tsardom of Russia and Russian Empire", "url": "https://www.wikidata.org/wiki/Q34266"}
+ }
+}

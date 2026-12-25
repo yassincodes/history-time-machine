@@ -1,0 +1,469 @@
+{
+ "id": "besancon",
+ "name": "Besançon",
+ "at": [47.24, 6.02],
+ "years": [-200, 1900],
+ "about": "A city in a loop of the river Doubs, once Vesontio of the Sequani. It was long a free imperial city and archbishopric, then a French fortress and watchmaking centre.",
+ "eras": [
+  {
+   "years": [-200, -59],
+   "title": "Oppidum of the Sequani",
+   "state": "Sequani (Gauls)",
+   "leaders": null,
+   "known_people": null,
+   "people": {"count": null, "language": null, "religion": null, "food": null, "clothes": null, "work": "Crafts in a district outside the oppidum", "money": null, "src": ["s2"]},
+   "city": {"look": "A walled settlement in the river loop under a steep hill, with craft workshops outside.", "has": ["walls", "craft quarter"], "area_km2": null},
+   "standing": ["gallic-wall"],
+   "events": [{"year": -200, "what": "In the 2nd century BC the Sequani held the oppidum, closed by a wall of the murus gallicus kind.", "src": ["s2"]}],
+   "src": ["s2"]
+  },
+  {
+   "years": [-58, 359],
+   "title": "Roman Vesontio",
+   "state": "Rome",
+   "leaders": [
+    {"name": "Augustus", "title": "Emperor", "years": [-27, 14], "did": null, "src": ["s9"]},
+    {"name": "Tiberius", "title": "Emperor", "years": [14, 37], "did": null, "src": ["s9"]},
+    {"name": "Caligula", "title": "Emperor", "years": [37, 41], "did": null, "src": ["s9"]},
+    {"name": "Claudius", "title": "Emperor", "years": [41, 54], "did": null, "src": ["s9"]},
+    {"name": "Nero", "title": "Emperor", "years": [54, 68], "did": null, "src": ["s9"]},
+    {"name": "Galba", "title": "Emperor", "years": [68, 69], "did": null, "src": ["s9"]},
+    {"name": "Vespasian", "title": "Emperor", "years": [69, 79], "did": null, "src": ["s9"]},
+    {"name": "Titus", "title": "Emperor", "years": [79, 81], "did": null, "src": ["s9"]},
+    {"name": "Domitian", "title": "Emperor", "years": [81, 96], "did": null, "src": ["s9"]},
+    {"name": "Nerva", "title": "Emperor", "years": [96, 98], "did": null, "src": ["s9"]},
+    {"name": "Trajan", "title": "Emperor", "years": [98, 117], "did": null, "src": ["s9"]},
+    {"name": "Hadrian", "title": "Emperor", "years": [117, 138], "did": null, "src": ["s9"]},
+    {"name": "Antoninus Pius", "title": "Emperor", "years": [138, 161], "did": null, "src": ["s9"]},
+    {"name": "Marcus Aurelius", "title": "Emperor", "years": [161, 180], "did": null, "src": ["s9"]},
+    {"name": "Commodus", "title": "Emperor", "years": [180, 192], "did": null, "src": ["s9"]},
+    {"name": "Pertinax", "title": "Emperor", "years": [192, 193], "did": null, "src": ["s9"]},
+    {"name": "Septimius Severus", "title": "Emperor", "years": [193, 211], "did": null, "src": ["s9"]},
+    {"name": "Caracalla", "title": "Emperor", "years": [211, 217], "did": null, "src": ["s9"]},
+    {"name": "Macrinus", "title": "Emperor", "years": [217, 218], "did": null, "src": ["s9"]},
+    {"name": "Elagabalus", "title": "Emperor", "years": [218, 222], "did": null, "src": ["s9"]},
+    {"name": "Severus Alexander", "title": "Emperor", "years": [222, 235], "did": null, "src": ["s9"]},
+    {"name": "Maximinus Thrax", "title": "Emperor", "years": [235, 238], "did": null, "src": ["s9"]},
+    {"name": "Gordian III", "title": "Emperor", "years": [238, 244], "did": null, "src": ["s9"]},
+    {"name": "Philip the Arab", "title": "Emperor", "years": [244, 249], "did": null, "src": ["s9"]},
+    {"name": "Decius", "title": "Emperor", "years": [249, 251], "did": null, "src": ["s9"]},
+    {"name": "Trebonianus Gallus", "title": "Emperor", "years": [251, 253], "did": null, "src": ["s9"]},
+    {"name": "Valerian", "title": "Emperor", "years": [253, 260], "did": null, "src": ["s9"]},
+    {"name": "Gallienus", "title": "Emperor", "years": [260, 268], "did": null, "src": ["s9"]},
+    {"name": "Claudius Gothicus", "title": "Emperor", "years": [268, 270], "did": null, "src": ["s9"]},
+    {"name": "Aurelian", "title": "Emperor", "years": [270, 275], "did": null, "src": ["s9"]},
+    {"name": "Tacitus", "title": "Emperor", "years": [275, 276], "did": null, "src": ["s9"]},
+    {"name": "Probus", "title": "Emperor", "years": [276, 282], "did": null, "src": ["s9"]},
+    {"name": "Carus", "title": "Emperor", "years": [282, 283], "did": null, "src": ["s9"]},
+    {"name": "Numerian", "title": "Emperor", "years": [283, 284], "did": null, "src": ["s9"]},
+    {"name": "Carinus", "title": "Emperor", "years": [284, 285], "did": null, "src": ["s9"]},
+    {"name": "Diocletian", "title": "Emperor", "years": [285, 305], "did": null, "src": ["s9"]},
+    {"name": "Constantius Chlorus", "title": "Emperor", "years": [305, 306], "did": null, "src": ["s9"]},
+    {"name": "Galerius", "title": "Emperor", "years": [306, 311], "did": null, "src": ["s9"]},
+    {"name": "Maxentius", "title": "Emperor", "years": [311, 312], "did": null, "src": ["s9"]},
+    {"name": "Constantine the Great", "title": "Emperor", "years": [312, 337], "did": null, "src": ["s9"]},
+    {"name": "Constantine II", "title": "Emperor", "years": [337, 340], "did": null, "src": ["s9"]},
+    {"name": "Constans", "title": "Emperor", "years": [340, 350], "did": null, "src": ["s9"]},
+    {"name": "Constantius II", "title": "Emperor", "years": [350, 361], "did": null, "src": ["s9"]}
+   ],
+   "known_people": [
+    {"name": "Julius Caesar", "title": "Roman general", "years": null, "did": "Took the town and wrote of it in his account of the Gallic War.", "src": ["s1"]},
+    {"name": "Julius Vindex", "title": "rebel leader", "years": null, "did": "Was defeated here in 68 and took his own life.", "src": ["s2"]}
+   ],
+   "people": {
+    "count": null,
+    "language": null,
+    "religion": "Roman cults, a temple probably to Jupiter on the hill; an archbishopric is recorded from the 4th century",
+    "food": null,
+    "clothes": null,
+    "work": null,
+    "money": null,
+    "src": ["s1", "s3"]
+   },
+   "city": {
+    "look": "A Roman town with an arch, colonnades, an aqueduct, an amphitheatre and houses with mosaics.",
+    "has": ["arch", "aqueduct", "amphitheatre", "temple"],
+    "area_km2": null
+   },
+   "standing": ["gallic-wall", "porte-noire", "amphitheatre"],
+   "events": [
+    {"year": -58, "what": "Julius Caesar conquered Vesontio, chief town of the Sequani.", "src": ["s2", "s1"]},
+    {"year": 68, "what": "Verginius Rufus and the rebel Julius Vindex met here; Vindex was defeated.", "src": ["s2"]},
+    {"year": 175, "what": "The arch now called Porte Noire was raised, under Marcus Aurelius.", "src": ["s2", "s1"]}
+   ],
+   "src": ["s2", "s1", "s3"]
+  },
+  {
+   "years": [360, 1033],
+   "title": "A shrunken town under bishops",
+   "state": "Late Rome, then Frankish and successor kingdoms",
+   "leaders": null,
+   "known_people": [
+    {"name": "Julian", "title": "Roman emperor", "years": null, "did": "Described the town in 360.", "src": ["s2"]},
+    {"name": "Saint Donat", "title": "archbishop", "years": null, "did": "Founded the Saint-Paul abbey around 628.", "src": ["s1"]}
+   ],
+   "people": {"count": null, "language": null, "religion": "Christian, seat of an archbishop", "food": null, "clothes": null, "work": null, "money": null, "src": ["s1"]},
+   "city": {"look": "A small town in the river loop with churches and abbeys.", "has": ["churches", "abbey"], "area_km2": null},
+   "standing": ["porte-noire"],
+   "events": [
+    {"year": 360, "what": "Emperor Julian called it a village clustered on itself.", "src": ["s2"]},
+    {"year": 628, "what": "Archbishop Saint Donat founded the Saint-Paul abbey about this time.", "src": ["s1"]},
+    {"year": 821, "what": "The city was written of under the name Chrysopolis.", "src": ["s2"]},
+    {"year": 870, "what": "The region passed to Charles the Bald by the Treaty of Meerssen.", "src": ["s2"]}
+   ],
+   "src": ["s2", "s1"]
+  },
+  {
+   "years": [1034, 1289],
+   "title": "Imperial archbishopric and the fight for liberties",
+   "state": "Holy Roman Empire",
+   "leaders": null,
+   "known_people": [
+    {
+     "name": "Hugues de Salins",
+     "title": "archbishop",
+     "years": null,
+     "did": "Took the lordship of the city with the emperor's support and had churches built.",
+     "src": ["s2"]
+    },
+    {"name": "Frederick I", "title": "emperor", "years": null, "did": "Made the city free and imperial in 1184.", "src": ["s4"]},
+    {
+     "name": "Jean de Montferrand",
+     "title": "founder",
+     "years": null,
+     "did": "Founded the Holy Spirit hospital in the early 13th century, probably between 1207 and 1220.",
+     "src": ["s5"]
+    }
+   ],
+   "people": {
+    "count": null,
+    "language": null,
+    "religion": "Christian",
+    "food": null,
+    "clothes": null,
+    "work": "Farming and above all vine growing, with many winegrowers in the Battant quarter",
+    "money": null,
+    "src": ["s2"]
+   },
+   "city": {
+    "look": "A walled church city with a cathedral being rebuilt, a hospital and vineyards close by.",
+    "has": ["walls", "cathedral", "hospital", "vineyards"],
+    "area_km2": null
+   },
+   "standing": ["porte-noire", "cathedral", "holy-spirit"],
+   "events": [
+    {"year": 1034, "what": "The city became part of the Holy Roman Empire.", "src": ["s1"]},
+    {"year": 1157, "what": "The Diet of Besançon met here.", "src": ["s2"]},
+    {"year": 1184, "what": "Frederick I made it a free imperial city.", "src": ["s4"]},
+    {"year": 1288, "what": "The archbishops were raised to princes of the Empire.", "src": ["s1"]}
+   ],
+   "src": ["s2", "s1", "s4", "s5"]
+  },
+  {
+   "years": [1290, 1518],
+   "title": "Free commune",
+   "state": "Free imperial city within the Empire",
+   "leaders": null,
+   "known_people": [
+    {
+     "name": "Lambert Vernier de Vélesme",
+     "title": "rector of the Holy Spirit hospital",
+     "years": null,
+     "did": "Built the hospital tower from 1447 to 1450.",
+     "src": ["s5"]
+    }
+   ],
+   "people": {"count": null, "language": null, "religion": "Christian", "food": null, "clothes": null, "work": "Vine growing in and near the city", "money": null, "src": ["s2"]},
+   "city": {"look": "A walled free city with a town hall, hospital and tower, and vineyards around.", "has": ["walls", "town hall", "hospital", "vineyards"], "area_km2": null},
+   "standing": ["porte-noire", "cathedral", "holy-spirit"],
+   "events": [
+    {"year": 1290, "what": "After a century of struggle with the archbishops the city's liberties were granted.", "src": ["s2", "s1"]},
+    {"year": 1393, "what": "A town hall was built.", "src": ["s4"]},
+    {"year": 1447, "what": "Brother Vernier began the Holy Spirit tower, built to 1450.", "src": ["s5"]},
+    {"year": 1487, "what": "A printing press was working.", "src": ["s4"]}
+   ],
+   "src": ["s2", "s1", "s4", "s5"]
+  },
+  {
+   "years": [1519, 1673],
+   "title": "Under Habsburg and Spanish protection",
+   "state": "Free imperial city, then the Spanish Crown from 1664",
+   "leaders": null,
+   "known_people": [
+    {"name": "Nicolas Perrenot de Granvelle", "title": "chancellor of Charles V", "years": [1484, 1550], "did": "Had the Granvelle palace built.", "src": ["s1", "s3"]},
+    {"name": "Nicole Bonvalot", "title": "widow of Granvelle", "years": null, "did": "Had the premises and courtyard redesigned from 1560.", "src": ["s1"]},
+    {"name": "Richard Maire", "title": "architect", "years": null, "did": "Completed the town hall in 1573.", "src": ["s1"]},
+    {"name": "Erasmus", "title": "scholar", "years": null, "did": "Visited in 1525.", "src": ["s3"]},
+    {"name": "Claude Goudimel", "title": "composer", "years": [1510, 1572], "did": "A composer of Protestant hymns, listed among the city's people.", "src": ["s1"]},
+    {"name": "Jean-Jacques Boissard", "title": "antiquary and Latin poet", "years": [1528, 1602], "did": "A writer listed among the city's people.", "src": ["s1"]}
+   ],
+   "people": {
+    "count": null,
+    "language": null,
+    "religion": "Christian, mainly Catholic with an archbishop",
+    "food": null,
+    "clothes": null,
+    "work": null,
+    "money": "The city struck its own coins from 1526 to 1673, all with the name of Charles V",
+    "src": ["s1"]
+   },
+   "city": {
+    "look": "A rich walled city with renaissance palaces, bastion works and a citadel started on the hill.",
+    "has": ["walls", "palaces", "towers", "mint"],
+    "area_km2": null
+   },
+   "standing": ["porte-noire", "cathedral", "holy-spirit", "palais-granvelle", "tour-pelote", "citadel"],
+   "events": [
+    {"year": 1525, "what": "Erasmus of Rotterdam visited at the invitation of Ferry Carondelet.", "src": ["s3"]},
+    {"year": 1526, "what": "The city gained the right to mint coins.", "src": ["s1"]},
+    {"year": 1546, "what": "The city built the Tour de la Pelote on the orders of Charles V.", "src": ["s1"]},
+    {"year": 1664, "what": "The city became a possession of the Spanish Crown.", "src": ["s2"]},
+    {"year": 1668, "what": "Louis XIV took the city for some months; work on a citadel began.", "src": ["s1", "s4"]}
+   ],
+   "src": ["s2", "s1", "s3", "s4"]
+  },
+  {
+   "years": [1674, 1791],
+   "title": "French fortress and seat of parliament",
+   "state": "Kingdom of France",
+   "leaders": [
+    {"name": "Louis XIV of France", "title": "King", "years": [1643, 1715], "did": null, "src": ["s10"]},
+    {"name": "Louis XV of France", "title": "King", "years": [1715, 1774], "did": null, "src": ["s10"]},
+    {"name": "Louis XVI of France", "title": "King", "years": [1774, 1792], "did": null, "src": ["s10"]}
+   ],
+   "known_people": [
+    {
+     "name": "Vauban",
+     "title": "military engineer",
+     "years": [1633, 1707],
+     "did": "Turned the city into a main stronghold and came back many times to oversee the work.",
+     "src": ["s1", "s6"]
+    },
+    {"name": "Jean-Baptiste Boisot", "title": "abbot and scholar", "years": [1638, 1694], "did": "A scholar listed among the city's people.", "src": ["s1"]},
+    {"name": "Antoine-Pierre de Grammont", "title": "archbishop", "years": null, "did": "Built the Grand Seminary from 1670.", "src": ["s1"]},
+    {"name": "Nicolas Nicole", "title": "architect", "years": null, "did": "Planned the Sainte-Madeleine church and a chapel.", "src": ["s1"]},
+    {"name": "Claude Joseph Alexandre Bertrand", "title": "architect", "years": null, "did": "Built St Peter's Church from 1782 to 1786.", "src": ["s1"]}
+   ],
+   "people": {"count": null, "language": null, "religion": "Catholic", "food": null, "clothes": null, "work": null, "money": null, "src": ["s1"]},
+   "city": {
+    "look": "A bastioned fortress city with a great citadel, new churches, a hospital and stone mansions.",
+    "has": ["citadel", "walls", "hospital", "theatre", "churches"],
+    "area_km2": null
+   },
+   "standing": ["porte-noire", "cathedral", "holy-spirit", "palais-granvelle", "tour-pelote", "citadel", "madeleine"],
+   "events": [
+    {"year": 1674, "what": "French troops took the city, awarded to France in 1678.", "src": ["s1"]},
+    {"year": 1676, "what": "The parliament of Besançon was set up.", "src": ["s4"]},
+    {"year": 1694, "what": "The municipal library was founded.", "src": ["s4"]},
+    {"year": 1730, "what": "A new apse was built in the cathedral where the bell tower had fallen.", "src": ["s3"]},
+    {"year": 1784, "what": "The theatre of Ledoux opened.", "src": ["s1"]}
+   ],
+   "src": ["s2", "s1", "s3", "s4", "s6"]
+  },
+  {
+   "years": [1792, 1900],
+   "title": "Watchmaking and hill forts",
+   "state": "France",
+   "leaders": [
+    {"name": "Louis XVI of France", "title": "King", "years": [1774, 1792], "did": null, "src": ["s10"]},
+    {"name": "Napoleon", "title": "Emperor", "years": [1804, 1814], "did": null, "src": ["s11"]},
+    {"name": "Louis XVIII of France", "title": "King", "years": [1814, 1824], "did": null, "src": ["s11"]},
+    {"name": "Charles X of France", "title": "King", "years": [1824, 1830], "did": null, "src": ["s11"]},
+    {"name": "Louis-Philippe I", "title": "King", "years": [1830, 1848], "did": null, "src": ["s11"]},
+    {"name": "Napoleon III", "title": "President", "years": [1848, 1852], "did": null, "src": ["s11"]},
+    {"name": "Napoleon III", "title": "Emperor", "years": [1852, 1870], "did": null, "src": ["s11"]},
+    {"name": "Louis Jules Trochu", "title": "President", "years": [1870, 1871], "did": null, "src": ["s11"]},
+    {"name": "Adolphe Thiers", "title": "President", "years": [1871, 1873], "did": null, "src": ["s11"]},
+    {"name": "Patrice de MacMahon", "title": "President", "years": [1873, 1879], "did": null, "src": ["s11"]},
+    {"name": "Jules Grévy", "title": "President", "years": [1879, 1887], "did": null, "src": ["s11"]},
+    {"name": "Sadi Carnot", "title": "President", "years": [1887, 1894], "did": null, "src": ["s11"]},
+    {"name": "Jean Casimir-Perier", "title": "President", "years": [1894, 1895], "did": null, "src": ["s11"]},
+    {"name": "Félix Faure", "title": "President", "years": [1895, 1899], "did": null, "src": ["s11"]},
+    {"name": "Émile Loubet", "title": "President", "years": [1899, 1900], "did": null, "src": ["s11"]}
+   ],
+   "known_people": [
+    {"name": "Victor Hugo", "title": "writer", "years": [1802, 1885], "did": "Born in the city.", "src": ["s1", "s4"]},
+    {"name": "Charles Nodier", "title": "writer", "years": [1780, 1844], "did": "A writer listed among the city's people.", "src": ["s1"]},
+    {"name": "Laurent Mégevand", "title": "watchmaker", "years": null, "did": "Brought watchmaking from Geneva in 1793.", "src": ["s2"]},
+    {"name": "Hilaire de Chardonnet", "title": "inventor", "years": null, "did": "His process for artificial silk led to a factory here.", "src": ["s2"]},
+    {"name": "Alphonse Delacroix", "title": "architect", "years": null, "did": "Designed a neo-Gothic portal in 1841.", "src": ["s1"]},
+    {"name": "Pierre Marnotte", "title": "architect", "years": null, "did": "Planned the synagogue of 1869 to 1871.", "src": ["s1"]},
+    {"name": "Cardinal Mathieu", "title": "archbishop", "years": null, "did": "Ordered an astronomical clock for the cathedral in 1858.", "src": ["s1"]}
+   ],
+   "people": {
+    "count": [{"min": 25328, "max": 25328, "year": 1793}, {"min": 54404, "max": 54404, "year": 1876}],
+    "language": null,
+    "religion": "Catholic, with Protestant and Jewish communities",
+    "food": null,
+    "clothes": null,
+    "work": "Watchmaking, which by 1880 made 90 percent of French watches; artificial silk from 1891",
+    "money": null,
+    "src": ["s2", "s1", "s4"]
+   },
+   "city": {
+    "look": "A garrison and factory city ringed by forts on the hills, with canal, railway, spa and tramway.",
+    "has": ["citadel", "forts", "canal", "railway", "synagogue", "tramway"],
+    "area_km2": null
+   },
+   "standing": ["porte-noire", "cathedral", "holy-spirit", "palais-granvelle", "tour-pelote", "citadel", "madeleine", "synagogue"],
+   "events": [
+    {"year": 1793, "what": "Swiss refugees led by Laurent Mégevand founded a watch factory.", "src": ["s2"]},
+    {"year": 1814, "what": "The city was besieged.", "src": ["s2", "s4"]},
+    {"year": 1833, "what": "The Rhône to Rhine canal was completed.", "src": ["s4", "s7"]},
+    {"year": 1856, "what": "The railway began to run.", "src": ["s4"]},
+    {"year": 1891, "what": "A factory for artificial silk opened at Les Prés-de-Vaux.", "src": ["s2"]}
+   ],
+   "src": ["s2", "s1", "s4", "s7"]
+  }
+ ],
+ "places": [
+  {
+   "id": "gallic-wall",
+   "name": "Gallic shore wall",
+   "kind": "wall",
+   "years": [-200, -58],
+   "where": {"text": "Along the river around the oppidum.", "near": null, "metres": null, "bearing": null},
+   "size": {"width": null, "depth": null, "height": null, "text": null},
+   "made_of": null,
+   "look": "A rampart of the murus gallicus kind.",
+   "changes": [],
+   "sure": {"level": "partly", "why": "Known from traces; end year is the Roman conquest."},
+   "src": ["s2"]
+  },
+  {
+   "id": "porte-noire",
+   "name": "Porte Noire",
+   "kind": "arch",
+   "years": [175, 1900],
+   "where": {"text": "In the Saint-Jean district, west of the cathedral.", "near": null, "metres": null, "bearing": null},
+   "size": {"width": null, "depth": null, "height": null, "text": null},
+   "made_of": ["stone"],
+   "look": "A Roman triumphal arch with much carving.",
+   "changes": [],
+   "sure": {"level": "documented", "why": "Still standing."},
+   "src": ["s1", "s3"]
+  },
+  {
+   "id": "amphitheatre",
+   "name": "Roman amphitheatre",
+   "kind": "amphitheatre",
+   "years": [50, 359],
+   "where": {"text": "On the outskirts of Vesontio.", "near": null, "metres": null, "bearing": null},
+   "size": {"width": null, "depth": null, "height": null, "text": null},
+   "made_of": null,
+   "look": "A Roman amphitheatre, now only remains.",
+   "changes": [],
+   "sure": {"level": "estimated", "why": "Built in the 1st century; end year not stated."},
+   "src": ["s4"]
+  },
+  {
+   "id": "cathedral",
+   "name": "Cathedral of Saint John",
+   "kind": "cathedral",
+   "years": [1050, 1900],
+   "where": {"text": "In the old town, beside the Porte Noire.", "near": "center", "metres": 1071, "bearing": 132},
+   "size": {"width": null, "depth": null, "height": null, "text": null},
+   "made_of": null,
+   "look": "A nave between two aisles with two apses.",
+   "changes": [{"year": 1127, "what": "Rebuilt between 1127 and 1161.", "src": ["s3"]}, {"year": 1730, "what": "An apse replaced the fallen bell tower.", "src": ["s3"]}],
+   "sure": {"level": "documented", "why": "Dated to the 11th to 13th centuries on an older base."},
+   "src": ["s1", "s3"]
+  },
+  {
+   "id": "holy-spirit",
+   "name": "Holy Spirit hospital and tower",
+   "kind": "hospital",
+   "years": [1220, 1900],
+   "where": {"text": "Near the town centre.", "near": "center", "metres": 251, "bearing": 75},
+   "size": {"width": null, "depth": null, "height": null, "text": null},
+   "made_of": null,
+   "look": "A Gothic chapel with a tower and hexagonal spiral stair.",
+   "changes": [{"year": 1450, "what": "The tower was completed.", "src": ["s5"]}, {"year": 1842, "what": "The church was given to the Protestants.", "src": ["s5", "s1"]}],
+   "sure": {"level": "documented", "why": "Dated on its own page."},
+   "src": ["s5", "s1"]
+  },
+  {
+   "id": "palais-granvelle",
+   "name": "Palais Granvelle",
+   "kind": "palace",
+   "years": [1540, 1900],
+   "where": {"text": "In the historic centre.", "near": null, "metres": null, "bearing": null},
+   "size": {"width": null, "depth": null, "height": null, "text": null},
+   "made_of": null,
+   "look": "A renaissance palace with a courtyard.",
+   "changes": [{"year": 1565, "what": "The courtyard was designed by Richard Maire between 1560 and 1565.", "src": ["s1"]}],
+   "sure": {"level": "documented", "why": "Dated in the timeline."},
+   "src": ["s4", "s1"]
+  },
+  {
+   "id": "tour-pelote",
+   "name": "Tour de la Pelote",
+   "kind": "tower",
+   "years": [1546, 1900],
+   "where": {"text": "On the Quai de Strasbourg.", "near": null, "metres": null, "bearing": null},
+   "size": {"width": null, "depth": null, "height": null, "text": null},
+   "made_of": null,
+   "look": "A defensive tower by the river.",
+   "changes": [],
+   "sure": {"level": "documented", "why": "Built in 1546."},
+   "src": ["s1"]
+  },
+  {
+   "id": "citadel",
+   "name": "Citadel of Besançon",
+   "kind": "fortress",
+   "years": [1668, 1900],
+   "where": {"text": "On Mont Saint-Étienne, at the neck of the river loop.", "near": "center", "metres": 1614, "bearing": 137},
+   "size": {"width": null, "depth": null, "height": 20, "text": "11 hectares; walls 15 to 20 m high and 5 to 6 m thick, at 330 to 370 m altitude"},
+   "made_of": ["limestone"],
+   "look": "A great bastioned fort overhanging the Doubs.",
+   "changes": [{"year": 1711, "what": "Vauban's construction phase ended.", "src": ["s8"]}],
+   "sure": {"level": "documented", "why": "Dates and sizes given."},
+   "src": ["s8", "s1"]
+  },
+  {
+   "id": "madeleine",
+   "name": "Sainte-Madeleine church",
+   "kind": "church",
+   "years": [1746, 1900],
+   "where": {"text": "At the end of the Grande Rue.", "near": null, "metres": null, "bearing": null},
+   "size": {"width": null, "depth": null, "height": null, "text": null},
+   "made_of": null,
+   "look": "A large church with two towers.",
+   "changes": [{"year": 1830, "what": "The two towers were completed.", "src": ["s1"]}],
+   "sure": {"level": "documented", "why": "Dated on the city page."},
+   "src": ["s1"]
+  },
+  {
+   "id": "synagogue",
+   "name": "Synagogue of Besançon",
+   "kind": "synagogue",
+   "years": [1869, 1900],
+   "where": {"text": "In the city.", "near": null, "metres": null, "bearing": null},
+   "size": {"width": null, "depth": null, "height": null, "text": null},
+   "made_of": null,
+   "look": "A synagogue planned by Pierre Marnotte.",
+   "changes": [],
+   "sure": {"level": "documented", "why": "Built 1869 to 1871."},
+   "src": ["s1"]
+  }
+ ],
+ "open": [
+  "What language did townspeople speak in the free city?",
+  "What did people eat beyond the produce of the vineyards?",
+  "How large was the town in Roman and medieval times?"
+ ],
+ "sources": {
+  "s1": {"title": "Besançon (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Besan%C3%A7on"},
+  "s2": {"title": "History of Besançon (Wikipedia)", "url": "https://en.wikipedia.org/wiki/History_of_Besan%C3%A7on"},
+  "s3": {"title": "Besançon Cathedral (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Besan%C3%A7on_Cathedral"},
+  "s4": {"title": "Timeline of Besançon (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Timeline_of_Besan%C3%A7on"},
+  "s5": {"title": "Temple of the Holy Spirit, Besançon (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Temple_of_the_Holy_Spirit,_Besan%C3%A7on"},
+  "s6": {"title": "Fortifications of Vauban (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Fortifications_of_Vauban"},
+  "s7": {"title": "Rhône–Rhine Canal (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Rh%C3%B4ne%E2%80%93Rhine_Canal"},
+  "s8": {"title": "Citadel of Besançon (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Citadel_of_Besan%C3%A7on"},
+  "s9": {"title": "Rulers: Roman Empire", "url": "https://www.wikidata.org/wiki/Q2277"},
+  "s10": {"title": "Rulers: Kingdom of France", "url": "https://www.wikidata.org/wiki/Q70972"},
+  "s11": {"title": "Rulers: France", "url": "https://www.wikidata.org/wiki/Q5373953"}
+ }
+}

@@ -1,0 +1,339 @@
+{
+ "id": "tetouan",
+ "name": "Tétouan",
+ "at": [35.5667, -5.3667],
+ "years": [-300, 1900],
+ "about": "A Moroccan town in the Martil valley near the Mediterranean. Refugees from Granada rebuilt it in the late 15th century, giving it a strong Andalusian character.",
+ "eras": [
+  {
+   "years": [-300, 429],
+   "title": "Mauretanian settlement and Tamuda",
+   "state": "Mauretanian kingdom, then Rome",
+   "leaders": null,
+   "known_people": null,
+   "people": {"count": null, "language": null, "religion": null, "food": null, "clothes": null, "work": "Trade with Phoenicians", "money": null, "src": ["s1"]},
+   "city": {"look": null, "has": null, "area_km2": null},
+   "standing": [],
+   "events": [
+    {"year": -300, "what": "Mauretanian Berbers have settlements a few miles from the present city by the 3rd century BC.", "src": ["s1"]},
+    {"year": -150, "what": "Phoenicians trade here in the 2nd century BC.", "src": ["s1"]},
+    {"year": -20, "what": "Tamuda, nearby, becomes a Roman city under Augustus.", "src": ["s1"]}
+   ],
+   "src": ["s1"]
+  },
+  {
+   "years": [430, 1279],
+   "title": "A name in the chronicles",
+   "state": "Various Moroccan rulers",
+   "leaders": null,
+   "known_people": [{"name": "Mohammed al-Idrisi", "title": "geographer", "years": null, "did": "Recorded the form of the city's name used by local people.", "src": ["s1"]}],
+   "people": {"count": null, "language": null, "religion": null, "food": null, "clothes": null, "work": null, "money": null, "src": ["s1"]},
+   "city": {"look": null, "has": null, "area_km2": null},
+   "standing": [],
+   "events": [{"year": 850, "what": "The present name is first mentioned in 9th-century Arabic chronicles, after the death of Idris II.", "src": ["s1"]}],
+   "src": ["s1"]
+  },
+  {
+   "years": [1280, 1398],
+   "title": "A Marinid stronghold",
+   "state": "Marinid Sultanate",
+   "leaders": [
+    {"name": "Abu Yusuf Yaqub ibn Abd Al-Haqq", "title": "Sultan", "years": [1259, 1286], "did": null, "src": ["s5"]},
+    {"name": "Abu Yaqub Yusuf an-Nasr", "title": "Sultan", "years": [1286, 1307], "did": null, "src": ["s5"]},
+    {"name": "Abu Thabit Amir", "title": "Sultan", "years": [1307, 1308], "did": null, "src": ["s5"]},
+    {"name": "Abu al-Rabi Sulayman", "title": "Sultan", "years": [1308, 1310], "did": null, "src": ["s5"]},
+    {"name": "Abu Sa'id Uthman II", "title": "Sultan", "years": [1310, 1331], "did": null, "src": ["s5"]},
+    {"name": "Abu al-Hasan Ali ibn Uthman", "title": "Sultan", "years": [1331, 1348], "did": null, "src": ["s5"]},
+    {"name": "Abu Inan Faris", "title": "Sultan", "years": [1348, 1358], "did": null, "src": ["s5"]},
+    {"name": "Abu Bakr ibn Faris", "title": "Sultan", "years": [1358, 1359], "did": null, "src": ["s5"]},
+    {"name": "Abu al-Salim al-Marini", "title": "Sultan", "years": [1359, 1361], "did": null, "src": ["s5"]},
+    {"name": "Tashfin ibn Ali", "title": "Sultan", "years": [1361, 1362], "did": null, "src": ["s5"]},
+    {"name": "Muhammad ben Yaqub", "title": "Sultan", "years": [1362, 1366], "did": null, "src": ["s5"]},
+    {"name": "Abu Faris Abdul Aziz I al-Marini", "title": "Sultan", "years": [1366, 1372], "did": null, "src": ["s5"]},
+    {"name": "Muhammad III ibn Abd al-Aziz", "title": "Sultan", "years": [1372, 1374], "did": null, "src": ["s5"]},
+    {"name": "Ahmad ibn Ibrahim, al-Mustansir", "title": "Sultan", "years": [1374, 1384], "did": null, "src": ["s5"]},
+    {"name": "Musa ibn Faris al-Mutawakkil", "title": "Sultan", "years": [1384, 1386], "did": null, "src": ["s5"]},
+    {"name": "Abu Zayyan Muhammad V ibn Ali", "title": "Sultan", "years": [1386, 1387], "did": null, "src": ["s5"]},
+    {"name": "Ahmad ibn Ibrahim, al-Mustansir", "title": "Sultan", "years": [1387, 1393], "did": null, "src": ["s5"]},
+    {"name": "Abu Faris Abd al-Aziz ben Ahmad", "title": "Sultan", "years": [1393, 1396], "did": null, "src": ["s5"]},
+    {"name": "Abdallah ibn Ahmad II", "title": "Sultan", "years": [1396, 1398], "did": null, "src": ["s5"]},
+    {"name": "Abu Said Uthman III", "title": "Sultan", "years": [1398, 1420], "did": null, "src": ["s5"]}
+   ],
+   "known_people": [
+    {"name": "Abu Thabit Amir", "title": "Marinid king", "years": null, "did": "Expanded the settlement in 1305.", "src": ["s2"]},
+    {"name": "Ibn Khaldun", "title": "historian", "years": null, "did": "Wrote the city's name as Tittawin.", "src": ["s1"]}
+   ],
+   "people": {"count": null, "language": null, "religion": "Islam", "food": null, "clothes": null, "work": null, "money": null, "src": ["s1", "s2"]},
+   "city": {"look": null, "has": ["casbah", "mosque"], "area_km2": null},
+   "standing": ["marinid-casbah"],
+   "events": [
+    {"year": 1290, "what": "The Marinids build a casbah and a mosque here in the late 13th century.", "src": ["s1"]},
+    {"year": 1305, "what": "King Abu Thabit Amir expands the settlement in the first large building project.", "src": ["s2"]}
+   ],
+   "src": ["s1", "s2"]
+  },
+  {
+   "years": [1399, 1483],
+   "title": "Sacked and left in ruins",
+   "state": "Morocco, after a Castilian attack",
+   "leaders": null,
+   "known_people": null,
+   "people": {"count": null, "language": null, "religion": null, "food": null, "clothes": null, "work": null, "money": null, "src": ["s2", "s1"]},
+   "city": {"look": "A ruined, largely deserted town", "has": ["ruins"], "area_km2": null},
+   "standing": ["marinid-casbah"],
+   "events": [{"year": 1399, "what": "Castile sacks the town and enslaves many, because pirates used it as a base.", "src": ["s2"]}],
+   "src": ["s2", "s1"]
+  },
+  {
+   "years": [1484, 1599],
+   "title": "Rebuilt by refugees from Granada",
+   "state": "Al-Mandri family, largely autonomous",
+   "leaders": null,
+   "known_people": [
+    {
+     "name": "Ali al-Mandri",
+     "title": "captain from Granada, refounder",
+     "years": null,
+     "did": "Rebuilt and fortified the town with fellow refugees and governed it.",
+     "src": ["s2", "s1"]
+    },
+    {"name": "Sayyida al Hurra", "title": "ruler and corsair leader", "years": [1485, 1561], "did": "Known as the Pirate Queen of Tetouan.", "src": ["s1"]},
+    {"name": "Leo Africanus", "title": "diplomat and traveller", "years": null, "did": "Visited and described the town and its captives.", "src": ["s2"]}
+   ],
+   "people": {
+    "count": null,
+    "language": "Andalusian refugees brought their speech; Jews spoke Haketia, a Judaeo-Spanish",
+    "religion": "Islam and Judaism",
+    "food": "Andalusi cooking came with the migrants",
+    "clothes": null,
+    "work": "Corsairing and the ransom or sale of captives",
+    "money": "Captives were ransomed, or sold if not paid for",
+    "src": ["s2", "s1"]
+   },
+   "city": {"look": "New walls filled with houses, with underground prisons for captives", "has": ["walls", "houses", "harbour", "prisons"], "area_km2": null},
+   "standing": ["medina-walls", "mazmorras", "jewish-cemetery"],
+   "events": [
+    {"year": 1484, "what": "Ali al-Mandri and refugees from Granada rebuild the town; accounts date this to 1483-1484 or 1493.", "src": ["s2"]},
+    {"year": 1530, "what": "By the 1530s the city is a main centre of piracy and captive-taking.", "src": ["s2"]},
+    {"year": 1565, "what": "The Spanish destroy the city's harbour.", "src": ["s2"]}
+   ],
+   "src": ["s2", "s1"]
+  },
+  {
+   "years": [1600, 1699],
+   "title": "The al-Naksis and Moriscos",
+   "state": "Al-Naksis governors; taken by Moulay Ismail late in the century",
+   "leaders": null,
+   "known_people": [
+    {"name": "al-Naksis family", "title": "wealthy governing family", "years": null, "did": "Governed the city in the 17th century.", "src": ["s2"]},
+    {"name": "Miguel de Cervantes", "title": "Spanish writer", "years": null, "did": "Mentioned Tetouan's caves for captives in his works.", "src": ["s2", "s1"]},
+    {"name": "Germain Mouette", "title": "French captive and writer", "years": null, "did": "Described the harsh life in the underground prisons.", "src": ["s2"]},
+    {"name": "Moulay Ismail", "title": "Alaouite sultan", "years": null, "did": "Took the city at the end of the century.", "src": ["s2"]}
+   ],
+   "people": {
+    "count": null,
+    "language": null,
+    "religion": "Islam and Judaism",
+    "food": "Andalusi dishes such as pastilla",
+    "clothes": null,
+    "work": null,
+    "money": null,
+    "src": ["s1", "s2"]
+   },
+   "city": {"look": "Walled town with underground prisons", "has": ["walls", "prisons"], "area_km2": null},
+   "standing": ["medina-walls", "mazmorras", "jewish-cemetery"],
+   "events": [
+    {"year": 1609, "what": "Expelled Moriscos arrive between 1609 and 1614, bringing Andalusi cooking.", "src": ["s1"]},
+    {"year": 1690, "what": "Moulay Ismail takes the city near the end of the century against fierce resistance.", "src": ["s2"]}
+   ],
+   "src": ["s1", "s2"]
+  },
+  {
+   "years": [1700, 1858],
+   "title": "Under the Alaouite sultans",
+   "state": "Alaouite Morocco",
+   "leaders": [
+    {"name": "Ismail Ibn Sharif", "title": "Sultan", "years": [1672, 1727], "did": null, "src": ["s6"]},
+    {"name": "Abu'l Abbas Ahmad of Morocco", "title": "Sultan", "years": [1727, 1729], "did": null, "src": ["s6"]},
+    {"name": "Abdallah of Morocco", "title": "Sultan", "years": [1729, 1734], "did": null, "src": ["s6"]},
+    {"name": "Ali of Morocco", "title": "Sultan", "years": [1734, 1736], "did": null, "src": ["s6"]},
+    {"name": "Mohammed II of Morocco", "title": "Sultan", "years": [1736, 1738], "did": null, "src": ["s6"]},
+    {"name": "Al-Mostadi of Morocco", "title": "Sultan", "years": [1738, 1740], "did": null, "src": ["s6"]},
+    {"name": "Abdallah of Morocco", "title": "Sultan", "years": [1740, 1742], "did": null, "src": ["s6"]},
+    {"name": "Al-Mostadi of Morocco", "title": "Sultan", "years": [1742, 1743], "did": null, "src": ["s6"]},
+    {"name": "Abdallah of Morocco", "title": "Sultan", "years": [1743, 1747], "did": null, "src": ["s6"]},
+    {"name": "Al-Mostadi of Morocco", "title": "Sultan", "years": [1747, 1748], "did": null, "src": ["s6"]},
+    {"name": "Abdallah of Morocco", "title": "Sultan", "years": [1748, 1757], "did": null, "src": ["s6"]},
+    {"name": "Mohammed ben Abdallah", "title": "Sultan", "years": [1757, 1790], "did": null, "src": ["s6"]},
+    {"name": "Yazid of Morocco", "title": "Sultan", "years": [1790, 1792], "did": null, "src": ["s6"]},
+    {"name": "Slimane of Morocco", "title": "Sultan", "years": [1792, 1822], "did": null, "src": ["s6"]},
+    {"name": "Abd al-Rahman of Morocco", "title": "Sultan", "years": [1822, 1859], "did": null, "src": ["s6"]}
+   ],
+   "known_people": [
+    {"name": "Ahmad ibn Ajiba", "title": "Sufi scholar and saint", "years": [1747, 1809], "did": "A leading spiritual figure of the city.", "src": ["s1"]},
+    {"name": "Mohammed al-Haik", "title": "poet and musician", "years": null, "did": "An 18th-century figure of the city.", "src": ["s1"]},
+    {"name": "Yosef Maimon", "title": "Jewish spiritual leader", "years": [1741, 1822], "did": "A notable rabbi of the city.", "src": ["s1"]},
+    {"name": "Abdessalam as-Sukayrij", "title": "historian", "years": null, "did": "First to try writing a history of Tetouan.", "src": ["s2"]},
+    {"name": "Isaac Ben Walid", "title": "rabbi and author", "years": [1777, 1870], "did": "Led the Jewish community and wrote its history.", "src": ["s4", "s1"]}
+   ],
+   "people": {
+    "count": null,
+    "language": null,
+    "religion": "Islam, with Sufi zawiyas, and Judaism",
+    "food": "Couscous, pastilla and pastries, with Algerian and Ottoman influences",
+    "clothes": null,
+    "work": null,
+    "money": null,
+    "src": ["s1", "s2", "s3", "s4"]
+   },
+   "city": {"look": null, "has": ["walls", "mosque", "mellah", "palace"], "area_km2": null},
+   "standing": ["medina-walls", "mazmorras", "governor-palace", "isaac-ben-walid-synagogue", "jewish-cemetery"],
+   "events": [
+    {"year": 1740, "what": "A government palace for the governor is built about this year.", "src": ["s3"]},
+    {"year": 1790, "what": "Sultan Yazid starts a massacre of the Jewish community.", "src": ["s2"]},
+    {
+     "year": 1810,
+     "what": "Under Sultan Slimane the old mellah makes way for a great mosque, and a new mellah is built to the south; the year given is only an estimate.",
+     "src": ["s4"]
+    },
+    {"year": 1830, "what": "Algerians move here after the French take Algiers.", "src": ["s1"]}
+   ],
+   "src": ["s1", "s2", "s3", "s4"]
+  },
+  {
+   "years": [1859, 1900],
+   "title": "War, Spanish occupation and return",
+   "state": "Alaouite Morocco; Spain 1860-1862",
+   "leaders": [
+    {"name": "Abd al-Rahman of Morocco", "title": "Sultan", "years": [1822, 1859], "did": null, "src": ["s6"]},
+    {"name": "Muhammad IV of Morocco", "title": "Sultan", "years": [1859, 1873], "did": null, "src": ["s6"]},
+    {"name": "Hassan I of Morocco", "title": "Sultan", "years": [1873, 1894], "did": null, "src": ["s6"]},
+    {"name": "Abdelaziz of Morocco", "title": "Sultan", "years": [1894, 1900], "did": null, "src": ["s6"]}
+   ],
+   "known_people": [
+    {"name": "Leopoldo O'Donnell", "title": "Spanish general", "years": null, "did": "Commanded the army that took Tetouan in 1860.", "src": ["s2"]},
+    {"name": "Coronel Gelis", "title": "Spanish army engineer", "years": null, "did": "Designed the Spanish consulate building.", "src": ["s3"]}
+   ],
+   "people": {
+    "count": null,
+    "language": "Arabic; Haketia among Jews",
+    "religion": "Islam, Judaism and a Catholic mission",
+    "food": null,
+    "clothes": "Thick yellow slippers and striped towels worn as capes and skirts by rural Jebala women were made",
+    "work": "Crafts such as tilework, pottery, plaster carving, embroidery, leather and gun making; fishing and farming",
+    "money": null,
+    "src": ["s1", "s2", "s3"]
+   },
+   "city": {"look": "A walled white medina with gated quarters for each craft", "has": ["walls", "medina", "mellah", "mosque", "market", "school"], "area_km2": null},
+   "standing": ["medina-walls", "mazmorras", "governor-palace", "isaac-ben-walid-synagogue", "jewish-cemetery", "spanish-consulate"],
+   "events": [
+    {"year": 1860, "what": "General O'Donnell takes the city on 4 February; the Jewish quarter suffers violence.", "src": ["s2", "s1"]},
+    {"year": 1862, "what": "The Spanish leave in May; the Alliance Israelite school opens.", "src": ["s1"]},
+    {"year": 1866, "what": "A Franciscan church is completed beside the new Spanish consulate.", "src": ["s3"]}
+   ],
+   "src": ["s1", "s2", "s3"]
+  }
+ ],
+ "places": [
+  {
+   "id": "marinid-casbah",
+   "name": "Marinid casbah and mosque",
+   "kind": "fortress",
+   "years": [1290, 1399],
+   "where": {"text": "In what is now the old city", "near": null, "metres": null, "bearing": null},
+   "size": {"width": null, "depth": null, "height": null, "text": "not given"},
+   "made_of": null,
+   "look": "A citadel with a mosque",
+   "changes": [],
+   "sure": {"level": "estimated", "why": "Built late 13th century; the end is taken from the sack of 1399"},
+   "src": ["s1"]
+  },
+  {
+   "id": "medina-walls",
+   "name": "Medina walls and gates",
+   "kind": "wall",
+   "years": [1484, 1900],
+   "where": {"text": "Around the old medina", "near": null, "metres": null, "bearing": null},
+   "size": {"width": null, "depth": null, "height": null, "text": "seven gates"},
+   "made_of": null,
+   "look": "Large outer walls with three forts and seven gates closed at night",
+   "changes": [],
+   "sure": {"level": "partly", "why": "Raised by the refugees; rebuilding date differs between accounts"},
+   "src": ["s2", "s1"]
+  },
+  {
+   "id": "mazmorras",
+   "name": "Mazmorras",
+   "kind": "prison",
+   "years": [1530, 1900],
+   "where": {"text": "Under the old city", "near": null, "metres": null, "bearing": null},
+   "size": {"width": null, "depth": null, "height": null, "text": "not given"},
+   "made_of": null,
+   "look": "Underground chambers where captives were held",
+   "changes": [],
+   "sure": {"level": "estimated", "why": "Start year estimated from the rise of piracy; rediscovered in the early 20th century"},
+   "src": ["s2"]
+  },
+  {
+   "id": "governor-palace",
+   "name": "Government palace (Dar al-Emrat)",
+   "kind": "palace",
+   "years": [1740, 1900],
+   "where": {"text": "On the Feddan side of the medina", "near": "center", "metres": 484, "bearing": 345},
+   "size": {"width": null, "depth": null, "height": null, "text": "not given"},
+   "made_of": null,
+   "look": "The governor's residence, later part of the royal palace",
+   "changes": [],
+   "sure": {"level": "partly", "why": "Built around 1740"},
+   "src": ["s3"]
+  },
+  {
+   "id": "isaac-ben-walid-synagogue",
+   "name": "Isaac Ben Walid Synagogue",
+   "kind": "synagogue",
+   "years": [1810, 1900],
+   "where": {"text": "In the new mellah south of the medina", "near": null, "metres": null, "bearing": null},
+   "size": {"width": null, "depth": null, "height": null, "text": "not given"},
+   "made_of": null,
+   "look": "The synagogue of the new Jewish quarter",
+   "changes": [],
+   "sure": {"level": "estimated", "why": "Built in the new mellah under Slimane; year estimated"},
+   "src": ["s4"]
+  },
+  {
+   "id": "jewish-cemetery",
+   "name": "Jewish cemetery",
+   "kind": "cemetery",
+   "years": [1500, 1900],
+   "where": {"text": "Tetouan", "near": null, "metres": null, "bearing": null},
+   "size": {"width": null, "depth": null, "height": null, "text": "about 35,000 tombstones today"},
+   "made_of": null,
+   "look": "A very large cemetery of gravestones",
+   "changes": [],
+   "sure": {"level": "estimated", "why": "Said to be more than 500 years old"},
+   "src": ["s2"]
+  },
+  {
+   "id": "spanish-consulate",
+   "name": "Spanish consulate",
+   "kind": "consulate",
+   "years": [1864, 1900],
+   "where": {"text": "Beside the governor's palace", "near": null, "metres": null, "bearing": null},
+   "size": {"width": null, "depth": null, "height": null, "text": "not given"},
+   "made_of": null,
+   "look": "A consulate building by a Spanish army engineer",
+   "changes": [],
+   "sure": {"level": "documented", "why": "Built 1861-1864"},
+   "src": ["s3"]
+  }
+ ],
+ "open": ["What was the size of the medina walls?", "Was the town rebuilt in 1483-1484 or in 1493?", "What stood here between Roman Tamuda and the Marinid casbah?"],
+ "sources": {
+  "s1": {"title": "Tétouan (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Tétouan"},
+  "s2": {"title": "History of Tétouan (Wikipedia)", "url": "https://en.wikipedia.org/wiki/History_of_Tétouan"},
+  "s3": {"title": "Royal Palace of Tétouan (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Royal_Palace_of_Tétouan"},
+  "s4": {"title": "Isaac Ben Walid Synagogue (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Isaac_Ben_Walid_Synagogue"},
+  "s5": {"title": "Rulers: Marinid Sultanate", "url": "https://www.wikidata.org/wiki/Q582861"},
+  "s6": {"title": "Rulers: Alaouite Sultanate of Morocco", "url": "https://www.wikidata.org/wiki/Q14566713"}
+ }
+}

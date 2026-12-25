@@ -1,0 +1,260 @@
+{
+ "id": "almaty",
+ "name": "Almaty",
+ "at": [43.2333, 76.95],
+ "years": [-1000, 1900],
+ "about": "A town in the foothills of the Trans-Ili Alatau, settled since the Bronze Age, that grew again from the Russian Fort Vernoe of 1854 and was called Verny.",
+ "eras": [
+  {
+   "years": [-1000, -701],
+   "title": "First farmers and herders",
+   "state": "No known state",
+   "leaders": null,
+   "known_people": null,
+   "people": {
+    "count": null,
+    "language": null,
+    "religion": null,
+    "food": "Crops grown and cattle raised",
+    "clothes": null,
+    "work": "Farming and cattle breeding",
+    "money": null,
+    "src": ["s1"]
+   },
+   "city": {"look": null, "has": ["houses"], "area_km2": null},
+   "standing": [],
+   "events": [
+    {"year": -1000, "what": "About 1000 to 900 BC the first farmers and cattle breeders settled on the site", "src": ["s1"]},
+    {"year": -900, "what": "Settlements of the Bronze Age stood in the area", "src": ["s1"]}
+   ],
+   "src": ["s1"]
+  },
+  {
+   "years": [-700, 1217],
+   "title": "Saka, Wusun and later nomad states",
+   "state": "Saka, Wusun, Turkic states, then Qara Khitai",
+   "leaders": null,
+   "known_people": null,
+   "people": {
+    "count": null,
+    "language": null,
+    "religion": null,
+    "food": null,
+    "clothes": null,
+    "work": "The city's page places the area on the Silk Road",
+    "money": null,
+    "src": ["s1"],
+    "wider": ["work"]
+   },
+   "city": {"look": "Great burial mounds of Saka rulers and old settlements", "has": null, "area_km2": null},
+   "standing": ["saka-mounds"],
+   "events": [
+    {"year": -700, "what": "Saka and later Wusun tribes held the lands until about the start of the Christian era", "src": ["s1"]},
+    {"year": 1100, "what": "In the 12th century the Qara Khitai ruled the region; the year is approximate", "src": ["s1"]}
+   ],
+   "src": ["s1"]
+  },
+  {
+   "years": [1218, 1499],
+   "title": "Mongols and Moghuls",
+   "state": "Mongol Empire, Chagatai and Moghul rulers",
+   "leaders": [
+    {"name": "Genghis Khan", "title": "Great Khan", "years": [1206, 1227], "did": null, "src": ["s4"]},
+    {"name": "Tolui", "title": "Great Khan", "years": [1227, 1229], "did": null, "src": ["s4"]},
+    {"name": "Ögedei Khan", "title": "Great Khan", "years": [1229, 1241], "did": null, "src": ["s4"]},
+    {"name": "Güyük Khan", "title": "Great Khan", "years": [1246, 1248], "did": null, "src": ["s4"]},
+    {"name": "Oghul Qaimish", "title": "Great Khan", "years": [1248, 1251], "did": null, "src": ["s4"]}
+   ],
+   "known_people": null,
+   "people": {
+    "count": null,
+    "language": null,
+    "religion": null,
+    "food": null,
+    "clothes": null,
+    "work": "Trade fell away as the routes moved south",
+    "money": null,
+    "src": ["s1"],
+    "wider": ["work"]
+   },
+   "city": {"look": null, "has": null, "area_km2": null},
+   "standing": ["saka-mounds"],
+   "events": [
+    {"year": 1218, "what": "The Mongols overran the Qara Khitai who ruled the region", "src": ["s1"]},
+    {"year": 1400, "what": "In the 15th century Temur's attacks moved trade routes south and the place lost importance; the year is approximate", "src": ["s1"]}
+   ],
+   "src": ["s1"]
+  },
+  {
+   "years": [1500, 1853],
+   "title": "Kazakhs, Dzungars and Kokand",
+   "state": "Kazakh rule, near the border of Kokand",
+   "leaders": null,
+   "known_people": [{"name": "Babur", "title": "author of the Baburnama", "years": null, "did": "His memoir mentions the place as Almatu", "src": ["s1"]}],
+   "people": {"count": null, "language": null, "religion": null, "food": null, "clothes": null, "work": null, "money": null, "src": ["s1"]},
+   "city": {"look": null, "has": null, "area_km2": null},
+   "standing": ["saka-mounds"],
+   "events": [
+    {"year": 1500, "what": "By the early 16th century the region had come under Kazakh rule; the year is approximate", "src": ["s1"]},
+    {"year": 1730, "what": "The Kazakhs defeated the Dzungars in the Anyrakay mountains, 70 km north-west", "src": ["s1"]}
+   ],
+   "src": ["s1"]
+  },
+  {
+   "years": [1854, 1886],
+   "title": "Fort Vernoe becomes the town of Verny",
+   "state": "Russian Empire",
+   "leaders": null,
+   "known_people": [
+    {
+     "name": "Dmitry Shaitanov",
+     "title": "army petty officer of the Zailiysky detachment",
+     "years": null,
+     "did": "Appointed in 1855; in charge of the priest's affairs at the first prayer house",
+     "src": ["s3"]
+    },
+    {"name": "Sofonia Sokolsky", "title": "bishop of Turkestan and Tashkent", "years": null, "did": "Arrived in Verny in May 1872", "src": ["s3"]}
+   ],
+   "people": {
+    "count": [{"min": 12000, "max": 12000, "year": 1871}],
+    "language": null,
+    "religion": "Russian Orthodox Christians and a Jewish community with a synagogue",
+    "food": null,
+    "clothes": null,
+    "work": null,
+    "money": null,
+    "src": ["s1", "s2", "s3"]
+   },
+   "city": {
+    "look": "A five-sided wooden palisade fort, later walled in brick, with a growing town round it",
+    "has": ["fort", "walls", "church", "synagogue", "park"],
+    "area_km2": null
+   },
+   "standing": ["saka-mounds", "fort-vernoe", "prayer-house", "panfilov-park", "synagogue"],
+   "events": [
+    {"year": 1854, "what": "Russian troops built Fort Zailiyskoe, soon renamed Vernoe", "src": ["s1", "s2"]},
+    {"year": 1856, "what": "A prayer house was built, the first temple of the town", "src": ["s3"]},
+    {"year": 1867, "what": "The settlement round the fort became a town, named Verny", "src": ["s1", "s2"]},
+    {"year": 1872, "what": "The first bishop of Turkestan and Tashkent arrived in Verny", "src": ["s3"]},
+    {"year": 1884, "what": "A synagogue was set up", "src": ["s2"]}
+   ],
+   "src": ["s1", "s2", "s3"]
+  },
+  {
+   "years": [1887, 1900],
+   "title": "Ruin and rebuilding after the earthquake",
+   "state": "Russian Empire",
+   "leaders": null,
+   "known_people": [
+    {"name": "Paul Gourdet", "title": "architect", "years": null, "did": "Designed much of the town's Russian Revival architecture", "src": ["s1"]},
+    {"name": "A. P. Zenkov", "title": "engineer", "years": null, "did": "Was in charge of building works for the Semirechye regional government", "src": ["s1"]},
+    {"name": "N. Khludov", "title": "local painter", "years": null, "did": "Painted the walls of the cathedral", "src": ["s1"]}
+   ],
+   "people": {
+    "count": null,
+    "language": null,
+    "religion": "Russian Orthodox Christians; a synagogue since 1884",
+    "food": null,
+    "clothes": null,
+    "work": null,
+    "money": null,
+    "src": ["s1", "s2", "s3"]
+   },
+   "city": {"look": "A town rebuilt in wood and adobe", "has": ["church", "synagogue", "park"], "area_km2": null},
+   "standing": ["saka-mounds", "fort-vernoe", "panfilov-park", "synagogue", "st-sophia"],
+   "events": [
+    {"year": 1887, "what": "An earthquake nearly destroyed Verny; 1798 brick houses fell and 322 people died", "src": ["s1"]},
+    {"year": 1887, "what": "Building in brick was then banned in favour of wood and adobe", "src": ["s2"]},
+    {"year": 1895, "what": "A new church of St Sophia was completed", "src": ["s3"]}
+   ],
+   "src": ["s1", "s2", "s3"]
+  }
+ ],
+ "places": [
+  {
+   "id": "saka-mounds",
+   "name": "Saka burial mounds",
+   "kind": "tomb",
+   "years": [-700, 1900],
+   "where": {"text": "In and around the city", "near": null, "metres": null, "bearing": null},
+   "size": {"width": null, "depth": null, "height": null, "text": null},
+   "made_of": null,
+   "look": "Great earth burial mounds of Saka rulers",
+   "changes": [],
+   "sure": {"level": "partly", "why": "The page dates them to the Saka period, from 700 BC"},
+   "src": ["s1"]
+  },
+  {
+   "id": "fort-vernoe",
+   "name": "Fort Vernoe",
+   "kind": "fort",
+   "years": [1854, 1887],
+   "where": {"text": "By the Little Almatinka river", "near": null, "metres": null, "bearing": null},
+   "size": {"width": null, "depth": null, "height": null, "text": null},
+   "made_of": ["wood", "brick"],
+   "look": "A five-sided palisade, later replaced by a brick wall with loopholes",
+   "changes": [{"year": 1854, "what": "Built between February and autumn", "src": ["s1"]}, {"year": 1887, "what": "Destroyed by the earthquake", "src": ["s2"]}],
+   "sure": {"level": "partly", "why": "Dated on the city's pages; the end year is that of the earthquake that destroyed it"},
+   "src": ["s1", "s2"]
+  },
+  {
+   "id": "prayer-house",
+   "name": "Verny prayer house (church of Faith, Hope and Love)",
+   "kind": "church",
+   "years": [1856, 1871],
+   "where": {"text": "In the fort settlement", "near": null, "metres": null, "bearing": null},
+   "size": {"width": null, "depth": null, "height": null, "text": null},
+   "made_of": null,
+   "look": "The first temple of the town, made a church in 1858",
+   "changes": [],
+   "sure": {"level": "partly", "why": "Dated on the cathedral's page; 1871 is when a new church rose in its place"},
+   "src": ["s3"]
+  },
+  {
+   "id": "panfilov-park",
+   "name": "Panfilov Park",
+   "kind": "park",
+   "years": [1875, 1900],
+   "where": {"text": "In the middle of the town", "near": null, "metres": null, "bearing": null},
+   "size": {"width": null, "depth": null, "height": null, "text": null},
+   "made_of": null,
+   "look": "A public park",
+   "changes": [],
+   "sure": {"level": "partly", "why": "Laid out in the 1870s; the year is approximate"},
+   "src": ["s2"]
+  },
+  {
+   "id": "synagogue",
+   "name": "Verny synagogue",
+   "kind": "synagogue",
+   "years": [1884, 1900],
+   "where": {"text": "In Verny", "near": null, "metres": null, "bearing": null},
+   "size": {"width": null, "depth": null, "height": null, "text": null},
+   "made_of": null,
+   "look": "The town's synagogue",
+   "changes": [],
+   "sure": {"level": "partly", "why": "Set up in 1884; whether it survived 1887 is not stated"},
+   "src": ["s2"]
+  },
+  {
+   "id": "st-sophia",
+   "name": "Church of St Sophia in Greater Almata",
+   "kind": "church",
+   "years": [1895, 1900],
+   "where": {"text": "In the Big Almatinsky village", "near": "center", "metres": 4097, "bearing": 10},
+   "size": {"width": null, "depth": null, "height": null, "text": null},
+   "made_of": null,
+   "look": "A Russian Orthodox church",
+   "changes": [],
+   "sure": {"level": "documented", "why": "Completed in 1895 according to its page"},
+   "src": ["s3"]
+  }
+ ],
+ "open": ["What stood on the site between the 15th century and 1854?", "What did the people of Verny eat, wear and live by?", "What were the sizes of the fort and its walls?"],
+ "sources": {
+  "s1": {"title": "Almaty (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Almaty"},
+  "s2": {"title": "Timeline of Almaty (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Timeline_of_Almaty"},
+  "s3": {"title": "St. Sophia Cathedral (Almaty) (Wikipedia)", "url": "https://en.wikipedia.org/wiki/St._Sophia_Cathedral_(Almaty)"},
+  "s4": {"title": "Rulers: Mongol Empire", "url": "https://www.wikidata.org/wiki/Q12557"}
+ }
+}

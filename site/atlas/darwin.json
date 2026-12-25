@@ -1,0 +1,234 @@
+{
+ "id": "darwin",
+ "name": "Darwin",
+ "at": [-12.4381, 130.8411],
+ "years": [1869, 1900],
+ "about": "A port town founded in 1869 as Palmerston on Larrakia land, renamed Darwin in 1911.",
+ "eras": [
+  {
+   "years": [1869, 1869],
+   "title": "Palmerston is founded",
+   "state": "British colony of South Australia (Northern Territory)",
+   "leaders": [{"name": "Victoria", "title": "Queen", "years": [1837, 1900], "did": null, "src": ["s4"]}],
+   "known_people": [
+    {
+     "name": "George Goyder",
+     "title": "Surveyor-General of South Australia",
+     "years": null,
+     "did": "Set up a settlement of 135 people at Port Darwin and named it Palmerston.",
+     "src": ["s1"]
+    }
+   ],
+   "people": {
+    "count": [{"min": 135, "max": 135, "year": 1869}],
+    "language": null,
+    "religion": null,
+    "food": null,
+    "clothes": null,
+    "work": "Surveying and setting up a port",
+    "money": null,
+    "src": ["s1", "s2"]
+   },
+   "city": {"look": "A small survey settlement between Fort Hill and the escarpment on Larrakia land.", "has": ["port"], "area_km2": null},
+   "standing": [],
+   "events": [
+    {"year": 1869, "what": "Goyder founded the settlement on 5 February.", "src": ["s1"]},
+    {"year": 1869, "what": "The port was first used for modern commerce.", "src": ["s2"]}
+   ],
+   "src": ["s1", "s2"]
+  },
+  {
+   "years": [1870, 1874],
+   "title": "Telegraph and first public buildings",
+   "state": "British colony of South Australia (Northern Territory)",
+   "leaders": [{"name": "Victoria", "title": "Queen", "years": [1837, 1900], "did": null, "src": ["s4"]}],
+   "known_people": [{"name": "James Millner", "title": "Doctor", "years": null, "did": "The first hospital was built under his authority.", "src": ["s3"]}],
+   "people": {
+    "count": null,
+    "language": null,
+    "religion": null,
+    "food": null,
+    "clothes": null,
+    "work": "Telegraph line building, port trade and the hospital",
+    "money": null,
+    "src": ["s1", "s3"]
+   },
+   "city": {
+    "look": "A small port town with a telegraph line starting inland, a government house and a hospital above Doctors Gully.",
+    "has": ["port", "hospital", "government house", "telegraph"],
+    "area_km2": null
+   },
+   "standing": ["government-house", "first-hospital"],
+   "events": [
+    {"year": 1870, "what": "The first poles of the Overland Telegraph went up.", "src": ["s1"]},
+    {"year": 1872, "what": "Government House was built.", "src": ["s2"]},
+    {"year": 1872, "what": "The first private ship sailed directly from England.", "src": ["s1"]},
+    {"year": 1874, "what": "The first hospital was built.", "src": ["s3"]}
+   ],
+   "src": ["s1", "s2", "s3"]
+  },
+  {
+   "years": [1875, 1883],
+   "title": "Gold rush hopes, a wreck and stone buildings",
+   "state": "British colony of South Australia (Northern Territory)",
+   "leaders": [{"name": "Victoria", "title": "Queen", "years": [1837, 1900], "did": null, "src": ["s4"]}],
+   "known_people": null,
+   "people": {
+    "count": [{"min": 300, "max": 300, "year": 1875}],
+    "language": null,
+    "religion": null,
+    "food": null,
+    "clothes": null,
+    "work": "Gold finds and railway work drew newcomers, many of them Chinese",
+    "money": null,
+    "src": ["s1", "s2"]
+   },
+   "city": {"look": "A frontier port where stronger stone buildings began to rise.", "has": ["port", "hospital", "gaol", "town hall"], "area_km2": null},
+   "standing": ["government-house", "fannie-bay-gaol", "town-hall", "browns-mart", "first-hospital"],
+   "events": [
+    {"year": 1875, "what": "The ship Gothenburg was wrecked after leaving for Adelaide, a heavy blow to the town.", "src": ["s2"]},
+    {"year": 1878, "what": "The hospital was improved with stone.", "src": ["s3"]},
+    {"year": 1880, "what": "The stone building now called Browns Mart dates from this year.", "src": ["s1"]},
+    {"year": 1883, "what": "The Town Hall and Fannie Bay Gaol were built.", "src": ["s2"]}
+   ],
+   "src": ["s1", "s2", "s3"]
+  },
+  {
+   "years": [1884, 1896],
+   "title": "Pearls, Chinese settlers and depression",
+   "state": "British colony of South Australia (Northern Territory)",
+   "leaders": [{"name": "Victoria", "title": "Queen", "years": [1837, 1900], "did": null, "src": ["s4"]}],
+   "known_people": null,
+   "people": {
+    "count": null,
+    "language": null,
+    "religion": "A Chinese temple was founded in 1887",
+    "food": null,
+    "clothes": null,
+    "work": "Pearling, goldfields and the Palmerston to Pine Creek railway",
+    "money": null,
+    "src": ["s2", "s1"]
+   },
+   "city": {"look": "A mixed port town with a Chinatown, a temple and stone public buildings.", "has": ["port", "temple", "gaol", "town hall", "chinatown"], "area_km2": null},
+   "standing": ["government-house", "fannie-bay-gaol", "town-hall", "browns-mart", "chinese-temple", "first-hospital"],
+   "events": [
+    {"year": 1884, "what": "Pearling brought people from Japan, Timor and the Philippines.", "src": ["s2"]},
+    {"year": 1887, "what": "The Chinese Temple was founded.", "src": ["s1"]},
+    {"year": 1888, "what": "There were 6,122 Chinese in the Territory, mostly in or near the town.", "src": ["s1"]},
+    {"year": 1888, "what": "The ship Ellengowan sank in the harbour.", "src": ["s2"]}
+   ],
+   "src": ["s1", "s2"]
+  },
+  {
+   "years": [1897, 1900],
+   "title": "Cyclone and hard times",
+   "state": "British colony of South Australia (Northern Territory)",
+   "leaders": [{"name": "Victoria", "title": "Queen", "years": [1837, 1900], "did": null, "src": ["s4"]}],
+   "known_people": null,
+   "people": {
+    "count": null,
+    "language": null,
+    "religion": null,
+    "food": null,
+    "clothes": null,
+    "work": "Port work; depression led many Chinese to leave",
+    "money": null,
+    "src": ["s1"]
+   },
+   "city": {"look": "A small port town recovering from a destructive cyclone.", "has": ["port", "temple", "town hall"], "area_km2": null},
+   "standing": ["government-house", "fannie-bay-gaol", "town-hall", "browns-mart", "chinese-temple", "first-hospital"],
+   "events": [
+    {"year": 1897, "what": "A cyclone wrecked the settlement and killed 28 people.", "src": ["s2"]},
+    {"year": 1897, "what": "The Chinese Temple was damaged by the cyclone.", "src": ["s1"]}
+   ],
+   "src": ["s1", "s2"]
+  }
+ ],
+ "places": [
+  {
+   "id": "government-house",
+   "name": "Government House (House of Seven Gables)",
+   "kind": "residence",
+   "years": [1872, 1900],
+   "where": {"text": "In the settlement", "near": null, "metres": null, "bearing": null},
+   "size": {"width": null, "depth": null, "height": null, "text": "No size given"},
+   "made_of": null,
+   "look": "A house of many gables, pulled down and rebuilt in the 1880s.",
+   "changes": [],
+   "sure": {"level": "documented", "why": "Dated by the history page."},
+   "src": ["s2"]
+  },
+  {
+   "id": "fannie-bay-gaol",
+   "name": "Fannie Bay Gaol",
+   "kind": "prison",
+   "years": [1883, 1900],
+   "where": {"text": "At Fannie Bay", "near": null, "metres": null, "bearing": null},
+   "size": {"width": null, "depth": null, "height": null, "text": "No size given"},
+   "made_of": null,
+   "look": "The town's gaol.",
+   "changes": [],
+   "sure": {"level": "documented", "why": "Built 1882 to 1883."},
+   "src": ["s2"]
+  },
+  {
+   "id": "town-hall",
+   "name": "Palmerston Town Hall",
+   "kind": "town hall",
+   "years": [1883, 1900],
+   "where": {"text": "In the south of the centre", "near": null, "metres": null, "bearing": null},
+   "size": {"width": null, "depth": null, "height": null, "text": "No size given"},
+   "made_of": ["stone"],
+   "look": "A stone civic building.",
+   "changes": [],
+   "sure": {"level": "documented", "why": "Dated by the city page."},
+   "src": ["s1"]
+  },
+  {
+   "id": "browns-mart",
+   "name": "Browns Mart",
+   "kind": "commercial building",
+   "years": [1880, 1900],
+   "where": {"text": "Opposite the park", "near": null, "metres": null, "bearing": null},
+   "size": {"width": null, "depth": null, "height": null, "text": "No size given"},
+   "made_of": ["stone"],
+   "look": "A stone building.",
+   "changes": [],
+   "sure": {"level": "documented", "why": "Dated by the city page."},
+   "src": ["s1"]
+  },
+  {
+   "id": "chinese-temple",
+   "name": "Chinese Temple",
+   "kind": "temple",
+   "years": [1887, 1900],
+   "where": {"text": "In the town", "near": null, "metres": null, "bearing": null},
+   "size": {"width": null, "depth": null, "height": null, "text": "No size given"},
+   "made_of": null,
+   "look": "A temple of the Chinese community.",
+   "changes": [],
+   "sure": {"level": "documented", "why": "Dated by the city page."},
+   "src": ["s1"]
+  },
+  {
+   "id": "first-hospital",
+   "name": "First hospital",
+   "kind": "hospital",
+   "years": [1874, 1900],
+   "where": {"text": "Packard Street overlooking Doctors Gully", "near": "center", "metres": 10167, "bearing": 26},
+   "size": {"width": null, "depth": null, "height": null, "text": "No size given"},
+   "made_of": null,
+   "look": "A hospital later improved with stone.",
+   "changes": [],
+   "sure": {"level": "partly", "why": "Built in 1874; how long it stood is not said here."},
+   "src": ["s3"]
+  }
+ ],
+ "open": ["How did the Larrakia people live alongside the new town?", "What was the size of the Town Hall and other stone buildings?", "What did townspeople eat and wear?"],
+ "sources": {
+  "s1": {"title": "Darwin, Northern Territory (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Darwin,_Northern_Territory"},
+  "s2": {"title": "History of Darwin (Wikipedia)", "url": "https://en.wikipedia.org/wiki/History_of_Darwin"},
+  "s3": {"title": "Royal Darwin Hospital (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Royal_Darwin_Hospital"},
+  "s4": {"title": "Rulers: British Australia", "url": "https://www.wikidata.org/wiki/Q18348382"}
+ }
+}

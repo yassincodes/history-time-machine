@@ -1,0 +1,440 @@
+{
+ "id": "volubilis",
+ "name": "Volubilis",
+ "at": [34.0711, -5.5536],
+ "years": [-300, 1900],
+ "about": "An Amazigh and Roman town in a fertile farming district near Meknes, perhaps capital of the kingdom of Mauretania. It later became the seat of Idris I and was slowly left for other towns.",
+ "eras": [
+  {
+   "years": [-300, -26],
+   "title": "A Punic-influenced Amazigh town",
+   "state": "Kingdom of Mauretania, a Roman client from 146 BC",
+   "leaders": null,
+   "known_people": null,
+   "people": {
+    "count": null,
+    "language": "Phoenician is found inscribed on stones and pottery",
+    "religion": "a temple to the Punic god Baal",
+    "food": null,
+    "clothes": null,
+    "work": "farming on fertile land",
+    "money": null,
+    "src": ["s1"]
+   },
+   "city": {"look": "a small settlement with a Punic temple", "has": ["temple"], "area_km2": null},
+   "standing": [],
+   "events": [
+    {"year": -300, "what": "By the 3rd century BC Carthaginians were present, as a temple to Baal and Phoenician inscriptions show.", "src": ["s1"]},
+    {"year": -146, "what": "Carthage fell and Mauretania became a Roman client state.", "src": ["s1"]}
+   ],
+   "src": ["s1"]
+  },
+  {
+   "years": [-25, 43],
+   "title": "Juba II builds a second capital",
+   "state": "Kingdom of Mauretania, client of Rome",
+   "leaders": [
+    {"name": "Caligula", "title": "Emperor", "years": [37, 41], "did": null, "src": ["s3"]},
+    {"name": "Claudius", "title": "Emperor", "years": [41, 54], "did": null, "src": ["s3"]}
+   ],
+   "known_people": [
+    {"name": "Juba II", "title": "king of Mauretania", "years": null, "did": "turned to building a second capital here", "src": ["s1"]},
+    {
+     "name": "Ptolemy of Mauretania",
+     "title": "king, son of Juba II",
+     "years": null,
+     "did": "with his father, favoured Roman art and building that shaped the city",
+     "src": ["s1"]
+    },
+    {"name": "Cleopatra Selene II", "title": "queen, wife of Juba II", "years": null, "did": "was married to Juba II, whose court favoured Roman art", "src": ["s1"]},
+    {"name": "Aedemon", "title": "freedman of Ptolemy", "years": null, "did": "led a revolt against Rome in which the city stayed loyal to Rome", "src": ["s1"]}
+   ],
+   "people": {"count": null, "language": null, "religion": null, "food": null, "clothes": null, "work": "farming the fertile land", "money": null, "src": ["s1"]},
+   "city": {"look": "a royal town being rebuilt in Roman taste", "has": null, "area_km2": null},
+   "standing": [],
+   "events": [
+    {"year": -25, "what": "Augustus placed Juba II on the throne of Mauretania.", "src": ["s1"]},
+    {"year": 40, "what": "Aedemon led a revolt that lasted to 44; the city remained loyal to Rome.", "src": ["s1"]}
+   ],
+   "src": ["s1"]
+  },
+  {
+   "years": [44, 284],
+   "title": "A prosperous Roman town",
+   "state": "Roman Empire",
+   "leaders": [
+    {"name": "Claudius", "title": "Emperor", "years": [41, 54], "did": null, "src": ["s3"]},
+    {"name": "Nero", "title": "Emperor", "years": [54, 68], "did": null, "src": ["s3"]},
+    {"name": "Galba", "title": "Emperor", "years": [68, 69], "did": null, "src": ["s3"]},
+    {"name": "Vespasian", "title": "Emperor", "years": [69, 79], "did": null, "src": ["s3"]},
+    {"name": "Titus", "title": "Emperor", "years": [79, 81], "did": null, "src": ["s3"]},
+    {"name": "Domitian", "title": "Emperor", "years": [81, 96], "did": null, "src": ["s3"]},
+    {"name": "Nerva", "title": "Emperor", "years": [96, 98], "did": null, "src": ["s3"]},
+    {"name": "Trajan", "title": "Emperor", "years": [98, 117], "did": null, "src": ["s3"]},
+    {"name": "Hadrian", "title": "Emperor", "years": [117, 138], "did": null, "src": ["s3"]},
+    {"name": "Antoninus Pius", "title": "Emperor", "years": [138, 161], "did": null, "src": ["s3"]},
+    {"name": "Marcus Aurelius", "title": "Emperor", "years": [161, 180], "did": null, "src": ["s3"]},
+    {"name": "Commodus", "title": "Emperor", "years": [180, 192], "did": null, "src": ["s3"]},
+    {"name": "Pertinax", "title": "Emperor", "years": [192, 193], "did": null, "src": ["s3"]},
+    {"name": "Septimius Severus", "title": "Emperor", "years": [193, 211], "did": null, "src": ["s3"]},
+    {"name": "Caracalla", "title": "Emperor", "years": [211, 217], "did": null, "src": ["s3"]},
+    {"name": "Macrinus", "title": "Emperor", "years": [217, 218], "did": null, "src": ["s3"]},
+    {"name": "Elagabalus", "title": "Emperor", "years": [218, 222], "did": null, "src": ["s3"]},
+    {"name": "Severus Alexander", "title": "Emperor", "years": [222, 235], "did": null, "src": ["s3"]},
+    {"name": "Maximinus Thrax", "title": "Emperor", "years": [235, 238], "did": null, "src": ["s3"]},
+    {"name": "Gordian III", "title": "Emperor", "years": [238, 244], "did": null, "src": ["s3"]},
+    {"name": "Philip the Arab", "title": "Emperor", "years": [244, 249], "did": null, "src": ["s3"]},
+    {"name": "Decius", "title": "Emperor", "years": [249, 251], "did": null, "src": ["s3"]},
+    {"name": "Trebonianus Gallus", "title": "Emperor", "years": [251, 253], "did": null, "src": ["s3"]},
+    {"name": "Valerian", "title": "Emperor", "years": [253, 260], "did": null, "src": ["s3"]},
+    {"name": "Gallienus", "title": "Emperor", "years": [260, 268], "did": null, "src": ["s3"]},
+    {"name": "Claudius Gothicus", "title": "Emperor", "years": [268, 270], "did": null, "src": ["s3"]},
+    {"name": "Aurelian", "title": "Emperor", "years": [270, 275], "did": null, "src": ["s3"]},
+    {"name": "Tacitus", "title": "Emperor", "years": [275, 276], "did": null, "src": ["s3"]},
+    {"name": "Probus", "title": "Emperor", "years": [276, 282], "did": null, "src": ["s3"]},
+    {"name": "Carus", "title": "Emperor", "years": [282, 283], "did": null, "src": ["s3"]},
+    {"name": "Numerian", "title": "Emperor", "years": [283, 284], "did": null, "src": ["s3"]},
+    {"name": "Carinus", "title": "Emperor", "years": [284, 285], "did": null, "src": ["s3"]}
+   ],
+   "known_people": [
+    {"name": "Pomponius Mela", "title": "geographer", "years": null, "did": "described it as one of the wealthiest of the small cities of Mauretania", "src": ["s1"]},
+    {"name": "Pliny the Elder", "title": "writer", "years": null, "did": "mentioned the city", "src": ["s1"]},
+    {"name": "Marcus Aurelius", "title": "Roman emperor", "years": null, "did": "ordered a circuit of walls with gates and towers", "src": ["s1"]},
+    {
+     "name": "Marcus Aurelius Sebastenus",
+     "title": "governor of the city",
+     "years": null,
+     "did": "built the triumphal arch in 217 to honour Caracalla and Julia Domna",
+     "src": ["s1"]
+    }
+   ],
+   "people": {
+    "count": [{"min": 20000, "max": 20000, "year": 190}],
+    "language": "Latin, Greek and Hebrew appear on funeral inscriptions",
+    "religion": "Roman temples including the Capitoline temple and a shrine to Venus; a Jewish community in the 3rd century; possible signs of Christians",
+    "food": "grain and olive oil",
+    "clothes": null,
+    "work": "olive growing and pressing, grain farming, and supplying wild animals for arena shows",
+    "money": "Roman coins",
+    "src": ["s1"]
+   },
+   "city": {
+    "look": "a walled town with a forum, basilica, temples, an arch, arcaded shop streets and houses with mosaics, down to two-room mud-brick homes",
+    "has": ["walls", "gates", "forum", "basilica", "temples", "baths", "aqueduct", "shops"],
+    "area_km2": 0.42
+   },
+   "standing": ["roman-walls", "tingis-gate", "basilica", "capitoline-temple", "triumphal-arch", "gordian-palace", "house-of-orpheus"],
+   "events": [
+    {"year": 44, "what": "Claudius annexed Mauretania; the city grew on its farm wealth.", "src": ["s1"]},
+    {"year": 168, "what": "A gate was built with a coin of this year set in its stonework.", "src": ["s1"]},
+    {"year": 217, "what": "The triumphal arch was built for Caracalla and Julia Domna.", "src": ["s1"]}
+   ],
+   "src": ["s1"]
+  },
+  {
+   "years": [285, 707],
+   "title": "Life after Rome",
+   "state": "local tribes outside Roman rule",
+   "leaders": null,
+   "known_people": null,
+   "people": {
+    "count": null,
+    "language": "Latin was still in use by a Latinised community",
+    "religion": "a Latinised Christian community",
+    "food": null,
+    "clothes": null,
+    "work": null,
+    "money": null,
+    "src": ["s1"]
+   },
+   "city": {
+    "look": "a shrinking town: the old centre left and turned to a cemetery, with people living to the southwest behind a new wall",
+    "has": ["walls", "cemetery"],
+    "area_km2": null
+   },
+   "standing": ["roman-walls", "tingis-gate", "basilica", "capitoline-temple", "triumphal-arch", "gordian-palace", "house-of-orpheus"],
+   "events": [
+    {"year": 285, "what": "The city fell to local tribes around this time and Rome never retook it.", "src": ["s1"]},
+    {"year": 700, "what": "By this time of Arab arrival the town was called Walili and held by the Awraba Berbers.", "src": ["s1"]}
+   ],
+   "src": ["s1"]
+  },
+  {
+   "years": [708, 817],
+   "title": "Walili, seat of Idris I",
+   "state": "the Awraba, then the Idrisid dynasty",
+   "leaders": [
+    {"name": "Idris I", "title": "ruler, imam", "years": [787, 791], "did": "made the town his seat", "src": ["s1"]},
+    {"name": "Idris II", "title": "imam", "years": null, "did": "proclaimed here; moved the capital to Fez", "src": ["s1", "s2"]}
+   ],
+   "known_people": [
+    {
+     "name": "Idris I",
+     "title": "founder of the Idrisid dynasty",
+     "years": null,
+     "did": "came from the east in 787, founded his dynasty here and was assassinated here in 791",
+     "src": ["s1"]
+    },
+    {"name": "Kanza", "title": "wife of Idris I, of the Awraba", "years": null, "did": "married Idris I and bore Idris II", "src": ["s1"]},
+    {"name": "Idris II", "title": "imam", "years": null, "did": "was proclaimed imam here, and in 809 moved his capital to Fez", "src": ["s1", "s2"]}
+   ],
+   "people": {"count": null, "language": null, "religion": "Islam", "food": null, "clothes": null, "work": null, "money": "Islamic coins of the 8th century", "src": ["s1"]},
+   "city": {"look": "a Berber town inside walls, with an Arab quarter and the ruler's complex outside along the Khoumane stream", "has": ["walls"], "area_km2": null},
+   "standing": ["roman-walls", "tingis-gate", "basilica", "capitoline-temple", "triumphal-arch", "gordian-palace", "house-of-orpheus"],
+   "events": [
+    {"year": 787, "what": "Idris ibn Abdallah, escaping after the battle of Fakhkh, established the Idrisid dynasty here.", "src": ["s1"]},
+    {"year": 791, "what": "Idris I was assassinated here on the orders of the caliph Harun al-Rashid.", "src": ["s1"]},
+    {"year": 809, "what": "Idris II settled across the river at Fez and moved his capital there from Walili.", "src": ["s2"]}
+   ],
+   "src": ["s1"]
+  },
+  {
+   "years": [818, 1099],
+   "title": "Fez takes over",
+   "state": "Idrisids and later dynasties",
+   "leaders": null,
+   "known_people": null,
+   "people": {"count": null, "language": null, "religion": "Islam", "food": null, "clothes": null, "work": null, "money": null, "src": ["s1"]},
+   "city": {"look": "a fading town among Roman ruins", "has": ["walls"], "area_km2": null},
+   "standing": ["roman-walls", "tingis-gate", "basilica", "capitoline-temple", "triumphal-arch", "gordian-palace", "house-of-orpheus"],
+   "events": [
+    {"year": 818, "what": "Rabedi rebels from Cordoba resettled at Volubilis.", "src": ["s1"]},
+    {"year": 1000, "what": "By the 11th century the town had been abandoned as a seat after power moved to Fez, though some people lived on.", "src": ["s1"]}
+   ],
+   "src": ["s1"]
+  },
+  {
+   "years": [1100, 1754],
+   "title": "Ruins and a tomb",
+   "state": "Moroccan dynasties",
+   "leaders": [
+    {"name": "Youssef ibn Tashfin", "title": "Emir", "years": [1087, 1106], "did": null, "src": ["s4"]},
+    {"name": "Ali ibn Yusuf", "title": "Emir", "years": [1106, 1143], "did": null, "src": ["s4"]},
+    {"name": "Tashfin ibn Ali", "title": "Emir", "years": [1143, 1145], "did": null, "src": ["s4"]},
+    {"name": "Ibrahim ibn Tashfin", "title": "Emir", "years": [1146, 1147], "did": null, "src": ["s4"]},
+    {"name": "Abd al-Mu'min", "title": "Caliph", "years": [1147, 1163], "did": null, "src": ["s5"]},
+    {"name": "Abu Yaqub Yusuf I", "title": "Caliph", "years": [1163, 1184], "did": null, "src": ["s5"]},
+    {"name": "Abu Yusuf Yaqub al-Mansur", "title": "Caliph", "years": [1184, 1199], "did": null, "src": ["s5"]},
+    {"name": "Muhammad al-Nasir", "title": "Caliph", "years": [1199, 1213], "did": null, "src": ["s5"]},
+    {"name": "Yusuf II al-Mustansir", "title": "Caliph", "years": [1213, 1224], "did": null, "src": ["s5"]},
+    {"name": "Abdallah al-Adil", "title": "Caliph", "years": [1224, 1227], "did": null, "src": ["s5"]},
+    {"name": "Yahya, Almohad Caliph", "title": "Caliph", "years": [1227, 1229], "did": null, "src": ["s5"]},
+    {"name": "Idris al-Ma'mun", "title": "Caliph", "years": [1229, 1232], "did": null, "src": ["s5"]},
+    {"name": "Abd al-Wahid II", "title": "Caliph", "years": [1232, 1242], "did": null, "src": ["s5"]},
+    {"name": "Abu al-Hasan as-Said al-Mutadid", "title": "Caliph", "years": [1242, 1248], "did": null, "src": ["s5"]},
+    {"name": "Abu Yahya ibn Abd al-Haqq", "title": "Sultan", "years": [1244, 1258], "did": null, "src": ["s6"]},
+    {"name": "Abu Hafs Umar al-Murtada", "title": "Caliph", "years": [1248, 1266], "did": null, "src": ["s5"]},
+    {"name": "Abu Yusuf Yaqub ibn Abd Al-Haqq", "title": "Sultan", "years": [1259, 1286], "did": null, "src": ["s6"]},
+    {"name": "Idris II", "title": "Caliph", "years": [1266, 1269], "did": null, "src": ["s5"]},
+    {"name": "Abu Yaqub Yusuf an-Nasr", "title": "Sultan", "years": [1286, 1307], "did": null, "src": ["s6"]},
+    {"name": "Abu Thabit Amir", "title": "Sultan", "years": [1307, 1308], "did": null, "src": ["s6"]},
+    {"name": "Abu al-Rabi Sulayman", "title": "Sultan", "years": [1308, 1310], "did": null, "src": ["s6"]},
+    {"name": "Abu Sa'id Uthman II", "title": "Sultan", "years": [1310, 1331], "did": null, "src": ["s6"]},
+    {"name": "Abu al-Hasan Ali ibn Uthman", "title": "Sultan", "years": [1331, 1348], "did": null, "src": ["s6"]},
+    {"name": "Abu Inan Faris", "title": "Sultan", "years": [1348, 1358], "did": null, "src": ["s6"]},
+    {"name": "Abu Bakr ibn Faris", "title": "Sultan", "years": [1358, 1359], "did": null, "src": ["s6"]},
+    {"name": "Abu al-Salim al-Marini", "title": "Sultan", "years": [1359, 1361], "did": null, "src": ["s6"]},
+    {"name": "Tashfin ibn Ali", "title": "Sultan", "years": [1361, 1362], "did": null, "src": ["s6"]},
+    {"name": "Muhammad ben Yaqub", "title": "Sultan", "years": [1362, 1366], "did": null, "src": ["s6"]},
+    {"name": "Abu Faris Abdul Aziz I al-Marini", "title": "Sultan", "years": [1366, 1372], "did": null, "src": ["s6"]},
+    {"name": "Muhammad III ibn Abd al-Aziz", "title": "Sultan", "years": [1372, 1374], "did": null, "src": ["s6"]},
+    {"name": "Ahmad ibn Ibrahim, al-Mustansir", "title": "Sultan", "years": [1374, 1384], "did": null, "src": ["s6"]},
+    {"name": "Musa ibn Faris al-Mutawakkil", "title": "Sultan", "years": [1384, 1386], "did": null, "src": ["s6"]},
+    {"name": "Abu Zayyan Muhammad V ibn Ali", "title": "Sultan", "years": [1386, 1387], "did": null, "src": ["s6"]},
+    {"name": "Ahmad ibn Ibrahim, al-Mustansir", "title": "Sultan", "years": [1387, 1393], "did": null, "src": ["s6"]},
+    {"name": "Abu Faris Abd al-Aziz ben Ahmad", "title": "Sultan", "years": [1393, 1396], "did": null, "src": ["s6"]},
+    {"name": "Abdallah ibn Ahmad II", "title": "Sultan", "years": [1396, 1398], "did": null, "src": ["s6"]},
+    {"name": "Abu Said Uthman III", "title": "Sultan", "years": [1398, 1420], "did": null, "src": ["s6"]},
+    {"name": "Abd al-Haqq II", "title": "Sultan", "years": [1420, 1465], "did": null, "src": ["s6"]},
+    {"name": "Muhammad asch-Schaich al-Mahdi", "title": "Sultan", "years": [1472, 1504], "did": null, "src": ["s7"]},
+    {"name": "Abu Abd Allah al-Burtuqali Muhammad ibn Muhammad", "title": "Sultan", "years": [1504, 1526], "did": null, "src": ["s7"]},
+    {"name": "Abu al-Abbas Ahmad ibn Muhammad", "title": "Sultan", "years": [1526, 1545], "did": null, "src": ["s7"]},
+    {"name": "Nasir ad-Din al-Qasri Muhammad ibn Ahmad", "title": "Sultan", "years": [1545, 1547], "did": null, "src": ["s7"]},
+    {"name": "Abu al-Abbas Ahmad ibn Muhammad", "title": "Sultan", "years": [1547, 1549], "did": null, "src": ["s7"]},
+    {"name": "Muhammad al-Shaykh", "title": "Sultan", "years": [1549, 1557], "did": null, "src": ["s8"]},
+    {"name": "Abdallah al-Ghalib", "title": "Sultan", "years": [1557, 1574], "did": null, "src": ["s8"]},
+    {"name": "Abu Abdallah Mohammed II Saadi", "title": "Sultan", "years": [1574, 1576], "did": null, "src": ["s8"]},
+    {"name": "Abu Marwan Abd al-Malik I Saadi", "title": "Sultan", "years": [1576, 1578], "did": null, "src": ["s8"]},
+    {"name": "Ahmad al-Mansur", "title": "Sultan", "years": [1578, 1603], "did": null, "src": ["s8"]},
+    {"name": "Abu Faris Abdallah", "title": "Sultan", "years": [1603, 1608], "did": null, "src": ["s8"]},
+    {"name": "Zidan al-Nasir", "title": "Sultan", "years": [1608, 1627], "did": null, "src": ["s8"]},
+    {"name": "Abu Marwan Abd al-Malik II", "title": "Sultan", "years": [1627, 1631], "did": null, "src": ["s8"]},
+    {"name": "Al Walid ben Zidan", "title": "Sultan", "years": [1631, 1636], "did": null, "src": ["s8"]},
+    {"name": "Mohammed esh-Sheikh es-Seghir", "title": "Sultan", "years": [1636, 1655], "did": null, "src": ["s8"]},
+    {"name": "Ahmed al-Abbas", "title": "Sultan", "years": [1655, 1659], "did": null, "src": ["s8"]},
+    {"name": "Al-Rashid of Morocco", "title": "Sultan", "years": [1666, 1672], "did": null, "src": ["s8"]},
+    {"name": "Ismail Ibn Sharif", "title": "Sultan", "years": [1672, 1727], "did": null, "src": ["s8"]},
+    {"name": "Abu'l Abbas Ahmad of Morocco", "title": "Sultan", "years": [1727, 1729], "did": null, "src": ["s8"]},
+    {"name": "Abdallah of Morocco", "title": "Sultan", "years": [1729, 1734], "did": null, "src": ["s8"]},
+    {"name": "Ali of Morocco", "title": "Sultan", "years": [1734, 1736], "did": null, "src": ["s8"]},
+    {"name": "Mohammed II of Morocco", "title": "Sultan", "years": [1736, 1738], "did": null, "src": ["s8"]},
+    {"name": "Al-Mostadi of Morocco", "title": "Sultan", "years": [1738, 1740], "did": null, "src": ["s8"]},
+    {"name": "Abdallah of Morocco", "title": "Sultan", "years": [1740, 1742], "did": null, "src": ["s8"]},
+    {"name": "Al-Mostadi of Morocco", "title": "Sultan", "years": [1742, 1743], "did": null, "src": ["s8"]},
+    {"name": "Abdallah of Morocco", "title": "Sultan", "years": [1743, 1747], "did": null, "src": ["s8"]},
+    {"name": "Al-Mostadi of Morocco", "title": "Sultan", "years": [1747, 1748], "did": null, "src": ["s8"]},
+    {"name": "Abdallah of Morocco", "title": "Sultan", "years": [1748, 1757], "did": null, "src": ["s8"]}
+   ],
+   "known_people": [
+    {"name": "Leo Africanus", "title": "traveller and writer", "years": null, "did": "described its walls and gates and the tomb of Idris", "src": ["s1"]},
+    {"name": "Moulay Ismail", "title": "sultan", "years": null, "did": "ransacked the ruins for stone to build Meknes", "src": ["s1"]},
+    {"name": "John Windus", "title": "English antiquarian", "years": null, "did": "sketched the ruins in 1722 and described them in a book of 1725", "src": ["s1"]}
+   ],
+   "people": {"count": null, "language": null, "religion": "Islam", "food": null, "clothes": null, "work": null, "money": null, "src": ["s1"]},
+   "city": {"look": "standing Roman ruins, almost deserted by the 14th century", "has": ["ruins"], "area_km2": null},
+   "standing": ["roman-walls", "tingis-gate", "basilica", "capitoline-temple", "triumphal-arch", "gordian-palace", "house-of-orpheus"],
+   "events": [
+    {"year": 1300, "what": "By the 14th century the site was probably almost deserted.", "src": ["s1"]},
+    {"year": 1722, "what": "John Windus sketched the ruins.", "src": ["s1"]}
+   ],
+   "src": ["s1"]
+  },
+  {
+   "years": [1755, 1900],
+   "title": "Earthquake, travellers and first digs",
+   "state": "Alaouite Sultanate of Morocco",
+   "leaders": [
+    {"name": "Abdallah of Morocco", "title": "Sultan", "years": [1748, 1757], "did": null, "src": ["s8"]},
+    {"name": "Mohammed ben Abdallah", "title": "Sultan", "years": [1757, 1790], "did": null, "src": ["s8"]},
+    {"name": "Yazid of Morocco", "title": "Sultan", "years": [1790, 1792], "did": null, "src": ["s8"]},
+    {"name": "Slimane of Morocco", "title": "Sultan", "years": [1792, 1822], "did": null, "src": ["s8"]},
+    {"name": "Abd al-Rahman of Morocco", "title": "Sultan", "years": [1822, 1859], "did": null, "src": ["s8"]},
+    {"name": "Muhammad IV of Morocco", "title": "Sultan", "years": [1859, 1873], "did": null, "src": ["s8"]},
+    {"name": "Hassan I of Morocco", "title": "Sultan", "years": [1873, 1894], "did": null, "src": ["s8"]},
+    {"name": "Abdelaziz of Morocco", "title": "Sultan", "years": [1894, 1900], "did": null, "src": ["s8"]}
+   ],
+   "known_people": [
+    {"name": "James Gray Jackson", "title": "visitor and writer", "years": null, "did": "visited in 1820 and wrote of the flattened ruins", "src": ["s1"]},
+    {
+     "name": "Charles-Joseph Tissot",
+     "title": "scholar",
+     "years": [1828, 1884],
+     "did": "identified the ruins called Pharaoh's Palace in Arabic sources as Volubilis",
+     "src": ["s1"]
+    },
+    {"name": "Walter Burton Harris", "title": "writer for The Times", "years": null, "did": "visited between 1887 and 1889, before serious excavation", "src": ["s1"]},
+    {"name": "Henri de la Martiniere", "title": "French archaeologist", "years": null, "did": "led the first excavations from 1887 to 1892", "src": ["s1"]}
+   ],
+   "people": {"count": null, "language": null, "religion": null, "food": null, "clothes": null, "work": null, "money": null, "src": ["s1"]},
+   "city": {"look": "a field of fallen stone being identified and first dug", "has": ["ruins"], "area_km2": null},
+   "standing": ["roman-walls", "tingis-gate", "basilica", "capitoline-temple", "triumphal-arch", "gordian-palace", "house-of-orpheus"],
+   "events": [
+    {"year": 1755, "what": "An earthquake badly damaged the remaining ruins.", "src": ["s1"]},
+    {"year": 1820, "what": "James Gray Jackson found the standing buildings flattened.", "src": ["s1"]},
+    {"year": 1887, "what": "Henri de la Martiniere began the first excavations.", "src": ["s1"]}
+   ],
+   "src": ["s1"]
+  }
+ ],
+ "places": [
+  {
+   "id": "roman-walls",
+   "name": "Roman city walls",
+   "kind": "wall",
+   "years": [168, 1900],
+   "where": {"text": "around the Roman town", "near": null, "metres": null, "bearing": null},
+   "size": {"width": null, "depth": null, "height": null, "text": "2.6 km long, averaging 1.6 m thick"},
+   "made_of": null,
+   "look": "a circuit with towers and main gates flanked by towers",
+   "changes": [{"year": 1755, "what": "An earthquake caused severe destruction to the site.", "src": ["s1"]}],
+   "sure": {"level": "partly", "why": "sources give differing circuit length and tower count"},
+   "src": ["s1"]
+  },
+  {
+   "id": "tingis-gate",
+   "name": "Tingis Gate",
+   "kind": "gate",
+   "years": [168, 1900],
+   "where": {"text": "north-eastern entrance, at the far end of the main street", "near": null, "metres": null, "bearing": null},
+   "size": {"width": null, "depth": null, "height": null, "text": "no size given"},
+   "made_of": null,
+   "look": "a gate smaller than the triumphal arch",
+   "changes": [],
+   "sure": {"level": "partly", "why": "rebuilt in modern times"},
+   "src": ["s1"]
+  },
+  {
+   "id": "basilica",
+   "name": "Basilica",
+   "kind": "basilica",
+   "years": [101, 1900],
+   "where": {"text": "centre of the city, by the forum", "near": null, "metres": null, "bearing": null},
+   "size": {"width": 22.3, "depth": 42.2, "height": null, "text": "42.2 m long by 22.3 m wide, originally two storeys"},
+   "made_of": null,
+   "look": "a long public hall for justice and city government",
+   "changes": [{"year": 1755, "what": "An earthquake caused severe destruction to the site.", "src": ["s1"]}],
+   "sure": {"level": "estimated", "why": "101 is an estimate standing for the 2nd century; described in the source"},
+   "src": ["s1"]
+  },
+  {
+   "id": "capitoline-temple",
+   "name": "Capitoline Temple",
+   "kind": "temple",
+   "years": [101, 1900],
+   "where": {"text": "behind the basilica", "near": null, "metres": null, "bearing": null},
+   "size": {"width": null, "depth": null, "height": null, "text": "no size given"},
+   "made_of": null,
+   "look": "a temple with Corinthian columns up 13 steps, an altar in its arcaded court",
+   "changes": [{"year": 1755, "what": "An earthquake caused severe destruction to the site.", "src": ["s1"]}],
+   "sure": {"level": "estimated", "why": "101 is an estimate standing for the 2nd century; described in the source"},
+   "src": ["s1"]
+  },
+  {
+   "id": "triumphal-arch",
+   "name": "Arch of Caracalla",
+   "kind": "arch",
+   "years": [217, 1900],
+   "where": {"text": "on the main street", "near": null, "metres": null, "bearing": null},
+   "size": {"width": null, "depth": null, "height": null, "text": "no size given"},
+   "made_of": ["local stone"],
+   "look": "a single arch once crowned by a bronze six-horse chariot",
+   "changes": [
+    {"year": 217, "what": "Built by the governor for Caracalla and Julia Domna.", "src": ["s1"]},
+    {"year": 1722, "what": "Windus noted fragments of its inscription on the ground.", "src": ["s1"]}
+   ],
+   "sure": {"level": "documented", "why": "described in the source"},
+   "src": ["s1"]
+  },
+  {
+   "id": "gordian-palace",
+   "name": "Gordian Palace",
+   "kind": "palace",
+   "years": [101, 1900],
+   "where": {"text": "up the main street, the Decumanus Maximus", "near": null, "metres": null, "bearing": null},
+   "size": {"width": null, "depth": null, "height": null, "text": "the largest building in the city, 74 rooms"},
+   "made_of": null,
+   "look": "two houses joined, with courtyards and private baths, probably the governor's residence",
+   "changes": [{"year": 240, "what": "Rebuilt in the reign of Gordian III, in the mid-3rd century.", "src": ["s1"]}],
+   "sure": {"level": "estimated", "why": "101 is an estimate standing for the 2nd century; described in the source"},
+   "src": ["s1"]
+  },
+  {
+   "id": "house-of-orpheus",
+   "name": "House of Orpheus",
+   "kind": "house",
+   "years": [101, 1900],
+   "where": {"text": "southern part of the city", "near": null, "metres": null, "bearing": null},
+   "size": {"width": null, "depth": null, "height": null, "text": "no size given"},
+   "made_of": null,
+   "look": "a large house named for its mosaic of Orpheus playing to animals",
+   "changes": [],
+   "sure": {"level": "estimated", "why": "101 is an estimate standing for the 2nd century; described in the source"},
+   "src": ["s1"]
+  }
+ ],
+ "open": [
+  "What did the town look like under the Mauretanian kings?",
+  "How high was the triumphal arch and how large was the Capitoline Temple?",
+  "Who governed the town between the Roman withdrawal and Idris I?"
+ ],
+ "sources": {
+  "s1": {"title": "Volubilis (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Volubilis"},
+  "s2": {"title": "Fez, Morocco (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Fez,_Morocco"},
+  "s3": {"title": "Rulers: Roman Empire", "url": "https://www.wikidata.org/wiki/Q2277"},
+  "s4": {"title": "Rulers: Almoravid Empire", "url": "https://www.wikidata.org/wiki/Q75613"},
+  "s5": {"title": "Rulers: Almohad Caliphate", "url": "https://www.wikidata.org/wiki/Q199688"},
+  "s6": {"title": "Rulers: Marinid Sultanate", "url": "https://www.wikidata.org/wiki/Q582861"},
+  "s7": {"title": "Rulers: Wattasid Sultanate", "url": "https://www.wikidata.org/wiki/Q970799"},
+  "s8": {"title": "Rulers: Saadi Sultanate", "url": "https://www.wikidata.org/wiki/Q14566713"}
+ }
+}

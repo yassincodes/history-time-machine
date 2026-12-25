@@ -1,0 +1,297 @@
+{
+ "id": "djenne",
+ "name": "Djenné",
+ "at": [13.9056, -4.555],
+ "years": [-200, 1900],
+ "about": "A mud-brick river town in Mali, once a great market on the Saharan trade, beside the much older site of Djenne-Djeno.",
+ "eras": [
+  {
+   "years": [-200, 999],
+   "title": "Old Djenne grows on a nearby mound",
+   "state": "Local chiefs",
+   "leaders": null,
+   "known_people": [
+    {
+     "name": "Siigha",
+     "title": "First Muslim ruler, presumably mythical",
+     "years": null,
+     "did": "Named in tradition as the first Muslim ruler; the page calls him presumably mythical.",
+     "src": ["s1"]
+    }
+   ],
+   "people": {"count": [{"min": 10000, "max": 26000, "year": 800}], "language": null, "religion": null, "food": null, "clothes": null, "work": null, "money": null, "src": ["s1"]},
+   "city": {"look": "The town of Djenne-Djeno, 2.5 km south-east of the present one, by 300 to 850 a large walled settlement.", "has": ["walls"], "area_km2": null},
+   "standing": ["djenne-djeno"],
+   "events": [
+    {"year": -200, "what": "Djenne-Djeno is first settled, around this year, according to excavations.", "src": ["s1"]},
+    {"year": 800, "what": "An estimate puts the town and its surroundings at 10,000 to 26,000 people.", "src": ["s1"]}
+   ],
+   "src": ["s1"]
+  },
+  {
+   "years": [1000, 1470],
+   "title": "The present town rises under Mali influence",
+   "state": "Free town, a vassal of Mali by one chronicle",
+   "leaders": null,
+   "known_people": [
+    {
+     "name": "Kunburu",
+     "title": "Sultan of Djenne",
+     "years": null,
+     "did": "Became a Muslim around 1200, according to a chronicle, and had his palace pulled down to build a mosque.",
+     "src": ["s2"]
+    },
+    {"name": "Antonio Malfante", "title": "Genoese merchant in the Sahara", "years": null, "did": "Wrote in 1447 about the Saharan trade he had heard of.", "src": ["s1"]},
+    {
+     "name": "Diogo Gomes",
+     "title": "Portuguese voyager on the Gambia",
+     "years": null,
+     "did": "Reported echoes of a war between Djenne and the rising Songhai.",
+     "src": ["s1"]
+    }
+   ],
+   "people": {
+    "count": null,
+    "language": null,
+    "religion": "Islam spread among the rulers from about 1200.",
+    "food": null,
+    "clothes": null,
+    "work": "Trade in gold, salt and slaves across the Sahara.",
+    "money": null,
+    "src": ["s1", "s2"]
+   },
+   "city": {"look": "A new mud-brick town on the present site with a first mosque, while old Djenne is slowly left empty.", "has": ["great mosque", "walls"], "area_km2": null},
+   "standing": ["djenne-djeno", "first-mosque"],
+   "events": [
+    {"year": 1200, "what": "By a chronicle, Sultan Kunburu turns Muslim around this year and builds the first mosque on the palace site.", "src": ["s2"]},
+    {"year": 1400, "what": "By this year the old site of Djenne-Djeno is abandoned.", "src": ["s1"]}
+   ],
+   "src": ["s1"]
+  },
+  {
+   "years": [1471, 1590],
+   "title": "A great market of the Songhai Empire",
+   "state": "Songhai Empire",
+   "leaders": [
+    {"name": "Sonni Ali", "title": "Songhai ruler", "years": null, "did": "Conquered the town in 1471.", "src": ["s1"]},
+    {"name": "Askia Muhammad I", "title": "Songhai ruler", "years": null, "did": "Took over power, which the town quickly accepted.", "src": ["s1"]}
+   ],
+   "known_people": [
+    {
+     "name": "Duarte Pacheco Pereira",
+     "title": "Portuguese sea captain",
+     "years": null,
+     "did": "Wrote of a city with a stone wall and much gold, where tin, copper, cloth and salt were prized.",
+     "src": ["s1"]
+    },
+    {
+     "name": "Leo Africanus",
+     "title": "Traveller and writer",
+     "years": null,
+     "did": "Described houses of clay with straw roofs, much grain, fish and cotton, and trade with North Africa.",
+     "src": ["s1"]
+    },
+    {
+     "name": "Joao de Barros",
+     "title": "Portuguese historian",
+     "years": null,
+     "did": "Wrote in the 1520s that the town had once been more famous than Timbuktu.",
+     "src": ["s1"]
+    },
+    {
+     "name": "Askia Muhammad I",
+     "title": "Songhai ruler",
+     "years": null,
+     "did": "Rebuilt the first mosque at the end of the 15th century, according to one interpretation.",
+     "src": ["s2"]
+    }
+   ],
+   "people": {
+    "count": [{"min": 40000, "max": 40000, "year": 1500}],
+    "language": null,
+    "religion": "Islam.",
+    "food": "Rice, barley, meat from livestock and fish.",
+    "clothes": "Red and blue cloth was prized.",
+    "work": "Trade, farming, herding, fishing and cotton.",
+    "money": "Unstamped gold served as money.",
+    "src": ["s1"]
+   },
+   "city": {
+    "look": "A large walled trading town on the river, reached by narrow canoes in the flood season.",
+    "has": ["walls", "great mosque", "market", "harbour"],
+    "area_km2": null
+   },
+   "standing": ["first-mosque", "town-wall"],
+   "events": [
+    {"year": 1471, "what": "Sonni Ali of Songhai conquers the town.", "src": ["s1"]},
+    {"year": 1510, "what": "Leo Africanus says he visited Mali about now; his account of Djenne was finished in 1526.", "src": ["s1"]}
+   ],
+   "src": ["s1"]
+  },
+  {
+   "years": [1591, 1669],
+   "title": "Moroccan rule",
+   "state": "Saadian Morocco, losing control by 1630",
+   "leaders": null,
+   "known_people": [
+    {"name": "al-Sadi", "title": "Chronicler", "years": null, "did": "Described the town and its market in the Tarikh al-Sudan.", "src": ["s1"]},
+    {"name": "Judar Pasha", "title": "Commander of the Moroccan army", "years": null, "did": "Led the army that defeated Songhai in 1591.", "src": ["s1"]}
+   ],
+   "people": {"count": null, "language": null, "religion": "Islam.", "food": null, "clothes": null, "work": "Caravan trade that fed Timbuktu.", "money": null, "src": ["s1"]},
+   "city": {"look": "A walled market town where caravan goods pass to and from Timbuktu.", "has": ["walls", "great mosque", "market"], "area_km2": null},
+   "standing": ["first-mosque", "town-wall"],
+   "events": [
+    {"year": 1591, "what": "Songhai is defeated at Tondibi by a Moroccan army.", "src": ["s1"]},
+    {"year": 1599, "what": "A Mali attempt to retake power is beaten by the Moroccans outside the walls.", "src": ["s1"]}
+   ],
+   "src": ["s1"]
+  },
+  {
+   "years": [1670, 1817],
+   "title": "Part of the Segou kingdom",
+   "state": "Bamana Kingdom of Segou",
+   "leaders": null,
+   "known_people": null,
+   "people": {"count": null, "language": null, "religion": "Islam.", "food": null, "clothes": null, "work": "Trade and farming.", "money": null, "src": ["s1"]},
+   "city": {"look": "A mud-brick river town under Segou.", "has": ["walls", "great mosque", "market"], "area_km2": null},
+   "standing": ["first-mosque", "town-wall"],
+   "events": [{"year": 1670, "what": "The town becomes part of the Segou kingdom, where it stays until 1818.", "src": ["s1"]}],
+   "src": ["s1"]
+  },
+  {
+   "years": [1818, 1860],
+   "title": "The Massina state of Seku Amadu",
+   "state": "Massina Empire",
+   "leaders": [{"name": "Seku Amadu", "title": "Ruler of Massina", "years": null, "did": "Rebuilt the mosque on stricter lines.", "src": ["s2"]}],
+   "known_people": [
+    {
+     "name": "Rene Caillie",
+     "title": "French explorer",
+     "years": null,
+     "did": "Came disguised as a Muslim in 1828, the first European to visit; he described the walls and houses.",
+     "src": ["s1"]
+    },
+    {"name": "Seku Amadu", "title": "Fulani ruler of Massina", "years": null, "did": "Took the roof off the old mosque and built a plainer new one.", "src": ["s2"]}
+   ],
+   "people": {
+    "count": null,
+    "language": null,
+    "religion": "Islam, in a strict form under Seku Amadu.",
+    "food": null,
+    "clothes": null,
+    "work": "Trade; slaves did the cooking.",
+    "money": null,
+    "src": ["s1"]
+   },
+   "city": {
+    "look": "A town about two and a half miles round inside a poor earth wall with several small gates; sun-dried brick houses with stairs to roof terraces.",
+    "has": ["walls", "gates", "mosque", "houses"],
+    "area_km2": null
+   },
+   "standing": ["first-mosque", "town-wall", "seku-amadu-mosque"],
+   "events": [
+    {"year": 1818, "what": "Seku Amadu brings the town into the Massina Empire.", "src": ["s1"]},
+    {"year": 1828, "what": "Rene Caillie visits the town.", "src": ["s1"]},
+    {"year": 1834, "what": "Seku Amadu builds a new mosque, between 1834 and 1836, east of the old one.", "src": ["s2"]}
+   ],
+   "src": ["s1", "s2"]
+  },
+  {
+   "years": [1861, 1892],
+   "title": "Under the Toucouleur of Umar Tall",
+   "state": "Toucouleur Empire",
+   "leaders": [{"name": "Umar Tall", "title": "Ruler of the Toucouleur Empire", "years": null, "did": "Brought the town into his empire.", "src": ["s1"]}],
+   "known_people": null,
+   "people": {"count": null, "language": null, "religion": "Islam.", "food": null, "clothes": null, "work": "Trade and farming.", "money": null, "src": ["s1"]},
+   "city": {"look": "A walled mud-brick town; some houses have a massive covered porch between two buttresses.", "has": ["walls", "mosque", "houses"], "area_km2": null},
+   "standing": ["town-wall", "seku-amadu-mosque"],
+   "events": [{"year": 1861, "what": "The town becomes part of the Toucouleur Empire under Umar Tall.", "src": ["s1"]}],
+   "src": ["s1"]
+  },
+  {
+   "years": [1893, 1900],
+   "title": "French occupation",
+   "state": "French Senegal and West Africa",
+   "leaders": [{"name": "Louis Archinard", "title": "French commander", "years": null, "did": "Occupied the town.", "src": ["s1"]}],
+   "known_people": [{"name": "Louis Archinard", "title": "French commander", "years": null, "did": "Led the force that occupied the town in April 1893.", "src": ["s1"]}],
+   "people": {
+    "count": null,
+    "language": null,
+    "religion": "Islam.",
+    "food": null,
+    "clothes": null,
+    "work": "Farming, fishing and herding, and a declining trade.",
+    "money": null,
+    "src": ["s1"]
+   },
+   "city": {"look": "An adobe-walled town with Seku Amadu's mosque still in use.", "has": ["walls", "mosque", "houses"], "area_km2": null},
+   "standing": ["town-wall", "seku-amadu-mosque"],
+   "events": [{"year": 1893, "what": "French forces under Louis Archinard occupy the town in April.", "src": ["s1"]}],
+   "src": ["s1"]
+  }
+ ],
+ "places": [
+  {
+   "id": "djenne-djeno",
+   "name": "Djenne-Djeno",
+   "kind": "settlement",
+   "years": [-200, 1400],
+   "where": {"text": "2.5 km south-east of the present town", "near": null, "metres": null, "bearing": null},
+   "size": {"width": null, "depth": null, "height": null, "text": null},
+   "made_of": null,
+   "look": "A large mound town, walled in its great period.",
+   "changes": [],
+   "sure": {"level": "documented", "why": "dated by excavations"},
+   "src": ["s1"]
+  },
+  {
+   "id": "first-mosque",
+   "name": "First great mosque",
+   "kind": "mosque",
+   "years": [1200, 1830],
+   "where": {"text": "Centre of town, on the site of a former palace", "near": "center", "metres": 73, "bearing": 243},
+   "size": {"width": null, "depth": null, "height": null, "text": null},
+   "made_of": ["mud brick"],
+   "look": "A mud-brick mosque with towers and a surrounding wall added by later sultans.",
+   "changes": [{"year": 1830, "what": "Seku Amadu removes its roof timbers.", "src": ["s2"]}],
+   "sure": {"level": "estimated", "why": "the date rests on a chronicle; dates from 1200 to 1330 have been suggested"},
+   "src": ["s2"]
+  },
+  {
+   "id": "town-wall",
+   "name": "Town wall",
+   "kind": "wall",
+   "years": [1508, 1900],
+   "where": {"text": "Around the town", "near": null, "metres": null, "bearing": null},
+   "size": {"width": null, "depth": 0.36, "height": 3.0, "text": "Caillie: about 3.0 m high and 0.36 m thick, about 4 km round"},
+   "made_of": ["earth"],
+   "look": "An earth wall with several small gates; a writer of about 1506 to 1508 calls it stone.",
+   "changes": [],
+   "sure": {"level": "documented", "why": "seen by travellers; the first year is that of the earliest report"},
+   "src": ["s1"]
+  },
+  {
+   "id": "seku-amadu-mosque",
+   "name": "Seku Amadu's mosque",
+   "kind": "mosque",
+   "years": [1836, 1900],
+   "where": {"text": "East of the old mosque, on the former palace site", "near": null, "metres": null, "bearing": null},
+   "size": {"width": null, "depth": null, "height": null, "text": null},
+   "made_of": null,
+   "look": "A plain, austere mosque.",
+   "changes": [],
+   "sure": {"level": "documented", "why": "built between 1834 and 1836, replaced in 1906"},
+   "src": ["s2"]
+  }
+ ],
+ "open": [
+  "When was the present town first settled?",
+  "When was the first great mosque built?",
+  "Was the town wall of the 1500s of stone or of earth?",
+  "What did ordinary people wear?"
+ ],
+ "sources": {
+  "s1": {"title": "Djenné (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Djenn%C3%A9"},
+  "s2": {"title": "Great Mosque of Djenné (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Great_Mosque_of_Djenn%C3%A9"}
+ }
+}
