@@ -13,7 +13,7 @@ The files are in `../site/atlas/`, one JSON file for each city. The format and t
 
 Clothes, food and real sizes were filled on 2026-12-24 as far as the pages allowed. The network of power covers 49 cities. Next: the 25 network files in `net-left/`, then more cities.
 
-Tools for new cities, all working from a local cache of Wikipedia pages (`RESIM_CACHE`): `pull.py` reads the pages slowly, `draft.py` turns them into drafts, `digest.py` cuts one city to what a writer needs (the cheap way), `source.py` searches a page and verifies a city against its pages, `finish.py` fills rulers and positions, `net.py` joins a network file or refuses it, `follow.py` packs the page that follows the work, `pack.py` packs the site. Letting outside agents in comes later.
+Tools for new cities, all working from a local cache of Wikipedia pages (`RESIM_CACHE`): `pull.py` reads the pages slowly, `draft.py` turns them into drafts, `digest.py` cuts one city to what a writer needs (the cheap way), `bulk.py` takes thousands of pages at once from Wikipedia's own download copy, `source.py` searches a page and verifies a city against its pages, `finish.py` fills rulers and positions, `net.py` joins a network file or refuses it, `follow.py` packs the page that follows the work, `pack.py` packs the site. Letting outside agents in comes later.
 
 ## The network of power (started 2026-12-24)
 `../site/atlas/power.json`, written for 49 cities: 560 people, 208 groups, 513 ties, 212 turns. `net-left/` holds the files `net.py` refused, mostly because a year is not on the page they name. The form is in `../site/atlas/README.md`.
