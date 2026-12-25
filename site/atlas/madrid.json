@@ -1,0 +1,405 @@
+{
+ "id": "madrid",
+ "name": "Madrid",
+ "at": [40.42, -3.7],
+ "years": [865, 1900],
+ "about": "A fortress town on the Manzanares that began under the emirs of Cordoba, passed to Castile and became the capital of the Spanish monarchy in 1561.",
+ "eras": [
+  {
+   "years": [865, 1082],
+   "title": "A Muslim fortress on the Manzanares",
+   "state": "Emirate and Caliphate of Cordoba, then the Taifa of Toledo",
+   "leaders": [{"name": "Muhammad I", "title": "Emir of Cordoba", "years": null, "did": "has the citadel built to protect Toledo from northern attacks", "src": ["s2", "s1"]}],
+   "known_people": [
+    {"name": "Ahmad ibn Muhammad al-Razi", "title": "Cordoban chronicler", "years": null, "did": "mentions the castle of Madrid in the 10th century", "src": ["s1"]},
+    {
+     "name": "Isidro",
+     "title": "farmworker and well maker, later a saint",
+     "years": null,
+     "did": "born here according to tradition and known for a pious life",
+     "src": ["s2"]
+    }
+   ],
+   "people": {
+    "count": [{"min": 0, "max": 2000, "year": 950}],
+    "language": null,
+    "religion": "Islam",
+    "food": null,
+    "clothes": null,
+    "work": "garrison duty on the frontier",
+    "money": null,
+    "src": ["s1"]
+   },
+   "city": {"look": "A walled citadel and alcazar on a steep river bank with a few houses outside", "has": ["walls", "castle", "river"], "area_km2": null},
+   "standing": ["town-wall"],
+   "events": [{"year": 886, "what": "By this year the citadel has been built, some time from 852", "src": ["s1"]}],
+   "src": ["s1", "s2"]
+  },
+  {
+   "years": [1083, 1345],
+   "title": "A Christian frontier town",
+   "state": "Kingdom of Leon and Castile",
+   "leaders": [
+    {"name": "Alfonso VI", "title": "King of Leon and Castile", "years": null, "did": "seizes the town", "src": ["s2", "s1"]},
+    {"name": "Alfonso VIII", "title": "King of Castile", "years": null, "did": "gives the town its first charter in 1202", "src": ["s2"]},
+    {"name": "Ferdinand III", "title": "King", "years": null, "did": "expands the charter in 1222", "src": ["s2"]},
+    {"name": "Ferdinand IV", "title": "King", "years": null, "did": "holds the first Courts of Castile here in 1309", "src": ["s2"]}
+   ],
+   "known_people": [
+    {"name": "al-Idrisi", "title": "geographer", "years": null, "did": "describes a small city and solid fortress, well populated", "src": ["s1"]},
+    {
+     "name": "Isidro",
+     "title": "farmworker and well maker, later a saint",
+     "years": null,
+     "did": "born here according to tradition and known for a pious life",
+     "src": ["s2"]
+    }
+   ],
+   "people": {
+    "count": null,
+    "language": null,
+    "religion": "Christians in the centre; Muslims and Jews moved to the suburbs",
+    "food": "crops from irrigated fields",
+    "clothes": null,
+    "work": "farming with many irrigated crops, more than herding",
+    "money": null,
+    "src": ["s1", "s2"]
+   },
+   "city": {"look": "A small fortified town with parish churches and brick bell towers, fields around it", "has": ["walls", "castle", "churches", "fields"], "area_km2": null},
+   "standing": ["san-nicolas", "town-wall"],
+   "events": [
+    {"year": 1085, "what": "The town is in Christian hands; sources give 1083 or 1085", "src": ["s2", "s1"]},
+    {"year": 1110, "what": "Almoravid raids destroy the walls", "src": ["s2"]},
+    {"year": 1202, "what": "The town receives its first charter", "src": ["s2", "s3"]}
+   ],
+   "src": ["s2", "s1"]
+  },
+  {
+   "years": [1346, 1560],
+   "title": "A favoured seat of the Castilian court",
+   "state": "Crown of Castile",
+   "leaders": [
+    {"name": "Alfonso XI", "title": "King of Castile", "years": null, "did": "sets up a council of 12 regidores", "src": ["s2"]},
+    {"name": "Henry III", "title": "King of Castile", "years": [1379, 1406], "did": "rebuilds the town after a fire and founds El Pardo", "src": ["s1"]},
+    {"name": "Henry IV", "title": "King of Castile", "years": null, "did": "spends much time here and dies here", "src": ["s1"]}
+   ],
+   "known_people": [
+    {"name": "Leo V of Armenia", "title": "exiled king", "years": null, "did": "is given the lordship of the town in 1383", "src": ["s1"]},
+    {"name": "Antonio de Astudillo", "title": "corregidor", "years": null, "did": "is deposed by the Comunero rebels in 1520", "src": ["s1"]},
+    {"name": "Juan Zapata", "title": "militia captain", "years": null, "did": "leads the town militia for the Comunero cause", "src": ["s1"]},
+    {"name": "Pedro de Montemayor", "title": "Comunero", "years": null, "did": "is caught and executed by royalists in 1520", "src": ["s1"]},
+    {"name": "Miguel de Cervantes", "title": "writer", "years": null, "did": "is born in 1547, according to a timeline", "src": ["s3"]}
+   ],
+   "people": {
+    "count": [{"min": 4060, "max": 4060, "year": 1530}],
+    "language": null,
+    "religion": "Christians, with Jews until 1492 and Muslims until forced conversion in 1502",
+    "food": null,
+    "clothes": null,
+    "work": "farming; Muslim master builders run public works and water channels",
+    "money": "coins struck at a local mint from 1467 to 1471",
+    "src": ["s1"]
+   },
+   "city": {"look": "A walled market town with royal visits, water channels and new churches", "has": ["walls", "castle", "churches", "mint"], "area_km2": null},
+   "standing": ["san-nicolas", "descalzas", "town-wall"],
+   "events": [
+    {"year": 1383, "what": "Leo V of Armenia is given the lordship", "src": ["s1"]},
+    {"year": 1492, "what": "Jews are ordered to leave or convert; most convert", "src": ["s1"]},
+    {"year": 1520, "what": "The Comunero revolt takes the town", "src": ["s1"]}
+   ],
+   "src": ["s1", "s2"]
+  },
+  {
+   "years": [1561, 1699],
+   "title": "Capital of the Spanish monarchy",
+   "state": "Spanish Monarchy",
+   "leaders": [
+    {"name": "Philip II", "title": "King of Spain", "years": null, "did": "moves the court here and has the Segovia bridge built", "src": ["s1", "s4"]},
+    {"name": "Philip III", "title": "King", "years": null, "did": "moves the court to Valladolid in 1601 and back in 1606", "src": ["s3", "s1"]},
+    {"name": "Philip IV", "title": "King", "years": null, "did": "orders the Santa Cruz palace", "src": ["s5"]}
+   ],
+   "known_people": [
+    {"name": "Juan de Herrera", "title": "architect", "years": null, "did": "designs the Segovia bridge", "src": ["s4"]},
+    {"name": "Juan Gómez de Mora", "title": "architect", "years": null, "did": "works on the Plaza Mayor, Santa Cruz palace and other buildings", "src": ["s2", "s5"]},
+    {"name": "Joanna of Austria", "title": "princess", "years": null, "did": "founds the Descalzas Reales convent and is buried there", "src": ["s6"]},
+    {"name": "Tomás Luis de Victoria", "title": "composer", "years": null, "did": "works at the Descalzas convent from 1587 to 1611", "src": ["s6"]},
+    {"name": "Miguel de Cervantes", "title": "writer", "years": null, "did": "publishes Don Quixote in 1605 in these years of the court", "src": ["s3"]},
+    {"name": "Alberto de la Madre de Dios", "title": "friar architect", "years": null, "did": "designs and builds the Encarnación monastery", "src": ["s7"]}
+   ],
+   "people": {
+    "count": [{"min": 37500, "max": 37500, "year": 1594}],
+    "language": null,
+    "religion": "Roman Catholic",
+    "food": "meat and fish are scarce for the poor",
+    "clothes": null,
+    "work": "court service, servants and slaves, few craftsmen, traders and goldsmiths; more a place of consumption than production",
+    "money": null,
+    "src": ["s1", "s2"]
+   },
+   "city": {
+    "look": "A crowded court city with slate spires, convents, a main square and palaces",
+    "has": ["palaces", "square", "convents", "bridge", "churches"],
+    "area_km2": null
+   },
+   "standing": ["segovia-bridge", "san-nicolas", "descalzas", "encarnacion", "santa-cruz", "town-wall"],
+   "events": [
+    {"year": 1561, "what": "Philip II moves the court to Madrid", "src": ["s1", "s2"]},
+    {"year": 1601, "what": "The court leaves for Valladolid and about half the people go", "src": ["s1"]},
+    {"year": 1619, "what": "The Plaza Mayor is laid out", "src": ["s3"]},
+    {"year": 1661, "what": "The Gazeta de Madrid starts", "src": ["s3"]}
+   ],
+   "src": ["s1", "s2"]
+  },
+  {
+   "years": [1700, 1807],
+   "title": "Bourbon reforms",
+   "state": "Spanish Monarchy under the Bourbons",
+   "leaders": [
+    {"name": "Philip V", "title": "King of Spain", "years": null, "did": "starts a new Royal Palace, a tapestry factory and royal academies", "src": ["s1", "s2"]},
+    {"name": "Charles III", "title": "King of Spain", "years": null, "did": "turns it into a modern city with street lighting and reforms", "src": ["s1"]}
+   ],
+   "known_people": [
+    {"name": "Marquis of Esquilache", "title": "Sicilian minister", "years": null, "did": "brings in lighting and bans the long cape and wide hat", "src": ["s1"]},
+    {"name": "Pedro de Ribera", "title": "architect", "years": null, "did": "builds the Toledo bridge", "src": ["s8"]},
+    {"name": "Santiago Bonavía", "title": "architect", "years": null, "did": "designs the church of Saint Michael", "src": ["s9"]},
+    {"name": "Bárbara de Braganza", "title": "Queen", "years": null, "did": "founds the Salesas convent", "src": ["s10"]},
+    {"name": "Francisco Bayeu", "title": "painter", "years": null, "did": "paints ceilings at the Encarnación", "src": ["s7"]}
+   ],
+   "people": {
+    "count": [{"min": 150000, "max": 200000, "year": 1800}],
+    "language": null,
+    "religion": "Roman Catholic",
+    "food": null,
+    "clothes": "the long cape and wide-brimmed hat are traditional dress, and a ban on them starts riots",
+    "work": "royal workshops, court and domestic service",
+    "money": null,
+    "src": ["s1", "s2"]
+   },
+   "city": {
+    "look": "A royal capital with a new palace, Baroque churches, lanterns, gates and many carriages",
+    "has": ["palace", "gates", "bridges", "street lights", "churches"],
+    "area_km2": null
+   },
+   "standing": ["segovia-bridge", "toledo-bridge", "san-nicolas", "descalzas", "encarnacion", "san-miguel", "santa-barbara", "santa-cruz", "town-wall"],
+   "events": [
+    {"year": 1734, "what": "The old Alcazar burns down", "src": ["s3"]},
+    {"year": 1766, "what": "The Esquilache riots break out", "src": ["s1", "s3"]},
+    {"year": 1778, "what": "The Puerta de Alcalá is opened", "src": ["s3"]},
+    {"year": 1782, "what": "The Bank of San Carlos is founded", "src": ["s2"]}
+   ],
+   "src": ["s1", "s2"]
+  },
+  {
+   "years": [1808, 1870],
+   "title": "Uprising, liberal state and widening",
+   "state": "Spanish Monarchy; French occupation 1808-1812",
+   "leaders": [
+    {"name": "Joseph Bonaparte", "title": "King", "years": null, "did": "enters as king and is mocked by the people", "src": ["s7"]},
+    {"name": "Ferdinand VII", "title": "King of Spain", "years": null, "did": "returns to the throne in 1814", "src": ["s1"]},
+    {"name": "Isabella II", "title": "Queen of Spain", "years": null, "did": "reigns until the revolution of 1868", "src": ["s1"]}
+   ],
+   "known_people": [
+    {"name": "Pedro Velarde y Santillán", "title": "officer", "years": null, "did": "helps arm civilians in the 1808 fighting", "src": ["s1"]},
+    {"name": "Leopoldo O'Donnell", "title": "general", "years": null, "did": "leads the rising of 1854", "src": ["s1"]},
+    {"name": "Juan Álvarez Mendizábal", "title": "finance minister", "years": null, "did": "seizes church property, after which convents are pulled down", "src": ["s1"]},
+    {"name": "Carlos María de Castro", "title": "planner", "years": null, "did": "draws the plan to widen the city", "src": ["s1"]},
+    {"name": "General Prim", "title": "prime minister", "years": null, "did": "is shot in his carriage in 1870", "src": ["s1"]}
+   ],
+   "people": {
+    "count": null,
+    "language": null,
+    "religion": "Roman Catholic",
+    "food": null,
+    "clothes": null,
+    "work": "merchants, finance and a stock exchange; little industry",
+    "money": null,
+    "src": ["s1", "s2"]
+   },
+   "city": {
+    "look": "A dense walled city that loses convents for wider streets and gains a museum, an opera house and new water",
+    "has": ["museum", "opera", "stock exchange", "railway", "aqueduct water"],
+    "area_km2": null
+   },
+   "standing": ["segovia-bridge", "toledo-bridge", "san-nicolas", "descalzas", "encarnacion", "san-miguel", "santa-barbara", "santa-cruz", "town-wall", "lozoya-fountain"],
+   "events": [
+    {"year": 1808, "what": "The people rise against the French on 2 May", "src": ["s1", "s2"]},
+    {"year": 1819, "what": "The Prado museum is set up", "src": ["s3"]},
+    {"year": 1858, "what": "Water from the Lozoya arrives by the Isabel II canal", "src": ["s1"]},
+    {"year": 1868, "what": "The city walls are taken down", "src": ["s3"]}
+   ],
+   "src": ["s1", "s3"]
+  },
+  {
+   "years": [1871, 1900],
+   "title": "A service and finance capital",
+   "state": "Spanish Monarchy",
+   "leaders": [
+    {"name": "Amadeo I of Spain", "title": "King", "years": [1870, 1873], "did": null, "src": ["s12"]},
+    {"name": "Alfonso XII of Spain", "title": "King", "years": [1874, 1885], "did": null, "src": ["s12"]},
+    {"name": "Alfonso XIII", "title": "King", "years": [1886, 1900], "did": null, "src": ["s12"]}
+   ],
+   "known_people": null,
+   "people": {
+    "count": [{"min": 397816, "max": 397816, "year": 1877}, {"min": 539835, "max": 539835, "year": 1900}],
+    "language": "Spanish",
+    "religion": "Roman Catholic",
+    "food": null,
+    "clothes": null,
+    "work": "banking, services, rail trade and cheap labour",
+    "money": null,
+    "src": ["s1", "s3", "s2"]
+   },
+   "city": {"look": "A growing city with trams, electric street lamps and new districts", "has": ["trams", "electricity", "railway", "bank", "bull ring"], "area_km2": null},
+   "standing": ["segovia-bridge", "toledo-bridge", "san-nicolas", "descalzas", "encarnacion", "san-miguel", "santa-barbara", "santa-cruz", "lozoya-fountain"],
+   "events": [{"year": 1871, "what": "The first tram service starts", "src": ["s1"]}, {"year": 1891, "what": "The Bank of Spain building is finished", "src": ["s3"]}],
+   "src": ["s1", "s3"]
+  }
+ ],
+ "places": [
+  {
+   "id": "segovia-bridge",
+   "name": "Bridge of Segovia",
+   "kind": "bridge",
+   "years": [1584, 1900],
+   "where": {"text": "Over the Manzanares", "near": "center", "metres": 2058, "bearing": 251},
+   "size": {"width": null, "depth": null, "height": null, "text": "nine spans"},
+   "made_of": ["granite"],
+   "look": "A granite bridge of nine spans",
+   "changes": [],
+   "sure": {"level": "documented", "why": "Built 1582 to 1584"},
+   "src": ["s4"]
+  },
+  {
+   "id": "toledo-bridge",
+   "name": "Bridge of Toledo",
+   "kind": "bridge",
+   "years": [1732, 1900],
+   "where": {"text": "Over the Manzanares", "near": "center", "metres": 2586, "bearing": 209},
+   "size": {"width": null, "depth": null, "height": null, "text": null},
+   "made_of": null,
+   "look": "A Baroque bridge",
+   "changes": [],
+   "sure": {"level": "documented", "why": "Built 1718 to 1732"},
+   "src": ["s8"]
+  },
+  {
+   "id": "san-nicolas",
+   "name": "Church of San Nicolás",
+   "kind": "church",
+   "years": [1202, 1900],
+   "where": {"text": "In the old centre", "near": "center", "metres": 1118, "bearing": 245},
+   "size": {"width": null, "depth": null, "height": null, "text": "lower tower bricks 30 by 15 cm"},
+   "made_of": ["brick", "stone"],
+   "look": "A parish church with a brick tower of the 12th century and later slate spire",
+   "changes": [],
+   "sure": {"level": "documented", "why": "Named in the law of 1202"},
+   "src": ["s11"]
+  },
+  {
+   "id": "descalzas",
+   "name": "Convent of Las Descalzas Reales",
+   "kind": "convent",
+   "years": [1559, 1900],
+   "where": {"text": "In the centre", "near": "center", "metres": 558, "bearing": 250},
+   "size": {"width": null, "depth": null, "height": null, "text": null},
+   "made_of": null,
+   "look": "A royal convent of Poor Clare nuns",
+   "changes": [],
+   "sure": {"level": "documented", "why": "Founded in 1559"},
+   "src": ["s6"]
+  },
+  {
+   "id": "encarnacion",
+   "name": "Royal Monastery of La Encarnación",
+   "kind": "monastery",
+   "years": [1616, 1900],
+   "where": {"text": "Near the royal palace", "near": "center", "metres": 965, "bearing": 269},
+   "size": {"width": null, "depth": null, "height": null, "text": null},
+   "made_of": null,
+   "look": "A monastery of nuns built for the crown",
+   "changes": [],
+   "sure": {"level": "documented", "why": "Built 1611 to 1616"},
+   "src": ["s7"]
+  },
+  {
+   "id": "san-miguel",
+   "name": "Church of Saint Michael",
+   "kind": "church",
+   "years": [1745, 1900],
+   "where": {"text": "San Justo Street", "near": "center", "metres": 1031, "bearing": 232},
+   "size": {"width": null, "depth": null, "height": null, "text": null},
+   "made_of": null,
+   "look": "A Baroque church with a painted dome",
+   "changes": [],
+   "sure": {"level": "documented", "why": "Finished in 1745"},
+   "src": ["s9"]
+  },
+  {
+   "id": "santa-barbara",
+   "name": "Church of Santa Bárbara",
+   "kind": "church",
+   "years": [1757, 1900],
+   "where": {"text": "In the Salesas convent", "near": "center", "metres": 719, "bearing": 46},
+   "size": {"width": null, "depth": null, "height": null, "text": null},
+   "made_of": null,
+   "look": "A church built for the Visitation nuns",
+   "changes": [],
+   "sure": {"level": "documented", "why": "Built 1750 to 1758"},
+   "src": ["s10"]
+  },
+  {
+   "id": "santa-cruz",
+   "name": "Santa Cruz Palace",
+   "kind": "palace",
+   "years": [1636, 1900],
+   "where": {"text": "Near Santa Cruz church", "near": "center", "metres": 786, "bearing": 220},
+   "size": {"width": null, "depth": null, "height": null, "text": null},
+   "made_of": null,
+   "look": "First a court and jail; a fire of 1791 left only the front before rebuilding",
+   "changes": [{"year": 1791, "what": "A fire destroys all but the facade", "src": ["s5"]}],
+   "sure": {"level": "partly", "why": "Rebuilding after the fire is not described"},
+   "src": ["s5"]
+  },
+  {
+   "id": "town-wall",
+   "name": "City walls",
+   "kind": "wall",
+   "years": [865, 1868],
+   "where": {"text": "Around the town", "near": null, "metres": null, "bearing": null},
+   "size": {"width": null, "depth": null, "height": null, "text": "the first citadel and alcazar covered about 8 hectares"},
+   "made_of": null,
+   "look": "Walls of the citadel and later town, rebuilt and enlarged over time",
+   "changes": [],
+   "sure": {"level": "partly", "why": "Only the citadel size and the removal are given"},
+   "src": ["s1", "s3"]
+  },
+  {
+   "id": "lozoya-fountain",
+   "name": "Water source of Calle Ancha de San Bernardo",
+   "kind": "fountain",
+   "years": [1858, 1900],
+   "where": {"text": "Calle Ancha de San Bernardo", "near": null, "metres": null, "bearing": null},
+   "size": {"width": null, "depth": null, "height": 30, "text": "30 m high"},
+   "made_of": null,
+   "look": "A tall water source shown when the canal water arrived",
+   "changes": [],
+   "sure": {"level": "estimated", "why": "The source tells of the ceremony, not how long it stood"},
+   "src": ["s1"]
+  }
+ ],
+ "open": ["Was the town taken in 1083 or 1085?", "Where exactly did the early walls run?", "What did ordinary families eat and earn in the court city?"],
+ "sources": {
+  "s1": {"title": "History of Madrid (Wikipedia)", "url": "https://en.wikipedia.org/wiki/History_of_Madrid"},
+  "s2": {"title": "Madrid (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Madrid"},
+  "s3": {"title": "Timeline of Madrid (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Timeline_of_Madrid"},
+  "s4": {"title": "Puente de Segovia, Madrid (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Puente_de_Segovia,_Madrid"},
+  "s5": {"title": "Santa Cruz Palace, Madrid (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Santa_Cruz_Palace,_Madrid"},
+  "s6": {"title": "Convent of Las Descalzas Reales (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Convent_of_Las_Descalzas_Reales"},
+  "s7": {"title": "Royal Monastery of La Encarnación (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Royal_Monastery_of_La_Encarnación"},
+  "s8": {"title": "Bridge of Toledo (Madrid) (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Bridge_of_Toledo_(Madrid)"},
+  "s9": {"title": "Basílica pontificia de San Miguel (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Basílica_pontificia_de_San_Miguel"},
+  "s10": {"title": "Santa Bárbara, Madrid (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Santa_Bárbara,_Madrid"},
+  "s11": {"title": "St Nicholas' Church, Madrid (Wikipedia)", "url": "https://en.wikipedia.org/wiki/St_Nicholas'_Church,_Madrid"},
+  "s12": {"title": "Rulers: Spanish Monarchy", "url": "https://www.wikidata.org/wiki/Q80702"}
+ }
+}

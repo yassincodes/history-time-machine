@@ -84,7 +84,7 @@ def check(i, o):
         if (p['sure'] or {}).get('level') not in ('documented', 'partly', 'estimated') or not p['sure'].get('why'): e(w, 'sure needs a level (documented, partly, estimated) and why')
         for c in p.get('changes', []):
             if not isinstance(c.get('year'), int) or not c.get('what'): e(w, 'a change needs year and what')
-    if not sized: e('no place has a size')
+    if not sized and not any(re.search(r'\bsizes?\b|dimension', q, re.I) for q in o.get('open') or []): e('no place has a size: find one, or ask for it in "open"')
     want = a
     for r in o['eras']:
         w = 'era ' + str(r.get('years'))

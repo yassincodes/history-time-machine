@@ -1,0 +1,346 @@
+{
+ "id": "montreal",
+ "name": "Montreal",
+ "at": [45.5, -73.59],
+ "years": [1642, 1900],
+ "about": "A French mission settlement of 1642 on an island in the St. Lawrence that became a fur trade town and then Canada's commercial metropolis.",
+ "eras": [
+  {
+   "years": [1642, 1662],
+   "title": "Ville-Marie, a frontier mission",
+   "state": "New France",
+   "leaders": null,
+   "known_people": [
+    {
+     "name": "Paul Chomedey de Maisonneuve",
+     "title": "governor and founder",
+     "years": null,
+     "did": "Led the colony, granted the first land and raised recruits in France.",
+     "src": ["s1", "s2"]
+    },
+    {"name": "Jeanne Mance", "title": "missionary and hospital founder", "years": null, "did": "Ran the settlement's hospital and founded the Hotel-Dieu.", "src": ["s1"]},
+    {"name": "Marguerite Bourgeoys", "title": "teacher", "years": null, "did": "Opened the first school and founded the Congregation of Notre-Dame.", "src": ["s2"]},
+    {"name": "Jerome le Royer de la Dauversiere", "title": "tax collector", "years": null, "did": "Started the project of a permanent settlement.", "src": ["s2"]}
+   ],
+   "people": {
+    "count": null,
+    "language": "French",
+    "religion": "Catholic",
+    "food": "Wheat, with flour and lard also imported",
+    "clothes": null,
+    "work": "Farming, fur trade and mission work",
+    "money": null,
+    "src": ["s1", "s2"]
+   },
+   "city": {"look": "A tiny exposed post with a chapel and hospital, under threat of Iroquois attack.", "has": ["chapel", "hospital"], "area_km2": null},
+   "standing": [],
+   "events": [
+    {"year": 1642, "what": "Fifty French settlers of the Montreal society landed to found Ville-Marie.", "src": ["s2"]},
+    {"year": 1644, "what": "Jeanne Mance founded the Hotel-Dieu hospital.", "src": ["s2"]},
+    {"year": 1653, "what": "Recruits arrived and secured the colony's future.", "src": ["s2"]},
+    {"year": 1658, "what": "The first well was dug.", "src": ["s2"]}
+   ],
+   "src": ["s1", "s2"]
+  },
+  {
+   "years": [1663, 1700],
+   "title": "A royal colony and fur town",
+   "state": "New France",
+   "leaders": null,
+   "known_people": [
+    {"name": "Francois Dollier de Casson", "title": "Sulpician superior", "years": null, "did": "Planned the main street and designed the seminary.", "src": ["s2"]},
+    {"name": "Benigne Basset", "title": "surveyor", "years": null, "did": "Planned Rue Notre-Dame with Dollier de Casson.", "src": ["s2"]},
+    {"name": "Pierre Gadois", "title": "first land holder", "years": null, "did": "Received the first grant of land.", "src": ["s2"]}
+   ],
+   "people": {
+    "count": [{"min": 600, "max": 600, "year": 1685}],
+    "language": "French",
+    "religion": "Catholic",
+    "food": null,
+    "clothes": null,
+    "work": "Fur trade, farming, masonry",
+    "money": "Furs traded, part of them illegally",
+    "src": ["s1", "s2", "s3", "s6"]
+   },
+   "city": {"look": "Mostly wooden houses, with the first stone buildings rising on a grid.", "has": ["church", "seminary", "market"], "area_km2": null},
+   "standing": ["le-ber-house"],
+   "events": [
+    {"year": 1671, "what": "The Sulpicians helped settle a chequerboard street plan.", "src": ["s2"]},
+    {"year": 1672, "what": "The parish church of Notre-Dame was built.", "src": ["s3"]},
+    {"year": 1680, "what": "The great August fur fair dwindled after this time.", "src": ["s2"]},
+    {"year": 1684, "what": "The Sulpician seminary was designed by Dollier de Casson.", "src": ["s2"]}
+   ],
+   "src": ["s1", "s2", "s3", "s6"]
+  },
+  {
+   "years": [1701, 1759],
+   "title": "Walled town of New France",
+   "state": "New France",
+   "leaders": null,
+   "known_people": [
+    {"name": "Claude de Ramezay", "title": "governor of Montreal", "years": null, "did": "Built the chateau as his residence.", "src": ["s4"]},
+    {
+     "name": "Pierre de Rigaud de Vaudreuil",
+     "title": "governor of New France",
+     "years": null,
+     "did": "Sent the army out in 1757 to spare the town's supplies.",
+     "src": ["s2"]
+    },
+    {"name": "Louis-Joseph de Montcalm", "title": "general", "years": null, "did": "Led the large force out of Montreal in 1757.", "src": ["s2"]}
+   ],
+   "people": {
+    "count": [{"min": 4409, "max": 4409, "year": 1716}],
+    "language": "French; Indigenous languages among visitors and residents",
+    "religion": "Catholic",
+    "food": "Wheat, flour and lard",
+    "clothes": "Imported finished cloth; some farm families used their own wool and flax",
+    "work": "Fur trade, stonemasonry and military supply",
+    "money": null,
+    "src": ["s1", "s2", "s4"]
+   },
+   "city": {"look": "Stone and wooden buildings with steep shingle or metal roofs inside a high wall.", "has": ["walls", "church", "hospital", "port"], "area_km2": null},
+   "standing": ["walls", "le-ber-house", "chateau-ramezay"],
+   "events": [
+    {"year": 1701, "what": "The Great Peace of Montreal was signed with many Indigenous nations.", "src": ["s2"]},
+    {"year": 1705, "what": "The Chateau Ramezay was built for the governor.", "src": ["s4"]},
+    {"year": 1737, "what": "A double wall around the town was finished.", "src": ["s2"]},
+    {"year": 1757, "what": "So many troops were stationed here that hunger threatened.", "src": ["s2"]}
+   ],
+   "src": ["s1", "s2", "s4"]
+  },
+  {
+   "years": [1760, 1814],
+   "title": "Passing under British rule",
+   "state": "British North America",
+   "leaders": null,
+   "known_people": [
+    {"name": "Richard Montgomery", "title": "American general", "years": null, "did": "Briefly captured the city in 1775.", "src": ["s2"]},
+    {"name": "George Platt", "title": "machine shop owner", "years": null, "did": "Ran the first machine shop before 1809.", "src": ["s2"]}
+   ],
+   "people": {
+    "count": null,
+    "language": "French, with English-speaking merchants arriving",
+    "religion": "Catholic and Protestant",
+    "food": null,
+    "clothes": null,
+    "work": "Fur trade, led by the North West Company",
+    "money": null,
+    "src": ["s1", "s2"]
+   },
+   "city": {"look": "An old stone town with English-speaking merchants among a French majority.", "has": ["church", "port", "walls"], "area_km2": null},
+   "standing": ["walls", "le-ber-house", "chateau-ramezay"],
+   "events": [
+    {"year": 1763, "what": "France gave up Canada by the Treaty of Paris.", "src": ["s2"]},
+    {"year": 1765, "what": "Fire destroyed a quarter of the town on 18 May.", "src": ["s2"]},
+    {"year": 1775, "what": "American forces under Montgomery briefly took the city.", "src": ["s2"]},
+    {"year": 1792, "what": "The first Protestant church, St. Gabriel's, was set up.", "src": ["s2"]},
+    {"year": 1801, "what": "A private water system was working.", "src": ["s1"]}
+   ],
+   "src": ["s1", "s2"]
+  },
+  {
+   "years": [1815, 1843],
+   "title": "Canal, immigrants and a city charter",
+   "state": "British North America",
+   "leaders": null,
+   "known_people": [
+    {"name": "James O'Donnell", "title": "architect", "years": null, "did": "Designed the exterior of the new Notre-Dame.", "src": ["s3"]},
+    {"name": "Samuel Russell Warren", "title": "organ builder", "years": null, "did": "Built organs for the city's great churches.", "src": ["s3", "s5"]}
+   ],
+   "people": {
+    "count": [{"min": 18767, "max": 18767, "year": 1821}],
+    "language": "French and English; French majority ended about the 1830s",
+    "religion": "Catholic and Protestant",
+    "food": null,
+    "clothes": null,
+    "work": "Port trade and new shops",
+    "money": null,
+    "src": ["s1", "s2", "s3", "s5"]
+   },
+   "city": {"look": "A growing port with a tall Gothic church on Place d'Armes.", "has": ["church", "port", "canal"], "area_km2": null},
+   "standing": ["le-ber-house", "chateau-ramezay", "notre-dame"],
+   "events": [
+    {"year": 1824, "what": "The cornerstone of the new Notre-Dame was laid.", "src": ["s3"]},
+    {"year": 1825, "what": "Irish Catholics were given the Recollet church.", "src": ["s5"]},
+    {"year": 1832, "what": "Montreal was incorporated as a city.", "src": ["s1"]},
+    {"year": 1843, "what": "Building of St. Patrick's church began.", "src": ["s5"]}
+   ],
+   "src": ["s1", "s2", "s3", "s5"]
+  },
+  {
+   "years": [1844, 1866],
+   "title": "Capital for a time and industry",
+   "state": "British North America",
+   "leaders": null,
+   "known_people": [
+    {"name": "William Footner", "title": "British architect", "years": null, "did": "Designed Bonsecours Market.", "src": ["s7"]},
+    {"name": "George Browne", "title": "architect", "years": [1811, 1885], "did": "Made the market's alterations finished in 1860.", "src": ["s7"]},
+    {"name": "Ignace Bourget", "title": "bishop", "years": null, "did": "Set about replacing the burnt cathedral.", "src": ["s8"]},
+    {"name": "Felix Martin", "title": "priest and architect", "years": null, "did": "Designed St. Patrick's with P. L. Morin.", "src": ["s5"]}
+   ],
+   "people": {
+    "count": [{"min": 58000, "max": 58000, "year": 1852}],
+    "language": "French and English",
+    "religion": "Catholic and Protestant",
+    "food": "Farm produce sold at the central market",
+    "clothes": null,
+    "work": "Factories along the Lachine Canal, railways and port",
+    "money": null,
+    "src": ["s1", "s2", "s5", "s7", "s8"]
+   },
+   "city": {
+    "look": "Domed market hall on the waterfront, factories along the canal, mansions below Mount Royal.",
+    "has": ["market", "canal", "railway", "factories", "port"],
+    "area_km2": null
+   },
+   "standing": ["le-ber-house", "chateau-ramezay", "notre-dame", "st-patrick", "bonsecours"],
+   "events": [
+    {"year": 1844, "what": "Montreal became capital of the Province of Canada.", "src": ["s1"]},
+    {"year": 1847, "what": "Bonsecours Market and St. Patrick's opened.", "src": ["s7"]},
+    {"year": 1849, "what": "A Tory mob burnt the Parliament building and the capital moved.", "src": ["s1"]},
+    {"year": 1852, "what": "The Saint-Jacques Cathedral burned.", "src": ["s8"]},
+    {"year": 1860, "what": "It was the largest city under British rule in North America.", "src": ["s1"]}
+   ],
+   "src": ["s1", "s2", "s5", "s7", "s8"]
+  },
+  {
+   "years": [1867, 1900],
+   "title": "Commercial metropolis of the Dominion",
+   "state": "Dominion of Canada",
+   "leaders": null,
+   "known_people": [{"name": "Victor Bourgeau", "title": "architect", "years": null, "did": "Worked on the inside of Notre-Dame and on the cathedral.", "src": ["s3"]}],
+   "people": {
+    "count": null,
+    "language": "French and English",
+    "religion": "Catholic, Protestant and Jewish",
+    "food": null,
+    "clothes": null,
+    "work": "Banking, rail, port and industry",
+    "money": null,
+    "src": ["s1", "s2", "s4", "s8"]
+   },
+   "city": {
+    "look": "Bank buildings on St. James Street, great churches and rich houses in the Golden Square Mile.",
+    "has": ["banks", "railway", "port", "university", "cathedral"],
+    "area_km2": null
+   },
+   "standing": ["le-ber-house", "chateau-ramezay", "notre-dame", "st-patrick", "bonsecours", "cathedral"],
+   "events": [
+    {"year": 1867, "what": "The Dominion of Canada was formed with Ottawa as capital.", "src": ["s1"]},
+    {"year": 1875, "what": "Work began on the new cathedral.", "src": ["s8"]},
+    {"year": 1883, "what": "The city began annexing neighbours, starting with Hochelaga.", "src": ["s1"]},
+    {"year": 1894, "what": "The cathedral was consecrated.", "src": ["s8"]},
+    {"year": 1894, "what": "The Chateau Ramezay became a history museum.", "src": ["s4"]}
+   ],
+   "src": ["s1", "s2", "s4", "s8"]
+  }
+ ],
+ "places": [
+  {
+   "id": "walls",
+   "name": "Town walls",
+   "kind": "wall",
+   "years": [1737, 1760],
+   "where": {"text": "Around the old town", "near": null, "metres": null, "bearing": null},
+   "size": {"width": null, "depth": null, "height": 6.4, "text": "Double wall 6.4 m high and over 3 km long"},
+   "made_of": null,
+   "look": null,
+   "changes": [],
+   "sure": {"level": "partly", "why": "Size and building date given; the end date is not, so it is shown only to the end of French rule"},
+   "src": ["s2"]
+  },
+  {
+   "id": "le-ber-house",
+   "name": "Le Ber-Le Moyne House",
+   "kind": "house",
+   "years": [1671, 1900],
+   "where": {"text": "At Lachine", "near": "center", "metres": 9800, "bearing": 217},
+   "size": {"width": null, "depth": null, "height": null, "text": "No size given"},
+   "made_of": null,
+   "look": "Fur trading post that became a farm house.",
+   "changes": [{"year": 1687, "what": "Trading use ended about this time.", "src": ["s6"]}],
+   "sure": {"level": "documented", "why": "Named and dated on the page"},
+   "src": ["s6"]
+  },
+  {
+   "id": "chateau-ramezay",
+   "name": "Chateau Ramezay",
+   "kind": "residence",
+   "years": [1705, 1900],
+   "where": {"text": "Notre-Dame Street", "near": "center", "metres": 3016, "bearing": 72},
+   "size": {"width": null, "depth": null, "height": null, "text": "No size given"},
+   "made_of": ["stone"],
+   "look": "Governor's stone house with a steep roof.",
+   "changes": [{"year": 1894, "what": "Became a museum.", "src": ["s4"]}],
+   "sure": {"level": "documented", "why": "Named and dated on the page"},
+   "src": ["s4", "s2"]
+  },
+  {
+   "id": "notre-dame",
+   "name": "Notre-Dame Basilica",
+   "kind": "church",
+   "years": [1829, 1900],
+   "where": {"text": "Place d'Armes", "near": "center", "metres": 2687, "bearing": 80},
+   "size": {"width": null, "depth": 79, "height": null, "text": "79 m long"},
+   "made_of": ["stone"],
+   "look": "Gothic Revival church with two towers.",
+   "changes": [{"year": 1843, "what": "Second tower finished.", "src": ["s3"]}, {"year": 1865, "what": "Facade completed.", "src": ["s3"]}],
+   "sure": {"level": "documented", "why": "Named and dated on the page"},
+   "src": ["s3"]
+  },
+  {
+   "id": "st-patrick",
+   "name": "St. Patrick's Basilica",
+   "kind": "church",
+   "years": [1847, 1900],
+   "where": {"text": "Above the old town", "near": "center", "metres": 2010, "bearing": 79},
+   "size": {"width": 32, "depth": 71, "height": 69, "text": "71 m long, 32 m wide, steeple 69 m"},
+   "made_of": null,
+   "look": "Gothic Revival church of the Irish Catholics.",
+   "changes": [],
+   "sure": {"level": "documented", "why": "Named and dated on the page"},
+   "src": ["s5"]
+  },
+  {
+   "id": "bonsecours",
+   "name": "Bonsecours Market",
+   "kind": "market",
+   "years": [1847, 1900],
+   "where": {"text": "Saint-Paul Street", "near": "center", "metres": 3167, "bearing": 72},
+   "size": {"width": null, "depth": null, "height": null, "text": "Two storeys under a dome"},
+   "made_of": null,
+   "look": "Long neoclassical market hall with a dome.",
+   "changes": [{"year": 1849, "what": "Housed the legislature for a session.", "src": ["s7"]}, {"year": 1860, "what": "Alterations completed.", "src": ["s7"]}],
+   "sure": {"level": "documented", "why": "Named and dated on the page"},
+   "src": ["s7"]
+  },
+  {
+   "id": "cathedral",
+   "name": "Cathedral of Saint James (Mary, Queen of the World)",
+   "kind": "cathedral",
+   "years": [1894, 1900],
+   "where": {"text": "Cathedral Street", "near": "center", "metres": 1686, "bearing": 93},
+   "size": {"width": 45.72, "depth": 101.5, "height": 76.8, "text": "101.5 m long, 46 m wide, 77 m to the cupola"},
+   "made_of": null,
+   "look": "Large domed church in Renaissance and Baroque style.",
+   "changes": [],
+   "sure": {"level": "documented", "why": "Named and dated on the page"},
+   "src": ["s8"]
+  }
+ ],
+ "open": [
+  "When were the town walls taken down?",
+  "What did daily food and dress look like after the French period?",
+  "What happened to the Iroquoian village of Hochelaga and where exactly was it?"
+ ],
+ "sources": {
+  "s1": {"title": "Montreal (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Montreal"},
+  "s2": {"title": "History of Montreal (Wikipedia)", "url": "https://en.wikipedia.org/wiki/History_of_Montreal"},
+  "s3": {"title": "Notre-Dame Basilica (Montreal) (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Notre-Dame_Basilica_(Montreal)"},
+  "s4": {"title": "Château Ramezay (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Ch%C3%A2teau_Ramezay"},
+  "s5": {"title": "St. Patrick's Basilica, Montreal (Wikipedia)", "url": "https://en.wikipedia.org/wiki/St._Patrick's_Basilica,_Montreal"},
+  "s6": {"title": "LeBer-LeMoyne House (Wikipedia)", "url": "https://en.wikipedia.org/wiki/LeBer-LeMoyne_House"},
+  "s7": {"title": "Bonsecours Market (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Bonsecours_Market"},
+  "s8": {"title": "Mary, Queen of the World Cathedral (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Mary,_Queen_of_the_World_Cathedral"}
+ }
+}

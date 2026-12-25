@@ -1,0 +1,487 @@
+{
+ "id": "multan",
+ "name": "Multan",
+ "at": [30.2, 71.48],
+ "years": [-326, 1900],
+ "about": "An old city of the Punjab, known for its sun temple in early times and later for Sufi shrines, trade and crafts. It changed hands many times before British rule in 1849.",
+ "eras": [
+  {
+   "years": [-326, 711],
+   "title": "An ancient city of the Sun Temple",
+   "state": "Changing rulers: the Malli, then later Huns, the Rai dynasty and others",
+   "leaders": [{"name": "Chach of Alor", "title": "ruler of the Buddhist Rai dynasty", "years": null, "did": "Had conquered Multan by the mid 7th century.", "src": ["s2"]}],
+   "known_people": [
+    {
+     "name": "Alexander the Great",
+     "title": "invader",
+     "years": null,
+     "did": "Besieged the ancient city in 326 BC, which is believed to have been the Malli capital.",
+     "src": ["s2"]
+    },
+    {"name": "Toramana", "title": "Alchon Hun leader", "years": null, "did": "Led an attack on the city in the mid 5th century.", "src": ["s2"]},
+    {"name": "Xuanzang (Huen Tsang)", "title": "Chinese traveller", "years": null, "did": "Visited in 641 and saw the sun temple.", "src": ["s1", "s7"]}
+   ],
+   "people": {
+    "count": null,
+    "language": null,
+    "religion": "Hindu worship, with a noted temple of the sun.",
+    "food": null,
+    "clothes": null,
+    "work": null,
+    "money": null,
+    "src": ["s7", "s2"]
+   },
+   "city": {"look": "A strong city with a famous sun temple.", "has": ["temple"], "area_km2": null},
+   "standing": ["sun-temple"],
+   "events": [
+    {"year": -326, "what": "Alexander's army besieged the city, believed to be the Malli capital.", "src": ["s2"]},
+    {"year": 450, "what": "In the mid 5th century Alchon Huns attacked the city.", "src": ["s2"]},
+    {"year": 641, "what": "Xuanzang visited and saw the sun temple.", "src": ["s7", "s1"]}
+   ],
+   "src": ["s2", "s7"]
+  },
+  {
+   "years": [712, 854],
+   "title": "Arab conquest",
+   "state": "Umayyad and then Abbasid caliphates",
+   "leaders": [
+    {
+     "name": "Muhammad bin Qasim",
+     "title": "Arab commander",
+     "years": null,
+     "did": "Captured Multan in 712 after a two-month siege and built a congregational mosque.",
+     "src": ["s2"]
+    }
+   ],
+   "known_people": null,
+   "people": {
+    "count": null,
+    "language": null,
+    "religion": "Most people remained non-Muslim for some decades; the sun temple stayed in use beside a new mosque.",
+    "food": null,
+    "clothes": null,
+    "work": "Pilgrimage to the temple brought large tax revenue.",
+    "money": null,
+    "src": ["s2"]
+   },
+   "city": {"look": "A walled frontier city with the sun temple and a mosque.", "has": ["temple", "mosque"], "area_km2": null},
+   "standing": ["sun-temple"],
+   "events": [
+    {"year": 712, "what": "Muhammad bin Qasim took Multan after a siege.", "src": ["s2"]},
+    {"year": 750, "what": "For decades after the conquest the people stayed mostly non-Muslim under the caliphs.", "src": ["s2"]}
+   ],
+   "src": ["s2"]
+  },
+  {
+   "years": [855, 1009],
+   "title": "An emirate of its own",
+   "state": "Emirate of Multan: the Banu Munabbih, then Ismaili rulers",
+   "leaders": [
+    {"name": "Jalam bin Shayban", "title": "Ismaili emir, 959 to 985", "years": null, "did": "Was sent as missionary and founded the Ismaili emirate.", "src": ["s1"]},
+    {"name": "Shaykh Hamid", "title": "emir, 985 to 997", "years": null, "did": "Made a truce with the Ghaznavid ruler Sabuktagin.", "src": ["s1"]},
+    {"name": "Abu'l-Futuh Da'ud", "title": "emir, 997 to 1010", "years": null, "did": "Faced the expedition of Mahmud of Ghazni in 1005.", "src": ["s1", "s2"]}
+   ],
+   "known_people": [
+    {
+     "name": "Al-Masudi",
+     "title": "Arab historian",
+     "years": null,
+     "did": "Visited in 915 and wrote of Multan as a strong frontier place where caravans from Khorasan gathered.",
+     "src": ["s2"]
+    },
+    {"name": "Estakhri", "title": "Persian geographer", "years": null, "did": "Visited and described the sun temple and its idol.", "src": ["s2", "s7"]},
+    {
+     "name": "Al-Muqaddasi",
+     "title": "Arab geographer",
+     "years": null,
+     "did": "Visited about 985 and found a prosperous city with the temple in its busiest part.",
+     "src": ["s1", "s7"]
+    }
+   ],
+   "people": {
+    "count": null,
+    "language": "Arabic and Persian were spoken.",
+    "religion": "Muslim rulers, Ismaili from the mid 10th century; the sun temple drew Hindu pilgrims.",
+    "food": null,
+    "clothes": null,
+    "work": "Caravan trade with Khorasan; temple revenue.",
+    "money": "Coins struck in the Egyptian Fatimid style, with Qandahar coins in common use.",
+    "src": ["s1", "s2"]
+   },
+   "city": {
+    "look": "A city about half the size of Mansura, with a crowded centre around the sun temple; the rulers lived at a camp outside.",
+    "has": ["temple", "mosque", "market"],
+    "area_km2": null
+   },
+   "standing": ["sun-temple"],
+   "events": [
+    {"year": 855, "what": "Multan became capital of an emirate under the Banu Munabbih.", "src": ["s2"]},
+    {"year": 959, "what": "An Ismaili emirate was set up.", "src": ["s1"]},
+    {"year": 1005, "what": "Mahmud of Ghazni led an expedition against the ruler.", "src": ["s2"]}
+   ],
+   "src": ["s1", "s2", "s7"]
+  },
+  {
+   "years": [1010, 1205],
+   "title": "Ghaznavids, Ismailis and Ghurids",
+   "state": "Ghaznavids at times, Ismaili rulers, then Muhammad Ghori from 1175",
+   "leaders": [
+    {
+     "name": "Mahmud of Ghazni",
+     "title": "Ghaznavid ruler",
+     "years": null,
+     "did": "Attacked the city, destroyed the Ismaili mosque and restored the old Sunni one.",
+     "src": ["s1", "s2"]
+    },
+    {"name": "Muhammad Ghori", "title": "Ghurid sultan", "years": null, "did": "Conquered Multan in 1175 and used it as a base.", "src": ["s2"]}
+   ],
+   "known_people": [
+    {"name": "Al-Biruni", "title": "scholar", "years": null, "did": "Visited in the early 11th century and found the sun temple in ruins.", "src": ["s7"]},
+    {"name": "Abdul Rahman", "title": "Multani poet", "years": null, "did": "Wrote the Sandesarasaka in the early 12th century.", "src": ["s2"]},
+    {"name": "Muhammad al-Idrisi", "title": "Arab geographer", "years": null, "did": "Described it as a large city with a citadel and moat.", "src": ["s2"]}
+   ],
+   "people": {
+    "count": null,
+    "language": "A poet of the city wrote in Apabhramsha.",
+    "religion": "Muslim, with an Ismaili community still living here.",
+    "food": null,
+    "clothes": null,
+    "work": null,
+    "money": null,
+    "src": ["s2"]
+   },
+   "city": {"look": "A large city commanded by a citadel with a moat; the sun temple lies ruined.", "has": ["citadel", "moat", "mosque"], "area_km2": null},
+   "standing": ["sun-temple", "fort"],
+   "events": [
+    {"year": 1010, "what": "About this time the sun temple was demolished, perhaps during Mahmud's conquest; accounts differ.", "src": ["s7"]},
+    {"year": 1083, "what": "Letters of 1083 and 1088 show Ismaili activity continuing.", "src": ["s1"]},
+    {"year": 1175, "what": "Muhammad Ghori conquered Multan.", "src": ["s2"]}
+   ],
+   "src": ["s1", "s2", "s7"]
+  },
+  {
+   "years": [1206, 1444],
+   "title": "Sultans and Sufi shrines",
+   "state": "Delhi Sultanate, with breakaway rulers at times",
+   "leaders": [
+    {
+     "name": "Izz al-Din Balban Kashlu Khan",
+     "title": "governor and rebel",
+     "years": null,
+     "did": "Took Multan in 1254, later rebelled, and dismantled the city walls.",
+     "src": ["s1"]
+    },
+    {
+     "name": "Ghiyath al-Din Tughluq",
+     "title": "governor, later sultan",
+     "years": null,
+     "did": "Conquered and governed Multan and built the tomb now of Rukn-e-Alam.",
+     "src": ["s2", "s8"]
+    }
+   ],
+   "known_people": [
+    {
+     "name": "Bahauddin Zakariya",
+     "title": "Sufi saint",
+     "years": null,
+     "did": "Lived in the city; his shrine was built here shortly before his death in 1268.",
+     "src": ["s6"]
+    },
+    {"name": "Baba Farid", "title": "Punjabi poet", "years": null, "did": "Was born in a village near Multan.", "src": ["s1"]},
+    {"name": "Shah Rukn-e-Alam", "title": "Sufi saint", "years": null, "did": "Was reburied in the great tomb in 1330.", "src": ["s8"]},
+    {"name": "Ibn Battuta", "title": "Arab traveller", "years": null, "did": "Visited and noted a trade in horses from as far as the Russian steppe.", "src": ["s2"]}
+   ],
+   "people": {
+    "count": null,
+    "language": null,
+    "religion": "Muslim, with Sufi shrines.",
+    "food": null,
+    "clothes": null,
+    "work": "Horse trade, caravans, learning; a slave trade until it was banned in the late 1300s.",
+    "money": null,
+    "src": ["s1", "s2"]
+   },
+   "city": {"look": "A gateway city with brick tombs, some with blue tiles, and caravans passing through.", "has": ["citadel", "shrines", "walls", "market"], "area_km2": null},
+   "standing": ["fort", "zakariya-shrine", "rukn-e-alam"],
+   "events": [
+    {"year": 1241, "what": "The Mongols tried to capture the city.", "src": ["s1"]},
+    {"year": 1262, "what": "The shrine of Bahauddin Zakariya was built.", "src": ["s6"]},
+    {"year": 1324, "what": "The tomb later given to Rukn-e-Alam was finished.", "src": ["s8"]},
+    {"year": 1398, "what": "Pir Muhammad took the city after a six-month siege.", "src": ["s1", "s2"]}
+   ],
+   "src": ["s1", "s2", "s6", "s8"]
+  },
+  {
+   "years": [1445, 1523],
+   "title": "The Langah sultans",
+   "state": "Langah Sultanate of Multan",
+   "leaders": [
+    {
+     "name": "Shah Husayn",
+     "title": "sultan, 1469 to 1498",
+     "years": null,
+     "did": "Counted the most illustrious Langah ruler, he invited many Baloch settlers.",
+     "src": ["s1"]
+    }
+   ],
+   "known_people": null,
+   "people": {
+    "count": null,
+    "language": null,
+    "religion": "Muslim.",
+    "food": null,
+    "clothes": null,
+    "work": "Merchants trading far to the west and north.",
+    "money": null,
+    "src": ["s1"]
+   },
+   "city": {"look": "Capital of its own sultanate, with merchants who travelled abroad.", "has": ["citadel", "shrines", "market"], "area_km2": null},
+   "standing": ["fort", "zakariya-shrine", "rukn-e-alam"],
+   "events": [
+    {"year": 1469, "what": "Shah Husayn began his reign.", "src": ["s1"]},
+    {"year": 1480, "what": "In the 15th century a caravanserai for Multani merchants was built in Baku.", "src": ["s1"]}
+   ],
+   "src": ["s1"]
+  },
+  {
+   "years": [1524, 1755],
+   "title": "A Mughal provincial capital",
+   "state": "Mughal Empire (Sur rule for a time); Nader Shah's conquest in 1739",
+   "leaders": [
+    {"name": "Murad Baksh", "title": "Mughal prince", "years": null, "did": "Ordered walls built around the city in 1627.", "src": ["s2", "s5"]},
+    {"name": "Aurangzeb", "title": "governor, 1648 to 1652", "years": null, "did": "Governed Multan and Sindh before becoming emperor.", "src": ["s2"]}
+   ],
+   "known_people": [
+    {"name": "Jean de Thevenot", "title": "French traveller", "years": null, "did": "Visited in 1666 and described a Hindu temple drawing pilgrims.", "src": ["s7"]},
+    {"name": "Dara Shikoh", "title": "Mughal prince", "years": null, "did": "Gave 25,000 rupees to the Zakariya shrine in 1658 to win the citizens over.", "src": ["s6"]}
+   ],
+   "people": {
+    "count": null,
+    "language": null,
+    "religion": "Muslim, with Hindu pilgrimage.",
+    "food": null,
+    "clothes": null,
+    "work": "Farming, cotton textiles, tile-making and coin minting.",
+    "money": "Rupees, minted in the city.",
+    "src": ["s2", "s6", "s7"]
+   },
+   "city": {
+    "look": "A walled city and fort, with shrines, tile workshops and a large mosque with seven domes by 1735.",
+    "has": ["walls", "fort", "mint", "shrines", "mosques"],
+    "area_km2": null
+   },
+   "standing": ["fort", "zakariya-shrine", "rukn-e-alam", "sawi-mosque", "eidgah"],
+   "events": [
+    {"year": 1627, "what": "Walls were built round the city on Murad Baksh's order.", "src": ["s2"]},
+    {"year": 1658, "what": "Dara Shikoh made his gift to the shrine.", "src": ["s6"]},
+    {"year": 1680, "what": "About the later 17th century the river silted and shifted, hurting trade to the sea.", "src": ["s2"]},
+    {"year": 1735, "what": "The Eidgah mosque was built.", "src": ["s11"]}
+   ],
+   "src": ["s2", "s6", "s11"]
+  },
+  {
+   "years": [1756, 1848],
+   "title": "Durrani nawabs and Sikh rule",
+   "state": "Durrani governors, then the Sikh Empire from 1818",
+   "leaders": [
+    {
+     "name": "Ali Mohammad Khan Khakwani",
+     "title": "nawab and governor",
+     "years": null,
+     "did": "Rebuilt the city walls in 1756 and built a mosque in 1757.",
+     "src": ["s1", "s2"]
+    },
+    {
+     "name": "Muzaffar Khan Sadozai",
+     "title": "nawab",
+     "years": null,
+     "did": "Held the city from 1780 and died with seven sons before the fort fell in 1818.",
+     "src": ["s2"]
+    },
+    {"name": "Diwan Sawan Mal Chopra", "title": "governor", "years": null, "did": "Governed for a quarter century with low taxes, and was killed in 1844.", "src": ["s2"]},
+    {"name": "Diwan Mulraj Chopra", "title": "governor", "years": null, "did": "Succeeded his father and led the revolt of 1848.", "src": ["s2", "s10"]}
+   ],
+   "known_people": null,
+   "people": {
+    "count": [{"min": 40000, "max": 40000, "year": 1827}, {"min": 80000, "max": 80000, "year": 1848}],
+    "language": null,
+    "religion": "Muslim majority rule by nawabs, later Sikh rule.",
+    "food": null,
+    "clothes": null,
+    "work": null,
+    "money": "Sawan Mal's low taxes brought large land revenues.",
+    "src": ["s2"]
+   },
+   "city": {"look": "A walled city and fort with citadel, ditch and many bastions.", "has": ["walls", "fort", "citadel", "shrines", "temple"], "area_km2": null},
+   "standing": ["fort", "city-wall", "zakariya-shrine", "rukn-e-alam", "sawi-mosque", "eidgah"],
+   "events": [
+    {"year": 1756, "what": "The city walls were rebuilt.", "src": ["s2", "s3"]},
+    {"year": 1818, "what": "The Sikhs took the fort after a siege.", "src": ["s2"]},
+    {"year": 1848, "what": "A revolt began and the British laid siege.", "src": ["s2", "s10"]}
+   ],
+   "src": ["s2", "s3", "s10"]
+  },
+  {
+   "years": [1849, 1900],
+   "title": "British rule",
+   "state": "British India",
+   "leaders": null,
+   "known_people": [
+    {"name": "Makhdoom Mahmud", "title": "hereditary caretaker of the shrine", "years": null, "did": "Helped the British in the siege of 1848.", "src": ["s6"]},
+    {"name": "H. C. Cookson", "title": "deputy commissioner", "years": null, "did": "Had the Eidgah restored to worship in 1891.", "src": ["s11"]},
+    {
+     "name": "Baba Narayan Das",
+     "title": "temple head",
+     "years": null,
+     "did": "Proposed a taller spire for the Prahladpuri temple in the 1870s, which led to a dispute.",
+     "src": ["s4"]
+    }
+   ],
+   "people": {
+    "count": null,
+    "language": null,
+    "religion": "Muslim and Hindu places of worship, with disputes between the two.",
+    "food": null,
+    "clothes": null,
+    "work": "Canal building in the region from the 1890s.",
+    "money": null,
+    "src": ["s4", "s2"],
+    "wider": ["work"]
+   },
+   "city": {
+    "look": "A battered fort, repaired shrines, a new clock tower with city offices and canals spreading in the country.",
+    "has": ["walls", "shrines", "clock tower", "mosque", "temple"],
+    "area_km2": null
+   },
+   "standing": ["fort", "city-wall", "zakariya-shrine", "rukn-e-alam", "sawi-mosque", "eidgah", "clock-tower"],
+   "events": [
+    {"year": 1849, "what": "British forces breached the walls and Mulraj surrendered.", "src": ["s2", "s10"]},
+    {"year": 1852, "what": "The shrines and temple were returned to their communities.", "src": ["s4"]},
+    {"year": 1876, "what": "An agreement limited the height of the temple spire.", "src": ["s4"]},
+    {"year": 1888, "what": "The clock tower and city offices opened.", "src": ["s12"]}
+   ],
+   "src": ["s2", "s4", "s12"]
+  }
+ ],
+ "places": [
+  {
+   "id": "sun-temple",
+   "name": "Sun Temple",
+   "kind": "temple",
+   "years": [-326, 1010],
+   "where": {"text": "in the busiest part of the old city", "near": null, "metres": null, "bearing": null},
+   "size": {"width": null, "depth": null, "height": null, "text": "No size given."},
+   "made_of": null,
+   "look": "A temple with a much visited image of the sun.",
+   "changes": [],
+   "sure": {"level": "estimated", "why": "Founding date unknown; standing by 641 and ruined by the early 11th century."},
+   "src": ["s7"]
+  },
+  {
+   "id": "fort",
+   "name": "Multan Fort",
+   "kind": "fort",
+   "years": [1010, 1900],
+   "where": {"text": "on the old city's high ground", "near": null, "metres": null, "bearing": null},
+   "size": {"width": null, "depth": null, "height": null, "text": "Walls about 2 km around, ditch 7.6 m deep and 12 m wide, 46 bastions."},
+   "made_of": null,
+   "look": "A fort with bastions, a ditch and an inner citadel; wrecked in 1849.",
+   "changes": [{"year": 1627, "what": "Walls built by Murad Baksh.", "src": ["s2"]}, {"year": 1849, "what": "Destroyed by British forces.", "src": ["s5"]}],
+   "sure": {"level": "partly", "why": "A citadel is recorded by about 1100; walls described are 17th century and were destroyed in 1849."},
+   "src": ["s2", "s5"]
+  },
+  {
+   "id": "city-wall",
+   "name": "City wall and gates",
+   "kind": "wall",
+   "years": [1756, 1900],
+   "where": {"text": "around the old city", "near": null, "metres": null, "bearing": null},
+   "size": {"width": null, "depth": null, "height": null, "text": "No size given."},
+   "made_of": null,
+   "look": "A wall with gates such as Lohari, Bohar, Haram, Pak and Delhi.",
+   "changes": [],
+   "sure": {"level": "documented", "why": "Present wall dated to 1756."},
+   "src": ["s3"]
+  },
+  {
+   "id": "zakariya-shrine",
+   "name": "Shrine of Bahauddin Zakariya",
+   "kind": "shrine",
+   "years": [1262, 1900],
+   "where": {"text": "by the fort", "near": "center", "metres": 352, "bearing": 281},
+   "size": {"width": 15.5, "depth": null, "height": null, "text": "Square base of about 15.5 m."},
+   "made_of": ["brick", "glazed tile"],
+   "look": "A square brick tomb with blue tile decoration.",
+   "changes": [{"year": 1848, "what": "Damaged by cannon fire, repaired soon after.", "src": ["s6"]}],
+   "sure": {"level": "documented", "why": "Dated on its page."},
+   "src": ["s6"]
+  },
+  {
+   "id": "rukn-e-alam",
+   "name": "Tomb of Shah Rukn-e-Alam",
+   "kind": "mausoleum",
+   "years": [1324, 1900],
+   "where": {"text": "north-west edge of the fort", "near": "center", "metres": 835, "bearing": 262},
+   "size": {"width": 15, "depth": null, "height": 35, "text": "35 m tall, dome 15 m across."},
+   "made_of": ["brick", "shisham wood"],
+   "look": "A tall red brick tomb with sloping walls, three tiers, carved wood and a dome.",
+   "changes": [],
+   "sure": {"level": "documented", "why": "Dated and measured on its page."},
+   "src": ["s8"]
+  },
+  {
+   "id": "sawi-mosque",
+   "name": "Sawi Mosque",
+   "kind": "mosque",
+   "years": [1591, 1900],
+   "where": {"text": "in the city", "near": null, "metres": null, "bearing": null},
+   "size": {"width": null, "depth": null, "height": null, "text": "No size given."},
+   "made_of": null,
+   "look": "A decorated wall with inscriptions and couplets around graves.",
+   "changes": [],
+   "sure": {"level": "estimated", "why": "Only a grave date of 1591 is given."},
+   "src": ["s9"]
+  },
+  {
+   "id": "eidgah",
+   "name": "Shahi Eid Gah Mosque",
+   "kind": "mosque",
+   "years": [1735, 1900],
+   "where": {"text": "north-east of the old city", "near": "center", "metres": 1206, "bearing": 355},
+   "size": {"width": 76.2, "depth": 16.5, "height": null, "text": "Prayer chamber about 76 by 16.5 m."},
+   "made_of": null,
+   "look": "A spacious mosque with a vast court and seven domes.",
+   "changes": [{"year": 1891, "what": "Restored to worship.", "src": ["s11"]}],
+   "sure": {"level": "documented", "why": "Built 1735."},
+   "src": ["s11"]
+  },
+  {
+   "id": "clock-tower",
+   "name": "Clock tower (Northbrook Tower)",
+   "kind": "clock tower",
+   "years": [1888, 1900],
+   "where": {"text": "near the old city", "near": "center", "metres": 1183, "bearing": 262},
+   "size": {"width": null, "depth": null, "height": null, "text": "No size given."},
+   "made_of": null,
+   "look": "A clock tower with offices in Indo-Saracenic style.",
+   "changes": [],
+   "sure": {"level": "documented", "why": "Construction dates given."},
+   "src": ["s12"]
+  }
+ ],
+ "open": ["When was the sun temple founded and who destroyed it?", "Where exactly did the city stand in Alexander's time?", "How did ordinary people eat and dress?"],
+ "sources": {
+  "s1": {"title": "History of Multan (Wikipedia)", "url": "https://en.wikipedia.org/wiki/History_of_Multan"},
+  "s2": {"title": "Multan (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Multan"},
+  "s3": {"title": "City Wall of Multan (Wikipedia)", "url": "https://en.wikipedia.org/wiki/City_Wall_of_Multan"},
+  "s4": {"title": "Prahladpuri Temple (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Prahladpuri_Temple"},
+  "s5": {"title": "Multan Fort (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Multan_Fort"},
+  "s6": {"title": "Shrine of Bahauddin Zakariya (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Shrine_of_Bahauddin_Zakariya"},
+  "s7": {"title": "Multan Sun Temple (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Multan_Sun_Temple"},
+  "s8": {"title": "Tomb of Shah Rukn-e-Alam (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Tomb_of_Shah_Rukn-e-Alam"},
+  "s9": {"title": "Sawi Mosque (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Sawi_Mosque"},
+  "s10": {"title": "Siege of Multan (1848–1849) (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Siege_of_Multan_(1848–1849)"},
+  "s11": {"title": "Shahi Eid Gah Mosque (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Shahi_Eid_Gah_Mosque"},
+  "s12": {"title": "Clock Tower, Multan (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Clock_Tower,_Multan"}
+ }
+}

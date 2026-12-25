@@ -1,0 +1,319 @@
+{
+ "id": "oran",
+ "name": "Oran",
+ "at": [35.6969, -0.6331],
+ "years": [903, 1900],
+ "about": "Mediterranean port of western Algeria, held in turn by Berber dynasties, Spain, the beys under Algiers and France.",
+ "eras": [
+  {
+   "years": [903, 1390],
+   "title": "A new port under Arab and Berber dynasties",
+   "state": "A succession of Arab-Berber dynasties, later the Zayyanids of Tlemcen",
+   "leaders": null,
+   "known_people": null,
+   "people": {
+    "count": null,
+    "language": null,
+    "religion": null,
+    "food": null,
+    "clothes": null,
+    "work": "Port trade, especially with Spain under the Zayyanids",
+    "money": null,
+    "src": ["s1", "s2", "s3"]
+   },
+   "city": {"look": "A port town with guard towers", "has": ["harbour", "towers"], "area_km2": null},
+   "standing": [],
+   "events": [
+    {"year": 903, "what": "The city was founded, by Maghrawa Berbers in one account and by Andalusian traders in the traditional one", "src": ["s1", "s2"]},
+    {"year": 1345, "what": "Two guard towers date to this year in the Marinid period; they now form part of the Bey's Palace", "src": ["s3"]}
+   ],
+   "src": ["s1", "s2", "s3"]
+  },
+  {
+   "years": [1391, 1508],
+   "title": "A refuge across the sea from Spain",
+   "state": "Zayyanid Kingdom of Tlemcen",
+   "leaders": [
+    {"name": "Abu Tashufin II", "title": "Sultan", "years": [1389, 1393], "did": null, "src": ["s6"]},
+    {"name": "Abu Zayyan II ibn Musa", "title": "Sultan", "years": [1394, 1399], "did": null, "src": ["s6"]},
+    {"name": "Abu Muhammad Abdullah I", "title": "Sultan", "years": [1399, 1402], "did": null, "src": ["s6"]},
+    {"name": "Abu Abdallah I", "title": "Sultan", "years": [1402, 1411], "did": null, "src": ["s6"]},
+    {"name": "Said I bin Abu Tashufin", "title": "Sultan", "years": [1411, 1412], "did": null, "src": ["s6"]},
+    {"name": "Abu Malek I", "title": "Sultan", "years": [1412, 1424], "did": null, "src": ["s6"]},
+    {"name": "Abū ʿAbdallāh Muḥammad II", "title": "Sultan", "years": [1424, 1428], "did": null, "src": ["s6"]},
+    {"name": "Abu Malek I", "title": "Sultan", "years": [1428, 1430], "did": null, "src": ["s6"]},
+    {"name": "Abu Abbas Ahmad I", "title": "Sultan", "years": [1430, 1462], "did": null, "src": ["s6"]},
+    {"name": "Abu Abdallah III", "title": "Sultan", "years": [1462, 1468], "did": null, "src": ["s6"]},
+    {"name": "Abu Abdallah IV", "title": "Sultan", "years": [1468, 1504], "did": null, "src": ["s6"]},
+    {"name": "Abu Abdallah V", "title": "Sultan", "years": [1504, 1516], "did": null, "src": ["s6"]}
+   ],
+   "known_people": [
+    {
+     "name": "Sidi El Houari",
+     "title": "imam and patron saint of the city",
+     "years": [1350, 1439],
+     "did": "Lived as imam and is honoured as the city's patron saint",
+     "src": ["s1"]
+    }
+   ],
+   "people": {
+    "count": [{"min": 25000, "max": 25000, "year": 1501}],
+    "language": null,
+    "religion": "Islam; Jewish refugees also settled",
+    "food": null,
+    "clothes": null,
+    "work": "The main port of the Tlemcen kingdom towards Spain",
+    "money": null,
+    "src": ["s1", "s2"]
+   },
+   "city": {"look": "A trading port of about 25,000 people", "has": ["harbour", "walls"], "area_km2": null},
+   "standing": [],
+   "events": [
+    {"year": 1391, "what": "Jews fleeing persecution and forced conversion in Spain came to the port", "src": ["s1"]},
+    {"year": 1415, "what": "Portugal captured the city, according to the timeline", "src": ["s2"]},
+    {"year": 1501, "what": "A Portuguese expedition to take the city failed", "src": ["s1"]}
+   ],
+   "src": ["s1", "s2"]
+  },
+  {
+   "years": [1509, 1707],
+   "title": "Spanish fortress town",
+   "state": "Spain",
+   "leaders": [{"name": "Marquess of Los Velez", "title": "Spanish governor", "years": null, "did": "Expelled the Jews of the city in 1669", "src": ["s1"]}],
+   "known_people": [
+    {"name": "Francisco Jimenez de Cisneros", "title": "cardinal", "years": null, "did": "Ordered and led the Spanish expedition that took the city", "src": ["s1", "s4"]},
+    {"name": "Pedro Navarro", "title": "count and commander", "years": null, "did": "Captured the city in 1509", "src": ["s1", "s4"]},
+    {"name": "Alvaro de Bazan", "title": "Marquis de Santa Cruz", "years": null, "did": "Is said to have built the fort of Santa Cruz", "src": ["s1"]},
+    {"name": "Miguel de Cervantes", "title": "Spanish writer", "years": null, "did": "Set a play and part of Don Quixote in connection with the city", "src": ["s1"]}
+   ],
+   "people": {
+    "count": null,
+    "language": "Spanish among the rulers",
+    "religion": "Christianity of the Spanish; Jews lived there until 1669",
+    "food": null,
+    "clothes": null,
+    "work": "Garrison service and port trade",
+    "money": null,
+    "src": ["s1", "s4"]
+   },
+   "city": {
+    "look": "A walled town with strong towers, a kasbah where the governor lived, and forts on the mountain above",
+    "has": ["walls", "kasbah", "forts", "harbour"],
+    "area_km2": null
+   },
+   "standing": ["santa-cruz-fort", "spanish-walls"],
+   "events": [
+    {"year": 1509, "what": "Pedro Navarro took the city on the orders of Cardinal Cisneros; thousands of defenders were killed or wounded", "src": ["s1", "s4"]},
+    {"year": 1563, "what": "Ottoman forces besieged the city and Mers El Kebir", "src": ["s2"]},
+    {"year": 1669, "what": "The Spanish governor expelled all the Jews of the city and Mers El Kebir", "src": ["s1"]}
+   ],
+   "src": ["s1", "s4"]
+  },
+  {
+   "years": [1708, 1731],
+   "title": "Algerian rule for a generation",
+   "state": "Regency of Algiers",
+   "leaders": [{"name": "Mustapha Ben Youssef (Bouchelaghem)", "title": "bey", "years": null, "did": "Took the city from the Spanish and held it", "src": ["s1"]}],
+   "known_people": null,
+   "people": {"count": null, "language": null, "religion": null, "food": null, "clothes": null, "work": null, "money": null, "src": ["s1", "s2"]},
+   "city": {"look": "A walled port with forts", "has": null, "area_km2": null},
+   "standing": ["santa-cruz-fort", "spanish-walls"],
+   "events": [
+    {"year": 1708, "what": "The Bey Mustapha Ben Youssef, called Bouchelaghem, drove out the Spanish", "src": ["s1"]},
+    {"year": 1708, "what": "The city fell after a siege of 1707 to 1708, while Spain was caught up in the War of the Succession", "src": ["s1"]}
+   ],
+   "src": ["s1", "s2"]
+  },
+  {
+   "years": [1732, 1791],
+   "title": "Spain returns, then the great earthquake",
+   "state": "Spain",
+   "leaders": null,
+   "known_people": [{"name": "Jose Carrillo de Albornoz", "title": "Spanish commander", "years": null, "did": "Recaptured the city in 1732", "src": ["s1"]}],
+   "people": {
+    "count": [{"min": 9000, "max": 9000, "year": 1738}, {"min": 12000, "max": 12000, "year": 1785}],
+    "language": null,
+    "religion": null,
+    "food": null,
+    "clothes": null,
+    "work": "Trading post, cut off at times from the country around",
+    "money": null,
+    "src": ["s1", "s2", "s4"]
+   },
+   "city": {"look": "A Spanish walled town, badly shaken in 1790", "has": ["walls", "forts"], "area_km2": null},
+   "standing": ["santa-cruz-fort", "spanish-walls"],
+   "events": [
+    {"year": 1732, "what": "Spanish forces under José Carrillo de Albornoz recaptured the city", "src": ["s1"]},
+    {"year": 1739, "what": "Trade with the surroundings was forbidden for years because of plague", "src": ["s1"]},
+    {"year": 1790, "what": "A strong earthquake killed about 3,000 people and hurt trade", "src": ["s1", "s2"]}
+   ],
+   "src": ["s1", "s2", "s4"]
+  },
+  {
+   "years": [1792, 1830],
+   "title": "The bey's city",
+   "state": "Regency of Algiers",
+   "leaders": [{"name": "Mohamed el-Kebir", "title": "bey", "years": null, "did": "Recaptured the city, settled Jews in it and commissioned a palace", "src": ["s1", "s3"]}],
+   "known_people": [{"name": "Hassan Pasha", "title": "Beylerbey of Algiers", "years": null, "did": "The Pasha Mosque was built in his honour", "src": ["s1"]}],
+   "people": {"count": null, "language": null, "religion": "Islam, with a Jewish community", "food": null, "clothes": null, "work": null, "money": null, "src": ["s1", "s2", "s3"]},
+   "city": {"look": "A town with a casbah, new mosques and the bey's palace with halls, courtyard and barracks", "has": ["kasbah", "mosques", "palace"], "area_km2": null},
+   "standing": ["santa-cruz-fort", "spanish-walls", "beys-palace", "pasha-mosque"],
+   "events": [
+    {"year": 1792, "what": "Spain left and the Bey Mohamed el-Kebir took the city, where he settled a Jewish community", "src": ["s1"]},
+    {"year": 1796, "what": "The Pasha Mosque was built in honour of Hassan Pasha, with ransom money paid for Spanish prisoners", "src": ["s1"]}
+   ],
+   "src": ["s1", "s2", "s3"]
+  },
+  {
+   "years": [1831, 1900],
+   "title": "French Oran",
+   "state": "French Algeria",
+   "leaders": [
+    {"name": "Louis-Philippe I", "title": "King of France", "years": [1830, 1848], "did": null, "src": ["s7"]},
+    {"name": "Napoleon III", "title": "President of France", "years": [1848, 1852], "did": null, "src": ["s7"]},
+    {"name": "Napoleon III", "title": "Emperor of the French", "years": [1852, 1870], "did": null, "src": ["s7"]},
+    {"name": "Louis Jules Trochu", "title": "President of France", "years": [1870, 1871], "did": null, "src": ["s7"]},
+    {"name": "Adolphe Thiers", "title": "President of France", "years": [1871, 1873], "did": null, "src": ["s7"]},
+    {"name": "Patrice de MacMahon", "title": "President of France", "years": [1873, 1879], "did": null, "src": ["s7"]},
+    {"name": "Jules Grévy", "title": "President of France", "years": [1879, 1887], "did": null, "src": ["s7"]},
+    {"name": "Sadi Carnot", "title": "President of France", "years": [1887, 1894], "did": null, "src": ["s7"]},
+    {"name": "Jean Casimir-Perier", "title": "President of France", "years": [1894, 1895], "did": null, "src": ["s7"]},
+    {"name": "Félix Faure", "title": "President of France", "years": [1895, 1899], "did": null, "src": ["s7"]},
+    {"name": "Émile Loubet", "title": "President of France", "years": [1899, 1900], "did": null, "src": ["s7"]}
+   ],
+   "known_people": [
+    {
+     "name": "Emir Abdelkader",
+     "title": "emir and resistance leader",
+     "years": null,
+     "did": "Made a treaty in 1834 with the French governor, signed at Oran",
+     "src": ["s2"]
+    },
+    {"name": "General Bugeaud", "title": "French general", "years": null, "did": "Came in 1837 to negotiate a new treaty with Abdelkader", "src": ["s2"]},
+    {"name": "General Lamoriciere", "title": "French general", "years": null, "did": "Built the quarter called the Village Negre in 1845", "src": ["s2"]},
+    {"name": "General Letang", "title": "French general", "years": null, "did": "Turned a castle glacis into a promenade in 1836", "src": ["s2"]},
+    {"name": "Simon Kanoui", "title": "community leader", "years": null, "did": "Started the building of an Orthodox synagogue in 1879", "src": ["s5"]},
+    {
+     "name": "Jules de Pre de Saint-Maur",
+     "title": "chairman of the general council",
+     "years": null,
+     "did": "Chaired the first general council of Oran in 1858",
+     "src": ["s2"]
+    }
+   ],
+   "people": {
+    "count": [{"min": 30258, "max": 30258, "year": 1851}, {"min": 93000, "max": 93000, "year": 1900}],
+    "language": "French, with Spanish, Maltese and Italian among settlers, beside Arabic",
+    "religion": "Islam, Judaism and Christianity; a Catholic diocese from 1866",
+    "food": null,
+    "clothes": null,
+    "work": "Port city with settlers from France, Spain, Malta, Italy and elsewhere",
+    "money": null,
+    "src": ["s1", "s2"]
+   },
+   "city": {
+    "look": "A growing European-style new town beside the old quarter, with a city hall, a museum and trams",
+    "has": ["harbour", "city hall", "museum", "hospital", "tramway", "synagogue"],
+    "area_km2": null
+   },
+   "standing": ["santa-cruz-fort", "spanish-walls", "beys-palace", "pasha-mosque", "santa-cruz-chapel", "great-synagogue"],
+   "events": [
+    {"year": 1831, "what": "The city passed to the French", "src": ["s1"]},
+    {"year": 1847, "what": "A cholera epidemic followed a long drought", "src": ["s2"]},
+    {"year": 1870, "what": "Algerian Jews were made French citizens, while Muslims were not", "src": ["s2", "s1"]},
+    {"year": 1899, "what": "An electric tram began to run", "src": ["s2"]}
+   ],
+   "src": ["s1", "s2"]
+  }
+ ],
+ "places": [
+  {
+   "id": "santa-cruz-fort",
+   "name": "Fort of Santa Cruz",
+   "kind": "fort",
+   "years": [1563, 1900],
+   "where": {"text": "On top of the Aidour mountain west of the city", "near": null, "metres": null, "bearing": null},
+   "size": {"width": null, "depth": null, "height": null, "text": "On a summit more than 300 m above the sea"},
+   "made_of": null,
+   "look": "A fort high above the sea",
+   "changes": [],
+   "sure": {"level": "partly", "why": "The Oran page gives 1563 and the timeline 1604 for its building"},
+   "src": ["s1", "s2"]
+  },
+  {
+   "id": "spanish-walls",
+   "name": "Spanish town walls",
+   "kind": "wall",
+   "years": [1509, 1900],
+   "where": {"text": "Around the old city", "near": null, "metres": null, "bearing": null},
+   "size": {"width": 2500, "depth": null, "height": null, "text": "More than 2.5 km in circumference"},
+   "made_of": null,
+   "look": "Thick continuous walls with strong towers",
+   "changes": [],
+   "sure": {"level": "partly", "why": "Described for the Spanish period; how long they lasted is not said"},
+   "src": ["s1"]
+  },
+  {
+   "id": "beys-palace",
+   "name": "Bey's Palace",
+   "kind": "palace",
+   "years": [1792, 1900],
+   "where": {"text": "In the old city", "near": null, "metres": null, "bearing": null},
+   "size": {"width": null, "depth": null, "height": null, "text": "About 5.6 hectares"},
+   "made_of": null,
+   "look": "Reception hall, suites, harem, courtyard, barracks and two older guard towers",
+   "changes": [],
+   "sure": {"level": "partly", "why": "Built in the 18th century for Muhammad Bey the Great; the first year is the start of his rule in the city"},
+   "src": ["s3"]
+  },
+  {
+   "id": "pasha-mosque",
+   "name": "Hassan Pasha Mosque",
+   "kind": "mosque",
+   "years": [1796, 1900],
+   "where": {"text": "In the old quarter", "near": null, "metres": null, "bearing": null},
+   "size": {"width": null, "depth": null, "height": null, "text": null},
+   "made_of": null,
+   "look": "A mosque in honour of Hassan Pasha",
+   "changes": [],
+   "sure": {"level": "partly", "why": "The page also calls it 17th-century in one line"},
+   "src": ["s1", "s2"]
+  },
+  {
+   "id": "santa-cruz-chapel",
+   "name": "Chapel of Santa Cruz",
+   "kind": "church",
+   "years": [1850, 1900],
+   "where": {"text": "On the Aidour mountain", "near": null, "metres": null, "bearing": null},
+   "size": {"width": null, "depth": null, "height": null, "text": null},
+   "made_of": null,
+   "look": "A chapel above the city",
+   "changes": [],
+   "sure": {"level": "documented", "why": "Construction is dated to 1850"},
+   "src": ["s2"]
+  },
+  {
+   "id": "great-synagogue",
+   "name": "Great synagogue of Oran (now Abdellah Ben Salem Mosque)",
+   "kind": "synagogue",
+   "years": [1880, 1900],
+   "where": {"text": "On what is now Boulevard Maata Mohamed El Habib", "near": "center", "metres": 1591, "bearing": 283},
+   "size": {"width": null, "depth": null, "height": null, "text": null},
+   "made_of": null,
+   "look": "A synagogue in Moorish Revival style",
+   "changes": [],
+   "sure": {"level": "partly", "why": "The page gives 1880 as completed but also says building took 38 years"},
+   "src": ["s5"]
+  }
+ ],
+ "open": ["Who exactly founded the city in 903?", "Was Fort Santa Cruz built in 1563 or 1604?", "Which mosque is the old Pasha mosque, and from which century?"],
+ "sources": {
+  "s1": {"title": "Oran (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Oran"},
+  "s2": {"title": "Timeline of Oran (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Timeline_of_Oran"},
+  "s3": {"title": "Bey's Palace (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Bey's_Palace"},
+  "s4": {"title": "Spanish conquest of Oran (1509) (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Spanish_conquest_of_Oran_(1509)"},
+  "s5": {"title": "Abdellah Ben Salem Mosque (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Abdellah_Ben_Salem_Mosque"},
+  "s6": {"title": "Rulers: Zayyanid Kingdom of Tlemcen", "url": "https://www.wikidata.org/wiki/Q307697"},
+  "s7": {"title": "Rulers: French Algeria", "url": "https://www.wikidata.org/wiki/Q218272"}
+ }
+}

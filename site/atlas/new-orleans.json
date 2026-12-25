@@ -1,0 +1,372 @@
+{
+ "id": "new-orleans",
+ "name": "New Orleans",
+ "at": [29.95, -90.08],
+ "years": [1718, 1900],
+ "about": "A French river port founded in 1718, ruled by France, Spain and the United States, and the largest city of the American South in the 1800s.",
+ "eras": [
+  {
+   "years": [1718, 1730],
+   "title": "The French found a river town",
+   "state": "French Louisiana",
+   "leaders": null,
+   "known_people": [
+    {
+     "name": "Jean-Baptiste Le Moyne de Bienville",
+     "title": "governor and founder",
+     "years": null,
+     "did": "Chose the high ground at the river bend and founded the city.",
+     "src": ["s2"]
+    },
+    {"name": "Pierre Le Blond de La Tour", "title": "city engineer", "years": null, "did": "Began works to guard the riverfront from floods.", "src": ["s2"]},
+    {"name": "Adrien de Pauger", "title": "engineer", "years": null, "did": "Helped lay out the street grid and fortifications.", "src": ["s1"]},
+    {
+     "name": "Pierre Francois Xavier de Charlevoix",
+     "title": "priest and chronicler",
+     "years": null,
+     "did": "Visited in 1721 and foresaw a great future for the huts he saw.",
+     "src": ["s2"]
+    }
+   ],
+   "people": {
+    "count": null,
+    "language": "French; also Indigenous and African languages",
+    "religion": "Catholic; African and Indigenous traditions",
+    "food": "Wheat failed to grow in early settlements",
+    "clothes": null,
+    "work": "Trade, trapping and forced labour on public works",
+    "money": "John Law's bank scheme funded settlement until it burst in 1720",
+    "src": ["s1", "s2", "s3"],
+    "wider": ["food"]
+   },
+   "city": {"look": "A grid of poor huts behind a new levee among willows and swamp.", "has": ["levee", "grid streets"], "area_km2": null},
+   "standing": [],
+   "events": [
+    {"year": 1718, "what": "Bienville founded La Nouvelle-Orleans.", "src": ["s2"]},
+    {"year": 1721, "what": "Charlevoix described a place of about a hundred poor huts.", "src": ["s2"]},
+    {"year": 1722, "what": "The capital of Louisiana moved here from Biloxi.", "src": ["s3"]},
+    {"year": 1724, "what": "The Code Noir set harsh laws for enslaved people.", "src": ["s1"]},
+    {"year": 1727, "what": "The Ursuline sisters were established, sponsored by the Company of the Indies.", "src": ["s1"]},
+    {"year": 1729, "what": "The Natchez rose against the French colony.", "src": ["s1"]}
+   ],
+   "src": ["s1", "s2", "s3"]
+  },
+  {
+   "years": [1731, 1762],
+   "title": "A French port with a Creole culture",
+   "state": "French Louisiana",
+   "leaders": null,
+   "known_people": [
+    {"name": "Etienne Perier", "title": "governor", "years": null, "did": "Led the campaign that destroyed the Natchez people.", "src": ["s1"]},
+    {"name": "Pierre de Rigaud de Vaudreuil", "title": "governor", "years": null, "did": "Governed during the fighting of the 1740s.", "src": ["s1"]},
+    {"name": "Ignace Francois Broutin", "title": "engineer", "years": null, "did": "Directed public works that gave the town a Creole character.", "src": ["s1"]}
+   ],
+   "people": {
+    "count": null,
+    "language": "French; Louisiana Creole developing",
+    "religion": "Catholic; Louisiana Voodoo practices grew",
+    "food": null,
+    "clothes": null,
+    "work": "River and Atlantic trade, with enslaved labour",
+    "money": null,
+    "src": ["s1", "s2", "s3"]
+   },
+   "city": {"look": "A small fortified town with a convent and public buildings by the river.", "has": ["levee", "convent", "fortifications", "port"], "area_km2": null},
+   "standing": ["ursuline-convent"],
+   "events": [
+    {"year": 1734, "what": "The Ursuline convent was built.", "src": ["s3"]},
+    {"year": 1752, "what": "The present Ursuline convent building was finished.", "src": ["s3"]}
+   ],
+   "src": ["s1", "s2", "s3"]
+  },
+  {
+   "years": [1763, 1787],
+   "title": "Spain takes over",
+   "state": "Spanish Louisiana",
+   "leaders": null,
+   "known_people": [
+    {
+     "name": "Bernardo de Galvez",
+     "title": "Spanish governor",
+     "years": null,
+     "did": "Made the city a supply hub and led a campaign against British Florida.",
+     "src": ["s1", "s3"]
+    },
+    {"name": "Alejandro O'Reilly", "title": "Spanish governor", "years": null, "did": "Named with the handover of the colony to Spain.", "src": ["s3"]}
+   ],
+   "people": {
+    "count": [{"min": 3200, "max": 3200, "year": 1768}],
+    "language": "French, with Spanish rule",
+    "religion": "Catholic",
+    "food": null,
+    "clothes": null,
+    "work": "Port trade",
+    "money": null,
+    "src": ["s1", "s2", "s3"]
+   },
+   "city": {"look": "A French-speaking river port under Spanish officers.", "has": ["port", "convent"], "area_km2": null},
+   "standing": ["ursuline-convent"],
+   "events": [
+    {"year": 1763, "what": "Louisiana west of the river and New Orleans passed to Spain.", "src": ["s2"]},
+    {"year": 1768, "what": "French and German settlers forced the Spanish governor to leave.", "src": ["s2"]},
+    {"year": 1779, "what": "Galvez led a campaign from the city against the British.", "src": ["s1"]}
+   ],
+   "src": ["s1", "s2", "s3"]
+  },
+  {
+   "years": [1788, 1802],
+   "title": "Fires and a Spanish rebuilding",
+   "state": "Spanish Louisiana",
+   "leaders": null,
+   "known_people": [{"name": "Charles Laveau Trudeau", "title": "surveyor general", "years": [1743, 1816], "did": "Designed what is now Lafayette Square in 1788.", "src": ["s4"]}],
+   "people": {
+    "count": [{"min": 10000, "max": 10000, "year": 1801}],
+    "language": "French, with Spanish rule",
+    "religion": "Catholic",
+    "food": null,
+    "clothes": null,
+    "work": "River trade and sugar making from the mid 1790s",
+    "money": null,
+    "src": ["s1", "s2", "s3", "s4"]
+   },
+   "city": {"look": "The quarter rebuilt with a cathedral, the Cabildo and the Presbytere.", "has": ["cathedral", "town hall", "canal", "cemetery", "theatre"], "area_km2": null},
+   "standing": ["cathedral", "cabildo", "ursuline-convent", "lafayette-square", "st-louis-cemetery"],
+   "events": [
+    {"year": 1788, "what": "A great fire destroyed 856 buildings on 21 March.", "src": ["s2"]},
+    {"year": 1794, "what": "A second fire destroyed 212 buildings.", "src": ["s2"]},
+    {"year": 1794, "what": "The Carondelet Canal opened to Lake Pontchartrain.", "src": ["s2"]},
+    {"year": 1799, "what": "The rebuilding of the Cabildo was finished.", "src": ["s3"]}
+   ],
+   "src": ["s1", "s2", "s3", "s4"]
+  },
+  {
+   "years": [1803, 1815],
+   "title": "The United States arrives",
+   "state": "France briefly, then United States",
+   "leaders": null,
+   "known_people": [
+    {
+     "name": "Pierre Clement de Laussat",
+     "title": "French prefect",
+     "years": null,
+     "did": "Held Louisiana for France for three weeks and handed it to the United States.",
+     "src": ["s2"]
+    },
+    {"name": "William Claiborne", "title": "governor", "years": null, "did": "Wanted to keep out more free Black people.", "src": ["s1"]},
+    {"name": "Andrew Jackson", "title": "general", "years": null, "did": "Gathered a mixed force and won the battle of 1815.", "src": ["s1", "s2"]},
+    {"name": "Jean Lafitte", "title": "privateer", "years": null, "did": "Led privateers who helped defend the city.", "src": ["s1"]},
+    {"name": "James Wilkinson", "title": "general", "years": null, "did": "Practically put the city under martial law in 1806 and 1807.", "src": ["s2"]}
+   ],
+   "people": {
+    "count": [{"min": 8500, "max": 8500, "year": 1805}, {"min": 17242, "max": 17242, "year": 1810}],
+    "language": "French, with English arriving",
+    "religion": "Catholic",
+    "food": null,
+    "clothes": null,
+    "work": "Port trade, sugar and cotton grown with slave labour nearby",
+    "money": null,
+    "src": ["s1", "s2", "s3"]
+   },
+   "city": {"look": "A doubling French-speaking port with new suburbs.", "has": ["cathedral", "port", "cemetery"], "area_km2": null},
+   "standing": ["cathedral", "cabildo", "ursuline-convent", "lafayette-square", "st-louis-cemetery"],
+   "events": [
+    {"year": 1803, "what": "France handed Louisiana to the United States at the Cabildo on 20 December.", "src": ["s2"]},
+    {"year": 1805, "what": "New Orleans was incorporated as a city.", "src": ["s3"]},
+    {"year": 1809, "what": "Refugees from Cuba, first from Saint-Domingue, doubled the French-speaking population.", "src": ["s2"]},
+    {"year": 1811, "what": "Enslaved people of the German Coast rose and marched toward the city.", "src": ["s2"]},
+    {"year": 1815, "what": "Jackson's forces defeated the British at Chalmette.", "src": ["s2"]}
+   ],
+   "src": ["s1", "s2", "s3"]
+  },
+  {
+   "years": [1816, 1861],
+   "title": "The great cotton port",
+   "state": "United States",
+   "leaders": null,
+   "known_people": [
+    {"name": "James Gallier", "title": "architect and builder", "years": null, "did": "Built a house on Canal Street in 1844.", "src": ["s3"]},
+    {"name": "Abraham Cohen Labatt", "title": "merchant", "years": null, "did": "Helped found the first Jewish congregation in the 1830s.", "src": ["s1"]},
+    {"name": "Marie Laveau", "title": "voodoo practitioner", "years": null, "did": "Became famous for her practice of voodoo.", "src": ["s1"]}
+   ],
+   "people": {
+    "count": [{"min": 102000, "max": 102000, "year": 1840}],
+    "language": "French and English, then German and Irish newcomers",
+    "religion": "Catholic, Protestant, Jewish and Voodoo",
+    "food": null,
+    "clothes": null,
+    "work": "Exporting cotton and farm goods; the largest slave market in the country",
+    "money": "Coins from the city mint from 1838",
+    "src": ["s1", "s2", "s3", "s5"]
+   },
+   "city": {
+    "look": "A crowded levee of ships and cotton, gaslit streets, a railway and canals.",
+    "has": ["port", "mint", "railway", "canals", "slave market", "opera house"],
+    "area_km2": null
+   },
+   "standing": ["cathedral", "cabildo", "ursuline-convent", "lafayette-square", "st-louis-cemetery", "canal-street"],
+   "events": [
+    {"year": 1831, "what": "The Pontchartrain Railroad began to run.", "src": ["s3"]},
+    {"year": 1836, "what": "The city was split into three municipalities.", "src": ["s2"]},
+    {"year": 1838, "what": "The New Basin Canal and the United States Mint were working.", "src": ["s2"]},
+    {"year": 1840, "what": "It was the third most populous city of the nation.", "src": ["s1"]}
+   ],
+   "src": ["s1", "s2", "s3", "s5"]
+  },
+  {
+   "years": [1862, 1877],
+   "title": "War, occupation and Reconstruction",
+   "state": "Union occupation, then Louisiana in the United States",
+   "leaders": null,
+   "known_people": [
+    {"name": "Benjamin Butler", "title": "Union general", "years": null, "did": "Ruled the occupied city and banned French lessons.", "src": ["s2", "s4"]},
+    {"name": "P. B. S. Pinchback", "title": "governor", "years": null, "did": "Became the first non-white governor of a state.", "src": ["s2"]},
+    {"name": "Daniel Ullman", "title": "Union general", "years": [1810, 1892], "did": "Led Black troops known as the Corps d'Afrique.", "src": ["s1"]}
+   ],
+   "people": {
+    "count": null,
+    "language": "English pressed over French",
+    "religion": "Catholic, Protestant and Jewish",
+    "food": null,
+    "clothes": null,
+    "work": "A port slowed by war damage and recession",
+    "money": "The city defaulted in 1874",
+    "src": ["s1", "s2"]
+   },
+   "city": {"look": "An occupied port, then a divided capital.", "has": ["port", "cotton exchange"], "area_km2": null},
+   "standing": ["cathedral", "cabildo", "ursuline-convent", "lafayette-square", "st-louis-cemetery", "canal-street"],
+   "events": [
+    {"year": 1862, "what": "Union forces took the city; General Butler ruled and ended French teaching in schools.", "src": ["s2"]},
+    {"year": 1865, "what": "The city became state capital again.", "src": ["s2"]},
+    {"year": 1872, "what": "Pinchback became governor of Louisiana.", "src": ["s2"]},
+    {"year": 1874, "what": "The White League rose in the city's political struggle.", "src": ["s1"]},
+    {"year": 1877, "what": "Federal troops were withdrawn.", "src": ["s2"]}
+   ],
+   "src": ["s1", "s2"]
+  },
+  {
+   "years": [1878, 1900],
+   "title": "Recovery, strikes and segregation",
+   "state": "United States",
+   "leaders": null,
+   "known_people": [
+    {"name": "Homer Plessy", "title": "challenger of segregation", "years": null, "did": "Sat in a whites-only rail car to test the law and was arrested.", "src": ["s1"]}
+   ],
+   "people": {
+    "count": [{"min": 216090, "max": 216090, "year": 1880}],
+    "language": "English, with French fading",
+    "religion": "Catholic, Protestant and Jewish",
+    "food": null,
+    "clothes": null,
+    "work": "Port and cotton trade; dock and streetcar labour",
+    "money": "Silver dollars from the mint",
+    "src": ["s1", "s2", "s3"]
+   },
+   "city": {
+    "look": "Electric streetcars replace mules; levees and steam pumps hold back water.",
+    "has": ["port", "mint", "electric streetcars", "levees", "library"],
+    "area_km2": null
+   },
+   "standing": ["cathedral", "cabildo", "ursuline-convent", "lafayette-square", "st-louis-cemetery", "canal-street"],
+   "events": [
+    {"year": 1879, "what": "The mint reopened, striking mainly silver dollars.", "src": ["s2"]},
+    {"year": 1884, "what": "The World Cotton Centennial fair was held.", "src": ["s2"]},
+    {"year": 1892, "what": "Racially mixed unions held a general strike.", "src": ["s1"]},
+    {"year": 1896, "what": "The Supreme Court ruled on Homer Plessy's challenge to separate rail cars.", "src": ["s1"]},
+    {"year": 1900, "what": "White mobs rioted in July.", "src": ["s1"]}
+   ],
+   "src": ["s1", "s2", "s3"]
+  }
+ ],
+ "places": [
+  {
+   "id": "cathedral",
+   "name": "St. Louis Cathedral",
+   "kind": "cathedral",
+   "years": [1794, 1900],
+   "where": {"text": "French Quarter", "near": null, "metres": null, "bearing": null},
+   "size": {"width": null, "depth": null, "height": null, "text": "No size given"},
+   "made_of": null,
+   "look": null,
+   "changes": [{"year": 1850, "what": "Rebuilding completed in the 1850s.", "src": ["s3"]}],
+   "sure": {"level": "partly", "why": "Named as a late 18th century building; first year approximate"},
+   "src": ["s2", "s3"]
+  },
+  {
+   "id": "cabildo",
+   "name": "Cabildo",
+   "kind": "town hall",
+   "years": [1799, 1900],
+   "where": {"text": "French Quarter", "near": null, "metres": null, "bearing": null},
+   "size": {"width": null, "depth": null, "height": null, "text": "No size given"},
+   "made_of": null,
+   "look": "Seat of the Spanish city council.",
+   "changes": [{"year": 1803, "what": "The transfers of Louisiana took place here.", "src": ["s3"]}],
+   "sure": {"level": "documented", "why": "Named and dated on the page"},
+   "src": ["s3", "s2"]
+  },
+  {
+   "id": "ursuline-convent",
+   "name": "Old Ursuline Convent",
+   "kind": "convent",
+   "years": [1752, 1900],
+   "where": {"text": "French Quarter", "near": null, "metres": null, "bearing": null},
+   "size": {"width": null, "depth": null, "height": null, "text": "No size given"},
+   "made_of": null,
+   "look": "French colonial building, the oldest of its kind in the country.",
+   "changes": [],
+   "sure": {"level": "documented", "why": "Named and dated on the page"},
+   "src": ["s3", "s1"]
+  },
+  {
+   "id": "lafayette-square",
+   "name": "Lafayette Square",
+   "kind": "park",
+   "years": [1788, 1900],
+   "where": {"text": "Faubourg Sainte Marie", "near": "center", "metres": 953, "bearing": 101},
+   "size": {"width": null, "depth": null, "height": null, "text": "No size given"},
+   "made_of": null,
+   "look": "Public square with a statue of Henry Clay.",
+   "changes": [],
+   "sure": {"level": "documented", "why": "Named and dated on the page"},
+   "src": ["s4"]
+  },
+  {
+   "id": "st-louis-cemetery",
+   "name": "Saint Louis Cemetery",
+   "kind": "cemetery",
+   "years": [1789, 1900],
+   "where": {"text": "Behind the old quarter", "near": null, "metres": null, "bearing": null},
+   "size": {"width": null, "depth": null, "height": null, "text": "No size given"},
+   "made_of": null,
+   "look": null,
+   "changes": [],
+   "sure": {"level": "documented", "why": "Named and dated on the page"},
+   "src": ["s3"]
+  },
+  {
+   "id": "canal-street",
+   "name": "Canal Street",
+   "kind": "street",
+   "years": [1844, 1900],
+   "where": {"text": "Between the old quarter and the newer upriver part", "near": null, "metres": null, "bearing": null},
+   "size": {"width": 52.1, "depth": null, "height": null, "text": "About 52 m wide (171 ft)"},
+   "made_of": null,
+   "look": "Very wide main street with a middle strip called the neutral ground.",
+   "changes": [],
+   "sure": {"level": "partly", "why": "Width is today's; the first year is the first dated building on it here"},
+   "src": ["s5", "s3"]
+  }
+ ],
+ "open": [
+  "What stood on the site in the centuries of Indigenous settlement?",
+  "When exactly was Canal Street laid out and how wide was it then?",
+  "Where did enslaved and free people of colour live in each era?"
+ ],
+ "sources": {
+  "s1": {"title": "New Orleans (Wikipedia)", "url": "https://en.wikipedia.org/wiki/New_Orleans"},
+  "s2": {"title": "History of New Orleans (Wikipedia)", "url": "https://en.wikipedia.org/wiki/History_of_New_Orleans"},
+  "s3": {"title": "Timeline of New Orleans (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Timeline_of_New_Orleans"},
+  "s4": {"title": "Lafayette Square (New Orleans) (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Lafayette_Square_(New_Orleans)"},
+  "s5": {"title": "Canal Street, New Orleans (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Canal_Street,_New_Orleans"}
+ }
+}

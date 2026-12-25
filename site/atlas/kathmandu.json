@@ -1,0 +1,359 @@
+{
+ "id": "kathmandu",
+ "name": "Kathmandu",
+ "at": [27.71, 85.32],
+ "years": [-167, 1900],
+ "about": "The chief town of the Kathmandu Valley, a Newar city of trade and temples on the road between India and Tibet, and capital of Nepal from the Gorkha conquest of 1768.",
+ "eras": [
+  {
+   "years": [-167, 399],
+   "title": "Early towns of the valley",
+   "state": "Kirata and Abhira rulers, as tradition tells",
+   "leaders": null,
+   "known_people": [
+    {
+     "name": "Charumati",
+     "title": "princess, daughter of Ashoka",
+     "years": null,
+     "did": "Said to have married a Nepalese prince and put up stupas and temples",
+     "src": ["s2", "s4"]
+    },
+    {
+     "name": "Jitedasti",
+     "title": "seventh Kirata ruler",
+     "years": null,
+     "did": "In his reign Buddhist monks are said to have founded a forest monastery at Sankhu",
+     "src": ["s1"]
+    }
+   ],
+   "people": {
+    "count": null,
+    "language": "Kiranti tongues, in which the place is Yambu",
+    "religion": "Buddhist monks and Hindu worship",
+    "food": null,
+    "clothes": null,
+    "work": null,
+    "money": null,
+    "src": ["s1", "s2"]
+   },
+   "city": {"look": "Small settlements with brick walls in a valley said once to have held a lake", "has": ["walls", "monastery", "stupas"], "area_km2": null},
+   "standing": [],
+   "events": [
+    {"year": -167, "what": "The oldest towns of the valley are traced from about this time", "src": ["s2"]},
+    {"year": 185, "what": "A stone figure found at Maligaon carries an inscription of this date", "src": ["s2"]}
+   ],
+   "src": ["s2", "s1", "s4"]
+  },
+  {
+   "years": [400, 749],
+   "title": "Licchavi kingdom",
+   "state": "Licchavi kings",
+   "leaders": [
+    {
+     "name": "Manadeva",
+     "title": "Licchavi king",
+     "years": null,
+     "did": "Ruled from 464; conqueror and patron of art, who set up a pillar inscription at Changu Narayan",
+     "src": ["s2", "s6", "s5"]
+    },
+    {"name": "Amshuverma", "title": "Licchavi king", "years": null, "did": "His palace, Kailaskut Bhawan, was described as a marvel", "src": ["s1"]}
+   ],
+   "known_people": [
+    {"name": "Xuanzang", "title": "Chinese Buddhist monk", "years": null, "did": "Described the Licchavi king's palace in the 7th century", "src": ["s1"]},
+    {"name": "Bhrikuti", "title": "princess", "years": null, "did": "Married the Tibetan king and helped take Buddhism to Tibet", "src": ["s1"]}
+   ],
+   "people": {
+    "count": null,
+    "language": "Sanskrit in inscriptions and Buddhist liturgy",
+    "religion": "Hindus and Buddhists side by side, the start of Newar Buddhism",
+    "food": null,
+    "clothes": null,
+    "work": "trade between India and Tibet; Newar artists and craftsmen",
+    "money": null,
+    "src": ["s1", "s2"]
+   },
+   "city": {
+    "look": "Two joined settlements, Yambu and Yangal, with a ring-shaped market, temples, stupas and a tall royal palace",
+    "has": ["market", "temples", "stupas", "palace", "water spouts"],
+    "area_km2": null
+   },
+   "standing": ["swayambhu", "pashupatinath", "changu-narayan", "kasthamandap"],
+   "events": [
+    {"year": 400, "what": "The Licchavis come to power about this time", "src": ["s1"]},
+    {"year": 464, "what": "Manadeva begins to rule", "src": ["s2"]},
+    {"year": 640, "what": "Work on Swayambhu is ordered, by an inscription of King Vrsadeva", "src": ["s4"]},
+    {"year": 641, "what": "China sends Princess Wencheng to the Tibetan king, in the years when envoys also reach Nepal", "src": ["s2"]}
+   ],
+   "src": ["s2", "s1", "s4", "s6"]
+  },
+  {
+   "years": [750, 1199],
+   "title": "A dim middle age",
+   "state": "local kings; records are few",
+   "leaders": [
+    {"name": "Gunakama Deva", "title": "king", "years": null, "did": "Credited with founding or joining the city on the Bishnumati in the late 900s", "src": ["s2", "s1"]}
+   ],
+   "known_people": null,
+   "people": {
+    "count": null,
+    "language": null,
+    "religion": "Hindus and Buddhists",
+    "food": null,
+    "clothes": null,
+    "work": "trade with India and Tibet",
+    "money": null,
+    "src": ["s2", "s1"]
+   },
+   "city": {
+    "look": "Narrow streets of houses of several storeys around the Kasthamandap and the old palace",
+    "has": ["palace", "temples", "rest house", "water spouts"],
+    "area_km2": null
+   },
+   "standing": ["swayambhu", "pashupatinath", "changu-narayan", "kasthamandap"],
+   "events": [
+    {"year": 879, "what": "King Raghadeva takes the throne", "src": ["s2"]},
+    {"year": 1099, "what": "A king named Shivadeva rebuilds Pashupatinath in his reign, 1099 to 1126", "src": ["s3"]}
+   ],
+   "src": ["s2", "s3", "s7"]
+  },
+  {
+   "years": [1200, 1481],
+   "title": "Early Malla kingdom",
+   "state": "Malla kings of the valley",
+   "leaders": [
+    {"name": "Arimalla", "title": "first Malla king", "years": null, "did": "Ruled in the valley from 1200", "src": ["s2"]},
+    {"name": "Jayasthitimalla", "title": "king", "years": null, "did": "Ruled a united Malla kingdom from 1382 to 1395", "src": ["s2"]},
+    {
+     "name": "Yakshamalla",
+     "title": "king",
+     "years": null,
+     "did": "Ruled from 1428 to 1482 at the height of the united kingdom; brought priests from Karnataka to Pashupatinath",
+     "src": ["s2", "s1"]
+    }
+   ],
+   "known_people": [
+    {"name": "Araniko", "title": "artist", "years": [1245, 1306], "did": "Led Newar artists through Tibet and China", "src": ["s1"]},
+    {"name": "Sariputra", "title": "Indian Buddhist monk and abbot", "years": null, "did": "Led the rebuilding of the Swayambhu stupa in the 15th century", "src": ["s4"]}
+   ],
+   "people": {
+    "count": null,
+    "language": "Newar speech (Nepal Bhasa)",
+    "religion": "Hinduism and Newar Buddhism",
+    "food": null,
+    "clothes": null,
+    "work": "Himalayan trade, metal casting, woodcarving, painting, weaving, pottery, farming",
+    "money": null,
+    "src": ["s1", "s2"]
+   },
+   "city": {"look": "Pagoda temples, houses with carved windows, shrines and courtyards", "has": ["palace", "temples", "stupas"], "area_km2": null},
+   "standing": ["swayambhu", "pashupatinath", "changu-narayan", "boudha", "kasthamandap"],
+   "events": [
+    {"year": 1312, "what": "The Khasa king Ripumalla raids the valley", "src": ["s2"]},
+    {"year": 1345, "what": "Sultan Shams ud-din Ilyas of Bengal invades about 1345-46", "src": ["s2"]},
+    {"year": 1428, "what": "Yakshamalla begins his long reign", "src": ["s2"]}
+   ],
+   "src": ["s2", "s1", "s4"]
+  },
+  {
+   "years": [1482, 1767],
+   "title": "Three rival Malla kingdoms",
+   "state": "Malla kings of Kathmandu, one of three valley states",
+   "leaders": [
+    {"name": "Lakshminarasimha Malla", "title": "king of Kathmandu", "years": null, "did": "Probably received the first European visitors in 1628", "src": ["s1"]},
+    {"name": "Pratap Malla", "title": "king of Kathmandu", "years": null, "did": "Added many temples to the palace square and made the Rani Pokhari pond", "src": ["s1"]}
+   ],
+   "known_people": [
+    {"name": "Joao Cabral", "title": "Portuguese Jesuit", "years": null, "did": "Passed through in 1628 and was well received", "src": ["s1"]},
+    {"name": "Biseth", "title": "builder or patron", "years": null, "did": "Rebuilt the Maru Satta pavilion in 1596", "src": ["s1"]},
+    {"name": "Father Giuseppe", "title": "Capuchin missionary", "years": null, "did": "Wrote in the 1760s that the city had about 18,000 houses", "src": ["s2"]}
+   ],
+   "people": {
+    "count": null,
+    "language": "Newar speech; a royal inscription in fifteen languages",
+    "religion": "Hinduism and Buddhism",
+    "food": null,
+    "clothes": null,
+    "work": "trans-Himalayan trade with Lhasa, crafts, farming",
+    "money": "Nepali coins were the standard money of the Himalayan trade",
+    "src": ["s1", "s2"]
+   },
+   "city": {
+    "look": "A dense city of palaces, pagodas and courtyards, with plays performed in the squares",
+    "has": ["palace", "temples", "stupas", "pond", "water spouts"],
+    "area_km2": null
+   },
+   "standing": ["swayambhu", "pashupatinath", "changu-narayan", "boudha", "kasthamandap", "durbar-square"],
+   "events": [
+    {"year": 1596, "what": "The Maru Satta pavilion is rebuilt", "src": ["s1"]},
+    {"year": 1628, "what": "The Jesuit Cabral visits, the first Western account", "src": ["s1"]},
+    {"year": 1670, "what": "Pratap Malla builds Rani Pokhari", "src": ["s1"]},
+    {"year": 1692, "what": "Pashupatinath is renovated after damage from termites and earthquakes", "src": ["s3"]}
+   ],
+   "src": ["s1", "s2", "s3"]
+  },
+  {
+   "years": [1768, 1815],
+   "title": "Gorkha conquest and a new capital",
+   "state": "Shah kings of Nepal",
+   "leaders": [
+    {
+     "name": "Prithvi Narayan Shah",
+     "title": "king of Gorkha, then Nepal",
+     "years": null,
+     "did": "Took the city in 1768 and founded the kingdom of Nepal; died 1775",
+     "src": ["s2"]
+    },
+    {"name": "Bhimsen Thapa", "title": "prime minister", "years": null, "did": "Ran the government from 1806 and built modern barracks in the city", "src": ["s2", "s1"]}
+   ],
+   "known_people": null,
+   "people": {"count": null, "language": null, "religion": "Hinduism and Buddhism", "food": null, "clothes": null, "work": null, "money": null, "src": ["s1"]},
+   "city": {"look": "The Malla city as capital of a larger kingdom", "has": ["palace", "temples", "barracks"], "area_km2": null},
+   "standing": ["swayambhu", "pashupatinath", "changu-narayan", "boudha", "kasthamandap", "durbar-square"],
+   "events": [
+    {"year": 1768, "what": "Gorkha forces take Kathmandu", "src": ["s2"]},
+    {"year": 1792, "what": "A Chinese army from Tibet advances to within 5 km of the capital", "src": ["s2"]},
+    {"year": 1814, "what": "War with the East India Company begins", "src": ["s2"]}
+   ],
+   "src": ["s2", "s1"]
+  },
+  {
+   "years": [1816, 1845],
+   "title": "After the war with the Company",
+   "state": "Shah kings, with Bhimsen Thapa as prime minister until 1837",
+   "leaders": [{"name": "Bhimsen Thapa", "title": "prime minister", "years": null, "did": "Held power until 1837", "src": ["s2"]}],
+   "known_people": null,
+   "people": {"count": null, "language": null, "religion": "Hinduism and Buddhism", "food": null, "clothes": null, "work": null, "money": null, "src": ["s1"]},
+   "city": {"look": "A royal capital of palaces, temples and barracks", "has": ["palace", "temples", "barracks"], "area_km2": null},
+   "standing": ["swayambhu", "pashupatinath", "changu-narayan", "boudha", "kasthamandap", "durbar-square"],
+   "events": [{"year": 1816, "what": "The Treaty of Sugauli ends the war", "src": ["s2"]}, {"year": 1837, "what": "Bhimsen Thapa's long rule ends", "src": ["s2"]}],
+   "src": ["s2", "s1"]
+  },
+  {
+   "years": [1846, 1900],
+   "title": "Rana prime ministers",
+   "state": "Rana prime ministers, with the Shah king on the throne",
+   "leaders": [
+    {"name": "Jang Bahadur Kunwar", "title": "first Rana prime minister", "years": null, "did": "Took office in 1846 and began the Rana line", "src": ["s2"]},
+    {"name": "Bir Shamsher Jang Bahadur Rana", "title": "prime minister", "years": null, "did": "Established Bir Hospital in 1889", "src": ["s1"]}
+   ],
+   "known_people": [
+    {
+     "name": "Bhagawanla Indraji",
+     "title": "scholar",
+     "years": null,
+     "did": "With Georg Buhler published inscriptions from Nepal, including the Changu pillar, in 1885",
+     "src": ["s6"]
+    }
+   ],
+   "people": {
+    "count": null,
+    "language": "Newar speech and others",
+    "religion": "Hinduism and Buddhism",
+    "food": null,
+    "clothes": null,
+    "work": "farming, crafts, Tibet trade",
+    "money": null,
+    "src": ["s1"]
+   },
+   "city": {"look": "An old pagoda city with new European-styled palaces beginning outside it", "has": ["palace", "temples", "hospital", "stupas"], "area_km2": null},
+   "standing": ["swayambhu", "pashupatinath", "changu-narayan", "boudha", "kasthamandap", "durbar-square"],
+   "events": [
+    {"year": 1846, "what": "The Kot massacre near the palace opens Rana rule", "src": ["s1"]},
+    {"year": 1886, "what": "The royal family moves from Hanuman Dhoka to Narayanhiti Palace", "src": ["s1"]},
+    {"year": 1889, "what": "Bir Hospital opens", "src": ["s1"]}
+   ],
+   "src": ["s1", "s2", "s6"]
+  }
+ ],
+ "places": [
+  {
+   "id": "swayambhu",
+   "name": "Swayambhu stupa",
+   "kind": "stupa",
+   "years": [640, 1900],
+   "where": {"text": "On a hill west of the old city", "near": "center", "metres": 3005, "bearing": 281},
+   "size": {"width": null, "depth": null, "height": null, "text": "no size given"},
+   "made_of": null,
+   "look": "A great stupa with shrines on a hilltop",
+   "changes": [],
+   "sure": {"level": "partly", "why": "Older legends exist; work is recorded by 640"},
+   "src": ["s4"]
+  },
+  {
+   "id": "pashupatinath",
+   "name": "Pashupatinath Temple",
+   "kind": "temple",
+   "years": [400, 1900],
+   "where": {"text": "On the bank of the Bagmati", "near": "center", "metres": 2816, "bearing": 91},
+   "size": {"width": null, "depth": null, "height": 23.07, "text": "23.07 m from base to pinnacle"},
+   "made_of": ["wood"],
+   "look": "A two-roofed pagoda temple among many small shrines; roofs of copper and gold",
+   "changes": [{"year": 1692, "what": "Renovated", "src": ["s3"]}],
+   "sure": {"level": "partly", "why": "Recorded by 400 and rebuilt several times; the building standing now is said to be of the 19th century"},
+   "src": ["s3", "s1"]
+  },
+  {
+   "id": "changu-narayan",
+   "name": "Changu Narayan Temple",
+   "kind": "temple",
+   "years": [464, 1900],
+   "where": {"text": "On a hill east of Kathmandu", "near": "center", "metres": 10645, "bearing": 86},
+   "size": {"width": null, "depth": null, "height": null, "text": "no size given"},
+   "made_of": ["sun-dried brick", "fired brick", "wood"],
+   "look": "A Vishnu temple of brick walls and timber struts with an ancient pillar",
+   "changes": [],
+   "sure": {"level": "partly", "why": "The pillar is of Manadeva's reign; the temple is said to be of the 4th century"},
+   "src": ["s6"]
+  },
+  {
+   "id": "boudha",
+   "name": "Boudha stupa",
+   "kind": "stupa",
+   "years": [1350, 1900],
+   "where": {"text": "North-east of the old city", "near": "center", "metres": 4315, "bearing": 73},
+   "size": {"width": null, "depth": null, "height": 36, "text": "36 m high"},
+   "made_of": null,
+   "look": "A huge round stupa on a stepped mandala plan",
+   "changes": [],
+   "sure": {"level": "estimated", "why": "The present form is most likely of the 14th century; chronicles speak of an earlier one"},
+   "src": ["s5"]
+  },
+  {
+   "id": "kasthamandap",
+   "name": "Kasthamandap",
+   "kind": "rest house",
+   "years": [650, 1900],
+   "where": {"text": "Maru, at the palace square", "near": "center", "metres": 1549, "bearing": 244},
+   "size": {"width": null, "depth": null, "height": null, "text": "Three storeys"},
+   "made_of": ["wood"],
+   "look": "A three-storey open wooden pavilion that gave the city a name",
+   "changes": [{"year": 1596, "what": "Rebuilt", "src": ["s1"]}],
+   "sure": {"level": "estimated", "why": "The start year is an estimate: dating tests put the building in the 7th century"},
+   "src": ["s7", "s1"]
+  },
+  {
+   "id": "durbar-square",
+   "name": "Kathmandu Durbar Square and Hanuman Dhoka",
+   "kind": "palace",
+   "years": [1550, 1900],
+   "where": {"text": "Centre of the old city", "near": "center", "metres": 1482, "bearing": 244},
+   "size": {"width": null, "depth": null, "height": null, "text": "Palace with courtyards; no size given for the old buildings"},
+   "made_of": ["brick", "wood"],
+   "look": "A palace of many courtyards among pagoda temples",
+   "changes": [{"year": 1886, "what": "The royal family leaves the palace", "src": ["s1"]}],
+   "sure": {"level": "estimated", "why": "The start year is an estimate: the oldest wing is of the mid 16th century"},
+   "src": ["s1", "s8"]
+  }
+ ],
+ "open": ["What held the valley between the Licchavis and the Mallas?", "What did people in the old city eat and wear?", "Which parts of Pashupatinath as seen in 1900 are old?"],
+ "sources": {
+  "s1": {"title": "Kathmandu (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Kathmandu"},
+  "s2": {"title": "History of Kathmandu (Wikipedia)", "url": "https://en.wikipedia.org/wiki/History_of_Kathmandu"},
+  "s3": {"title": "Pashupatinath Temple (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Pashupatinath_Temple"},
+  "s4": {"title": "Swayambhunath (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Swayambhunath"},
+  "s5": {"title": "Boudha Stupa (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Boudha_Stupa"},
+  "s6": {"title": "Changu Narayan Temple (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Changu_Narayan_Temple"},
+  "s7": {"title": "Kasthamandap (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Kasthamandap"},
+  "s8": {"title": "Kathmandu Durbar Square (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Kathmandu_Durbar_Square"}
+ }
+}

@@ -1,0 +1,350 @@
+{
+ "id": "lucknow",
+ "name": "Lucknow",
+ "at": [26.85, 80.95],
+ "years": [1000, 1900],
+ "about": "A town of the Awadh region on the Gomti that became the Nawabs' capital in 1775, a centre of Urdu culture and Shia learning, and a main scene of the 1857 rising.",
+ "eras": [
+  {
+   "years": [1000, 1554],
+   "title": "Lakhanpur, then a town under the sultanates",
+   "state": "local rulers, then the Delhi Sultanate and the Sharqi sultans of Jaunpur",
+   "leaders": null,
+   "known_people": null,
+   "people": {
+    "count": null,
+    "language": "Awadhi",
+    "religion": "Hindus and Muslims",
+    "food": null,
+    "clothes": null,
+    "work": null,
+    "money": null,
+    "src": ["s1"],
+    "wider": ["language", "religion"]
+   },
+   "city": {"look": "A settlement by the Gomti known as Lakhanpur, later a small town of the Awadh region", "has": null, "area_km2": null},
+   "standing": [],
+   "events": [
+    {"year": 1000, "what": "By the 11th century the place is known as Lakhanpur or Lachhmanpur", "src": ["s1"]},
+    {"year": 1350, "what": "The region is under the Delhi Sultanate from about this time", "src": ["s1"]},
+    {"year": 1394, "what": "Awadh becomes part of the Sharqi Sultanate of Jaunpur until 1478", "src": ["s1"]}
+   ],
+   "src": ["s1"]
+  },
+  {
+   "years": [1555, 1721],
+   "title": "A Mughal town and the Sheikhzadas",
+   "state": "Mughal Empire",
+   "leaders": [
+    {
+     "name": "Sheikh Abdul Rahim",
+     "title": "nobleman with an estate",
+     "years": null,
+     "did": "Given an estate by Jahangir, built Machchi Bhawan on it; his descendants held power locally",
+     "src": ["s1"]
+    },
+    {"name": "Humayun", "title": "Mughal emperor", "years": null, "did": "Made the region part of the Mughal Empire about 1555", "src": ["s1"]},
+    {"name": "Jahangir", "title": "Mughal emperor", "years": [1569, 1627], "did": "Granted the estate to Sheikh Abdul Rahim", "src": ["s1"]}
+   ],
+   "known_people": null,
+   "people": {
+    "count": null,
+    "language": "Awadhi",
+    "religion": "Hindus and Muslims",
+    "food": null,
+    "clothes": null,
+    "work": "chikan embroidery is said to be some 400 years old",
+    "money": null,
+    "src": ["s1"]
+   },
+   "city": {"look": "A town with the Machchi Bhawan seat of the Sheikhzada family", "has": ["fort"], "area_km2": null},
+   "standing": [],
+   "events": [
+    {"year": 1555, "what": "Humayun makes the region part of the Mughal Empire about this year", "src": ["s1"]},
+    {"year": 1627, "what": "Jahangir, who had given Sheikh Abdul Rahim the estate where Machchi Bhawan was built, dies", "src": ["s1"]}
+   ],
+   "src": ["s1"]
+  },
+  {
+   "years": [1722, 1774],
+   "title": "Nawabs rule from Faizabad",
+   "state": "Nawabs of Awadh, under the Mughals in name",
+   "leaders": [
+    {"name": "Saadat Khan Burhan-ul-Mulk", "title": "governor of Awadh", "years": null, "did": "Appointed in 1722; set up his court at nearby Faizabad", "src": ["s1"]},
+    {"name": "Shuja-ud-Daula", "title": "third Nawab", "years": null, "did": "Fell out with the British after sheltering Mir Qasim", "src": ["s1"]}
+   ],
+   "known_people": null,
+   "people": {
+    "count": null,
+    "language": "Awadhi; Urdu and Persian culture at court",
+    "religion": "Hindus and Muslims; Shia Muslim ruling house",
+    "food": null,
+    "clothes": null,
+    "work": null,
+    "money": null,
+    "src": ["s1"]
+   },
+   "city": {"look": "A provincial town near the Nawabs' court at Faizabad", "has": ["fort"], "area_km2": null},
+   "standing": [],
+   "events": [
+    {"year": 1722, "what": "Saadat Khan is appointed to govern Awadh", "src": ["s1"]},
+    {"year": 1773, "what": "The East India Company appoints a resident to the Nawab", "src": ["s1"]}
+   ],
+   "src": ["s1"]
+  },
+  {
+   "years": [1775, 1800],
+   "title": "Asaf-ud-Daula's new capital",
+   "state": "Nawabs of Awadh",
+   "leaders": [
+    {
+     "name": "Asaf-ud-Daula",
+     "title": "fourth Nawab",
+     "years": null,
+     "did": "Moved the capital here in 1775 and built the Bara Imambara and Rumi Darwaza",
+     "src": ["s1", "s2", "s3"]
+    }
+   ],
+   "known_people": [
+    {"name": "Kifayatullah", "title": "architect", "years": null, "did": "Architect of the Bara Imambara", "src": ["s2"]},
+    {
+     "name": "Claude Martin",
+     "title": "French-born officer and builder",
+     "years": [1735, 1800],
+     "did": "Built a country palace, Constantia, and left money for schools",
+     "src": ["s1", "s7"]
+    }
+   ],
+   "people": {
+    "count": null,
+    "language": "Awadhi and Urdu",
+    "religion": "Shia Muslim court; Muslims and Hindus",
+    "food": "slow-cooked Nawabi dishes: kebabs, biryani, sheermal",
+    "clothes": null,
+    "work": "royal kitchens, building, chikan embroidery",
+    "money": null,
+    "src": ["s1"]
+   },
+   "city": {"look": "A capital filling with gateways, halls for Muharram, palaces and gardens", "has": ["imambara", "gateway", "palaces", "residency"], "area_km2": null},
+   "standing": ["bara-imambara", "rumi-darwaza", "residency", "chattar-manzil"],
+   "events": [
+    {"year": 1775, "what": "The court moves from Faizabad to Lucknow", "src": ["s1"]},
+    {"year": 1784, "what": "The Bara Imambara and Rumi Darwaza are completed", "src": ["s2"]},
+    {"year": 1798, "what": "Saadat Ali Khan's time on the throne, supported by the British, begins about now", "src": ["s1"]}
+   ],
+   "src": ["s1", "s2", "s3", "s5", "s7"]
+  },
+  {
+   "years": [1801, 1856],
+   "title": "A vassal court of poets and dancers",
+   "state": "Nawabs and later kings of Awadh, bound to the East India Company",
+   "leaders": [
+    {"name": "Saadat Ali Khan", "title": "Nawab", "years": null, "did": "Put on the throne with British help; built the Lal Baradari", "src": ["s1"]},
+    {"name": "Ghazi-ud-Din Haider", "title": "ruler of Awadh", "years": null, "did": "Ordered the building of a part of the Chattar Manzil palace", "src": ["s6"]},
+    {"name": "Nasir-ud-Din Haider", "title": "ruler of Awadh", "years": null, "did": "Completed that building after his predecessor's death", "src": ["s6"]},
+    {"name": "Muhammad Ali Shah", "title": "ruler of Awadh", "years": null, "did": "Built the Chota Imambara as hall and tomb in 1838", "src": ["s4"]},
+    {"name": "Wajid Ali Shah", "title": "last Nawab", "years": null, "did": "Great patron of Kathak dance; removed to Calcutta in 1856", "src": ["s1"]}
+   ],
+   "known_people": [
+    {"name": "Mir Babar Ali Anis", "title": "poet", "years": null, "did": "Master of marsiya, laments for Imam Husain", "src": ["s1"]},
+    {"name": "Mirza Dabeer", "title": "poet", "years": null, "did": "Master of marsiya alongside Anis", "src": ["s1"]},
+    {"name": "Gore Ouseley", "title": "British resident officer", "years": null, "did": "Built the Dilkusha palace about 1800", "src": ["s1"]}
+   ],
+   "people": {
+    "count": null,
+    "language": "Urdu poetry; Awadhi speech",
+    "religion": "Shia court with Muharram processions; Hindus and Muslims",
+    "food": "kebabs, biryani, kormas, breads and sweets",
+    "clothes": "ghararas of silk and brocade are a local dress",
+    "work": "court arts, Kathak dance, chikan embroidery",
+    "money": null,
+    "src": ["s1", "s4"]
+   },
+   "city": {
+    "look": "Palaces along the river, imambaras, gateways and the British Residency compound",
+    "has": ["imambaras", "palaces", "residency", "college", "mosques", "temples"],
+    "area_km2": null
+   },
+   "standing": ["bara-imambara", "rumi-darwaza", "chota-imambara", "residency", "chattar-manzil", "constantia"],
+   "events": [
+    {"year": 1801, "what": "A treaty makes Awadh a vassal of the East India Company", "src": ["s1"]},
+    {"year": 1819, "what": "Awadh stops being part of the Mughal Empire even in name", "src": ["s1"]},
+    {"year": 1838, "what": "Muhammad Ali Shah builds the Chota Imambara", "src": ["s4"]},
+    {"year": 1856, "what": "The Company annexes Awadh and exiles Wajid Ali Shah", "src": ["s1"]}
+   ],
+   "src": ["s1", "s4", "s6"]
+  },
+  {
+   "years": [1857, 1858],
+   "title": "Rising and siege",
+   "state": "rebel government under Birjis Qadra, then the East India Company",
+   "leaders": [
+    {"name": "Birjis Qadra", "title": "boy ruler", "years": null, "did": "Crowned at 14 during the rising", "src": ["s1"]},
+    {"name": "Begum Hazrat Mahal", "title": "mother of Birjis Qadra", "years": null, "did": "A leader of the rising who later took refuge in Nepal", "src": ["s1"]}
+   ],
+   "known_people": [{"name": "Henry Lawrence", "title": "chief commissioner", "years": null, "did": "Placed over Awadh after the annexation", "src": ["s1"]}],
+   "people": {"count": null, "language": "Urdu and Awadhi", "religion": "Muslims and Hindus", "food": null, "clothes": null, "work": null, "money": null, "src": ["s1"]},
+   "city": {"look": "A battlefield: the Residency under siege and shot-scarred, palaces turned into strongholds", "has": ["residency", "palaces"], "area_km2": null},
+   "standing": ["bara-imambara", "rumi-darwaza", "chota-imambara", "residency", "chattar-manzil", "constantia"],
+   "events": [
+    {"year": 1857, "what": "Birjis Qadra is crowned and the Residency is besieged from July to November", "src": ["s5"]},
+    {"year": 1858, "what": "The East India Company retakes Lucknow in March", "src": ["s5"]}
+   ],
+   "src": ["s1", "s5", "s6"]
+  },
+  {
+   "years": [1859, 1900],
+   "title": "City under the British Raj",
+   "state": "British Raj",
+   "leaders": [
+    {"name": "Charles Canning, 1st Earl Canning", "title": "Viceroy and Governor-General", "years": [1858, 1862], "did": null, "src": ["s9"]},
+    {"name": "James Bruce, 8th Earl of Elgin", "title": "Viceroy and Governor-General", "years": [1862, 1863], "did": null, "src": ["s9"]},
+    {"name": "Richard Bourke, 6th Earl of Mayo", "title": "Viceroy and Governor-General", "years": [1869, 1872], "did": null, "src": ["s9"]},
+    {"name": "Thomas Baring, 1st Earl of Northbrook", "title": "Viceroy and Governor-General", "years": [1872, 1876], "did": null, "src": ["s9"]},
+    {"name": "Robert Bulwer-Lytton, 1st Earl of Lytton", "title": "Viceroy and Governor-General", "years": [1876, 1880], "did": null, "src": ["s9"]},
+    {"name": "George Robinson, 1st Marquess of Ripon", "title": "Viceroy and Governor-General", "years": [1880, 1884], "did": null, "src": ["s9"]},
+    {
+     "name": "Frederick Hamilton-Temple-Blackwood, 1st Marquess of Dufferin and Ava",
+     "title": "Viceroy and Governor-General",
+     "years": [1884, 1888],
+     "did": null,
+     "src": ["s9"]
+    },
+    {"name": "Henry Petty-Fitzmaurice, 5th Marquess of Lansdowne", "title": "Viceroy and Governor-General", "years": [1888, 1894], "did": null, "src": ["s9"]},
+    {"name": "Victor Bruce, 9th Earl of Elgin", "title": "Viceroy and Governor-General", "years": [1894, 1899], "did": null, "src": ["s9"]},
+    {"name": "George Curzon, 1st Marquess Curzon of Kedleston", "title": "Viceroy and Governor-General", "years": [1899, 1900], "did": null, "src": ["s9"]}
+   ],
+   "known_people": [{"name": "John Baggs", "title": "architect", "years": null, "did": "Architect of All Saints Garrison Church", "src": ["s8"]}],
+   "people": {
+    "count": null,
+    "language": "Urdu and Awadhi; Hindi",
+    "religion": "Muslims and Hindus; Christians with their church",
+    "food": null,
+    "clothes": null,
+    "work": "brewing, embroidery",
+    "money": null,
+    "src": ["s1", "s8"]
+   },
+   "city": {
+    "look": "Old Nawabi monuments, ruins of 1857 kept at the Residency, a cantonment church and schools",
+    "has": ["cantonment", "church", "schools", "brewery", "imambaras"],
+    "area_km2": null
+   },
+   "standing": ["bara-imambara", "rumi-darwaza", "chota-imambara", "residency", "chattar-manzil", "constantia", "all-saints"],
+   "events": [
+    {"year": 1860, "what": "All Saints Garrison Church is consecrated", "src": ["s8"]},
+    {"year": 1869, "what": "A girls' college of La Martiniere is founded", "src": ["s7"]}
+   ],
+   "src": ["s1", "s5", "s7", "s8"]
+  }
+ ],
+ "places": [
+  {
+   "id": "bara-imambara",
+   "name": "Bara Imambara",
+   "kind": "imambara",
+   "years": [1784, 1900],
+   "where": {"text": "Hussainabad", "near": "center", "metres": 4264, "bearing": 300},
+   "size": {"width": 16, "depth": 50, "height": 15, "text": "Main hall about 50 by 16 m and over 15 m high, with no beams"},
+   "made_of": null,
+   "look": "A vast vaulted hall with a mosque and two gateways, and a maze of passages above",
+   "changes": [],
+   "sure": {"level": "documented", "why": "Built 1780 to 1784"},
+   "src": ["s2"]
+  },
+  {
+   "id": "rumi-darwaza",
+   "name": "Rumi Darwaza",
+   "kind": "gateway",
+   "years": [1784, 1900],
+   "where": {"text": "Between the two imambaras", "near": "center", "metres": 3592, "bearing": 289},
+   "size": {"width": null, "depth": null, "height": 18, "text": "18 m high"},
+   "made_of": ["thin fired brick", "lime mortar"],
+   "look": "A tall gate carved with flowers, modelled on one in Constantinople",
+   "changes": [],
+   "sure": {"level": "documented", "why": "Dated to 1784"},
+   "src": ["s3"]
+  },
+  {
+   "id": "chota-imambara",
+   "name": "Chota Imambara",
+   "kind": "imambara",
+   "years": [1838, 1900],
+   "where": {"text": "West of the Bara Imambara", "near": "center", "metres": 5241, "bearing": 300},
+   "size": {"width": null, "depth": null, "height": null, "text": "no size given"},
+   "made_of": null,
+   "look": "A hall and tomb decorated with Arabic calligraphy",
+   "changes": [],
+   "sure": {"level": "documented", "why": "Dated to 1838"},
+   "src": ["s4"]
+  },
+  {
+   "id": "residency",
+   "name": "The Residency",
+   "kind": "residence",
+   "years": [1800, 1900],
+   "where": {"text": "Residency grounds", "near": "center", "metres": 2745, "bearing": 299},
+   "size": {"width": null, "depth": null, "height": null, "text": "no size given"},
+   "made_of": null,
+   "look": "The British resident's compound, its walls scarred by cannon shot after 1857",
+   "changes": [{"year": 1857, "what": "Besieged and badly damaged", "src": ["s5"]}],
+   "sure": {"level": "documented", "why": "Built 1780 to 1800"},
+   "src": ["s5"]
+  },
+  {
+   "id": "chattar-manzil",
+   "name": "Chattar Manzil",
+   "kind": "palace",
+   "years": [1800, 1900],
+   "where": {"text": "By the Gomti", "near": "center", "metres": 1996, "bearing": 299},
+   "size": {"width": null, "depth": null, "height": null, "text": "no size given"},
+   "made_of": null,
+   "look": "A Nawabi palace, later a club for the British",
+   "changes": [{"year": 1857, "what": "A rebel stronghold, partly destroyed", "src": ["s6"]}],
+   "sure": {"level": "partly", "why": "Begun in the 1780s and changed by many owners"},
+   "src": ["s6"]
+  },
+  {
+   "id": "constantia",
+   "name": "Constantia (La Martiniere)",
+   "kind": "palace school",
+   "years": [1802, 1900],
+   "where": {"text": "Martin's country residence", "near": "center", "metres": 1747, "bearing": 131},
+   "size": {"width": null, "depth": null, "height": null, "text": "no size given"},
+   "made_of": null,
+   "look": "A grand house built by Claude Martin that became a boys' college",
+   "changes": [{"year": 1845, "what": "The boys' college opens", "src": ["s7"]}],
+   "sure": {"level": "documented", "why": "Begun 1785, finished 1802"},
+   "src": ["s7"]
+  },
+  {
+   "id": "all-saints",
+   "name": "All Saints Garrison Church",
+   "kind": "church",
+   "years": [1860, 1900],
+   "where": {"text": "Cantonment", "near": "center", "metres": 4354, "bearing": 173},
+   "size": {"width": null, "depth": null, "height": null, "text": "no size given"},
+   "made_of": null,
+   "look": "A church with a bell tower over the west door",
+   "changes": [],
+   "sure": {"level": "documented", "why": "Consecrated 1860"},
+   "src": ["s8"]
+  }
+ ],
+ "open": [
+  "What was the town of Lakhanpur like before the Mughals?",
+  "What stood in the city under the Sheikhzadas besides Machchi Bhawan?",
+  "What coins and markets did the Nawabi city use?"
+ ],
+ "sources": {
+  "s1": {"title": "Lucknow (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Lucknow"},
+  "s2": {"title": "Bara Imambara (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Bara_Imambara"},
+  "s3": {"title": "Rumi Darwaza (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Rumi_Darwaza"},
+  "s4": {"title": "Chota Imambara (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Chota_Imambara"},
+  "s5": {"title": "The Residency, Lucknow (Wikipedia)", "url": "https://en.wikipedia.org/wiki/The_Residency,_Lucknow"},
+  "s6": {"title": "Chattar Manzil (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Chattar_Manzil"},
+  "s7": {"title": "La Martinière College, Lucknow (Wikipedia)", "url": "https://en.wikipedia.org/wiki/La_Martini%C3%A8re_College,_Lucknow"},
+  "s8": {"title": "All Saints Garrison Church, Lucknow (Wikipedia)", "url": "https://en.wikipedia.org/wiki/All_Saints_Garrison_Church,_Lucknow"},
+  "s9": {"title": "Rulers: British Raj", "url": "https://www.wikidata.org/wiki/Q129286"}
+ }
+}

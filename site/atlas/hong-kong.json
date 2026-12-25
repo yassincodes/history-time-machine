@@ -1,0 +1,306 @@
+{
+ "id": "hong-kong",
+ "name": "Hong Kong",
+ "at": [22.28, 114.16],
+ "years": [-214, 1900],
+ "about": "A coast of fishing, pearling and salt villages that became a British free port after 1841 and grew across the harbour to Kowloon and the New Territories.",
+ "eras": [
+  {
+   "years": [-214, 220],
+   "title": "Loosely joined to China",
+   "state": "Qin, then Nam Viet, then the Han dynasty",
+   "leaders": null,
+   "known_people": null,
+   "people": {
+    "count": null,
+    "language": null,
+    "religion": null,
+    "food": null,
+    "clothes": null,
+    "work": "Fishing and farming; salt may have been made about 2,000 years ago, though proof has not been found.",
+    "money": null,
+    "src": ["s1", "s2"]
+   },
+   "city": {"look": "Small coastal and farming settlements; a brick tomb of the Eastern Han stood at Lei Cheng Uk.", "has": ["villages", "tomb"], "area_km2": null},
+   "standing": ["lei-cheng-uk-tomb"],
+   "events": [
+    {"year": -214, "what": "The Qin brought the Hong Kong area into China after conquering the Baiyue.", "src": ["s2"]},
+    {"year": 25, "what": "From AD 25 to 220, the Eastern Han time, the tomb at Lei Cheng Uk was made.", "src": ["s1"]}
+   ],
+   "src": ["s1", "s2"]
+  },
+  {
+   "years": [221, 1278],
+   "title": "Pearls, salt and coastal villages",
+   "state": "Chinese dynasties, including the Southern Han and Song",
+   "leaders": null,
+   "known_people": [
+    {"name": "Zhao Bing", "title": "last Song emperor", "years": null, "did": "Was enthroned at Mui Wo on Lantau Island in 1278.", "src": ["s1"]},
+    {"name": "Lam Tao-yi", "title": "temple founder", "years": null, "did": "Is said to have built the Tin Hau temple at Joss House Bay in 1266.", "src": ["s5"]}
+   ],
+   "people": {
+    "count": null,
+    "language": "Weitou Yue, brought by the Five Great Clans of the New Territories in Song times.",
+    "religion": "Worship of Tin Hau at Joss House Bay.",
+    "food": null,
+    "clothes": null,
+    "work": "Pearl hunting at Tai Po, busiest under the Southern Han; salt production; fishing.",
+    "money": null,
+    "src": ["s1", "s2", "s5"]
+   },
+   "city": {
+    "look": "Fishing, pearling and salt-making places around a sheltered coast; a port and naval base at Tuen Mun.",
+    "has": ["villages", "port", "salt works", "temple"],
+    "area_km2": null
+   },
+   "standing": ["lei-cheng-uk-tomb", "tin-hau-joss-house-bay"],
+   "events": [
+    {"year": 917, "what": "Pearl hunting at Tai Po peaked under the Southern Han, from 917 to 971.", "src": ["s1"]},
+    {"year": 1266, "what": "The Tin Hau temple at Joss House Bay is said to have been built.", "src": ["s5"]},
+    {"year": 1278, "what": "Emperor Zhao Bing was enthroned at Mui Wo on Lantau.", "src": ["s1"]}
+   ],
+   "src": ["s1", "s2", "s5"]
+  },
+  {
+   "years": [1279, 1660],
+   "title": "Walled villages and first European traders",
+   "state": "Yuan dynasty, then Ming dynasty",
+   "leaders": null,
+   "known_people": [
+    {"name": "Jorge Alvares", "title": "Portuguese explorer", "years": null, "did": "The earliest known European visitor, arriving in 1513.", "src": ["s2"]},
+    {
+     "name": "Tang Yin-tung",
+     "title": "seventh-generation ancestor of the Tang clan",
+     "years": null,
+     "did": "Built the Tsui Sing Lau pagoda at Ping Shan.",
+     "src": ["s6"]
+    }
+   ],
+   "people": {
+    "count": null,
+    "language": null,
+    "religion": null,
+    "food": null,
+    "clothes": null,
+    "work": "Pearls, salt and fishing; Portuguese traded from a post called Tamao in local waters.",
+    "money": null,
+    "src": ["s1", "s2", "s6"]
+   },
+   "city": {
+    "look": "Some clans lived in walled villages against bandits and rivals; a pagoda stood at Ping Shan.",
+    "has": ["walled villages", "pagoda", "temple"],
+    "area_km2": null
+   },
+   "standing": ["lei-cheng-uk-tomb", "tin-hau-joss-house-bay", "tsui-sing-lau-pagoda"],
+   "events": [
+    {"year": 1279, "what": "The Song were finally defeated at Yamen after their court had stayed in what is now Kowloon.", "src": ["s2"]},
+    {"year": 1486, "what": "The Tsui Sing Lau pagoda is dated to this year.", "src": ["s6"]},
+    {"year": 1513, "what": "Jorge Alvares arrived.", "src": ["s2"]}
+   ],
+   "src": ["s1", "s2", "s6"]
+  },
+  {
+   "years": [1661, 1840],
+   "title": "Cleared, then resettled by Hakka farmers",
+   "state": "Qing dynasty, Xin'an County",
+   "leaders": null,
+   "known_people": null,
+   "people": {
+    "count": null,
+    "language": "Mostly Hakka varieties before the First Opium War.",
+    "religion": null,
+    "food": "Rice and fish.",
+    "clothes": null,
+    "work": "Fishing by Tanka boat people, charcoal burning by Hakka, farming.",
+    "money": null,
+    "src": ["s1", "s2"],
+    "wider": ["food"]
+   },
+   "city": {"look": "Emptied by the Great Clearance, then slowly refilled with farming and fishing villages.", "has": ["villages", "walled villages"], "area_km2": null},
+   "standing": ["lei-cheng-uk-tomb", "tin-hau-joss-house-bay", "tsui-sing-lau-pagoda"],
+   "events": [
+    {"year": 1661, "what": "The Great Clearance began and turned most of the area into a wasteland.", "src": ["s2"]},
+    {"year": 1684, "what": "The Kangxi Emperor lifted the ban on maritime trade.", "src": ["s2"]},
+    {"year": 1810, "what": "The simplified name Hong Kong was in frequent use.", "src": ["s2"]}
+   ],
+   "src": ["s1", "s2"]
+  },
+  {
+   "years": [1841, 1859],
+   "title": "British island colony",
+   "state": "British colony (Hong Kong Island)",
+   "leaders": [
+    {
+     "name": "Charles Elliot",
+     "title": "British representative",
+     "years": null,
+     "did": "Signed the convention under which British forces took the island.",
+     "src": ["s1"]
+    },
+    {
+     "name": "George Charles D'Aguilar",
+     "title": "General Officer Commanding and Lieutenant Governor",
+     "years": null,
+     "did": "Was the first occupant of Flagstaff House, completed in 1846.",
+     "src": ["s3"]
+    }
+   ],
+   "known_people": [{"name": "Qishan", "title": "Qing negotiator", "years": null, "did": "Signed the Convention of Chuenpi with Elliot.", "src": ["s1"]}],
+   "people": {
+    "count": [{"min": 7450, "max": 7450, "year": 1841}],
+    "language": "Hakka varieties and the speech of boat people; English among the rulers.",
+    "religion": null,
+    "food": null,
+    "clothes": null,
+    "work": "Fishing and charcoal burning; a free port and military staging point grew up, with Indian opium traded to China.",
+    "money": null,
+    "src": ["s1", "s2", "s3"]
+   },
+   "city": {"look": "Coastal villages, then a harbour town with military buildings.", "has": ["villages", "harbour", "barracks"], "area_km2": null},
+   "standing": ["lei-cheng-uk-tomb", "tin-hau-joss-house-bay", "tsui-sing-lau-pagoda", "flagstaff-house"],
+   "events": [
+    {"year": 1841, "what": "British forces took control of the island on 26 January.", "src": ["s2"]},
+    {"year": 1842, "what": "The Treaty of Nanking ceded the island to Britain.", "src": ["s1"]},
+    {"year": 1846, "what": "Flagstaff House was completed.", "src": ["s3"]},
+    {"year": 1855, "what": "In the 1850s many Chinese, including wealthy merchants, fled the Taiping war to the colony.", "src": ["s2"]}
+   ],
+   "src": ["s1", "s2", "s3"]
+  },
+  {
+   "years": [1860, 1900],
+   "title": "Colony across the harbour and into the New Territories",
+   "state": "British colony",
+   "leaders": [{"name": "George Bowen", "title": "9th Governor", "years": null, "did": "Established the Hong Kong Observatory in 1883.", "src": ["s4"]}],
+   "known_people": [
+    {"name": "William Doberck", "title": "first director of the Observatory", "years": [1852, 1941], "did": "Led the new Observatory from 1883.", "src": ["s4"]},
+    {
+     "name": "Sun Yat-sen",
+     "title": "medical student",
+     "years": null,
+     "did": "One of the first two graduates of the College of Medicine for Chinese, in 1892.",
+     "src": ["s1"]
+    }
+   ],
+   "people": {
+    "count": null,
+    "language": null,
+    "religion": "Chinese temples, and Christian churches and mission schools.",
+    "food": "Rice, fish and Cantonese-style cooking.",
+    "clothes": null,
+    "work": "Port trade and banking; gas and electric companies; Chinese hospital care in Wan Chai.",
+    "money": null,
+    "src": ["s1", "s2", "s4", "s7"],
+    "wider": ["food"]
+   },
+   "city": {
+    "look": "A port city with banks, churches, a weather observatory, a funicular to the Peak and Chinese shop houses; walled villages in the newly leased land.",
+    "has": ["harbour", "banks", "churches", "observatory", "funicular", "walled villages"],
+    "area_km2": null
+   },
+   "standing": ["lei-cheng-uk-tomb", "tin-hau-joss-house-bay", "tsui-sing-lau-pagoda", "kat-hing-wai", "flagstaff-house", "observatory-1883"],
+   "events": [
+    {"year": 1860, "what": "Britain gained Kowloon Peninsula and Stonecutters Island.", "src": ["s2"]},
+    {"year": 1865, "what": "The Hongkong and Shanghai Bank opened.", "src": ["s1"]},
+    {"year": 1888, "what": "The Peak Tram began to run.", "src": ["s2"]},
+    {"year": 1894, "what": "Bubonic plague struck.", "src": ["s1"]},
+    {"year": 1898, "what": "Britain leased the New Territories for 99 years.", "src": ["s2"]},
+    {"year": 1899, "what": "Kam Tin villagers rebelled against the colonial government.", "src": ["s1"]}
+   ],
+   "src": ["s1", "s2", "s4", "s7"]
+  }
+ ],
+ "places": [
+  {
+   "id": "lei-cheng-uk-tomb",
+   "name": "Lei Cheng Uk tomb",
+   "kind": "tomb",
+   "years": [100, 1900],
+   "where": {"text": "Lei Cheng Uk, Kowloon side", "near": null, "metres": null, "bearing": null},
+   "size": {"width": null, "depth": null, "height": null, "text": "No size given."},
+   "made_of": null,
+   "look": "A tomb of the Eastern Han, under the ground until dug up in the 1950s.",
+   "changes": [],
+   "sure": {"level": "partly", "why": "Excavated; dated only to the Eastern Han, 25-220, so the first year is an estimate."},
+   "src": ["s1"]
+  },
+  {
+   "id": "tin-hau-joss-house-bay",
+   "name": "Tin Hau Temple, Joss House Bay",
+   "kind": "temple",
+   "years": [1266, 1900],
+   "where": {"text": "Joss House Bay (Fat Tong Mun)", "near": "center", "metres": 13407, "bearing": 94},
+   "size": {"width": null, "depth": null, "height": null, "text": "No size given."},
+   "made_of": null,
+   "look": "A seaside temple to Tin Hau, with a carved rock nearby.",
+   "changes": [{"year": 1274, "what": "A rock nearby was carved.", "src": ["s5"]}],
+   "sure": {"level": "partly", "why": "Said to have been built in 1266."},
+   "src": ["s5"]
+  },
+  {
+   "id": "tsui-sing-lau-pagoda",
+   "name": "Tsui Sing Lau Pagoda",
+   "kind": "pagoda",
+   "years": [1486, 1900],
+   "where": {"text": "Ping Shan, Yuen Long", "near": "center", "metres": 24551, "bearing": 320},
+   "size": {"width": null, "depth": null, "height": 13, "text": "13 m high now, with 3 floors; formerly 7."},
+   "made_of": ["mud brick", "granite"],
+   "look": "A pagoda of mud bricks and granite.",
+   "changes": [],
+   "sure": {"level": "partly", "why": "Dated 1486; when it lost its upper floors is not given."},
+   "src": ["s6"]
+  },
+  {
+   "id": "kat-hing-wai",
+   "name": "Kat Hing Wai",
+   "kind": "walled village",
+   "years": [1899, 1900],
+   "where": {"text": "Kam Tin, New Territories", "near": null, "metres": null, "bearing": null},
+   "size": {"width": null, "depth": null, "height": null, "text": "No size given."},
+   "made_of": null,
+   "look": "A walled village with an iron gate.",
+   "changes": [{"year": 1899, "what": "The iron gate was blasted open by British troops and shipped to London.", "src": ["s1"]}],
+   "sure": {"level": "partly", "why": "Shown standing in 1899; its building date is not given."},
+   "src": ["s1"]
+  },
+  {
+   "id": "flagstaff-house",
+   "name": "Flagstaff House",
+   "kind": "house",
+   "years": [1846, 1900],
+   "where": {"text": "10 Cotton Tree Drive, Central", "near": "center", "metres": 307, "bearing": 123},
+   "size": {"width": null, "depth": null, "height": null, "text": "No size given."},
+   "made_of": null,
+   "look": "A house in Greek Revival style, home of the army commander.",
+   "changes": [],
+   "sure": {"level": "documented", "why": "Completed 1846 and still standing."},
+   "src": ["s3"]
+  },
+  {
+   "id": "observatory-1883",
+   "name": "Hong Kong Observatory building",
+   "kind": "observatory",
+   "years": [1883, 1900],
+   "where": {"text": "134A Nathan Road, Tsim Sha Tsui", "near": "center", "metres": 2897, "bearing": 30},
+   "size": {"width": null, "depth": null, "height": null, "text": "Two storeys."},
+   "made_of": ["brick"],
+   "look": "A rectangular two-storey building of plastered brick.",
+   "changes": [],
+   "sure": {"level": "documented", "why": "The page dates and describes it."},
+   "src": ["s4"]
+  }
+ ],
+ "open": [
+  "What did the villages on the island look like before 1841?",
+  "How large was the city of Victoria and how many lived there in the later 19th century?",
+  "What did people wear and what money was used in the colony?"
+ ],
+ "sources": {
+  "s1": {"title": "History of Hong Kong (Wikipedia)", "url": "https://en.wikipedia.org/wiki/History_of_Hong_Kong"},
+  "s2": {"title": "Hong Kong (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Hong_Kong"},
+  "s3": {"title": "Flagstaff House, Hong Kong (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Flagstaff_House,_Hong_Kong"},
+  "s4": {"title": "Hong Kong Observatory (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Hong_Kong_Observatory"},
+  "s5": {"title": "Tin Hau Temple, Joss House Bay (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Tin_Hau_Temple,_Joss_House_Bay"},
+  "s6": {"title": "Tsui Sing Lau Pagoda (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Tsui_Sing_Lau_Pagoda"},
+  "s7": {"title": "Blue House (Hong Kong) (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Blue_House_(Hong_Kong)"}
+ }
+}

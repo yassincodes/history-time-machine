@@ -45,7 +45,7 @@ def digest(i):
         if f == i + '.txt': at = d.where(r)
         t = pick(s.text(r), 11000 if 'history' in f else 5000 if 'timeline' in f else 9000, seen)
         if t: print(f'\n=== PAGE "{n}"\n' + t)
-    for title, want, room in (('DAILY LIFE: language, religion, food, clothes, work, money, numbers', DAY, 4500), ('PEOPLE of the city', WHO, 4500)):
+    for title, want, room in (('DAILY LIFE: language, religion, food, clothes, work, money, numbers', DAY, 4500), ('PEOPLE of the city (candidates for known_people; some sentences repeat)', WHO, 4000)):
         rows = []
         for f in main:
             n, _, r = open(os.path.join(s.CACHE, f), encoding='utf8').read().partition('\n'); head = ''
@@ -53,7 +53,7 @@ def digest(i):
                 if l.startswith('## '): head = l[3:]; continue
                 for x in cuts(l):
                     k = s.fold(x)[:90]; old = AGE.search(LATE.sub('', x))
-                    if k in seen or LATE.search(x) or len(x) < 30 or not (old or OLDIE.search(head)) or re.search(r'20th|21st|contemporary|modern|sport|\b(?:is|are) (?:a|the|home|one|located|currently)\b', head + x) or want is WHO and not (old and NAME.search(x)): continue
+                    if k in seen and want is not WHO or LATE.search(x) or len(x) < 30 or not (old or OLDIE.search(head)) or re.search(r'20th|21st|contemporary|modern|sport|\b(?:is|are) (?:a|the|home|one|located|currently)\b', head + x) or want is WHO and not (old and NAME.search(x)): continue
                     v = len(set(m.lower() for m in want.findall(x))) + (1 if old else 0)
                     if want.search(x): rows.append((v, len(rows), n.replace('_', ' '), x[:380], k))
         used = 0; keep = []

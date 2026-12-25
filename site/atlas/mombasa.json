@@ -1,0 +1,384 @@
+{
+ "id": "mombasa",
+ "name": "Mombasa",
+ "at": [-4.05, 39.6667],
+ "years": [900, 1900],
+ "about": "A Swahili island port of East Africa, fought over by Portuguese, Omanis, local Mazrui rulers and the British. Its Old Town and Fort Jesus still stand by the harbour.",
+ "eras": [
+  {
+   "years": [900, 1297],
+   "title": "An early Swahili trading town",
+   "state": "Town under its own rulers",
+   "leaders": null,
+   "known_people": [
+    {
+     "name": "Mwana Mkisi",
+     "title": "queen of legend, ancestor of the oldest lineages",
+     "years": null,
+     "did": "according to tradition founds Kongowea, the first urban settlement on the island",
+     "src": ["s1"]
+    },
+    {
+     "name": "Shehe Mvita",
+     "title": "ruler and Muslim scholar of tradition",
+     "years": null,
+     "did": "takes over from the dynasty of Mwana Mkisi and builds the first permanent stone mosque",
+     "src": ["s1"]
+    },
+    {"name": "al-Idrisi", "title": "Arab geographer", "years": null, "did": "mentions the town in 1151", "src": ["s1"]}
+   ],
+   "people": {
+    "count": null,
+    "language": null,
+    "religion": "Islam takes hold; a stone mosque is built by Shehe Mvita according to tradition",
+    "food": null,
+    "clothes": null,
+    "work": "sea trade",
+    "money": null,
+    "src": ["s1"]
+   },
+   "city": {
+    "look": "An island town with a good harbour; its first permanent stone mosque belongs to this early time according to tradition",
+    "has": ["harbour", "mosque"],
+    "area_km2": null
+   },
+   "standing": [],
+   "events": [
+    {"year": 900, "what": "Kenyan school books place the founding of the town here", "src": ["s1"]},
+    {"year": 1151, "what": "The geographer al-Idrisi mentions Mombasa", "src": ["s1"]}
+   ],
+   "src": ["s1"]
+  },
+  {
+   "years": [1298, 1497],
+   "title": "A stone town in the orbit of Kilwa",
+   "state": "Kilwa Sultanate from about the early 14th century",
+   "leaders": null,
+   "known_people": [
+    {
+     "name": "Ibn Battuta",
+     "title": "Moroccan scholar and traveller",
+     "years": [1304, 1369],
+     "did": "visits and writes that the people are religious, trustworthy and righteous Shafi'i Muslims",
+     "src": ["s1", "s2"]
+    }
+   ],
+   "people": {
+    "count": null,
+    "language": null,
+    "religion": "Islam, of the Shafi'i school",
+    "food": "millet, sesame and coconuts are grown or traded",
+    "clothes": null,
+    "work": "trade in ivory, millet, sesame and coconuts",
+    "money": null,
+    "src": ["s1"]
+   },
+   "city": {"look": "A Swahili port town with stone mosques; the Mnara mosque is built about 1300", "has": ["harbour", "mosques"], "area_km2": null},
+   "standing": ["mnara-mosque"],
+   "events": [
+    {"year": 1300, "what": "The Mnara mosque, the oldest stone mosque still standing, is built about this year", "src": ["s1"]},
+    {"year": 1331, "what": "Ibn Battuta visits", "src": ["s2", "s1"]}
+   ],
+   "src": ["s1", "s2"]
+  },
+  {
+   "years": [1498, 1592],
+   "title": "Portuguese raids on a busy port",
+   "state": "Sultanate of Mombasa, raided and at times held by the Portuguese",
+   "leaders": null,
+   "known_people": [
+    {"name": "Vasco da Gama", "title": "Portuguese navigator", "years": null, "did": "anchors in the port in 1498 and gets a cold welcome", "src": ["s1", "s2"]},
+    {
+     "name": "Duarte Barbosa",
+     "title": "Portuguese voyager and writer",
+     "years": null,
+     "did": "describes a place of great traffic with a good harbour full of small craft and great ships",
+     "src": ["s1"]
+    },
+    {"name": "Francisco de Almeida", "title": "Portuguese commander", "years": null, "did": "sacks the town in 1505", "src": ["s2", "s1"]},
+    {"name": "Nuno da Cunha", "title": "Portuguese commander", "years": null, "did": "sacks and destroys the town in 1528", "src": ["s2", "s1"]},
+    {"name": "Amir Ali Bey", "title": "commander", "years": null, "did": "captures the town in 1588", "src": ["s2"]}
+   ],
+   "people": {
+    "count": null,
+    "language": null,
+    "religion": "Islam; both the Shafi school and Ibadi practice are present",
+    "food": null,
+    "clothes": null,
+    "work": "long-distance sea trade with Sofala, Cambay, Malindi and Zanzibar",
+    "money": null,
+    "src": ["s1", "s3"]
+   },
+   "city": {"look": "A trading town whose harbour always holds small craft and great ships", "has": ["harbour", "mosques"], "area_km2": null},
+   "standing": ["mandhry-mosque", "mnara-mosque", "old-town"],
+   "events": [
+    {"year": 1505, "what": "Francisco de Almeida's forces sack the town", "src": ["s2", "s1"]},
+    {"year": 1528, "what": "Nuno da Cunha destroys the town", "src": ["s1", "s2"]},
+    {"year": 1570, "what": "The Mandhry Mosque is built according to its own page; a timeline says 1507", "src": ["s3", "s2"]},
+    {"year": 1588, "what": "Amir Ali Bey captures the town", "src": ["s2"]},
+    {"year": 1589, "what": "The Zimba slaughter the Muslim inhabitants before being halted at Malindi", "src": ["s1"]}
+   ],
+   "src": ["s1", "s2"]
+  },
+  {
+   "years": [1593, 1697],
+   "title": "Fort Jesus and Portuguese rule",
+   "state": "Portuguese, with a sultan of Mombasa",
+   "leaders": [
+    {"name": "Felipe II", "title": "King of Spain and Portugal", "years": null, "did": "orders Fort Jesus built to guard the Old Port", "src": ["s4"]},
+    {
+     "name": "Yusuf ibn al-Hasan (Dom Jeronimo Chingulia)",
+     "title": "Sultan of Mombasa",
+     "years": null,
+     "did": "kills the Portuguese governor and garrison in 1631, takes back his Muslim name and leaves in 1632 to become a pirate",
+     "src": ["s2", "s1"]
+    }
+   ],
+   "known_people": [
+    {"name": "Giovanni Battista Cairati", "title": "Italian architect", "years": null, "did": "designs Fort Jesus", "src": ["s4"]},
+    {"name": "Gaspar Rodrigues", "title": "master builder", "years": null, "did": "leads the building of Fort Jesus", "src": ["s4"]},
+    {"name": "Francisco de Seixas e Cabreira", "title": "Portuguese officer", "years": null, "did": "repairs Fort Jesus in 1635", "src": ["s2"]}
+   ],
+   "people": {
+    "count": null,
+    "language": null,
+    "religion": "Islam; an Augustinian Christian mission starts in 1597",
+    "food": null,
+    "clothes": null,
+    "work": "port trade; local Swahili labour and masonry skill are thought to have built the fort",
+    "money": null,
+    "src": ["s2", "s4"]
+   },
+   "city": {"look": "A large Renaissance fort of coral coast masonry stands over the Old Port", "has": ["fort", "harbour", "mosques"], "area_km2": null},
+   "standing": ["fort-jesus", "mandhry-mosque", "mnara-mosque", "old-town"],
+   "events": [
+    {"year": 1593, "what": "The town comes under the rule of Malindi and work on Fort Jesus begins", "src": ["s2", "s4"]},
+    {"year": 1631, "what": "The sultan rises against the Portuguese and kills the governor", "src": ["s2", "s1"]},
+    {"year": 1661, "what": "Omani forces sack the town", "src": ["s2"]},
+    {"year": 1696, "what": "The Omanis lay siege to Fort Jesus", "src": ["s4", "s2"]}
+   ],
+   "src": ["s2", "s4"]
+  },
+  {
+   "years": [1698, 1745],
+   "title": "Omani governors take over",
+   "state": "Oman, briefly Portugal again in 1728-1729",
+   "leaders": [
+    {"name": "Saif bin Sultan", "title": "Imam of Oman", "years": null, "did": "takes Fort Jesus after a siege of almost three years", "src": ["s4", "s1"]},
+    {"name": "Nasr ibn Abdallah al-Mazru'i", "title": "Omani governor", "years": [1698, 1728], "did": null, "src": ["s1"]},
+    {"name": "Alvaro Caetano de Melo Castro", "title": "Portuguese captain-major", "years": [1728, 1729], "did": "holds the town again for Portugal", "src": ["s1"]}
+   ],
+   "known_people": null,
+   "people": {"count": null, "language": null, "religion": "Islam", "food": null, "clothes": null, "work": null, "money": null, "src": ["s1"]},
+   "city": {"look": "The fort, now in Omani hands, watches the harbour", "has": ["fort", "harbour", "mosques"], "area_km2": null},
+   "standing": ["fort-jesus", "mandhry-mosque", "mnara-mosque", "old-town"],
+   "events": [
+    {"year": 1698, "what": "Fort Jesus falls to the Omanis", "src": ["s4", "s1"]},
+    {"year": 1728, "what": "The Portuguese return with the help of Swahili city states", "src": ["s4", "s1"]},
+    {"year": 1729, "what": "Muscat Arabs drive the Portuguese out again", "src": ["s2", "s1"]}
+   ],
+   "src": ["s1", "s4"]
+  },
+  {
+   "years": [1746, 1836],
+   "title": "The Mazrui rule an independent Mombasa",
+   "state": "Mazrui sultanate, independence disputed by Oman",
+   "leaders": [
+    {
+     "name": "Ali ibn Uthman al-Mazru'i",
+     "title": "Sultan of Mombasa",
+     "years": [1746, 1755],
+     "did": "makes the town independent of Oman, which disputes it",
+     "src": ["s1"]
+    },
+    {"name": "Masud ibn Nasr al-Mazru'i", "title": "Sultan", "years": [1755, 1773], "did": null, "src": ["s1"]},
+    {"name": "Abdallah ibn Muhammad al-Mazru'i", "title": "Sultan", "years": [1773, 1782], "did": null, "src": ["s1"]},
+    {"name": "Ahmad ibn Muhammad al-Mazru'i", "title": "Sultan", "years": [1782, 1811], "did": null, "src": ["s1"]},
+    {"name": "Abdallah ibn Ahmad al-Mazru'i", "title": "Sultan", "years": [1812, 1823], "did": null, "src": ["s1"]},
+    {"name": "Sulayman ibn Ali al-Mazru'i", "title": "Sultan", "years": [1823, 1826], "did": null, "src": ["s1"]}
+   ],
+   "known_people": null,
+   "people": {
+    "count": null,
+    "language": null,
+    "religion": "Islam",
+    "food": null,
+    "clothes": null,
+    "work": "a plantation society using slave labour, built around the ivory trade",
+    "money": null,
+    "src": ["s1"],
+    "wider": ["work"]
+   },
+   "city": {"look": "A walled fort under local rule beside the old harbour town", "has": ["fort", "harbour", "mosques"], "area_km2": null},
+   "standing": ["fort-jesus", "mandhry-mosque", "mnara-mosque", "old-town"],
+   "events": [
+    {"year": 1746, "what": "The last Omani governor declares the town independent", "src": ["s1"]},
+    {"year": 1824, "what": "A British protectorate begins and lasts to 1826", "src": ["s1"]},
+    {"year": 1826, "what": "Omani rule is restored", "src": ["s1"]}
+   ],
+   "src": ["s1", "s4"]
+  },
+  {
+   "years": [1837, 1894],
+   "title": "Under the sultans of Muscat and Zanzibar",
+   "state": "Sultanate of Oman, then Zanzibar; a British company from 1887",
+   "leaders": [{"name": "Said bin Sultan", "title": "Sultan of Muscat and Oman", "years": null, "did": "annexes the town in 1837", "src": ["s1", "s2"]}],
+   "known_people": [
+    {
+     "name": "Alexander le Roy",
+     "title": "Catholic missionary of the Holy Spirit",
+     "years": null,
+     "did": "founds the first Catholic mission of Mombasa in 1889",
+     "src": ["s5"]
+    }
+   ],
+   "people": {
+    "count": null,
+    "language": null,
+    "religion": "Islam; a Hindu union and Shiva temple from 1885 and a Catholic mission from 1889",
+    "food": null,
+    "clothes": null,
+    "work": "ivory caravans and port trade",
+    "money": null,
+    "src": ["s1", "s2", "s5"]
+   },
+   "city": {
+    "look": "An island port with its old town, the fort used as a barracks, mosques, a temple and a new mission",
+    "has": ["fort", "harbour", "mosques", "temple", "church"],
+    "area_km2": null
+   },
+   "standing": ["fort-jesus", "mandhry-mosque", "mnara-mosque", "old-town", "shiva-temple"],
+   "events": [
+    {"year": 1837, "what": "Said bin Sultan annexes Mombasa", "src": ["s1", "s2"]},
+    {"year": 1875, "what": "A revolt against Zanzibar is put down with British help", "src": ["s2"]},
+    {"year": 1885, "what": "A Hindu union forms and builds a Shiva temple", "src": ["s2"]},
+    {"year": 1887, "what": "The town is handed to a British East Africa company", "src": ["s1", "s2"]},
+    {"year": 1889, "what": "The first Catholic mission is founded", "src": ["s5"]}
+   ],
+   "src": ["s1", "s2"]
+  },
+  {
+   "years": [1895, 1900],
+   "title": "British rule and the Uganda Railway",
+   "state": "British East Africa Protectorate",
+   "leaders": null,
+   "known_people": [{"name": "Sir George Whitehouse", "title": "railway manager", "years": null, "did": "a key figure of the Uganda Railway, which starts at this port", "src": ["s6"]}],
+   "people": {
+    "count": [{"min": 15000, "max": 20000, "year": 1897}],
+    "language": null,
+    "religion": "Islam, Christianity and Hinduism",
+    "food": null,
+    "clothes": null,
+    "work": "port and railway building; the fort is turned into a prison",
+    "money": null,
+    "src": ["s2", "s4"]
+   },
+   "city": {
+    "look": "A port capital where the railway starts, with a new church, a post office and a government press",
+    "has": ["harbour", "railway", "fort", "church", "temple", "mosques"],
+    "area_km2": null
+   },
+   "standing": ["fort-jesus", "mandhry-mosque", "mnara-mosque", "old-town", "shiva-temple", "holy-ghost-church"],
+   "events": [
+    {"year": 1896, "what": "Building of the Uganda Railway starts at the port", "src": ["s6", "s1"]},
+    {"year": 1898, "what": "The Sultan of Zanzibar formally presents the town to the British", "src": ["s1"]},
+    {"year": 1899, "what": "A post office is built", "src": ["s2"]}
+   ],
+   "src": ["s1", "s2", "s6"]
+  }
+ ],
+ "places": [
+  {
+   "id": "fort-jesus",
+   "name": "Fort Jesus",
+   "kind": "fort",
+   "years": [1594, 1900],
+   "where": {"text": "Above the Old Port", "near": "center", "metres": 2026, "bearing": 135},
+   "size": {"width": null, "depth": null, "height": 18, "text": "walls 18 m high; site 2.36 hectares"},
+   "made_of": ["coral", "lime mortar"],
+   "look": "A Renaissance fort whose plan suggests the outline of a lying person, with high walls",
+   "changes": [
+    {"year": 1631, "what": "The sultan takes it from the Portuguese", "src": ["s4"]},
+    {"year": 1698, "what": "Taken by the Omanis after a long siege", "src": ["s4"]},
+    {"year": 1895, "what": "Occupied by the British and turned into a prison", "src": ["s4"]}
+   ],
+   "sure": {"level": "documented", "why": "The fort still stands and its history is well recorded"},
+   "src": ["s4", "s2"]
+  },
+  {
+   "id": "mandhry-mosque",
+   "name": "Mandhry Mosque",
+   "kind": "mosque",
+   "years": [1570, 1900],
+   "where": {"text": "Sir Mbarak Street in the Old Town", "near": "center", "metres": 1826, "bearing": 128},
+   "size": {"width": null, "depth": null, "height": null, "text": "the oldest part held about ten worshippers"},
+   "made_of": ["coral", "lime mortar"],
+   "look": "A small Swahili mosque of coral, once white, with a rounded minaret",
+   "changes": [],
+   "sure": {"level": "documented", "why": "Its page dates it to 1570; a timeline says 1507"},
+   "src": ["s3", "s2"]
+  },
+  {
+   "id": "mnara-mosque",
+   "name": "Mnara Mosque",
+   "kind": "mosque",
+   "years": [1300, 1900],
+   "where": {"text": "In Mombasa, exact spot not given", "near": null, "metres": null, "bearing": null},
+   "size": {"width": null, "depth": null, "height": null, "text": null},
+   "made_of": ["stone"],
+   "look": "A stone mosque, the oldest still standing in the city",
+   "changes": [],
+   "sure": {"level": "partly", "why": "Only the date and name are given"},
+   "src": ["s1"]
+  },
+  {
+   "id": "old-town",
+   "name": "Old Town",
+   "kind": "quarter",
+   "years": [1500, 1900],
+   "where": {"text": "The old quarter of the island", "near": "center", "metres": 1462, "bearing": 133},
+   "size": {"width": null, "depth": null, "height": null, "text": null},
+   "made_of": null,
+   "look": "Mostly Swahili houses with Portuguese touches",
+   "changes": [],
+   "sure": {"level": "partly", "why": "The page describes the present quarter with its older styles"},
+   "src": ["s7"]
+  },
+  {
+   "id": "shiva-temple",
+   "name": "Lord Shiva Temple",
+   "kind": "temple",
+   "years": [1885, 1900],
+   "where": {"text": "Central Mombasa", "near": null, "metres": null, "bearing": null},
+   "size": {"width": null, "depth": null, "height": null, "text": null},
+   "made_of": null,
+   "look": "A Hindu temple set up with the Hindu Union",
+   "changes": [],
+   "sure": {"level": "partly", "why": "Only the founding is given"},
+   "src": ["s2"]
+  },
+  {
+   "id": "holy-ghost-church",
+   "name": "Holy Ghost mission church",
+   "kind": "church",
+   "years": [1898, 1900],
+   "where": {"text": "In the Makadara area", "near": null, "metres": null, "bearing": null},
+   "size": {"width": null, "depth": null, "height": null, "text": "built on a plot of five acres"},
+   "made_of": null,
+   "look": "A church finished at Easter 1898 that soon proved too small; the present cathedral is later",
+   "changes": [],
+   "sure": {"level": "documented", "why": "The cathedral page gives the land purchase and completion"},
+   "src": ["s5"]
+  }
+ ],
+ "open": ["When was the town first founded?", "Was the Mandhry Mosque built in 1507 or 1570?", "Where did the Mnara mosque stand and what did it look like?"],
+ "sources": {
+  "s1": {"title": "Mombasa (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Mombasa"},
+  "s2": {"title": "Timeline of Mombasa (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Timeline_of_Mombasa"},
+  "s3": {"title": "Mandhry Mosque (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Mandhry_Mosque"},
+  "s4": {"title": "Fort Jesus (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Fort_Jesus"},
+  "s5": {"title": "Holy Ghost Cathedral, Mombasa (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Holy_Ghost_Cathedral,_Mombasa"},
+  "s6": {"title": "Uganda Railway (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Uganda_Railway"},
+  "s7": {"title": "Mombasa Old Town (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Mombasa_Old_Town"}
+ }
+}

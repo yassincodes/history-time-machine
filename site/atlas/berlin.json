@@ -1,0 +1,395 @@
+{
+ "id": "berlin",
+ "name": "Berlin",
+ "at": [52.52, 13.38],
+ "years": [1000, 1900],
+ "about": "A city on the Spree that began as two merchant towns, became the seat of the Brandenburg electors, capital of Prussia and then of the German Empire.",
+ "eras": [
+  {
+   "years": [1000, 1156],
+   "title": "Slavic country, no town yet",
+   "state": "Slavic tribes of the region",
+   "leaders": null,
+   "known_people": null,
+   "people": {"count": null, "language": null, "religion": null, "food": null, "clothes": null, "work": null, "money": null, "src": ["s1", "s2"]},
+   "city": {"look": "Marshy land on the Spree with no town yet; Slavic tribes live in the region", "has": ["river"], "area_km2": null},
+   "standing": [],
+   "events": [],
+   "src": ["s1", "s2"]
+  },
+  {
+   "years": [1157, 1414],
+   "title": "Two merchant towns on the Spree",
+   "state": "Margraviate of Brandenburg",
+   "leaders": [
+    {
+     "name": "Albert the Bear",
+     "title": "Margrave of Brandenburg",
+     "years": null,
+     "did": "founds the margraviate in 1157 that brings the area under German rule",
+     "src": ["s1"]
+    }
+   ],
+   "known_people": null,
+   "people": {
+    "count": [{"min": 2400, "max": 2400, "year": 1220}, {"min": 8000, "max": 8000, "year": 1400}],
+    "language": null,
+    "religion": null,
+    "food": "bread, from the bakers of the guild",
+    "clothes": null,
+    "work": "merchants at the crossing of two trade routes; bakers form a guild in 1272",
+    "money": null,
+    "src": ["s3", "s1", "s2"]
+   },
+   "city": {"look": "Twin small towns, Berlin and Cölln, facing each other across the Spree with parish churches", "has": ["river", "churches", "hospital"], "area_km2": null},
+   "standing": [],
+   "events": [
+    {"year": 1237, "what": "Cölln is first recorded", "src": ["s1", "s3"]},
+    {"year": 1244, "what": "Berlin is first recorded", "src": ["s1", "s3"]},
+    {"year": 1360, "what": "Berlin-Cölln joins the Hanseatic League", "src": ["s3"]},
+    {"year": 1380, "what": "A great fire destroys much of the centre", "src": ["s1"]}
+   ],
+   "src": ["s1", "s3", "s2"]
+  },
+  {
+   "years": [1415, 1617],
+   "title": "The electors make it their residence",
+   "state": "Margraviate of Brandenburg",
+   "leaders": [
+    {"name": "Frederick I", "title": "Elector of Brandenburg", "years": [1415, 1440], "did": null, "src": ["s1"]},
+    {
+     "name": "Frederick II Irontooth",
+     "title": "Elector",
+     "years": null,
+     "did": "builds a palace on the Spree against the citizens' protest and ends the town's free status",
+     "src": ["s1", "s4"]
+    },
+    {"name": "Joachim I", "title": "Elector", "years": null, "did": "gives the Tiergarten as a game preserve in 1530", "src": ["s1"]},
+    {"name": "Joachim II", "title": "Elector", "years": null, "did": "brings in the Reformation and takes over church property", "src": ["s1"]}
+   ],
+   "known_people": [{"name": "Rochus Graf zu Lynar", "title": "architect", "years": null, "did": "designs the Pharmacy Wing of the palace", "src": ["s4"]}],
+   "people": {
+    "count": [{"min": 7000, "max": 8000, "year": 1450}, {"min": 12000, "max": 12000, "year": 1600}],
+    "language": null,
+    "religion": "Catholic at first; Lutheran from 1539; Jews persecuted in 1446 and 1510",
+    "food": null,
+    "clothes": null,
+    "work": "court, trade and crafts",
+    "money": null,
+    "src": ["s1", "s3"]
+   },
+   "city": {"look": "A walled twin town with a new castle of the electors beside the river", "has": ["river", "palace", "churches"], "area_km2": null},
+   "standing": ["royal-palace"],
+   "events": [
+    {"year": 1432, "what": "Berlin and Cölln merge", "src": ["s1"]},
+    {"year": 1448, "what": "Citizens rebel against the palace building", "src": ["s1"]},
+    {"year": 1510, "what": "Jews are accused falsely of host desecration; 38 are burned and the rest banished", "src": ["s1", "s3"]},
+    {"year": 1539, "what": "The electors and officials become Lutheran", "src": ["s1"]}
+   ],
+   "src": ["s1", "s3", "s4"]
+  },
+  {
+   "years": [1618, 1700],
+   "title": "War, ruin and new settlers",
+   "state": "Margraviate of Brandenburg",
+   "leaders": [
+    {"name": "George William", "title": "Elector", "years": null, "did": null, "src": ["s1"]},
+    {
+     "name": "Frederick William, the Great Elector",
+     "title": "Elector of Brandenburg",
+     "years": [1640, 1688],
+     "did": "invites Huguenots and Jewish families, promotes tolerance and enlarges the palace",
+     "src": ["s1", "s2", "s4"]
+    },
+    {"name": "Frederick III", "title": "Elector", "years": [1688, 1701], "did": "has the palace expanded and Charlottenburg begun", "src": ["s1", "s4", "s5"]}
+   ],
+   "known_people": [
+    {"name": "Nicodemus Tessin the Younger", "title": "architect", "years": null, "did": "works on parts of the palace", "src": ["s4"]},
+    {"name": "Johann Arnold Nering", "title": "architect", "years": null, "did": "designs Charlottenburg Palace", "src": ["s5"]},
+    {"name": "Sophie Charlotte", "title": "Electress, later Queen", "years": null, "did": "owns the summer palace later named after her", "src": ["s5"]}
+   ],
+   "people": {
+    "count": [{"min": 6000, "max": 6000, "year": 1648}, {"min": 30000, "max": 30000, "year": 1700}],
+    "language": "German; French among the Huguenot newcomers",
+    "religion": "Protestant, with Jewish families from 1671 and French Calvinists from 1685",
+    "food": null,
+    "clothes": null,
+    "work": "bankers, industrialists and craft among the immigrants",
+    "money": null,
+    "src": ["s1", "s2"]
+   },
+   "city": {
+    "look": "A small walled city inside a star fort, with new quarters growing to the west and a tree-lined avenue",
+    "has": ["walls", "palace", "churches", "boulevard"],
+    "area_km2": null
+   },
+   "standing": ["royal-palace", "charlottenburg"],
+   "events": [
+    {"year": 1647, "what": "Unter den Linden is laid out", "src": ["s1", "s3"]},
+    {"year": 1671, "what": "Fifty Jewish families from Austria are settled", "src": ["s1"]},
+    {"year": 1685, "what": "The Huguenots are invited by the Edict of Potsdam", "src": ["s1"]}
+   ],
+   "src": ["s1", "s2", "s3"]
+  },
+  {
+   "years": [1701, 1805],
+   "title": "Capital of the Kingdom of Prussia",
+   "state": "Kingdom of Prussia",
+   "leaders": [
+    {"name": "Frederick I", "title": "King in Prussia", "years": [1701, 1713], "did": "makes Berlin the capital", "src": ["s1"]},
+    {
+     "name": "Frederick William I",
+     "title": "King",
+     "years": [1713, 1740],
+     "did": "builds up a military capital with parade squares and a new customs wall",
+     "src": ["s1"]
+    },
+    {
+     "name": "Frederick II the Great",
+     "title": "King",
+     "years": [1740, 1786],
+     "did": "has the opera square and St. Hedwig's built and patronises Enlightenment thinkers",
+     "src": ["s1", "s6", "s7"]
+    },
+    {"name": "Frederick William II", "title": "King", "years": [1786, 1797], "did": "orders the Brandenburg Gate", "src": ["s1", "s8"]}
+   ],
+   "known_people": [
+    {"name": "Andreas Schlüter", "title": "architect and sculptor", "years": null, "did": "gives the royal palace most of its Baroque shape", "src": ["s4"]},
+    {"name": "Moses Mendelssohn", "title": "Enlightenment thinker", "years": null, "did": "is supported by Frederick the Great", "src": ["s1"]},
+    {"name": "Georg Wenzeslaus von Knobelsdorff", "title": "architect", "years": null, "did": "plans St. Hedwig's", "src": ["s7"]},
+    {"name": "Carl Gotthard Langhans", "title": "royal architect", "years": null, "did": "designs the Brandenburg Gate", "src": ["s8"]},
+    {"name": "Johann Gottfried Schadow", "title": "sculptor", "years": null, "did": "makes the four-horse chariot on the gate", "src": ["s8"]}
+   ],
+   "people": {
+    "count": [{"min": 61000, "max": 61000, "year": 1712}, {"min": 172132, "max": 172132, "year": 1800}],
+    "language": "German",
+    "religion": "Protestant, with Catholics and Jews",
+    "food": null,
+    "clothes": null,
+    "work": "army, court and crafts; 26,000 of the people in 1755 were soldiers",
+    "money": null,
+    "src": ["s1", "s3"]
+   },
+   "city": {
+    "look": "A royal capital of Baroque palace, squares, avenue and gates inside a customs wall",
+    "has": ["palace", "gates", "walls", "opera", "hospital", "churches"],
+    "area_km2": null
+   },
+   "standing": ["royal-palace", "brandenburg-gate", "st-hedwigs", "charlottenburg", "opera-square"],
+   "events": [
+    {"year": 1710, "what": "The Charité hospital is set up", "src": ["s3"]},
+    {"year": 1742, "what": "The State Opera opens", "src": ["s2"]},
+    {"year": 1757, "what": "The city is raided", "src": ["s3"]},
+    {"year": 1791, "what": "The Brandenburg Gate opens", "src": ["s8"]}
+   ],
+   "src": ["s1", "s3"]
+  },
+  {
+   "years": [1806, 1870],
+   "title": "French occupation, university and industry",
+   "state": "Kingdom of Prussia; French occupation from 1806",
+   "leaders": [
+    {"name": "Napoleon", "title": "Emperor of the French", "years": [1806, 1814], "did": "marches in and takes the chariot of the gate to Paris", "src": ["s8", "s1"]},
+    {
+     "name": "Frederick William IV",
+     "title": "King of Prussia",
+     "years": [1840, 1861],
+     "did": "puts down the uprising of 1848 and dedicates the museum island to art",
+     "src": ["s1"]
+    },
+    {"name": "Wilhelm I", "title": "King of Prussia", "years": [1861, 1870], "did": null, "src": ["s1"]}
+   ],
+   "known_people": [
+    {"name": "Johann Gottlieb Fichte", "title": "philosopher", "years": null, "did": "is the first rector of the university in 1810", "src": ["s1"]},
+    {"name": "Alexander von Humboldt", "title": "scholar", "years": null, "did": "is a notable figure of the city's intellectual movement", "src": ["s1"]},
+    {"name": "Karl Friedrich Schinkel", "title": "architect", "years": null, "did": "remodels the cathedral church", "src": ["s10"]},
+    {"name": "Friedrich August Stüler", "title": "architect", "years": null, "did": "plans the New Museum", "src": ["s9"]},
+    {"name": "Hermann Friedrich Waesemann", "title": "architect", "years": null, "did": "designs the Red Town Hall", "src": ["s11"]},
+    {"name": "Otto von Bismarck", "title": "Minister President of Prussia", "years": null, "did": "attends the opening of the New Synagogue", "src": ["s12"]}
+   ],
+   "people": {
+    "count": [{"min": 150489, "max": 150489, "year": 1807}, {"min": 826000, "max": 826000, "year": 1870}],
+    "language": "German",
+    "religion": "Protestant, Catholic and Jewish",
+    "food": null,
+    "clothes": null,
+    "work": "steam industry: textiles, clothing, farm equipment, railway gear, chemicals and machines",
+    "money": null,
+    "src": ["s1", "s3", "s12"]
+   },
+   "city": {
+    "look": "A fast growing city of factories and railways around neoclassical museums, the palace with its new dome and a brick town hall",
+    "has": ["palace", "museums", "university", "railway", "synagogue", "zoo"],
+    "area_km2": null
+   },
+   "standing": ["royal-palace", "brandenburg-gate", "red-town-hall", "st-hedwigs", "new-synagogue", "charlottenburg", "old-museum", "opera-square"],
+   "events": [
+    {"year": 1806, "what": "French troops march in", "src": ["s1"]},
+    {"year": 1810, "what": "The university is founded", "src": ["s1"]},
+    {"year": 1848, "what": "Revolution breaks out and is suppressed", "src": ["s1"]},
+    {"year": 1866, "what": "The New Synagogue opens", "src": ["s12"]}
+   ],
+   "src": ["s1", "s2", "s3"]
+  },
+  {
+   "years": [1871, 1900],
+   "title": "Capital of the German Empire",
+   "state": "German Empire",
+   "leaders": [
+    {"name": "Wilhelm I", "title": "King", "years": [1861, 1871], "did": null, "src": ["s13"]},
+    {"name": "Wilhelm I", "title": "Emperor", "years": [1871, 1888], "did": null, "src": ["s14"]},
+    {"name": "Wilhelm II", "title": "Emperor", "years": [1888, 1900], "did": null, "src": ["s14"]}
+   ],
+   "known_people": [
+    {
+     "name": "August Bebel",
+     "title": "a founder of the Social Democratic Party",
+     "years": null,
+     "did": "recalls the stinking gutters of the city before modern sewers",
+     "src": ["s1"]
+    }
+   ],
+   "people": {
+    "count": null,
+    "language": "German",
+    "religion": "about 85% Protestant, 10% Roman Catholic and 5% Jewish by 1900",
+    "food": null,
+    "clothes": null,
+    "work": "industry including electrical machines; labour organisations are based here",
+    "money": null,
+    "src": ["s1"]
+   },
+   "city": {
+    "look": "A large industrial capital with new sewers, markets, theatres and cafes of the boom years",
+    "has": ["railway", "theatres", "museums", "sewers"],
+    "area_km2": null
+   },
+   "standing": ["royal-palace", "brandenburg-gate", "red-town-hall", "st-hedwigs", "new-synagogue", "charlottenburg", "old-museum", "opera-square"],
+   "events": [{"year": 1871, "what": "Berlin becomes capital of the German Empire", "src": ["s1"]}, {"year": 1896, "what": "Work on the underground railway begins", "src": ["s1"]}],
+   "src": ["s1", "s2"]
+  }
+ ],
+ "places": [
+  {
+   "id": "royal-palace",
+   "name": "Berlin Palace",
+   "kind": "palace",
+   "years": [1451, 1900],
+   "where": {"text": "On the Spree island", "near": "center", "metres": 1568, "bearing": 100},
+   "size": {"width": null, "depth": null, "height": 60, "text": "dome 60 m"},
+   "made_of": null,
+   "look": "A great Baroque residence with a dome from 1845",
+   "changes": [{"year": 1699, "what": "Expansion after Schlüter's plans", "src": ["s4"]}, {"year": 1845, "what": "The dome is raised", "src": ["s4"]}],
+   "sure": {"level": "documented", "why": "The original stood until 1950"},
+   "src": ["s4"]
+  },
+  {
+   "id": "brandenburg-gate",
+   "name": "Brandenburg Gate",
+   "kind": "gate",
+   "years": [1791, 1900],
+   "where": {"text": "West end of Unter den Linden", "near": "center", "metres": 440, "bearing": 201},
+   "size": {"width": 62.5, "depth": null, "height": 26, "text": "26 m high, 62.5 m wide"},
+   "made_of": null,
+   "look": "A neoclassical city gate topped by a four-horse chariot",
+   "changes": [{"year": 1806, "what": "Napoleon takes the chariot to Paris", "src": ["s8"]}, {"year": 1814, "what": "The chariot returns", "src": ["s8"]}],
+   "sure": {"level": "documented", "why": "Dates, architect and size are given"},
+   "src": ["s8"]
+  },
+  {
+   "id": "red-town-hall",
+   "name": "Red Town Hall",
+   "kind": "town hall",
+   "years": [1869, 1900],
+   "where": {"text": "In the old centre", "near": "center", "metres": 1938, "bearing": 96},
+   "size": {"width": null, "depth": null, "height": 94, "text": "tower 94 m"},
+   "made_of": ["brick"],
+   "look": "A Renaissance Revival hall of red clinker brick with a tall tower",
+   "changes": [],
+   "sure": {"level": "documented", "why": "Dates, architect and height are given"},
+   "src": ["s11"]
+  },
+  {
+   "id": "st-hedwigs",
+   "name": "St. Hedwig's Church",
+   "kind": "church",
+   "years": [1773, 1900],
+   "where": {"text": "Beside the opera square", "near": "center", "metres": 1099, "bearing": 115},
+   "size": {"width": null, "depth": null, "height": 77, "text": "77 m high with the cross"},
+   "made_of": null,
+   "look": "A domed Baroque Catholic church",
+   "changes": [{"year": 1887, "what": "Recorded as completed", "src": ["s7"]}],
+   "sure": {"level": "documented", "why": "Built 1747 to 1773"},
+   "src": ["s7"]
+  },
+  {
+   "id": "new-synagogue",
+   "name": "New Synagogue",
+   "kind": "synagogue",
+   "years": [1866, 1900],
+   "where": {"text": "Oranienburger Straße", "near": "center", "metres": 1106, "bearing": 62},
+   "size": {"width": null, "depth": null, "height": null, "text": null},
+   "made_of": ["brick", "terracotta"],
+   "look": "A Moorish Revival synagogue with a front of coloured brick and terracotta",
+   "changes": [],
+   "sure": {"level": "documented", "why": "Opening is recorded"},
+   "src": ["s12"]
+  },
+  {
+   "id": "charlottenburg",
+   "name": "Charlottenburg Palace",
+   "kind": "palace",
+   "years": [1699, 1900],
+   "where": {"text": "West of the old city", "near": "center", "metres": 5705, "bearing": 271},
+   "size": {"width": null, "depth": null, "height": null, "text": null},
+   "made_of": null,
+   "look": "A Baroque summer palace with a garden and orangery",
+   "changes": [{"year": 1791, "what": "A palace theatre by Langhans is finished", "src": ["s5"]}],
+   "sure": {"level": "documented", "why": "Built from the 1690s and much enlarged"},
+   "src": ["s5"]
+  },
+  {
+   "id": "old-museum",
+   "name": "Altes Museum",
+   "kind": "museum",
+   "years": [1830, 1900],
+   "where": {"text": "On Museum Island", "near": "center", "metres": 1067, "bearing": 82},
+   "size": {"width": null, "depth": null, "height": null, "text": "on an island museum site of 8.6 hectares"},
+   "made_of": null,
+   "look": "The first royal museum on the island",
+   "changes": [],
+   "sure": {"level": "documented", "why": "Opening date is given"},
+   "src": ["s9"]
+  },
+  {
+   "id": "opera-square",
+   "name": "Opernplatz",
+   "kind": "square",
+   "years": [1743, 1900],
+   "where": {"text": "Off Unter den Linden", "near": "center", "metres": 1010, "bearing": 111},
+   "size": {"width": null, "depth": null, "height": null, "text": null},
+   "made_of": null,
+   "look": "A square framed by the opera, St. Hedwig's, the library and a prince's palace",
+   "changes": [],
+   "sure": {"level": "documented", "why": "Laid out 1741 to 1743"},
+   "src": ["s6"]
+  }
+ ],
+ "open": ["When did the two settlements really begin?", "How did ordinary people dress and eat in the medieval towns?", "What money was used here in each period?"],
+ "sources": {
+  "s1": {"title": "History of Berlin (Wikipedia)", "url": "https://en.wikipedia.org/wiki/History_of_Berlin"},
+  "s2": {"title": "Berlin (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Berlin"},
+  "s3": {"title": "Timeline of Berlin (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Timeline_of_Berlin"},
+  "s4": {"title": "Berlin Palace (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Berlin_Palace"},
+  "s5": {"title": "Schloss Charlottenburg (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Schloss_Charlottenburg"},
+  "s6": {"title": "Bebelplatz (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Bebelplatz"},
+  "s7": {"title": "St. Hedwig's Cathedral (Wikipedia)", "url": "https://en.wikipedia.org/wiki/St._Hedwig's_Cathedral"},
+  "s8": {"title": "Brandenburg Gate (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Brandenburg_Gate"},
+  "s9": {"title": "Museum Island (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Museum_Island"},
+  "s10": {"title": "Berlin Cathedral (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Berlin_Cathedral"},
+  "s11": {"title": "Red Town Hall (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Red_Town_Hall"},
+  "s12": {"title": "New Synagogue (Berlin) (Wikipedia)", "url": "https://en.wikipedia.org/wiki/New_Synagogue_(Berlin)"},
+  "s13": {"title": "Rulers: Brandenburg and Prussia", "url": "https://www.wikidata.org/wiki/Q38872"},
+  "s14": {"title": "Rulers: German Empire", "url": "https://www.wikidata.org/wiki/Q43287"}
+ }
+}
