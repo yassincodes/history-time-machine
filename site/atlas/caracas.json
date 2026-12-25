@@ -1,0 +1,261 @@
+{
+ "id": "caracas",
+ "name": "Caracas",
+ "at": [10.5061, -66.9144],
+ "years": [1555, 1900],
+ "about": "A Spanish town in a mountain valley behind the Caribbean coast that grew on wheat and cacao and became the capital of Venezuela.",
+ "eras": [
+  {
+   "years": [1555, 1576],
+   "title": "Attempts and founding in the valley",
+   "state": "Spain",
+   "leaders": [
+    {"name": "Charles V, Holy Roman Emperor", "title": "King of Spain", "years": [1527, 1556], "did": null, "src": ["s4"]},
+    {"name": "Philip II of Spain", "title": "King of Spain", "years": [1556, 1598], "did": null, "src": ["s4"]}
+   ],
+   "known_people": [
+    {
+     "name": "Francisco Fajardo",
+     "title": "settler, son of a captain and a Native chief's family",
+     "years": null,
+     "did": "Began settlements in the valley between 1555 and 1560.",
+     "src": ["s1"]
+    },
+    {"name": "Guaicaipuro", "title": "Native leader", "years": null, "did": "Led the destruction of Fajardo's plantation.", "src": ["s1"]},
+    {"name": "Terepaima", "title": "Native leader", "years": null, "did": "Fought the settlers with Guaicaipuro.", "src": ["s1"]},
+    {"name": "Juan Rodríguez de Suárez", "title": "settler", "years": null, "did": "Founded the Villa de San Francisco in 1561, soon destroyed.", "src": ["s1"]},
+    {"name": "Diego de Losada", "title": "founder", "years": null, "did": "Established Santiago de León de Caracas in 1567.", "src": ["s2"]}
+   ],
+   "people": {
+    "count": null,
+    "language": "Spanish and Native languages",
+    "religion": null,
+    "food": null,
+    "clothes": null,
+    "work": "farming and herding",
+    "money": null,
+    "src": ["s1"]
+   },
+   "city": {"look": "A few farms in a green valley.", "has": null, "area_km2": null},
+   "standing": [],
+   "events": [{"year": 1562, "what": "A plantation in the valley is destroyed by Native fighters.", "src": ["s1"]}, {"year": 1567, "what": "The town is founded.", "src": ["s2"]}],
+   "src": ["s1"]
+  },
+  {
+   "years": [1577, 1640],
+   "title": "Provincial capital growing wheat and cacao",
+   "state": "Spanish Venezuela",
+   "leaders": [
+    {"name": "Philip II of Spain", "title": "King of Spain", "years": [1556, 1598], "did": null, "src": ["s4"]},
+    {"name": "Philip III of Spain", "title": "King of Spain", "years": [1598, 1621], "did": null, "src": ["s4"]},
+    {"name": "Philip IV of Spain", "title": "King of Spain", "years": [1621, 1665], "did": null, "src": ["s4"]}
+   ],
+   "known_people": [
+    {"name": "Juan de Pimentel", "title": "governor", "years": null, "did": "Made Caracas the capital of the province in 1577.", "src": ["s1"]},
+    {"name": "Amyas Preston", "title": "English privateer", "years": null, "did": "Took the town in 1595 by a little-used pass.", "src": ["s1"]},
+    {"name": "George Somers", "title": "English privateer", "years": null, "did": "Took part in the 1595 raid.", "src": ["s1"]},
+    {"name": "Simón de Bolívar", "title": "first prosecutor general", "years": null, "did": "Ancestor of the liberator, named in 1589.", "src": ["s1"]}
+   ],
+   "people": {
+    "count": null,
+    "language": "Spanish",
+    "religion": "Catholic",
+    "food": "wheat, cacao",
+    "clothes": null,
+    "work": "wheat sold to Cartagena and Spain, then cacao; Native and African slave labour",
+    "money": null,
+    "src": ["s1"]
+   },
+   "city": {"look": "A grid town with churches among farms.", "has": ["market"], "area_km2": null},
+   "standing": ["church-of-san-francisco"],
+   "events": [{"year": 1595, "what": "English privateers take the town.", "src": ["s1"]}, {"year": 1638, "what": "The diocese of Caracas is founded.", "src": ["s2"]}],
+   "src": ["s1"]
+  },
+  {
+   "years": [1641, 1738],
+   "title": "Decline, contraband and recovery",
+   "state": "Spanish Venezuela",
+   "leaders": [
+    {"name": "Philip IV of Spain", "title": "King of Spain", "years": [1621, 1665], "did": null, "src": ["s4"]},
+    {"name": "Charles II of Spain", "title": "King of Spain", "years": [1665, 1700], "did": null, "src": ["s4"]},
+    {"name": "Philip V of Spain", "title": "King of Spain", "years": [1700, 1746], "did": null, "src": ["s4"]}
+   ],
+   "known_people": null,
+   "people": {
+    "count": [{"min": 6000, "max": 6000, "year": 1700}],
+    "language": "Spanish",
+    "religion": "Catholic",
+    "food": null,
+    "clothes": null,
+    "work": "cacao, hit by blight from the 1650s; illegal trade through Curaçao",
+    "money": null,
+    "src": ["s2", "s1"]
+   },
+   "city": {"look": "A rebuilt cathedral on the square.", "has": ["market"], "area_km2": null},
+   "standing": ["caracas-cathedral", "church-of-san-francisco"],
+   "events": [
+    {"year": 1641, "what": "An earthquake wrecks the town.", "src": ["s1"]},
+    {"year": 1674, "what": "The cathedral is completed.", "src": ["s3"]},
+    {"year": 1679, "what": "French raiders pillage the town.", "src": ["s2"]},
+    {"year": 1721, "what": "The university is founded.", "src": ["s2"]}
+   ],
+   "src": ["s1"]
+  },
+  {
+   "years": [1739, 1820],
+   "title": "Reforms, revolt and earthquake",
+   "state": "Viceroyalty of New Granada and Spanish Venezuela",
+   "leaders": [
+    {"name": "Philip V of Spain", "title": "King of Spain", "years": [1700, 1746], "did": null, "src": ["s4"]},
+    {"name": "Sebastián de Eslava", "title": "Viceroy", "years": [1740, 1749], "did": null, "src": ["s5"]},
+    {"name": "Ferdinand VI of Spain", "title": "King of Spain", "years": [1746, 1759], "did": null, "src": ["s4"]},
+    {"name": "José Alfonso Pizarro", "title": "Viceroy", "years": [1749, 1753], "did": null, "src": ["s5"]},
+    {"name": "Charles III of Spain", "title": "King of Spain", "years": [1759, 1788], "did": null, "src": ["s4"]},
+    {"name": "Manuel Antonio Flórez", "title": "Viceroy", "years": [1776, 1781], "did": null, "src": ["s5"]},
+    {"name": "Charles IV of Spain", "title": "King of Spain", "years": [1788, 1808], "did": null, "src": ["s4"]},
+    {"name": "Joseph Bonaparte", "title": "King of Spain", "years": [1808, 1811], "did": null, "src": ["s4"]}
+   ],
+   "known_people": [
+    {"name": "Manuel Gual", "title": "conspirator", "years": null, "did": "Led the 1797 conspiracy based in the city with España.", "src": ["s1"]},
+    {"name": "José María España", "title": "conspirator", "years": null, "did": "Led the 1797 conspiracy with Gual.", "src": ["s1"]},
+    {"name": "Simón Bolívar", "title": "liberator", "years": null, "did": "Took the city in 1821.", "src": ["s1"]}
+   ],
+   "people": {
+    "count": [{"min": 12500, "max": 12500, "year": 1765}, {"min": 24000, "max": 42000, "year": 1802}],
+    "language": "Spanish",
+    "religion": "Catholic",
+    "food": null,
+    "clothes": null,
+    "work": "cacao; merchants' guild from 1793",
+    "money": null,
+    "src": ["s2", "s1"]
+   },
+   "city": {"look": "Colonial streets, then ruins after 1812.", "has": ["market"], "area_km2": null},
+   "standing": ["caracas-cathedral", "church-of-san-francisco"],
+   "events": [
+    {"year": 1749, "what": "An economic protest is held.", "src": ["s2"]},
+    {"year": 1797, "what": "The Gual and España conspiracy.", "src": ["s1"]},
+    {"year": 1812, "what": "An earthquake destroys the city.", "src": ["s1"]},
+    {"year": 1814, "what": "A quarter of the people leave.", "src": ["s1"]}
+   ],
+   "src": ["s1"]
+  },
+  {
+   "years": [1821, 1900],
+   "title": "Capital of the republic",
+   "state": "Gran Colombia and Venezuela",
+   "leaders": [
+    {"name": "Simón Bolívar", "title": "President", "years": [1819, 1830], "did": null, "src": ["s6"]},
+    {"name": "José Antonio Páez", "title": "President", "years": [1830, 1835], "did": null, "src": ["s7"]},
+    {"name": "Carlos Soublette", "title": "President", "years": [1837, 1839], "did": null, "src": ["s7"]},
+    {"name": "José Antonio Páez", "title": "President", "years": [1839, 1843], "did": null, "src": ["s7"]},
+    {"name": "Carlos Soublette", "title": "President", "years": [1843, 1847], "did": null, "src": ["s7"]},
+    {"name": "José Tadeo Monagas", "title": "President", "years": [1847, 1851], "did": null, "src": ["s7"]},
+    {"name": "José Gregorio Monagas", "title": "President", "years": [1851, 1855], "did": null, "src": ["s7"]},
+    {"name": "José Tadeo Monagas", "title": "President", "years": [1855, 1858], "did": null, "src": ["s7"]},
+    {"name": "Julián Castro", "title": "President", "years": [1858, 1859], "did": null, "src": ["s7"]},
+    {"name": "Manuel Felipe de Tovar", "title": "President", "years": [1859, 1861], "did": null, "src": ["s7"]},
+    {"name": "José Antonio Páez", "title": "President", "years": [1861, 1863], "did": null, "src": ["s7"]},
+    {"name": "Juan Crisóstomo Falcón", "title": "President", "years": [1863, 1868], "did": null, "src": ["s7"]},
+    {"name": "Guillermo Tell Villegas", "title": "President", "years": [1868, 1869], "did": null, "src": ["s7"]},
+    {"name": "Antonio Guzmán Blanco", "title": "President", "years": [1870, 1877], "did": null, "src": ["s7"]},
+    {"name": "Francisco Linares Alcántara", "title": "President", "years": [1877, 1878], "did": null, "src": ["s7"]},
+    {"name": "Joaquín Crespo", "title": "President", "years": [1884, 1886], "did": null, "src": ["s7"]},
+    {"name": "Hermógenes López", "title": "President", "years": [1887, 1888], "did": null, "src": ["s7"]},
+    {"name": "Juan Pablo Rojas Paúl", "title": "President", "years": [1888, 1890], "did": null, "src": ["s7"]},
+    {"name": "Joaquín Crespo", "title": "President", "years": [1892, 1898], "did": null, "src": ["s7"]},
+    {"name": "Cipriano Castro", "title": "President", "years": [1899, 1900], "did": null, "src": ["s7"]}
+   ],
+   "known_people": [{"name": "Antonio Guzmán Blanco", "title": "president", "years": null, "did": "Led urban reforms and new landmarks late in the century.", "src": ["s1"]}],
+   "people": {
+    "count": [{"min": 72429, "max": 72429, "year": 1891}],
+    "language": "Spanish",
+    "religion": "Catholic",
+    "food": null,
+    "clothes": null,
+    "work": "textiles, leather, food and wood trades",
+    "money": null,
+    "src": ["s2", "s1"],
+    "wider": ["work"]
+   },
+   "city": {"look": "A still largely colonial city with a few new monuments.", "has": ["market"], "area_km2": null},
+   "standing": ["caracas-cathedral", "church-of-san-francisco", "national-pantheon", "miraflores-palace"],
+   "events": [
+    {"year": 1821, "what": "Bolívar takes the city.", "src": ["s2"]},
+    {"year": 1842, "what": "Bolívar's remains are laid in the cathedral.", "src": ["s3"]},
+    {"year": 1876, "what": "They are moved to the National Pantheon.", "src": ["s3"]},
+    {"year": 1882, "what": "Horse-drawn streetcars start.", "src": ["s2"]},
+    {"year": 1897, "what": "Miraflores Palace is built.", "src": ["s2"]}
+   ],
+   "src": ["s1"]
+  }
+ ],
+ "places": [
+  {
+   "id": "caracas-cathedral",
+   "name": "Caracas Cathedral",
+   "kind": "cathedral",
+   "years": [1674, 1900],
+   "where": {"text": "main square", "near": "center", "metres": 45, "bearing": 76},
+   "size": {"width": 24.7, "depth": 82.3, "height": null, "text": null},
+   "made_of": null,
+   "look": "church on 24 pillars",
+   "changes": [
+    {"year": 1766, "what": "Damaged by earthquake.", "src": ["s3"]},
+    {"year": 1812, "what": "Damaged again by earthquake.", "src": ["s3"]},
+    {"year": 1866, "what": "A new frontispiece is built.", "src": ["s3"]}
+   ],
+   "sure": {"level": "documented", "why": "year and size on the page"},
+   "src": ["s3"]
+  },
+  {
+   "id": "church-of-san-francisco",
+   "name": "Church of San Francisco",
+   "kind": "church",
+   "years": [1593, 1900],
+   "where": {"text": "town centre", "near": "center", "metres": 723, "bearing": 200},
+   "size": {"width": null, "depth": null, "height": null, "text": null},
+   "made_of": null,
+   "look": "colonial church",
+   "changes": [],
+   "sure": {"level": "partly", "why": "year from the timeline"},
+   "src": ["s2"]
+  },
+  {
+   "id": "national-pantheon",
+   "name": "National Pantheon",
+   "kind": "pantheon",
+   "years": [1876, 1900],
+   "where": {"text": "north of the cathedral", "near": "center", "metres": 45, "bearing": 76},
+   "size": {"width": null, "depth": null, "height": null, "text": null},
+   "made_of": null,
+   "look": "tomb of the nation's heroes",
+   "changes": [],
+   "sure": {"level": "documented", "why": "received Bolívar in 1876"},
+   "src": ["s3"]
+  },
+  {
+   "id": "miraflores-palace",
+   "name": "Miraflores Palace",
+   "kind": "palace",
+   "years": [1897, 1900],
+   "where": {"text": "the city", "near": "center", "metres": 723, "bearing": 200},
+   "size": {"width": null, "depth": null, "height": null, "text": null},
+   "made_of": null,
+   "look": "palace",
+   "changes": [],
+   "sure": {"level": "documented", "why": "year on the page"},
+   "src": ["s2"]
+  }
+ ],
+ "open": ["Where exactly did Fajardo's first settlement stand?", "How large was the trade with the Dutch through Curaçao?"],
+ "sources": {
+  "s1": {"title": "Caracas (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Caracas"},
+  "s2": {"title": "Timeline of Caracas (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Timeline_of_Caracas"},
+  "s3": {"title": "Caracas Cathedral (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Caracas_Cathedral"},
+  "s4": {"title": "Rulers: Spanish Venezuela", "url": "https://www.wikidata.org/wiki/Q58005590"},
+  "s5": {"title": "Rulers: Viceroyalty of New Granada", "url": "https://www.wikidata.org/wiki/Q8965"},
+  "s6": {"title": "Rulers: Gran Colombia", "url": "https://www.wikidata.org/wiki/Q199821"},
+  "s7": {"title": "Rulers: Venezuela", "url": "https://www.wikidata.org/wiki/Q717"}
+ }
+}

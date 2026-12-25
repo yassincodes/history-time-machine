@@ -1,5 +1,5 @@
 {
- "about": "Who stood by whom, who held what, and how power moved. Written so far for 347 cities.",
+ "about": "Who stood by whom, who held what, and how power moved. Written so far for 355 cities.",
  "cities": [
   "baghdad",
   "rome",
@@ -347,7 +347,15 @@
   "asuncion",
   "joao-pessoa",
   "sofia",
-  "graz"
+  "graz",
+  "veliky-novgorod",
+  "oslo",
+  "helsinki",
+  "casablanca",
+  "benghazi",
+  "milwaukee",
+  "medellin",
+  "caracas"
  ],
  "kinds_of_tie": {
   "parent": "from is the mother or father of to",
@@ -2780,7 +2788,30 @@
   "tahmasp-qazvin": {"name": "Shah Tahmasp", "life": null, "city": ["qazvin"], "src": ["s621"], "ruled_or_lived_in": null},
   "wizlaw": {"name": "Wizlaw I", "life": null, "city": ["stralsund"], "src": ["s625"], "ruled_or_lived_in": null},
   "tughril-nishapur": {"name": "Tughril", "life": null, "city": ["nishapur"], "src": ["s626"], "ruled_or_lived_in": null},
-  "tyzenhaus": {"name": "Antoni Tyzenhaus", "life": [1733, 1785], "city": ["grodno"], "src": ["s629"], "ruled_or_lived_in": null}
+  "tyzenhaus": {"name": "Antoni Tyzenhaus", "life": [1733, 1785], "city": ["grodno"], "src": ["s629"], "ruled_or_lived_in": null},
+  "alexander-nevsky": {"name": "Alexander Nevsky", "life": null, "city": ["veliky-novgorod"], "src": ["s778"], "ruled_or_lived_in": null},
+  "erik-magnusson": {"name": "Erik Magnusson", "life": null, "city": ["oslo"], "src": ["s780"], "ruled_or_lived_in": null},
+  "haakon-v": {"name": "Haakon V", "life": null, "city": ["oslo"], "src": ["s781"], "ruled_or_lived_in": null},
+  "hans-linstow": {"name": "Hans Linstow", "life": null, "city": ["oslo"], "src": ["s782"], "ruled_or_lived_in": null},
+  "charles-iii-john": {"name": "Charles III John", "life": null, "city": ["oslo"], "src": ["s781"], "ruled_or_lived_in": null},
+  "carl-ludvig-engel": {"name": "Carl Ludvig Engel", "life": null, "city": ["helsinki"], "src": ["s783"], "ruled_or_lived_in": null},
+  "johan-albrecht-ehrenstrom": {"name": "Johan Albrecht Ehrenström", "life": null, "city": ["helsinki"], "src": ["s783"], "ruled_or_lived_in": null},
+  "mohammed-ben-abdallah": {"name": "Mohammed ben Abdallah", "life": [1710, 1790], "city": ["casablanca"], "src": ["s785"], "ruled_or_lived_in": null},
+  "moses-montefiore": {"name": "Moses Montefiore", "life": null, "city": ["casablanca"], "src": ["s786"], "ruled_or_lived_in": null},
+  "arcesilaus": {"name": "Arcesilaus", "life": null, "city": ["benghazi"], "src": ["s787"], "ruled_or_lived_in": null},
+  "berenice": {"name": "Berenice", "life": null, "city": ["benghazi"], "src": ["s787"], "ruled_or_lived_in": null},
+  "magas": {"name": "Magas", "life": null, "city": ["benghazi"], "src": ["s787"], "ruled_or_lived_in": null},
+  "solomon-juneau": {"name": "Solomon Juneau", "life": null, "city": ["milwaukee"], "src": ["s788"], "ruled_or_lived_in": null},
+  "josette-vieau": {"name": "Josette Vieau", "life": null, "city": ["milwaukee"], "src": ["s788"], "ruled_or_lived_in": null},
+  "jacques-vieau": {"name": "Jacques Vieau", "life": null, "city": ["milwaukee"], "src": ["s788"], "ruled_or_lived_in": null},
+  "byron-kilbourn": {"name": "Byron Kilbourn", "life": null, "city": ["milwaukee"], "src": ["s788"], "ruled_or_lived_in": null},
+  "miguel-de-aguinaga": {"name": "Miguel de Aguinaga", "life": null, "city": ["medellin"], "src": ["s790"], "ruled_or_lived_in": null},
+  "mariana-of-austria": {"name": "Mariana of Austria", "life": null, "city": ["medellin"], "src": ["s790"], "ruled_or_lived_in": null},
+  "guaicaipuro": {"name": "Guaicaipuro", "life": null, "city": ["caracas"], "src": ["s791"], "ruled_or_lived_in": null},
+  "terepaima": {"name": "Terepaima", "life": null, "city": ["caracas"], "src": ["s791"], "ruled_or_lived_in": null},
+  "manuel-gual": {"name": "Manuel Gual", "life": null, "city": ["caracas"], "src": ["s791"], "ruled_or_lived_in": null},
+  "jose-maria-espana": {"name": "José María España", "life": null, "city": ["caracas"], "src": ["s791"], "ruled_or_lived_in": null},
+  "francisco-fajardo": {"name": "Francisco Fajardo", "life": null, "city": ["caracas"], "src": ["s791"], "ruled_or_lived_in": null}
  },
  "groups": {
   "barmakids": {"name": "The Barmakids", "kind": "family of viziers", "city": ["baghdad"], "src": ["s48"]},
@@ -3681,7 +3712,34 @@
   "babenberg": {"name": "House of Babenberg", "kind": "ruling family", "city": ["vienna"], "src": ["s255"]},
   "rothschild": {"name": "Rothschild bank", "kind": "banking family", "city": ["vienna"], "src": ["s254"]},
   "naksis": {"name": "Al-Naksis family", "kind": "family", "city": ["tetouan"], "src": ["s392"]},
-  "voc-delft": {"name": "Dutch East India Company", "kind": "company", "city": ["delft"], "src": ["s619"]}
+  "voc-delft": {"name": "Dutch East India Company", "kind": "company", "city": ["delft"], "src": ["s619"]},
+  "novgorod-republic": {"name": "Novgorod Republic", "kind": "state", "city": ["veliky-novgorod"], "src": ["s778"]},
+  "grand-principality-of-moscow": {"name": "Grand Principality of Moscow", "kind": "state", "city": ["veliky-novgorod"], "src": ["s778"]},
+  "german-merchants-of-the-peterhof": {"name": "German merchants of the Peterhof", "kind": "group", "city": ["veliky-novgorod"], "src": ["s778"]},
+  "kingdom-of-denmark-oslo": {"name": "Kingdom of Denmark", "kind": "state", "city": ["oslo"], "src": ["s781"]},
+  "kingdom-of-sweden": {"name": "Kingdom of Sweden", "kind": "state", "city": ["oslo"], "src": ["s781"]},
+  "kingdom-of-sweden-helsinki": {"name": "Kingdom of Sweden", "kind": "state", "city": ["helsinki"], "src": ["s784"]},
+  "russian-empire-helsinki": {"name": "Russian Empire", "kind": "state", "city": ["helsinki"], "src": ["s784"]},
+  "grand-duchy-of-finland": {"name": "Grand Duchy of Finland", "kind": "state", "city": ["helsinki"], "src": ["s784"]},
+  "barghawata": {"name": "Barghawata", "kind": "state", "city": ["casablanca"], "src": ["s785"]},
+  "anfa": {"name": "Anfa", "kind": "group", "city": ["casablanca"], "src": ["s785"]},
+  "almoravid-empire": {"name": "Almoravid Empire", "kind": "state", "city": ["casablanca"], "src": ["s785"]},
+  "kingdom-of-portugal": {"name": "Kingdom of Portugal", "kind": "state", "city": ["casablanca"], "src": ["s785"]},
+  "alaouite-sultanate-of-morocco": {"name": "Alaouite Sultanate of Morocco", "kind": "state", "city": ["casablanca"], "src": ["s785"]},
+  "cyrene": {"name": "Cyrene", "kind": "state", "city": ["benghazi"], "src": ["s787"]},
+  "ptolemy-iii": {"name": "Ptolemy III", "kind": "group", "city": ["benghazi"], "src": ["s787"]},
+  "eastern-roman-empire": {"name": "Eastern Roman Empire", "kind": "state", "city": ["benghazi"], "src": ["s787"]},
+  "berenice-city": {"name": "Berenice city", "kind": "group", "city": ["benghazi"], "src": ["s787"]},
+  "ottoman-empire-benghazi": {"name": "Ottoman Empire", "kind": "state", "city": ["benghazi"], "src": ["s787"]},
+  "rashidun-caliphate": {"name": "Rashidun Caliphate", "kind": "state", "city": ["benghazi"], "src": ["s787"]},
+  "united-states-milwaukee": {"name": "United States", "kind": "state", "city": ["milwaukee"], "src": ["s789"]},
+  "native-nations-of-milwaukee": {"name": "Native nations of Milwaukee", "kind": "group", "city": ["milwaukee"], "src": ["s789"]},
+  "town-council-of-medellin": {"name": "Town council of Medellín", "kind": "group", "city": ["medellin"], "src": ["s790"]},
+  "gran-colombia": {"name": "Gran Colombia", "kind": "state", "city": ["medellin"], "src": ["s790"]},
+  "crown-of-spain": {"name": "Crown of Spain", "kind": "state", "city": ["medellin"], "src": ["s790"]},
+  "santa-fe-government": {"name": "Santa Fe government", "kind": "group", "city": ["medellin"], "src": ["s790"]},
+  "spanish-crown-caracas": {"name": "Spanish Crown", "kind": "state", "city": ["caracas"], "src": ["s791"]},
+  "gran-colombia-caracas": {"name": "Gran Colombia", "kind": "state", "city": ["caracas"], "src": ["s791"]}
  },
  "power": [
   {"who": "yahya-the-barmakid", "holds": ["office"], "city": "baghdad", "years": [786, 803], "what": "chief minister of Harun", "src": ["s7"]},
@@ -10410,6 +10468,143 @@
    "what": "attacks on Graz",
    "sure": "accepted",
    "src": ["s777"]
+  },
+  {
+   "from": "german-merchants-of-the-peterhof",
+   "tie": "allied",
+   "to": "novgorod-republic",
+   "city": "veliky-novgorod",
+   "years": null,
+   "what": "traded in the city",
+   "sure": "accepted",
+   "src": ["s778"]
+  },
+  {
+   "from": "alexander-nevsky",
+   "tie": "serves",
+   "to": "novgorod-republic",
+   "city": "veliky-novgorod",
+   "years": [1240, 1242],
+   "what": "led its forces",
+   "sure": "accepted",
+   "src": ["s778"]
+  },
+  {"from": "erik-magnusson", "tie": "at war", "to": "haakon-v", "city": "oslo", "years": [1308, 1308], "what": "attacked Akershus", "sure": "accepted", "src": ["s780"]},
+  {
+   "from": "hans-linstow",
+   "tie": "serves",
+   "to": "charles-iii-john",
+   "city": "oslo",
+   "years": [1825, 1849],
+   "what": "designed his palace",
+   "sure": "accepted",
+   "src": ["s782"]
+  },
+  {
+   "from": "carl-ludvig-engel",
+   "tie": "serves",
+   "to": "grand-duchy-of-finland",
+   "city": "helsinki",
+   "years": null,
+   "what": "built the capital",
+   "sure": "accepted",
+   "src": ["s783"]
+  },
+  {
+   "from": "johan-albrecht-ehrenstrom",
+   "tie": "allied",
+   "to": "carl-ludvig-engel",
+   "city": "helsinki",
+   "years": [1816, 1816],
+   "what": "worked on the plan",
+   "sure": "accepted",
+   "src": ["s783"]
+  },
+  {
+   "from": "mohammed-ben-abdallah",
+   "tie": "member",
+   "to": "alaouite-sultanate-of-morocco",
+   "city": "casablanca",
+   "years": null,
+   "what": "its sultan",
+   "sure": "accepted",
+   "src": ["s785"]
+  },
+  {
+   "from": "moses-montefiore",
+   "tie": "allied",
+   "to": "alaouite-sultanate-of-morocco",
+   "city": "casablanca",
+   "years": [1864, 1864],
+   "what": "came on a mission to Morocco",
+   "sure": "accepted",
+   "src": ["s786"]
+  },
+  {"from": "arcesilaus", "tie": "member", "to": "cyrene", "city": "benghazi", "years": null, "what": "its king", "sure": "accepted", "src": ["s787"]},
+  {"from": "berenice", "tie": "spouse", "to": "ptolemy-iii", "city": "benghazi", "years": null, "what": null, "sure": "accepted", "src": ["s787"]},
+  {"from": "magas", "tie": "parent", "to": "berenice", "city": "benghazi", "years": null, "what": null, "sure": "accepted", "src": ["s787"]},
+  {"from": "solomon-juneau", "tie": "spouse", "to": "josette-vieau", "city": "milwaukee", "years": [1820, 1820], "what": "married", "sure": "accepted", "src": ["s788"]},
+  {"from": "jacques-vieau", "tie": "parent", "to": "josette-vieau", "city": "milwaukee", "years": null, "what": null, "sure": "accepted", "src": ["s788"]},
+  {"from": "byron-kilbourn", "tie": "rival", "to": "solomon-juneau", "city": "milwaukee", "years": null, "what": "rival towns", "sure": "accepted", "src": ["s788"]},
+  {
+   "from": "miguel-de-aguinaga",
+   "tie": "serves",
+   "to": "crown-of-spain",
+   "city": "medellin",
+   "years": [1675, 1675],
+   "what": "proclaimed its decree",
+   "sure": "accepted",
+   "src": ["s790"]
+  },
+  {
+   "from": "mariana-of-austria",
+   "tie": "patron",
+   "to": "town-council-of-medellin",
+   "city": "medellin",
+   "years": [1674, 1674],
+   "what": "signed its creation",
+   "sure": "accepted",
+   "src": ["s790"]
+  },
+  {
+   "from": "santa-fe-government",
+   "tie": "rival",
+   "to": "town-council-of-medellin",
+   "city": "medellin",
+   "years": [1674, 1674],
+   "what": "opposed its creation",
+   "sure": "accepted",
+   "src": ["s790"]
+  },
+  {
+   "from": "guaicaipuro",
+   "tie": "allied",
+   "to": "terepaima",
+   "city": "caracas",
+   "years": [1562, 1562],
+   "what": "fought the settlers",
+   "sure": "accepted",
+   "src": ["s791"]
+  },
+  {
+   "from": "manuel-gual",
+   "tie": "allied",
+   "to": "jose-maria-espana",
+   "city": "caracas",
+   "years": [1797, 1797],
+   "what": "conspired together",
+   "sure": "accepted",
+   "src": ["s791"]
+  },
+  {
+   "from": "francisco-fajardo",
+   "tie": "at war",
+   "to": "guaicaipuro",
+   "city": "caracas",
+   "years": [1562, 1562],
+   "what": "the plantation was destroyed",
+   "sure": "accepted",
+   "src": ["s791"]
   }
  ],
  "turns": [
@@ -12552,7 +12747,57 @@
    "src": ["s776"]
   },
   {"year": 1385, "city": "sofia", "from": "second-bulgarian-empire", "to": "ottoman-empire-sofia", "how": "conquest", "what": "Sofia is taken.", "src": ["s775"]},
-  {"year": 1797, "city": "graz", "from": "habsburg-dynasty", "to": "french-army-graz", "how": "conquest", "what": "Napoleon's army occupies Graz.", "src": ["s777"]}
+  {"year": 1797, "city": "graz", "from": "habsburg-dynasty", "to": "french-army-graz", "how": "conquest", "what": "Napoleon's army occupies Graz.", "src": ["s777"]},
+  {
+   "year": 1478,
+   "city": "veliky-novgorod",
+   "from": "novgorod-republic",
+   "to": "grand-principality-of-moscow",
+   "how": "conquest",
+   "what": "Ivan III takes the city.",
+   "src": ["s779"]
+  },
+  {
+   "year": 1716,
+   "city": "oslo",
+   "from": "kingdom-of-denmark-oslo",
+   "to": "kingdom-of-sweden",
+   "how": "conquest",
+   "what": "Charles XII occupies Christiania.",
+   "src": ["s780"]
+  },
+  {
+   "year": 1808,
+   "city": "helsinki",
+   "from": "kingdom-of-sweden-helsinki",
+   "to": "russian-empire-helsinki",
+   "how": "conquest",
+   "what": "Helsinki and Sveaborg are taken.",
+   "src": ["s783"]
+  },
+  {"year": 1068, "city": "casablanca", "from": "barghawata", "to": "almoravid-empire", "how": "conquest", "what": "The kingdom is conquered.", "src": ["s785"]},
+  {"year": 1468, "city": "casablanca", "from": "anfa", "to": "kingdom-of-portugal", "how": "conquest", "what": "The town is bombarded into ruins.", "src": ["s785"]},
+  {"year": 643, "city": "benghazi", "from": "eastern-roman-empire", "to": "rashidun-caliphate", "how": "conquest", "what": "The city is taken.", "src": ["s787"]},
+  {"year": 1578, "city": "benghazi", "from": "berenice-city", "to": "ottoman-empire-benghazi", "how": "conquest", "what": "The Turks conquer the town.", "src": ["s787"]},
+  {
+   "year": 1832,
+   "city": "milwaukee",
+   "from": "native-nations-of-milwaukee",
+   "to": "united-states-milwaukee",
+   "how": "conquest",
+   "what": "War is followed by a treaty of cession.",
+   "src": ["s789"]
+  },
+  {
+   "year": 1821,
+   "city": "medellin",
+   "from": "crown-of-spain",
+   "to": "gran-colombia",
+   "how": "conquest",
+   "what": "Independence is won and the town passes to the republic.",
+   "src": ["s790"]
+  },
+  {"year": 1821, "city": "caracas", "from": "spanish-crown-caracas", "to": "gran-colombia-caracas", "how": "conquest", "what": "Bolívar takes the city.", "src": ["s792"]}
  ],
  "sources": {
   "s1": {"title": "Al-Mansur (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Al-Mansur"},
@@ -13337,6 +13582,21 @@
   },
   "s775": {"title": "Sofia (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Sofia"},
   "s776": {"title": "History of Sofia (Wikipedia)", "url": "https://en.wikipedia.org/wiki/History_of_Sofia"},
-  "s777": {"title": "Graz (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Graz"}
+  "s777": {"title": "Graz (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Graz"},
+  "s778": {"title": "Veliky Novgorod (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Veliky_Novgorod"},
+  "s779": {"title": "Novgorod Detinets (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Novgorod_Detinets"},
+  "s780": {"title": "Timeline of Oslo (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Timeline_of_Oslo"},
+  "s781": {"title": "Oslo (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Oslo"},
+  "s782": {"title": "Royal Palace, Oslo (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Royal_Palace,_Oslo"},
+  "s783": {"title": "History of Helsinki (Wikipedia)", "url": "https://en.wikipedia.org/wiki/History_of_Helsinki"},
+  "s784": {"title": "Helsinki (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Helsinki"},
+  "s785": {"title": "Casablanca (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Casablanca"},
+  "s786": {"title": "History of Casablanca (Wikipedia)", "url": "https://en.wikipedia.org/wiki/History_of_Casablanca"},
+  "s787": {"title": "Benghazi (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Benghazi"},
+  "s788": {"title": "History of Milwaukee (Wikipedia)", "url": "https://en.wikipedia.org/wiki/History_of_Milwaukee"},
+  "s789": {"title": "Milwaukee (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Milwaukee"},
+  "s790": {"title": "Medellín (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Medell%C3%ADn"},
+  "s791": {"title": "Caracas (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Caracas"},
+  "s792": {"title": "Timeline of Caracas (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Timeline_of_Caracas"}
  }
 }

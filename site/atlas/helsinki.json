@@ -1,0 +1,292 @@
+{
+ "id": "helsinki",
+ "name": "Helsinki",
+ "at": [60.1708, 24.9375],
+ "years": [1550, 1900],
+ "about": "A Swedish-founded harbour town on the Gulf of Finland that stayed small until Russia made it the capital of the Grand Duchy of Finland.",
+ "eras": [
+  {
+   "years": [1550, 1639],
+   "title": "A new trading town at the river mouth",
+   "state": "Kingdom of Sweden",
+   "leaders": [
+    {"name": "Gustav I of Sweden", "title": "King", "years": [1523, 1560], "did": null, "src": ["s10"]},
+    {"name": "Eric XIV of Sweden", "title": "King", "years": [1560, 1568], "did": null, "src": ["s10"]},
+    {"name": "John III of Sweden", "title": "King", "years": [1568, 1592], "did": null, "src": ["s10"]},
+    {"name": "Sigismund III Vasa", "title": "King", "years": [1592, 1599], "did": null, "src": ["s10"]},
+    {"name": "Charles IX of Sweden", "title": "King", "years": [1604, 1611], "did": null, "src": ["s10"]},
+    {"name": "Gustavus Adolphus of Sweden", "title": "King", "years": [1611, 1632], "did": null, "src": ["s10"]},
+    {"name": "Christina of Sweden", "title": "Queen", "years": [1632, 1654], "did": null, "src": ["s10"]}
+   ],
+   "known_people": [{"name": "Gustav I", "title": "king of Sweden", "years": null, "did": "Founded the town in 1550 to rival Reval.", "src": ["s1"]}],
+   "people": {
+    "count": null,
+    "language": "Swedish settlers on the coast",
+    "religion": "Christian",
+    "food": null,
+    "clothes": null,
+    "work": "fishing; a small and neglected port",
+    "money": null,
+    "src": ["s1"],
+    "wider": ["language"]
+   },
+   "city": {"look": "A small village of wooden houses at the mouth of the Vantaa.", "has": ["harbour"], "area_km2": null},
+   "standing": [],
+   "events": [
+    {"year": 1550, "what": "The town of Helsingfors is founded.", "src": ["s1"]},
+    {"year": 1569, "what": "City privileges are granted.", "src": ["s3"]},
+    {"year": 1616, "what": "A Diet of Finland is held in the town.", "src": ["s3"]}
+   ],
+   "src": ["s1"]
+  },
+  {
+   "years": [1640, 1747],
+   "title": "Moved south, then fire, plague and war",
+   "state": "Kingdom of Sweden",
+   "leaders": [
+    {"name": "Christina of Sweden", "title": "Queen", "years": [1632, 1654], "did": null, "src": ["s10"]},
+    {"name": "Charles X Gustav of Sweden", "title": "King", "years": [1654, 1660], "did": null, "src": ["s10"]},
+    {"name": "Charles XI of Sweden", "title": "King", "years": [1660, 1697], "did": null, "src": ["s10"]},
+    {"name": "Carl XII of Sweden", "title": "King", "years": [1697, 1718], "did": null, "src": ["s10"]},
+    {"name": "Ulrika Eleonora I of Sweden", "title": "Queen", "years": [1718, 1720], "did": null, "src": ["s10"]},
+    {"name": "Frederick I of Sweden", "title": "King", "years": [1720, 1751], "did": null, "src": ["s10"]}
+   ],
+   "known_people": [{"name": "Ulrika Eleonora", "title": "queen of Sweden", "years": null, "did": "The town church of 1724-1727 was dedicated to her.", "src": ["s6"]}],
+   "people": {
+    "count": [{"min": 1700, "max": 1700, "year": 1710}],
+    "language": null,
+    "religion": "Christian, Lutheran church",
+    "food": "herring, sold at an autumn market",
+    "clothes": null,
+    "work": "a small administrative town for the county governors",
+    "money": null,
+    "src": ["s1"]
+   },
+   "city": {"look": "A wooden town often burnt.", "has": ["harbour", "market"], "area_km2": null},
+   "standing": ["ulrika-eleonora-church"],
+   "events": [
+    {"year": 1640, "what": "The town moves to Vironniemi.", "src": ["s3"]},
+    {"year": 1710, "what": "Plague kills most of the inhabitants.", "src": ["s1"]},
+    {"year": 1713, "what": "Russian forces take the town; the retreating Swedes set fire to parts of it.", "src": ["s1"]},
+    {"year": 1727, "what": "The Ulrika Eleonora Church is built.", "src": ["s3"]},
+    {"year": 1743, "what": "The herring fair begins.", "src": ["s3"]}
+   ],
+   "src": ["s1"]
+  },
+  {
+   "years": [1748, 1808],
+   "title": "The sea fortress of Sveaborg",
+   "state": "Kingdom of Sweden",
+   "leaders": [
+    {"name": "Frederick I of Sweden", "title": "King", "years": [1720, 1751], "did": null, "src": ["s10"]},
+    {"name": "Adolf Fredrik of Sweden", "title": "King", "years": [1751, 1771], "did": null, "src": ["s10"]},
+    {"name": "Gustav III of Sweden", "title": "King", "years": [1771, 1792], "did": null, "src": ["s10"]},
+    {"name": "Gustav IV Adolf of Sweden", "title": "King", "years": [1792, 1809], "did": null, "src": ["s10"]}
+   ],
+   "known_people": [
+    {
+     "name": "Johan Sederholm",
+     "title": "merchant and trade councillor",
+     "years": [1722, 1805],
+     "did": "Sold alcohol, drew rural traders and built the Sederholm House.",
+     "src": ["s1"]
+    }
+   ],
+   "people": {
+    "count": [{"min": 3000, "max": 3000, "year": 1800}],
+    "language": null,
+    "religion": "Lutheran",
+    "food": "grain, fish, alcohol",
+    "clothes": null,
+    "work": "exports of furs, wood, tar, fish and animals; salt and grain brought to the fortress",
+    "money": "taxes on alcohol sales were a great source of town income",
+    "src": ["s1"]
+   },
+   "city": {"look": "A small wooden town facing fortified islands.", "has": ["walls", "harbour", "market"], "area_km2": null},
+   "standing": ["sveaborg", "sederholm-house", "ulrika-eleonora-church"],
+   "events": [
+    {"year": 1748, "what": "Building of Sveaborg begins.", "src": ["s1"]},
+    {"year": 1757, "what": "The Sederholm House is built.", "src": ["s3"]},
+    {"year": 1808, "what": "Russians capture the town and Sveaborg surrenders.", "src": ["s2"]}
+   ],
+   "src": ["s1"]
+  },
+  {
+   "years": [1809, 1851],
+   "title": "Rebuilt as a capital",
+   "state": "Grand Duchy of Finland",
+   "leaders": [
+    {"name": "Gustav IV Adolf of Sweden", "title": "King", "years": [1792, 1809], "did": null, "src": ["s10"]},
+    {"name": "Alexander I of Russia", "title": "Emperor", "years": [1801, 1825], "did": null, "src": ["s11"]},
+    {"name": "Charles XIII of Sweden", "title": "King", "years": [1809, 1818], "did": null, "src": ["s10"]},
+    {"name": "Nicholas I of Russia", "title": "Emperor", "years": [1825, 1855], "did": null, "src": ["s11"]}
+   ],
+   "known_people": [
+    {"name": "Johan Albrecht Ehrenström", "title": "planner", "years": null, "did": "Drew the new town plan from 1816 or before.", "src": ["s2"]},
+    {"name": "Carl Ludvig Engel", "title": "architect", "years": null, "did": "Designed Senate Square, its buildings and the university.", "src": ["s2"]}
+   ],
+   "people": {
+    "count": [{"min": 4065, "max": 4065, "year": 1810}],
+    "language": null,
+    "religion": "Lutheran and Russian Orthodox churches",
+    "food": "beer from the Sinebrychoff brewery, herring; a first café in 1852",
+    "clothes": null,
+    "work": "government, university, brewing",
+    "money": null,
+    "src": ["s3", "s1"]
+   },
+   "city": {"look": "A broad square with white neoclassical buildings.", "has": ["harbour", "market"], "area_km2": null},
+   "standing": ["sveaborg", "sederholm-house", "ulrika-eleonora-church", "government-palace"],
+   "events": [
+    {"year": 1812, "what": "The capital is moved from Turku to Helsinki.", "src": ["s1"]},
+    {"year": 1822, "what": "The Government Palace is completed.", "src": ["s4"]},
+    {"year": 1828, "what": "The university moves here from Turku.", "src": ["s3"]}
+   ],
+   "src": ["s1"]
+  },
+  {
+   "years": [1852, 1900],
+   "title": "Railway, industry and a Finnish-speaking majority to come",
+   "state": "Grand Duchy of Finland",
+   "leaders": [
+    {"name": "Nicholas I of Russia", "title": "Emperor", "years": [1825, 1855], "did": null, "src": ["s11"]},
+    {"name": "Alexander II of Russia", "title": "Emperor", "years": [1855, 1881], "did": null, "src": ["s11"]},
+    {"name": "Alexander III of Russia", "title": "Emperor", "years": [1881, 1894], "did": null, "src": ["s11"]},
+    {"name": "Nicholas II of Russia", "title": "Emperor", "years": [1894, 1900], "did": null, "src": ["s11"]}
+   ],
+   "known_people": [
+    {"name": "Fredrik Ekberg", "title": "confectioner", "years": [1825, 1891], "did": "Opened the first café in Finland in 1852.", "src": ["s1"]},
+    {"name": "Axel Hampus Dalström", "title": "architect", "years": [1829, 1882], "did": "Listed among the city's architects.", "src": ["s1"]},
+    {"name": "Emil Wikström", "title": "sculptor", "years": null, "did": "Sculpted the gable of the House of the Estates.", "src": ["s9"]},
+    {"name": "Adolf Emil Melander", "title": "architect", "years": null, "did": "Architect of Saint John's Church.", "src": ["s7"]}
+   ],
+   "people": {
+    "count": [{"min": 61530, "max": 61530, "year": 1890}, {"min": 77484, "max": 77484, "year": 1896}],
+    "language": "Swedish, with Finnish growing from the late 19th century; a mixed slang from the 1890s",
+    "religion": "Lutheran, Orthodox, Catholic; a Jewish community",
+    "food": "fish, herring; public saunas about 70 by the 1880s",
+    "clothes": null,
+    "work": "industry, rail transport, trade",
+    "money": null,
+    "src": ["s3", "s1"]
+   },
+   "city": {"look": "Stone churches, a market hall and electric trams at the century's end.", "has": ["harbour", "market"], "area_km2": null},
+   "standing": ["sveaborg", "sederholm-house", "government-palace", "helsinki-cathedral", "saint-john-s-church", "saint-henry-s-cathedral"],
+   "events": [
+    {"year": 1852, "what": "The cathedral is completed.", "src": ["s2"]},
+    {"year": 1862, "what": "The first railway station opens.", "src": ["s1"]},
+    {"year": 1868, "what": "The Uspenski Cathedral is built.", "src": ["s3"]},
+    {"year": 1891, "what": "Saint John's Church is completed.", "src": ["s7"]},
+    {"year": 1894, "what": "A statue of Alexander II is set up in Senate Square.", "src": ["s3"]}
+   ],
+   "src": ["s1"]
+  }
+ ],
+ "places": [
+  {
+   "id": "sveaborg",
+   "name": "Sveaborg",
+   "kind": "fortress",
+   "years": [1748, 1900],
+   "where": {"text": "islands at the harbour entrance", "near": null, "metres": null, "bearing": null},
+   "size": {"width": null, "depth": null, "height": null, "text": null},
+   "made_of": ["stone"],
+   "look": "island sea fortress",
+   "changes": [],
+   "sure": {"level": "documented", "why": "building began 1748"},
+   "src": ["s1"]
+  },
+  {
+   "id": "sederholm-house",
+   "name": "Sederholm House",
+   "kind": "house",
+   "years": [1757, 1900],
+   "where": {"text": "Senate Square", "near": null, "metres": null, "bearing": null},
+   "size": {"width": null, "depth": null, "height": null, "text": null},
+   "made_of": null,
+   "look": "merchant's house, oldest in the centre",
+   "changes": [],
+   "sure": {"level": "documented", "why": "year on the page"},
+   "src": ["s1"]
+  },
+  {
+   "id": "ulrika-eleonora-church",
+   "name": "Ulrika Eleonora Church",
+   "kind": "church",
+   "years": [1727, 1826],
+   "where": {"text": "site of the cathedral", "near": "center", "metres": 815, "bearing": 94},
+   "size": {"width": null, "depth": null, "height": null, "text": null},
+   "made_of": null,
+   "look": "small town church",
+   "changes": [],
+   "sure": {"level": "partly", "why": "demolished while the Old Church was built"},
+   "src": ["s6"]
+  },
+  {
+   "id": "government-palace",
+   "name": "Government Palace",
+   "kind": "government",
+   "years": [1822, 1900],
+   "where": {"text": "east side of Senate Square", "near": "center", "metres": 948, "bearing": 99},
+   "size": {"width": null, "depth": null, "height": null, "text": null},
+   "made_of": null,
+   "look": "neoclassical palace of the Senate",
+   "changes": [],
+   "sure": {"level": "documented", "why": "year on the page"},
+   "src": ["s5"]
+  },
+  {
+   "id": "helsinki-cathedral",
+   "name": "Helsinki Cathedral",
+   "kind": "cathedral",
+   "years": [1852, 1900],
+   "where": {"text": "north side of Senate Square", "near": "center", "metres": 815, "bearing": 94},
+   "size": {"width": null, "depth": null, "height": null, "text": null},
+   "made_of": null,
+   "look": "white neoclassical church",
+   "changes": [],
+   "sure": {"level": "documented", "why": "years on the page"},
+   "src": ["s6"]
+  },
+  {
+   "id": "saint-john-s-church",
+   "name": "Saint John's Church",
+   "kind": "church",
+   "years": [1891, 1900],
+   "where": {"text": "Ullanlinna", "near": "center", "metres": 1077, "bearing": 158},
+   "size": {"width": null, "depth": null, "height": 74, "text": null},
+   "made_of": ["stone"],
+   "look": "Gothic church with twin towers",
+   "changes": [],
+   "sure": {"level": "documented", "why": "years and height on the page"},
+   "src": ["s7"]
+  },
+  {
+   "id": "saint-henry-s-cathedral",
+   "name": "Saint Henry's Cathedral",
+   "kind": "church",
+   "years": [1860, 1900],
+   "where": {"text": "Ullanlinna", "near": "center", "metres": 1593, "bearing": 144},
+   "size": {"width": null, "depth": null, "height": null, "text": null},
+   "made_of": null,
+   "look": "Catholic Gothic church",
+   "changes": [],
+   "sure": {"level": "documented", "why": "years on the page"},
+   "src": ["s8"]
+  }
+ ],
+ "open": ["How large were the Iron Age settlements in the area?", "Where exactly did the first town's houses stand at the river mouth?"],
+ "sources": {
+  "s1": {"title": "Helsinki (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Helsinki"},
+  "s9": {"title": "House of the Estates (Wikipedia)", "url": "https://en.wikipedia.org/wiki/House_of_the_Estates"},
+  "s2": {"title": "History of Helsinki (Wikipedia)", "url": "https://en.wikipedia.org/wiki/History_of_Helsinki"},
+  "s3": {"title": "Timeline of Helsinki (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Timeline_of_Helsinki"},
+  "s4": {"title": "Senate Square, Helsinki (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Senate_Square,_Helsinki"},
+  "s5": {"title": "Government Palace (Finland) (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Government_Palace_(Finland)"},
+  "s6": {"title": "Helsinki Cathedral (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Helsinki_Cathedral"},
+  "s7": {"title": "St. John's Church, Helsinki (Wikipedia)", "url": "https://en.wikipedia.org/wiki/St._John%27s_Church,_Helsinki"},
+  "s8": {"title": "St. Henry's Cathedral (Wikipedia)", "url": "https://en.wikipedia.org/wiki/St._Henry%27s_Cathedral"},
+  "s10": {"title": "Rulers: Kingdom of Sweden", "url": "https://www.wikidata.org/wiki/Q34"},
+  "s11": {"title": "Rulers: Tsardom of Russia and Russian Empire", "url": "https://www.wikidata.org/wiki/Q34266"}
+ }
+}
