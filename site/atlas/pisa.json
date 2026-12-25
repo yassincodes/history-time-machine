@@ -1,0 +1,400 @@
+{
+ "id": "pisa",
+ "name": "Pisa",
+ "at": [43.7167, 10.4],
+ "years": [-500, 1900],
+ "about": "An Etruscan and Roman port on the Arno that became a great maritime republic, then a Florentine and Tuscan university town.",
+ "eras": [
+  {
+   "years": [-500, -181],
+   "title": "Etruscan maritime town",
+   "state": "Etruscan cities",
+   "leaders": null,
+   "known_people": null,
+   "people": {"count": null, "language": null, "religion": null, "food": null, "clothes": null, "work": "Sea trade around the Mediterranean", "money": null, "src": ["s1"]},
+   "city": {"look": "A port town.", "has": ["harbour"], "area_km2": null},
+   "standing": [],
+   "events": [
+    {"year": -450, "what": "An Etruscan prince is buried in the 5th century BC.", "src": ["s1"]},
+    {"year": -225, "what": "A Roman army from Sardinia lands.", "src": ["s2"]}
+   ],
+   "src": ["s1"]
+  },
+  {
+   "years": [-180, 475],
+   "title": "Roman colony and port",
+   "state": "Roman Republic, then Empire",
+   "leaders": [
+    {"name": "Augustus", "title": "Emperor", "years": [-27, 14], "did": null, "src": ["s6"]},
+    {"name": "Tiberius", "title": "Emperor", "years": [14, 37], "did": null, "src": ["s6"]},
+    {"name": "Caligula", "title": "Emperor", "years": [37, 41], "did": null, "src": ["s6"]},
+    {"name": "Claudius", "title": "Emperor", "years": [41, 54], "did": null, "src": ["s6"]},
+    {"name": "Nero", "title": "Emperor", "years": [54, 68], "did": null, "src": ["s6"]},
+    {"name": "Galba", "title": "Emperor", "years": [68, 69], "did": null, "src": ["s6"]},
+    {"name": "Vespasian", "title": "Emperor", "years": [69, 79], "did": null, "src": ["s6"]},
+    {"name": "Titus", "title": "Emperor", "years": [79, 81], "did": null, "src": ["s6"]},
+    {"name": "Domitian", "title": "Emperor", "years": [81, 96], "did": null, "src": ["s6"]},
+    {"name": "Nerva", "title": "Emperor", "years": [96, 98], "did": null, "src": ["s6"]},
+    {"name": "Trajan", "title": "Emperor", "years": [98, 117], "did": null, "src": ["s6"]},
+    {"name": "Hadrian", "title": "Emperor", "years": [117, 138], "did": null, "src": ["s6"]},
+    {"name": "Antoninus Pius", "title": "Emperor", "years": [138, 161], "did": null, "src": ["s6"]},
+    {"name": "Marcus Aurelius", "title": "Emperor", "years": [161, 180], "did": null, "src": ["s6"]},
+    {"name": "Commodus", "title": "Emperor", "years": [180, 192], "did": null, "src": ["s6"]},
+    {"name": "Pertinax", "title": "Emperor", "years": [192, 193], "did": null, "src": ["s6"]},
+    {"name": "Septimius Severus", "title": "Emperor", "years": [193, 211], "did": null, "src": ["s6"]},
+    {"name": "Caracalla", "title": "Emperor", "years": [211, 217], "did": null, "src": ["s6"]},
+    {"name": "Macrinus", "title": "Emperor", "years": [217, 218], "did": null, "src": ["s6"]},
+    {"name": "Elagabalus", "title": "Emperor", "years": [218, 222], "did": null, "src": ["s6"]},
+    {"name": "Severus Alexander", "title": "Emperor", "years": [222, 235], "did": null, "src": ["s6"]},
+    {"name": "Maximinus Thrax", "title": "Emperor", "years": [235, 238], "did": null, "src": ["s6"]},
+    {"name": "Gordian III", "title": "Emperor", "years": [238, 244], "did": null, "src": ["s6"]},
+    {"name": "Philip the Arab", "title": "Emperor", "years": [244, 249], "did": null, "src": ["s6"]},
+    {"name": "Decius", "title": "Emperor", "years": [249, 251], "did": null, "src": ["s6"]},
+    {"name": "Trebonianus Gallus", "title": "Emperor", "years": [251, 253], "did": null, "src": ["s6"]},
+    {"name": "Valerian", "title": "Emperor", "years": [253, 260], "did": null, "src": ["s6"]},
+    {"name": "Gallienus", "title": "Emperor", "years": [260, 268], "did": null, "src": ["s6"]},
+    {"name": "Claudius Gothicus", "title": "Emperor", "years": [268, 270], "did": null, "src": ["s6"]},
+    {"name": "Aurelian", "title": "Emperor", "years": [270, 275], "did": null, "src": ["s6"]},
+    {"name": "Tacitus", "title": "Emperor", "years": [275, 276], "did": null, "src": ["s6"]},
+    {"name": "Probus", "title": "Emperor", "years": [276, 282], "did": null, "src": ["s6"]},
+    {"name": "Carus", "title": "Emperor", "years": [282, 283], "did": null, "src": ["s6"]},
+    {"name": "Numerian", "title": "Emperor", "years": [283, 284], "did": null, "src": ["s6"]},
+    {"name": "Carinus", "title": "Emperor", "years": [284, 285], "did": null, "src": ["s6"]},
+    {"name": "Diocletian", "title": "Emperor", "years": [285, 305], "did": null, "src": ["s6"]},
+    {"name": "Constantius Chlorus", "title": "Emperor", "years": [305, 306], "did": null, "src": ["s6"]},
+    {"name": "Galerius", "title": "Emperor", "years": [306, 311], "did": null, "src": ["s6"]},
+    {"name": "Maxentius", "title": "Emperor", "years": [311, 312], "did": null, "src": ["s6"]},
+    {"name": "Constantine the Great", "title": "Emperor", "years": [312, 337], "did": null, "src": ["s6"]},
+    {"name": "Constantine II", "title": "Emperor", "years": [337, 340], "did": null, "src": ["s6"]},
+    {"name": "Constans", "title": "Emperor", "years": [340, 350], "did": null, "src": ["s6"]},
+    {"name": "Constantius II", "title": "Emperor", "years": [350, 361], "did": null, "src": ["s6"]},
+    {"name": "Julian", "title": "Emperor", "years": [361, 363], "did": null, "src": ["s6"]},
+    {"name": "Jovian", "title": "Emperor", "years": [363, 364], "did": null, "src": ["s6"]},
+    {"name": "Valentinian I", "title": "Emperor", "years": [364, 375], "did": null, "src": ["s6"]},
+    {"name": "Valens", "title": "Emperor", "years": [375, 378], "did": null, "src": ["s6"]},
+    {"name": "Gratian", "title": "Emperor", "years": [378, 383], "did": null, "src": ["s6"]},
+    {"name": "Valentinian II", "title": "Emperor", "years": [383, 392], "did": null, "src": ["s6"]},
+    {"name": "Theodosius I", "title": "Emperor", "years": [392, 395], "did": null, "src": ["s6"]},
+    {"name": "Honorius", "title": "Emperor", "years": [395, 423], "did": null, "src": ["s6"]},
+    {"name": "Valentinian III", "title": "Emperor", "years": [424, 455], "did": null, "src": ["s6"]},
+    {"name": "Avitus", "title": "Emperor", "years": [455, 456], "did": null, "src": ["s6"]},
+    {"name": "Majorian", "title": "Emperor", "years": [457, 461], "did": null, "src": ["s6"]},
+    {"name": "Libius Severus", "title": "Emperor", "years": [461, 465], "did": null, "src": ["s6"]},
+    {"name": "Anthemius", "title": "Emperor", "years": [467, 472], "did": null, "src": ["s6"]},
+    {"name": "Glycerius", "title": "Emperor", "years": [473, 474], "did": null, "src": ["s6"]},
+    {"name": "Julius Nepos", "title": "Emperor", "years": [474, 475], "did": null, "src": ["s6"]},
+    {"name": "Romulus Augustus", "title": "Emperor", "years": [475, 476], "did": null, "src": ["s6"]}
+   ],
+   "known_people": null,
+   "people": {
+    "count": null,
+    "language": null,
+    "religion": "Christian bishopric by about 300",
+    "food": null,
+    "clothes": null,
+    "work": "Harbour trade",
+    "money": null,
+    "src": ["s2", "s1"]
+   },
+   "city": {"look": "A Roman town with baths and port.", "has": ["harbour"], "area_km2": null},
+   "standing": [],
+   "events": [
+    {"year": -180, "what": "Pisa becomes a Roman colony.", "src": ["s1"]},
+    {"year": -89, "what": "The town gains municipal status and citizenship.", "src": ["s2"]},
+    {"year": 95, "what": "A baths complex is built in the 90s.", "src": ["s1"]},
+    {"year": 300, "what": "A diocese is set up about this time.", "src": ["s2"]}
+   ],
+   "src": ["s1"]
+  },
+  {
+   "years": [476, 1004],
+   "title": "Early medieval town of churches",
+   "state": "successive Italian kingdoms",
+   "leaders": [
+    {"name": "Romulus Augustus", "title": "Emperor", "years": [475, 476], "did": null, "src": ["s6"]},
+    {"name": "Odoacer", "title": "King", "years": [476, 493], "did": null, "src": ["s7"]},
+    {"name": "Theodoric the Great", "title": "King", "years": [493, 526], "did": null, "src": ["s8"]},
+    {"name": "Athalaric", "title": "King", "years": [526, 534], "did": null, "src": ["s8"]},
+    {"name": "Theodahad", "title": "King", "years": [534, 536], "did": null, "src": ["s8"]},
+    {"name": "Vitiges", "title": "King", "years": [536, 540], "did": null, "src": ["s8"]},
+    {"name": "Totila", "title": "King", "years": [541, 552], "did": null, "src": ["s8"]},
+    {"name": "Alboin", "title": "King", "years": [568, 572], "did": null, "src": ["s9"]},
+    {"name": "Cleph", "title": "King", "years": [572, 574], "did": null, "src": ["s9"]},
+    {"name": "Authari", "title": "King", "years": [584, 590], "did": null, "src": ["s9"]},
+    {"name": "Agilulf", "title": "King", "years": [591, 616], "did": null, "src": ["s9"]},
+    {"name": "Liutprand, King of the Lombards", "title": "King", "years": [712, 744], "did": null, "src": ["s9"]},
+    {"name": "Louis the Pious", "title": "King", "years": [814, 840], "did": null, "src": ["s10"]}
+   ],
+   "known_people": null,
+   "people": {"count": null, "language": null, "religion": "Christian", "food": null, "clothes": null, "work": null, "money": null, "src": ["s2"]},
+   "city": {"look": "A river town with monasteries.", "has": null, "area_km2": null},
+   "standing": [],
+   "events": [
+    {"year": 805, "what": "San Paolo a Ripa d'Arno monastery is founded.", "src": ["s2"]},
+    {"year": 812, "what": "Pisa belongs to the March of Tuscany.", "src": ["s2"]},
+    {"year": 952, "what": "A church is founded about this time.", "src": ["s1"]},
+    {"year": 1004, "what": "Saracens sack Pisa.", "src": ["s2"]}
+   ],
+   "src": ["s1"]
+  },
+  {
+   "years": [1005, 1283],
+   "title": "Maritime republic at its height",
+   "state": "Republic of Pisa",
+   "leaders": null,
+   "known_people": [
+    {"name": "Jacopo Ciurini", "title": "admiral", "years": null, "did": "Conquered Corsica in 1051 to 1052.", "src": ["s1"]},
+    {"name": "Bernard of Clairvaux", "title": "abbot", "years": null, "did": "Took a leading part in the Council of Pisa in 1135.", "src": ["s1"]},
+    {"name": "Bonanno Pisano", "title": "architect", "years": null, "did": "Possibly designed the leaning tower.", "src": ["s3"]},
+    {"name": "Diotisalvi", "title": "architect", "years": null, "did": "Possibly designed the leaning tower.", "src": ["s3"]}
+   ],
+   "people": {
+    "count": null,
+    "language": null,
+    "religion": "Catholic",
+    "food": null,
+    "clothes": null,
+    "work": "Seafaring, war fleets, trading quarters as far as Constantinople",
+    "money": null,
+    "src": ["s1"]
+   },
+   "city": {"look": "White marble cathedral, baptistery and rising tower, walls and tower houses.", "has": ["walls", "harbour"], "area_km2": null},
+   "standing": ["pisa-cathedral", "leaning-tower-of-pisa", "camposanto"],
+   "events": [
+    {"year": 1063, "what": "Building of the cathedral begins.", "src": ["s2"]},
+    {"year": 1081, "what": "Emperor Henry IV recognizes the commune.", "src": ["s1"]},
+    {"year": 1099, "what": "Pisans help take Jerusalem.", "src": ["s1"]},
+    {"year": 1173, "what": "Work on the bell tower begins.", "src": ["s3"]}
+   ],
+   "src": ["s1"]
+  },
+  {
+   "years": [1284, 1405],
+   "title": "Ghibelline city in decline",
+   "state": "Republic of Pisa",
+   "leaders": null,
+   "known_people": [
+    {"name": "Uguccione della Faggiuola", "title": "commander", "years": null, "did": "Led Pisa to victory over Florence at Montecatini in 1315.", "src": ["s1"]},
+    {"name": "Giovanni Pisano", "title": "architect and sculptor", "years": null, "did": "Perhaps designed the enlargement of an Augustinian church.", "src": ["s1"]},
+    {"name": "Andrea Pisano", "title": "sculptor and architect", "years": [1290, 1348], "did": "A noted artist of the city.", "src": ["s1"]},
+    {"name": "Francesco Traini", "title": "painter", "years": null, "did": "Painted a Madonna with Child in a Pisan church.", "src": ["s1"]},
+    {"name": "Lupo di Francesco", "title": "architect", "years": null, "did": "Credited with a small white marble church on the Arno.", "src": ["s1"]}
+   ],
+   "people": {
+    "count": null,
+    "language": null,
+    "religion": "Catholic, with Jews in the city",
+    "food": null,
+    "clothes": null,
+    "work": "Seafaring, learning",
+    "money": null,
+    "src": ["s1"]
+   },
+   "city": {"look": "Gothic palaces and a small marble church by the Arno.", "has": ["walls", "harbour"], "area_km2": null},
+   "standing": ["pisa-cathedral", "leaning-tower-of-pisa", "camposanto", "palazzo-gambacorti"],
+   "events": [
+    {"year": 1284, "what": "Genoa defeats Pisa at Meloria.", "src": ["s2"]},
+    {"year": 1315, "what": "Pisa defeats Florence at Montecatini.", "src": ["s1"]},
+    {"year": 1343, "what": "The university is founded by edict of Pope Clement VI.", "src": ["s2"]},
+    {"year": 1372, "what": "The bell tower is completed.", "src": ["s3"]},
+    {"year": 1399, "what": "The republic becomes a client of Milan.", "src": ["s2"]}
+   ],
+   "src": ["s1"]
+  },
+  {
+   "years": [1406, 1734],
+   "title": "Under Florence, a university town",
+   "state": "Republic of Florence, then Duchy and Grand Duchy of Tuscany",
+   "leaders": [{"name": "Cosimo I de' Medici, Grand Duke of Tuscany", "title": "Grand Duke", "years": [1537, 1574], "did": null, "src": ["s11"]}],
+   "known_people": [
+    {"name": "Piero Soderini", "title": "Florentine leader", "years": null, "did": "Led the retaking of Pisa in 1509.", "src": ["s1"]},
+    {"name": "Galileo", "title": "scholar", "years": null, "did": "Began teaching at the university in 1589.", "src": ["s2"]},
+    {"name": "Orazio Gentileschi", "title": "painter", "years": [1563, 1639], "did": "A noted native.", "src": ["s1"]},
+    {"name": "Pietro Francavilla", "title": "sculptor", "years": null, "did": "Made the statue of Cosimo I on the knights' square.", "src": ["s5"]}
+   ],
+   "people": {
+    "count": [{"min": 8574, "max": 8574, "year": 1551}],
+    "language": null,
+    "religion": "Catholic and Jewish",
+    "food": "Olive oil",
+    "clothes": null,
+    "work": "Learning; farming with oil mills",
+    "money": null,
+    "src": ["s2", "s4", "s1"],
+    "wider": ["food"]
+   },
+   "city": {"look": "A silted port, palaces and the square of the Knights of St. Stephen.", "has": ["walls"], "area_km2": null},
+   "standing": ["pisa-cathedral", "leaning-tower-of-pisa", "camposanto", "synagogue-of-pisa", "church-of-the-knights-of-st-stephen", "palazzo-gambacorti", "villa-di-corliano"],
+   "events": [
+    {"year": 1406, "what": "Florence proclaims the end of Pisan independence.", "src": ["s5"]},
+    {"year": 1482, "what": "A printing press is at work.", "src": ["s2"]},
+    {"year": 1509, "what": "Florence retakes Pisa.", "src": ["s1"]},
+    {"year": 1562, "what": "The knights' square is remodelled.", "src": ["s2"]},
+    {"year": 1595, "what": "A building becomes the synagogue.", "src": ["s4"]}
+   ],
+   "src": ["s1"]
+  },
+  {
+   "years": [1735, 1859],
+   "title": "Lorraine grand dukes and French rule",
+   "state": "Grand Duchy of Tuscany",
+   "leaders": null,
+   "known_people": [
+    {"name": "Maria Luisa Cicci", "title": "poet", "years": [1760, 1794], "did": "A woman poet of the city.", "src": ["s1"]},
+    {"name": "Giacomo Leopardi", "title": "poet and philosopher", "years": [1798, 1837], "did": "Is counted among the noted people of the city.", "src": ["s1"]},
+    {"name": "Sara Nunez de Paz", "title": "known here", "years": null, "did": "Gave money in 1816 to keep the synagogue lamp.", "src": ["s4"]},
+    {"name": "Giovanni Battista Donati", "title": "astronomer", "years": [1826, 1873], "did": "A native of the city.", "src": ["s1"]}
+   ],
+   "people": {
+    "count": [{"min": 12406, "max": 12406, "year": 1745}, {"min": 40477, "max": 40477, "year": 1841}],
+    "language": null,
+    "religion": "Catholic and Jewish",
+    "food": "Coffee in coffee houses",
+    "clothes": null,
+    "work": "Learning",
+    "money": "Spanish reales in use for gifts",
+    "src": ["s2", "s4", "s1"]
+   },
+   "city": {"look": "Old palaces on the Arno, students in coffee houses.", "has": ["walls", "railway"], "area_km2": null},
+   "standing": ["pisa-cathedral", "leaning-tower-of-pisa", "camposanto", "synagogue-of-pisa", "church-of-the-knights-of-st-stephen", "palazzo-gambacorti", "villa-di-corliano"],
+   "events": [
+    {"year": 1775, "what": "The Caffè dell'Ussero is founded, later a meeting place of patriots.", "src": ["s1"]},
+    {"year": 1810, "what": "Napoleon founds the Scuola Normale Superiore.", "src": ["s1"]},
+    {"year": 1844, "what": "The railway to Livorno opens.", "src": ["s2"]}
+   ],
+   "src": ["s1"]
+  },
+  {
+   "years": [1860, 1900],
+   "title": "City of the Kingdom of Italy",
+   "state": "Kingdom of Italy",
+   "leaders": [
+    {"name": "Victor Emmanuel II of Italy", "title": "King", "years": [1861, 1878], "did": null, "src": ["s12"]},
+    {"name": "Umberto I of Italy", "title": "King", "years": [1878, 1900], "did": null, "src": ["s12"]}
+   ],
+   "known_people": [{"name": "Marco Treves", "title": "Jewish architect from Vercelli", "years": null, "did": "Renovated the synagogue in 1863.", "src": ["s4"]}],
+   "people": {
+    "count": [{"min": 42779, "max": 42779, "year": 1881}],
+    "language": null,
+    "religion": "Catholic and Jewish",
+    "food": null,
+    "clothes": null,
+    "work": null,
+    "money": null,
+    "src": ["s2", "s4"]
+   },
+   "city": {"look": "A university city with theatres and railways.", "has": ["railway"], "area_km2": null},
+   "standing": ["pisa-cathedral", "leaning-tower-of-pisa", "camposanto", "synagogue-of-pisa", "church-of-the-knights-of-st-stephen", "palazzo-gambacorti", "villa-di-corliano"],
+   "events": [{"year": 1860, "what": "Pisa joins the Kingdom of Italy.", "src": ["s2"]}, {"year": 1867, "what": "Teatro Verdi opens.", "src": ["s2"]}],
+   "src": ["s1"]
+  }
+ ],
+ "places": [
+  {
+   "id": "pisa-cathedral",
+   "name": "Pisa Cathedral",
+   "kind": "church",
+   "years": [1063, 1900],
+   "where": {"text": "north west of the old city", "near": null, "metres": null, "bearing": null},
+   "size": {"width": null, "depth": null, "height": null, "text": null},
+   "made_of": ["white marble"],
+   "look": null,
+   "changes": [],
+   "sure": {"level": "documented", "why": "begun 1063, consecrated 1118"},
+   "src": ["s2"]
+  },
+  {
+   "id": "leaning-tower-of-pisa",
+   "name": "Leaning Tower of Pisa",
+   "kind": "bell tower",
+   "years": [1173, 1900],
+   "where": {"text": "beside the cathedral", "near": "center", "metres": 768, "bearing": 338},
+   "size": {"width": null, "depth": null, "height": null, "text": null},
+   "made_of": ["marble"],
+   "look": "leaning round tower, walls 2.44 m thick at base",
+   "changes": [],
+   "sure": {"level": "documented", "why": "built 1173 to 1372"},
+   "src": ["s3"]
+  },
+  {
+   "id": "camposanto",
+   "name": "Camposanto",
+   "kind": "cemetery",
+   "years": [1278, 1900],
+   "where": {"text": "beside the cathedral", "near": null, "metres": null, "bearing": null},
+   "size": {"width": null, "depth": null, "height": null, "text": null},
+   "made_of": null,
+   "look": null,
+   "changes": [],
+   "sure": {"level": "documented", "why": "built 1278"},
+   "src": ["s2"]
+  },
+  {
+   "id": "synagogue-of-pisa",
+   "name": "Synagogue of Pisa",
+   "kind": "synagogue",
+   "years": [1595, 1900],
+   "where": {"text": "Via Palestro", "near": "center", "metres": 379, "bearing": 95},
+   "size": {"width": null, "depth": null, "height": null, "text": null},
+   "made_of": null,
+   "look": "Italianate after 1863, with old ark",
+   "changes": [],
+   "sure": {"level": "documented", "why": "14th century building, worship from 1595"},
+   "src": ["s4"]
+  },
+  {
+   "id": "church-of-the-knights-of-st-stephen",
+   "name": "Church of the Knights of St. Stephen",
+   "kind": "church",
+   "years": [1569, 1900],
+   "where": {"text": "Piazza dei Cavalieri", "near": "center", "metres": 300, "bearing": 2},
+   "size": {"width": null, "depth": null, "height": null, "text": null},
+   "made_of": null,
+   "look": "Turkish naval banners inside",
+   "changes": [],
+   "sure": {"level": "documented", "why": "built 1565 to 1569"},
+   "src": ["s5"]
+  },
+  {
+   "id": "palazzo-gambacorti",
+   "name": "Palazzo Gambacorti",
+   "kind": "palace",
+   "years": [1350, 1900],
+   "where": {"text": "on the Arno", "near": "center", "metres": 0, "bearing": 0},
+   "size": {"width": null, "depth": null, "height": null, "text": null},
+   "made_of": null,
+   "look": "Gothic palace",
+   "changes": [],
+   "sure": {"level": "partly", "why": "page gives the 14th century"},
+   "src": ["s1"]
+  },
+  {
+   "id": "villa-di-corliano",
+   "name": "Villa di Corliano",
+   "kind": "villa",
+   "years": [1550, 1900],
+   "where": {"text": "north of the city", "near": "center", "metres": 7462, "bearing": 18},
+   "size": {"width": null, "depth": null, "height": null, "text": null},
+   "made_of": null,
+   "look": "painted Mannerist fronts, farm and oil mill",
+   "changes": [],
+   "sure": {"level": "partly", "why": "page gives 16th century decoration"},
+   "src": ["s1"]
+  }
+ ],
+ "open": ["Where did the Etruscan harbour lie?", "Who designed the leaning tower?", "What was the size of the main buildings? The pages read give none."],
+ "sources": {
+  "s1": {"title": "Pisa (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Pisa"},
+  "s2": {"title": "Timeline of Pisa (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Timeline_of_Pisa"},
+  "s3": {"title": "Leaning Tower of Pisa (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Leaning_Tower_of_Pisa"},
+  "s4": {"title": "Synagogue of Pisa (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Synagogue_of_Pisa"},
+  "s5": {"title": "Piazza dei Cavalieri, Pisa (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Piazza_dei_Cavalieri,_Pisa"},
+  "s6": {"title": "Rulers: Roman Empire", "url": "https://www.wikidata.org/wiki/Q2277"},
+  "s7": {"title": "Rulers: Kingdom of Odoacer", "url": "https://www.wikidata.org/wiki/Q3755547"},
+  "s8": {"title": "Rulers: Ostrogothic Kingdom", "url": "https://www.wikidata.org/wiki/Q583038"},
+  "s9": {"title": "Rulers: Kingdom of the Lombards", "url": "https://www.wikidata.org/wiki/Q854415"},
+  "s10": {"title": "Rulers: Frankish Kingdom", "url": "https://www.wikidata.org/wiki/Q146246"},
+  "s11": {"title": "Rulers: Duchy of Florence and Grand Duchy of Tuscany", "url": "https://www.wikidata.org/wiki/Q154849"},
+  "s12": {"title": "Rulers: Kingdom of Italy", "url": "https://www.wikidata.org/wiki/Q172579"}
+ }
+}

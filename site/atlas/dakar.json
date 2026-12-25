@@ -1,0 +1,245 @@
+{
+ "id": "dakar",
+ "name": "Dakar",
+ "at": [14.6928, -17.4467],
+ "years": [1400, 1900],
+ "about": "A port on the Cap-Vert peninsula facing the island of Gorée, grown from a Lebu village into a French colonial city.",
+ "eras": [
+  {
+   "years": [1400, 1535],
+   "title": "Lebu fishers on the peninsula meet Portuguese ships",
+   "state": "Lebu, within the Jolof realm",
+   "leaders": null,
+   "known_people": [
+    {"name": "Álvaro Fernandes", "title": "Portuguese sailor", "years": null, "did": "Portuguese sailor", "src": ["s2"]},
+    {"name": "Diogo Gomes", "title": "Portuguese navigator", "years": null, "did": "Portuguese navigator", "src": ["s1"]},
+    {"name": "Bezeguiche", "title": "local ruler", "years": null, "did": "local ruler", "src": ["s1"]},
+    {"name": "Amerigo Vespucci", "title": "navigator", "years": null, "did": "navigator", "src": ["s2"]}
+   ],
+   "people": {
+    "count": null,
+    "language": "Wolof ~",
+    "religion": null,
+    "food": "fish ~",
+    "clothes": null,
+    "work": "fishing; fresh water and provisions sold to passing fleets",
+    "money": null,
+    "src": ["s1"]
+   },
+   "city": {"look": null, "has": ["harbour"], "area_km2": null},
+   "standing": [],
+   "events": [
+    {"year": 1448, "what": "Portuguese land on Gorée.", "src": ["s2"]},
+    {"year": 1456, "what": "Peaceful contact opens.", "src": ["s1"]},
+    {"year": 1501, "what": "Vespucci stops in the bay.", "src": ["s2"]}
+   ],
+   "src": ["s1"]
+  },
+  {
+   "years": [1536, 1676],
+   "title": "Gorée becomes a slaving base and the island changes hands",
+   "state": "Portuguese, Dutch, English on Gorée; Lebu on the mainland",
+   "leaders": null,
+   "known_people": [{"name": "Robert Holmes", "title": "English admiral", "years": null, "did": "English admiral", "src": ["s1"]}],
+   "people": {
+    "count": null,
+    "language": "Wolof ~",
+    "religion": null,
+    "food": null,
+    "clothes": null,
+    "work": "slave trade; supplying food and drinking water to the island trading post",
+    "money": null,
+    "src": ["s1"]
+   },
+   "city": {"look": null, "has": null, "area_km2": null},
+   "standing": [],
+   "events": [
+    {"year": 1536, "what": "By this year Gorée is used to ship slaves.", "src": ["s1"]},
+    {"year": 1549, "what": "Cayor breaks away from the Jolof Empire.", "src": ["s2"]},
+    {"year": 1650, "what": "In the 17th century the Lebu village of Ndakaaru is founded opposite Gorée.", "src": ["s1"]},
+    {"year": 1664, "what": "The English take Gorée.", "src": ["s1"]}
+   ],
+   "src": ["s1"]
+  },
+  {
+   "years": [1677, 1811],
+   "title": "French Gorée and a fortified Lebu town on the mainland",
+   "state": "French on Gorée; Cayor, then the Lebu",
+   "leaders": [
+    {"name": "Louis XIV of France", "title": "King of France", "years": [1659, 1715], "did": null, "src": ["s6"]},
+    {"name": "Louis XV of France", "title": "King of France", "years": [1715, 1774], "did": null, "src": ["s6"]},
+    {"name": "Louis XVI of France", "title": "King of France", "years": [1774, 1791], "did": null, "src": ["s6"]},
+    {"name": "Napoleon", "title": "Emperor of the French", "years": [1804, 1814], "did": null, "src": ["s6"]}
+   ],
+   "known_people": [
+    {"name": "Jean d'Estrées", "title": "French commander", "years": null, "did": "French commander", "src": ["s2"]},
+    {"name": "Nicolas Pépin", "title": "builder", "years": null, "did": "builder", "src": ["s4"]},
+    {"name": "Anne Pépin", "title": "signare, a woman trader", "years": null, "did": "signare, a woman trader", "src": ["s4"]},
+    {"name": "Victoria Albis", "title": "signare", "years": null, "did": "signare", "src": ["s5"]}
+   ],
+   "people": {
+    "count": [{"min": 5000, "max": 5000, "year": 1786}],
+    "language": "Wolof ~",
+    "religion": "Muslim among the Lebu",
+    "food": null,
+    "clothes": null,
+    "work": "slave trade, supplying Gorée",
+    "money": null,
+    "src": ["s2", "s1"]
+   },
+   "city": {"look": "Laterite walls crossing the peninsula from Yoff to Hann.", "has": ["walls"], "area_km2": null},
+   "standing": ["house-of-slaves", "victoria-albis-house", "lebu-defensive-walls"],
+   "events": [
+    {"year": 1677, "what": "The French take Gorée.", "src": ["s1"]},
+    {"year": 1786, "what": "Dakar has about 5000 people and is one of Cayor's largest towns.", "src": ["s2"]},
+    {"year": 1794, "what": "France abolishes the slave trade, restored in 1802.", "src": ["s1"]}
+   ],
+   "src": ["s1"]
+  },
+  {
+   "years": [1812, 1861],
+   "title": "The Lebu Republic, and peanuts replace the slave trade",
+   "state": "Lebu Republic; French on Gorée",
+   "leaders": null,
+   "known_people": null,
+   "people": {"count": null, "language": "Wolof ~", "religion": "Muslim", "food": null, "clothes": null, "work": "peanut trade, fishing", "money": null, "src": ["s1"]},
+   "city": {"look": null, "has": null, "area_km2": null},
+   "standing": ["house-of-slaves", "victoria-albis-house", "lebu-defensive-walls"],
+   "events": [
+    {"year": 1812, "what": "Cayor recognises the independence of the Lebu Republic.", "src": ["s2"]},
+    {"year": 1840, "what": "Gorée traders set up warehouses at Rufisque.", "src": ["s1"]},
+    {"year": 1848, "what": "The slave trade through Gorée ends in all French territory.", "src": ["s1"]}
+   ],
+   "src": ["s1"]
+  },
+  {
+   "years": [1862, 1886],
+   "title": "The French lay out a port city",
+   "state": "French Senegal",
+   "leaders": [
+    {"name": "Napoleon III", "title": "Emperor of the French", "years": [1852, 1870], "did": null, "src": ["s6"]},
+    {"name": "Louis Jules Trochu", "title": "President of France", "years": [1870, 1871], "did": null, "src": ["s6"]},
+    {"name": "Adolphe Thiers", "title": "President of France", "years": [1871, 1873], "did": null, "src": ["s6"]},
+    {"name": "Patrice de MacMahon", "title": "President of France", "years": [1873, 1879], "did": null, "src": ["s6"]},
+    {"name": "Jules Grévy", "title": "President of France", "years": [1879, 1887], "did": null, "src": ["s6"]}
+   ],
+   "known_people": [
+    {"name": "Émile Pinet-Laprade", "title": "French officer and planner", "years": null, "did": "French officer and planner", "src": ["s2"]},
+    {"name": "Seydina Limamou Laye", "title": "religious teacher", "years": null, "did": "religious teacher", "src": ["s1"]}
+   ],
+   "people": {
+    "count": [{"min": 1600, "max": 1600, "year": 1878}],
+    "language": "Wolof and French ~",
+    "religion": "Muslim, with the Layene brotherhood",
+    "food": null,
+    "clothes": null,
+    "work": "port trade, peanuts",
+    "money": "French money ~",
+    "src": ["s2", "s1"]
+   },
+   "city": {"look": null, "has": ["harbour"], "area_km2": null},
+   "standing": ["house-of-slaves", "victoria-albis-house", "les-mamelles-lighthouse", "lebu-defensive-walls"],
+   "events": [
+    {"year": 1864, "what": "A lighthouse is lit on the Mamelles hills.", "src": ["s3"]},
+    {"year": 1867, "what": "The port opens to commerce.", "src": ["s2"]},
+    {"year": 1872, "what": "Gorée with Dakar is made a French commune.", "src": ["s1"]},
+    {"year": 1883, "what": "The Layene brotherhood is founded.", "src": ["s1"]}
+   ],
+   "src": ["s1"]
+  },
+  {
+   "years": [1887, 1900],
+   "title": "Dakar becomes its own commune with railway and naval port",
+   "state": "French West Africa",
+   "leaders": [
+    {"name": "Jules Grévy", "title": "President of France", "years": [1879, 1887], "did": null, "src": ["s6"]},
+    {"name": "Sadi Carnot", "title": "President of France", "years": [1887, 1894], "did": null, "src": ["s6"]},
+    {"name": "Jean Casimir-Perier", "title": "President of France", "years": [1894, 1895], "did": null, "src": ["s6"]},
+    {"name": "Félix Faure", "title": "President of France", "years": [1895, 1899], "did": null, "src": ["s6"]},
+    {"name": "Émile Loubet", "title": "President of France", "years": [1899, 1900], "did": null, "src": ["s6"]}
+   ],
+   "known_people": null,
+   "people": {
+    "count": [{"min": 8737, "max": 8737, "year": 1891}],
+    "language": "Wolof and French ~",
+    "religion": "Muslim majority",
+    "food": null,
+    "clothes": null,
+    "work": "port, railway, trade",
+    "money": null,
+    "src": ["s2", "s1"]
+   },
+   "city": {"look": null, "has": ["harbour"], "area_km2": null},
+   "standing": ["house-of-slaves", "victoria-albis-house", "les-mamelles-lighthouse", "lebu-defensive-walls"],
+   "events": [
+    {"year": 1887, "what": "Dakar is separated from Gorée as a commune.", "src": ["s1"]},
+    {"year": 1891, "what": "The population is 8737.", "src": ["s2"]},
+    {"year": 1900, "what": "A military seaport is built.", "src": ["s2"]}
+   ],
+   "src": ["s1"]
+  }
+ ],
+ "places": [
+  {
+   "id": "house-of-slaves",
+   "name": "House of Slaves",
+   "kind": "house",
+   "years": [1776, 1900],
+   "where": {"text": "Gorée", "near": "center", "metres": 6006, "bearing": 118},
+   "size": {"width": null, "depth": null, "height": null, "text": null},
+   "made_of": null,
+   "look": "colonial house linked with the memory of the slave trade",
+   "changes": [],
+   "sure": {"level": "documented", "why": "built around 1776"},
+   "src": ["s4"]
+  },
+  {
+   "id": "victoria-albis-house",
+   "name": "Victoria Albis house",
+   "kind": "house",
+   "years": [1777, 1900],
+   "where": {"text": "Gorée", "near": "center", "metres": 5993, "bearing": 118},
+   "size": {"width": null, "depth": null, "height": null, "text": null},
+   "made_of": null,
+   "look": "two-level colonial residence",
+   "changes": [],
+   "sure": {"level": "documented", "why": "built 1777"},
+   "src": ["s5"]
+  },
+  {
+   "id": "les-mamelles-lighthouse",
+   "name": "Les Mamelles Lighthouse",
+   "kind": "lighthouse",
+   "years": [1864, 1900],
+   "where": {"text": "Ouakam", "near": "center", "metres": 6856, "bearing": 300},
+   "size": {"width": null, "depth": null, "height": 16, "text": null},
+   "made_of": null,
+   "look": "white cylindrical tower on a two-storey building on a hill",
+   "changes": [],
+   "sure": {"level": "documented", "why": "built 1864"},
+   "src": ["s3"]
+  },
+  {
+   "id": "lebu-defensive-walls",
+   "name": "Lebu defensive walls",
+   "kind": "walls",
+   "years": [1790, 1900],
+   "where": {"text": "across the peninsula from Yoff to Hann", "near": "center", "metres": 0, "bearing": 0},
+   "size": {"width": null, "depth": null, "height": null, "text": null},
+   "made_of": ["laterite blocks"],
+   "look": "long walls that held off the Damel's army",
+   "changes": [],
+   "sure": {"level": "estimated", "why": "the page gives no year of building"},
+   "src": ["s1"]
+  }
+ ],
+ "open": ["When did the first Lebu families settle on the peninsula?", "How many people were shipped from Gorée as slaves?"],
+ "sources": {
+  "s1": {"title": "Dakar (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Dakar"},
+  "s2": {"title": "Timeline of Dakar (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Timeline_of_Dakar"},
+  "s3": {"title": "Les Mamelles Lighthouse (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Les_Mamelles_Lighthouse"},
+  "s4": {"title": "House of Slaves (Wikipedia)", "url": "https://en.wikipedia.org/wiki/House_of_Slaves"},
+  "s5": {"title": "Henriette-Bathily Women's Museum (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Henriette-Bathily_Women%27s_Museum"},
+  "s6": {"title": "Rulers: French Senegal and West Africa", "url": "https://www.wikidata.org/wiki/Q210682"}
+ }
+}

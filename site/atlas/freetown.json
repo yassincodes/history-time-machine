@@ -1,0 +1,232 @@
+{
+ "id": "freetown",
+ "name": "Freetown",
+ "at": [8.4872, -13.2356],
+ "years": [1540, 1900],
+ "about": "A port on a fine bay, founded for freed and formerly enslaved people, where Krio became the common tongue.",
+ "eras": [
+  {
+   "years": [1540, 1786],
+   "title": "Bullom and Mane chiefdoms by the bay",
+   "state": "Mane and Bullom chiefs",
+   "leaders": null,
+   "known_people": [
+    {"name": "Flansire", "title": "Mane king", "years": null, "did": "Mane king", "src": ["s1"]},
+    {"name": "Falma", "title": "rebel chief", "years": null, "did": "rebel chief", "src": ["s1"]},
+    {"name": "John Hawkins", "title": "English slave raider", "years": null, "did": "English slave raider", "src": ["s1"]}
+   ],
+   "people": {"count": null, "language": null, "religion": null, "food": null, "clothes": null, "work": "slave raiding", "money": null, "src": ["s1"]},
+   "city": {"look": null, "has": null, "area_km2": null},
+   "standing": [],
+   "events": [
+    {"year": 1545, "what": "In the 1540s the Mane invade and set up chiefdoms.", "src": ["s1"]},
+    {"year": 1568, "what": "Bonga, a town of about 10000, is destroyed.", "src": ["s1"]}
+   ],
+   "src": ["s1"]
+  },
+  {
+   "years": [1787, 1791],
+   "title": "A first settlement of the Black Poor, burnt and remade",
+   "state": "British settlers and Temne chiefs",
+   "leaders": null,
+   "known_people": [
+    {"name": "Granville Sharp", "title": "abolitionist", "years": null, "did": "abolitionist", "src": ["s1"]},
+    {"name": "Jonas Hanway", "title": "merchant and philanthropist", "years": null, "did": "merchant and philanthropist", "src": ["s1"]},
+    {"name": "King Jimmy", "title": "local ruler", "years": null, "did": "local ruler", "src": ["s1"]},
+    {"name": "Alexander Falconbridge", "title": "agent", "years": null, "did": "agent", "src": ["s1"]}
+   ],
+   "people": {"count": null, "language": null, "religion": null, "food": null, "clothes": null, "work": null, "money": null},
+   "city": {"look": null, "has": ["harbour"], "area_km2": null},
+   "standing": [],
+   "events": [
+    {"year": 1787, "what": "About 400 formerly enslaved people arrive from London.", "src": ["s1"]},
+    {"year": 1789, "what": "Granville Town is burnt.", "src": ["s1"]},
+    {"year": 1791, "what": "Granville Town is set up again near Fourah Bay.", "src": ["s1"]}
+   ],
+   "src": ["s1"]
+  },
+  {
+   "years": [1792, 1807],
+   "title": "Nova Scotians build a gridded town under a company",
+   "state": "Sierra Leone Company",
+   "leaders": [{"name": "George III of Great Britain", "title": "King", "years": [1801, 1820], "did": null, "src": ["s5"]}],
+   "known_people": [
+    {"name": "John Clarkson", "title": "lieutenant and abolitionist", "years": null, "did": "lieutenant and abolitionist", "src": ["s1"]},
+    {"name": "Thomas Peters", "title": "settler spokesman", "years": null, "did": "settler spokesman", "src": ["s1"]},
+    {"name": "David George", "title": "Baptist preacher", "years": null, "did": "Baptist preacher", "src": ["s1"]},
+    {"name": "Nathaniel Gilbert", "title": "preacher", "years": null, "did": "preacher", "src": ["s1"]}
+   ],
+   "people": {
+    "count": null,
+    "language": "English ~",
+    "religion": "Christian: Baptist and Methodist",
+    "food": null,
+    "clothes": null,
+    "work": null,
+    "money": "currency good only at the company store",
+    "src": ["s4", "s1"]
+   },
+   "city": {"look": "Three to four hundred houses of wood on stone bases on a grid of wide streets.", "has": null, "area_km2": null},
+   "standing": ["martello-tower"],
+   "events": [
+    {"year": 1792, "what": "Freetown is founded by 1196 Nova Scotians.", "src": ["s1"]},
+    {"year": 1794, "what": "The French attack the town.", "src": ["s2"]},
+    {"year": 1801, "what": "The Temne attack and are repulsed.", "src": ["s1"]},
+    {"year": 1805, "what": "A Martello tower is built.", "src": ["s2"]}
+   ],
+   "src": ["s1"]
+  },
+  {
+   "years": [1808, 1849],
+   "title": "A crown colony and base against the slave trade",
+   "state": "British crown colony",
+   "leaders": [
+    {"name": "George III of Great Britain", "title": "King", "years": [1801, 1820], "did": null, "src": ["s5"]},
+    {"name": "George IV of the United Kingdom", "title": "King", "years": [1820, 1830], "did": null, "src": ["s5"]},
+    {"name": "William IV", "title": "King", "years": [1830, 1837], "did": null, "src": ["s5"]},
+    {"name": "Victoria", "title": "Queen", "years": [1837, 1900], "did": null, "src": ["s5"]}
+   ],
+   "known_people": [{"name": "George Warren", "title": "Methodist missionary", "years": null, "did": "Methodist missionary", "src": ["s4"]}],
+   "people": {
+    "count": [{"min": 1900, "max": 1900, "year": 1811}],
+    "language": "Krio and English ~",
+    "religion": "Protestant missions; a mosque at Foulah Town in the 1830s",
+    "food": null,
+    "clothes": null,
+    "work": "port, navy base",
+    "money": null,
+    "src": ["s2", "s1"]
+   },
+   "city": {"look": null, "has": ["harbour"], "area_km2": null},
+   "standing": ["st-george-s-cathedral", "martello-tower", "rawdon-street-methodist-church", "foulah-town-mosque", "king-s-yard-gate"],
+   "events": [
+    {"year": 1808, "what": "Freetown becomes a crown colony and capital of British West Africa.", "src": ["s1"]},
+    {"year": 1816, "what": "Rawdon Street Methodist Church is built and Krootown established.", "src": ["s2"]},
+    {"year": 1827, "what": "Fourah Bay College is established.", "src": ["s2"]},
+    {"year": 1828, "what": "St. George's Cathedral is completed.", "src": ["s3"]}
+   ],
+   "src": ["s1"]
+  },
+  {
+   "years": [1850, 1900],
+   "title": "A Creole city with schools, newspapers, a mayor and a railway",
+   "state": "British colony",
+   "leaders": [{"name": "Victoria", "title": "Queen", "years": [1837, 1900], "did": null, "src": ["s5"]}],
+   "known_people": [
+    {"name": "Samuel Lewis", "title": "mayor", "years": null, "did": "mayor", "src": ["s2"]},
+    {"name": "Pope Hennessy", "title": "governor", "years": null, "did": "governor", "src": ["s2"]},
+    {"name": "Bai Bureh", "title": "Temne war leader", "years": null, "did": "Temne war leader", "src": ["s1"]}
+   ],
+   "people": {
+    "count": [{"min": 30033, "max": 30033, "year": 1891}],
+    "language": "Krio, English and Temne",
+    "religion": "Christians and Muslims",
+    "food": null,
+    "clothes": null,
+    "work": "trade, port, Lebanese traders, crafts",
+    "money": null,
+    "src": ["s2", "s1"]
+   },
+   "city": {"look": null, "has": null, "area_km2": null},
+   "standing": ["st-george-s-cathedral", "martello-tower", "rawdon-street-methodist-church", "foulah-town-mosque", "king-s-yard-gate", "government-wharf"],
+   "events": [
+    {"year": 1865, "what": "Samuel Lewis becomes mayor.", "src": ["s2"]},
+    {"year": 1893, "what": "The town gains city status.", "src": ["s2"]},
+    {"year": 1899, "what": "The Songo Town railway opens.", "src": ["s2"]}
+   ],
+   "src": ["s1"]
+  }
+ ],
+ "places": [
+  {
+   "id": "st-george-s-cathedral",
+   "name": "St. George's Cathedral",
+   "kind": "cathedral",
+   "years": [1828, 1900],
+   "where": {"text": "central Freetown", "near": "center", "metres": 311, "bearing": 0},
+   "size": {"width": null, "depth": null, "height": null, "text": null},
+   "made_of": null,
+   "look": "Anglican cathedral",
+   "changes": [],
+   "sure": {"level": "documented", "why": "built 1817 to 1828"},
+   "src": ["s3"]
+  },
+  {
+   "id": "martello-tower",
+   "name": "Martello Tower",
+   "kind": "tower",
+   "years": [1805, 1900],
+   "where": {"text": "Freetown", "near": null, "metres": null, "bearing": null},
+   "size": {"width": null, "depth": null, "height": null, "text": null},
+   "made_of": null,
+   "look": "defence tower",
+   "changes": [],
+   "sure": {"level": "documented", "why": "built 1805"},
+   "src": ["s2"]
+  },
+  {
+   "id": "rawdon-street-methodist-church",
+   "name": "Rawdon Street Methodist Church",
+   "kind": "church",
+   "years": [1816, 1900],
+   "where": {"text": "Rawdon Street", "near": null, "metres": null, "bearing": null},
+   "size": {"width": null, "depth": null, "height": null, "text": null},
+   "made_of": null,
+   "look": "Methodist church",
+   "changes": [],
+   "sure": {"level": "documented", "why": "built 1816"},
+   "src": ["s2"]
+  },
+  {
+   "id": "foulah-town-mosque",
+   "name": "Foulah Town Mosque",
+   "kind": "mosque",
+   "years": [1835, 1900],
+   "where": {"text": "Foulah Town", "near": null, "metres": null, "bearing": null},
+   "size": {"width": null, "depth": null, "height": null, "text": null},
+   "made_of": null,
+   "look": "mosque",
+   "changes": [],
+   "sure": {"level": "partly", "why": "built in the 1830s"},
+   "src": ["s2"]
+  },
+  {
+   "id": "king-s-yard-gate",
+   "name": "King's Yard Gate",
+   "kind": "gate",
+   "years": [1810, 1900],
+   "where": {"text": "near the Cotton Tree", "near": "center", "metres": 0, "bearing": 0},
+   "size": {"width": null, "depth": null, "height": null, "text": null},
+   "made_of": ["stone"],
+   "look": "stone gate with a promise of freedom inscribed, through which liberated Africans passed",
+   "changes": [],
+   "sure": {"level": "estimated", "why": "no date on the page"},
+   "src": ["s1"]
+  },
+  {
+   "id": "government-wharf",
+   "name": "Government Wharf",
+   "kind": "wharf",
+   "years": [1867, 1900],
+   "where": {"text": "waterfront", "near": null, "metres": null, "bearing": null},
+   "size": {"width": null, "depth": null, "height": null, "text": null},
+   "made_of": null,
+   "look": "government landing wharf",
+   "changes": [],
+   "sure": {"level": "documented", "why": "built 1867"},
+   "src": ["s2"]
+  }
+ ],
+ "open": [
+  "What became of the town of Bonga and its people after 1568?",
+  "Where did the first settlers of Granville Town bury their dead?",
+  "What was the size of the main buildings? The pages read give none."
+ ],
+ "sources": {
+  "s1": {"title": "Freetown (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Freetown"},
+  "s2": {"title": "Timeline of Freetown (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Timeline_of_Freetown"},
+  "s3": {"title": "St. George's Cathedral, Freetown (Wikipedia)", "url": "https://en.wikipedia.org/wiki/St._George%27s_Cathedral,_Freetown"},
+  "s4": {"title": "United Methodist Church in Sierra Leone (Wikipedia)", "url": "https://en.wikipedia.org/wiki/United_Methodist_Church_in_Sierra_Leone"},
+  "s5": {"title": "Rulers: British Sierra Leone", "url": "https://www.wikidata.org/wiki/Q30059027"}
+ }
+}

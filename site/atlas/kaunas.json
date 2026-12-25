@@ -1,0 +1,356 @@
+{
+ "id": "kaunas",
+ "name": "Kaunas",
+ "at": [54.8972, 23.8861],
+ "years": [1000, 1900],
+ "about": "A river city where the Nemunas and Neris meet, first a castle post against the Teutonic Order, later a Lithuanian trade and church town and a Russian fortress city.",
+ "eras": [
+  {
+   "years": [1000, 1360],
+   "title": "A settlement and castle at the river meeting",
+   "state": "Grand Duchy of Lithuania",
+   "leaders": [
+    {"name": "Mindaugas", "title": "Grand Duke", "years": [1236, 1253], "did": null, "src": ["s7"]},
+    {"name": "Treniota", "title": "Grand Duke", "years": [1263, 1264], "did": null, "src": ["s7"]},
+    {"name": "Wojsiełk", "title": "Grand Duke", "years": [1264, 1267], "did": null, "src": ["s7"]},
+    {"name": "Shvarn", "title": "Grand Duke", "years": [1267, 1269], "did": null, "src": ["s7"]},
+    {"name": "Traidenis", "title": "Grand Duke", "years": [1269, 1282], "did": null, "src": ["s7"]},
+    {"name": "Butigeidis", "title": "Grand Duke", "years": [1282, 1292], "did": null, "src": ["s7"]},
+    {"name": "Butvydas", "title": "Grand Duke", "years": [1292, 1296], "did": null, "src": ["s7"]},
+    {"name": "Vytenis", "title": "Grand Duke", "years": [1296, 1316], "did": null, "src": ["s7"]},
+    {"name": "Jaunutis", "title": "Grand Duke", "years": [1341, 1345], "did": null, "src": ["s7"]},
+    {"name": "Algirdas", "title": "Grand Duke", "years": [1345, 1377], "did": null, "src": ["s7"]}
+   ],
+   "known_people": null,
+   "people": {"count": null, "language": null, "religion": "Lithuanian paganism", "food": null, "clothes": null, "work": null, "money": null, "src": ["s1"], "wider": ["religion"]},
+   "city": {"look": "A settlement and a castle on the point between two large rivers.", "has": ["castle"], "area_km2": null},
+   "standing": ["kaunas-castle"],
+   "events": [
+    {"year": 1000, "what": "A settlement stands on the Old Town site by the 10th century at latest.", "src": ["s1"]},
+    {"year": 1295, "what": "The brick castle is built at the end of the 13th century against the Teutonic Order.", "src": ["s1"]}
+   ],
+   "src": ["s1"]
+  },
+  {
+   "years": [1361, 1403],
+   "title": "Frontier stronghold fought over with the Teutonic Order",
+   "state": "Grand Duchy of Lithuania",
+   "leaders": [
+    {"name": "Algirdas", "title": "Grand Duke", "years": [1345, 1377], "did": null, "src": ["s7"]},
+    {"name": "Kęstutis", "title": "Grand Duke", "years": [1381, 1382], "did": null, "src": ["s7"]},
+    {
+     "name": "Vytautas",
+     "title": "Grand Duke",
+     "years": [1392, 1430],
+     "did": ["Funded the Church of the Assumption in thanks for escaping drowning in 1399."],
+     "src": ["s7", "s1"]
+    }
+   ],
+   "known_people": [{"name": "Vaidotas", "title": "commander of the castle garrison", "years": null, "did": "Tried to break out with 36 men and was taken prisoner.", "src": ["s1"]}],
+   "people": {"count": null, "language": null, "religion": "Paganism, then Catholicism from 1387", "food": null, "clothes": null, "work": null, "money": null, "src": ["s1"]},
+   "city": {"look": "A wooden castle, rebuilt after attack, above the rivers.", "has": ["castle"], "area_km2": null},
+   "standing": ["kaunas-castle", "church-of-vytautas-the-great"],
+   "events": [
+    {"year": 1361, "what": "Kaunas is first mentioned in writing.", "src": ["s1"]},
+    {"year": 1368, "what": "The Teutonic Knights destroy the rebuilt wooden castle; chronicles count 600 defenders killed.", "src": ["s1"]},
+    {"year": 1387, "what": "Lithuania is Christianized.", "src": ["s1"]}
+   ],
+   "src": ["s1"]
+  },
+  {
+   "years": [1404, 1568],
+   "title": "Lithuanian town with Gothic churches and merchants",
+   "state": "Grand Duchy of Lithuania",
+   "leaders": [
+    {"name": "Vytautas", "title": "Grand Duke", "years": [1392, 1430], "did": null, "src": ["s7"]},
+    {"name": "Švitrigaila / Svidrigiello", "title": "Grand Duke", "years": [1430, 1432], "did": null, "src": ["s7"]},
+    {"name": "Sigismund Kęstutaitis", "title": "Grand Duke", "years": [1432, 1440], "did": null, "src": ["s7"]},
+    {"name": "Casimir IV Jagiellon", "title": "Grand Duke", "years": [1440, 1492], "did": null, "src": ["s7"]}
+   ],
+   "known_people": [
+    {
+     "name": "Stanislovas Sendzivojevičius",
+     "title": "court marshal of the Grand Duchy",
+     "years": null,
+     "did": "Gave land in 1471 for a Bernardine church and monastery.",
+     "src": ["s2"]
+    },
+    {"name": "Ivaška Viaževičius", "title": "elder of Kaunas", "years": null, "did": "Agreed to pay for the wooden Bernardine church and monastery.", "src": ["s2"]}
+   ],
+   "people": {
+    "count": null,
+    "language": null,
+    "religion": "Catholic, with a Lutheran parish from 1558",
+    "food": null,
+    "clothes": null,
+    "work": "Trade with Hanseatic merchants",
+    "money": null,
+    "src": ["s1"]
+   },
+   "city": {"look": "Brick Gothic churches, a ducal palace and the castle.", "has": ["castle", "market"], "area_km2": null},
+   "standing": ["kaunas-castle", "church-of-vytautas-the-great", "kaunas-cathedral-of-saints-peter-and-paul", "church-of-st-george-the-martyr", "house-of-perkunas"],
+   "events": [
+    {"year": 1409, "what": "Kaunas is an important point in the Samogitian rising.", "src": ["s1"]},
+    {"year": 1440, "what": "Hanseatic merchants use the later House of Perkūnas as their office.", "src": ["s4"]},
+    {"year": 1473, "what": "The first parish school is recorded at Saints Peter and Paul.", "src": ["s1"]},
+    {"year": 1558, "what": "Lutherans found their first parish.", "src": ["s1"]}
+   ],
+   "src": ["s1"]
+  },
+  {
+   "years": [1569, 1654],
+   "title": "Prosperous town of monastic orders",
+   "state": "Kingdom of Poland and Commonwealth",
+   "leaders": [
+    {"name": "Sigismund II Augustus", "title": "King", "years": [1548, 1572], "did": null, "src": ["s8"]},
+    {"name": "Henry III of France", "title": "King", "years": [1573, 1574], "did": null, "src": ["s8"]},
+    {"name": "Stephen Báthory", "title": "King", "years": [1576, 1586], "did": null, "src": ["s8"]},
+    {"name": "Sigismund III Vasa", "title": "King", "years": [1587, 1632], "did": null, "src": ["s8"]},
+    {"name": "Władysław IV Vasa", "title": "King", "years": [1632, 1648], "did": null, "src": ["s8"]},
+    {"name": "John II Casimir Vasa", "title": "King", "years": [1648, 1668], "did": null, "src": ["s8"]}
+   ],
+   "known_people": null,
+   "people": {
+    "count": null,
+    "language": null,
+    "religion": "Catholic with Jesuits and Dominicans, and Lutherans",
+    "food": null,
+    "clothes": null,
+    "work": "Trade and town crafts",
+    "money": null,
+    "src": ["s1"]
+   },
+   "city": {"look": "A town wall begun but never finished, churches and monasteries.", "has": ["castle", "walls", "market"], "area_km2": null},
+   "standing": ["kaunas-castle", "church-of-vytautas-the-great", "kaunas-cathedral-of-saints-peter-and-paul", "church-of-st-george-the-martyr", "house-of-perkunas"],
+   "events": [
+    {"year": 1624, "what": "Work on the church of Saints Peter and Paul ends.", "src": ["s5"]},
+    {"year": 1641, "what": "Władysław IV allows the Dominicans to build a church and monastery.", "src": ["s1"]},
+    {"year": 1649, "what": "The Jesuits found the first primary school.", "src": ["s3"]}
+   ],
+   "src": ["s1"]
+  },
+  {
+   "years": [1655, 1794],
+   "title": "War, plague and fire, then Baroque rebuilding",
+   "state": "Kingdom of Poland and Commonwealth",
+   "leaders": [
+    {"name": "John II Casimir Vasa", "title": "King", "years": [1648, 1668], "did": null, "src": ["s8"]},
+    {"name": "Michał Korybut Wiśniowiecki", "title": "King", "years": [1669, 1673], "did": null, "src": ["s8"]},
+    {"name": "John III Sobieski", "title": "King", "years": [1674, 1696], "did": null, "src": ["s8"]},
+    {"name": "Augustus II the Strong", "title": "King", "years": [1697, 1706], "did": null, "src": ["s8"]},
+    {"name": "Stanisław Leszczyński", "title": "King", "years": [1706, 1709], "did": null, "src": ["s8"]},
+    {"name": "Augustus II the Strong", "title": "King", "years": [1709, 1733], "did": null, "src": ["s8"]},
+    {"name": "Stanisław Leszczyński", "title": "King", "years": [1733, 1736], "did": null, "src": ["s8"]},
+    {"name": "Augustus III of Poland", "title": "King", "years": [1736, 1763], "did": null, "src": ["s8"]},
+    {"name": "Stanisław August Poniatowski", "title": "King", "years": [1764, 1795], "did": null, "src": ["s8"]}
+   ],
+   "known_people": [
+    {"name": "Pranciškus Milvydas", "title": "Jesuit priest", "years": null, "did": "Oversaw building of the Church of St. Francis Xavier.", "src": ["s3"]},
+    {"name": "Jonas Kerneris", "title": "master craftsman", "years": null, "did": "Marbled the main altar of the Jesuit church.", "src": ["s3"]}
+   ],
+   "people": {
+    "count": null,
+    "language": null,
+    "religion": "Catholic and Lutheran",
+    "food": null,
+    "clothes": null,
+    "work": null,
+    "money": "Coins of the Grand Duchy, struck at the Kaunas Mint 1665 to 1667",
+    "src": ["s1"]
+   },
+   "city": {"look": "Baroque church towers, a new Town Hall from the 1770s, the castle falling into ruin.", "has": ["market"], "area_km2": null},
+   "standing": [
+    "kaunas-castle",
+    "church-of-vytautas-the-great",
+    "kaunas-cathedral-of-saints-peter-and-paul",
+    "church-of-st-george-the-martyr",
+    "church-of-st-francis-xavier",
+    "lutheran-holy-trinity-church",
+    "house-of-perkunas",
+    "town-hall"
+   ],
+   "events": [
+    {"year": 1655, "what": "War with Russia brings occupation and damage.", "src": ["s1"]},
+    {"year": 1657, "what": "Plague kills many residents.", "src": ["s1"]},
+    {"year": 1665, "what": "The Kaunas Mint begins to strike coins, until 1667.", "src": ["s1"]},
+    {"year": 1732, "what": "Fire destroys parts of the city.", "src": ["s1"]}
+   ],
+   "src": ["s1"]
+  },
+  {
+   "years": [1795, 1900],
+   "title": "A Russian-ruled city with a large Jewish community, later fortified",
+   "state": "Tsardom of Russia and Russian Empire",
+   "leaders": [
+    {"name": "Catherine II of Russia", "title": "Empress", "years": [1762, 1796], "did": null, "src": ["s9"]},
+    {"name": "Stanisław August Poniatowski", "title": "King", "years": [1764, 1795], "did": null, "src": ["s8"]},
+    {"name": "Paul I of Russia", "title": "Emperor", "years": [1796, 1801], "did": null, "src": ["s9"]},
+    {"name": "Alexander I of Russia", "title": "Emperor", "years": [1801, 1825], "did": null, "src": ["s9"]},
+    {"name": "Nicholas I of Russia", "title": "Emperor", "years": [1825, 1855], "did": null, "src": ["s9"]},
+    {"name": "Alexander II of Russia", "title": "Emperor", "years": [1855, 1881], "did": null, "src": ["s9"]},
+    {"name": "Alexander III of Russia", "title": "Emperor", "years": [1881, 1894], "did": null, "src": ["s9"]},
+    {"name": "Nicholas II of Russia", "title": "Emperor", "years": [1894, 1900], "did": null, "src": ["s9"]}
+   ],
+   "known_people": [
+    {
+     "name": "Motiejus Valančius",
+     "title": "bishop of Samogitia, historian and writer",
+     "years": null,
+     "did": "Was moved to Kaunas with his seminary after 1863 and buried in the cathedral crypt.",
+     "src": ["s1"]
+    },
+    {"name": "Adam Mickiewicz", "title": "Polish poet", "years": null, "did": "Attended the school and theatre in the later House of Perkūnas.", "src": ["s1"]},
+    {"name": "J. Woller", "title": "architect", "years": null, "did": "Designed the Lutheran church bell tower of 1862.", "src": ["s1"]},
+    {"name": "J. Poussier", "title": "architect", "years": null, "did": "Designed the post station buildings.", "src": ["s1"]},
+    {"name": "J. Golinevičius", "title": "architect", "years": null, "did": "Designed the theatre building of 1892.", "src": ["s1"]},
+    {"name": "K. Limarenko", "title": "architect", "years": null, "did": "Designed the Church of St. Michael the Archangel.", "src": ["s1"]}
+   ],
+   "people": {
+    "count": [{"min": 73500, "max": 73500, "year": 1897}],
+    "language": null,
+    "religion": "Catholic, Jewish (35.3 percent in 1897), Orthodox and Lutheran; a noted yeshiva at Slobodka",
+    "food": null,
+    "clothes": null,
+    "work": "Trade, administration and garrison",
+    "money": null,
+    "src": ["s1"]
+   },
+   "city": {"look": "An old town of churches by the river, classical and historicist buildings, forts around.", "has": ["fortress", "market"], "area_km2": null},
+   "standing": [
+    "kaunas-castle",
+    "church-of-vytautas-the-great",
+    "kaunas-cathedral-of-saints-peter-and-paul",
+    "church-of-st-george-the-martyr",
+    "church-of-st-francis-xavier",
+    "lutheran-holy-trinity-church",
+    "house-of-perkunas",
+    "town-hall"
+   ],
+   "events": [
+    {"year": 1829, "what": "The Nemunas floods the Church of Vytautas more than 70 cm deep.", "src": ["s6"]},
+    {"year": 1863, "what": "After the January Uprising the Catholic seminary and the bishop are moved to Kaunas.", "src": ["s1"]},
+    {"year": 1889, "what": "Kaunas Fortress is built.", "src": ["s1"]},
+    {"year": 1895, "what": "Saints Peter and Paul becomes a cathedral.", "src": ["s1"]}
+   ],
+   "src": ["s1"]
+  }
+ ],
+ "places": [
+  {
+   "id": "kaunas-castle",
+   "name": "Kaunas Castle",
+   "kind": "castle",
+   "years": [1295, 1900],
+   "where": {"text": "at the meeting of the rivers", "near": "center", "metres": 0, "bearing": 0},
+   "size": {"width": null, "depth": null, "height": null, "text": null},
+   "made_of": ["brick"],
+   "look": "walls and towers, partly fallen in the 18th century",
+   "changes": [{"year": 1368, "what": "The wooden castle is destroyed by the Teutonic Knights.", "src": ["s1"]}],
+   "sure": {"level": "partly", "why": "ruins remain"},
+   "src": ["s1"]
+  },
+  {
+   "id": "church-of-vytautas-the-great",
+   "name": "Church of Vytautas the Great",
+   "kind": "church",
+   "years": [1400, 1900],
+   "where": {"text": "on the Nemunas bank", "near": "center", "metres": 246, "bearing": 174},
+   "size": {"width": null, "depth": null, "height": null, "text": null},
+   "made_of": ["brick"],
+   "look": "Gothic church with a tower",
+   "changes": [],
+   "sure": {"level": "partly", "why": "an earlier church of about 1400 was replaced by this brick one"},
+   "src": ["s1"]
+  },
+  {
+   "id": "kaunas-cathedral-of-saints-peter-and-paul",
+   "name": "Kaunas Cathedral of Saints Peter and Paul",
+   "kind": "church",
+   "years": [1473, 1900],
+   "where": {"text": "Vilnius street, Old Town", "near": "center", "metres": 187, "bearing": 97},
+   "size": {"width": null, "depth": null, "height": null, "text": null},
+   "made_of": ["brick"],
+   "look": "large brick church",
+   "changes": [{"year": 1655, "what": "Badly damaged in war, rebuilt in 1671.", "src": ["s1"]}],
+   "sure": {"level": "documented", "why": "school recorded there in 1473, works ended 1624"},
+   "src": ["s5"]
+  },
+  {
+   "id": "church-of-st-george-the-martyr",
+   "name": "Church of St. George the Martyr",
+   "kind": "church",
+   "years": [1471, 1900],
+   "where": {"text": "Old Town", "near": "center", "metres": 196, "bearing": 309},
+   "size": {"width": null, "depth": null, "height": null, "text": null},
+   "made_of": ["clay brick"],
+   "look": "Late Brick Gothic",
+   "changes": [],
+   "sure": {"level": "documented", "why": "wooden church 1471, brick from the 1490s"},
+   "src": ["s1"]
+  },
+  {
+   "id": "church-of-st-francis-xavier",
+   "name": "Church of St. Francis Xavier",
+   "kind": "church",
+   "years": [1666, 1900],
+   "where": {"text": "Town Hall Square", "near": "center", "metres": 133, "bearing": 180},
+   "size": {"width": null, "depth": null, "height": null, "text": null},
+   "made_of": ["masonry"],
+   "look": "Baroque with two towers",
+   "changes": [],
+   "sure": {"level": "documented", "why": "built 1666 to 1720, towers 1725"},
+   "src": ["s1"]
+  },
+  {
+   "id": "lutheran-holy-trinity-church",
+   "name": "Lutheran Holy Trinity Church",
+   "kind": "church",
+   "years": [1683, 1900],
+   "where": {"text": "Old Town", "near": "center", "metres": 287, "bearing": 145},
+   "size": {"width": null, "depth": null, "height": null, "text": null},
+   "made_of": ["brick"],
+   "look": "one spire",
+   "changes": [],
+   "sure": {"level": "documented", "why": "completed 1683"},
+   "src": ["s1"]
+  },
+  {
+   "id": "house-of-perkunas",
+   "name": "House of Perkūnas",
+   "kind": "merchant house",
+   "years": [1440, 1900],
+   "where": {"text": "Old Town", "near": "center", "metres": 178, "bearing": 180},
+   "size": {"width": null, "depth": null, "height": null, "text": null},
+   "made_of": ["brick"],
+   "look": "Gothic house",
+   "changes": [],
+   "sure": {"level": "partly", "why": "ruined, rebuilt in the 19th century"},
+   "src": ["s1"]
+  },
+  {
+   "id": "town-hall",
+   "name": "Town Hall",
+   "kind": "town hall",
+   "years": [1780, 1900],
+   "where": {"text": "Town Hall Square", "near": "center", "metres": 0, "bearing": 0},
+   "size": {"width": null, "depth": null, "height": null, "text": null},
+   "made_of": ["stone"],
+   "look": null,
+   "changes": [],
+   "sure": {"level": "documented", "why": "built 1771 to 1780"},
+   "src": ["s1"]
+  }
+ ],
+ "open": ["Who first settled the Old Town site, and when?", "What did the first brick castle look like?", "What was the size of the main buildings? The pages read give none."],
+ "sources": {
+  "s1": {"title": "Kaunas (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Kaunas"},
+  "s2": {"title": "Church of St. George the Martyr, Kaunas (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Church_of_St._George_the_Martyr,_Kaunas"},
+  "s3": {"title": "Church of St. Francis Xavier, Kaunas (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Church_of_St._Francis_Xavier,_Kaunas"},
+  "s4": {"title": "House of Perkūnas (Wikipedia)", "url": "https://en.wikipedia.org/wiki/House_of_Perk%C5%ABnas"},
+  "s5": {"title": "Kaunas Archcathedral Basilica (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Kaunas_Archcathedral_Basilica"},
+  "s6": {"title": "Church of Vytautas the Great (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Church_of_Vytautas_the_Great"},
+  "s7": {"title": "Rulers: Grand Duchy of Lithuania", "url": "https://www.wikidata.org/wiki/Q49683"},
+  "s8": {"title": "Rulers: Kingdom of Poland and Commonwealth", "url": "https://www.wikidata.org/wiki/Q172107"},
+  "s9": {"title": "Rulers: Tsardom of Russia and Russian Empire", "url": "https://www.wikidata.org/wiki/Q34266"}
+ }
+}

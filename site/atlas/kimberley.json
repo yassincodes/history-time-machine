@@ -1,0 +1,197 @@
+{
+ "id": "kimberley",
+ "name": "Kimberley",
+ "at": [-28.7383, 24.7639],
+ "years": [1800, 1900],
+ "about": "A diamond rush camp that became a mining city with the Big Hole, De Beers and early electric light.",
+ "eras": [
+  {
+   "years": [1800, 1865],
+   "title": "Stone Age sites, then Griqua land and farms",
+   "state": "Griqua and farmers",
+   "leaders": null,
+   "known_people": null,
+   "people": {"count": null, "language": null, "religion": null, "food": null, "clothes": null, "work": "farming", "money": null, "src": ["s1"]},
+   "city": {"look": "Open farmland with a few farms; scatters of Stone Age tools are the only older traces.", "has": null, "area_km2": null},
+   "standing": [],
+   "events": [],
+   "src": ["s1"]
+  },
+  {
+   "years": [1866, 1870],
+   "title": "First diamonds along the Orange River",
+   "state": "Griqua and Orange Free State claims",
+   "leaders": null,
+   "known_people": [
+    {"name": "Erasmus Jacobs", "title": "farm boy", "years": null, "did": "Found a diamond pebble on the Orange River in 1866.", "src": ["s1"]},
+    {"name": "Schalk van Niekerk", "title": "farmer", "years": null, "did": "Sold the diamond for £11,200.", "src": ["s1"]}
+   ],
+   "people": {"count": null, "language": null, "religion": null, "food": null, "clothes": null, "work": null, "money": "pounds sterling", "src": ["s1"]},
+   "city": {"look": null, "has": null, "area_km2": null},
+   "standing": [],
+   "events": [{"year": 1866, "what": "Erasmus Jacobs finds a diamond.", "src": ["s1"]}, {"year": 1870, "what": "Diggers seek diamonds on the farms.", "src": ["s1"]}],
+   "src": ["s1"]
+  },
+  {
+   "years": [1871, 1876],
+   "title": "New Rush, then Kimberley, in the crown colony of Griqualand West",
+   "state": "Britain",
+   "leaders": null,
+   "known_people": [
+    {"name": "Fleetwood Rawstorne", "title": "prospector", "years": null, "did": "His Red Cap Party found diamonds on Colesberg Kopje.", "src": ["s1"]},
+    {"name": "Esau Damoense", "title": "cook", "years": null, "did": "Said to have found the diamonds on the kopje in 1871.", "src": ["s1"]},
+    {"name": "Richard Southey", "title": "lieutenant-governor", "years": null, "did": "Arrived to head the colony in January 1873.", "src": ["s1"]},
+    {"name": "Robert William Keate", "title": "governor of Natal", "years": null, "did": "Oversaw the arbitration that favoured Waterboer.", "src": ["s1"]},
+    {"name": "Waterboer", "title": "Griqua leader", "years": null, "did": "Won the Keate award and accepted British protection.", "src": ["s1"]},
+    {"name": "Currey", "title": "official", "years": null, "did": "Had the task of renaming New Rush.", "src": ["s1"]}
+   ],
+   "people": {
+    "count": [{"min": 40000, "max": 40000, "year": 1873}],
+    "language": null,
+    "religion": null,
+    "food": null,
+    "clothes": null,
+    "work": "diamond digging with picks and shovels",
+    "money": "diamonds sold in pounds",
+    "src": ["s1"]
+   },
+   "city": {"look": "A town of brick, plank, canvas and iron around 900 claims.", "has": ["market", "mine"], "area_km2": null},
+   "standing": ["big-hole"],
+   "events": [
+    {"year": 1871, "what": "The New Rush begins and Griqualand West is proclaimed.", "src": ["s1"]},
+    {"year": 1873, "what": "New Rush is named Kimberley.", "src": ["s1"]}
+   ],
+   "src": ["s1"]
+  },
+  {
+   "years": [1877, 1887],
+   "title": "Town of the Cape Colony with exchange, compounds and electric light",
+   "state": "Cape Colony",
+   "leaders": [{"name": "Victoria", "title": "Queen", "years": [1837, 1900], "did": null, "src": ["s3"]}],
+   "known_people": [
+    {"name": "John Molteno", "title": "Cape prime minister", "years": null, "did": "Passed the act annexing Griqualand West in 1877.", "src": ["s1"]},
+    {"name": "Anthony Trollope", "title": "writer", "years": null, "did": "Visited in 1877 and disliked the heat, dust and flies.", "src": ["s1"]}
+   ],
+   "people": {
+    "count": null,
+    "language": "English among the whites",
+    "religion": "Christianity, with Muslim and Jewish communities",
+    "food": null,
+    "clothes": null,
+    "work": "mining, labour compounds, stock trading",
+    "money": null,
+    "src": ["s1"]
+   },
+   "city": {"look": "Dusty streets of sun-dried brick and iron with a market square and the great pit.", "has": ["market", "mine"], "area_km2": null},
+   "standing": ["big-hole", "kimberley-royal-stock-exchange"],
+   "events": [
+    {"year": 1877, "what": "Griqualand West is annexed to the Cape.", "src": ["s1"]},
+    {"year": 1881, "what": "Africa's first stock exchange opens.", "src": ["s1"]},
+    {"year": 1882, "what": "Electric street lights are installed.", "src": ["s1"]}
+   ],
+   "src": ["s1"]
+  },
+  {
+   "years": [1888, 1900],
+   "title": "Company town of De Beers Consolidated",
+   "state": "Cape Colony",
+   "leaders": [{"name": "Victoria", "title": "Queen", "years": [1837, 1900], "did": null, "src": ["s3"]}],
+   "known_people": [
+    {"name": "Olive Schreiner", "title": "writer", "years": null, "did": "Writer with strong links to the city.", "src": ["s1"]},
+    {"name": "Sol Plaatje", "title": "writer", "years": null, "did": "Writer with strong links to the city.", "src": ["s1"]}
+   ],
+   "people": {
+    "count": null,
+    "language": "English",
+    "religion": "Christian, Muslim, Jewish",
+    "food": null,
+    "clothes": null,
+    "work": "mining under one company",
+    "money": null,
+    "src": ["s1"]
+   },
+   "city": {"look": "A lit mining city with a great hole, a drill hall and a sanatorium.", "has": ["mine", "market"], "area_km2": null},
+   "standing": ["big-hole", "kimberley-royal-stock-exchange", "regiment-drill-hall", "kimberley-sanatorium", "south-african-school-of-mines"],
+   "events": [
+    {"year": 1888, "what": "The two great companies merge into De Beers.", "src": ["s1"]},
+    {"year": 1892, "what": "An international exhibition is staged.", "src": ["s1"]},
+    {"year": 1896, "what": "South Africa's first school of mines opens.", "src": ["s1"]},
+    {"year": 1899, "what": "War comes to the region with the Anglo-Boer War.", "src": ["s2"]}
+   ],
+   "src": ["s1"]
+  }
+ ],
+ "places": [
+  {
+   "id": "big-hole",
+   "name": "Big Hole",
+   "kind": "open mine",
+   "years": [1871, 1900],
+   "where": {"text": "centre", "near": "center", "metres": 0, "bearing": 0},
+   "size": {"width": 463, "depth": 463, "height": 240, "text": null},
+   "made_of": ["earth and rock"],
+   "look": "vast pit",
+   "changes": [],
+   "sure": {"level": "documented", "why": "dug from 1871 to 1914"},
+   "src": ["s1"]
+  },
+  {
+   "id": "kimberley-royal-stock-exchange",
+   "name": "Kimberley Royal Stock Exchange",
+   "kind": "exchange",
+   "years": [1881, 1900],
+   "where": {"text": "town", "near": "center", "metres": 0, "bearing": 0},
+   "size": {"width": null, "depth": null, "height": null, "text": null},
+   "made_of": null,
+   "look": null,
+   "changes": [],
+   "sure": {"level": "documented", "why": "opened 1881"},
+   "src": ["s1"]
+  },
+  {
+   "id": "regiment-drill-hall",
+   "name": "Regiment Drill Hall",
+   "kind": "drill hall",
+   "years": [1892, 1900],
+   "where": {"text": "town", "near": "center", "metres": 0, "bearing": 0},
+   "size": {"width": null, "depth": null, "height": null, "text": null},
+   "made_of": null,
+   "look": null,
+   "changes": [],
+   "sure": {"level": "documented", "why": "dated 1892"},
+   "src": ["s1"]
+  },
+  {
+   "id": "kimberley-sanatorium",
+   "name": "Kimberley Sanatorium",
+   "kind": "sanatorium",
+   "years": [1897, 1900],
+   "where": {"text": "town", "near": "center", "metres": 0, "bearing": 0},
+   "size": {"width": null, "depth": null, "height": null, "text": null},
+   "made_of": null,
+   "look": "later a museum",
+   "changes": [],
+   "sure": {"level": "documented", "why": "dated 1897"},
+   "src": ["s1"]
+  },
+  {
+   "id": "south-african-school-of-mines",
+   "name": "South African School of Mines",
+   "kind": "school",
+   "years": [1896, 1900],
+   "where": {"text": "town", "near": "center", "metres": 0, "bearing": 0},
+   "size": {"width": null, "depth": null, "height": null, "text": null},
+   "made_of": null,
+   "look": null,
+   "changes": [],
+   "sure": {"level": "documented", "why": "opened 1896"},
+   "src": ["s1"]
+  }
+ ],
+ "open": ["What were the places within the later city called before the farm names?", "Who exactly first found diamonds on Colesberg Kopje?"],
+ "sources": {
+  "s1": {"title": "Kimberley, South Africa (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Kimberley,_South_Africa"},
+  "s2": {"title": "Bloemfontein (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Bloemfontein"},
+  "s3": {"title": "Rulers: British Cape Colony", "url": "https://www.wikidata.org/wiki/Q370736"}
+ }
+}
