@@ -1,0 +1,275 @@
+{
+ "id": "providence",
+ "name": "Providence",
+ "at": [41.8236, -71.4222],
+ "years": [1636, 1900],
+ "about": "A town founded by Roger Williams as a refuge for dissenters that grew into a port and then a manufacturing city.",
+ "eras": [
+  {
+   "years": [1636, 1699],
+   "title": "A small farming and fishing settlement of dissenters",
+   "state": "Providence Plantations",
+   "leaders": null,
+   "known_people": [
+    {"name": "Roger Williams", "title": "theologian and founder", "years": null, "did": "Founded the town as a refuge for dissenters.", "src": ["s2"]},
+    {"name": "Canonicus", "title": "Narragansett sachem", "years": null, "did": "Agreed to grant land to Williams.", "src": ["s2"]},
+    {"name": "Miantonomo", "title": "Narragansett sachem", "years": null, "did": "Agreed to grant land to Williams.", "src": ["s2"]},
+    {"name": "Canonchet", "title": "Narragansett leader", "years": null, "did": "Led warriors who burned houses in 1676.", "src": ["s3"]},
+    {"name": "John Smith", "title": "miller", "years": null, "did": "Built a mill where settlers gathered.", "src": ["s2"]},
+    {"name": "Chad Brown", "title": "minister", "years": null, "did": "Early pastor of the Baptist church.", "src": ["s9"]}
+   ],
+   "people": {
+    "count": null,
+    "language": "English; Narragansett among neighbours",
+    "religion": "Baptists and other dissenting Puritans, no official church",
+    "food": null,
+    "clothes": null,
+    "work": "farming and fishing",
+    "money": null,
+    "src": ["s2"]
+   },
+   "city": {"look": "Log houses, then clapboard stone-end houses on narrow lots up the hill.", "has": ["mill", "common"], "area_km2": null},
+   "standing": [],
+   "events": [
+    {"year": 1636, "what": "Roger Williams settles here.", "src": ["s2"]},
+    {"year": 1638, "what": "The land agreement with Narragansett sachems is put in a deed.", "src": ["s2"]},
+    {"year": 1638, "what": "A Baptist congregation is formed.", "src": ["s3"]},
+    {"year": 1652, "what": "A statute bans enslaving Black people.", "src": ["s2"]}
+   ],
+   "src": ["s1"]
+  },
+  {
+   "years": [1700, 1775],
+   "title": "A colonial port trading with the West Indies",
+   "state": "British American colonies",
+   "leaders": [
+    {"name": "William III of England", "title": "King", "years": [1694, 1702], "did": null, "src": ["s12"]},
+    {"name": "Anne of Great Britain", "title": "Queen", "years": [1702, 1714], "did": null, "src": ["s12"]},
+    {"name": "George I of Great Britain", "title": "King", "years": [1714, 1727], "did": null, "src": ["s12"]},
+    {"name": "George II of Great Britain", "title": "King", "years": [1727, 1760], "did": null, "src": ["s12"]},
+    {"name": "George III of Great Britain", "title": "King", "years": [1760, 1776], "did": null, "src": ["s12"]}
+   ],
+   "known_people": [{"name": "Joseph Brown", "title": "architect", "years": null, "did": "Designed the Baptist meetinghouse.", "src": ["s9"]}],
+   "people": {
+    "count": [{"min": 4321, "max": 4321, "year": 1776}],
+    "language": "English",
+    "religion": "Baptist and Congregational",
+    "food": "dairy, fish, livestock; molasses for rum",
+    "clothes": null,
+    "work": "shipping goods and slaves to sugar islands, candles, lumber",
+    "money": null,
+    "src": ["s2", "s3"]
+   },
+   "city": {"look": null, "has": ["market", "library", "college", "wharves"], "area_km2": null},
+   "standing": ["first-baptist-meetinghouse", "old-state-house", "market-house", "brick-schoolhouse"],
+   "events": [
+    {"year": 1700, "what": "The North Burial Ground is set up.", "src": ["s3"]},
+    {"year": 1703, "what": "The assembly legalizes slavery throughout the colony.", "src": ["s2"]},
+    {"year": 1753, "what": "A library company is organized.", "src": ["s3"]},
+    {"year": 1770, "what": "The college moves to Providence.", "src": ["s3"]}
+   ],
+   "src": ["s1"]
+  },
+  {
+   "years": [1776, 1830],
+   "title": "Revolution, China trade and the first workshops",
+   "state": "United States",
+   "leaders": [
+    {"name": "George III of Great Britain", "title": "King", "years": [1760, 1776], "did": null, "src": ["s12"]},
+    {"name": "George Washington", "title": "President", "years": [1789, 1797], "did": null, "src": ["s13"]},
+    {"name": "John Adams", "title": "President", "years": [1797, 1801], "did": null, "src": ["s13"]},
+    {"name": "Thomas Jefferson", "title": "President", "years": [1801, 1809], "did": null, "src": ["s13"]},
+    {"name": "James Madison", "title": "President", "years": [1809, 1817], "did": null, "src": ["s13"]},
+    {"name": "James Monroe", "title": "President", "years": [1817, 1825], "did": null, "src": ["s13"]},
+    {"name": "John Quincy Adams", "title": "President", "years": [1825, 1829], "did": null, "src": ["s13"]},
+    {"name": "Andrew Jackson", "title": "President", "years": [1829, 1837], "did": null, "src": ["s13"]}
+   ],
+   "known_people": [
+    {"name": "George Washington", "title": "general and president", "years": null, "did": "Visited the Old State House.", "src": ["s10"]},
+    {"name": "Serril Dodge", "title": "jeweler", "years": null, "did": "Opened the first jewelry store.", "src": ["s3"]},
+    {"name": "Hope Brown Ives", "title": "benefactor", "years": null, "did": "Gave the meetinghouse a crystal chandelier.", "src": ["s9"]},
+    {"name": "Nicholas Brown Jr", "title": "benefactor", "years": null, "did": "Gave the meetinghouse a pipe organ.", "src": ["s9"]}
+   ],
+   "people": {
+    "count": null,
+    "language": "English",
+    "religion": "Baptist, Congregational and Unitarian",
+    "food": null,
+    "clothes": null,
+    "work": "China and East Indies trade, jewelry",
+    "money": null,
+    "src": ["s2", "s3"]
+   },
+   "city": {"look": "Merchant mansions on College Hill.", "has": ["market", "library", "college", "harbour"], "area_km2": null},
+   "standing": ["first-baptist-meetinghouse", "old-state-house", "market-house", "westminster-arcade", "brick-schoolhouse"],
+   "events": [
+    {"year": 1776, "what": "Rhode Island renounces allegiance to the Crown.", "src": ["s1"]},
+    {"year": 1776, "what": "Troops use University Hall as barracks and hospital.", "src": ["s3"]},
+    {"year": 1789, "what": "Direct trade with China begins.", "src": ["s2"]},
+    {"year": 1794, "what": "Serril Dodge starts the jewelry trade.", "src": ["s3"]},
+    {"year": 1824, "what": "Race riots strike Hard Scrabble and Snow Town.", "src": ["s2"]}
+   ],
+   "src": ["s1"]
+  },
+  {
+   "years": [1831, 1864],
+   "title": "A chartered manufacturing city",
+   "state": "United States",
+   "leaders": [
+    {"name": "Andrew Jackson", "title": "President", "years": [1829, 1837], "did": null, "src": ["s13"]},
+    {"name": "Martin Van Buren", "title": "President", "years": [1837, 1841], "did": null, "src": ["s13"]},
+    {"name": "John Tyler", "title": "President", "years": [1841, 1845], "did": null, "src": ["s13"]},
+    {"name": "James K. Polk", "title": "President", "years": [1845, 1849], "did": null, "src": ["s13"]},
+    {"name": "Zachary Taylor", "title": "President", "years": [1849, 1850], "did": null, "src": ["s13"]},
+    {"name": "Millard Fillmore", "title": "President", "years": [1850, 1853], "did": null, "src": ["s13"]},
+    {"name": "Franklin Pierce", "title": "President", "years": [1853, 1857], "did": null, "src": ["s13"]},
+    {"name": "James Buchanan", "title": "President", "years": [1857, 1861], "did": null, "src": ["s13"]},
+    {"name": "Abraham Lincoln", "title": "President", "years": [1861, 1865], "did": null, "src": ["s13"]}
+   ],
+   "known_people": [{"name": "David Wallis Reeves", "title": "bandleader", "years": [1838, 1900], "did": "Led the American Band from the city.", "src": ["s8"]}],
+   "people": {
+    "count": [{"min": 50666, "max": 50666, "year": 1860}],
+    "language": "English",
+    "religion": "Protestant churches, many of them Baptist",
+    "food": null,
+    "clothes": null,
+    "work": "textiles, machinery, tools, silverware, jewelry",
+    "money": null,
+    "src": ["s3", "s2", "s1"],
+    "wider": ["religion"]
+   },
+   "city": {"look": null, "has": ["railway", "market"], "area_km2": null},
+   "standing": ["first-baptist-meetinghouse", "old-state-house", "market-house", "westminster-arcade", "brick-schoolhouse"],
+   "events": [
+    {"year": 1831, "what": "The city charter is ratified.", "src": ["s2"]},
+    {"year": 1835, "what": "A station and the first India Point rail bridge are built.", "src": ["s3"]},
+    {"year": 1854, "what": "Cholera sweeps the city.", "src": ["s2"]}
+   ],
+   "src": ["s1"]
+  },
+  {
+   "years": [1865, 1900],
+   "title": "A rich industrial city of immigrants",
+   "state": "United States",
+   "leaders": [
+    {"name": "Abraham Lincoln", "title": "President", "years": [1861, 1865], "did": null, "src": ["s13"]},
+    {"name": "Andrew Johnson", "title": "President", "years": [1865, 1869], "did": null, "src": ["s13"]},
+    {"name": "Ulysses S. Grant", "title": "President", "years": [1869, 1877], "did": null, "src": ["s13"]},
+    {"name": "Rutherford B. Hayes", "title": "President", "years": [1877, 1881], "did": null, "src": ["s13"]},
+    {"name": "Chester A. Arthur", "title": "President", "years": [1881, 1885], "did": null, "src": ["s13"]},
+    {"name": "Grover Cleveland", "title": "President", "years": [1885, 1889], "did": null, "src": ["s13"]},
+    {"name": "Benjamin Harrison", "title": "President", "years": [1889, 1893], "did": null, "src": ["s13"]},
+    {"name": "Grover Cleveland", "title": "President", "years": [1893, 1897], "did": null, "src": ["s13"]},
+    {"name": "William McKinley", "title": "President", "years": [1897, 1900], "did": null, "src": ["s13"]}
+   ],
+   "known_people": [
+    {"name": "Betsey Williams", "title": "landowner", "years": null, "did": "Left land for Roger Williams Park.", "src": ["s2"]},
+    {"name": "Emma Goldman", "title": "anarchist speaker", "years": null, "did": "Arrested for open-air speaking.", "src": ["s3"]}
+   ],
+   "people": {
+    "count": [{"min": 175597, "max": 175597, "year": 1900}],
+    "language": "English and immigrant languages",
+    "religion": "Protestant and immigrant churches",
+    "food": null,
+    "clothes": null,
+    "work": "jewelry, machinery, silverware, textiles",
+    "money": null,
+    "src": ["s1"],
+    "wider": ["religion"]
+   },
+   "city": {"look": null, "has": ["railway", "horsecars", "park"], "area_km2": null},
+   "standing": ["first-baptist-meetinghouse", "old-state-house", "market-house", "westminster-arcade", "brick-schoolhouse"],
+   "events": [
+    {"year": 1878, "what": "City offices move into the new City Hall.", "src": ["s1"]},
+    {"year": 1878, "what": "The Providence Grays play in the National League.", "src": ["s1"]},
+    {"year": 1890, "what": "200 jewelry firms employ 7000 workers.", "src": ["s2"]},
+    {"year": 1897, "what": "Emma Goldman is arrested for speaking in Market Square.", "src": ["s3"]}
+   ],
+   "src": ["s1"]
+  }
+ ],
+ "places": [
+  {
+   "id": "first-baptist-meetinghouse",
+   "name": "First Baptist Meetinghouse",
+   "kind": "church",
+   "years": [1775, 1900],
+   "where": {"text": "North Main Street", "near": "center", "metres": 1235, "bearing": 71},
+   "size": {"width": null, "depth": null, "height": null, "text": null},
+   "made_of": null,
+   "look": "Georgian meetinghouse of the oldest Baptist church.",
+   "changes": [{"year": 1792, "what": "Additions include a chandelier and later rooms.", "src": ["s9"]}],
+   "sure": {"level": "documented", "why": "built 1774 to 1775"},
+   "src": ["s9"]
+  },
+  {
+   "id": "old-state-house",
+   "name": "Old State House",
+   "kind": "court house",
+   "years": [1762, 1900],
+   "where": {"text": "150 Benefit Street", "near": "center", "metres": 1213, "bearing": 61},
+   "size": {"width": null, "depth": null, "height": null, "text": null},
+   "made_of": ["brick"],
+   "look": "Georgian brick state and court house.",
+   "changes": [],
+   "sure": {"level": "documented", "why": "largely finished 1762"},
+   "src": ["s10"]
+  },
+  {
+   "id": "market-house",
+   "name": "Market House",
+   "kind": "market",
+   "years": [1775, 1900],
+   "where": {"text": "Market Square", "near": "center", "metres": 1193, "bearing": 77},
+   "size": {"width": null, "depth": null, "height": null, "text": null},
+   "made_of": null,
+   "look": "Hall at the heart of the market square.",
+   "changes": [],
+   "sure": {"level": "documented", "why": "built 1773 to 1775"},
+   "src": ["s4"]
+  },
+  {
+   "id": "westminster-arcade",
+   "name": "Westminster Arcade",
+   "kind": "shops",
+   "years": [1828, 1900],
+   "where": {"text": "Westminster Street", "near": "center", "metres": 962, "bearing": 87},
+   "size": {"width": null, "depth": null, "height": null, "text": null},
+   "made_of": ["stone"],
+   "look": "Greek Revival arcade with six Ionic columns at each front.",
+   "changes": [],
+   "sure": {"level": "documented", "why": "erected 1828"},
+   "src": ["s7"]
+  },
+  {
+   "id": "brick-schoolhouse",
+   "name": "Brick Schoolhouse",
+   "kind": "school",
+   "years": [1768, 1900],
+   "where": {"text": "Meeting Street", "near": "center", "metres": 47, "bearing": 20},
+   "size": {"width": null, "depth": null, "height": null, "text": null},
+   "made_of": ["brick"],
+   "look": "A brick school.",
+   "changes": [],
+   "sure": {"level": "estimated", "why": "standing to 1900 not stated"},
+   "src": ["s3"]
+  }
+ ],
+ "open": [
+  "How did the Narragansett understand the grant of land?",
+  "How many enslaved people passed through Market Square?",
+  "What was the size of the main buildings? The pages read give none."
+ ],
+ "sources": {
+  "s1": {"title": "Providence, Rhode Island (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Providence,_Rhode_Island"},
+  "s2": {"title": "History of Providence, Rhode Island (Wikipedia)", "url": "https://en.wikipedia.org/wiki/History_of_Providence,_Rhode_Island"},
+  "s3": {"title": "Timeline of Providence, Rhode Island (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Timeline_of_Providence,_Rhode_Island"},
+  "s4": {"title": "Market Square, Providence, Rhode Island (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Market_Square,_Providence,_Rhode_Island"},
+  "s7": {"title": "Westminster Arcade (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Westminster_Arcade"},
+  "s8": {"title": "David Wallis Reeves (Wikipedia)", "url": "https://en.wikipedia.org/wiki/David_Wallis_Reeves"},
+  "s9": {"title": "First Baptist Church in America (Wikipedia)", "url": "https://en.wikipedia.org/wiki/First_Baptist_Church_in_America"},
+  "s10": {"title": "Old State House (Providence, Rhode Island) (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Old_State_House_(Providence,_Rhode_Island)"},
+  "s12": {"title": "Rulers: British American colonies", "url": "https://www.wikidata.org/wiki/Q179997"},
+  "s13": {"title": "Rulers: United States", "url": "https://www.wikidata.org/wiki/Q30"}
+ }
+}

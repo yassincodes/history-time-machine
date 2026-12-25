@@ -1,0 +1,342 @@
+{
+ "id": "nuremberg",
+ "name": "Nuremberg",
+ "at": [49.4539, 11.0775],
+ "years": [1030, 1900],
+ "about": "A castle town on the Pegnitz that became a free imperial city of merchants and craftsmen, later a Bavarian industrial town.",
+ "eras": [
+  {
+   "years": [1030, 1218],
+   "title": "Castle town of kings and burgraves",
+   "state": "Holy Roman Empire",
+   "leaders": [
+    {"name": "Conrad II", "title": "Emperor", "years": [1027, 1039], "did": null, "src": ["s10"]},
+    {"name": "Henry III", "title": "Emperor", "years": [1046, 1056], "did": null, "src": ["s10"]},
+    {"name": "Henry IV", "title": "Emperor", "years": [1084, 1106], "did": null, "src": ["s10"]},
+    {"name": "Henry V", "title": "Emperor", "years": [1106, 1125], "did": null, "src": ["s10"]},
+    {"name": "Lothair III", "title": "Emperor", "years": [1133, 1137], "did": null, "src": ["s10"]},
+    {"name": "Conrad III of Germany", "title": "Emperor", "years": [1138, 1152], "did": null, "src": ["s10"]},
+    {"name": "Frederick Barbarossa", "title": "Emperor", "years": [1152, 1190], "did": null, "src": ["s10"]},
+    {"name": "Henry VI", "title": "Emperor", "years": [1191, 1197], "did": null, "src": ["s10"]},
+    {"name": "Otto IV, Holy Roman Emperor", "title": "ruler", "years": [1209, 1215], "did": null, "src": ["s10"]}
+   ],
+   "known_people": [
+    {"name": "Conrad III", "title": "king of Germany", "years": null, "did": "Set up the Burgraviate of Nuremberg.", "src": ["s1"]},
+    {"name": "Frederick I of Hohenzollern", "title": "burgrave", "years": null, "did": "Inherited the burgraviate.", "src": ["s1"]},
+    {"name": "Henry the Proud", "title": "duke", "years": null, "did": "Was assigned Nuremberg by Lothair.", "src": ["s2"]}
+   ],
+   "people": {
+    "count": null,
+    "language": "German",
+    "religion": "Christian",
+    "food": null,
+    "clothes": null,
+    "work": "trade on key routes",
+    "money": null,
+    "src": ["s1", "s2"],
+    "wider": ["language"]
+   },
+   "city": {"look": "A royal castle above a river crossing.", "has": ["castle"], "area_km2": null},
+   "standing": ["nuremberg-castle"],
+   "events": [
+    {"year": 1030, "what": "The castle is built.", "src": ["s2"]},
+    {"year": 1137, "what": "Conrad III creates the burgraviate.", "src": ["s1"]},
+    {"year": 1140, "what": "St Egidius monastery is founded.", "src": ["s2"]}
+   ],
+   "src": ["s1"]
+  },
+  {
+   "years": [1219, 1348],
+   "title": "Free imperial city with growing trade",
+   "state": "Holy Roman Empire, imperial city",
+   "leaders": [
+    {"name": "Frederick II, Holy Roman Emperor", "title": "ruler", "years": [1220, 1250], "did": null, "src": ["s10"]},
+    {"name": "William II of Holland", "title": "Emperor", "years": [1250, 1256], "did": null, "src": ["s10"]},
+    {"name": "Rudolph I of Germany", "title": "Emperor", "years": [1273, 1291], "did": null, "src": ["s10"]},
+    {"name": "Albert I of Germany", "title": "Emperor", "years": [1298, 1308], "did": null, "src": ["s10"]},
+    {"name": "Henry VII, Holy Roman Emperor", "title": "ruler", "years": [1312, 1313], "did": null, "src": ["s10"]},
+    {"name": "Louis IV of Bavaria", "title": "Emperor", "years": [1328, 1347], "did": null, "src": ["s10"]}
+   ],
+   "known_people": [{"name": "Frederick II", "title": "emperor", "years": null, "did": "Granted the Great Charter of Freedom.", "src": ["s1"]}],
+   "people": {
+    "count": null,
+    "language": "German",
+    "religion": "Christian, with a Jewish community persecuted",
+    "food": null,
+    "clothes": null,
+    "work": "trade and crafts, own customs",
+    "money": "the city had the right to mint coins",
+    "src": ["s1"],
+    "wider": ["language"]
+   },
+   "city": {"look": "Two town halves on the Pegnitz, a rising church.", "has": ["castle", "market"], "area_km2": null},
+   "standing": ["nuremberg-castle", "st-sebaldus-church", "medieval-synagogue"],
+   "events": [
+    {"year": 1219, "what": "The charter gives town rights and a mint.", "src": ["s1"]},
+    {"year": 1225, "what": "St Sebaldus is begun.", "src": ["s3"]},
+    {"year": 1298, "what": "Hundreds of Jews are killed in a massacre.", "src": ["s1"]},
+    {"year": 1309, "what": "About 1309: St Sebaldus is widened and its towers raised.", "src": ["s3"]}
+   ],
+   "src": ["s1"]
+  },
+  {
+   "years": [1349, 1524],
+   "title": "Height of the imperial city",
+   "state": "Imperial free city",
+   "leaders": [
+    {"name": "Charles IV", "title": "Emperor", "years": [1355, 1378], "did": null, "src": ["s10"]},
+    {"name": "Sigismund", "title": "Emperor", "years": [1411, 1437], "did": null, "src": ["s10"]},
+    {"name": "Albert II of Germany", "title": "Emperor", "years": [1438, 1439], "did": null, "src": ["s10"]},
+    {"name": "Frederick III, Holy Roman Emperor", "title": "ruler", "years": [1440, 1493], "did": null, "src": ["s10"]},
+    {"name": "Maximilian I", "title": "Emperor", "years": [1493, 1519], "did": null, "src": ["s10"]},
+    {"name": "Charles V, Holy Roman Emperor", "title": "ruler", "years": [1519, 1556], "did": null, "src": ["s10"]}
+   ],
+   "known_people": [
+    {"name": "Charles IV", "title": "emperor", "years": null, "did": "Patron of the Frauenkirche.", "src": ["s1"]},
+    {"name": "Peter Parler", "title": "architect", "years": null, "did": "Likely architect of the Frauenkirche.", "src": ["s1"]},
+    {"name": "Sigismund", "title": "emperor", "years": null, "did": "Entrusted the imperial regalia to the city.", "src": ["s1"]},
+    {"name": "Anton Koberger", "title": "printer", "years": null, "did": "Ran a printing business.", "src": ["s2"]},
+    {"name": "Albrecht Durer", "title": "artist", "years": null, "did": "Kept his house and workshop here.", "src": ["s5"]},
+    {"name": "Martin Behaim", "title": "geographer", "years": null, "did": "Made the Erdapfel globe.", "src": ["s2"]}
+   ],
+   "people": {
+    "count": [{"min": 5626, "max": 5626, "year": 1397}],
+    "language": "German",
+    "religion": "Catholic; Jews attacked and later driven from synagogues",
+    "food": null,
+    "clothes": null,
+    "work": "metal goods, textiles, printing, paper; trade with Flanders and Italy",
+    "money": null,
+    "src": ["s2", "s8", "s1"]
+   },
+   "city": {"look": "Walls, castle, timber-framed houses on sandstone.", "has": ["walls", "castle", "market"], "area_km2": null},
+   "standing": ["nuremberg-castle", "st-sebaldus-church", "frauenkirche", "albrecht-durer-s-house", "nuremberg-charterhouse", "medieval-synagogue"],
+   "events": [
+    {"year": 1349, "what": "Craftsmen rise against the patricians and fail.", "src": ["s1"]},
+    {"year": 1349, "what": "A pogrom destroys the synagogue.", "src": ["s8"]},
+    {"year": 1390, "what": "Stromer sets up a paper mill.", "src": ["s2"]},
+    {"year": 1420, "what": "The city buys the castle ruins.", "src": ["s1"]},
+    {"year": 1423, "what": "The regalia, kept since 1423, leave in 1796.", "src": ["s1"]},
+    {"year": 1424, "what": "The imperial regalia arrive.", "src": ["s2"]},
+    {"year": 1492, "what": "Behaim makes a globe.", "src": ["s2"]}
+   ],
+   "src": ["s1"]
+  },
+  {
+   "years": [1525, 1647],
+   "title": "Protestant city of scholars and goldsmiths",
+   "state": "Imperial free city",
+   "leaders": [
+    {"name": "Charles V, Holy Roman Emperor", "title": "ruler", "years": [1519, 1556], "did": null, "src": ["s10"]},
+    {"name": "Ferdinand I, Holy Roman Emperor", "title": "ruler", "years": [1556, 1564], "did": null, "src": ["s10"]},
+    {"name": "Maximilian II, Holy Roman Emperor", "title": "ruler", "years": [1564, 1576], "did": null, "src": ["s10"]},
+    {"name": "Emperor Rudolf II", "title": "ruler", "years": [1576, 1612], "did": null, "src": ["s10"]},
+    {"name": "Matthias, Holy Roman Emperor", "title": "ruler", "years": [1612, 1619], "did": null, "src": ["s10"]},
+    {"name": "Ferdinand II, Holy Roman Emperor", "title": "ruler", "years": [1619, 1637], "did": null, "src": ["s10"]},
+    {"name": "Ferdinand III, Holy Roman Emperor", "title": "ruler", "years": [1637, 1657], "did": null, "src": ["s10"]}
+   ],
+   "known_people": [
+    {"name": "Melanchthon", "title": "reformer", "years": null, "did": "His gymnasium opened here.", "src": ["s2"]},
+    {"name": "Hans Sachs", "title": "meistersinger", "years": null, "did": "Used St Martha church as a theatre.", "src": ["s2"]},
+    {"name": "Wenzel Jamnitzer", "title": "goldsmith", "years": null, "did": "Sat for the goldsmiths on the council.", "src": ["s2"]},
+    {"name": "Albert Alcibiades", "title": "margrave", "years": null, "did": "Attacked the city and forced a harsh peace.", "src": ["s1"]}
+   ],
+   "people": {
+    "count": null,
+    "language": "German",
+    "religion": "Lutheran",
+    "food": null,
+    "clothes": null,
+    "work": "goldsmiths, clockmakers, merchants; trade declining",
+    "money": "bank transfers at the city's Banco Publico",
+    "src": ["s2", "s1"]
+   },
+   "city": {"look": "Civic gardens and a new Fleisch Bridge.", "has": ["walls", "castle", "market"], "area_km2": null},
+   "standing": ["nuremberg-castle", "st-sebaldus-church", "frauenkirche", "albrecht-durer-s-house", "nuremberg-charterhouse"],
+   "events": [
+    {"year": 1525, "what": "The city accepts the Reformation and hosts a religious peace.", "src": ["s1"]},
+    {"year": 1526, "what": "Melanchthon's gymnasium opens.", "src": ["s2"]},
+    {"year": 1560, "what": "A merchants' exchange is set up.", "src": ["s1"]},
+    {"year": 1632, "what": "The city is besieged.", "src": ["s2"]}
+   ],
+   "src": ["s1"]
+  },
+  {
+   "years": [1648, 1805],
+   "title": "Late flowering and decline",
+   "state": "Imperial free city",
+   "leaders": [
+    {"name": "Ferdinand III, Holy Roman Emperor", "title": "ruler", "years": [1637, 1657], "did": null, "src": ["s10"]},
+    {"name": "Leopold I, Holy Roman Emperor", "title": "ruler", "years": [1658, 1705], "did": null, "src": ["s10"]},
+    {"name": "Joseph I, Holy Roman Emperor", "title": "ruler", "years": [1705, 1711], "did": null, "src": ["s10"]},
+    {"name": "Charles VI, Holy Roman Emperor", "title": "ruler", "years": [1711, 1740], "did": null, "src": ["s10"]},
+    {"name": "Charles VII, Holy Roman Emperor", "title": "ruler", "years": [1742, 1745], "did": null, "src": ["s10"]},
+    {"name": "Francis I, Holy Roman Emperor", "title": "ruler", "years": [1745, 1765], "did": null, "src": ["s10"]},
+    {"name": "Joseph II, Holy Roman Emperor", "title": "ruler", "years": [1765, 1790], "did": null, "src": ["s10"]},
+    {"name": "Leopold II, Holy Roman Emperor", "title": "ruler", "years": [1790, 1792], "did": null, "src": ["s10"]},
+    {"name": "Francis II, Holy Roman Emperor", "title": "ruler", "years": [1792, 1806], "did": null, "src": ["s10"]}
+   ],
+   "known_people": [
+    {"name": "Johann Pachelbel", "title": "organist", "years": null, "did": "Organist of St Sebaldus.", "src": ["s2"]},
+    {"name": "Johann Staden", "title": "organist", "years": null, "did": "Organist at St Sebaldus.", "src": ["s3"]}
+   ],
+   "people": {
+    "count": [{"min": 30000, "max": 30000, "year": 1750}],
+    "language": "German",
+    "religion": "Lutheran",
+    "food": null,
+    "clothes": null,
+    "work": "crafts and trade in decline",
+    "money": null,
+    "src": ["s2", "s1"],
+    "wider": ["work"]
+   },
+   "city": {"look": "Baroque church and gardens outside walls.", "has": ["walls", "castle"], "area_km2": null},
+   "standing": ["nuremberg-castle", "st-sebaldus-church", "frauenkirche", "albrecht-durer-s-house", "nuremberg-charterhouse"],
+   "events": [{"year": 1695, "what": "Pachelbel becomes organist.", "src": ["s2"]}, {"year": 1718, "what": "St Egidien is rebuilt in Baroque style.", "src": ["s2"]}],
+   "src": ["s1"]
+  },
+  {
+   "years": [1806, 1900],
+   "title": "Bavarian industrial and railway town",
+   "state": "Kingdom of Bavaria",
+   "leaders": [
+    {"name": "Francis II, Holy Roman Emperor", "title": "ruler", "years": [1792, 1806], "did": null, "src": ["s10"]},
+    {"name": "Maximilian I Joseph of Bavaria", "title": "King", "years": [1806, 1825], "did": null, "src": ["s11"]},
+    {"name": "Ludwig I of Bavaria", "title": "King", "years": [1825, 1848], "did": null, "src": ["s11"]},
+    {"name": "Maximilian II of Bavaria", "title": "King", "years": [1848, 1864], "did": null, "src": ["s11"]},
+    {"name": "Ludwig II of Bavaria", "title": "King", "years": [1864, 1871], "did": null, "src": ["s11"]},
+    {"name": "Wilhelm I", "title": "Emperor", "years": [1871, 1888], "did": null, "src": ["s12"]},
+    {"name": "Wilhelm II", "title": "Emperor", "years": [1888, 1900], "did": null, "src": ["s12"]}
+   ],
+   "known_people": [{"name": "Adolf Wolff", "title": "architect", "years": [1832, 1885], "did": "Designed the Grand Synagogue.", "src": ["s8"]}],
+   "people": {
+    "count": [{"min": 62797, "max": 62797, "year": 1861}, {"min": 91018, "max": 91018, "year": 1875}],
+    "language": "German",
+    "religion": "Lutheran, Catholic parish again, Jews readmitted",
+    "food": null,
+    "clothes": null,
+    "work": "engineering and iron foundry, industry and commerce",
+    "money": "florins",
+    "src": ["s2", "s1", "s8"]
+   },
+   "city": {"look": "Stations, factories and an ornate synagogue within old town.", "has": ["walls", "castle", "market", "railway"], "area_km2": null},
+   "standing": ["nuremberg-castle", "st-sebaldus-church", "frauenkirche", "albrecht-durer-s-house", "nuremberg-charterhouse", "grand-synagogue"],
+   "events": [
+    {"year": 1817, "what": "The city joins the Rezatkreis district.", "src": ["s2"]},
+    {"year": 1835, "what": "The first German railway runs to Furth.", "src": ["s1"]},
+    {"year": 1868, "what": "The Gewerbemuseum is founded.", "src": ["s2"]}
+   ],
+   "src": ["s1"]
+  }
+ ],
+ "places": [
+  {
+   "id": "nuremberg-castle",
+   "name": "Nuremberg Castle",
+   "kind": "castle",
+   "years": [1030, 1900],
+   "where": {"text": "north edge of the old town", "near": "center", "metres": 451, "bearing": 344},
+   "size": {"width": null, "depth": null, "height": null, "text": null},
+   "made_of": ["stone"],
+   "look": "Castle of kings and burgraves on a height.",
+   "changes": [{"year": 1420, "what": "Fire destroys the burgraves' castle.", "src": ["s1"]}],
+   "sure": {"level": "documented", "why": "built about 1030"},
+   "src": ["s2"]
+  },
+  {
+   "id": "st-sebaldus-church",
+   "name": "St Sebaldus Church",
+   "kind": "church",
+   "years": [1275, 1900],
+   "where": {"text": "old town", "near": "center", "metres": 175, "bearing": 333},
+   "size": {"width": null, "depth": null, "height": null, "text": null},
+   "made_of": ["stone"],
+   "look": "Romanesque church made Gothic with tall towers.",
+   "changes": [],
+   "sure": {"level": "documented", "why": "built 1225 to 1275"},
+   "src": ["s3"]
+  },
+  {
+   "id": "frauenkirche",
+   "name": "Frauenkirche",
+   "kind": "church",
+   "years": [1361, 1900],
+   "where": {"text": "Hauptmarkt", "near": "center", "metres": 0, "bearing": 0},
+   "size": {"width": null, "depth": null, "height": null, "text": null},
+   "made_of": null,
+   "look": "Imperial court church on the market.",
+   "changes": [],
+   "sure": {"level": "documented", "why": "built 1352 to 1362"},
+   "src": ["s1"]
+  },
+  {
+   "id": "albrecht-durer-s-house",
+   "name": "Albrecht Durer's House",
+   "kind": "house",
+   "years": [1420, 1900],
+   "where": {"text": "by the Tiergartnertor", "near": "center", "metres": 450, "bearing": 325},
+   "size": {"width": null, "depth": null, "height": null, "text": null},
+   "made_of": ["sandstone", "timber"],
+   "look": "Five storeys, stone below and timber frame above.",
+   "changes": [],
+   "sure": {"level": "documented", "why": "built about 1420"},
+   "src": ["s5"]
+  },
+  {
+   "id": "nuremberg-charterhouse",
+   "name": "Nuremberg Charterhouse",
+   "kind": "monastery",
+   "years": [1380, 1900],
+   "where": {"text": "old town", "near": null, "metres": null, "bearing": null},
+   "size": {"width": null, "depth": null, "height": null, "text": null},
+   "made_of": null,
+   "look": "Carthusian house, later secular use and museum.",
+   "changes": [],
+   "sure": {"level": "documented", "why": "founded 1380"},
+   "src": ["s4"]
+  },
+  {
+   "id": "grand-synagogue",
+   "name": "Grand Synagogue",
+   "kind": "synagogue",
+   "years": [1874, 1900],
+   "where": {"text": "Hans-Sachs-Platz", "near": "center", "metres": 172, "bearing": 113},
+   "size": {"width": null, "depth": null, "height": null, "text": null},
+   "made_of": null,
+   "look": "Synagogue with oriental ornament.",
+   "changes": [],
+   "sure": {"level": "documented", "why": "from 1874"},
+   "src": ["s8"]
+  },
+  {
+   "id": "medieval-synagogue",
+   "name": "Medieval synagogue",
+   "kind": "synagogue",
+   "years": [1300, 1349],
+   "where": {"text": "Hauptmarkt", "near": "center", "metres": 172, "bearing": 113},
+   "size": {"width": null, "depth": null, "height": null, "text": null},
+   "made_of": null,
+   "look": "First synagogue, on the later Frauenkirche site.",
+   "changes": [],
+   "sure": {"level": "estimated", "why": "building year unknown"},
+   "src": ["s8"]
+  }
+ ],
+ "open": [
+  "Who lived at the site before the castle was built?",
+  "How many died in the plague outbreaks of the city?",
+  "What was the size of the main buildings? The pages read give none."
+ ],
+ "sources": {
+  "s1": {"title": "Nuremberg (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Nuremberg"},
+  "s2": {"title": "Timeline of Nuremberg (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Timeline_of_Nuremberg"},
+  "s3": {"title": "St. Sebaldus Church, Nuremberg (Wikipedia)", "url": "https://en.wikipedia.org/wiki/St._Sebaldus_Church,_Nuremberg"},
+  "s4": {"title": "Germanisches Nationalmuseum (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Germanisches_Nationalmuseum"},
+  "s5": {"title": "Albrecht Dürer's House (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Albrecht_D%C3%BCrer%27s_House"},
+  "s8": {"title": "Grand Synagogue of Nuremberg (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Grand_Synagogue_of_Nuremberg"},
+  "s10": {"title": "Rulers: Holy Roman Empire", "url": "https://www.wikidata.org/wiki/Q12548"},
+  "s11": {"title": "Rulers: Duchy, Electorate and Kingdom of Bavaria", "url": "https://www.wikidata.org/wiki/Q154195"},
+  "s12": {"title": "Rulers: German Empire", "url": "https://www.wikidata.org/wiki/Q43287"}
+ }
+}

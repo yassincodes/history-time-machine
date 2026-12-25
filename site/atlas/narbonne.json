@@ -216,7 +216,7 @@
     "src": ["s1"]
    },
    "city": {"look": null, "has": ["walls", "harbour", "market"], "area_km2": null},
-   "standing": ["cathedral-of-saints-justus-and-pastor", "old-palace-of-the-archbishops", "donjon-gilles-aycelin"],
+   "standing": ["cathedral-of-saints-justus-and-pastor", "old-palace-of-the-archbishops", "gilles-aycelin-keep"],
    "events": [
     {"year": 1150, "what": "In the 12th century: A Jewish school of commentary flourishes.", "src": ["s1"]},
     {"year": 1250, "what": "In the 13th century: French royal control is made effective.", "src": ["s1"]},
@@ -280,7 +280,7 @@
     "src": ["s1", "s3"]
    },
    "city": {"look": "A tall keep and cathedral beside the canal.", "has": ["walls", "harbour"], "area_km2": null},
-   "standing": ["cathedral-of-saints-justus-and-pastor", "old-palace-of-the-archbishops", "donjon-gilles-aycelin", "canal-de-jonction"],
+   "standing": ["cathedral-of-saints-justus-and-pastor", "old-palace-of-the-archbishops", "gilles-aycelin-keep", "canal-de-jonction"],
    "events": [
     {"year": 1776, "what": "The Robine canal is linked to the Canal du Midi.", "src": ["s1"]},
     {"year": 1801, "what": "The archbishopric is merged into Carcassonne.", "src": ["s3"]},
@@ -313,7 +313,7 @@
    "size": {"width": null, "depth": null, "height": null, "text": null},
    "made_of": ["white marble"],
    "look": "early church with reused Roman columns",
-   "changes": [],
+   "changes": [{"year": 890, "what": "The building falls to ruin; a Carolingian cathedral replaces it.", "src": ["s3"]}],
    "sure": {"level": "partly", "why": "it fell to ruin before 890"},
    "src": ["s1"]
   },
@@ -344,8 +344,8 @@
    "src": ["s1"]
   },
   {
-   "id": "donjon-gilles-aycelin",
-   "name": "Donjon Gilles Aycelin",
+   "id": "gilles-aycelin-keep",
+   "name": "Gilles Aycelin Keep",
    "kind": "keep",
    "years": [1308, 1900],
    "where": {"text": "left of the palace front", "near": "center", "metres": 37, "bearing": 334},
@@ -365,7 +365,7 @@
    "size": {"width": null, "depth": null, "height": null, "text": null},
    "made_of": null,
    "look": "a dead straight canal to the Canal du Midi",
-   "changes": [{"year": 890, "what": "The old cathedral is replaced by a Carolingian one.", "src": ["s3"]}],
+   "changes": [],
    "sure": {"level": "documented", "why": "year built"},
    "src": ["s1"]
   }

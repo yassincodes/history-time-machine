@@ -1,0 +1,375 @@
+{
+ "id": "frankfurt",
+ "name": "Frankfurt",
+ "at": [50.1106, 8.6822],
+ "years": [50, 1900],
+ "about": "A river-ford town that became a royal seat, an imperial free city and a great fair and banking place.",
+ "eras": [
+  {
+   "years": [50, 793],
+   "title": "Roman post, then a Merovingian royal court",
+   "state": "Romans, then Alemanni and Franks",
+   "leaders": null,
+   "known_people": null,
+   "people": {
+    "count": null,
+    "language": "Latin under Rome, Germanic tongues after",
+    "religion": null,
+    "food": null,
+    "clothes": null,
+    "work": "soldiering and farming",
+    "money": null,
+    "src": ["s3"],
+    "wider": ["language", "work"]
+   },
+   "city": {"look": "A hill settlement by a ford, with a Roman bathhouse.", "has": null, "area_km2": null},
+   "standing": [],
+   "events": [
+    {"year": 50, "what": "In the 1st century: Romans settle on the cathedral hill.", "src": ["s2"]},
+    {"year": 83, "what": "Domitian annexes the area to Germania Superior.", "src": ["s3"]},
+    {"year": 110, "what": "A civilian settlement with a bathhouse replaces the military base.", "src": ["s3"]},
+    {"year": 260, "what": "Rome abandons the right bank of the Rhine.", "src": ["s3"]}
+   ],
+   "src": ["s1"]
+  },
+  {
+   "years": [794, 1179],
+   "title": "Frankish royal palace and seat of kings",
+   "state": "Frankish and German kings",
+   "leaders": [
+    {"name": "Louis the Pious", "title": "King", "years": [814, 840], "did": null, "src": ["s11"]},
+    {"name": "Louis the German", "title": "King", "years": [843, 876], "did": null, "src": ["s12"]},
+    {"name": "Louis III the Younger", "title": "King", "years": [876, 882], "did": null, "src": ["s12"]},
+    {"name": "Charles the Fat", "title": "King", "years": [882, 887], "did": null, "src": ["s12"]},
+    {"name": "Arnulf of Carinthia", "title": "King", "years": [887, 899], "did": null, "src": ["s12"]},
+    {"name": "Louis the Child", "title": "King", "years": [900, 911], "did": null, "src": ["s12"]},
+    {"name": "Conrad I of Germany", "title": "King", "years": [911, 918], "did": null, "src": ["s12"]},
+    {"name": "Henry I the Fowler", "title": "King", "years": [919, 936], "did": null, "src": ["s12"]},
+    {"name": "Otto I the Great", "title": "King", "years": [936, 962], "did": null, "src": ["s12"]},
+    {"name": "Otto I the Great", "title": "Emperor", "years": [962, 973], "did": null, "src": ["s13"]},
+    {"name": "Otto II", "title": "Emperor", "years": [973, 983], "did": null, "src": ["s13"]},
+    {"name": "Otto III", "title": "Emperor", "years": [996, 1002], "did": null, "src": ["s13"]},
+    {"name": "Henry II, Holy Roman Emperor", "title": "ruler", "years": [1014, 1024], "did": null, "src": ["s13"]},
+    {"name": "Conrad II", "title": "Emperor", "years": [1027, 1039], "did": null, "src": ["s13"]},
+    {"name": "Henry III", "title": "Emperor", "years": [1046, 1056], "did": null, "src": ["s13"]},
+    {"name": "Henry IV", "title": "Emperor", "years": [1084, 1106], "did": null, "src": ["s13"]},
+    {"name": "Henry V", "title": "Emperor", "years": [1106, 1125], "did": null, "src": ["s13"]},
+    {"name": "Lothair III", "title": "Emperor", "years": [1133, 1137], "did": null, "src": ["s13"]},
+    {"name": "Conrad III of Germany", "title": "Emperor", "years": [1138, 1152], "did": null, "src": ["s13"]},
+    {"name": "Frederick Barbarossa", "title": "Emperor", "years": [1152, 1190], "did": null, "src": ["s13"]}
+   ],
+   "known_people": [
+    {"name": "Charlemagne", "title": "king of the Franks", "years": null, "did": "Built a royal court and held a church council here in 794.", "src": ["s2"]},
+    {"name": "Louis the Pious", "title": "emperor", "years": null, "did": "Made it his seat, enlarged the palace and walled the town.", "src": ["s2"]}
+   ],
+   "people": {
+    "count": null,
+    "language": "Old High German and Latin",
+    "religion": "Christian, with councils of bishops and a house of canons",
+    "food": null,
+    "clothes": null,
+    "work": "royal court and trade fair",
+    "money": null,
+    "src": ["s1", "s5"],
+    "wider": ["language"]
+   },
+   "city": {"look": null, "has": ["walls", "market"], "area_km2": null},
+   "standing": ["frankfurt-cathedral", "royal-palace"],
+   "events": [
+    {"year": 794, "what": "Frankfurt is first named; Charlemagne holds a council.", "src": ["s2"]},
+    {"year": 838, "what": "Louis the Pious walls the town.", "src": ["s2"]},
+    {"year": 843, "what": "It becomes the chief seat of East Francia.", "src": ["s2"]},
+    {"year": 852, "what": "A community of canons is founded at the church.", "src": ["s5"]},
+    {"year": 1150, "what": "The trade fair is first mentioned.", "src": ["s1"]}
+   ],
+   "src": ["s1"]
+  },
+  {
+   "years": [1180, 1371],
+   "title": "A growing town with fair and royal elections",
+   "state": "Holy Roman Empire",
+   "leaders": [
+    {"name": "Frederick Barbarossa", "title": "Emperor", "years": [1152, 1190], "did": null, "src": ["s13"]},
+    {"name": "Henry VI", "title": "Emperor", "years": [1191, 1197], "did": null, "src": ["s13"]},
+    {"name": "Otto IV, Holy Roman Emperor", "title": "ruler", "years": [1209, 1215], "did": null, "src": ["s13"]},
+    {"name": "Frederick II, Holy Roman Emperor", "title": "ruler", "years": [1220, 1250], "did": null, "src": ["s13"]},
+    {"name": "William II of Holland", "title": "Emperor", "years": [1250, 1256], "did": null, "src": ["s13"]},
+    {"name": "Rudolph I of Germany", "title": "Emperor", "years": [1273, 1291], "did": null, "src": ["s13"]},
+    {"name": "Albert I of Germany", "title": "Emperor", "years": [1298, 1308], "did": null, "src": ["s13"]},
+    {"name": "Henry VII, Holy Roman Emperor", "title": "ruler", "years": [1312, 1313], "did": null, "src": ["s13"]},
+    {"name": "Louis IV of Bavaria", "title": "Emperor", "years": [1328, 1347], "did": null, "src": ["s13"]},
+    {"name": "Charles IV", "title": "Emperor", "years": [1355, 1378], "did": null, "src": ["s13"]}
+   ],
+   "known_people": [
+    {"name": "Gumprecht", "title": "Jewish martyr", "years": null, "did": "Died as a martyr in 1349.", "src": ["s2"]},
+    {"name": "Glottfried of Eppstein", "title": "fief holder", "years": null, "did": "Received 25 marks as a fief from King Adolf.", "src": ["s2"]}
+   ],
+   "people": {
+    "count": null,
+    "language": "German; Hebrew in Jewish learning",
+    "religion": "Christian, with a Jewish community",
+    "food": null,
+    "clothes": null,
+    "work": "fair trade, money lending",
+    "money": "marks and pounds of hellers",
+    "src": ["s2"]
+   },
+   "city": {"look": null, "has": ["walls", "market"], "area_km2": null},
+   "standing": ["frankfurt-cathedral", "falkenstein-castle"],
+   "events": [
+    {"year": 1180, "what": "The Staufen wall is built.", "src": ["s3"]},
+    {"year": 1241, "what": "First of two pogroms against the Jews.", "src": ["s3"]},
+    {"year": 1337, "what": "Emperor Louis IV protects the Frankfurt fair.", "src": ["s1"]},
+    {"year": 1356, "what": "Kings are now elected in the cathedral church.", "src": ["s1"]}
+   ],
+   "src": ["s1"]
+  },
+  {
+   "years": [1372, 1614],
+   "title": "Free imperial city of books, fairs and coronations",
+   "state": "Holy Roman Empire",
+   "leaders": [
+    {"name": "Charles IV", "title": "Emperor", "years": [1355, 1378], "did": null, "src": ["s13"]},
+    {"name": "Sigismund", "title": "Emperor", "years": [1411, 1437], "did": null, "src": ["s13"]},
+    {"name": "Albert II of Germany", "title": "Emperor", "years": [1438, 1439], "did": null, "src": ["s13"]},
+    {"name": "Frederick III, Holy Roman Emperor", "title": "ruler", "years": [1440, 1493], "did": null, "src": ["s13"]},
+    {"name": "Maximilian I", "title": "Emperor", "years": [1493, 1519], "did": null, "src": ["s13"]},
+    {"name": "Charles V, Holy Roman Emperor", "title": "ruler", "years": [1519, 1556], "did": null, "src": ["s13"]},
+    {"name": "Ferdinand I, Holy Roman Emperor", "title": "ruler", "years": [1556, 1564], "did": null, "src": ["s13"]},
+    {"name": "Maximilian II, Holy Roman Emperor", "title": "ruler", "years": [1564, 1576], "did": null, "src": ["s13"]},
+    {"name": "Emperor Rudolf II", "title": "ruler", "years": [1576, 1612], "did": null, "src": ["s13"]},
+    {"name": "Matthias, Holy Roman Emperor", "title": "ruler", "years": [1612, 1619], "did": null, "src": ["s13"]}
+   ],
+   "known_people": [
+    {"name": "Madern Gerthener", "title": "builder", "years": null, "did": "Planned the cathedral spire in 1415.", "src": ["s1"]},
+    {"name": "Akiba Frankfurt", "title": "preacher", "years": null, "did": "Widely known as a preacher.", "src": ["s2"]},
+    {"name": "Maximilian II", "title": "king", "years": null, "did": "First to be crowned here, from 1562.", "src": ["s1"]},
+    {"name": "Meir ben Samuel of Nordhausen", "title": "rabbi", "years": null, "did": "Rabbi here by 1385.", "src": ["s2"]}
+   ],
+   "people": {
+    "count": null,
+    "language": "German",
+    "religion": "Christian and Jewish",
+    "food": null,
+    "clothes": null,
+    "work": "fairs, book trade, Jewish lending",
+    "money": "gulden",
+    "src": ["s1", "s2"]
+   },
+   "city": {"look": "Gate towers and a tall cathedral spire over the houses.", "has": ["walls", "market"], "area_km2": null},
+   "standing": ["frankfurt-cathedral", "romer", "eschenheimer-turm", "main-synagogue-of-the-judengasse", "falkenstein-castle"],
+   "events": [
+    {"year": 1405, "what": "The Römer becomes the city hall.", "src": ["s3"]},
+    {"year": 1462, "what": "The main synagogue is built.", "src": ["s2"]},
+    {"year": 1478, "what": "Book fairs begin.", "src": ["s1"]},
+    {"year": 1562, "what": "Coronations of emperors move to Frankfurt.", "src": ["s1"]}
+   ],
+   "src": ["s1"]
+  },
+  {
+   "years": [1615, 1805],
+   "title": "Guild unrest, crowded Jewish lane, war",
+   "state": "Holy Roman Empire",
+   "leaders": [
+    {"name": "Matthias, Holy Roman Emperor", "title": "ruler", "years": [1612, 1619], "did": null, "src": ["s13"]},
+    {"name": "Ferdinand II, Holy Roman Emperor", "title": "ruler", "years": [1619, 1637], "did": null, "src": ["s13"]},
+    {"name": "Ferdinand III, Holy Roman Emperor", "title": "ruler", "years": [1637, 1657], "did": null, "src": ["s13"]},
+    {"name": "Leopold I, Holy Roman Emperor", "title": "ruler", "years": [1658, 1705], "did": null, "src": ["s13"]},
+    {"name": "Joseph I, Holy Roman Emperor", "title": "ruler", "years": [1705, 1711], "did": null, "src": ["s13"]},
+    {"name": "Charles VI, Holy Roman Emperor", "title": "ruler", "years": [1711, 1740], "did": null, "src": ["s13"]},
+    {"name": "Charles VII, Holy Roman Emperor", "title": "ruler", "years": [1742, 1745], "did": null, "src": ["s13"]},
+    {"name": "Francis I, Holy Roman Emperor", "title": "ruler", "years": [1745, 1765], "did": null, "src": ["s13"]},
+    {"name": "Joseph II, Holy Roman Emperor", "title": "ruler", "years": [1765, 1790], "did": null, "src": ["s13"]},
+    {"name": "Leopold II, Holy Roman Emperor", "title": "ruler", "years": [1790, 1792], "did": null, "src": ["s13"]},
+    {"name": "Francis II, Holy Roman Emperor", "title": "ruler", "years": [1792, 1806], "did": null, "src": ["s13"]}
+   ],
+   "known_people": [
+    {"name": "Isaiah Horowitz", "title": "rabbi", "years": null, "did": "Called to Frankfurt in 1606, left for Prague in 1622.", "src": ["s2"]},
+    {"name": "John Kölner", "title": "printer", "years": null, "did": "Printed half of the city's Hebrew books of the age.", "src": ["s2"]},
+    {"name": "Abel Seyler", "title": "theatre principal", "years": null, "did": "Built up the city's theatre life in the late 1770s.", "src": ["s1"]},
+    {"name": "Johann Friedrich Christian Hess", "title": "architect", "years": null, "did": "Completed St Paul's Church by 1833.", "src": ["s8"]}
+   ],
+   "people": {
+    "count": null,
+    "language": "German; Hebrew printing",
+    "religion": "Lutheran, with a Jewish community",
+    "food": "spices, provisions, wine and beer are sold",
+    "clothes": "clothes and trimmings are traded",
+    "work": "money lending, dry goods, printing, innkeeping",
+    "money": null,
+    "src": ["s2", "s8"]
+   },
+   "city": {"look": null, "has": ["walls", "market"], "area_km2": null},
+   "standing": ["frankfurt-cathedral", "romer", "eschenheimer-turm", "main-synagogue-of-the-judengasse", "falkenstein-castle"],
+   "events": [
+    {"year": 1631, "what": "Gustav Adolf demands quarters and provisions.", "src": ["s2"]},
+    {"year": 1711, "what": "Fire in the Judengasse burns the synagogue.", "src": ["s2"]},
+    {"year": 1789, "what": "Work begins on St Paul's Church.", "src": ["s8"]},
+    {"year": 1796, "what": "French bombardment burns houses on the Jews' street.", "src": ["s2"]}
+   ],
+   "src": ["s1"]
+  },
+  {
+   "years": [1806, 1866],
+   "title": "Grand duchy, free city and seat of German diets",
+   "state": "Rhine Confederation, then German Confederation",
+   "leaders": [{"name": "Francis II, Holy Roman Emperor", "title": "ruler", "years": [1792, 1806], "did": null, "src": ["s13"]}],
+   "known_people": [
+    {"name": "Leopold Stein", "title": "rabbi, poet and writer", "years": null, "did": "Officiated from 1844 to 1862.", "src": ["s2"]},
+    {"name": "Sigmund Geisenheimer", "title": "school founder", "years": null, "did": "Founded the Jewish community school in 1804.", "src": ["s2"]}
+   ],
+   "people": {
+    "count": [{"min": 41458, "max": 41458, "year": 1817}, {"min": 71462, "max": 71462, "year": 1861}],
+    "language": "German",
+    "religion": "Lutheran, Catholic and Jewish",
+    "food": null,
+    "clothes": null,
+    "work": "trade, stock exchange, newspapers",
+    "money": null,
+    "src": ["s3", "s1"]
+   },
+   "city": {"look": null, "has": ["market"], "area_km2": null},
+   "standing": ["frankfurt-cathedral", "romer", "eschenheimer-turm", "st-paul-s-church", "falkenstein-castle"],
+   "events": [
+    {"year": 1810, "what": "A Grand Duchy of Frankfurt is formed.", "src": ["s1"]},
+    {"year": 1814, "what": "The Congress of Vienna makes it a free city again.", "src": ["s1"]},
+    {"year": 1848, "what": "The first elected German parliament meets in St Paul's.", "src": ["s1"]},
+    {"year": 1853, "what": "Civic rights of Jews are widened.", "src": ["s2"]}
+   ],
+   "src": ["s1"]
+  },
+  {
+   "years": [1867, 1900],
+   "title": "Prussian city with a great new station",
+   "state": "German Empire",
+   "leaders": null,
+   "known_people": [
+    {"name": "Richard Lucae", "title": "architect", "years": null, "did": "Built the opera house of 1880.", "src": ["s1"]},
+    {"name": "Georgine Sara von Rothschild", "title": "known here", "years": null, "did": "A foundation of 1870 bearing her name ran a hospital.", "src": ["s2"]}
+   ],
+   "people": {
+    "count": [{"min": 103136, "max": 103136, "year": 1875}, {"min": 179985, "max": 179985, "year": 1890}],
+    "language": "German",
+    "religion": "Protestant, Catholic and Jewish",
+    "food": null,
+    "clothes": null,
+    "work": "trade, railways, printing",
+    "money": null,
+    "src": ["s3", "s1", "s4"]
+   },
+   "city": {"look": null, "has": ["market"], "area_km2": null},
+   "standing": ["frankfurt-cathedral", "romer", "eschenheimer-turm", "st-paul-s-church", "falkenstein-castle"],
+   "events": [
+    {"year": 1872, "what": "Building of the Frankfurter Hof hotel begins.", "src": ["s1"]},
+    {"year": 1888, "what": "The new Central Station opens.", "src": ["s4"]},
+    {"year": 1890, "what": "Bornheim and Bockenheim are joined to the city.", "src": ["s1"]}
+   ],
+   "src": ["s1"]
+  }
+ ],
+ "places": [
+  {
+   "id": "frankfurt-cathedral",
+   "name": "Frankfurt Cathedral",
+   "kind": "church",
+   "years": [852, 1900],
+   "where": {"text": "by the old royal palace", "near": "center", "metres": 200, "bearing": 90},
+   "size": {"width": null, "depth": null, "height": 95, "text": null},
+   "made_of": null,
+   "look": "tall spired church where kings were chosen",
+   "changes": [],
+   "sure": {"level": "partly", "why": "community founded then, spire planned 1415"},
+   "src": ["s1"]
+  },
+  {
+   "id": "royal-palace",
+   "name": "Royal palace",
+   "kind": "palace",
+   "years": [822, 1100],
+   "where": {"text": "beside the cathedral", "near": "center", "metres": 200, "bearing": 90},
+   "size": {"width": null, "depth": null, "height": null, "text": null},
+   "made_of": ["stone"],
+   "look": "Carolingian palace whose foundations survive",
+   "changes": [],
+   "sure": {"level": "estimated", "why": "built early 9th century, end year guessed"},
+   "src": ["s1"]
+  },
+  {
+   "id": "romer",
+   "name": "Römer",
+   "kind": "city hall",
+   "years": [1405, 1900],
+   "where": {"text": "old town", "near": "center", "metres": 0, "bearing": 0},
+   "size": {"width": null, "depth": null, "height": null, "text": null},
+   "made_of": null,
+   "look": "merchant houses made into the city hall",
+   "changes": [],
+   "sure": {"level": "documented", "why": "year of conversion"},
+   "src": ["s1"]
+  },
+  {
+   "id": "eschenheimer-turm",
+   "name": "Eschenheimer Turm",
+   "kind": "gate tower",
+   "years": [1400, 1900],
+   "where": {"text": "on the line of the walls", "near": "center", "metres": 0, "bearing": 0},
+   "size": {"width": null, "depth": null, "height": null, "text": null},
+   "made_of": null,
+   "look": "a city gate tower of the fortifications",
+   "changes": [],
+   "sure": {"level": "partly", "why": "erected at the beginning of the 15th century"},
+   "src": ["s1"]
+  },
+  {
+   "id": "main-synagogue-of-the-judengasse",
+   "name": "Main synagogue of the Judengasse",
+   "kind": "synagogue",
+   "years": [1462, 1711],
+   "where": {"text": "Judengasse", "near": null, "metres": null, "bearing": null},
+   "size": {"width": null, "depth": null, "height": null, "text": null},
+   "made_of": null,
+   "look": "synagogue of the Jewish lane",
+   "changes": [],
+   "sure": {"level": "partly", "why": "burnt in 1711"},
+   "src": ["s1"]
+  },
+  {
+   "id": "st-paul-s-church",
+   "name": "St. Paul's Church",
+   "kind": "church",
+   "years": [1829, 1900],
+   "where": {"text": "Römerberg quarter", "near": "center", "metres": 114, "bearing": 299},
+   "size": {"width": null, "depth": null, "height": null, "text": null},
+   "made_of": null,
+   "look": "Protestant church that held the parliament",
+   "changes": [],
+   "sure": {"level": "documented", "why": "completed 1833"},
+   "src": ["s1"]
+  },
+  {
+   "id": "falkenstein-castle",
+   "name": "Falkenstein Castle",
+   "kind": "castle",
+   "years": [1350, 1900],
+   "where": {"text": "Taunus hills, about 17 km out", "near": "center", "metres": 17126, "bearing": 301},
+   "size": {"width": null, "depth": null, "height": null, "text": null},
+   "made_of": ["stone"],
+   "look": "square keep with a round turret",
+   "changes": [],
+   "sure": {"level": "partly", "why": "built mid-14th century"},
+   "src": ["s1"]
+  }
+ ],
+ "open": ["Who was the girl buried in the rich grave under the cathedral?", "What did the Roman site on the cathedral hill look like?"],
+ "sources": {
+  "s1": {"title": "Frankfurt (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Frankfurt"},
+  "s2": {"title": "History of Frankfurt (Wikipedia)", "url": "https://en.wikipedia.org/wiki/History_of_Frankfurt"},
+  "s3": {"title": "Timeline of Frankfurt (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Timeline_of_Frankfurt"},
+  "s4": {"title": "Frankfurt West station (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Frankfurt_West_station"},
+  "s5": {"title": "Frankfurt Cathedral (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Frankfurt_Cathedral"},
+  "s8": {"title": "St. Paul's Church, Frankfurt (Wikipedia)", "url": "https://en.wikipedia.org/wiki/St._Paul%27s_Church,_Frankfurt"},
+  "s11": {"title": "Rulers: Frankish Kingdom", "url": "https://www.wikidata.org/wiki/Q146246"},
+  "s12": {"title": "Rulers: East Francia", "url": "https://www.wikidata.org/wiki/Q153080"},
+  "s13": {"title": "Rulers: Holy Roman Empire", "url": "https://www.wikidata.org/wiki/Q12548"}
+ }
+}

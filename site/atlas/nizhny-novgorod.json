@@ -1,0 +1,301 @@
+{
+ "id": "nizhny-novgorod",
+ "name": "Nizhny Novgorod",
+ "at": [56.3269, 44.0075],
+ "years": [1221, 1900],
+ "about": "A fortress town at the meeting of the Volga and Oka that became Russia's great fair city.",
+ "eras": [
+  {
+   "years": [1221, 1349],
+   "title": "A frontier hillfort of Vladimir",
+   "state": "Vladimir-Suzdal and its princes",
+   "leaders": [
+    {"name": "Yury of Moscow", "title": "Grand Prince", "years": [1318, 1322], "did": null, "src": ["s10"]},
+    {"name": "Ivan I of Moscow", "title": "Grand Prince", "years": [1328, 1340], "did": null, "src": ["s10"]},
+    {"name": "Simeon of Moscow", "title": "Grand Prince", "years": [1340, 1353], "did": null, "src": ["s10"]}
+   ],
+   "known_people": [
+    {"name": "Yuri II", "title": "Grand Prince of Vladimir", "years": null, "did": "Founded the city.", "src": ["s1"]},
+    {"name": "Purgaz", "title": "Mordvin leader", "years": null, "did": "Attacked the fort in 1229.", "src": ["s1"]},
+    {"name": "St Dionysius", "title": "monk", "years": null, "did": "Founded the Pechersky monastery about 1328 to 1330.", "src": ["s6"]}
+   ],
+   "people": {
+    "count": null,
+    "language": "Russian, with Mordvins around",
+    "religion": "Orthodox Christian",
+    "food": null,
+    "clothes": null,
+    "work": "frontier fort and river life",
+    "money": null,
+    "src": ["s1", "s2"]
+   },
+   "city": {"look": "A wooden fort and two white stone churches.", "has": ["walls"], "area_km2": null},
+   "standing": ["archangel-cathedral"],
+   "events": [
+    {"year": 1221, "what": "Yuri II founds a wooden hillfort at the rivers' meeting.", "src": ["s1"]},
+    {"year": 1227, "what": "The Cathedral of St Michael the Archangel is built.", "src": ["s2"]},
+    {"year": 1229, "what": "A Mordvin attack under Purgaz is beaten off.", "src": ["s1"]},
+    {"year": 1238, "what": "The Mongols occupy the fortress after Yuri II's death.", "src": ["s1"]}
+   ],
+   "src": ["s1"]
+  },
+  {
+   "years": [1350, 1391],
+   "title": "Capital of a rival principality",
+   "state": "Nizhny Novgorod-Suzdal",
+   "leaders": [{"name": "Dmitry Konstantinovich", "title": "Grand Duke", "years": [1350, 1383], "did": ["Sought to rival Moscow; built a stone citadel."], "src": ["s1"]}],
+   "known_people": [
+    {"name": "Laurentius", "title": "monk and scribe", "years": null, "did": "Wrote the oldest Primary Chronicle manuscript here.", "src": ["s1"]},
+    {"name": "Tokhtamysh", "title": "khan of the Horde", "years": null, "did": "Awarded the principality to Moscow.", "src": ["s2"]}
+   ],
+   "people": {"count": null, "language": "Russian", "religion": "Orthodox", "food": null, "clothes": null, "work": "frontier trade and building", "money": null, "src": ["s1"]},
+   "city": {"look": "A stone citadel with several churches.", "has": ["walls"], "area_km2": null},
+   "standing": ["archangel-cathedral"],
+   "events": [
+    {"year": 1350, "what": "The Suzdal seat moves here from Gorodets.", "src": ["s1"]},
+    {"year": 1365, "what": "Plague strikes again.", "src": ["s2"]},
+    {"year": 1377, "what": "The monk Laurentius writes the Laurentian chronicle.", "src": ["s1"]},
+    {"year": 1383, "what": "A war of succession follows Dmitry's death.", "src": ["s2"]}
+   ],
+   "src": ["s1"]
+  },
+  {
+   "years": [1392, 1599],
+   "title": "Moscow's eastern fortress",
+   "state": "Moscow, then Russia",
+   "leaders": [
+    {"name": "Ivan III of Moscow", "title": "Grand Prince", "years": [1452, 1505], "did": null, "src": ["s11"]},
+    {"name": "Ivan the Terrible", "title": "Tsar", "years": [1547, 1584], "did": null, "src": ["s12"]},
+    {"name": "Feodor I of Russia", "title": "Tsar", "years": [1584, 1598], "did": null, "src": ["s12"]},
+    {"name": "Boris Godunov", "title": "Tsar", "years": [1598, 1605], "did": null, "src": ["s12"]}
+   ],
+   "known_people": [
+    {"name": "Pietro Francesco", "title": "Italian architect", "years": null, "did": "Supervised the brick Kremlin.", "src": ["s1"]},
+    {"name": "Muhammad-Amin", "title": "khan of Kazan", "years": null, "did": "Led the attack of 1505.", "src": ["s2"]}
+   ],
+   "people": {
+    "count": null,
+    "language": "Russian",
+    "religion": "Russian Orthodox",
+    "food": null,
+    "clothes": null,
+    "work": "fortress building and defence",
+    "money": null,
+    "src": ["s1", "s2", "s3"]
+   },
+   "city": {"look": "Red brick walls and towers on the river height.", "has": ["walls"], "area_km2": null},
+   "standing": ["nizhny-novgorod-kremlin", "archangel-cathedral", "pechersky-ascension-monastery"],
+   "events": [
+    {"year": 1392, "what": "Vasily I conquers the city.", "src": ["s2"]},
+    {"year": 1445, "what": "Kazan's khan Ulugh Muhammad takes it.", "src": ["s2"]},
+    {"year": 1500, "what": "Work begins on the stone Kremlin.", "src": ["s3"]},
+    {"year": 1505, "what": "A Nogai and Kazan attack is repulsed.", "src": ["s2"]},
+    {"year": 1597, "what": "A landslide destroys the Pechersky monastery.", "src": ["s6"]}
+   ],
+   "src": ["s1"]
+  },
+  {
+   "years": [1600, 1718],
+   "title": "Merchants, militia and new churches",
+   "state": "Tsardom of Russia",
+   "leaders": [
+    {"name": "Boris Godunov", "title": "Tsar", "years": [1598, 1605], "did": null, "src": ["s12"]},
+    {"name": "False Dmitriy I", "title": "Tsar", "years": [1605, 1606], "did": null, "src": ["s12"]},
+    {"name": "Vasili IV of Russia", "title": "Tsar", "years": [1606, 1610], "did": null, "src": ["s12"]},
+    {"name": "Michael I of Russia", "title": "Tsar", "years": [1613, 1645], "did": null, "src": ["s12"]},
+    {"name": "Alexei I of Russia", "title": "Tsar", "years": [1645, 1676], "did": null, "src": ["s12"]},
+    {"name": "Feodor III of Russia", "title": "Tsar", "years": [1676, 1682], "did": null, "src": ["s12"]},
+    {"name": "Peter the Great", "title": "Tsar", "years": [1682, 1725], "did": null, "src": ["s12"]}
+   ],
+   "known_people": [
+    {"name": "Kuzma Minin", "title": "merchant and militia leader", "years": null, "did": "Gathered the militia that freed Moscow.", "src": ["s1"]},
+    {"name": "Dmitry Pozharsky", "title": "prince and commander", "years": null, "did": "Led the militia from the city.", "src": ["s1"]},
+    {"name": "Grigory Stroganov", "title": "merchant", "years": null, "did": "Paid for the Nativity church.", "src": ["s9"]},
+    {"name": "Maria Yakovlevna Stroganova", "title": "merchant's wife", "years": null, "did": "Restored the burnt church.", "src": ["s9"]}
+   ],
+   "people": {
+    "count": null,
+    "language": "Russian",
+    "religion": "Russian Orthodox, with a church split in the 17th century",
+    "food": null,
+    "clothes": null,
+    "work": "trade; base of the Stroganov merchants",
+    "money": null,
+    "src": ["s1", "s2"]
+   },
+   "city": {"look": "Many-domed churches and a walled monastery.", "has": ["walls", "market"], "area_km2": null},
+   "standing": ["nizhny-novgorod-kremlin", "archangel-cathedral", "pechersky-ascension-monastery"],
+   "events": [
+    {"year": 1612, "what": "Kuzma Minin's militia expels the Poles from Moscow.", "src": ["s1"]},
+    {"year": 1628, "what": "The Archangel Cathedral is rebuilt.", "src": ["s3"]},
+    {"year": 1632, "what": "A five-domed cathedral is built at Pechersky monastery.", "src": ["s1"]},
+    {"year": 1696, "what": "Stroganov's church is begun.", "src": ["s9"]}
+   ],
+   "src": ["s1"]
+  },
+  {
+   "years": [1719, 1816],
+   "title": "Provincial capital",
+   "state": "Russian Empire",
+   "leaders": [
+    {"name": "Peter the Great", "title": "Tsar", "years": [1682, 1725], "did": null, "src": ["s12"]},
+    {"name": "Catherine I of Russia", "title": "Empress", "years": [1725, 1727], "did": null, "src": ["s12"]},
+    {"name": "Peter II of Russia", "title": "Emperor", "years": [1727, 1730], "did": null, "src": ["s12"]},
+    {"name": "Anna I of Russia", "title": "Empress", "years": [1730, 1740], "did": null, "src": ["s12"]},
+    {"name": "Ivan VI of Russia", "title": "Emperor", "years": [1740, 1741], "did": null, "src": ["s12"]},
+    {"name": "Elizabeth I of Russia", "title": "Empress", "years": [1741, 1762], "did": null, "src": ["s12"]},
+    {"name": "Catherine II of Russia", "title": "Empress", "years": [1762, 1796], "did": null, "src": ["s12"]},
+    {"name": "Paul I of Russia", "title": "Emperor", "years": [1796, 1801], "did": null, "src": ["s12"]},
+    {"name": "Alexander I of Russia", "title": "Emperor", "years": [1801, 1825], "did": null, "src": ["s12"]}
+   ],
+   "known_people": [
+    {"name": "Catherine the Great", "title": "empress", "years": null, "did": "Visited in 1767.", "src": ["s2"]},
+    {"name": "Peter the Great", "title": "tsar", "years": null, "did": "Visited in 1722 and closed Stroganov's church.", "src": ["s2"]},
+    {"name": "Pitirim", "title": "Archbishop of Nizhny Novgorod", "years": null, "did": "Consecrated the Nativity church.", "src": ["s9"]}
+   ],
+   "people": {
+    "count": null,
+    "language": "Russian",
+    "religion": "Russian Orthodox",
+    "food": null,
+    "clothes": null,
+    "work": "trade and administration",
+    "money": null,
+    "src": ["s1", "s9", "s2"]
+   },
+   "city": {"look": "Stone houses on Bolshaya Pokrovskaya from 1770.", "has": ["walls", "market", "harbour"], "area_km2": null},
+   "standing": ["nizhny-novgorod-kremlin", "archangel-cathedral", "pechersky-ascension-monastery", "stroganov-church-of-the-nativity"],
+   "events": [
+    {"year": 1719, "what": "The city becomes a governorate seat.", "src": ["s2"]},
+    {"year": 1767, "what": "Catherine the Great visits.", "src": ["s2"]},
+    {"year": 1784, "what": "New streets are laid and central wooden buildings pulled down.", "src": ["s5"]},
+    {"year": 1798, "what": "The first city theatre opens.", "src": ["s2"]}
+   ],
+   "src": ["s1"]
+  },
+  {
+   "years": [1817, 1900],
+   "title": "The fair city of Russia",
+   "state": "Russian Empire",
+   "leaders": [
+    {"name": "Alexander I of Russia", "title": "Emperor", "years": [1801, 1825], "did": null, "src": ["s12"]},
+    {"name": "Nicholas I of Russia", "title": "Emperor", "years": [1825, 1855], "did": null, "src": ["s12"]},
+    {"name": "Alexander II of Russia", "title": "Emperor", "years": [1855, 1881], "did": null, "src": ["s12"]},
+    {"name": "Alexander III of Russia", "title": "Emperor", "years": [1881, 1894], "did": null, "src": ["s12"]},
+    {"name": "Nicholas II of Russia", "title": "Emperor", "years": [1894, 1900], "did": null, "src": ["s12"]}
+   ],
+   "known_people": [
+    {"name": "Maxim Gorky", "title": "writer and activist", "years": null, "did": "Born here.", "src": ["s1"]},
+    {"name": "Alexander Popov", "title": "engineer", "years": null, "did": "Showed a radio receiver at the exhibition.", "src": ["s1"]},
+    {"name": "Vladimir Shukhov", "title": "engineer", "years": null, "did": "Showed the first hyperboloid tower here.", "src": ["s1"]},
+    {"name": "Lev Dahl", "title": "architect", "years": null, "did": "Finished the fair cathedral design and restored churches.", "src": ["s7"]},
+    {"name": "Agustin de Betancourt", "title": "engineer architect", "years": null, "did": "Designed the Old Fair Cathedral.", "src": ["s1"]},
+    {"name": "Nikolai Khramtsovsky", "title": "local historian", "years": null, "did": "Described the city's public house in the 1850s.", "src": ["s5"]}
+   ],
+   "people": {
+    "count": null,
+    "language": "Russian",
+    "religion": "Russian Orthodox, with mosque at the fair and a synagogue",
+    "food": null,
+    "clothes": null,
+    "work": "fair trade and later industry at Kunavino",
+    "money": "rubles",
+    "src": ["s1", "s2", "s7"]
+   },
+   "city": {"look": "A great fair across the Oka with shops and domes.", "has": ["walls", "market", "harbour"], "area_km2": null},
+   "standing": ["nizhny-novgorod-kremlin", "archangel-cathedral", "pechersky-ascension-monastery", "stroganov-church-of-the-nativity", "alexander-nevsky-cathedral"],
+   "events": [
+    {"year": 1817, "what": "The Makariev Fair moves here.", "src": ["s1"]},
+    {"year": 1834, "what": "Nicholas I orders the city rebuilt.", "src": ["s2"]},
+    {"year": 1862, "what": "The railway from Moscow is completed.", "src": ["s2"]},
+    {"year": 1868, "what": "Maxim Gorky is born.", "src": ["s1"]},
+    {"year": 1896, "what": "An All-Russia exhibition shows radio and hyperboloid tower.", "src": ["s1"]}
+   ],
+   "src": ["s1"]
+  }
+ ],
+ "places": [
+  {
+   "id": "nizhny-novgorod-kremlin",
+   "name": "Nizhny Novgorod Kremlin",
+   "kind": "fortress",
+   "years": [1515, 1900],
+   "where": {"text": "on the river height", "near": "center", "metres": 351, "bearing": 300},
+   "size": {"width": null, "depth": null, "height": null, "text": null},
+   "made_of": ["brick", "stone"],
+   "look": "red brick citadel with towers",
+   "changes": [],
+   "sure": {"level": "documented", "why": "built 1500-1515"},
+   "src": ["s1"]
+  },
+  {
+   "id": "archangel-cathedral",
+   "name": "Archangel Cathedral",
+   "kind": "cathedral",
+   "years": [1227, 1900],
+   "where": {"text": "inside the Kremlin", "near": "center", "metres": 351, "bearing": 300},
+   "size": {"width": null, "depth": null, "height": null, "text": null},
+   "made_of": ["stone"],
+   "look": "tent-roofed stone cathedral",
+   "changes": [{"year": 1628, "what": "Rebuilt in tent-roofed form.", "src": ["s3"]}],
+   "sure": {"level": "partly", "why": "first built 1227, rebuilt later"},
+   "src": ["s1"]
+  },
+  {
+   "id": "pechersky-ascension-monastery",
+   "name": "Pechersky Ascension Monastery",
+   "kind": "monastery",
+   "years": [1597, 1900],
+   "where": {"text": "southeast, on the Volga", "near": "center", "metres": 2641, "bearing": 100},
+   "size": {"width": null, "depth": null, "height": null, "text": null},
+   "made_of": ["stone"],
+   "look": "walled monastery with five-domed cathedral",
+   "changes": [],
+   "sure": {"level": "documented", "why": "rebuilt after 1597 landslide"},
+   "src": ["s1"]
+  },
+  {
+   "id": "stroganov-church-of-the-nativity",
+   "name": "Stroganov Church of the Nativity",
+   "kind": "church",
+   "years": [1719, 1900],
+   "where": {"text": "city", "near": "center", "metres": 1282, "bearing": 270},
+   "size": {"width": null, "depth": null, "height": null, "text": null},
+   "made_of": null,
+   "look": "ornate Nativity church with leaning belfry",
+   "changes": [{"year": 1880, "what": "Thoroughly restored by Dahl and Kilevain.", "src": ["s9"]}],
+   "sure": {"level": "documented", "why": "built 1696-1719"},
+   "src": ["s1"]
+  },
+  {
+   "id": "alexander-nevsky-cathedral",
+   "name": "Alexander Nevsky Cathedral",
+   "kind": "cathedral",
+   "years": [1881, 1900],
+   "where": {"text": "the Spit of the two rivers", "near": "center", "metres": 2359, "bearing": 288},
+   "size": {"width": null, "depth": null, "height": null, "text": null},
+   "made_of": null,
+   "look": "Russian Revival cathedral",
+   "changes": [],
+   "sure": {"level": "documented", "why": "built 1868-1881"},
+   "src": ["s1"]
+  }
+ ],
+ "open": [
+  "What stood on the site before the fort of 1221?",
+  "How many people lived here in the middle ages?",
+  "What was the size of the main buildings? The pages read give none."
+ ],
+ "sources": {
+  "s1": {"title": "Nizhny Novgorod (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Nizhny_Novgorod"},
+  "s2": {"title": "History of Nizhny Novgorod (Wikipedia)", "url": "https://en.wikipedia.org/wiki/History_of_Nizhny_Novgorod"},
+  "s3": {"title": "Nizhny Novgorod Kremlin (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Nizhny_Novgorod_Kremlin"},
+  "s5": {"title": "Minin and Pozharsky Square (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Minin_and_Pozharsky_Square"},
+  "s6": {"title": "Pechersky Ascension Monastery (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Pechersky_Ascension_Monastery"},
+  "s7": {"title": "Alexander Nevsky Cathedral, Nizhny Novgorod (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Alexander_Nevsky_Cathedral,_Nizhny_Novgorod"},
+  "s9": {"title": "Stroganov Church (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Stroganov_Church"},
+  "s10": {"title": "Rulers: Vladimir-Suzdal", "url": "https://www.wikidata.org/wiki/Q83546"},
+  "s11": {"title": "Rulers: Grand Principality of Moscow", "url": "https://www.wikidata.org/wiki/Q12370487"},
+  "s12": {"title": "Rulers: Tsardom of Russia and Russian Empire", "url": "https://www.wikidata.org/wiki/Q34266"}
+ }
+}

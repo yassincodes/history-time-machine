@@ -1,0 +1,407 @@
+{
+ "id": "colchester",
+ "name": "Colchester",
+ "at": [51.8917, 0.903],
+ "years": [-20, 1900],
+ "about": "A British royal stronghold that became Rome's first colony in Britain and later a cloth and garrison town.",
+ "eras": [
+  {
+   "years": [-20, 42],
+   "title": "A royal centre behind earthworks",
+   "state": "Celtic Britons",
+   "leaders": null,
+   "known_people": [
+    {"name": "Tasciovanus", "title": "tribal chieftain", "years": null, "did": "Minted coins naming the town.", "src": ["s1"]},
+    {"name": "Cunobelin", "title": "king of the Catuvellauni", "years": null, "did": "Minted coins and held power here.", "src": ["s1"]}
+   ],
+   "people": {
+    "count": null,
+    "language": "Celtic British speech",
+    "religion": "British cults",
+    "food": null,
+    "clothes": null,
+    "work": "farming and coin making",
+    "money": "coins minted by local kings",
+    "src": ["s1"],
+    "wider": ["language", "religion", "work"]
+   },
+   "city": {"look": null, "has": ["earthworks", "mint"], "area_km2": null},
+   "standing": [],
+   "events": [
+    {"year": -20, "what": "The name Camulodunon appears on coins of Tasciovanus.", "src": ["s1"]},
+    {"year": -5, "what": "About 5 BC: Cunobelin rules from here over much of southern Britain.", "src": ["s1"]}
+   ],
+   "src": ["s1"]
+  },
+  {
+   "years": [43, 409],
+   "title": "A legion fortress, then a walled Roman colony",
+   "state": "Roman Empire",
+   "leaders": [
+    {"name": "Claudius", "title": "Emperor", "years": [41, 54], "did": null, "src": ["s9"]},
+    {"name": "Nero", "title": "Emperor", "years": [54, 68], "did": null, "src": ["s9"]},
+    {"name": "Galba", "title": "Emperor", "years": [68, 69], "did": null, "src": ["s9"]},
+    {"name": "Vespasian", "title": "Emperor", "years": [69, 79], "did": null, "src": ["s9"]},
+    {"name": "Titus", "title": "Emperor", "years": [79, 81], "did": null, "src": ["s9"]},
+    {"name": "Domitian", "title": "Emperor", "years": [81, 96], "did": null, "src": ["s9"]},
+    {"name": "Nerva", "title": "Emperor", "years": [96, 98], "did": null, "src": ["s9"]},
+    {"name": "Trajan", "title": "Emperor", "years": [98, 117], "did": null, "src": ["s9"]},
+    {"name": "Hadrian", "title": "Emperor", "years": [117, 138], "did": null, "src": ["s9"]},
+    {"name": "Antoninus Pius", "title": "Emperor", "years": [138, 161], "did": null, "src": ["s9"]},
+    {"name": "Marcus Aurelius", "title": "Emperor", "years": [161, 180], "did": null, "src": ["s9"]},
+    {"name": "Commodus", "title": "Emperor", "years": [180, 192], "did": null, "src": ["s9"]},
+    {"name": "Pertinax", "title": "Emperor", "years": [192, 193], "did": null, "src": ["s9"]},
+    {"name": "Septimius Severus", "title": "Emperor", "years": [193, 211], "did": null, "src": ["s9"]},
+    {"name": "Caracalla", "title": "Emperor", "years": [211, 217], "did": null, "src": ["s9"]},
+    {"name": "Macrinus", "title": "Emperor", "years": [217, 218], "did": null, "src": ["s9"]},
+    {"name": "Elagabalus", "title": "Emperor", "years": [218, 222], "did": null, "src": ["s9"]},
+    {"name": "Severus Alexander", "title": "Emperor", "years": [222, 235], "did": null, "src": ["s9"]},
+    {"name": "Maximinus Thrax", "title": "Emperor", "years": [235, 238], "did": null, "src": ["s9"]},
+    {"name": "Gordian III", "title": "Emperor", "years": [238, 244], "did": null, "src": ["s9"]},
+    {"name": "Philip the Arab", "title": "Emperor", "years": [244, 249], "did": null, "src": ["s9"]},
+    {"name": "Decius", "title": "Emperor", "years": [249, 251], "did": null, "src": ["s9"]},
+    {"name": "Trebonianus Gallus", "title": "Emperor", "years": [251, 253], "did": null, "src": ["s9"]},
+    {"name": "Valerian", "title": "Emperor", "years": [253, 260], "did": null, "src": ["s9"]},
+    {"name": "Gallienus", "title": "Emperor", "years": [260, 268], "did": null, "src": ["s9"]},
+    {"name": "Claudius Gothicus", "title": "Emperor", "years": [268, 270], "did": null, "src": ["s9"]},
+    {"name": "Aurelian", "title": "Emperor", "years": [270, 275], "did": null, "src": ["s9"]},
+    {"name": "Tacitus", "title": "Emperor", "years": [275, 276], "did": null, "src": ["s9"]},
+    {"name": "Probus", "title": "Emperor", "years": [276, 282], "did": null, "src": ["s9"]},
+    {"name": "Carus", "title": "Emperor", "years": [282, 283], "did": null, "src": ["s9"]},
+    {"name": "Numerian", "title": "Emperor", "years": [283, 284], "did": null, "src": ["s9"]},
+    {"name": "Carinus", "title": "Emperor", "years": [284, 285], "did": null, "src": ["s9"]},
+    {"name": "Diocletian", "title": "Emperor", "years": [285, 305], "did": null, "src": ["s9"]},
+    {"name": "Constantius Chlorus", "title": "Emperor", "years": [305, 306], "did": null, "src": ["s9"]},
+    {"name": "Galerius", "title": "Emperor", "years": [306, 311], "did": null, "src": ["s9"]},
+    {"name": "Maxentius", "title": "Emperor", "years": [311, 312], "did": null, "src": ["s9"]},
+    {"name": "Constantine the Great", "title": "Emperor", "years": [312, 337], "did": null, "src": ["s9"]},
+    {"name": "Constantine II", "title": "Emperor", "years": [337, 340], "did": null, "src": ["s9"]},
+    {"name": "Constans", "title": "Emperor", "years": [340, 350], "did": null, "src": ["s9"]},
+    {"name": "Constantius II", "title": "Emperor", "years": [350, 361], "did": null, "src": ["s9"]},
+    {"name": "Julian", "title": "Emperor", "years": [361, 363], "did": null, "src": ["s9"]},
+    {"name": "Jovian", "title": "Emperor", "years": [363, 364], "did": null, "src": ["s9"]},
+    {"name": "Valentinian I", "title": "Emperor", "years": [364, 375], "did": null, "src": ["s9"]},
+    {"name": "Valens", "title": "Emperor", "years": [375, 378], "did": null, "src": ["s9"]},
+    {"name": "Gratian", "title": "Emperor", "years": [378, 383], "did": null, "src": ["s9"]},
+    {"name": "Valentinian II", "title": "Emperor", "years": [383, 392], "did": null, "src": ["s9"]},
+    {"name": "Theodosius I", "title": "Emperor", "years": [392, 395], "did": null, "src": ["s9"]},
+    {"name": "Honorius", "title": "Emperor", "years": [395, 423], "did": null, "src": ["s9"]}
+   ],
+   "known_people": [
+    {"name": "Boudica", "title": "British rebel leader", "years": null, "did": "Her revolt destroyed the town in AD 61.", "src": ["s1"]},
+    {"name": "Claudius", "title": "Roman emperor", "years": null, "did": "Worshipped at the great temple here.", "src": ["s2"]}
+   ],
+   "people": {
+    "count": null,
+    "language": "Latin and British",
+    "religion": "the imperial cult and Romano-British temples",
+    "food": null,
+    "clothes": null,
+    "work": "pottery, iron, grain storage",
+    "money": "Roman coins",
+    "src": ["s1", "s2"],
+    "wider": ["language"]
+   },
+   "city": {"look": "Walls and gates around a town with a vast temple and a circus.", "has": ["walls", "temple", "circus"], "area_km2": null},
+   "standing": ["temple-of-claudius", "roman-town-walls"],
+   "events": [
+    {"year": 49, "what": "The fortress becomes a colony for retired soldiers.", "src": ["s5"]},
+    {"year": 54, "what": "A great temple is dedicated to the dead emperor Claudius.", "src": ["s5"]},
+    {"year": 80, "what": "Town walls are built after Boudica's destruction.", "src": ["s1"]},
+    {"year": 250, "what": "In the 3rd century: The colony reaches its peak of population.", "src": ["s5"]},
+    {"year": 268, "what": "About 268: The defences are hastily reorganised.", "src": ["s1"]}
+   ],
+   "src": ["s1"]
+  },
+  {
+   "years": [410, 1065],
+   "title": "Saxon settlement, Danish hold and English recovery",
+   "state": "Kingdom of England",
+   "leaders": null,
+   "known_people": [
+    {"name": "Edward the Elder", "title": "king", "years": null, "did": "His army took the town from the Danes in 917.", "src": ["s1"]},
+    {"name": "Aethelstan", "title": "king", "years": null, "did": "Held a council in the town.", "src": ["s2"]}
+   ],
+   "people": {
+    "count": null,
+    "language": "Old English",
+    "religion": "Christian churches such as St Peter's",
+    "food": null,
+    "clothes": null,
+    "work": "weaving, shown by loomweights",
+    "money": null,
+    "src": ["s1", "s2"],
+    "wider": ["language"]
+   },
+   "city": {"look": null, "has": ["walls", "church"], "area_km2": null},
+   "standing": ["temple-of-claudius", "roman-town-walls"],
+   "events": [
+    {"year": 440, "what": "About 440: A strongly Saxon culture takes over.", "src": ["s2"]},
+    {"year": 917, "what": "Edward the Elder's army retakes the town from the Danes.", "src": ["s1"]},
+    {"year": 931, "what": "King Aethelstan holds a great council here.", "src": ["s2"]}
+   ],
+   "src": ["s1"]
+  },
+  {
+   "years": [1066, 1347],
+   "title": "A Norman castle town with an abbey and a port",
+   "state": "Kingdom of England",
+   "leaders": [
+    {"name": "Edward the Confessor", "title": "King", "years": [1042, 1066], "did": null, "src": ["s10"]},
+    {"name": "William the Conqueror", "title": "King", "years": [1066, 1087], "did": null, "src": ["s10"]},
+    {"name": "William II of England", "title": "King", "years": [1087, 1100], "did": null, "src": ["s10"]},
+    {"name": "Henry I of England", "title": "King", "years": [1100, 1135], "did": null, "src": ["s10"]},
+    {"name": "Stephen, King of England", "title": "King", "years": [1135, 1154], "did": null, "src": ["s10"]},
+    {"name": "Henry II of England", "title": "King", "years": [1154, 1189], "did": null, "src": ["s10"]},
+    {"name": "Richard I of England", "title": "King", "years": [1189, 1199], "did": null, "src": ["s10"]},
+    {"name": "John, King of England", "title": "King", "years": [1199, 1216], "did": null, "src": ["s10"]},
+    {"name": "Henry III of England", "title": "King", "years": [1216, 1272], "did": null, "src": ["s10"]},
+    {"name": "Edward I of England", "title": "King", "years": [1272, 1307], "did": null, "src": ["s10"]},
+    {"name": "Edward II of England", "title": "King", "years": [1307, 1327], "did": null, "src": ["s10"]},
+    {"name": "Edward III of England", "title": "King", "years": [1327, 1377], "did": null, "src": ["s10"]}
+   ],
+   "known_people": [
+    {"name": "Eudo Dapifer", "title": "steward", "years": null, "did": "Oversaw the castle building and was first steward.", "src": ["s1"]},
+    {"name": "Samuel son of Jechiel", "title": "rabbi", "years": null, "did": "Recorded in the town in 1258.", "src": ["s2"]}
+   ],
+   "people": {
+    "count": null,
+    "language": "English and Norman French",
+    "religion": "Christian, with a Jewish community",
+    "food": "fish, oysters, meat, grain",
+    "clothes": "russet woollen and linen cloth",
+    "work": "cloth, leather, fishing",
+    "money": null,
+    "src": ["s1", "s2"],
+    "wider": ["language"]
+   },
+   "city": {"look": null, "has": ["castle", "walls", "market", "port"], "area_km2": null},
+   "standing": ["temple-of-claudius", "roman-town-walls", "colchester-castle", "moot-hall"],
+   "events": [
+    {"year": 1075, "what": "About 1075: Work on the great castle halts amid a rebellion, then resumes.", "src": ["s2"]},
+    {"year": 1204, "what": "King John visits, the first of several visits.", "src": ["s2"]},
+    {"year": 1216, "what": "The castle is besieged and John takes it.", "src": ["s3"]},
+    {"year": 1247, "what": "A fulling mill is recorded in the borough.", "src": ["s2"]},
+    {"year": 1268, "what": "A synagogue stands near Stockwell Street.", "src": ["s2"]}
+   ],
+   "src": ["s1"]
+  },
+  {
+   "years": [1348, 1549],
+   "title": "Plague, then a cloth boom",
+   "state": "Kingdom of England",
+   "leaders": [
+    {"name": "Edward III of England", "title": "King", "years": [1327, 1377], "did": null, "src": ["s10"]},
+    {"name": "Richard II of England", "title": "King", "years": [1377, 1399], "did": null, "src": ["s10"]},
+    {"name": "Henry IV of England", "title": "King", "years": [1399, 1413], "did": null, "src": ["s10"]},
+    {"name": "Henry V of England", "title": "King", "years": [1413, 1422], "did": null, "src": ["s10"]},
+    {"name": "Henry VI of England", "title": "King", "years": [1422, 1461], "did": null, "src": ["s10"]},
+    {"name": "Edward IV of England", "title": "King", "years": [1461, 1470], "did": null, "src": ["s10"]},
+    {"name": "Henry VI of England", "title": "King", "years": [1470, 1471], "did": null, "src": ["s10"]},
+    {"name": "Edward IV of England", "title": "King", "years": [1471, 1483], "did": null, "src": ["s10"]},
+    {"name": "Richard III of England", "title": "King", "years": [1483, 1485], "did": null, "src": ["s10"]},
+    {"name": "Henry VII of England", "title": "King", "years": [1485, 1509], "did": null, "src": ["s10"]},
+    {"name": "Henry VIII of England", "title": "King", "years": [1509, 1547], "did": null, "src": ["s10"]},
+    {"name": "Edward VI of England", "title": "King", "years": [1547, 1553], "did": null, "src": ["s10"]}
+   ],
+   "known_people": [
+    {"name": "John Ball", "title": "preacher and rebel", "years": null, "did": "A leader of the Peasants' Revolt.", "src": ["s1"]},
+    {"name": "Thomas Audley", "title": "Lord Chancellor", "years": [1488, 1544], "did": "Colchester man who rose to be chancellor.", "src": ["s1"]},
+    {"name": "John Beche", "title": "abbot", "years": null, "did": "Last abbot of St John's Abbey.", "src": ["s1"]}
+   ],
+   "people": {
+    "count": [{"min": 7000, "max": 7000, "year": 1377}, {"min": 9000, "max": 9000, "year": 1377}],
+    "language": "English",
+    "religion": "Catholic, with secret Lollard congregations",
+    "food": "fish, butter, meat, vegetables",
+    "clothes": "grey-brown russet cloth",
+    "work": "wool cloth, leather, wool export, fishing",
+    "money": null,
+    "src": ["s2", "s1"],
+    "wider": ["language"]
+   },
+   "city": {"look": null, "has": ["castle", "walls", "market", "port"], "area_km2": null},
+   "standing": ["roman-town-walls", "colchester-castle", "moot-hall"],
+   "events": [
+    {"year": 1348, "what": "The Black Death kills up to 1500 people.", "src": ["s2"]},
+    {"year": 1377, "what": "The population reaches 7000.", "src": ["s2"]},
+    {"year": 1405, "what": "Lollard books are seized in the town.", "src": ["s2"]},
+    {"year": 1407, "what": "A footbridge spans the Colne at the Hythe.", "src": ["s2"]}
+   ],
+   "src": ["s1"]
+  },
+  {
+   "years": [1550, 1796],
+   "title": "Flemish weavers, martyrs, siege and new houses",
+   "state": "Kingdom of England, then Great Britain",
+   "leaders": [
+    {"name": "Edward VI of England", "title": "King", "years": [1547, 1553], "did": null, "src": ["s10"]},
+    {"name": "Mary I", "title": "Queen", "years": [1553, 1558], "did": null, "src": ["s10"]},
+    {"name": "Elizabeth I of England", "title": "Queen", "years": [1558, 1603], "did": null, "src": ["s10"]},
+    {"name": "James VI and I", "title": "King", "years": [1603, 1625], "did": null, "src": ["s10"]},
+    {"name": "Charles I of England", "title": "King", "years": [1625, 1649], "did": null, "src": ["s10"]},
+    {"name": "Charles II of England", "title": "King", "years": [1660, 1685], "did": null, "src": ["s10"]},
+    {"name": "James II of England", "title": "King", "years": [1685, 1688], "did": null, "src": ["s10"]},
+    {"name": "Mary II of England", "title": "Queen", "years": [1689, 1694], "did": null, "src": ["s10"]},
+    {"name": "William III of England", "title": "King", "years": [1694, 1702], "did": null, "src": ["s10"]},
+    {"name": "Anne of Great Britain", "title": "Queen", "years": [1702, 1707], "did": null, "src": ["s10"]},
+    {"name": "Anne of Great Britain", "title": "Queen", "years": [1707, 1714], "did": null, "src": ["s11"]},
+    {"name": "George I of Great Britain", "title": "King", "years": [1714, 1727], "did": null, "src": ["s11"]},
+    {"name": "George II of Great Britain", "title": "King", "years": [1727, 1760], "did": null, "src": ["s11"]},
+    {"name": "George III of Great Britain", "title": "King", "years": [1760, 1801], "did": null, "src": ["s11"]}
+   ],
+   "known_people": [
+    {"name": "William Gilbert", "title": "scientist and physician", "years": [1544, 1603], "did": "Colchester-born pioneer of magnetism.", "src": ["s1"]},
+    {"name": "Margaret Cavendish", "title": "poet and philosopher", "years": [1623, 1673], "did": "Colchester-born writer.", "src": ["s1"]},
+    {"name": "Charles Lucas", "title": "royalist soldier", "years": [1613, 1648], "did": "Local royalist of the civil war siege.", "src": ["s1"]},
+    {"name": "Philip Morant", "title": "parish priest and historian", "years": [1700, 1770], "did": "Wrote the history of Essex.", "src": ["s1"]}
+   ],
+   "people": {
+    "count": null,
+    "language": "English, with Flemish among newcomers",
+    "religion": "Protestant, after burnings under Mary",
+    "food": null,
+    "clothes": "bay cloth made under quality control",
+    "work": "bays and other cloth",
+    "money": null,
+    "src": ["s1"]
+   },
+   "city": {"look": null, "has": ["walls", "market"], "area_km2": null},
+   "standing": ["roman-town-walls", "colchester-castle", "moot-hall", "hollytrees-house"],
+   "events": [
+    {"year": 1550, "what": "Weavers from Flanders settle and revive the cloth trade.", "src": ["s1"]},
+    {"year": 1553, "what": "Protestants are burned at the castle under Mary I.", "src": ["s1"]},
+    {"year": 1718, "what": "Hollytrees House is built for Elizabeth Cornelisen.", "src": ["s4"]}
+   ],
+   "src": ["s1"]
+  },
+  {
+   "years": [1797, 1900],
+   "title": "A garrison town",
+   "state": "Great Britain, then United Kingdom",
+   "leaders": [
+    {"name": "George III of Great Britain", "title": "King", "years": [1760, 1801], "did": null, "src": ["s11"]},
+    {"name": "George III of Great Britain", "title": "King", "years": [1801, 1820], "did": null, "src": ["s12"]},
+    {"name": "George IV of the United Kingdom", "title": "King", "years": [1820, 1830], "did": null, "src": ["s12"]},
+    {"name": "William IV", "title": "King", "years": [1830, 1837], "did": null, "src": ["s12"]},
+    {"name": "Victoria", "title": "Queen", "years": [1837, 1900], "did": null, "src": ["s12"]}
+   ],
+   "known_people": [
+    {"name": "Jane Taylor", "title": "poet", "years": [1783, 1824], "did": "Wrote Twinkle Twinkle Little Star while here.", "src": ["s1"]},
+    {"name": "George Biddell Airy", "title": "astronomer", "years": [1801, 1892], "did": "Attended the grammar school.", "src": ["s1"]},
+    {"name": "Charles Spurgeon", "title": "preacher", "years": [1834, 1892], "did": "Listed among Colchester's people.", "src": ["s1"]},
+    {"name": "William I", "title": "king of England", "years": null, "did": "Named as builder of the castle.", "src": ["s3"]}
+   ],
+   "people": {
+    "count": null,
+    "language": "English",
+    "religion": "Church of England and Baptists",
+    "food": null,
+    "clothes": null,
+    "work": "the army garrison and its supply",
+    "money": null,
+    "src": ["s1", "s2"]
+   },
+   "city": {"look": null, "has": ["walls", "barracks"], "area_km2": null},
+   "standing": ["roman-town-walls", "colchester-castle", "moot-hall", "hollytrees-house", "jumbo-water-tower"],
+   "events": [
+    {"year": 1797, "what": "The town becomes headquarters of an army district.", "src": ["s1"]},
+    {"year": 1855, "what": "Wooden huts for 5000 soldiers go up.", "src": ["s2"]},
+    {"year": 1883, "what": "The Jumbo water tower is completed.", "src": ["s1"]}
+   ],
+   "src": ["s1"]
+  }
+ ],
+ "places": [
+  {
+   "id": "temple-of-claudius",
+   "name": "Temple of Claudius",
+   "kind": "temple",
+   "years": [49, 1080],
+   "where": {"text": "under the castle site", "near": "center", "metres": 123, "bearing": 177},
+   "size": {"width": null, "depth": null, "height": null, "text": null},
+   "made_of": ["marble", "stone"],
+   "look": "Largest classical temple in Britain.",
+   "changes": [{"year": 54, "what": "The temple is dedicated to Claudius.", "src": ["s2"]}],
+   "sure": {"level": "partly", "why": "destroyed and rebuilt, end by the page"},
+   "src": ["s5"]
+  },
+  {
+   "id": "roman-town-walls",
+   "name": "Roman town walls",
+   "kind": "walls",
+   "years": [80, 1900],
+   "where": {"text": "around the old town", "near": "center", "metres": 0, "bearing": 0},
+   "size": {"width": null, "depth": null, "height": null, "text": null},
+   "made_of": null,
+   "look": "Roman wall with gates and later bastions.",
+   "changes": [{"year": 1382, "what": "Bastion towers are added.", "src": ["s2"]}],
+   "sure": {"level": "documented", "why": "built 65 to 80 and still in use"},
+   "src": ["s1"]
+  },
+  {
+   "id": "colchester-castle",
+   "name": "Colchester Castle",
+   "kind": "keep",
+   "years": [1076, 1900],
+   "where": {"text": "town centre", "near": "center", "metres": 122, "bearing": 180},
+   "size": {"width": null, "depth": null, "height": null, "text": null},
+   "made_of": ["stone", "Roman tile"],
+   "look": "Huge Norman keep on the temple vaults.",
+   "changes": [{"year": 1649, "what": "A survey condemns the building.", "src": ["s3"]}],
+   "sure": {"level": "documented", "why": "built about 1076"},
+   "src": ["s3"]
+  },
+  {
+   "id": "moot-hall",
+   "name": "Moot Hall",
+   "kind": "town hall",
+   "years": [1277, 1843],
+   "where": {"text": "High Street", "near": "center", "metres": 0, "bearing": 0},
+   "size": {"width": null, "depth": null, "height": null, "text": null},
+   "made_of": null,
+   "look": "The medieval town hall.",
+   "changes": [],
+   "sure": {"level": "documented", "why": "recorded 1277, demolished 1843"},
+   "src": ["s1"]
+  },
+  {
+   "id": "hollytrees-house",
+   "name": "Hollytrees House",
+   "kind": "house",
+   "years": [1718, 1900],
+   "where": {"text": "beside the castle", "near": "center", "metres": 202, "bearing": 152},
+   "size": {"width": null, "depth": null, "height": null, "text": null},
+   "made_of": ["brick", "tile"],
+   "look": "A townhouse with holly trees.",
+   "changes": [],
+   "sure": {"level": "documented", "why": "page gives the building year"},
+   "src": ["s4"]
+  },
+  {
+   "id": "jumbo-water-tower",
+   "name": "Jumbo water tower",
+   "kind": "water tower",
+   "years": [1883, 1900],
+   "where": {"text": "by Balkerne Gate", "near": "center", "metres": 0, "bearing": 0},
+   "size": {"width": null, "depth": null, "height": 33.5, "text": null},
+   "made_of": null,
+   "look": "Very large water tower with elephant vane.",
+   "changes": [],
+   "sure": {"level": "documented", "why": "page gives height"},
+   "src": ["s1"]
+  }
+ ],
+ "open": ["How large was the town in early Saxon times?", "Was there any link between Camulodunon and the Camelot of legend?"],
+ "sources": {
+  "s1": {"title": "Colchester (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Colchester"},
+  "s2": {"title": "History of Colchester (Wikipedia)", "url": "https://en.wikipedia.org/wiki/History_of_Colchester"},
+  "s3": {"title": "Colchester Castle (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Colchester_Castle"},
+  "s4": {"title": "Hollytrees Museum (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Hollytrees_Museum"},
+  "s5": {"title": "Temple of Claudius, Colchester (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Temple_of_Claudius,_Colchester"},
+  "s9": {"title": "Rulers: Roman Empire", "url": "https://www.wikidata.org/wiki/Q2277"},
+  "s10": {"title": "Rulers: Kingdom of England", "url": "https://www.wikidata.org/wiki/Q179876"},
+  "s11": {"title": "Rulers: Great Britain", "url": "https://www.wikidata.org/wiki/Q161885"},
+  "s12": {"title": "Rulers: United Kingdom", "url": "https://www.wikidata.org/wiki/Q174193"}
+ }
+}

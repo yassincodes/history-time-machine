@@ -96,7 +96,7 @@
     "src": ["s1", "s3", "s2"]
    },
    "city": {"look": "A grid and broad avenues half built between river and creek.", "has": null, "area_km2": null},
-   "standing": ["old-stone-house", "white-house", "united-states-capitol", "tudor-place"],
+   "standing": ["old-stone-house", "white-house", "united-states-capitol"],
    "events": [
     {"year": 1790, "what": "The Residence Act fixes a capital on the Potomac.", "src": ["s2"]},
     {"year": 1791, "what": "Ellicott's team surveys the federal territory.", "src": ["s2"]},
@@ -123,7 +123,7 @@
     {"name": "Franklin Pierce", "title": "President", "years": [1853, 1857], "did": null, "src": ["s13"]},
     {"name": "James Buchanan", "title": "President", "years": [1857, 1861], "did": null, "src": ["s13"]}
    ],
-   "known_people": [{"name": "James Smithson", "title": "known here", "years": null, "did": null, "src": ["s1"]}],
+   "known_people": null,
    "people": {
     "count": [{"min": 23364, "max": 23364, "year": 1840}, {"min": 61122, "max": 61122, "year": 1860}],
     "language": "English",
@@ -135,7 +135,7 @@
     "src": ["s3", "s1", "s2"]
    },
    "city": {"look": null, "has": ["harbour"], "area_km2": null},
-   "standing": ["old-stone-house", "white-house", "united-states-capitol", "tudor-place", "st-john-s-episcopal-church", "smithsonian-institution-building"],
+   "standing": ["old-stone-house", "white-house", "united-states-capitol", "st-john-s-episcopal-church", "smithsonian-institution-building"],
    "events": [
     {"year": 1815, "what": "The Washington City Canal begins operating.", "src": ["s3"]},
     {"year": 1828, "what": "Work starts on the Chesapeake and Ohio Canal.", "src": ["s2"]},
@@ -167,7 +167,7 @@
     "src": ["s1", "s3", "s2"]
    },
    "city": {"look": "Unpaved streets and poor sanitation.", "has": null, "area_km2": null},
-   "standing": ["old-stone-house", "white-house", "united-states-capitol", "tudor-place", "st-john-s-episcopal-church", "smithsonian-institution-building"],
+   "standing": ["old-stone-house", "white-house", "united-states-capitol", "st-john-s-episcopal-church", "smithsonian-institution-building"],
    "events": [
     {"year": 1861, "what": "War brings growth and many freed slaves.", "src": ["s1"]},
     {"year": 1862, "what": "Slavery is ended in the district.", "src": ["s1"]},
@@ -205,7 +205,7 @@
     "src": ["s3", "s1", "s7", "s2"]
    },
    "city": {"look": "Grid streets, diagonal avenues, streetcars and a tall white obelisk.", "has": ["harbour"], "area_km2": null},
-   "standing": ["old-stone-house", "white-house", "united-states-capitol", "tudor-place", "st-john-s-episcopal-church", "smithsonian-institution-building", "washington-monument"],
+   "standing": ["old-stone-house", "white-house", "united-states-capitol", "st-john-s-episcopal-church", "smithsonian-institution-building", "washington-monument"],
    "events": [
     {"year": 1878, "what": "A three-member board becomes the permanent government.", "src": ["s2"]},
     {"year": 1884, "what": "The Washington Monument is completed.", "src": ["s2"]},
@@ -256,19 +256,6 @@
    "src": ["s1"]
   },
   {
-   "id": "tudor-place",
-   "name": "Tudor Place",
-   "kind": "residence",
-   "years": [1794, 1900],
-   "where": {"text": "Georgetown", "near": null, "metres": null, "bearing": null},
-   "size": {"width": null, "depth": null, "height": null, "text": null},
-   "made_of": null,
-   "look": "a private residence",
-   "changes": [],
-   "sure": {"level": "partly", "why": "the page gives the year built"},
-   "src": ["s1"]
-  },
-  {
    "id": "st-john-s-episcopal-church",
    "name": "St. John's Episcopal Church",
    "kind": "church",
@@ -299,7 +286,7 @@
    "name": "Washington Monument",
    "kind": "monument",
    "years": [1884, 1900],
-   "where": {"text": "National Mall", "near": "center", "metres": 2360, "bearing": 224},
+   "where": {"text": "National Mall", "near": "center", "metres": 12892, "bearing": 189},
    "size": {"width": null, "depth": null, "height": null, "text": null},
    "made_of": ["stone"],
    "look": "a very tall stone obelisk",

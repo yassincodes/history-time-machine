@@ -107,6 +107,7 @@
    "standing": ["the-castle-keep", "black-gate", "st-nicholas-church", "town-walls", "old-tyne-bridge"],
    "events": [
     {"year": 1080, "what": "Robert Curthose raises a wooden castle.", "src": ["s1"]},
+    {"year": 1080, "what": "The place, called Monkchester, gets a new castle.", "src": ["s1"]},
     {"year": 1095, "what": "Earl Robert de Mowbray rebels and the king sends an army.", "src": ["s2"]},
     {"year": 1172, "what": "Henry II begins a rectangular stone keep.", "src": ["s2"]},
     {"year": 1174, "what": "William the Lion, king of Scots, is held prisoner here.", "src": ["s1"]},
@@ -135,14 +136,14 @@
    ],
    "known_people": null,
    "people": {
-    "count": [{"min": 3000, "max": 3000, "year": 1350}],
+    "count": null,
     "language": "northern English dialect",
     "religion": "Catholic, with friaries inside the walls",
     "food": null,
     "clothes": null,
     "work": "wool and corn trade, merchant guilds",
     "money": null,
-    "src": ["s2", "s1", "s3"],
+    "src": ["s1", "s2", "s3"],
     "wider": ["language"]
    },
    "city": {
@@ -154,8 +155,7 @@
    "events": [
     {"year": 1339, "what": "Flood damages the stone bridge and its chapel.", "src": ["s8"]},
     {"year": 1350, "what": "The town holds off the Scots three times in the century.", "src": ["s1"]},
-    {"year": 1400, "what": "The town becomes a county of its own.", "src": ["s1"]},
-    {"year": 1400, "what": "The place, called Monkchester, gets a new castle.", "src": ["s1"]}
+    {"year": 1400, "what": "The town becomes a county of its own.", "src": ["s1"]}
    ],
    "src": ["s1"]
   },

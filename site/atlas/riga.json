@@ -1,0 +1,331 @@
+{
+ "id": "riga",
+ "name": "Riga",
+ "at": [56.9489, 24.1064],
+ "years": [150, 1900],
+ "about": "A trading port near the mouth of the Daugava that German bishops and merchants made a Hanseatic town.",
+ "eras": [
+  {
+   "years": [150, 1200],
+   "title": "A natural harbour settlement and trading place of the Livs",
+   "state": "Livs",
+   "leaders": null,
+   "known_people": [
+    {"name": "Meinhard of Segeberg", "title": "monk and missionary", "years": null, "did": "Preached to the Livs; died at Uexkull.", "src": ["s1"]},
+    {"name": "Berthold", "title": "bishop", "years": null, "did": "Led a crusade of forced Christianization in 1198.", "src": ["s2"]}
+   ],
+   "people": {
+    "count": null,
+    "language": null,
+    "religion": "Livs kept pagan worship; Christianity had already reached Latvia",
+    "food": null,
+    "clothes": null,
+    "work": "port trade; warehouses held corn, flax and hides",
+    "money": null,
+    "src": ["s1", "s2"]
+   },
+   "city": {"look": "A sheltered harbour with dwellings and warehouses.", "has": ["harbour", "warehouses"], "area_km2": null},
+   "standing": [],
+   "events": [
+    {"year": 1150, "what": "In the 12th century: German traders visit more often, coming by way of Gotland.", "src": ["s2"]},
+    {"year": 1158, "what": "Shipwrecked Bremen merchants set up a trading post near the river mouth.", "src": ["s2"]},
+    {"year": 1184, "what": "The missionary monk Meinhard arrives from Gotland.", "src": ["s2"]},
+    {"year": 1198, "what": "Bishop Berthold arrives with crusaders and forces baptism.", "src": ["s2"]}
+   ],
+   "src": ["s1"]
+  },
+  {
+   "years": [1201, 1281],
+   "title": "Bishop Albert's town, with its own council",
+   "state": "Bishop of Riga",
+   "leaders": [{"name": "Albert", "title": "bishop of Livonia", "years": [1199, 1229], "did": ["Moved his see to Riga and fortified the town."], "src": ["s1"]}],
+   "known_people": [
+    {"name": "Theodoric of Estonia", "title": "monk", "years": null, "did": "Founded the Order of Sword Brothers in 1202.", "src": ["s2"]},
+    {"name": "Valdemar", "title": "king of Denmark", "years": null, "did": "Held Livonian lands, returning them to Albert in 1222.", "src": ["s2"]}
+   ],
+   "people": {
+    "count": null,
+    "language": "German among merchants; Liv among local people",
+    "religion": "Catholic Christianity, imposed on the Livs",
+    "food": null,
+    "clothes": null,
+    "work": "fishing, herding, trade, then crafts in bone, wood, amber and iron",
+    "money": "coins minted in Riga from 1211",
+    "src": ["s2", "s1"]
+   },
+   "city": {"look": null, "has": ["walls", "harbour", "hospital", "school", "cathedral"], "area_km2": null},
+   "standing": ["riga-cathedral", "st-peter-s-church", "st-james-s-cathedral"],
+   "events": [
+    {"year": 1201, "what": "Albert moves the Livonian bishopric to Riga.", "src": ["s2"]},
+    {"year": 1202, "what": "The Order of Sword Brothers is founded to guard conquest and trade.", "src": ["s2"]},
+    {"year": 1215, "what": "Fire devastates the oldest parts of the town.", "src": ["s2"]},
+    {"year": 1221, "what": "Merchant citizens win self-rule and a city constitution.", "src": ["s2"]},
+    {"year": 1225, "what": "Citizens stop paying the bishop's tax and elect their council.", "src": ["s2"]}
+   ],
+   "src": ["s1"]
+  },
+  {
+   "years": [1282, 1560],
+   "title": "A Hanseatic city, at odds with the Livonian Order",
+   "state": "State of the Teutonic Order",
+   "leaders": null,
+   "known_people": null,
+   "people": {
+    "count": null,
+    "language": "German; Latvian used in a Lutheran church from 1523",
+    "religion": "Catholic, then Lutheran from the Reformation",
+    "food": "beer",
+    "clothes": null,
+    "work": "Hanseatic trade, brewing, crafts",
+    "money": null,
+    "src": ["s11", "s3"]
+   },
+   "city": {"look": null, "has": ["walls", "market", "harbour"], "area_km2": null},
+   "standing": ["riga-cathedral", "st-peter-s-church", "st-james-s-cathedral"],
+   "events": [
+    {"year": 1282, "what": "Riga is a member of the Hanseatic League.", "src": ["s2"]},
+    {"year": 1412, "what": "The council bars non-German craftsmen from brewing and selling beer.", "src": ["s3"]},
+    {"year": 1416, "what": "Unmarried foreign merchants found the Brotherhood of the Blackheads.", "src": ["s3"]},
+    {"year": 1524, "what": "Iconoclasts attack a statue of the Virgin in the cathedral.", "src": ["s1"]},
+    {"year": 1537, "what": "Work starts on earth ramparts replacing the old walls.", "src": ["s3"]}
+   ],
+   "src": ["s1"]
+  },
+  {
+   "years": [1561, 1620],
+   "title": "A free imperial city for twenty years, then under Poland-Lithuania",
+   "state": "Kingdom of Poland and Commonwealth",
+   "leaders": null,
+   "known_people": [
+    {"name": "Francis Nienstedt", "title": "burgomaster", "years": null, "did": "Founded a shelter for old and poor widows.", "src": ["s3"]},
+    {"name": "Richard Hakluyt", "title": "English geographer", "years": null, "did": "Wrote the city's name as Rie in 1589.", "src": ["s1"]}
+   ],
+   "people": {
+    "count": null,
+    "language": "German; Latvian",
+    "religion": "Lutheran and Catholic",
+    "food": null,
+    "clothes": null,
+    "work": "trade and crafts",
+    "money": null,
+    "src": ["s11", "s2"]
+   },
+   "city": {"look": null, "has": ["walls", "harbour"], "area_km2": null},
+   "standing": ["riga-cathedral", "st-peter-s-church", "st-james-s-cathedral"],
+   "events": [
+    {"year": 1561, "what": "The Livonian Order ends; Riga is a free imperial city.", "src": ["s1"]},
+    {"year": 1581, "what": "Riga passes to the Polish-Lithuanian Commonwealth.", "src": ["s1"]},
+    {"year": 1594, "what": "Burgomaster Francis Nienstedt founds a shelter for poor widows.", "src": ["s3"]}
+   ],
+   "src": ["s1"]
+  },
+  {
+   "years": [1621, 1709],
+   "title": "Swedish rule",
+   "state": "Kingdom of Sweden",
+   "leaders": [
+    {"name": "Sigismund III Vasa", "title": "King", "years": [1587, 1632], "did": null, "src": ["s12"]},
+    {"name": "Gustavus Adolphus of Sweden", "title": "King", "years": [1611, 1632], "did": null, "src": ["s13"]},
+    {"name": "Władysław IV Vasa", "title": "King", "years": [1632, 1648], "did": null, "src": ["s12"]},
+    {"name": "Christina of Sweden", "title": "Queen", "years": [1632, 1654], "did": null, "src": ["s13"]},
+    {"name": "John II Casimir Vasa", "title": "King", "years": [1648, 1668], "did": null, "src": ["s12"]},
+    {"name": "Charles X Gustav of Sweden", "title": "King", "years": [1654, 1660], "did": null, "src": ["s13"]},
+    {"name": "Charles XI of Sweden", "title": "King", "years": [1660, 1697], "did": null, "src": ["s13"]},
+    {"name": "Michał Korybut Wiśniowiecki", "title": "King", "years": [1669, 1673], "did": null, "src": ["s12"]},
+    {"name": "John III Sobieski", "title": "King", "years": [1674, 1696], "did": null, "src": ["s12"]},
+    {"name": "Augustus II the Strong", "title": "King", "years": [1697, 1706], "did": null, "src": ["s12"]},
+    {"name": "Carl XII of Sweden", "title": "King", "years": [1697, 1718], "did": null, "src": ["s13"]},
+    {"name": "Stanisław Leszczyński", "title": "King", "years": [1706, 1709], "did": null, "src": ["s12"]},
+    {"name": "Augustus II the Strong", "title": "King", "years": [1709, 1733], "did": null, "src": ["s12"]}
+   ],
+   "known_people": [
+    {"name": "Erik Dahlbergh", "title": "engineer and later governor-general", "years": null, "did": "Supervised Riga's fortification works.", "src": ["s3"]},
+    {"name": "David Caspari", "title": "cathedral school rector", "years": null, "did": "Headed the cathedral school in the late 17th century.", "src": ["s10"]}
+   ],
+   "people": {
+    "count": null,
+    "language": "German, Swedish and Latvian in churches",
+    "religion": "Lutheran",
+    "food": null,
+    "clothes": null,
+    "work": "trade, building of fortifications",
+    "money": null,
+    "src": ["s11", "s3"]
+   },
+   "city": {"look": null, "has": ["walls", "harbour", "school"], "area_km2": null},
+   "standing": ["riga-cathedral", "st-peter-s-church", "st-james-s-cathedral", "swedish-gate", "dannenstern-house"],
+   "events": [
+    {"year": 1621, "what": "Gustavus Adolphus of Sweden takes Riga.", "src": ["s2"]},
+    {"year": 1640, "what": "Swedish-financed fortifications are built under Erik Dahlbergh.", "src": ["s3"]},
+    {"year": 1656, "what": "The city withstands a Russian siege.", "src": ["s2"]},
+    {"year": 1698, "what": "The Swedish Gate is built.", "src": ["s3"]},
+    {"year": 1709, "what": "Russians besiege the plague-stricken city.", "src": ["s1"]}
+   ],
+   "src": ["s1"]
+  },
+  {
+   "years": [1710, 1849],
+   "title": "Russian rule; a governor's seat",
+   "state": "Tsardom of Russia and Russian Empire",
+   "leaders": [
+    {"name": "Peter the Great", "title": "Tsar", "years": [1682, 1725], "did": null, "src": ["s14"]},
+    {"name": "Carl XII of Sweden", "title": "King", "years": [1697, 1718], "did": null, "src": ["s13"]},
+    {"name": "Augustus II the Strong", "title": "King", "years": [1709, 1733], "did": null, "src": ["s12"]},
+    {"name": "Ulrika Eleonora I of Sweden", "title": "Queen", "years": [1718, 1720], "did": null, "src": ["s13"]},
+    {"name": "Frederick I of Sweden", "title": "King", "years": [1720, 1751], "did": null, "src": ["s13"]},
+    {"name": "Catherine I of Russia", "title": "Empress", "years": [1725, 1727], "did": null, "src": ["s14"]},
+    {"name": "Peter II of Russia", "title": "Emperor", "years": [1727, 1730], "did": null, "src": ["s14"]},
+    {"name": "Anna I of Russia", "title": "Empress", "years": [1730, 1740], "did": null, "src": ["s14"]},
+    {"name": "Ivan VI of Russia", "title": "Emperor", "years": [1740, 1741], "did": null, "src": ["s14"]},
+    {"name": "Elizabeth I of Russia", "title": "Empress", "years": [1741, 1762], "did": null, "src": ["s14"]},
+    {"name": "Catherine II of Russia", "title": "Empress", "years": [1762, 1796], "did": null, "src": ["s14"]},
+    {"name": "Paul I of Russia", "title": "Emperor", "years": [1796, 1801], "did": null, "src": ["s14"]},
+    {"name": "Alexander I of Russia", "title": "Emperor", "years": [1801, 1825], "did": null, "src": ["s14"]},
+    {"name": "Nicholas I of Russia", "title": "Emperor", "years": [1825, 1855], "did": null, "src": ["s14"]}
+   ],
+   "known_people": [
+    {"name": "Johann Gottfried Herder", "title": "German philosopher", "years": [1744, 1803], "did": "Counted among the city's notable people.", "src": ["s1"]},
+    {"name": "Barbara von Krudener", "title": "author and mystic", "years": [1764, 1824], "did": "Baltic German writer born in the city.", "src": ["s1"]},
+    {"name": "Ivan Krylov", "title": "Russian fable writer", "years": [1769, 1844], "did": "Counted among the city's notable people.", "src": ["s1"]},
+    {"name": "Kristjan Jaak Peterson", "title": "Estonian poet", "years": [1801, 1822], "did": "Counted among the city's notable people.", "src": ["s1"]}
+   ],
+   "people": {
+    "count": null,
+    "language": "German as the official language of administration",
+    "religion": "Lutheran; an Orthodox church was begun in 1814",
+    "food": null,
+    "clothes": null,
+    "work": "port trade; storing flour and supplies",
+    "money": null,
+    "src": ["s2", "s3", "s11"]
+   },
+   "city": {"look": null, "has": ["walls", "harbour"], "area_km2": null},
+   "standing": ["riga-cathedral", "st-peter-s-church", "st-james-s-cathedral", "swedish-gate", "dannenstern-house"],
+   "events": [
+    {"year": 1721, "what": "The Treaty of Nystad confirms Russia's hold.", "src": ["s2"]},
+    {"year": 1750, "what": "Merchants found Riga's first Freemason lodge.", "src": ["s3"]},
+    {"year": 1801, "what": "Riga becomes the seat of the Baltic governor-general.", "src": ["s3"]},
+    {"year": 1812, "what": "Napoleon's troops use St James's as a food store.", "src": ["s11"]}
+   ],
+   "src": ["s1"]
+  },
+  {
+   "years": [1850, 1900],
+   "title": "A great industrial port and centre of Latvian awakening",
+   "state": "Tsardom of Russia and Russian Empire",
+   "leaders": [
+    {"name": "Nicholas I of Russia", "title": "Emperor", "years": [1825, 1855], "did": null, "src": ["s14"]},
+    {"name": "Alexander II of Russia", "title": "Emperor", "years": [1855, 1881], "did": null, "src": ["s14"]},
+    {"name": "Alexander III of Russia", "title": "Emperor", "years": [1881, 1894], "did": null, "src": ["s14"]},
+    {"name": "Nicholas II of Russia", "title": "Emperor", "years": [1894, 1900], "did": null, "src": ["s14"]}
+   ],
+   "known_people": [
+    {"name": "Reinhold Georg Schmaeling", "title": "architect", "years": [1840, 1917], "did": "Directed work inside St Peter's Church.", "src": ["s9"]},
+    {"name": "Charlotte Wahl", "title": "philanthropist", "years": [1817, 1899], "did": "Latvian-born benefactor of the city.", "src": ["s1"]}
+   ],
+   "people": {
+    "count": [{"min": 282000, "max": 282000, "year": 1897}],
+    "language": "Latvian, German, Russian, Yiddish, Polish",
+    "religion": "Lutheran, Orthodox and Jewish",
+    "food": null,
+    "clothes": null,
+    "work": "industry, port and timber export",
+    "money": null,
+    "src": ["s2", "s1"]
+   },
+   "city": {"look": "New apartment blocks rising outside the former city walls.", "has": ["harbour", "theatre"], "area_km2": null},
+   "standing": ["riga-cathedral", "st-peter-s-church", "st-james-s-cathedral", "swedish-gate", "dannenstern-house"],
+   "events": [
+    {"year": 1868, "what": "The Riga Latvian Association is founded.", "src": ["s2"]},
+    {"year": 1873, "what": "The first national song festival is held.", "src": ["s2"]},
+    {"year": 1891, "what": "Russian replaces German as the official language.", "src": ["s2"]},
+    {"year": 1897, "what": "The council decides the city needs a second theatre.", "src": ["s4"]}
+   ],
+   "src": ["s1"]
+  }
+ ],
+ "places": [
+  {
+   "id": "riga-cathedral",
+   "name": "Riga Cathedral",
+   "kind": "church",
+   "years": [1211, 1900],
+   "where": {"text": "old town", "near": "center", "metres": 126, "bearing": 285},
+   "size": {"width": null, "depth": null, "height": null, "text": null},
+   "made_of": null,
+   "look": "Founded by Bishop Albert near the river.",
+   "changes": [{"year": 1882, "what": "The Walcker organ is built.", "src": ["s10"]}],
+   "sure": {"level": "documented", "why": "the page gives the founding year"},
+   "src": ["s10"]
+  },
+  {
+   "id": "st-peter-s-church",
+   "name": "St. Peter's Church",
+   "kind": "church",
+   "years": [1209, 1900],
+   "where": {"text": "old town", "near": "center", "metres": 239, "bearing": 131},
+   "size": {"width": null, "depth": null, "height": null, "text": null},
+   "made_of": null,
+   "look": "Parish church with a tall tower that fell in 1666.",
+   "changes": [{"year": 1456, "what": "The old church is reconstructed.", "src": ["s9"]}],
+   "sure": {"level": "documented", "why": "first mentioned 1209"},
+   "src": ["s9"]
+  },
+  {
+   "id": "st-james-s-cathedral",
+   "name": "St. James's Cathedral",
+   "kind": "church",
+   "years": [1225, 1900],
+   "where": {"text": "Jekaba street", "near": "center", "metres": 235, "bearing": 334},
+   "size": {"width": null, "depth": null, "height": null, "text": null},
+   "made_of": null,
+   "look": "Early Gothic church turned into a basilica.",
+   "changes": [],
+   "sure": {"level": "documented", "why": "dedicated 1225"},
+   "src": ["s11"]
+  },
+  {
+   "id": "swedish-gate",
+   "name": "Swedish Gate",
+   "kind": "gate",
+   "years": [1698, 1900],
+   "where": {"text": "old town", "near": "center", "metres": 0, "bearing": 0},
+   "size": {"width": null, "depth": null, "height": null, "text": null},
+   "made_of": null,
+   "look": "A town gate of the Swedish period.",
+   "changes": [],
+   "sure": {"level": "estimated", "why": "the page gives only the building year"},
+   "src": ["s3"]
+  },
+  {
+   "id": "dannenstern-house",
+   "name": "Dannenstern House",
+   "kind": "house",
+   "years": [1696, 1900],
+   "where": {"text": "21 Marstalu street", "near": "center", "metres": 0, "bearing": 0},
+   "size": {"width": null, "depth": null, "height": null, "text": null},
+   "made_of": null,
+   "look": "A townhouse.",
+   "changes": [],
+   "sure": {"level": "estimated", "why": "standing to 1900 not stated"},
+   "src": ["s3"]
+  }
+ ],
+ "open": [
+  "Where did the people of the early Duna settlement come from?",
+  "How many lived in medieval Riga?",
+  "What was the size of the main buildings? The pages read give none."
+ ],
+ "sources": {
+  "s1": {"title": "Riga (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Riga"},
+  "s2": {"title": "History of Riga (Wikipedia)", "url": "https://en.wikipedia.org/wiki/History_of_Riga"},
+  "s3": {"title": "Timeline of Riga (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Timeline_of_Riga"},
+  "s4": {"title": "Latvian National Theatre (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Latvian_National_Theatre"},
+  "s9": {"title": "St. Peter's Church, Riga (Wikipedia)", "url": "https://en.wikipedia.org/wiki/St._Peter%27s_Church,_Riga"},
+  "s10": {"title": "Riga Cathedral (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Riga_Cathedral"},
+  "s11": {"title": "St. James's Cathedral, Riga (Wikipedia)", "url": "https://en.wikipedia.org/wiki/St._James%27s_Cathedral,_Riga"},
+  "s12": {"title": "Rulers: Kingdom of Poland and Commonwealth", "url": "https://www.wikidata.org/wiki/Q172107"},
+  "s13": {"title": "Rulers: Kingdom of Sweden", "url": "https://www.wikidata.org/wiki/Q34"},
+  "s14": {"title": "Rulers: Tsardom of Russia and Russian Empire", "url": "https://www.wikidata.org/wiki/Q34266"}
+ }
+}

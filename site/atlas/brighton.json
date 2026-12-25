@@ -2,11 +2,11 @@
  "id": "brighton",
  "name": "Brighton",
  "at": [50.8208, -0.1375],
- "years": [-3650, 1900],
+ "years": [-3500, 1900],
  "about": "A Sussex fishing village on the Channel that became a great seaside resort.",
  "eras": [
   {
-   "years": [-3650, 42],
+   "years": [-3500, 42],
    "title": "Camps and hillforts on the downs",
    "state": "Celtic Britons",
    "leaders": null,
@@ -25,7 +25,7 @@
    "city": {"look": "Earthwork enclosures on the chalk hills above the shore. [1]", "has": null, "area_km2": null},
    "standing": ["hollingbury-castle"],
    "events": [
-    {"year": -3650, "what": "About 3650 BC: Activity begins at the Neolithic causewayed camp on Whitehawk Hill.", "src": ["s3"]},
+    {"year": -3500, "what": "Activity begins at the Neolithic causewayed camp on Whitehawk Hill.", "src": ["s1"]},
     {"year": -150, "what": "In the 2nd century BC: An Iron Age hillfort with earthwork walls stands on Hollingbury Hill.", "src": ["s1"]}
    ],
    "src": ["s1"]
@@ -99,8 +99,7 @@
    "city": {"look": "Villas and farm settlements, a stream running along the valley. [1]", "has": null, "area_km2": null},
    "standing": ["hollingbury-castle"],
    "events": [
-    {"year": 100, "what": "About 100: A Roman villa is built near what is now Preston Park.", "src": ["s3"]},
-    {"year": 270, "what": "About 270: Fire destroys the Roman villa at Preston Park.", "src": ["s3"]},
+    {"year": 50, "what": "In the 1st century: Romans build villas; native farming settlements grow around them.", "src": ["s1"]},
     {"year": 410, "what": "Roman forces withdraw; the coast is later lost to Saxon raiders.", "src": ["s2"]}
    ],
    "src": ["s1"]
@@ -109,7 +108,7 @@
    "years": [477, 1085],
    "title": "Saxon Sussex and Wessex",
    "state": "Kingdom of Sussex",
-   "leaders": [{"name": "Aelle", "title": "king of Sussex", "years": null, "did": ["Founded the Kingdom of Sussex, which took in this area."], "src": ["s1"]}],
+   "leaders": [{"name": "Ælle", "title": "king of Sussex", "years": null, "did": ["Founded the Kingdom of Sussex, which took in this area."], "src": ["s1"]}],
    "known_people": null,
    "people": {
     "count": null,
@@ -176,8 +175,7 @@
     {"year": 1086, "what": "Domesday records a fishing and farming village paying 4,000 herring.", "src": ["s1"]},
     {"year": 1120, "what": "Lewes monks found St Bartholomew's Priory between 1120 and 1147.", "src": ["s2"]},
     {"year": 1285, "what": "The first town constable is elected.", "src": ["s1"]},
-    {"year": 1312, "what": "Edward II grants a market and a yearly fair.", "src": ["s2"]},
-    {"year": 1377, "what": "French raiders land at Rottingdean and burn Ovingdean church.", "src": ["s3"]}
+    {"year": 1312, "what": "Edward II grants a market and a yearly fair.", "src": ["s2"]}
    ],
    "src": ["s1"]
   },
@@ -203,14 +201,14 @@
     {"name": "Andrew Boorde", "title": "writer", "years": null, "did": "Praised Brighton among the noble ports of the realm.", "src": ["s1"]}
    ],
    "people": {
-    "count": [{"min": 1500, "max": 1500, "year": 1600}, {"min": 4000, "max": 4000, "year": 1657}],
+    "count": [{"min": 1500, "max": 1500, "year": 1600}, {"min": 4000, "max": 4000, "year": 1640}],
     "language": "English.",
     "religion": "Christian parish church of St Nicholas.",
     "food": "Herring, mackerel, plaice, cod; catches cured and smoked.",
     "clothes": null,
     "work": "Fishing, fish curing, rope and sail making from local hemp and flax.",
     "money": null,
-    "src": ["s1", "s3", "s2"],
+    "src": ["s1", "s2"],
     "wider": ["language"]
    },
    "city": {"look": "Houses below the cliff and a grid of lanes above; nets drying. [1]", "has": ["market", "church"], "area_km2": null},
@@ -235,14 +233,14 @@
    ],
    "known_people": [{"name": "Daniel Defoe", "title": "writer", "years": null, "did": "Said sea defences would cost more than the town was worth.", "src": ["s1"]}],
    "people": {
-    "count": [{"min": 2040, "max": 2040, "year": 1744}],
+    "count": [{"min": 2000, "max": 2000, "year": 1750}],
     "language": "English.",
     "religion": "Christian parish church.",
     "food": null,
     "clothes": null,
     "work": "Fishing, in decline as demand for fish fell.",
     "money": null,
-    "src": ["s3", "s2"],
+    "src": ["s1", "s2", "s3"],
     "wider": ["language"]
    },
    "city": {"look": "A shrunken town with a wrecked lower shore.", "has": null, "area_km2": null},
@@ -274,21 +272,21 @@
     {"name": "Gideon Mantell", "title": "resident", "years": null, "did": "Lived on the Steine in the early 19th century.", "src": ["s2"]}
    ],
    "people": {
-    "count": [{"min": 5669, "max": 5669, "year": 1794}, {"min": 40634, "max": 40634, "year": 1831}],
+    "count": [{"min": 7339, "max": 7339, "year": 1801}, {"min": 46661, "max": 46661, "year": 1841}],
     "language": "English.",
     "religion": "Christian churches; many church and charity schools.",
     "food": null,
     "clothes": null,
     "work": "Fishing, lodging houses, laundries, domestic service, breweries.",
     "money": "Pounds.",
-    "src": ["s3", "s2", "s1"],
+    "src": ["s1", "s2"],
     "wider": ["language"]
    },
    "city": {"look": "Georgian terraces, the domed Pavilion, a chain pier. [1]", "has": ["market", "barracks", "pier"], "area_km2": null},
    "standing": ["saint-nicholas-church", "royal-pavilion", "chain-pier"],
    "events": [
     {"year": 1783, "what": "The Prince of Wales makes his first visit.", "src": ["s1"]},
-    {"year": 1787, "what": "The Prince begins the Royal Pavilion.", "src": ["s3"]},
+    {"year": 1787, "what": "The Prince begins the Royal Pavilion.", "src": ["s2"]},
     {"year": 1793, "what": "Preston Barracks give the town a permanent garrison.", "src": ["s1"]},
     {"year": 1823, "what": "The Chain Pier opens as a landing stage and attraction.", "src": ["s1"]}
    ],
@@ -307,14 +305,14 @@
     {"name": "Edmund Scott", "title": "architect", "years": null, "did": "Designed the very tall brick church of St Bartholomew.", "src": ["s1"]}
    ],
    "people": {
-    "count": [{"min": 65569, "max": 65569, "year": 1851}, {"min": 115873, "max": 115873, "year": 1891}],
+    "count": null,
     "language": "English.",
     "religion": "Anglican churches and a synagogue on Middle Street.",
     "food": "Beer from many local breweries.",
     "clothes": null,
     "work": "Railway works, tourism, breweries, fishing.",
     "money": "Pounds.",
-    "src": ["s3", "s1", "s2", "s7"],
+    "src": ["s1", "s2", "s7"],
     "wider": ["language"]
    },
    "city": {"look": "Seafront hotels, two piers, a clock tower, many churches. [1]", "has": ["railway", "piers", "market"], "area_km2": null},
@@ -433,7 +431,7 @@
    "look": "square-shaped bank and ditch",
    "changes": [],
    "sure": {"level": "estimated", "why": "end year follows the era"},
-   "src": ["s3"]
+   "src": ["s9"]
   }
  ],
  "open": ["Who was the Beorhthelm whose farm gave the town its name?", "Was the town deliberately laid out on a grid around 1300?"],
@@ -444,6 +442,7 @@
   "s4": {"title": "Sassoon Mausoleum (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Sassoon_Mausoleum"},
   "s5": {"title": "Brighton Palace Pier (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Brighton_Palace_Pier"},
   "s7": {"title": "St Nicholas Church, Brighton (Wikipedia)", "url": "https://en.wikipedia.org/wiki/St_Nicholas_Church,_Brighton"},
+  "s9": {"title": "Hollingbury Castle (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Hollingbury_Castle"},
   "s10": {"title": "St Bartholomew's Church, Brighton (Wikipedia)", "url": "https://en.wikipedia.org/wiki/St_Bartholomew%27s_Church,_Brighton"},
   "s11": {"title": "Rulers: Roman Empire", "url": "https://www.wikidata.org/wiki/Q2277"},
   "s12": {"title": "Rulers: Kingdom of England", "url": "https://www.wikidata.org/wiki/Q179876"},
