@@ -1,0 +1,326 @@
+{
+ "id": "washington",
+ "name": "Washington",
+ "at": [38.9047, -77.0164],
+ "years": [1600, 1900],
+ "about": "A planned federal capital on the Potomac, laid out in the 1790s beside the port of Georgetown.",
+ "eras": [
+  {
+   "years": [1600, 1750],
+   "title": "Native villages give way to colonial Maryland",
+   "state": "Piscataway peoples, then British colonies",
+   "leaders": null,
+   "known_people": [
+    {"name": "John Smith", "title": "English captain and explorer", "years": null, "did": "Explored the area in 1608.", "src": ["s2"]},
+    {"name": "Henry Fleete", "title": "writer of journals", "years": null, "did": "Gave the first description of the land in 1632.", "src": ["s3"]}
+   ],
+   "people": {
+    "count": null,
+    "language": "Algonquian speech among the Piscataway; English among colonists.",
+    "religion": "Native peoples, with Catholic missionaries active among them.",
+    "food": null,
+    "clothes": null,
+    "work": "colonial settlement and trade along the Potomac",
+    "money": null,
+    "src": ["s1"],
+    "wider": ["religion", "work"]
+   },
+   "city": {"look": "Native settlements around the Anacostia River.", "has": null, "area_km2": null},
+   "standing": [],
+   "events": [
+    {"year": 1608, "what": "Captain John Smith explores the region.", "src": ["s2"]},
+    {"year": 1632, "what": "Henry Fleete describes the land in his journals.", "src": ["s3"]},
+    {"year": 1697, "what": "Maryland authorizes a fort; the Conoy move west.", "src": ["s2"]},
+    {"year": 1699, "what": "Displaced Piscataway settle near Point of Rocks.", "src": ["s1"]}
+   ],
+   "src": ["s1"]
+  },
+  {
+   "years": [1751, 1789],
+   "title": "Georgetown grows as a tobacco port",
+   "state": "British colonies, then United States",
+   "leaders": [
+    {"name": "George II of Great Britain", "title": "King", "years": [1727, 1760], "did": null, "src": ["s12"]},
+    {"name": "George III of Great Britain", "title": "King", "years": [1760, 1776], "did": null, "src": ["s12"]},
+    {"name": "George Washington", "title": "President", "years": [1789, 1797], "did": null, "src": ["s13"]}
+   ],
+   "known_people": [
+    {"name": "George Gordon", "title": "landowner", "years": null, "did": "Sold land for Georgetown in 1751.", "src": ["s2"]},
+    {"name": "George Beall", "title": "landowner", "years": null, "did": "Sold land for Georgetown in 1751.", "src": ["s2"]}
+   ],
+   "people": {
+    "count": null,
+    "language": "English",
+    "religion": "Christian; Georgetown had a college drawing students from afar.",
+    "food": null,
+    "clothes": null,
+    "work": "port trade, shipments of tobacco",
+    "money": "pounds sterling: Georgetown's land cost 280",
+    "src": ["s1", "s2"]
+   },
+   "city": {"look": null, "has": ["harbour"], "area_km2": null},
+   "standing": ["old-stone-house"],
+   "events": [
+    {"year": 1751, "what": "Maryland buys land and founds Georgetown.", "src": ["s2"]},
+    {"year": 1765, "what": "The Old Stone House is built in Georgetown.", "src": ["s2"]},
+    {"year": 1780, "what": "Georgetown University is founded.", "src": ["s2"]},
+    {"year": 1783, "what": "Congress flees Philadelphia to Princeton after a mutiny.", "src": ["s2"]}
+   ],
+   "src": ["s1"]
+  },
+  {
+   "years": [1790, 1814],
+   "title": "A capital is surveyed, planned and occupied",
+   "state": "United States",
+   "leaders": [
+    {"name": "George Washington", "title": "President", "years": [1789, 1797], "did": null, "src": ["s13"]},
+    {"name": "John Adams", "title": "President", "years": [1797, 1801], "did": null, "src": ["s13"]},
+    {"name": "Thomas Jefferson", "title": "President", "years": [1801, 1809], "did": null, "src": ["s13"]},
+    {"name": "James Madison", "title": "President", "years": [1809, 1817], "did": null, "src": ["s13"]}
+   ],
+   "known_people": [
+    {"name": "Pierre Charles L'Enfant", "title": "designer", "years": null, "did": "Designed the city plan in 1791.", "src": ["s1"]},
+    {"name": "Andrew Ellicott", "title": "surveyor", "years": null, "did": "Led the survey of the federal district.", "src": ["s1"]},
+    {"name": "Benjamin Banneker", "title": "African American astronomer", "years": null, "did": "Helped survey the district's borders.", "src": ["s1"]},
+    {"name": "Thomas Johnson", "title": "commissioner", "years": null, "did": "One of three appointed to supervise the capital's planning.", "src": ["s2"]},
+    {"name": "Étienne Sulpice Hallet", "title": "French architect", "years": [1755, 1825], "did": "Worked here; Thornton's design was preferred in 1793.", "src": ["s4"]}
+   ],
+   "people": {
+    "count": null,
+    "language": "English",
+    "religion": "Christian",
+    "food": null,
+    "clothes": null,
+    "work": "government, building work, including by enslaved people; slave market",
+    "money": "dollars",
+    "src": ["s1", "s3", "s2"]
+   },
+   "city": {"look": "A grid and broad avenues half built between river and creek.", "has": null, "area_km2": null},
+   "standing": ["old-stone-house", "white-house", "united-states-capitol", "tudor-place"],
+   "events": [
+    {"year": 1790, "what": "The Residence Act fixes a capital on the Potomac.", "src": ["s2"]},
+    {"year": 1791, "what": "Ellicott's team surveys the federal territory.", "src": ["s2"]},
+    {"year": 1792, "what": "Building of the White House begins.", "src": ["s3"]},
+    {"year": 1800, "what": "Congress holds its first session in the city.", "src": ["s1"]},
+    {"year": 1814, "what": "British forces burn Washington.", "src": ["s3"]}
+   ],
+   "src": ["s1"]
+  },
+  {
+   "years": [1815, 1860],
+   "title": "Canals, rail and a slave trade ended",
+   "state": "United States",
+   "leaders": [
+    {"name": "James Madison", "title": "President", "years": [1809, 1817], "did": null, "src": ["s13"]},
+    {"name": "James Monroe", "title": "President", "years": [1817, 1825], "did": null, "src": ["s13"]},
+    {"name": "John Quincy Adams", "title": "President", "years": [1825, 1829], "did": null, "src": ["s13"]},
+    {"name": "Andrew Jackson", "title": "President", "years": [1829, 1837], "did": null, "src": ["s13"]},
+    {"name": "Martin Van Buren", "title": "President", "years": [1837, 1841], "did": null, "src": ["s13"]},
+    {"name": "John Tyler", "title": "President", "years": [1841, 1845], "did": null, "src": ["s13"]},
+    {"name": "James K. Polk", "title": "President", "years": [1845, 1849], "did": null, "src": ["s13"]},
+    {"name": "Zachary Taylor", "title": "President", "years": [1849, 1850], "did": null, "src": ["s13"]},
+    {"name": "Millard Fillmore", "title": "President", "years": [1850, 1853], "did": null, "src": ["s13"]},
+    {"name": "Franklin Pierce", "title": "President", "years": [1853, 1857], "did": null, "src": ["s13"]},
+    {"name": "James Buchanan", "title": "President", "years": [1857, 1861], "did": null, "src": ["s13"]}
+   ],
+   "known_people": [{"name": "James Smithson", "title": "known here", "years": null, "did": null, "src": ["s1"]}],
+   "people": {
+    "count": [{"min": 23364, "max": 23364, "year": 1840}, {"min": 61122, "max": 61122, "year": 1860}],
+    "language": "English",
+    "religion": "Christian; St. John's Episcopal Church stands on Lafayette Square.",
+    "food": null,
+    "clothes": null,
+    "work": "government, canal and rail transport, slave trading at Alexandria",
+    "money": "dollars",
+    "src": ["s3", "s1", "s2"]
+   },
+   "city": {"look": null, "has": ["harbour"], "area_km2": null},
+   "standing": ["old-stone-house", "white-house", "united-states-capitol", "tudor-place", "st-john-s-episcopal-church", "smithsonian-institution-building"],
+   "events": [
+    {"year": 1815, "what": "The Washington City Canal begins operating.", "src": ["s3"]},
+    {"year": 1828, "what": "Work starts on the Chesapeake and Ohio Canal.", "src": ["s2"]},
+    {"year": 1835, "what": "The Baltimore and Ohio Railroad reaches Washington.", "src": ["s2"]},
+    {"year": 1846, "what": "Land south of the Potomac returns to Virginia.", "src": ["s2"]},
+    {"year": 1850, "what": "The slave trade is outlawed in the district.", "src": ["s1"]}
+   ],
+   "src": ["s1"]
+  },
+  {
+   "years": [1861, 1870],
+   "title": "Civil War swells the city and ends slavery",
+   "state": "United States",
+   "leaders": [
+    {"name": "James Buchanan", "title": "President", "years": [1857, 1861], "did": null, "src": ["s13"]},
+    {"name": "Abraham Lincoln", "title": "President", "years": [1861, 1865], "did": null, "src": ["s13"]},
+    {"name": "Andrew Johnson", "title": "President", "years": [1865, 1869], "did": null, "src": ["s13"]},
+    {"name": "Ulysses S. Grant", "title": "President", "years": [1869, 1877], "did": null, "src": ["s13"]}
+   ],
+   "known_people": [{"name": "Abraham Lincoln", "title": "President", "years": null, "did": "Ended slavery in the district; watched the fighting at a city fort.", "src": ["s1"]}],
+   "people": {
+    "count": [{"min": 132000, "max": 132000, "year": 1870}],
+    "language": "English",
+    "religion": "Christian",
+    "food": null,
+    "clothes": null,
+    "work": "war administration and federal government",
+    "money": "dollars",
+    "src": ["s1", "s3", "s2"]
+   },
+   "city": {"look": "Unpaved streets and poor sanitation.", "has": null, "area_km2": null},
+   "standing": ["old-stone-house", "white-house", "united-states-capitol", "tudor-place", "st-john-s-episcopal-church", "smithsonian-institution-building"],
+   "events": [
+    {"year": 1861, "what": "War brings growth and many freed slaves.", "src": ["s1"]},
+    {"year": 1862, "what": "Slavery is ended in the district.", "src": ["s1"]},
+    {"year": 1864, "what": "Battle of Fort Stevens.", "src": ["s3"]},
+    {"year": 1868, "what": "The Capitol is completed in its current form.", "src": ["s1"]}
+   ],
+   "src": ["s1"]
+  },
+  {
+   "years": [1871, 1900],
+   "title": "Streetcars, paved growth and a consolidated city",
+   "state": "United States",
+   "leaders": [
+    {"name": "Ulysses S. Grant", "title": "President", "years": [1869, 1877], "did": null, "src": ["s13"]},
+    {"name": "Rutherford B. Hayes", "title": "President", "years": [1877, 1881], "did": null, "src": ["s13"]},
+    {"name": "Chester A. Arthur", "title": "President", "years": [1881, 1885], "did": null, "src": ["s13"]},
+    {"name": "Grover Cleveland", "title": "President", "years": [1885, 1889], "did": null, "src": ["s13"]},
+    {"name": "Benjamin Harrison", "title": "President", "years": [1889, 1893], "did": null, "src": ["s13"]},
+    {"name": "Grover Cleveland", "title": "President", "years": [1893, 1897], "did": null, "src": ["s13"]},
+    {"name": "William McKinley", "title": "President", "years": [1897, 1900], "did": null, "src": ["s13"]}
+   ],
+   "known_people": [
+    {"name": "Alexander Robey Shepherd", "title": "governor of the district", "years": null, "did": "Appointed governor in 1873.", "src": ["s2"]},
+    {"name": "John Philip Sousa", "title": "march composer born here", "years": null, "did": "Led the Marine Band from 1880 to 1892.", "src": ["s1"]},
+    {"name": "Herbert Putnam", "title": "librarian", "years": null, "did": "Brought in the Library of Congress classification.", "src": ["s9"]}
+   ],
+   "people": {
+    "count": [{"min": 147293, "max": 147293, "year": 1880}, {"min": 278718, "max": 278718, "year": 1900}],
+    "language": "English",
+    "religion": "Christian",
+    "food": null,
+    "clothes": null,
+    "work": "government, newspapers, universities and museums",
+    "money": "dollars",
+    "src": ["s3", "s1", "s7", "s2"]
+   },
+   "city": {"look": "Grid streets, diagonal avenues, streetcars and a tall white obelisk.", "has": ["harbour"], "area_km2": null},
+   "standing": ["old-stone-house", "white-house", "united-states-capitol", "tudor-place", "st-john-s-episcopal-church", "smithsonian-institution-building", "washington-monument"],
+   "events": [
+    {"year": 1878, "what": "A three-member board becomes the permanent government.", "src": ["s2"]},
+    {"year": 1884, "what": "The Washington Monument is completed.", "src": ["s2"]},
+    {"year": 1888, "what": "Motor streetcars begin and spread the city outward.", "src": ["s2"]},
+    {"year": 1895, "what": "Georgetown is absorbed into Washington.", "src": ["s2"]}
+   ],
+   "src": ["s1"]
+  }
+ ],
+ "places": [
+  {
+   "id": "old-stone-house",
+   "name": "Old Stone House",
+   "kind": "house",
+   "years": [1765, 1900],
+   "where": {"text": "Georgetown", "near": "center", "metres": 12892, "bearing": 189},
+   "size": {"width": null, "depth": null, "height": null, "text": null},
+   "made_of": ["stone"],
+   "look": "the oldest standing building in the city",
+   "changes": [],
+   "sure": {"level": "documented", "why": "the page gives the year built"},
+   "src": ["s1"]
+  },
+  {
+   "id": "white-house",
+   "name": "White House",
+   "kind": "presidential residence",
+   "years": [1792, 1900],
+   "where": {"text": "1600 Pennsylvania Avenue", "near": "center", "metres": 1893, "bearing": 246},
+   "size": {"width": null, "depth": null, "height": null, "text": null},
+   "made_of": ["stone"],
+   "look": "official house of the president",
+   "changes": [],
+   "sure": {"level": "partly", "why": "the page gives the start of building"},
+   "src": ["s1"]
+  },
+  {
+   "id": "united-states-capitol",
+   "name": "United States Capitol",
+   "kind": "legislature",
+   "years": [1800, 1900],
+   "where": {"text": "at the meeting of the four quadrants", "near": "center", "metres": 0, "bearing": 0},
+   "size": {"width": null, "depth": null, "height": null, "text": null},
+   "made_of": ["stone"],
+   "look": "domed seat of Congress, finished in 1868",
+   "changes": [],
+   "sure": {"level": "partly", "why": "in use from 1800"},
+   "src": ["s1"]
+  },
+  {
+   "id": "tudor-place",
+   "name": "Tudor Place",
+   "kind": "residence",
+   "years": [1794, 1900],
+   "where": {"text": "Georgetown", "near": null, "metres": null, "bearing": null},
+   "size": {"width": null, "depth": null, "height": null, "text": null},
+   "made_of": null,
+   "look": "a private residence",
+   "changes": [],
+   "sure": {"level": "partly", "why": "the page gives the year built"},
+   "src": ["s1"]
+  },
+  {
+   "id": "st-john-s-episcopal-church",
+   "name": "St. John's Episcopal Church",
+   "kind": "church",
+   "years": [1816, 1900],
+   "where": {"text": "Lafayette Square", "near": null, "metres": null, "bearing": null},
+   "size": {"width": null, "depth": null, "height": null, "text": null},
+   "made_of": null,
+   "look": "parish church",
+   "changes": [],
+   "sure": {"level": "documented", "why": "year built"},
+   "src": ["s1"]
+  },
+  {
+   "id": "smithsonian-institution-building",
+   "name": "Smithsonian Institution Building",
+   "kind": "museum",
+   "years": [1855, 1900],
+   "where": {"text": "on the National Mall", "near": "center", "metres": 0, "bearing": 0},
+   "size": {"width": null, "depth": null, "height": null, "text": null},
+   "made_of": ["Seneca red sandstone"],
+   "look": "a castle-like building in Norman Revival style",
+   "changes": [],
+   "sure": {"level": "documented", "why": "year completed"},
+   "src": ["s1"]
+  },
+  {
+   "id": "washington-monument",
+   "name": "Washington Monument",
+   "kind": "monument",
+   "years": [1884, 1900],
+   "where": {"text": "National Mall", "near": "center", "metres": 2360, "bearing": 224},
+   "size": {"width": null, "depth": null, "height": null, "text": null},
+   "made_of": ["stone"],
+   "look": "a very tall stone obelisk",
+   "changes": [{"year": 1814, "what": "British forces burn the city's public buildings.", "src": ["s3"]}],
+   "sure": {"level": "documented", "why": "year completed"},
+   "src": ["s1"]
+  }
+ ],
+ "open": [
+  "How many Nacotchtank lived by the Anacostia before Europeans came?",
+  "How many enslaved people worked on the first federal buildings?",
+  "What was the size of the main buildings? The pages read give none."
+ ],
+ "sources": {
+  "s1": {"title": "Washington, D.C. (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Washington,_D.C."},
+  "s2": {"title": "History of Washington, D.C. (Wikipedia)", "url": "https://en.wikipedia.org/wiki/History_of_Washington,_D.C."},
+  "s3": {"title": "Timeline of Washington, D.C. (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Timeline_of_Washington,_D.C."},
+  "s4": {"title": "Étienne Sulpice Hallet (Wikipedia)", "url": "https://en.wikipedia.org/wiki/%C3%89tienne_Sulpice_Hallet"},
+  "s7": {"title": "Washington National Cathedral (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Washington_National_Cathedral"},
+  "s9": {"title": "Library of Congress (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Library_of_Congress"},
+  "s12": {"title": "Rulers: British American colonies", "url": "https://www.wikidata.org/wiki/Q179997"},
+  "s13": {"title": "Rulers: United States", "url": "https://www.wikidata.org/wiki/Q30"}
+ }
+}

@@ -1,0 +1,453 @@
+{
+ "id": "brighton",
+ "name": "Brighton",
+ "at": [50.8208, -0.1375],
+ "years": [-3650, 1900],
+ "about": "A Sussex fishing village on the Channel that became a great seaside resort.",
+ "eras": [
+  {
+   "years": [-3650, 42],
+   "title": "Camps and hillforts on the downs",
+   "state": "Celtic Britons",
+   "leaders": null,
+   "known_people": null,
+   "people": {
+    "count": null,
+    "language": "Brythonic Celtic.",
+    "religion": "Whitehawk Camp is believed to have been a ceremonial place.",
+    "food": null,
+    "clothes": null,
+    "work": null,
+    "money": null,
+    "src": ["s1", "s2"],
+    "wider": ["language", "religion"]
+   },
+   "city": {"look": "Earthwork enclosures on the chalk hills above the shore. [1]", "has": null, "area_km2": null},
+   "standing": ["hollingbury-castle"],
+   "events": [
+    {"year": -3650, "what": "About 3650 BC: Activity begins at the Neolithic causewayed camp on Whitehawk Hill.", "src": ["s3"]},
+    {"year": -150, "what": "In the 2nd century BC: An Iron Age hillfort with earthwork walls stands on Hollingbury Hill.", "src": ["s1"]}
+   ],
+   "src": ["s1"]
+  },
+  {
+   "years": [43, 476],
+   "title": "Roman villas and Celtic farms",
+   "state": "Roman Empire",
+   "leaders": [
+    {"name": "Claudius", "title": "Emperor", "years": [41, 54], "did": null, "src": ["s11"]},
+    {"name": "Nero", "title": "Emperor", "years": [54, 68], "did": null, "src": ["s11"]},
+    {"name": "Galba", "title": "Emperor", "years": [68, 69], "did": null, "src": ["s11"]},
+    {"name": "Vespasian", "title": "Emperor", "years": [69, 79], "did": null, "src": ["s11"]},
+    {"name": "Titus", "title": "Emperor", "years": [79, 81], "did": null, "src": ["s11"]},
+    {"name": "Domitian", "title": "Emperor", "years": [81, 96], "did": null, "src": ["s11"]},
+    {"name": "Nerva", "title": "Emperor", "years": [96, 98], "did": null, "src": ["s11"]},
+    {"name": "Trajan", "title": "Emperor", "years": [98, 117], "did": null, "src": ["s11"]},
+    {"name": "Hadrian", "title": "Emperor", "years": [117, 138], "did": null, "src": ["s11"]},
+    {"name": "Antoninus Pius", "title": "Emperor", "years": [138, 161], "did": null, "src": ["s11"]},
+    {"name": "Marcus Aurelius", "title": "Emperor", "years": [161, 180], "did": null, "src": ["s11"]},
+    {"name": "Commodus", "title": "Emperor", "years": [180, 192], "did": null, "src": ["s11"]},
+    {"name": "Pertinax", "title": "Emperor", "years": [192, 193], "did": null, "src": ["s11"]},
+    {"name": "Septimius Severus", "title": "Emperor", "years": [193, 211], "did": null, "src": ["s11"]},
+    {"name": "Caracalla", "title": "Emperor", "years": [211, 217], "did": null, "src": ["s11"]},
+    {"name": "Macrinus", "title": "Emperor", "years": [217, 218], "did": null, "src": ["s11"]},
+    {"name": "Elagabalus", "title": "Emperor", "years": [218, 222], "did": null, "src": ["s11"]},
+    {"name": "Severus Alexander", "title": "Emperor", "years": [222, 235], "did": null, "src": ["s11"]},
+    {"name": "Maximinus Thrax", "title": "Emperor", "years": [235, 238], "did": null, "src": ["s11"]},
+    {"name": "Gordian III", "title": "Emperor", "years": [238, 244], "did": null, "src": ["s11"]},
+    {"name": "Philip the Arab", "title": "Emperor", "years": [244, 249], "did": null, "src": ["s11"]},
+    {"name": "Decius", "title": "Emperor", "years": [249, 251], "did": null, "src": ["s11"]},
+    {"name": "Trebonianus Gallus", "title": "Emperor", "years": [251, 253], "did": null, "src": ["s11"]},
+    {"name": "Valerian", "title": "Emperor", "years": [253, 260], "did": null, "src": ["s11"]},
+    {"name": "Gallienus", "title": "Emperor", "years": [260, 268], "did": null, "src": ["s11"]},
+    {"name": "Claudius Gothicus", "title": "Emperor", "years": [268, 270], "did": null, "src": ["s11"]},
+    {"name": "Aurelian", "title": "Emperor", "years": [270, 275], "did": null, "src": ["s11"]},
+    {"name": "Tacitus", "title": "Emperor", "years": [275, 276], "did": null, "src": ["s11"]},
+    {"name": "Probus", "title": "Emperor", "years": [276, 282], "did": null, "src": ["s11"]},
+    {"name": "Carus", "title": "Emperor", "years": [282, 283], "did": null, "src": ["s11"]},
+    {"name": "Numerian", "title": "Emperor", "years": [283, 284], "did": null, "src": ["s11"]},
+    {"name": "Carinus", "title": "Emperor", "years": [284, 285], "did": null, "src": ["s11"]},
+    {"name": "Diocletian", "title": "Emperor", "years": [285, 305], "did": null, "src": ["s11"]},
+    {"name": "Constantius Chlorus", "title": "Emperor", "years": [305, 306], "did": null, "src": ["s11"]},
+    {"name": "Galerius", "title": "Emperor", "years": [306, 311], "did": null, "src": ["s11"]},
+    {"name": "Maxentius", "title": "Emperor", "years": [311, 312], "did": null, "src": ["s11"]},
+    {"name": "Constantine the Great", "title": "Emperor", "years": [312, 337], "did": null, "src": ["s11"]},
+    {"name": "Constantine II", "title": "Emperor", "years": [337, 340], "did": null, "src": ["s11"]},
+    {"name": "Constans", "title": "Emperor", "years": [340, 350], "did": null, "src": ["s11"]},
+    {"name": "Constantius II", "title": "Emperor", "years": [350, 361], "did": null, "src": ["s11"]},
+    {"name": "Julian", "title": "Emperor", "years": [361, 363], "did": null, "src": ["s11"]},
+    {"name": "Jovian", "title": "Emperor", "years": [363, 364], "did": null, "src": ["s11"]},
+    {"name": "Valentinian I", "title": "Emperor", "years": [364, 375], "did": null, "src": ["s11"]},
+    {"name": "Valens", "title": "Emperor", "years": [375, 378], "did": null, "src": ["s11"]},
+    {"name": "Gratian", "title": "Emperor", "years": [378, 383], "did": null, "src": ["s11"]},
+    {"name": "Valentinian II", "title": "Emperor", "years": [383, 392], "did": null, "src": ["s11"]},
+    {"name": "Theodosius I", "title": "Emperor", "years": [392, 395], "did": null, "src": ["s11"]},
+    {"name": "Honorius", "title": "Emperor", "years": [395, 423], "did": null, "src": ["s11"]}
+   ],
+   "known_people": null,
+   "people": {
+    "count": null,
+    "language": "Brythonic Celtic among the farmers.",
+    "religion": null,
+    "food": null,
+    "clothes": null,
+    "work": "Farming at villas and native settlements.",
+    "money": null,
+    "src": ["s1"],
+    "wider": ["language", "work"]
+   },
+   "city": {"look": "Villas and farm settlements, a stream running along the valley. [1]", "has": null, "area_km2": null},
+   "standing": ["hollingbury-castle"],
+   "events": [
+    {"year": 100, "what": "About 100: A Roman villa is built near what is now Preston Park.", "src": ["s3"]},
+    {"year": 270, "what": "About 270: Fire destroys the Roman villa at Preston Park.", "src": ["s3"]},
+    {"year": 410, "what": "Roman forces withdraw; the coast is later lost to Saxon raiders.", "src": ["s2"]}
+   ],
+   "src": ["s1"]
+  },
+  {
+   "years": [477, 1085],
+   "title": "Saxon Sussex and Wessex",
+   "state": "Kingdom of Sussex",
+   "leaders": [{"name": "Aelle", "title": "king of Sussex", "years": null, "did": ["Founded the Kingdom of Sussex, which took in this area."], "src": ["s1"]}],
+   "known_people": null,
+   "people": {
+    "count": null,
+    "language": "Old English; the town's name means Beorhthelm's farm.",
+    "religion": null,
+    "food": null,
+    "clothes": null,
+    "work": null,
+    "money": null,
+    "src": ["s2"],
+    "wider": ["language"]
+   },
+   "city": {"look": "A small settlement and burial ground near the shore.", "has": null, "area_km2": null},
+   "standing": [],
+   "events": [
+    {"year": 477, "what": "Saxons invade; the region joins the Kingdom of Sussex.", "src": ["s1"]},
+    {"year": 650, "what": "In the 7th century: Saxons bury their dead around what is now Seven Dials.", "src": ["s2"]},
+    {"year": 827, "what": "About 827: Sussex is annexed by Wessex, which grows into England.", "src": ["s2"]}
+   ],
+   "src": ["s1"]
+  },
+  {
+   "years": [1086, 1513],
+   "title": "A fishing town with church and market",
+   "state": "Kingdom of England",
+   "leaders": [
+    {"name": "William the Conqueror", "title": "King", "years": [1066, 1087], "did": null, "src": ["s12"]},
+    {"name": "William II of England", "title": "King", "years": [1087, 1100], "did": null, "src": ["s12"]},
+    {"name": "Henry I of England", "title": "King", "years": [1100, 1135], "did": null, "src": ["s12"]},
+    {"name": "Stephen, King of England", "title": "King", "years": [1135, 1154], "did": null, "src": ["s12"]},
+    {"name": "Henry II of England", "title": "King", "years": [1154, 1189], "did": null, "src": ["s12"]},
+    {"name": "Richard I of England", "title": "King", "years": [1189, 1199], "did": null, "src": ["s12"]},
+    {"name": "John, King of England", "title": "King", "years": [1199, 1216], "did": null, "src": ["s12"]},
+    {"name": "Henry III of England", "title": "King", "years": [1216, 1272], "did": null, "src": ["s12"]},
+    {"name": "Edward I of England", "title": "King", "years": [1272, 1307], "did": null, "src": ["s12"]},
+    {"name": "Edward II of England", "title": "King", "years": [1307, 1327], "did": null, "src": ["s12"]},
+    {"name": "Edward III of England", "title": "King", "years": [1327, 1377], "did": null, "src": ["s12"]},
+    {"name": "Richard II of England", "title": "King", "years": [1377, 1399], "did": null, "src": ["s12"]},
+    {"name": "Henry IV of England", "title": "King", "years": [1399, 1413], "did": null, "src": ["s12"]},
+    {"name": "Henry V of England", "title": "King", "years": [1413, 1422], "did": null, "src": ["s12"]},
+    {"name": "Henry VI of England", "title": "King", "years": [1422, 1461], "did": null, "src": ["s12"]},
+    {"name": "Edward IV of England", "title": "King", "years": [1461, 1470], "did": null, "src": ["s12"]},
+    {"name": "Henry VI of England", "title": "King", "years": [1470, 1471], "did": null, "src": ["s12"]},
+    {"name": "Edward IV of England", "title": "King", "years": [1471, 1483], "did": null, "src": ["s12"]},
+    {"name": "Richard III of England", "title": "King", "years": [1483, 1485], "did": null, "src": ["s12"]},
+    {"name": "Henry VII of England", "title": "King", "years": [1485, 1509], "did": null, "src": ["s12"]},
+    {"name": "Henry VIII of England", "title": "King", "years": [1509, 1547], "did": null, "src": ["s12"]}
+   ],
+   "known_people": [{"name": "Edward II", "title": "king of England", "years": null, "did": "Granted Brighton market rights and a fair in 1312.", "src": ["s2"]}],
+   "people": {
+    "count": [{"min": 400, "max": 400, "year": 1086}],
+    "language": "English.",
+    "religion": "Christian: parish church of St Nicholas and a priory.",
+    "food": "Herring and mackerel, also plaice, cod and conger eel.",
+    "clothes": null,
+    "work": "Fishing and farming.",
+    "money": "Rents and dues partly paid in herring.",
+    "src": ["s1", "s2"],
+    "wider": ["language"]
+   },
+   "city": {"look": "Fishermen's houses by the beach, a church on the hill.", "has": ["market", "church"], "area_km2": null},
+   "standing": ["saint-nicholas-church", "saint-bartholomew-s-priory"],
+   "events": [
+    {"year": 1086, "what": "Domesday records a fishing and farming village paying 4,000 herring.", "src": ["s1"]},
+    {"year": 1120, "what": "Lewes monks found St Bartholomew's Priory between 1120 and 1147.", "src": ["s2"]},
+    {"year": 1285, "what": "The first town constable is elected.", "src": ["s1"]},
+    {"year": 1312, "what": "Edward II grants a market and a yearly fair.", "src": ["s2"]},
+    {"year": 1377, "what": "French raiders land at Rottingdean and burn Ovingdean church.", "src": ["s3"]}
+   ],
+   "src": ["s1"]
+  },
+  {
+   "years": [1514, 1702],
+   "title": "Burnt by the French, rebuilt on mackerel",
+   "state": "Kingdom of England",
+   "leaders": [
+    {"name": "Henry VIII of England", "title": "King", "years": [1509, 1547], "did": null, "src": ["s12"]},
+    {"name": "Edward VI of England", "title": "King", "years": [1547, 1553], "did": null, "src": ["s12"]},
+    {"name": "Mary I", "title": "Queen", "years": [1553, 1558], "did": null, "src": ["s12"]},
+    {"name": "Elizabeth I of England", "title": "Queen", "years": [1558, 1603], "did": null, "src": ["s12"]},
+    {"name": "James VI and I", "title": "King", "years": [1603, 1625], "did": null, "src": ["s12"]},
+    {"name": "Charles I of England", "title": "King", "years": [1625, 1649], "did": null, "src": ["s12"]},
+    {"name": "Charles II of England", "title": "King", "years": [1660, 1685], "did": null, "src": ["s12"]},
+    {"name": "James II of England", "title": "King", "years": [1685, 1688], "did": null, "src": ["s12"]},
+    {"name": "Mary II of England", "title": "Queen", "years": [1689, 1694], "did": null, "src": ["s12"]},
+    {"name": "William III of England", "title": "King", "years": [1694, 1702], "did": null, "src": ["s12"]},
+    {"name": "Anne of Great Britain", "title": "Queen", "years": [1702, 1707], "did": null, "src": ["s12"]}
+   ],
+   "known_people": [
+    {"name": "Pregent de Bidoux", "title": "French admiral", "years": null, "did": "Led the attack that burnt the town in June 1514.", "src": ["s1"]},
+    {"name": "Andrew Boorde", "title": "writer", "years": null, "did": "Praised Brighton among the noble ports of the realm.", "src": ["s1"]}
+   ],
+   "people": {
+    "count": [{"min": 1500, "max": 1500, "year": 1600}, {"min": 4000, "max": 4000, "year": 1657}],
+    "language": "English.",
+    "religion": "Christian parish church of St Nicholas.",
+    "food": "Herring, mackerel, plaice, cod; catches cured and smoked.",
+    "clothes": null,
+    "work": "Fishing, fish curing, rope and sail making from local hemp and flax.",
+    "money": null,
+    "src": ["s1", "s3", "s2"],
+    "wider": ["language"]
+   },
+   "city": {"look": "Houses below the cliff and a grid of lanes above; nets drying. [1]", "has": ["market", "church"], "area_km2": null},
+   "standing": ["saint-nicholas-church", "saint-bartholomew-s-priory"],
+   "events": [
+    {"year": 1514, "what": "French forces burn the fishing village of Brighthelmstone.", "src": ["s2"]},
+    {"year": 1579, "what": "The Privy Council has fishermen's customs written down.", "src": ["s2"]},
+    {"year": 1580, "what": "An 80-boat fleet employing 400 men leads southern England.", "src": ["s2"]},
+    {"year": 1665, "what": "113 houses stand, down from 135.", "src": ["s2"]}
+   ],
+   "src": ["s1"]
+  },
+  {
+   "years": [1703, 1749],
+   "title": "Storms and decline",
+   "state": "Kingdom of England, then Great Britain",
+   "leaders": [
+    {"name": "Anne of Great Britain", "title": "Queen", "years": [1702, 1707], "did": null, "src": ["s12"]},
+    {"name": "Anne of Great Britain", "title": "Queen", "years": [1707, 1714], "did": null, "src": ["s13"]},
+    {"name": "George I of Great Britain", "title": "King", "years": [1714, 1727], "did": null, "src": ["s13"]},
+    {"name": "George II of Great Britain", "title": "King", "years": [1727, 1760], "did": null, "src": ["s13"]}
+   ],
+   "known_people": [{"name": "Daniel Defoe", "title": "writer", "years": null, "did": "Said sea defences would cost more than the town was worth.", "src": ["s1"]}],
+   "people": {
+    "count": [{"min": 2040, "max": 2040, "year": 1744}],
+    "language": "English.",
+    "religion": "Christian parish church.",
+    "food": null,
+    "clothes": null,
+    "work": "Fishing, in decline as demand for fish fell.",
+    "money": null,
+    "src": ["s3", "s2"],
+    "wider": ["language"]
+   },
+   "city": {"look": "A shrunken town with a wrecked lower shore.", "has": null, "area_km2": null},
+   "standing": ["saint-nicholas-church"],
+   "events": [
+    {"year": 1703, "what": "The Great Storm badly damages the town.", "src": ["s2"]},
+    {"year": 1705, "what": "A second storm destroys the lower town under shingle.", "src": ["s2"]},
+    {"year": 1748, "what": "The west cliff fortifications are destroyed.", "src": ["s2"]}
+   ],
+   "src": ["s1"]
+  },
+  {
+   "years": [1750, 1840],
+   "title": "The royal resort",
+   "state": "Great Britain, then United Kingdom",
+   "leaders": [
+    {"name": "George II of Great Britain", "title": "King", "years": [1727, 1760], "did": null, "src": ["s13"]},
+    {"name": "George III of Great Britain", "title": "King", "years": [1760, 1801], "did": null, "src": ["s13"]},
+    {"name": "George III of Great Britain", "title": "King", "years": [1801, 1820], "did": null, "src": ["s14"]},
+    {"name": "George IV of the United Kingdom", "title": "King", "years": [1820, 1830], "did": null, "src": ["s14"]},
+    {"name": "William IV", "title": "King", "years": [1830, 1837], "did": null, "src": ["s14"]},
+    {"name": "Victoria", "title": "Queen", "years": [1837, 1900], "did": null, "src": ["s14"]}
+   ],
+   "known_people": [
+    {"name": "George IV", "title": "Prince Regent, later king", "years": null, "did": "His patronage made the resort; built the Royal Pavilion. [1]", "src": ["s2"]},
+    {"name": "John Nash", "title": "architect", "years": null, "did": "Enlarged the Pavilion in an Oriental style from 1811.", "src": ["s2"]},
+    {"name": "Sake Dean Mahomed", "title": "physician and bath owner", "years": null, "did": "Opened spas and indoor baths.", "src": ["s1"]},
+    {"name": "Anthony Relhan", "title": "physician", "years": null, "did": "Opened baths and wrote the first guidebook.", "src": ["s1"]},
+    {"name": "Gideon Mantell", "title": "resident", "years": null, "did": "Lived on the Steine in the early 19th century.", "src": ["s2"]}
+   ],
+   "people": {
+    "count": [{"min": 5669, "max": 5669, "year": 1794}, {"min": 40634, "max": 40634, "year": 1831}],
+    "language": "English.",
+    "religion": "Christian churches; many church and charity schools.",
+    "food": null,
+    "clothes": null,
+    "work": "Fishing, lodging houses, laundries, domestic service, breweries.",
+    "money": "Pounds.",
+    "src": ["s3", "s2", "s1"],
+    "wider": ["language"]
+   },
+   "city": {"look": "Georgian terraces, the domed Pavilion, a chain pier. [1]", "has": ["market", "barracks", "pier"], "area_km2": null},
+   "standing": ["saint-nicholas-church", "royal-pavilion", "chain-pier"],
+   "events": [
+    {"year": 1783, "what": "The Prince of Wales makes his first visit.", "src": ["s1"]},
+    {"year": 1787, "what": "The Prince begins the Royal Pavilion.", "src": ["s3"]},
+    {"year": 1793, "what": "Preston Barracks give the town a permanent garrison.", "src": ["s1"]},
+    {"year": 1823, "what": "The Chain Pier opens as a landing stage and attraction.", "src": ["s1"]}
+   ],
+   "src": ["s1"]
+  },
+  {
+   "years": [1841, 1900],
+   "title": "Railway town and borough",
+   "state": "United Kingdom",
+   "leaders": [{"name": "Victoria", "title": "Queen", "years": [1837, 1900], "did": null, "src": ["s14"]}],
+   "known_people": [
+    {"name": "Queen Victoria", "title": "queen", "years": null, "did": "Stayed at the Pavilion, then left Brighton for good in 1845.", "src": ["s2"]},
+    {"name": "Robert Hammond", "title": "electricity supplier", "years": null, "did": "Brought electric light to shops in 1882.", "src": ["s2"]},
+    {"name": "Albert Sassoon", "title": "merchant and banker", "years": [1818, 1896], "did": "Retired to England, died in Brighton; has a mausoleum here.", "src": ["s4"]},
+    {"name": "Arthur Wagner", "title": "church builder", "years": null, "did": "Built a temporary church and school in 1868.", "src": ["s10"]},
+    {"name": "Edmund Scott", "title": "architect", "years": null, "did": "Designed the very tall brick church of St Bartholomew.", "src": ["s1"]}
+   ],
+   "people": {
+    "count": [{"min": 65569, "max": 65569, "year": 1851}, {"min": 115873, "max": 115873, "year": 1891}],
+    "language": "English.",
+    "religion": "Anglican churches and a synagogue on Middle Street.",
+    "food": "Beer from many local breweries.",
+    "clothes": null,
+    "work": "Railway works, tourism, breweries, fishing.",
+    "money": "Pounds.",
+    "src": ["s3", "s1", "s2", "s7"],
+    "wider": ["language"]
+   },
+   "city": {"look": "Seafront hotels, two piers, a clock tower, many churches. [1]", "has": ["railway", "piers", "market"], "area_km2": null},
+   "standing": ["saint-nicholas-church", "royal-pavilion", "chain-pier", "grand-hotel", "saint-bartholomew-s-church", "palace-pier"],
+   "events": [
+    {"year": 1841, "what": "The railway from London brings day-trippers.", "src": ["s1"]},
+    {"year": 1850, "what": "The town corporation buys the Royal Pavilion.", "src": ["s2"]},
+    {"year": 1854, "what": "Brighton becomes a borough with six wards.", "src": ["s1"]},
+    {"year": 1882, "what": "Robert Hammond starts an electricity supply for shops.", "src": ["s2"]},
+    {"year": 1896, "what": "The Chain Pier collapses.", "src": ["s5"]},
+    {"year": 1899, "what": "The Palace Pier opens.", "src": ["s5"]}
+   ],
+   "src": ["s1"]
+  }
+ ],
+ "places": [
+  {
+   "id": "saint-nicholas-church",
+   "name": "Saint Nicholas Church",
+   "kind": "church",
+   "years": [1150, 1900],
+   "where": {"text": "Church Street", "near": "center", "metres": 729, "bearing": 315},
+   "size": {"width": null, "depth": null, "height": null, "text": null},
+   "made_of": ["stone"],
+   "look": "old parish church with a Norman font",
+   "changes": [],
+   "sure": {"level": "partly", "why": "12th century inferred from the font"},
+   "src": ["s2"]
+  },
+  {
+   "id": "saint-bartholomew-s-priory",
+   "name": "Saint Bartholomew's Priory",
+   "kind": "priory",
+   "years": [1147, 1514],
+   "where": {"text": "site of the present town hall", "near": null, "metres": null, "bearing": null},
+   "size": {"width": null, "depth": null, "height": null, "text": null},
+   "made_of": null,
+   "look": "small house of Lewes monks",
+   "changes": [],
+   "sure": {"level": "estimated", "why": "end year is a guess"},
+   "src": ["s2"]
+  },
+  {
+   "id": "royal-pavilion",
+   "name": "Royal Pavilion",
+   "kind": "palace",
+   "years": [1787, 1900],
+   "where": {"text": "Old Steine", "near": null, "metres": null, "bearing": null},
+   "size": {"width": null, "depth": null, "height": null, "text": null},
+   "made_of": null,
+   "look": "Oriental fantasy of domes",
+   "changes": [{"year": 1811, "what": "John Nash begins the Oriental enlargement.", "src": ["s2"]}],
+   "sure": {"level": "documented", "why": "begun 1787"},
+   "src": ["s2"]
+  },
+  {
+   "id": "chain-pier",
+   "name": "Chain Pier",
+   "kind": "pier",
+   "years": [1823, 1896],
+   "where": {"text": "seafront", "near": "center", "metres": 646, "bearing": 176},
+   "size": {"width": null, "depth": null, "height": null, "text": null},
+   "made_of": ["iron"],
+   "look": "suspension landing pier",
+   "changes": [],
+   "sure": {"level": "documented", "why": "opened and collapsed"},
+   "src": ["s5"]
+  },
+  {
+   "id": "grand-hotel",
+   "name": "Grand Hotel",
+   "kind": "hotel",
+   "years": [1864, 1900],
+   "where": {"text": "seafront", "near": "center", "metres": 0, "bearing": 0},
+   "size": {"width": null, "depth": null, "height": null, "text": null},
+   "made_of": null,
+   "look": "large Victorian hotel",
+   "changes": [],
+   "sure": {"level": "documented", "why": "built 1864"},
+   "src": ["s1"]
+  },
+  {
+   "id": "saint-bartholomew-s-church",
+   "name": "Saint Bartholomew's Church",
+   "kind": "church",
+   "years": [1874, 1900],
+   "where": {"text": "near London Road", "near": "center", "metres": 1112, "bearing": 1},
+   "size": {"width": null, "depth": null, "height": 43.9, "text": null},
+   "made_of": ["brick"],
+   "look": "very tall, plain brick nave",
+   "changes": [],
+   "sure": {"level": "documented", "why": "built 1874"},
+   "src": ["s10"]
+  },
+  {
+   "id": "palace-pier",
+   "name": "Palace Pier",
+   "kind": "pier",
+   "years": [1899, 1900],
+   "where": {"text": "seafront", "near": "center", "metres": 646, "bearing": 176},
+   "size": {"width": null, "depth": 524.9, "height": null, "text": null},
+   "made_of": null,
+   "look": "long pleasure pier with planked deck",
+   "changes": [],
+   "sure": {"level": "documented", "why": "opened 1899"},
+   "src": ["s5"]
+  },
+  {
+   "id": "hollingbury-castle",
+   "name": "Hollingbury Castle",
+   "kind": "hillfort",
+   "years": [-600, 43],
+   "where": {"text": "Hollingbury Hill", "near": "center", "metres": 3967, "bearing": 15},
+   "size": {"width": null, "depth": null, "height": null, "text": null},
+   "made_of": ["earth"],
+   "look": "square-shaped bank and ditch",
+   "changes": [],
+   "sure": {"level": "estimated", "why": "end year follows the era"},
+   "src": ["s3"]
+  }
+ ],
+ "open": ["Who was the Beorhthelm whose farm gave the town its name?", "Was the town deliberately laid out on a grid around 1300?"],
+ "sources": {
+  "s1": {"title": "Brighton (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Brighton"},
+  "s2": {"title": "History of Brighton (Wikipedia)", "url": "https://en.wikipedia.org/wiki/History_of_Brighton"},
+  "s3": {"title": "Timeline of Brighton and Hove (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Timeline_of_Brighton_and_Hove"},
+  "s4": {"title": "Sassoon Mausoleum (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Sassoon_Mausoleum"},
+  "s5": {"title": "Brighton Palace Pier (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Brighton_Palace_Pier"},
+  "s7": {"title": "St Nicholas Church, Brighton (Wikipedia)", "url": "https://en.wikipedia.org/wiki/St_Nicholas_Church,_Brighton"},
+  "s10": {"title": "St Bartholomew's Church, Brighton (Wikipedia)", "url": "https://en.wikipedia.org/wiki/St_Bartholomew%27s_Church,_Brighton"},
+  "s11": {"title": "Rulers: Roman Empire", "url": "https://www.wikidata.org/wiki/Q2277"},
+  "s12": {"title": "Rulers: Kingdom of England", "url": "https://www.wikidata.org/wiki/Q179876"},
+  "s13": {"title": "Rulers: Great Britain", "url": "https://www.wikidata.org/wiki/Q161885"},
+  "s14": {"title": "Rulers: United Kingdom", "url": "https://www.wikidata.org/wiki/Q174193"}
+ }
+}

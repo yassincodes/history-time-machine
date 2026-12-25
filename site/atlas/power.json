@@ -1,5 +1,5 @@
 {
- "about": "Who stood by whom, who held what, and how power moved. Written so far for 399 cities.",
+ "about": "Who stood by whom, who held what, and how power moved. Written so far for 407 cities.",
  "cities": [
   "baghdad",
   "rome",
@@ -399,7 +399,15 @@
   "surat",
   "kufa",
   "shahr-e-sukhteh",
-  "ghent"
+  "ghent",
+  "washington",
+  "minneapolis",
+  "indianapolis",
+  "gdansk",
+  "newcastle-upon-tyne",
+  "bucharest",
+  "san-francisco",
+  "newark"
  ],
  "kinds_of_tie": {
   "parent": "from is the mother or father of to",
@@ -3069,7 +3077,33 @@
   "sasanian-empire": {"name": "Sasanian Empire", "life": null, "city": ["kufa"], "src": ["s877"], "ruled_or_lived_in": null},
   "rashidun-caliphate-kufa": {"name": "Rashidun Caliphate", "life": null, "city": ["kufa"], "src": ["s877"], "ruled_or_lived_in": null},
   "philip-of-alsace": {"name": "Philip of Alsace", "life": [1143, 1191], "city": ["ghent"], "src": ["s878"], "ruled_or_lived_in": null},
-  "saint-amand": {"name": "Saint Amand", "life": null, "city": ["ghent"], "src": ["s879"], "ruled_or_lived_in": null}
+  "saint-amand": {"name": "Saint Amand", "life": null, "city": ["ghent"], "src": ["s879"], "ruled_or_lived_in": null},
+  "george-washington-washington": {"name": "George Washington", "life": null, "city": ["washington"], "src": ["s881"], "ruled_or_lived_in": null},
+  "thomas-johnson": {"name": "Thomas Johnson", "life": null, "city": ["washington"], "src": ["s882"], "ruled_or_lived_in": null},
+  "ulysses-s-grant": {"name": "Ulysses S. Grant", "life": null, "city": ["washington"], "src": ["s881"], "ruled_or_lived_in": null},
+  "alexander-robey-shepherd": {"name": "Alexander Robey Shepherd", "life": null, "city": ["washington"], "src": ["s882"], "ruled_or_lived_in": null},
+  "benjamin-banneker": {"name": "Benjamin Banneker", "life": null, "city": ["washington"], "src": ["s881"], "ruled_or_lived_in": null},
+  "andrew-ellicott": {"name": "Andrew Ellicott", "life": null, "city": ["washington"], "src": ["s881"], "ruled_or_lived_in": null},
+  "james-j-hill": {"name": "James J. Hill", "life": null, "city": ["minneapolis"], "src": ["s883"], "ruled_or_lived_in": null},
+  "charles-c-smith": {"name": "Charles C. Smith", "life": null, "city": ["minneapolis"], "src": ["s883"], "ruled_or_lived_in": null},
+  "franklin-steele": {"name": "Franklin Steele", "life": null, "city": ["minneapolis"], "src": ["s884"], "ruled_or_lived_in": null},
+  "ard-godfrey": {"name": "Ard Godfrey", "life": null, "city": ["minneapolis"], "src": ["s884"], "ruled_or_lived_in": null},
+  "indiana-historical-society": {"name": "Indiana Historical Society", "life": null, "city": ["indianapolis"], "src": ["s886"], "ruled_or_lived_in": null},
+  "jeremiah-sullivan": {"name": "Jeremiah Sullivan", "life": null, "city": ["indianapolis"], "src": ["s886"], "ruled_or_lived_in": null},
+  "united-states-indianapolis": {"name": "United States", "life": null, "city": ["indianapolis"], "src": ["s886"], "ruled_or_lived_in": null},
+  "swietopelk-ii": {"name": "Swietopelk II", "life": null, "city": ["gdansk"], "src": ["s888"], "ruled_or_lived_in": null},
+  "robert-de-mowbray": {"name": "Robert de Mowbray", "life": null, "city": ["newcastle-upon-tyne"], "src": ["s891"], "ruled_or_lived_in": null},
+  "william-rufus": {"name": "William Rufus", "life": null, "city": ["newcastle-upon-tyne"], "src": ["s892"], "ruled_or_lived_in": null},
+  "richard-grainger": {"name": "Richard Grainger", "life": null, "city": ["newcastle-upon-tyne"], "src": ["s892"], "ruled_or_lived_in": null},
+  "john-dobson": {"name": "John Dobson", "life": null, "city": ["newcastle-upon-tyne"], "src": ["s891"], "ruled_or_lived_in": null},
+  "kingdom-of-england-newcastle-upon-tyne": {"name": "Kingdom of England", "life": null, "city": ["newcastle-upon-tyne"], "src": ["s892"], "ruled_or_lived_in": null},
+  "vlad-iii-the-impaler": {"name": "Vlad III the Impaler", "life": null, "city": ["bucharest"], "src": ["s893"], "ruled_or_lived_in": null},
+  "stephan-bergler": {"name": "Stephan Bergler", "life": null, "city": ["bucharest"], "src": ["s894"], "ruled_or_lived_in": null},
+  "nicholas-mavrocordatos": {"name": "Nicholas Mavrocordatos", "life": null, "city": ["bucharest"], "src": ["s894"], "ruled_or_lived_in": null},
+  "wallachia": {"name": "Wallachia", "life": null, "city": ["bucharest"], "src": ["s893"], "ruled_or_lived_in": null},
+  "romania": {"name": "Romania", "life": null, "city": ["bucharest"], "src": ["s893"], "ruled_or_lived_in": null},
+  "robert-treat": {"name": "Robert Treat", "life": null, "city": ["newark"], "src": ["s897"], "ruled_or_lived_in": null},
+  "josiah-ogden": {"name": "Josiah Ogden", "life": null, "city": ["newark"], "src": ["s897"], "ruled_or_lived_in": null}
  },
  "groups": {
   "barmakids": {"name": "The Barmakids", "kind": "family of viziers", "city": ["baghdad"], "src": ["s48"]},
@@ -4059,7 +4093,22 @@
   "british-east-india-company": {"name": "British East India Company", "kind": "company", "city": ["surat"], "src": ["s876"]},
   "zaydi-revolt": {"name": "Zaydi Revolt", "kind": "movement", "city": ["kufa"], "src": ["s877"]},
   "counts-of-flanders": {"name": "Counts of Flanders", "kind": "family", "city": ["ghent"], "src": ["s880"]},
-  "saint-bavo-s-abbey": {"name": "Saint Bavo's Abbey", "kind": "abbey", "city": ["ghent"], "src": ["s879"]}
+  "saint-bavo-s-abbey": {"name": "Saint Bavo's Abbey", "kind": "abbey", "city": ["ghent"], "src": ["s879"]},
+  "dakota": {"name": "Dakota", "kind": "people", "city": ["minneapolis"], "src": ["s885"]},
+  "united-states-army": {"name": "United States Army", "kind": "army", "city": ["minneapolis"], "src": ["s885"]},
+  "indiana-general-assembly": {"name": "Indiana General Assembly", "kind": "legislature", "city": ["indianapolis"], "src": ["s886"]},
+  "lenape-indianapolis": {"name": "Lenape", "kind": "people", "city": ["indianapolis"], "src": ["s886"]},
+  "teutonic-order-gdansk": {"name": "Teutonic Order", "kind": "state", "city": ["gdansk"], "src": ["s889"]},
+  "kingdom-of-poland-gdansk": {"name": "Kingdom of Poland", "kind": "state", "city": ["gdansk"], "src": ["s889"]},
+  "kingdom-of-prussia-gdansk": {"name": "Kingdom of Prussia", "kind": "state", "city": ["gdansk"], "src": ["s889"]},
+  "hostmen": {"name": "Hostmen", "kind": "company", "city": ["newcastle-upon-tyne"], "src": ["s892"]},
+  "merchant-adventurers": {"name": "Merchant Adventurers", "kind": "guild", "city": ["newcastle-upon-tyne"], "src": ["s892"]},
+  "scottish-army": {"name": "Scottish army", "kind": "army", "city": ["newcastle-upon-tyne"], "src": ["s892"]},
+  "wallachian-court": {"name": "Wallachian court", "kind": "court", "city": ["bucharest"], "src": ["s893"]},
+  "mexico": {"name": "Mexico", "kind": "state", "city": ["san-francisco"], "src": ["s895"]},
+  "united-states-san-francisco": {"name": "United States", "kind": "state", "city": ["san-francisco"], "src": ["s895"]},
+  "hackensack-indians": {"name": "Hackensack Indians", "kind": "people", "city": ["newark"], "src": ["s898"]},
+  "new-haven-puritans": {"name": "New Haven Puritans", "kind": "settlers", "city": ["newark"], "src": ["s898"]}
  },
  "power": [
   {"who": "yahya-the-barmakid", "holds": ["office"], "city": "baghdad", "years": [786, 803], "what": "chief minister of Harun", "src": ["s7"]},
@@ -11607,7 +11656,187 @@
    "sure": "accepted",
    "src": ["s878"]
   },
-  {"from": "saint-amand", "tie": "patron", "to": "saint-bavo-s-abbey", "city": "ghent", "years": null, "what": "founded it", "sure": "accepted", "src": ["s879"]}
+  {"from": "saint-amand", "tie": "patron", "to": "saint-bavo-s-abbey", "city": "ghent", "years": null, "what": "founded it", "sure": "accepted", "src": ["s879"]},
+  {
+   "from": "george-washington-washington",
+   "tie": "appoints",
+   "to": "thomas-johnson",
+   "city": "washington",
+   "years": [1791, 1791],
+   "what": "to supervise planning the capital",
+   "sure": "accepted",
+   "src": ["s882"]
+  },
+  {
+   "from": "ulysses-s-grant",
+   "tie": "appoints",
+   "to": "alexander-robey-shepherd",
+   "city": "washington",
+   "years": [1873, 1873],
+   "what": "as governor of the district",
+   "sure": "accepted",
+   "src": ["s882"]
+  },
+  {
+   "from": "benjamin-banneker",
+   "tie": "serves",
+   "to": "andrew-ellicott",
+   "city": "washington",
+   "years": [1791, 1792],
+   "what": "on the survey of the district",
+   "sure": "accepted",
+   "src": ["s881"]
+  },
+  {
+   "from": "james-j-hill",
+   "tie": "patron",
+   "to": "charles-c-smith",
+   "city": "minneapolis",
+   "years": [1882, 1883],
+   "what": "had him design the Stone Arch Bridge",
+   "sure": "accepted",
+   "src": ["s883"]
+  },
+  {
+   "from": "franklin-steele",
+   "tie": "appoints",
+   "to": "ard-godfrey",
+   "city": "minneapolis",
+   "years": [1848, 1848],
+   "what": "to run the sawmill",
+   "sure": "accepted",
+   "src": ["s884"]
+  },
+  {
+   "from": "dakota",
+   "tie": "at war",
+   "to": "united-states-army",
+   "city": "minneapolis",
+   "years": [1862, 1862],
+   "what": "war over hunger and late payments",
+   "sure": "accepted",
+   "src": ["s885"]
+  },
+  {
+   "from": "indiana-general-assembly",
+   "tie": "patron",
+   "to": "indiana-historical-society",
+   "city": "indianapolis",
+   "years": null,
+   "what": "state history body formed in the city",
+   "sure": "accepted",
+   "src": ["s887"]
+  },
+  {
+   "from": "indiana-general-assembly",
+   "tie": "appoints",
+   "to": "jeremiah-sullivan",
+   "city": "indianapolis",
+   "years": null,
+   "what": "a Supreme Court justice who named the city",
+   "sure": "accepted",
+   "src": ["s886"]
+  },
+  {
+   "from": "teutonic-order-gdansk",
+   "tie": "at war",
+   "to": "kingdom-of-poland-gdansk",
+   "city": "gdansk",
+   "years": [1454, 1466],
+   "what": "Thirteen Years' War over Prussia",
+   "sure": "accepted",
+   "src": ["s889"]
+  },
+  {
+   "from": "swietopelk-ii",
+   "tie": "at war",
+   "to": "teutonic-order-gdansk",
+   "city": "gdansk",
+   "years": [1242, 1254],
+   "what": "fought the Order in two spells",
+   "sure": "accepted",
+   "src": ["s889"]
+  },
+  {
+   "from": "hostmen",
+   "tie": "member",
+   "to": "merchant-adventurers",
+   "city": "newcastle-upon-tyne",
+   "years": [1547, 1547],
+   "what": "exclusive group within the company",
+   "sure": "accepted",
+   "src": ["s891"]
+  },
+  {
+   "from": "robert-de-mowbray",
+   "tie": "rival",
+   "to": "william-rufus",
+   "city": "newcastle-upon-tyne",
+   "years": [1095, 1095],
+   "what": "rose against the king",
+   "sure": "accepted",
+   "src": ["s891"]
+  },
+  {
+   "from": "richard-grainger",
+   "tie": "allied",
+   "to": "john-dobson",
+   "city": "newcastle-upon-tyne",
+   "years": null,
+   "what": "built the new streets and arcade together",
+   "sure": "accepted",
+   "src": ["s891"]
+  },
+  {
+   "from": "vlad-iii-the-impaler",
+   "tie": "member",
+   "to": "wallachian-court",
+   "city": "bucharest",
+   "years": null,
+   "what": "resided here as ruler",
+   "sure": "accepted",
+   "src": ["s893"]
+  },
+  {
+   "from": "stephan-bergler",
+   "tie": "serves",
+   "to": "nicholas-mavrocordatos",
+   "city": "bucharest",
+   "years": null,
+   "what": "kept the princely library",
+   "sure": "accepted",
+   "src": ["s894"]
+  },
+  {
+   "from": "united-states-san-francisco",
+   "tie": "at war",
+   "to": "mexico",
+   "city": "san-francisco",
+   "years": [1846, 1848],
+   "what": "war ending with California annexed",
+   "sure": "accepted",
+   "src": ["s896"]
+  },
+  {
+   "from": "robert-treat",
+   "tie": "member",
+   "to": "new-haven-puritans",
+   "city": "newark",
+   "years": [1666, 1666],
+   "what": "led them to Newark",
+   "sure": "accepted",
+   "src": ["s897"]
+  },
+  {
+   "from": "josiah-ogden",
+   "tie": "rival",
+   "to": "new-haven-puritans",
+   "city": "newark",
+   "years": [1733, 1733],
+   "what": "disciplined by their church and left",
+   "sure": "accepted",
+   "src": ["s897"]
+  }
  ],
  "turns": [
   {
@@ -14057,7 +14286,63 @@
    "how": "conquest",
    "what": "The region falls before the founding.",
    "src": ["s877"]
-  }
+  },
+  {
+   "year": 1818,
+   "city": "indianapolis",
+   "from": "lenape-indianapolis",
+   "to": "united-states-indianapolis",
+   "how": "treaty",
+   "what": "Central Indiana passes to the United States.",
+   "src": ["s887"]
+  },
+  {
+   "year": 1308,
+   "city": "gdansk",
+   "from": "kingdom-of-poland-gdansk",
+   "to": "teutonic-order-gdansk",
+   "how": "conquest",
+   "what": "The Order takes the town.",
+   "src": ["s890"]
+  },
+  {
+   "year": 1454,
+   "city": "gdansk",
+   "from": "teutonic-order-gdansk",
+   "to": "kingdom-of-poland-gdansk",
+   "how": "revolt",
+   "what": "The city pledges itself to the Polish king.",
+   "src": ["s889"]
+  },
+  {
+   "year": 1793,
+   "city": "gdansk",
+   "from": "kingdom-of-poland-gdansk",
+   "to": "kingdom-of-prussia-gdansk",
+   "how": "annexation",
+   "what": "Second Partition of Poland.",
+   "src": ["s889"]
+  },
+  {
+   "year": 1640,
+   "city": "newcastle-upon-tyne",
+   "from": "kingdom-of-england-newcastle-upon-tyne",
+   "to": "scottish-army",
+   "how": "conquest",
+   "what": "Scots occupy the town until 1641.",
+   "src": ["s891"]
+  },
+  {"year": 1862, "city": "bucharest", "from": "wallachia", "to": "romania", "how": "union", "what": "The city passes to the united Romanian state.", "src": ["s893"]},
+  {
+   "year": 1846,
+   "city": "san-francisco",
+   "from": "mexico",
+   "to": "united-states-san-francisco",
+   "how": "conquest",
+   "what": "American sailors and marines take Yerba Buena.",
+   "src": ["s895"]
+  },
+  {"year": 1666, "city": "newark", "from": "hackensack-indians", "to": "new-haven-puritans", "how": "purchase", "what": "Land bought on the Passaic.", "src": ["s899"]}
  ],
  "sources": {
   "s1": {"title": "Al-Mansur (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Al-Mansur"},
@@ -14945,6 +15230,25 @@
   "s877": {"title": "Kufa (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Kufa"},
   "s878": {"title": "Gravensteen (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Gravensteen"},
   "s879": {"title": "Saint Bavo's Abbey (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Saint_Bavo%27s_Abbey"},
-  "s880": {"title": "Ghent (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Ghent"}
+  "s880": {"title": "Ghent (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Ghent"},
+  "s881": {"title": "Washington, D.C. (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Washington,_D.C."},
+  "s882": {"title": "History of Washington, D.C. (Wikipedia)", "url": "https://en.wikipedia.org/wiki/History_of_Washington,_D.C."},
+  "s883": {"title": "Stone Arch Bridge (Minneapolis) (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Stone_Arch_Bridge_(Minneapolis)"},
+  "s884": {"title": "History of Minneapolis (Wikipedia)", "url": "https://en.wikipedia.org/wiki/History_of_Minneapolis"},
+  "s885": {"title": "Minneapolis (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Minneapolis"},
+  "s886": {"title": "Indianapolis (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Indianapolis"},
+  "s887": {"title": "History of Indianapolis (Wikipedia)", "url": "https://en.wikipedia.org/wiki/History_of_Indianapolis"},
+  "s888": {"title": "History of Gdańsk (Wikipedia)", "url": "https://en.wikipedia.org/wiki/History_of_Gda%C5%84sk"},
+  "s889": {"title": "Gdańsk (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Gda%C5%84sk"},
+  "s890": {"title": "Timeline of Gdańsk (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Timeline_of_Gda%C5%84sk"},
+  "s891": {"title": "History of Newcastle upon Tyne (Wikipedia)", "url": "https://en.wikipedia.org/wiki/History_of_Newcastle_upon_Tyne"},
+  "s892": {"title": "Newcastle upon Tyne (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Newcastle_upon_Tyne"},
+  "s893": {"title": "Bucharest (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Bucharest"},
+  "s894": {"title": "History of Bucharest (Wikipedia)", "url": "https://en.wikipedia.org/wiki/History_of_Bucharest"},
+  "s895": {"title": "San Francisco (Wikipedia)", "url": "https://en.wikipedia.org/wiki/San_Francisco"},
+  "s896": {"title": "History of San Francisco (Wikipedia)", "url": "https://en.wikipedia.org/wiki/History_of_San_Francisco"},
+  "s897": {"title": "History of Newark, New Jersey (Wikipedia)", "url": "https://en.wikipedia.org/wiki/History_of_Newark,_New_Jersey"},
+  "s898": {"title": "Newark, New Jersey (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Newark,_New_Jersey"},
+  "s899": {"title": "Timeline of Newark, New Jersey (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Timeline_of_Newark,_New_Jersey"}
  }
 }

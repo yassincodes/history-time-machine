@@ -1,0 +1,393 @@
+{
+ "id": "bucharest",
+ "name": "Bucharest",
+ "at": [44.4325, 26.1039],
+ "years": [1150, 1900],
+ "about": "A town on the Dambovita that became the seat of Wallachia's princes and then Romania's capital.",
+ "eras": [
+  {
+   "years": [1150, 1458],
+   "title": "A thinly settled land before the first record",
+   "state": "Cumans, Mongols, then Wallachia",
+   "leaders": null,
+   "known_people": null,
+   "people": {
+    "count": null,
+    "language": null,
+    "religion": null,
+    "food": null,
+    "clothes": null,
+    "work": "Commercial links with the Byzantine Empire",
+    "money": "Byzantine coins of the 9th to 12th centuries found",
+    "src": ["s2"],
+    "wider": ["money", "work"]
+   },
+   "city": {"look": "Open riverside country with very few people.", "has": null, "area_km2": null},
+   "standing": [],
+   "events": [
+    {"year": 1150, "what": "In the 12th century: Mongols conquer the area after Pecheneg and Cuman invasions.", "src": ["s2"]},
+    {"year": 1350, "what": "In the 14th century: Archaeology shows the area was almost uninhabited.", "src": ["s2"]}
+   ],
+   "src": ["s1"]
+  },
+  {
+   "years": [1459, 1658],
+   "title": "A princely residence that grows into a trading centre",
+   "state": "Wallachia under Ottoman overlordship",
+   "leaders": [
+    {"name": "Vlad the Impaler", "title": "Prince", "years": [1456, 1462], "did": null, "src": ["s11"]},
+    {"name": "Radu cel Frumos", "title": "Prince", "years": [1462, 1473], "did": null, "src": ["s11"]},
+    {"name": "Basarab Laiotă cel Bătrân", "title": "Prince", "years": [1473, 1474], "did": null, "src": ["s11"]},
+    {"name": "Basarab Laiotă cel Bătrân", "title": "Prince", "years": [1475, 1477], "did": null, "src": ["s11"]},
+    {"name": "Basarab Țepeluș cel Tânăr", "title": "Prince", "years": [1477, 1482], "did": null, "src": ["s11"]},
+    {"name": "Vlad Călugărul", "title": "Prince", "years": [1482, 1495], "did": null, "src": ["s11"]},
+    {"name": "Radu IV the Great", "title": "Prince", "years": [1495, 1508], "did": null, "src": ["s11"]},
+    {"name": "Mihnea cel Rău", "title": "Prince", "years": [1508, 1509], "did": null, "src": ["s11"]},
+    {"name": "Mircea III Dracul", "title": "Prince", "years": [1509, 1510], "did": null, "src": ["s11"]},
+    {"name": "Vlad cel Tânăr", "title": "Prince", "years": [1510, 1512], "did": null, "src": ["s11"]},
+    {"name": "Neagoe Basarab", "title": "Prince", "years": [1512, 1521], "did": null, "src": ["s11"]},
+    {"name": "Radu of Afumați", "title": "Prince", "years": [1522, 1523], "did": null, "src": ["s11"]},
+    {"name": "Radu VI Bădica", "title": "Prince", "years": [1523, 1524], "did": null, "src": ["s11"]},
+    {"name": "Radu of Afumați", "title": "Prince", "years": [1524, 1529], "did": null, "src": ["s11"]},
+    {"name": "Moise of Wallachia", "title": "Prince", "years": [1529, 1530], "did": null, "src": ["s11"]},
+    {"name": "Vlad VI Înecatul", "title": "Prince", "years": [1530, 1532], "did": null, "src": ["s11"]},
+    {"name": "Vlad VII Vintilă", "title": "Prince", "years": [1532, 1535], "did": null, "src": ["s11"]},
+    {"name": "Radu Paisie", "title": "Prince", "years": [1535, 1545], "did": null, "src": ["s11"]},
+    {"name": "Mircea the Shepherd", "title": "Prince", "years": [1545, 1552], "did": null, "src": ["s11"]},
+    {"name": "Radu VIII Ilias Haidăul", "title": "Prince", "years": [1552, 1553], "did": null, "src": ["s11"]},
+    {"name": "Mircea the Shepherd", "title": "Prince", "years": [1553, 1554], "did": null, "src": ["s11"]},
+    {"name": "Pătraşcu cel Bun", "title": "Prince", "years": [1554, 1558], "did": null, "src": ["s11"]},
+    {"name": "Mircea the Shepherd", "title": "Prince", "years": [1558, 1559], "did": null, "src": ["s11"]},
+    {"name": "Peter the Younger", "title": "Prince", "years": [1559, 1568], "did": null, "src": ["s11"]},
+    {"name": "Alexandru II Mircea", "title": "Prince", "years": [1568, 1577], "did": null, "src": ["s11"]},
+    {"name": "Mihnea Turcitul", "title": "Prince", "years": [1577, 1583], "did": null, "src": ["s11"]},
+    {"name": "Petru Cercel", "title": "Prince", "years": [1583, 1585], "did": null, "src": ["s11"]},
+    {"name": "Mihnea Turcitul", "title": "Prince", "years": [1585, 1591], "did": null, "src": ["s11"]},
+    {"name": "Ștefan Surdul", "title": "Prince", "years": [1591, 1592], "did": null, "src": ["s11"]},
+    {"name": "Alexander III the Bad", "title": "Prince", "years": [1592, 1593], "did": null, "src": ["s11"]},
+    {"name": "Michael the Brave", "title": "Prince", "years": [1593, 1600], "did": null, "src": ["s11"]},
+    {"name": "Simion Movilă", "title": "Prince", "years": [1600, 1602], "did": null, "src": ["s11"]},
+    {"name": "Radu Șerban", "title": "Prince", "years": [1602, 1610], "did": null, "src": ["s11"]},
+    {"name": "Radu Mihnea", "title": "Prince", "years": [1611, 1616], "did": null, "src": ["s11"]},
+    {"name": "Alexandre Iliaș", "title": "Prince", "years": [1616, 1618], "did": null, "src": ["s11"]},
+    {"name": "Gabriel Movilă", "title": "Prince", "years": [1618, 1620], "did": null, "src": ["s11"]},
+    {"name": "Radu Mihnea", "title": "Prince", "years": [1620, 1623], "did": null, "src": ["s11"]},
+    {"name": "Alexandru Coconul", "title": "Prince", "years": [1623, 1627], "did": null, "src": ["s11"]},
+    {"name": "Alexandre Iliaș", "title": "Prince", "years": [1628, 1629], "did": null, "src": ["s11"]},
+    {"name": "Leon Tomșa", "title": "Prince", "years": [1629, 1632], "did": null, "src": ["s11"]},
+    {"name": "Mihnea III", "title": "Prince", "years": [1658, 1659], "did": null, "src": ["s11"]}
+   ],
+   "known_people": [
+    {"name": "Vlad III the Impaler", "title": "voivode of Wallachia", "years": null, "did": "Chartered the town and resided here.", "src": ["s1"]},
+    {"name": "Mircea Ciobanul", "title": "voivode", "years": null, "did": "Built the Old Princely Court and its church.", "src": ["s1"]},
+    {"name": "Evliya Celebi", "title": "Ottoman traveller", "years": null, "did": "Described small sturdy houses, quickly rebuilt after fires.", "src": ["s2"]}
+   ],
+   "people": {
+    "count": null,
+    "language": "Romanian; Greek communities also present",
+    "religion": "Eastern Orthodox; Greek, Serb and Bulgarian communities",
+    "food": null,
+    "clothes": null,
+    "work": "Commerce and governance; Italian stonemasons",
+    "money": null,
+    "src": ["s2"],
+    "wider": ["language"]
+   },
+   "city": {"look": "Small one-storey houses, a princely court and few stone buildings.", "has": ["court", "churches", "market street"], "area_km2": null},
+   "standing": ["old-court-church"],
+   "events": [
+    {"year": 1459, "what": "Bucharest is chartered by Vlad III.", "src": ["s3"]},
+    {"year": 1475, "what": "Stephen the Great razes the fortress.", "src": ["s3"]},
+    {"year": 1554, "what": "Janissaries ravage the city after Mircea is deposed.", "src": ["s2"]},
+    {"year": 1655, "what": "A mercenary revolt damages the city.", "src": ["s2"]}
+   ],
+   "src": ["s1"]
+  },
+  {
+   "years": [1659, 1715],
+   "title": "Peace, Brancovenesc building and a permanent court",
+   "state": "Wallachia",
+   "leaders": [
+    {"name": "Mihnea III", "title": "Prince", "years": [1658, 1659], "did": null, "src": ["s11"]},
+    {"name": "George Ghica", "title": "Prince", "years": [1659, 1660], "did": null, "src": ["s11"]},
+    {"name": "Grigore I Ghica", "title": "Prince", "years": [1660, 1664], "did": null, "src": ["s11"]},
+    {"name": "Radu Leon", "title": "Prince", "years": [1664, 1669], "did": null, "src": ["s11"]},
+    {"name": "Antonie Vodă din Popești", "title": "Prince", "years": [1669, 1672], "did": null, "src": ["s11"]},
+    {"name": "Grigore I Ghica", "title": "Prince", "years": [1672, 1673], "did": null, "src": ["s11"]},
+    {"name": "George Ducas", "title": "Prince", "years": [1674, 1678], "did": null, "src": ["s11"]},
+    {"name": "Ștefan Cantacuzino", "title": "Prince", "years": [1714, 1716], "did": null, "src": ["s11"]}
+   ],
+   "known_people": [
+    {"name": "Constantin Brancoveanu", "title": "prince of Wallachia", "years": null, "did": "Made Bucharest the permanent capital; renovated and built.", "src": ["s3"]},
+    {"name": "Mihai Cantacuzino", "title": "boyar builder", "years": null, "did": "Built a hospital complex between 1701 and 1703.", "src": ["s1"]}
+   ],
+   "people": {
+    "count": null,
+    "language": "Romanian, the language of the printed Bible",
+    "religion": "Orthodox; a metropolitan church consecrated in 1658",
+    "food": null,
+    "clothes": null,
+    "work": "Trade with the Balkans; princely inns",
+    "money": null,
+    "src": ["s3", "s2"]
+   },
+   "city": {"look": "A cosmopolitan city with inns, churches and a wood-paved main road.", "has": ["academy", "inns", "churches", "paved road"], "area_km2": null},
+   "standing": ["old-court-church", "antim-monastery"],
+   "events": [
+    {"year": 1660, "what": "Famine and plague strike.", "src": ["s2"]},
+    {"year": 1688, "what": "A Romanian-language Bible is published here.", "src": ["s3"]},
+    {"year": 1694, "what": "The Princely Academy is founded.", "src": ["s3"]},
+    {"year": 1698, "what": "The capital moves from Targoviste to Bucharest.", "src": ["s3"]}
+   ],
+   "src": ["s1"]
+  },
+  {
+   "years": [1716, 1827],
+   "title": "Phanariote rule, wars, plague and earthquakes",
+   "state": "Ottoman-appointed Phanariote princes",
+   "leaders": [
+    {"name": "Ștefan Cantacuzino", "title": "Prince", "years": [1714, 1716], "did": null, "src": ["s11"]},
+    {"name": "John Mavrocordatos", "title": "Prince", "years": [1716, 1719], "did": null, "src": ["s11"]},
+    {"name": "Nicholas Mavrocordatos", "title": "Prince", "years": [1719, 1730], "did": null, "src": ["s11"]},
+    {"name": "Mihai Racoviță", "title": "Prince", "years": [1730, 1731], "did": null, "src": ["s11"]},
+    {"name": "Constantine Mavrocordatos", "title": "Prince", "years": [1731, 1733], "did": null, "src": ["s11"]},
+    {"name": "Grigore II Ghica", "title": "Prince", "years": [1733, 1735], "did": null, "src": ["s11"]},
+    {"name": "Constantine Mavrocordatos", "title": "Prince", "years": [1735, 1741], "did": null, "src": ["s11"]},
+    {"name": "Mihai Racoviță", "title": "Prince", "years": [1741, 1744], "did": null, "src": ["s11"]},
+    {"name": "Constantine Mavrocordatos", "title": "Prince", "years": [1744, 1748], "did": null, "src": ["s11"]},
+    {"name": "Grigore II Ghica", "title": "Prince", "years": [1748, 1752], "did": null, "src": ["s11"]},
+    {"name": "Matei Ghica", "title": "Prince", "years": [1752, 1753], "did": null, "src": ["s11"]},
+    {"name": "Constantin Racoviță", "title": "Prince", "years": [1753, 1756], "did": null, "src": ["s11"]},
+    {"name": "Constantine Mavrocordatos", "title": "Prince", "years": [1756, 1758], "did": null, "src": ["s11"]},
+    {"name": "Scarlat Ghica", "title": "Prince", "years": [1758, 1761], "did": null, "src": ["s11"]},
+    {"name": "Constantine Mavrocordatos", "title": "Prince", "years": [1761, 1763], "did": null, "src": ["s11"]},
+    {"name": "Constantin Racoviță", "title": "Prince", "years": [1763, 1764], "did": null, "src": ["s11"]},
+    {"name": "Ștefan Racoviță", "title": "Prince", "years": [1764, 1765], "did": null, "src": ["s11"]},
+    {"name": "Scarlat Ghica", "title": "Prince", "years": [1765, 1766], "did": null, "src": ["s11"]},
+    {"name": "Alexandru Ghica", "title": "Prince", "years": [1766, 1768], "did": null, "src": ["s11"]},
+    {"name": "Grigore III Ghica", "title": "Prince", "years": [1768, 1769], "did": null, "src": ["s11"]},
+    {"name": "Emanuel Giani Ruset", "title": "Prince", "years": [1770, 1771], "did": null, "src": ["s11"]},
+    {"name": "Alexander Ypsilantis", "title": "Prince", "years": [1771, 1782], "did": null, "src": ["s11"]},
+    {"name": "Nicolae Caragea", "title": "Prince", "years": [1782, 1783], "did": null, "src": ["s11"]},
+    {"name": "Michael Drakos Soutzos", "title": "Prince", "years": [1783, 1786], "did": null, "src": ["s11"]},
+    {"name": "Michael Drakos Soutzos", "title": "Prince", "years": [1791, 1793], "did": null, "src": ["s11"]},
+    {"name": "Alexander Mourousis", "title": "Prince", "years": [1793, 1796], "did": null, "src": ["s11"]},
+    {"name": "Alexander Ypsilantis", "title": "Prince", "years": [1796, 1797], "did": null, "src": ["s11"]},
+    {"name": "Konstantinos Hangerli", "title": "Prince", "years": [1797, 1799], "did": null, "src": ["s11"]},
+    {"name": "Alexander Mourousis", "title": "Prince", "years": [1799, 1801], "did": null, "src": ["s11"]},
+    {"name": "Michael Drakos Soutzos", "title": "Prince", "years": [1801, 1802], "did": null, "src": ["s11"]},
+    {"name": "Konstantinos Ypsilantis", "title": "Prince", "years": [1806, 1812], "did": null, "src": ["s11"]},
+    {"name": "John Caradja", "title": "Prince", "years": [1812, 1818], "did": null, "src": ["s11"]},
+    {"name": "Alexandros Soutzos", "title": "Prince", "years": [1818, 1821], "did": null, "src": ["s11"]},
+    {"name": "Scarlat Callimachi", "title": "Prince", "years": [1821, 1822], "did": null, "src": ["s11"]},
+    {"name": "Grigore IV Ghica", "title": "Prince", "years": [1822, 1828], "did": null, "src": ["s11"]}
+   ],
+   "known_people": [
+    {"name": "Nicholas Mavrocordatos", "title": "prince", "years": null, "did": "Built Vacaresti Monastery and Stavropoleos Church.", "src": ["s2"]},
+    {"name": "Stephan Bergler", "title": "scholar", "years": null, "did": "Kept the short-lived princely library.", "src": ["s2"]},
+    {"name": "Emanuel Marzaian", "title": "builder", "years": null, "did": "Built Manuc's Inn.", "src": ["s2"]},
+    {"name": "Gheorghe Lazar", "title": "teacher", "years": null, "did": "Carried on educational work here under John Caradja.", "src": ["s2"]}
+   ],
+   "people": {
+    "count": null,
+    "language": "Romanian and Greek",
+    "religion": "Orthodox, with a Lutheran church from 1757",
+    "food": "Food suffered in repeated plague years",
+    "clothes": null,
+    "work": "Merchants, inns, first cloth manufacture and private printing press",
+    "money": "Heavy taxes under Constantine Hangerli",
+    "src": ["s2", "s3", "s1"],
+    "wider": ["food", "money"]
+   },
+   "city": {"look": "Monasteries, stone churches and large inns among smaller houses.", "has": ["inns", "monasteries", "printing press", "theatre"], "area_km2": null},
+   "standing": ["old-court-church", "stavropoleos-church", "antim-monastery", "manuc-s-inn"],
+   "events": [
+    {"year": 1737, "what": "Habsburg troops attack and Nogais ransack the city; plague follows.", "src": ["s2"]},
+    {"year": 1802, "what": "A major earthquake strikes while the city keeps growing.", "src": ["s2"]},
+    {"year": 1812, "what": "The Treaty of Bucharest is signed here.", "src": ["s3"]},
+    {"year": 1813, "what": "Caragea's plague hits the city.", "src": ["s1"]}
+   ],
+   "src": ["s1"]
+  },
+  {
+   "years": [1828, 1861],
+   "title": "Occupations and reforms; streets paved and lit",
+   "state": "Russian and Austrian occupation, Wallachia",
+   "leaders": [
+    {"name": "Grigore IV Ghica", "title": "Prince", "years": [1822, 1828], "did": null, "src": ["s11"]},
+    {"name": "Alexandru II Ghica", "title": "Prince", "years": [1834, 1842], "did": null, "src": ["s11"]},
+    {"name": "Gheorghe Bibescu", "title": "Prince", "years": [1843, 1848], "did": null, "src": ["s11"]},
+    {"name": "Constantin Cantacuzino", "title": "Prince", "years": [1848, 1849], "did": null, "src": ["s11"]},
+    {"name": "Barbu Dimitrie Știrbei", "title": "Prince", "years": [1849, 1856], "did": null, "src": ["s11"]},
+    {"name": "Alexandru II Ghica", "title": "Prince", "years": [1856, 1858], "did": null, "src": ["s11"]},
+    {"name": "Alexandru Ioan Cuza", "title": "Prince", "years": [1859, 1862], "did": null, "src": ["s11"]}
+   ],
+   "known_people": [
+    {"name": "Pavel Kiselyov", "title": "Russian governor", "years": null, "did": "Fought epidemics, paved streets, drained swamps, built fountains.", "src": ["s2"]},
+    {"name": "Gheorghe Bibescu", "title": "prince of Wallachia", "years": null, "did": "Completed water supply and began the National Theatre.", "src": ["s2"]}
+   ],
+   "people": {
+    "count": null,
+    "language": "Romanian",
+    "religion": "Orthodox, with Catholic churches; Jewish community",
+    "food": null,
+    "clothes": null,
+    "work": "Trade guilds and artisans, traders under foreign protection",
+    "money": null,
+    "src": ["s2"]
+   },
+   "city": {"look": "Cobbled central streets, public fountains and gardens.", "has": ["theatre", "fountains", "gardens", "street lights"], "area_km2": null},
+   "standing": ["old-court-church", "stavropoleos-church", "antim-monastery", "manuc-s-inn", "national-theatre-of-romania"],
+   "events": [
+    {"year": 1829, "what": "The Organic Regulation is negotiated here.", "src": ["s2"]},
+    {"year": 1846, "what": "Construction of the National Theatre begins.", "src": ["s2"]},
+    {"year": 1857, "what": "Street lighting is installed.", "src": ["s3"]}
+   ],
+   "src": ["s1"]
+  },
+  {
+   "years": [1862, 1900],
+   "title": "Capital of Romania, rebuilt with boulevards and rail",
+   "state": "Principality and Kingdom of Romania",
+   "leaders": [
+    {"name": "Alexandru Ioan Cuza", "title": "Prince", "years": [1859, 1862], "did": null, "src": ["s11"]},
+    {"name": "Alexandru Ioan Cuza", "title": "Prince", "years": [1862, 1866], "did": null, "src": ["s12"]},
+    {"name": "Carol I of Romania", "title": "Prince", "years": [1866, 1900], "did": null, "src": ["s12"]}
+   ],
+   "known_people": [
+    {"name": "Paul Louis Albert Galeron", "title": "architect", "years": null, "did": "Built a domed public-funded landmark in 1886-88.", "src": ["s1"]},
+    {"name": "Ion Mincu", "title": "architect", "years": null, "did": "Co-designed the Palace of Justice.", "src": ["s10"]}
+   ],
+   "people": {
+    "count": null,
+    "language": "Romanian; a German-language newspaper from 1880",
+    "religion": "Orthodox, Roman Catholic archbishopric, Armenian and Jewish communities",
+    "food": null,
+    "clothes": null,
+    "work": "Factories, imports from Austria-Hungary; guilds vanish after 1875",
+    "money": "Lei",
+    "src": ["s3", "s2", "s9"]
+   },
+   "city": {
+    "look": "Gas-lit boulevards, horse trams, railway stations and grand public buildings.",
+    "has": ["stations", "horse tram", "telephone", "boulevards", "university library"],
+    "area_km2": null
+   },
+   "standing": ["old-court-church", "stavropoleos-church", "antim-monastery", "manuc-s-inn", "national-theatre-of-romania", "palace-of-justice", "cec-palace"],
+   "events": [
+    {"year": 1862, "what": "Bucharest becomes capital of the united principalities.", "src": ["s1"]},
+    {"year": 1865, "what": "A great flood hits the city.", "src": ["s3"]},
+    {"year": 1881, "what": "It becomes capital of the Kingdom of Romania.", "src": ["s1"]},
+    {"year": 1883, "what": "The Dambovita is channelled.", "src": ["s1"]}
+   ],
+   "src": ["s1"]
+  }
+ ],
+ "places": [
+  {
+   "id": "old-court-church",
+   "name": "Old Court Church",
+   "kind": "church",
+   "years": [1559, 1900],
+   "where": {"text": "Old Princely Court", "near": "center", "metres": 0, "bearing": 0},
+   "size": {"width": null, "depth": null, "height": null, "text": null},
+   "made_of": null,
+   "look": "church of the princely court built by Mircea Ciobanul",
+   "changes": [],
+   "sure": {"level": "documented", "why": "the page gives the building year"},
+   "src": ["s3"]
+  },
+  {
+   "id": "stavropoleos-church",
+   "name": "Stavropoleos Church",
+   "kind": "church",
+   "years": [1724, 1900],
+   "where": {"text": "old centre", "near": "center", "metres": 0, "bearing": 0},
+   "size": {"width": null, "depth": null, "height": null, "text": null},
+   "made_of": null,
+   "look": "church built under Nicholas Mavrocordatos",
+   "changes": [],
+   "sure": {"level": "documented", "why": "built 1724"},
+   "src": ["s3"]
+  },
+  {
+   "id": "antim-monastery",
+   "name": "Antim Monastery",
+   "kind": "monastery",
+   "years": [1715, 1900],
+   "where": {"text": "central Bucharest", "near": "center", "metres": 0, "bearing": 0},
+   "size": {"width": null, "depth": null, "height": null, "text": null},
+   "made_of": null,
+   "look": "monastery founded in the early 18th century",
+   "changes": [],
+   "sure": {"level": "partly", "why": "only the building year is given"},
+   "src": ["s3"]
+  },
+  {
+   "id": "manuc-s-inn",
+   "name": "Manuc's Inn",
+   "kind": "inn",
+   "years": [1808, 1900],
+   "where": {"text": "near the old court", "near": "center", "metres": 0, "bearing": 0},
+   "size": {"width": null, "depth": null, "height": null, "text": null},
+   "made_of": null,
+   "look": "large inn for merchants",
+   "changes": [],
+   "sure": {"level": "documented", "why": "the timeline gives 1808"},
+   "src": ["s3"]
+  },
+  {
+   "id": "national-theatre-of-romania",
+   "name": "National Theatre of Romania",
+   "kind": "theatre",
+   "years": [1852, 1900],
+   "where": {"text": "central Bucharest", "near": null, "metres": null, "bearing": null},
+   "size": {"width": null, "depth": null, "height": null, "text": null},
+   "made_of": null,
+   "look": "national theatre building begun 1846",
+   "changes": [],
+   "sure": {"level": "documented", "why": "finished 1852"},
+   "src": ["s2"]
+  },
+  {
+   "id": "palace-of-justice",
+   "name": "Palace of Justice",
+   "kind": "courthouse",
+   "years": [1895, 1900],
+   "where": {"text": "on the Dambovita", "near": "center", "metres": 566, "bearing": 223},
+   "size": {"width": null, "depth": null, "height": null, "text": null},
+   "made_of": null,
+   "look": "law courts designed by Ballu and Mincu",
+   "changes": [],
+   "sure": {"level": "documented", "why": "built 1890-1895"},
+   "src": ["s10"]
+  },
+  {
+   "id": "cec-palace",
+   "name": "CEC Palace",
+   "kind": "bank",
+   "years": [1900, 1900],
+   "where": {"text": "Calea Victoriei", "near": "center", "metres": 590, "bearing": 265},
+   "size": {"width": null, "depth": null, "height": null, "text": null},
+   "made_of": null,
+   "look": "Beaux-Arts savings bank building",
+   "changes": [],
+   "sure": {"level": "documented", "why": "built 1897-1900"},
+   "src": ["s9"]
+  }
+ ],
+ "open": [
+  "Where did the name Bucharest come from?",
+  "Was there any fortified place here before the first mention of 1459?",
+  "What was the size of the main buildings? The pages read give none."
+ ],
+ "sources": {
+  "s1": {"title": "Bucharest (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Bucharest"},
+  "s2": {"title": "History of Bucharest (Wikipedia)", "url": "https://en.wikipedia.org/wiki/History_of_Bucharest"},
+  "s3": {"title": "Timeline of Bucharest (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Timeline_of_Bucharest"},
+  "s9": {"title": "CEC Palace (Wikipedia)", "url": "https://en.wikipedia.org/wiki/CEC_Palace"},
+  "s10": {"title": "Palace of Justice, Bucharest (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Palace_of_Justice,_Bucharest"},
+  "s11": {"title": "Rulers: Principality of Wallachia", "url": "https://www.wikidata.org/wiki/Q389004"},
+  "s12": {"title": "Rulers: Principality and Kingdom of Romania", "url": "https://www.wikidata.org/wiki/Q203493"}
+ }
+}

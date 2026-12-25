@@ -1,0 +1,300 @@
+{
+ "id": "zurich",
+ "name": "Zürich",
+ "at": [47.3744, 8.5411],
+ "years": [-100, 1900],
+ "about": "A Roman customs post on the Limmat that became a guild-run town and head of a canton.",
+ "eras": [
+  {
+   "years": [-100, 400],
+   "title": "Celtic oppidum, then Roman customs post",
+   "state": "Helvetii, then Romans",
+   "leaders": null,
+   "known_people": [{"name": "Felix and Regula", "title": "saints of legend", "years": null, "did": "Said to have been executed here in 286.", "src": ["s2"]}],
+   "people": {
+    "count": null,
+    "language": "Celtic, then Latin",
+    "religion": "Roman temple to Jupiter, later Christian",
+    "food": null,
+    "clothes": null,
+    "work": "customs post on goods carried on the Limmat",
+    "money": "coins, some of the Zurich type",
+    "src": ["s1", "s2"],
+    "wider": ["language"]
+   },
+   "city": {"look": null, "has": ["harbour"], "area_km2": null},
+   "standing": ["lindenhof-castle"],
+   "events": [
+    {"year": -100, "what": "Helvetian coins of Zurich type are struck about then.", "src": ["s2"]},
+    {"year": -15, "what": "Romans build a fort on the Lindenhof.", "src": ["s1"]},
+    {"year": 150, "what": "In the 2nd century: A tombstone names the Roman station of Turicum.", "src": ["s2"]},
+    {"year": 350, "what": "In the 4th century: The area becomes Christian.", "src": ["s2"]}
+   ],
+   "src": ["s1"]
+  },
+  {
+   "years": [401, 1217],
+   "title": "Alemannic settlement, royal abbey and imperial seat",
+   "state": "Alemanni, Franks and German kings",
+   "leaders": null,
+   "known_people": [
+    {"name": "Columban", "title": "missionary", "years": null, "did": "His mission here is recorded in 610.", "src": ["s2"]},
+    {"name": "Louis the German", "title": "king", "years": null, "did": "Founded the Fraumünster abbey for his daughter.", "src": ["s1"]},
+    {"name": "Hildegard", "title": "first abbess", "years": null, "did": "First abbess of the Fraumünster.", "src": ["s8"]},
+    {"name": "Richardis", "title": "abbess, wife of Charles the Fat", "years": null, "did": "Abbess of the Fraumünster from 878.", "src": ["s8"]}
+   ],
+   "people": {
+    "count": null,
+    "language": "Alemannic German; Latin in the church",
+    "religion": "Christian",
+    "food": null,
+    "clothes": null,
+    "work": "abbey with market and toll rights",
+    "money": "coins struck by the abbey",
+    "src": ["s1", "s8"]
+   },
+   "city": {"look": null, "has": ["walls", "market"], "area_km2": null},
+   "standing": ["lindenhof-castle", "grossmunster", "fraumunster", "st-peter", "ruti-monastery-church"],
+   "events": [
+    {"year": 450, "what": "In the 5th century: Alemanni settle the plateau.", "src": ["s2"]},
+    {"year": 610, "what": "Columban's mission names the fort.", "src": ["s2"]},
+    {"year": 853, "what": "Louis the German founds the Fraumünster.", "src": ["s1"]},
+    {"year": 870, "what": "Royal powers go to a single Reichsvogt.", "src": ["s2"]},
+    {"year": 1063, "what": "About 1063: The counts of Lenzburg hold the office of Vogt.", "src": ["s2"]}
+   ],
+   "src": ["s1"]
+  },
+  {
+   "years": [1218, 1335],
+   "title": "Free imperial town of patricians and poets",
+   "state": "Imperial free city",
+   "leaders": null,
+   "known_people": [
+    {"name": "Manesse family", "title": "patrons", "years": null, "did": "Had the Manesse song book made here.", "src": ["s1"]},
+    {"name": "Elisabeth von Rapperswil", "title": "countess", "years": null, "did": "Allied with Zurich against Austria in 1291.", "src": ["s3"]},
+    {"name": "Elisabeth von Wetzikon", "title": "abbess", "years": null, "did": "Headed the Fraumünster from 1270.", "src": ["s8"]}
+   ],
+   "people": {
+    "count": null,
+    "language": "German",
+    "religion": "Christian, with a Jewish community and synagogue",
+    "food": null,
+    "clothes": null,
+    "work": "trade, crafts, manuscript painting",
+    "money": "coins",
+    "src": ["s1", "s2"]
+   },
+   "city": {"look": null, "has": ["walls"], "area_km2": null},
+   "standing": ["grossmunster", "fraumunster", "st-peter", "predigerkirche", "ruti-monastery-church"],
+   "events": [
+    {"year": 1218, "what": "Zurich becomes a free imperial city.", "src": ["s3"]},
+    {"year": 1231, "what": "The Dominican church is begun.", "src": ["s3"]},
+    {"year": 1291, "what": "The town allies with Uri and Schwyz.", "src": ["s2"]},
+    {"year": 1304, "what": "The illuminated Manesse Codex is begun.", "src": ["s1"]}
+   ],
+   "src": ["s1"]
+  },
+  {
+   "years": [1336, 1518],
+   "title": "Guild rule, the Confederacy and wars for land",
+   "state": "Old Swiss Confederacy",
+   "leaders": [{"name": "Rudolf Brun", "title": "mayor", "years": null, "did": ["Brought in the guild laws and was first independent mayor."], "src": ["s1"]}],
+   "known_people": [
+    {"name": "Hans Waldmann", "title": "leader of the town's men", "years": null, "did": "Led Zurich to victory at Morat in 1476.", "src": ["s2"]},
+    {"name": "Stüssi", "title": "burgomaster", "years": null, "did": "Killed fighting under the walls.", "src": ["s2"]}
+   ],
+   "people": {
+    "count": [{"min": 7000, "max": 7000, "year": 1450}],
+    "language": "German",
+    "religion": "Catholic; Jews present then expelled",
+    "food": null,
+    "clothes": null,
+    "work": "crafts guilds and merchants; rule over country districts",
+    "money": "coins",
+    "src": ["s2", "s1", "s6"]
+   },
+   "city": {"look": null, "has": ["walls"], "area_km2": null},
+   "standing": ["grossmunster", "fraumunster", "st-peter", "predigerkirche", "ruti-monastery-church"],
+   "events": [
+    {"year": 1336, "what": "Brun's guild laws start a new order.", "src": ["s1"]},
+    {"year": 1349, "what": "Jewish men are burned and families driven out.", "src": ["s2"]},
+    {"year": 1351, "what": "Zurich joins the Swiss Confederation.", "src": ["s3"]},
+    {"year": 1423, "what": "Jews are expelled from the city.", "src": ["s1"]},
+    {"year": 1440, "what": "Zurich is expelled from the Confederation in the Old Zurich War.", "src": ["s3"]}
+   ],
+   "src": ["s1"]
+  },
+  {
+   "years": [1519, 1797],
+   "title": "Reformed city of Zwingli, silk and councils",
+   "state": "Old Swiss Confederacy",
+   "leaders": null,
+   "known_people": [
+    {"name": "Huldrych Zwingli", "title": "preacher and reformer", "years": null, "did": "Started the Reformation here; died at Kappel.", "src": ["s2"]},
+    {"name": "Heinrich Bullinger", "title": "reformer", "years": null, "did": "Led the church after Zwingli and wrote a confession.", "src": ["s4"]},
+    {"name": "Katharina von Zimmern", "title": "last abbess of Fraumünster", "years": [1478, 1547], "did": "Supported a peaceful Reformation.", "src": ["s2"]}
+   ],
+   "people": {
+    "count": null,
+    "language": "German",
+    "religion": "Reformed Protestant",
+    "food": null,
+    "clothes": null,
+    "work": "silk trade, guild crafts",
+    "money": null,
+    "src": ["s5", "s2"]
+   },
+   "city": {"look": null, "has": ["walls"], "area_km2": null},
+   "standing": ["grossmunster", "fraumunster", "st-peter", "predigerkirche", "ruti-monastery-church"],
+   "events": [
+    {"year": 1519, "what": "Zwingli begins the Reformation.", "src": ["s5"]},
+    {"year": 1549, "what": "Bullinger and Calvin agree the Zurich Consent.", "src": ["s4"]},
+    {"year": 1713, "what": "A new constitution fixes council seats among guilds.", "src": ["s2"]},
+    {"year": 1750, "what": "In the 18th century: Heavy duties hit Winterthur's rival silk trade.", "src": ["s2"]},
+    {"year": 1794, "what": "Lakeside people form a club at Stäfa for old liberties.", "src": ["s2"]}
+   ],
+   "src": ["s1"]
+  },
+  {
+   "years": [1798, 1900],
+   "title": "Canton capital that pulls down its walls and grows",
+   "state": "Helvetic Republic, then Swiss Confederation",
+   "leaders": null,
+   "known_people": [
+    {"name": "Gottfried Keller", "title": "writer", "years": null, "did": "A foundation bears his name.", "src": ["s3"]},
+    {"name": "Lydia Escher", "title": "founder of a foundation", "years": [1858, 1891], "did": "Founded the Gottfried Keller foundation.", "src": ["s3"]},
+    {"name": "Gustav Gull", "title": "architect", "years": null, "did": "Built the national museum.", "src": ["s6"]},
+    {"name": "David Strauss", "title": "theologian", "years": null, "did": "His university post caused an uprising in 1839.", "src": ["s2"]}
+   ],
+   "people": {
+    "count": [{"min": 10000, "max": 10000, "year": 1814}, {"min": 28000, "max": 28000, "year": 1888}, {"min": 150703, "max": 150703, "year": 1900}],
+    "language": "German",
+    "religion": "Reformed Protestant, with a Jewish community",
+    "food": null,
+    "clothes": null,
+    "work": "industry, stock exchange, government",
+    "money": null,
+    "src": ["s2", "s3", "s5", "s1"]
+   },
+   "city": {"look": null, "has": ["market"], "area_km2": null},
+   "standing": ["grossmunster", "fraumunster", "st-peter", "predigerkirche", "ruti-monastery-church", "swiss-national-museum"],
+   "events": [
+    {"year": 1833, "what": "The walls begin to come down.", "src": ["s2"]},
+    {"year": 1862, "what": "Jews gain full equality and found a community.", "src": ["s2"]},
+    {"year": 1867, "what": "The Bahnhofstrasse is laid out.", "src": ["s1"]},
+    {"year": 1898, "what": "The Swiss National Museum building is finished.", "src": ["s6"]}
+   ],
+   "src": ["s1"]
+  }
+ ],
+ "places": [
+  {
+   "id": "lindenhof-castle",
+   "name": "Lindenhof castle",
+   "kind": "fort",
+   "years": [-15, 650],
+   "where": {"text": "Lindenhof hill", "near": "center", "metres": 0, "bearing": 0},
+   "size": {"width": null, "depth": null, "height": null, "text": null},
+   "made_of": null,
+   "look": "Roman fort, later a royal castle",
+   "changes": [],
+   "sure": {"level": "partly", "why": "stood into the 7th century"},
+   "src": ["s1"]
+  },
+  {
+   "id": "grossmunster",
+   "name": "Grossmünster",
+   "kind": "church",
+   "years": [1100, 1900],
+   "where": {"text": "old town", "near": "center", "metres": 0, "bearing": 0},
+   "size": {"width": null, "depth": null, "height": null, "text": null},
+   "made_of": null,
+   "look": "Romanesque great minster",
+   "changes": [],
+   "sure": {"level": "partly", "why": "present building begun about 1100"},
+   "src": ["s1"]
+  },
+  {
+   "id": "fraumunster",
+   "name": "Fraumünster",
+   "kind": "church",
+   "years": [853, 1900],
+   "where": {"text": "by the Limmat", "near": "center", "metres": 0, "bearing": 0},
+   "size": {"width": null, "depth": null, "height": null, "text": null},
+   "made_of": null,
+   "look": "abbey church with a Romanesque choir",
+   "changes": [],
+   "sure": {"level": "documented", "why": "founding year"},
+   "src": ["s1"]
+  },
+  {
+   "id": "st-peter",
+   "name": "St. Peter",
+   "kind": "church",
+   "years": [857, 1900],
+   "where": {"text": "old town", "near": "center", "metres": 0, "bearing": 0},
+   "size": {"width": null, "depth": null, "height": null, "text": null},
+   "made_of": null,
+   "look": "church with a very large clock face",
+   "changes": [],
+   "sure": {"level": "partly", "why": "first mentioned then"},
+   "src": ["s1"]
+  },
+  {
+   "id": "predigerkirche",
+   "name": "Predigerkirche",
+   "kind": "church",
+   "years": [1231, 1900],
+   "where": {"text": "near the Neumarkt", "near": "center", "metres": 0, "bearing": 0},
+   "size": {"width": null, "depth": null, "height": null, "text": null},
+   "made_of": null,
+   "look": "Dominican church with a later choir",
+   "changes": [],
+   "sure": {"level": "documented", "why": "start of building"},
+   "src": ["s1"]
+  },
+  {
+   "id": "ruti-monastery-church",
+   "name": "Rüti Monastery church",
+   "kind": "church",
+   "years": [1206, 1900],
+   "where": {"text": "Rüti, well outside the city", "near": "center", "metres": 26473, "bearing": 119},
+   "size": {"width": null, "depth": null, "height": null, "text": null},
+   "made_of": null,
+   "look": "former Premonstratensian church",
+   "changes": [],
+   "sure": {"level": "partly", "why": "rebuilt twice"},
+   "src": ["s1"]
+  },
+  {
+   "id": "swiss-national-museum",
+   "name": "Swiss National Museum",
+   "kind": "museum",
+   "years": [1898, 1900],
+   "where": {"text": "Museumstrasse", "near": "center", "metres": 544, "bearing": 349},
+   "size": {"width": null, "depth": null, "height": null, "text": null},
+   "made_of": null,
+   "look": "like a French Renaissance chateau",
+   "changes": [{"year": 1833, "what": "The town walls are pulled down little by little.", "src": ["s2"]}],
+   "sure": {"level": "documented", "why": "year built"},
+   "src": ["s1"]
+  }
+ ],
+ "open": [
+  "Where did the Celtic town end and the Roman village begin?",
+  "How many Jews lived here before 1349?",
+  "What was the size of the main buildings? The pages read give none."
+ ],
+ "sources": {
+  "s1": {"title": "Zurich (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Zurich"},
+  "s2": {"title": "History of Zurich (Wikipedia)", "url": "https://en.wikipedia.org/wiki/History_of_Zurich"},
+  "s3": {"title": "Timeline of Zurich (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Timeline_of_Zurich"},
+  "s4": {"title": "Protestant Church of Switzerland (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Protestant_Church_of_Switzerland"},
+  "s5": {
+   "title": "Evangelical Reformed Church of the Canton of Zürich (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Evangelical_Reformed_Church_of_the_Canton_of_Z%C3%BCrich"
+  },
+  "s6": {"title": "Swiss National Museum (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Swiss_National_Museum"},
+  "s8": {"title": "Fraumünster (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Fraum%C3%BCnster"}
+ }
+}
