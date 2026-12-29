@@ -27,7 +27,43 @@
    "ruin": "broken",
    "gone": "not built yet, buried, or removed"
   },
-  "years": "negative years are BC; \"to\": null means until today; a period runs from its first year up to, not including, its last"
+  "years": "negative years are BC; \"to\": null means until today; a period runs from its first year up to, not including, its last",
+  "of": "\"of\" says which part a size measures and in which direction; front to back is along the way the front looks",
+  "parts": "\"parts\" tells for a building what stood before it fell (\"before\") and what is left now (\"now\"); \"see_also\" names entries that belong together",
+  "placed": {
+   "what": "\"placed\" is worked out by petra/tools/placed.py from the scene: where the 3D really puts the landmark. Use this point to build; \"position\" is the point the source gives. They can differ by some metres, because a map point marks the middle or a label and a front must stand on its rock face.",
+   "x, z": "metres east and south of the origin of the scene named in \"scene\"",
+   "point": "the middle of the building on the ground; for a front cut in rock, the middle of its foot",
+   "looks_degrees": "compass direction the front looks, 0 north, 90 east",
+   "ground_m_above_sea": "height of the foot",
+   "facing": "measured when the entry has the field \"facing\"; otherwise chosen for the scene from the line of the rock and so imagined",
+   "no placed": "an entry without \"placed\" is a line or an area (its path, walls or districts are under \"scene\"), is shown together with another entry (\"shown_with\"), or is not shown at all (\"not_shown\" says why)"
+  },
+  "scene_words": {
+   "model": "name of the shape in site/lm/petra.js; it is only a name, the shape itself is told by the description",
+   "x, z": "metres east and south of the origin of the scene",
+   "looks": "compass direction in degrees, 0 north, 90 east",
+   "rot, yaw": "turns in radians, used by the program only",
+   "w, d, h": "width of the front, depth, height in metres",
+   "up": "metres the foot stands above the ground",
+   "rise, sw": "landing: its height and the width of its steps, in metres",
+   "kind": "top of a front: ped = gable, broken = gable open in the middle, arch = round top, step = one large pair of stairs, crow = rows of small steps, plain = flat",
+   "wall": "the rock wall a front is cut in, by its place in the gorge (south or north side); it is not the direction the front looks",
+   "wall_as": "stands before the front with this id",
+   "st": "storeys",
+   "i, tag": "number that keeps equal pieces apart",
+   "men": "standing figures between the columns",
+   "mass": "its own hump of rock",
+   "ref": "point whose ground height is taken",
+   "from, to": "years the piece is there",
+   "col": "colour chosen for the scene, imagined",
+   "way": "line or outline in OpenStreetMap",
+   "levels": "ground made flat: middle x, z, width w, depth d",
+   "gorge.widths": "pairs: metres along the path from its entrance, width in metres",
+   "gorge.floor": "pairs: metres along the path, height above sea",
+   "gorge.rim": "lowest and highest height of the rock walls above the floor",
+   "peaks.top": "height above sea"
+  }
  },
  "place": {
   "origin": {
@@ -336,6 +372,13 @@
    "url": "https://de.wikipedia.org/wiki/Petra_(Jordanien)",
    "kind": "encyclopedia",
    "read": "2026-12-29"
+  },
+  "kohl-1910": {
+   "title": "H. Kohl, Kasr Firaun in Petra (1910)",
+   "url": "https://archive.org/stream/kasrfirauninpetr00kohluoft/kasrfirauninpetr00kohluoft_djvu.txt",
+   "kind": "survey book, German",
+   "read": "2026-12-29",
+   "note": "Scanned book, text made by machine: line-end hyphens are taken out of the quotes."
   }
  },
  "landmarks": [
@@ -384,9 +427,10 @@
      "to": null,
      "state": "whole",
      "text": "The road to the Siq runs past tombs and block monuments.",
-     "basis": "sourced",
+     "basis": "inferred",
      "source": "wp-arch",
-     "quote": "Many of these tombs can be seen in different places in and around Petra, especially on the way before reaching the Siq."
+     "quote": "Many of these tombs can be seen in different places in and around Petra, especially on the way before reaching the Siq.",
+     "note": "The quote carries only a part of this line; the years or the rest are worked out from the other fields of this entry."
     }
    ],
    "before": {
@@ -410,7 +454,8 @@
      "unit": "m",
      "precision": "approximate",
      "source": "osm",
-     "note": "measured along the mapped path from the east edge of the scene to the dam"
+     "note": "measured along the mapped path from the east edge of the scene to the dam",
+     "of": "whole, along the way"
     }
    ],
    "width": {
@@ -515,7 +560,8 @@
      "precision": "approximate",
      "source": "robinson-1930",
      "quote": "They stand some fifteen to twenty feet square, and from twenty to thirty feet high",
-     "note": "15 to 20 feet, square"
+     "note": "15 to 20 feet, square",
+     "of": "one side of a block"
     }
    ],
    "width": [
@@ -528,7 +574,8 @@
      "precision": "approximate",
      "source": "robinson-1930",
      "quote": "They stand some fifteen to twenty feet square, and from twenty to thirty feet high",
-     "note": "15 to 20 feet"
+     "note": "15 to 20 feet",
+     "of": "other side of a block"
     }
    ],
    "height": [
@@ -541,7 +588,8 @@
      "precision": "approximate",
      "source": "robinson-1930",
      "quote": "They stand some fifteen to twenty feet square, and from twenty to thirty feet high",
-     "note": "20 to 30 feet"
+     "note": "20 to 30 feet",
+     "of": "whole block above ground"
     }
    ],
    "area": {
@@ -604,6 +652,14 @@
     "imagined": [
      "How many blocks, which size each one has between the published limits, and their single places."
     ]
+   },
+   "placed": {
+    "scene": "Petra",
+    "x": 1540,
+    "z": 650,
+    "looks_degrees": 186,
+    "ground_m_above_sea": 994,
+    "facing": "imagined"
    }
   },
   {
@@ -682,7 +738,8 @@
      "precision": "approximate",
      "source": "robinson-1930",
      "quote": "The four obelisks of the upper tomb are slender, truncated pyramids, some twenty-three feet in height",
-     "note": "23 feet; height of the four obelisks only, not of the whole front"
+     "note": "23 feet; height of the four obelisks only, not of the whole front",
+     "of": "the four obelisks above the front"
     }
    ],
    "area": {
@@ -730,6 +787,17 @@
      "The width of the upper front, 17 m, and the height of its base, 6 m.",
      "The way it looks: toward the road."
     ]
+   },
+   "see_also": [
+    "bab-siq-triclinium"
+   ],
+   "placed": {
+    "scene": "Petra",
+    "x": 1502,
+    "z": 761,
+    "looks_degrees": 350,
+    "ground_m_above_sea": 1015,
+    "facing": "imagined"
    }
   },
   {
@@ -795,7 +863,8 @@
      "precision": "approximate",
      "source": "robinson-1930",
      "quote": "The tomb has a central chamber, twenty-four by twenty-one feet in size",
-     "note": "24 feet; the room inside"
+     "note": "24 feet; the room inside",
+     "of": "room inside"
     }
    ],
    "width": [
@@ -804,7 +873,8 @@
      "unit": "m",
      "precision": "exact",
      "source": "dalman-1908",
-     "quote": "Die 15,50 m lange und in der Mitte etwa 10 m hohe Front"
+     "quote": "Die 15,50 m lange und in der Mitte etwa 10 m hohe Front",
+     "of": "front"
     }
    ],
    "height": [
@@ -814,7 +884,8 @@
      "precision": "approximate",
      "source": "dalman-1908",
      "quote": "Die 15,50 m lange und in der Mitte etwa 10 m hohe Front",
-     "note": "in the middle"
+     "note": "in the middle",
+     "of": "front, in the middle"
     }
    ],
    "area": [
@@ -853,7 +924,10 @@
      "The scene shows it right under the Obelisk Tomb."
     ],
     "shown_with": "obelisk-tomb"
-   }
+   },
+   "see_also": [
+    "obelisk-tomb"
+   ]
   },
   {
    "id": "high-place-madras",
@@ -978,9 +1052,10 @@
      "to": 363,
      "state": "whole",
      "text": "Bars the mouth of the Siq and sends the stream of Wadi Musa into the tunnel.",
-     "basis": "sourced",
+     "basis": "inferred",
      "source": "wp-siq",
-     "quote": "The dam is a fairly true reconstruction of what the Nabataeans did to control Wadi Musa between the 1st century BC and the beginning of the 1st century AD."
+     "quote": "The dam is a fairly true reconstruction of what the Nabataeans did to control Wadi Musa between the 1st century BC and the beginning of the 1st century AD.",
+     "note": "The quote carries only a part of this line; the years or the rest are worked out from the other fields of this entry."
     },
     {
      "from": 363,
@@ -1025,7 +1100,8 @@
      "unit": "m",
      "precision": "approximate",
      "source": "osm",
-     "note": "measured on the map between the two rock sides, from (1286, 673) to (1308, 673)"
+     "note": "measured on the map between the two rock sides, from (1286, 673) to (1308, 673)",
+     "of": "dam, from rock to rock"
     }
    ],
    "width": {
@@ -1075,6 +1151,14 @@
     "imagined": [
      "Height 4 m and thickness 2.4 m."
     ]
+   },
+   "placed": {
+    "scene": "Petra",
+    "x": 1297,
+    "z": 673,
+    "looks_degrees": 180,
+    "ground_m_above_sea": 976,
+    "facing": "imagined"
    }
   },
   {
@@ -1113,9 +1197,10 @@
      "to": null,
      "state": "whole",
      "text": "Carries the floods of Wadi Musa through the hill to Wadi al-Mudhlim.",
-     "basis": "sourced",
+     "basis": "inferred",
      "source": "wp-arch",
-     "quote": "A little before the entry into the Siq, a Nabatean structure under the mountain, of an 80 m diversion tunnel, is found, this structure which directed the waters of wadi Mousa towards wadi Muhlima, made it possible to reduce the risk of flooding in the center of Petra, whose waters previously passed directly through the Siq."
+     "quote": "A little before the entry into the Siq, a Nabatean structure under the mountain, of an 80 m diversion tunnel, is found, this structure which directed the waters of wadi Mousa towards wadi Muhlima, made it possible to reduce the risk of flooding in the center of Petra, whose waters previously passed directly through the Siq.",
+     "note": "The quote carries only a part of this line; the years or the rest are worked out from the other fields of this entry."
     }
    ],
    "before": {
@@ -1139,7 +1224,8 @@
      "unit": "m",
      "precision": "approximate",
      "source": "wp-arch",
-     "quote": "A little before the entry into the Siq, a Nabatean structure under the mountain, of an 80 m diversion tunnel, is found, this structure which directed the waters of wadi Mousa towards wadi Muhlima, made it possible to reduce the risk of flooding in the center of Petra, whose waters previously passed directly through the Siq."
+     "quote": "A little before the entry into the Siq, a Nabatean structure under the mountain, of an 80 m diversion tunnel, is found, this structure which directed the waters of wadi Mousa towards wadi Muhlima, made it possible to reduce the risk of flooding in the center of Petra, whose waters previously passed directly through the Siq.",
+     "of": "whole, along the way"
     },
     {
      "value": 91,
@@ -1147,7 +1233,8 @@
      "precision": "approximate",
      "source": "robinson-1930",
      "quote": "To the south of the head of this valley is a tunnel, some three hundred feet long, twenty feet wide, and approximately twenty-five feet high.",
-     "note": "300 feet"
+     "note": "300 feet",
+     "of": "whole, along the way"
     }
    ],
    "width": [
@@ -1157,7 +1244,8 @@
      "precision": "approximate",
      "source": "robinson-1930",
      "quote": "To the south of the head of this valley is a tunnel, some three hundred feet long, twenty feet wide, and approximately twenty-five feet high.",
-     "note": "20 feet; the same book also says about 40 feet on average"
+     "note": "20 feet; the same book also says about 40 feet on average",
+     "of": "tunnel"
     },
     {
      "value": 12.2,
@@ -1165,7 +1253,8 @@
      "precision": "approximate",
      "source": "robinson-1930",
      "quote": "on the average about forty feet wide",
-     "note": "40 feet"
+     "note": "40 feet",
+     "of": "tunnel"
     }
    ],
    "height": [
@@ -1175,7 +1264,8 @@
      "precision": "approximate",
      "source": "robinson-1930",
      "quote": "To the south of the head of this valley is a tunnel, some three hundred feet long, twenty feet wide, and approximately twenty-five feet high.",
-     "note": "25 feet"
+     "note": "25 feet",
+     "of": "tunnel"
     }
    ],
    "area": {
@@ -1217,6 +1307,14 @@
     "imagined": [
      "The shape of the mouth. It is 6.1 m wide and 7.6 m high, the first of the two sizes in the sources."
     ]
+   },
+   "placed": {
+    "scene": "Petra",
+    "x": 1300,
+    "z": 686,
+    "looks_degrees": 167,
+    "ground_m_above_sea": 977,
+    "facing": "imagined"
    }
   },
   {
@@ -1262,9 +1360,10 @@
      "to": null,
      "state": "ruin",
      "text": "Only the two side piers and some fallen stones are left.",
-     "basis": "sourced",
+     "basis": "inferred",
      "source": "wp-siq",
-     "quote": "The entrance also contains the remnants of a monumental arch, of which only the two abutments and some hewn stones of the arch itself have survived."
+     "quote": "The entrance also contains the remnants of a monumental arch, of which only the two abutments and some hewn stones of the arch itself have survived.",
+     "note": "The quote carries only a part of this line; the years or the rest are worked out from the other fields of this entry."
     }
    ],
    "before": {
@@ -1337,6 +1436,14 @@
     "imagined": [
      "The height, the niches in the piers, and the exact place: the first narrow stretch of the gorge."
     ]
+   },
+   "placed": {
+    "scene": "Petra",
+    "x": 1250.2,
+    "z": 678.8,
+    "looks_degrees": 263,
+    "ground_m_above_sea": 975,
+    "facing": "imagined"
    }
   },
   {
@@ -1511,21 +1618,24 @@
      "unit": "km",
      "precision": "approximate",
      "source": "wp-siq",
-     "quote": "Also known as Siqit, it is a dim, narrow gorge (in some points no more than 3 metres (10 ft) wide) and winds its way approximately 1.2 kilometres (3⁄4 mi) and ends at Petra's most elaborate ruin, Al-Khazneh (the Treasury)."
+     "quote": "Also known as Siqit, it is a dim, narrow gorge (in some points no more than 3 metres (10 ft) wide) and winds its way approximately 1.2 kilometres (3⁄4 mi) and ends at Petra's most elaborate ruin, Al-Khazneh (the Treasury).",
+     "of": "whole, along the way"
     },
     {
      "value": 1550,
      "unit": "m",
      "precision": "approximate",
      "source": "osm",
-     "note": "measured along the mapped path from the dam to the Treasury; longer than the published 1.2 km"
+     "note": "measured along the mapped path from the dam to the Treasury; longer than the published 1.2 km",
+     "of": "whole, along the way"
     },
     {
      "value": 1.5,
      "unit": "km",
      "precision": "approximate",
      "source": "dewp-petra",
-     "quote": "eine etwa 1,5 Kilometer lange und etwa 70 Meter tiefe Felsschlucht"
+     "quote": "eine etwa 1,5 Kilometer lange und etwa 70 Meter tiefe Felsschlucht",
+     "of": "whole, along the way"
     }
    ],
    "width": [
@@ -1535,7 +1645,8 @@
      "precision": "approximate",
      "source": "wp-siq",
      "quote": "Also known as Siqit, it is a dim, narrow gorge (in some points no more than 3 metres (10 ft) wide) and winds its way approximately 1.2 kilometres (3⁄4 mi) and ends at Petra's most elaborate ruin, Al-Khazneh (the Treasury).",
-     "note": "at its narrowest"
+     "note": "at its narrowest",
+     "of": "gorge at its narrowest"
     },
     {
      "value": 3.4,
@@ -1543,7 +1654,8 @@
      "precision": "exact",
      "source": "un-168269",
      "quote": "The 'Siq' - a 1.2 km gorge serving as the only tourist entrance to the property - is especially dangerous: its narrow pathway (3.4 m wide at the narrowest point), high rock walls (up to 70 m), and limited access points, make it hard to evacuate casualties in the event of emergencies.",
-     "note": "at its narrowest"
+     "note": "at its narrowest",
+     "of": "gorge at its narrowest"
     },
     {
      "value": 2,
@@ -1551,7 +1663,8 @@
      "precision": "approximate",
      "source": "dewp-petra",
      "quote": "der an seiner engsten Stelle nur 2 Meter breit ist",
-     "note": "narrowest place"
+     "note": "narrowest place",
+     "of": "gorge at its narrowest"
     }
    ],
    "height": [
@@ -1564,7 +1677,8 @@
      "precision": "approximate",
      "source": "wp-siq",
      "quote": "The walls that enclose the Siq stand between 91–182 metres (299–597 ft) in height.",
-     "note": "height of the walls"
+     "note": "height of the walls",
+     "of": "rock walls"
     },
     {
      "value": 70,
@@ -1572,7 +1686,8 @@
      "precision": "approximate",
      "source": "un-168269",
      "quote": "The 'Siq' - a 1.2 km gorge serving as the only tourist entrance to the property - is especially dangerous: its narrow pathway (3.4 m wide at the narrowest point), high rock walls (up to 70 m), and limited access points, make it hard to evacuate casualties in the event of emergencies.",
-     "note": "height of the walls, \"up to\"; disagrees with Wikipedia"
+     "note": "height of the walls, \"up to\"; disagrees with Wikipedia",
+     "of": "rock walls"
     }
    ],
    "area": {
@@ -1608,7 +1723,14 @@
     "imagined": [
      "The bends follow the mapped path. The width of each stretch and the shape of the walls are imagined between the published narrowest width and wall heights."
     ]
-   }
+   },
+   "see_also": [
+    "siq-dam",
+    "siq-arch",
+    "siq-channels",
+    "siq-niches",
+    "camel-relief"
+   ]
   },
   {
    "id": "siq-channels",
@@ -1645,9 +1767,10 @@
      "to": 363,
      "state": "whole",
      "text": "Spring water from Ain Musa runs beside the road into the city.",
-     "basis": "sourced",
+     "basis": "inferred",
      "source": "wp-arch",
-     "quote": "Water capture was the start of any Nabatean hydraulic distribution system; entire sectors of the region of Petra were deprived of springs, in the early period of the Nabataean settlements, the main supply of spring water came from a wide stone channel placed on the ground coming from the source of 'Ain Moussa (lit: source of Moses), located 7 km east of Petra, taking the waters of the source of Ain Umm Sar'ab and bringing the water to the Siq which crossed Petra."
+     "quote": "Water capture was the start of any Nabatean hydraulic distribution system; entire sectors of the region of Petra were deprived of springs, in the early period of the Nabataean settlements, the main supply of spring water came from a wide stone channel placed on the ground coming from the source of 'Ain Moussa (lit: source of Moses), located 7 km east of Petra, taking the waters of the source of Ain Umm Sar'ab and bringing the water to the Siq which crossed Petra.",
+     "note": "The quote carries only a part of this line; the years or the rest are worked out from the other fields of this entry."
     },
     {
      "from": 363,
@@ -1681,7 +1804,8 @@
      "precision": "approximate",
      "source": "wp-arch",
      "quote": "At the end of the Siq, where the Khazneh can be seen, on one of the sides of about fifty meters in length, the remains of this same terracotta pipe bringing water to downtown Petra are still visible.",
-     "note": "the piece of pipe still to be seen at the Treasury end"
+     "note": "the piece of pipe still to be seen at the Treasury end",
+     "of": "piece of pipe still to be seen"
     }
    ],
    "width": [
@@ -1694,7 +1818,8 @@
      "precision": "approximate",
      "source": "wp-arch",
      "quote": "The short lengths of the terracotta or cut stone pipe elements – 30 cm to 60 cm or even 100 cm – made it possible to make fairly short bends and changes of direction, in particular for bypassing hills and mountains.",
-     "note": "length of one pipe piece, some up to 100 cm"
+     "note": "length of one pipe piece, some up to 100 cm",
+     "of": "length of one pipe piece"
     }
    ],
    "height": {
@@ -1742,6 +1867,12 @@
     "imagined": [
      "The size of the channel cut, 0.4 m wide, and its height on the wall."
     ]
+   },
+   "placed": {
+    "scene": "Petra",
+    "x": 1201.6,
+    "z": 690.2,
+    "ground_m_above_sea": 972
    }
   },
   {
@@ -1778,9 +1909,10 @@
      "to": null,
      "state": "whole",
      "text": "Small niches with god stones in both walls.",
-     "basis": "sourced",
+     "basis": "inferred",
      "source": "wp-siq",
-     "quote": "Along both walls of the fissure are a number of votive niches containing baetyli, which suggest that the Siq was sacred to the Nabatean people."
+     "quote": "Along both walls of the fissure are a number of votive niches containing baetyli, which suggest that the Siq was sacred to the Nabatean people.",
+     "note": "The quote carries only a part of this line; the years or the rest are worked out from the other fields of this entry."
     }
    ],
    "before": {
@@ -1952,6 +2084,14 @@
     "imagined": [
      "Which wall it stands at, and its size."
     ]
+   },
+   "placed": {
+    "scene": "Petra",
+    "x": 1134.7,
+    "z": 747.6,
+    "looks_degrees": 126,
+    "ground_m_above_sea": 968,
+    "facing": "imagined"
    }
   },
   {
@@ -2060,6 +2200,14 @@
     "imagined": [
      "Which wall it stands at, and its size."
     ]
+   },
+   "placed": {
+    "scene": "Petra",
+    "x": 769.2,
+    "z": 573.2,
+    "looks_degrees": 315,
+    "ground_m_above_sea": 944,
+    "facing": "imagined"
    }
   },
   {
@@ -2116,9 +2264,10 @@
      "to": null,
      "state": "ruin",
      "text": "Dug out in 1998; the upper part is worn away.",
-     "basis": "sourced",
+     "basis": "inferred",
      "source": "wp-siq",
-     "quote": "Although the upper part is greatly eroded, it is still possible to recognise the figures of two merchants, each leading two camels."
+     "quote": "Although the upper part is greatly eroded, it is still possible to recognise the figures of two merchants, each leading two camels.",
+     "note": "The quote carries only a part of this line; the years or the rest are worked out from the other fields of this entry."
     }
    ],
    "before": {
@@ -2150,7 +2299,8 @@
      "unit": "times life size",
      "precision": "approximate",
      "source": "wp-siq",
-     "quote": "The figures are almost twice lifesize."
+     "quote": "The figures are almost twice lifesize.",
+     "of": "the figures"
     }
    ],
    "area": {
@@ -2195,6 +2345,14 @@
     "imagined": [
      "Which wall it stands at. The figures are about twice life size, as the source says."
     ]
+   },
+   "placed": {
+    "scene": "Petra",
+    "x": 695.2,
+    "z": 658.8,
+    "looks_degrees": 346,
+    "ground_m_above_sea": 939,
+    "facing": "imagined"
    }
   },
   {
@@ -2474,9 +2632,10 @@
      "to": 363,
      "state": "whole",
      "text": "A new, sharp front with statues.",
-     "basis": "sourced",
+     "basis": "inferred",
      "source": "wp-khazneh",
-     "quote": "It is thought that Al-Khazneh was built as a mausoleum and crypt at the beginning of the 1st century AD during the reign of Aretas IV Philopatris."
+     "quote": "It is thought that Al-Khazneh was built as a mausoleum and crypt at the beginning of the 1st century AD during the reign of Aretas IV Philopatris.",
+     "note": "The quote carries only a part of this line; the years or the rest are worked out from the other fields of this entry."
     },
     {
      "from": 363,
@@ -2492,9 +2651,10 @@
      "to": null,
      "state": "changed",
      "text": "The third pillar is built up again.",
-     "basis": "sourced",
+     "basis": "inferred",
      "source": "wp-petra",
-     "quote": "1958 Restoration of the third pillar of the Treasury building (Al-Khazneh)."
+     "quote": "1958 Restoration of the third pillar of the Treasury building (Al-Khazneh).",
+     "note": "The quote carries only a part of this line; the years or the rest are worked out from the other fields of this entry."
     }
    ],
    "before": [
@@ -2562,14 +2722,16 @@
      "unit": "m",
      "precision": "exact",
      "source": "wp-khazneh",
-     "quote": "25.3 metres (83 ft)"
+     "quote": "25.3 metres (83 ft)",
+     "of": "front"
     },
     {
      "value": 24,
      "unit": "m",
      "precision": "approximate",
      "source": "wp-petra",
-     "quote": "Perhaps the best example of the Hellenistic style is seen in the Treasury, which is 24 meters (79 ft) wide and 37 meters (121 ft) tall and refers to the architecture of Alexandria."
+     "quote": "Perhaps the best example of the Hellenistic style is seen in the Treasury, which is 24 meters (79 ft) wide and 37 meters (121 ft) tall and refers to the architecture of Alexandria.",
+     "of": "front"
     }
    ],
    "height": [
@@ -2578,21 +2740,24 @@
      "unit": "m",
      "precision": "exact",
      "source": "wp-khazneh",
-     "quote": "39.1 metres (128 ft)"
+     "quote": "39.1 metres (128 ft)",
+     "of": "front"
     },
     {
      "value": 37,
      "unit": "m",
      "precision": "approximate",
      "source": "wp-petra",
-     "quote": "Perhaps the best example of the Hellenistic style is seen in the Treasury, which is 24 meters (79 ft) wide and 37 meters (121 ft) tall and refers to the architecture of Alexandria."
+     "quote": "Perhaps the best example of the Hellenistic style is seen in the Treasury, which is 24 meters (79 ft) wide and 37 meters (121 ft) tall and refers to the architecture of Alexandria.",
+     "of": "front"
     },
     {
      "value": 39,
      "unit": "m",
      "precision": "approximate",
      "source": "wp-gt",
-     "quote": "Such a height is comparable to that of the Qasr al-Bint's current 23 m, but not as grand as the Khazneh/Treasury, whose facade reaches 39 m."
+     "quote": "Such a height is comparable to that of the Qasr al-Bint's current 23 m, but not as grand as the Khazneh/Treasury, whose facade reaches 39 m.",
+     "of": "front"
     }
    ],
    "area": [
@@ -2648,6 +2813,14 @@
      "court": 16,
      "back": 19
     }
+   },
+   "placed": {
+    "scene": "Petra",
+    "x": 361.9,
+    "z": 660.0,
+    "looks_degrees": 69,
+    "ground_m_above_sea": 924,
+    "facing": "measured"
    }
   },
   {
@@ -2694,9 +2867,10 @@
      "to": null,
      "state": "whole",
      "text": "Rows of tomb fronts, slowly worn by wind and water.",
-     "basis": "sourced",
+     "basis": "inferred",
      "source": "un-list",
-     "quote": "The serried rows of numerous rock-cut tombs reflecting architectural influences from the Assyrians through to monumental Hellenistic; the sacrificial and other religious high places including on Jebels Madbah, M'eisrah, Khubtha, Habis and Al Madras; the remains of the extensive water engineering system, city walls and freestanding temples; garden terraces; funerary stelae and inscriptions together with the outlying caravan staging posts on the approaches from the north (Barid or Little Petra) and south (Sabra) also containing tombs, temples, water cisterns and reservoirs are an outstanding testament to the now lost Nabataean civilization of the fourth century BC to the first century AD."
+     "quote": "The serried rows of numerous rock-cut tombs reflecting architectural influences from the Assyrians through to monumental Hellenistic; the sacrificial and other religious high places including on Jebels Madbah, M'eisrah, Khubtha, Habis and Al Madras; the remains of the extensive water engineering system, city walls and freestanding temples; garden terraces; funerary stelae and inscriptions together with the outlying caravan staging posts on the approaches from the north (Barid or Little Petra) and south (Sabra) also containing tombs, temples, water cisterns and reservoirs are an outstanding testament to the now lost Nabataean civilization of the fourth century BC to the first century AD.",
+     "note": "The quote carries only a part of this line; the years or the rest are worked out from the other fields of this entry."
     }
    ],
    "before": {
@@ -3604,6 +3778,14 @@
     "imagined": [
      "The place, size and kind of every single front. Real are the cliffs they stand in and the kinds of front."
     ]
+   },
+   "placed": {
+    "scene": "Petra",
+    "x": 341.8,
+    "z": 605.6,
+    "looks_degrees": 24,
+    "ground_m_above_sea": 919,
+    "facing": "imagined"
    }
   },
   {
@@ -3713,6 +3895,14 @@
     "imagined": [
      "Width, height and kind of front."
     ]
+   },
+   "placed": {
+    "scene": "Petra",
+    "x": 126.2,
+    "z": 392.4,
+    "looks_degrees": 261,
+    "ground_m_above_sea": 911,
+    "facing": "imagined"
    }
   },
   {
@@ -3822,6 +4012,14 @@
     "imagined": [
      "Width, height and kind of front."
     ]
+   },
+   "placed": {
+    "scene": "Petra",
+    "x": 101.6,
+    "z": 499.8,
+    "looks_degrees": 338,
+    "ground_m_above_sea": 912,
+    "facing": "imagined"
    }
   },
   {
@@ -3905,9 +4103,10 @@
      "to": null,
      "state": "ruin",
      "text": "The stage building is fallen; the cut seats stay.",
-     "basis": "sourced",
+     "basis": "inferred",
      "source": "wp-petra",
-     "quote": "The theatre was one of many structures in Petra that took significant damage due to the 363 Galilee earthquake."
+     "quote": "The theatre was one of many structures in Petra that took significant damage due to the 363 Galilee earthquake.",
+     "note": "The quote carries only a part of this line; the years or the rest are worked out from the other fields of this entry."
     }
    ],
    "before": [
@@ -3945,7 +4144,8 @@
      "precision": "inferred",
      "source": "hammond-1965",
      "quote": "to secure an impost height of 4.08 m. (one-sixth diameter)",
-     "note": "diameter of the orchestra: six times 4.08 m"
+     "note": "diameter of the orchestra: six times 4.08 m",
+     "of": "orchestra, diameter"
     }
    ],
    "width": {
@@ -3959,7 +4159,8 @@
      "precision": "approximate",
      "source": "hammond-1965",
      "quote": "the scaena was apparently carried to its full height, some 18.8 m. above the orchestra floor level.",
-     "note": "height of the stage building"
+     "note": "height of the stage building",
+     "of": "stage building"
     },
     {
      "value": 25,
@@ -3967,7 +4168,8 @@
      "precision": "approximate",
      "source": "dewp-petra",
      "quote": "Eine 25 Meter hohe Mauer schloss das Theater nach außen ab",
-     "note": "the outer wall; does not agree with the 18.8 m of the excavation report"
+     "note": "the outer wall; does not agree with the 18.8 m of the excavation report",
+     "of": "outer wall"
     }
    ],
    "area": [
@@ -4044,6 +4246,14 @@
       "blend": 10
      }
     ]
+   },
+   "placed": {
+    "scene": "Petra",
+    "x": -106,
+    "z": 353,
+    "looks_degrees": 60,
+    "ground_m_above_sea": 897,
+    "facing": "imagined"
    }
   },
   {
@@ -4103,7 +4313,8 @@
      "unit": "steps",
      "precision": "approximate",
      "source": "wp-petra",
-     "quote": "From there, the site of The High Place of Sacrifice is around an 800-step hike."
+     "quote": "From there, the site of The High Place of Sacrifice is around an 800-step hike.",
+     "of": "number of steps"
     }
    ],
    "width": {
@@ -4426,6 +4637,12 @@
     "imagined": [
      "The width of the steps, 2.6 m."
     ]
+   },
+   "placed": {
+    "scene": "Petra",
+    "x": 100.2,
+    "z": 499.3,
+    "ground_m_above_sea": 913
    }
   },
   {
@@ -4478,9 +4695,10 @@
      "to": 363,
      "state": "whole",
      "text": "Offerings and incense on the open summit.",
-     "basis": "sourced",
+     "basis": "inferred",
      "source": "wp-petra",
-     "quote": "One commonly believed sacrifice that took place there was libation."
+     "quote": "One commonly believed sacrifice that took place there was libation.",
+     "note": "The quote carries only a part of this line; the years or the rest are worked out from the other fields of this entry."
     },
     {
      "from": 363,
@@ -4527,7 +4745,8 @@
      "precision": "approximate",
      "source": "robinson-1930",
      "quote": "Its length from north to south is approximately forty-seven feet, and its breadth twenty-one feet.",
-     "note": "47 feet; the sunken court"
+     "note": "47 feet; the sunken court",
+     "of": "sunken court"
     }
    ],
    "width": [
@@ -4537,7 +4756,8 @@
      "precision": "approximate",
      "source": "robinson-1930",
      "quote": "Its length from north to south is approximately forty-seven feet, and its breadth twenty-one feet.",
-     "note": "21 feet; the sunken court"
+     "note": "21 feet; the sunken court",
+     "of": "sunken court"
     }
    ],
    "height": [
@@ -4547,14 +4767,16 @@
      "precision": "approximate",
      "source": "wp-madhbah",
      "quote": "The mountain is c. 1,070 m (3,510 ft) high.",
-     "note": "height of the mountain"
+     "note": "height of the mountain",
+     "of": "mountain top"
     },
     {
      "value": 1059,
      "unit": "m above sea",
      "precision": "approximate",
      "source": "dem",
-     "note": "highest cell near the peak"
+     "note": "highest cell near the peak",
+     "of": "mountain top"
     }
    ],
    "area": [
@@ -4604,6 +4826,14 @@
     "imagined": [
      "The width of the benches round the court."
     ]
+   },
+   "placed": {
+    "scene": "Petra",
+    "x": -60,
+    "z": 705,
+    "looks_degrees": 90,
+    "ground_m_above_sea": 1059,
+    "facing": "imagined"
    }
   },
   {
@@ -4671,7 +4901,8 @@
      "precision": "exact",
      "source": "dalman-1908",
      "quote": "Die Westseite mißt 3,25 m, die Ostseite 3,60 m, die Südseite 2,15 m, die Nordseite 2,25 m, die Höhe etwa 7 m.",
-     "note": "the western one, east side"
+     "note": "the western one, east side",
+     "of": "western obelisk, east side at the foot"
     }
    ],
    "width": [
@@ -4681,7 +4912,8 @@
      "precision": "exact",
      "source": "dalman-1908",
      "quote": "Die Westseite mißt 3,25 m, die Ostseite 3,60 m, die Südseite 2,15 m, die Nordseite 2,25 m, die Höhe etwa 7 m.",
-     "note": "the western one, north side"
+     "note": "the western one, north side",
+     "of": "western obelisk, north side at the foot"
     }
    ],
    "height": [
@@ -4691,7 +4923,8 @@
      "precision": "approximate",
      "source": "dalman-1908",
      "quote": "Die Westseite mißt 3,25 m, die Ostseite 3,60 m, die Südseite 2,15 m, die Nordseite 2,25 m, die Höhe etwa 7 m.",
-     "note": "the western one"
+     "note": "the western one",
+     "of": "western obelisk"
     },
     {
      "value": 6.5,
@@ -4699,7 +4932,8 @@
      "precision": "approximate",
      "source": "dalman-1908",
      "quote": "Die Grundfläche mißt 2,05 m im Westen, 1,90 m im Osten, 1,70 m im Süden, 1,55 m im Norden, die Höhe etwa 6,50 m.",
-     "note": "the eastern one"
+     "note": "the eastern one",
+     "of": "eastern obelisk"
     }
    ],
    "area": {
@@ -4755,6 +4989,14 @@
     "imagined": [
      "Their place under the peak."
     ]
+   },
+   "placed": {
+    "scene": "Petra",
+    "x": -40,
+    "z": 770,
+    "looks_degrees": 292,
+    "ground_m_above_sea": 1060,
+    "facing": "imagined"
    }
   },
   {
@@ -4870,6 +5112,14 @@
     "imagined": [
      "The plan and size."
     ]
+   },
+   "placed": {
+    "scene": "Petra",
+    "x": -109,
+    "z": 671,
+    "looks_degrees": 180,
+    "ground_m_above_sea": 1048,
+    "facing": "imagined"
    }
   },
   {
@@ -4934,7 +5184,8 @@
      "unit": "m",
      "precision": "exact",
      "source": "dalman-1908",
-     "quote": "Der Löwe mißt vom Hinterbein bis zum Kopfende 4,55 m, seine Höhe beträgt beim Schwanz 2,47 m, beim Kopf 2,90 m."
+     "quote": "Der Löwe mißt vom Hinterbein bis zum Kopfende 4,55 m, seine Höhe beträgt beim Schwanz 2,47 m, beim Kopf 2,90 m.",
+     "of": "lion, from hind leg to head"
     }
    ],
    "width": {
@@ -4948,7 +5199,8 @@
      "precision": "exact",
      "source": "dalman-1908",
      "quote": "Der Löwe mißt vom Hinterbein bis zum Kopfende 4,55 m, seine Höhe beträgt beim Schwanz 2,47 m, beim Kopf 2,90 m.",
-     "note": "at the head; 2.47 m at the tail"
+     "note": "at the head; 2.47 m at the tail",
+     "of": "lion, at the head"
     }
    ],
    "area": {
@@ -4990,6 +5242,14 @@
     "imagined": [
      "The way it looks and the shape of the lion."
     ]
+   },
+   "placed": {
+    "scene": "Petra",
+    "x": -138,
+    "z": 862,
+    "looks_degrees": 270,
+    "ground_m_above_sea": 997,
+    "facing": "imagined"
    }
   },
   {
@@ -5057,7 +5317,8 @@
      "precision": "inferred",
      "source": "dalman-1908",
      "quote": "Pronaos (a) von 7,50 zu 6,39 m, dann durch eine 1,55 m breite Tür in eine Cella (b) von 5,55 zu 5,45 m",
-     "note": "porch 6.39 m and room 5.45 m, without the wall between them"
+     "note": "porch 6.39 m and room 5.45 m, without the wall between them",
+     "of": "porch and room together, front to back"
     }
    ],
    "width": [
@@ -5067,7 +5328,8 @@
      "precision": "exact",
      "source": "dalman-1908",
      "quote": "Pronaos (a) von 7,50 zu 6,39 m, dann durch eine 1,55 m breite Tür in eine Cella (b) von 5,55 zu 5,45 m",
-     "note": "the porch"
+     "note": "the porch",
+     "of": "porch, side to side"
     }
    ],
    "height": {
@@ -5122,6 +5384,14 @@
     "imagined": [
      "Its place between the Lion Monument and the Soldier tomb, its height and its front. No place was found."
     ]
+   },
+   "placed": {
+    "scene": "Petra",
+    "x": -196,
+    "z": 836,
+    "looks_degrees": 270,
+    "ground_m_above_sea": 985,
+    "facing": "imagined"
    }
   },
   {
@@ -5173,18 +5443,20 @@
      "to": 75,
      "state": "build",
      "text": "Being cut.",
-     "basis": "sourced",
+     "basis": "inferred",
      "source": "wp-soldier",
-     "quote": "The main building phase of the tomb complex took place during the third quarter of the 1st century AD."
+     "quote": "The main building phase of the tomb complex took place during the third quarter of the 1st century AD.",
+     "note": "The quote carries only a part of this line; the years or the rest are worked out from the other fields of this entry."
     },
     {
      "from": 75,
      "to": 363,
      "state": "whole",
      "text": "Tomb, court with columns, two-storey buildings, dining hall and baths.",
-     "basis": "sourced",
+     "basis": "inferred",
      "source": "wp-soldier",
-     "quote": "In the foreground of the tomb are the architectural remains of a courtyard which was encircled by a colonnade and a two-story building on the right side of the tomb façade."
+     "quote": "In the foreground of the tomb are the architectural remains of a courtyard which was encircled by a colonnade and a two-story building on the right side of the tomb façade.",
+     "note": "The quote carries only a part of this line; the years or the rest are worked out from the other fields of this entry."
     },
     {
      "from": 363,
@@ -5237,7 +5509,8 @@
      "precision": "exact",
      "source": "wp-soldier",
      "quote": "It measures only 1.6 m in width but 3.6 m in height.",
-     "note": "width of the door only; its height is 3.6 m"
+     "note": "width of the door only; its height is 3.6 m",
+     "of": "door"
     }
    ],
    "height": [
@@ -5246,7 +5519,8 @@
      "unit": "m",
      "precision": "exact",
      "source": "wp-soldier",
-     "quote": "The main façade of the Tomb of the Soldier is 14 meters high and has four columns topped with Nabataean capitals."
+     "quote": "The main façade of the Tomb of the Soldier is 14 meters high and has four columns topped with Nabataean capitals.",
+     "of": "front"
     }
    ],
    "area": {
@@ -5318,6 +5592,17 @@
       "blend": 10
      }
     ]
+   },
+   "see_also": [
+    "coloured-triclinium"
+   ],
+   "placed": {
+    "scene": "Petra",
+    "x": -280,
+    "z": 801,
+    "looks_degrees": 29,
+    "ground_m_above_sea": 937,
+    "facing": "imagined"
    }
   },
   {
@@ -5364,9 +5649,10 @@
      "to": null,
      "state": "whole",
      "text": "A hall with columns and niches cut along its walls.",
-     "basis": "sourced",
+     "basis": "inferred",
      "source": "wp-soldier",
-     "quote": "Along the walls of the triclinium there are alternating columns and shallow alcoves, and in the middle of the room there are the remains of a U-shaped triple bench which in Roman society was used for sitting or reclining."
+     "quote": "Along the walls of the triclinium there are alternating columns and shallow alcoves, and in the middle of the room there are the remains of a U-shaped triple bench which in Roman society was used for sitting or reclining.",
+     "note": "The quote carries only a part of this line; the years or the rest are worked out from the other fields of this entry."
     }
    ],
    "before": {
@@ -5396,7 +5682,8 @@
      "precision": "approximate",
      "source": "robinson-1930",
      "quote": "Its inner chamber is at least thirty-five feet square",
-     "note": "35 feet; the room inside"
+     "note": "35 feet; the room inside",
+     "of": "room inside"
     }
    ],
    "width": [
@@ -5406,7 +5693,8 @@
      "precision": "approximate",
      "source": "robinson-1930",
      "quote": "Its inner chamber is at least thirty-five feet square",
-     "note": "35 feet; the room inside"
+     "note": "35 feet; the room inside",
+     "of": "room inside"
     }
    ],
    "height": {
@@ -5460,6 +5748,17 @@
     "imagined": [
      "The size of the front, 13 by 7 m, round the 10.7 m room."
     ]
+   },
+   "see_also": [
+    "soldier-tomb"
+   ],
+   "placed": {
+    "scene": "Petra",
+    "x": -262,
+    "z": 768,
+    "looks_degrees": 209,
+    "ground_m_above_sea": 943,
+    "facing": "imagined"
    }
   },
   {
@@ -5569,6 +5868,14 @@
     "imagined": [
      "The size, and the way it looks: toward the stream."
     ]
+   },
+   "placed": {
+    "scene": "Petra",
+    "x": -284,
+    "z": 705,
+    "looks_degrees": 270,
+    "ground_m_above_sea": 940,
+    "facing": "imagined"
    }
   },
   {
@@ -5678,6 +5985,14 @@
     "imagined": [
      "The size, and the way it looks: toward the stream."
     ]
+   },
+   "placed": {
+    "scene": "Petra",
+    "x": -309,
+    "z": 637,
+    "looks_degrees": 90,
+    "ground_m_above_sea": 919,
+    "facing": "imagined"
    }
   },
   {
@@ -5757,9 +6072,10 @@
      "to": null,
      "state": "ruin",
      "text": "Worn; the vaults that carry the yard were made firm before 1985.",
-     "basis": "sourced",
+     "basis": "inferred",
      "source": "un-list",
-     "quote": "Stabilization of freestanding monuments including the Qasr al Bint temple and the vaulted structure supporting the Byzantine forecourt to the Urn Tomb Church was carried out prior to inscription."
+     "quote": "Stabilization of freestanding monuments including the Qasr al Bint temple and the vaulted structure supporting the Byzantine forecourt to the Urn Tomb Church was carried out prior to inscription.",
+     "note": "The quote carries only a part of this line; the years or the rest are worked out from the other fields of this entry."
     }
    ],
    "before": {
@@ -5851,6 +6167,17 @@
      "h": 30,
      "back": 19
     }
+   },
+   "see_also": [
+    "urn-church"
+   ],
+   "placed": {
+    "scene": "Petra",
+    "x": 124.5,
+    "z": 49.9,
+    "looks_degrees": 278,
+    "ground_m_above_sea": 930,
+    "facing": "imagined"
    }
   },
   {
@@ -5888,9 +6215,10 @@
      "to": 630,
      "state": "whole",
      "text": "A church, consecrated under Bishop Jason.",
-     "basis": "sourced",
+     "basis": "inferred",
      "source": "wp-petra",
-     "quote": "An inscription in red paint records its consecration \"in the time of the most holy bishop Jason\""
+     "quote": "An inscription in red paint records its consecration \"in the time of the most holy bishop Jason\"",
+     "note": "The quote carries only a part of this line; the years or the rest are worked out from the other fields of this entry."
     },
     {
      "from": 630,
@@ -5967,7 +6295,10 @@
      "A small red cross stands for the red inscription."
     ],
     "shown_with": "tomb-urn"
-   }
+   },
+   "see_also": [
+    "tomb-urn"
+   ]
   },
   {
    "id": "tomb-silk",
@@ -6015,9 +6346,10 @@
      "to": null,
      "state": "whole",
      "text": "Stands, badly worn.",
-     "basis": "sourced",
+     "basis": "inferred",
      "source": "wp-arch",
-     "quote": "Beside it is the Silk Tomb, named from its rich color of the sandstone."
+     "quote": "Beside it is the Silk Tomb, named from its rich color of the sandstone.",
+     "note": "The quote carries only a part of this line; the years or the rest are worked out from the other fields of this entry."
     }
    ],
    "before": {
@@ -6098,6 +6430,14 @@
      "w": 13,
      "h": 22
     }
+   },
+   "placed": {
+    "scene": "Petra",
+    "x": 130.8,
+    "z": 8.0,
+    "looks_degrees": 278,
+    "ground_m_above_sea": 934,
+    "facing": "imagined"
    }
   },
   {
@@ -6146,9 +6486,10 @@
      "to": null,
      "state": "whole",
      "text": "Stands, badly worn.",
-     "basis": "sourced",
+     "basis": "inferred",
      "source": "wp-petra",
-     "quote": "The Royal Tombs of Petra are in the Nabatean version of Hellenistic architecture, but their facades have worn due to natural decay."
+     "quote": "The Royal Tombs of Petra are in the Nabatean version of Hellenistic architecture, but their facades have worn due to natural decay.",
+     "note": "The quote carries only a part of this line; the years or the rest are worked out from the other fields of this entry."
     }
    ],
    "before": {
@@ -6192,7 +6533,8 @@
      "precision": "approximate",
      "source": "robinson-1930",
      "quote": "It is approximately eighty feet broad and one hundred feet high",
-     "note": "80 feet"
+     "note": "80 feet",
+     "of": "front"
     }
    ],
    "height": [
@@ -6202,7 +6544,8 @@
      "precision": "approximate",
      "source": "robinson-1930",
      "quote": "It is approximately eighty feet broad and one hundred feet high",
-     "note": "100 feet"
+     "note": "100 feet",
+     "of": "front"
     }
    ],
    "area": {
@@ -6251,6 +6594,14 @@
      "w": 24.4,
      "h": 30.5
     }
+   },
+   "placed": {
+    "scene": "Petra",
+    "x": 145.9,
+    "z": -36.6,
+    "looks_degrees": 295,
+    "ground_m_above_sea": 937,
+    "facing": "imagined"
    }
   },
   {
@@ -6313,9 +6664,10 @@
      "to": 363,
      "state": "whole",
      "text": "Three storeys, the top one partly built of blocks.",
-     "basis": "sourced",
+     "basis": "inferred",
      "source": "wp-palace",
-     "quote": "The facade of the Palace Tomb has three stories, the highest of which is notable because it reaches beyond the face of the cliff and is built, rather than carved, in the top left corner."
+     "quote": "The facade of the Palace Tomb has three stories, the highest of which is notable because it reaches beyond the face of the cliff and is built, rather than carved, in the top left corner.",
+     "note": "The quote carries only a part of this line; the years or the rest are worked out from the other fields of this entry."
     },
     {
      "from": 363,
@@ -6367,7 +6719,8 @@
      "unit": "m",
      "precision": "exact",
      "source": "wp-palace",
-     "quote": "At 49 meters wide and 46 meters tall, its rock-hewn façade is one of the largest in Petra."
+     "quote": "At 49 meters wide and 46 meters tall, its rock-hewn façade is one of the largest in Petra.",
+     "of": "front"
     },
     {
      "value": 38,
@@ -6375,7 +6728,8 @@
      "precision": "approximate",
      "source": "robinson-1930",
      "quote": "Its breadth is fully one hundred and twenty-five feet.",
-     "note": "125 feet; does not agree with the 49 m of Wikipedia; the scene uses 49 m, which fits the mapped cliff"
+     "note": "125 feet; does not agree with the 49 m of Wikipedia; the scene uses 49 m, which fits the mapped cliff",
+     "of": "front"
     }
    ],
    "height": [
@@ -6384,7 +6738,8 @@
      "unit": "m",
      "precision": "exact",
      "source": "wp-palace",
-     "quote": "At 49 meters wide and 46 meters tall, its rock-hewn façade is one of the largest in Petra."
+     "quote": "At 49 meters wide and 46 meters tall, its rock-hewn façade is one of the largest in Petra.",
+     "of": "front"
     },
     {
      "value": 27.4,
@@ -6392,7 +6747,8 @@
      "precision": "approximate",
      "source": "robinson-1930",
      "quote": "The extreme height of the facade when first constructed could have easily been ninety feet.",
-     "note": "90 feet; does not agree with the 46 m of Wikipedia"
+     "note": "90 feet; does not agree with the 46 m of Wikipedia",
+     "of": "front"
     }
    ],
    "area": {
@@ -6442,6 +6798,14 @@
      "w": 50,
      "h": 48
     }
+   },
+   "placed": {
+    "scene": "Petra",
+    "x": 170.5,
+    "z": -81.7,
+    "looks_degrees": 303,
+    "ground_m_above_sea": 931,
+    "facing": "imagined"
    }
   },
   {
@@ -6493,9 +6857,10 @@
      "to": null,
      "state": "whole",
      "text": "Stands, worn.",
-     "basis": "sourced",
+     "basis": "inferred",
      "source": "wp-petra",
-     "quote": "The province's governor, Sextius Florentinus, erected a monumental mausoleum for his son near the end of the al-Hubta (King's Wall) tombs, which had been generally reserved during the Nabataean period for the royal family."
+     "quote": "The province's governor, Sextius Florentinus, erected a monumental mausoleum for his son near the end of the al-Hubta (King's Wall) tombs, which had been generally reserved during the Nabataean period for the royal family.",
+     "note": "The quote carries only a part of this line; the years or the rest are worked out from the other fields of this entry."
     }
    ],
    "before": {
@@ -6573,6 +6938,14 @@
      "w": 12,
      "h": 16
     }
+   },
+   "placed": {
+    "scene": "Petra",
+    "x": 375.8,
+    "z": -345.2,
+    "looks_degrees": 323,
+    "ground_m_above_sea": 906,
+    "facing": "imagined"
    }
   },
   {
@@ -6746,7 +7119,8 @@
      "unit": "m above sea",
      "precision": "approximate",
      "source": "dem",
-     "note": "the peak"
+     "note": "the peak",
+     "of": "mountain top"
     }
    ],
    "area": {
@@ -6788,6 +7162,14 @@
     "imagined": [
      "Size and plan, taken from the High Place of Sacrifice."
     ]
+   },
+   "placed": {
+    "scene": "Petra",
+    "x": 888,
+    "z": 20,
+    "looks_degrees": 180,
+    "ground_m_above_sea": 1124,
+    "facing": "imagined"
    }
   },
   {
@@ -6834,9 +7216,10 @@
      "to": 106,
      "state": "whole",
      "text": "Paved street, still wide.",
-     "basis": "sourced",
+     "basis": "inferred",
      "source": "wp-gt",
-     "quote": "This monumental stairway was altered both immediately after the building of the Great Temple and during the construction of the Colonnaded Street in ca. 76 CE."
+     "quote": "This monumental stairway was altered both immediately after the building of the Great Temple and during the construction of the Colonnaded Street in ca. 76 CE.",
+     "note": "The quote carries only a part of this line; the years or the rest are worked out from the other fields of this entry."
     },
     {
      "from": 106,
@@ -7035,6 +7418,14 @@
     "imagined": [
      "Column height 5.4 m and the width between the rows, 7.8 m. 72 columns on each side come from the source; the space between them is worked out."
     ]
+   },
+   "placed": {
+    "scene": "Petra",
+    "x": -299.8,
+    "z": -106.6,
+    "looks_degrees": 9,
+    "ground_m_above_sea": 878,
+    "facing": "imagined"
    }
   },
   {
@@ -7079,9 +7470,10 @@
      "to": null,
      "state": "ruin",
      "text": "Ruined by floods.",
-     "basis": "sourced",
+     "basis": "inferred",
      "source": "wp-petra",
-     "quote": "This street used to hold a semi-circle nymphaeum, which is now in ruins due to flash flooding, and used to hold Petra's only tree."
+     "quote": "This street used to hold a semi-circle nymphaeum, which is now in ruins due to flash flooding, and used to hold Petra's only tree.",
+     "note": "The quote carries only a part of this line; the years or the rest are worked out from the other fields of this entry."
     }
    ],
    "before": {
@@ -7154,6 +7546,14 @@
     "imagined": [
      "Place, size (about 14 m wide) and height."
     ]
+   },
+   "placed": {
+    "scene": "Petra",
+    "x": -262,
+    "z": -113,
+    "looks_degrees": 190,
+    "ground_m_above_sea": 876,
+    "facing": "imagined"
    }
   },
   {
@@ -7225,7 +7625,8 @@
      "unit": "m",
      "precision": "approximate",
      "source": "osm",
-     "note": "size of the mapped building across the street"
+     "note": "size of the mapped building across the street",
+     "of": "building, side to side across the street"
     }
    ],
    "width": [
@@ -7234,7 +7635,8 @@
      "unit": "m",
      "precision": "approximate",
      "source": "osm",
-     "note": "size of the mapped building along the street"
+     "note": "size of the mapped building along the street",
+     "of": "building, front to back along the street"
     }
    ],
    "height": {
@@ -7282,6 +7684,14 @@
     "imagined": [
      "The height, 14 m."
     ]
+   },
+   "placed": {
+    "scene": "Petra",
+    "x": -557,
+    "z": -143,
+    "looks_degrees": 105,
+    "ground_m_above_sea": 871,
+    "facing": "imagined"
    }
   },
   {
@@ -7392,6 +7802,14 @@
     "imagined": [
      "Place and size of the open terrace. No building is shown."
     ]
+   },
+   "placed": {
+    "scene": "Petra",
+    "x": -398,
+    "z": -84,
+    "looks_degrees": 10,
+    "ground_m_above_sea": 883,
+    "facing": "imagined"
    }
   },
   {
@@ -7463,18 +7881,20 @@
      "to": 1950,
      "state": "changed",
      "text": "Damaged by the earthquake, then used as fields.",
-     "basis": "sourced",
+     "basis": "inferred",
      "source": "wp-pool",
-     "quote": "There is evidence that the site was then used for agricultural purposes for much of the late Byzantine period and seems to have continued to serve this function up until the middle of the 20th century"
+     "quote": "There is evidence that the site was then used for agricultural purposes for much of the late Byzantine period and seems to have continued to serve this function up until the middle of the 20th century",
+     "note": "The quote carries only a part of this line; the years or the rest are worked out from the other fields of this entry."
     },
     {
      "from": 1950,
      "to": null,
      "state": "ruin",
      "text": "Dug since 1998.",
-     "basis": "sourced",
+     "basis": "inferred",
      "source": "wp-pool",
-     "quote": "Excavations of the site began in 1998, directed by Leigh-Ann Bedal (Penn State Erie, The Behrend College) who quickly discovered evidence of complex hydraulic management, exotic plants, and a large swimming pool."
+     "quote": "Excavations of the site began in 1998, directed by Leigh-Ann Bedal (Penn State Erie, The Behrend College) who quickly discovered evidence of complex hydraulic management, exotic plants, and a large swimming pool.",
+     "note": "The quote carries only a part of this line; the years or the rest are worked out from the other fields of this entry."
     }
    ],
    "before": {
@@ -7507,7 +7927,8 @@
      "precision": "exact",
      "source": "wp-pool",
      "quote": "The Garden-Pool complex is situated on a series of large terraces measuring 65 x 85 meters.",
-     "note": "terraces"
+     "note": "terraces",
+     "of": "terraces"
     },
     {
      "value": 43,
@@ -7515,7 +7936,8 @@
      "precision": "exact",
      "source": "wp-pool",
      "quote": "Further back from the ornamental garden with respect to the colonnaded street lay a pool measuring 43 x 23 meters in length and width and 2.5 meters in depth.",
-     "note": "pool"
+     "note": "pool",
+     "of": "pool"
     }
    ],
    "width": [
@@ -7525,7 +7947,8 @@
      "precision": "exact",
      "source": "wp-pool",
      "quote": "The Garden-Pool complex is situated on a series of large terraces measuring 65 x 85 meters.",
-     "note": "terraces"
+     "note": "terraces",
+     "of": "terraces"
     },
     {
      "value": 23,
@@ -7533,7 +7956,8 @@
      "precision": "exact",
      "source": "wp-pool",
      "quote": "Further back from the ornamental garden with respect to the colonnaded street lay a pool measuring 43 x 23 meters in length and width and 2.5 meters in depth.",
-     "note": "pool"
+     "note": "pool",
+     "of": "pool"
     }
    ],
    "height": [
@@ -7543,7 +7967,8 @@
      "precision": "exact",
      "source": "wp-pool",
      "quote": "Further back from the ornamental garden with respect to the colonnaded street lay a pool measuring 43 x 23 meters in length and width and 2.5 meters in depth.",
-     "note": "depth of the pool"
+     "note": "depth of the pool",
+     "of": "pool, depth"
     },
     {
      "value": 16,
@@ -7551,7 +7976,8 @@
      "precision": "exact",
      "source": "wp-pool",
      "quote": "Behind the entire structure is a 16-meter-high cliff face, which bears signs of hydrological modification likely used to channel water to the complex and to create cascading water effects.",
-     "note": "cliff behind the pool"
+     "note": "cliff behind the pool",
+     "of": "cliff behind the pool"
     }
    ],
    "area": [
@@ -7619,6 +8045,14 @@
       "blend": 6
      }
     ]
+   },
+   "placed": {
+    "scene": "Petra",
+    "x": -462,
+    "z": -73,
+    "looks_degrees": 8,
+    "ground_m_above_sea": 875,
+    "facing": "imagined"
    }
   },
   {
@@ -7700,9 +8134,10 @@
      "to": 106,
      "state": "whole",
      "text": "Temple front with four columns above two courts.",
-     "basis": "sourced",
+     "basis": "inferred",
      "source": "wp-gt",
-     "quote": "The temple itself was built with four frontal columns stuccoed in red, yellow, and white for stark contrast against the sandstone environment, and would hypothetically have stood at 20m."
+     "quote": "The temple itself was built with four frontal columns stuccoed in red, yellow, and white for stark contrast against the sandstone environment, and would hypothetically have stood at 20m.",
+     "note": "The quote carries only a part of this line; the years or the rest are worked out from the other fields of this entry."
     },
     {
      "from": 106,
@@ -7727,9 +8162,10 @@
      "to": null,
      "state": "ruin",
      "text": "Dug out and partly set up again since 1993.",
-     "basis": "sourced",
+     "basis": "inferred",
      "source": "wp-gt",
-     "quote": "Martha Sharp Joukowsky of Brown University initiated archaeological excavations in 1993 and her team's research has informed the bulk of scholarly interpretations."
+     "quote": "Martha Sharp Joukowsky of Brown University initiated archaeological excavations in 1993 and her team's research has informed the bulk of scholarly interpretations.",
+     "note": "The quote carries only a part of this line; the years or the rest are worked out from the other fields of this entry."
     }
    ],
    "before": {
@@ -7758,14 +8194,16 @@
      "unit": "m",
      "precision": "approximate",
      "source": "osm",
-     "note": "upper court on the map, north to south"
+     "note": "upper court on the map, north to south",
+     "of": "upper court, front to back"
     },
     {
      "value": 55,
      "unit": "m",
      "precision": "approximate",
      "source": "osm",
-     "note": "lower court on the map, north to south"
+     "note": "lower court on the map, north to south",
+     "of": "lower court, front to back"
     }
    ],
    "width": [
@@ -7774,7 +8212,8 @@
      "unit": "m",
      "precision": "approximate",
      "source": "osm",
-     "note": "upper court on the map"
+     "note": "upper court on the map",
+     "of": "upper court, side to side"
     },
     {
      "value": 17,
@@ -7782,7 +8221,8 @@
      "precision": "approximate",
      "source": "wp-gt",
      "quote": "From the colonnaded street, one ascends about ~8 m up a flight of stairs that is about 17 m wide into the Propylaeum.",
-     "note": "stair from the street"
+     "note": "stair from the street",
+     "of": "stair from the street, side to side"
     }
    ],
    "height": [
@@ -7792,7 +8232,8 @@
      "precision": "inferred",
      "source": "wp-gt",
      "quote": "The temple itself was built with four frontal columns stuccoed in red, yellow, and white for stark contrast against the sandstone environment, and would hypothetically have stood at 20m.",
-     "note": "the temple itself"
+     "note": "the temple itself",
+     "of": "temple, from its floor"
     },
     {
      "value": 8,
@@ -7800,7 +8241,8 @@
      "precision": "approximate",
      "source": "wp-gt",
      "quote": "The Propylaeum and street sit at ~8 m under the Lower Temenos, which itself is 6 m beneath the Upper Temenos and the bulk of the temple.",
-     "note": "lower court above the street"
+     "note": "lower court above the street",
+     "of": "lower court above the street"
     },
     {
      "value": 6,
@@ -7808,7 +8250,8 @@
      "precision": "approximate",
      "source": "wp-gt",
      "quote": "The Propylaeum and street sit at ~8 m under the Lower Temenos, which itself is 6 m beneath the Upper Temenos and the bulk of the temple.",
-     "note": "upper court above the lower"
+     "note": "upper court above the lower",
+     "of": "upper court above the lower court"
     }
    ],
    "area": [
@@ -7915,6 +8358,14 @@
       "blend": 6
      }
     ]
+   },
+   "placed": {
+    "scene": "Petra",
+    "x": -527.6,
+    "z": -51.4,
+    "looks_degrees": 6,
+    "ground_m_above_sea": 873,
+    "facing": "measured"
    }
   },
   {
@@ -7947,9 +8398,10 @@
      "to": 363,
      "state": "whole",
      "text": "Hot baths with heated walls.",
-     "basis": "sourced",
+     "basis": "inferred",
      "source": "wp-arch",
-     "quote": "The first use of the tubulus dates from the end of the 1st century BC, with an improvement and a more intensive use, in particular in the thermal baths of Petra, in the 1st and 2nd century AD."
+     "quote": "The first use of the tubulus dates from the end of the 1st century BC, with an improvement and a more intensive use, in particular in the thermal baths of Petra, in the 1st and 2nd century AD.",
+     "note": "The quote carries only a part of this line; the years or the rest are worked out from the other fields of this entry."
     },
     {
      "from": 363,
@@ -8103,7 +8555,7 @@
      "from": -50,
      "to": 1,
      "state": "changed",
-     "text": "An earlier, little known building.",
+     "text": "An earlier, little known building stood here, not this temple.",
      "basis": "sourced",
      "source": "wp-qasr",
      "quote": "It appears that the current structure was built on the remains of an earlier poorly understood monument."
@@ -8113,24 +8565,25 @@
      "to": 25,
      "state": "build",
      "text": "Being built.",
-     "basis": "inferred",
+     "basis": "imagined",
      "source": "wp-qasr",
-     "quote": "Radiocarbon dating of the remaining wood from the site, which was done in 2014, indicates that the structure has a terminus post quem (earliest possible date for construction) in the beginning of the first century CE."
+     "quote": "Radiocarbon dating of the remaining wood from the site, which was done in 2014, indicates that the structure has a terminus post quem (earliest possible date for construction) in the beginning of the first century CE.",
+     "note": "The source gives only the earliest start. That it was finished about AD 25 is chosen for this project."
     },
     {
      "from": 25,
      "to": 270,
      "state": "whole",
-     "text": "The main temple, white with stucco.",
+     "text": "The main temple, covered with stucco.",
      "basis": "sourced",
      "source": "wp-qasr",
-     "quote": "One of the best preserved ancient structures surviving in Petra today, it stands near the monumental gate and was a key focal point on the colonnaded street, as well as a focus of religious worship."
+     "quote": "Both the interior and exterior walls were originally covered in decorative plasterwork, some of which is still extant."
     },
     {
      "from": 270,
      "to": null,
      "state": "ruin",
-     "text": "Burned and robbed; the walls stand at full height, the four columns are gone.",
+     "text": "Burned about 270 and later robbed of its stone.",
      "basis": "sourced",
      "source": "wp-qasr",
      "quote": "At some point, probably during the Palmyrene revolt of 268–272 CE, the Qasr al-Bint was vandalized and burned."
@@ -8162,6 +8615,21 @@
      "text": "The front looks north to the altar.",
      "source": "wp-qasr",
      "quote": "The temple faces north towards a sacrificial altar that was dedicated to Dushara, the main Nabataean deity, and due to this spatial connection it has been suggested by some scholars that it was also Dushara who was worshiped at the Qasr al-bint."
+    },
+    {
+     "text": "The roof was probably flat, hidden behind a high top wall; only at the front a gable rose over the columns.",
+     "source": "kohl-1910",
+     "quote": "mit einem flachen Dach geendigt"
+    },
+    {
+     "text": "Kohl saw only a few steps and no podium in 1910; Wikipedia, after later digs, gives a podium and 27 steps. Both are kept; the scene follows the later digs.",
+     "source": "kohl-1910",
+     "quote": "Wahrscheinlich führten nur einige Stufen zu der Vorhalle empor, und der Tempel hatte kein Podium."
+    },
+    {
+     "text": "The outer walls have three bands: a tall decorated lower band, a plain main wall and a large entablature.",
+     "source": "kohl-1910",
+     "quote": "zeigten eine horizontale Dreiteilung in ein hohes reich dekoriertes Paneel"
     }
    ],
    "length": [
@@ -8170,7 +8638,8 @@
      "unit": "m",
      "precision": "approximate",
      "source": "osm",
-     "note": "mapped outline with the podium and stair side"
+     "note": "mapped outline with the podium and stair side",
+     "of": "podium with its stair, front to back (north to south)"
     }
    ],
    "width": [
@@ -8179,7 +8648,29 @@
      "unit": "m",
      "precision": "approximate",
      "source": "osm",
-     "note": "mapped outline"
+     "note": "mapped outline",
+     "of": "podium, side to side (west to east)"
+    },
+    {
+     "value": 7.65,
+     "unit": "m",
+     "precision": "approximate",
+     "source": "kohl-1910",
+     "quote": "Die Säulen waren mit einem breiten Mittelintercolumnium (Achsweite ca. 7,65 m) und schmalen, annähernd gleichen Seitenintercolumnien (5,80 — 6,0 m) aufgestellt",
+     "note": "the middle gap of the porch, from column axis to column axis",
+     "of": "gap between the two middle columns, axis to axis"
+    },
+    {
+     "value": [
+      5.8,
+      6.0
+     ],
+     "unit": "m",
+     "precision": "approximate",
+     "source": "kohl-1910",
+     "quote": "Die Säulen waren mit einem breiten Mittelintercolumnium (Achsweite ca. 7,65 m) und schmalen, annähernd gleichen Seitenintercolumnien (5,80 — 6,0 m) aufgestellt",
+     "note": "the two side gaps, axis to axis",
+     "of": "gap between a middle and an outer column, axis to axis"
     }
    ],
    "height": [
@@ -8189,7 +8680,8 @@
      "precision": "approximate",
      "source": "wp-gt",
      "quote": "Such a height is comparable to that of the Qasr al-Bint's current 23 m, but not as grand as the Khazneh/Treasury, whose facade reaches 39 m.",
-     "note": "standing height today"
+     "note": "standing height today",
+     "of": "standing walls today; the source does not say from the ground or from the podium"
     },
     {
      "value": 27,
@@ -8197,7 +8689,8 @@
      "precision": "exact",
      "source": "wp-qasr",
      "quote": "Access to the temple is provided by a monumental marble staircase of 27 steps, which is divided by a landing.",
-     "note": "stair in front"
+     "note": "stair in front",
+     "of": "stair in front, number of steps"
     }
    ],
    "area": {
@@ -8221,10 +8714,13 @@
      "quote": "Both the interior and exterior walls were originally covered in decorative plasterwork, some of which is still extant."
     }
    ],
-   "colours": {
-    "found": false,
-    "note": "Looked and did not find"
-   },
+   "colours": [
+    {
+     "text": "Sandstone, mostly reddish, under stucco.",
+     "source": "kohl-1910",
+     "quote": "der farbenreiche, zumeist rötliche Sandstein der felsigen Umgebung"
+    }
+   ],
    "today": [
     {
      "text": "One of the few built houses of ancient Petra still standing, at full height.",
@@ -8234,8 +8730,7 @@
    ],
    "missing": [
     "after",
-    "area",
-    "colours"
+    "area"
    ],
    "scene": {
     "pieces": [
@@ -8249,7 +8744,7 @@
     ],
     "imagined": [
      "The older building of before 1 AD is not shown: nothing is known of its shape.",
-     "The height of the podium, 4.3 m, from 27 steps of 0.16 m; the roof and its gable.",
+     "The height of the podium, 4.3 m, from 27 steps of 0.16 m; the height of the gable; the thickness of columns and walls.",
      "The ground round the temple and its altar is made flat; the map of heights is too coarse to show the real court."
     ],
     "levels": [
@@ -8267,6 +8762,74 @@
       "blend": 12
      }
     ]
+   },
+   "parts": [
+    {
+     "part": "walls",
+     "before": "standing",
+     "now": {
+      "text": "standing, on the east side to above the main cornice; the upper west and south are fallen (1910)",
+      "source": "kohl-1910",
+      "quote": "Der Aufbau ist an der Ostseite bis über das Hauptgesims erhalten, an der West- und Südseite sind die oberen Teile abgestürzt"
+     }
+    },
+    {
+     "part": "porch columns",
+     "before": "4, Corinthian",
+     "now": {
+      "text": "stumps only",
+      "source": "wp-qasr",
+      "quote": "None of these columns remain standing, and only fragments of the capitals have been found."
+     }
+    },
+    {
+     "part": "roof",
+     "before": "probably flat",
+     "now": {
+      "text": "gone",
+      "precision": "inferred",
+      "note": "Looked and did not find."
+     }
+    },
+    {
+     "part": "stair and podium",
+     "before": "27 steps with a landing",
+     "now": {
+      "text": "the stair is still described today; its state was not found",
+      "source": "wp-qasr",
+      "quote": "Access to the temple is provided by a monumental marble staircase of 27 steps, which is divided by a landing."
+     }
+    },
+    {
+     "part": "ramp in front",
+     "before": "not there",
+     "now": {
+      "text": "a ramp of broken columns in front of the temple since the Middle Ages, see qasr-ramp",
+      "source": "wp-qasr",
+      "quote": "During the Medieval period, a ramp was constructed in front of the temple using architectural fragments and column drums from the structure itself."
+     }
+    },
+    {
+     "part": "stucco",
+     "before": "all walls",
+     "now": {
+      "text": "small pieces left",
+      "source": "wp-qasr",
+      "quote": "Both the interior and exterior walls were originally covered in decorative plasterwork, some of which is still extant."
+     }
+    }
+   ],
+   "see_also": [
+    "qasr-ramp",
+    "qasr-altar"
+   ],
+   "placed": {
+    "scene": "Petra",
+    "x": -735.5,
+    "z": -168.8,
+    "looks_degrees": 18,
+    "ground_m_above_sea": 869,
+    "facing": "measured"
    }
   },
   {
@@ -8393,6 +8956,17 @@
     "imagined": [
      "Size, 13 by 11 m, and height."
     ]
+   },
+   "see_also": [
+    "qasr-al-bint"
+   ],
+   "placed": {
+    "scene": "Petra",
+    "x": -722,
+    "z": -206,
+    "looks_degrees": 198,
+    "ground_m_above_sea": 869,
+    "facing": "imagined"
    }
   },
   {
@@ -8502,6 +9076,17 @@
     "imagined": [
      "Size."
     ]
+   },
+   "see_also": [
+    "qasr-al-bint"
+   ],
+   "placed": {
+    "scene": "Petra",
+    "x": -729,
+    "z": -187,
+    "looks_degrees": 18,
+    "ground_m_above_sea": 869,
+    "facing": "imagined"
    }
   },
   {
@@ -8576,9 +9161,10 @@
      "to": 363,
      "state": "whole",
      "text": "Bright paint inside; later painted over in quiet colours.",
-     "basis": "sourced",
+     "basis": "inferred",
      "source": "wp-lions",
-     "quote": "The interior walls of the temple were originally decorated with stucco, marble, and/or plaster and painted in bright reds, greens, yellows, black and white as well as adorned with intricate frescos reminiscent of Greek \"initiation\" scenes at Pompeii."
+     "quote": "The interior walls of the temple were originally decorated with stucco, marble, and/or plaster and painted in bright reds, greens, yellows, black and white as well as adorned with intricate frescos reminiscent of Greek \"initiation\" scenes at Pompeii.",
+     "note": "The quote carries only a part of this line; the years or the rest are worked out from the other fields of this entry."
     },
     {
      "from": 363,
@@ -8631,7 +9217,8 @@
      "precision": "exact",
      "source": "wp-lions",
      "quote": "The grand entrance of the temple consists of a large double colonnade running 85m in length and ending in a porch 9.5m in length flanked on either side by large columns.",
-     "note": "double row of columns before the temple"
+     "note": "double row of columns before the temple",
+     "of": "double row of columns before the temple, front to back"
     },
     {
      "value": 9.5,
@@ -8639,7 +9226,8 @@
      "precision": "exact",
      "source": "wp-lions",
      "quote": "The grand entrance of the temple consists of a large double colonnade running 85m in length and ending in a porch 9.5m in length flanked on either side by large columns.",
-     "note": "porch"
+     "note": "porch",
+     "of": "porch, front to back"
     }
    ],
    "width": {
@@ -8699,6 +9287,14 @@
     "imagined": [
      "The height, 9.5 m to the roof line; the columns of the long approach."
     ]
+   },
+   "placed": {
+    "scene": "Petra",
+    "x": -501,
+    "z": -267,
+    "looks_degrees": 198,
+    "ground_m_above_sea": 894,
+    "facing": "measured"
    }
   },
   {
@@ -8765,9 +9361,10 @@
      "to": 600,
      "state": "whole",
      "text": "In use; an atrium joins it to the baptism rooms in the 6th century.",
-     "basis": "sourced",
+     "basis": "inferred",
      "source": "wp-church",
-     "quote": "In the sixth century, the atrium of the church was built to connect the cathedral portion of the church to the baptismal complex, joining them into one building."
+     "quote": "In the sixth century, the atrium of the church was built to connect the cathedral portion of the church to the baptismal complex, joining them into one building.",
+     "note": "The quote carries only a part of this line; the years or the rest are worked out from the other fields of this entry."
     },
     {
      "from": 600,
@@ -8828,7 +9425,8 @@
      "unit": "m",
      "precision": "approximate",
      "source": "osm",
-     "note": "mapped outline with court and modern roof"
+     "note": "mapped outline with court and modern roof",
+     "of": "mapped outline"
     }
    ],
    "width": [
@@ -8837,7 +9435,8 @@
      "unit": "m",
      "precision": "approximate",
      "source": "osm",
-     "note": "mapped outline"
+     "note": "mapped outline",
+     "of": "mapped outline"
     }
    ],
    "height": {
@@ -8904,6 +9503,17 @@
       "up": 0
      }
     ]
+   },
+   "see_also": [
+    "church-shelter"
+   ],
+   "placed": {
+    "scene": "Petra",
+    "x": -330,
+    "z": -291,
+    "looks_degrees": 265,
+    "ground_m_above_sea": 902,
+    "facing": "measured"
    }
   },
   {
@@ -9051,6 +9661,14 @@
     "imagined": [
      "Size, 14 by 18 m, and height."
     ]
+   },
+   "placed": {
+    "scene": "Petra",
+    "x": -336,
+    "z": -356,
+    "looks_degrees": 270,
+    "ground_m_above_sea": 909,
+    "facing": "imagined"
    }
   },
   {
@@ -9279,6 +9897,14 @@
     "imagined": [
      "Size, 10 by 13 m, and height."
     ]
+   },
+   "placed": {
+    "scene": "Petra",
+    "x": -337,
+    "z": -337,
+    "looks_degrees": 270,
+    "ground_m_above_sea": 908,
+    "facing": "imagined"
    }
   },
   {
@@ -9414,18 +10040,20 @@
      "to": 363,
      "state": "whole",
      "text": "Tents, caves and stone houses side by side; about 20,000 people at the peak.",
-     "basis": "sourced",
+     "basis": "inferred",
      "source": "wp-petra",
-     "quote": "Petra flourished in the 1st century AD, when its Al-Khazneh structure, possibly the mausoleum of Nabataean king Aretas IV, was constructed, and its population peaked at an estimated 20,000 inhabitants."
+     "quote": "Petra flourished in the 1st century AD, when its Al-Khazneh structure, possibly the mausoleum of Nabataean king Aretas IV, was constructed, and its population peaked at an estimated 20,000 inhabitants.",
+     "note": "The quote carries only a part of this line; the years or the rest are worked out from the other fields of this entry."
     },
     {
      "from": 363,
      "to": 600,
      "state": "changed",
      "text": "Fewer houses among ruins; still busy in the 6th century.",
-     "basis": "sourced",
+     "basis": "inferred",
      "source": "wp-petra",
-     "quote": "In one of them, the Byzantine Church, 140 papyri were discovered, which contained mainly contracts dated from 530s to 590s, establishing that the city was still flourishing in the 6th century."
+     "quote": "In one of them, the Byzantine Church, 140 papyri were discovered, which contained mainly contracts dated from 530s to 590s, establishing that the city was still flourishing in the 6th century.",
+     "note": "The quote carries only a part of this line; the years or the rest are worked out from the other fields of this entry."
     },
     {
      "from": 600,
@@ -9660,9 +10288,10 @@
      "to": null,
      "state": "changed",
      "text": "New stone walls and small bridges.",
-     "basis": "sourced",
+     "basis": "inferred",
      "source": "un-168269",
-     "quote": "On either side of the stream bed the Wadi has stone retaining walls and in places it is crossed by the MT on bridges."
+     "quote": "On either side of the stream bed the Wadi has stone retaining walls and in places it is crossed by the MT on bridges.",
+     "note": "The quote carries only a part of this line; the years or the rest are worked out from the other fields of this entry."
     }
    ],
    "before": {
@@ -9824,9 +10453,10 @@
      "to": null,
      "state": "ruin",
      "text": "Broken; some cisterns are still used.",
-     "basis": "sourced",
+     "basis": "inferred",
      "source": "wp-bedul",
-     "quote": "They have also been called the \"natural guardians of Petra\", and variations, and continue to use the ancient cisterns and caves near Petra."
+     "quote": "They have also been called the \"natural guardians of Petra\", and variations, and continue to use the ancient cisterns and caves near Petra.",
+     "note": "The quote carries only a part of this line; the years or the rest are worked out from the other fields of this entry."
     }
    ],
    "before": {
@@ -9851,7 +10481,8 @@
      "precision": "approximate",
      "source": "wp-arch",
      "quote": "Charles R. Ortloff was able to reconstruct the plan of the hydraulic network of ancient Petra and count a set of 8 water sources, 40 dams and water reservoirs, more than 200 reservoirs and cisterns, with a set of pipes exceeding 200 km.",
-     "note": "all pipes together, \"exceeding\""
+     "note": "all pipes together, \"exceeding\"",
+     "of": "all pipes together"
     }
    ],
    "width": {
@@ -10080,7 +10711,8 @@
      "unit": "m above sea",
      "precision": "approximate",
      "source": "dem",
-     "note": "highest cell of the summit"
+     "note": "highest cell of the summit",
+     "of": "ground above the sea"
     }
    ],
    "area": {
@@ -10126,6 +10758,14 @@
     "imagined": [
      "The plan of the houses, their size and number."
     ]
+   },
+   "placed": {
+    "scene": "Petra",
+    "x": -1375,
+    "z": 45,
+    "looks_degrees": 180,
+    "ground_m_above_sea": 1166,
+    "facing": "imagined"
    }
   },
   {
@@ -10265,6 +10905,14 @@
     "imagined": [
      "Number and single places on the summit."
     ]
+   },
+   "placed": {
+    "scene": "Petra",
+    "x": -1390,
+    "z": -8,
+    "looks_degrees": 360,
+    "ground_m_above_sea": 1133,
+    "facing": "imagined"
    }
   },
   {
@@ -10318,9 +10966,10 @@
      "to": null,
      "state": "ruin",
      "text": "Broken walls.",
-     "basis": "sourced",
+     "basis": "inferred",
      "source": "un-list",
-     "quote": "Remains of the Neolithic settlement at Beidha, the Iron Age settlement on Umm al Biyara, the Chalcolithic mining sites at Umm al Amad, the remains of Graeco-Roman civic planning including the colonnaded street, triple-arched entrance gate, theatre, Nymphaeum and baths; Byzantine remains including the triple-apses basilica church and the church created in the Urn Tomb; the remnant Crusader fortresses of Habis and Wueira; and the foundation of the mosque on Jebel Haroun, traditionally the burial place of the Prophet Aaron, all bear exceptional testimony to past civilizations in the Petra area."
+     "quote": "Remains of the Neolithic settlement at Beidha, the Iron Age settlement on Umm al Biyara, the Chalcolithic mining sites at Umm al Amad, the remains of Graeco-Roman civic planning including the colonnaded street, triple-arched entrance gate, theatre, Nymphaeum and baths; Byzantine remains including the triple-apses basilica church and the church created in the Urn Tomb; the remnant Crusader fortresses of Habis and Wueira; and the foundation of the mosque on Jebel Haroun, traditionally the burial place of the Prophet Aaron, all bear exceptional testimony to past civilizations in the Petra area.",
+     "note": "The quote carries only a part of this line; the years or the rest are worked out from the other fields of this entry."
     }
    ],
    "before": {
@@ -10352,7 +11001,8 @@
      "unit": "m above sea",
      "precision": "approximate",
      "source": "dem",
-     "note": "the rock under the castle"
+     "note": "the rock under the castle",
+     "of": "ground above the sea"
     }
    ],
    "area": {
@@ -10398,6 +11048,14 @@
     "imagined": [
      "The plan, size and height of the walls."
     ]
+   },
+   "placed": {
+    "scene": "Petra",
+    "x": -884,
+    "z": -100,
+    "looks_degrees": 90,
+    "ground_m_above_sea": 923,
+    "facing": "imagined"
    }
   },
   {
@@ -10643,9 +11301,10 @@
      "to": null,
      "state": "ruin",
      "text": "Broken walls on the rock.",
-     "basis": "sourced",
+     "basis": "inferred",
      "source": "un-list",
-     "quote": "Remains of the Neolithic settlement at Beidha, the Iron Age settlement on Umm al Biyara, the Chalcolithic mining sites at Umm al Amad, the remains of Graeco-Roman civic planning including the colonnaded street, triple-arched entrance gate, theatre, Nymphaeum and baths; Byzantine remains including the triple-apses basilica church and the church created in the Urn Tomb; the remnant Crusader fortresses of Habis and Wueira; and the foundation of the mosque on Jebel Haroun, traditionally the burial place of the Prophet Aaron, all bear exceptional testimony to past civilizations in the Petra area."
+     "quote": "Remains of the Neolithic settlement at Beidha, the Iron Age settlement on Umm al Biyara, the Chalcolithic mining sites at Umm al Amad, the remains of Graeco-Roman civic planning including the colonnaded street, triple-arched entrance gate, theatre, Nymphaeum and baths; Byzantine remains including the triple-apses basilica church and the church created in the Urn Tomb; the remnant Crusader fortresses of Habis and Wueira; and the foundation of the mosque on Jebel Haroun, traditionally the burial place of the Prophet Aaron, all bear exceptional testimony to past civilizations in the Petra area.",
+     "note": "The quote carries only a part of this line; the years or the rest are worked out from the other fields of this entry."
     }
    ],
    "before": {
@@ -10677,7 +11336,8 @@
      "unit": "m above sea",
      "precision": "approximate",
      "source": "dem",
-     "note": "the rock under the castle"
+     "note": "the rock under the castle",
+     "of": "ground above the sea"
     }
    ],
    "area": {
@@ -10723,6 +11383,14 @@
     "imagined": [
      "The plan, size and height of the walls."
     ]
+   },
+   "placed": {
+    "scene": "Petra",
+    "x": 1733,
+    "z": -561,
+    "looks_degrees": 180,
+    "ground_m_above_sea": 1064,
+    "facing": "imagined"
    }
   },
   {
@@ -10804,7 +11472,8 @@
      "precision": "exact",
      "source": "wp-petra",
      "quote": "The structure consists of a huge, 184 by 161 ft (56 by 49 m) platform, with a monumental staircase along its eastern side.",
-     "note": "platform; 184 ft"
+     "note": "platform; 184 ft",
+     "of": "platform"
     }
    ],
    "width": [
@@ -10814,7 +11483,8 @@
      "precision": "exact",
      "source": "wp-petra",
      "quote": "The structure consists of a huge, 184 by 161 ft (56 by 49 m) platform, with a monumental staircase along its eastern side.",
-     "note": "platform; 161 ft"
+     "note": "platform; 161 ft",
+     "of": "platform"
     },
     {
      "value": 8.5,
@@ -10822,7 +11492,8 @@
      "precision": "exact",
      "source": "wp-petra",
      "quote": "The large platform enclosed a slightly smaller one, topped with a comparatively small building, 28 by 28 ft (8.5 by 8.5 m), which was facing east toward the staircase.",
-     "note": "the building on top, 28 by 28 ft"
+     "note": "the building on top, 28 by 28 ft",
+     "of": "building on the platform, each side"
     }
    ],
    "height": {
@@ -10869,6 +11540,14 @@
     "imagined": [
      "Heights, and the exact place."
     ]
+   },
+   "placed": {
+    "scene": "Petra",
+    "x": -563,
+    "z": 820,
+    "looks_degrees": 90,
+    "ground_m_above_sea": 892,
+    "facing": "measured"
    }
   },
   {
@@ -11006,6 +11685,14 @@
     "imagined": [
      "Size, front and exact place. The year the lower half was washed away was not found; the scene uses 1800."
     ]
+   },
+   "placed": {
+    "scene": "Petra",
+    "x": -100,
+    "z": -1120,
+    "looks_degrees": 180,
+    "ground_m_above_sea": 909,
+    "facing": "imagined"
    }
   },
   {
@@ -11197,6 +11884,14 @@
     "imagined": [
      "The place, size, kind and number of the fronts."
     ]
+   },
+   "placed": {
+    "scene": "Petra",
+    "x": 542.7,
+    "z": -1089.3,
+    "looks_degrees": 210,
+    "ground_m_above_sea": 960,
+    "facing": "imagined"
    }
   },
   {
@@ -12015,6 +12710,14 @@
     "imagined": [
      "The place, size and kind of every single front, and their number: the sources give over 500 monuments, the scene shows far fewer."
     ]
+   },
+   "placed": {
+    "scene": "Petra",
+    "x": -66.8,
+    "z": 288.5,
+    "looks_degrees": 82,
+    "ground_m_above_sea": 898,
+    "facing": "imagined"
    }
   },
   {
@@ -12073,7 +12776,8 @@
      "unit": "steps",
      "precision": "approximate",
      "source": "wp-deir",
-     "quote": "The monastery can be reached by ascending a nearly 800-step path (40-minute walking time) from the Basin."
+     "quote": "The monastery can be reached by ascending a nearly 800-step path (40-minute walking time) from the Basin.",
+     "of": "number of steps"
     },
     {
      "value": 40,
@@ -12081,7 +12785,8 @@
      "precision": "approximate",
      "source": "wp-deir",
      "quote": "The monastery can be reached by ascending a nearly 800-step path (40-minute walking time) from the Basin.",
-     "note": "walking time"
+     "note": "walking time",
+     "of": "walking time"
     }
    ],
    "width": {
@@ -12581,6 +13286,12 @@
     "imagined": [
      "The width of the steps, 2.6 m."
     ]
+   },
+   "placed": {
+    "scene": "Petra",
+    "x": -1102.1,
+    "z": -881.9,
+    "ground_m_above_sea": 926
    }
   },
   {
@@ -12711,6 +13422,14 @@
     "imagined": [
      "Size, front and the way it looks."
     ]
+   },
+   "placed": {
+    "scene": "Petra",
+    "x": -890,
+    "z": -777,
+    "looks_degrees": 110,
+    "ground_m_above_sea": 908,
+    "facing": "imagined"
    }
   },
   {
@@ -12841,9 +13560,10 @@
      "to": 400,
      "state": "whole",
      "text": "A hall for sacred meals, with columns and a round enclosure outside.",
-     "basis": "sourced",
+     "basis": "inferred",
      "source": "wp-deir",
-     "quote": "Outside there are remains of a colonnade, a possible altar, and a round enclosure, possibly offering the frame for ritual performances which could be observed from a platform up on the plateau opposite the facade."
+     "quote": "Outside there are remains of a colonnade, a possible altar, and a round enclosure, possibly offering the frame for ritual performances which could be observed from a platform up on the plateau opposite the facade.",
+     "note": "The quote carries only a part of this line; the years or the rest are worked out from the other fields of this entry."
     },
     {
      "from": 400,
@@ -12914,21 +13634,24 @@
      "unit": "m",
      "precision": "exact",
      "source": "wp-deir",
-     "quote": "The rock-cut façade of the monastery, 47 m (154 ft) high and 48 m (157 ft) wide, has a broken pediment, the two sides of which flank a central tholos-shaped element."
+     "quote": "The rock-cut façade of the monastery, 47 m (154 ft) high and 48 m (157 ft) wide, has a broken pediment, the two sides of which flank a central tholos-shaped element.",
+     "of": "front"
     },
     {
      "value": 50,
      "unit": "m",
      "precision": "approximate",
      "source": "wp-petra",
-     "quote": "Another prime example of Hellenistic architecture featured in Petra is its Monastery, which stands at 45 meters (148 ft) tall and 50 meters (160 ft) wide; this is Petra's largest monument and is similarly carved into the rock face."
+     "quote": "Another prime example of Hellenistic architecture featured in Petra is its Monastery, which stands at 45 meters (148 ft) tall and 50 meters (160 ft) wide; this is Petra's largest monument and is similarly carved into the rock face.",
+     "of": "front"
     },
     {
      "value": 47.8,
      "unit": "m",
      "precision": "approximate",
      "source": "osm",
-     "note": "mapped front"
+     "note": "mapped front",
+     "of": "front"
     },
     {
      "value": 45.7,
@@ -12936,14 +13659,16 @@
      "precision": "approximate",
      "source": "robinson-1930",
      "quote": "The facade of the Temple is approximately one hundred and fifty feet wide by one hundred and thirty feet high.",
-     "note": "150 feet"
+     "note": "150 feet",
+     "of": "front"
     },
     {
      "value": 47,
      "unit": "m",
      "precision": "approximate",
      "source": "dewp-petra",
-     "quote": "Es ist 39 Meter hoch und 47 Meter breit"
+     "quote": "Es ist 39 Meter hoch und 47 Meter breit",
+     "of": "front"
     }
    ],
    "height": [
@@ -12952,14 +13677,16 @@
      "unit": "m",
      "precision": "exact",
      "source": "wp-deir",
-     "quote": "The rock-cut façade of the monastery, 47 m (154 ft) high and 48 m (157 ft) wide, has a broken pediment, the two sides of which flank a central tholos-shaped element."
+     "quote": "The rock-cut façade of the monastery, 47 m (154 ft) high and 48 m (157 ft) wide, has a broken pediment, the two sides of which flank a central tholos-shaped element.",
+     "of": "front"
     },
     {
      "value": 45,
      "unit": "m",
      "precision": "approximate",
      "source": "wp-petra",
-     "quote": "Another prime example of Hellenistic architecture featured in Petra is its Monastery, which stands at 45 meters (148 ft) tall and 50 meters (160 ft) wide; this is Petra's largest monument and is similarly carved into the rock face."
+     "quote": "Another prime example of Hellenistic architecture featured in Petra is its Monastery, which stands at 45 meters (148 ft) tall and 50 meters (160 ft) wide; this is Petra's largest monument and is similarly carved into the rock face.",
+     "of": "front"
     },
     {
      "value": 8,
@@ -12967,7 +13694,8 @@
      "precision": "exact",
      "source": "wp-deir",
      "quote": "The door to the main chamber of the monastery is 8 metres high and provides the sole portal for the entry of light into the structure.",
-     "note": "the door"
+     "note": "the door",
+     "of": "door"
     },
     {
      "value": 39.6,
@@ -12975,14 +13703,16 @@
      "precision": "approximate",
      "source": "robinson-1930",
      "quote": "The facade of the Temple is approximately one hundred and fifty feet wide by one hundred and thirty feet high.",
-     "note": "130 feet; does not agree with the 45-47 m of Wikipedia"
+     "note": "130 feet; does not agree with the 45-47 m of Wikipedia",
+     "of": "front"
     },
     {
      "value": 39,
      "unit": "m",
      "precision": "approximate",
      "source": "dewp-petra",
-     "quote": "Es ist 39 Meter hoch und 47 Meter breit"
+     "quote": "Es ist 39 Meter hoch und 47 Meter breit",
+     "of": "front"
     }
    ],
    "area": {
@@ -13035,6 +13765,19 @@
      "wing": 20,
      "back": 19
     }
+   },
+   "see_also": [
+    "deir-court",
+    "deir-circle",
+    "deir-path"
+   ],
+   "placed": {
+    "scene": "Petra",
+    "x": -1622.3,
+    "z": -1128.0,
+    "looks_degrees": 238,
+    "ground_m_above_sea": 1062,
+    "facing": "measured"
    }
   },
   {
@@ -13081,9 +13824,10 @@
      "to": null,
      "state": "ruin",
      "text": "Only traces.",
-     "basis": "sourced",
+     "basis": "inferred",
      "source": "wp-deir",
-     "quote": "Near the entrance of the structure are the remains of a wall and a colonnade."
+     "quote": "Near the entrance of the structure are the remains of a wall and a colonnade.",
+     "note": "The quote carries only a part of this line; the years or the rest are worked out from the other fields of this entry."
     }
    ],
    "before": {
@@ -13158,6 +13902,17 @@
     "imagined": [
      "The place and height of the columns and the altar."
     ]
+   },
+   "see_also": [
+    "monastery"
+   ],
+   "placed": {
+    "scene": "Petra",
+    "x": -1622.3,
+    "z": -1128.0,
+    "looks_degrees": 238,
+    "ground_m_above_sea": 1062,
+    "facing": "imagined"
    }
   },
   {
@@ -13229,7 +13984,8 @@
      "precision": "exact",
      "source": "un-135113",
      "quote": "A test trench excavation on the Great Circle at Ad-Deir revealed that it is a giant water catchment and control pool of 60-meter diameter.",
-     "note": "diameter"
+     "note": "diameter",
+     "of": "circle, diameter"
     }
    ],
    "width": {
@@ -13284,6 +14040,14 @@
     "imagined": [
      "The edge stones and the exact place."
     ]
+   },
+   "placed": {
+    "scene": "Petra",
+    "x": -1680,
+    "z": -1050,
+    "looks_degrees": 360,
+    "ground_m_above_sea": 1040,
+    "facing": "imagined"
    }
   },
   {
@@ -13436,7 +14200,8 @@
      "precision": "approximate",
      "source": "un-135113",
      "quote": "The depth achieved varies between -7m to -9m below the main dam crest, and this is a result of the original slope of the bedrock.",
-     "note": "from the crest down to bedrock"
+     "note": "from the crest down to bedrock",
+     "of": "dam, crest to bedrock"
     }
    ],
    "area": {
@@ -13679,9 +14444,10 @@
      "to": null,
      "state": "ruin",
      "text": "Low walls; dug from 1957.",
-     "basis": "sourced",
+     "basis": "inferred",
      "source": "wp-beidha",
-     "quote": "It was first excavated by Diana Kirkbride in 1957 and later by Brian Byrd."
+     "quote": "It was first excavated by Diana Kirkbride in 1957 and later by Brian Byrd.",
+     "note": "The quote carries only a part of this line; the years or the rest are worked out from the other fields of this entry."
     }
    ],
    "before": {
@@ -13784,6 +14550,18 @@
       "blend": 14
      }
     ]
+   },
+   "see_also": [
+    "beidha-terraces",
+    "little-petra"
+   ],
+   "placed": {
+    "scene": "Little Petra",
+    "x": -167,
+    "z": 245,
+    "looks_degrees": 180,
+    "ground_m_above_sea": 1035,
+    "facing": "imagined"
    }
   },
   {
@@ -14134,7 +14912,8 @@
      "precision": "approximate",
      "source": "wp-little",
      "quote": "As its name suggests, it is much smaller, consisting of three wider open areas connected by a 450-metre (1,480 ft) canyon.",
-     "note": "the canyon"
+     "note": "the canyon",
+     "of": "whole gorge"
     },
     {
      "value": 35,
@@ -14142,7 +14921,8 @@
      "precision": "approximate",
      "source": "robinson-1930",
      "quote": "The length of the Barid gorge entrance is about one hundred and fifteen feet.",
-     "note": "115 feet, the narrow entrance only"
+     "note": "115 feet, the narrow entrance only",
+     "of": "narrow entrance"
     },
     {
      "value": 400,
@@ -14150,7 +14930,8 @@
      "precision": "approximate",
      "source": "robinson-1930",
      "quote": "The extreme length of the Sik al-Barid gorge is approximately a quarter of a mile.",
-     "note": "a quarter of a mile, the whole gorge; Wikipedia gives 450 m"
+     "note": "a quarter of a mile, the whole gorge; Wikipedia gives 450 m",
+     "of": "whole gorge"
     }
    ],
    "width": {
@@ -14164,14 +14945,16 @@
      "precision": "approximate",
      "source": "robinson-1930",
      "quote": "boundary rocks are about one hundred feet in height.",
-     "note": "100 feet, the rocks beside the entrance"
+     "note": "100 feet, the rocks beside the entrance",
+     "of": "rocks beside the entrance"
     },
     {
      "value": 1040,
      "unit": "m above sea",
      "precision": "approximate",
      "source": "wp-little",
-     "quote": "Little Petra is in an arid, mountainous desert region [1040 m] above sea level."
+     "quote": "Little Petra is in an arid, mountainous desert region [1040 m] above sea level.",
+     "of": "ground above the sea"
     }
    ],
    "area": {
@@ -14397,6 +15180,20 @@
     "imagined": [
      "Sizes and places of the rooms along the gorge. The text names three rooms with pilasters opposite the temple; their size, 7 by 8 m, is imagined."
     ]
+   },
+   "see_also": [
+    "little-petra-tomb",
+    "little-petra-temple",
+    "painted-biclinium",
+    "little-petra-cistern"
+   ],
+   "placed": {
+    "scene": "Little Petra",
+    "x": 94.4,
+    "z": -192.1,
+    "looks_degrees": 163,
+    "ground_m_above_sea": 1047,
+    "facing": "imagined"
    }
   },
   {
@@ -14534,6 +15331,17 @@
      "The size of the front, 7 by 4.2 m, and the height of the landing, 3.2 m.",
      "The rooms inside and their paintings are not built."
     ]
+   },
+   "see_also": [
+    "little-petra"
+   ],
+   "placed": {
+    "scene": "Little Petra",
+    "x": -76.8,
+    "z": -121.3,
+    "looks_degrees": 357,
+    "ground_m_above_sea": 1055,
+    "facing": "imagined"
    }
   },
   {
@@ -14661,6 +15469,17 @@
     "imagined": [
      "Its size, 9 by 10 m, and its place along the south wall."
     ]
+   },
+   "see_also": [
+    "little-petra"
+   ],
+   "placed": {
+    "scene": "Little Petra",
+    "x": 76.3,
+    "z": -166.2,
+    "looks_degrees": 325,
+    "ground_m_above_sea": 1050,
+    "facing": "imagined"
    }
   },
   {
@@ -14721,7 +15540,8 @@
      "precision": "approximate",
      "source": "robinson-1930",
      "quote": "reservoir, some forty feet long by thirty feet wide and forty feet deep.",
-     "note": "40 feet"
+     "note": "40 feet",
+     "of": "whole, along the way"
     }
    ],
    "width": [
@@ -14731,7 +15551,8 @@
      "precision": "approximate",
      "source": "robinson-1930",
      "quote": "reservoir, some forty feet long by thirty feet wide and forty feet deep.",
-     "note": "30 feet"
+     "note": "30 feet",
+     "of": "mapped outline"
     }
    ],
    "height": [
@@ -14741,7 +15562,8 @@
      "precision": "approximate",
      "source": "robinson-1930",
      "quote": "reservoir, some forty feet long by thirty feet wide and forty feet deep.",
-     "note": "40 feet deep"
+     "note": "40 feet deep",
+     "of": "depth"
     }
    ],
    "area": {
@@ -14775,7 +15597,10 @@
    "scene": {
     "pieces": [],
     "not_shown": "its place is given only as \"east of the gorge, not very far away\""
-   }
+   },
+   "see_also": [
+    "little-petra"
+   ]
   },
   {
    "id": "little-petra-tomb",
@@ -14852,7 +15677,8 @@
      "precision": "approximate",
      "source": "robinson-1930",
      "quote": "The tomb chamber is ten feet long by six feet wide, and fifteen feet high.",
-     "note": "10 feet, the chamber inside"
+     "note": "10 feet, the chamber inside",
+     "of": "chamber inside, not the front"
     }
    ],
    "width": [
@@ -14862,7 +15688,8 @@
      "precision": "approximate",
      "source": "robinson-1930",
      "quote": "The tomb chamber is ten feet long by six feet wide, and fifteen feet high.",
-     "note": "6 feet, the chamber inside"
+     "note": "6 feet, the chamber inside",
+     "of": "chamber inside, not the front"
     }
    ],
    "height": [
@@ -14872,21 +15699,28 @@
      "precision": "approximate",
      "source": "robinson-1930",
      "quote": "The tomb chamber is ten feet long by six feet wide, and fifteen feet high.",
-     "note": "15 feet, the chamber inside"
+     "note": "15 feet, the chamber inside",
+     "of": "chamber inside, not the front"
     }
    ],
    "area": {
     "found": false,
     "note": "Looked and did not find"
    },
-   "materials": {
-    "found": false,
-    "note": "Looked and did not find"
-   },
-   "colours": {
-    "found": false,
-    "note": "Looked and did not find"
-   },
+   "materials": [
+    {
+     "text": "Sandstone, as all of Little Petra.",
+     "precision": "inferred",
+     "note": "from the entry little-petra"
+    }
+   ],
+   "colours": [
+    {
+     "text": "White sandstone, as all of Little Petra.",
+     "precision": "inferred",
+     "note": "from the entry little-petra"
+    }
+   ],
    "today": [
     {
      "text": "Mapped stairs still lead up to it.",
@@ -14898,9 +15732,7 @@
     "end",
     "before",
     "after",
-    "area",
-    "materials",
-    "colours"
+    "area"
    ],
    "scene": {
     "in": "littlepetra",
@@ -14925,9 +15757,21 @@
      }
     ],
     "imagined": [
-     "The size of the front, 6.4 by 8 m.",
+     "The size of the front, 6.4 by 8 m, its gable, its direction and its colour.",
+     "The landing and its steps, 0.9 m high.",
      "The room inside is not built."
     ]
+   },
+   "see_also": [
+    "little-petra"
+   ],
+   "placed": {
+    "scene": "Little Petra",
+    "x": 139.4,
+    "z": -229.8,
+    "looks_degrees": 122,
+    "ground_m_above_sea": 1047,
+    "facing": "imagined"
    }
   },
   {
@@ -14988,7 +15832,8 @@
      "precision": "approximate",
      "source": "wp-sabra",
      "quote": "The Wadi is 8 kilometers south of Petra.",
-     "note": "distance south of Petra"
+     "note": "distance south of Petra",
+     "of": "distance from Petra, not a size"
     }
    ],
    "width": {
@@ -15002,7 +15847,8 @@
      "precision": "approximate",
      "source": "robinson-1930",
      "quote": "Its own altitude, however, is only about 2,540 feet above sea-level.",
-     "note": "2,540 feet"
+     "note": "2,540 feet",
+     "of": "ground above the sea"
     }
    ],
    "area": [
@@ -15286,6 +16132,17 @@
       "blend": 14
      }
     ]
+   },
+   "see_also": [
+    "aaron-shrine"
+   ],
+   "placed": {
+    "scene": "Mount Aaron",
+    "x": -158,
+    "z": 91,
+    "looks_degrees": 16,
+    "ground_m_above_sea": 1260,
+    "facing": "imagined"
    }
   },
   {
@@ -15426,7 +16283,8 @@
      "unit": "m",
      "precision": "exact",
      "source": "wp-aaron",
-     "quote": "The shrine consists of a room, 10 by 8 metres (33 by 26 ft), made of sandstone, covered by a white dome, and a small courtyard."
+     "quote": "The shrine consists of a room, 10 by 8 metres (33 by 26 ft), made of sandstone, covered by a white dome, and a small courtyard.",
+     "of": "room"
     },
     {
      "value": 9.1,
@@ -15434,14 +16292,16 @@
      "precision": "approximate",
      "source": "robinson-1930",
      "quote": "The structure itself consists of a single plain room about thirty feet square, and a crypt or grotto beneath.",
-     "note": "30 feet square, measured in 1907; Wikipedia gives 10 by 8 m"
+     "note": "30 feet square, measured in 1907; Wikipedia gives 10 by 8 m",
+     "of": "room, each side"
     },
     {
      "value": 13.6,
      "unit": "m",
      "precision": "approximate",
      "source": "osm",
-     "note": "mapped outline with the court, 13.6 by 13 m (w108162949)"
+     "note": "mapped outline with the court, 13.6 by 13 m (w108162949)",
+     "of": "building with its court"
     }
    ],
    "width": [
@@ -15450,7 +16310,8 @@
      "unit": "m",
      "precision": "exact",
      "source": "wp-aaron",
-     "quote": "The shrine consists of a room, 10 by 8 metres (33 by 26 ft), made of sandstone, covered by a white dome, and a small courtyard."
+     "quote": "The shrine consists of a room, 10 by 8 metres (33 by 26 ft), made of sandstone, covered by a white dome, and a small courtyard.",
+     "of": "room"
     }
    ],
    "height": [
@@ -15460,14 +16321,16 @@
      "precision": "approximate",
      "source": "wp-aaron",
      "quote": "The site is marked by a small mosque serving as a shrine to the Muslim prophet Haroun (Aaron), located at the summit of Jabal Hārūn ('Mount Aaron') at an altitude of 1,350 metres (4,430 ft), the highest point near Petra, in the Ma'an Governorate of Jordan.",
-     "note": "the summit"
+     "note": "the summit",
+     "of": "mountain top"
     },
     {
      "value": 1317,
      "unit": "m above sea",
      "precision": "approximate",
      "source": "dem",
-     "note": "highest cell; 30 m cells lower sharp peaks"
+     "note": "highest cell; 30 m cells lower sharp peaks",
+     "of": "mountain top"
     }
    ],
    "area": {
@@ -15535,6 +16398,17 @@
       "blend": 6
      }
     ]
+   },
+   "see_also": [
+    "aaron-monastery"
+   ],
+   "placed": {
+    "scene": "Mount Aaron",
+    "x": 55.5,
+    "z": 114,
+    "looks_degrees": 77,
+    "ground_m_above_sea": 1350,
+    "facing": "imagined"
    }
   },
   {
@@ -15652,6 +16526,14 @@
     "imagined": [
      "The basin and its size, 9 by 6 m. The building over the spring today is not built."
     ]
+   },
+   "placed": {
+    "scene": "Wadi Musa",
+    "x": 1493,
+    "z": -142,
+    "looks_degrees": 200,
+    "ground_m_above_sea": 1312,
+    "facing": "imagined"
    }
   },
   {
@@ -15795,6 +16677,14 @@
     "imagined": [
      "The place of the great cistern in the village and all houses."
     ]
+   },
+   "placed": {
+    "scene": "Wadi Musa",
+    "x": 286,
+    "z": -112,
+    "looks_degrees": 215,
+    "ground_m_above_sea": 1210,
+    "facing": "imagined"
    }
   },
   {
@@ -16154,7 +17044,8 @@
      "unit": "m",
      "precision": "approximate",
      "source": "osm",
-     "note": "mapped outline"
+     "note": "mapped outline",
+     "of": "mapped outline"
     }
    ],
    "width": [
@@ -16163,7 +17054,8 @@
      "unit": "m",
      "precision": "approximate",
      "source": "osm",
-     "note": "mapped outline"
+     "note": "mapped outline",
+     "of": "mapped outline"
     }
    ],
    "height": {
@@ -16210,6 +17102,14 @@
     "imagined": [
      "The front, 40 by 12 m, and its height of one storey."
     ]
+   },
+   "placed": {
+    "scene": "Petra",
+    "x": -781,
+    "z": -176,
+    "looks_degrees": 23,
+    "ground_m_above_sea": 886,
+    "facing": "imagined"
    }
   },
   {
@@ -16361,7 +17261,8 @@
      "unit": "m",
      "precision": "approximate",
      "source": "osm",
-     "note": "mapped outline of church and roof"
+     "note": "mapped outline of church and roof",
+     "of": "mapped outline"
     }
    ],
    "width": [
@@ -16370,7 +17271,8 @@
      "unit": "m",
      "precision": "approximate",
      "source": "osm",
-     "note": "mapped outline of church and roof"
+     "note": "mapped outline of church and roof",
+     "of": "mapped outline"
     }
    ],
    "height": {
@@ -16416,6 +17318,17 @@
     "imagined": [
      "The shape and height of the roof."
     ]
+   },
+   "see_also": [
+    "byzantine-church"
+   ],
+   "placed": {
+    "scene": "Petra",
+    "x": -330,
+    "z": -291,
+    "looks_degrees": 265,
+    "ground_m_above_sea": 902,
+    "facing": "imagined"
    }
   },
   {
@@ -16459,9 +17372,10 @@
      "to": null,
      "state": "whole",
      "text": "A village of block houses for the Bedul.",
-     "basis": "sourced",
+     "basis": "inferred",
      "source": "wp-petra",
-     "quote": "They were provided with block-built housing with some infrastructure including in particular a sewage and drainage system."
+     "quote": "They were provided with block-built housing with some infrastructure including in particular a sewage and drainage system.",
+     "note": "The quote carries only a part of this line; the years or the rest are worked out from the other fields of this entry."
     }
    ],
    "before": {
@@ -16485,7 +17399,8 @@
      "unit": "m",
      "precision": "approximate",
      "source": "osm",
-     "note": "mapped village"
+     "note": "mapped village",
+     "of": "village"
     }
    ],
    "width": [
@@ -16494,7 +17409,8 @@
      "unit": "m",
      "precision": "approximate",
      "source": "osm",
-     "note": "mapped village"
+     "note": "mapped village",
+     "of": "village"
     }
    ],
    "height": {
@@ -16602,7 +17518,8 @@
      "unit": "m",
      "precision": "approximate",
      "source": "un-168269",
-     "quote": "The road is approximately 1,800m long."
+     "quote": "The road is approximately 1,800m long.",
+     "of": "whole, along the way"
     }
    ],
    "width": {
@@ -16710,7 +17627,8 @@
      "unit": "m",
      "precision": "approximate",
      "source": "osm",
-     "note": "mapped outline"
+     "note": "mapped outline",
+     "of": "mapped outline"
     }
    ],
    "width": [
@@ -16719,7 +17637,8 @@
      "unit": "m",
      "precision": "approximate",
      "source": "osm",
-     "note": "mapped outline"
+     "note": "mapped outline",
+     "of": "mapped outline"
     }
    ],
    "height": {
@@ -16766,6 +17685,14 @@
     "imagined": [
      "The height, 6 m."
     ]
+   },
+   "placed": {
+    "scene": "Wadi Musa",
+    "x": -1408.6,
+    "z": -202.2,
+    "looks_degrees": 352,
+    "ground_m_above_sea": 1031,
+    "facing": "imagined"
    }
   },
   {
@@ -16852,7 +17779,8 @@
      "unit": "m",
      "precision": "approximate",
      "source": "osm",
-     "note": "mapped outline"
+     "note": "mapped outline",
+     "of": "mapped outline"
     }
    ],
    "width": [
@@ -16861,7 +17789,8 @@
      "unit": "m",
      "precision": "approximate",
      "source": "osm",
-     "note": "mapped outline"
+     "note": "mapped outline",
+     "of": "mapped outline"
     }
    ],
    "height": {
@@ -16908,6 +17837,14 @@
     "imagined": [
      "The height, 9 m."
     ]
+   },
+   "placed": {
+    "scene": "Wadi Musa",
+    "x": -1408.2,
+    "z": -312.8,
+    "looks_degrees": 51,
+    "ground_m_above_sea": 1037,
+    "facing": "imagined"
    }
   },
   {
@@ -17262,6 +18199,12 @@
     "imagined": [
      "Heights and the year of each building."
     ]
+   },
+   "placed": {
+    "scene": "Wadi Musa",
+    "x": -283.0,
+    "z": 20.6,
+    "ground_m_above_sea": 1131
    }
   }
  ],
