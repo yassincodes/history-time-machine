@@ -5,7 +5,16 @@
 "conflict": "Several facts under one field are all kept. They may differ.",
 "fact": "field, value (English), quote (exact words of the source, in its own language), page, url. also: more sentences, when the value stands on more than one. numbers: value (or from and to), unit. years: from and to, BC is negative; only to = before it, only from = after it. precision: exact = the source gives it plainly, approximate = the source says about or gives a range, inferred = the source itself calls it a guess or an estimate, or says it seems so.",
 "place": "lat, lon (WGS84); or near = id of the landmark the source puts it beside; or null = not known.",
-"model": "How the 3D shows it now. lat, lon, front = compass bearing the front faces in degrees, size in metres, periods = state in each span of years (from is included, to is not). These follow the facts where there are facts. All the rest is imagined, and imagined says what.",
+"choice": "Where the facts of a landmark differ: which of them the 3D follows, and why. Build with this one unless you have a better source.",
+"missing": "Fields for which the sources we read give nothing, so whatever stands in the 3D there is imagined. place = no coordinates of its own.",
+"front_known": "true = imagined says where the direction comes from. false = no source gives it, and the bearing in model is imagined, after the shape of the ground, the streets or the map.",
+"far": "In place: the point of the source and the place in the 3D are more than 25 metres apart. A point in a table can be a label or an entrance, not the centre.",
+"size": "In model, metres. w = along the front, d = front to back, h = height of the walls or columns as the model needs it (not the top of the roof), r = radius (for the sheds: the line of their open fronts, for the round harbour: the back of the colonnade), ri = radius of the inner ring, len = length of one shed, nw = width of the middle aisle, ap = radius of the apse, court = depth of the court in front, w0 d0 aw ad = inner sizes. For the whole drawn size use built.",
+"built": "In model, measured in the finished 3D, metres. from = year, ground = height of the ground above the sea, across = along the front, deep = front to back, tall = from the ground to the highest point. This is what is drawn, with stairs, courts and scaffolds, and much of it is imagined; it is not a fact.",
+"ground": "Heights of the ground are those of the height map of today. No source gives the ancient ground, except where a fact says so.",
+"words": "In years, early and late in a century mean its first and last third (33 years), and middle the third between them. The value keeps the words of the source.",
+"see": "A landmark can need another one: P11 to P14 are one harbour, P24 and P25 stand on P06, R53 to R55 stand on the island of P12, I13 and M01 stand on P06.",
+"model": "How the 3D shows it now. lat, lon, front = compass bearing the front faces in degrees, size and built = metres, periods = state in each span of years (from is included, to is not). These follow the facts where there are facts. All the rest is imagined, and imagined says what.",
 "drawn_as": "Drawn as part of the streets, houses, walls or water in site/cities/<scene>.json, not as one building.",
 "states": "build = being built, whole, changed, ruin. Before the first and after the last period it is not there."
 },
@@ -106,7 +115,21 @@
 "scene": "carthage",
 "how": "houses near the shore"
 }
-]
+],
+"missing": [
+"end",
+"change",
+"ruin",
+"after",
+"length",
+"width",
+"height",
+"size",
+"count",
+"color",
+"place"
+],
+"front_known": false
 },
 {
 "id": "P02",
@@ -232,13 +255,28 @@
 "precision": "exact"
 }
 ],
+"choice": "Length: the 3D follows none of the three figures (33, more than 35 and 37 km). Its simplified line is about 26 km, because the course of the wall is not known.",
 "model": [],
 "drawn_as": [
 {
 "scene": "carthage",
 "how": "wall"
 }
-]
+],
+"missing": [
+"start",
+"end",
+"before",
+"after",
+"area",
+"size",
+"count",
+"material",
+"color",
+"today",
+"place"
+],
+"front_known": false
 },
 {
 "id": "P03",
@@ -338,8 +376,8 @@
 "precision": "approximate"
 },
 {
-"field": "count",
-"value": "A ditch 20 metres wide in front of the wall",
+"field": "size",
+"value": "The ditch in front of the wall is 20 metres wide",
 "url": "https://en.wikipedia.org/wiki/Siege_of_Carthage_(Third_Punic_War)",
 "page": "en/Siege of Carthage (Third Punic War)",
 "quote": "Defending the main approach from the land were three lines of defences, of which the strongest was a brick-built wall 9 metres (30 ft) wide and 15–20 metres (50–70 ft) high with a 20-metre -wide (70 ft) ditch in front of it.",
@@ -356,7 +394,14 @@
 "value": "Barracks inside the wall for more than 24,000 soldiers",
 "url": "https://en.wikipedia.org/wiki/Siege_of_Carthage_(Third_Punic_War)",
 "page": "en/Siege of Carthage (Third Punic War)",
-"quote": "Built into this wall was a barracks capable of holding over 24,000 soldiers."
+"quote": "Built into this wall was a barracks capable of holding over 24,000 soldiers.",
+"numbers": [
+{
+"value": 24000,
+"unit": "soldiers"
+}
+],
+"precision": "approximate"
 },
 {
 "field": "material",
@@ -372,7 +417,20 @@
 "scene": "carthage",
 "how": "wall"
 }
-]
+],
+"missing": [
+"start",
+"end",
+"change",
+"ruin",
+"before",
+"after",
+"area",
+"color",
+"today",
+"place"
+],
+"front_known": false
 },
 {
 "id": "P04",
@@ -443,7 +501,23 @@
 "scene": "carthage",
 "how": "wall"
 }
-]
+],
+"missing": [
+"end",
+"ruin",
+"before",
+"after",
+"area",
+"length",
+"width",
+"height",
+"size",
+"count",
+"material",
+"color",
+"place"
+],
+"front_known": false
 },
 {
 "id": "P05",
@@ -529,6 +603,15 @@
 "d": 40,
 "h": 8
 },
+"built": [
+{
+"from": -400,
+"ground": 53,
+"across": 52,
+"deep": 40.7,
+"tall": 10.8
+}
+],
 "periods": [
 {
 "from": -400,
@@ -538,7 +621,23 @@
 ]
 }
 ],
-"drawn_as": []
+"drawn_as": [],
+"missing": [
+"start",
+"end",
+"change",
+"before",
+"after",
+"length",
+"width",
+"height",
+"size",
+"count",
+"material",
+"color",
+"place"
+],
+"front_known": false
 },
 {
 "id": "P06",
@@ -555,7 +654,8 @@
 "q": "Q1018648",
 "url": "https://www.wikidata.org/wiki/Q1018648",
 "page": "Wikidata Q1018648",
-"quote": "Byrsa: coordinate location 36.8522222, 10.3238889"
+"quote": "Byrsa: coordinate location 36.8522222, 10.3238889",
+"far": "The 3D stands 156 metres from this point. See imagined and choice."
 },
 "proof": {
 "url": "https://fr.wikipedia.org/w/index.php?title=Byrsa&oldid=239072680",
@@ -567,7 +667,7 @@
 "facts": [
 {
 "field": "height",
-"value": "The hill today is 57 metres above the sea",
+"value": "The hill today is 57 metres high",
 "url": "https://fr.wikipedia.org/w/index.php?title=Byrsa&oldid=239072680",
 "page": "fr/Byrsa",
 "quote": "La colline fait aujourd'hui 57 mètres de hauteur.",
@@ -581,7 +681,7 @@
 },
 {
 "field": "height",
-"value": "About 50 metres (figure of the Carthage page)",
+"value": "About 50 metres above the sea (figure of the Carthage page)",
 "url": "https://en.wikipedia.org/wiki/Carthage",
 "page": "en/Carthage",
 "quote": "The elevation of the land at the promontory on the seashore to the north-east (now called Sidi Bou Saïd), was twice as high above sea level as that at the Byrsa (100 m and 50 m).",
@@ -646,6 +746,7 @@
 "quote": "L'appellation « Byrsa » proviendrait du terme grec βυρσα signifiant « cuir »."
 }
 ],
+"choice": "Ground height: the hill of today, 57 metres. The old top was cut away in Roman times and its height is not known, so the ground under every Punic building on Byrsa is a guess. Place: the point of the source is the hill; the building of the 3D stands on its western part.",
 "wdnames": {
 "ar": "بيرصا",
 "bg": "Бирса",
@@ -684,6 +785,15 @@
 "d": 40,
 "h": 8
 },
+"built": [
+{
+"from": -400,
+"ground": 53,
+"across": 52,
+"deep": 40.7,
+"tall": 10.8
+}
+],
 "periods": [
 {
 "from": -400,
@@ -693,7 +803,20 @@
 ]
 }
 ],
-"drawn_as": []
+"drawn_as": [],
+"missing": [
+"start",
+"end",
+"change",
+"before",
+"length",
+"width",
+"size",
+"count",
+"material",
+"color"
+],
+"front_known": false
 },
 {
 "id": "P07",
@@ -736,7 +859,26 @@
 "scene": "carthage",
 "how": "gate of the sea wall"
 }
-]
+],
+"missing": [
+"start",
+"end",
+"change",
+"ruin",
+"before",
+"after",
+"area",
+"length",
+"width",
+"height",
+"size",
+"count",
+"material",
+"color",
+"today",
+"place"
+],
+"front_known": false
 },
 {
 "id": "P08",
@@ -795,7 +937,25 @@
 }
 ],
 "model": [],
-"drawn_as": []
+"drawn_as": [],
+"missing": [
+"end",
+"change",
+"ruin",
+"before",
+"after",
+"area",
+"length",
+"width",
+"height",
+"size",
+"count",
+"material",
+"color",
+"today",
+"place"
+],
+"front_known": false
 },
 {
 "id": "P09",
@@ -831,7 +991,26 @@
 }
 ],
 "model": [],
-"drawn_as": []
+"drawn_as": [],
+"missing": [
+"start",
+"end",
+"change",
+"ruin",
+"before",
+"after",
+"area",
+"length",
+"width",
+"height",
+"size",
+"count",
+"material",
+"color",
+"today",
+"place"
+],
+"front_known": false
 },
 {
 "id": "P10",
@@ -867,7 +1046,26 @@
 }
 ],
 "model": [],
-"drawn_as": []
+"drawn_as": [],
+"missing": [
+"start",
+"end",
+"change",
+"ruin",
+"before",
+"after",
+"area",
+"length",
+"width",
+"height",
+"size",
+"count",
+"material",
+"color",
+"today",
+"place"
+],
+"front_known": false
 },
 {
 "id": "P11",
@@ -879,11 +1077,11 @@
 },
 "remains": "part",
 "place": {
-"lat": 36.8458083,
-"lon": 10.32615,
-"url": "https://en.wikipedia.org/wiki/Archaeological_site_of_Carthage",
-"page": "en/Archaeological site of Carthage",
-"quote": "Table of coordinates on the page"
+"lat": 36.84507,
+"lon": 10.32552,
+"url": "https://www.openhistoricalmap.org/#map=15/36.852/10.323",
+"page": "ohm/Carthage",
+"quote": "Coordinates"
 },
 "proof": {
 "url": "https://fr.wikipedia.org/w/index.php?title=Ports_puniques_de_Carthage&oldid=241678143",
@@ -891,11 +1089,11 @@
 "quote": "Toutefois, les fouilles britanniques ont établi que la lagune circulaire était bien le port militaire; c'est sur l'îlot actuel que devait se situer le pavillon du navarque."
 },
 "done": true,
-"imagined": "Place and width are from the lagoon of today on the map (radius about 150 metres). The full circle is then about 7 hectares with the island, near the figure of 8. The place and height of the double wall are imagined.",
+"imagined": "The width of 325 metres is from the source and the centre is that of the lagoon of today, which is only about 300 metres across on the map. The ground around it is drawn level, 2.2 metres above the sea; that height is imagined, and so are the place and height of the double wall. The starting year of 200 BC is the earliest reading of \"early 2nd century\". The direction of the entrance, south, is from the source: a channel to the other harbour.",
 "facts": [
 {
 "field": "start",
-"value": "2nd century BC (both basins in their last form)",
+"value": "2nd century BC (both lagoons, the round and the long one)",
 "url": "https://fr.wikipedia.org/w/index.php?title=Ports_puniques_de_Carthage&oldid=241678143",
 "page": "fr/Ports puniques de Carthage",
 "quote": "Les fouilles récentes — américaines près de la lagune rectangulaire et britanniques dans la lagune circulaire — effectuées dans le secteur à l'occasion de la campagne internationale de l'Organisation des Nations unies pour l'éducation, la science et la culture ont confirmé l'origine punique des lagunes avec une datation au IIe siècle av. J.-C..",
@@ -949,7 +1147,7 @@
 },
 {
 "field": "count",
-"value": "160 to 170 ships according to the excavations",
+"value": "160 to 170 sheds for warships according to the excavations, island and shore together",
 "url": "https://fr.wikipedia.org/w/index.php?title=Ports_puniques_de_Carthage&oldid=241678143",
 "page": "fr/Ports puniques de Carthage",
 "quote": "Au total 160 à 170 cales, pouvant abriter autant de navires de guerre, ont été identifiées,.",
@@ -957,17 +1155,24 @@
 {
 "from": 160,
 "to": 170,
-"unit": "ships"
+"unit": "sheds"
 }
 ],
 "precision": "approximate"
 },
 {
 "field": "count",
-"value": "220 ships according to Appian (ancient historian)",
+"value": "220 ships according to the ancient text of Appian",
 "url": "https://fr.wikipedia.org/w/index.php?title=Ports_puniques_de_Carthage&oldid=241678143",
 "page": "fr/Ports puniques de Carthage",
 "quote": "Tout le long de ces quais, il y avait des loges, faites pour contenir 220 vaisseaux, et, au-dessus des loges, des magasins pour les agrès.",
+"also": [
+{
+"url": "https://fr.wikipedia.org/w/index.php?title=Ports_puniques_de_Carthage&oldid=241678143",
+"page": "fr/Ports puniques de Carthage",
+"quote": "Pour apporter une réponse à cette problématique, il s'agit de confronter la principale source antique, le texte d'Appien, avec les structures dont des traces ont été retrouvées par les archéologues dès le XIXe siècle."
+}
+],
 "numbers": [
 {
 "value": 220,
@@ -1006,7 +1211,7 @@
 },
 {
 "field": "width",
-"value": "325 metres across (a second article; the map gives its own figure)",
+"value": "The basin is 325 metres across from water edge to water edge, with the island inside it",
 "url": "https://journals.openedition.org/mefra/4222",
 "page": "web/Kothon, cothon et ports creusés",
 "quote": "Son diamètre est de 325 mètres (soit 82 916 m² environ) pour une profondeur originelle de deux mètres.",
@@ -1020,7 +1225,7 @@
 },
 {
 "field": "start",
-"value": "Middle of the 2nd century BC according to the excavations of Hurst and Stager",
+"value": "Middle of the 2nd century BC (a second study)",
 "url": "https://journals.openedition.org/mediterranee/1892",
 "page": "web/Le cothon ou port artificiel creusé",
 "quote": "En effet, le port circulaire (325 m de diamètre et profond de 2 m) fut creusé au milieu du iie s. av.",
@@ -1033,11 +1238,50 @@
 "precision": "approximate"
 },
 {
-"field": "count",
-"value": "Map point 36.84507, 10.32552",
+"field": "start",
+"value": "Early 2nd century BC for the basin, the island and the ship ramps (from the finds of the excavation)",
+"url": "https://journals.openedition.org/mefra/4222",
+"page": "web/Kothon, cothon et ports creusés",
+"quote": "Le matériel découvert durant la fouille a permis de dater l’aménagement du bassin circulaire, de l’îlot de l’Amirauté et des rampes à navires du début du IIe s. av.",
+"years": [
+{
+"from": -200,
+"to": -167
+}
+],
+"precision": "approximate"
+},
+{
+"field": "size",
+"value": "The water was 2 metres deep",
+"url": "https://journals.openedition.org/mefra/4222",
+"page": "web/Kothon, cothon et ports creusés",
+"quote": "Son diamètre est de 325 mètres (soit 82 916 m² environ) pour une profondeur originelle de deux mètres.",
+"numbers": [
+{
+"value": 2,
+"unit": "m"
+}
+],
+"precision": "exact"
+},
+{
+"field": "start",
+"value": "On OpenHistoricalMap 814 BC to AD 650, and its point is 36.84507, 10.32552",
 "url": "https://www.openhistoricalmap.org/#map=15/36.852/10.323",
 "page": "ohm/Carthage",
-"quote": "2118202697 Military Harbor: 36.84507, 10.32552; start_date -0814, end_date 0650"
+"quote": "2118202697 Military Harbor: 36.84507, 10.32552; start_date -0814, end_date 0650",
+"years": [
+{
+"from": -814,
+"to": -814
+},
+{
+"from": 650,
+"to": 650
+}
+],
+"precision": "exact"
 }
 ],
 "wikidata": "Q132156407",
@@ -1050,6 +1294,7 @@
 "quote": "Appien cite le terme de « cothon » pour nommer les ports, ce terme d'origine sémitique désignant un bassin artificiel creusé par la main de l'homme."
 }
 ],
+"choice": "Start: 200 BC. The studies say 2nd century, early 2nd century and middle of the 2nd century BC; the 3D takes the earliest so that the harbour can be seen before the war. The date of 814 BC on OpenHistoricalMap is that of the city, not of the harbour. Sheds: the count of the excavations (160 to 170), not Appian's 220. Place: the point of OpenHistoricalMap, which agrees with the island; the coordinate table of another page gives a point about 105 metres north-east of the island, and that cannot be the centre of a basin around the island.",
 "wdnames": {
 "en": "Cothon of Carthage"
 },
@@ -1063,10 +1308,19 @@
 "lon": 10.32549,
 "front": 180.0,
 "size": {
-"h": 6.4,
-"r": 150,
-"len": 36
+"h": 5.6,
+"r": 162.5,
+"len": 38
 },
+"built": [
+{
+"from": -200,
+"ground": 2.2,
+"across": 401.2,
+"deep": 396.4,
+"tall": 11.8
+}
+],
 "periods": [
 {
 "from": -200,
@@ -1083,10 +1337,19 @@
 "lon": 10.32549,
 "front": 180.0,
 "size": {
-"h": 6,
-"r": 62,
-"len": 32
+"h": 5.4,
+"r": 62.0,
+"len": 30
 },
+"built": [
+{
+"from": -200,
+"ground": 2.2,
+"across": 130,
+"deep": 128.2,
+"tall": 11.4
+}
+],
 "periods": [
 {
 "from": -200,
@@ -1104,8 +1367,18 @@
 "lon": 10.32549,
 "front": 180.0,
 "size": {
-"r": 159
+"r": 171.5,
+"ri": 50
 },
+"built": [
+{
+"from": -29,
+"ground": 2.2,
+"across": 336.5,
+"deep": 329.5,
+"tall": 32.5
+}
+],
 "periods": [
 {
 "from": -29,
@@ -1115,7 +1388,17 @@
 ]
 }
 ],
-"drawn_as": []
+"drawn_as": [],
+"missing": [
+"end",
+"change",
+"before",
+"length",
+"height",
+"material",
+"color"
+],
+"front_known": true
 },
 {
 "id": "P12",
@@ -1139,7 +1422,7 @@
 "quote": "Les traces archéologiques découvertes ont permis d'extrapoler les capacités d'accueil du site : 30 cales sur l'îlot circulaire et 135 à 140 cales sur le pourtour."
 },
 "done": true,
-"imagined": "The width is from the island of today (radius about 64 metres).",
+"imagined": "The width of 125 metres is from the source. The height of the ground (2.2 metres above the sea) is imagined.",
 "facts": [
 {
 "field": "desc",
@@ -1160,7 +1443,14 @@
 "value": "30 sheds",
 "url": "https://fr.wikipedia.org/w/index.php?title=Ports_puniques_de_Carthage&oldid=241678143",
 "page": "fr/Ports puniques de Carthage",
-"quote": "Les traces archéologiques découvertes ont permis d'extrapoler les capacités d'accueil du site : 30 cales sur l'îlot circulaire et 135 à 140 cales sur le pourtour."
+"quote": "Les traces archéologiques découvertes ont permis d'extrapoler les capacités d'accueil du site : 30 cales sur l'îlot circulaire et 135 à 140 cales sur le pourtour.",
+"numbers": [
+{
+"value": 30,
+"unit": "sheds"
+}
+],
+"precision": "exact"
 },
 {
 "field": "after",
@@ -1192,7 +1482,7 @@
 },
 {
 "field": "width",
-"value": "125 metres across",
+"value": "The island is 125 metres across",
 "url": "https://journals.openedition.org/mefra/4222",
 "page": "web/Kothon, cothon et ports creusés",
 "quote": "Un îlot de 125 m de diamètre (soit 12 266 m²) fut surélevé avec les déblais issus du creusement.",
@@ -1232,6 +1522,15 @@
 "lon": 10.32549,
 "front": 180.0,
 "size": {},
+"built": [
+{
+"from": -200,
+"ground": 2.2,
+"across": 48,
+"deep": 48,
+"tall": 21.8
+}
+],
 "periods": [
 {
 "from": -200,
@@ -1249,8 +1548,18 @@
 "lon": 10.32549,
 "front": 180.0,
 "size": {
-"r": 159
+"r": 171.5,
+"ri": 50
 },
+"built": [
+{
+"from": -29,
+"ground": 2.2,
+"across": 336.5,
+"deep": 329.5,
+"tall": 32.5
+}
+],
 "periods": [
 {
 "from": -29,
@@ -1271,6 +1580,15 @@
 "w": 44,
 "d": 40
 },
+"built": [
+{
+"from": 901,
+"ground": 4.3,
+"across": 41.7,
+"deep": 33.1,
+"tall": 14.4
+}
+],
 "periods": [
 {
 "from": 901,
@@ -1280,7 +1598,20 @@
 ]
 }
 ],
-"drawn_as": []
+"drawn_as": [],
+"missing": [
+"start",
+"end",
+"change",
+"ruin",
+"before",
+"area",
+"length",
+"size",
+"material",
+"color"
+],
+"front_known": false
 },
 {
 "id": "P13",
@@ -1335,6 +1666,15 @@
 "lon": 10.32549,
 "front": 180.0,
 "size": {},
+"built": [
+{
+"from": -200,
+"ground": 2.2,
+"across": 48,
+"deep": 48,
+"tall": 21.8
+}
+],
 "periods": [
 {
 "from": -200,
@@ -1344,7 +1684,25 @@
 ]
 }
 ],
-"drawn_as": []
+"drawn_as": [],
+"missing": [
+"start",
+"end",
+"change",
+"ruin",
+"before",
+"after",
+"area",
+"length",
+"width",
+"height",
+"size",
+"count",
+"material",
+"color",
+"place"
+],
+"front_known": false
 },
 {
 "id": "P14",
@@ -1364,35 +1722,70 @@
 "quote": "Les quais puniques ont été retrouvés, particulièrement les rampes des cales de radoub ou d'hivernage qui avaient un sol de terre battue légèrement incliné."
 },
 "done": true,
-"imagined": "The number of sheds is from the excavations. Their length, height and tiled roof are imagined. The stores above them are not drawn.",
+"imagined": "The number of sheds is from the excavations: 30 on the island and 138 around the edge. The lengths of 30 and 38 metres are from the source, but which stood where is our choice. The width of the outer sheds follows from their number. The height, the tiled roof and the form of the stores above are imagined. The two wider sheds on the island are not drawn, because the source does not say which they were.",
 "facts": [
 {
 "field": "count",
-"value": "30 on the island and 135 to 140 around the edge",
+"value": "30 sheds on the island",
 "url": "https://fr.wikipedia.org/w/index.php?title=Ports_puniques_de_Carthage&oldid=241678143",
 "page": "fr/Ports puniques de Carthage",
-"quote": "Les traces archéologiques découvertes ont permis d'extrapoler les capacités d'accueil du site : 30 cales sur l'îlot circulaire et 135 à 140 cales sur le pourtour."
+"quote": "Les traces archéologiques découvertes ont permis d'extrapoler les capacités d'accueil du site : 30 cales sur l'îlot circulaire et 135 à 140 cales sur le pourtour.",
+"numbers": [
+{
+"value": 30,
+"unit": "sheds"
+}
+],
+"precision": "exact"
 },
 {
 "field": "count",
-"value": "220 according to Appian",
+"value": "220 sheds according to the ancient text of Appian",
 "url": "https://fr.wikipedia.org/w/index.php?title=Ports_puniques_de_Carthage&oldid=241678143",
 "page": "fr/Ports puniques de Carthage",
-"quote": "Tout le long de ces quais, il y avait des loges, faites pour contenir 220 vaisseaux, et, au-dessus des loges, des magasins pour les agrès."
+"quote": "Tout le long de ces quais, il y avait des loges, faites pour contenir 220 vaisseaux, et, au-dessus des loges, des magasins pour les agrès.",
+"also": [
+{
+"url": "https://fr.wikipedia.org/w/index.php?title=Ports_puniques_de_Carthage&oldid=241678143",
+"page": "fr/Ports puniques de Carthage",
+"quote": "Pour apporter une réponse à cette problématique, il s'agit de confronter la principale source antique, le texte d'Appien, avec les structures dont des traces ont été retrouvées par les archéologues dès le XIXe siècle."
+}
+],
+"numbers": [
+{
+"value": 220,
+"unit": "sheds"
+}
+],
+"precision": "exact"
 },
 {
 "field": "desc",
 "value": "Two Ionic columns in front of each shed, so that the harbour looked like a portico",
 "url": "https://fr.wikipedia.org/w/index.php?title=Ports_puniques_de_Carthage&oldid=241678143",
 "page": "fr/Ports puniques de Carthage",
-"quote": "En avant de chaque loge s'élevaient deux colonnes ioniques qui donnaient à la circonférence du port et de l'île l'aspect d'un portique."
+"quote": "En avant de chaque loge s'élevaient deux colonnes ioniques qui donnaient à la circonférence du port et de l'île l'aspect d'un portique.",
+"also": [
+{
+"url": "https://fr.wikipedia.org/w/index.php?title=Ports_puniques_de_Carthage&oldid=241678143",
+"page": "fr/Ports puniques de Carthage",
+"quote": "Pour apporter une réponse à cette problématique, il s'agit de confronter la principale source antique, le texte d'Appien, avec les structures dont des traces ont été retrouvées par les archéologues dès le XIXe siècle."
+}
+]
 },
 {
 "field": "desc",
 "value": "Stores above them for ropes and gear",
 "url": "https://fr.wikipedia.org/w/index.php?title=Ports_puniques_de_Carthage&oldid=241678143",
 "page": "fr/Ports puniques de Carthage",
-"quote": "Tout le long de ces quais, il y avait des loges, faites pour contenir 220 vaisseaux, et, au-dessus des loges, des magasins pour les agrès."
+"quote": "Tout le long de ces quais, il y avait des loges, faites pour contenir 220 vaisseaux, et, au-dessus des loges, des magasins pour les agrès.",
+"also": [
+{
+"url": "https://fr.wikipedia.org/w/index.php?title=Ports_puniques_de_Carthage&oldid=241678143",
+"page": "fr/Ports puniques de Carthage",
+"quote": "Pour apporter une réponse à cette problématique, il s'agit de confronter la principale source antique, le texte d'Appien, avec les structures dont des traces ont été retrouvées par les archéologues dès le XIXe siècle."
+}
+]
 },
 {
 "field": "material",
@@ -1402,8 +1795,23 @@
 "quote": "Les quais puniques ont été retrouvés, particulièrement les rampes des cales de radoub ou d'hivernage qui avaient un sol de terre battue légèrement incliné."
 },
 {
+"field": "count",
+"value": "135 to 140 sheds around the edge of the basin",
+"url": "https://fr.wikipedia.org/w/index.php?title=Ports_puniques_de_Carthage&oldid=241678143",
+"page": "fr/Ports puniques de Carthage",
+"quote": "Les traces archéologiques découvertes ont permis d'extrapoler les capacités d'accueil du site : 30 cales sur l'îlot circulaire et 135 à 140 cales sur le pourtour.",
+"numbers": [
+{
+"from": 135,
+"to": 140,
+"unit": "sheds"
+}
+],
+"precision": "approximate"
+},
+{
 "field": "width",
-"value": "5.3 metres for 28 of the 30 sheds on the island, and 7.3 for the other two",
+"value": "28 of the 30 sheds on the island are 5.3 metres wide inside",
 "url": "https://journals.openedition.org/mefra/4222",
 "page": "web/Kothon, cothon et ports creusés",
 "quote": "La largeur utile des hangars atteignait 5,3 m pour 28 des 30 cales de l’îlot ; les deux dernières atteignaient 7,3 m de large.",
@@ -1416,8 +1824,22 @@
 "precision": "exact"
 },
 {
+"field": "width",
+"value": "The other 2 sheds on the island are 7.3 metres wide inside",
+"url": "https://journals.openedition.org/mefra/4222",
+"page": "web/Kothon, cothon et ports creusés",
+"quote": "La largeur utile des hangars atteignait 5,3 m pour 28 des 30 cales de l’îlot ; les deux dernières atteignaient 7,3 m de large.",
+"numbers": [
+{
+"value": 7.3,
+"unit": "m"
+}
+],
+"precision": "exact"
+},
+{
 "field": "length",
-"value": "The shortest were 30 metres",
+"value": "The shortest sheds are 30 metres, others 38 metres (the source does not say which stood on the island)",
 "url": "https://journals.openedition.org/mefra/4222",
 "page": "web/Kothon, cothon et ports creusés",
 "quote": "En longueur, les plus courtes atteignaient 30 m, d’autres 38 m et enfin les plus grandes dépassaient les 40 m.",
@@ -1425,11 +1847,30 @@
 {
 "value": 30,
 "unit": "m"
+},
+{
+"value": 38,
+"unit": "m"
 }
 ],
 "precision": "exact"
+},
+{
+"field": "length",
+"value": "The longest sheds are more than 40 metres",
+"url": "https://journals.openedition.org/mefra/4222",
+"page": "web/Kothon, cothon et ports creusés",
+"quote": "En longueur, les plus courtes atteignaient 30 m, d’autres 38 m et enfin les plus grandes dépassaient les 40 m.",
+"numbers": [
+{
+"value": 40,
+"unit": "m"
 }
 ],
+"precision": "approximate"
+}
+],
+"choice": "Count: 30 on the island and 138 around the edge, from the excavations, not Appian's 220. Length: 30 metres on the island and 38 around the edge; the source gives both figures but does not say where. Thirty sheds longer than about 36 metres do not fit around an island of 125 metres.",
 "model": [
 {
 "scene": "carthage",
@@ -1440,10 +1881,19 @@
 "lon": 10.32549,
 "front": 180.0,
 "size": {
-"h": 6.4,
-"r": 150,
-"len": 36
+"h": 5.6,
+"r": 162.5,
+"len": 38
 },
+"built": [
+{
+"from": -200,
+"ground": 2.2,
+"across": 401.2,
+"deep": 396.4,
+"tall": 11.8
+}
+],
 "periods": [
 {
 "from": -200,
@@ -1460,10 +1910,19 @@
 "lon": 10.32549,
 "front": 180.0,
 "size": {
-"h": 6,
-"r": 62,
-"len": 32
+"h": 5.4,
+"r": 62.0,
+"len": 30
 },
+"built": [
+{
+"from": -200,
+"ground": 2.2,
+"across": 130,
+"deep": 128.2,
+"tall": 11.4
+}
+],
 "periods": [
 {
 "from": -200,
@@ -1473,7 +1932,22 @@
 ]
 }
 ],
-"drawn_as": []
+"drawn_as": [],
+"missing": [
+"start",
+"end",
+"change",
+"ruin",
+"before",
+"after",
+"area",
+"height",
+"size",
+"color",
+"today",
+"place"
+],
+"front_known": false
 },
 {
 "id": "P15",
@@ -1489,7 +1963,8 @@
 "lon": 10.3249611,
 "url": "https://en.wikipedia.org/wiki/Archaeological_site_of_Carthage",
 "page": "en/Archaeological site of Carthage",
-"quote": "Table of coordinates on the page"
+"quote": "Table of coordinates on the page",
+"far": "The 3D stands 101 metres from this point. See imagined and choice."
 },
 "proof": {
 "url": "https://fr.wikipedia.org/w/index.php?title=Ports_puniques_de_Carthage&oldid=241678143",
@@ -1595,6 +2070,7 @@
 "precision": "exact"
 }
 ],
+"choice": "Place: the point of the source lies in the basin. The stores of the 3D stand on its quays, 100 metres and more from it.",
 "model": [
 {
 "scene": "carthage",
@@ -1608,6 +2084,15 @@
 "w": 120,
 "d": 15
 },
+"built": [
+{
+"from": -250,
+"ground": 5.5,
+"across": 121,
+"deep": 16,
+"tall": 8.7
+}
+],
 "periods": [
 {
 "from": -250,
@@ -1627,6 +2112,15 @@
 "w": 84,
 "d": 14
 },
+"built": [
+{
+"from": -250,
+"ground": 1.7,
+"across": 85,
+"deep": 15,
+"tall": 8.5
+}
+],
 "periods": [
 {
 "from": -250,
@@ -1646,6 +2140,15 @@
 "w": 84,
 "d": 14
 },
+"built": [
+{
+"from": -250,
+"ground": 1.7,
+"across": 85,
+"deep": 15,
+"tall": 8.5
+}
+],
 "periods": [
 {
 "from": -250,
@@ -1665,6 +2168,15 @@
 "w": 70,
 "d": 14
 },
+"built": [
+{
+"from": -250,
+"ground": 7.6,
+"across": 71,
+"deep": 15,
+"tall": 8.5
+}
+],
 "periods": [
 {
 "from": -250,
@@ -1685,6 +2197,15 @@
 "w": 120,
 "d": 15
 },
+"built": [
+{
+"from": 30,
+"ground": 5.5,
+"across": 121,
+"deep": 16,
+"tall": 8.7
+}
+],
 "periods": [
 {
 "from": 30,
@@ -1704,6 +2225,15 @@
 "w": 84,
 "d": 14
 },
+"built": [
+{
+"from": 30,
+"ground": 1.7,
+"across": 85,
+"deep": 15,
+"tall": 8.5
+}
+],
 "periods": [
 {
 "from": 30,
@@ -1723,6 +2253,15 @@
 "w": 84,
 "d": 14
 },
+"built": [
+{
+"from": 30,
+"ground": 1.7,
+"across": 85,
+"deep": 15,
+"tall": 8.5
+}
+],
 "periods": [
 {
 "from": 30,
@@ -1742,6 +2281,15 @@
 "w": 70,
 "d": 14
 },
+"built": [
+{
+"from": 60,
+"ground": 7.6,
+"across": 71,
+"deep": 15,
+"tall": 8.5
+}
+],
 "periods": [
 {
 "from": 60,
@@ -1751,7 +2299,20 @@
 ]
 }
 ],
-"drawn_as": []
+"drawn_as": [],
+"missing": [
+"end",
+"change",
+"before",
+"length",
+"width",
+"height",
+"size",
+"count",
+"material",
+"color"
+],
+"front_known": false
 },
 {
 "id": "P16",
@@ -1829,7 +2390,22 @@
 "scene": "carthage",
 "how": "channel"
 }
-]
+],
+"missing": [
+"start",
+"end",
+"change",
+"ruin",
+"before",
+"after",
+"area",
+"length",
+"height",
+"size",
+"count",
+"color"
+],
+"front_known": false
 },
 {
 "id": "P17",
@@ -1874,7 +2450,26 @@
 "scene": "carthage",
 "how": "quay"
 }
-]
+],
+"missing": [
+"start",
+"end",
+"change",
+"ruin",
+"before",
+"after",
+"area",
+"length",
+"width",
+"height",
+"size",
+"count",
+"material",
+"color",
+"today",
+"place"
+],
+"front_known": false
 },
 {
 "id": "P18",
@@ -1938,7 +2533,24 @@
 "scene": "carthage",
 "how": "channel"
 }
-]
+],
+"missing": [
+"start",
+"end",
+"change",
+"before",
+"after",
+"area",
+"width",
+"height",
+"size",
+"count",
+"material",
+"color",
+"today",
+"place"
+],
+"front_known": false
 },
 {
 "id": "P19",
@@ -1995,7 +2607,25 @@
 "scene": "carthage",
 "how": "channel"
 }
-]
+],
+"missing": [
+"end",
+"change",
+"ruin",
+"before",
+"after",
+"area",
+"length",
+"width",
+"height",
+"size",
+"count",
+"material",
+"color",
+"today",
+"place"
+],
+"front_known": true
 },
 {
 "id": "P20",
@@ -2038,7 +2668,26 @@
 }
 ],
 "model": [],
-"drawn_as": []
+"drawn_as": [],
+"missing": [
+"start",
+"end",
+"change",
+"ruin",
+"before",
+"after",
+"area",
+"length",
+"width",
+"height",
+"size",
+"count",
+"material",
+"color",
+"today",
+"place"
+],
+"front_known": false
 },
 {
 "id": "P21",
@@ -2069,7 +2718,26 @@
 }
 ],
 "model": [],
-"drawn_as": []
+"drawn_as": [],
+"missing": [
+"start",
+"end",
+"change",
+"ruin",
+"before",
+"after",
+"area",
+"length",
+"width",
+"height",
+"size",
+"count",
+"material",
+"color",
+"today",
+"place"
+],
+"front_known": false
 },
 {
 "id": "P22",
@@ -2143,6 +2811,15 @@
 "d": 10,
 "h": 4.4
 },
+"built": [
+{
+"from": -400,
+"ground": 6,
+"across": 70.6,
+"deep": 10.5,
+"tall": 11.2
+}
+],
 "periods": [
 {
 "from": -400,
@@ -2152,7 +2829,25 @@
 ]
 }
 ],
-"drawn_as": []
+"drawn_as": [],
+"missing": [
+"start",
+"end",
+"change",
+"ruin",
+"before",
+"after",
+"area",
+"length",
+"width",
+"height",
+"size",
+"count",
+"material",
+"color",
+"place"
+],
+"front_known": false
 },
 {
 "id": "P23",
@@ -2203,6 +2898,15 @@
 "d": 32,
 "h": 8
 },
+"built": [
+{
+"from": -400,
+"ground": 6,
+"across": 40,
+"deep": 32.7,
+"tall": 10.8
+}
+],
 "periods": [
 {
 "from": -400,
@@ -2212,7 +2916,26 @@
 ]
 }
 ],
-"drawn_as": []
+"drawn_as": [],
+"missing": [
+"start",
+"end",
+"change",
+"ruin",
+"before",
+"after",
+"area",
+"length",
+"width",
+"height",
+"size",
+"count",
+"material",
+"color",
+"today",
+"place"
+],
+"front_known": false
 },
 {
 "id": "P24",
@@ -2232,7 +2955,7 @@
 "quote": "Le temple d'Eshmoun était le temple principal situé dans la ville de Carthage (actuelle Tunisie), au sommet de la colline de Byrsa."
 },
 "done": true,
-"imagined": "The size, the small shrine and the exact spot are imagined. The sixty steps, the open court and the columns on three sides are from the source.",
+"imagined": "The size, the small shrine and the exact spot are imagined. The sixty steps, the open court and the columns on three sides are from the source. The starting year of 500 BC, the height of the ground and the direction of the front are imagined.",
 "facts": [
 {
 "field": "start",
@@ -2250,10 +2973,17 @@
 },
 {
 "field": "desc",
-"value": "On top of Byrsa, reached by a stairway of sixty steps, with a rectangular open court with columns on three sides",
+"value": "On top of Byrsa, reached by a stairway of sixty steps, with a rectangular open court with columns on the three other sides",
 "url": "https://fr.wikipedia.org/w/index.php?title=Temple_d'Eshmoun_(Carthage)&oldid=240267952",
 "page": "fr/Temple d'Eshmoun (Carthage)",
-"quote": "On accède au temple par un escalier de soixante marches menant à une cour rectangulaire ouverte, entourée de colonnades sur les trois autres côtés."
+"quote": "On accède au temple par un escalier de soixante marches menant à une cour rectangulaire ouverte, entourée de colonnades sur les trois autres côtés.",
+"also": [
+{
+"url": "https://fr.wikipedia.org/w/index.php?title=Temple_d'Eshmoun_(Carthage)&oldid=240267952",
+"page": "fr/Temple d'Eshmoun (Carthage)",
+"quote": "Le temple d'Eshmoun était le temple principal situé dans la ville de Carthage (actuelle Tunisie), au sommet de la colline de Byrsa."
+}
+]
 },
 {
 "field": "desc",
@@ -2306,6 +3036,7 @@
 "quote": "Lieu de la dernière résistance face à Rome pendant la troisième guerre punique, il disparait complètement du fait des travaux de remaniements de la colline au début de l'ère commune."
 }
 ],
+"choice": "Place: on top of Byrsa, not on the hill of the Odeon. The page puts the temple where the cathedral stands (M01) and another page where the chapel stood (I13); the two are about 150 metres apart, so the exact spot is not known. Start: drawn from 500 BC, not from about 820, because no source describes the first building; that year is imagined.",
 "model": [
 {
 "scene": "carthage",
@@ -2319,6 +3050,22 @@
 "w": 46,
 "d": 48
 },
+"built": [
+{
+"from": -500,
+"ground": 52,
+"across": 49,
+"deep": 73.5,
+"tall": 21.9
+},
+{
+"from": -146,
+"ground": 52,
+"across": 49,
+"deep": 73.5,
+"tall": 18.1
+}
+],
 "periods": [
 {
 "from": -500,
@@ -2333,7 +3080,22 @@
 ]
 }
 ],
-"drawn_as": []
+"drawn_as": [],
+"missing": [
+"end",
+"change",
+"before",
+"area",
+"length",
+"width",
+"height",
+"size",
+"count",
+"material",
+"color",
+"place"
+],
+"front_known": true
 },
 {
 "id": "P25",
@@ -2360,7 +3122,14 @@
 "value": "60 steps",
 "url": "https://fr.wikipedia.org/w/index.php?title=Temple_d'Eshmoun_(Carthage)&oldid=240267952",
 "page": "fr/Temple d'Eshmoun (Carthage)",
-"quote": "On accède au temple par un escalier de soixante marches menant à une cour rectangulaire ouverte, entourée de colonnades sur les trois autres côtés."
+"quote": "On accède au temple par un escalier de soixante marches menant à une cour rectangulaire ouverte, entourée de colonnades sur les trois autres côtés.",
+"numbers": [
+{
+"value": 60,
+"unit": "steps"
+}
+],
+"precision": "exact"
 },
 {
 "field": "today",
@@ -2383,6 +3152,22 @@
 "w": 46,
 "d": 48
 },
+"built": [
+{
+"from": -500,
+"ground": 52,
+"across": 49,
+"deep": 73.5,
+"tall": 21.9
+},
+{
+"from": -146,
+"ground": 52,
+"across": 49,
+"deep": 73.5,
+"tall": 18.1
+}
+],
 "periods": [
 {
 "from": -500,
@@ -2397,7 +3182,25 @@
 ]
 }
 ],
-"drawn_as": []
+"drawn_as": [],
+"missing": [
+"start",
+"end",
+"change",
+"ruin",
+"before",
+"after",
+"desc",
+"area",
+"length",
+"width",
+"height",
+"size",
+"material",
+"color",
+"place"
+],
+"front_known": false
 },
 {
 "id": "P26",
@@ -2469,6 +3272,15 @@
 "d": 24,
 "h": 7.5
 },
+"built": [
+{
+"from": -400,
+"ground": 6.6,
+"across": 17,
+"deep": 29,
+"tall": 12.6
+}
+],
 "periods": [
 {
 "from": -400,
@@ -2478,7 +3290,24 @@
 ]
 }
 ],
-"drawn_as": []
+"drawn_as": [],
+"missing": [
+"start",
+"end",
+"change",
+"before",
+"after",
+"area",
+"length",
+"width",
+"height",
+"size",
+"count",
+"material",
+"today",
+"place"
+],
+"front_known": false
 },
 {
 "id": "P27",
@@ -2528,6 +3357,15 @@
 "d": 26,
 "h": 7.5
 },
+"built": [
+{
+"from": -500,
+"ground": 29.9,
+"across": 18,
+"deep": 31,
+"tall": 12.8
+}
+],
 "periods": [
 {
 "from": -500,
@@ -2537,7 +3375,25 @@
 ]
 }
 ],
-"drawn_as": []
+"drawn_as": [],
+"missing": [
+"start",
+"end",
+"change",
+"ruin",
+"before",
+"area",
+"length",
+"width",
+"height",
+"size",
+"count",
+"material",
+"color",
+"today",
+"place"
+],
+"front_known": false
 },
 {
 "id": "P28",
@@ -2588,7 +3444,25 @@
 }
 ],
 "model": [],
-"drawn_as": []
+"drawn_as": [],
+"missing": [
+"end",
+"change",
+"ruin",
+"before",
+"after",
+"area",
+"length",
+"width",
+"height",
+"size",
+"count",
+"material",
+"color",
+"today",
+"place"
+],
+"front_known": false
 },
 {
 "id": "P29",
@@ -2630,6 +3504,15 @@
 "d": 11,
 "h": 4.4
 },
+"built": [
+{
+"from": -200,
+"ground": 6,
+"across": 10,
+"deep": 16,
+"tall": 7.9
+}
+],
 "periods": [
 {
 "from": -200,
@@ -2639,7 +3522,26 @@
 ]
 }
 ],
-"drawn_as": []
+"drawn_as": [],
+"missing": [
+"start",
+"end",
+"change",
+"ruin",
+"before",
+"after",
+"area",
+"length",
+"width",
+"height",
+"size",
+"count",
+"material",
+"color",
+"today",
+"place"
+],
+"front_known": false
 },
 {
 "id": "P30",
@@ -2733,7 +3635,14 @@
 "value": "About 20,000 urns",
 "url": "https://en.wikipedia.org/wiki/Carthage_tophet",
 "page": "en/Carthage tophet",
-"quote": "As a result of the excavations, it was proven that the site had been in continuous use for six centuries, with an estimated surface area of 6,000 m2, 20,000 urns having been discovered in various strata:"
+"quote": "As a result of the excavations, it was proven that the site had been in continuous use for six centuries, with an estimated surface area of 6,000 m2, 20,000 urns having been discovered in various strata:",
+"numbers": [
+{
+"value": 20000,
+"unit": "urns"
+}
+],
+"precision": "approximate"
 },
 {
 "field": "desc",
@@ -2797,6 +3706,15 @@
 "w": 48,
 "d": 36
 },
+"built": [
+{
+"from": -750,
+"ground": 7,
+"across": 48.8,
+"deep": 36.8,
+"tall": 1.6
+}
+],
 "periods": [
 {
 "from": -750,
@@ -2817,6 +3735,15 @@
 "w": 86,
 "d": 70
 },
+"built": [
+{
+"from": -600,
+"ground": 7,
+"across": 86.8,
+"deep": 70.8,
+"tall": 1.6
+}
+],
 "periods": [
 {
 "from": -600,
@@ -2837,6 +3764,15 @@
 "w": 86,
 "d": 70
 },
+"built": [
+{
+"from": -145,
+"ground": 7,
+"across": 86.8,
+"deep": 70.8,
+"tall": 1.6
+}
+],
 "periods": [
 {
 "from": -145,
@@ -2857,6 +3793,15 @@
 "w": 86,
 "d": 70
 },
+"built": [
+{
+"from": -29,
+"ground": 7,
+"across": 86.8,
+"deep": 70.8,
+"tall": 1.6
+}
+],
 "periods": [
 {
 "from": -29,
@@ -2866,7 +3811,17 @@
 ]
 }
 ],
-"drawn_as": []
+"drawn_as": [],
+"missing": [
+"ruin",
+"before",
+"length",
+"width",
+"height",
+"size",
+"color"
+],
+"front_known": false
 },
 {
 "id": "P31",
@@ -2932,7 +3887,25 @@
 }
 ],
 "model": [],
-"drawn_as": []
+"drawn_as": [],
+"missing": [
+"end",
+"change",
+"ruin",
+"before",
+"after",
+"desc",
+"length",
+"width",
+"height",
+"size",
+"count",
+"material",
+"color",
+"today",
+"place"
+],
+"front_known": false
 },
 {
 "id": "P32",
@@ -2948,7 +3921,8 @@
 "lon": 10.33115,
 "url": "https://en.wikipedia.org/wiki/Archaeological_site_of_Carthage",
 "page": "en/Archaeological site of Carthage",
-"quote": "Table of coordinates on the page"
+"quote": "Table of coordinates on the page",
+"far": "The 3D stands 422 metres from this point. See imagined and choice."
 },
 "proof": {
 "url": "https://fr.wikipedia.org/w/index.php?title=Site_arch%C3%A9ologique_de_Carthage&oldid=241377862",
@@ -3044,6 +4018,7 @@
 }
 ],
 "wikidata": "Q962131",
+"choice": "Place: the source gives one point for a whole quarter, and the houses around it are drawn as part of the streets. The distance named in place is to the ruins of the burned city, not to the quarter.",
 "wdnames": {
 "ar": "حي ماغون",
 "ca": "Barri Magó",
@@ -3065,6 +4040,15 @@
 "w": 240,
 "d": 200
 },
+"built": [
+{
+"from": -29,
+"ground": 6.9,
+"across": 237.2,
+"deep": 199.1,
+"tall": 24.4
+}
+],
 "periods": [
 {
 "from": -29,
@@ -3084,6 +4068,15 @@
 "w": 220,
 "d": 260
 },
+"built": [
+{
+"from": -29,
+"ground": 7.5,
+"across": 218.3,
+"deep": 257.5,
+"tall": 24.8
+}
+],
 "periods": [
 {
 "from": -29,
@@ -3103,6 +4096,15 @@
 "w": 140,
 "d": 160
 },
+"built": [
+{
+"from": -29,
+"ground": 3.2,
+"across": 136.4,
+"deep": 157,
+"tall": 20.8
+}
+],
 "periods": [
 {
 "from": -29,
@@ -3122,6 +4124,15 @@
 "w": 200,
 "d": 180
 },
+"built": [
+{
+"from": -29,
+"ground": 14.8,
+"across": 199.9,
+"deep": 176.6,
+"tall": 22
+}
+],
 "periods": [
 {
 "from": -29,
@@ -3141,6 +4152,15 @@
 "w": 200,
 "d": 120
 },
+"built": [
+{
+"from": -29,
+"ground": 28.1,
+"across": 188.3,
+"deep": 115.9,
+"tall": 17.2
+}
+],
 "periods": [
 {
 "from": -29,
@@ -3155,7 +4175,20 @@
 "scene": "carthage",
 "how": "houses"
 }
-]
+],
+"missing": [
+"end",
+"change",
+"before",
+"after",
+"length",
+"height",
+"size",
+"count",
+"material",
+"color"
+],
+"front_known": false
 },
 {
 "id": "P33",
@@ -3171,7 +4204,8 @@
 "lon": 10.323972,
 "url": "https://en.wikipedia.org/wiki/Archaeological_site_of_Carthage",
 "page": "en/Archaeological site of Carthage",
-"quote": "Table of coordinates on the page"
+"quote": "Table of coordinates on the page",
+"far": "The 3D stands 278 metres from this point. See imagined and choice."
 },
 "proof": {
 "url": "https://fr.wikipedia.org/w/index.php?title=Byrsa&oldid=239072680",
@@ -3294,7 +4328,7 @@
 "quote": "Les vestiges ont été conservés grâce aux remblais romains, substruction du forum dont les piles de fondations parsèment le quartier."
 },
 {
-"field": "count",
+"field": "size",
 "value": "Three blocks measure 31 × 15.65 metres (60 × 30 Punic cubits)",
 "url": "https://journals.openedition.org/nda/1472",
 "page": "web/Mission archéologique de Carthage-Byrsa",
@@ -3312,6 +4346,7 @@
 }
 ],
 "wikidata": "Q16175298",
+"choice": "Storeys: two to four, not the six of Appian, because the excavations did not confirm six. Place: the source gives one point for a whole quarter, and the houses around it are drawn as part of the streets.",
 "wdnames": {
 "ca": "Barri púnic",
 "en": "District of Hannibal",
@@ -3328,6 +4363,15 @@
 "size": {
 "w": 7
 },
+"built": [
+{
+"from": -400,
+"ground": 6.2,
+"across": 97.5,
+"deep": 493.4,
+"tall": 52.8
+}
+],
 "periods": [
 {
 "from": -400,
@@ -3346,6 +4390,15 @@
 "size": {
 "w": 7
 },
+"built": [
+{
+"from": -400,
+"ground": 6,
+"across": 54.6,
+"deep": 288.4,
+"tall": 47.3
+}
+],
 "periods": [
 {
 "from": -400,
@@ -3364,6 +4417,15 @@
 "size": {
 "w": 7
 },
+"built": [
+{
+"from": -400,
+"ground": 7,
+"across": 127.1,
+"deep": 352.8,
+"tall": 50.3
+}
+],
 "periods": [
 {
 "from": -400,
@@ -3384,6 +4446,15 @@
 "w": 240,
 "d": 200
 },
+"built": [
+{
+"from": -29,
+"ground": 6.9,
+"across": 237.2,
+"deep": 199.1,
+"tall": 24.4
+}
+],
 "periods": [
 {
 "from": -29,
@@ -3403,6 +4474,15 @@
 "w": 220,
 "d": 260
 },
+"built": [
+{
+"from": -29,
+"ground": 7.5,
+"across": 218.3,
+"deep": 257.5,
+"tall": 24.8
+}
+],
 "periods": [
 {
 "from": -29,
@@ -3422,6 +4502,15 @@
 "w": 140,
 "d": 160
 },
+"built": [
+{
+"from": -29,
+"ground": 3.2,
+"across": 136.4,
+"deep": 157,
+"tall": 20.8
+}
+],
 "periods": [
 {
 "from": -29,
@@ -3441,6 +4530,15 @@
 "w": 200,
 "d": 180
 },
+"built": [
+{
+"from": -29,
+"ground": 14.8,
+"across": 199.9,
+"deep": 176.6,
+"tall": 22
+}
+],
 "periods": [
 {
 "from": -29,
@@ -3460,6 +4558,15 @@
 "w": 200,
 "d": 120
 },
+"built": [
+{
+"from": -29,
+"ground": 28.1,
+"across": 188.3,
+"deep": 115.9,
+"tall": 17.2
+}
+],
 "periods": [
 {
 "from": -29,
@@ -3474,7 +4581,15 @@
 "scene": "carthage",
 "how": "houses"
 }
-]
+],
+"missing": [
+"end",
+"change",
+"area",
+"length",
+"count"
+],
+"front_known": false
 },
 {
 "id": "P34",
@@ -3520,7 +4635,25 @@
 "scene": "carthage",
 "how": "houses"
 }
-]
+],
+"missing": [
+"start",
+"end",
+"change",
+"ruin",
+"before",
+"after",
+"area",
+"length",
+"width",
+"height",
+"size",
+"count",
+"material",
+"color",
+"today"
+],
+"front_known": false
 },
 {
 "id": "P35",
@@ -3581,7 +4714,24 @@
 "scene": "carthage",
 "how": "houses"
 }
-]
+],
+"missing": [
+"start",
+"end",
+"change",
+"ruin",
+"before",
+"after",
+"length",
+"width",
+"height",
+"size",
+"count",
+"material",
+"color",
+"today"
+],
+"front_known": false
 },
 {
 "id": "P36",
@@ -3636,7 +4786,26 @@
 "scene": "carthage",
 "how": "houses and fields"
 }
-]
+],
+"missing": [
+"start",
+"end",
+"change",
+"ruin",
+"before",
+"after",
+"area",
+"length",
+"width",
+"height",
+"size",
+"count",
+"material",
+"color",
+"today",
+"place"
+],
+"front_known": false
 },
 {
 "id": "P37",
@@ -3672,7 +4841,26 @@
 "scene": "carthage",
 "how": "houses"
 }
-]
+],
+"missing": [
+"start",
+"end",
+"change",
+"ruin",
+"before",
+"after",
+"area",
+"length",
+"width",
+"height",
+"size",
+"count",
+"material",
+"color",
+"today",
+"place"
+],
+"front_known": false
 },
 {
 "id": "P38",
@@ -3722,7 +4910,24 @@
 "scene": "carthage",
 "how": "houses"
 }
-]
+],
+"missing": [
+"start",
+"end",
+"change",
+"ruin",
+"before",
+"after",
+"length",
+"width",
+"height",
+"size",
+"count",
+"material",
+"today",
+"place"
+],
+"front_known": false
 },
 {
 "id": "P39",
@@ -3768,6 +4973,15 @@
 "size": {
 "w": 7
 },
+"built": [
+{
+"from": -400,
+"ground": 6.2,
+"across": 97.5,
+"deep": 493.4,
+"tall": 52.8
+}
+],
 "periods": [
 {
 "from": -400,
@@ -3786,6 +5000,15 @@
 "size": {
 "w": 7
 },
+"built": [
+{
+"from": -400,
+"ground": 6,
+"across": 54.6,
+"deep": 288.4,
+"tall": 47.3
+}
+],
 "periods": [
 {
 "from": -400,
@@ -3804,6 +5027,15 @@
 "size": {
 "w": 7
 },
+"built": [
+{
+"from": -400,
+"ground": 7,
+"across": 127.1,
+"deep": 352.8,
+"tall": 50.3
+}
+],
 "periods": [
 {
 "from": -400,
@@ -3818,7 +5050,26 @@
 "scene": "carthage",
 "how": "streets"
 }
-]
+],
+"missing": [
+"start",
+"end",
+"change",
+"ruin",
+"before",
+"after",
+"area",
+"length",
+"width",
+"height",
+"size",
+"count",
+"material",
+"color",
+"today",
+"place"
+],
+"front_known": false
 },
 {
 "id": "P40",
@@ -3861,7 +5112,26 @@
 "scene": "carthage",
 "how": "street"
 }
-]
+],
+"missing": [
+"start",
+"end",
+"change",
+"ruin",
+"before",
+"after",
+"desc",
+"area",
+"length",
+"height",
+"size",
+"count",
+"material",
+"color",
+"today",
+"place"
+],
+"front_known": false
 },
 {
 "id": "P41",
@@ -3917,7 +5187,25 @@
 "scene": "carthage",
 "how": "street"
 }
-]
+],
+"missing": [
+"end",
+"change",
+"ruin",
+"before",
+"after",
+"desc",
+"area",
+"width",
+"height",
+"size",
+"count",
+"material",
+"color",
+"today",
+"place"
+],
+"front_known": false
 },
 {
 "id": "P42",
@@ -3972,6 +5260,15 @@
 "w": 30,
 "d": 22
 },
+"built": [
+{
+"from": -500,
+"ground": 32.6,
+"across": 30,
+"deep": 22,
+"tall": 3.6
+}
+],
 "periods": [
 {
 "from": -500,
@@ -3991,6 +5288,15 @@
 "w": 26,
 "d": 20
 },
+"built": [
+{
+"from": -300,
+"ground": 23.1,
+"across": 26,
+"deep": 20,
+"tall": 3.6
+}
+],
 "periods": [
 {
 "from": -300,
@@ -4011,6 +5317,15 @@
 "w": 28,
 "d": 20
 },
+"built": [
+{
+"from": -200,
+"ground": 7.9,
+"across": 28,
+"deep": 20,
+"tall": 3.6
+}
+],
 "periods": [
 {
 "from": -200,
@@ -4020,7 +5335,25 @@
 ]
 }
 ],
-"drawn_as": []
+"drawn_as": [],
+"missing": [
+"end",
+"change",
+"ruin",
+"before",
+"after",
+"desc",
+"area",
+"length",
+"width",
+"height",
+"size",
+"material",
+"color",
+"today",
+"place"
+],
+"front_known": false
 },
 {
 "id": "P43",
@@ -4061,6 +5394,15 @@
 "w": 30,
 "d": 22
 },
+"built": [
+{
+"from": -400,
+"ground": 4.3,
+"across": 30,
+"deep": 22,
+"tall": 3.6
+}
+],
 "periods": [
 {
 "from": -400,
@@ -4070,7 +5412,26 @@
 ]
 }
 ],
-"drawn_as": []
+"drawn_as": [],
+"missing": [
+"start",
+"end",
+"change",
+"ruin",
+"before",
+"after",
+"area",
+"length",
+"width",
+"height",
+"size",
+"count",
+"material",
+"color",
+"today",
+"place"
+],
+"front_known": false
 },
 {
 "id": "P44",
@@ -4112,6 +5473,15 @@
 "w": 26,
 "d": 22
 },
+"built": [
+{
+"from": -400,
+"ground": 9.9,
+"across": 26,
+"deep": 22,
+"tall": 3.6
+}
+],
 "periods": [
 {
 "from": -400,
@@ -4121,7 +5491,26 @@
 ]
 }
 ],
-"drawn_as": []
+"drawn_as": [],
+"missing": [
+"start",
+"end",
+"change",
+"ruin",
+"before",
+"after",
+"area",
+"length",
+"width",
+"height",
+"size",
+"count",
+"material",
+"color",
+"today",
+"place"
+],
+"front_known": false
 },
 {
 "id": "P45",
@@ -4176,6 +5565,15 @@
 "w": 26,
 "d": 22
 },
+"built": [
+{
+"from": -750,
+"ground": 4.3,
+"across": 26,
+"deep": 22,
+"tall": 3.6
+}
+],
 "periods": [
 {
 "from": -750,
@@ -4185,7 +5583,25 @@
 ]
 }
 ],
-"drawn_as": []
+"drawn_as": [],
+"missing": [
+"end",
+"change",
+"ruin",
+"before",
+"after",
+"area",
+"length",
+"width",
+"height",
+"size",
+"count",
+"material",
+"color",
+"today",
+"place"
+],
+"front_known": false
 },
 {
 "id": "P46",
@@ -4239,6 +5655,15 @@
 "lon": 10.334101,
 "front": 151.4,
 "size": {},
+"built": [
+{
+"from": -400,
+"ground": 3.7,
+"across": 7.6,
+"deep": 23.3,
+"tall": 3.9
+}
+],
 "periods": [
 {
 "from": -400,
@@ -4248,7 +5673,25 @@
 ]
 }
 ],
-"drawn_as": []
+"drawn_as": [],
+"missing": [
+"start",
+"end",
+"change",
+"ruin",
+"before",
+"area",
+"length",
+"width",
+"height",
+"size",
+"count",
+"material",
+"color",
+"today",
+"place"
+],
+"front_known": false
 },
 {
 "id": "P47",
@@ -4286,7 +5729,25 @@
 }
 ],
 "model": [],
-"drawn_as": []
+"drawn_as": [],
+"missing": [
+"start",
+"end",
+"change",
+"ruin",
+"before",
+"after",
+"area",
+"length",
+"width",
+"height",
+"size",
+"count",
+"material",
+"color",
+"place"
+],
+"front_known": false
 },
 {
 "id": "P48",
@@ -4361,6 +5822,15 @@
 "w": 74,
 "d": 46
 },
+"built": [
+{
+"from": -700,
+"ground": 35,
+"across": 70.3,
+"deep": 40.1,
+"tall": 13.9
+}
+],
 "periods": [
 {
 "from": -700,
@@ -4370,7 +5840,23 @@
 ]
 }
 ],
-"drawn_as": []
+"drawn_as": [],
+"missing": [
+"end",
+"change",
+"ruin",
+"before",
+"after",
+"desc",
+"area",
+"length",
+"width",
+"height",
+"size",
+"color",
+"place"
+],
+"front_known": false
 },
 {
 "id": "P49",
@@ -4427,6 +5913,15 @@
 "w": 74,
 "d": 46
 },
+"built": [
+{
+"from": -700,
+"ground": 35,
+"across": 70.3,
+"deep": 40.1,
+"tall": 13.9
+}
+],
 "periods": [
 {
 "from": -700,
@@ -4436,7 +5931,25 @@
 ]
 }
 ],
-"drawn_as": []
+"drawn_as": [],
+"missing": [
+"end",
+"change",
+"ruin",
+"before",
+"after",
+"area",
+"length",
+"width",
+"height",
+"size",
+"count",
+"material",
+"color",
+"today",
+"place"
+],
+"front_known": false
 },
 {
 "id": "P50",
@@ -4481,7 +5994,25 @@
 }
 ],
 "model": [],
-"drawn_as": []
+"drawn_as": [],
+"missing": [
+"end",
+"change",
+"ruin",
+"before",
+"after",
+"area",
+"length",
+"width",
+"height",
+"size",
+"count",
+"material",
+"color",
+"today",
+"place"
+],
+"front_known": false
 },
 {
 "id": "P51",
@@ -4531,6 +6062,15 @@
 "w": 100,
 "d": 60
 },
+"built": [
+{
+"from": -750,
+"ground": 51.9,
+"across": 96.4,
+"deep": 56.5,
+"tall": 14.8
+}
+],
 "periods": [
 {
 "from": -750,
@@ -4540,7 +6080,26 @@
 ]
 }
 ],
-"drawn_as": []
+"drawn_as": [],
+"missing": [
+"end",
+"change",
+"ruin",
+"before",
+"after",
+"desc",
+"area",
+"length",
+"width",
+"height",
+"size",
+"count",
+"material",
+"color",
+"today",
+"place"
+],
+"front_known": false
 },
 {
 "id": "P52",
@@ -4596,6 +6155,15 @@
 "w": 110,
 "d": 60
 },
+"built": [
+{
+"from": -780,
+"ground": 9.4,
+"across": 106.4,
+"deep": 56.6,
+"tall": 14.8
+}
+],
 "periods": [
 {
 "from": -780,
@@ -4605,7 +6173,25 @@
 ]
 }
 ],
-"drawn_as": []
+"drawn_as": [],
+"missing": [
+"end",
+"change",
+"ruin",
+"before",
+"after",
+"desc",
+"area",
+"length",
+"width",
+"height",
+"size",
+"count",
+"material",
+"color",
+"place"
+],
+"front_known": false
 },
 {
 "id": "P53",
@@ -4660,6 +6246,15 @@
 "w": 90,
 "d": 60
 },
+"built": [
+{
+"from": -750,
+"ground": 28.7,
+"across": 86,
+"deep": 56.5,
+"tall": 14.4
+}
+],
 "periods": [
 {
 "from": -750,
@@ -4669,7 +6264,25 @@
 ]
 }
 ],
-"drawn_as": []
+"drawn_as": [],
+"missing": [
+"end",
+"change",
+"ruin",
+"before",
+"after",
+"area",
+"length",
+"width",
+"height",
+"size",
+"count",
+"material",
+"color",
+"today",
+"place"
+],
+"front_known": false
 },
 {
 "id": "P54",
@@ -4719,6 +6332,15 @@
 "w": 80,
 "d": 60
 },
+"built": [
+{
+"from": -400,
+"ground": 34.9,
+"across": 75.5,
+"deep": 56.2,
+"tall": 14.4
+}
+],
 "periods": [
 {
 "from": -400,
@@ -4728,7 +6350,26 @@
 ]
 }
 ],
-"drawn_as": []
+"drawn_as": [],
+"missing": [
+"end",
+"change",
+"ruin",
+"before",
+"after",
+"desc",
+"area",
+"length",
+"width",
+"height",
+"size",
+"count",
+"material",
+"color",
+"today",
+"place"
+],
+"front_known": false
 },
 {
 "id": "P55",
@@ -4785,6 +6426,15 @@
 "w": 110,
 "d": 80
 },
+"built": [
+{
+"from": -400,
+"ground": 51.6,
+"across": 106.6,
+"deep": 78,
+"tall": 15.7
+}
+],
 "periods": [
 {
 "from": -400,
@@ -4794,7 +6444,25 @@
 ]
 }
 ],
-"drawn_as": []
+"drawn_as": [],
+"missing": [
+"end",
+"change",
+"ruin",
+"before",
+"after",
+"area",
+"length",
+"width",
+"height",
+"size",
+"count",
+"material",
+"color",
+"today",
+"place"
+],
+"front_known": false
 },
 {
 "id": "P56",
@@ -4847,7 +6515,14 @@
 "value": "About 1,000 burial chambers set in rows",
 "url": "https://en.wikipedia.org/wiki/Necropolis_of_the_Rabs",
 "page": "en/Necropolis of the Rabs",
-"quote": "The excavators of the necropolis of the Rabs explored approximately 1,000 burial chambers at this site alone, which were aligned in rows."
+"quote": "The excavators of the necropolis of the Rabs explored approximately 1,000 burial chambers at this site alone, which were aligned in rows.",
+"numbers": [
+{
+"value": 1000,
+"unit": "burial"
+}
+],
+"precision": "approximate"
 },
 {
 "field": "height",
@@ -4864,8 +6539,8 @@
 "precision": "approximate"
 },
 {
-"field": "length",
-"value": "The chamber is 2.80 × 2.20 metres and 1.90 high",
+"field": "size",
+"value": "A burial chamber is 2.80 × 2.20 metres and 1.90 metres high",
 "url": "https://fr.wikipedia.org/w/index.php?title=Site_arch%C3%A9ologique_de_Carthage&oldid=241377862",
 "page": "fr/Site archéologique de Carthage",
 "quote": "Ces chambres mesurent 2.20 m sur 2.80 m sur une hauteur de 1.90 m.",
@@ -4875,6 +6550,10 @@
 2.8,
 2.2
 ],
+"unit": "m"
+},
+{
+"value": 1.9,
 "unit": "m"
 }
 ],
@@ -4908,6 +6587,15 @@
 "w": 130,
 "d": 110
 },
+"built": [
+{
+"from": -500,
+"ground": 27.5,
+"across": 127,
+"deep": 108.3,
+"tall": 17.7
+}
+],
 "periods": [
 {
 "from": -500,
@@ -4917,7 +6605,20 @@
 ]
 }
 ],
-"drawn_as": []
+"drawn_as": [],
+"missing": [
+"change",
+"ruin",
+"before",
+"after",
+"area",
+"length",
+"width",
+"material",
+"color",
+"place"
+],
+"front_known": false
 },
 {
 "id": "P57",
@@ -4980,6 +6681,15 @@
 "w": 80,
 "d": 60
 },
+"built": [
+{
+"from": -400,
+"ground": 10.1,
+"across": 75.6,
+"deep": 56.3,
+"tall": 14.7
+}
+],
 "periods": [
 {
 "from": -400,
@@ -4989,7 +6699,25 @@
 ]
 }
 ],
-"drawn_as": []
+"drawn_as": [],
+"missing": [
+"end",
+"change",
+"ruin",
+"before",
+"after",
+"area",
+"length",
+"width",
+"height",
+"size",
+"count",
+"material",
+"color",
+"today",
+"place"
+],
+"front_known": false
 },
 {
 "id": "P58",
@@ -5030,6 +6758,15 @@
 "w": 80,
 "d": 60
 },
+"built": [
+{
+"from": -400,
+"ground": 10.1,
+"across": 75.6,
+"deep": 56.3,
+"tall": 14.7
+}
+],
 "periods": [
 {
 "from": -400,
@@ -5039,7 +6776,26 @@
 ]
 }
 ],
-"drawn_as": []
+"drawn_as": [],
+"missing": [
+"start",
+"end",
+"change",
+"ruin",
+"before",
+"after",
+"area",
+"length",
+"width",
+"height",
+"size",
+"count",
+"material",
+"color",
+"today",
+"place"
+],
+"front_known": false
 },
 {
 "id": "P59",
@@ -5068,7 +6824,26 @@
 }
 ],
 "model": [],
-"drawn_as": []
+"drawn_as": [],
+"missing": [
+"start",
+"end",
+"change",
+"ruin",
+"before",
+"after",
+"area",
+"length",
+"width",
+"height",
+"size",
+"count",
+"material",
+"color",
+"today",
+"place"
+],
+"front_known": false
 },
 {
 "id": "P60",
@@ -5162,7 +6937,22 @@
 "scene": "carthage",
 "how": "ditches and wall"
 }
-]
+],
+"missing": [
+"end",
+"change",
+"ruin",
+"before",
+"after",
+"area",
+"width",
+"size",
+"count",
+"color",
+"today",
+"place"
+],
+"front_known": false
 },
 {
 "id": "P61",
@@ -5226,6 +7016,15 @@
 "w": 430,
 "d": 24
 },
+"built": [
+{
+"from": -147,
+"ground": -5,
+"across": 439,
+"deep": 33,
+"tall": 1.7
+}
+],
 "periods": [
 {
 "from": -147,
@@ -5235,7 +7034,25 @@
 ]
 }
 ],
-"drawn_as": []
+"drawn_as": [],
+"missing": [
+"end",
+"change",
+"ruin",
+"before",
+"after",
+"area",
+"length",
+"width",
+"height",
+"size",
+"count",
+"material",
+"color",
+"today",
+"place"
+],
+"front_known": false
 },
 {
 "id": "P62",
@@ -5276,7 +7093,14 @@
 "value": "Room for 4,000 soldiers to shoot at the wall",
 "url": "https://en.wikipedia.org/wiki/Siege_of_Carthage_(Third_Punic_War)",
 "page": "en/Siege of Carthage (Third Punic War)",
-"quote": "This took months to complete, but once in place it enabled 4,000 Romans to shoot onto the Carthaginian ramparts from short range."
+"quote": "This took months to complete, but once in place it enabled 4,000 Romans to shoot onto the Carthaginian ramparts from short range.",
+"numbers": [
+{
+"value": 4000,
+"unit": "soldiers"
+}
+],
+"precision": "exact"
 }
 ],
 "model": [
@@ -5292,6 +7116,15 @@
 "w": 150,
 "h": 11
 },
+"built": [
+{
+"from": -147,
+"ground": 1.7,
+"across": 150,
+"deep": 11.1,
+"tall": 12
+}
+],
 "periods": [
 {
 "from": -147,
@@ -5301,7 +7134,24 @@
 ]
 }
 ],
-"drawn_as": []
+"drawn_as": [],
+"missing": [
+"start",
+"end",
+"change",
+"ruin",
+"before",
+"after",
+"desc",
+"area",
+"length",
+"width",
+"size",
+"color",
+"today",
+"place"
+],
+"front_known": false
 },
 {
 "id": "P63",
@@ -5357,7 +7207,25 @@
 "scene": "carthage",
 "how": "two camps in the distance"
 }
-]
+],
+"missing": [
+"end",
+"change",
+"ruin",
+"before",
+"after",
+"area",
+"length",
+"width",
+"height",
+"size",
+"count",
+"material",
+"color",
+"today",
+"place"
+],
+"front_known": false
 },
 {
 "id": "P64",
@@ -5386,7 +7254,26 @@
 }
 ],
 "model": [],
-"drawn_as": []
+"drawn_as": [],
+"missing": [
+"start",
+"end",
+"change",
+"ruin",
+"before",
+"after",
+"area",
+"length",
+"width",
+"height",
+"size",
+"count",
+"material",
+"color",
+"today",
+"place"
+],
+"front_known": false
 },
 {
 "id": "R01",
@@ -5464,7 +7351,22 @@
 }
 ],
 "model": [],
-"drawn_as": []
+"drawn_as": [],
+"missing": [
+"end",
+"change",
+"area",
+"length",
+"width",
+"height",
+"size",
+"count",
+"material",
+"color",
+"today",
+"place"
+],
+"front_known": false
 },
 {
 "id": "R02",
@@ -5543,8 +7445,8 @@
 "precision": "exact"
 },
 {
-"field": "length",
-"value": "142 × 35.50 metres (figure of the horse mosaic page)",
+"field": "size",
+"value": "A block is 142 × 35.50 metres (figure of the horse mosaic page)",
 "url": "https://en.wikipedia.org/wiki/Mosaic_of_the_Horses_of_Carthage",
 "page": "en/Mosaic of the Horses of Carthage",
 "quote": "The city was divided into urban blocks measuring 142 meters by 35.50 meters, reconstructed from the overall layout of the site.",
@@ -5593,7 +7495,17 @@
 "url": "https://www.persee.fr/doc/crai_0065-0536_2006_num_150_1_86969",
 "page": "web/Broise 2006, insula de la Maison de la rotonde",
 "quote": "Les insulae ayant une longueur de 480 pieds, chacune d’entre elles devait donc être divisée en 16 lots d’égales dimensions.",
-"precision": "inferred"
+"precision": "inferred",
+"numbers": [
+{
+"value": 480,
+"unit": "Roman"
+},
+{
+"value": 16,
+"unit": "equal"
+}
+]
 }
 ],
 "model": [],
@@ -5602,7 +7514,19 @@
 "scene": "carthage2",
 "how": "streets"
 }
-]
+],
+"missing": [
+"end",
+"change",
+"ruin",
+"after",
+"area",
+"height",
+"material",
+"color",
+"place"
+],
+"front_known": true
 },
 {
 "id": "R03",
@@ -5681,7 +7605,7 @@
 "quote": "Byrsa change radicalement d'aspect avec la Colonia Iulia : l'arasement de la colline est complété par une vaste opération de remblaiement, remblais parfois haut de plus de huit mètres."
 },
 {
-"field": "count",
+"field": "size",
 "value": "Piers of lime concrete, 4.60 metres from one to the next",
 "url": "https://fr.wikipedia.org/w/index.php?title=Byrsa&oldid=239072680",
 "page": "fr/Byrsa",
@@ -5719,6 +7643,36 @@
 "lon": 10.323885,
 "front": 119.8,
 "size": {},
+"built": [
+{
+"from": -29,
+"ground": 57.5,
+"across": 162.9,
+"deep": 234.9,
+"tall": 8.5
+},
+{
+"from": 0,
+"ground": 57.5,
+"across": 162.9,
+"deep": 234.9,
+"tall": 14.6
+},
+{
+"from": 698,
+"ground": 57.5,
+"across": 162.3,
+"deep": 232.1,
+"tall": 22.7
+},
+{
+"from": 800,
+"ground": 57.5,
+"across": 162.3,
+"deep": 232.1,
+"tall": 22.9
+}
+],
 "periods": [
 {
 "from": -29,
@@ -5746,6 +7700,22 @@
 "lon": 10.323885,
 "front": 119.8,
 "size": {},
+"built": [
+{
+"from": 901,
+"ground": 57.5,
+"across": 162.3,
+"deep": 232.1,
+"tall": 22.9
+},
+{
+"from": 1840,
+"ground": 57.5,
+"across": 162.3,
+"deep": 232.1,
+"tall": 0.4
+}
+],
 "periods": [
 {
 "from": 901,
@@ -5755,7 +7725,17 @@
 ]
 }
 ],
-"drawn_as": []
+"drawn_as": [],
+"missing": [
+"end",
+"ruin",
+"after",
+"length",
+"count",
+"color",
+"place"
+],
+"front_known": false
 },
 {
 "id": "R04",
@@ -5813,7 +7793,7 @@
 "precision": "exact"
 },
 {
-"field": "count",
+"field": "size",
 "value": "The two squares together are about 3 hectares: three times the Forum of Augustus in Rome",
 "url": "https://fr.wikipedia.org/w/index.php?title=Byrsa&oldid=239072680",
 "page": "fr/Byrsa",
@@ -5858,6 +7838,36 @@
 "lon": 10.323885,
 "front": 119.8,
 "size": {},
+"built": [
+{
+"from": -29,
+"ground": 57.5,
+"across": 162.9,
+"deep": 234.9,
+"tall": 8.5
+},
+{
+"from": 0,
+"ground": 57.5,
+"across": 162.9,
+"deep": 234.9,
+"tall": 14.6
+},
+{
+"from": 698,
+"ground": 57.5,
+"across": 162.3,
+"deep": 232.1,
+"tall": 22.7
+},
+{
+"from": 800,
+"ground": 57.5,
+"across": 162.3,
+"deep": 232.1,
+"tall": 22.9
+}
+],
 "periods": [
 {
 "from": -29,
@@ -5885,6 +7895,22 @@
 "lon": 10.323885,
 "front": 119.8,
 "size": {},
+"built": [
+{
+"from": 901,
+"ground": 57.5,
+"across": 162.3,
+"deep": 232.1,
+"tall": 22.9
+},
+{
+"from": 1840,
+"ground": 57.5,
+"across": 162.3,
+"deep": 232.1,
+"tall": 0.4
+}
+],
 "periods": [
 {
 "from": 901,
@@ -5894,7 +7920,19 @@
 ]
 }
 ],
-"drawn_as": []
+"drawn_as": [],
+"missing": [
+"end",
+"ruin",
+"before",
+"length",
+"width",
+"height",
+"count",
+"color",
+"place"
+],
+"front_known": false
 },
 {
 "id": "R05",
@@ -5948,6 +7986,36 @@
 "lon": 10.323885,
 "front": 119.8,
 "size": {},
+"built": [
+{
+"from": -29,
+"ground": 57.5,
+"across": 162.9,
+"deep": 234.9,
+"tall": 8.5
+},
+{
+"from": 0,
+"ground": 57.5,
+"across": 162.9,
+"deep": 234.9,
+"tall": 14.6
+},
+{
+"from": 698,
+"ground": 57.5,
+"across": 162.3,
+"deep": 232.1,
+"tall": 22.7
+},
+{
+"from": 800,
+"ground": 57.5,
+"across": 162.3,
+"deep": 232.1,
+"tall": 22.9
+}
+],
 "periods": [
 {
 "from": -29,
@@ -5975,6 +8043,22 @@
 "lon": 10.323885,
 "front": 119.8,
 "size": {},
+"built": [
+{
+"from": 901,
+"ground": 57.5,
+"across": 162.3,
+"deep": 232.1,
+"tall": 22.9
+},
+{
+"from": 1840,
+"ground": 57.5,
+"across": 162.3,
+"deep": 232.1,
+"tall": 0.4
+}
+],
 "periods": [
 {
 "from": 901,
@@ -5984,7 +8068,25 @@
 ]
 }
 ],
-"drawn_as": []
+"drawn_as": [],
+"missing": [
+"start",
+"end",
+"change",
+"ruin",
+"before",
+"after",
+"length",
+"width",
+"height",
+"size",
+"count",
+"material",
+"color",
+"today",
+"place"
+],
+"front_known": false
 },
 {
 "id": "R06",
@@ -6102,6 +8204,15 @@
 "d": 57,
 "h": 13
 },
+"built": [
+{
+"from": -15,
+"ground": 57.5,
+"across": 27.2,
+"deep": 66.6,
+"tall": 24.7
+}
+],
 "periods": [
 {
 "from": -15,
@@ -6111,7 +8222,20 @@
 ]
 }
 ],
-"drawn_as": []
+"drawn_as": [],
+"missing": [
+"end",
+"before",
+"after",
+"area",
+"height",
+"size",
+"count",
+"material",
+"color",
+"place"
+],
+"front_known": false
 },
 {
 "id": "R07",
@@ -6182,6 +8306,22 @@
 "w": 120,
 "d": 30
 },
+"built": [
+{
+"from": 0,
+"ground": 57.5,
+"across": 127.4,
+"deep": 32.9,
+"tall": 21.2
+},
+{
+"from": 698,
+"ground": 57.5,
+"across": 120,
+"deep": 31.2,
+"tall": 4
+}
+],
 "periods": [
 {
 "from": 0,
@@ -6207,6 +8347,15 @@
 "w": 120,
 "d": 30
 },
+"built": [
+{
+"from": 901,
+"ground": 57.5,
+"across": 120,
+"deep": 31.2,
+"tall": 4
+}
+],
 "periods": [
 {
 "from": 901,
@@ -6216,7 +8365,24 @@
 ]
 }
 ],
-"drawn_as": []
+"drawn_as": [],
+"missing": [
+"end",
+"change",
+"ruin",
+"before",
+"after",
+"area",
+"length",
+"width",
+"height",
+"size",
+"count",
+"material",
+"color",
+"place"
+],
+"front_known": false
 },
 {
 "id": "R08",
@@ -6264,6 +8430,36 @@
 "lon": 10.323885,
 "front": 119.8,
 "size": {},
+"built": [
+{
+"from": -29,
+"ground": 57.5,
+"across": 162.9,
+"deep": 234.9,
+"tall": 8.5
+},
+{
+"from": 0,
+"ground": 57.5,
+"across": 162.9,
+"deep": 234.9,
+"tall": 14.6
+},
+{
+"from": 698,
+"ground": 57.5,
+"across": 162.3,
+"deep": 232.1,
+"tall": 22.7
+},
+{
+"from": 800,
+"ground": 57.5,
+"across": 162.3,
+"deep": 232.1,
+"tall": 22.9
+}
+],
 "periods": [
 {
 "from": -29,
@@ -6291,6 +8487,22 @@
 "lon": 10.323885,
 "front": 119.8,
 "size": {},
+"built": [
+{
+"from": 901,
+"ground": 57.5,
+"across": 162.3,
+"deep": 232.1,
+"tall": 22.9
+},
+{
+"from": 1840,
+"ground": 57.5,
+"across": 162.3,
+"deep": 232.1,
+"tall": 0.4
+}
+],
 "periods": [
 {
 "from": 901,
@@ -6300,7 +8512,26 @@
 ]
 }
 ],
-"drawn_as": []
+"drawn_as": [],
+"missing": [
+"start",
+"end",
+"change",
+"ruin",
+"before",
+"after",
+"area",
+"length",
+"width",
+"height",
+"size",
+"count",
+"material",
+"color",
+"today",
+"place"
+],
+"front_known": false
 },
 {
 "id": "R09",
@@ -6368,6 +8599,36 @@
 "lon": 10.323885,
 "front": 119.8,
 "size": {},
+"built": [
+{
+"from": -29,
+"ground": 57.5,
+"across": 162.9,
+"deep": 234.9,
+"tall": 8.5
+},
+{
+"from": 0,
+"ground": 57.5,
+"across": 162.9,
+"deep": 234.9,
+"tall": 14.6
+},
+{
+"from": 698,
+"ground": 57.5,
+"across": 162.3,
+"deep": 232.1,
+"tall": 22.7
+},
+{
+"from": 800,
+"ground": 57.5,
+"across": 162.3,
+"deep": 232.1,
+"tall": 22.9
+}
+],
 "periods": [
 {
 "from": -29,
@@ -6395,6 +8656,22 @@
 "lon": 10.323885,
 "front": 119.8,
 "size": {},
+"built": [
+{
+"from": 901,
+"ground": 57.5,
+"across": 162.3,
+"deep": 232.1,
+"tall": 22.9
+},
+{
+"from": 1840,
+"ground": 57.5,
+"across": 162.3,
+"deep": 232.1,
+"tall": 0.4
+}
+],
 "periods": [
 {
 "from": 901,
@@ -6404,7 +8681,24 @@
 ]
 }
 ],
-"drawn_as": []
+"drawn_as": [],
+"missing": [
+"start",
+"end",
+"change",
+"ruin",
+"before",
+"after",
+"area",
+"height",
+"size",
+"count",
+"material",
+"color",
+"today",
+"place"
+],
+"front_known": false
 },
 {
 "id": "R10",
@@ -6444,6 +8738,36 @@
 "lon": 10.323885,
 "front": 119.8,
 "size": {},
+"built": [
+{
+"from": -29,
+"ground": 57.5,
+"across": 162.9,
+"deep": 234.9,
+"tall": 8.5
+},
+{
+"from": 0,
+"ground": 57.5,
+"across": 162.9,
+"deep": 234.9,
+"tall": 14.6
+},
+{
+"from": 698,
+"ground": 57.5,
+"across": 162.3,
+"deep": 232.1,
+"tall": 22.7
+},
+{
+"from": 800,
+"ground": 57.5,
+"across": 162.3,
+"deep": 232.1,
+"tall": 22.9
+}
+],
 "periods": [
 {
 "from": -29,
@@ -6471,6 +8795,22 @@
 "lon": 10.323885,
 "front": 119.8,
 "size": {},
+"built": [
+{
+"from": 901,
+"ground": 57.5,
+"across": 162.3,
+"deep": 232.1,
+"tall": 22.9
+},
+{
+"from": 1840,
+"ground": 57.5,
+"across": 162.3,
+"deep": 232.1,
+"tall": 0.4
+}
+],
 "periods": [
 {
 "from": 901,
@@ -6480,7 +8820,26 @@
 ]
 }
 ],
-"drawn_as": []
+"drawn_as": [],
+"missing": [
+"start",
+"end",
+"change",
+"ruin",
+"before",
+"after",
+"area",
+"length",
+"width",
+"height",
+"size",
+"count",
+"material",
+"color",
+"today",
+"place"
+],
+"front_known": false
 },
 {
 "id": "R11",
@@ -6520,6 +8879,36 @@
 "lon": 10.323885,
 "front": 119.8,
 "size": {},
+"built": [
+{
+"from": -29,
+"ground": 57.5,
+"across": 162.9,
+"deep": 234.9,
+"tall": 8.5
+},
+{
+"from": 0,
+"ground": 57.5,
+"across": 162.9,
+"deep": 234.9,
+"tall": 14.6
+},
+{
+"from": 698,
+"ground": 57.5,
+"across": 162.3,
+"deep": 232.1,
+"tall": 22.7
+},
+{
+"from": 800,
+"ground": 57.5,
+"across": 162.3,
+"deep": 232.1,
+"tall": 22.9
+}
+],
 "periods": [
 {
 "from": -29,
@@ -6547,6 +8936,22 @@
 "lon": 10.323885,
 "front": 119.8,
 "size": {},
+"built": [
+{
+"from": 901,
+"ground": 57.5,
+"across": 162.3,
+"deep": 232.1,
+"tall": 22.9
+},
+{
+"from": 1840,
+"ground": 57.5,
+"across": 162.3,
+"deep": 232.1,
+"tall": 0.4
+}
+],
 "periods": [
 {
 "from": 901,
@@ -6556,7 +8961,26 @@
 ]
 }
 ],
-"drawn_as": []
+"drawn_as": [],
+"missing": [
+"start",
+"end",
+"change",
+"ruin",
+"before",
+"after",
+"area",
+"length",
+"width",
+"height",
+"size",
+"count",
+"material",
+"color",
+"today",
+"place"
+],
+"front_known": false
 },
 {
 "id": "R12",
@@ -6609,7 +9033,24 @@
 }
 ],
 "model": [],
-"drawn_as": []
+"drawn_as": [],
+"missing": [
+"start",
+"end",
+"ruin",
+"before",
+"after",
+"area",
+"length",
+"width",
+"height",
+"size",
+"count",
+"material",
+"color",
+"place"
+],
+"front_known": false
 },
 {
 "id": "R13",
@@ -6698,6 +9139,36 @@
 "lon": 10.323885,
 "front": 119.8,
 "size": {},
+"built": [
+{
+"from": -29,
+"ground": 57.5,
+"across": 162.9,
+"deep": 234.9,
+"tall": 8.5
+},
+{
+"from": 0,
+"ground": 57.5,
+"across": 162.9,
+"deep": 234.9,
+"tall": 14.6
+},
+{
+"from": 698,
+"ground": 57.5,
+"across": 162.3,
+"deep": 232.1,
+"tall": 22.7
+},
+{
+"from": 800,
+"ground": 57.5,
+"across": 162.3,
+"deep": 232.1,
+"tall": 22.9
+}
+],
 "periods": [
 {
 "from": -29,
@@ -6725,6 +9196,22 @@
 "lon": 10.323885,
 "front": 119.8,
 "size": {},
+"built": [
+{
+"from": 901,
+"ground": 57.5,
+"across": 162.3,
+"deep": 232.1,
+"tall": 22.9
+},
+{
+"from": 1840,
+"ground": 57.5,
+"across": 162.3,
+"deep": 232.1,
+"tall": 0.4
+}
+],
 "periods": [
 {
 "from": 901,
@@ -6734,7 +9221,22 @@
 ]
 }
 ],
-"drawn_as": []
+"drawn_as": [],
+"missing": [
+"end",
+"change",
+"ruin",
+"before",
+"after",
+"area",
+"width",
+"height",
+"size",
+"material",
+"color",
+"place"
+],
+"front_known": false
 },
 {
 "id": "R14",
@@ -6772,7 +9274,25 @@
 }
 ],
 "model": [],
-"drawn_as": []
+"drawn_as": [],
+"missing": [
+"start",
+"end",
+"change",
+"ruin",
+"before",
+"after",
+"area",
+"length",
+"width",
+"height",
+"size",
+"count",
+"color",
+"today",
+"place"
+],
+"front_known": false
 },
 {
 "id": "R15",
@@ -6812,6 +9332,36 @@
 "lon": 10.323885,
 "front": 119.8,
 "size": {},
+"built": [
+{
+"from": -29,
+"ground": 57.5,
+"across": 162.9,
+"deep": 234.9,
+"tall": 8.5
+},
+{
+"from": 0,
+"ground": 57.5,
+"across": 162.9,
+"deep": 234.9,
+"tall": 14.6
+},
+{
+"from": 698,
+"ground": 57.5,
+"across": 162.3,
+"deep": 232.1,
+"tall": 22.7
+},
+{
+"from": 800,
+"ground": 57.5,
+"across": 162.3,
+"deep": 232.1,
+"tall": 22.9
+}
+],
 "periods": [
 {
 "from": -29,
@@ -6839,6 +9389,22 @@
 "lon": 10.323885,
 "front": 119.8,
 "size": {},
+"built": [
+{
+"from": 901,
+"ground": 57.5,
+"across": 162.3,
+"deep": 232.1,
+"tall": 22.9
+},
+{
+"from": 1840,
+"ground": 57.5,
+"across": 162.3,
+"deep": 232.1,
+"tall": 0.4
+}
+],
 "periods": [
 {
 "from": 901,
@@ -6848,7 +9414,26 @@
 ]
 }
 ],
-"drawn_as": []
+"drawn_as": [],
+"missing": [
+"start",
+"end",
+"change",
+"ruin",
+"before",
+"after",
+"desc",
+"area",
+"length",
+"width",
+"height",
+"size",
+"material",
+"color",
+"today",
+"place"
+],
+"front_known": false
 },
 {
 "id": "R16",
@@ -6895,6 +9480,15 @@
 "lon": 10.325868,
 "front": 119.8,
 "size": {},
+"built": [
+{
+"from": 5,
+"ground": 45.4,
+"across": 13.2,
+"deep": 31.6,
+"tall": 13
+}
+],
 "periods": [
 {
 "from": 5,
@@ -6904,7 +9498,26 @@
 ]
 }
 ],
-"drawn_as": []
+"drawn_as": [],
+"missing": [
+"start",
+"end",
+"change",
+"ruin",
+"before",
+"after",
+"area",
+"length",
+"width",
+"height",
+"size",
+"count",
+"material",
+"color",
+"today",
+"place"
+],
+"front_known": false
 },
 {
 "id": "R17",
@@ -6984,6 +9597,15 @@
 "lon": 10.325868,
 "front": 119.8,
 "size": {},
+"built": [
+{
+"from": 5,
+"ground": 45.4,
+"across": 13.2,
+"deep": 31.6,
+"tall": 13
+}
+],
 "periods": [
 {
 "from": 5,
@@ -6993,7 +9615,23 @@
 ]
 }
 ],
-"drawn_as": []
+"drawn_as": [],
+"missing": [
+"start",
+"end",
+"ruin",
+"before",
+"after",
+"area",
+"length",
+"width",
+"height",
+"size",
+"count",
+"color",
+"place"
+],
+"front_known": false
 },
 {
 "id": "R18",
@@ -7024,7 +9662,26 @@
 }
 ],
 "model": [],
-"drawn_as": []
+"drawn_as": [],
+"missing": [
+"start",
+"end",
+"change",
+"ruin",
+"before",
+"after",
+"area",
+"length",
+"width",
+"height",
+"size",
+"count",
+"material",
+"color",
+"today",
+"place"
+],
+"front_known": false
 },
 {
 "id": "R19",
@@ -7075,6 +9732,15 @@
 "d": 20,
 "h": 7
 },
+"built": [
+{
+"from": 60,
+"ground": 40.9,
+"across": 14.2,
+"deep": 25.6,
+"tall": 13.4
+}
+],
 "periods": [
 {
 "from": 60,
@@ -7084,7 +9750,25 @@
 ]
 }
 ],
-"drawn_as": []
+"drawn_as": [],
+"missing": [
+"start",
+"end",
+"change",
+"ruin",
+"before",
+"after",
+"area",
+"length",
+"width",
+"height",
+"size",
+"count",
+"material",
+"color",
+"place"
+],
+"front_known": false
 },
 {
 "id": "R20",
@@ -7268,7 +9952,7 @@
 "quote": "Gauckler de reconnaître que l'édifice comportait quatre galeries concentriques superposées, reliées par des escaliers voûtés et surmontés d'un portique et pourtour, à colonnades ornées d'acrotères avec têtes d'acteurs masqués."
 },
 {
-"field": "count",
+"field": "size",
 "value": "On OpenHistoricalMap 99 × 59 metres",
 "url": "https://www.openhistoricalmap.org/#map=15/36.852/10.323",
 "page": "ohm/Carthage",
@@ -7285,6 +9969,7 @@
 "precision": "exact"
 }
 ],
+"choice": "Size: 104 × 84 metres, close to the 99 metres of OpenHistoricalMap in width. No other source gives a size.",
 "model": [
 {
 "scene": "carthage2",
@@ -7295,6 +9980,36 @@
 "lon": 10.32942,
 "front": 209.8,
 "size": {},
+"built": [
+{
+"from": 115,
+"ground": 35.2,
+"across": 80.6,
+"deep": 52.4,
+"tall": 3
+},
+{
+"from": 120,
+"ground": 35.2,
+"across": 92.1,
+"deep": 73.8,
+"tall": 12.5
+},
+{
+"from": 130,
+"ground": 35.2,
+"across": 99.3,
+"deep": 71.7,
+"tall": 19
+},
+{
+"from": 439,
+"ground": 35.2,
+"across": 97.5,
+"deep": 73.2,
+"tall": 13.4
+}
+],
 "periods": [
 {
 "from": 115,
@@ -7322,6 +10037,22 @@
 "lon": 10.32942,
 "front": 209.8,
 "size": {},
+"built": [
+{
+"from": 901,
+"ground": 35.2,
+"across": 97.5,
+"deep": 73.2,
+"tall": 13.4
+},
+{
+"from": 1967,
+"ground": 35.2,
+"across": 99.3,
+"deep": 74.2,
+"tall": 17.2
+}
+],
 "periods": [
 {
 "from": 901,
@@ -7336,7 +10067,17 @@
 ]
 }
 ],
-"drawn_as": []
+"drawn_as": [],
+"missing": [
+"end",
+"before",
+"area",
+"length",
+"width",
+"height",
+"color"
+],
+"front_known": true
 },
 {
 "id": "R21",
@@ -7360,7 +10101,7 @@
 "quote": "L'odéon est fouillé en 1900-1901, le théâtre étant déblayé pour sa part en 1904."
 },
 "done": true,
-"imagined": "The place is from the map. It stands back to back with the theatre as in the source. The size (84 × 70 metres) and the roof are imagined.",
+"imagined": "The place is from the map. It stands back to back with the theatre as in the source. The width of about 100 metres is from the source. The depth and the roof are imagined.",
 "facts": [
 {
 "field": "start",
@@ -7461,7 +10202,7 @@
 "precision": "approximate"
 },
 {
-"field": "count",
+"field": "size",
 "value": "On OpenHistoricalMap 90 × 43 metres",
 "url": "https://www.openhistoricalmap.org/#map=15/36.852/10.323",
 "page": "ohm/Carthage",
@@ -7488,6 +10229,29 @@
 "lon": 10.330441,
 "front": 29.8,
 "size": {},
+"built": [
+{
+"from": 200,
+"ground": 51.3,
+"across": 101.6,
+"deep": 72.1,
+"tall": 5.3
+},
+{
+"from": 230,
+"ground": 51.3,
+"across": 103.6,
+"deep": 76.1,
+"tall": 25.1
+},
+{
+"from": 439,
+"ground": 51.3,
+"across": 99.9,
+"deep": 80.5,
+"tall": 6
+}
+],
 "periods": [
 {
 "from": 200,
@@ -7515,6 +10279,15 @@
 "lon": 10.330441,
 "front": 29.8,
 "size": {},
+"built": [
+{
+"from": 901,
+"ground": 51.3,
+"across": 99.9,
+"deep": 80.5,
+"tall": 6
+}
+],
 "periods": [
 {
 "from": 901,
@@ -7524,7 +10297,17 @@
 ]
 }
 ],
-"drawn_as": []
+"drawn_as": [],
+"missing": [
+"end",
+"ruin",
+"after",
+"area",
+"length",
+"height",
+"count"
+],
+"front_known": false
 },
 {
 "id": "R22",
@@ -7758,7 +10541,7 @@
 "quote": "Des installations d'origine ne demeurent que quelques vestiges du rez-de-chaussée, constitué par les espaces de service, à proximité du rivage."
 },
 {
-"field": "count",
+"field": "size",
 "value": "The cold hall is 47 × 22 metres (1,034 m²)",
 "url": "https://books.openedition.org/efr/2173",
 "page": "web/Thermes romains d’Afrique du Nord, Tunisie",
@@ -7793,7 +10576,7 @@
 "precision": "exact"
 },
 {
-"field": "count",
+"field": "size",
 "value": "On OpenHistoricalMap the outline is 236 × 88 metres, with its end in 698",
 "url": "https://www.openhistoricalmap.org/#map=15/36.852/10.323",
 "page": "ohm/Carthage",
@@ -7811,6 +10594,7 @@
 }
 ],
 "wikidata": "Q3523842",
+"choice": "End: ruin from 638, the date of Lézine, not 698. Size: more than 200 by 100 metres as in the text, not 236 × 88 of OpenHistoricalMap.",
 "wdnames": {
 "ar": "حمامات أنطونيوس بقرطاج",
 "ca": "termes d'Antoní",
@@ -7837,6 +10621,50 @@
 "lon": 10.335145,
 "front": 119.8,
 "size": {},
+"built": [
+{
+"from": 145,
+"ground": 1.7,
+"across": 200.6,
+"deep": 102.8,
+"tall": 8.5
+},
+{
+"from": 150,
+"ground": 1.7,
+"across": 200.6,
+"deep": 119.5,
+"tall": 8.5
+},
+{
+"from": 160,
+"ground": 1.7,
+"across": 200.6,
+"deep": 119.5,
+"tall": 23.2
+},
+{
+"from": 165,
+"ground": 1.7,
+"across": 200.6,
+"deep": 119.5,
+"tall": 33.4
+},
+{
+"from": 638,
+"ground": 1.7,
+"across": 192.5,
+"deep": 100.1,
+"tall": 17.4
+},
+{
+"from": 800,
+"ground": 1.7,
+"across": 192.3,
+"deep": 100.6,
+"tall": 14.9
+}
+],
 "periods": [
 {
 "from": 145,
@@ -7869,6 +10697,15 @@
 "lon": 10.335145,
 "front": 119.8,
 "size": {},
+"built": [
+{
+"from": 901,
+"ground": 1.7,
+"across": 192.3,
+"deep": 100.6,
+"tall": 14.9
+}
+],
 "periods": [
 {
 "from": 901,
@@ -7878,7 +10715,13 @@
 ]
 }
 ],
-"drawn_as": []
+"drawn_as": [],
+"missing": [
+"count",
+"material",
+"color"
+],
+"front_known": false
 },
 {
 "id": "R23",
@@ -7918,7 +10761,26 @@
 }
 ],
 "model": [],
-"drawn_as": []
+"drawn_as": [],
+"missing": [
+"start",
+"end",
+"change",
+"ruin",
+"before",
+"after",
+"area",
+"length",
+"width",
+"height",
+"size",
+"count",
+"material",
+"color",
+"today",
+"place"
+],
+"front_known": false
 },
 {
 "id": "R24",
@@ -7963,8 +10825,8 @@
 "precision": "approximate"
 },
 {
-"field": "start",
-"value": "In use from 133-139 according to an inscription",
+"field": "change",
+"value": "In use in 133-139 according to a dated inscription",
 "url": "https://fr.wikipedia.org/w/index.php?title=Amphith%C3%A9%C3%A2tre_de_Carthage&oldid=241341170",
 "page": "fr/Amphithéâtre de Carthage",
 "quote": "Une inscription datée atteste qu'il est en service en 133-139.",
@@ -8027,7 +10889,7 @@
 },
 {
 "field": "length",
-"value": "The arena is 64.66 metres",
+"value": "The arena is 64.66 metres long",
 "url": "https://fr.wikipedia.org/w/index.php?title=Amphith%C3%A9%C3%A2tre_de_Carthage&oldid=241341170",
 "page": "fr/Amphithéâtre de Carthage",
 "quote": "L'amphithéâtre offre une arène de 64.66 sur 36,70 mètres, entourée d'un podium construit en opus quadratum de 2,5 mètres de hauteur, et des gradins reposant sur une série de 54 travées.",
@@ -8041,7 +10903,7 @@
 },
 {
 "field": "length",
-"value": "156 metres after it was enlarged",
+"value": "The whole building is 156 metres long after it was enlarged",
 "url": "https://fr.wikipedia.org/w/index.php?title=Amphith%C3%A9%C3%A2tre_de_Carthage&oldid=241341170",
 "page": "fr/Amphithéâtre de Carthage",
 "quote": "Lors de son agrandissement, son grand axe est porté à 156 mètres pour une largeur de 128 mètres, avec une façade faite de blocs de calcaire (kadhal).",
@@ -8055,7 +10917,7 @@
 },
 {
 "field": "width",
-"value": "128 metres after it was enlarged",
+"value": "The whole building is 128 metres wide after it was enlarged",
 "url": "https://fr.wikipedia.org/w/index.php?title=Amphith%C3%A9%C3%A2tre_de_Carthage&oldid=241341170",
 "page": "fr/Amphithéâtre de Carthage",
 "quote": "Lors de son agrandissement, son grand axe est porté à 156 mètres pour une largeur de 128 mètres, avec une façade faite de blocs de calcaire (kadhal).",
@@ -8069,7 +10931,7 @@
 },
 {
 "field": "width",
-"value": "The arena is 36.70 metres",
+"value": "The arena is 36.70 metres wide",
 "url": "https://fr.wikipedia.org/w/index.php?title=Amphith%C3%A9%C3%A2tre_de_Carthage&oldid=241341170",
 "page": "fr/Amphithéâtre de Carthage",
 "quote": "L'amphithéâtre offre une arène de 64.66 sur 36,70 mètres, entourée d'un podium construit en opus quadratum de 2,5 mètres de hauteur, et des gradins reposant sur une série de 54 travées.",
@@ -8082,8 +10944,8 @@
 "precision": "exact"
 },
 {
-"field": "length",
-"value": "The first building was 120 × 93 metres",
+"field": "size",
+"value": "The first building was 120 × 93 metres outside",
 "url": "https://fr.wikipedia.org/w/index.php?title=Amphith%C3%A9%C3%A2tre_de_Carthage&oldid=241341170",
 "page": "fr/Amphithéâtre de Carthage",
 "quote": "Son périmètre extérieur est de 120 mètres sur 93.",
@@ -8100,7 +10962,7 @@
 },
 {
 "field": "height",
-"value": "The arena wall is 2.5 metres",
+"value": "The wall around the arena is 2.5 metres",
 "url": "https://fr.wikipedia.org/w/index.php?title=Amphith%C3%A9%C3%A2tre_de_Carthage&oldid=241341170",
 "page": "fr/Amphithéâtre de Carthage",
 "quote": "L'amphithéâtre offre une arène de 64.66 sur 36,70 mètres, entourée d'un podium construit en opus quadratum de 2,5 mètres de hauteur, et des gradins reposant sur une série de 54 travées.",
@@ -8110,7 +10972,7 @@
 "unit": "m"
 }
 ],
-"precision": "exact"
+"precision": "approximate"
 },
 {
 "field": "count",
@@ -8128,10 +10990,17 @@
 },
 {
 "field": "count",
-"value": "54 openings under the seats",
+"value": "54 bays that carry the seats (the source gives them with the first building)",
 "url": "https://fr.wikipedia.org/w/index.php?title=Amphith%C3%A9%C3%A2tre_de_Carthage&oldid=241341170",
 "page": "fr/Amphithéâtre de Carthage",
-"quote": "L'amphithéâtre offre une arène de 64.66 sur 36,70 mètres, entourée d'un podium construit en opus quadratum de 2,5 mètres de hauteur, et des gradins reposant sur une série de 54 travées."
+"quote": "L'amphithéâtre offre une arène de 64.66 sur 36,70 mètres, entourée d'un podium construit en opus quadratum de 2,5 mètres de hauteur, et des gradins reposant sur une série de 54 travées.",
+"numbers": [
+{
+"value": 54,
+"unit": "bays"
+}
+],
+"precision": "exact"
 },
 {
 "field": "material",
@@ -8162,8 +11031,8 @@
 "quote": "Aussi, seule l'arène, dégagée à la fin du XIXe et au début du XXe siècle, subsiste aujourd'hui au milieu d'un bocage de pins, de même que le mur d'enceinte qui a été restauré."
 },
 {
-"field": "count",
-"value": "On OpenHistoricalMap 130 × 101 metres with an arena of 84 × 54. These differ from the other source",
+"field": "size",
+"value": "On OpenHistoricalMap the outline is 130 × 101 metres; it fits neither phase of the other source",
 "url": "https://www.openhistoricalmap.org/#map=15/36.852/10.323",
 "page": "ohm/Carthage",
 "quote": "2807486 Amphitheatre: outer outline 130 x 101 m, arena 84 x 54 m, centre 36.8561, 10.31493",
@@ -8177,8 +11046,26 @@
 }
 ],
 "precision": "exact"
+},
+{
+"field": "size",
+"value": "On OpenHistoricalMap the arena is 84 × 54 metres",
+"url": "https://www.openhistoricalmap.org/#map=15/36.852/10.323",
+"page": "ohm/Carthage",
+"quote": "2807486 Amphitheatre: outer outline 130 x 101 m, arena 84 x 54 m, centre 36.8561, 10.31493",
+"numbers": [
+{
+"value": [
+84,
+54
+],
+"unit": "m"
 }
 ],
+"precision": "exact"
+}
+],
+"choice": "Size: 120 × 93 metres until 230 and 156 × 128 after it. The source says only \"3rd century\" for the change, so in a year like 250 either size is possible. The outline of OpenHistoricalMap fits neither and is not used. Front: the long axis runs at right angles to the front.",
 "model": [
 {
 "scene": "carthage2",
@@ -8192,6 +11079,22 @@
 "w": 120,
 "d": 93
 },
+"built": [
+{
+"from": 100,
+"ground": 13,
+"across": 119.4,
+"deep": 95.2,
+"tall": 15.5
+},
+{
+"from": 115,
+"ground": 13,
+"across": 119.4,
+"deep": 92.8,
+"tall": 17
+}
+],
 "periods": [
 {
 "from": 100,
@@ -8217,6 +11120,29 @@
 "w": 156,
 "d": 128
 },
+"built": [
+{
+"from": 230,
+"ground": 13,
+"across": 155.3,
+"deep": 127.8,
+"tall": 17
+},
+{
+"from": 540,
+"ground": 13,
+"across": 155.3,
+"deep": 127.5,
+"tall": 14.6
+},
+{
+"from": 698,
+"ground": 13,
+"across": 154.7,
+"deep": 127.2,
+"tall": 9.9
+}
+],
 "periods": [
 {
 "from": 230,
@@ -8242,6 +11168,15 @@
 "w": 156,
 "d": 128
 },
+"built": [
+{
+"from": 901,
+"ground": 13,
+"across": 154.7,
+"deep": 127.2,
+"tall": 9.9
+}
+],
 "periods": [
 {
 "from": 901,
@@ -8251,7 +11186,14 @@
 ]
 }
 ],
-"drawn_as": []
+"drawn_as": [],
+"missing": [
+"end",
+"before",
+"area",
+"color"
+],
+"front_known": true
 },
 {
 "id": "R25",
@@ -8281,7 +11223,26 @@
 }
 ],
 "model": [],
-"drawn_as": []
+"drawn_as": [],
+"missing": [
+"start",
+"end",
+"change",
+"ruin",
+"before",
+"after",
+"area",
+"length",
+"width",
+"height",
+"size",
+"count",
+"material",
+"color",
+"today",
+"place"
+],
+"front_known": false
 },
 {
 "id": "R26",
@@ -8529,7 +11490,7 @@
 "quote": "La construction, en périphérie de la ville romaine, est désormais traversée par une route."
 },
 {
-"field": "count",
+"field": "size",
 "value": "Drawn on OpenHistoricalMap as only 310 × 67 metres, dated 238",
 "url": "https://www.openhistoricalmap.org/#map=15/36.852/10.323",
 "page": "ohm/Carthage",
@@ -8547,6 +11508,7 @@
 }
 ],
 "wikidata": "Q2974258",
+"choice": "Size: 580 × 129 metres with a track of 496, not the 310 × 67 of OpenHistoricalMap. Start: 150, for the Antonine date, not 238.",
 "wdnames": {
 "ar": "سيرك قرطاج",
 "en": "Circus of Carthage",
@@ -8564,6 +11526,36 @@
 "lon": 10.313703,
 "front": 140.0,
 "size": {},
+"built": [
+{
+"from": 150,
+"ground": 6.4,
+"across": 496.5,
+"deep": 131.6,
+"tall": 13.5
+},
+{
+"from": 165,
+"ground": 6.4,
+"across": 580.3,
+"deep": 130.5,
+"tall": 14.9
+},
+{
+"from": 560,
+"ground": 6.4,
+"across": 522.1,
+"deep": 129.7,
+"tall": 10.1
+},
+{
+"from": 698,
+"ground": 6.4,
+"across": 522.1,
+"deep": 129.7,
+"tall": 5.3
+}
+],
 "periods": [
 {
 "from": 150,
@@ -8591,6 +11583,15 @@
 "lon": 10.313703,
 "front": 140.0,
 "size": {},
+"built": [
+{
+"from": 901,
+"ground": 6.4,
+"across": 522.1,
+"deep": 129.7,
+"tall": 5.3
+}
+],
 "periods": [
 {
 "from": 901,
@@ -8600,7 +11601,15 @@
 ]
 }
 ],
-"drawn_as": []
+"drawn_as": [],
+"missing": [
+"end",
+"before",
+"area",
+"height",
+"color"
+],
+"front_known": true
 },
 {
 "id": "R27",
@@ -8771,18 +11780,32 @@
 "value": "15 cisterns",
 "url": "https://fr.wikipedia.org/w/index.php?title=Citernes_de_La_Malga&oldid=238118890",
 "page": "fr/Citernes de La Malga",
-"quote": "Les compartiments dégagés sont au nombre de quinze, disposés de façon parallèle."
+"quote": "Les compartiments dégagés sont au nombre de quinze, disposés de façon parallèle.",
+"numbers": [
+{
+"value": 15,
+"unit": "cisterns"
+}
+],
+"precision": "exact"
 },
 {
 "field": "count",
 "value": "24 according to Al-Idrisi",
 "url": "https://fr.wikipedia.org/w/index.php?title=Citernes_de_La_Malga&oldid=238118890",
 "page": "fr/Citernes de La Malga",
-"quote": "Selon Al Idrissi, le nombre de citernes s'élève à 24 sur une seule ligne, la longueur de chacune d'elles étant de 130 pas et sa largeur de 26, une largeur jugée trop importante par Henri Saladin."
+"quote": "Selon Al Idrissi, le nombre de citernes s'élève à 24 sur une seule ligne, la longueur de chacune d'elles étant de 130 pas et sa largeur de 26, une largeur jugée trop importante par Henri Saladin.",
+"numbers": [
+{
+"value": 24,
+"unit": "according"
+}
+],
+"precision": "exact"
 },
 {
-"field": "count",
-"value": "50,000 to 60,000 m³",
+"field": "size",
+"value": "The cisterns hold 50,000 to 60,000 m³",
 "url": "https://fr.wikipedia.org/w/index.php?title=Citernes_de_La_Malga&oldid=238118890",
 "page": "fr/Citernes de La Malga",
 "quote": "D'une contenance de 50 à 60000 m³, ces citernes prévues initialement pour recueillir l'eau de pluie ont servi à partir de 131 à recevoir l'eau provenant d'une branche de l'aqueduc de Zaghouan, branche dont le tracé précis reste à étudier.",
@@ -8796,8 +11819,8 @@
 "precision": "approximate"
 },
 {
-"field": "count",
-"value": "25,000 m³ (figure of the aqueduct page)",
+"field": "size",
+"value": "The cisterns hold 25,000 m³ (figure of the aqueduct page)",
 "url": "https://fr.wikipedia.org/w/index.php?title=Aqueduc_de_Zaghouan&oldid=240648299",
 "page": "fr/Aqueduc de Zaghouan",
 "quote": "Selon les historiens, les Romains, comme les Carthaginois avant eux, doivent se contenter, dans un premier temps, d'utiliser des puits et de l'eau de pluie conservée dans de citernes comme celles de La Malga, réservoirs pouvant contenir 25000 m³ d'eau, situés sur une partie élevée de la colline de Carthage.",
@@ -8831,6 +11854,7 @@
 ]
 }
 ],
+"choice": "Count: 15 cisterns, as in the excavation, not the 24 of Al-Idrisi.",
 "model": [
 {
 "scene": "carthage2",
@@ -8841,6 +11865,22 @@
 "lon": 10.318912,
 "front": 119.8,
 "size": {},
+"built": [
+{
+"from": 60,
+"ground": 25.8,
+"across": 123.9,
+"deep": 102,
+"tall": 6.9
+},
+{
+"from": 100,
+"ground": 25.8,
+"across": 128.4,
+"deep": 102,
+"tall": 6.9
+}
+],
 "periods": [
 {
 "from": 60,
@@ -8868,6 +11908,15 @@
 "lon": 10.318912,
 "front": 119.8,
 "size": {},
+"built": [
+{
+"from": 901,
+"ground": 25.8,
+"across": 128.4,
+"deep": 102,
+"tall": 6.9
+}
+],
 "periods": [
 {
 "from": 901,
@@ -8877,7 +11926,15 @@
 ]
 }
 ],
-"drawn_as": []
+"drawn_as": [],
+"missing": [
+"end",
+"ruin",
+"before",
+"material",
+"color"
+],
+"front_known": true
 },
 {
 "id": "R28",
@@ -8916,7 +11973,19 @@
 "value": "18 basins side by side, 25 to 30 million litres",
 "url": "https://en.wikipedia.org/wiki/Zaghouan_Aqueduct",
 "page": "en/Zaghouan Aqueduct",
-"quote": "The cistern of Bordj Djedid is made up of 18 barrel-shaped basins arranged in parallel and held between 25 and 30 million liters."
+"quote": "The cistern of Bordj Djedid is made up of 18 barrel-shaped basins arranged in parallel and held between 25 and 30 million liters.",
+"numbers": [
+{
+"value": 18,
+"unit": "basins"
+},
+{
+"from": 25,
+"to": 30,
+"unit": "million"
+}
+],
+"precision": "approximate"
 }
 ],
 "model": [
@@ -8932,6 +12001,22 @@
 "w": 113,
 "d": 30
 },
+"built": [
+{
+"from": 100,
+"ground": 25.8,
+"across": 111,
+"deep": 30,
+"tall": 6.9
+},
+{
+"from": 110,
+"ground": 25.8,
+"across": 114.4,
+"deep": 30,
+"tall": 6.9
+}
+],
 "periods": [
 {
 "from": 100,
@@ -8962,6 +12047,15 @@
 "w": 113,
 "d": 30
 },
+"built": [
+{
+"from": 901,
+"ground": 25.8,
+"across": 114.4,
+"deep": 30,
+"tall": 6.9
+}
+],
 "periods": [
 {
 "from": 901,
@@ -8971,7 +12065,24 @@
 ]
 }
 ],
-"drawn_as": []
+"drawn_as": [],
+"missing": [
+"end",
+"change",
+"ruin",
+"before",
+"after",
+"area",
+"length",
+"width",
+"height",
+"size",
+"material",
+"color",
+"today",
+"place"
+],
+"front_known": false
 },
 {
 "id": "R29",
@@ -9000,7 +12111,26 @@
 }
 ],
 "model": [],
-"drawn_as": []
+"drawn_as": [],
+"missing": [
+"start",
+"end",
+"change",
+"ruin",
+"before",
+"after",
+"area",
+"length",
+"width",
+"height",
+"size",
+"count",
+"material",
+"color",
+"today",
+"place"
+],
+"front_known": false
 },
 {
 "id": "R30",
@@ -9017,7 +12147,8 @@
 "q": "Q42600098",
 "url": "https://www.wikidata.org/wiki/Q42600098",
 "page": "Wikidata Q42600098",
-"quote": "aqueducs romains: coordinate location 36.861966, 10.250147"
+"quote": "aqueducs romains: coordinate location 36.861966, 10.250147",
+"far": "The 3D stands 5481 metres from this point. See imagined and choice."
 },
 "proof": {
 "url": "https://fr.wikipedia.org/w/index.php?title=Aqueduc_de_Zaghouan&oldid=240648299",
@@ -9201,8 +12332,8 @@
 "precision": "exact"
 },
 {
-"field": "count",
-"value": "Up to 32,000 m³ a day",
+"field": "size",
+"value": "The aqueduct could carry up to 32,000 m³ a day",
 "url": "https://fr.wikipedia.org/w/index.php?title=Aqueduc_de_Zaghouan&oldid=240648299",
 "page": "fr/Aqueduc de Zaghouan",
 "quote": "Les sources ont un débit très variable, allant de 5000 m³ à plus de 25000 m³ par jour, l'aqueduc ayant une capacité maximale d'écoulement de 32000 m³ par jour.",
@@ -9237,6 +12368,7 @@
 }
 ],
 "wikidata": "Q42600098",
+"choice": "Place: Wikidata gives a point far out on the line of the aqueduct. The 3D shows its last stretch, inside the city.",
 "wdnames": {
 "fr": "aqueducs romains"
 },
@@ -9253,6 +12385,29 @@
 "w": 1160,
 "h": 9
 },
+"built": [
+{
+"from": 120,
+"ground": 10.6,
+"across": 175.4,
+"deep": 3.3,
+"tall": 10.9
+},
+{
+"from": 130,
+"ground": 10.6,
+"across": 1165.4,
+"deep": 3.3,
+"tall": 10.9
+},
+{
+"from": 131,
+"ground": 10.6,
+"across": 1163.9,
+"deep": 3.1,
+"tall": 10.9
+}
+],
 "periods": [
 {
 "from": 120,
@@ -9283,6 +12438,15 @@
 "w": 135,
 "h": 6
 },
+"built": [
+{
+"from": 131,
+"ground": 51.4,
+"across": 134.3,
+"deep": 3.1,
+"tall": 7.9
+}
+],
 "periods": [
 {
 "from": 131,
@@ -9308,6 +12472,15 @@
 "w": 1160,
 "h": 9
 },
+"built": [
+{
+"from": 901,
+"ground": 10.6,
+"across": 1163.9,
+"deep": 3.1,
+"tall": 10.9
+}
+],
 "periods": [
 {
 "from": 901,
@@ -9338,6 +12511,15 @@
 "w": 135,
 "h": 6
 },
+"built": [
+{
+"from": 901,
+"ground": 51.4,
+"across": 134.3,
+"deep": 3.1,
+"tall": 7.9
+}
+],
 "periods": [
 {
 "from": 901,
@@ -9347,7 +12529,16 @@
 ]
 }
 ],
-"drawn_as": []
+"drawn_as": [],
+"missing": [
+"before",
+"after",
+"desc",
+"area",
+"count",
+"color"
+],
+"front_known": false
 },
 {
 "id": "R31",
@@ -9464,6 +12655,7 @@
 "quote": "Les archéologues ont dégagé des colonnes corinthiennes jumelées alors que le sol est pavé de mosaïques."
 }
 ],
+"choice": "Start: 130, the date of Lézine (early 2nd century), not the two later ones.",
 "model": [
 {
 "scene": "carthage2",
@@ -9474,6 +12666,22 @@
 "lon": 10.325345,
 "front": 119.8,
 "size": {},
+"built": [
+{
+"from": 130,
+"ground": 44.5,
+"across": 38,
+"deep": 24.2,
+"tall": 12
+},
+{
+"from": 560,
+"ground": 44.5,
+"across": 38,
+"deep": 24.5,
+"tall": 6.7
+}
+],
 "periods": [
 {
 "from": 130,
@@ -9496,6 +12704,15 @@
 "lon": 10.325345,
 "front": 119.8,
 "size": {},
+"built": [
+{
+"from": 901,
+"ground": 44.5,
+"across": 38,
+"deep": 24.5,
+"tall": 6.7
+}
+],
 "periods": [
 {
 "from": 901,
@@ -9505,7 +12722,22 @@
 ]
 }
 ],
-"drawn_as": []
+"drawn_as": [],
+"missing": [
+"end",
+"ruin",
+"before",
+"after",
+"area",
+"length",
+"width",
+"height",
+"size",
+"count",
+"color",
+"today"
+],
+"front_known": true
 },
 {
 "id": "R32",
@@ -9539,16 +12771,33 @@
 "quote": "Un monument circulaire, qui a fait l'objet de fouilles pendant la campagne de l'Unesco, baptisé « rotonde sur podium carré », est parfois daté de l'époque chrétienne et identifié par certains chercheurs comme un mausolée."
 }
 ],
+"choice": "Place: the point of the table on the page.",
 "model": [
 {
 "scene": "carthage2",
 "shape": "carthage2_rotunda",
 "name": "Round monument",
 "main": true,
-"lat": 36.85795,
-"lon": 10.327904,
+"lat": 36.857571,
+"lon": 10.327983,
 "front": 119.8,
 "size": {},
+"built": [
+{
+"from": 180,
+"ground": 40,
+"across": 20,
+"deep": 24.5,
+"tall": 14.2
+},
+{
+"from": 560,
+"ground": 40,
+"across": 20,
+"deep": 20,
+"tall": 4.6
+}
+],
 "periods": [
 {
 "from": 180,
@@ -9567,10 +12816,19 @@
 "shape": "carthage2_rotunda",
 "name": "Round monument",
 "main": true,
-"lat": 36.85795,
-"lon": 10.327904,
+"lat": 36.857571,
+"lon": 10.327983,
 "front": 119.8,
 "size": {},
+"built": [
+{
+"from": 901,
+"ground": 40,
+"across": 20,
+"deep": 20,
+"tall": 4.6
+}
+],
 "periods": [
 {
 "from": 901,
@@ -9580,7 +12838,25 @@
 ]
 }
 ],
-"drawn_as": []
+"drawn_as": [],
+"missing": [
+"start",
+"end",
+"change",
+"ruin",
+"before",
+"after",
+"area",
+"length",
+"width",
+"height",
+"size",
+"count",
+"material",
+"color",
+"today"
+],
+"front_known": false
 },
 {
 "id": "R33",
@@ -9632,7 +12908,7 @@
 "quote": "It featured a peristyle with a fountain and a grand reception hall, considered the main triclinium of the residence."
 },
 {
-"field": "count",
+"field": "size",
 "value": "The mosaic is 12.12 × 9.08 metres",
 "url": "https://en.wikipedia.org/wiki/Mosaic_of_the_Horses_of_Carthage",
 "page": "en/Mosaic of the Horses of Carthage",
@@ -9680,6 +12956,22 @@
 "lon": 10.325861,
 "front": 209.8,
 "size": {},
+"built": [
+{
+"from": 300,
+"ground": 40.8,
+"across": 35,
+"deep": 38.5,
+"tall": 11.5
+},
+{
+"from": 560,
+"ground": 40.8,
+"across": 34.1,
+"deep": 37.3,
+"tall": 2.4
+}
+],
 "periods": [
 {
 "from": 300,
@@ -9702,6 +12994,15 @@
 "lon": 10.325861,
 "front": 209.8,
 "size": {},
+"built": [
+{
+"from": 901,
+"ground": 40.8,
+"across": 34.1,
+"deep": 37.3,
+"tall": 2.4
+}
+],
 "periods": [
 {
 "from": 901,
@@ -9711,7 +13012,21 @@
 ]
 }
 ],
-"drawn_as": []
+"drawn_as": [],
+"missing": [
+"end",
+"change",
+"ruin",
+"before",
+"after",
+"area",
+"length",
+"width",
+"height",
+"count",
+"place"
+],
+"front_known": false
 },
 {
 "id": "R34",
@@ -9837,6 +13152,22 @@
 "lon": 10.33153,
 "front": 209.8,
 "size": {},
+"built": [
+{
+"from": 160,
+"ground": 44.3,
+"across": 35,
+"deep": 38.5,
+"tall": 11.5
+},
+{
+"from": 439,
+"ground": 44.3,
+"across": 34.1,
+"deep": 37.3,
+"tall": 2.4
+}
+],
 "periods": [
 {
 "from": 160,
@@ -9859,6 +13190,15 @@
 "lon": 10.33153,
 "front": 209.8,
 "size": {},
+"built": [
+{
+"from": 901,
+"ground": 44.3,
+"across": 34.1,
+"deep": 37.3,
+"tall": 2.4
+}
+],
 "periods": [
 {
 "from": 901,
@@ -9868,7 +13208,20 @@
 ]
 }
 ],
-"drawn_as": []
+"drawn_as": [],
+"missing": [
+"end",
+"ruin",
+"before",
+"after",
+"area",
+"length",
+"width",
+"height",
+"size",
+"count"
+],
+"front_known": false
 },
 {
 "id": "R35",
@@ -9926,6 +13279,22 @@
 "lon": 10.331553,
 "front": 209.8,
 "size": {},
+"built": [
+{
+"from": 160,
+"ground": 39.1,
+"across": 35,
+"deep": 38.5,
+"tall": 11.5
+},
+{
+"from": 439,
+"ground": 39.1,
+"across": 34.1,
+"deep": 37.3,
+"tall": 2.4
+}
+],
 "periods": [
 {
 "from": 160,
@@ -9948,6 +13317,15 @@
 "lon": 10.331553,
 "front": 209.8,
 "size": {},
+"built": [
+{
+"from": 901,
+"ground": 39.1,
+"across": 34.1,
+"deep": 37.3,
+"tall": 2.4
+}
+],
 "periods": [
 {
 "from": 901,
@@ -9957,7 +13335,24 @@
 ]
 }
 ],
-"drawn_as": []
+"drawn_as": [],
+"missing": [
+"start",
+"end",
+"change",
+"ruin",
+"before",
+"after",
+"area",
+"length",
+"width",
+"height",
+"size",
+"count",
+"material",
+"color"
+],
+"front_known": false
 },
 {
 "id": "R36",
@@ -9973,7 +13368,8 @@
 "lon": 10.3316556,
 "url": "https://en.wikipedia.org/wiki/Archaeological_site_of_Carthage",
 "page": "en/Archaeological site of Carthage",
-"quote": "Table of coordinates on the page"
+"quote": "Table of coordinates on the page",
+"far": "The 3D stands 637 metres from this point. See imagined and choice."
 },
 "proof": {
 "url": "https://fr.wikipedia.org/w/index.php?title=Colline_de_l'od%C3%A9on_et_parc_des_villas_romaines_de_Carthage&oldid=238119562",
@@ -10012,7 +13408,7 @@
 "quote": "Les appartements se situaient à l'étage, les boutiques occupant le rez-de-chaussée au niveau de la rue."
 },
 {
-"field": "count",
+"field": "size",
 "value": "Blocks of 35 × 141 metres",
 "url": "https://fr.wikipedia.org/w/index.php?title=Colline_de_l'od%C3%A9on_et_parc_des_villas_romaines_de_Carthage&oldid=238119562",
 "page": "fr/Colline de l'odéon et parc des villas romaines de Carthage",
@@ -10057,6 +13453,7 @@
 "quote": "Les vestiges des villas sont dans un état médiocre sauf pour ceux de la « villa de la volière »."
 }
 ],
+"choice": "Place: the source gives one point for a whole quarter, and the houses around it are drawn as part of the streets. The distance named in place is to the ruins after 698.",
 "model": [
 {
 "scene": "carthage2",
@@ -10070,6 +13467,15 @@
 "w": 300,
 "d": 240
 },
+"built": [
+{
+"from": 698,
+"ground": 16.3,
+"across": 294.1,
+"deep": 236,
+"tall": 25.3
+}
+],
 "periods": [
 {
 "from": 698,
@@ -10089,6 +13495,15 @@
 "w": 220,
 "d": 230
 },
+"built": [
+{
+"from": 698,
+"ground": 6.5,
+"across": 209.7,
+"deep": 224.7,
+"tall": 26.6
+}
+],
 "periods": [
 {
 "from": 698,
@@ -10108,6 +13523,15 @@
 "w": 230,
 "d": 300
 },
+"built": [
+{
+"from": 698,
+"ground": 6.4,
+"across": 208.8,
+"deep": 289.3,
+"tall": 27.9
+}
+],
 "periods": [
 {
 "from": 698,
@@ -10128,6 +13552,15 @@
 "w": 300,
 "d": 240
 },
+"built": [
+{
+"from": 901,
+"ground": 16.3,
+"across": 294.1,
+"deep": 236,
+"tall": 25.3
+}
+],
 "periods": [
 {
 "from": 901,
@@ -10147,6 +13580,15 @@
 "w": 220,
 "d": 230
 },
+"built": [
+{
+"from": 901,
+"ground": 6.5,
+"across": 209.7,
+"deep": 224.7,
+"tall": 26.6
+}
+],
 "periods": [
 {
 "from": 901,
@@ -10166,6 +13608,15 @@
 "w": 230,
 "d": 300
 },
+"built": [
+{
+"from": 901,
+"ground": 6.4,
+"across": 208.8,
+"deep": 289.3,
+"tall": 27.9
+}
+],
 "periods": [
 {
 "from": 901,
@@ -10180,7 +13631,19 @@
 "scene": "carthage2",
 "how": "houses"
 }
-]
+],
+"missing": [
+"end",
+"change",
+"area",
+"length",
+"width",
+"height",
+"count",
+"material",
+"color"
+],
+"front_known": false
 },
 {
 "id": "R37",
@@ -10244,6 +13707,22 @@
 "lon": 10.328005,
 "front": 209.8,
 "size": {},
+"built": [
+{
+"from": 200,
+"ground": 38.6,
+"across": 35,
+"deep": 38.5,
+"tall": 11.5
+},
+{
+"from": 600,
+"ground": 38.6,
+"across": 34.1,
+"deep": 37.3,
+"tall": 2.4
+}
+],
 "periods": [
 {
 "from": 200,
@@ -10266,6 +13745,15 @@
 "lon": 10.328005,
 "front": 209.8,
 "size": {},
+"built": [
+{
+"from": 901,
+"ground": 38.6,
+"across": 34.1,
+"deep": 37.3,
+"tall": 2.4
+}
+],
 "periods": [
 {
 "from": 901,
@@ -10275,7 +13763,24 @@
 ]
 }
 ],
-"drawn_as": []
+"drawn_as": [],
+"missing": [
+"start",
+"end",
+"change",
+"ruin",
+"before",
+"after",
+"length",
+"width",
+"height",
+"size",
+"count",
+"material",
+"color",
+"today"
+],
+"front_known": false
 },
 {
 "id": "R38",
@@ -10339,6 +13844,22 @@
 "lon": 10.327197,
 "front": 209.8,
 "size": {},
+"built": [
+{
+"from": 200,
+"ground": 51.7,
+"across": 35,
+"deep": 38.5,
+"tall": 11.5
+},
+{
+"from": 600,
+"ground": 51.7,
+"across": 34.1,
+"deep": 37.3,
+"tall": 2.4
+}
+],
 "periods": [
 {
 "from": 200,
@@ -10361,6 +13882,15 @@
 "lon": 10.327197,
 "front": 209.8,
 "size": {},
+"built": [
+{
+"from": 901,
+"ground": 51.7,
+"across": 34.1,
+"deep": 37.3,
+"tall": 2.4
+}
+],
 "periods": [
 {
 "from": 901,
@@ -10370,7 +13900,24 @@
 ]
 }
 ],
-"drawn_as": []
+"drawn_as": [],
+"missing": [
+"start",
+"end",
+"change",
+"ruin",
+"before",
+"after",
+"length",
+"width",
+"height",
+"size",
+"count",
+"material",
+"color",
+"today"
+],
+"front_known": false
 },
 {
 "id": "R39",
@@ -10433,6 +13980,22 @@
 "lon": 10.326905,
 "front": 209.8,
 "size": {},
+"built": [
+{
+"from": 150,
+"ground": 34.8,
+"across": 35,
+"deep": 38.5,
+"tall": 11.5
+},
+{
+"from": 600,
+"ground": 34.8,
+"across": 34.1,
+"deep": 37.3,
+"tall": 2.4
+}
+],
 "periods": [
 {
 "from": 150,
@@ -10455,6 +14018,15 @@
 "lon": 10.326905,
 "front": 209.8,
 "size": {},
+"built": [
+{
+"from": 901,
+"ground": 34.8,
+"across": 34.1,
+"deep": 37.3,
+"tall": 2.4
+}
+],
 "periods": [
 {
 "from": 901,
@@ -10464,7 +14036,24 @@
 ]
 }
 ],
-"drawn_as": []
+"drawn_as": [],
+"missing": [
+"start",
+"end",
+"change",
+"ruin",
+"before",
+"after",
+"length",
+"width",
+"height",
+"size",
+"count",
+"material",
+"color",
+"today"
+],
+"front_known": false
 },
 {
 "id": "R40",
@@ -10519,7 +14108,14 @@
 "value": "2,000 jars were found beside it",
 "url": "https://en.wikipedia.org/wiki/Fountain_with_a_thousand_amphorae",
 "page": "en/Fountain with a thousand amphorae",
-"quote": "Prior to the discovery, Alfred Louis Delattre had discovered in the immediate vicinity a pile of 2,000 amphoras, hence the name."
+"quote": "Prior to the discovery, Alfred Louis Delattre had discovered in the immediate vicinity a pile of 2,000 amphoras, hence the name.",
+"numbers": [
+{
+"value": 2000,
+"unit": "jars"
+}
+],
+"precision": "exact"
 },
 {
 "field": "change",
@@ -10553,6 +14149,15 @@
 "lon": 10.336178,
 "front": 151.4,
 "size": {},
+"built": [
+{
+"from": -29,
+"ground": 21.9,
+"across": 7.6,
+"deep": 23.3,
+"tall": 3.9
+}
+],
 "periods": [
 {
 "from": -29,
@@ -10562,7 +14167,21 @@
 ]
 }
 ],
-"drawn_as": []
+"drawn_as": [],
+"missing": [
+"start",
+"end",
+"ruin",
+"after",
+"area",
+"width",
+"height",
+"size",
+"material",
+"color",
+"place"
+],
+"front_known": false
 },
 {
 "id": "R41",
@@ -10625,6 +14244,22 @@
 "lon": 10.339198,
 "front": 119.8,
 "size": {},
+"built": [
+{
+"from": 150,
+"ground": 25.6,
+"across": 35,
+"deep": 38.5,
+"tall": 11.5
+},
+{
+"from": 600,
+"ground": 25.6,
+"across": 34.1,
+"deep": 37.3,
+"tall": 2.4
+}
+],
 "periods": [
 {
 "from": 150,
@@ -10647,6 +14282,15 @@
 "lon": 10.339198,
 "front": 119.8,
 "size": {},
+"built": [
+{
+"from": 901,
+"ground": 25.6,
+"across": 34.1,
+"deep": 37.3,
+"tall": 2.4
+}
+],
 "periods": [
 {
 "from": 901,
@@ -10656,7 +14300,24 @@
 ]
 }
 ],
-"drawn_as": []
+"drawn_as": [],
+"missing": [
+"start",
+"end",
+"change",
+"ruin",
+"before",
+"after",
+"length",
+"width",
+"height",
+"size",
+"count",
+"material",
+"color",
+"today"
+],
+"front_known": false
 },
 {
 "id": "R42",
@@ -10696,6 +14357,22 @@
 "lon": 10.317767,
 "front": 119.8,
 "size": {},
+"built": [
+{
+"from": 200,
+"ground": 21.2,
+"across": 35,
+"deep": 38.5,
+"tall": 11.5
+},
+{
+"from": 600,
+"ground": 21.2,
+"across": 34.1,
+"deep": 37.3,
+"tall": 2.4
+}
+],
 "periods": [
 {
 "from": 200,
@@ -10718,6 +14395,15 @@
 "lon": 10.317767,
 "front": 119.8,
 "size": {},
+"built": [
+{
+"from": 901,
+"ground": 21.2,
+"across": 34.1,
+"deep": 37.3,
+"tall": 2.4
+}
+],
 "periods": [
 {
 "from": 901,
@@ -10727,7 +14413,26 @@
 ]
 }
 ],
-"drawn_as": []
+"drawn_as": [],
+"missing": [
+"start",
+"end",
+"change",
+"ruin",
+"before",
+"after",
+"area",
+"length",
+"width",
+"height",
+"size",
+"count",
+"material",
+"color",
+"today",
+"place"
+],
+"front_known": false
 },
 {
 "id": "R43",
@@ -10781,7 +14486,24 @@
 }
 ],
 "model": [],
-"drawn_as": []
+"drawn_as": [],
+"missing": [
+"end",
+"change",
+"ruin",
+"before",
+"after",
+"area",
+"length",
+"width",
+"height",
+"size",
+"count",
+"material",
+"color",
+"place"
+],
+"front_known": false
 },
 {
 "id": "R44",
@@ -10819,7 +14541,25 @@
 }
 ],
 "model": [],
-"drawn_as": []
+"drawn_as": [],
+"missing": [
+"start",
+"end",
+"change",
+"ruin",
+"before",
+"after",
+"area",
+"length",
+"width",
+"height",
+"size",
+"count",
+"material",
+"color",
+"place"
+],
+"front_known": false
 },
 {
 "id": "R45",
@@ -10928,7 +14668,20 @@
 }
 ],
 "model": [],
-"drawn_as": []
+"drawn_as": [],
+"missing": [
+"end",
+"change",
+"ruin",
+"after",
+"area",
+"height",
+"size",
+"count",
+"color",
+"place"
+],
+"front_known": false
 },
 {
 "id": "R46",
@@ -11041,6 +14794,22 @@
 "lon": 10.330396,
 "front": 119.8,
 "size": {},
+"built": [
+{
+"from": 110,
+"ground": 18.6,
+"across": 35.3,
+"deep": 35.3,
+"tall": 0.5
+},
+{
+"from": 115,
+"ground": 18.6,
+"across": 35.3,
+"deep": 35.3,
+"tall": 10.2
+}
+],
 "periods": [
 {
 "from": 110,
@@ -11055,7 +14824,22 @@
 ]
 }
 ],
-"drawn_as": []
+"drawn_as": [],
+"missing": [
+"end",
+"change",
+"before",
+"after",
+"length",
+"width",
+"height",
+"size",
+"count",
+"material",
+"color",
+"place"
+],
+"front_known": false
 },
 {
 "id": "R47",
@@ -11084,7 +14868,26 @@
 }
 ],
 "model": [],
-"drawn_as": []
+"drawn_as": [],
+"missing": [
+"start",
+"end",
+"change",
+"ruin",
+"before",
+"after",
+"area",
+"length",
+"width",
+"height",
+"size",
+"count",
+"material",
+"color",
+"today",
+"place"
+],
+"front_known": false
 },
 {
 "id": "R48",
@@ -11192,6 +14995,29 @@
 "lon": 10.321927,
 "front": 119.8,
 "size": {},
+"built": [
+{
+"from": 165,
+"ground": 33.9,
+"across": 100,
+"deep": 118,
+"tall": 13.8
+},
+{
+"from": 180,
+"ground": 33.9,
+"across": 100,
+"deep": 118,
+"tall": 23.3
+},
+{
+"from": 399,
+"ground": 33.9,
+"across": 100,
+"deep": 118,
+"tall": 23.5
+}
+],
 "periods": [
 {
 "from": 165,
@@ -11211,7 +15037,21 @@
 ]
 }
 ],
-"drawn_as": []
+"drawn_as": [],
+"missing": [
+"end",
+"before",
+"area",
+"length",
+"width",
+"height",
+"size",
+"count",
+"material",
+"color",
+"place"
+],
+"front_known": false
 },
 {
 "id": "R49",
@@ -11269,6 +15109,15 @@
 "d": 20,
 "h": 6.6
 },
+"built": [
+{
+"from": 100,
+"ground": 6.9,
+"across": 14.2,
+"deep": 24.6,
+"tall": 12.7
+}
+],
 "periods": [
 {
 "from": 100,
@@ -11278,7 +15127,24 @@
 ]
 }
 ],
-"drawn_as": []
+"drawn_as": [],
+"missing": [
+"start",
+"end",
+"change",
+"ruin",
+"after",
+"area",
+"length",
+"width",
+"height",
+"size",
+"count",
+"material",
+"color",
+"place"
+],
+"front_known": false
 },
 {
 "id": "R50",
@@ -11314,7 +15180,25 @@
 }
 ],
 "model": [],
-"drawn_as": []
+"drawn_as": [],
+"missing": [
+"start",
+"end",
+"change",
+"before",
+"after",
+"area",
+"length",
+"width",
+"height",
+"size",
+"count",
+"material",
+"color",
+"today",
+"place"
+],
+"front_known": false
 },
 {
 "id": "R51",
@@ -11351,7 +15235,25 @@
 }
 ],
 "model": [],
-"drawn_as": []
+"drawn_as": [],
+"missing": [
+"start",
+"end",
+"change",
+"ruin",
+"after",
+"area",
+"length",
+"width",
+"height",
+"size",
+"count",
+"material",
+"color",
+"today",
+"place"
+],
+"front_known": false
 },
 {
 "id": "R52",
@@ -11387,7 +15289,25 @@
 }
 ],
 "model": [],
-"drawn_as": []
+"drawn_as": [],
+"missing": [
+"start",
+"end",
+"change",
+"before",
+"after",
+"area",
+"length",
+"width",
+"height",
+"size",
+"count",
+"material",
+"color",
+"today",
+"place"
+],
+"front_known": false
 },
 {
 "id": "R53",
@@ -11448,8 +15368,32 @@
 "lon": 10.32549,
 "front": 180.0,
 "size": {
-"r": 159
+"r": 171.5,
+"ri": 50
 },
+"built": [
+{
+"from": 186,
+"ground": 2.2,
+"across": 358.3,
+"deep": 353.4,
+"tall": 8.9
+},
+{
+"from": 200,
+"ground": 2.2,
+"across": 358.3,
+"deep": 353.4,
+"tall": 14.7
+},
+{
+"from": 698,
+"ground": 2.2,
+"across": 336.5,
+"deep": 329.5,
+"tall": 32.5
+}
+],
 "periods": [
 {
 "from": 186,
@@ -11469,7 +15413,24 @@
 ]
 }
 ],
-"drawn_as": []
+"drawn_as": [],
+"missing": [
+"end",
+"change",
+"ruin",
+"after",
+"area",
+"length",
+"width",
+"height",
+"size",
+"count",
+"material",
+"color",
+"today",
+"place"
+],
+"front_known": false
 },
 {
 "id": "R54",
@@ -11516,8 +15477,32 @@
 "lon": 10.32549,
 "front": 180.0,
 "size": {
-"r": 159
+"r": 171.5,
+"ri": 50
 },
+"built": [
+{
+"from": 186,
+"ground": 2.2,
+"across": 358.3,
+"deep": 353.4,
+"tall": 8.9
+},
+{
+"from": 200,
+"ground": 2.2,
+"across": 358.3,
+"deep": 353.4,
+"tall": 14.7
+},
+{
+"from": 698,
+"ground": 2.2,
+"across": 336.5,
+"deep": 329.5,
+"tall": 32.5
+}
+],
 "periods": [
 {
 "from": 186,
@@ -11537,7 +15522,25 @@
 ]
 }
 ],
-"drawn_as": []
+"drawn_as": [],
+"missing": [
+"end",
+"change",
+"ruin",
+"before",
+"after",
+"area",
+"length",
+"width",
+"height",
+"size",
+"count",
+"material",
+"color",
+"today",
+"place"
+],
+"front_known": false
 },
 {
 "id": "R55",
@@ -11584,8 +15587,32 @@
 "lon": 10.32549,
 "front": 180.0,
 "size": {
-"r": 159
+"r": 171.5,
+"ri": 50
 },
+"built": [
+{
+"from": 186,
+"ground": 2.2,
+"across": 358.3,
+"deep": 353.4,
+"tall": 8.9
+},
+{
+"from": 200,
+"ground": 2.2,
+"across": 358.3,
+"deep": 353.4,
+"tall": 14.7
+},
+{
+"from": 698,
+"ground": 2.2,
+"across": 336.5,
+"deep": 329.5,
+"tall": 32.5
+}
+],
 "periods": [
 {
 "from": 186,
@@ -11605,7 +15632,25 @@
 ]
 }
 ],
-"drawn_as": []
+"drawn_as": [],
+"missing": [
+"end",
+"change",
+"ruin",
+"before",
+"after",
+"area",
+"length",
+"width",
+"height",
+"size",
+"count",
+"material",
+"color",
+"today",
+"place"
+],
+"front_known": false
 },
 {
 "id": "R56",
@@ -11694,6 +15739,15 @@
 "w": 120,
 "d": 15
 },
+"built": [
+{
+"from": 30,
+"ground": 5.5,
+"across": 121,
+"deep": 16,
+"tall": 8.7
+}
+],
 "periods": [
 {
 "from": 30,
@@ -11713,6 +15767,15 @@
 "w": 84,
 "d": 14
 },
+"built": [
+{
+"from": 30,
+"ground": 1.7,
+"across": 85,
+"deep": 15,
+"tall": 8.5
+}
+],
 "periods": [
 {
 "from": 30,
@@ -11732,6 +15795,15 @@
 "w": 84,
 "d": 14
 },
+"built": [
+{
+"from": 30,
+"ground": 1.7,
+"across": 85,
+"deep": 15,
+"tall": 8.5
+}
+],
 "periods": [
 {
 "from": 30,
@@ -11751,6 +15823,15 @@
 "w": 70,
 "d": 14
 },
+"built": [
+{
+"from": 60,
+"ground": 7.6,
+"across": 71,
+"deep": 15,
+"tall": 8.5
+}
+],
 "periods": [
 {
 "from": 60,
@@ -11760,7 +15841,23 @@
 ]
 }
 ],
-"drawn_as": []
+"drawn_as": [],
+"missing": [
+"start",
+"end",
+"after",
+"area",
+"length",
+"width",
+"height",
+"size",
+"count",
+"material",
+"color",
+"today",
+"place"
+],
+"front_known": false
 },
 {
 "id": "R57",
@@ -11835,6 +15932,15 @@
 "lon": 10.317374,
 "front": 119.8,
 "size": {},
+"built": [
+{
+"from": 60,
+"ground": 23.4,
+"across": 51.8,
+"deep": 39.5,
+"tall": 18.3
+}
+],
 "periods": [
 {
 "from": 60,
@@ -11844,7 +15950,24 @@
 ]
 }
 ],
-"drawn_as": []
+"drawn_as": [],
+"missing": [
+"start",
+"end",
+"ruin",
+"before",
+"after",
+"area",
+"length",
+"width",
+"height",
+"size",
+"count",
+"color",
+"today",
+"place"
+],
+"front_known": false
 },
 {
 "id": "R58",
@@ -11905,6 +16028,15 @@
 "lon": 10.317374,
 "front": 119.8,
 "size": {},
+"built": [
+{
+"from": 60,
+"ground": 23.4,
+"across": 51.8,
+"deep": 39.5,
+"tall": 18.3
+}
+],
 "periods": [
 {
 "from": 60,
@@ -11914,7 +16046,23 @@
 ]
 }
 ],
-"drawn_as": []
+"drawn_as": [],
+"missing": [
+"start",
+"end",
+"change",
+"ruin",
+"before",
+"after",
+"area",
+"length",
+"width",
+"height",
+"size",
+"color",
+"place"
+],
+"front_known": false
 },
 {
 "id": "R59",
@@ -11959,7 +16107,25 @@
 }
 ],
 "model": [],
-"drawn_as": []
+"drawn_as": [],
+"missing": [
+"end",
+"change",
+"ruin",
+"before",
+"desc",
+"area",
+"length",
+"width",
+"height",
+"size",
+"count",
+"material",
+"color",
+"today",
+"place"
+],
+"front_known": false
 },
 {
 "id": "R60",
@@ -12009,6 +16175,15 @@
 "w": 30,
 "d": 22
 },
+"built": [
+{
+"from": 60,
+"ground": 39.1,
+"across": 28.8,
+"deep": 21.1,
+"tall": 18
+}
+],
 "periods": [
 {
 "from": 60,
@@ -12018,7 +16193,25 @@
 ]
 }
 ],
-"drawn_as": []
+"drawn_as": [],
+"missing": [
+"start",
+"end",
+"change",
+"ruin",
+"before",
+"area",
+"length",
+"width",
+"height",
+"size",
+"count",
+"material",
+"color",
+"today",
+"place"
+],
+"front_known": false
 },
 {
 "id": "R61",
@@ -12075,6 +16268,15 @@
 "w": 30,
 "d": 22
 },
+"built": [
+{
+"from": 100,
+"ground": 6.9,
+"across": 30,
+"deep": 22,
+"tall": 3.6
+}
+],
 "periods": [
 {
 "from": 100,
@@ -12084,7 +16286,24 @@
 ]
 }
 ],
-"drawn_as": []
+"drawn_as": [],
+"missing": [
+"start",
+"end",
+"change",
+"ruin",
+"after",
+"area",
+"length",
+"width",
+"height",
+"size",
+"count",
+"material",
+"color",
+"place"
+],
+"front_known": false
 },
 {
 "id": "R62",
@@ -12120,7 +16339,26 @@
 "scene": "carthage2",
 "how": "houses"
 }
-]
+],
+"missing": [
+"start",
+"end",
+"change",
+"ruin",
+"before",
+"after",
+"area",
+"length",
+"width",
+"height",
+"size",
+"count",
+"material",
+"color",
+"today",
+"place"
+],
+"front_known": false
 },
 {
 "id": "R63",
@@ -12149,7 +16387,26 @@
 }
 ],
 "model": [],
-"drawn_as": []
+"drawn_as": [],
+"missing": [
+"start",
+"end",
+"change",
+"ruin",
+"before",
+"after",
+"area",
+"length",
+"width",
+"height",
+"size",
+"count",
+"material",
+"color",
+"today",
+"place"
+],
+"front_known": false
 },
 {
 "id": "R64",
@@ -12204,7 +16461,25 @@
 "scene": "carthage2",
 "how": "wall"
 }
-]
+],
+"missing": [
+"end",
+"change",
+"ruin",
+"before",
+"after",
+"area",
+"length",
+"width",
+"height",
+"size",
+"count",
+"material",
+"color",
+"today",
+"place"
+],
+"front_known": false
 },
 {
 "id": "R65",
@@ -12275,7 +16550,23 @@
 "nl": "Jebel el Khaoui"
 },
 "model": [],
-"drawn_as": []
+"drawn_as": [],
+"missing": [
+"end",
+"change",
+"ruin",
+"before",
+"after",
+"area",
+"length",
+"width",
+"height",
+"size",
+"material",
+"color",
+"today"
+],
+"front_known": false
 },
 {
 "id": "R66",
@@ -12306,7 +16597,26 @@
 }
 ],
 "model": [],
-"drawn_as": []
+"drawn_as": [],
+"missing": [
+"start",
+"end",
+"change",
+"ruin",
+"before",
+"after",
+"area",
+"length",
+"width",
+"height",
+"size",
+"count",
+"material",
+"color",
+"today",
+"place"
+],
+"front_known": false
 },
 {
 "id": "R67",
@@ -12365,7 +16675,24 @@
 "scene": "carthage2",
 "how": "houses"
 }
-]
+],
+"missing": [
+"start",
+"end",
+"change",
+"ruin",
+"before",
+"after",
+"length",
+"width",
+"height",
+"size",
+"count",
+"material",
+"color",
+"today"
+],
+"front_known": false
 },
 {
 "id": "B01",
@@ -12564,8 +16891,8 @@
 "precision": "exact"
 },
 {
-"field": "count",
-"value": "Nine aisles (later 11) and 11 bays; the widest aisle is 12.80 metres",
+"field": "size",
+"value": "The widest aisle is 12.80 metres",
 "url": "https://fr.wikipedia.org/w/index.php?title=Basilique_de_Damous_El_Karita&oldid=240911334",
 "page": "fr/Basilique de Damous El Karita",
 "quote": "L'élément le plus massif du complexe est une église à neuf (puis onze) nefs, dont la plus large mesure 12.80 mètres et onze travées dont les piliers sont à chapiteaux corinthiens, les fûts des colonnes en marbre vert et les chapiteaux et bases en marbre blanc.",
@@ -12613,7 +16940,7 @@
 "precision": "approximate"
 },
 {
-"field": "count",
+"field": "size",
 "value": "Another building of the complex, 40 × 20 metres",
 "url": "https://www.persee.fr/doc/crai_0065-0536_1911_num_55_7_72905",
 "page": "web/Delattre 1911, Damous-el-Karita",
@@ -12630,7 +16957,7 @@
 "precision": "exact"
 },
 {
-"field": "count",
+"field": "size",
 "value": "On OpenHistoricalMap 92 × 49 metres",
 "url": "https://www.openhistoricalmap.org/#map=15/36.852/10.323",
 "page": "ohm/Carthage",
@@ -12642,6 +16969,20 @@
 49
 ],
 "unit": "m"
+}
+],
+"precision": "exact"
+},
+{
+"field": "count",
+"value": "Nine aisles (later 11) and 11 bays",
+"url": "https://fr.wikipedia.org/w/index.php?title=Basilique_de_Damous_El_Karita&oldid=240911334",
+"page": "fr/Basilique de Damous El Karita",
+"quote": "L'élément le plus massif du complexe est une église à neuf (puis onze) nefs, dont la plus large mesure 12.80 mètres et onze travées dont les piliers sont à chapiteaux corinthiens, les fûts des colonnes en marbre vert et les chapiteaux et bases en marbre blanc.",
+"numbers": [
+{
+"value": 11,
+"unit": "bays"
 }
 ],
 "precision": "exact"
@@ -12663,6 +17004,7 @@
 "quote": "L'identification de la basilique est complexe mais, à la suite des derniers travaux, certains auteurs en acceptent l'identification avec une basilique connue par les sources littéraires comme la basilica Fausti."
 }
 ],
+"choice": "Start: 390, for the late 4th century, not the 5th century of Duval.",
 "model": [
 {
 "scene": "carthage2",
@@ -12673,6 +17015,36 @@
 "lon": 10.331283,
 "front": 59.5,
 "size": {},
+"built": [
+{
+"from": 390,
+"ground": 40,
+"across": 49.2,
+"deep": 65.6,
+"tall": 8.1
+},
+{
+"from": 399,
+"ground": 40,
+"across": 57.6,
+"deep": 115.3,
+"tall": 22.5
+},
+{
+"from": 620,
+"ground": 40,
+"across": 57.6,
+"deep": 115.3,
+"tall": 19
+},
+{
+"from": 698,
+"ground": 40,
+"across": 56.9,
+"deep": 99.7,
+"tall": 18.9
+}
+],
 "periods": [
 {
 "from": 390,
@@ -12705,6 +17077,15 @@
 "lon": 10.331283,
 "front": 59.5,
 "size": {},
+"built": [
+{
+"from": 901,
+"ground": 40,
+"across": 56.9,
+"deep": 99.7,
+"tall": 18.9
+}
+],
 "periods": [
 {
 "from": 901,
@@ -12714,7 +17095,14 @@
 ]
 }
 ],
-"drawn_as": []
+"drawn_as": [],
+"missing": [
+"end",
+"ruin",
+"after",
+"height"
+],
+"front_known": false
 },
 {
 "id": "B02",
@@ -12840,8 +17228,8 @@
 "precision": "exact"
 },
 {
-"field": "count",
-"value": "16 columns, 1.60 metres from one to the next",
+"field": "size",
+"value": "The columns stand 1.60 metres from one to the next",
 "url": "https://fr.wikipedia.org/w/index.php?title=Basilique_de_Damous_El_Karita&oldid=240911334",
 "page": "fr/Basilique de Damous El Karita",
 "quote": "La crypte contenait seize colonnes de marbre rose, hautes de 3.45 mètres et distantes l'une de l'autre de 1.60 mètre, ainsi que des niches.",
@@ -12882,7 +17270,7 @@
 "quote": "Une seule colonne était intacte, les autres ayant été redressées par l'équipe de fouille."
 },
 {
-"field": "count",
+"field": "size",
 "value": "On OpenHistoricalMap 11 × 11 metres",
 "url": "https://www.openhistoricalmap.org/#map=15/36.852/10.323",
 "page": "ohm/Carthage",
@@ -12894,6 +17282,20 @@
 11
 ],
 "unit": "m"
+}
+],
+"precision": "exact"
+},
+{
+"field": "count",
+"value": "16 columns",
+"url": "https://fr.wikipedia.org/w/index.php?title=Basilique_de_Damous_El_Karita&oldid=240911334",
+"page": "fr/Basilique de Damous El Karita",
+"quote": "La crypte contenait seize colonnes de marbre rose, hautes de 3.45 mètres et distantes l'une de l'autre de 1.60 mètre, ainsi que des niches.",
+"numbers": [
+{
+"value": 16,
+"unit": "columns"
 }
 ],
 "precision": "exact"
@@ -12909,6 +17311,29 @@
 "lon": 10.330026,
 "front": 59.5,
 "size": {},
+"built": [
+{
+"from": 400,
+"ground": 41.5,
+"across": 18,
+"deep": 19.8,
+"tall": 7.5
+},
+{
+"from": 405,
+"ground": 41.5,
+"across": 33.6,
+"deep": 19,
+"tall": 13.7
+},
+{
+"from": 698,
+"ground": 41.5,
+"across": 18.7,
+"deep": 18.8,
+"tall": 14.7
+}
+],
 "periods": [
 {
 "from": 400,
@@ -12936,6 +17361,15 @@
 "lon": 10.330026,
 "front": 59.5,
 "size": {},
+"built": [
+{
+"from": 901,
+"ground": 41.5,
+"across": 18.7,
+"deep": 18.8,
+"tall": 14.7
+}
+],
 "periods": [
 {
 "from": 901,
@@ -12945,7 +17379,16 @@
 ]
 }
 ],
-"drawn_as": []
+"drawn_as": [],
+"missing": [
+"end",
+"ruin",
+"before",
+"after",
+"area",
+"width"
+],
+"front_known": false
 },
 {
 "id": "B03",
@@ -13053,7 +17496,14 @@
 "value": "Seven aisles and 13 bays",
 "url": "https://fr.wikipedia.org/w/index.php?title=Basilique_Majorum&oldid=241678189",
 "page": "fr/Basilique Majorum",
-"quote": "L'édifice retrouvé se composait de sept nefs et treize travées ; il a subi quelques transformations sous la domination byzantine."
+"quote": "L'édifice retrouvé se composait de sept nefs et treize travées ; il a subi quelques transformations sous la domination byzantine.",
+"numbers": [
+{
+"value": 13,
+"unit": "bays"
+}
+],
+"precision": "exact"
 },
 {
 "field": "today",
@@ -13063,7 +17513,7 @@
 "quote": "Surcreusé par les fouilles, il ne présente plus que des fûts de colonnes et quelques murs subsistants, peu impressionnants."
 },
 {
-"field": "count",
+"field": "size",
 "value": "On OpenHistoricalMap 91 × 85 metres",
 "url": "https://www.openhistoricalmap.org/#map=15/36.852/10.323",
 "page": "ohm/Carthage",
@@ -13090,7 +17540,17 @@
 }
 ],
 "model": [],
-"drawn_as": []
+"drawn_as": [],
+"missing": [
+"end",
+"area",
+"length",
+"width",
+"height",
+"material",
+"color"
+],
+"front_known": false
 },
 {
 "id": "B04",
@@ -13142,7 +17602,23 @@
 }
 ],
 "model": [],
-"drawn_as": []
+"drawn_as": [],
+"missing": [
+"end",
+"change",
+"ruin",
+"before",
+"after",
+"area",
+"length",
+"width",
+"height",
+"size",
+"material",
+"color",
+"place"
+],
+"front_known": false
 },
 {
 "id": "B05",
@@ -13231,6 +17707,22 @@
 "lon": 10.331199,
 "front": 59.5,
 "size": {},
+"built": [
+{
+"from": 430,
+"ground": 40,
+"across": 36.3,
+"deep": 40.9,
+"tall": 15.3
+},
+{
+"from": 698,
+"ground": 40,
+"across": 25.4,
+"deep": 40.8,
+"tall": 14.8
+}
+],
 "periods": [
 {
 "from": 430,
@@ -13253,6 +17745,15 @@
 "lon": 10.331199,
 "front": 59.5,
 "size": {},
+"built": [
+{
+"from": 901,
+"ground": 40,
+"across": 25.4,
+"deep": 40.8,
+"tall": 14.8
+}
+],
 "periods": [
 {
 "from": 901,
@@ -13262,7 +17763,21 @@
 ]
 }
 ],
-"drawn_as": []
+"drawn_as": [],
+"missing": [
+"start",
+"end",
+"change",
+"ruin",
+"before",
+"after",
+"area",
+"height",
+"size",
+"count",
+"place"
+],
+"front_known": false
 },
 {
 "id": "B06",
@@ -13324,6 +17839,36 @@
 "lon": 10.331283,
 "front": 59.5,
 "size": {},
+"built": [
+{
+"from": 390,
+"ground": 40,
+"across": 49.2,
+"deep": 65.6,
+"tall": 8.1
+},
+{
+"from": 399,
+"ground": 40,
+"across": 57.6,
+"deep": 115.3,
+"tall": 22.5
+},
+{
+"from": 620,
+"ground": 40,
+"across": 57.6,
+"deep": 115.3,
+"tall": 19
+},
+{
+"from": 698,
+"ground": 40,
+"across": 56.9,
+"deep": 99.7,
+"tall": 18.9
+}
+],
 "periods": [
 {
 "from": 390,
@@ -13356,6 +17901,15 @@
 "lon": 10.331283,
 "front": 59.5,
 "size": {},
+"built": [
+{
+"from": 901,
+"ground": 40,
+"across": 56.9,
+"deep": 99.7,
+"tall": 18.9
+}
+],
 "periods": [
 {
 "from": 901,
@@ -13365,7 +17919,23 @@
 ]
 }
 ],
-"drawn_as": []
+"drawn_as": [],
+"missing": [
+"start",
+"end",
+"change",
+"ruin",
+"after",
+"area",
+"length",
+"width",
+"height",
+"size",
+"count",
+"color",
+"place"
+],
+"front_known": false
 },
 {
 "id": "B07",
@@ -13422,6 +17992,15 @@
 "w": 24,
 "d": 16
 },
+"built": [
+{
+"from": 405,
+"ground": 40,
+"across": 25.2,
+"deep": 17.2,
+"tall": 8.6
+}
+],
 "periods": [
 {
 "from": 405,
@@ -13431,7 +18010,25 @@
 ]
 }
 ],
-"drawn_as": []
+"drawn_as": [],
+"missing": [
+"end",
+"change",
+"ruin",
+"before",
+"after",
+"area",
+"length",
+"width",
+"height",
+"size",
+"count",
+"material",
+"color",
+"today",
+"place"
+],
+"front_known": false
 },
 {
 "id": "B08",
@@ -13455,7 +18052,7 @@
 "quote": "Constitué de sept nefs, le monument était entouré d'un vaste cimetière."
 },
 "done": true,
-"imagined": "The height and the size of the colonnaded court are imagined. Drawn with seven aisles (another figure says five).",
+"imagined": "The height and the size of the colonnaded court are imagined. Drawn with seven aisles (another figure says five). The direction is from the source: the front to the gulf and the apse to the west.",
 "facts": [
 {
 "field": "start",
@@ -13557,11 +18154,17 @@
 },
 {
 "field": "desc",
-"value": "A large church on the edge of the sea outside the city grid; the identification is likely, not certain",
+"value": "On the edge of the site, on the plateau of Bordj Djedid by the sea, outside the street grid",
 "url": "https://en.wikipedia.org/wiki/Basilica_of_Saint-Cyprien",
 "page": "en/Basilica of Saint-Cyprien",
-"quote": "This identification, proposed at the time of the excavations, has been confirmed by most researchers, including Charles Saumagne, based on ancient texts.",
-"precision": "inferred"
+"quote": "The Basilica of Saint-Cyprien, also known as Basilica near Sainte-Monique, is a ruined Christian temple located on the edge of the Tunisian archaeological site of Carthage, on the Bordj Djedid plateau and the seafront.",
+"also": [
+{
+"url": "https://en.wikipedia.org/wiki/Basilica_of_Saint-Cyprien",
+"page": "en/Basilica of Saint-Cyprien",
+"quote": "Map of Roman Carthage with main monuments located: the basilica is outside the grid, on the right."
+}
+]
 },
 {
 "field": "desc",
@@ -13572,7 +18175,7 @@
 },
 {
 "field": "desc",
-"value": "The front faces the Gulf of Tunis",
+"value": "The church is oriented to the west, and its front looks over the Gulf of Tunis",
 "url": "https://en.wikipedia.org/wiki/Basilica_of_Saint-Cyprien",
 "page": "en/Basilica of Saint-Cyprien",
 "quote": "The basilica is a five-aisled edifice oriented to the west, The building's façade overlooked the Gulf of Tunis."
@@ -13649,14 +18252,14 @@
 },
 {
 "field": "count",
-"value": "Seven aisles and 14 bays over 61.60 metres",
+"value": "Seven aisles and 14 bays",
 "url": "https://en.wikipedia.org/wiki/Basilica_of_Saint-Cyprien",
 "page": "en/Basilica of Saint-Cyprien",
 "quote": "The quadratum populi consisted of seven large naves and fourteen bays stretching 61,60 meters in length.",
 "numbers": [
 {
-"value": 61.6,
-"unit": "m"
+"value": 14,
+"unit": "bays"
 }
 ],
 "precision": "exact"
@@ -13669,8 +18272,8 @@
 "quote": "The basilica is a five-aisled edifice oriented to the west, The building's façade overlooked the Gulf of Tunis."
 },
 {
-"field": "count",
-"value": "The middle aisle is wider than 11 metres",
+"field": "width",
+"value": "The middle aisle is more than 11 metres wide",
 "url": "https://en.wikipedia.org/wiki/Basilica_of_Saint-Cyprien",
 "page": "en/Basilica of Saint-Cyprien",
 "quote": "The central nave was over eleven meters wide, and an altar with a ciborium was located between the ninth and tenth bays.",
@@ -13683,8 +18286,8 @@
 "precision": "approximate"
 },
 {
-"field": "count",
-"value": "The cistern is 18 × 4.25 metres and 5 deep",
+"field": "size",
+"value": "The cistern is 18 × 4.25 metres and 5 metres deep",
 "url": "https://en.wikipedia.org/wiki/Basilica_of_Saint-Cyprien",
 "page": "en/Basilica of Saint-Cyprien",
 "quote": "This cistern, measuring 18 by 4.25 meters and five meters deep, was later used as a dwelling.",
@@ -13695,13 +18298,17 @@
 4.25
 ],
 "unit": "m"
+},
+{
+"value": 5,
+"unit": "m"
 }
 ],
 "precision": "exact"
 },
 {
 "field": "material",
-"value": "A wooden roof, and columns taken from older buildings",
+"value": "A wooden roof",
 "url": "https://en.wikipedia.org/wiki/Basilica_of_Saint-Cyprien",
 "page": "en/Basilica of Saint-Cyprien",
 "quote": "The building had a wooden roof frame."
@@ -13722,7 +18329,7 @@
 },
 {
 "field": "length",
-"value": "71.34 metres inside",
+"value": "71.34 metres inside (a second study)",
 "url": "https://www.persee.fr/doc/crai_0065-0536_1917_num_61_6_73922",
 "page": "web/Delattre 1917, basilique près de Sainte-Monique",
 "quote": "La longueur intérieure de l'édifice est de 71 m34.",
@@ -13742,7 +18349,7 @@
 "quote": "Le déblaiement montre nettement l'édifice sacré avec ses sept nefs séparées par six rangées de piliers."
 },
 {
-"field": "count",
+"field": "size",
 "value": "On OpenHistoricalMap 71 × 30 metres",
 "url": "https://www.openhistoricalmap.org/#map=15/36.852/10.323",
 "page": "ohm/Carthage",
@@ -13757,6 +18364,66 @@
 }
 ],
 "precision": "exact"
+},
+{
+"field": "desc",
+"value": "Most researchers accept that this is the basilica of Saint Cyprian",
+"url": "https://en.wikipedia.org/wiki/Basilica_of_Saint-Cyprien",
+"page": "en/Basilica of Saint-Cyprien",
+"quote": "This identification, proposed at the time of the excavations, has been confirmed by most researchers, including Charles Saumagne, based on ancient texts."
+},
+{
+"field": "size",
+"value": "The apse is 9.58 metres wide and 9.74 metres deep",
+"url": "https://en.wikipedia.org/wiki/Basilica_of_Saint-Cyprien",
+"page": "en/Basilica of Saint-Cyprien",
+"quote": "The monument was 81 meters long by 35,55 meters wide, for a total surface area of 2,500 square meters: it was divided between a building measuring 71,34 meters by 35,55 meters and an apse measuring 9,58 meters by 9,74 meters deep.",
+"numbers": [
+{
+"value": 9.58,
+"unit": "m"
+},
+{
+"value": 9.74,
+"unit": "m"
+}
+],
+"precision": "exact"
+},
+{
+"field": "desc",
+"value": "The apse is raised above the nave, has a stairway, and is held by five buttresses",
+"url": "https://en.wikipedia.org/wiki/Basilica_of_Saint-Cyprien",
+"page": "en/Basilica of Saint-Cyprien",
+"quote": "An apse, raised above the nave and equipped with a staircase, was reinforced by five buttresses and closed the monument."
+},
+{
+"field": "desc",
+"value": "The altar with its canopy stood between the ninth and the tenth bay",
+"url": "https://en.wikipedia.org/wiki/Basilica_of_Saint-Cyprien",
+"page": "en/Basilica of Saint-Cyprien",
+"quote": "The central nave was over eleven meters wide, and an altar with a ciborium was located between the ninth and tenth bays."
+},
+{
+"field": "size",
+"value": "The 14 bays are 61.60 metres long together",
+"url": "https://en.wikipedia.org/wiki/Basilica_of_Saint-Cyprien",
+"page": "en/Basilica of Saint-Cyprien",
+"quote": "The quadratum populi consisted of seven large naves and fourteen bays stretching 61,60 meters in length.",
+"numbers": [
+{
+"value": 61.6,
+"unit": "m"
+}
+],
+"precision": "exact"
+},
+{
+"field": "before",
+"value": "The church that was dug up followed an older building of the late 4th century",
+"url": "https://en.wikipedia.org/wiki/Basilica_of_Saint-Cyprien",
+"page": "en/Basilica of Saint-Cyprien",
+"quote": "The building whose ruins were excavated in the 20th century was the successor to a construction dating from the end of the 4th century, and was in use throughout Late antiquity, including the Vandal period and into the 6th century."
 }
 ],
 "morenames": [
@@ -13768,6 +18435,7 @@
 "quote": "The Basilica of Saint-Cyprien, also known as Basilica near Sainte-Monique, is a ruined Christian temple located on the edge of the Tunisian archaeological site of Carthage, on the Bordj Djedid plateau and the seafront."
 }
 ],
+"choice": "Aisles: seven, because two sources give seven and one of them counts six rows of piers; the five stands alone. Length: 71.34 metres for the hall, and the apse is outside that length, so that the whole is 81. The source is not clear here: 81 minus 71.34 is 9.66, close to the depth of the apse, but the 14 bays are only 61.60 long, which would leave the same 9.74 inside the hall. Which building: the source says that the church that was dug up followed an older one of the late 4th century, and gives no year for the change; the 3D shows the later one from 390 on.",
 "model": [
 {
 "scene": "carthage2",
@@ -13781,8 +18449,33 @@
 "w": 35.55,
 "d": 71.3,
 "h": 6.4,
-"nw": 11.2
+"nw": 11.2,
+"ap": 4.8,
+"court": 26
 },
+"built": [
+{
+"from": 390,
+"ground": 45.6,
+"across": 39.7,
+"deep": 71.9,
+"tall": 7.9
+},
+{
+"from": 399,
+"ground": 45.6,
+"across": 36.6,
+"deep": 102.8,
+"tall": 16.8
+},
+{
+"from": 698,
+"ground": 45.6,
+"across": 36.3,
+"deep": 76.9,
+"tall": 15.9
+}
+],
 "periods": [
 {
 "from": 390,
@@ -13813,8 +18506,19 @@
 "w": 35.55,
 "d": 71.3,
 "h": 6.4,
-"nw": 11.2
+"nw": 11.2,
+"ap": 4.8,
+"court": 26
 },
+"built": [
+{
+"from": 901,
+"ground": 45.6,
+"across": 36.3,
+"deep": 76.9,
+"tall": 15.9
+}
+],
 "periods": [
 {
 "from": 901,
@@ -13824,7 +18528,13 @@
 ]
 }
 ],
-"drawn_as": []
+"drawn_as": [],
+"missing": [
+"end",
+"height",
+"color"
+],
+"front_known": true
 },
 {
 "id": "B09",
@@ -13964,7 +18674,7 @@
 "precision": "exact"
 },
 {
-"field": "length",
+"field": "size",
 "value": "The whole complex is 40 × 31 metres",
 "url": "https://fr.wikipedia.org/w/index.php?title=Basilique_de_Dermech_I&oldid=235155304",
 "page": "fr/Basilique de Dermech I",
@@ -13995,7 +18705,7 @@
 "precision": "exact"
 },
 {
-"field": "count",
+"field": "size",
 "value": "The middle aisle is 8.35 metres, with double columns",
 "url": "https://fr.wikipedia.org/w/index.php?title=Basilique_de_Dermech_I&oldid=235155304",
 "page": "fr/Basilique de Dermech I",
@@ -14032,6 +18742,7 @@
 }
 ],
 "wikidata": "Q141285001",
+"choice": "Start: 430, between the two dates.",
 "wdnames": {
 "en": "Basilica of Dermech I"
 },
@@ -14045,6 +18756,29 @@
 "lon": 10.332193,
 "front": 299.8,
 "size": {},
+"built": [
+{
+"from": 430,
+"ground": 14,
+"across": 22,
+"deep": 39.9,
+"tall": 14.5
+},
+{
+"from": 550,
+"ground": 14,
+"across": 33.2,
+"deep": 39.9,
+"tall": 14.5
+},
+{
+"from": 698,
+"ground": 14,
+"across": 34.2,
+"deep": 39.8,
+"tall": 15.2
+}
+],
 "periods": [
 {
 "from": 430,
@@ -14072,6 +18806,15 @@
 "lon": 10.332193,
 "front": 299.8,
 "size": {},
+"built": [
+{
+"from": 901,
+"ground": 14,
+"across": 34.2,
+"deep": 39.8,
+"tall": 15.2
+}
+],
 "periods": [
 {
 "from": 901,
@@ -14081,7 +18824,13 @@
 ]
 }
 ],
-"drawn_as": []
+"drawn_as": [],
+"missing": [
+"end",
+"height",
+"count"
+],
+"front_known": false
 },
 {
 "id": "B10",
@@ -14212,6 +18961,29 @@
 "lon": 10.332193,
 "front": 299.8,
 "size": {},
+"built": [
+{
+"from": 430,
+"ground": 14,
+"across": 22,
+"deep": 39.9,
+"tall": 14.5
+},
+{
+"from": 550,
+"ground": 14,
+"across": 33.2,
+"deep": 39.9,
+"tall": 14.5
+},
+{
+"from": 698,
+"ground": 14,
+"across": 34.2,
+"deep": 39.8,
+"tall": 15.2
+}
+],
 "periods": [
 {
 "from": 430,
@@ -14239,6 +19011,15 @@
 "lon": 10.332193,
 "front": 299.8,
 "size": {},
+"built": [
+{
+"from": 901,
+"ground": 14,
+"across": 34.2,
+"deep": 39.8,
+"tall": 15.2
+}
+],
 "periods": [
 {
 "from": 901,
@@ -14248,7 +19029,20 @@
 ]
 }
 ],
-"drawn_as": []
+"drawn_as": [],
+"missing": [
+"end",
+"change",
+"ruin",
+"after",
+"area",
+"height",
+"size",
+"count",
+"today",
+"place"
+],
+"front_known": false
 },
 {
 "id": "B11",
@@ -14334,8 +19128,8 @@
 "precision": "exact"
 },
 {
-"field": "count",
-"value": "The middle aisle is 9.80 metres and the side aisles 4.10",
+"field": "size",
+"value": "The middle aisle is 9.80 metres",
 "url": "https://fr.wikipedia.org/w/index.php?title=Basilique_de_Dermech_I&oldid=235155304",
 "page": "fr/Basilique de Dermech I",
 "quote": "La nef centrale fait environ 9.80 m et la nef latérale 4.10 m.",
@@ -14353,8 +19147,23 @@
 "url": "https://fr.wikipedia.org/w/index.php?title=Basilique_de_Dermech_I&oldid=235155304",
 "page": "fr/Basilique de Dermech I",
 "quote": "L'édifice est méconnu car une partie se trouve sous les routes modernes et a néanmoins pu être daté du Ve siècle et de l'époque byzantine."
+},
+{
+"field": "size",
+"value": "The side aisles are 4.10 metres",
+"url": "https://fr.wikipedia.org/w/index.php?title=Basilique_de_Dermech_I&oldid=235155304",
+"page": "fr/Basilique de Dermech I",
+"quote": "La nef centrale fait environ 9.80 m et la nef latérale 4.10 m.",
+"numbers": [
+{
+"value": 4.1,
+"unit": "m"
 }
 ],
+"precision": "exact"
+}
+],
+"choice": "Length: 30 metres (Picard), not 20.",
 "model": [
 {
 "scene": "carthage2",
@@ -14368,8 +19177,25 @@
 "w": 18,
 "d": 30,
 "h": 5.6,
-"nw": 9.8
+"nw": 9.8,
+"ap": 3.6
 },
+"built": [
+{
+"from": 480,
+"ground": 20.1,
+"across": 19,
+"deep": 34.5,
+"tall": 14.2
+},
+{
+"from": 698,
+"ground": 20.1,
+"across": 18.8,
+"deep": 34.4,
+"tall": 14.5
+}
+],
 "periods": [
 {
 "from": 480,
@@ -14395,8 +19221,18 @@
 "w": 18,
 "d": 30,
 "h": 5.6,
-"nw": 9.8
+"nw": 9.8,
+"ap": 3.6
 },
+"built": [
+{
+"from": 901,
+"ground": 20.1,
+"across": 18.8,
+"deep": 34.4,
+"tall": 14.5
+}
+],
 "periods": [
 {
 "from": 901,
@@ -14406,7 +19242,20 @@
 ]
 }
 ],
-"drawn_as": []
+"drawn_as": [],
+"missing": [
+"end",
+"ruin",
+"before",
+"after",
+"area",
+"height",
+"count",
+"material",
+"color",
+"place"
+],
+"front_known": false
 },
 {
 "id": "B12",
@@ -14512,8 +19361,25 @@
 "w": 17.5,
 "d": 46.5,
 "h": 5.4,
-"nw": 8.6
+"nw": 8.6,
+"ap": 3.4
 },
+"built": [
+{
+"from": 520,
+"ground": 15.9,
+"across": 18.5,
+"deep": 54.1,
+"tall": 13.5
+},
+{
+"from": 698,
+"ground": 15.9,
+"across": 18.3,
+"deep": 50.7,
+"tall": 15
+}
+],
 "periods": [
 {
 "from": 520,
@@ -14539,8 +19405,18 @@
 "w": 17.5,
 "d": 46.5,
 "h": 5.4,
-"nw": 8.6
+"nw": 8.6,
+"ap": 3.4
 },
+"built": [
+{
+"from": 901,
+"ground": 15.9,
+"across": 18.3,
+"deep": 50.7,
+"tall": 15
+}
+],
 "periods": [
 {
 "from": 901,
@@ -14550,7 +19426,21 @@
 ]
 }
 ],
-"drawn_as": []
+"drawn_as": [],
+"missing": [
+"start",
+"end",
+"before",
+"after",
+"area",
+"height",
+"size",
+"count",
+"material",
+"color",
+"place"
+],
+"front_known": false
 },
 {
 "id": "B13",
@@ -14679,6 +19569,29 @@
 "d": 36,
 "nw": 9.4
 },
+"built": [
+{
+"from": 540,
+"ground": 7.7,
+"across": 29.2,
+"deep": 36.6,
+"tall": 7.9
+},
+{
+"from": 550,
+"ground": 7.7,
+"across": 26,
+"deep": 44.7,
+"tall": 15.7
+},
+{
+"from": 698,
+"ground": 7.7,
+"across": 25.8,
+"deep": 40.7,
+"tall": 14.8
+}
+],
 "periods": [
 {
 "from": 540,
@@ -14710,6 +19623,15 @@
 "d": 36,
 "nw": 9.4
 },
+"built": [
+{
+"from": 901,
+"ground": 7.7,
+"across": 25.8,
+"deep": 40.7,
+"tall": 14.8
+}
+],
 "periods": [
 {
 "from": 901,
@@ -14719,7 +19641,18 @@
 ]
 }
 ],
-"drawn_as": []
+"drawn_as": [],
+"missing": [
+"end",
+"length",
+"width",
+"height",
+"size",
+"count",
+"material",
+"color"
+],
+"front_known": false
 },
 {
 "id": "B14",
@@ -14784,6 +19717,15 @@
 "d": 30,
 "nw": 9
 },
+"built": [
+{
+"from": 385,
+"ground": 7.7,
+"across": 21,
+"deep": 34.7,
+"tall": 15.6
+}
+],
 "periods": [
 {
 "from": 385,
@@ -14793,7 +19735,24 @@
 ]
 }
 ],
-"drawn_as": []
+"drawn_as": [],
+"missing": [
+"end",
+"change",
+"ruin",
+"before",
+"area",
+"length",
+"width",
+"height",
+"size",
+"count",
+"material",
+"color",
+"today",
+"place"
+],
+"front_known": false
 },
 {
 "id": "B15",
@@ -14875,6 +19834,22 @@
 "lon": 10.324918,
 "front": 209.8,
 "size": {},
+"built": [
+{
+"from": 370,
+"ground": 9.6,
+"across": 35,
+"deep": 38.5,
+"tall": 11.5
+},
+{
+"from": 600,
+"ground": 9.6,
+"across": 34.1,
+"deep": 37.3,
+"tall": 2.4
+}
+],
 "periods": [
 {
 "from": 370,
@@ -14897,6 +19872,15 @@
 "lon": 10.324918,
 "front": 209.8,
 "size": {},
+"built": [
+{
+"from": 901,
+"ground": 9.6,
+"across": 34.1,
+"deep": 37.3,
+"tall": 2.4
+}
+],
 "periods": [
 {
 "from": 901,
@@ -14906,7 +19890,23 @@
 ]
 }
 ],
-"drawn_as": []
+"drawn_as": [],
+"missing": [
+"end",
+"change",
+"ruin",
+"before",
+"after",
+"area",
+"length",
+"width",
+"height",
+"size",
+"count",
+"material",
+"place"
+],
+"front_known": false
 },
 {
 "id": "B16",
@@ -14923,7 +19923,8 @@
 "q": "Q89482378",
 "url": "https://www.wikidata.org/wiki/Q89482378",
 "page": "Wikidata Q89482378",
-"quote": "Asterius Chapel: coordinate location 36.854543, 10.33255"
+"quote": "Asterius Chapel: coordinate location 36.854543, 10.33255",
+"far": "The 3D stands 534 metres from this point. See imagined and choice."
 },
 "proof": {
 "url": "https://en.wikipedia.org/wiki/Asterius_Chapel",
@@ -15069,6 +20070,7 @@
 }
 ],
 "wikidata": "Q89482378",
+"choice": "Place: the point of Wikidata is where the chapel stands today, after it was moved. The 3D puts it on the Saïda plateau, where it was found; the exact spot there is not known.",
 "wdnames": {
 "en": "Asterius Chapel",
 "fr": "chapelle d'Astérius",
@@ -15087,6 +20089,22 @@
 "w": 3,
 "d": 6.6
 },
+"built": [
+{
+"from": 586,
+"ground": 43.3,
+"across": 4.4,
+"deep": 10.3,
+"tall": 3.8
+},
+{
+"from": 698,
+"ground": 43.3,
+"across": 4.4,
+"deep": 10.3,
+"tall": 2.2
+}
+],
 "periods": [
 {
 "from": 586,
@@ -15112,6 +20130,15 @@
 "w": 3,
 "d": 6.6
 },
+"built": [
+{
+"from": 901,
+"ground": 43.3,
+"across": 4.4,
+"deep": 10.3,
+"tall": 2.2
+}
+],
 "periods": [
 {
 "from": 901,
@@ -15121,7 +20148,17 @@
 ]
 }
 ],
-"drawn_as": []
+"drawn_as": [],
+"missing": [
+"end",
+"ruin",
+"after",
+"area",
+"size",
+"count",
+"color"
+],
+"front_known": false
 },
 {
 "id": "B17",
@@ -15220,6 +20257,22 @@
 "w": 4,
 "d": 6.5
 },
+"built": [
+{
+"from": 560,
+"ground": 7.5,
+"across": 5.4,
+"deep": 10.2,
+"tall": 3.8
+},
+{
+"from": 698,
+"ground": 7.5,
+"across": 5.4,
+"deep": 10.2,
+"tall": 2.2
+}
+],
 "periods": [
 {
 "from": 560,
@@ -15245,6 +20298,15 @@
 "w": 4,
 "d": 6.5
 },
+"built": [
+{
+"from": 901,
+"ground": 7.5,
+"across": 5.4,
+"deep": 10.2,
+"tall": 2.2
+}
+],
 "periods": [
 {
 "from": 901,
@@ -15254,7 +20316,23 @@
 ]
 }
 ],
-"drawn_as": []
+"drawn_as": [],
+"missing": [
+"start",
+"end",
+"ruin",
+"before",
+"after",
+"area",
+"height",
+"size",
+"count",
+"material",
+"color",
+"today",
+"place"
+],
+"front_known": false
 },
 {
 "id": "B18",
@@ -15315,6 +20393,22 @@
 "lon": 10.332979,
 "front": 299.8,
 "size": {},
+"built": [
+{
+"from": 540,
+"ground": 19.2,
+"across": 30.6,
+"deep": 30.6,
+"tall": 9.1
+},
+{
+"from": 698,
+"ground": 19.2,
+"across": 29.5,
+"deep": 31.6,
+"tall": 14.5
+}
+],
 "periods": [
 {
 "from": 540,
@@ -15337,6 +20431,15 @@
 "lon": 10.332979,
 "front": 299.8,
 "size": {},
+"built": [
+{
+"from": 901,
+"ground": 19.2,
+"across": 29.5,
+"deep": 31.6,
+"tall": 14.5
+}
+],
 "periods": [
 {
 "from": 901,
@@ -15346,7 +20449,25 @@
 ]
 }
 ],
-"drawn_as": []
+"drawn_as": [],
+"missing": [
+"start",
+"end",
+"change",
+"before",
+"after",
+"area",
+"length",
+"width",
+"height",
+"size",
+"count",
+"material",
+"color",
+"today",
+"place"
+],
+"front_known": false
 },
 {
 "id": "B19",
@@ -15423,7 +20544,7 @@
 "precision": "exact"
 },
 {
-"field": "count",
+"field": "size",
 "value": "Each side aisle is 6.80 metres",
 "url": "https://www.persee.fr/doc/crai_0065-0536_1923_num_67_5_74875",
 "page": "web/Delattre 1923, Bir-el-Knissia",
@@ -15470,6 +20591,22 @@
 "d": 46.6,
 "nw": 12
 },
+"built": [
+{
+"from": 420,
+"ground": 5.6,
+"across": 26.6,
+"deep": 52.5,
+"tall": 16.4
+},
+{
+"from": 698,
+"ground": 5.6,
+"across": 26.4,
+"deep": 52.4,
+"tall": 14.8
+}
+],
 "periods": [
 {
 "from": 420,
@@ -15496,6 +20633,15 @@
 "d": 46.6,
 "nw": 12
 },
+"built": [
+{
+"from": 901,
+"ground": 5.6,
+"across": 26.4,
+"deep": 52.4,
+"tall": 14.8
+}
+],
 "periods": [
 {
 "from": 901,
@@ -15505,7 +20651,21 @@
 ]
 }
 ],
-"drawn_as": []
+"drawn_as": [],
+"missing": [
+"start",
+"end",
+"change",
+"ruin",
+"before",
+"after",
+"height",
+"count",
+"material",
+"color",
+"today"
+],
+"front_known": true
 },
 {
 "id": "B20",
@@ -15548,7 +20708,7 @@
 "precision": "exact"
 },
 {
-"field": "count",
+"field": "size",
 "value": "Each small apse is 4.60 metres across",
 "url": "https://www.persee.fr/doc/crai_0065-0536_1929_num_73_1_75695",
 "page": "web/Delattre 1929, Bir-Ftouha",
@@ -15570,7 +20730,23 @@
 }
 ],
 "model": [],
-"drawn_as": []
+"drawn_as": [],
+"missing": [
+"start",
+"end",
+"ruin",
+"before",
+"after",
+"area",
+"width",
+"height",
+"count",
+"material",
+"color",
+"today",
+"place"
+],
+"front_known": false
 },
 {
 "id": "B21",
@@ -15606,7 +20782,26 @@
 }
 ],
 "model": [],
-"drawn_as": []
+"drawn_as": [],
+"missing": [
+"start",
+"end",
+"change",
+"ruin",
+"before",
+"after",
+"area",
+"length",
+"width",
+"height",
+"size",
+"count",
+"material",
+"color",
+"today",
+"place"
+],
+"front_known": false
 },
 {
 "id": "B22",
@@ -15635,7 +20830,26 @@
 }
 ],
 "model": [],
-"drawn_as": []
+"drawn_as": [],
+"missing": [
+"start",
+"end",
+"change",
+"ruin",
+"before",
+"after",
+"area",
+"length",
+"width",
+"height",
+"size",
+"count",
+"material",
+"color",
+"today",
+"place"
+],
+"front_known": false
 },
 {
 "id": "B23",
@@ -15700,6 +20914,15 @@
 "w": 6,
 "d": 9
 },
+"built": [
+{
+"from": 370,
+"ground": 45.6,
+"across": 7.4,
+"deep": 12.7,
+"tall": 3.8
+}
+],
 "periods": [
 {
 "from": 370,
@@ -15709,7 +20932,24 @@
 ]
 }
 ],
-"drawn_as": []
+"drawn_as": [],
+"missing": [
+"end",
+"change",
+"ruin",
+"before",
+"area",
+"length",
+"width",
+"height",
+"size",
+"count",
+"material",
+"color",
+"today",
+"place"
+],
+"front_known": false
 },
 {
 "id": "B24",
@@ -15766,6 +21006,15 @@
 "w": 22,
 "d": 20
 },
+"built": [
+{
+"from": 444,
+"ground": 35.2,
+"across": 15.1,
+"deep": 13.5,
+"tall": 14.6
+}
+],
 "periods": [
 {
 "from": 444,
@@ -15785,6 +21034,15 @@
 "w": 20,
 "d": 18
 },
+"built": [
+{
+"from": 444,
+"ground": 51.3,
+"across": 14.2,
+"deep": 15.1,
+"tall": 14.4
+}
+],
 "periods": [
 {
 "from": 444,
@@ -15794,7 +21052,25 @@
 ]
 }
 ],
-"drawn_as": []
+"drawn_as": [],
+"missing": [
+"end",
+"change",
+"ruin",
+"before",
+"after",
+"area",
+"length",
+"width",
+"height",
+"size",
+"count",
+"material",
+"color",
+"today",
+"place"
+],
+"front_known": false
 },
 {
 "id": "B25",
@@ -15851,6 +21127,15 @@
 "w": 22,
 "d": 80
 },
+"built": [
+{
+"from": 600,
+"ground": 6.4,
+"across": 20,
+"deep": 78.3,
+"tall": 14.2
+}
+],
 "periods": [
 {
 "from": 600,
@@ -15860,7 +21145,25 @@
 ]
 }
 ],
-"drawn_as": []
+"drawn_as": [],
+"missing": [
+"end",
+"change",
+"ruin",
+"before",
+"after",
+"area",
+"length",
+"width",
+"height",
+"size",
+"count",
+"material",
+"color",
+"today",
+"place"
+],
+"front_known": false
 },
 {
 "id": "B26",
@@ -15932,8 +21235,32 @@
 "lon": 10.32549,
 "front": 180.0,
 "size": {
-"r": 159
+"r": 171.5,
+"ri": 50
 },
+"built": [
+{
+"from": 186,
+"ground": 2.2,
+"across": 358.3,
+"deep": 353.4,
+"tall": 8.9
+},
+{
+"from": 200,
+"ground": 2.2,
+"across": 358.3,
+"deep": 353.4,
+"tall": 14.7
+},
+{
+"from": 698,
+"ground": 2.2,
+"across": 336.5,
+"deep": 329.5,
+"tall": 32.5
+}
+],
 "periods": [
 {
 "from": 186,
@@ -15953,7 +21280,25 @@
 ]
 }
 ],
-"drawn_as": []
+"drawn_as": [],
+"missing": [
+"end",
+"change",
+"before",
+"after",
+"desc",
+"area",
+"length",
+"width",
+"height",
+"size",
+"count",
+"material",
+"color",
+"today",
+"place"
+],
+"front_known": false
 },
 {
 "id": "B27",
@@ -16014,7 +21359,7 @@
 "precision": "exact"
 },
 {
-"field": "count",
+"field": "size",
 "value": "The mosaic is 1.08 × 1.02 metres",
 "url": "https://fr.wikipedia.org/w/index.php?title=Mosa%C3%AFque_de_la_Dame_de_Carthage&oldid=222260352",
 "page": "fr/Mosaïque de la Dame de Carthage",
@@ -16069,6 +21414,22 @@
 "lon": 10.335897,
 "front": 209.8,
 "size": {},
+"built": [
+{
+"from": 440,
+"ground": 42.6,
+"across": 35,
+"deep": 38.5,
+"tall": 11.5
+},
+{
+"from": 698,
+"ground": 42.6,
+"across": 34.1,
+"deep": 37.3,
+"tall": 2.4
+}
+],
 "periods": [
 {
 "from": 440,
@@ -16091,6 +21452,15 @@
 "lon": 10.335897,
 "front": 209.8,
 "size": {},
+"built": [
+{
+"from": 901,
+"ground": 42.6,
+"across": 34.1,
+"deep": 37.3,
+"tall": 2.4
+}
+],
 "periods": [
 {
 "from": 901,
@@ -16100,7 +21470,21 @@
 ]
 }
 ],
-"drawn_as": []
+"drawn_as": [],
+"missing": [
+"end",
+"ruin",
+"before",
+"after",
+"desc",
+"area",
+"length",
+"width",
+"height",
+"count",
+"place"
+],
+"front_known": false
 },
 {
 "id": "B28",
@@ -16134,7 +21518,14 @@
 "value": "14,000 pieces of inscriptions by 1892",
 "url": "https://fr.wikipedia.org/w/index.php?title=Basilique_de_Damous_El_Karita&oldid=240911334",
 "page": "fr/Basilique de Damous El Karita",
-"quote": "L'objectif essentiel est alors de récupérer des inscriptions funéraires chrétiennes dont les fragments retrouvés se comptent par milliers : le décompte fait dès 1892 évoque 14000 fragments."
+"quote": "L'objectif essentiel est alors de récupérer des inscriptions funéraires chrétiennes dont les fragments retrouvés se comptent par milliers : le décompte fait dès 1892 évoque 14000 fragments.",
+"numbers": [
+{
+"value": 14000,
+"unit": "pieces"
+}
+],
+"precision": "exact"
 },
 {
 "field": "today",
@@ -16157,6 +21548,15 @@
 "w": 30,
 "d": 84
 },
+"built": [
+{
+"from": 390,
+"ground": 36.6,
+"across": 29.3,
+"deep": 82.6,
+"tall": 14.6
+}
+],
 "periods": [
 {
 "from": 390,
@@ -16176,6 +21576,15 @@
 "w": 60,
 "d": 24
 },
+"built": [
+{
+"from": 390,
+"ground": 39.7,
+"across": 58.6,
+"deep": 24.9,
+"tall": 12.9
+}
+],
 "periods": [
 {
 "from": 390,
@@ -16196,6 +21605,15 @@
 "w": 30,
 "d": 84
 },
+"built": [
+{
+"from": 901,
+"ground": 36.6,
+"across": 29.3,
+"deep": 82.6,
+"tall": 14.6
+}
+],
 "periods": [
 {
 "from": 901,
@@ -16215,6 +21633,15 @@
 "w": 60,
 "d": 24
 },
+"built": [
+{
+"from": 901,
+"ground": 39.7,
+"across": 58.6,
+"deep": 24.9,
+"tall": 12.9
+}
+],
 "periods": [
 {
 "from": 901,
@@ -16224,7 +21651,24 @@
 ]
 }
 ],
-"drawn_as": []
+"drawn_as": [],
+"missing": [
+"start",
+"end",
+"change",
+"ruin",
+"before",
+"after",
+"area",
+"length",
+"width",
+"height",
+"size",
+"material",
+"color",
+"place"
+],
+"front_known": false
 },
 {
 "id": "I01",
@@ -16318,6 +21762,22 @@
 "lon": 10.336459,
 "front": 151.4,
 "size": {},
+"built": [
+{
+"from": 901,
+"ground": 36.8,
+"across": 73.1,
+"deep": 73.1,
+"tall": 10.4
+},
+{
+"from": 1270,
+"ground": 36.8,
+"across": 73.1,
+"deep": 73.1,
+"tall": 15.5
+}
+],
 "periods": [
 {
 "from": 901,
@@ -16335,6 +21795,15 @@
 "lon": 10.336459,
 "front": 151.4,
 "size": {},
+"built": [
+{
+"from": 1271,
+"ground": 36.8,
+"across": 65.7,
+"deep": 71.1,
+"tall": 14.7
+}
+],
 "periods": [
 {
 "from": 1271,
@@ -16344,7 +21813,22 @@
 ]
 }
 ],
-"drawn_as": []
+"drawn_as": [],
+"missing": [
+"end",
+"after",
+"area",
+"length",
+"width",
+"height",
+"size",
+"count",
+"material",
+"color",
+"today",
+"place"
+],
+"front_known": false
 },
 {
 "id": "I02",
@@ -16420,6 +21904,15 @@
 "w": 300,
 "d": 240
 },
+"built": [
+{
+"from": 698,
+"ground": 16.3,
+"across": 294.1,
+"deep": 236,
+"tall": 25.3
+}
+],
 "periods": [
 {
 "from": 698,
@@ -16439,6 +21932,15 @@
 "w": 220,
 "d": 230
 },
+"built": [
+{
+"from": 698,
+"ground": 6.5,
+"across": 209.7,
+"deep": 224.7,
+"tall": 26.6
+}
+],
 "periods": [
 {
 "from": 698,
@@ -16458,6 +21960,15 @@
 "w": 230,
 "d": 300
 },
+"built": [
+{
+"from": 698,
+"ground": 6.4,
+"across": 208.8,
+"deep": 289.3,
+"tall": 27.9
+}
+],
 "periods": [
 {
 "from": 698,
@@ -16478,6 +21989,15 @@
 "w": 20,
 "d": 20
 },
+"built": [
+{
+"from": 1500,
+"ground": 8,
+"across": 20,
+"deep": 20,
+"tall": 15
+}
+],
 "periods": [
 {
 "from": 1500,
@@ -16504,6 +22024,15 @@
 "d": 26,
 "h": 4.4
 },
+"built": [
+{
+"from": 1500,
+"ground": 8,
+"across": 26,
+"deep": 26.7,
+"tall": 5.9
+}
+],
 "periods": [
 {
 "from": 1500,
@@ -16524,6 +22053,15 @@
 "w": 300,
 "d": 240
 },
+"built": [
+{
+"from": 901,
+"ground": 16.3,
+"across": 294.1,
+"deep": 236,
+"tall": 25.3
+}
+],
 "periods": [
 {
 "from": 901,
@@ -16543,6 +22081,15 @@
 "w": 220,
 "d": 230
 },
+"built": [
+{
+"from": 901,
+"ground": 6.5,
+"across": 209.7,
+"deep": 224.7,
+"tall": 26.6
+}
+],
 "periods": [
 {
 "from": 901,
@@ -16562,6 +22109,15 @@
 "w": 230,
 "d": 300
 },
+"built": [
+{
+"from": 901,
+"ground": 6.4,
+"across": 208.8,
+"deep": 289.3,
+"tall": 27.9
+}
+],
 "periods": [
 {
 "from": 901,
@@ -16576,7 +22132,23 @@
 "scene": "carthage3",
 "how": "houses"
 }
-]
+],
+"missing": [
+"end",
+"ruin",
+"after",
+"area",
+"length",
+"width",
+"height",
+"size",
+"count",
+"material",
+"color",
+"today",
+"place"
+],
+"front_known": false
 },
 {
 "id": "I03",
@@ -16638,14 +22210,28 @@
 "value": "Al-Idrisi (12th century): at least 24 cisterns in one row",
 "url": "https://en.wikipedia.org/wiki/Cisterns_of_La_Malga",
 "page": "en/Cisterns of La Malga",
-"quote": "According to Al Idrisi, there were at least 24 cisterns in a single line, each with a length of 130 pace and a width of 26 pace - though Henri Saladin considered this width too high."
+"quote": "According to Al Idrisi, there were at least 24 cisterns in a single line, each with a length of 130 pace and a width of 26 pace - though Henri Saladin considered this width too high.",
+"numbers": [
+{
+"value": 24,
+"unit": "cisterns"
+}
+],
+"precision": "approximate"
 },
 {
 "field": "count",
 "value": "Falbe: 15 cisterns, and four ruined ones to the west of them",
 "url": "https://en.wikipedia.org/wiki/Cisterns_of_La_Malga",
 "page": "en/Cisterns of La Malga",
-"quote": "According to Christian Tuxen Falbe, there were fifteen cisterns which were 430 ft (130 m) in width and four ruined cisterns a little to the west and each of these nineteen cisterns had a length of 300 ft (91 m)."
+"quote": "According to Christian Tuxen Falbe, there were fifteen cisterns which were 430 ft (130 m) in width and four ruined cisterns a little to the west and each of these nineteen cisterns had a length of 300 ft (91 m).",
+"numbers": [
+{
+"value": 15,
+"unit": "cisterns"
+}
+],
+"precision": "exact"
 },
 {
 "field": "length",
@@ -16686,6 +22272,22 @@
 "lon": 10.318912,
 "front": 119.8,
 "size": {},
+"built": [
+{
+"from": 60,
+"ground": 25.8,
+"across": 123.9,
+"deep": 102,
+"tall": 6.9
+},
+{
+"from": 100,
+"ground": 25.8,
+"across": 128.4,
+"deep": 102,
+"tall": 6.9
+}
+],
 "periods": [
 {
 "from": 60,
@@ -16713,6 +22315,15 @@
 "lon": 10.318912,
 "front": 119.8,
 "size": {},
+"built": [
+{
+"from": 901,
+"ground": 25.8,
+"across": 128.4,
+"deep": 102,
+"tall": 6.9
+}
+],
 "periods": [
 {
 "from": 901,
@@ -16727,7 +22338,20 @@
 "scene": "carthage3",
 "how": "houses"
 }
-]
+],
+"missing": [
+"end",
+"ruin",
+"after",
+"area",
+"width",
+"height",
+"size",
+"material",
+"color",
+"place"
+],
+"front_known": false
 },
 {
 "id": "I04",
@@ -16790,7 +22414,24 @@
 "scene": "carthage3",
 "how": "houses"
 }
-]
+],
+"missing": [
+"end",
+"change",
+"ruin",
+"after",
+"area",
+"length",
+"width",
+"height",
+"size",
+"count",
+"material",
+"color",
+"today",
+"place"
+],
+"front_known": false
 },
 {
 "id": "I05",
@@ -16846,7 +22487,24 @@
 "scene": "carthage3",
 "how": "houses"
 }
-]
+],
+"missing": [
+"end",
+"change",
+"ruin",
+"after",
+"area",
+"length",
+"width",
+"height",
+"size",
+"count",
+"material",
+"color",
+"today",
+"place"
+],
+"front_known": false
 },
 {
 "id": "I06",
@@ -16906,6 +22564,15 @@
 "w": 20,
 "d": 20
 },
+"built": [
+{
+"from": 1850,
+"ground": 8.3,
+"across": 20,
+"deep": 20,
+"tall": 17
+}
+],
 "periods": [
 {
 "from": 1850,
@@ -16915,7 +22582,25 @@
 ]
 }
 ],
-"drawn_as": []
+"drawn_as": [],
+"missing": [
+"end",
+"change",
+"ruin",
+"before",
+"after",
+"desc",
+"area",
+"length",
+"width",
+"height",
+"size",
+"count",
+"material",
+"color",
+"today"
+],
+"front_known": false
 },
 {
 "id": "I07",
@@ -17004,6 +22689,29 @@
 "w": 1160,
 "h": 9
 },
+"built": [
+{
+"from": 120,
+"ground": 10.6,
+"across": 175.4,
+"deep": 3.3,
+"tall": 10.9
+},
+{
+"from": 130,
+"ground": 10.6,
+"across": 1165.4,
+"deep": 3.3,
+"tall": 10.9
+},
+{
+"from": 131,
+"ground": 10.6,
+"across": 1163.9,
+"deep": 3.1,
+"tall": 10.9
+}
+],
 "periods": [
 {
 "from": 120,
@@ -17034,6 +22742,15 @@
 "w": 135,
 "h": 6
 },
+"built": [
+{
+"from": 131,
+"ground": 51.4,
+"across": 134.3,
+"deep": 3.1,
+"tall": 7.9
+}
+],
 "periods": [
 {
 "from": 131,
@@ -17059,6 +22776,15 @@
 "w": 1160,
 "h": 9
 },
+"built": [
+{
+"from": 901,
+"ground": 10.6,
+"across": 1163.9,
+"deep": 3.1,
+"tall": 10.9
+}
+],
 "periods": [
 {
 "from": 901,
@@ -17089,6 +22815,15 @@
 "w": 135,
 "h": 6
 },
+"built": [
+{
+"from": 901,
+"ground": 51.4,
+"across": 134.3,
+"deep": 3.1,
+"tall": 7.9
+}
+],
 "periods": [
 {
 "from": 901,
@@ -17098,7 +22833,23 @@
 ]
 }
 ],
-"drawn_as": []
+"drawn_as": [],
+"missing": [
+"end",
+"after",
+"desc",
+"area",
+"length",
+"width",
+"height",
+"size",
+"count",
+"material",
+"color",
+"today",
+"place"
+],
+"front_known": false
 },
 {
 "id": "I08",
@@ -17174,6 +22925,15 @@
 "w": 150,
 "d": 90
 },
+"built": [
+{
+"from": 1270,
+"ground": 4.4,
+"across": 146,
+"deep": 86.5,
+"tall": 19.7
+}
+],
 "periods": [
 {
 "from": 1270,
@@ -17183,7 +22943,23 @@
 ]
 }
 ],
-"drawn_as": []
+"drawn_as": [],
+"missing": [
+"end",
+"ruin",
+"before",
+"area",
+"length",
+"width",
+"height",
+"size",
+"count",
+"material",
+"color",
+"today",
+"place"
+],
+"front_known": false
 },
 {
 "id": "I09",
@@ -17215,7 +22991,26 @@
 }
 ],
 "model": [],
-"drawn_as": []
+"drawn_as": [],
+"missing": [
+"start",
+"end",
+"change",
+"ruin",
+"before",
+"after",
+"area",
+"length",
+"width",
+"height",
+"size",
+"count",
+"material",
+"color",
+"today",
+"place"
+],
+"front_known": false
 },
 {
 "id": "I10",
@@ -17262,6 +23057,15 @@
 "lon": 10.338255,
 "front": 168.5,
 "size": {},
+"built": [
+{
+"from": 1600,
+"ground": 38.6,
+"across": 73.1,
+"deep": 73.1,
+"tall": 15.5
+}
+],
 "periods": [
 {
 "from": 1600,
@@ -17271,7 +23075,25 @@
 ]
 }
 ],
-"drawn_as": []
+"drawn_as": [],
+"missing": [
+"end",
+"change",
+"ruin",
+"after",
+"desc",
+"area",
+"length",
+"width",
+"height",
+"size",
+"count",
+"material",
+"color",
+"today",
+"place"
+],
+"front_known": false
 },
 {
 "id": "I11",
@@ -17431,6 +23253,22 @@
 "lon": 10.332518,
 "front": 118.0,
 "size": {},
+"built": [
+{
+"from": 1855,
+"ground": 2.2,
+"across": 42,
+"deep": 38,
+"tall": 10.8
+},
+{
+"from": 1870,
+"ground": 2.2,
+"across": 42,
+"deep": 38,
+"tall": 12.8
+}
+],
 "periods": [
 {
 "from": 1855,
@@ -17445,7 +23283,21 @@
 ]
 }
 ],
-"drawn_as": []
+"drawn_as": [],
+"missing": [
+"end",
+"ruin",
+"before",
+"area",
+"length",
+"width",
+"height",
+"size",
+"count",
+"material",
+"color"
+],
+"front_known": false
 },
 {
 "id": "I12",
@@ -17520,6 +23372,15 @@
 "lon": 10.317374,
 "front": 151.4,
 "size": {},
+"built": [
+{
+"from": 1870,
+"ground": 9,
+"across": 42.1,
+"deep": 42.1,
+"tall": 11.2
+}
+],
 "periods": [
 {
 "from": 1870,
@@ -17529,7 +23390,23 @@
 ]
 }
 ],
-"drawn_as": []
+"drawn_as": [],
+"missing": [
+"end",
+"ruin",
+"before",
+"area",
+"length",
+"width",
+"height",
+"size",
+"count",
+"material",
+"color",
+"today",
+"place"
+],
+"front_known": false
 },
 {
 "id": "I13",
@@ -17554,7 +23431,7 @@
 "quote": "It was built between 1840 and 1841 on land donated by the Bey of Tunis to the King of France in 1830."
 },
 "done": true,
-"imagined": "The place, the brick dome and the eight-sided garden wall are from the source. The form of the chapel itself, drawn with eight sides, and all sizes are imagined.",
+"imagined": "The place, the brick dome and the eight-sided garden wall are from the source. The form of the chapel itself, drawn with eight sides, and all sizes are imagined. No source gives any size of it. The direction of the front is imagined.",
 "facts": [
 {
 "field": "start",
@@ -17650,7 +23527,7 @@
 },
 {
 "field": "before",
-"value": "The place of the temple of Eshmun, as was believed at the time",
+"value": "The temple of Eshmun, according to the page",
 "url": "https://en.wikipedia.org/wiki/Chapelle_Saint-Louis_de_Carthage",
 "page": "en/Chapelle Saint-Louis de Carthage",
 "quote": "The location was chosen beforehand by the consular agent Jules de Lesseps, son of the consul general of France Mathieu de Lesseps: it is the site of the ancient Punic temple of Eshmoun on the Byrsa, which was renamed \"Mount Louis-Philippe\"."
@@ -17671,7 +23548,7 @@
 },
 {
 "field": "desc",
-"value": "Its plan was taken from the royal chapel in the town of Dreux",
+"value": "Its plan was inspired by the royal chapel in the town of Dreux; the source does not describe that plan",
 "url": "https://en.wikipedia.org/wiki/Chapelle_Saint-Louis_de_Carthage",
 "page": "en/Chapelle Saint-Louis de Carthage",
 "quote": "The plan is inspired by that of the Chapelle royale de Dreux."
@@ -17686,18 +23563,13 @@
 {
 "url": "https://en.wikipedia.org/wiki/Chapelle_Saint-Louis_de_Carthage",
 "page": "en/Chapelle Saint-Louis de Carthage",
-"quote": "The chapel was located in an enclosure."
-},
-{
-"url": "https://en.wikipedia.org/wiki/Chapelle_Saint-Louis_de_Carthage",
-"page": "en/Chapelle Saint-Louis de Carthage",
-"quote": "The garden of the chapel was further devastated by a storm in December 1931."
+"quote": "Chapel with surrounding garden on an old postcard"
 }
 ]
 },
 {
 "field": "material",
-"value": "Material from the place itself, and a dome of brick",
+"value": "Material found on the place itself (the source does not say which), and a dome of brick",
 "url": "https://en.wikipedia.org/wiki/Chapelle_Saint-Louis_de_Carthage",
 "page": "en/Chapelle Saint-Louis de Carthage",
 "quote": "The materials were found on location, except for the dome which was built in brick."
@@ -17727,6 +23599,22 @@
 "lon": 10.324895,
 "front": 300.0,
 "size": {},
+"built": [
+{
+"from": 1840,
+"ground": 57.5,
+"across": 58.7,
+"deep": 58.7,
+"tall": 8.5
+},
+{
+"from": 1850,
+"ground": 57.5,
+"across": 58.7,
+"deep": 58.7,
+"tall": 15.8
+}
+],
 "periods": [
 {
 "from": 1840,
@@ -17741,7 +23629,18 @@
 ]
 }
 ],
-"drawn_as": []
+"drawn_as": [],
+"missing": [
+"after",
+"area",
+"length",
+"width",
+"height",
+"size",
+"count",
+"color"
+],
+"front_known": true
 },
 {
 "id": "I14",
@@ -17803,6 +23702,15 @@
 "lon": 10.32338,
 "front": 293.0,
 "size": {},
+"built": [
+{
+"from": 901,
+"ground": 57.5,
+"across": 18.6,
+"deep": 15.9,
+"tall": 0.5
+}
+],
 "periods": [
 {
 "from": 901,
@@ -17812,7 +23720,24 @@
 ]
 }
 ],
-"drawn_as": []
+"drawn_as": [],
+"missing": [
+"end",
+"ruin",
+"before",
+"after",
+"area",
+"length",
+"width",
+"height",
+"size",
+"count",
+"material",
+"color",
+"today",
+"place"
+],
+"front_known": false
 },
 {
 "id": "M01",
@@ -17932,7 +23857,7 @@
 },
 {
 "field": "before",
-"value": "The Roman square of Byrsa, with porticoes, cisterns and pits below it",
+"value": "Traces of porticoes, cisterns and silos; no Roman floors were found",
 "url": "https://fr.wikipedia.org/w/index.php?title=Byrsa&oldid=239072680",
 "page": "fr/Byrsa",
 "quote": "Les archéologues ont pu constater l'absence de vestiges de sols romains au moment de la construction de la cathédrale, si ce n'est des vestiges de portiques, de citernes et de silos au moment de la construction de puits destinés à l'assise de la bâtisse en 1884."
@@ -17946,7 +23871,7 @@
 },
 {
 "field": "desc",
-"value": "Two square towers beside the front and a carved rose",
+"value": "Two square towers frame the front, which has a carved rose window",
 "url": "https://fr.wikipedia.org/w/index.php?title=Cath%C3%A9drale_Saint-Louis_de_Carthage&oldid=240340978",
 "page": "fr/Cathédrale Saint-Louis de Carthage",
 "quote": "La façade expose une rosace sculptée dans une pierre de taille ocre rapportée de Malte, qui compose l'ensemble du bâtiment, et se trouve encadrée à chaque angle de deux tours carrées."
@@ -17960,7 +23885,7 @@
 },
 {
 "field": "area",
-"value": "1,800 m²",
+"value": "The building covers 1,800 m²",
 "url": "https://fr.wikipedia.org/w/index.php?title=Cath%C3%A9drale_Saint-Louis_de_Carthage&oldid=240340978",
 "page": "fr/Cathédrale Saint-Louis de Carthage",
 "quote": "Couvrant une surface de 1800 m², elle se trouve au sommet de la colline de Byrsa et à proximité immédiate des ruines de l'antique cité punique puis romaine.",
@@ -17974,7 +23899,7 @@
 },
 {
 "field": "length",
-"value": "65 metres",
+"value": "The Latin cross is 65 metres long",
 "url": "https://fr.wikipedia.org/w/index.php?title=Cath%C3%A9drale_Saint-Louis_de_Carthage&oldid=240340978",
 "page": "fr/Cathédrale Saint-Louis de Carthage",
 "quote": "L'édifice, selon les plans de l'abbé Joseph Pougnet (1829-1892), est de style byzantino-mauresque en forme de croix latine (65 mètres sur 30).",
@@ -17988,7 +23913,7 @@
 },
 {
 "field": "width",
-"value": "30 metres",
+"value": "The Latin cross is 30 metres wide",
 "url": "https://fr.wikipedia.org/w/index.php?title=Cath%C3%A9drale_Saint-Louis_de_Carthage&oldid=240340978",
 "page": "fr/Cathédrale Saint-Louis de Carthage",
 "quote": "L'édifice, selon les plans de l'abbé Joseph Pougnet (1829-1892), est de style byzantino-mauresque en forme de croix latine (65 mètres sur 30).",
@@ -18002,21 +23927,14 @@
 },
 {
 "field": "count",
-"value": "174 marble columns and a great bell of 6 tonnes",
+"value": "174 marble columns inside, under the galleries and ceilings",
 "url": "https://fr.wikipedia.org/w/index.php?title=Cath%C3%A9drale_Saint-Louis_de_Carthage&oldid=240340978",
 "page": "fr/Cathédrale Saint-Louis de Carthage",
 "quote": "Les 174 colonnes de marbre surmontées de chapiteaux dorés soutiennent les balustrades et les plafonds fait de caissons en bois importé de Hongrie, de Hollande et de Russie et décorés au moyen d'arabesques sculptées, peintes et dorées par des artisans d'Alep et de Venise.",
-"also": [
-{
-"url": "https://fr.wikipedia.org/w/index.php?title=Cath%C3%A9drale_Saint-Louis_de_Carthage&oldid=240340978",
-"page": "fr/Cathédrale Saint-Louis de Carthage",
-"quote": "La cathédrale est dotée d'un bourdon de six tonnes et d'un carillon de quatre cloches."
-}
-],
 "numbers": [
 {
-"value": 6,
-"unit": "t"
+"value": 174,
+"unit": "marble"
 }
 ],
 "precision": "exact"
@@ -18026,7 +23944,14 @@
 "value": "284 stained glass windows",
 "url": "https://fr.wikipedia.org/w/index.php?title=Cath%C3%A9drale_Saint-Louis_de_Carthage&oldid=240340978",
 "page": "fr/Cathédrale Saint-Louis de Carthage",
-"quote": "284 vitraux réalisés par Édouard Didron, sont aussi décorés d'arabesques et laissent passer une lumière dans les tons bleus, jaunes ou verts."
+"quote": "284 vitraux réalisés par Édouard Didron, sont aussi décorés d'arabesques et laissent passer une lumière dans les tons bleus, jaunes ou verts.",
+"numbers": [
+{
+"value": 284,
+"unit": "stained"
+}
+],
+"precision": "exact"
 },
 {
 "field": "material",
@@ -18044,10 +23969,38 @@
 },
 {
 "field": "today",
-"value": "Standing",
+"value": "Standing; a place for culture under the name Acropolium since 1993",
 "url": "https://fr.wikipedia.org/w/index.php?title=Cath%C3%A9drale_Saint-Louis_de_Carthage&oldid=240340978",
 "page": "fr/Cathédrale Saint-Louis de Carthage",
-"quote": "Désaffectée pour le culte, elle est connue dès 1993 sous le nom d'Acropolium comme un lieu culturel accueillant rencontres, expositions ou concerts."
+"quote": "Désaffectée pour le culte, elle est connue dès 1993 sous le nom d'Acropolium comme un lieu culturel accueillant rencontres, expositions ou concerts.",
+"also": [
+{
+"url": "https://fr.wikipedia.org/w/index.php?title=Cath%C3%A9drale_Saint-Louis_de_Carthage&oldid=240340978",
+"page": "fr/Cathédrale Saint-Louis de Carthage",
+"quote": "La cathédrale rouvre aux visites le 8 mars 2024 à titre provisoire et partiel en attente du chantier du musée voisin."
+}
+]
+},
+{
+"field": "count",
+"value": "One great bell of 6 tonnes and four smaller bells",
+"url": "https://fr.wikipedia.org/w/index.php?title=Cath%C3%A9drale_Saint-Louis_de_Carthage&oldid=240340978",
+"page": "fr/Cathédrale Saint-Louis de Carthage",
+"quote": "La cathédrale est dotée d'un bourdon de six tonnes et d'un carillon de quatre cloches.",
+"numbers": [
+{
+"value": 6,
+"unit": "t"
+}
+],
+"precision": "exact"
+},
+{
+"field": "desc",
+"value": "Three aisles, and a walk on the upper floor",
+"url": "https://fr.wikipedia.org/w/index.php?title=Cath%C3%A9drale_Saint-Louis_de_Carthage&oldid=240340978",
+"page": "fr/Cathédrale Saint-Louis de Carthage",
+"quote": "La cathédrale comprend trois nefs et un déambulatoire à l'étage."
 }
 ],
 "morenames": [
@@ -18059,6 +24012,7 @@
 "quote": "The Acropolium, also known as Saint Louis Cathedral (French: Cathédrale Saint-Louis de Carthage), is a former Latin Catholic church located in Carthage, Tunisia."
 }
 ],
+"choice": "Place for culture since 1993, the year of the page of the cathedral itself.",
 "model": [
 {
 "scene": "carthage3",
@@ -18069,6 +24023,22 @@
 "lon": 10.32338,
 "front": 300.0,
 "size": {},
+"built": [
+{
+"from": 1884,
+"ground": 57.5,
+"across": 34,
+"deep": 71.5,
+"tall": 17.5
+},
+{
+"from": 1895,
+"ground": 57.5,
+"across": 34,
+"deep": 71.5,
+"tall": 30.2
+}
+],
 "periods": [
 {
 "from": 1884,
@@ -18083,7 +24053,14 @@
 ]
 }
 ],
-"drawn_as": []
+"drawn_as": [],
+"missing": [
+"ruin",
+"after",
+"height",
+"size"
+],
+"front_known": true
 },
 {
 "id": "M02",
@@ -18186,7 +24163,14 @@
 "value": "4 storeys",
 "url": "https://en.wikipedia.org/wiki/Carthage_Palace",
 "page": "en/Carthage Palace",
-"quote": "Floor count | 4 |"
+"quote": "Floor count | 4 |",
+"numbers": [
+{
+"value": 4,
+"unit": "storeys"
+}
+],
+"precision": "exact"
 },
 {
 "field": "today",
@@ -18236,6 +24220,43 @@
 "size": {
 "h": 13
 },
+"built": [
+{
+"from": 1960,
+"ground": 13.8,
+"across": 166.7,
+"deep": 218.8,
+"tall": 11.1
+},
+{
+"from": 1964,
+"ground": 13.8,
+"across": 166.7,
+"deep": 218.8,
+"tall": 16.2
+},
+{
+"from": 1966,
+"ground": 13.8,
+"across": 166.7,
+"deep": 218.8,
+"tall": 19.1
+},
+{
+"from": 1967,
+"ground": 13.8,
+"across": 166.7,
+"deep": 218.8,
+"tall": 20.5
+},
+{
+"from": 1983,
+"ground": 13.8,
+"across": 166.7,
+"deep": 218.8,
+"tall": 23.4
+}
+],
 "periods": [
 {
 "from": 1960,
@@ -18250,7 +24271,19 @@
 ]
 }
 ],
-"drawn_as": []
+"drawn_as": [],
+"missing": [
+"change",
+"ruin",
+"after",
+"length",
+"width",
+"height",
+"size",
+"material",
+"color"
+],
+"front_known": false
 },
 {
 "id": "M03",
@@ -18369,6 +24402,22 @@
 "w": 50,
 "d": 20
 },
+"built": [
+{
+"from": 1875,
+"ground": 57.5,
+"across": 50,
+"deep": 21.8,
+"tall": 9.5
+},
+{
+"from": 1881,
+"ground": 57.5,
+"across": 51,
+"deep": 20.9,
+"tall": 12.3
+}
+],
 "periods": [
 {
 "from": 1875,
@@ -18394,6 +24443,15 @@
 "d": 7,
 "h": 4.4
 },
+"built": [
+{
+"from": 1875,
+"ground": 57.5,
+"across": 36,
+"deep": 8,
+"tall": 5.9
+}
+],
 "periods": [
 {
 "from": 1875,
@@ -18414,6 +24472,15 @@
 "d": 10,
 "h": 5
 },
+"built": [
+{
+"from": 1899,
+"ground": 57.5,
+"across": 23,
+"deep": 11,
+"tall": 7.2
+}
+],
 "periods": [
 {
 "from": 1899,
@@ -18423,7 +24490,21 @@
 ]
 }
 ],
-"drawn_as": []
+"drawn_as": [],
+"missing": [
+"end",
+"ruin",
+"after",
+"area",
+"length",
+"width",
+"height",
+"size",
+"count",
+"material",
+"color"
+],
+"front_known": false
 },
 {
 "id": "M04",
@@ -18538,6 +24619,15 @@
 "d": 11,
 "h": 4.6
 },
+"built": [
+{
+"from": 1984,
+"ground": 8.4,
+"across": 17,
+"deep": 11,
+"tall": 5.3
+}
+],
 "periods": [
 {
 "from": 1984,
@@ -18547,7 +24637,21 @@
 ]
 }
 ],
-"drawn_as": []
+"drawn_as": [],
+"missing": [
+"end",
+"ruin",
+"after",
+"area",
+"length",
+"width",
+"height",
+"size",
+"count",
+"material",
+"color"
+],
+"front_known": false
 },
 {
 "id": "M05",
@@ -18564,7 +24668,8 @@
 "q": "Q3330752",
 "url": "https://www.wikidata.org/wiki/Q3330752",
 "page": "Wikidata Q3330752",
-"quote": "Salammbô Oceanographic Museum: coordinate location 36.843455, 10.3258555"
+"quote": "Salammbô Oceanographic Museum: coordinate location 36.843455, 10.3258555",
+"far": "The 3D stands 32 metres from this point. See imagined and choice."
 },
 "proof": {
 "url": "https://fr.wikipedia.org/w/index.php?title=Mus%C3%A9e_oc%C3%A9anographique_de_Salammb%C3%B4&oldid=229076840",
@@ -18638,8 +24743,8 @@
 "quote": "La proximité des vestiges des bâtiments de l'amirauté d'Hamilcar est symbolique et la forme basse et étirée a été un souci de l'architecte de ne pas dépasser la hauteur des constructions voisines."
 },
 {
-"field": "count",
-"value": "The large hall is 9 × 15 metres and 7 high",
+"field": "size",
+"value": "The large hall is 9 × 15 metres and 7 metres high",
 "url": "https://fr.wikipedia.org/w/index.php?title=Mus%C3%A9e_oc%C3%A9anographique_de_Salammb%C3%B4&oldid=229076840",
 "page": "fr/Musée océanographique de Salammbô",
 "quote": "La pièce phare du musée est l'imposant atrium de neuf mètres sur quinze, et de sept mètres de hauteur.",
@@ -18649,6 +24754,10 @@
 9,
 15
 ],
+"unit": "m"
+},
+{
+"value": 7,
 "unit": "m"
 }
 ],
@@ -18686,6 +24795,7 @@
 "quote": "Le musée océanographique de Salammbô, aussi appelé Dar El Hout en arabe, est le principal musée tunisien consacré à la mer."
 }
 ],
+"choice": "Place: the outline on the map of today, not the point of Wikidata, which is 32 metres away.",
 "wdnames": {
 "ar": "متحف دار الحوت بصلامبو",
 "en": "Salammbô Oceanographic Museum",
@@ -18702,6 +24812,15 @@
 "lon": 10.326108,
 "front": 180.0,
 "size": {},
+"built": [
+{
+"from": 1924,
+"ground": 4.4,
+"across": 39.4,
+"deep": 30,
+"tall": 9.7
+}
+],
 "periods": [
 {
 "from": 1924,
@@ -18711,7 +24830,18 @@
 ]
 }
 ],
-"drawn_as": []
+"drawn_as": [],
+"missing": [
+"end",
+"ruin",
+"after",
+"area",
+"length",
+"width",
+"count",
+"material"
+],
+"front_known": false
 },
 {
 "id": "M06",
@@ -18852,6 +24982,15 @@
 "lon": 10.329117,
 "front": 293.0,
 "size": {},
+"built": [
+{
+"from": 2003,
+"ground": 52.8,
+"across": 75,
+"deep": 126,
+"tall": 55
+}
+],
 "periods": [
 {
 "from": 2003,
@@ -18861,7 +25000,20 @@
 ]
 }
 ],
-"drawn_as": []
+"drawn_as": [],
+"missing": [
+"change",
+"ruin",
+"after",
+"length",
+"width",
+"size",
+"count",
+"material",
+"color",
+"today"
+],
+"front_known": true
 },
 {
 "id": "M07",
@@ -18878,7 +25030,8 @@
 "q": "Q60849751",
 "url": "https://www.wikidata.org/wiki/Q60849751",
 "page": "Wikidata Q60849751",
-"quote": "chapelle Sainte-Monique de Carthage: coordinate location 36.8582, 10.3385"
+"quote": "chapelle Sainte-Monique de Carthage: coordinate location 36.8582, 10.3385",
+"far": "The 3D stands 398 metres from this point. See imagined and choice."
 },
 "proof": {
 "url": "https://fr.wikipedia.org/w/index.php?title=Chapelle_Sainte-Monique_de_Carthage&oldid=240958063",
@@ -18967,6 +25120,7 @@
 }
 ],
 "wikidata": "Q60849751",
+"choice": "Place: the map of today, not the point of Wikidata, which is about 400 metres south.",
 "wdnames": {
 "ar": "كنيسة القديسة مونيكا في قرطاج",
 "fr": "chapelle Sainte-Monique de Carthage"
@@ -18981,6 +25135,22 @@
 "lon": 10.338839,
 "front": 131.0,
 "size": {},
+"built": [
+{
+"from": 1895,
+"ground": 46.9,
+"across": 50,
+"deep": 56.5,
+"tall": 12.5
+},
+{
+"from": 1899,
+"ground": 46.9,
+"across": 51,
+"deep": 57.5,
+"tall": 24.6
+}
+],
 "periods": [
 {
 "from": 1895,
@@ -18995,7 +25165,19 @@
 ]
 }
 ],
-"drawn_as": []
+"drawn_as": [],
+"missing": [
+"ruin",
+"desc",
+"area",
+"length",
+"width",
+"height",
+"size",
+"count",
+"color"
+],
+"front_known": true
 },
 {
 "id": "M08",
@@ -19080,7 +25262,14 @@
 "value": "3,724 names on the wall",
 "url": "https://en.wikipedia.org/wiki/North_Africa_American_Cemetery_and_Memorial",
 "page": "en/North Africa American Cemetery and Memorial",
-"quote": "On this wall 3,724 names are engraved."
+"quote": "On this wall 3,724 names are engraved.",
+"numbers": [
+{
+"value": 3724,
+"unit": "names"
+}
+],
+"precision": "exact"
 },
 {
 "field": "count",
@@ -19129,6 +25318,15 @@
 "lon": 10.32916,
 "front": 61.2,
 "size": {},
+"built": [
+{
+"from": 1960,
+"ground": 42.8,
+"across": 56,
+"deep": 26,
+"tall": 18.2
+}
+],
 "periods": [
 {
 "from": 1960,
@@ -19148,6 +25346,15 @@
 "w": 42,
 "d": 42
 },
+"built": [
+{
+"from": 1960,
+"ground": 40.1,
+"across": 40.4,
+"deep": 39.8,
+"tall": 14.1
+}
+],
 "periods": [
 {
 "from": 1960,
@@ -19167,6 +25374,15 @@
 "w": 42,
 "d": 42
 },
+"built": [
+{
+"from": 1960,
+"ground": 42,
+"across": 40.4,
+"deep": 39.8,
+"tall": 14.1
+}
+],
 "periods": [
 {
 "from": 1960,
@@ -19186,6 +25402,15 @@
 "w": 42,
 "d": 42
 },
+"built": [
+{
+"from": 1960,
+"ground": 46.9,
+"across": 40.4,
+"deep": 39.8,
+"tall": 14.1
+}
+],
 "periods": [
 {
 "from": 1960,
@@ -19205,6 +25430,15 @@
 "w": 42,
 "d": 42
 },
+"built": [
+{
+"from": 1960,
+"ground": 41.8,
+"across": 40.4,
+"deep": 39.8,
+"tall": 14.1
+}
+],
 "periods": [
 {
 "from": 1960,
@@ -19224,6 +25458,15 @@
 "w": 42,
 "d": 42
 },
+"built": [
+{
+"from": 1960,
+"ground": 43.1,
+"across": 40.4,
+"deep": 39.8,
+"tall": 14.1
+}
+],
 "periods": [
 {
 "from": 1960,
@@ -19243,6 +25486,15 @@
 "w": 42,
 "d": 42
 },
+"built": [
+{
+"from": 1960,
+"ground": 47.8,
+"across": 40.4,
+"deep": 39.8,
+"tall": 14.1
+}
+],
 "periods": [
 {
 "from": 1960,
@@ -19262,6 +25514,15 @@
 "w": 42,
 "d": 42
 },
+"built": [
+{
+"from": 1960,
+"ground": 42.9,
+"across": 40.4,
+"deep": 39.8,
+"tall": 14.1
+}
+],
 "periods": [
 {
 "from": 1960,
@@ -19281,6 +25542,15 @@
 "w": 42,
 "d": 42
 },
+"built": [
+{
+"from": 1960,
+"ground": 45,
+"across": 40.4,
+"deep": 39.8,
+"tall": 14.1
+}
+],
 "periods": [
 {
 "from": 1960,
@@ -19300,6 +25570,15 @@
 "w": 42,
 "d": 42
 },
+"built": [
+{
+"from": 1960,
+"ground": 48.7,
+"across": 40.4,
+"deep": 39.8,
+"tall": 14.1
+}
+],
 "periods": [
 {
 "from": 1960,
@@ -19309,7 +25588,19 @@
 ]
 }
 ],
-"drawn_as": []
+"drawn_as": [],
+"missing": [
+"end",
+"change",
+"ruin",
+"after",
+"length",
+"width",
+"height",
+"size",
+"color"
+],
+"front_known": false
 },
 {
 "id": "M09",
@@ -19410,6 +25701,15 @@
 "lon": 10.33903,
 "front": 123.0,
 "size": {},
+"built": [
+{
+"from": 1928,
+"ground": 23.9,
+"across": 18,
+"deep": 15,
+"tall": 9.9
+}
+],
 "periods": [
 {
 "from": 1928,
@@ -19424,7 +25724,22 @@
 ]
 }
 ],
-"drawn_as": []
+"drawn_as": [],
+"missing": [
+"change",
+"ruin",
+"before",
+"after",
+"area",
+"length",
+"width",
+"height",
+"size",
+"count",
+"material",
+"color"
+],
+"front_known": false
 },
 {
 "id": "M10",
@@ -19492,6 +25807,15 @@
 "d": 325,
 "h": 2.4
 },
+"built": [
+{
+"from": 1953,
+"ground": 47,
+"across": 172.4,
+"deep": 325.4,
+"tall": 32.5
+}
+],
 "periods": [
 {
 "from": 1953,
@@ -19501,7 +25825,24 @@
 ]
 }
 ],
-"drawn_as": []
+"drawn_as": [],
+"missing": [
+"end",
+"ruin",
+"before",
+"after",
+"desc",
+"area",
+"length",
+"width",
+"height",
+"size",
+"count",
+"material",
+"color",
+"today"
+],
+"front_known": false
 },
 {
 "id": "M11",
@@ -19604,6 +25945,15 @@
 "lon": 10.32512,
 "front": 180.0,
 "size": {},
+"built": [
+{
+"from": 1908,
+"ground": 12,
+"across": 1932.9,
+"deep": 3578.7,
+"tall": 48.9
+}
+],
 "periods": [
 {
 "from": 1908,
@@ -19613,7 +25963,23 @@
 ]
 }
 ],
-"drawn_as": []
+"drawn_as": [],
+"missing": [
+"end",
+"change",
+"ruin",
+"before",
+"after",
+"area",
+"width",
+"height",
+"size",
+"count",
+"material",
+"color",
+"place"
+],
+"front_known": false
 },
 {
 "id": "M12",
@@ -19664,6 +26030,15 @@
 "lon": 10.319139,
 "front": 22.4,
 "size": {},
+"built": [
+{
+"from": 1908,
+"ground": 5.3,
+"across": 14.9,
+"deep": 59.4,
+"tall": 5.3
+}
+],
 "periods": [
 {
 "from": 1908,
@@ -19673,7 +26048,25 @@
 ]
 }
 ],
-"drawn_as": []
+"drawn_as": [],
+"missing": [
+"start",
+"end",
+"change",
+"ruin",
+"before",
+"after",
+"area",
+"length",
+"width",
+"height",
+"size",
+"count",
+"material",
+"color",
+"today"
+],
+"front_known": false
 },
 {
 "id": "M13",
@@ -19723,6 +26116,15 @@
 "lon": 10.321838,
 "front": 33.0,
 "size": {},
+"built": [
+{
+"from": 1908,
+"ground": 7.9,
+"across": 14.9,
+"deep": 59.4,
+"tall": 5.3
+}
+],
 "periods": [
 {
 "from": 1908,
@@ -19732,7 +26134,25 @@
 ]
 }
 ],
-"drawn_as": []
+"drawn_as": [],
+"missing": [
+"start",
+"end",
+"change",
+"ruin",
+"before",
+"after",
+"area",
+"length",
+"width",
+"height",
+"size",
+"count",
+"material",
+"color",
+"today"
+],
+"front_known": false
 },
 {
 "id": "M14",
@@ -19781,6 +26201,15 @@
 "lon": 10.325707,
 "front": 38.2,
 "size": {},
+"built": [
+{
+"from": 1908,
+"ground": 13.2,
+"across": 14.9,
+"deep": 59.4,
+"tall": 5.3
+}
+],
 "periods": [
 {
 "from": 1908,
@@ -19790,7 +26219,25 @@
 ]
 }
 ],
-"drawn_as": []
+"drawn_as": [],
+"missing": [
+"start",
+"end",
+"change",
+"ruin",
+"before",
+"after",
+"area",
+"length",
+"width",
+"height",
+"size",
+"count",
+"material",
+"color",
+"today"
+],
+"front_known": false
 },
 {
 "id": "M15",
@@ -19841,6 +26288,15 @@
 "lon": 10.328992,
 "front": 38.2,
 "size": {},
+"built": [
+{
+"from": 1908,
+"ground": 18.4,
+"across": 14.9,
+"deep": 59.4,
+"tall": 5.3
+}
+],
 "periods": [
 {
 "from": 1908,
@@ -19850,7 +26306,25 @@
 ]
 }
 ],
-"drawn_as": []
+"drawn_as": [],
+"missing": [
+"start",
+"end",
+"change",
+"ruin",
+"before",
+"after",
+"area",
+"length",
+"width",
+"height",
+"size",
+"count",
+"material",
+"color",
+"today"
+],
+"front_known": false
 },
 {
 "id": "M16",
@@ -19901,6 +26375,15 @@
 "lon": 10.335025,
 "front": 16.4,
 "size": {},
+"built": [
+{
+"from": 1908,
+"ground": 46.2,
+"across": 14.9,
+"deep": 59.4,
+"tall": 5.3
+}
+],
 "periods": [
 {
 "from": 1908,
@@ -19910,7 +26393,25 @@
 ]
 }
 ],
-"drawn_as": []
+"drawn_as": [],
+"missing": [
+"start",
+"end",
+"change",
+"ruin",
+"before",
+"after",
+"area",
+"length",
+"width",
+"height",
+"size",
+"count",
+"material",
+"color",
+"today"
+],
+"front_known": false
 },
 {
 "id": "M17",
@@ -19966,7 +26467,24 @@
 "fr": "Carthage Amilcar"
 },
 "model": [],
-"drawn_as": []
+"drawn_as": [],
+"missing": [
+"end",
+"change",
+"ruin",
+"before",
+"after",
+"area",
+"length",
+"width",
+"height",
+"size",
+"count",
+"material",
+"color",
+"today"
+],
+"front_known": false
 },
 {
 "id": "M18",
@@ -20055,6 +26573,22 @@
 "lon": 10.332518,
 "front": 118.0,
 "size": {},
+"built": [
+{
+"from": 1855,
+"ground": 2.2,
+"across": 42,
+"deep": 38,
+"tall": 10.8
+},
+{
+"from": 1870,
+"ground": 2.2,
+"across": 42,
+"deep": 38,
+"tall": 12.8
+}
+],
 "periods": [
 {
 "from": 1855,
@@ -20069,7 +26603,23 @@
 ]
 }
 ],
-"drawn_as": []
+"drawn_as": [],
+"missing": [
+"end",
+"change",
+"ruin",
+"after",
+"desc",
+"area",
+"length",
+"width",
+"height",
+"size",
+"count",
+"material",
+"color"
+],
+"front_known": false
 },
 {
 "id": "M19",
@@ -20119,6 +26669,15 @@
 "w": 44,
 "d": 40
 },
+"built": [
+{
+"from": 1881,
+"ground": 39.4,
+"across": 41,
+"deep": 39.4,
+"tall": 13.2
+}
+],
 "periods": [
 {
 "from": 1881,
@@ -20139,6 +26698,15 @@
 "d": 49,
 "h": 2
 },
+"built": [
+{
+"from": 1881,
+"ground": 39.4,
+"across": 54.4,
+"deep": 49.4,
+"tall": 15.3
+}
+],
 "periods": [
 {
 "from": 1881,
@@ -20148,7 +26716,25 @@
 ]
 }
 ],
-"drawn_as": []
+"drawn_as": [],
+"missing": [
+"start",
+"end",
+"change",
+"ruin",
+"after",
+"area",
+"length",
+"width",
+"height",
+"size",
+"count",
+"material",
+"color",
+"today",
+"place"
+],
+"front_known": false
 },
 {
 "id": "M20",
@@ -20209,6 +26795,22 @@
 "lon": 10.314938,
 "front": 119.8,
 "size": {},
+"built": [
+{
+"from": 1887,
+"ground": 13,
+"across": 2.4,
+"deep": 2.4,
+"tall": 5
+},
+{
+"from": 1903,
+"ground": 13,
+"across": 5.9,
+"deep": 17.1,
+"tall": 5
+}
+],
 "periods": [
 {
 "from": 1887,
@@ -20218,7 +26820,24 @@
 ]
 }
 ],
-"drawn_as": []
+"drawn_as": [],
+"missing": [
+"end",
+"change",
+"ruin",
+"after",
+"area",
+"length",
+"width",
+"height",
+"size",
+"count",
+"material",
+"color",
+"today",
+"place"
+],
+"front_known": false
 },
 {
 "id": "M21",
@@ -20300,6 +26919,36 @@
 "lon": 10.32942,
 "front": 209.8,
 "size": {},
+"built": [
+{
+"from": 115,
+"ground": 35.2,
+"across": 80.6,
+"deep": 52.4,
+"tall": 3
+},
+{
+"from": 120,
+"ground": 35.2,
+"across": 92.1,
+"deep": 73.8,
+"tall": 12.5
+},
+{
+"from": 130,
+"ground": 35.2,
+"across": 99.3,
+"deep": 71.7,
+"tall": 19
+},
+{
+"from": 439,
+"ground": 35.2,
+"across": 97.5,
+"deep": 73.2,
+"tall": 13.4
+}
+],
 "periods": [
 {
 "from": 115,
@@ -20327,6 +26976,22 @@
 "lon": 10.32942,
 "front": 209.8,
 "size": {},
+"built": [
+{
+"from": 901,
+"ground": 35.2,
+"across": 97.5,
+"deep": 73.2,
+"tall": 13.4
+},
+{
+"from": 1967,
+"ground": 35.2,
+"across": 99.3,
+"deep": 74.2,
+"tall": 17.2
+}
+],
 "periods": [
 {
 "from": 901,
@@ -20341,7 +27006,22 @@
 ]
 }
 ],
-"drawn_as": []
+"drawn_as": [],
+"missing": [
+"end",
+"ruin",
+"after",
+"area",
+"length",
+"width",
+"height",
+"size",
+"count",
+"material",
+"color",
+"place"
+],
+"front_known": false
 },
 {
 "id": "M22",
@@ -20404,7 +27084,24 @@
 "scene": "carthage3",
 "how": "sign"
 }
-]
+],
+"missing": [
+"start",
+"end",
+"change",
+"ruin",
+"after",
+"area",
+"length",
+"width",
+"height",
+"size",
+"count",
+"material",
+"color",
+"today"
+],
+"front_known": false
 },
 {
 "id": "M23",
@@ -20458,6 +27155,15 @@
 "lon": 10.335224,
 "front": 180.0,
 "size": {},
+"built": [
+{
+"from": 1960,
+"ground": 1.7,
+"across": 3,
+"deep": 3,
+"tall": 14.8
+}
+],
 "periods": [
 {
 "from": 1960,
@@ -20467,7 +27173,24 @@
 ]
 }
 ],
-"drawn_as": []
+"drawn_as": [],
+"missing": [
+"end",
+"change",
+"ruin",
+"after",
+"area",
+"length",
+"width",
+"height",
+"size",
+"count",
+"material",
+"color",
+"today",
+"place"
+],
+"front_known": false
 },
 {
 "id": "M24",
@@ -20518,6 +27241,15 @@
 "d": 8,
 "h": 3.8
 },
+"built": [
+{
+"from": 1985,
+"ground": 2.6,
+"across": 11,
+"deep": 8,
+"tall": 4.5
+}
+],
 "periods": [
 {
 "from": 1985,
@@ -20527,7 +27259,25 @@
 ]
 }
 ],
-"drawn_as": []
+"drawn_as": [],
+"missing": [
+"start",
+"end",
+"change",
+"ruin",
+"after",
+"area",
+"length",
+"width",
+"height",
+"size",
+"count",
+"material",
+"color",
+"today",
+"place"
+],
+"front_known": false
 },
 {
 "id": "M25",
@@ -20578,6 +27328,15 @@
 "d": 7,
 "h": 3.6
 },
+"built": [
+{
+"from": 1985,
+"ground": 4.6,
+"across": 9,
+"deep": 7,
+"tall": 4.3
+}
+],
 "periods": [
 {
 "from": 1985,
@@ -20587,7 +27346,25 @@
 ]
 }
 ],
-"drawn_as": []
+"drawn_as": [],
+"missing": [
+"start",
+"end",
+"change",
+"ruin",
+"after",
+"area",
+"length",
+"width",
+"height",
+"size",
+"count",
+"material",
+"color",
+"today",
+"place"
+],
+"front_known": false
 },
 {
 "id": "M26",
@@ -20682,14 +27459,28 @@
 "value": "People in 2014: 17,010 according to the French page",
 "url": "https://fr.wikipedia.org/w/index.php?title=Carthage&oldid=241091828",
 "page": "fr/Carthage",
-"quote": "La municipalité de Carthage, qui compte 17010 habitants en 2014, abrite le palais présidentiel, la mosquée Mâlik ibn Anas, le musée national de Carthage, l'université de Carthage ou encore l'Académie tunisienne des sciences, des lettres et des arts."
+"quote": "La municipalité de Carthage, qui compte 17010 habitants en 2014, abrite le palais présidentiel, la mosquée Mâlik ibn Anas, le musée national de Carthage, l'université de Carthage ou encore l'Académie tunisienne des sciences, des lettres et des arts.",
+"numbers": [
+{
+"value": 17010,
+"unit": "according"
+}
+],
+"precision": "exact"
 },
 {
 "field": "count",
 "value": "People: 24,216 according to the English page",
 "url": "https://en.wikipedia.org/wiki/Carthage_(municipality)",
 "page": "en/Carthage (municipality)",
-"quote": "| 24,216 |"
+"quote": "| 24,216 |",
+"numbers": [
+{
+"value": 24216,
+"unit": "according"
+}
+],
+"precision": "exact"
 },
 {
 "field": "count",
@@ -20697,7 +27488,13 @@
 "url": "https://en.wikipedia.org/wiki/Carthage_(municipality)",
 "page": "en/Carthage (municipality)",
 "quote": "The population as of January 2013 was estimated at 21,277, mostly attracting the wealthier residents.",
-"precision": "inferred"
+"precision": "inferred",
+"numbers": [
+{
+"value": 21277,
+"unit": "estimate"
+}
+]
 },
 {
 "field": "desc",
@@ -20757,7 +27554,20 @@
 "scene": "carthage3",
 "how": "houses and streets"
 }
-]
+],
+"missing": [
+"end",
+"ruin",
+"after",
+"length",
+"width",
+"height",
+"size",
+"material",
+"color",
+"today"
+],
+"front_known": false
 }
 ]
 }

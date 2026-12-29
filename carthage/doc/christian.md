@@ -50,21 +50,24 @@ The words in “ ” are copied from the page, in its own language. Text from Wi
 - **Width:** 45 metres  
   “Immense édifice au départ (mesurant 65 mètres sur 45 avec neuf nefs et onze travées pour l'espace central), le site se compose, outre la basilique, d'un baptistère et d'un ensemble pouvant avoir abrité des moines (ou des religieuses selon Delattre).” [fr/Basilique de Damous El Karita](https://fr.wikipedia.org/w/index.php?title=Basilique_de_Damous_El_Karita&oldid=240911334)
 - **Height:** Looked and did not find
-- **Counts and other sizes:** Nine aisles (later 11) and 11 bays; the widest aisle is 12.80 metres  
+- **Other sizes:** The widest aisle is 12.80 metres  
   “L'élément le plus massif du complexe est une église à neuf (puis onze) nefs, dont la plus large mesure 12.80 mètres et onze travées dont les piliers sont à chapiteaux corinthiens, les fûts des colonnes en marbre vert et les chapiteaux et bases en marbre blanc.” [fr/Basilique de Damous El Karita](https://fr.wikipedia.org/w/index.php?title=Basilique_de_Damous_El_Karita&oldid=240911334)
-- **Counts and other sizes:** Another building of the complex, 40 × 20 metres  
+- **Other sizes:** Another building of the complex, 40 × 20 metres  
   “Les nouveaux travaux nous ont fait explorer un édifice long de 40 mètres et large de 20 mètres.” [web/Delattre 1911, Damous-el-Karita](https://www.persee.fr/doc/crai_0065-0536_1911_num_55_7_72905)
-- **Counts and other sizes:** On OpenHistoricalMap 92 × 49 metres  
+- **Other sizes:** On OpenHistoricalMap 92 × 49 metres  
   “202379290 Basilica of Damous el Karita: outline 92 x 49 m, centre 36.86161, 10.33117; start_date 0400, end_date 0800” [ohm/Carthage](https://www.openhistoricalmap.org/#map=15/36.852/10.323)
+- **Counts:** Nine aisles (later 11) and 11 bays  
+  “L'élément le plus massif du complexe est une église à neuf (puis onze) nefs, dont la plus large mesure 12.80 mètres et onze travées dont les piliers sont à chapiteaux corinthiens, les fûts des colonnes en marbre vert et les chapiteaux et bases en marbre blanc.” [fr/Basilique de Damous El Karita](https://fr.wikipedia.org/w/index.php?title=Basilique_de_Damous_El_Karita&oldid=240911334)
 - **Materials:** Columns of green marble, capitals and bases of white marble  
   “L'élément le plus massif du complexe est une église à neuf (puis onze) nefs, dont la plus large mesure 12.80 mètres et onze travées dont les piliers sont à chapiteaux corinthiens, les fûts des colonnes en marbre vert et les chapiteaux et bases en marbre blanc.” [fr/Basilique de Damous El Karita](https://fr.wikipedia.org/w/index.php?title=Basilique_de_Damous_El_Karita&oldid=240911334)
 - **Colours:** Green for the columns and white for the capitals  
   “L'élément le plus massif du complexe est une église à neuf (puis onze) nefs, dont la plus large mesure 12.80 mètres et onze travées dont les piliers sont à chapiteaux corinthiens, les fûts des colonnes en marbre vert et les chapiteaux et bases en marbre blanc.” [fr/Basilique de Damous El Karita](https://fr.wikipedia.org/w/index.php?title=Basilique_de_Damous_El_Karita&oldid=240911334)
 - **Left today:** The remains are modest because the excavation took most of them away  
   “Les recherches archéologiques qui ont eu lieu afin de trouver tombeaux et inscriptions paléochrétiennes ont dépouillé le monument de la majeure partie de son matériel, ce qui explique pourquoi ses vestiges actuels ne sont guère impressionnants.” [fr/Basilique de Damous El Karita](https://fr.wikipedia.org/w/index.php?title=Basilique_de_Damous_El_Karita&oldid=240911334)
-- **In the 3D, what is imagined:** The height, the roof over the crossing and the starting year of 390 are imagined. The last small form is drawn from about 620; the year is an estimate.
-  - carthage2, carthage2_damous: 36.861653, 10.331283, front to 59.5°; 390 to 398 build, 398 to 620 whole, 620 to 698 changed, 698 to 901 ruin
-  - carthage3, carthage2_damous: 36.861653, 10.331283, front to 59.5°; 901 to 2027 ruin
+- **Where the facts differ, the 3D follows:** Start: 390, for the late 4th century, not the 5th century of Duval.
+- **In the 3D, what is imagined:** The height, the roof over the crossing and the starting year of 390 are imagined. The last small form is drawn from about 620; the year is an estimate. No source gives the direction of the front.
+  - carthage2, carthage2_damous: 36.861653, 10.331283, front to 59.5°; ground 40 m above the sea, drawn 49.2 × 65.6 m and 8.1 high; 390 to 398 build, 398 to 620 whole, 620 to 698 changed, 698 to 901 ruin
+  - carthage3, carthage2_damous: 36.861653, 10.331283, front to 59.5°; ground 40 m above the sea, drawn 56.9 × 99.7 m and 18.9 high; 901 to 2027 ruin
 
 ## B02 · Rotunda of Damous El Karita
 
@@ -94,10 +97,12 @@ The words in “ ” are copied from the page, in its own language. Text from Wi
 - **Width:** Looked and did not find
 - **Height:** The columns are 3.45 metres  
   “La crypte contenait seize colonnes de marbre rose, hautes de 3.45 mètres et distantes l'une de l'autre de 1.60 mètre, ainsi que des niches.” [fr/Basilique de Damous El Karita](https://fr.wikipedia.org/w/index.php?title=Basilique_de_Damous_El_Karita&oldid=240911334)
-- **Counts and other sizes:** 16 columns, 1.60 metres from one to the next  
+- **Other sizes:** The columns stand 1.60 metres from one to the next  
   “La crypte contenait seize colonnes de marbre rose, hautes de 3.45 mètres et distantes l'une de l'autre de 1.60 mètre, ainsi que des niches.” [fr/Basilique de Damous El Karita](https://fr.wikipedia.org/w/index.php?title=Basilique_de_Damous_El_Karita&oldid=240911334)
-- **Counts and other sizes:** On OpenHistoricalMap 11 × 11 metres  
+- **Other sizes:** On OpenHistoricalMap 11 × 11 metres  
   “202379293 Rotunda: outline 11 x 11 m, centre 36.86085, 10.33006” [ohm/Carthage](https://www.openhistoricalmap.org/#map=15/36.852/10.323)
+- **Counts:** 16 columns  
+  “La crypte contenait seize colonnes de marbre rose, hautes de 3.45 mètres et distantes l'une de l'autre de 1.60 mètre, ainsi que des niches.” [fr/Basilique de Damous El Karita](https://fr.wikipedia.org/w/index.php?title=Basilique_de_Damous_El_Karita&oldid=240911334)
 - **Materials:** Clay tubes in the ceiling  
   “Deux escaliers symétriques, voûtés et en équerre permettent d'y accéder ; le plafond est encore partiellement recouvert de tubes de terre cuite.” [fr/Basilique de Damous El Karita](https://fr.wikipedia.org/w/index.php?title=Basilique_de_Damous_El_Karita&oldid=240911334)
 - **Materials:** Pink marble  
@@ -106,9 +111,9 @@ The words in “ ” are copied from the page, in its own language. Text from Wi
   “La crypte contenait seize colonnes de marbre rose, hautes de 3.45 mètres et distantes l'une de l'autre de 1.60 mètre, ainsi que des niches.” [fr/Basilique de Damous El Karita](https://fr.wikipedia.org/w/index.php?title=Basilique_de_Damous_El_Karita&oldid=240911334)
 - **Left today:** One column was whole; the excavators set up the others  
   “Une seule colonne était intacte, les autres ayant été redressées par l'équipe de fouille.” [fr/Basilique de Damous El Karita](https://fr.wikipedia.org/w/index.php?title=Basilique_de_Damous_El_Karita&oldid=240911334)
-- **In the 3D, what is imagined:** The room under the ground is not drawn inside. The building above it is drawn after the scholars' proposal, and its height is imagined.
-  - carthage2, carthage2_tholos: 36.861013, 10.330026, front to 59.5°; 400 to 405 build, 405 to 698 whole, 698 to 901 ruin
-  - carthage3, carthage2_tholos: 36.861013, 10.330026, front to 59.5°; 901 to 2027 ruin
+- **In the 3D, what is imagined:** The room under the ground is not drawn inside. The building above it is drawn after the scholars' proposal, and its height is imagined. No source gives the direction of the front.
+  - carthage2, carthage2_tholos: 36.861013, 10.330026, front to 59.5°; ground 41.5 m above the sea, drawn 18 × 19.8 m and 7.5 high; 400 to 405 build, 405 to 698 whole, 698 to 901 ruin
+  - carthage3, carthage2_tholos: 36.861013, 10.330026, front to 59.5°; ground 41.5 m above the sea, drawn 18.7 × 18.8 m and 14.7 high; 901 to 2027 ruin
 
 ## B03 · Basilica Majorum (Mcidfa)
 
@@ -138,10 +143,10 @@ The words in “ ” are copied from the page, in its own language. Text from Wi
 - **Length:** Looked and did not find
 - **Width:** Looked and did not find
 - **Height:** Looked and did not find
-- **Counts and other sizes:** Seven aisles and 13 bays  
-  “L'édifice retrouvé se composait de sept nefs et treize travées ; il a subi quelques transformations sous la domination byzantine.” [fr/Basilique Majorum](https://fr.wikipedia.org/w/index.php?title=Basilique_Majorum&oldid=241678189)
-- **Counts and other sizes:** On OpenHistoricalMap 91 × 85 metres  
+- **Other sizes:** On OpenHistoricalMap 91 × 85 metres  
   “202379292 Basilica Majorum: outline 91 x 85 m, centre 36.86783, 10.33254” [ohm/Carthage](https://www.openhistoricalmap.org/#map=15/36.852/10.323)
+- **Counts:** Seven aisles and 13 bays  
+  “L'édifice retrouvé se composait de sept nefs et treize travées ; il a subi quelques transformations sous la domination byzantine.” [fr/Basilique Majorum](https://fr.wikipedia.org/w/index.php?title=Basilique_Majorum&oldid=241678189)
 - **Materials:** Looked and did not find
 - **Colours:** Looked and did not find
 - **Left today:** Remains of columns and a few walls  
@@ -166,7 +171,8 @@ The words in “ ” are copied from the page, in its own language. Text from Wi
 - **Length:** Looked and did not find
 - **Width:** Looked and did not find
 - **Height:** Looked and did not find
-- **Counts and other sizes:** Two side stairways  
+- **Other sizes:** Looked and did not find
+- **Counts:** Two side stairways  
   “Il ne subsiste que la reconstruction datée des années 1930 à l'identique d'un élément du site, la Confession des martyrs munie de deux escaliers latéraux.” [fr/Basilique Majorum](https://fr.wikipedia.org/w/index.php?title=Basilique_Majorum&oldid=241678189)
 - **Materials:** Looked and did not find
 - **Colours:** Looked and did not find
@@ -193,16 +199,17 @@ The words in “ ” are copied from the page, in its own language. Text from Wi
 - **Width:** 24.55 metres  
   “Au sud se trouve une seconde église plus petite (35.75 mètres sur 24,55) avec un baptistère carré à cuve hexagonale en marbre vert, très mal conservé, même si Delattre signale trois degrés sur ses côtés ; ce baptistère est inclus dans les fondations des colonnades.” [fr/Basilique de Damous El Karita](https://fr.wikipedia.org/w/index.php?title=Basilique_de_Damous_El_Karita&oldid=240911334)
 - **Height:** Looked and did not find
-- **Counts and other sizes:** Looked and did not find
+- **Other sizes:** Looked and did not find
+- **Counts:** Looked and did not find
 - **Materials:** Green marble for the font  
   “Au sud se trouve une seconde église plus petite (35.75 mètres sur 24,55) avec un baptistère carré à cuve hexagonale en marbre vert, très mal conservé, même si Delattre signale trois degrés sur ses côtés ; ce baptistère est inclus dans les fondations des colonnades.” [fr/Basilique de Damous El Karita](https://fr.wikipedia.org/w/index.php?title=Basilique_de_Damous_El_Karita&oldid=240911334)
 - **Colours:** Green (the font)  
   “Au sud se trouve une seconde église plus petite (35.75 mètres sur 24,55) avec un baptistère carré à cuve hexagonale en marbre vert, très mal conservé, même si Delattre signale trois degrés sur ses côtés ; ce baptistère est inclus dans les fondations des colonnades.” [fr/Basilique de Damous El Karita](https://fr.wikipedia.org/w/index.php?title=Basilique_de_Damous_El_Karita&oldid=240911334)
 - **Left today:** The baptistery is in very bad condition  
   “Au sud se trouve une seconde église plus petite (35.75 mètres sur 24,55) avec un baptistère carré à cuve hexagonale en marbre vert, très mal conservé, même si Delattre signale trois degrés sur ses côtés ; ce baptistère est inclus dans les fondations des colonnades.” [fr/Basilique de Damous El Karita](https://fr.wikipedia.org/w/index.php?title=Basilique_de_Damous_El_Karita&oldid=240911334)
-- **In the 3D, what is imagined:** The exact spot, year and height are imagined; the size is real.
-  - carthage2, carthage2_damous2: 36.861164, 10.331199, front to 59.5°; 430 to 698 whole, 698 to 901 ruin
-  - carthage3, carthage2_damous2: 36.861164, 10.331199, front to 59.5°; 901 to 2027 ruin
+- **In the 3D, what is imagined:** The exact spot, year and height are imagined; the size is real. No source gives the direction of the front.
+  - carthage2, carthage2_damous2: 36.861164, 10.331199, front to 59.5°; ground 40 m above the sea, drawn 36.3 × 40.9 m and 15.3 high; 430 to 698 whole, 698 to 901 ruin
+  - carthage3, carthage2_damous2: 36.861164, 10.331199, front to 59.5°; ground 40 m above the sea, drawn 25.4 × 40.8 m and 14.8 high; 901 to 2027 ruin
 
 ## B06 · Trefoil chapel of Damous El Karita
 
@@ -222,15 +229,16 @@ The words in “ ” are copied from the page, in its own language. Text from Wi
 - **Length:** Looked and did not find
 - **Width:** Looked and did not find
 - **Height:** Looked and did not find
-- **Counts and other sizes:** Looked and did not find
+- **Other sizes:** Looked and did not find
+- **Counts:** Looked and did not find
 - **Materials:** Delattre thought its walls were covered with mosaic  
   “Delattre pense que les murs étaient revêtus de mosaïques et que chaque absidiole comportait un sarcophage.” [fr/Basilique de Damous El Karita](https://fr.wikipedia.org/w/index.php?title=Basilique_de_Damous_El_Karita&oldid=240911334)
 - **Colours:** Looked and did not find
 - **Left today:** Very little is left of the grave inside it  
   “Cette chapelle a abrité une tombe dont peu d'éléments subsistent.” [fr/Basilique de Damous El Karita](https://fr.wikipedia.org/w/index.php?title=Basilique_de_Damous_El_Karita&oldid=240911334)
-- **In the 3D, what is imagined:** The clover form is known; its size and domes are imagined.
-  - carthage2, carthage2_damous: 36.861653, 10.331283, front to 59.5°; 390 to 398 build, 398 to 620 whole, 620 to 698 changed, 698 to 901 ruin
-  - carthage3, carthage2_damous: 36.861653, 10.331283, front to 59.5°; 901 to 2027 ruin
+- **In the 3D, what is imagined:** The clover form is known; its size and domes are imagined. No source gives the direction of the front.
+  - carthage2, carthage2_damous: 36.861653, 10.331283, front to 59.5°; ground 40 m above the sea, drawn 49.2 × 65.6 m and 8.1 high; 390 to 398 build, 398 to 620 whole, 620 to 698 changed, 698 to 901 ruin
+  - carthage3, carthage2_damous: 36.861653, 10.331283, front to 59.5°; ground 40 m above the sea, drawn 56.9 × 99.7 m and 18.9 high; 901 to 2027 ruin
 
 ## B07 · Secretarium of Damous El Karita
 
@@ -250,12 +258,13 @@ The words in “ ” are copied from the page, in its own language. Text from Wi
 - **Length:** Looked and did not find
 - **Width:** Looked and did not find
 - **Height:** Looked and did not find
-- **Counts and other sizes:** Looked and did not find
+- **Other sizes:** Looked and did not find
+- **Counts:** Looked and did not find
 - **Materials:** Looked and did not find
 - **Colours:** Looked and did not find
 - **Left today:** Looked and did not find
-- **In the 3D, what is imagined:** A plain imagined building; it is only known to lie between the church and the round hall.
-  - carthage2, carthage2_hall: 36.861204, 10.330466, front to 59.5°, w 24, d 16; 405 to 698 whole
+- **In the 3D, what is imagined:** A plain imagined building; it is only known to lie between the church and the round hall. No source gives the direction of the front.
+  - carthage2, carthage2_hall: 36.861204, 10.330466, front to 59.5°, w 24, d 16; ground 40 m above the sea, drawn 25.2 × 17.2 m and 8.6 high; 405 to 698 whole
 
 ## B08 · Basilica of Saint Cyprian
 
@@ -281,16 +290,25 @@ The words in “ ” are copied from the page, in its own language. Text from Wi
   “The site was used as a cemetery before the construction of the building, as sarcophagi are located under the northeast wall.” [en/Basilica of Saint-Cyprien](https://en.wikipedia.org/wiki/Basilica_of_Saint-Cyprien)
 - **What was there before:** A piece of an inscription that hints at a pagan temple  
   “Excavations have uncovered a fragment of an inscription mentioning the divinity Securitas, which suggests that a pagan temple existed there before a Christian edifice replaced it.” [en/Basilica of Saint-Cyprien](https://en.wikipedia.org/wiki/Basilica_of_Saint-Cyprien)
+- **What was there before:** The church that was dug up followed an older building of the late 4th century  
+  “The building whose ruins were excavated in the 20th century was the successor to a construction dating from the end of the 4th century, and was in use throughout Late antiquity, including the Vandal period and into the 6th century.” [en/Basilica of Saint-Cyprien](https://en.wikipedia.org/wiki/Basilica_of_Saint-Cyprien)
 - **What came after:** A fort in Turkish times  
   “During the Turkish occupation, a fort was built on the site of the basilica.” [en/Basilica of Saint-Cyprien](https://en.wikipedia.org/wiki/Basilica_of_Saint-Cyprien)
-- **Description:** A large church on the edge of the sea outside the city grid; the identification is likely, not certain (inferred)  
-  “This identification, proposed at the time of the excavations, has been confirmed by most researchers, including Charles Saumagne, based on ancient texts.” [en/Basilica of Saint-Cyprien](https://en.wikipedia.org/wiki/Basilica_of_Saint-Cyprien)
+- **Description:** On the edge of the site, on the plateau of Bordj Djedid by the sea, outside the street grid  
+  “The Basilica of Saint-Cyprien, also known as Basilica near Sainte-Monique, is a ruined Christian temple located on the edge of the Tunisian archaeological site of Carthage, on the Bordj Djedid plateau and the seafront.” [en/Basilica of Saint-Cyprien](https://en.wikipedia.org/wiki/Basilica_of_Saint-Cyprien)  
+  “Map of Roman Carthage with main monuments located: the basilica is outside the grid, on the right.” [en/Basilica of Saint-Cyprien](https://en.wikipedia.org/wiki/Basilica_of_Saint-Cyprien)
 - **Description:** A court with columns on three sides, and cisterns  
   “The building had an atrium with porticoes on three sides and cisterns, and perhaps a porch.” [en/Basilica of Saint-Cyprien](https://en.wikipedia.org/wiki/Basilica_of_Saint-Cyprien)
-- **Description:** The front faces the Gulf of Tunis  
+- **Description:** The church is oriented to the west, and its front looks over the Gulf of Tunis  
   “The basilica is a five-aisled edifice oriented to the west, The building's façade overlooked the Gulf of Tunis.” [en/Basilica of Saint-Cyprien](https://en.wikipedia.org/wiki/Basilica_of_Saint-Cyprien)
 - **Description:** Seven aisles and six rows of piers  
   “Le déblaiement montre nettement l'édifice sacré avec ses sept nefs séparées par six rangées de piliers.” [web/Delattre 1917, basilique près de Sainte-Monique](https://www.persee.fr/doc/crai_0065-0536_1917_num_61_6_73922)
+- **Description:** Most researchers accept that this is the basilica of Saint Cyprian  
+  “This identification, proposed at the time of the excavations, has been confirmed by most researchers, including Charles Saumagne, based on ancient texts.” [en/Basilica of Saint-Cyprien](https://en.wikipedia.org/wiki/Basilica_of_Saint-Cyprien)
+- **Description:** The apse is raised above the nave, has a stairway, and is held by five buttresses  
+  “An apse, raised above the nave and equipped with a staircase, was reinforced by five buttresses and closed the monument.” [en/Basilica of Saint-Cyprien](https://en.wikipedia.org/wiki/Basilica_of_Saint-Cyprien)
+- **Description:** The altar with its canopy stood between the ninth and the tenth bay  
+  “The central nave was over eleven meters wide, and an altar with a ciborium was located between the ninth and tenth bays.” [en/Basilica of Saint-Cyprien](https://en.wikipedia.org/wiki/Basilica_of_Saint-Cyprien)
 - **Area:** 2,500 m²  
   “The monument was 81 meters long by 35,55 meters wide, for a total surface area of 2,500 square meters: it was divided between a building measuring 71,34 meters by 35,55 meters and an apse measuring 9,58 meters by 9,74 meters deep.” [en/Basilica of Saint-Cyprien](https://en.wikipedia.org/wiki/Basilica_of_Saint-Cyprien)
 - **Area:** 0.25 hectares registered  
@@ -299,31 +317,36 @@ The words in “ ” are copied from the page, in its own language. Text from Wi
   “The monument was 81 meters long by 35,55 meters wide, for a total surface area of 2,500 square meters: it was divided between a building measuring 71,34 meters by 35,55 meters and an apse measuring 9,58 meters by 9,74 meters deep.” [en/Basilica of Saint-Cyprien](https://en.wikipedia.org/wiki/Basilica_of_Saint-Cyprien)
 - **Length:** The building without the apse is 71.34 metres  
   “The monument was 81 meters long by 35,55 meters wide, for a total surface area of 2,500 square meters: it was divided between a building measuring 71,34 meters by 35,55 meters and an apse measuring 9,58 meters by 9,74 meters deep.” [en/Basilica of Saint-Cyprien](https://en.wikipedia.org/wiki/Basilica_of_Saint-Cyprien)
-- **Length:** 71.34 metres inside  
+- **Length:** 71.34 metres inside (a second study)  
   “La longueur intérieure de l'édifice est de 71 m34.” [web/Delattre 1917, basilique près de Sainte-Monique](https://www.persee.fr/doc/crai_0065-0536_1917_num_61_6_73922)
 - **Width:** 35.55 metres  
   “The monument was 81 meters long by 35,55 meters wide, for a total surface area of 2,500 square meters: it was divided between a building measuring 71,34 meters by 35,55 meters and an apse measuring 9,58 meters by 9,74 meters deep.” [en/Basilica of Saint-Cyprien](https://en.wikipedia.org/wiki/Basilica_of_Saint-Cyprien)
-- **Height:** Looked and did not find
-- **Counts and other sizes:** Seven aisles and 14 bays over 61.60 metres  
-  “The quadratum populi consisted of seven large naves and fourteen bays stretching 61,60 meters in length.” [en/Basilica of Saint-Cyprien](https://en.wikipedia.org/wiki/Basilica_of_Saint-Cyprien)
-- **Counts and other sizes:** Five aisles (a second figure on the same page)  
-  “The basilica is a five-aisled edifice oriented to the west, The building's façade overlooked the Gulf of Tunis.” [en/Basilica of Saint-Cyprien](https://en.wikipedia.org/wiki/Basilica_of_Saint-Cyprien)
-- **Counts and other sizes:** The middle aisle is wider than 11 metres (approximate)  
+- **Width:** The middle aisle is more than 11 metres wide (approximate)  
   “The central nave was over eleven meters wide, and an altar with a ciborium was located between the ninth and tenth bays.” [en/Basilica of Saint-Cyprien](https://en.wikipedia.org/wiki/Basilica_of_Saint-Cyprien)
-- **Counts and other sizes:** The cistern is 18 × 4.25 metres and 5 deep  
+- **Height:** Looked and did not find
+- **Other sizes:** The cistern is 18 × 4.25 metres and 5 metres deep  
   “This cistern, measuring 18 by 4.25 meters and five meters deep, was later used as a dwelling.” [en/Basilica of Saint-Cyprien](https://en.wikipedia.org/wiki/Basilica_of_Saint-Cyprien)
-- **Counts and other sizes:** On OpenHistoricalMap 71 × 30 metres  
+- **Other sizes:** On OpenHistoricalMap 71 × 30 metres  
   “202379291 Basilica of Saint Cyprian: outline 71 x 30 m, centre 36.86382, 10.33769” [ohm/Carthage](https://www.openhistoricalmap.org/#map=15/36.852/10.323)
-- **Materials:** A wooden roof, and columns taken from older buildings  
+- **Other sizes:** The apse is 9.58 metres wide and 9.74 metres deep  
+  “The monument was 81 meters long by 35,55 meters wide, for a total surface area of 2,500 square meters: it was divided between a building measuring 71,34 meters by 35,55 meters and an apse measuring 9,58 meters by 9,74 meters deep.” [en/Basilica of Saint-Cyprien](https://en.wikipedia.org/wiki/Basilica_of_Saint-Cyprien)
+- **Other sizes:** The 14 bays are 61.60 metres long together  
+  “The quadratum populi consisted of seven large naves and fourteen bays stretching 61,60 meters in length.” [en/Basilica of Saint-Cyprien](https://en.wikipedia.org/wiki/Basilica_of_Saint-Cyprien)
+- **Counts:** Seven aisles and 14 bays  
+  “The quadratum populi consisted of seven large naves and fourteen bays stretching 61,60 meters in length.” [en/Basilica of Saint-Cyprien](https://en.wikipedia.org/wiki/Basilica_of_Saint-Cyprien)
+- **Counts:** Five aisles (a second figure on the same page)  
+  “The basilica is a five-aisled edifice oriented to the west, The building's façade overlooked the Gulf of Tunis.” [en/Basilica of Saint-Cyprien](https://en.wikipedia.org/wiki/Basilica_of_Saint-Cyprien)
+- **Materials:** A wooden roof  
   “The building had a wooden roof frame.” [en/Basilica of Saint-Cyprien](https://en.wikipedia.org/wiki/Basilica_of_Saint-Cyprien)
 - **Materials:** Columns and capitals from older buildings  
   “According to Lapeyre and Pellegin, the columns and capitals were "quite disparate", having been reused from earlier buildings.” [en/Basilica of Saint-Cyprien](https://en.wikipedia.org/wiki/Basilica_of_Saint-Cyprien)
 - **Colours:** Looked and did not find
 - **Left today:** Few remains, hard to read  
   “The current remains are meager and difficult to interpret, due to untimely interventions at the 1930 Carthage Eucharistic congress.” [en/Basilica of Saint-Cyprien](https://en.wikipedia.org/wiki/Basilica_of_Saint-Cyprien)
-- **In the 3D, what is imagined:** The height and the size of the colonnaded court are imagined. Drawn with seven aisles (another figure says five).
-  - carthage2, carthage2_church: 36.863879, 10.337548, front to 90.0°, w 35.55, d 71.3, h 6.4, nw 11.2; 390 to 396 build, 396 to 698 whole, 698 to 901 ruin
-  - carthage3, carthage2_church: 36.863879, 10.337548, front to 90.0°, w 35.55, d 71.3, h 6.4, nw 11.2; 901 to 2027 ruin
+- **Where the facts differ, the 3D follows:** Aisles: seven, because two sources give seven and one of them counts six rows of piers; the five stands alone. Length: 71.34 metres for the hall, and the apse is outside that length, so that the whole is 81. The source is not clear here: 81 minus 71.34 is 9.66, close to the depth of the apse, but the 14 bays are only 61.60 long, which would leave the same 9.74 inside the hall. Which building: the source says that the church that was dug up followed an older one of the late 4th century, and gives no year for the change; the 3D shows the later one from 390 on.
+- **In the 3D, what is imagined:** The height and the size of the colonnaded court are imagined. Drawn with seven aisles (another figure says five). The direction is from the source: the front to the gulf and the apse to the west.
+  - carthage2, carthage2_church: 36.863879, 10.337548, front to 90.0°, w 35.55, d 71.3, h 6.4, nw 11.2, ap 4.8, court 26; ground 45.6 m above the sea, drawn 39.7 × 71.9 m and 7.9 high; 390 to 396 build, 396 to 698 whole, 698 to 901 ruin
+  - carthage3, carthage2_church: 36.863879, 10.337548, front to 90.0°, w 35.55, d 71.3, h 6.4, nw 11.2, ap 4.8, court 26; ground 45.6 m above the sea, drawn 36.3 × 76.9 m and 15.9 high; 901 to 2027 ruin
 
 ## B09 · Dermech I basilica (Douimès)
 
@@ -353,22 +376,24 @@ The words in “ ” are copied from the page, in its own language. Text from Wi
   “La basilique est large de 21 m et longue de 35.50 m, pour une surface de 750 m².” [fr/Basilique de Dermech I](https://fr.wikipedia.org/w/index.php?title=Basilique_de_Dermech_I&oldid=235155304)
 - **Length:** 35.50 metres  
   “La basilique est large de 21 m et longue de 35.50 m, pour une surface de 750 m².” [fr/Basilique de Dermech I](https://fr.wikipedia.org/w/index.php?title=Basilique_de_Dermech_I&oldid=235155304)
-- **Length:** The whole complex is 40 × 31 metres  
-  “L'enceinte globale mesure 40 m sur 31 m.” [fr/Basilique de Dermech I](https://fr.wikipedia.org/w/index.php?title=Basilique_de_Dermech_I&oldid=235155304)
 - **Width:** 21 metres  
   “La basilique est large de 21 m et longue de 35.50 m, pour une surface de 750 m².” [fr/Basilique de Dermech I](https://fr.wikipedia.org/w/index.php?title=Basilique_de_Dermech_I&oldid=235155304)
 - **Height:** Looked and did not find
-- **Counts and other sizes:** The middle aisle is 8.35 metres, with double columns  
+- **Other sizes:** The whole complex is 40 × 31 metres  
+  “L'enceinte globale mesure 40 m sur 31 m.” [fr/Basilique de Dermech I](https://fr.wikipedia.org/w/index.php?title=Basilique_de_Dermech_I&oldid=235155304)
+- **Other sizes:** The middle aisle is 8.35 metres, with double columns  
   “Dans la nef centrale, large de 8.35 m selon Noël Duval, se tiennent des colonnes géminées.” [fr/Basilique de Dermech I](https://fr.wikipedia.org/w/index.php?title=Basilique_de_Dermech_I&oldid=235155304)
+- **Counts:** Looked and did not find
 - **Materials:** Thin walls of opus africanum, and most likely a tiled roof (inferred)  
   “Les murs sont en opus africanum et peu épais et le toit devait être en tuiles et à double pente.” [fr/Basilique de Dermech I](https://fr.wikipedia.org/w/index.php?title=Basilique_de_Dermech_I&oldid=235155304)
 - **Colours:** Columns of different colours, because they were taken from older buildings  
   “Les colonnes et chapiteaux sont issus de réemploi, et de type et de couleurs très divers,.” [fr/Basilique de Dermech I](https://fr.wikipedia.org/w/index.php?title=Basilique_de_Dermech_I&oldid=235155304)
 - **Left today:** Among the best preserved churches of Carthage  
   “Au début des années 2000, elle est considérée selon les spécialistes comme l'une des églises les mieux conservées de Carthage.” [fr/Basilique de Dermech I](https://fr.wikipedia.org/w/index.php?title=Basilique_de_Dermech_I&oldid=235155304)
-- **In the 3D, what is imagined:** The height is imagined. Drawn from 430, because the dates differ.
-  - carthage2, carthage2_dermech: 36.855021, 10.332193, front to 299.8°; 430 to 550 whole, 550 to 698 changed, 698 to 901 ruin
-  - carthage3, carthage2_dermech: 36.855021, 10.332193, front to 299.8°; 901 to 2027 ruin
+- **Where the facts differ, the 3D follows:** Start: 430, between the two dates.
+- **In the 3D, what is imagined:** The height is imagined. Drawn from 430, because the dates differ. No source gives the direction of the front.
+  - carthage2, carthage2_dermech: 36.855021, 10.332193, front to 299.8°; ground 14 m above the sea, drawn 22 × 39.9 m and 14.5 high; 430 to 550 whole, 550 to 698 changed, 698 to 901 ruin
+  - carthage3, carthage2_dermech: 36.855021, 10.332193, front to 299.8°; ground 14 m above the sea, drawn 34.2 × 39.8 m and 15.2 high; 901 to 2027 ruin
 
 ## B10 · Dermech I baptistery and chapel
 
@@ -395,7 +420,8 @@ The words in “ ” are copied from the page, in its own language. Text from Wi
 - **Width:** The chapel is 8.25 metres  
   “Une baie permet d'accéder du baptistère à une chapelle annexe longue de 12.50 m et large de 8.25 m, et qui possède trois nefs.” [fr/Basilique de Dermech I](https://fr.wikipedia.org/w/index.php?title=Basilique_de_Dermech_I&oldid=235155304)
 - **Height:** Looked and did not find
-- **Counts and other sizes:** Looked and did not find
+- **Other sizes:** Looked and did not find
+- **Counts:** Looked and did not find
 - **Materials:** The font is faced with white marble; columns of pink marble from Chemtou  
   “La cuve, construite en petit appareil et en ciment de tuileau et recouverte de marbre blanc, est similaire à celle de la basilique de Damous el Karita.” [fr/Basilique de Dermech I](https://fr.wikipedia.org/w/index.php?title=Basilique_de_Dermech_I&oldid=235155304)
 - **Materials:** The columns of the canopy are pink marble from Chemtou  
@@ -403,9 +429,9 @@ The words in “ ” are copied from the page, in its own language. Text from Wi
 - **Colours:** White and pink  
   “Le baldaquin était orné de colonnes en marbre rose de Chemtou,.” [fr/Basilique de Dermech I](https://fr.wikipedia.org/w/index.php?title=Basilique_de_Dermech_I&oldid=235155304)
 - **Left today:** Looked and did not find
-- **In the 3D, what is imagined:** The year (550) is an estimate.
-  - carthage2, carthage2_dermech: 36.855021, 10.332193, front to 299.8°; 430 to 550 whole, 550 to 698 changed, 698 to 901 ruin
-  - carthage3, carthage2_dermech: 36.855021, 10.332193, front to 299.8°; 901 to 2027 ruin
+- **In the 3D, what is imagined:** The year (550) is an estimate. No source gives the direction of the front.
+  - carthage2, carthage2_dermech: 36.855021, 10.332193, front to 299.8°; ground 14 m above the sea, drawn 22 × 39.9 m and 14.5 high; 430 to 550 whole, 550 to 698 changed, 698 to 901 ruin
+  - carthage3, carthage2_dermech: 36.855021, 10.332193, front to 299.8°; ground 14 m above the sea, drawn 34.2 × 39.8 m and 15.2 high; 901 to 2027 ruin
 
 ## B11 · Dermech II basilica
 
@@ -428,15 +454,19 @@ The words in “ ” are copied from the page, in its own language. Text from Wi
 - **Width:** 18 metres  
   “La basilique Dermech II a 3 nefs et mesure 20 m sur 18 m ou 30 m sur 18 m selon Picard.” [fr/Basilique de Dermech I](https://fr.wikipedia.org/w/index.php?title=Basilique_de_Dermech_I&oldid=235155304)
 - **Height:** Looked and did not find
-- **Counts and other sizes:** The middle aisle is 9.80 metres and the side aisles 4.10  
+- **Other sizes:** The middle aisle is 9.80 metres  
   “La nef centrale fait environ 9.80 m et la nef latérale 4.10 m.” [fr/Basilique de Dermech I](https://fr.wikipedia.org/w/index.php?title=Basilique_de_Dermech_I&oldid=235155304)
+- **Other sizes:** The side aisles are 4.10 metres  
+  “La nef centrale fait environ 9.80 m et la nef latérale 4.10 m.” [fr/Basilique de Dermech I](https://fr.wikipedia.org/w/index.php?title=Basilique_de_Dermech_I&oldid=235155304)
+- **Counts:** Looked and did not find
 - **Materials:** Looked and did not find
 - **Colours:** Looked and did not find
 - **Left today:** Part of it is under the streets of today  
   “L'édifice est méconnu car une partie se trouve sous les routes modernes et a néanmoins pu être daté du Ve siècle et de l'époque byzantine.” [fr/Basilique de Dermech I](https://fr.wikipedia.org/w/index.php?title=Basilique_de_Dermech_I&oldid=235155304)
-- **In the 3D, what is imagined:** The exact spot and the year are imagined. Drawn 30 metres long.
-  - carthage2, carthage2_church: 36.855573, 10.332483, front to 299.8°, w 18, d 30, h 5.6, nw 9.8; 480 to 698 whole, 698 to 901 ruin
-  - carthage3, carthage2_church: 36.855573, 10.332483, front to 299.8°, w 18, d 30, h 5.6, nw 9.8; 901 to 2027 ruin
+- **Where the facts differ, the 3D follows:** Length: 30 metres (Picard), not 20.
+- **In the 3D, what is imagined:** The exact spot and the year are imagined. Drawn 30 metres long. No source gives the direction of the front.
+  - carthage2, carthage2_church: 36.855573, 10.332483, front to 299.8°, w 18, d 30, h 5.6, nw 9.8, ap 3.6; ground 20.1 m above the sea, drawn 19 × 34.5 m and 14.2 high; 480 to 698 whole, 698 to 901 ruin
+  - carthage3, carthage2_church: 36.855573, 10.332483, front to 299.8°, w 18, d 30, h 5.6, nw 9.8, ap 3.6; ground 20.1 m above the sea, drawn 18.8 × 34.4 m and 14.5 high; 901 to 2027 ruin
 
 ## B12 · Dermech III basilica
 
@@ -461,14 +491,15 @@ The words in “ ” are copied from the page, in its own language. Text from Wi
 - **Width:** 17.50 metres  
   “L'édifice, de 46.50 m sur 17.50 m, est identifié comme une église à deux absides mais Liliane Ennabli y voit « deux chapelles funéraires se faisant face ».” [fr/Basilique de Dermech I](https://fr.wikipedia.org/w/index.php?title=Basilique_de_Dermech_I&oldid=235155304)
 - **Height:** Looked and did not find
-- **Counts and other sizes:** Looked and did not find
+- **Other sizes:** Looked and did not find
+- **Counts:** Looked and did not find
 - **Materials:** Looked and did not find
 - **Colours:** Looked and did not find
 - **Left today:** Found in very bad condition: two apses and pieces of walls  
   “La basilique dite Dermech III est située au nord-ouest des thermes d'Antonin, entre le cardo XVII et le mur des latrines, mais a été retrouvée en très mauvais état, avec seulement deux absides et des éléments de murs.” [fr/Basilique de Dermech I](https://fr.wikipedia.org/w/index.php?title=Basilique_de_Dermech_I&oldid=235155304)
-- **In the 3D, what is imagined:** The exact spot and the year are imagined.
-  - carthage2, carthage2_church: 36.855821, 10.335218, front to 119.8°, w 17.5, d 46.5, h 5.4, nw 8.6; 520 to 698 whole, 698 to 901 ruin
-  - carthage3, carthage2_church: 36.855821, 10.335218, front to 119.8°, w 17.5, d 46.5, h 5.4, nw 8.6; 901 to 2027 ruin
+- **In the 3D, what is imagined:** The exact spot and the year are imagined. No source gives the direction of the front.
+  - carthage2, carthage2_church: 36.855821, 10.335218, front to 119.8°, w 17.5, d 46.5, h 5.4, nw 8.6, ap 3.4; ground 15.9 m above the sea, drawn 18.5 × 54.1 m and 13.5 high; 520 to 698 whole, 698 to 901 ruin
+  - carthage3, carthage2_church: 36.855821, 10.335218, front to 119.8°, w 17.5, d 46.5, h 5.4, nw 8.6, ap 3.4; ground 15.9 m above the sea, drawn 18.3 × 50.7 m and 15 high; 901 to 2027 ruin
 
 ## B13 · Carthagenna basilica
 
@@ -495,14 +526,15 @@ The words in “ ” are copied from the page, in its own language. Text from Wi
 - **Length:** Looked and did not find
 - **Width:** Looked and did not find
 - **Height:** Looked and did not find
-- **Counts and other sizes:** Looked and did not find
+- **Other sizes:** Looked and did not find
+- **Counts:** Looked and did not find
 - **Materials:** Looked and did not find
 - **Colours:** Looked and did not find
 - **Left today:** The church and the baptistery can be seen in place beside the museum  
   “Sur le site actuel, à Carthage-Dermech, se trouvent un complexe ecclésiastique, avec basilique et baptistère visibles in situ, et le musée stricto sensu.” [fr/Musée paléo-chrétien de Carthage](https://fr.wikipedia.org/w/index.php?title=Mus%C3%A9e_pal%C3%A9o-chr%C3%A9tien_de_Carthage&oldid=240750647)
-- **In the 3D, what is imagined:** The whole size is imagined (25 × 36 metres); the five aisles and two apses are real.
-  - carthage2, carthage2_church: 36.848651, 10.325277, front to 119.8°, w 25, d 36, nw 9.4; 540 to 546 build, 546 to 698 whole, 698 to 901 ruin
-  - carthage3, carthage2_church: 36.848651, 10.325277, front to 119.8°, w 25, d 36, nw 9.4; 901 to 2027 ruin
+- **In the 3D, what is imagined:** The whole size is imagined (25 × 36 metres); the five aisles and two apses are real. No source gives the direction of the front.
+  - carthage2, carthage2_church: 36.848651, 10.325277, front to 119.8°, w 25, d 36, nw 9.4; ground 7.7 m above the sea, drawn 29.2 × 36.6 m and 7.9 high; 540 to 546 build, 546 to 698 whole, 698 to 901 ruin
+  - carthage3, carthage2_church: 36.848651, 10.325277, front to 119.8°, w 25, d 36, nw 9.4; ground 7.7 m above the sea, drawn 25.8 × 40.7 m and 14.8 high; 901 to 2027 ruin
 
 ## B14 · Columned church of the late 4th century
 
@@ -523,12 +555,13 @@ The words in “ ” are copied from the page, in its own language. Text from Wi
 - **Length:** Looked and did not find
 - **Width:** Looked and did not find
 - **Height:** Looked and did not find
-- **Counts and other sizes:** Looked and did not find
+- **Other sizes:** Looked and did not find
+- **Counts:** Looked and did not find
 - **Materials:** Looked and did not find
 - **Colours:** Looked and did not find
 - **Left today:** Looked and did not find
-- **In the 3D, what is imagined:** The size and the form are imagined.
-  - carthage2, carthage2_church: 36.848651, 10.325277, front to 119.8°, w 20, d 30, nw 9; 385 to 540 whole
+- **In the 3D, what is imagined:** The size and the form are imagined. No source gives the direction of the front.
+  - carthage2, carthage2_church: 36.848651, 10.325277, front to 119.8°, w 20, d 30, nw 9; ground 7.7 m above the sea, drawn 21 × 34.7 m and 15.6 high; 385 to 540 whole
 
 ## B15 · House of the Greek Charioteers
 
@@ -551,15 +584,16 @@ The words in “ ” are copied from the page, in its own language. Text from Wi
 - **Length:** Looked and did not find
 - **Width:** Looked and did not find
 - **Height:** Looked and did not find
-- **Counts and other sizes:** Looked and did not find
+- **Other sizes:** Looked and did not find
+- **Counts:** Looked and did not find
 - **Materials:** Looked and did not find
 - **Colours:** The colours of the teams in the mosaic: blue, white, green, red  
   “Chacun représente une équipe : Euphumos (bleu), Domninos (blanc), Euthumis (vert) et Kephalon (rouge).” [fr/Musée paléo-chrétien de Carthage](https://fr.wikipedia.org/w/index.php?title=Mus%C3%A9e_pal%C3%A9o-chr%C3%A9tien_de_Carthage&oldid=240750647)
 - **Left today:** The mosaic is in the small museum of the site  
   “Entre autres éléments remarquables, figurent une mosaïque portant des inscriptions grecques, la mosaïque dite des auriges grecs qui donna son nom à la villa où on la trouva, et une statuette représentant Ganymède, découverte brisée dans une citerne, probablement cassée lors de sa mise en place et jetée aussitôt dans le lieu d'où elle est exhumée.” [fr/Site archéologique de Carthage](https://fr.wikipedia.org/w/index.php?title=Site_arch%C3%A9ologique_de_Carthage&oldid=241377862)
-- **In the 3D, what is imagined:** The exact spot and the upper part are imagined.
-  - carthage2, carthage2_villa: 36.848921, 10.324918, front to 209.8°; 370 to 600 whole, 600 to 901 ruin
-  - carthage3, carthage2_villa: 36.848921, 10.324918, front to 209.8°; 901 to 2027 ruin
+- **In the 3D, what is imagined:** The exact spot and the upper part are imagined. No source gives the direction of the front.
+  - carthage2, carthage2_villa: 36.848921, 10.324918, front to 209.8°; ground 9.6 m above the sea, drawn 35 × 38.5 m and 11.5 high; 370 to 600 whole, 600 to 901 ruin
+  - carthage3, carthage2_villa: 36.848921, 10.324918, front to 209.8°; ground 9.6 m above the sea, drawn 34.1 × 37.3 m and 2.4 high; 901 to 2027 ruin
 
 ## B16 · Asterius chapel
 
@@ -592,15 +626,17 @@ The words in “ ” are copied from the page, in its own language. Text from Wi
   “It is small, measuring 4.20 m by 2.45 m for a total dimension of 6.60 m by 3 m, with the extrados of the vault rising to 2 m.” [en/Asterius Chapel](https://en.wikipedia.org/wiki/Asterius_Chapel)
 - **Height:** Its ceiling is up to 1.73 metres (approximate)  
   “The apse, which has approximately the same orientation as the decumani of the ancient city grid, is about 0.17 m higher than the nave and the ceiling is a maximum of 1.73 m high.” [en/Asterius Chapel](https://en.wikipedia.org/wiki/Asterius_Chapel)
-- **Counts and other sizes:** Looked and did not find
+- **Other sizes:** Looked and did not find
+- **Counts:** Looked and did not find
 - **Materials:** Cut in the rock with some building, and a stone vault  
   “The chapel was carved out of tuff rock, with masonry additions and a rubble stone vault.” [en/Asterius Chapel](https://en.wikipedia.org/wiki/Asterius_Chapel)
 - **Colours:** Looked and did not find
 - **Left today:** Rebuilt in the park of the baths  
   “The chapel of Asterius, the best preserved but condemned to destruction for the construction of the Lyceum, was relocated; the decorative elements were more precisely replaced in a building of similar plan erected in the archaeological park of Antonin's baths.” [en/Asterius Chapel](https://en.wikipedia.org/wiki/Asterius_Chapel)
-- **In the 3D, what is imagined:** The exact spot on the Saïda plateau is imagined; the size is real.
-  - carthage2, carthage2_crypt: 36.858851, 10.335224, front to 119.8°, w 3, d 6.6; 586 to 698 whole, 698 to 901 ruin
-  - carthage3, carthage2_crypt: 36.858851, 10.335224, front to 119.8°, w 3, d 6.6; 901 to 2027 ruin
+- **Where the facts differ, the 3D follows:** Place: the point of Wikidata is where the chapel stands today, after it was moved. The 3D puts it on the Saïda plateau, where it was found; the exact spot there is not known.
+- **In the 3D, what is imagined:** The exact spot on the Saïda plateau is imagined; the size is real. No source gives the direction of the front.
+  - carthage2, carthage2_crypt: 36.858851, 10.335224, front to 119.8°, w 3, d 6.6; ground 43.3 m above the sea, drawn 4.4 × 10.3 m and 3.8 high; 586 to 698 whole, 698 to 901 ruin
+  - carthage3, carthage2_crypt: 36.858851, 10.335224, front to 119.8°, w 3, d 6.6; ground 43.3 m above the sea, drawn 4.4 × 10.3 m and 2.2 high; 901 to 2027 ruin
 
 ## B17 · Redemptus chapel
 
@@ -625,13 +661,14 @@ The words in “ ” are copied from the page, in its own language. Text from Wi
 - **Width:** 4 metres  
   “Another burial chapel, known as the Chapel of Redemptus, measured 4 m by 6.50 m and was sparsely decorated.” [en/Asterius Chapel](https://en.wikipedia.org/wiki/Asterius_Chapel)
 - **Height:** Looked and did not find
-- **Counts and other sizes:** Looked and did not find
+- **Other sizes:** Looked and did not find
+- **Counts:** Looked and did not find
 - **Materials:** Looked and did not find
 - **Colours:** Looked and did not find
 - **Left today:** Looked and did not find
-- **In the 3D, what is imagined:** The year and the exact spot are imagined; the size is real.
-  - carthage2, carthage2_crypt: 36.854748, 10.333871, front to 299.8°, w 4, d 6.5; 560 to 698 whole, 698 to 901 ruin
-  - carthage3, carthage2_crypt: 36.854748, 10.333871, front to 299.8°, w 4, d 6.5; 901 to 2027 ruin
+- **In the 3D, what is imagined:** The year and the exact spot are imagined; the size is real. No source gives the direction of the front.
+  - carthage2, carthage2_crypt: 36.854748, 10.333871, front to 299.8°, w 4, d 6.5; ground 7.5 m above the sea, drawn 5.4 × 10.2 m and 3.8 high; 560 to 698 whole, 698 to 901 ruin
+  - carthage3, carthage2_crypt: 36.854748, 10.333871, front to 299.8°, w 4, d 6.5; ground 7.5 m above the sea, drawn 5.4 × 10.2 m and 2.2 high; 901 to 2027 ruin
 
 ## B18 · Monastery of Saint Stephen
 
@@ -653,13 +690,14 @@ The words in “ ” are copied from the page, in its own language. Text from Wi
 - **Length:** Looked and did not find
 - **Width:** Looked and did not find
 - **Height:** Looked and did not find
-- **Counts and other sizes:** Looked and did not find
+- **Other sizes:** Looked and did not find
+- **Counts:** Looked and did not find
 - **Materials:** Looked and did not find
 - **Colours:** Looked and did not find
 - **Left today:** Looked and did not find
-- **In the 3D, what is imagined:** The whole form is imagined.
-  - carthage2, carthage2_monastery: 36.855325, 10.332979, front to 299.8°; 540 to 698 whole, 698 to 901 ruin
-  - carthage3, carthage2_monastery: 36.855325, 10.332979, front to 299.8°; 901 to 2027 ruin
+- **In the 3D, what is imagined:** The whole form is imagined. No source gives the direction of the front.
+  - carthage2, carthage2_monastery: 36.855325, 10.332979, front to 299.8°; ground 19.2 m above the sea, drawn 30.6 × 30.6 m and 9.1 high; 540 to 698 whole, 698 to 901 ruin
+  - carthage3, carthage2_monastery: 36.855325, 10.332979, front to 299.8°; ground 19.2 m above the sea, drawn 29.5 × 31.6 m and 14.5 high; 901 to 2027 ruin
 
 ## B19 · Bir el Knissia basilica
 
@@ -687,14 +725,15 @@ The words in “ ” are copied from the page, in its own language. Text from Wi
 - **Width:** 25.60 metres  
   “Sa longueur totale était de 46 m 60 et sa largeur de 25 m 60.” [web/Delattre 1923, Bir-el-Knissia](https://www.persee.fr/doc/crai_0065-0536_1923_num_67_5_74875)
 - **Height:** Looked and did not find
-- **Counts and other sizes:** Each side aisle is 6.80 metres  
+- **Other sizes:** Each side aisle is 6.80 metres  
   “La largeur des nefs latérales était de 6 m 80.” [web/Delattre 1923, Bir-el-Knissia](https://www.persee.fr/doc/crai_0065-0536_1923_num_67_5_74875)
+- **Counts:** Looked and did not find
 - **Materials:** Looked and did not find
 - **Colours:** Looked and did not find
 - **Left today:** Looked and did not find
 - **In the 3D, what is imagined:** The size and direction are from the excavation of 1923. The apse is on the west, which the Encyclopédie berbère calls likely. The height, roof and date are imagined.
-  - carthage2, carthage2_church: 36.843596, 10.319305, front to 157.5°, w 25.6, d 46.6, nw 12; 420 to 698 whole, 698 to 901 ruin
-  - carthage3, carthage2_church: 36.843596, 10.319305, front to 157.5°, w 25.6, d 46.6, nw 12; 901 to 2027 ruin
+  - carthage2, carthage2_church: 36.843596, 10.319305, front to 157.5°, w 25.6, d 46.6, nw 12; ground 5.6 m above the sea, drawn 26.6 × 52.5 m and 16.4 high; 420 to 698 whole, 698 to 901 ruin
+  - carthage3, carthage2_church: 36.843596, 10.319305, front to 157.5°, w 25.6, d 46.6, nw 12; ground 5.6 m above the sea, drawn 26.4 × 52.4 m and 14.8 high; 901 to 2027 ruin
 
 ## B20 · Bir Ftouha basilica
 
@@ -715,8 +754,9 @@ The words in “ ” are copied from the page, in its own language. Text from Wi
   “La longueur totale intérieure de la chapelle était de 12 mètres. •” [web/Delattre 1929, Bir-Ftouha](https://www.persee.fr/doc/crai_0065-0536_1929_num_73_1_75695)
 - **Width:** Looked and did not find
 - **Height:** Looked and did not find
-- **Counts and other sizes:** Each small apse is 4.60 metres across  
+- **Other sizes:** Each small apse is 4.60 metres across  
   “Chacune des absidioles mesurait 4 m. 60 de diamètre.” [web/Delattre 1929, Bir-Ftouha](https://www.persee.fr/doc/crai_0065-0536_1929_num_73_1_75695)
+- **Counts:** Looked and did not find
 - **Materials:** Looked and did not find
 - **Colours:** Looked and did not find
 - **Left today:** Looked and did not find
@@ -741,7 +781,8 @@ The words in “ ” are copied from the page, in its own language. Text from Wi
 - **Length:** Looked and did not find
 - **Width:** Looked and did not find
 - **Height:** Looked and did not find
-- **Counts and other sizes:** Looked and did not find
+- **Other sizes:** Looked and did not find
+- **Counts:** Looked and did not find
 - **Materials:** Looked and did not find
 - **Colours:** Looked and did not find
 - **Left today:** Looked and did not find
@@ -764,7 +805,8 @@ The words in “ ” are copied from the page, in its own language. Text from Wi
 - **Length:** Looked and did not find
 - **Width:** Looked and did not find
 - **Height:** Looked and did not find
-- **Counts and other sizes:** Looked and did not find
+- **Other sizes:** Looked and did not find
+- **Counts:** Looked and did not find
 - **Materials:** Looked and did not find
 - **Colours:** Looked and did not find
 - **Left today:** Looked and did not find
@@ -789,12 +831,13 @@ The words in “ ” are copied from the page, in its own language. Text from Wi
 - **Length:** Looked and did not find
 - **Width:** Looked and did not find
 - **Height:** Looked and did not find
-- **Counts and other sizes:** Looked and did not find
+- **Other sizes:** Looked and did not find
+- **Counts:** Looked and did not find
 - **Materials:** Looked and did not find
 - **Colours:** Looked and did not find
 - **Left today:** Looked and did not find
-- **In the 3D, what is imagined:** A plain imagined chapel, before the large church (370-390).
-  - carthage2, carthage2_crypt: 36.863879, 10.337548, front to 90.0°, w 6, d 9; 370 to 390 whole
+- **In the 3D, what is imagined:** A plain imagined chapel, before the large church (370-390). No source gives the direction of the front.
+  - carthage2, carthage2_crypt: 36.863879, 10.337548, front to 90.0°, w 6, d 9; ground 45.6 m above the sea, drawn 7.4 × 12.7 m and 3.8 high; 370 to 390 whole
 
 ## B24 · Vandal and late dwellings in theatre and odeon ruins
 
@@ -815,13 +858,14 @@ The words in “ ” are copied from the page, in its own language. Text from Wi
 - **Length:** Looked and did not find
 - **Width:** Looked and did not find
 - **Height:** Looked and did not find
-- **Counts and other sizes:** Looked and did not find
+- **Other sizes:** Looked and did not find
+- **Counts:** Looked and did not find
 - **Materials:** Looked and did not find
 - **Colours:** Looked and did not find
 - **Left today:** Looked and did not find
-- **In the 3D, what is imagined:** The huts are imagined.
-  - carthage2, carthage2_huts: 36.857562, 10.329341, front to 180.0°, w 22, d 20; 444 to 698 whole
-  - carthage2, carthage2_huts: 36.858878, 10.330509, front to 180.0°, w 20, d 18; 444 to 698 whole
+- **In the 3D, what is imagined:** The huts are imagined. No source gives the direction of the front.
+  - carthage2, carthage2_huts: 36.857562, 10.329341, front to 180.0°, w 22, d 20; ground 35.2 m above the sea, drawn 15.1 × 13.5 m and 14.6 high; 444 to 698 whole
+  - carthage2, carthage2_huts: 36.858878, 10.330509, front to 180.0°, w 20, d 18; ground 51.3 m above the sea, drawn 14.2 × 15.1 m and 14.4 high; 444 to 698 whole
 
 ## B25 · Late burials in the circus
 
@@ -841,12 +885,13 @@ The words in “ ” are copied from the page, in its own language. Text from Wi
 - **Length:** Looked and did not find
 - **Width:** Looked and did not find
 - **Height:** Looked and did not find
-- **Counts and other sizes:** Looked and did not find
+- **Other sizes:** Looked and did not find
+- **Counts:** Looked and did not find
 - **Materials:** Looked and did not find
 - **Colours:** Looked and did not find
 - **Left today:** Looked and did not find
-- **In the 3D, what is imagined:** The places of the graves are imagined.
-  - carthage2, carthage2_graves: 36.850345, 10.31322, front to 140.0°, w 22, d 80; 600 to 698 whole
+- **In the 3D, what is imagined:** The places of the graves are imagined. No source gives the direction of the front.
+  - carthage2, carthage2_graves: 36.850345, 10.31322, front to 140.0°, w 22, d 80; ground 6.4 m above the sea, drawn 20 × 78.3 m and 14.2 high; 600 to 698 whole
 
 ## B26 · Harbour works of the 4th to 6th centuries
 
@@ -867,12 +912,13 @@ The words in “ ” are copied from the page, in its own language. Text from Wi
 - **Length:** Looked and did not find
 - **Width:** Looked and did not find
 - **Height:** Looked and did not find
-- **Counts and other sizes:** Looked and did not find
+- **Other sizes:** Looked and did not find
+- **Counts:** Looked and did not find
 - **Materials:** Looked and did not find
 - **Colours:** Looked and did not find
 - **Left today:** Looked and did not find
-- **In the 3D, what is imagined:** Drawn as the harbour itself (R56), with no visible difference.
-  - carthage2, carthage2_harbor: 36.844992, 10.32549, front to 180.0°, r 159; 186 to 192 build, 192 to 698 whole, 698 to 901 ruin
+- **In the 3D, what is imagined:** Drawn as the harbour itself (R56), with no visible difference. No source gives the direction of the front.
+  - carthage2, carthage2_harbor: 36.844992, 10.32549, front to 180.0°, r 171.5, ri 50; ground 2.2 m above the sea, drawn 358.3 × 353.4 m and 8.9 high; 186 to 192 build, 192 to 698 whole, 698 to 901 ruin
 
 ## B27 · Lady of Carthage house
 
@@ -894,8 +940,9 @@ The words in “ ” are copied from the page, in its own language. Text from Wi
 - **Length:** Looked and did not find
 - **Width:** Looked and did not find
 - **Height:** Looked and did not find
-- **Counts and other sizes:** The mosaic is 1.08 × 1.02 metres  
+- **Other sizes:** The mosaic is 1.08 × 1.02 metres  
   “La représentation constituait le centre (emblema) d'une mosaïque plus grande et mesure 1.08 mètre sur 1,02 mètre.” [fr/Mosaïque de la Dame de Carthage](https://fr.wikipedia.org/w/index.php?title=Mosa%C3%AFque_de_la_Dame_de_Carthage&oldid=222260352)
+- **Counts:** Looked and did not find
 - **Materials:** Marble and glass (the mosaic)  
   “Les tesselles sont en marbre et verre, vert, jaune et blanc.” [fr/Mosaïque de la Dame de Carthage](https://fr.wikipedia.org/w/index.php?title=Mosa%C3%AFque_de_la_Dame_de_Carthage&oldid=222260352)
 - **Colours:** Green, yellow and white  
@@ -904,9 +951,9 @@ The words in “ ” are copied from the page, in its own language. Text from Wi
   “Le tableau central est situé dans un cadre sur un fond rouge dans lequel sont alternés des losanges et des cercles, avec également des perles.” [fr/Mosaïque de la Dame de Carthage](https://fr.wikipedia.org/w/index.php?title=Mosa%C3%AFque_de_la_Dame_de_Carthage&oldid=222260352)
 - **Left today:** The mosaic is in the Carthage museum  
   “Difficile d'interprétation car issue d'un contexte largement méconnu, l'œuvre, d'une « finesse d'exécution remarquable » selon l'historien de l'art Mohamed Yacoub, est conservée au musée national de Carthage et en constitue l'un des joyaux.” [fr/Mosaïque de la Dame de Carthage](https://fr.wikipedia.org/w/index.php?title=Mosa%C3%AFque_de_la_Dame_de_Carthage&oldid=222260352)
-- **In the 3D, what is imagined:** The whole house is imagined, and so is its exact spot on the hill of Saïda.
-  - carthage2, carthage2_villa: 36.858625, 10.335897, front to 209.8°; 440 to 698 whole, 698 to 901 ruin
-  - carthage3, carthage2_villa: 36.858625, 10.335897, front to 209.8°; 901 to 2027 ruin
+- **In the 3D, what is imagined:** The whole house is imagined, and so is its exact spot on the hill of Saïda. No source gives the direction of the front.
+  - carthage2, carthage2_villa: 36.858625, 10.335897, front to 209.8°; ground 42.6 m above the sea, drawn 35 × 38.5 m and 11.5 high; 440 to 698 whole, 698 to 901 ruin
+  - carthage3, carthage2_villa: 36.858625, 10.335897, front to 209.8°; ground 42.6 m above the sea, drawn 34.1 × 37.3 m and 2.4 high; 901 to 2027 ruin
 
 ## B28 · Christian cemetery of Damous El Karita
 
@@ -925,14 +972,15 @@ The words in “ ” are copied from the page, in its own language. Text from Wi
 - **Length:** Looked and did not find
 - **Width:** Looked and did not find
 - **Height:** Looked and did not find
-- **Counts and other sizes:** 14,000 pieces of inscriptions by 1892  
+- **Other sizes:** Looked and did not find
+- **Counts:** 14,000 pieces of inscriptions by 1892  
   “L'objectif essentiel est alors de récupérer des inscriptions funéraires chrétiennes dont les fragments retrouvés se comptent par milliers : le décompte fait dès 1892 évoque 14000 fragments.” [fr/Basilique de Damous El Karita](https://fr.wikipedia.org/w/index.php?title=Basilique_de_Damous_El_Karita&oldid=240911334)
 - **Materials:** Looked and did not find
 - **Colours:** Looked and did not find
 - **Left today:** The cemetery of the White Fathers, north-east of the building  
   “Un cimetière catholique a été placé au nord-est du bâtiment pour abriter les sépultures des pères blancs.” [fr/Basilique de Damous El Karita](https://fr.wikipedia.org/w/index.php?title=Basilique_de_Damous_El_Karita&oldid=240911334)
-- **In the 3D, what is imagined:** The rows of graves are imagined.
-  - carthage2, carthage2_graves: 36.862071, 10.331107, front to 59.5°, w 30, d 84; 390 to 901 whole
-  - carthage2, carthage2_graves: 36.861955, 10.331922, front to 59.5°, w 60, d 24; 390 to 901 whole
-  - carthage3, carthage2_graves: 36.862071, 10.331107, front to 59.5°, w 30, d 84; 901 to 2027 whole
-  - carthage3, carthage2_graves: 36.861955, 10.331922, front to 59.5°, w 60, d 24; 901 to 1881 whole
+- **In the 3D, what is imagined:** The rows of graves are imagined. No source gives the direction of the front.
+  - carthage2, carthage2_graves: 36.862071, 10.331107, front to 59.5°, w 30, d 84; ground 36.6 m above the sea, drawn 29.3 × 82.6 m and 14.6 high; 390 to 901 whole
+  - carthage2, carthage2_graves: 36.861955, 10.331922, front to 59.5°, w 60, d 24; ground 39.7 m above the sea, drawn 58.6 × 24.9 m and 12.9 high; 390 to 901 whole
+  - carthage3, carthage2_graves: 36.862071, 10.331107, front to 59.5°, w 30, d 84; ground 36.6 m above the sea, drawn 29.3 × 82.6 m and 14.6 high; 901 to 2027 whole
+  - carthage3, carthage2_graves: 36.861955, 10.331922, front to 59.5°, w 60, d 24; ground 39.7 m above the sea, drawn 58.6 × 24.9 m and 12.9 high; 901 to 1881 whole

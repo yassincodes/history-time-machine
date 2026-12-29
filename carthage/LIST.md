@@ -27,7 +27,7 @@ Written from `carthage/data/` by `carthage/tools/build.py`. Do not edit by hand.
 | P08 | "New Gate" of the Punic inscription | gate | not known | Looked and did not find | no |
 | P09 | Gate taken by Scipio in 147 BC (Megara side) | gate | gone | Looked and did not find | no |
 | P10 | Sally port taken by Mancinus | gate | gone | Looked and did not find | no |
-| P11 | Military harbour (circular cothon) | port | partly there | 36.84581, 10.32615 | yes |
+| P11 | Military harbour (circular cothon) | port | partly there | 36.84507, 10.32552 | yes |
 | P12 | Admiralty island | port | partly there | 36.84502, 10.32551 | yes |
 | P13 | Admiral's pavilion (navarch's tower) | port | gone | by P12 | yes |
 | P14 | Ship sheds | port | partly there | by P11 | yes |

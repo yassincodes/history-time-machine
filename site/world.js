@@ -40,7 +40,7 @@ class World {
     if (this.soft.length) { const d = this.softD(x, z), b = S.beach || 16; if (d > -b * 3) h = Math.max(lerp(h, Math.min(h, 1.1), smooth(-b * 3, -b * .6, d)), .4), h = lerp(h, -5, smooth(-b * .6, 26, d)); }
     return h;
   }
-  shape(x, z) { let h = this.raw(x, z); for (const p of this.pads) { if (Math.abs(x - p.x) > p.rr || Math.abs(z - p.z) > p.rr) continue; const lx = Math.abs((x - p.x) * p.c - (z - p.z) * p.s), lz = Math.abs((x - p.x) * p.s + (z - p.z) * p.c), d = Math.max(lx - p.hx, lz - p.hz); if (d < p.b) h = lerp(p.y, h, smooth(0, p.b, d)); } return h; }
+  shape(x, z) { let h = this.raw(x, z); for (const p of this.pads) { if (Math.abs(x - p.x) > p.rr || Math.abs(z - p.z) > p.rr) continue; const lx = Math.abs((x - p.x) * p.c - (z - p.z) * p.s), lz = Math.abs((x - p.x) * p.s + (z - p.z) * p.c), d = p.round ? Math.hypot(lx, lz) - p.round : Math.max(lx - p.hx, lz - p.hz); if (d < p.b) h = lerp(p.y, h, smooth(0, p.b, d)); } return h; }
   makeHeights() { const g = this.gs = this.spec.grid || (this.half > 1200 ? 9 : this.half > 600 ? 7 : 4), n = this.gn = Math.ceil(this.half * 2 / g) + 1, a = this.H = new Float32Array(n * n); for (let j = 0; j < n; j++) for (let i = 0; i < n; i++) a[j * n + i] = this.shape(i * g - this.half, j * g - this.half); }
   height(x, z) { // same triangles as the drawn terrain
     const g = this.gs, n = this.gn, fx = clamp((x + this.half) / g, 0, n - 1.001), fz = clamp((z + this.half) / g, 0, n - 1.001), i = fx | 0, j = fz | 0, u = fx - i, v = fz - j, H = this.H, k = j * n + i;
@@ -85,7 +85,7 @@ class World {
     const S = this.spec, K = this.kit; this.ras = new Uint8Array(this.N * this.N); this.lines = S.streets || [];
     this.marks = (S.landmarks || []).map(m => ({ rot: 0, ...m }));
     this.makeHeights(); yield;
-    for (const m of this.marks) { const M = TM.models[m.model]; if (!M) throw Error('no model ' + m.model); const f = m.foot || (M.foot ? M.foot(m) : [12, 12]); m.f = f; if (m.pad !== false && !M.nopad) this.pads.push({ x: m.x, z: m.z, c: Math.cos(m.rot), s: Math.sin(m.rot), hx: f[0] / 2 + 1, hz: f[1] / 2 + 1, y: m.y !== undefined ? m.y : this.height(m.x, m.z), b: m.blend || 9, rr: Math.hypot(f[0] / 2 + 1, f[1] / 2 + 1) + (m.blend || 9) * 1.5 }); }
+    for (const m of this.marks) { const M = TM.models[m.model]; if (!M) throw Error('no model ' + m.model); const f = m.foot || (M.foot ? M.foot(m) : [12, 12]); m.f = f; if (m.round) this.pads.push({ x: m.x, z: m.z, c: 1, s: 0, round: m.round, y: m.y, b: m.blend || 9, rr: m.round + (m.blend || 9) }); else if (m.pad !== false && !M.nopad) this.pads.push({ x: m.x, z: m.z, c: Math.cos(m.rot), s: Math.sin(m.rot), hx: f[0] / 2 + 1, hz: f[1] / 2 + 1, y: m.y !== undefined ? m.y : this.height(m.x, m.z), b: m.blend || 9, rr: Math.hypot(f[0] / 2 + 1, f[1] / 2 + 1) + (m.blend || 9) * 1.5 }); }
     if (this.pads.length) { yield; this.makeHeights(); } yield;
     let n9 = 0; const N = this.N, h = this.half; for (const q of this.hard) if (q.type === 'line') this.markLine(q.pts, q.w / 2 + 1.6, B.WATER); { // water cells, shape by shape and only inside its own box
       const gn = this.gn, gs = this.gs, HH = this.H, ras = this.ras, set = (i, j, low) => { if (i < 0 || j < 0 || i >= N || j >= N || low && !(HH[Math.min(gn - 1, Math.round((j + 1) / gs)) * gn + Math.min(gn - 1, Math.round((i + 1) / gs))] < 1.3)) return; const k = j * N + i; for (const q of [k, k + 1, k + N, k + N + 1]) if (q < ras.length) ras[q] |= B.WATER; };

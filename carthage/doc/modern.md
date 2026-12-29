@@ -24,35 +24,41 @@ The words in “ ” are copied from the page, in its own language. Text from Wi
   “La cathédrale rouvre aux visites le 8 mars 2024 à titre provisoire et partiel en attente du chantier du musée voisin.” [fr/Cathédrale Saint-Louis de Carthage](https://fr.wikipedia.org/w/index.php?title=Cath%C3%A9drale_Saint-Louis_de_Carthage&oldid=240340978)  
   “Un litige entre le promoteur culturel et l'Agence de mise en valeur du patrimoine et de promotion culturelle au sujet de la concession donne gain de cause au ministère de tutelle en 2019, ce qui conduit à la fermeture de l'espace en 2021.” [fr/Cathédrale Saint-Louis de Carthage](https://fr.wikipedia.org/w/index.php?title=Cath%C3%A9drale_Saint-Louis_de_Carthage&oldid=240340978)
 - **Ruin:** Looked and did not find
-- **What was there before:** The Roman square of Byrsa, with porticoes, cisterns and pits below it  
+- **What was there before:** Traces of porticoes, cisterns and silos; no Roman floors were found  
   “Les archéologues ont pu constater l'absence de vestiges de sols romains au moment de la construction de la cathédrale, si ce n'est des vestiges de portiques, de citernes et de silos au moment de la construction de puits destinés à l'assise de la bâtisse en 1884.” [fr/Byrsa](https://fr.wikipedia.org/w/index.php?title=Byrsa&oldid=239072680)
 - **What came after:** Looked and did not find
 - **Description:** Latin cross, Byzantine-Moorish  
   “L'édifice, selon les plans de l'abbé Joseph Pougnet (1829-1892), est de style byzantino-mauresque en forme de croix latine (65 mètres sur 30).” [fr/Cathédrale Saint-Louis de Carthage](https://fr.wikipedia.org/w/index.php?title=Cath%C3%A9drale_Saint-Louis_de_Carthage&oldid=240340978)
-- **Description:** Two square towers beside the front and a carved rose  
+- **Description:** Two square towers frame the front, which has a carved rose window  
   “La façade expose une rosace sculptée dans une pierre de taille ocre rapportée de Malte, qui compose l'ensemble du bâtiment, et se trouve encadrée à chaque angle de deux tours carrées.” [fr/Cathédrale Saint-Louis de Carthage](https://fr.wikipedia.org/w/index.php?title=Cath%C3%A9drale_Saint-Louis_de_Carthage&oldid=240340978)
 - **Description:** A large dome in the middle of the cross with 8 small towers around it, and a smaller dome over the apse  
   “La croisée du transept est surmontée d'une grande coupole flanquée de huit clochetons et l'abside d'une coupole plus petite.” [fr/Cathédrale Saint-Louis de Carthage](https://fr.wikipedia.org/w/index.php?title=Cath%C3%A9drale_Saint-Louis_de_Carthage&oldid=240340978)
-- **Area:** 1,800 m²  
+- **Description:** Three aisles, and a walk on the upper floor  
+  “La cathédrale comprend trois nefs et un déambulatoire à l'étage.” [fr/Cathédrale Saint-Louis de Carthage](https://fr.wikipedia.org/w/index.php?title=Cath%C3%A9drale_Saint-Louis_de_Carthage&oldid=240340978)
+- **Area:** The building covers 1,800 m²  
   “Couvrant une surface de 1800 m², elle se trouve au sommet de la colline de Byrsa et à proximité immédiate des ruines de l'antique cité punique puis romaine.” [fr/Cathédrale Saint-Louis de Carthage](https://fr.wikipedia.org/w/index.php?title=Cath%C3%A9drale_Saint-Louis_de_Carthage&oldid=240340978)
-- **Length:** 65 metres  
+- **Length:** The Latin cross is 65 metres long  
   “L'édifice, selon les plans de l'abbé Joseph Pougnet (1829-1892), est de style byzantino-mauresque en forme de croix latine (65 mètres sur 30).” [fr/Cathédrale Saint-Louis de Carthage](https://fr.wikipedia.org/w/index.php?title=Cath%C3%A9drale_Saint-Louis_de_Carthage&oldid=240340978)
-- **Width:** 30 metres  
+- **Width:** The Latin cross is 30 metres wide  
   “L'édifice, selon les plans de l'abbé Joseph Pougnet (1829-1892), est de style byzantino-mauresque en forme de croix latine (65 mètres sur 30).” [fr/Cathédrale Saint-Louis de Carthage](https://fr.wikipedia.org/w/index.php?title=Cath%C3%A9drale_Saint-Louis_de_Carthage&oldid=240340978)
 - **Height:** Looked and did not find
-- **Counts and other sizes:** 174 marble columns and a great bell of 6 tonnes  
-  “Les 174 colonnes de marbre surmontées de chapiteaux dorés soutiennent les balustrades et les plafonds fait de caissons en bois importé de Hongrie, de Hollande et de Russie et décorés au moyen d'arabesques sculptées, peintes et dorées par des artisans d'Alep et de Venise.” [fr/Cathédrale Saint-Louis de Carthage](https://fr.wikipedia.org/w/index.php?title=Cath%C3%A9drale_Saint-Louis_de_Carthage&oldid=240340978)  
-  “La cathédrale est dotée d'un bourdon de six tonnes et d'un carillon de quatre cloches.” [fr/Cathédrale Saint-Louis de Carthage](https://fr.wikipedia.org/w/index.php?title=Cath%C3%A9drale_Saint-Louis_de_Carthage&oldid=240340978)
-- **Counts and other sizes:** 284 stained glass windows  
+- **Other sizes:** Looked and did not find
+- **Counts:** 174 marble columns inside, under the galleries and ceilings  
+  “Les 174 colonnes de marbre surmontées de chapiteaux dorés soutiennent les balustrades et les plafonds fait de caissons en bois importé de Hongrie, de Hollande et de Russie et décorés au moyen d'arabesques sculptées, peintes et dorées par des artisans d'Alep et de Venise.” [fr/Cathédrale Saint-Louis de Carthage](https://fr.wikipedia.org/w/index.php?title=Cath%C3%A9drale_Saint-Louis_de_Carthage&oldid=240340978)
+- **Counts:** 284 stained glass windows  
   “284 vitraux réalisés par Édouard Didron, sont aussi décorés d'arabesques et laissent passer une lumière dans les tons bleus, jaunes ou verts.” [fr/Cathédrale Saint-Louis de Carthage](https://fr.wikipedia.org/w/index.php?title=Cath%C3%A9drale_Saint-Louis_de_Carthage&oldid=240340978)
+- **Counts:** One great bell of 6 tonnes and four smaller bells  
+  “La cathédrale est dotée d'un bourdon de six tonnes et d'un carillon de quatre cloches.” [fr/Cathédrale Saint-Louis de Carthage](https://fr.wikipedia.org/w/index.php?title=Cath%C3%A9drale_Saint-Louis_de_Carthage&oldid=240340978)
 - **Materials:** Cut stone from Malta  
   “La façade expose une rosace sculptée dans une pierre de taille ocre rapportée de Malte, qui compose l'ensemble du bâtiment, et se trouve encadrée à chaque angle de deux tours carrées.” [fr/Cathédrale Saint-Louis de Carthage](https://fr.wikipedia.org/w/index.php?title=Cath%C3%A9drale_Saint-Louis_de_Carthage&oldid=240340978)
 - **Colours:** Ochre (earthy yellow) outside  
   “La façade expose une rosace sculptée dans une pierre de taille ocre rapportée de Malte, qui compose l'ensemble du bâtiment, et se trouve encadrée à chaque angle de deux tours carrées.” [fr/Cathédrale Saint-Louis de Carthage](https://fr.wikipedia.org/w/index.php?title=Cath%C3%A9drale_Saint-Louis_de_Carthage&oldid=240340978)
-- **Left today:** Standing  
-  “Désaffectée pour le culte, elle est connue dès 1993 sous le nom d'Acropolium comme un lieu culturel accueillant rencontres, expositions ou concerts.” [fr/Cathédrale Saint-Louis de Carthage](https://fr.wikipedia.org/w/index.php?title=Cath%C3%A9drale_Saint-Louis_de_Carthage&oldid=240340978)
+- **Left today:** Standing; a place for culture under the name Acropolium since 1993  
+  “Désaffectée pour le culte, elle est connue dès 1993 sous le nom d'Acropolium comme un lieu culturel accueillant rencontres, expositions ou concerts.” [fr/Cathédrale Saint-Louis de Carthage](https://fr.wikipedia.org/w/index.php?title=Cath%C3%A9drale_Saint-Louis_de_Carthage&oldid=240340978)  
+  “La cathédrale rouvre aux visites le 8 mars 2024 à titre provisoire et partiel en attente du chantier du musée voisin.” [fr/Cathédrale Saint-Louis de Carthage](https://fr.wikipedia.org/w/index.php?title=Cath%C3%A9drale_Saint-Louis_de_Carthage&oldid=240340978)
+- **Where the facts differ, the 3D follows:** Place for culture since 1993, the year of the page of the cathedral itself.
 - **In the 3D, what is imagined:** The length of 65 and width of 30 are from the source; the outline on the map of today is 61 × 32. The height is imagined. The front is drawn facing north-west after the shape of the outline, which is not certain.
-  - carthage3, carthage3_cathedral: 36.853688, 10.32338, front to 300.0°; 1884 to 1890 build, 1890 to 2027 whole
+  - carthage3, carthage3_cathedral: 36.853688, 10.32338, front to 300.0°; ground 57.5 m above the sea, drawn 34 × 71.5 m and 17.5 high; 1884 to 1890 build, 1890 to 2027 whole
 
 ## M02 · Carthage Palace (presidential)
 
@@ -82,14 +88,15 @@ The words in “ ” are copied from the page, in its own language. Text from Wi
 - **Length:** Looked and did not find
 - **Width:** Looked and did not find
 - **Height:** Looked and did not find
-- **Counts and other sizes:** 4 storeys  
+- **Other sizes:** Looked and did not find
+- **Counts:** 4 storeys  
   “Floor count | 4 |” [en/Carthage Palace](https://en.wikipedia.org/wiki/Carthage_Palace)
 - **Materials:** Looked and did not find
 - **Colours:** Looked and did not find
 - **Left today:** Seat of the president  
   “Carthage Palace (Arabic: قصر قرطاج) is the presidential palace of Tunisia, and the official residence and seat of the President of Tunisia.” [en/Carthage Palace](https://en.wikipedia.org/wiki/Carthage_Palace)
-- **In the 3D, what is imagined:** The outline is from the map of today, and the four storeys are from the source. The height, windows and dome are imagined. Wikidata gives a point about 20 metres from the middle of the building.
-  - carthage3, carthage3_outline: 36.857012, 10.338652, front to 180.0°, h 13; 1960 to 1969 build, 1969 to 2027 whole
+- **In the 3D, what is imagined:** The outline is from the map of today, and the four storeys are from the source. The height, windows and dome are imagined. Wikidata gives a point about 20 metres from the middle of the building. No source gives the direction of the front.
+  - carthage3, carthage3_outline: 36.857012, 10.338652, front to 180.0°, h 13; ground 13.8 m above the sea, drawn 166.7 × 218.8 m and 11.1 high; 1960 to 1969 build, 1969 to 2027 whole
 
 ## M03 · Carthage National Museum (White Fathers' seminary)
 
@@ -117,15 +124,16 @@ The words in “ ” are copied from the page, in its own language. Text from Wi
 - **Length:** Looked and did not find
 - **Width:** Looked and did not find
 - **Height:** Looked and did not find
-- **Counts and other sizes:** Looked and did not find
+- **Other sizes:** Looked and did not find
+- **Counts:** Looked and did not find
 - **Materials:** Looked and did not find
 - **Colours:** Looked and did not find
 - **Left today:** Standing, and under repair  
   “Le musée national de Carthage (en arabe : المتحف الوطني بقرطاج), actuellement en travaux, est un musée archéologique situé sur la colline de Byrsa au cœur de la ville de Carthage en Tunisie.” [fr/Musée national de Carthage](https://fr.wikipedia.org/w/index.php?title=Mus%C3%A9e_national_de_Carthage&oldid=241342630)
-- **In the 3D, what is imagined:** The outline of 50 × 20 metres is from the map of today. The height and the arches are imagined.
-  - carthage3, carthage3_seminary: 36.85321, 10.324413, front to 300.0°, w 50, d 20; 1875 to 1876 build, 1876 to 2027 whole
-  - carthage3, carthage3_pavilion: 36.853129, 10.323952, front to 210.0°, w 35, d 7, h 4.4; 1875 to 2027 whole
-  - carthage3, carthage3_pavilion: 36.852922, 10.324233, front to 210.0°, w 22, d 10, h 5; 1899 to 2027 whole
+- **In the 3D, what is imagined:** The outline of 50 × 20 metres is from the map of today. The height and the arches are imagined. No source gives the direction of the front.
+  - carthage3, carthage3_seminary: 36.85321, 10.324413, front to 300.0°, w 50, d 20; ground 57.5 m above the sea, drawn 50 × 21.8 m and 9.5 high; 1875 to 1876 build, 1876 to 2027 whole
+  - carthage3, carthage3_pavilion: 36.853129, 10.323952, front to 210.0°, w 35, d 7, h 4.4; ground 57.5 m above the sea, drawn 36 × 8 m and 5.9 high; 1875 to 2027 whole
+  - carthage3, carthage3_pavilion: 36.852922, 10.324233, front to 210.0°, w 22, d 10, h 5; ground 57.5 m above the sea, drawn 23 × 11 m and 7.2 high; 1899 to 2027 whole
 
 ## M04 · Paleo-Christian Museum
 
@@ -151,13 +159,14 @@ The words in “ ” are copied from the page, in its own language. Text from Wi
 - **Length:** Looked and did not find
 - **Width:** Looked and did not find
 - **Height:** Looked and did not find
-- **Counts and other sizes:** Looked and did not find
+- **Other sizes:** Looked and did not find
+- **Counts:** Looked and did not find
 - **Materials:** Looked and did not find
 - **Colours:** Looked and did not find
 - **Left today:** Standing  
   “Il est rouvert le 3 décembre 2025 après des travaux estimés à 600000 dinars et placés sous la supervision de l'Institut national du patrimoine.” [fr/Musée paléo-chrétien de Carthage](https://fr.wikipedia.org/w/index.php?title=Mus%C3%A9e_pal%C3%A9o-chr%C3%A9tien_de_Carthage&oldid=240750647)
-- **In the 3D, what is imagined:** The place and the size of 17 × 11 metres are from the map of today. The height is imagined.
-  - carthage3, carthage3_pavilion: 36.848389, 10.324705, front to 30.0°, w 17, d 11, h 4.6; 1984 to 2027 whole
+- **In the 3D, what is imagined:** The place and the size of 17 × 11 metres are from the map of today. The height is imagined. No source gives the direction of the front.
+  - carthage3, carthage3_pavilion: 36.848389, 10.324705, front to 30.0°, w 17, d 11, h 4.6; ground 8.4 m above the sea, drawn 17 × 11 m and 5.3 high; 1984 to 2027 whole
 
 ## M05 · Oceanographic Museum, Salammbô
 
@@ -187,8 +196,9 @@ The words in “ ” are copied from the page, in its own language. Text from Wi
 - **Width:** Looked and did not find
 - **Height:** Low on purpose: no higher than its neighbours  
   “La proximité des vestiges des bâtiments de l'amirauté d'Hamilcar est symbolique et la forme basse et étirée a été un souci de l'architecte de ne pas dépasser la hauteur des constructions voisines.” [fr/Musée océanographique de Salammbô](https://fr.wikipedia.org/w/index.php?title=Mus%C3%A9e_oc%C3%A9anographique_de_Salammb%C3%B4&oldid=229076840)
-- **Counts and other sizes:** The large hall is 9 × 15 metres and 7 high  
+- **Other sizes:** The large hall is 9 × 15 metres and 7 metres high  
   “La pièce phare du musée est l'imposant atrium de neuf mètres sur quinze, et de sept mètres de hauteur.” [fr/Musée océanographique de Salammbô](https://fr.wikipedia.org/w/index.php?title=Mus%C3%A9e_oc%C3%A9anographique_de_Salammb%C3%B4&oldid=229076840)
+- **Counts:** Looked and did not find
 - **Materials:** Looked and did not find
 - **Colours:** White, with green tiles  
   “La blancheur de l'ensemble et les formes douces donne un cachet très méditerranéen au musée selon Charles Bilas et Thomas Bilanges.” [fr/Musée océanographique de Salammbô](https://fr.wikipedia.org/w/index.php?title=Mus%C3%A9e_oc%C3%A9anographique_de_Salammb%C3%B4&oldid=229076840)
@@ -196,8 +206,9 @@ The words in “ ” are copied from the page, in its own language. Text from Wi
   “Les deux avant-corps sont garnis de tuiles vertes et présentent des balustrades à croisillons sur les deux côtés.” [fr/Musée océanographique de Salammbô](https://fr.wikipedia.org/w/index.php?title=Mus%C3%A9e_oc%C3%A9anographique_de_Salammb%C3%B4&oldid=229076840)
 - **Left today:** Standing and in use  
   “Le musée est ouvert tous les jours de la semaine sauf le lundi selon l'horaire suivant :” [fr/Musée océanographique de Salammbô](https://fr.wikipedia.org/w/index.php?title=Mus%C3%A9e_oc%C3%A9anographique_de_Salammb%C3%B4&oldid=229076840)
-- **In the 3D, what is imagined:** The place, white colour, green tiles and double stairway are from the sources. The size is simplified (about 40 × 26) and the height is imagined. The outline on the map is 42 × 35.
-  - carthage3, carthage3_ocean: 36.843253, 10.326108, front to 180.0°; 1924 to 2027 whole
+- **Where the facts differ, the 3D follows:** Place: the outline on the map of today, not the point of Wikidata, which is 32 metres away.
+- **In the 3D, what is imagined:** The place, white colour, green tiles and double stairway are from the sources. The size is simplified (about 40 × 26) and the height is imagined. The outline on the map is 42 × 35. No source gives the direction of the front.
+  - carthage3, carthage3_ocean: 36.843253, 10.326108, front to 180.0°; ground 4.4 m above the sea, drawn 39.4 × 30 m and 9.7 high; 1924 to 2027 whole
 
 ## M06 · Malik ibn Anas mosque (El Abidine)
 
@@ -227,12 +238,13 @@ The words in “ ” are copied from the page, in its own language. Text from Wi
 - **Width:** Looked and did not find
 - **Height:** The minaret is 55 metres  
   “Bâtie sur une esplanade de 2500 m², elle comporte un minaret haut de 55 mètres et une salle de prière pouvant accueillir plus de 1000 fidèles.” [fr/Carthage](https://fr.wikipedia.org/w/index.php?title=Carthage&oldid=241091828)
-- **Counts and other sizes:** Looked and did not find
+- **Other sizes:** Looked and did not find
+- **Counts:** Looked and did not find
 - **Materials:** Looked and did not find
 - **Colours:** Looked and did not find
 - **Left today:** Looked and did not find
 - **In the 3D, what is imagined:** Place and direction are from the map of today, and the minaret of 55 metres is from the source. The form of the hall, court and dome is imagined.
-  - carthage3, carthage3_elabidine: 36.859373, 10.329117, front to 293.0°; 2003 to 2027 whole
+  - carthage3, carthage3_elabidine: 36.859373, 10.329117, front to 293.0°; ground 52.8 m above the sea, drawn 75 × 126 m and 55 high; 2003 to 2027 whole
 
 ## M07 · Sainte-Monique chapel and convent
 
@@ -258,14 +270,16 @@ The words in “ ” are copied from the page, in its own language. Text from Wi
 - **Length:** Looked and did not find
 - **Width:** Looked and did not find
 - **Height:** Looked and did not find
-- **Counts and other sizes:** Looked and did not find
+- **Other sizes:** Looked and did not find
+- **Counts:** Looked and did not find
 - **Materials:** Its first stone came from the ruins of Basilica Majorum  
   “En mémoire des martyrs Perpétue et Félicité, celle-ci provient des vestiges de la basilique Majorum où, d'après la tradition, les deux saintes furent inhumées.” [fr/Chapelle Sainte-Monique de Carthage](https://fr.wikipedia.org/w/index.php?title=Chapelle_Sainte-Monique_de_Carthage&oldid=240958063)
 - **Colours:** Looked and did not find
 - **Left today:** Standing  
   “La chapelle et l'école sont désormais intégrées dans le site de l'Institut des hautes études commerciales de Carthage.” [fr/Chapelle Sainte-Monique de Carthage](https://fr.wikipedia.org/w/index.php?title=Chapelle_Sainte-Monique_de_Carthage&oldid=240958063)
+- **Where the facts differ, the 3D follows:** Place: the map of today, not the point of Wikidata, which is about 400 metres south.
 - **In the 3D, what is imagined:** Place and direction are from the map of today. Wikidata gives another point about 400 metres south; we took the map. The form, height and tower are imagined.
-  - carthage3, carthage3_monique: 36.861779, 10.338839, front to 131.0°; 1895 to 1896 build, 1896 to 2027 whole
+  - carthage3, carthage3_monique: 36.861779, 10.338839, front to 131.0°; ground 46.9 m above the sea, drawn 50 × 56.5 m and 12.5 high; 1895 to 1896 build, 1896 to 2027 whole
 
 ## M08 · North Africa American Cemetery
 
@@ -291,22 +305,23 @@ The words in “ ” are copied from the page, in its own language. Text from Wi
 - **Length:** Looked and did not find
 - **Width:** Looked and did not find
 - **Height:** Looked and did not find
-- **Counts and other sizes:** 3,724 names on the wall  
+- **Other sizes:** Looked and did not find
+- **Counts:** 3,724 names on the wall  
   “On this wall 3,724 names are engraved.” [en/North Africa American Cemetery and Memorial](https://en.wikipedia.org/wiki/North_Africa_American_Cemetery_and_Memorial)
-- **Counts and other sizes:** 2,841 graves  
+- **Counts:** 2,841 graves  
   “The cemetery, the only American one in North Africa and dedicated in 1960, contains 2,841 American war dead and covers 27 acres (11 ha).” [en/North Africa American Cemetery and Memorial](https://en.wikipedia.org/wiki/North_Africa_American_Cemetery_and_Memorial)
 - **Materials:** Limestone for the wall of names, marble for the chapel  
   “À l'angle sud-est du cimetière se trouve le Mur des disparus, un mur de craie menant de l'entrée au bâtiment central.” [fr/Cimetière américain de Carthage](https://fr.wikipedia.org/w/index.php?title=Cimeti%C3%A8re_am%C3%A9ricain_de_Carthage&oldid=234645525)
 - **Colours:** Looked and did not find
 - **Left today:** Open every day  
   “Le cimetière est ouvert quotidiennement au public de 9 à 17, à l'exception de Noël et du Jour de l'an ; il reste ouvert durant les jours fériés tunisiens.” [fr/Cimetière américain de Carthage](https://fr.wikipedia.org/w/index.php?title=Cimeti%C3%A8re_am%C3%A9ricain_de_Carthage&oldid=234645525)
-- **In the 3D, what is imagined:** The nine plots and the number of graves are from the source. The plots are drawn closer together than they are, because the scene ends there. The buildings are simplified.
-  - carthage3, carthage3_memorial: 36.864544, 10.32916, front to 61.2°; 1960 to 2027 whole
-  - carthage3, carthage3_markers: 36.865254, 10.329698, front to 331.2°, w 42, d 42; 1960 to 2027 whole
-  - carthage3, carthage3_markers: 36.864859, 10.329969, front to 331.2°, w 42, d 42; 1960 to 2027 whole
-  - carthage3, carthage3_markers: 36.864464, 10.330239, front to 331.2°, w 42, d 42; 1960 to 2027 whole
-  - carthage3, carthage3_markers: 36.865497, 10.330249, front to 331.2°, w 42, d 42; 1960 to 2027 whole
-  - carthage3, carthage3_markers: 36.865102, 10.33052, front to 331.2°, w 42, d 42; 1960 to 2027 whole
+- **In the 3D, what is imagined:** The nine plots and the number of graves are from the source. The plots are drawn closer together than they are, because the scene ends there. The buildings are simplified. No source gives the direction of the front.
+  - carthage3, carthage3_memorial: 36.864544, 10.32916, front to 61.2°; ground 42.8 m above the sea, drawn 56 × 26 m and 18.2 high; 1960 to 2027 whole
+  - carthage3, carthage3_markers: 36.865254, 10.329698, front to 331.2°, w 42, d 42; ground 40.1 m above the sea, drawn 40.4 × 39.8 m and 14.1 high; 1960 to 2027 whole
+  - carthage3, carthage3_markers: 36.864859, 10.329969, front to 331.2°, w 42, d 42; ground 42 m above the sea, drawn 40.4 × 39.8 m and 14.1 high; 1960 to 2027 whole
+  - carthage3, carthage3_markers: 36.864464, 10.330239, front to 331.2°, w 42, d 42; ground 46.9 m above the sea, drawn 40.4 × 39.8 m and 14.1 high; 1960 to 2027 whole
+  - carthage3, carthage3_markers: 36.865497, 10.330249, front to 331.2°, w 42, d 42; ground 41.8 m above the sea, drawn 40.4 × 39.8 m and 14.1 high; 1960 to 2027 whole
+  - carthage3, carthage3_markers: 36.865102, 10.33052, front to 331.2°, w 42, d 42; ground 43.1 m above the sea, drawn 40.4 × 39.8 m and 14.1 high; 1960 to 2027 whole
   - and 4 more in carthage.json
 
 ## M09 · Villa Baizeau (Le Corbusier)
@@ -331,13 +346,14 @@ The words in “ ” are copied from the page, in its own language. Text from Wi
 - **Length:** Looked and did not find
 - **Width:** Looked and did not find
 - **Height:** Looked and did not find
-- **Counts and other sizes:** Looked and did not find
+- **Other sizes:** Looked and did not find
+- **Counts:** Looked and did not find
 - **Materials:** Looked and did not find
 - **Colours:** Looked and did not find
 - **Left today:** Inside the grounds of the presidential palace  
   “A house by Le Corbusier sits within the site.” [en/Carthage Palace](https://en.wikipedia.org/wiki/Carthage_Palace)
-- **In the 3D, what is imagined:** The place and the years are from the sources. The form is simplified and imagined.
-  - carthage3, carthage3_baizeau: 36.858202, 10.33903, front to 123.0°; 1928 to 1929 build, 1929 to 2027 whole
+- **In the 3D, what is imagined:** The place and the years are from the sources. The form is simplified and imagined. No source gives the direction of the front.
+  - carthage3, carthage3_baizeau: 36.858202, 10.33903, front to 123.0°; ground 23.9 m above the sea, drawn 18 × 15 m and 9.9 high; 1928 to 1929 build, 1929 to 2027 whole
 
 ## M10 · Carthage Présidence high school
 
@@ -359,12 +375,13 @@ The words in “ ” are copied from the page, in its own language. Text from Wi
 - **Length:** Looked and did not find
 - **Width:** Looked and did not find
 - **Height:** Looked and did not find
-- **Counts and other sizes:** Looked and did not find
+- **Other sizes:** Looked and did not find
+- **Counts:** Looked and did not find
 - **Materials:** Looked and did not find
 - **Colours:** Looked and did not find
 - **Left today:** Looked and did not find
-- **In the 3D, what is imagined:** The school ground of 325 × 172 metres and its buildings are from the map of today. The year 1953 is imagined; the source says the 1950s.
-  - carthage3, carthage3_wall4: 36.859238, 10.335426, front to 10.8°, w 172, d 325, h 2.4; 1953 to 2027 whole
+- **In the 3D, what is imagined:** The school ground of 325 × 172 metres and its buildings are from the map of today. The year 1953 is imagined; the source says the 1950s. No source gives the direction of the front.
+  - carthage3, carthage3_wall4: 36.859238, 10.335426, front to 10.8°, w 172, d 325, h 2.4; ground 47 m above the sea, drawn 172.4 × 325.4 m and 32.5 high; 1953 to 2027 whole
 
 ## M11 · TGM railway
 
@@ -388,13 +405,14 @@ The words in “ ” are copied from the page, in its own language. Text from Wi
   “Tunis-Goulette-Marsa (TGM) is a 19 km 1,435 mm (4 ft 8+1⁄2 in) standard gauge light rail line linking the capital Tunis with El Marsa via La Goulette.” [en/La Marsa](https://en.wikipedia.org/wiki/La_Marsa)
 - **Width:** Looked and did not find
 - **Height:** Looked and did not find
-- **Counts and other sizes:** Looked and did not find
+- **Other sizes:** Looked and did not find
+- **Counts:** Looked and did not find
 - **Materials:** Looked and did not find
 - **Colours:** Looked and did not find
 - **Left today:** In use  
   “Carthage est desservie par la ligne ferroviaire du TGM qui traverse la ville et la relie à La Goulette et Tunis au sud-ouest et Sidi Bou Saïd et La Marsa au nord.” [fr/Carthage](https://fr.wikipedia.org/w/index.php?title=Carthage&oldid=241091828)
-- **In the 3D, what is imagined:** The true line of the railway from the map of today, with two tracks. The train is drawn simply.
-  - carthage3, carthage3_rails: 36.84975, 10.32512, front to 180.0°; 1908 to 2027 whole
+- **In the 3D, what is imagined:** The true line of the railway from the map of today, with two tracks. The train is drawn simply. No source gives the direction of the front.
+  - carthage3, carthage3_rails: 36.84975, 10.32512, front to 180.0°; ground 12 m above the sea, drawn 1932.9 × 3578.7 m and 48.9 high; 1908 to 2027 whole
 
 ## M12 · Carthage Salammbô station
 
@@ -415,12 +433,13 @@ The words in “ ” are copied from the page, in its own language. Text from Wi
 - **Length:** Looked and did not find
 - **Width:** Looked and did not find
 - **Height:** Looked and did not find
-- **Counts and other sizes:** Looked and did not find
+- **Other sizes:** Looked and did not find
+- **Counts:** Looked and did not find
 - **Materials:** Looked and did not find
 - **Colours:** Looked and did not find
 - **Left today:** Looked and did not find
-- **In the 3D, what is imagined:** The place is real. The form and year of the station are imagined.
-  - carthage3, carthage3_halt: 36.841699, 10.319139, front to 22.4°; 1908 to 2027 whole
+- **In the 3D, what is imagined:** The place is real. The form and year of the station are imagined. No source gives the direction of the front.
+  - carthage3, carthage3_halt: 36.841699, 10.319139, front to 22.4°; ground 5.3 m above the sea, drawn 14.9 × 59.4 m and 5.3 high; 1908 to 2027 whole
 
 ## M13 · Carthage Byrsa station
 
@@ -441,12 +460,13 @@ The words in “ ” are copied from the page, in its own language. Text from Wi
 - **Length:** Looked and did not find
 - **Width:** Looked and did not find
 - **Height:** Looked and did not find
-- **Counts and other sizes:** Looked and did not find
+- **Other sizes:** Looked and did not find
+- **Counts:** Looked and did not find
 - **Materials:** Looked and did not find
 - **Colours:** Looked and did not find
 - **Left today:** Looked and did not find
-- **In the 3D, what is imagined:** The place is real. The form and year of the station are imagined.
-  - carthage3, carthage3_halt: 36.846229, 10.321838, front to 33.0°; 1908 to 2027 whole
+- **In the 3D, what is imagined:** The place is real. The form and year of the station are imagined. No source gives the direction of the front.
+  - carthage3, carthage3_halt: 36.846229, 10.321838, front to 33.0°; ground 7.9 m above the sea, drawn 14.9 × 59.4 m and 5.3 high; 1908 to 2027 whole
 
 ## M14 · Carthage Dermech station
 
@@ -467,12 +487,13 @@ The words in “ ” are copied from the page, in its own language. Text from Wi
 - **Length:** Looked and did not find
 - **Width:** Looked and did not find
 - **Height:** Looked and did not find
-- **Counts and other sizes:** Looked and did not find
+- **Other sizes:** Looked and did not find
+- **Counts:** Looked and did not find
 - **Materials:** Looked and did not find
 - **Colours:** Looked and did not find
 - **Left today:** Looked and did not find
-- **In the 3D, what is imagined:** The place is real. The form and year of the station are imagined.
-  - carthage3, carthage3_halt: 36.850192, 10.325707, front to 38.2°; 1908 to 2027 whole
+- **In the 3D, what is imagined:** The place is real. The form and year of the station are imagined. No source gives the direction of the front.
+  - carthage3, carthage3_halt: 36.850192, 10.325707, front to 38.2°; ground 13.2 m above the sea, drawn 14.9 × 59.4 m and 5.3 high; 1908 to 2027 whole
 
 ## M15 · Carthage Hannibal station
 
@@ -493,12 +514,13 @@ The words in “ ” are copied from the page, in its own language. Text from Wi
 - **Length:** Looked and did not find
 - **Width:** Looked and did not find
 - **Height:** Looked and did not find
-- **Counts and other sizes:** Looked and did not find
+- **Other sizes:** Looked and did not find
+- **Counts:** Looked and did not find
 - **Materials:** Looked and did not find
 - **Colours:** Looked and did not find
 - **Left today:** Looked and did not find
-- **In the 3D, what is imagined:** The place is real. The form and year of the station are imagined.
-  - carthage3, carthage3_halt: 36.853546, 10.328992, front to 38.2°; 1908 to 2027 whole
+- **In the 3D, what is imagined:** The place is real. The form and year of the station are imagined. No source gives the direction of the front.
+  - carthage3, carthage3_halt: 36.853546, 10.328992, front to 38.2°; ground 18.4 m above the sea, drawn 14.9 × 59.4 m and 5.3 high; 1908 to 2027 whole
 
 ## M16 · Carthage Présidence station
 
@@ -519,12 +541,13 @@ The words in “ ” are copied from the page, in its own language. Text from Wi
 - **Length:** Looked and did not find
 - **Width:** Looked and did not find
 - **Height:** Looked and did not find
-- **Counts and other sizes:** Looked and did not find
+- **Other sizes:** Looked and did not find
+- **Counts:** Looked and did not find
 - **Materials:** Looked and did not find
 - **Colours:** Looked and did not find
 - **Left today:** Looked and did not find
-- **In the 3D, what is imagined:** The place is real. The form and year of the station are imagined.
-  - carthage3, carthage3_halt: 36.861664, 10.335025, front to 16.4°; 1908 to 2027 whole
+- **In the 3D, what is imagined:** The place is real. The form and year of the station are imagined. No source gives the direction of the front.
+  - carthage3, carthage3_halt: 36.861664, 10.335025, front to 16.4°; ground 46.2 m above the sea, drawn 14.9 × 59.4 m and 5.3 high; 1908 to 2027 whole
 
 ## M17 · Carthage Amilcar station
 
@@ -546,7 +569,8 @@ The words in “ ” are copied from the page, in its own language. Text from Wi
 - **Length:** Looked and did not find
 - **Width:** Looked and did not find
 - **Height:** Looked and did not find
-- **Counts and other sizes:** Looked and did not find
+- **Other sizes:** Looked and did not find
+- **Counts:** Looked and did not find
 - **Materials:** Looked and did not find
 - **Colours:** Looked and did not find
 - **Left today:** Looked and did not find
@@ -572,13 +596,14 @@ The words in “ ” are copied from the page, in its own language. Text from Wi
 - **Length:** Looked and did not find
 - **Width:** Looked and did not find
 - **Height:** Looked and did not find
-- **Counts and other sizes:** Looked and did not find
+- **Other sizes:** Looked and did not find
+- **Counts:** Looked and did not find
 - **Materials:** Looked and did not find
 - **Colours:** Looked and did not find
 - **Left today:** In use  
   “Après la création de l'Académie tunisienne des sciences, des lettres et des arts en 1983, il en devient le siège.” [fr/Palais Zarrouk](https://fr.wikipedia.org/w/index.php?title=Palais_Zarrouk&oldid=241075399)
-- **In the 3D, what is imagined:** The same building as the Zarrouk palace (I11); its name changes from 1983.
-  - carthage3, carthage3_zarrouk: 36.851958, 10.332518, front to 118.0°; 1855 to 1860 build, 1860 to 2027 whole
+- **In the 3D, what is imagined:** The same building as the Zarrouk palace (I11); its name changes from 1983. No source gives the direction of the front.
+  - carthage3, carthage3_zarrouk: 36.851958, 10.332518, front to 118.0°; ground 2.2 m above the sea, drawn 42 × 38 m and 10.8 high; 1855 to 1860 build, 1860 to 2027 whole
 
 ## M19 · White Fathers' cemetery
 
@@ -598,13 +623,14 @@ The words in “ ” are copied from the page, in its own language. Text from Wi
 - **Length:** Looked and did not find
 - **Width:** Looked and did not find
 - **Height:** Looked and did not find
-- **Counts and other sizes:** Looked and did not find
+- **Other sizes:** Looked and did not find
+- **Counts:** Looked and did not find
 - **Materials:** Looked and did not find
 - **Colours:** Looked and did not find
 - **Left today:** Looked and did not find
-- **In the 3D, what is imagined:** The place and the size of 55 × 50 metres are from the map of today. The graves and the year 1881 are imagined.
-  - carthage3, carthage2_graves: 36.861959, 10.331968, front to 150.0°, w 44, d 40; 1881 to 2027 whole
-  - carthage3, carthage3_wall4: 36.861959, 10.331968, front to 150.0°, w 54, d 49, h 2; 1881 to 2027 whole
+- **In the 3D, what is imagined:** The place and the size of 55 × 50 metres are from the map of today. The graves and the year 1881 are imagined. No source gives the direction of the front.
+  - carthage3, carthage2_graves: 36.861959, 10.331968, front to 150.0°, w 44, d 40; ground 39.4 m above the sea, drawn 41 × 39.4 m and 13.2 high; 1881 to 2027 whole
+  - carthage3, carthage3_wall4: 36.861959, 10.331968, front to 150.0°, w 54, d 49, h 2; ground 39.4 m above the sea, drawn 54.4 × 49.4 m and 15.3 high; 1881 to 2027 whole
 
 ## M20 · Perpetua and Felicity chapel in the amphitheatre
 
@@ -625,12 +651,13 @@ The words in “ ” are copied from the page, in its own language. Text from Wi
 - **Length:** Looked and did not find
 - **Width:** Looked and did not find
 - **Height:** Looked and did not find
-- **Counts and other sizes:** Looked and did not find
+- **Other sizes:** Looked and did not find
+- **Counts:** Looked and did not find
 - **Materials:** Looked and did not find
 - **Colours:** Looked and did not find
 - **Left today:** Looked and did not find
-- **In the 3D, what is imagined:** The cross is of 1887. The year of the chapel (1903) and the form of both are imagined.
-  - carthage3, carthage3_arenachapel: 36.856102, 10.314938, front to 119.8°; 1887 to 2027 whole
+- **In the 3D, what is imagined:** The cross is of 1887. The year of the chapel (1903) and the form of both are imagined. No source gives the direction of the front.
+  - carthage3, carthage3_arenachapel: 36.856102, 10.314938, front to 119.8°; ground 13 m above the sea, drawn 2.4 × 2.4 m and 5 high; 1887 to 2027 whole
 
 ## M21 · Restored theatre (Carthage Festival)
 
@@ -652,14 +679,15 @@ The words in “ ” are copied from the page, in its own language. Text from Wi
 - **Length:** Looked and did not find
 - **Width:** Looked and did not find
 - **Height:** Looked and did not find
-- **Counts and other sizes:** Looked and did not find
+- **Other sizes:** Looked and did not find
+- **Counts:** Looked and did not find
 - **Materials:** Looked and did not find
 - **Colours:** Looked and did not find
 - **Left today:** A festival every summer  
   “Le Festival international de Carthage est un événement culturel renommé qui est organisé chaque été au théâtre antique.” [fr/Carthage](https://fr.wikipedia.org/w/index.php?title=Carthage&oldid=241091828)
-- **In the 3D, what is imagined:** The restored theatre from 1967, in the same place and size as the Roman one. The form of the seats is simplified.
-  - carthage2, carthage2_theater: 36.85767, 10.32942, front to 209.8°; 115 to 125 build, 125 to 439 whole, 439 to 901 ruin
-  - carthage3, carthage2_theater: 36.85767, 10.32942, front to 209.8°; 901 to 1967 ruin, 1967 to 2027 changed
+- **In the 3D, what is imagined:** The restored theatre from 1967, in the same place and size as the Roman one. The form of the seats is simplified. No source gives the direction of the front.
+  - carthage2, carthage2_theater: 36.85767, 10.32942, front to 209.8°; ground 35.2 m above the sea, drawn 80.6 × 52.4 m and 3 high; 115 to 125 build, 125 to 439 whole, 439 to 901 ruin
+  - carthage3, carthage2_theater: 36.85767, 10.32942, front to 209.8°; ground 35.2 m above the sea, drawn 97.5 × 73.2 m and 13.4 high; 901 to 1967 ruin, 1967 to 2027 changed
 
 ## M22 · Park of the Roman villas
 
@@ -683,7 +711,8 @@ The words in “ ” are copied from the page, in its own language. Text from Wi
 - **Length:** Looked and did not find
 - **Width:** Looked and did not find
 - **Height:** Looked and did not find
-- **Counts and other sizes:** Looked and did not find
+- **Other sizes:** Looked and did not find
+- **Counts:** Looked and did not find
 - **Materials:** Looked and did not find
 - **Colours:** Looked and did not find
 - **Left today:** Looked and did not find
@@ -709,12 +738,13 @@ The words in “ ” are copied from the page, in its own language. Text from Wi
 - **Length:** Looked and did not find
 - **Width:** Looked and did not find
 - **Height:** Looked and did not find
-- **Counts and other sizes:** Looked and did not find
+- **Other sizes:** Looked and did not find
+- **Counts:** Looked and did not find
 - **Materials:** Looked and did not find
 - **Colours:** Looked and did not find
 - **Left today:** Looked and did not find
-- **In the 3D, what is imagined:** The raised column is in its true place. Its height, its year, 1960, and the trees are imagined.
-  - carthage3, carthage3_column: 36.854544, 10.335224, front to 180.0°; 1960 to 2027 whole
+- **In the 3D, what is imagined:** The raised column is in its true place. Its height, its year, 1960, and the trees are imagined. No source gives the direction of the front.
+  - carthage3, carthage3_column: 36.854544, 10.335224, front to 180.0°; ground 1.7 m above the sea, drawn 3 × 3 m and 14.8 high; 1960 to 2027 whole
 
 ## M24 · Magon antiquarium
 
@@ -734,12 +764,13 @@ The words in “ ” are copied from the page, in its own language. Text from Wi
 - **Length:** Looked and did not find
 - **Width:** Looked and did not find
 - **Height:** Looked and did not find
-- **Counts and other sizes:** Looked and did not find
+- **Other sizes:** Looked and did not find
+- **Counts:** Looked and did not find
 - **Materials:** Looked and did not find
 - **Colours:** Looked and did not find
 - **Left today:** Looked and did not find
-- **In the 3D, what is imagined:** The exact spot, year and form are imagined.
-  - carthage3, carthage3_pavilion: 36.851011, 10.331407, front to 60.0°, w 11, d 8, h 3.8; 1985 to 2027 whole
+- **In the 3D, what is imagined:** The exact spot, year and form are imagined. No source gives the direction of the front.
+  - carthage3, carthage3_pavilion: 36.851011, 10.331407, front to 60.0°, w 11, d 8, h 3.8; ground 2.6 m above the sea, drawn 11 × 8 m and 4.5 high; 1985 to 2027 whole
 
 ## M25 · Admiralty island museum
 
@@ -759,12 +790,13 @@ The words in “ ” are copied from the page, in its own language. Text from Wi
 - **Length:** Looked and did not find
 - **Width:** Looked and did not find
 - **Height:** Looked and did not find
-- **Counts and other sizes:** Looked and did not find
+- **Other sizes:** Looked and did not find
+- **Counts:** Looked and did not find
 - **Materials:** Looked and did not find
 - **Colours:** Looked and did not find
 - **Left today:** Looked and did not find
-- **In the 3D, what is imagined:** The place is on the island. The year and the form are imagined.
-  - carthage3, carthage3_pavilion: 36.844812, 10.325636, front to 157.1°, w 9, d 7, h 3.6; 1985 to 2027 whole
+- **In the 3D, what is imagined:** The place is on the island. The year and the form are imagined. No source gives the direction of the front.
+  - carthage3, carthage3_pavilion: 36.844812, 10.325636, front to 157.1°, w 9, d 7, h 3.6; ground 4.6 m above the sea, drawn 9 × 7 m and 4.3 high; 1985 to 2027 whole
 
 ## M26 · Modern municipality of Carthage
 
@@ -791,11 +823,12 @@ The words in “ ” are copied from the page, in its own language. Text from Wi
 - **Length:** Looked and did not find
 - **Width:** Looked and did not find
 - **Height:** Looked and did not find
-- **Counts and other sizes:** People in 2014: 17,010 according to the French page  
+- **Other sizes:** Looked and did not find
+- **Counts:** People in 2014: 17,010 according to the French page  
   “La municipalité de Carthage, qui compte 17010 habitants en 2014, abrite le palais présidentiel, la mosquée Mâlik ibn Anas, le musée national de Carthage, l'université de Carthage ou encore l'Académie tunisienne des sciences, des lettres et des arts.” [fr/Carthage](https://fr.wikipedia.org/w/index.php?title=Carthage&oldid=241091828)
-- **Counts and other sizes:** People: 24,216 according to the English page  
+- **Counts:** People: 24,216 according to the English page  
   “| 24,216 |” [en/Carthage (municipality)](https://en.wikipedia.org/wiki/Carthage_(municipality))
-- **Counts and other sizes:** People: 21,277, estimate of early 2013 (inferred)  
+- **Counts:** People: 21,277, estimate of early 2013 (inferred)  
   “The population as of January 2013 was estimated at 21,277, mostly attracting the wealthier residents.” [en/Carthage (municipality)](https://en.wikipedia.org/wiki/Carthage_(municipality))
 - **Materials:** Looked and did not find
 - **Colours:** Looked and did not find
