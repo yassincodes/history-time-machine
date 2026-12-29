@@ -13,7 +13,8 @@ The words in “ ” are copied from the page, in its own language. Text from Wi
   “A fortress on the site was garrisoned by Muslim forces until the Hafsid period, when it was captured by Crusaders during the Eighth Crusade (1270).” [en/Roman Carthage](https://en.wikipedia.org/wiki/Roman_Carthage)
 - **Building finished:** Looked and did not find
 - **Changes and repairs:** The Crusaders took it in 1270 and killed the people of the town  
-  “The fortress of Carthage was used by the Muslims until Hafsid era and was captured by the Crusaders during the Eighth Crusade. The inhabitants of Carthage were slaughtered by the Crusaders after they took it, and it was used as a base of operations against the Hafsids.” [en/Carthage](https://en.wikipedia.org/wiki/Carthage)
+  “The fortress of Carthage was used by the Muslims until Hafsid era and was captured by the Crusaders during the Eighth Crusade. The inhabitants of Carthage were slaughtered by the Crusaders after they took it, and it was used as a base of operations against the Hafsids.” [en/Carthage](https://en.wikipedia.org/wiki/Carthage)  
+  “A fortress on the site was garrisoned by Muslim forces until the Hafsid period, when it was captured by Crusaders during the Eighth Crusade (1270).” [en/Roman Carthage](https://en.wikipedia.org/wiki/Roman_Carthage)
 - **Ruin:** Muhammad I al-Mustansir tore down the defences after the Crusaders left  
   “After repelling them, Muhammad I al-Mustansir decided to raze Carthage's defenses in order to prevent a repeat.” [en/Carthage](https://en.wikipedia.org/wiki/Carthage)
 - **Ruin:** The same report: he decided to tear it all down so that it would not happen again  
@@ -91,7 +92,8 @@ The words in “ ” are copied from the page, in its own language. Text from Wi
   “À partir du Moyen Âge, les citernes furent utilisées comme logis de fortune, étables, granges ou caves par les populations locales, et encore tardivement au XXe siècle.” [fr/Citernes de La Malga](https://fr.wikipedia.org/w/index.php?title=Citernes_de_La_Malga&oldid=238118890)
 - **Area:** Looked and did not find
 - **Length:** Al-Idrisi: 130 paces each. Falbe: 91 metres  
-  “According to Al Idrisi, there were at least 24 cisterns in a single line, each with a length of 130 pace and a width of 26 pace - though Henri Saladin considered this width too high.” [en/Cisterns of La Malga](https://en.wikipedia.org/wiki/Cisterns_of_La_Malga)
+  “According to Al Idrisi, there were at least 24 cisterns in a single line, each with a length of 130 pace and a width of 26 pace - though Henri Saladin considered this width too high.” [en/Cisterns of La Malga](https://en.wikipedia.org/wiki/Cisterns_of_La_Malga)  
+  “According to Christian Tuxen Falbe, there were fifteen cisterns which were 430 ft (130 m) in width and four ruined cisterns a little to the west and each of these nineteen cisterns had a length of 300 ft (91 m).” [en/Cisterns of La Malga](https://en.wikipedia.org/wiki/Cisterns_of_La_Malga)
 - **Width:** Looked and did not find
 - **Height:** Looked and did not find
 - **Counts and other sizes:** Al-Idrisi (12th century): at least 24 cisterns in one row  
@@ -121,7 +123,8 @@ The words in “ ” are copied from the page, in its own language. Text from Wi
   “Cartagenna and Dermèche correspond with the lower city, including the site of Punic Carthage; Byrsa is associated with the upper city, which in Punic times was a walled citadel above the harbor; and La Malga is linked with the more remote parts of the upper city in Roman times.” [en/Carthage](https://en.wikipedia.org/wiki/Carthage)
 - **What came after:** Looked and did not find
 - **Description:** A village of farmers, with houses in and on the cisterns  
-  “À partir du Moyen Âge, les citernes furent utilisées comme logis de fortune, étables, granges ou caves par les populations locales, et encore tardivement au XXe siècle.” [fr/Citernes de La Malga](https://fr.wikipedia.org/w/index.php?title=Citernes_de_La_Malga&oldid=238118890)
+  “À partir du Moyen Âge, les citernes furent utilisées comme logis de fortune, étables, granges ou caves par les populations locales, et encore tardivement au XXe siècle.” [fr/Citernes de La Malga](https://fr.wikipedia.org/w/index.php?title=Citernes_de_La_Malga&oldid=238118890)  
+  “Comme lieu d'habitation à cette époque, il ne reste que deux hameaux, peuplés de paysans et d'agriculteurs, situés à Douar Chott et à La Malga.” [fr/Carthage](https://fr.wikipedia.org/w/index.php?title=Carthage&oldid=241091828)
 - **Area:** Looked and did not find
 - **Length:** Looked and did not find
 - **Width:** Looked and did not find
@@ -255,7 +258,7 @@ The words in “ ” are copied from the page, in its own language. Text from Wi
 - **Ruin:** Looked and did not find
 - **What was there before:** Looked and did not find
 - **What came after:** Looked and did not find
-- **Description:** Only a hypothesis: scholars have said it may have been on the hill of Byrsa  
+- **Description:** Only a hypothesis: scholars have said it may have been on the hill of Byrsa (inferred)  
   “Certains auteurs ont évoqué l'hypothèse que se situait sur la colline le ribat de Carthage.” [fr/Byrsa](https://fr.wikipedia.org/w/index.php?title=Byrsa&oldid=239072680)
 - **Area:** Looked and did not find
 - **Length:** Looked and did not find
@@ -383,12 +386,15 @@ The words in “ ” are copied from the page, in its own language. Text from Wi
 - **What was there before:** The place of the temple of Eshmun, as was believed at the time  
   “The location was chosen beforehand by the consular agent Jules de Lesseps, son of the consul general of France Mathieu de Lesseps: it is the site of the ancient Punic temple of Eshmoun on the Byrsa, which was renamed "Mount Louis-Philippe".” [en/Chapelle Saint-Louis de Carthage](https://en.wikipedia.org/wiki/Chapelle_Saint-Louis_de_Carthage)
 - **What came after:** Looked and did not find
-- **Description:** Small, neo-Gothic with Byzantine, and like the domed tomb of a Muslim saint  
+- **Description:** Small, a mix of Gothic and Byzantine, and like the domed tomb of a Muslim saint  
+  “Concernant la chapelle, le parti pris par l'architecte est celui d'un bâtiment aux proportions modestes doté d'une architecture où se mêlent les styles gothique et byzantin.” [fr/Cathédrale Saint-Louis de Carthage](https://fr.wikipedia.org/w/index.php?title=Cath%C3%A9drale_Saint-Louis_de_Carthage&oldid=240340978)  
   “Il réussit, en tout cas, à lui donner l'aspect d'un riche marabout tout en rappelant la Chapelle royale de Dreux.” [fr/Cathédrale Saint-Louis de Carthage](https://fr.wikipedia.org/w/index.php?title=Cath%C3%A9drale_Saint-Louis_de_Carthage&oldid=240340978)
 - **Description:** Its plan was taken from the royal chapel in the town of Dreux  
   “The plan is inspired by that of the Chapelle royale de Dreux.” [en/Chapelle Saint-Louis de Carthage](https://en.wikipedia.org/wiki/Chapelle_Saint-Louis_de_Carthage)
-- **Description:** Inside a wall with a garden around it  
-  “The chapel was located in an enclosure.” [en/Chapelle Saint-Louis de Carthage](https://en.wikipedia.org/wiki/Chapelle_Saint-Louis_de_Carthage)
+- **Description:** In the middle of an eight-sided wall, with a garden around it  
+  “Le site est dépouillé au moment de la visite de Chateaubriand et connaît une première emprise avec la construction de la chapelle Saint-Louis élevée au milieu d'une enceinte octogonale, à partir de 1840, à la suite d'une décision prise en 1830.” [fr/Byrsa](https://fr.wikipedia.org/w/index.php?title=Byrsa&oldid=239072680)  
+  “The chapel was located in an enclosure.” [en/Chapelle Saint-Louis de Carthage](https://en.wikipedia.org/wiki/Chapelle_Saint-Louis_de_Carthage)  
+  “The garden of the chapel was further devastated by a storm in December 1931.” [en/Chapelle Saint-Louis de Carthage](https://en.wikipedia.org/wiki/Chapelle_Saint-Louis_de_Carthage)
 - **Area:** Looked and did not find
 - **Length:** Looked and did not find
 - **Width:** Looked and did not find
@@ -399,7 +405,7 @@ The words in “ ” are copied from the page, in its own language. Text from Wi
 - **Colours:** Looked and did not find
 - **Left today:** Nothing is left of it  
   “Même si un projet de reconstruction est un temps envisagé, il n'en est rien et il ne reste plus de trace de cette chapelle.” [fr/Byrsa](https://fr.wikipedia.org/w/index.php?title=Byrsa&oldid=239072680)
-- **In the 3D, what is imagined:** The place, eight-sided form, dome and garden wall are from the source. The sizes are imagined because the source gives no figures.
+- **In the 3D, what is imagined:** The place, the brick dome and the eight-sided garden wall are from the source. The form of the chapel itself, drawn with eight sides, and all sizes are imagined.
   - carthage3, carthage3_chapel: 36.853003, 10.324895, front to 300.0°; 1840 to 1841 build, 1841 to 1951 whole
 
 ## I14 · Late cisterns and silos on Byrsa
@@ -407,7 +413,7 @@ The words in “ ” are copied from the page, in its own language. Text from Wi
 صهاريج ومطامير متأخرة على بيرصا · *citernes et silos médiévaux* · cemetery · gone
 
 - **Place:** no coordinates of its own: looked and did not find. The source puts it by P06 (Byrsa hill and citadel)
-- **Building began:** Perhaps from the Middle Ages  
+- **Building began:** Perhaps from the Middle Ages (inferred)  
   “Le père Alfred Louis Delattre a découvert des citernes, peut-être d'époque médiévale donc susceptibles de témoigner d'une continuation de l'occupation du site.” [fr/Byrsa](https://fr.wikipedia.org/w/index.php?title=Byrsa&oldid=239072680)
 - **Building finished:** Looked and did not find
 - **Changes and repairs:** Uncovered when the foundations of the cathedral were dug in 1884  

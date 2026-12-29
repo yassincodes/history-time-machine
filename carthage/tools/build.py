@@ -85,10 +85,10 @@ def load():
                 if s: cur.setdefault('morenames', []).append(dict(lang=lang, name=v, **s))
                 continue
             if k not in F: errs.append(f'{w}: field {k}'); continue
-            p = [x.strip() for x in r.split('~', 2)]
-            if len(p) != 3: errs.append(f'{w}: need value ~ page ~ words'); continue
-            s = sentence(p[1], p[2], w)
-            if s: cur['facts'].append(dict(field=k, value=p[0], **s))
+            p = [x.strip() for x in r.split('~')]
+            if len(p) < 3 or len(p) % 2 == 0: errs.append(f'{w}: need value ~ page ~ words, and more pairs of page ~ words if one sentence is not enough'); continue
+            s = [sentence(a, b, w) for a, b in zip(p[1::2], p[2::2])]
+            if all(s): cur['facts'].append(dict(field=k, value=p[0], **s[0], **({'also': s[1:]} if s[1:] else {})))
     if os.path.exists(R + 'data/models.txt'):
         for n, l in lines('models.txt'):
             i, _, r = l.partition(':')
@@ -104,7 +104,7 @@ ABOUT = dict(
     rule='This document is the standard for the 3D and for any agent. A fact changes here first, with its source, and only then in the 3D.',
     unknown='A field with no fact was looked for and not found. Do not fill it from memory.',
     conflict='Several facts under one field are all kept. They may differ.',
-    fact='field, value (English), quote (exact words of the source, in its own language), page, url. numbers: value (or from and to), unit. years: from and to, BC is negative; only to = before it, only from = after it. precision: exact = the source gives it plainly, approximate = the source says about or gives a range, inferred = the source itself calls it a guess.',
+    fact='field, value (English), quote (exact words of the source, in its own language), page, url. also: more sentences, when the value stands on more than one. numbers: value (or from and to), unit. years: from and to, BC is negative; only to = before it, only from = after it. precision: exact = the source gives it plainly, approximate = the source says about or gives a range, inferred = the source itself calls it a guess or an estimate, or says it seems so.',
     place='lat, lon (WGS84); or near = id of the landmark the source puts it beside; or null = not known.',
     model='How the 3D shows it now. lat, lon, front = compass bearing the front faces in degrees, size in metres, periods = state in each span of years (from is included, to is not). These follow the facts where there are facts. All the rest is imagined, and imagined says what.',
     drawn_as='Drawn as part of the streets, houses, walls or water in site/cities/<scene>.json, not as one building.',
@@ -114,7 +114,8 @@ NUM = r'\d[\d,]*(?:\.\d+)?'
 val = lambda t: float(t.replace(',', '')) if '.' in t else int(t.replace(',', ''))
 def read(k, v):
     """numbers, years and precision, read from the value"""
-    o = {}; U = '|'.join(sorted(UNIT, key=len, reverse=True)); N = []; Y = []
+    GUESS = re.search(r'\b([Pp]erhaps|may (?:be|have)|[Ss]uppos\w*|guess|[Ll]ikely|[Pp]robably|hypothesis|estimate|it seems|must have)\b', v)
+    o = {'precision': 'inferred'} if GUESS else {}; U = '|'.join(sorted(UNIT, key=len, reverse=True)); N = []; Y = []
     for m in re.finditer(rf'({NUM}(?: × {NUM})+|{NUM})(?: ?(?:to|-) ?({NUM}))? ?({U})(?![\w²³])', v):
         if ' × ' in m.group(1): N.append(dict(value=[val(t) for t in m.group(1).split(' × ')], unit=UNIT[m.group(3)]))
         elif m.group(2): N.append({'from': val(m.group(1)), 'to': val(m.group(2)), 'unit': UNIT[m.group(3)]})
@@ -143,7 +144,7 @@ def read(k, v):
     if Y: o['years'] = Y
     if N or Y:
         A = r'(?i)\b(about|around|more than|higher than|wider than|up to|at least|no more|twice)\b|\d to \d' + (r'|\b(middle|early|late|before|after|between)\b|century' if Y else '')
-        o['precision'] = 'inferred' if re.search(r'\b([Pp]erhaps|may|[Ss]uppos\w*|guess|likely|hypothesis|estimate)\b', v) else 'approximate' if re.search(A, v) else 'exact'
+        o['precision'] = 'inferred' if GUESS else 'approximate' if re.search(A, v) else 'exact'
     return o
 def drawn(L):
     import docid
@@ -181,7 +182,7 @@ def md(x, L):
     for k, t in FIELDS:
         fs = [f for f in x['facts'] if f['field'] == k]
         if not fs: o.append(f'- **{t}:** {NOT}')
-        for f in fs: o += [f"- **{t}:** {f['value']}" + (f" ({f['precision']})" if f.get('precision') in ('approximate', 'inferred') else '') + '  ', f"  “{f['quote']}” [{f['page']}]({f['url']})"]
+        for f in fs: o += [f"- **{t}:** {f['value']}" + (f" ({f['precision']})" if f.get('precision') in ('approximate', 'inferred') else '') + '  ', '  \n'.join(f"  “{q['quote']}” [{q['page']}]({q['url']})" for q in [f, *f.get('also', [])])]
     o.append(f"- **In the 3D, what is imagined:** {x['imagined']}")
     for m in x['model'][:6]:
         z = ', '.join(f'{k} {v}' for k, v in m['size'].items())

@@ -13,7 +13,7 @@ The words in “ ” are copied from the page, in its own language. Text from Wi
 - **Name (Latin):** basilica Fausti (proposed identification)  
   “L'identification de la basilique est complexe mais, à la suite des derniers travaux, certains auteurs en acceptent l'identification avec une basilique connue par les sources littéraires comme la basilica Fausti.” [fr/Basilique de Damous El Karita](https://fr.wikipedia.org/w/index.php?title=Basilique_de_Damous_El_Karita&oldid=240911334)
 - **Place:** 36.8615528, 10.3310333 [en/Archaeological site of Carthage](https://en.wikipedia.org/wiki/Archaeological_site_of_Carthage)
-- **Building began:** Late 4th century (approximate)  
+- **Building began:** Late 4th century, it seems (inferred)  
   “Les documents anciens ont permis d'identifier les diverses phases du bâtiment, dont le premier état semble dater de la fin du IVe siècle.” [fr/Basilique de Damous El Karita](https://fr.wikipedia.org/w/index.php?title=Basilique_de_Damous_El_Karita&oldid=240911334)
 - **Building began:** The carved pieces are no older than the 5th century, according to Duval (approximate)  
   “Les éléments architecturaux et les sculptures retrouvés lors des diverses campagnes de fouilles ne sont pas antérieurs au Ve siècle selon Noël Duval et témoigneraient d'un état tardif de l'édifice.” [fr/Basilique de Damous El Karita](https://fr.wikipedia.org/w/index.php?title=Basilique_de_Damous_El_Karita&oldid=240911334)
@@ -35,7 +35,8 @@ The words in “ ” are copied from the page, in its own language. Text from Wi
 - **Description:** The largest Christian complex known in Carthage  
   “Complexe architectural chrétien le plus important connu au sein de la capitale de l'Afrique proconsulaire, il est selon Noël Duval à la fois l'un des « plus célèbres monuments paléochrétiens » mais aussi l'un des « plus maltraités et mal connus ».” [fr/Basilique de Damous El Karita](https://fr.wikipedia.org/w/index.php?title=Basilique_de_Damous_El_Karita&oldid=240911334)
 - **Description:** In front of it a half-round court with columns, with an eight-sided fountain in the middle  
-  “Au nord-est de la basilique se trouve un atrium semi-circulaire avec un portique entouré d'une galerie couverte.” [fr/Basilique de Damous El Karita](https://fr.wikipedia.org/w/index.php?title=Basilique_de_Damous_El_Karita&oldid=240911334)
+  “Au nord-est de la basilique se trouve un atrium semi-circulaire avec un portique entouré d'une galerie couverte.” [fr/Basilique de Damous El Karita](https://fr.wikipedia.org/w/index.php?title=Basilique_de_Damous_El_Karita&oldid=240911334)  
+  “Au milieu de la cour avec portique se trouvait une fontaine octogonale qui a servi aux ablutions.” [fr/Basilique de Damous El Karita](https://fr.wikipedia.org/w/index.php?title=Basilique_de_Damous_El_Karita&oldid=240911334)
 - **Description:** Runs south-west to north-east  
   “Le bâtiment principal, orienté sud-ouest - nord-est mesure 65 mètres sur 45 ; il a été remanié même si les travaux du XXe siècle en brouillent la lecture.” [fr/Basilique de Damous El Karita](https://fr.wikipedia.org/w/index.php?title=Basilique_de_Damous_El_Karita&oldid=240911334)
 - **Description:** Two apses, south-west and south-east, and a third built later  
@@ -51,7 +52,7 @@ The words in “ ” are copied from the page, in its own language. Text from Wi
 - **Height:** Looked and did not find
 - **Counts and other sizes:** Nine aisles (later 11) and 11 bays; the widest aisle is 12.80 metres  
   “L'élément le plus massif du complexe est une église à neuf (puis onze) nefs, dont la plus large mesure 12.80 mètres et onze travées dont les piliers sont à chapiteaux corinthiens, les fûts des colonnes en marbre vert et les chapiteaux et bases en marbre blanc.” [fr/Basilique de Damous El Karita](https://fr.wikipedia.org/w/index.php?title=Basilique_de_Damous_El_Karita&oldid=240911334)
-- **Counts and other sizes:** A building beside the church, 40 × 20 metres, with three aisles  
+- **Counts and other sizes:** Another building of the complex, 40 × 20 metres  
   “Les nouveaux travaux nous ont fait explorer un édifice long de 40 mètres et large de 20 mètres.” [web/Delattre 1911, Damous-el-Karita](https://www.persee.fr/doc/crai_0065-0536_1911_num_55_7_72905)
 - **Counts and other sizes:** On OpenHistoricalMap 92 × 49 metres  
   “202379290 Basilica of Damous el Karita: outline 92 x 49 m, centre 36.86161, 10.33117; start_date 0400, end_date 0800” [ohm/Carthage](https://www.openhistoricalmap.org/#map=15/36.852/10.323)
@@ -79,15 +80,16 @@ The words in “ ” are copied from the page, in its own language. Text from Wi
 - **What was there before:** Looked and did not find
 - **What came after:** Looked and did not find
 - **Description:** A round domed hall under the ground with two vaulted stairways facing each other  
-  “L'élément le plus important des annexes connues est localisé au sud-ouest : il s'agit d'une rotonde souterraine de 9.15 mètres de diamètre intérieur avec une coupole.” [fr/Basilique de Damous El Karita](https://fr.wikipedia.org/w/index.php?title=Basilique_de_Damous_El_Karita&oldid=240911334)
-- **Description:** Its use is not certain: perhaps a martyr's grave for pilgrims  
+  “L'élément le plus important des annexes connues est localisé au sud-ouest : il s'agit d'une rotonde souterraine de 9.15 mètres de diamètre intérieur avec une coupole.” [fr/Basilique de Damous El Karita](https://fr.wikipedia.org/w/index.php?title=Basilique_de_Damous_El_Karita&oldid=240911334)  
+  “Deux escaliers symétriques, voûtés et en équerre permettent d'y accéder ; le plafond est encore partiellement recouvert de tubes de terre cuite.” [fr/Basilique de Damous El Karita](https://fr.wikipedia.org/w/index.php?title=Basilique_de_Damous_El_Karita&oldid=240911334)
+- **Description:** Its use is not certain: perhaps a martyr's grave for pilgrims (inferred)  
   “Noël Duval pour sa part cite une conduite d'eau mise en valeur par Alexandre Lézine, pouvant étayer une fonction de baptistère mais considère finalement dans le même article un « tombeau de martyr ou de saint, organisé pour les pèlerinages et à côté duquel aurait été construite une basilique funéraire ».” [fr/Basilique de Damous El Karita](https://fr.wikipedia.org/w/index.php?title=Basilique_de_Damous_El_Karita&oldid=240911334)
 - **Description:** Above it a round storey with a walk  
   “L'étage supérieur comportait une tholos avec un déambulatoire.” [fr/Basilique de Damous El Karita](https://fr.wikipedia.org/w/index.php?title=Basilique_de_Damous_El_Karita&oldid=240911334)
 - **Area:** Looked and did not find
-- **Length:** 9.15 metres across inside, and the ring 10.40 metres  
+- **Length:** 9.15 metres across inside  
   “L'élément le plus important des annexes connues est localisé au sud-ouest : il s'agit d'une rotonde souterraine de 9.15 mètres de diamètre intérieur avec une coupole.” [fr/Basilique de Damous El Karita](https://fr.wikipedia.org/w/index.php?title=Basilique_de_Damous_El_Karita&oldid=240911334)
-- **Length:** The ring is 10.40 metres  
+- **Length:** The passage that leads down to it is 10.40 metres and turns a corner  
   “Le corridor est long de 10.40 mètres et forme un angle avant d'accéder à la salle souterraine.” [fr/Basilique de Damous El Karita](https://fr.wikipedia.org/w/index.php?title=Basilique_de_Damous_El_Karita&oldid=240911334)
 - **Width:** Looked and did not find
 - **Height:** The columns are 3.45 metres  
@@ -96,7 +98,7 @@ The words in “ ” are copied from the page, in its own language. Text from Wi
   “La crypte contenait seize colonnes de marbre rose, hautes de 3.45 mètres et distantes l'une de l'autre de 1.60 mètre, ainsi que des niches.” [fr/Basilique de Damous El Karita](https://fr.wikipedia.org/w/index.php?title=Basilique_de_Damous_El_Karita&oldid=240911334)
 - **Counts and other sizes:** On OpenHistoricalMap 11 × 11 metres  
   “202379293 Rotunda: outline 11 x 11 m, centre 36.86085, 10.33006” [ohm/Carthage](https://www.openhistoricalmap.org/#map=15/36.852/10.323)
-- **Materials:** Pink marble for the columns, and clay tubes in the ceiling  
+- **Materials:** Clay tubes in the ceiling  
   “Deux escaliers symétriques, voûtés et en équerre permettent d'y accéder ; le plafond est encore partiellement recouvert de tubes de terre cuite.” [fr/Basilique de Damous El Karita](https://fr.wikipedia.org/w/index.php?title=Basilique_de_Damous_El_Karita&oldid=240911334)
 - **Materials:** Pink marble  
   “La crypte contenait seize colonnes de marbre rose, hautes de 3.45 mètres et distantes l'une de l'autre de 1.60 mètre, ainsi que des niches.” [fr/Basilique de Damous El Karita](https://fr.wikipedia.org/w/index.php?title=Basilique_de_Damous_El_Karita&oldid=240911334)
@@ -214,7 +216,7 @@ The words in “ ” are copied from the page, in its own language. Text from Wi
 - **What was there before:** A burial place with ash urns  
   “Les premiers fouilleurs retrouvent sous le trifolium un columbarium antérieur, contenant encore des urnes, mais également des citernes d'époque romaine.” [fr/Basilique de Damous El Karita](https://fr.wikipedia.org/w/index.php?title=Basilique_de_Damous_El_Karita&oldid=240911334)
 - **What came after:** Looked and did not find
-- **Description:** A burial chapel shaped like a clover leaf at the edge of the half-round court, perhaps for the martyrs  
+- **Description:** A burial chapel shaped like a clover leaf at the edge of the half-round court, perhaps for the martyrs (inferred)  
   “Sur son extrémité se situe une chapelle funéraire en forme de trèfle, peut-être un martyrium dédié aux martyrs des IIe siècle-IIIe siècle siècles.” [fr/Basilique de Damous El Karita](https://fr.wikipedia.org/w/index.php?title=Basilique_de_Damous_El_Karita&oldid=240911334)
 - **Area:** Looked and did not find
 - **Length:** Looked and did not find
@@ -275,13 +277,13 @@ The words in “ ” are copied from the page, in its own language. Text from Wi
   “The site was restored on the occasion of the thirtieth Eucharistic congress held in Carthage in May 1930, with heterogeneous anastyloses of columns incorrectly placed above the foundations.” [en/Basilica of Saint-Cyprien](https://en.wikipedia.org/wiki/Basilica_of_Saint-Cyprien)
 - **Ruin:** It may have stayed in use until 698 (inferred)  
   “The building and adjacent cemetery were probably in use until the Arab-Muslim conquest of 698.” [en/Basilica of Saint-Cyprien](https://en.wikipedia.org/wiki/Basilica_of_Saint-Cyprien)
-- **What was there before:** A cemetery, and perhaps a pagan temple  
+- **What was there before:** A cemetery  
   “The site was used as a cemetery before the construction of the building, as sarcophagi are located under the northeast wall.” [en/Basilica of Saint-Cyprien](https://en.wikipedia.org/wiki/Basilica_of_Saint-Cyprien)
 - **What was there before:** A piece of an inscription that hints at a pagan temple  
   “Excavations have uncovered a fragment of an inscription mentioning the divinity Securitas, which suggests that a pagan temple existed there before a Christian edifice replaced it.” [en/Basilica of Saint-Cyprien](https://en.wikipedia.org/wiki/Basilica_of_Saint-Cyprien)
 - **What came after:** A fort in Turkish times  
   “During the Turkish occupation, a fort was built on the site of the basilica.” [en/Basilica of Saint-Cyprien](https://en.wikipedia.org/wiki/Basilica_of_Saint-Cyprien)
-- **Description:** A large church on the edge of the sea outside the city grid; the identification is likely, not certain  
+- **Description:** A large church on the edge of the sea outside the city grid; the identification is likely, not certain (inferred)  
   “This identification, proposed at the time of the excavations, has been confirmed by most researchers, including Charles Saumagne, based on ancient texts.” [en/Basilica of Saint-Cyprien](https://en.wikipedia.org/wiki/Basilica_of_Saint-Cyprien)
 - **Description:** A court with columns on three sides, and cisterns  
   “The building had an atrium with porticoes on three sides and cisterns, and perhaps a porch.” [en/Basilica of Saint-Cyprien](https://en.wikipedia.org/wiki/Basilica_of_Saint-Cyprien)
@@ -297,7 +299,7 @@ The words in “ ” are copied from the page, in its own language. Text from Wi
   “The monument was 81 meters long by 35,55 meters wide, for a total surface area of 2,500 square meters: it was divided between a building measuring 71,34 meters by 35,55 meters and an apse measuring 9,58 meters by 9,74 meters deep.” [en/Basilica of Saint-Cyprien](https://en.wikipedia.org/wiki/Basilica_of_Saint-Cyprien)
 - **Length:** The building without the apse is 71.34 metres  
   “The monument was 81 meters long by 35,55 meters wide, for a total surface area of 2,500 square meters: it was divided between a building measuring 71,34 meters by 35,55 meters and an apse measuring 9,58 meters by 9,74 meters deep.” [en/Basilica of Saint-Cyprien](https://en.wikipedia.org/wiki/Basilica_of_Saint-Cyprien)
-- **Length:** 71.34 metres inside, and 35.55 wide  
+- **Length:** 71.34 metres inside  
   “La longueur intérieure de l'édifice est de 71 m34.” [web/Delattre 1917, basilique près de Sainte-Monique](https://www.persee.fr/doc/crai_0065-0536_1917_num_61_6_73922)
 - **Width:** 35.55 metres  
   “The monument was 81 meters long by 35,55 meters wide, for a total surface area of 2,500 square meters: it was divided between a building measuring 71,34 meters by 35,55 meters and an apse measuring 9,58 meters by 9,74 meters deep.” [en/Basilica of Saint-Cyprien](https://en.wikipedia.org/wiki/Basilica_of_Saint-Cyprien)
@@ -349,7 +351,7 @@ The words in “ ” are copied from the page, in its own language. Text from Wi
   “L'édifice actuel est une basilique de 5 nefs et 9 travées, avec une abside située à l'est et une entrée au sud.” [fr/Basilique de Dermech I](https://fr.wikipedia.org/w/index.php?title=Basilique_de_Dermech_I&oldid=235155304)
 - **Area:** 750 m²  
   “La basilique est large de 21 m et longue de 35.50 m, pour une surface de 750 m².” [fr/Basilique de Dermech I](https://fr.wikipedia.org/w/index.php?title=Basilique_de_Dermech_I&oldid=235155304)
-- **Length:** 35.50 metres, and the whole complex 40  
+- **Length:** 35.50 metres  
   “La basilique est large de 21 m et longue de 35.50 m, pour une surface de 750 m².” [fr/Basilique de Dermech I](https://fr.wikipedia.org/w/index.php?title=Basilique_de_Dermech_I&oldid=235155304)
 - **Length:** The whole complex is 40 × 31 metres  
   “L'enceinte globale mesure 40 m sur 31 m.” [fr/Basilique de Dermech I](https://fr.wikipedia.org/w/index.php?title=Basilique_de_Dermech_I&oldid=235155304)
@@ -358,7 +360,7 @@ The words in “ ” are copied from the page, in its own language. Text from Wi
 - **Height:** Looked and did not find
 - **Counts and other sizes:** The middle aisle is 8.35 metres, with double columns  
   “Dans la nef centrale, large de 8.35 m selon Noël Duval, se tiennent des colonnes géminées.” [fr/Basilique de Dermech I](https://fr.wikipedia.org/w/index.php?title=Basilique_de_Dermech_I&oldid=235155304)
-- **Materials:** Thin walls of opus africanum, and most likely a tiled roof  
+- **Materials:** Thin walls of opus africanum, and most likely a tiled roof (inferred)  
   “Les murs sont en opus africanum et peu épais et le toit devait être en tuiles et à double pente.” [fr/Basilique de Dermech I](https://fr.wikipedia.org/w/index.php?title=Basilique_de_Dermech_I&oldid=235155304)
 - **Colours:** Columns of different colours, because they were taken from older buildings  
   “Les colonnes et chapiteaux sont issus de réemploi, et de type et de couleurs très divers,.” [fr/Basilique de Dermech I](https://fr.wikipedia.org/w/index.php?title=Basilique_de_Dermech_I&oldid=235155304)
@@ -540,8 +542,9 @@ The words in “ ” are copied from the page, in its own language. Text from Wi
 - **Ruin:** Looked and did not find
 - **What was there before:** Looked and did not find
 - **What came after:** Looked and did not find
-- **Description:** A house with a colonnaded court, named after a mosaic of four charioteers with Greek names  
-  “* Mosaïque des auriges vainqueurs (fin du IVe siècle) : Elle est trouvée dans une maison à péristyle qui lui donne son nom.” [fr/Musée paléo-chrétien de Carthage](https://fr.wikipedia.org/w/index.php?title=Mus%C3%A9e_pal%C3%A9o-chr%C3%A9tien_de_Carthage&oldid=240750647)
+- **Description:** A house with a colonnaded court, named after a mosaic of four charioteers  
+  “* Mosaïque des auriges vainqueurs (fin du IVe siècle) : Elle est trouvée dans une maison à péristyle qui lui donne son nom.” [fr/Musée paléo-chrétien de Carthage](https://fr.wikipedia.org/w/index.php?title=Mus%C3%A9e_pal%C3%A9o-chr%C3%A9tien_de_Carthage&oldid=240750647)  
+  “Quatre auriges sont debout dans leurs chars, qui ne sont pas conservés, et sont prêts au départ, chacun tenant un fouet et les rênes.” [fr/Musée paléo-chrétien de Carthage](https://fr.wikipedia.org/w/index.php?title=Mus%C3%A9e_pal%C3%A9o-chr%C3%A9tien_de_Carthage&oldid=240750647)
 - **Description:** A statue of Ganymede in white marble was found in its cistern  
   “* Statuette de Ganymède (Ve siècle, manquante) : Cette œuvre de marbre blanc, de 49 centimètres de long, est retrouvée en 17 fragments dans une citerne de la maison des auriges grecs.” [fr/Musée paléo-chrétien de Carthage](https://fr.wikipedia.org/w/index.php?title=Mus%C3%A9e_pal%C3%A9o-chr%C3%A9tien_de_Carthage&oldid=240750647)
 - **Area:** Looked and did not find
@@ -577,7 +580,7 @@ The words in “ ” are copied from the page, in its own language. Text from Wi
 - **Changes and repairs:** Moved to the park of the Antonine Baths in early 1951 (approximate)  
   “The building was reconstructed in the park in early 1951 by the architectural department of the Tunisian Antiquities and Arts Authority, under the direction of Alexandre Lézine.” [en/Asterius Chapel](https://en.wikipedia.org/wiki/Asterius_Chapel)
 - **Ruin:** Looked and did not find
-- **What was there before:** Perhaps a cistern  
+- **What was there before:** Perhaps a cistern (inferred)  
   “It may have reused a cistern, and the vaulting was built before the internal fittings.” [en/Asterius Chapel](https://en.wikipedia.org/wiki/Asterius_Chapel)
 - **What came after:** Looked and did not find
 - **Description:** A small burial chapel half under the ground. It was first on the Saïda plateau; the coordinates are of its place today  
@@ -612,7 +615,8 @@ The words in “ ” are copied from the page, in its own language. Text from Wi
 - **What was there before:** Looked and did not find
 - **What came after:** Looked and did not find
 - **Description:** A small burial chapel with little decoration, with its owner's name on it  
-  “Another burial chapel, known as the Chapel of Redemptus, measured 4 m by 6.50 m and was sparsely decorated.” [en/Asterius Chapel](https://en.wikipedia.org/wiki/Asterius_Chapel)
+  “Another burial chapel, known as the Chapel of Redemptus, measured 4 m by 6.50 m and was sparsely decorated.” [en/Asterius Chapel](https://en.wikipedia.org/wiki/Asterius_Chapel)  
+  “The sarcophagus bears the name of the chapel's owner.” [en/Asterius Chapel](https://en.wikipedia.org/wiki/Asterius_Chapel)
 - **Description:** Redemptus died in the second half of the 2nd century according to the page  
   “Rédemptus, bursar of "the fifth ecclesiastical region of Carthage", died in the second half of the second century.” [en/Asterius Chapel](https://en.wikipedia.org/wiki/Asterius_Chapel)
 - **Area:** Looked and did not find
@@ -674,13 +678,13 @@ The words in “ ” are copied from the page, in its own language. Text from Wi
   “Sector of Bib Knissia Basilica: coordinate location 36.8436, 10.3193; area 7.67 ha” [Wikidata Q65944718](https://www.wikidata.org/wiki/Q65944718)
 - **Description:** Three aisles, running north-north-west to south-south-east  
   “Cette basilique, orientée du Nord-Nord-Ouest au Sud- Sud-Est avait trois nefs.” [web/Delattre 1923, Bir-el-Knissia](https://www.persee.fr/doc/crai_0065-0536_1923_num_67_5_74875)
-- **Description:** The apse was most likely on the west, and there may have been a court in front  
+- **Description:** The apse was most likely on the west, and there may have been a court in front (inferred)  
   “64Au sud, à Bir Knissia, une grande église à trois nefs, sans doute occidentée et peut-être précédée d’un atrium, a été très sommairement décrite par le P.” [web/Encyclopédie berbère, Carthage](https://journals.openedition.org/encyclopedieberbere/2070)
 - **Area:** 7.67 hectares registered for the whole sector  
   “Sector of Bib Knissia Basilica: coordinate location 36.8436, 10.3193; area 7.67 ha” [Wikidata Q65944718](https://www.wikidata.org/wiki/Q65944718)
 - **Length:** 46.60 metres  
   “Sa longueur totale était de 46 m 60 et sa largeur de 25 m 60.” [web/Delattre 1923, Bir-el-Knissia](https://www.persee.fr/doc/crai_0065-0536_1923_num_67_5_74875)
-- **Width:** 25.60 metres, with a middle aisle of 12  
+- **Width:** 25.60 metres  
   “Sa longueur totale était de 46 m 60 et sa largeur de 25 m 60.” [web/Delattre 1923, Bir-el-Knissia](https://www.persee.fr/doc/crai_0065-0536_1923_num_67_5_74875)
 - **Height:** Looked and did not find
 - **Counts and other sizes:** Each side aisle is 6.80 metres  
@@ -699,7 +703,7 @@ The words in “ ” are copied from the page, in its own language. Text from Wi
 - **Place:** Looked and did not find
 - **Building began:** Looked and did not find
 - **Building finished:** Looked and did not find
-- **Changes and repairs:** It may have stayed in use after the conquest  
+- **Changes and repairs:** It may have stayed in use after the conquest (inferred)  
   “The Bir Ftouha church may have continued to remain in use although it is not clear when it became uninhabited.” [en/Carthage](https://en.wikipedia.org/wiki/Carthage)
 - **Ruin:** Looked and did not find
 - **What was there before:** Looked and did not find
@@ -707,7 +711,7 @@ The words in “ ” are copied from the page, in its own language. Text from Wi
 - **Description:** Dug three times, and there is no full plan of it  
   “Plus à l’ouest, le lieu-dit Bir Ftouha marquait l’emplacement d’un autre complexe, fouillé en trois fois (et actuellement en cours de réexamen), dont on ne possède aucun plan d’ensemble : on en connaît un grand bassin qu’on a cru, sans preuve, être un baptistère, un triconque re” [web/Encyclopédie berbère, Carthage](https://journals.openedition.org/encyclopedieberbere/2070)
 - **Area:** Looked and did not find
-- **Length:** A small church with three apses, 12 metres long inside  
+- **Length:** A chapel 12 metres long inside  
   “La longueur totale intérieure de la chapelle était de 12 mètres. •” [web/Delattre 1929, Bir-Ftouha](https://www.persee.fr/doc/crai_0065-0536_1929_num_73_1_75695)
 - **Width:** Looked and did not find
 - **Height:** Looked and did not find
@@ -754,7 +758,7 @@ The words in “ ” are copied from the page, in its own language. Text from Wi
 - **Ruin:** Looked and did not find
 - **What was there before:** Looked and did not find
 - **What came after:** Looked and did not find
-- **Description:** A church outside the city that received captives from the sack of Rome  
+- **Description:** A church outside the city that is said to have received captives from the sack of Rome  
   “Du fait de sa taille, elle aurait servi à l'évêque Deogratias de Carthage pour accueillir avec une autre basilique suburbaine de Carthage, la basilica novarum, des prisonniers capturés lors du sac de Rome par Genséric,.” [fr/Basilique de Damous El Karita](https://fr.wikipedia.org/w/index.php?title=Basilique_de_Damous_El_Karita&oldid=240911334)
 - **Area:** Looked and did not find
 - **Length:** Looked and did not find
@@ -771,7 +775,7 @@ The words in “ ” are copied from the page, in its own language. Text from Wi
 مبنى ليلة القديسة مونيكا · *oratoire de sainte Monique* · church · gone
 
 - **Place:** no coordinates of its own: looked and did not find. The source puts it by B08 (Basilica of Saint Cyprian)
-- **Building began:** Before 383, the year Augustine left (approximate)  
+- **Building began:** 383, the night before Augustine left for Italy (approximate)  
   “In an extract from his Confessions, he describes the scene as having taken place in 383.” [en/Basilica of Saint-Cyprien](https://en.wikipedia.org/wiki/Basilica_of_Saint-Cyprien)
 - **Building finished:** Looked and did not find
 - **Changes and repairs:** Looked and did not find
@@ -779,7 +783,7 @@ The words in “ ” are copied from the page, in its own language. Text from Wi
 - **What was there before:** Looked and did not find
 - **What came after:** The church of Saint Cyprian  
   “The building whose ruins were excavated in the 20th century was the successor to a construction dating from the end of the 4th century, and was in use throughout Late antiquity, including the Vandal period and into the 6th century.” [en/Basilica of Saint-Cyprien](https://en.wikipedia.org/wiki/Basilica_of_Saint-Cyprien)
-- **Description:** Saint Monica slept here on the night her son left, most likely in a chapel older than the church  
+- **Description:** Saint Monica slept here on the night her son left, most likely in a chapel older than the church (inferred)  
   “Saint Monica, the mother of Saint Augustine, is said to have spent the night before Augustine departs for Italy, but in an earlier building, probably a chapel.” [en/Basilica of Saint-Cyprien](https://en.wikipedia.org/wiki/Basilica_of_Saint-Cyprien)
 - **Area:** Looked and did not find
 - **Length:** Looked and did not find
@@ -804,8 +808,9 @@ The words in “ ” are copied from the page, in its own language. Text from Wi
 - **Ruin:** Looked and did not find
 - **What was there before:** Looked and did not find
 - **What came after:** Looked and did not find
-- **Description:** Poor people lived in the ruins  
-  “Cependant, une population résiduelle y a vécu et un habitat a perduré dans les ruines.” [fr/Colline de l'odéon et parc des villas romaines de Carthage](https://fr.wikipedia.org/w/index.php?title=Colline_de_l'od%C3%A9on_et_parc_des_villas_romaines_de_Carthage&oldid=238119562)
+- **Description:** Poor people lived in the ruins of the theatre; people went on living in the ruins of the houses on the hill  
+  “Cependant, une population résiduelle y a vécu et un habitat a perduré dans les ruines.” [fr/Colline de l'odéon et parc des villas romaines de Carthage](https://fr.wikipedia.org/w/index.php?title=Colline_de_l'od%C3%A9on_et_parc_des_villas_romaines_de_Carthage&oldid=238119562)  
+  “Les fouilles ont révélé une destruction précoce par les Vandales, suivie d'une occupation du site par une population indigente.” [fr/Site archéologique de Carthage](https://fr.wikipedia.org/w/index.php?title=Site_arch%C3%A9ologique_de_Carthage&oldid=241377862)
 - **Area:** Looked and did not find
 - **Length:** Looked and did not find
 - **Width:** Looked and did not find
@@ -849,7 +854,8 @@ The words in “ ” are copied from the page, in its own language. Text from Wi
 
 - **Place:** no coordinates of its own: looked and did not find. The source puts it by P11 (Military harbour (circular cothon))
 - **Building began:** Quays and paving of the 4th century, after the earthquake of 306 (approximate)  
-  “L'activité portuaire reprend toutefois peu à peu, les archéologues ayant retrouvé des traces d'aménagement de quais et de dallage du IVe siècle dans la zone de l'ancien port militaire.” [fr/Ports puniques de Carthage](https://fr.wikipedia.org/w/index.php?title=Ports_puniques_de_Carthage&oldid=241678143)
+  “L'activité portuaire reprend toutefois peu à peu, les archéologues ayant retrouvé des traces d'aménagement de quais et de dallage du IVe siècle dans la zone de l'ancien port militaire.” [fr/Ports puniques de Carthage](https://fr.wikipedia.org/w/index.php?title=Ports_puniques_de_Carthage&oldid=241678143)  
+  “Toutefois, Carthage subit en 306 un tremblement de terre qui ravage surtout la zone littorale et à la suite duquel la ville a sans doute du mal à se relever, la topographie des lieux ayant changé.” [fr/Ports puniques de Carthage](https://fr.wikipedia.org/w/index.php?title=Ports_puniques_de_Carthage&oldid=241678143)
 - **Building finished:** Looked and did not find
 - **Changes and repairs:** Looked and did not find
 - **Ruin:** 698  
@@ -877,7 +883,9 @@ The words in “ ” are copied from the page, in its own language. Text from Wi
   “La datation de l'œuvre oscille entre l'époque vandale et la reconquête byzantine, et ne saurait être antérieure au deuxième quart du Ve siècle.” [fr/Mosaïque de la Dame de Carthage](https://fr.wikipedia.org/w/index.php?title=Mosa%C3%AFque_de_la_Dame_de_Carthage&oldid=222260352)
 - **Building finished:** Looked and did not find
 - **Changes and repairs:** Found in 1953 on the hill of Saïda, and not fully dug  
-  “La mosaïque est découverte en 1953 dans une villa d'époque tardive fouillée à l'occasion de l'urbanisation du quartier.” [fr/Mosaïque de la Dame de Carthage](https://fr.wikipedia.org/w/index.php?title=Mosa%C3%AFque_de_la_Dame_de_Carthage&oldid=222260352)
+  “La mosaïque est découverte en 1953 dans une villa d'époque tardive fouillée à l'occasion de l'urbanisation du quartier.” [fr/Mosaïque de la Dame de Carthage](https://fr.wikipedia.org/w/index.php?title=Mosa%C3%AFque_de_la_Dame_de_Carthage&oldid=222260352)  
+  “La mosaïque de la Dame de Carthage est une mosaïque romaine découverte sur le site archéologique de Carthage, lors de fouilles effectuées en 1953 sur la colline de Sayda.” [fr/Mosaïque de la Dame de Carthage](https://fr.wikipedia.org/w/index.php?title=Mosa%C3%AFque_de_la_Dame_de_Carthage&oldid=222260352)  
+  “Cependant, il est complexe d'en préciser la datation car la villa n'a pu être fouillée en intégralité, le quartier de Sayda restant encore très largement méconnu.” [fr/Mosaïque de la Dame de Carthage](https://fr.wikipedia.org/w/index.php?title=Mosa%C3%AFque_de_la_Dame_de_Carthage&oldid=222260352)
 - **Ruin:** Looked and did not find
 - **What was there before:** Looked and did not find
 - **What came after:** Looked and did not find

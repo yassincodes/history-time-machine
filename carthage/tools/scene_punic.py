@@ -188,13 +188,13 @@ graves(650, -470, 110, 60, -780, -400, .5, 'Dermech cemetery', 'One of the first
 graves(330, -560, 90, 60, -750, -400, .2, 'Douimes cemetery', 'Used from the 8th to the 5th century BC.')
 graves(388, -870, 80, 60, -400, FALL + 1, .3, 'Theatre hill cemetery', 'In use from the 4th century BC.')
 graves(500, -1000, 110, 80, -400, FALL + 1, .2, 'Odeon hill cemetery', 'Simpler graves from the 4th century BC on.')
-graves(1190, -935, 130, 110, -500, FALL + 1, .1, 'Cemetery of the Rabs', 'Priests and priestesses lie here. Shafts 12 metres deep on average lead to about 1,000 chambers cut in the rock. It was used from the 5th to the 2nd century BC.', 'The place, number and depth are from excavations. The surface is imagined.', gx=4.6, gz=4.6)
+graves(1190, -935, 130, 110, -500, FALL + 1, .1, 'Cemetery of the Rabs', 'A cemetery of rich people, perhaps of priests and priestesses. Shafts 12 metres deep on average lead to about 1,000 chambers cut in the rock. It was used from the 5th to the 2nd century BC.', 'The place, number and depth are from excavations. The surface is imagined.', gx=4.6, gz=4.6)
 graves(960, -640, 80, 60, -400, FALL + 1, .4, 'Ard el-Kheraib cemetery', 'On the hill of Bordj Djedid, from the 4th century BC.')
 
 # the siege: the earth quay and the brick wall (P62), the mole (P61)
 landmarks += [
   lm('carthage_siegewall', 212, 1130, -math.pi / 2, FALL - 1, FALL + 1, w=150, h=11, name='Roman siege wall', info='On the quay the Romans raised a brick wall as high as the city wall. From it 4,000 men could shoot at the defenders.', sure='The wall is from the sources. Its length is imagined.'),
-  lm('carthage_bank', 10, 1590, .18, FALL - 1, None, w=430, d=24, top=1.7, name='The siege mole', info='Scipio built a great mole of stone in 147 BC to close the harbour mouth.', sure='The mole is from the sources. Its line is imagined.'),
+  lm('carthage_bank', 10, 1590, .18, FALL - 1, None, w=430, d=24, top=1.7, name='The siege mole', info='Scipio built a great mole in 147 BC to close the harbour mouth.', sure='The mole is from the sources. Its line and material are imagined.'),
 ]
 for p in av: landmarks.append(lm('carthage_steps', p[0][0], p[0][1], 0, -400, FALL + 1, pts=p, w=7))      # P33: "in situ stairs compensate for the slope of the hill"
 landmarks = docid.tag([{k: v for k, v in o.items() if v is not None} for o in landmarks], docid.PUNIC)

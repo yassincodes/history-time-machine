@@ -19,7 +19,7 @@ The words in “ ” are copied from the page, in its own language. Text from Wi
 - **What was there before:** Ground with nothing built on it  
   “As confirmed by archaeological excavations, Carthage was a "creation ex nihilo", built on 'virgin' land, and situated at what was then the end of a peninsula.” [en/Carthage](https://en.wikipedia.org/wiki/Carthage)
 - **What came after:** Looked and did not find
-- **Description:** On the low ground by the coast, north of where the harbours were made later  
+- **Description:** On the low ground by the coast, it seems, north of where the harbours were made later (inferred)  
   “The "first urban nucleus" dating to the seventh century, in area about 10 hectares (25 acres), was apparently located on low-lying lands along the coast (north of the later harbors).” [en/Carthage](https://en.wikipedia.org/wiki/Carthage)
 - **Area:** About 10 hectares (approximate)  
   “The "first urban nucleus" dating to the seventh century, in area about 10 hectares (25 acres), was apparently located on low-lying lands along the coast (north of the later harbors).” [en/Carthage](https://en.wikipedia.org/wiki/Carthage)
@@ -45,7 +45,8 @@ The words in “ ” are copied from the page, in its own language. Text from Wi
 - **Changes and repairs:** The exact line of the wall is still hard to fix; the cemetery hills were inside it  
   “At the Carthage site, pinpointing the exact layout of the city wall remains challenging, though the necropolis hills were strategically incorporated within the fortified area.” [en/Necropolis of the Rabs](https://en.wikipedia.org/wiki/Necropolis_of_the_Rabs)
 - **Ruin:** 146 BC, when the city was burnt and torn down  
-  “The city was set ablaze and razed to the ground, leaving only ruins and rubble.” [en/Carthage](https://en.wikipedia.org/wiki/Carthage)
+  “The city was set ablaze and razed to the ground, leaving only ruins and rubble.” [en/Carthage](https://en.wikipedia.org/wiki/Carthage)  
+  “In early 146 BC the Romans launched their final assault, and over one week systematically destroyed the city and killed its inhabitants; only on the last day did they take prisoners – 50,000, who were sold into slavery.” [en/Siege of Carthage (Third Punic War)](https://en.wikipedia.org/wiki/Siege_of_Carthage_(Third_Punic_War))
 - **What was there before:** Looked and did not find
 - **What came after:** Looked and did not find
 - **Description:** Mostly along the sea, and lighter than the land wall  
@@ -138,8 +139,9 @@ The words in “ ” are copied from the page, in its own language. Text from Wi
 - **Building began:** Looked and did not find
 - **Building finished:** Looked and did not find
 - **Changes and repairs:** Looked and did not find
-- **Ruin:** The Romans undermined it and tore it down in 146 BC  
-  “Quoi qu'il en soit, les Romains sapent méthodiquement la muraille et commencent l'investissement de la place.” [fr/Bataille de Carthage (149 av. J.-C.)](https://fr.wikipedia.org/w/index.php?title=Bataille_de_Carthage_(149_av._J.-C.)&oldid=239631900)
+- **Ruin:** The Romans undermined it methodically in the last assault of 146 BC  
+  “Quoi qu'il en soit, les Romains sapent méthodiquement la muraille et commencent l'investissement de la place.” [fr/Bataille de Carthage (149 av. J.-C.)](https://fr.wikipedia.org/w/index.php?title=Bataille_de_Carthage_(149_av._J.-C.)&oldid=239631900)  
+  “In early 146 BC the Romans launched their final assault, and over one week systematically destroyed the city and killed its inhabitants; only on the last day did they take prisoners – 50,000, who were sold into slavery.” [en/Siege of Carthage (Third Punic War)](https://en.wikipedia.org/wiki/Siege_of_Carthage_(Third_Punic_War))
 - **What was there before:** Looked and did not find
 - **What came after:** Looked and did not find
 - **Description:** A wall around the hill of Byrsa that makes it a large citadel  
@@ -232,8 +234,8 @@ The words in “ ” are copied from the page, in its own language. Text from Wi
 - **What came after:** Looked and did not find
 - **Description:** A gate in the wall with a square in front of it, according to Dupont-Sommer  
   “La Porte Neuve était percée, selon Dupont-Sommer, dans le rempart de la ville haute et, devant elle, se trouvait une place, siège de réunions variées, notamment politiques.” [fr/Inscription édilitaire de Carthage](https://fr.wikipedia.org/w/index.php?title=Inscription_%C3%A9dilitaire_de_Carthage&oldid=238119465)
-- **Description:** Another view (Tlatli): the street was at the edge of the city and led to the low ground between Byrsa and Juno  
-  “Tlatli n'est pas d'accord avec le fait que la rue allait jusqu'à Byrsa, ni avec son point de départ dans la zone des ports.” [fr/Inscription édilitaire de Carthage](https://fr.wikipedia.org/w/index.php?title=Inscription_%C3%A9dilitaire_de_Carthage&oldid=238119465)
+- **Description:** Another view (Tlatli): the street was at the edge of the city, from Dermech to the low ground between Byrsa and Juno  
+  “Selon lui, cette rue était périphérique et allait du quartier de Dermech vers la « dépression qui sépare la colline de Byrsa de celle de Junon » pour buter sur la place de la Porte Neuve.” [fr/Inscription édilitaire de Carthage](https://fr.wikipedia.org/w/index.php?title=Inscription_%C3%A9dilitaire_de_Carthage&oldid=238119465)
 - **Area:** Looked and did not find
 - **Length:** Looked and did not find
 - **Width:** Looked and did not find
@@ -256,7 +258,8 @@ The words in “ ” are copied from the page, in its own language. Text from Wi
 - **What was there before:** Looked and did not find
 - **What came after:** Looked and did not find
 - **Description:** 4,000 Romans took it in a night attack and then withdrew  
-  “A gate was seized and 4,000 Romans pushed into the city.” [en/Siege of Carthage (Third Punic War)](https://en.wikipedia.org/wiki/Siege_of_Carthage_(Third_Punic_War))
+  “A gate was seized and 4,000 Romans pushed into the city.” [en/Siege of Carthage (Third Punic War)](https://en.wikipedia.org/wiki/Siege_of_Carthage_(Third_Punic_War))  
+  “However, Scipio decided that his position would be indefensible once the Carthaginians reorganised themselves in daylight, and so withdrew.” [en/Siege of Carthage (Third Punic War)](https://en.wikipedia.org/wiki/Siege_of_Carthage_(Third_Punic_War))
 - **Area:** Looked and did not find
 - **Length:** Looked and did not find
 - **Width:** Looked and did not find
@@ -279,7 +282,8 @@ The words in “ ” are copied from the page, in its own language. Text from Wi
 - **What was there before:** Looked and did not find
 - **What came after:** Looked and did not find
 - **Description:** A small gate through which 3,500 men entered early in 147 BC and were driven out  
-  “Meanwhile, early in 147 BC Mancinius seized an unexpected opportunity to capture a sally port and forced 3,500 men into the city, 3,000 of whom were lightly armed and armoured sailors.” [en/Siege of Carthage (Third Punic War)](https://en.wikipedia.org/wiki/Siege_of_Carthage_(Third_Punic_War))
+  “Meanwhile, early in 147 BC Mancinius seized an unexpected opportunity to capture a sally port and forced 3,500 men into the city, 3,000 of whom were lightly armed and armoured sailors.” [en/Siege of Carthage (Third Punic War)](https://en.wikipedia.org/wiki/Siege_of_Carthage_(Third_Punic_War))  
+  “He sailed overnight for Carthage and arrived just in time to evacuate Mancinius's hard-pressed force as it was expelled by a Carthaginian counterattack.” [en/Siege of Carthage (Third Punic War)](https://en.wikipedia.org/wiki/Siege_of_Carthage_(Third_Punic_War))
 - **Area:** Looked and did not find
 - **Length:** Looked and did not find
 - **Width:** Looked and did not find
@@ -305,13 +309,15 @@ The words in “ ” are copied from the page, in its own language. Text from Wi
   “En effet, le port circulaire (325 m de diamètre et profond de 2 m) fut creusé au milieu du iie s. av.” [web/Le cothon ou port artificiel creusé](https://journals.openedition.org/mediterranee/1892)
 - **Building finished:** Looked and did not find
 - **Changes and repairs:** Looked and did not find
-- **Ruin:** Burnt and captured in 146 BC  
+- **Ruin:** Captured in the last assault of 146 BC (the docks that burnt were those of the trading harbour)  
   “Or l'assaut final de Scipion Émilien partit du quartier des ports en 146 av. J.-C. : il s'empara du port militaire, à une encablure de l'agora, incendiant les docks du quai oriental du port de commerce à la veille de l'assaut final contre la colline de Byrsa,.” [fr/Ports puniques de Carthage](https://fr.wikipedia.org/w/index.php?title=Ports_puniques_de_Carthage&oldid=241678143)
 - **What was there before:** Looked and did not find
 - **What came after:** A Roman public square on the island  
   “Le site de l'îlot de l'amirauté est occupé à l'époque romaine par une place publique cernée par une colonnade.” [fr/Ports puniques de Carthage](https://fr.wikipedia.org/w/index.php?title=Ports_puniques_de_Carthage&oldid=241678143)
-- **Description:** A round basin with an island in the middle, with quays and ship sheds all around  
-  “L'île et le port étaient bordés de grands quais.” [fr/Ports puniques de Carthage](https://fr.wikipedia.org/w/index.php?title=Ports_puniques_de_Carthage&oldid=241678143)
+- **Description:** A round basin with an island in the middle, with large quays and ship sheds along them  
+  “L'île et le port étaient bordés de grands quais.” [fr/Ports puniques de Carthage](https://fr.wikipedia.org/w/index.php?title=Ports_puniques_de_Carthage&oldid=241678143)  
+  “Au milieu du port intérieur était une île.” [fr/Ports puniques de Carthage](https://fr.wikipedia.org/w/index.php?title=Ports_puniques_de_Carthage&oldid=241678143)  
+  “Tout le long de ces quais, il y avait des loges, faites pour contenir 220 vaisseaux, et, au-dessus des loges, des magasins pour les agrès.” [fr/Ports puniques de Carthage](https://fr.wikipedia.org/w/index.php?title=Ports_puniques_de_Carthage&oldid=241678143)
 - **Description:** Enclosed by a double wall so that the merchants could not see in  
   “Même pour les marchands qui entraient sur leurs vaisseaux, les arsenaux restaient invisibles : ils étaient en effet entourés d'un double mur et de portes qui permettaient aux marchands de passer du premier port dans la ville sans qu'ils eussent à traverser les arsenaux. »” [fr/Ports puniques de Carthage](https://fr.wikipedia.org/w/index.php?title=Ports_puniques_de_Carthage&oldid=241678143)
 - **Area:** About 8 hectares (the lagoon today) (approximate)  
@@ -348,8 +354,9 @@ The words in “ ” are copied from the page, in its own language. Text from Wi
 - **Ruin:** Looked and did not find
 - **What was there before:** Looked and did not find
 - **What came after:** A Roman square with columns from the time of Commodus, the year 186  
-  “Cet aménagement est daté du règne de Commode, lors de la constitution de la flotte dite classis commodiana en 186, confirmant le rôle du port dans la vie de la cité.” [fr/Ports puniques de Carthage](https://fr.wikipedia.org/w/index.php?title=Ports_puniques_de_Carthage&oldid=241678143)
-- **Description:** 30 ship sheds on the island with an open yard in the middle  
+  “Cet aménagement est daté du règne de Commode, lors de la constitution de la flotte dite classis commodiana en 186, confirmant le rôle du port dans la vie de la cité.” [fr/Ports puniques de Carthage](https://fr.wikipedia.org/w/index.php?title=Ports_puniques_de_Carthage&oldid=241678143)  
+  “Le site de l'îlot de l'amirauté est occupé à l'époque romaine par une place publique cernée par une colonnade.” [fr/Ports puniques de Carthage](https://fr.wikipedia.org/w/index.php?title=Ports_puniques_de_Carthage&oldid=241678143)
+- **Description:** An open yard in the middle of the island, with a tower beside it  
   “Enfin, au milieu de l'îlot circulaire, se situait un espace à ciel ouvert sur le côté duquel se situait une tour, vraisemblablement la tour du navarque mentionnée par Appien.” [fr/Ports puniques de Carthage](https://fr.wikipedia.org/w/index.php?title=Ports_puniques_de_Carthage&oldid=241678143)
 - **Area:** Looked and did not find
 - **Length:** Looked and did not find
@@ -362,7 +369,8 @@ The words in “ ” are copied from the page, in its own language. Text from Wi
 - **Materials:** Looked and did not find
 - **Colours:** Looked and did not find
 - **Left today:** One ship shed can be seen, and a small museum  
-  “Les deux lagunes actuelles, le long du rivage, dénommées l'une « port marchand » et l'autre « port militaire » — avec l'îlot dit « de l'amirauté » en son centre, où a été mise en valeur une cale de radoub —, ne sont peut-être pas le lieu essentiel qu'on a voulu y voir à la suite des affirmations de Chateaubriand au début du XIXe siècle et de l'interprétation abusive d'un texte d'Appien.” [fr/Site archéologique de Carthage](https://fr.wikipedia.org/w/index.php?title=Site_arch%C3%A9ologique_de_Carthage&oldid=241377862)
+  “Les deux lagunes actuelles, le long du rivage, dénommées l'une « port marchand » et l'autre « port militaire » — avec l'îlot dit « de l'amirauté » en son centre, où a été mise en valeur une cale de radoub —, ne sont peut-être pas le lieu essentiel qu'on a voulu y voir à la suite des affirmations de Chateaubriand au début du XIXe siècle et de l'interprétation abusive d'un texte d'Appien.” [fr/Site archéologique de Carthage](https://fr.wikipedia.org/w/index.php?title=Site_arch%C3%A9ologique_de_Carthage&oldid=241377862)  
+  “La tradition littéraire a pu être vérifiée par l'archéologie, les spécialistes ayant réalisé des maquettes reconstituant le site aux diverses époques de l'histoire, maquettes situées dans le petit musée de l'îlot de l'amirauté.” [fr/Ports puniques de Carthage](https://fr.wikipedia.org/w/index.php?title=Ports_puniques_de_Carthage&oldid=241678143)
 - **In the 3D, what is imagined:** The width is from the island of today (radius about 64 metres).
   - carthage, carthage_tower: 36.844992, 10.32549, front to 180.0°; 200 BC to 145 BC whole
   - carthage2, carthage2_harbor: 36.844992, 10.32549, front to 180.0°, r 159; 29 BC to 186 ruin
@@ -381,7 +389,7 @@ The words in “ ” are copied from the page, in its own language. Text from Wi
 - **What came after:** Looked and did not find
 - **Description:** A building for the admiral from which trumpet signals were given  
   “Sur l'île on avait construit pour l'amiral un pavillon d'où partaient les signaux des trompettes et les appels des hérauts et d'où l'amiral exerçait sa surveillance.” [fr/Ports puniques de Carthage](https://fr.wikipedia.org/w/index.php?title=Ports_puniques_de_Carthage&oldid=241678143)
-- **Description:** A tower beside the open yard in the middle of the island  
+- **Description:** A tower beside the open yard in the middle of the island, most likely that of the admiral (inferred)  
   “Enfin, au milieu de l'îlot circulaire, se situait un espace à ciel ouvert sur le côté duquel se situait une tour, vraisemblablement la tour du navarque mentionnée par Appien.” [fr/Ports puniques de Carthage](https://fr.wikipedia.org/w/index.php?title=Ports_puniques_de_Carthage&oldid=241678143)
 - **Area:** Looked and did not find
 - **Length:** Looked and did not find
@@ -440,12 +448,14 @@ The words in “ ” are copied from the page, in its own language. Text from Wi
 - **Building finished:** Looked and did not find
 - **Changes and repairs:** Looked and did not find
 - **Ruin:** Hasdrubal burnt it in 146 BC  
-  “Pour tenter de ralentir leur avance, Hasdrubal fait incendier le port de commerce.” [fr/Bataille de Carthage (149 av. J.-C.)](https://fr.wikipedia.org/w/index.php?title=Bataille_de_Carthage_(149_av._J.-C.)&oldid=239631900)
+  “Pour tenter de ralentir leur avance, Hasdrubal fait incendier le port de commerce.” [fr/Bataille de Carthage (149 av. J.-C.)](https://fr.wikipedia.org/w/index.php?title=Bataille_de_Carthage_(149_av._J.-C.)&oldid=239631900)  
+  “Scipio's position as the Roman commander in Africa was extended for a year in 146 BC, and in the spring he launched the final assault.” [en/Siege of Carthage (Third Punic War)](https://en.wikipedia.org/wiki/Siege_of_Carthage_(Third_Punic_War))
 - **What was there before:** Looked and did not find
 - **What came after:** It stayed a trading harbour in Roman times  
   “Quant au port commercial, il conserve une activité mercantile, la Carthage romaine occupant une place fondamentale pour l'approvisionnement de Rome, en particulier dans le cadre du dispositif de distribution de l'annone.” [fr/Ports puniques de Carthage](https://fr.wikipedia.org/w/index.php?title=Ports_puniques_de_Carthage&oldid=241678143)
-- **Description:** Rectangular, with quays and stores around it, joined to the military harbour by a channel  
-  “Les fouilles ont également révélé des installations portuaires comme des quais et des hangars qui se situaient autour du port de commerce.” [fr/Ports puniques de Carthage](https://fr.wikipedia.org/w/index.php?title=Ports_puniques_de_Carthage&oldid=241678143)
+- **Description:** Rectangular, with quays and stores around it, joined to the round one by a narrow strip of water  
+  “Les fouilles ont également révélé des installations portuaires comme des quais et des hangars qui se situaient autour du port de commerce.” [fr/Ports puniques de Carthage](https://fr.wikipedia.org/w/index.php?title=Ports_puniques_de_Carthage&oldid=241678143)  
+  “Par la seule observation des lieux, les deux lagunes actuelles — l'une circulaire et l'autre rectangulaire —, reliées toutes deux par un mince cordon et identifiées par Chateaubriand comme les ports de Carthage dès le début du XIXe siècle, ne pouvaient pas dans l'esprit des historiens de l'époque être les ports ayant abrité la flotte de la « meilleure ennemie » de Rome.” [fr/Ports puniques de Carthage](https://fr.wikipedia.org/w/index.php?title=Ports_puniques_de_Carthage&oldid=241678143)
 - **Area:** About twice the round basin (which is 8 hectares) (approximate)  
   “Le site actuel de la lagune circulaire couvre une superficie d'environ huit hectares, l'autre lagune mesurant environ le double.” [fr/Ports puniques de Carthage](https://fr.wikipedia.org/w/index.php?title=Ports_puniques_de_Carthage&oldid=241678143)
 - **Length:** Looked and did not find
@@ -478,7 +488,7 @@ The words in “ ” are copied from the page, in its own language. Text from Wi
 - **Ruin:** Looked and did not find
 - **What was there before:** Looked and did not find
 - **What came after:** Looked and did not find
-- **Description:** A channel that opened on the bay of Le Kram  
+- **Description:** A channel that most likely opened on the bay of Le Kram (inferred)  
   “Un canal reliait le port de commerce à la mer et devait déboucher dans l'actuelle baie du Kram, et dont il n'existe plus aucune trace.” [fr/Ports puniques de Carthage](https://fr.wikipedia.org/w/index.php?title=Ports_puniques_de_Carthage&oldid=241678143)
 - **Area:** Looked and did not find
 - **Length:** Looked and did not find
@@ -505,9 +515,9 @@ The words in “ ” are copied from the page, in its own language. Text from Wi
 - **Ruin:** Looked and did not find
 - **What was there before:** Looked and did not find
 - **What came after:** Looked and did not find
-- **Description:** A made quay in front of the harbour for turning, unloading and storing, and for shelter from the wind  
+- **Description:** Most likely a made quay in front of the harbour for turning, unloading and storing, which sheltered the entrance from the wind (inferred)  
   “En lien avec le texte d'Appien, on peut sans doute reconnaître dans ce terre-plein l'espace de manœuvre, de déchargement et de stockage qui protégeait l'entrée de la passe des vents dominants.” [fr/Ports puniques de Carthage](https://fr.wikipedia.org/w/index.php?title=Ports_puniques_de_Carthage&oldid=241678143)
-- **Description:** It may be where the Romans landed and began the last attack  
+- **Description:** It may be where the Romans landed and began the last attack (inferred)  
   “C'est peut-être sur ces lieux qu'ont pris pied les soldats romains lors de la troisième guerre punique, tête de pont à partir de laquelle partit l'assaut final sur la ville.” [fr/Ports puniques de Carthage](https://fr.wikipedia.org/w/index.php?title=Ports_puniques_de_Carthage&oldid=241678143)
 - **Area:** Looked and did not find
 - **Length:** Looked and did not find
@@ -552,7 +562,8 @@ The words in “ ” are copied from the page, in its own language. Text from Wi
 
 - **Place:** no coordinates of its own: looked and did not find. The source puts it by P11 (Military harbour (circular cothon))
 - **Building began:** 147 BC  
-  “As work on this progressed, the Carthaginians responded by cutting a new channel from their harbour to the sea.” [en/Siege of Carthage (Third Punic War)](https://en.wikipedia.org/wiki/Siege_of_Carthage_(Third_Punic_War))
+  “As work on this progressed, the Carthaginians responded by cutting a new channel from their harbour to the sea.” [en/Siege of Carthage (Third Punic War)](https://en.wikipedia.org/wiki/Siege_of_Carthage_(Third_Punic_War))  
+  “At the annual election of Roman magistrates in early 147 BC, the public support for Scipio was so great that the usual age restrictions were lifted to allow him to be appointed commander in Africa.” [en/Siege of Carthage (Third Punic War)](https://en.wikipedia.org/wiki/Siege_of_Carthage_(Third_Punic_War))
 - **Building finished:** Looked and did not find
 - **Changes and repairs:** Looked and did not find
 - **Ruin:** Looked and did not find
@@ -632,7 +643,7 @@ The words in “ ” are copied from the page, in its own language. Text from Wi
 - **Ruin:** Looked and did not find
 - **What was there before:** Looked and did not find
 - **What came after:** Looked and did not find
-- **Description:** Between the harbours and the hill of Byrsa: market, squares, temples and buildings of government  
+- **Description:** Between the harbours and the hill of Byrsa: the central market of the city  
   “Between the sea-filled cothon for shipping and the Byrsa heights lay the agora [Greek: "market"], the city-state's central marketplace for business and commerce.” [en/Carthage](https://en.wikipedia.org/wiki/Carthage)
 - **Description:** Very close to the military harbour  
   “Or l'assaut final de Scipion Émilien partit du quartier des ports en 146 av. J.-C. : il s'empara du port militaire, à une encablure de l'agora, incendiant les docks du quai oriental du port de commerce à la veille de l'assaut final contre la colline de Byrsa,.” [fr/Ports puniques de Carthage](https://fr.wikipedia.org/w/index.php?title=Ports_puniques_de_Carthage&oldid=241678143)
@@ -686,13 +697,15 @@ The words in “ ” are copied from the page, in its own language. Text from Wi
 - **Building finished:** Looked and did not find
 - **Changes and repairs:** Looked and did not find
 - **Ruin:** Burnt on the last day of the siege in 146 BC  
-  “The last holdouts, including 900 Roman deserters in Carthaginian service, fought on from the Temple of Eshmoun and burnt it down around themselves when all hope was gone.” [en/Siege of Carthage (Third Punic War)](https://en.wikipedia.org/wiki/Siege_of_Carthage_(Third_Punic_War))
+  “The last holdouts, including 900 Roman deserters in Carthaginian service, fought on from the Temple of Eshmoun and burnt it down around themselves when all hope was gone.” [en/Siege of Carthage (Third Punic War)](https://en.wikipedia.org/wiki/Siege_of_Carthage_(Third_Punic_War))  
+  “In early 146 BC the Romans launched their final assault, and over one week systematically destroyed the city and killed its inhabitants; only on the last day did they take prisoners – 50,000, who were sold into slavery.” [en/Siege of Carthage (Third Punic War)](https://en.wikipedia.org/wiki/Siege_of_Carthage_(Third_Punic_War))
 - **What was there before:** Looked and did not find
-- **What came after:** Roman buildings, and later the church of Saint Louis  
-  “De nouveaux édifices sont ensuite construits à cet emplacement, mais sont eux-mêmes détruits au Ve siècle.” [fr/Temple d'Eshmoun (Carthage)](https://fr.wikipedia.org/w/index.php?title=Temple_d'Eshmoun_(Carthage)&oldid=240267952)
+- **What came after:** New buildings, destroyed in the 5th century; the cathedral of Saint Louis stands there now  
+  “De nouveaux édifices sont ensuite construits à cet emplacement, mais sont eux-mêmes détruits au Ve siècle.” [fr/Temple d'Eshmoun (Carthage)](https://fr.wikipedia.org/w/index.php?title=Temple_d'Eshmoun_(Carthage)&oldid=240267952)  
+  “La cathédrale Saint-Louis de Carthage se dresse désormais à cet endroit.” [fr/Temple d'Eshmoun (Carthage)](https://fr.wikipedia.org/w/index.php?title=Temple_d'Eshmoun_(Carthage)&oldid=240267952)
 - **Description:** On top of Byrsa, reached by a stairway of sixty steps, with a rectangular open court with columns on three sides  
   “On accède au temple par un escalier de soixante marches menant à une cour rectangulaire ouverte, entourée de colonnades sur les trois autres côtés.” [fr/Temple d'Eshmoun (Carthage)](https://fr.wikipedia.org/w/index.php?title=Temple_d'Eshmoun_(Carthage)&oldid=240267952)
-- **Description:** Another view of its place: the hill of the Odeon, because a large inscription to Aesculapius was found there  
+- **Description:** Another view of its place: it may have been on the hill of the Odeon, because a large inscription to Aesculapius was found there (inferred)  
   “Une inscription monumentale à Esculape a également été retrouvée à proximité, ce qui laisse penser à une localisation sur ce site du temple punique d'Eshmoun.” [fr/Colline de l'odéon et parc des villas romaines de Carthage](https://fr.wikipedia.org/w/index.php?title=Colline_de_l'od%C3%A9on_et_parc_des_villas_romaines_de_Carthage&oldid=238119562)
 - **Area:** Looked and did not find
 - **Length:** Looked and did not find
@@ -740,7 +753,8 @@ The words in “ ” are copied from the page, in its own language. Text from Wi
 - **Building finished:** Looked and did not find
 - **Changes and repairs:** Looked and did not find
 - **Ruin:** Its gold was looted in 146 BC  
-  “The next morning Scipio led 4,000 men to link up with the group at the military harbour; this group was delayed when they diverted to strip the gold from the Temple of Apollo.” [en/Siege of Carthage (Third Punic War)](https://en.wikipedia.org/wiki/Siege_of_Carthage_(Third_Punic_War))
+  “The next morning Scipio led 4,000 men to link up with the group at the military harbour; this group was delayed when they diverted to strip the gold from the Temple of Apollo.” [en/Siege of Carthage (Third Punic War)](https://en.wikipedia.org/wiki/Siege_of_Carthage_(Third_Punic_War))  
+  “Scipio's position as the Roman commander in Africa was extended for a year in 146 BC, and in the spring he launched the final assault.” [en/Siege of Carthage (Third Punic War)](https://en.wikipedia.org/wiki/Siege_of_Carthage_(Third_Punic_War))
 - **What was there before:** Looked and did not find
 - **What came after:** Looked and did not find
 - **Description:** On the soldiers' way up from the square, and covered with sheets of gold  
@@ -769,7 +783,7 @@ The words in “ ” are copied from the page, in its own language. Text from Wi
 - **What was there before:** Looked and did not find
 - **What came after:** The Roman temple of Juno Caelestis was built in its place, by one view  
   “The Roman temple to Juno Caelestis is said to be later erected on the site of the ruined temple to Tanit.” [en/Carthage](https://en.wikipedia.org/wiki/Carthage)
-- **Description:** Probably on the slope of the "lesser Byrsa" east of the hill, going down to the sea  
+- **Description:** Probably on the slope of the "lesser Byrsa" east of the hill, going down to the sea (inferred)  
   “A temple of Tanit (the city's queen goddess) was likely situated on the slope of the 'lesser Byrsa' immediately to the east, which runs down toward the sea.” [en/Carthage](https://en.wikipedia.org/wiki/Carthage)
 - **Area:** Looked and did not find
 - **Length:** Looked and did not find
@@ -794,8 +808,9 @@ The words in “ ” are copied from the page, in its own language. Text from Wi
 - **Ruin:** Looked and did not find
 - **What was there before:** Looked and did not find
 - **What came after:** Looked and did not find
-- **Description:** It may have been by the cemetery of the priests; Gsell rejected the view  
-  “While Stéphane Gsell rejected this idea, findings such as a stuccoed capital (noted by Charles Saumagne [fr]) and another architectural element (discovered by a soldier and housed in the Bardo Museum since 1926) have led Gilbert Charles-Picard, Alexandre Lézine, and Naïdé Ferchiou to support the temple hypothesis.” [en/Necropolis of the Rabs](https://en.wikipedia.org/wiki/Necropolis_of_the_Rabs)
+- **Description:** It may have been in the cemetery of the Rabs; Gsell rejected the view (inferred)  
+  “While Stéphane Gsell rejected this idea, findings such as a stuccoed capital (noted by Charles Saumagne [fr]) and another architectural element (discovered by a soldier and housed in the Bardo Museum since 1926) have led Gilbert Charles-Picard, Alexandre Lézine, and Naïdé Ferchiou to support the temple hypothesis.” [en/Necropolis of the Rabs](https://en.wikipedia.org/wiki/Necropolis_of_the_Rabs)  
+  “The presence of Punic-era terracotta figurines dedicated to Demeter has led to speculation about a Temple of Demeter existing there in the early 4th century BC, possibly built to address the destruction of a similar temple during the Sicilian Wars.” [en/Necropolis of the Rabs](https://en.wikipedia.org/wiki/Necropolis_of_the_Rabs)
 - **Area:** Looked and did not find
 - **Length:** Looked and did not find
 - **Width:** Looked and did not find
@@ -817,7 +832,7 @@ The words in “ ” are copied from the page, in its own language. Text from Wi
 - **Ruin:** Looked and did not find
 - **What was there before:** Looked and did not find
 - **What came after:** Looked and did not find
-- **Description:** A small temple uncovered by Dr Carton after the First World War, with a mask of Baal Hammon and statues of Demeter in it  
+- **Description:** A chapel uncovered by Dr Carton soon after the First World War, with a clay perfume burner shaped like the head of Baal Hammon and figures of Demeter in it  
   “Le brûle-parfum de terre cuite, en forme de tête de Ba'al Hammon, fut découvert dans une chapelle du quartier de Salammbô mise au jour par le docteur Louis Carton peu après la Première Guerre mondiale en même temps que divers autres éléments cultuels, dont des représentations de Déméter.” [fr/Musée national de Carthage](https://fr.wikipedia.org/w/index.php?title=Mus%C3%A9e_national_de_Carthage&oldid=241342630)
 - **Area:** Looked and did not find
 - **Length:** Looked and did not find
@@ -842,7 +857,8 @@ The words in “ ” are copied from the page, in its own language. Text from Wi
 - **Building began:** From 750 BC (layer Tanit I)  
   “Les fouilles ont permis de caractériser les diverses périodes d'utilisation du tophet, passant d'une influence égyptienne à un style hellénistique : La première, dite Tanit I (750 av. J.-C.-600 av. J.-C.) présente des cippes et bétyles de grès, les urnes étant déposées dans des anfractuosités du sol natif avec également un cippe-trône de grès.” [fr/Tophet de Carthage](https://fr.wikipedia.org/w/index.php?title=Tophet_de_Carthage&oldid=238122401)
 - **Building finished:** Used for six centuries without a break until 146 BC  
-  “En guise de bilan des fouilles a été prouvée une utilisation continue du site sur six siècles, avec une surface estimée à 6000 m², 20000 urnes ayant été découvertes sur diverses strates : Dès que l'aire sacrée était totalement occupée, elle était recouverte de terre et les dépositions recommençaient au niveau supérieur.” [fr/Tophet de Carthage](https://fr.wikipedia.org/w/index.php?title=Tophet_de_Carthage&oldid=238122401)
+  “En guise de bilan des fouilles a été prouvée une utilisation continue du site sur six siècles, avec une surface estimée à 6000 m², 20000 urnes ayant été découvertes sur diverses strates : Dès que l'aire sacrée était totalement occupée, elle était recouverte de terre et les dépositions recommençaient au niveau supérieur.” [fr/Tophet de Carthage](https://fr.wikipedia.org/w/index.php?title=Tophet_de_Carthage&oldid=238122401)  
+  “La dernière période d'usage du site, Tanit III (IIIe siècle av. J.-C.-146 av. J.-C.), présente des stèles de calcaire (IIe siècle av. J.-C.) fines avec acrotères, riches parfois en décorations sculptées selon des motifs divers.” [fr/Tophet de Carthage](https://fr.wikipedia.org/w/index.php?title=Tophet_de_Carthage&oldid=238122401)
 - **Changes and repairs:** When the ground was full it was covered with earth and a new layer was begun  
   “As soon as the sacred area was fully occupied, it was covered with earth, and the depositions began again at the next level.” [en/Carthage tophet](https://en.wikipedia.org/wiki/Carthage_tophet)
 - **Ruin:** Looked and did not find
@@ -921,8 +937,9 @@ The words in “ ” are copied from the page, in its own language. Text from Wi
 - **Counts and other sizes:** Looked and did not find
 - **Materials:** Looked and did not find
 - **Colours:** Looked and did not find
-- **Left today:** Feet of walls, pieces of columns and a small museum  
-  “Néanmoins, les fragments de colonnes puniques ainsi que plusieurs éléments supérieurs de la muraille du front de mer sont des témoignages émouvants quoique ténus.” [fr/Site archéologique de Carthage](https://fr.wikipedia.org/w/index.php?title=Site_arch%C3%A9ologique_de_Carthage&oldid=241377862)
+- **Left today:** Pieces of columns and of the top of the sea wall, and a small museum  
+  “Néanmoins, les fragments de colonnes puniques ainsi que plusieurs éléments supérieurs de la muraille du front de mer sont des témoignages émouvants quoique ténus.” [fr/Site archéologique de Carthage](https://fr.wikipedia.org/w/index.php?title=Site_arch%C3%A9ologique_de_Carthage&oldid=241377862)  
+  “Dans un petit antiquarium sont exposées des restitutions du site à diverses époques de la ville punique ainsi qu'une maquette d'un puits d'extraction de blocs de pierre qui se trouve à El Haouaria.” [fr/Site archéologique de Carthage](https://fr.wikipedia.org/w/index.php?title=Site_arch%C3%A9ologique_de_Carthage&oldid=241377862)
 - **In the 3D, what is imagined:** The houses are drawn on a grid of 3-metre streets, not house by house.
   - carthage2, carthage2_ruinfield: 36.848579, 10.326018, front to 180.0°, w 240, d 200; 29 BC to 60 whole
   - carthage2, carthage2_ruinfield: 36.846776, 10.321977, front to 180.0°, w 220, d 260; 29 BC to 60 whole
@@ -943,9 +960,11 @@ The words in “ ” are copied from the page, in its own language. Text from Wi
 - **Building finished:** Looked and did not find
 - **Changes and repairs:** Looked and did not find
 - **Ruin:** 146 BC  
-  “La troisième guerre punique aboutit à la chute de la cité punique.” [fr/Byrsa](https://fr.wikipedia.org/w/index.php?title=Byrsa&oldid=239072680)
+  “La troisième guerre punique aboutit à la chute de la cité punique.” [fr/Byrsa](https://fr.wikipedia.org/w/index.php?title=Byrsa&oldid=239072680)  
+  “In early 146 BC the Romans launched their final assault, and over one week systematically destroyed the city and killed its inhabitants; only on the last day did they take prisoners – 50,000, who were sold into slavery.” [en/Siege of Carthage (Third Punic War)](https://en.wikipedia.org/wiki/Siege_of_Carthage_(Third_Punic_War))
 - **What was there before:** An old cemetery and metal workshops  
-  “Des ateliers métallurgiques du IIIe siècle av. J.-C. ont pu y être reconnus.” [fr/Byrsa](https://fr.wikipedia.org/w/index.php?title=Byrsa&oldid=239072680)
+  “Des ateliers métallurgiques du IIIe siècle av. J.-C. ont pu y être reconnus.” [fr/Byrsa](https://fr.wikipedia.org/w/index.php?title=Byrsa&oldid=239072680)  
+  “Toute la ville archaïque s'est développée entre la mer et la colline alors que le sud de la colline a vu apparaître une nécropole à l'époque archaïque.” [fr/Byrsa](https://fr.wikipedia.org/w/index.php?title=Byrsa&oldid=239072680)
 - **What came after:** Roman fill with the foundations of the forum on it  
   “The remains have been preserved under embankments, the substructures of the later Roman forum, whose foundation piles dot the district.” [en/Carthage](https://en.wikipedia.org/wiki/Carthage)
 - **Description:** Blocks of houses on a straight street grid about 6 metres wide, with steps because the ground slopes (approximate)  
@@ -1117,7 +1136,8 @@ The words in “ ” are copied from the page, in its own language. Text from Wi
 - **What was there before:** Looked and did not find
 - **What came after:** Looked and did not find
 - **Description:** Three wide streets from the square to the foot of Byrsa, with six-storey buildings on both sides according to Appian  
-  “Trois larges avenues, bordées d'immeubles de six étages, s'ouvrent devant eux.” [fr/Bataille de Carthage (149 av. J.-C.)](https://fr.wikipedia.org/w/index.php?title=Bataille_de_Carthage_(149_av._J.-C.)&oldid=239631900)
+  “Trois larges avenues, bordées d'immeubles de six étages, s'ouvrent devant eux.” [fr/Bataille de Carthage (149 av. J.-C.)](https://fr.wikipedia.org/w/index.php?title=Bataille_de_Carthage_(149_av._J.-C.)&oldid=239631900)  
+  “Les Romains doivent progresser de l'agora jusqu'au pied de la colline de Byrsa.” [fr/Bataille de Carthage (149 av. J.-C.)](https://fr.wikipedia.org/w/index.php?title=Bataille_de_Carthage_(149_av._J.-C.)&oldid=239631900)
 - **Area:** Looked and did not find
 - **Length:** Looked and did not find
 - **Width:** Looked and did not find
@@ -1243,7 +1263,7 @@ The words in “ ” are copied from the page, in its own language. Text from Wi
 - **Ruin:** Looked and did not find
 - **What was there before:** Looked and did not find
 - **What came after:** Looked and did not find
-- **Description:** A workshop for treating wool, west and south at the edge of the city  
+- **Description:** A workshop for treating wool, it seems west and south at the edge of the city (inferred)  
   “A fuller's shop for preparing woolen cloth (shrink and thicken) was evidently situated further to the west and south, then by the edge of the city.” [en/Carthage](https://en.wikipedia.org/wiki/Carthage)
 - **Area:** Looked and did not find
 - **Length:** Looked and did not find
@@ -1294,7 +1314,8 @@ The words in “ ” are copied from the page, in its own language. Text from Wi
 - **What came after:** The Roman fountain  
   “On a spring developed since the time of Ancient Carthage, the structure was made during the Roman era.” [en/Fountain with a thousand amphorae](https://en.wikipedia.org/wiki/Fountain_with_a_thousand_amphorae)
 - **Description:** The only known spring on the site of Carthage; the Roman building followed a Punic one  
-  “The Roman construction succeeds a Punic installation according to the discoverer of the site.” [en/Fountain with a thousand amphorae](https://en.wikipedia.org/wiki/Fountain_with_a_thousand_amphorae)
+  “The Roman construction succeeds a Punic installation according to the discoverer of the site.” [en/Fountain with a thousand amphorae](https://en.wikipedia.org/wiki/Fountain_with_a_thousand_amphorae)  
+  “Indeed, it is there that outcrops the only known spring in the site of Carthage.” [en/Fountain with a thousand amphorae](https://en.wikipedia.org/wiki/Fountain_with_a_thousand_amphorae)
 - **Area:** Looked and did not find
 - **Length:** Looked and did not find
 - **Width:** Looked and did not find
@@ -1573,7 +1594,7 @@ The words in “ ” are copied from the page, in its own language. Text from Wi
 - **What came after:** Looked and did not find
 - **Description:** On the hill of Bordj Djedid, close to the cemetery of the priests  
   “The Carthage site contains other necropolises, some of which are near the Rabs Necropolis, such as the one known as Ard el-Khéraïb, also located on the hill of Bordj Djedid.” [en/Necropolis of the Rabs](https://en.wikipedia.org/wiki/Necropolis_of_the_Rabs)
-- **Description:** Pieces of architecture were found there; it may have had large tombs above ground  
+- **Description:** Pieces of architecture were found there; it may have had large tombs above ground (inferred)  
   “It is possible that monumental structures, such as mausoleums similar to those at Dougga, Sabratha, or Medracen, once existed, as architectural fragments have been uncovered at nearby sites like Ard el-Khéraïb and Byrsa.” [en/Necropolis of the Rabs](https://en.wikipedia.org/wiki/Necropolis_of_the_Rabs)
 - **Area:** Looked and did not find
 - **Length:** Looked and did not find
@@ -1639,7 +1660,8 @@ The words in “ ” are copied from the page, in its own language. Text from Wi
 
 - **Place:** Looked and did not find
 - **Building began:** 147 BC, built in twenty days and twenty nights  
-  “En vingt jours et vingt nuits, il fait construire des fortifications qui barrent le passage situé entre le lac de Tunis et la Sebkha de l'Ariana.” [fr/Bataille de Carthage (149 av. J.-C.)](https://fr.wikipedia.org/w/index.php?title=Bataille_de_Carthage_(149_av._J.-C.)&oldid=239631900)
+  “En vingt jours et vingt nuits, il fait construire des fortifications qui barrent le passage situé entre le lac de Tunis et la Sebkha de l'Ariana.” [fr/Bataille de Carthage (149 av. J.-C.)](https://fr.wikipedia.org/w/index.php?title=Bataille_de_Carthage_(149_av._J.-C.)&oldid=239631900)  
+  “At the annual election of Roman magistrates in early 147 BC, the public support for Scipio was so great that the usual age restrictions were lifted to allow him to be appointed commander in Africa.” [en/Siege of Carthage (Third Punic War)](https://en.wikipedia.org/wiki/Siege_of_Carthage_(Third_Punic_War))
 - **Building finished:** Looked and did not find
 - **Changes and repairs:** Looked and did not find
 - **Ruin:** Looked and did not find
@@ -1667,7 +1689,8 @@ The words in “ ” are copied from the page, in its own language. Text from Wi
 
 - **Place:** no coordinates of its own: looked and did not find. The source puts it by P16 (Harbour entrance with iron chains)
 - **Building began:** 147 BC  
-  “Frustrated at the amount of food being shipped into the city, Scipio started to build an immense mole to cut off access to the harbour.” [en/Siege of Carthage (Third Punic War)](https://en.wikipedia.org/wiki/Siege_of_Carthage_(Third_Punic_War))
+  “Frustrated at the amount of food being shipped into the city, Scipio started to build an immense mole to cut off access to the harbour.” [en/Siege of Carthage (Third Punic War)](https://en.wikipedia.org/wiki/Siege_of_Carthage_(Third_Punic_War))  
+  “At the annual election of Roman magistrates in early 147 BC, the public support for Scipio was so great that the usual age restrictions were lifted to allow him to be appointed commander in Africa.” [en/Siege of Carthage (Third Punic War)](https://en.wikipedia.org/wiki/Siege_of_Carthage_(Third_Punic_War))
 - **Building finished:** Looked and did not find
 - **Changes and repairs:** Looked and did not find
 - **Ruin:** Looked and did not find
@@ -1683,7 +1706,7 @@ The words in “ ” are copied from the page, in its own language. Text from Wi
 - **Materials:** Looked and did not find
 - **Colours:** Looked and did not find
 - **Left today:** Looked and did not find
-- **In the 3D, what is imagined:** The line and the width are imagined.
+- **In the 3D, what is imagined:** The line, the width and the material are imagined.
   - carthage, carthage_bank: 36.835423, 10.325232, front to 169.7°, w 430, d 24; 147 BC to 28 BC whole
 
 ## P62 · Roman brick wall on the quay
@@ -1718,13 +1741,14 @@ The words in “ ” are copied from the page, in its own language. Text from Wi
 
 - **Place:** Looked and did not find
 - **Building began:** 149 BC  
-  “Les consuls, qui comprennent que les opérations vont se prolonger, établissent chacun leur camp.” [fr/Bataille de Carthage (149 av. J.-C.)](https://fr.wikipedia.org/w/index.php?title=Bataille_de_Carthage_(149_av._J.-C.)&oldid=239631900)
+  “Les consuls, qui comprennent que les opérations vont se prolonger, établissent chacun leur camp.” [fr/Bataille de Carthage (149 av. J.-C.)](https://fr.wikipedia.org/w/index.php?title=Bataille_de_Carthage_(149_av._J.-C.)&oldid=239631900)  
+  “A large Roman army landed at Utica in 149 BC under both consuls for the year, Manius Manilius commanding the army and Lucius Censorius the fleet.” [en/Siege of Carthage (Third Punic War)](https://en.wikipedia.org/wiki/Siege_of_Carthage_(Third_Punic_War))
 - **Building finished:** Looked and did not find
 - **Changes and repairs:** Looked and did not find
 - **Ruin:** Looked and did not find
 - **What was there before:** Looked and did not find
 - **What came after:** Looked and did not find
-- **Description:** One camp on the isthmus and one on the sand spit by Khaireddine  
+- **Description:** One camp on the isthmus and one most likely on the sand spit by Khaireddine (inferred)  
   “Manilius place ses quartiers sur l'isthme qui sépare Carthage de Tunis, Censorius sans doute près de l'ancien aéroport de Khérédine, puis près de la plage du même nom, sur le cordon littoral.” [fr/Bataille de Carthage (149 av. J.-C.)](https://fr.wikipedia.org/w/index.php?title=Bataille_de_Carthage_(149_av._J.-C.)&oldid=239631900)
 - **Area:** Looked and did not find
 - **Length:** Looked and did not find

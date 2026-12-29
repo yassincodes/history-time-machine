@@ -18,9 +18,11 @@ The words in “ ” are copied from the page, in its own language. Text from Wi
 - **Changes and repairs:** In 1964 it went to the Tunisian state  
   “Désaffectée et cédée à l'État tunisien en août 1964, plusieurs années après l'indépendance de la Tunisie (1956), la cathédrale est reconvertie en 1993 en un lieu de culture.” [fr/Cathédrale Saint-Louis de Carthage](https://fr.wikipedia.org/w/index.php?title=Cath%C3%A9drale_Saint-Louis_de_Carthage&oldid=240340978)
 - **Changes and repairs:** A place for culture since 1993 (another page: 1992)  
-  “Désaffectée et cédée à l'État tunisien en août 1964, plusieurs années après l'indépendance de la Tunisie (1956), la cathédrale est reconvertie en 1993 en un lieu de culture.” [fr/Cathédrale Saint-Louis de Carthage](https://fr.wikipedia.org/w/index.php?title=Cath%C3%A9drale_Saint-Louis_de_Carthage&oldid=240340978)
+  “Désaffectée et cédée à l'État tunisien en août 1964, plusieurs années après l'indépendance de la Tunisie (1956), la cathédrale est reconvertie en 1993 en un lieu de culture.” [fr/Cathédrale Saint-Louis de Carthage](https://fr.wikipedia.org/w/index.php?title=Cath%C3%A9drale_Saint-Louis_de_Carthage&oldid=240340978)  
+  “The space has been a cultural centre since 1992.” [en/Acropolium of Carthage](https://en.wikipedia.org/wiki/Acropolium_of_Carthage)
 - **Changes and repairs:** Closed in 2021 and opened for a time on 8 March 2024  
-  “La cathédrale rouvre aux visites le 8 mars 2024 à titre provisoire et partiel en attente du chantier du musée voisin.” [fr/Cathédrale Saint-Louis de Carthage](https://fr.wikipedia.org/w/index.php?title=Cath%C3%A9drale_Saint-Louis_de_Carthage&oldid=240340978)
+  “La cathédrale rouvre aux visites le 8 mars 2024 à titre provisoire et partiel en attente du chantier du musée voisin.” [fr/Cathédrale Saint-Louis de Carthage](https://fr.wikipedia.org/w/index.php?title=Cath%C3%A9drale_Saint-Louis_de_Carthage&oldid=240340978)  
+  “Un litige entre le promoteur culturel et l'Agence de mise en valeur du patrimoine et de promotion culturelle au sujet de la concession donne gain de cause au ministère de tutelle en 2019, ce qui conduit à la fermeture de l'espace en 2021.” [fr/Cathédrale Saint-Louis de Carthage](https://fr.wikipedia.org/w/index.php?title=Cath%C3%A9drale_Saint-Louis_de_Carthage&oldid=240340978)
 - **Ruin:** Looked and did not find
 - **What was there before:** The Roman square of Byrsa, with porticoes, cisterns and pits below it  
   “Les archéologues ont pu constater l'absence de vestiges de sols romains au moment de la construction de la cathédrale, si ce n'est des vestiges de portiques, de citernes et de silos au moment de la construction de puits destinés à l'assise de la bâtisse en 1884.” [fr/Byrsa](https://fr.wikipedia.org/w/index.php?title=Byrsa&oldid=239072680)
@@ -38,8 +40,9 @@ The words in “ ” are copied from the page, in its own language. Text from Wi
 - **Width:** 30 metres  
   “L'édifice, selon les plans de l'abbé Joseph Pougnet (1829-1892), est de style byzantino-mauresque en forme de croix latine (65 mètres sur 30).” [fr/Cathédrale Saint-Louis de Carthage](https://fr.wikipedia.org/w/index.php?title=Cath%C3%A9drale_Saint-Louis_de_Carthage&oldid=240340978)
 - **Height:** Looked and did not find
-- **Counts and other sizes:** 174 marble columns, 284 stained glass windows and a bell of 6 tonnes  
-  “Les 174 colonnes de marbre surmontées de chapiteaux dorés soutiennent les balustrades et les plafonds fait de caissons en bois importé de Hongrie, de Hollande et de Russie et décorés au moyen d'arabesques sculptées, peintes et dorées par des artisans d'Alep et de Venise.” [fr/Cathédrale Saint-Louis de Carthage](https://fr.wikipedia.org/w/index.php?title=Cath%C3%A9drale_Saint-Louis_de_Carthage&oldid=240340978)
+- **Counts and other sizes:** 174 marble columns and a great bell of 6 tonnes  
+  “Les 174 colonnes de marbre surmontées de chapiteaux dorés soutiennent les balustrades et les plafonds fait de caissons en bois importé de Hongrie, de Hollande et de Russie et décorés au moyen d'arabesques sculptées, peintes et dorées par des artisans d'Alep et de Venise.” [fr/Cathédrale Saint-Louis de Carthage](https://fr.wikipedia.org/w/index.php?title=Cath%C3%A9drale_Saint-Louis_de_Carthage&oldid=240340978)  
+  “La cathédrale est dotée d'un bourdon de six tonnes et d'un carillon de quatre cloches.” [fr/Cathédrale Saint-Louis de Carthage](https://fr.wikipedia.org/w/index.php?title=Cath%C3%A9drale_Saint-Louis_de_Carthage&oldid=240340978)
 - **Counts and other sizes:** 284 stained glass windows  
   “284 vitraux réalisés par Édouard Didron, sont aussi décorés d'arabesques et laissent passer une lumière dans les tons bleus, jaunes ou verts.” [fr/Cathédrale Saint-Louis de Carthage](https://fr.wikipedia.org/w/index.php?title=Cath%C3%A9drale_Saint-Louis_de_Carthage&oldid=240340978)
 - **Materials:** Cut stone from Malta  
@@ -67,7 +70,8 @@ The words in “ ” are copied from the page, in its own language. Text from Wi
 - **Changes and repairs:** Looked and did not find
 - **Ruin:** Looked and did not find
 - **What was there before:** A house of Mustapha Khaznadar, then a villa in European style for the secretary general  
-  “À l'origine, le parc du palais abrite une résidence de Mustapha Khaznadar.” [fr/Palais présidentiel de Carthage](https://fr.wikipedia.org/w/index.php?title=Palais_pr%C3%A9sidentiel_de_Carthage&oldid=232167888)
+  “À l'origine, le parc du palais abrite une résidence de Mustapha Khaznadar.” [fr/Palais présidentiel de Carthage](https://fr.wikipedia.org/w/index.php?title=Palais_pr%C3%A9sidentiel_de_Carthage&oldid=232167888)  
+  “Devenue propriété d'un Italien en 1937, la résidence est occupée par les Alliés en 1943, puis devient la résidence du secrétaire général du gouvernement tunisien, fonctionnaire français chargé de contrôler les ministres et le gouvernement du bey de Tunis.” [fr/Palais présidentiel de Carthage](https://fr.wikipedia.org/w/index.php?title=Palais_pr%C3%A9sidentiel_de_Carthage&oldid=232167888)
 - **What came after:** Looked and did not find
 - **Description:** Architect Olivier-Clément Cacoub, Arab-Andalusian architecture  
   “Le palais est construit par l'architecte franco-tunisien Olivier-Clément Cacoub, en trois tranches sur une période étalée de 1960 à 1969, selon une architecture arabo-andalouse.” [fr/Palais présidentiel de Carthage](https://fr.wikipedia.org/w/index.php?title=Palais_pr%C3%A9sidentiel_de_Carthage&oldid=232167888)
@@ -173,8 +177,9 @@ The words in “ ” are copied from the page, in its own language. Text from Wi
 - **What was there before:** The Punic harbour  
   “Il est situé à Carthage, en banlieue nord de Tunis, sur l'emplacement de son ancien port punique.” [fr/Musée océanographique de Salammbô](https://fr.wikipedia.org/w/index.php?title=Mus%C3%A9e_oc%C3%A9anographique_de_Salammb%C3%B4&oldid=229076840)
 - **What came after:** Looked and did not find
-- **Description:** A long building standing on the shore, art deco with local architecture  
-  “Le musée est un long parallélépipède perpendiculaire au rivage avec une façade donnant sur les anciens ports puniques.” [fr/Musée océanographique de Salammbô](https://fr.wikipedia.org/w/index.php?title=Mus%C3%A9e_oc%C3%A9anographique_de_Salammb%C3%B4&oldid=229076840)
+- **Description:** A long building at right angles to the shore, early art deco with local architecture  
+  “Le musée est un long parallélépipède perpendiculaire au rivage avec une façade donnant sur les anciens ports puniques.” [fr/Musée océanographique de Salammbô](https://fr.wikipedia.org/w/index.php?title=Mus%C3%A9e_oc%C3%A9anographique_de_Salammb%C3%B4&oldid=229076840)  
+  “Le bâtiment est un mélange d'Art déco primitif et d'emprunts à l'architecture locale.” [fr/Musée océanographique de Salammbô](https://fr.wikipedia.org/w/index.php?title=Mus%C3%A9e_oc%C3%A9anographique_de_Salammb%C3%B4&oldid=229076840)
 - **Description:** A double stairway and a door with a large arch on the harbour side  
   “Du côté de la mer, le rez-de-chaussée présente une façade de facture classique alors que, de l'autre côté, une double rampe monte jusqu'au porche d'entrée qui se présente sous la forme d'une haute baie à arc en plein cintre.” [fr/Musée océanographique de Salammbô](https://fr.wikipedia.org/w/index.php?title=Mus%C3%A9e_oc%C3%A9anographique_de_Salammb%C3%B4&oldid=229076840)
 - **Area:** Looked and did not find
@@ -214,7 +219,7 @@ The words in “ ” are copied from the page, in its own language. Text from Wi
 - **What came after:** Looked and did not find
 - **Description:** A prayer hall for more than 1,000 people  
   “Bâtie sur une esplanade de 2500 m², elle comporte un minaret haut de 55 mètres et une salle de prière pouvant accueillir plus de 1000 fidèles.” [fr/Carthage](https://fr.wikipedia.org/w/index.php?title=Carthage&oldid=241091828)
-- **Area:** The land is 3 hectares, the court 2,500 m²  
+- **Area:** The land is 3 hectares  
   “La mosquée Mâlik ibn Anas a été érigée au lieu-dit « la colline de l'odéon », sur un site d'une superficie de trois hectares.” [fr/Carthage](https://fr.wikipedia.org/w/index.php?title=Carthage&oldid=241091828)
 - **Area:** The court is 2,500 m²  
   “Bâtie sur une esplanade de 2500 m², elle comporte un minaret haut de 55 mètres et une salle de prière pouvant accueillir plus de 1000 fidèles.” [fr/Carthage](https://fr.wikipedia.org/w/index.php?title=Carthage&oldid=241091828)
@@ -244,7 +249,8 @@ The words in “ ” are copied from the page, in its own language. Text from Wi
   “Ce n'est que partie remise : les religieuses reçoivent notification de la nationalisation de leur propriété le 27 juin 1966.” [fr/Chapelle Sainte-Monique de Carthage](https://fr.wikipedia.org/w/index.php?title=Chapelle_Sainte-Monique_de_Carthage&oldid=240958063)
 - **Ruin:** Looked and did not find
 - **What was there before:** The cube-shaped house of a keeper of the seals, where the nuns lived from 1885  
-  “Elles élisent domicile dans une construction cubique, ancienne habitation d'un garde des sceaux (saheb ettabaâ), qu'on leur a réservée sur une colline à proximité de la basilique de Saint-Cyprien.” [fr/Chapelle Sainte-Monique de Carthage](https://fr.wikipedia.org/w/index.php?title=Chapelle_Sainte-Monique_de_Carthage&oldid=240958063)
+  “Elles élisent domicile dans une construction cubique, ancienne habitation d'un garde des sceaux (saheb ettabaâ), qu'on leur a réservée sur une colline à proximité de la basilique de Saint-Cyprien.” [fr/Chapelle Sainte-Monique de Carthage](https://fr.wikipedia.org/w/index.php?title=Chapelle_Sainte-Monique_de_Carthage&oldid=240958063)  
+  “Les premières sœurs franciscaines arrivent dès 1885 en Tunisie.” [fr/Chapelle Sainte-Monique de Carthage](https://fr.wikipedia.org/w/index.php?title=Chapelle_Sainte-Monique_de_Carthage&oldid=240958063)
 - **What came after:** Lecture halls of the institute of higher commercial studies  
   “Nationalisée en 1966, elle abrite désormais une salle de conférences de l'Institut des hautes études commerciales de Carthage.” [fr/Chapelle Sainte-Monique de Carthage](https://fr.wikipedia.org/w/index.php?title=Chapelle_Sainte-Monique_de_Carthage&oldid=240958063)
 - **Description:** Looked and did not find
@@ -285,7 +291,7 @@ The words in “ ” are copied from the page, in its own language. Text from Wi
 - **Length:** Looked and did not find
 - **Width:** Looked and did not find
 - **Height:** Looked and did not find
-- **Counts and other sizes:** 2,841 graves, and 3,724 names on the wall  
+- **Counts and other sizes:** 3,724 names on the wall  
   “On this wall 3,724 names are engraved.” [en/North Africa American Cemetery and Memorial](https://en.wikipedia.org/wiki/North_Africa_American_Cemetery_and_Memorial)
 - **Counts and other sizes:** 2,841 graves  
   “The cemetery, the only American one in North Africa and dedicated in 1960, contains 2,841 American war dead and covers 27 acres (11 ha).” [en/North Africa American Cemetery and Memorial](https://en.wikipedia.org/wiki/North_Africa_American_Cemetery_and_Memorial)
@@ -311,7 +317,8 @@ The words in “ ” are copied from the page, in its own language. Text from Wi
 
 - **Place:** 36.85825, 10.33908 [Wikidata Q16128265](https://www.wikidata.org/wiki/Q16128265)
 - **Building began:** 1928 (the same page also writes 1930)  
-  “Villa Baizeau is a residential home in the Carthage Palace, Tunis, Tunisia designed by Swiss modernist architect Le Corbusier in 1928.” [en/Villa Baizeau](https://en.wikipedia.org/wiki/Villa_Baizeau)
+  “Villa Baizeau is a residential home in the Carthage Palace, Tunis, Tunisia designed by Swiss modernist architect Le Corbusier in 1928.” [en/Villa Baizeau](https://en.wikipedia.org/wiki/Villa_Baizeau)  
+  “Groundbreaking | 1930 |” [en/Villa Baizeau](https://en.wikipedia.org/wiki/Villa_Baizeau)
 - **Building finished:** 1929  
   “Le Corbusier réalise entre 1928 et 1929, à Carthage-Présidence, son unique œuvre tunisienne : la villa Baizeau.” [fr/Carthage](https://fr.wikipedia.org/w/index.php?title=Carthage&oldid=241091828)
 - **Changes and repairs:** Looked and did not find
@@ -367,7 +374,8 @@ The words in “ ” are copied from the page, in its own language. Text from Wi
 - **Building began:** The line reached Sainte-Monique in 1908  
   “Heureusement, l'extension de la ligne du TGM arrive en 1908 à proximité de l'établissement avec la construction de l'arrêt « Sainte Monique ».” [fr/Chapelle Sainte-Monique de Carthage](https://fr.wikipedia.org/w/index.php?title=Chapelle_Sainte-Monique_de_Carthage&oldid=240958063)
 - **Building began:** The line Tunis - La Goulette - La Marsa began on 2 August 1872; the branch to Carthage in 1908 according to the other source  
-  “210615800 TGM: railway rail, start_date 1872-08-02, gauge 1435” [ohm/Carthage](https://www.openhistoricalmap.org/#map=15/36.852/10.323)
+  “210615800 TGM: railway rail, start_date 1872-08-02, gauge 1435” [ohm/Carthage](https://www.openhistoricalmap.org/#map=15/36.852/10.323)  
+  “Heureusement, l'extension de la ligne du TGM arrive en 1908 à proximité de l'établissement avec la construction de l'arrêt « Sainte Monique ».” [fr/Chapelle Sainte-Monique de Carthage](https://fr.wikipedia.org/w/index.php?title=Chapelle_Sainte-Monique_de_Carthage&oldid=240958063)
 - **Building finished:** Looked and did not find
 - **Changes and repairs:** Looked and did not find
 - **Ruin:** Looked and did not find
@@ -705,7 +713,7 @@ The words in “ ” are copied from the page, in its own language. Text from Wi
 - **Materials:** Looked and did not find
 - **Colours:** Looked and did not find
 - **Left today:** Looked and did not find
-- **In the 3D, what is imagined:** The raised column is in its true place. Its year, 1960, and the trees are imagined.
+- **In the 3D, what is imagined:** The raised column is in its true place. Its height, its year, 1960, and the trees are imagined.
   - carthage3, carthage3_column: 36.854544, 10.335224, front to 180.0°; 1960 to 2027 whole
 
 ## M24 · Magon antiquarium
@@ -783,11 +791,11 @@ The words in “ ” are copied from the page, in its own language. Text from Wi
 - **Length:** Looked and did not find
 - **Width:** Looked and did not find
 - **Height:** Looked and did not find
-- **Counts and other sizes:** People in 2014: 17,010 according to the French page, and 24,216 according to the English  
+- **Counts and other sizes:** People in 2014: 17,010 according to the French page  
   “La municipalité de Carthage, qui compte 17010 habitants en 2014, abrite le palais présidentiel, la mosquée Mâlik ibn Anas, le musée national de Carthage, l'université de Carthage ou encore l'Académie tunisienne des sciences, des lettres et des arts.” [fr/Carthage](https://fr.wikipedia.org/w/index.php?title=Carthage&oldid=241091828)
-- **Counts and other sizes:** 24,216  
+- **Counts and other sizes:** People: 24,216 according to the English page  
   “| 24,216 |” [en/Carthage (municipality)](https://en.wikipedia.org/wiki/Carthage_(municipality))
-- **Counts and other sizes:** 21,277, estimate of early 2013  
+- **Counts and other sizes:** People: 21,277, estimate of early 2013 (inferred)  
   “The population as of January 2013 was estimated at 21,277, mostly attracting the wealthier residents.” [en/Carthage (municipality)](https://en.wikipedia.org/wiki/Carthage_(municipality))
 - **Materials:** Looked and did not find
 - **Colours:** Looked and did not find
