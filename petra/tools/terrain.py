@@ -99,7 +99,7 @@ for f in FR:
     a = math.radians(f['face']); t = (math.cos(a), math.sin(a)); w = f['w'] / 2 + f.get('wing', 14); lines['own_' + f['id']] = res([(f['x'] - t[0] * w, f['z'] - t[1] * w), (f['x'] + t[0] * w, f['z'] + t[1] * w)] if f.get('flip') else [(f['x'] + t[0] * w, f['z'] + t[1] * w), (f['x'] - t[0] * w, f['z'] - t[1] * w)], 5)
 SH = 11.
 MD, _, MA = seg_field(list(MAIN.coords), 190); FY = floor_at(MA)
-gor = (MA > IN + 8) & (MA < KH - 10)
+gor = (MA > IN - 20) & (MA < KH - 10)
 valley = np.where(MD < 190, FY + .22 * np.maximum(0, MD - 14), 1e9)
 H0 = H.copy()
 # low ground of the Outer Siq and the theatre valley, which the 30 m model blurs
@@ -143,7 +143,7 @@ for q in LEV:
     e = smooth(0, q.get('blend', 8), np.maximum(u, v)); H = y * (1 - e) + H * e
 # the weathered sandstone: domes and ribs the 30 m model cannot show (inferred texture, never on the valley floor)
 gy, gx = np.gradient(H0, G); steep = smooth(.22, .6, np.hypot(gx, gy)); r1 = (1 - np.abs(2 * noise(X / 19 + 9, Z / 19 + 4) - 1)) ** 1.4; r2 = (1 - np.abs(2 * noise(X / 47 + 3, Z / 61 + 8) - 1)) ** 1.4
-far = smooth(10, 30, np.where(low_ok | gor, np.where(rock, D2, 0), MD)) * smooth(16, 34, np.where(D2 < 60, D2, 60)); H = H + steep * far * (r1 * 5 + r2 * 9 - 6)
+far = smooth(10, 30, np.where(low_ok | gor, np.where(rock, D2, 0), MD)) * smooth(16, 34, np.where(D2 < 60, D2, 60)); H = H + steep * far * (r1 * 9 + r2 * 17 - 11)
 def ground(x, z): return float(H[int(np.clip(round((z + HALF) / G), 0, n - 1)), int(np.clip(round((x + HALF) / G), 0, n - 1))])
 def bil(x, z):
     fx = min(max((x + HALF) / G, 0), n - 1.001); fz = min(max((z + HALF) / G, 0), n - 1.001); i, j = int(fx), int(fz); u, v = fx - i, fz - j; a, b, c, e = H[j, i], H[j, i + 1], H[j + 1, i], H[j + 1, i + 1]

@@ -54,7 +54,9 @@ for l in LM:
 tags = [(q[0], q[1], s['top'] + 2, s['k']) for s in G['shells'] if s['tag'] for q in (s['p'][0], s['p'][-1])]   # the rock beside a monument rises to meet the rock above it
 for s in G['shells']:
     if not s['tag']:
-        for q in s['p']: q[3] = round(max([q[3]] + [t - .55 * math.dist(q[:2], (x, z)) for x, z, t, k in tags if k == s['k']]), 2)
+        for q in s['p']:
+            q[3] = round(max([q[3]] + [t - .55 * math.dist(q[:2], (x, z)) for x, z, t, k in tags if k == s['k']]), 2)
+            if s['k'].startswith('own'): d = min(math.dist(q[:2], (x, z)) for x, z, t, k in tags if k == s['k']); q[3] = round(max(q[2] + 3, q[3] - max(0, d - 6) * 2.4), 2)   # a front with its own cliff: the rock falls away on both sides
 for s in G['shells']:
     p = s['p']; n = 0
     while n < len(p) - 1:
