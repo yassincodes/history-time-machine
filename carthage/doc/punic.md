@@ -30,7 +30,7 @@ First Phoenician settlement · *noyau urbain archaïque* · حي · مش معر�
 - **الألوان:** دوّرت وما لقيت
 - **الباقي اليوم:** صورة ضعيفة: قليل اللي معروف عن البيوت والمباني والدفاعات  
   «Nonetheless, only a "meager picture" of the cultural life of the earliest pioneers in the city can be conjectured, and not much about housing, monuments, or defenses.» [en/Carthage](https://en.wikipedia.org/wiki/Carthage)
-- **بالـ3D:** لسا ما انبنى
+- **بالـ3D:** شكل البيوت وترتيبها وعددها متخيّل. المكان والمساحة من المصدر.
 
 ## P02 · أسوار قرطاج البونيقية
 
@@ -62,7 +62,7 @@ City walls of Punic Carthage · *enceinte punique* · سور · باقي جزء
 - **المواد:** دوّرت وما لقيت
 - **الألوان:** دوّرت وما لقيت
 - **الباقي اليوم:** دوّرت وما لقيت
-- **بالـ3D:** لسا ما انبنى
+- **بالـ3D:** خط السور متخيّل: مشى مع الشط اليوم وحوالين قمرت لحد البرزخ، وطلع طوله بالنموذج حوالي 26 كم خط مبسّط، أقل من رقم المصادر (33 إلى 37).
 
 ## P03 · السور الثلاثي على البرزخ
 
@@ -96,7 +96,7 @@ Triple wall of the isthmus · *triple enceinte de l'isthme* · سور · مش م
   «Defending the main approach from the land were three lines of defences, of which the strongest was a brick-built wall 9 metres (30 ft) wide and 15–20 metres (50–70 ft) high with a 20-metre -wide (70 ft) ditch in front of it.» [en/Siege of Carthage (Third Punic War)](https://en.wikipedia.org/wiki/Siege_of_Carthage_(Third_Punic_War))
 - **الألوان:** دوّرت وما لقيت
 - **الباقي اليوم:** دوّرت وما لقيت
-- **بالـ3D:** لسا ما انبنى
+- **بالـ3D:** مكانه متخيّل: حطّيناه وين عرض البرزخ على خريطة الارتفاعات حوالي 4.4 كم، يعني بين الرقمين. بيبعد 3.6 كم غرب المدينة. علوه 17 مترًا (بين 15 و20) وسماكته 9. علو الخطين التانيين متخيّل.
 
 ## P04 · السور البحري (حي ماغون)
 
@@ -122,7 +122,7 @@ Sea wall (Magon rampart) · *rempart maritime* · سور · باقي جزء
 - **الألوان:** دوّرت وما لقيت
 - **الباقي اليوم:** قطع من أعلى السور معروضة بالموقع  
   «Néanmoins, les fragments de colonnes puniques ainsi que plusieurs éléments supérieurs de la muraille du front de mer sont des témoignages émouvants quoique ténus.» [fr/Site archéologique de Carthage](https://fr.wikipedia.org/w/index.php?title=Site_arch%C3%A9ologique_de_Carthage&oldid=241377862)
-- **بالـ3D:** لسا ما انبنى
+- **بالـ3D:** خطّه متخيّل: 16 مترًا ورا الشط. علوه 10 أمتار متخيّل. الشط قدام الميناء الدائري مرسوم أبعد من شط اليوم لأن اليوم ما بيوسع الأحواض والسور.
 
 ## P05 · سور قلعة بيرصا
 
@@ -148,7 +148,7 @@ Wall of the Byrsa citadel · *rempart de Byrsa* · سور · راح
 - **الألوان:** دوّرت وما لقيت
 - **الباقي اليوم:** ما ضل منه شي: قمة التل انشالت بالعهد الروماني  
   «L'enceinte de l'acropole, le temple d'Eshmoun, l'escalier de soixante marches qui montait vers le sommet, tous les éléments signalés par les auteurs anciens sont donc voués à ne rester que des mots.» [fr/Byrsa](https://fr.wikipedia.org/w/index.php?title=Byrsa&oldid=239072680)
-- **بالـ3D:** لسا ما انبنى
+- **بالـ3D:** شكل السور وعلوه وأبوابه متخيّلين. المبنى جوّاه متخيّل.
 
 ## P06 · تل وقلعة بيرصا
 
@@ -182,7 +182,7 @@ Byrsa hill and citadel · *colline de Byrsa* · حي · باقي جزء
 - **الألوان:** دوّرت وما لقيت
 - **الباقي اليوم:** متحف وكاتدرائية وآثار مكشوفة  
   «La colline est désormais un espace muséal complet, avec des musées (musée archéologique et ancienne cathédrale) et une zone de vestiges en plein air.» [fr/Byrsa](https://fr.wikipedia.org/w/index.php?title=Byrsa&oldid=239072680)
-- **بالـ3D:** لسا ما انبنى
+- **بالـ3D:** التل من خريطة الارتفاعات اليوم. القمة القديمة انشالت بالعهد الروماني فعلوها الأصلي مش معروف.
 
 ## P07 · الباب البحري (حي ماغون)
 
@@ -205,7 +205,7 @@ Sea gate (Magon quarter) · *porte marine* · باب · باقي جزء
 - **المواد:** دوّرت وما لقيت
 - **الألوان:** دوّرت وما لقيت
 - **الباقي اليوم:** دوّرت وما لقيت
-- **بالـ3D:** لسا ما انبنى
+- **بالـ3D:** شكل الباب متخيّل. مكانه عند حي ماغون.
 
 ## P08 · «الباب الجديد» في النقش البونيقي
 
@@ -233,7 +233,7 @@ Sea gate (Magon quarter) · *porte marine* · باب · باقي جزء
 - **المواد:** دوّرت وما لقيت
 - **الألوان:** دوّرت وما لقيت
 - **الباقي اليوم:** دوّرت وما لقيت
-- **بالـ3D:** لسا ما انبنى
+- **بالـ3D:** ما رسمناه كباب لحاله: مكانه عليه خلاف.
 
 ## P09 · الباب الذي أخذه سكيبيو سنة 147 ق.م
 
@@ -256,7 +256,7 @@ Gate taken by Scipio in 147 BC (Megara side) · *porte de Mégara* · باب · 
 - **المواد:** دوّرت وما لقيت
 - **الألوان:** دوّرت وما لقيت
 - **الباقي اليوم:** دوّرت وما لقيت
-- **بالـ3D:** لسا ما انبنى
+- **بالـ3D:** مش مرسوم: مكانه مش معروف.
 
 ## P10 · باب صغير أخذه مانكينوس
 
@@ -279,7 +279,7 @@ Sally port taken by Mancinus · *poterne* · باب · راح
 - **المواد:** دوّرت وما لقيت
 - **الألوان:** دوّرت وما لقيت
 - **الباقي اليوم:** دوّرت وما لقيت
-- **بالـ3D:** لسا ما انبنى
+- **بالـ3D:** مش مرسوم: مكانه مش معروف.
 
 ## P11 · الميناء الحربي الدائري
 
@@ -316,7 +316,7 @@ Military harbour (circular cothon) · *port militaire, cothon* · ميناء · 
 - **الألوان:** دوّرت وما لقيت
 - **الباقي اليوم:** بحيرة دائرية  
   «Par la seule observation des lieux, les deux lagunes actuelles — l'une circulaire et l'autre rectangulaire —, reliées toutes deux par un mince cordon et identifiées par Chateaubriand comme les ports de Carthage dès le début du XIXe siècle, ne pouvaient pas dans l'esprit des historiens de l'époque être les ports ayant abrité la flotte de la « meilleure ennemie » de Rome.» [fr/Ports puniques de Carthage](https://fr.wikipedia.org/w/index.php?title=Ports_puniques_de_Carthage&oldid=241678143)
-- **بالـ3D:** لسا ما انبنى
+- **بالـ3D:** المكان والقطر من البحيرة اليوم على الخريطة (نصف القطر حوالي 150 مترًا). مساحة الدائرة كلها هيك حوالي 7 هكتار مع الجزيرة، قريب من رقم الـ8. السور المزدوج مكانه وعلوه متخيّلين.
 
 ## P12 · جزيرة الأميرالية
 
@@ -345,7 +345,7 @@ Admiralty island · *îlot de l'amirauté* · ميناء · باقي جزء
 - **الألوان:** دوّرت وما لقيت
 - **الباقي اليوم:** حوض سفن ظاهر ومتحف صغير  
   «Les deux lagunes actuelles, le long du rivage, dénommées l'une « port marchand » et l'autre « port militaire » — avec l'îlot dit « de l'amirauté » en son centre, où a été mise en valeur une cale de radoub —, ne sont peut-être pas le lieu essentiel qu'on a voulu y voir à la suite des affirmations de Chateaubriand au début du XIXe siècle et de l'interprétation abusive d'un texte d'Appien.» [fr/Site archéologique de Carthage](https://fr.wikipedia.org/w/index.php?title=Site_arch%C3%A9ologique_de_Carthage&oldid=241377862)
-- **بالـ3D:** لسا ما انبنى
+- **بالـ3D:** القطر من الجزيرة اليوم (نصف القطر حوالي 64 مترًا).
 
 ## P13 · برج أمير البحر
 
@@ -371,7 +371,7 @@ Admiral's pavilion (navarch's tower) · *pavillon du navarque* · ميناء · 
 - **الألوان:** دوّرت وما لقيت
 - **الباقي اليوم:** ولا أثر منه ظاهر  
   «Aucune trace du pavillon du navarque n'est visible actuellement.» [fr/Site archéologique de Carthage](https://fr.wikipedia.org/w/index.php?title=Site_arch%C3%A9ologique_de_Carthage&oldid=241377862)
-- **بالـ3D:** لسا ما انبنى
+- **بالـ3D:** البرج: شكله وعلوه متخيّلين.
 
 ## P14 · أحواض السفن الحربية المسقوفة
 
@@ -400,7 +400,7 @@ Ship sheds · *cales, loges à navires* · ميناء · باقي جزء
   «Les quais puniques ont été retrouvés, particulièrement les rampes des cales de radoub ou d'hivernage qui avaient un sol de terre battue légèrement incliné.» [fr/Ports puniques de Carthage](https://fr.wikipedia.org/w/index.php?title=Ports_puniques_de_Carthage&oldid=241678143)
 - **الألوان:** دوّرت وما لقيت
 - **الباقي اليوم:** دوّرت وما لقيت
-- **بالـ3D:** لسا ما انبنى
+- **بالـ3D:** عدد الأحواض من الحفريات. طول الحوض وعلوه والسقف القرميد متخيّلين. المخازن فوقهم مش مرسومة.
 
 ## P15 · الميناء التجاري المستطيل
 
@@ -428,7 +428,7 @@ Commercial harbour (rectangular) · *port marchand* · ميناء · باقي ج
 - **الألوان:** دوّرت وما لقيت
 - **الباقي اليوم:** بحيرة  
   «Par la seule observation des lieux, les deux lagunes actuelles — l'une circulaire et l'autre rectangulaire —, reliées toutes deux par un mince cordon et identifiées par Chateaubriand comme les ports de Carthage dès le début du XIXe siècle, ne pouvaient pas dans l'esprit des historiens de l'époque être les ports ayant abrité la flotte de la « meilleure ennemie » de Rome.» [fr/Ports puniques de Carthage](https://fr.wikipedia.org/w/index.php?title=Ports_puniques_de_Carthage&oldid=241678143)
-- **بالـ3D:** لسا ما انبنى
+- **بالـ3D:** المكان والحجم من البحيرة الطويلة اليوم: حوالي 137 × 316 مترًا، يعني أصغر من «ضعف الحوض الدائري» اللي بالمصدر. المخازن متخيّلة.
 
 ## P16 · مدخل الميناء بسلاسل الحديد
 
@@ -456,7 +456,7 @@ Harbour entrance with iron chains · *entrée du port* · ميناء · راح
 - **الألوان:** دوّرت وما لقيت
 - **الباقي اليوم:** ما ضل منها أثر  
   «Un canal reliait le port de commerce à la mer et devait déboucher dans l'actuelle baie du Kram, et dont il n'existe plus aucune trace.» [fr/Ports puniques de Carthage](https://fr.wikipedia.org/w/index.php?title=Ports_puniques_de_Carthage&oldid=241678143)
-- **بالـ3D:** لسا ما انبنى
+- **بالـ3D:** العرض 21 مترًا من المصدر. خط القناة متخيّل.
 
 ## P17 · رباعي فالب (رصيف التفريغ)
 
@@ -481,7 +481,7 @@ Falbe's quadrilateral (choma) · *quadrilatère de Falbe, chôma* · ميناء 
 - **المواد:** دوّرت وما لقيت
 - **الألوان:** دوّرت وما لقيت
 - **الباقي اليوم:** دوّرت وما لقيت
-- **بالـ3D:** لسا ما انبنى
+- **بالـ3D:** حجم الرصيف متخيّل.
 
 ## P18 · القناة القديمة قبل الموانئ
 
@@ -506,7 +506,7 @@ Early channel through the harbour area · *ancien chenal* · ميناء · مش 
 - **المواد:** دوّرت وما لقيت
 - **الألوان:** دوّرت وما لقيت
 - **الباقي اليوم:** دوّرت وما لقيت
-- **بالـ3D:** لسا ما انبنى
+- **بالـ3D:** خط القناة وعرضها ووقت بدايتها متخيّلين. الطول 400 متر من المصدر.
 
 ## P19 · المخرج الجديد للميناء سنة 147 ق.م
 
@@ -530,7 +530,7 @@ New outlet cut in 147 BC · *nouvelle issue du port* · ميناء · راح
 - **المواد:** دوّرت وما لقيت
 - **الألوان:** دوّرت وما لقيت
 - **الباقي اليوم:** دوّرت وما لقيت
-- **بالـ3D:** لسا ما انبنى
+- **بالـ3D:** عرض المخرج متخيّل. الاتجاه شرق من المصدر.
 
 ## P20 · أول ميناء للمدينة (مكانه مجهول)
 
@@ -557,7 +557,7 @@ First harbour of the city (place unknown) · *port primitif* · ميناء · ر
 - **المواد:** دوّرت وما لقيت
 - **الألوان:** دوّرت وما لقيت
 - **الباقي اليوم:** دوّرت وما لقيت
-- **بالـ3D:** لسا ما انبنى
+- **بالـ3D:** مش مرسوم: مكانه مش معروف. المراكب واقفة على الشط بأول المدينة.
 
 ## P21 · رباعي روكفوي
 
@@ -580,7 +580,7 @@ Roquefeuil's quadrilateral · *quadrilatère de Roquefeuil* · ميناء · م�
 - **المواد:** دوّرت وما لقيت
 - **الألوان:** دوّرت وما لقيت
 - **الباقي اليوم:** دوّرت وما لقيت
-- **بالـ3D:** لسا ما انبنى
+- **بالـ3D:** مش مرسوم كبناء: هو خليج.
 
 ## P22 · الساحة العامة (الأغورا)
 
@@ -606,7 +606,7 @@ Agora (main square) · *agora* · ساحة · راح
 - **الألوان:** دوّرت وما لقيت
 - **الباقي اليوم:** الأثريين لسا ما لقوها  
   «↑ Modern archeologists on the site have not yet 'discovered' the ancient agora.» [en/Carthage](https://en.wikipedia.org/wiki/Carthage)
-- **بالـ3D:** لسا ما انبنى
+- **بالـ3D:** المكان والحجم والمباني حواليها متخيّلين.
 
 ## P23 · مجلس الشيوخ
 
@@ -631,7 +631,7 @@ Senate house · *sénat* · مبنى عام · راح
 - **المواد:** دوّرت وما لقيت
 - **الألوان:** دوّرت وما لقيت
 - **الباقي اليوم:** دوّرت وما لقيت
-- **بالـ3D:** لسا ما انبنى
+- **بالـ3D:** المبنى كله متخيّل.
 
 ## P24 · معبد أشمون
 
@@ -660,7 +660,7 @@ Temple of Eshmun · *temple d'Eshmoun* · معبد · راح
 - **الألوان:** دوّرت وما لقيت
 - **الباقي اليوم:** راح كله  
   «Lieu de la dernière résistance face à Rome pendant la troisième guerre punique, il disparait complètement du fait des travaux de remaniements de la colline au début de l'ère commune.» [fr/Temple d'Eshmoun (Carthage)](https://fr.wikipedia.org/w/index.php?title=Temple_d'Eshmoun_(Carthage)&oldid=240267952)
-- **بالـ3D:** لسا ما انبنى
+- **بالـ3D:** الحجم والمصلّى الصغير ومكانه بالضبط متخيّلين. الدرج 60 درجة، والساحة المكشوفة والأعمدة من ثلاث جهات، من المصدر.
 
 ## P25 · درج الستين درجة
 
@@ -684,7 +684,7 @@ Stairway of sixty steps · *escalier de soixante marches* · معبد · راح
 - **الألوان:** دوّرت وما لقيت
 - **الباقي اليوم:** ما ضل منه شي  
   «L'enceinte de l'acropole, le temple d'Eshmoun, l'escalier de soixante marches qui montait vers le sommet, tous les éléments signalés par les auteurs anciens sont donc voués à ne rester que des mots.» [fr/Byrsa](https://fr.wikipedia.org/w/index.php?title=Byrsa&oldid=239072680)
-- **بالـ3D:** لسا ما انبنى
+- **بالـ3D:** ارتفاع الدرجة 22 سم متخيّل.
 
 ## P26 · معبد أبولو قرب الساحة
 
@@ -709,7 +709,7 @@ Temple of Apollo (by the agora) · *temple d'Apollon* · معبد · راح
 - **الألوان:** ذهب  
   «Au passage, ils commencent le pillage du « temple d'Apollon » en arrachant les feuilles d'or qui l'ornent à la pointe de l'épée.» [fr/Bataille de Carthage (149 av. J.-C.)](https://fr.wikipedia.org/w/index.php?title=Bataille_de_Carthage_(149_av._J.-C.)&oldid=239631900)
 - **الباقي اليوم:** دوّرت وما لقيت
-- **بالـ3D:** لسا ما انبنى
+- **بالـ3D:** الشكل والمكان متخيّلين.
 
 ## P27 · معبد تانيت على منحدر بيرصا الصغرى
 
@@ -733,7 +733,7 @@ Temple of Tanit on the lesser Byrsa · *temple de Tanit* · معبد · راح
 - **المواد:** دوّرت وما لقيت
 - **الألوان:** دوّرت وما لقيت
 - **الباقي اليوم:** دوّرت وما لقيت
-- **بالـ3D:** لسا ما انبنى
+- **بالـ3D:** الشكل متخيّل.
 
 ## P28 · معبد ديميتر وكوري
 
@@ -757,7 +757,7 @@ Temple of Demeter and Kore · *temple de Déméter et Coré* · معبد · را
 - **المواد:** دوّرت وما لقيت
 - **الألوان:** دوّرت وما لقيت
 - **الباقي اليوم:** دوّرت وما لقيت
-- **بالـ3D:** لسا ما انبنى
+- **بالـ3D:** مش مرسوم: وجوده افتراض.
 
 ## P29 · معبد كارتون الصغير في صلامبو
 
@@ -780,7 +780,7 @@ Carton chapel in Salammbô · *chapelle Carton* · معبد · مش معروف
 - **المواد:** دوّرت وما لقيت
 - **الألوان:** دوّرت وما لقيت
 - **الباقي اليوم:** دوّرت وما لقيت
-- **بالـ3D:** لسا ما انبنى
+- **بالـ3D:** الشكل والمكان بالضبط متخيّلين.
 
 ## P30 · توفة صلامبو
 
@@ -815,7 +815,7 @@ Tophet of Salammbô · *tophet de Salammbô* · توفة · باقي جزء
 - **الألوان:** دوّرت وما لقيت
 - **الباقي اليوم:** حديقة فيها نُصب مصفوفة  
   «Current presentation of the tophet: stelae and cippes in El Haouaria sandstone.» [en/Carthage tophet](https://en.wikipedia.org/wiki/Carthage_tophet)
-- **بالـ3D:** لسا ما انبنى
+- **بالـ3D:** السياج وترتيب النُصب متخيّلين. مرسوم حوالي 600 نصب، مش 20,000.
 
 ## P31 · معبد سنتاس الصغير
 
@@ -841,7 +841,7 @@ Cintas chapel · *chapelle Cintas* · توفة · مش معروف
 - **المواد:** دوّرت وما لقيت
 - **الألوان:** دوّرت وما لقيت
 - **الباقي اليوم:** دوّرت وما لقيت
-- **بالـ3D:** لسا ما انبنى
+- **بالـ3D:** مش مرسومة: كانت مدفونة تحت الأرض وحجمها متر مربع.
 
 ## P32 · حي ماغون
 
@@ -871,7 +871,7 @@ Magon quarter · *quartier Magon* · حي · باقي جزء
 - **الألوان:** دوّرت وما لقيت
 - **الباقي اليوم:** قواعد حيطان وقطع أعمدة ومتحف صغير  
   «Néanmoins, les fragments de colonnes puniques ainsi que plusieurs éléments supérieurs de la muraille du front de mer sont des témoignages émouvants quoique ténus.» [fr/Site archéologique de Carthage](https://fr.wikipedia.org/w/index.php?title=Site_arch%C3%A9ologique_de_Carthage&oldid=241377862)
-- **بالـ3D:** لسا ما انبنى
+- **بالـ3D:** البيوت مرسومة على شبكة شوارع 3 أمتار، مش بيت ببيت.
 
 ## P33 · حي حنبعل على منحدر بيرصا
 
@@ -905,7 +905,7 @@ Hannibal quarter (Byrsa slope) · *quartier Hannibal* · حي · باقي جزء
   «In some places, the ground is covered with mosaics called punica pavement, sometimes using a characteristic red mortar.» [en/Carthage](https://en.wikipedia.org/wiki/Carthage)
 - **الباقي اليوم:** حيطان وشوارع ظاهرة على المنحدر الجنوبي  
   «Les vestiges ont été conservés grâce aux remblais romains, substruction du forum dont les piles de fondations parsèment le quartier.» [fr/Site archéologique de Carthage](https://fr.wikipedia.org/w/index.php?title=Site_arch%C3%A9ologique_de_Carthage&oldid=241377862)
-- **بالـ3D:** لسا ما انبنى
+- **بالـ3D:** البيوت مرسومة على شبكة شوارع 6 أمتار، مش بيت ببيت. علوها من طابقين لأربعة.
 
 ## P34 · حي ديدون (عليسة)
 
@@ -930,7 +930,7 @@ Dido quarter · *quartier Didon* · حي · باقي جزء
 - **المواد:** دوّرت وما لقيت
 - **الألوان:** دوّرت وما لقيت
 - **الباقي اليوم:** دوّرت وما لقيت
-- **بالـ3D:** لسا ما انبنى
+- **بالـ3D:** مبني كجزء من بيوت المدينة.
 
 ## P35 · بئر مسعودة
 
@@ -956,7 +956,7 @@ Bir Messaouda · *Bir Messaouda* · حي · باقي جزء
 - **المواد:** دوّرت وما لقيت
 - **الألوان:** دوّرت وما لقيت
 - **الباقي اليوم:** دوّرت وما لقيت
-- **بالـ3D:** لسا ما انبنى
+- **بالـ3D:** مبني كجزء من بيوت المدينة.
 
 ## P36 · ميغارا، ضاحية البساتين
 
@@ -983,7 +983,7 @@ Megara, the garden suburb · *Mégara* · حي · راح
 - **المواد:** دوّرت وما لقيت
 - **الألوان:** دوّرت وما لقيت
 - **الباقي اليوم:** دوّرت وما لقيت
-- **بالـ3D:** لسا ما انبنى
+- **بالـ3D:** البيوت والحقول متخيّلين.
 
 ## P37 · بيت الأعمدة في حي ماغون
 
@@ -1006,7 +1006,7 @@ Peristyle villa of the Magon quarter · *villa à péristyle* · بيت · با�
 - **المواد:** دوّرت وما لقيت
 - **الألوان:** دوّرت وما لقيت
 - **الباقي اليوم:** دوّرت وما لقيت
-- **بالـ3D:** لسا ما انبنى
+- **بالـ3D:** مبني كجزء من البيوت، مش لحاله.
 
 ## P38 · بيت المربع 4ج في حي حنبعل
 
@@ -1030,7 +1030,7 @@ House in block 4c, Hannibal quarter · *maison de l'îlot 4c* · بيت · با�
 - **الألوان:** بيض من برّا، بدون شبابيك على الشارع  
   «Houses usually were whitewashed and blank to the street, but within were courtyards open to the sky.» [en/Carthage](https://en.wikipedia.org/wiki/Carthage)
 - **الباقي اليوم:** دوّرت وما لقيت
-- **بالـ3D:** لسا ما انبنى
+- **بالـ3D:** البيوت نوع واحد عام: ساحة بالنص وسقف مسطّح وحيطان فاتحة.
 
 ## P39 · الشوارع الثلاثة من الساحة إلى بيرصا
 
@@ -1053,7 +1053,7 @@ Three avenues from the agora to Byrsa · *trois avenues* · شارع · راح
 - **المواد:** دوّرت وما لقيت
 - **الألوان:** دوّرت وما لقيت
 - **الباقي اليوم:** دوّرت وما لقيت
-- **بالـ3D:** لسا ما انبنى
+- **بالـ3D:** خط الشوارع متخيّل. علو العمارات من 3 إلى 5 طوابق.
 
 ## P40 · شارع التسعة أمتار إلى الباب البحري
 
@@ -1076,7 +1076,7 @@ Nine-metre street to the sea gate · *rue de neuf mètres* · شارع · باق
 - **المواد:** دوّرت وما لقيت
 - **الألوان:** دوّرت وما لقيت
 - **الباقي اليوم:** دوّرت وما لقيت
-- **بالـ3D:** لسا ما انبنى
+- **بالـ3D:** خط الشارع متخيّل، عرضه 9 أمتار من المصدر.
 
 ## P41 · الشارع المذكور في نقش «الباب الجديد»
 
@@ -1100,7 +1100,7 @@ Street of the "New Gate" inscription · *rue de l'inscription édilitaire* · ش
 - **المواد:** دوّرت وما لقيت
 - **الألوان:** دوّرت وما لقيت
 - **الباقي اليوم:** دوّرت وما لقيت
-- **بالـ3D:** لسا ما انبنى
+- **بالـ3D:** خط الشارع متخيّل على رأي دوبون-سومر.
 
 ## P42 · ورش المعادن
 
@@ -1124,7 +1124,7 @@ Metal workshops · *ateliers métallurgiques* · ورشة · باقي جزء
 - **المواد:** دوّرت وما لقيت
 - **الألوان:** دوّرت وما لقيت
 - **الباقي اليوم:** دوّرت وما لقيت
-- **بالـ3D:** لسا ما انبنى
+- **بالـ3D:** شكل الورش ومكانها بالضبط متخيّلين.
 
 ## P43 · أفران الفخار
 
@@ -1147,7 +1147,7 @@ Potters' kilns · *fours de potiers* · ورشة · مش معروف
 - **المواد:** دوّرت وما لقيت
 - **الألوان:** دوّرت وما لقيت
 - **الباقي اليوم:** دوّرت وما لقيت
-- **بالـ3D:** لسا ما انبنى
+- **بالـ3D:** شكل الأفران ومكانها بالضبط متخيّلين.
 
 ## P44 · ورشة القصّار (تجهيز الصوف)
 
@@ -1170,7 +1170,7 @@ Fuller's shop · *atelier de foulon* · ورشة · مش معروف
 - **المواد:** دوّرت وما لقيت
 - **الألوان:** دوّرت وما لقيت
 - **الباقي اليوم:** دوّرت وما لقيت
-- **بالـ3D:** لسا ما انبنى
+- **بالـ3D:** الشكل والمكان متخيّلين.
 
 ## P45 · ورش صبغ الأرجوان
 
@@ -1194,7 +1194,7 @@ Purple-dye works · *teintureries de pourpre* · ورشة · مش معروف
 - **المواد:** دوّرت وما لقيت
 - **الألوان:** دوّرت وما لقيت
 - **الباقي اليوم:** دوّرت وما لقيت
-- **بالـ3D:** لسا ما انبنى
+- **بالـ3D:** الشكل والمكان متخيّلين.
 
 ## P46 · منشأة النبع البونيقية (ألف جرّة)
 
@@ -1218,7 +1218,7 @@ Punic spring under the Thousand Amphorae · *installation punique de la source* 
 - **المواد:** دوّرت وما لقيت
 - **الألوان:** دوّرت وما لقيت
 - **الباقي اليوم:** دوّرت وما لقيت
-- **بالـ3D:** لسا ما انبنى
+- **بالـ3D:** شكل المبنى متخيّل.
 
 ## P47 · صهاريج البيوت
 
@@ -1242,7 +1242,7 @@ House cisterns · *citernes domestiques* · ماء · باقي جزء
 - **الألوان:** دوّرت وما لقيت
 - **الباقي اليوم:** كثير منها ضل وبيستعملوها الباحثين  
   «De nombreuses citernes puniques ont traversé les siècles et permettent aux chercheurs de travailler sur la densité du peuplement de l'antique cité, notamment dans le quartier de Mégara.» [fr/Site archéologique de Carthage](https://fr.wikipedia.org/w/index.php?title=Site_arch%C3%A9ologique_de_Carthage&oldid=241377862)
-- **بالـ3D:** لسا ما انبنى
+- **بالـ3D:** مش مرسومة: تحت البيوت.
 
 ## P48 · مقبرة بيرصا
 
@@ -1268,7 +1268,7 @@ Cemetery of Byrsa · *nécropole de Byrsa* · مقبرة · باقي جزء
 - **الألوان:** دوّرت وما لقيت
 - **الباقي اليوم:** قبور ظاهرة على المنحدر الجنوبي  
   «Les nécropoles de la cité antique sont assez difficiles à reconnaître sur le site actuel, les seuls vestiges relativement significatifs découverts et encore visibles étant un certain nombre de tombes puniques présentes en particulier dans le parc des thermes d'Antonin et sur le flanc sud de la colline de Byrsa.» [fr/Site archéologique de Carthage](https://fr.wikipedia.org/w/index.php?title=Site_arch%C3%A9ologique_de_Carthage&oldid=241377862)
-- **بالـ3D:** لسا ما انبنى
+- **بالـ3D:** صفوف القبور وشكلها على وجه الأرض متخيّلين.
 
 ## P49 · قبر شاب بيرصا (أريش)
 
@@ -1292,7 +1292,7 @@ Tomb of the Young Man of Byrsa · *tombe du jeune homme de Byrsa* · مقبرة 
 - **المواد:** دوّرت وما لقيت
 - **الألوان:** دوّرت وما لقيت
 - **الباقي اليوم:** دوّرت وما لقيت
-- **بالـ3D:** لسا ما انبنى
+- **بالـ3D:** مش مرسوم لحاله: ضمن مقبرة بيرصا.
 
 ## P50 · مقابر الموتى الجماعية (146 ق.م)
 
@@ -1316,7 +1316,7 @@ Mass graves of 146 BC · *fosses communes* · مقبرة · راح
 - **المواد:** دوّرت وما لقيت
 - **الألوان:** دوّرت وما لقيت
 - **الباقي اليوم:** دوّرت وما لقيت
-- **بالـ3D:** لسا ما انبنى
+- **بالـ3D:** مش مرسومة.
 
 ## P51 · مقبرة تل جونو
 
@@ -1339,7 +1339,7 @@ Cemetery of Juno hill · *nécropole de Junon* · مقبرة · مش معروف
 - **المواد:** دوّرت وما لقيت
 - **الألوان:** دوّرت وما لقيت
 - **الباقي اليوم:** دوّرت وما لقيت
-- **بالـ3D:** لسا ما انبنى
+- **بالـ3D:** صفوف القبور متخيّلة.
 
 ## P52 · مقبرة درمش
 
@@ -1363,7 +1363,7 @@ Cemetery of Dermech · *nécropole de Dermech* · مقبرة · باقي جزء
 - **الألوان:** دوّرت وما لقيت
 - **الباقي اليوم:** قبور ظاهرة بحديقة الحمامات  
   «Les nécropoles de la cité antique sont assez difficiles à reconnaître sur le site actuel, les seuls vestiges relativement significatifs découverts et encore visibles étant un certain nombre de tombes puniques présentes en particulier dans le parc des thermes d'Antonin et sur le flanc sud de la colline de Byrsa.» [fr/Site archéologique de Carthage](https://fr.wikipedia.org/w/index.php?title=Site_arch%C3%A9ologique_de_Carthage&oldid=241377862)
-- **بالـ3D:** لسا ما انبنى
+- **بالـ3D:** صفوف القبور متخيّلة.
 
 ## P53 · مقبرة دويمس
 
@@ -1387,7 +1387,7 @@ Cemetery of Douimès · *nécropole de Douïmès* · مقبرة · مش معرو
 - **المواد:** دوّرت وما لقيت
 - **الألوان:** دوّرت وما لقيت
 - **الباقي اليوم:** دوّرت وما لقيت
-- **بالـ3D:** لسا ما انبنى
+- **بالـ3D:** صفوف القبور متخيّلة.
 
 ## P54 · مقبرة تل المسرح
 
@@ -1410,7 +1410,7 @@ Cemetery of the theatre hill · *nécropole de la colline du théâtre* · مق�
 - **المواد:** دوّرت وما لقيت
 - **الألوان:** دوّرت وما لقيت
 - **الباقي اليوم:** دوّرت وما لقيت
-- **بالـ3D:** لسا ما انبنى
+- **بالـ3D:** صفوف القبور متخيّلة.
 
 ## P55 · مقبرة تل الأوديون
 
@@ -1434,7 +1434,7 @@ Cemetery of the Odeon hill · *nécropole de la colline de l'odéon* · مقبر
 - **المواد:** دوّرت وما لقيت
 - **الألوان:** دوّرت وما لقيت
 - **الباقي اليوم:** دوّرت وما لقيت
-- **بالـ3D:** لسا ما انبنى
+- **بالـ3D:** صفوف القبور متخيّلة.
 
 ## P56 · مقبرة الكهنة (سانت مونيك)
 
@@ -1463,7 +1463,7 @@ Cemetery of the Rabs (Sainte-Monique) · *nécropole des Rabs* · مقبرة · 
 - **الألوان:** دوّرت وما لقيت
 - **الباقي اليوم:** الموقع ما عاد موجود، انبنى فوقه  
   «The archaeological site of the necropolis no longer exists in the early 21st century, as extensive urban development [fr], including the construction of the presidential palace along the coast, has altered the area.» [en/Necropolis of the Rabs](https://en.wikipedia.org/wiki/Necropolis_of_the_Rabs)
-- **بالـ3D:** لسا ما انبنى
+- **بالـ3D:** وجه الأرض متخيّل. الغرف تحت الأرض مش مرسومة.
 
 ## P57 · مقبرة أرض الخرائب
 
@@ -1489,7 +1489,7 @@ Cemetery of Ard el-Khéraïb · *nécropole d'Ard el-Khéraïb* · مقبرة ·
 - **المواد:** دوّرت وما لقيت
 - **الألوان:** دوّرت وما لقيت
 - **الباقي اليوم:** دوّرت وما لقيت
-- **بالـ3D:** لسا ما انبنى
+- **بالـ3D:** صفوف القبور متخيّلة.
 
 ## P58 · مقبرة أرض المرالي
 
@@ -1512,7 +1512,7 @@ Cemetery of Ard el-Mourali · *nécropole d'Ard el-Mourali* · مقبرة · م�
 - **المواد:** دوّرت وما لقيت
 - **الألوان:** دوّرت وما لقيت
 - **الباقي اليوم:** دوّرت وما لقيت
-- **بالـ3D:** لسا ما انبنى
+- **بالـ3D:** مش مرسومة لحالها: حدّ مقبرة أرض الخرايب.
 
 ## P59 · قبر يدعملك
 
@@ -1535,7 +1535,7 @@ Tomb of Yada'milk · *tombe de Yada'milk* · مقبرة · مش معروف
 - **المواد:** دوّرت وما لقيت
 - **الألوان:** دوّرت وما لقيت
 - **الباقي اليوم:** دوّرت وما لقيت
-- **بالـ3D:** لسا ما انبنى
+- **بالـ3D:** مش مرسوم: القبر تحت الأرض.
 
 ## P60 · سور حصار سكيبيو على البرزخ
 
@@ -1562,7 +1562,7 @@ Scipio's siege wall across the isthmus · *retranchement de Scipion* · حصار
   «En plus des pieux, il fit aussi garnir les fossés de palissades, et le long de celui qui se trouvait face à Carthage, il fit construire un mur de 25 stades de long et de 12 pieds (3.6 mètres) de haut, sans compter les merlons et les tours qui surmontaient le mur à intervalles réguliers. »» [fr/Bataille de Carthage (149 av. J.-C.)](https://fr.wikipedia.org/w/index.php?title=Bataille_de_Carthage_(149_av._J.-C.)&oldid=239631900)
 - **الألوان:** دوّرت وما لقيت
 - **الباقي اليوم:** دوّرت وما لقيت
-- **بالـ3D:** لسا ما انبنى
+- **بالـ3D:** خطّه متخيّل: قدام سور البرزخ بحوالي 250 مترًا.
 
 ## P61 · رصيف سكيبيو لسد الميناء
 
@@ -1586,7 +1586,7 @@ Scipio's mole · *digue de Scipion* · حصار · راح
 - **المواد:** دوّرت وما لقيت
 - **الألوان:** دوّرت وما لقيت
 - **الباقي اليوم:** دوّرت وما لقيت
-- **بالـ3D:** لسا ما انبنى
+- **بالـ3D:** خطّه وعرضه متخيّلين.
 
 ## P62 · الجدار الروماني على الرصيف
 
@@ -1611,7 +1611,7 @@ Roman brick wall on the quay · *mur de briques romain* · حصار · راح
   «Nevertheless, the Romans eventually gained control of the quay and constructed a brick wall as high as the city wall.» [en/Siege of Carthage (Third Punic War)](https://en.wikipedia.org/wiki/Siege_of_Carthage_(Third_Punic_War))
 - **الألوان:** دوّرت وما لقيت
 - **الباقي اليوم:** دوّرت وما لقيت
-- **بالـ3D:** لسا ما انبنى
+- **بالـ3D:** الطول متخيّل. العلو مثل سور المدينة بالنموذج.
 
 ## P63 · معسكرات الحصار الرومانية
 
@@ -1635,7 +1635,7 @@ Roman siege camps of 149-146 BC · *camps romains du siège* · حصار · را
 - **المواد:** دوّرت وما لقيت
 - **الألوان:** دوّرت وما لقيت
 - **الباقي اليوم:** دوّرت وما لقيت
-- **بالـ3D:** لسا ما انبنى
+- **بالـ3D:** شكل المعسكرات وحجمها متخيّلين.
 
 ## P64 · مسرح مذكور في المدينة البونيقية
 
@@ -1658,4 +1658,4 @@ Theatre mentioned in the Punic city · *théâtre punique* · مبنى عام ·
 - **المواد:** دوّرت وما لقيت
 - **الألوان:** دوّرت وما لقيت
 - **الباقي اليوم:** دوّرت وما لقيت
-- **بالـ3D:** لسا ما انبنى
+- **بالـ3D:** مش مرسوم: ما في عنه وصف.

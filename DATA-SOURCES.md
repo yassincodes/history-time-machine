@@ -17,3 +17,8 @@ Single facts looked up on other pages name the page next to the fact, in each fi
 
 ## Picture of the globe
 `site/img/earth.jpg`: NASA Blue Marble, public domain; the copy comes from the npm package three-globe (MIT). `site/img/earth-height.jpg`: the elevation picture from the same package, saved as JPEG. A modern view, whatever the year.
+
+## Carthage: ground, shore and ruins
+- Shore, lagoons and outlines of ruins: Overture Maps 2026-12-16.0, base theme, made from OpenStreetMap (© OpenStreetMap contributors, ODbL). Used in `carthage/data/land.json` and the city files of Carthage.
+- Heights: Terrain Tiles on AWS (Mapzen/Tilezen; SRTM, GMTED and others). Used in `site/cities/carthage.dem`. These are the heights of today.
+- Facts: Wikipedia (CC BY-SA 4.0) and Wikidata (CC0), each with its page and sentence in `carthage/`.
