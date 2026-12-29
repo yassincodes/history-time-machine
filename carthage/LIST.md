@@ -4,81 +4,81 @@
 
 | العصر | خلص | المجموع |
 |---|---|---|
-| البونيقي | 0 | 64 |
+| البونيقي | 64 | 64 |
 | الروماني | 0 | 67 |
 | المسيحي والوندالي والبيزنطي | 0 | 28 |
 | الإسلامي حتى 1881 | 0 | 14 |
 | الحديث | 0 | 26 |
-| **الكل** | **0** | **199** |
+| **الكل** | **64** | **199** |
 
 ## البونيقي
 
 | الرقم | المعلم | النوع | الباقي | المكان | خلص |
 |---|---|---|---|---|---|
-| P01 | النواة الأولى للمدينة الفينيقية · First Phoenician settlement | حي | مش معروف | دوّرت وما لقيت |  |
-| P02 | أسوار قرطاج البونيقية · City walls of Punic Carthage | سور | باقي جزء | دوّرت وما لقيت |  |
-| P03 | السور الثلاثي على البرزخ · Triple wall of the isthmus | سور | مش معروف | دوّرت وما لقيت |  |
-| P04 | السور البحري (حي ماغون) · Sea wall (Magon rampart) | سور | باقي جزء | عند P32 |  |
-| P05 | سور قلعة بيرصا · Wall of the Byrsa citadel | سور | راح | عند P06 |  |
-| P06 | تل وقلعة بيرصا · Byrsa hill and citadel | حي | باقي جزء | 36.85222, 10.32389 |  |
-| P07 | الباب البحري (حي ماغون) · Sea gate (Magon quarter) | باب | باقي جزء | عند P32 |  |
-| P08 | «الباب الجديد» في النقش البونيقي · "New Gate" of the Punic inscription | باب | مش معروف | دوّرت وما لقيت |  |
-| P09 | الباب الذي أخذه سكيبيو سنة 147 ق.م · Gate taken by Scipio in 147 BC (Megara side) | باب | راح | دوّرت وما لقيت |  |
-| P10 | باب صغير أخذه مانكينوس · Sally port taken by Mancinus | باب | راح | دوّرت وما لقيت |  |
-| P11 | الميناء الحربي الدائري · Military harbour (circular cothon) | ميناء | باقي جزء | 36.84581, 10.32615 |  |
-| P12 | جزيرة الأميرالية · Admiralty island | ميناء | باقي جزء | 36.84502, 10.32551 |  |
-| P13 | برج أمير البحر · Admiral's pavilion (navarch's tower) | ميناء | راح | عند P12 |  |
-| P14 | أحواض السفن الحربية المسقوفة · Ship sheds | ميناء | باقي جزء | عند P11 |  |
-| P15 | الميناء التجاري المستطيل · Commercial harbour (rectangular) | ميناء | باقي جزء | 36.84161, 10.32496 |  |
-| P16 | مدخل الميناء بسلاسل الحديد · Harbour entrance with iron chains | ميناء | راح | 36.83730, 10.32360 |  |
-| P17 | رباعي فالب (رصيف التفريغ) · Falbe's quadrilateral (choma) | ميناء | مش معروف | عند P15 |  |
-| P18 | القناة القديمة قبل الموانئ · Early channel through the harbour area | ميناء | مش معروف | عند P15 |  |
-| P19 | المخرج الجديد للميناء سنة 147 ق.م · New outlet cut in 147 BC | ميناء | راح | عند P11 |  |
-| P20 | أول ميناء للمدينة (مكانه مجهول) · First harbour of the city (place unknown) | ميناء | راح | دوّرت وما لقيت |  |
-| P21 | رباعي روكفوي · Roquefeuil's quadrilateral | ميناء | مش معروف | عند R22 |  |
-| P22 | الساحة العامة (الأغورا) · Agora (main square) | ساحة | راح | دوّرت وما لقيت |  |
-| P23 | مجلس الشيوخ · Senate house | مبنى عام | راح | عند P22 |  |
-| P24 | معبد أشمون · Temple of Eshmun | معبد | راح | عند P06 |  |
-| P25 | درج الستين درجة · Stairway of sixty steps | معبد | راح | عند P24 |  |
-| P26 | معبد أبولو قرب الساحة · Temple of Apollo (by the agora) | معبد | راح | عند P22 |  |
-| P27 | معبد تانيت على منحدر بيرصا الصغرى · Temple of Tanit on the lesser Byrsa | معبد | راح | دوّرت وما لقيت |  |
-| P28 | معبد ديميتر وكوري · Temple of Demeter and Kore | معبد | راح | دوّرت وما لقيت |  |
-| P29 | معبد كارتون الصغير في صلامبو · Carton chapel in Salammbô | معبد | مش معروف | دوّرت وما لقيت |  |
-| P30 | توفة صلامبو · Tophet of Salammbô | توفة | باقي جزء | 36.84125, 10.32266 |  |
-| P31 | معبد سنتاس الصغير · Cintas chapel | توفة | مش معروف | عند P30 |  |
-| P32 | حي ماغون · Magon quarter | حي | باقي جزء | 36.85128, 10.33115 |  |
-| P33 | حي حنبعل على منحدر بيرصا · Hannibal quarter (Byrsa slope) | حي | باقي جزء | 36.85235, 10.32397 |  |
-| P34 | حي ديدون (عليسة) · Dido quarter | حي | باقي جزء | 36.85074, 10.32864 |  |
-| P35 | بئر مسعودة · Bir Messaouda | حي | باقي جزء | 36.84930, 10.32830 |  |
-| P36 | ميغارا، ضاحية البساتين · Megara, the garden suburb | حي | راح | دوّرت وما لقيت |  |
-| P37 | بيت الأعمدة في حي ماغون · Peristyle villa of the Magon quarter | بيت | باقي جزء | عند P32 |  |
-| P38 | بيت المربع 4ج في حي حنبعل · House in block 4c, Hannibal quarter | بيت | باقي جزء | عند P33 |  |
-| P39 | الشوارع الثلاثة من الساحة إلى بيرصا · Three avenues from the agora to Byrsa | شارع | راح | دوّرت وما لقيت |  |
-| P40 | شارع التسعة أمتار إلى الباب البحري · Nine-metre street to the sea gate | شارع | باقي جزء | عند P32 |  |
-| P41 | الشارع المذكور في نقش «الباب الجديد» · Street of the "New Gate" inscription | شارع | مش معروف | دوّرت وما لقيت |  |
-| P42 | ورش المعادن · Metal workshops | ورشة | باقي جزء | دوّرت وما لقيت |  |
-| P43 | أفران الفخار · Potters' kilns | ورشة | مش معروف | دوّرت وما لقيت |  |
-| P44 | ورشة القصّار (تجهيز الصوف) · Fuller's shop | ورشة | مش معروف | دوّرت وما لقيت |  |
-| P45 | ورش صبغ الأرجوان · Purple-dye works | ورشة | مش معروف | دوّرت وما لقيت |  |
-| P46 | منشأة النبع البونيقية (ألف جرّة) · Punic spring under the Thousand Amphorae | ماء | مش معروف | عند R40 |  |
-| P47 | صهاريج البيوت · House cisterns | ماء | باقي جزء | عند P33 |  |
-| P48 | مقبرة بيرصا · Cemetery of Byrsa | مقبرة | باقي جزء | عند P06 |  |
-| P49 | قبر شاب بيرصا (أريش) · Tomb of the Young Man of Byrsa | مقبرة | باقي جزء | عند P06 |  |
-| P50 | مقابر الموتى الجماعية (146 ق.م) · Mass graves of 146 BC | مقبرة | راح | عند P06 |  |
-| P51 | مقبرة تل جونو · Cemetery of Juno hill | مقبرة | مش معروف | عند R31 |  |
-| P52 | مقبرة درمش · Cemetery of Dermech | مقبرة | باقي جزء | عند R22 |  |
-| P53 | مقبرة دويمس · Cemetery of Douimès | مقبرة | مش معروف | دوّرت وما لقيت |  |
-| P54 | مقبرة تل المسرح · Cemetery of the theatre hill | مقبرة | مش معروف | عند R20 |  |
-| P55 | مقبرة تل الأوديون · Cemetery of the Odeon hill | مقبرة | باقي جزء | عند R21 |  |
-| P56 | مقبرة الكهنة (سانت مونيك) · Cemetery of the Rabs (Sainte-Monique) | مقبرة | راح | دوّرت وما لقيت |  |
-| P57 | مقبرة أرض الخرائب · Cemetery of Ard el-Khéraïb | مقبرة | مش معروف | دوّرت وما لقيت |  |
-| P58 | مقبرة أرض المرالي · Cemetery of Ard el-Mourali | مقبرة | مش معروف | دوّرت وما لقيت |  |
-| P59 | قبر يدعملك · Tomb of Yada'milk | مقبرة | مش معروف | دوّرت وما لقيت |  |
-| P60 | سور حصار سكيبيو على البرزخ · Scipio's siege wall across the isthmus | حصار | راح | دوّرت وما لقيت |  |
-| P61 | رصيف سكيبيو لسد الميناء · Scipio's mole | حصار | راح | عند P16 |  |
-| P62 | الجدار الروماني على الرصيف · Roman brick wall on the quay | حصار | راح | عند P17 |  |
-| P63 | معسكرات الحصار الرومانية · Roman siege camps of 149-146 BC | حصار | راح | دوّرت وما لقيت |  |
-| P64 | مسرح مذكور في المدينة البونيقية · Theatre mentioned in the Punic city | مبنى عام | مش معروف | دوّرت وما لقيت |  |
+| P01 | النواة الأولى للمدينة الفينيقية · First Phoenician settlement | حي | مش معروف | دوّرت وما لقيت | ✓ |
+| P02 | أسوار قرطاج البونيقية · City walls of Punic Carthage | سور | باقي جزء | دوّرت وما لقيت | ✓ |
+| P03 | السور الثلاثي على البرزخ · Triple wall of the isthmus | سور | مش معروف | دوّرت وما لقيت | ✓ |
+| P04 | السور البحري (حي ماغون) · Sea wall (Magon rampart) | سور | باقي جزء | عند P32 | ✓ |
+| P05 | سور قلعة بيرصا · Wall of the Byrsa citadel | سور | راح | عند P06 | ✓ |
+| P06 | تل وقلعة بيرصا · Byrsa hill and citadel | حي | باقي جزء | 36.85222, 10.32389 | ✓ |
+| P07 | الباب البحري (حي ماغون) · Sea gate (Magon quarter) | باب | باقي جزء | عند P32 | ✓ |
+| P08 | «الباب الجديد» في النقش البونيقي · "New Gate" of the Punic inscription | باب | مش معروف | دوّرت وما لقيت | ✓ |
+| P09 | الباب الذي أخذه سكيبيو سنة 147 ق.م · Gate taken by Scipio in 147 BC (Megara side) | باب | راح | دوّرت وما لقيت | ✓ |
+| P10 | باب صغير أخذه مانكينوس · Sally port taken by Mancinus | باب | راح | دوّرت وما لقيت | ✓ |
+| P11 | الميناء الحربي الدائري · Military harbour (circular cothon) | ميناء | باقي جزء | 36.84581, 10.32615 | ✓ |
+| P12 | جزيرة الأميرالية · Admiralty island | ميناء | باقي جزء | 36.84502, 10.32551 | ✓ |
+| P13 | برج أمير البحر · Admiral's pavilion (navarch's tower) | ميناء | راح | عند P12 | ✓ |
+| P14 | أحواض السفن الحربية المسقوفة · Ship sheds | ميناء | باقي جزء | عند P11 | ✓ |
+| P15 | الميناء التجاري المستطيل · Commercial harbour (rectangular) | ميناء | باقي جزء | 36.84161, 10.32496 | ✓ |
+| P16 | مدخل الميناء بسلاسل الحديد · Harbour entrance with iron chains | ميناء | راح | 36.83730, 10.32360 | ✓ |
+| P17 | رباعي فالب (رصيف التفريغ) · Falbe's quadrilateral (choma) | ميناء | مش معروف | عند P15 | ✓ |
+| P18 | القناة القديمة قبل الموانئ · Early channel through the harbour area | ميناء | مش معروف | عند P15 | ✓ |
+| P19 | المخرج الجديد للميناء سنة 147 ق.م · New outlet cut in 147 BC | ميناء | راح | عند P11 | ✓ |
+| P20 | أول ميناء للمدينة (مكانه مجهول) · First harbour of the city (place unknown) | ميناء | راح | دوّرت وما لقيت | ✓ |
+| P21 | رباعي روكفوي · Roquefeuil's quadrilateral | ميناء | مش معروف | عند R22 | ✓ |
+| P22 | الساحة العامة (الأغورا) · Agora (main square) | ساحة | راح | دوّرت وما لقيت | ✓ |
+| P23 | مجلس الشيوخ · Senate house | مبنى عام | راح | عند P22 | ✓ |
+| P24 | معبد أشمون · Temple of Eshmun | معبد | راح | عند P06 | ✓ |
+| P25 | درج الستين درجة · Stairway of sixty steps | معبد | راح | عند P24 | ✓ |
+| P26 | معبد أبولو قرب الساحة · Temple of Apollo (by the agora) | معبد | راح | عند P22 | ✓ |
+| P27 | معبد تانيت على منحدر بيرصا الصغرى · Temple of Tanit on the lesser Byrsa | معبد | راح | دوّرت وما لقيت | ✓ |
+| P28 | معبد ديميتر وكوري · Temple of Demeter and Kore | معبد | راح | دوّرت وما لقيت | ✓ |
+| P29 | معبد كارتون الصغير في صلامبو · Carton chapel in Salammbô | معبد | مش معروف | دوّرت وما لقيت | ✓ |
+| P30 | توفة صلامبو · Tophet of Salammbô | توفة | باقي جزء | 36.84125, 10.32266 | ✓ |
+| P31 | معبد سنتاس الصغير · Cintas chapel | توفة | مش معروف | عند P30 | ✓ |
+| P32 | حي ماغون · Magon quarter | حي | باقي جزء | 36.85128, 10.33115 | ✓ |
+| P33 | حي حنبعل على منحدر بيرصا · Hannibal quarter (Byrsa slope) | حي | باقي جزء | 36.85235, 10.32397 | ✓ |
+| P34 | حي ديدون (عليسة) · Dido quarter | حي | باقي جزء | 36.85074, 10.32864 | ✓ |
+| P35 | بئر مسعودة · Bir Messaouda | حي | باقي جزء | 36.84930, 10.32830 | ✓ |
+| P36 | ميغارا، ضاحية البساتين · Megara, the garden suburb | حي | راح | دوّرت وما لقيت | ✓ |
+| P37 | بيت الأعمدة في حي ماغون · Peristyle villa of the Magon quarter | بيت | باقي جزء | عند P32 | ✓ |
+| P38 | بيت المربع 4ج في حي حنبعل · House in block 4c, Hannibal quarter | بيت | باقي جزء | عند P33 | ✓ |
+| P39 | الشوارع الثلاثة من الساحة إلى بيرصا · Three avenues from the agora to Byrsa | شارع | راح | دوّرت وما لقيت | ✓ |
+| P40 | شارع التسعة أمتار إلى الباب البحري · Nine-metre street to the sea gate | شارع | باقي جزء | عند P32 | ✓ |
+| P41 | الشارع المذكور في نقش «الباب الجديد» · Street of the "New Gate" inscription | شارع | مش معروف | دوّرت وما لقيت | ✓ |
+| P42 | ورش المعادن · Metal workshops | ورشة | باقي جزء | دوّرت وما لقيت | ✓ |
+| P43 | أفران الفخار · Potters' kilns | ورشة | مش معروف | دوّرت وما لقيت | ✓ |
+| P44 | ورشة القصّار (تجهيز الصوف) · Fuller's shop | ورشة | مش معروف | دوّرت وما لقيت | ✓ |
+| P45 | ورش صبغ الأرجوان · Purple-dye works | ورشة | مش معروف | دوّرت وما لقيت | ✓ |
+| P46 | منشأة النبع البونيقية (ألف جرّة) · Punic spring under the Thousand Amphorae | ماء | مش معروف | عند R40 | ✓ |
+| P47 | صهاريج البيوت · House cisterns | ماء | باقي جزء | عند P33 | ✓ |
+| P48 | مقبرة بيرصا · Cemetery of Byrsa | مقبرة | باقي جزء | عند P06 | ✓ |
+| P49 | قبر شاب بيرصا (أريش) · Tomb of the Young Man of Byrsa | مقبرة | باقي جزء | عند P06 | ✓ |
+| P50 | مقابر الموتى الجماعية (146 ق.م) · Mass graves of 146 BC | مقبرة | راح | عند P06 | ✓ |
+| P51 | مقبرة تل جونو · Cemetery of Juno hill | مقبرة | مش معروف | عند R31 | ✓ |
+| P52 | مقبرة درمش · Cemetery of Dermech | مقبرة | باقي جزء | عند R22 | ✓ |
+| P53 | مقبرة دويمس · Cemetery of Douimès | مقبرة | مش معروف | دوّرت وما لقيت | ✓ |
+| P54 | مقبرة تل المسرح · Cemetery of the theatre hill | مقبرة | مش معروف | عند R20 | ✓ |
+| P55 | مقبرة تل الأوديون · Cemetery of the Odeon hill | مقبرة | باقي جزء | عند R21 | ✓ |
+| P56 | مقبرة الكهنة (سانت مونيك) · Cemetery of the Rabs (Sainte-Monique) | مقبرة | راح | دوّرت وما لقيت | ✓ |
+| P57 | مقبرة أرض الخرائب · Cemetery of Ard el-Khéraïb | مقبرة | مش معروف | دوّرت وما لقيت | ✓ |
+| P58 | مقبرة أرض المرالي · Cemetery of Ard el-Mourali | مقبرة | مش معروف | دوّرت وما لقيت | ✓ |
+| P59 | قبر يدعملك · Tomb of Yada'milk | مقبرة | مش معروف | دوّرت وما لقيت | ✓ |
+| P60 | سور حصار سكيبيو على البرزخ · Scipio's siege wall across the isthmus | حصار | راح | دوّرت وما لقيت | ✓ |
+| P61 | رصيف سكيبيو لسد الميناء · Scipio's mole | حصار | راح | عند P16 | ✓ |
+| P62 | الجدار الروماني على الرصيف · Roman brick wall on the quay | حصار | راح | عند P17 | ✓ |
+| P63 | معسكرات الحصار الرومانية · Roman siege camps of 149-146 BC | حصار | راح | دوّرت وما لقيت | ✓ |
+| P64 | مسرح مذكور في المدينة البونيقية · Theatre mentioned in the Punic city | مبنى عام | مش معروف | دوّرت وما لقيت | ✓ |
 
 ## الروماني
 

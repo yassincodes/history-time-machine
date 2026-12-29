@@ -78,7 +78,6 @@ def load():
                 if m.group(2): cur['wikidata'] = m.group(2)
                 cur['done'] = bool(m.group(3)); continue
             k, _, r = l.partition(':'); k = k.strip()
-            if k == 'imagined': cur['imagined'] = r.strip(); continue
             if k == 'name':
                 lang, v, pk, fr = [x.strip() for x in r.split('~', 3)]; s = sentence(pk, fr, w)
                 if s: cur.setdefault('morenames', []).append(dict(lang=lang, name=v, **s))
@@ -88,6 +87,11 @@ def load():
             if len(p) != 3: errs.append(f'{w}: need value ~ page ~ words'); continue
             s = sentence(p[1], p[2], w)
             if s: cur['facts'].append(dict(field=k, value=p[0], **s))
+    if os.path.exists(R + 'data/models.txt'):
+        for n, l in lines('models.txt'):
+            i, _, r = l.partition(':')
+            if i.strip() not in L: errs.append(f'models.txt:{n}: {i}')
+            else: L[i.strip()]['imagined'] = r.strip()
     for x in L.values():
         if x.get('wikidata'): x['wdnames'] = WD.get(x['wikidata'], {}).get('names', {})
     return L
