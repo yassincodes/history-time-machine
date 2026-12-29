@@ -76,6 +76,9 @@ T = lambda a, b, s, **k: {'from': a, 'to': b, 'state': s, **k}
 def lm(model, p, rot=G, a=BC, b=LAST, **k): return {'model': model, 'x': round(p[0], 1), 'z': round(p[1], 1), 'rot': round(rot, 4), 'from': a, 'to': b, **k}
 def ruined(y, **k): return [T(y, LAST, 'ruin', **k)]
 AM = (-907, -705)
+DA = math.atan2(129, -76)                                            # B01: from the apse to the court, north-east
+def dp(x, z): return (round(534 + x * math.cos(DA) + z * math.sin(DA), 1), round(-1294 - x * math.sin(DA) + z * math.cos(DA), 1))
+def dm(up, u): return (round(630 + V[0] * up + U[0] * u, 1), round(-585 + V[1] * up + U[1] * u, 1))   # metres up the cardo and towards the sea from Dermech I
 landmarks = [
   # R03, R04, R05, R08, R09, R10, R11, R13, R15
   lm('carthage2_forum', O, y=57.5, blend=20, lh=12, name='Byrsa forum', info='The Romans cut off the top of the hill and held the earth with great walls. On the platform, about 160 metres wide, lay two paved squares of 13,000 and 12,000 square metres with columns around them.',
@@ -132,9 +135,39 @@ landmarks = [
   # R57, R58, R60: the dead outside the city
   lm('carthage2_officiales', (-690, -905), a=60, b=ARAB, name='Cemetery of the officials', info='Workers of the emperor were buried here under small pillars of plaster, with the ashes in urns inside. Two tombs had carved plaster walls.', sure='The pillars and the two tombs are from excavations. The exact spot and the rows are imagined.'),
   lm('carthage2_officiales', (534, -1294), a=60, b=385, w=30, d=22, name='Old cemetery', info='Jars with the dead were placed in a tomb here before the church was built.', sure='Known from excavations. The surface is imagined.'),
-  # the churches keep their old models until their own pass
-  lm('carthage2_damous', (534, -1294), G + math.pi / 2, a=385, blend=14, name='Damous el Karita', info='One of the greatest churches of Africa, outside the walls. It was first 65 by 45 metres with nine aisles.', sure='Size, aisles and place are known. The starting date and the half-round court are estimates.', states=[T(385, 392, 'build'), T(600, ARAB, 'changed', info='In its last form the great church was smaller, with three aisles.', sure='The smaller last form is known. Its date is an estimate.'), T(ARAB, LAST, 'ruin', info='Rows of broken columns mark the great church.')]),
-  lm('carthage2_church', (630, -585), a=540, b=ARAB, name='Dermech basilica', info='A church built from older stones, near the great baths.', sure='The place is known. The year is an estimate.'),
+  # B01, B05, B06, B07, B28: the axis of the great church is measured on the map of the ruins (bearing 60 degrees)
+  lm('carthage2_damous', (534, -1294), DA, y=40, a=390, blend=16, name='Damous el Karita', info='The largest group of churches known in Carthage, outside the walls. The great church was 65 metres long and 45 wide, with nine aisles and columns of green marble. In front lay a half-round court with a fountain and a small chapel shaped like a clover leaf.', sure='Size, direction, aisles and court are from excavations. The heights and the roof over the crossing are imagined.',
+     states=[T(390, 398, 'build'), T(620, ARAB, 'changed', info='In its last form the great church was much smaller, with three aisles and five bays. No one knows why it shrank.', sure='The smaller last form is known. Its date is an estimate.'), T(ARAB, LAST, 'ruin', info='Rows of broken columns mark the great church.')]),
+  lm('carthage2_damous2', dp(43, -34), DA, y=40, a=430, name='Second church of Damous el Karita', info='A smaller church of 36 by 25 metres, with a square baptistery and a six-sided basin of green marble.', sure='The size is from excavations. The exact spot and the date are imagined.', states=ruined(ARAB)),
+  lm('carthage2_hall', dp(-14, -84), DA, y=40, w=24, d=16, a=405, b=ARAB, name='Secretarium', info='In a building between the great church and the round chapel the bishops of Africa met for their councils.', sure='That it stood between the two is known. Its form is imagined.'),
+  lm('carthage2_graves', dp(-44, 10), DA, a=390, w=30, d=84, fill=.55, seed=18, name='Christian cemetery', info='Thousands of people were buried around and inside the church. By 1892 about 14,000 pieces of their inscriptions had been found.', sure='The number is from excavations. The rows of graves are imagined.'),
+  lm('carthage2_graves', dp(0, 108), DA, a=390, w=60, d=24, fill=.45, seed=19),
+  # B02
+  lm('carthage2_tholos', (437, -1250), DA, a=400, blend=8, name='Rotunda of Damous el Karita', info='Two stairs led down to a round room under the ground, 9 metres wide, with 16 columns of pink marble. Pilgrims may have visited the grave of a martyr here. Above stood a round building with a passage around it.', sure='The room under the ground is known. The upper building is drawn from proposals of scholars.', states=[T(400, 405, 'build'), T(ARAB, LAST, 'ruin')]),
+  # B08, B23
+  lm('carthage2_crypt', (1107, -1568), math.pi / 2, w=6, d=9, a=370, b=390, name='Chapel of Saint Cyprian', info='Augustine writes that his mother Monica spent a night in a place of Saint Cyprian by the sea, when he left for Rome in 383.', sure='The visit is known from his book. That it was here is likely. The form of the chapel is imagined.'),
+  lm('carthage2_church', (1107, -1568), math.pi / 2, a=390, w=35.55, d=71.3, nw=11.2, k=3, bays=14, ap=4.8, court=26, h=6.4, up=5.8, blend=12, lh=17, name='Basilica of Saint Cyprian', info='A great church above the sea, outside the walls. With its apse it was 81 metres long and 35.5 metres wide. The columns came from older buildings, and a court with columns lay in front.', sure='Size and place are from excavations. The name is likely but not proven. One study counts seven aisles, another five.', states=[T(390, 396, 'build'), T(ARAB, LAST, 'ruin')]),
+  # B09, B10, B11, B12
+  lm('carthage2_dermech', (630, -585), LANDW, a=430, name='Dermech basilica', info='A church with five aisles, 35.5 by 21 metres. Every column was taken from an older building, so they have many colours. The door was on the long south side.', sure='The plan, size and place are known. Sources date it between the late 4th and the 6th century.',
+     states=[T(430, 550, 'whole'), T(550, ARAB, 'changed', info='In late Byzantine times a baptistery with a basin of white marble and a small chapel were added on the north side.', sure='The rooms and their sizes are known. The year is an estimate.'), T(ARAB, LAST, 'ruin', info='The church burned. The digger believed it happened in 698.')]),
+  lm('carthage2_church', dm(66, -8), LANDW, a=480, w=18, d=30, nw=9.8, k=1, bays=7, ap=3.6, h=5.6, up=4.4, mat='rubble', col='#dcc6a0', name='Second Dermech church', info='A church with three aisles and floors with patterns and birds.', sure='Width, nave and aisles are measured. The length is 20 or 30 metres. The exact spot is imagined.', states=ruined(ARAB, seed=6)),
+  lm('carthage2_church', uv(735, 748), G, a=520, w=17.5, d=46.5, nw=8.6, k=1, bays=11, ap=3.4, ap2=1, h=5.4, up=4.2, mat='rubble', col='#dcc6a0', name='Third Dermech church', info='A long narrow building with an apse at both ends, north-west of the baths. It may have been two grave chapels facing each other.', sure='The size is known. The exact spot and the date are imagined.', states=ruined(ARAB, seed=7)),
+  # B13, B14, B15
+  lm('carthage2_church', (14, 122), G, a=385, b=540, w=20, d=30, nw=9, k=1, bays=7, name='Church with columns', info='A church of the late 4th century stood here before the larger one.', sure='The church is known. Its size and form are imagined.'),
+  lm('carthage2_church', (14, 122), G, a=540, w=25, d=36, nw=9.4, k=2, bays=8, ap2=1, name='Carthagenna church', info='A church of the 6th century with five aisles, two apses and a baptistery.', sure='The place, the aisles and the two apses are known. Its size is imagined.', states=[T(540, 546, 'build'), T(ARAB, LAST, 'ruin', seed=8)]),
+  lm('carthage2_villa', (-18, 92), SOUTH, a=370, name='House of the Greek Charioteers', info='A house around a court with columns. Its mosaic shows four chariot drivers with Greek names, one for each team: blue, white, green and red.', sure='The house and mosaic are known. Its upper parts and exact spot are imagined.', states=ruined(600)),
+  # B16, B17, B18
+  lm('carthage2_crypt', (900, -1010), G, a=586, w=3, d=6.6, name='Chapel of Asterius', info='A small grave chapel cut partly into the rock, 6.6 by 3 metres. In 1951 it was moved to the park of the Antonine Baths.', sure='The size is known, and that it stood on this plateau. The exact spot is imagined.', states=ruined(ARAB)),
+  lm('carthage2_crypt', uv(690, 585), LANDW, a=560, w=4, d=6.5, name='Chapel of Redemptus', info='A small plain grave chapel, 6.5 by 4 metres, with the name of Redemptus.', sure='The size is known. The date and the exact spot are imagined.', states=ruined(ARAB)),
+  lm('carthage2_monastery', dm(64, 44), LANDW, a=540, name='Monastery of Saint Stephen', info='A monastery north of the Dermech church. It was lost when the railway was built.', sure='Only its place is known. Its form and date are imagined.', states=ruined(ARAB)),
+  # B19
+  lm('carthage2_church', (-518, 683), G, a=420, w=22, d=36, nw=9, k=1, bays=8, name='Bir el Knissia', info='A church stood here in the south of the city.', sure='The place is registered. Its form, size and dates are imagined.', states=ruined(ARAB, seed=12)),
+  # B24, B25
+  lm('carthage2_huts', (376, -867), 0, a=VAN + 5, b=ARAB, w=22, d=20, n=6, seed=4, name='Homes in the theatre', info='After the Vandals ruined the theatre and the odeon, poor people lived in the ruins.', sure='Known from excavations. The huts are imagined.'),
+  lm('carthage2_huts', (480, -1013), 0, a=VAN + 5, b=ARAB, w=20, d=18, n=5, seed=5),
+  lm('carthage2_graves', (-1060, -66), .698, a=600, b=ARAB, w=22, d=80, poor=1, fill=.4, seed=21, name='Graves in the circus', info='In the 7th century poor people lived in the empty race track and buried their dead there. The bones show hunger.', sure='Known from excavations. The exact spots are imagined.'),
+  # B27
+  lm('carthage2_villa', (960, -985), SOUTH, a=440, name='House of the Lady of Carthage', info='A rich house on the Sayda hill. The famous mosaic of the Lady of Carthage was found here in 1953.', sure='The hill and the mosaic are known. The exact spot and the house are imagined.', states=ruined(ARAB)),
 ]
 RF = lambda x, z, w, dd, n, seed, a, b, **k: lm('carthage2_ruinfield', (x, z), 0, a=a, b=b, w=w, d=dd, n=n, seed=seed, **k)
 landmarks += [  # what was left of the Punic city, until the new one grew over it
@@ -191,7 +224,8 @@ spec = {
     'Byrsa cut flat for the forum, about 160 metres wide, with two squares and a temple of 26 by 57 metres',
     'The Antonine Baths, the theatre, the odeon, the amphitheatre, the circus and both groups of cisterns stand where they were found, at their real size',
     'The round harbour with a temple and an eight-sided building on its island, and the merchant harbour',
-    'The wall of 425 and the conquest of 698'],
+    'The wall of 425 and the conquest of 698',
+    'The churches of Damous el Karita, Saint Cyprian and Dermech stand where they were found, with their real plans and sizes'],
   'guess': [
     'Ordinary houses, their colours and heights. How far the city reached at each time',
     'Where the halls stood on the forum, and how high all great buildings were above their floors',
@@ -199,8 +233,9 @@ spec = {
     'The temple of Juno Caelestis: its place was never found',
     'The upper parts of the villas, the hall with columns and the round monument',
     'The line of the wall of 425, except near the church of Damous el Karita',
+    'The heights and roofs of the churches. The size of the Carthagenna church, and the whole form of Bir el Knissia and of the monastery of Saint Stephen',
     'How ruined each building was in a given year, and the small village after 698'],
-  'sources': [['Roman Carthage', 'https://en.wikipedia.org/wiki/Roman_Carthage'], ['Site archéologique de Carthage', 'https://fr.wikipedia.org/wiki/Site_arch%C3%A9ologique_de_Carthage'], ['Byrsa', 'https://fr.wikipedia.org/wiki/Byrsa'], ['Baths of Antoninus', 'https://en.wikipedia.org/wiki/Baths_of_Antoninus'], ['Amphithéâtre de Carthage', 'https://fr.wikipedia.org/wiki/Amphith%C3%A9%C3%A2tre_de_Carthage'], ['Carthage Circus Mosaic', 'https://en.wikipedia.org/wiki/Carthage_Circus_Mosaic'], ['Zaghouan Aqueduct', 'https://en.wikipedia.org/wiki/Zaghouan_Aqueduct'], ['Shore, lagoons and ruins: © OpenStreetMap contributors, Overture Maps', 'https://overturemaps.org/'], ['Heights: Terrain Tiles', 'https://registry.opendata.aws/terrain-tiles/']],
+  'sources': [['Roman Carthage', 'https://en.wikipedia.org/wiki/Roman_Carthage'], ['Site archéologique de Carthage', 'https://fr.wikipedia.org/wiki/Site_arch%C3%A9ologique_de_Carthage'], ['Byrsa', 'https://fr.wikipedia.org/wiki/Byrsa'], ['Baths of Antoninus', 'https://en.wikipedia.org/wiki/Baths_of_Antoninus'], ['Amphithéâtre de Carthage', 'https://fr.wikipedia.org/wiki/Amphith%C3%A9%C3%A2tre_de_Carthage'], ['Carthage Circus Mosaic', 'https://en.wikipedia.org/wiki/Carthage_Circus_Mosaic'], ['Basilique de Damous El Karita', 'https://fr.wikipedia.org/wiki/Basilique_de_Damous_El_Karita'], ['Basilica of Saint-Cyprien', 'https://en.wikipedia.org/wiki/Basilica_of_Saint-Cyprien'], ['Basilica of Dermech I', 'https://en.wikipedia.org/wiki/Basilica_of_Dermech_I'], ['Zaghouan Aqueduct', 'https://en.wikipedia.org/wiki/Zaghouan_Aqueduct'], ['Shore, lagoons and ruins: © OpenStreetMap contributors, Overture Maps', 'https://overturemaps.org/'], ['Heights: Terrain Tiles', 'https://registry.opendata.aws/terrain-tiles/']],
 }
 if __name__ == '__main__':
     json.dump(spec, open(R + 'site/cities/carthage2.json', 'w'), ensure_ascii=False, separators=(',', ':'))

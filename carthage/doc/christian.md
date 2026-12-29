@@ -53,7 +53,7 @@ Damous El Karita basilica · *basilique de Damous El Karita* · كنيسة · ب
   «L'élément le plus massif du complexe est une église à neuf (puis onze) nefs, dont la plus large mesure 12.80 mètres et onze travées dont les piliers sont à chapiteaux corinthiens, les fûts des colonnes en marbre vert et les chapiteaux et bases en marbre blanc.» [fr/Basilique de Damous El Karita](https://fr.wikipedia.org/w/index.php?title=Basilique_de_Damous_El_Karita&oldid=240911334)
 - **الباقي اليوم:** البقايا مش مبهرة لأن التنقيب شال أغلبها  
   «Les recherches archéologiques qui ont eu lieu afin de trouver tombeaux et inscriptions paléochrétiennes ont dépouillé le monument de la majeure partie de son matériel, ce qui explique pourquoi ses vestiges actuels ne sont guère impressionnants.» [fr/Basilique de Damous El Karita](https://fr.wikipedia.org/w/index.php?title=Basilique_de_Damous_El_Karita&oldid=240911334)
-- **بالـ3D:** لسا ما انبنى
+- **بالـ3D:** العلو، والسقف فوق التقاطع، وسنة 390 للبداية متخيّلين. الشكل الأخير الصغير مرسوم من حوالي 620، والسنة تقدير.
 
 ## B02 · القاعة المستديرة في داموس الكريطة
 
@@ -92,7 +92,7 @@ Rotunda of Damous El Karita · *rotonde de Damous El Karita* · كنيسة · ب
   «La crypte contenait seize colonnes de marbre rose, hautes de 3.45 mètres et distantes l'une de l'autre de 1.60 mètre, ainsi que des niches.» [fr/Basilique de Damous El Karita](https://fr.wikipedia.org/w/index.php?title=Basilique_de_Damous_El_Karita&oldid=240911334)
 - **الباقي اليوم:** عمود واحد كان سليم، والباقي وقّفوه المنقبين  
   «Une seule colonne était intacte, les autres ayant été redressées par l'équipe de fouille.» [fr/Basilique de Damous El Karita](https://fr.wikipedia.org/w/index.php?title=Basilique_de_Damous_El_Karita&oldid=240911334)
-- **بالـ3D:** لسا ما انبنى
+- **بالـ3D:** الغرفة تحت الأرض مش مرسومة من جوّا. المبنى اللي فوقها مرسوم حسب اقتراح الباحثين، وعلوه متخيّل.
 
 ## B03 · بازيليكا ماجوروم (مسيدفة)
 
@@ -128,7 +128,7 @@ Basilica Majorum (Mcidfa) · *basilica Majorum* · كنيسة · باقي جزء
 - **الألوان:** دوّرت وما لقيت
 - **الباقي اليوم:** بقايا أعمدة وكم حيط  
   «Surcreusé par les fouilles, il ne présente plus que des fûts de colonnes et quelques murs subsistants, peu impressionnants.» [fr/Basilique Majorum](https://fr.wikipedia.org/w/index.php?title=Basilique_Majorum&oldid=241678189)
-- **بالـ3D:** لسا ما انبنى
+- **بالـ3D:** مش مرسومة: برّا حدود المشهد (حوالي 200 متر شمال الحد).
 
 ## B04 · مزار الشهداء في ماجوروم
 
@@ -154,7 +154,7 @@ Confession of the martyrs, Majorum · *Confession des martyrs* · كنيسة · 
 - **الألوان:** دوّرت وما لقيت
 - **الباقي اليوم:** الوحيد الباقي من الكنيسة، وهو إعادة بناء  
   «Il ne subsiste que la reconstruction datée des années 1930 à l'identique d'un élément du site, la Confession des martyrs munie de deux escaliers latéraux.» [fr/Basilique Majorum](https://fr.wikipedia.org/w/index.php?title=Basilique_Majorum&oldid=241678189)
-- **بالـ3D:** لسا ما انبنى
+- **بالـ3D:** مش مرسوم: جزء من B03.
 
 ## B05 · الكنيسة الثانية في داموس الكريطة
 
@@ -182,7 +182,7 @@ Second church of Damous El Karita · *seconde église* · كنيسة · باقي
   «Au sud se trouve une seconde église plus petite (35.75 mètres sur 24,55) avec un baptistère carré à cuve hexagonale en marbre vert, très mal conservé, même si Delattre signale trois degrés sur ses côtés ; ce baptistère est inclus dans les fondations des colonnades.» [fr/Basilique de Damous El Karita](https://fr.wikipedia.org/w/index.php?title=Basilique_de_Damous_El_Karita&oldid=240911334)
 - **الباقي اليوم:** المعمودية حالتها سيئة كثير  
   «Au sud se trouve une seconde église plus petite (35.75 mètres sur 24,55) avec un baptistère carré à cuve hexagonale en marbre vert, très mal conservé, même si Delattre signale trois degrés sur ses côtés ; ce baptistère est inclus dans les fondations des colonnades.» [fr/Basilique de Damous El Karita](https://fr.wikipedia.org/w/index.php?title=Basilique_de_Damous_El_Karita&oldid=240911334)
-- **بالـ3D:** لسا ما انبنى
+- **بالـ3D:** المكان الدقيق والسنة والعلو متخيّلين؛ المقاس حقيقي.
 
 ## B06 · المصلى الثلاثي في داموس الكريطة
 
@@ -208,7 +208,7 @@ Trefoil chapel of Damous El Karita · *chapelle tréflée, trifolium* · كني�
 - **الألوان:** دوّرت وما لقيت
 - **الباقي اليوم:** القبر اللي جوّاه ما ضل منه إلا القليل  
   «Cette chapelle a abrité une tombe dont peu d'éléments subsistent.» [fr/Basilique de Damous El Karita](https://fr.wikipedia.org/w/index.php?title=Basilique_de_Damous_El_Karita&oldid=240911334)
-- **بالـ3D:** لسا ما انبنى
+- **بالـ3D:** شكل النفل معروف، ومقاسه وقبابه متخيّلين.
 
 ## B07 · قاعة المجامع (السكريتاريوم)
 
@@ -232,7 +232,7 @@ Secretarium of Damous El Karita · *secretarium* · كنيسة · باقي جز�
 - **المواد:** دوّرت وما لقيت
 - **الألوان:** دوّرت وما لقيت
 - **الباقي اليوم:** دوّرت وما لقيت
-- **بالـ3D:** لسا ما انبنى
+- **بالـ3D:** بناية بسيطة متخيّلة؛ معروف بس إنها بين الكنيسة والقاعة المستديرة.
 
 ## B08 · بازيليكا القديس قبريانوس
 
@@ -292,7 +292,7 @@ Basilica of Saint Cyprian · *basilique de Saint-Cyprien* · كنيسة · با�
 - **الألوان:** دوّرت وما لقيت
 - **الباقي اليوم:** بقايا قليلة وصعبة القراية  
   «The current remains are meager and difficult to interpret, due to untimely interventions at the 1930 Carthage Eucharistic congress.» [en/Basilica of Saint-Cyprien](https://en.wikipedia.org/wiki/Basilica_of_Saint-Cyprien)
-- **بالـ3D:** لسا ما انبنى
+- **بالـ3D:** العلو وساحة الأعمدة متخيّلين بمقاسهم. مرسومة بسبع أروقة (في رقم ثاني: خمسة).
 
 ## B09 · بازيليكا درمش الأولى (دويمس)
 
@@ -335,7 +335,7 @@ Dermech I basilica (Douimès) · *basilique de Dermech I* · كنيسة · با�
   «Les colonnes et chapiteaux sont issus de réemploi, et de type et de couleurs très divers,.» [fr/Basilique de Dermech I](https://fr.wikipedia.org/w/index.php?title=Basilique_de_Dermech_I&oldid=235155304)
 - **الباقي اليوم:** من أحسن كنائس قرطاج حفظًا  
   «Au début des années 2000, elle est considérée selon les spécialistes comme l'une des églises les mieux conservées de Carthage.» [fr/Basilique de Dermech I](https://fr.wikipedia.org/w/index.php?title=Basilique_de_Dermech_I&oldid=235155304)
-- **بالـ3D:** لسا ما انبنى
+- **بالـ3D:** العلو متخيّل. مرسومة من 430 لأن التواريخ مختلفة.
 
 ## B10 · معمودية ومصلى درمش الأولى
 
@@ -370,7 +370,7 @@ Dermech I baptistery and chapel · *baptistère de Dermech I* · كنيسة · �
 - **الألوان:** أبيض وزهري  
   «Le baldaquin était orné de colonnes en marbre rose de Chemtou,.» [fr/Basilique de Dermech I](https://fr.wikipedia.org/w/index.php?title=Basilique_de_Dermech_I&oldid=235155304)
 - **الباقي اليوم:** دوّرت وما لقيت
-- **بالـ3D:** لسا ما انبنى
+- **بالـ3D:** السنة (550) تقدير.
 
 ## B11 · بازيليكا درمش الثانية
 
@@ -399,7 +399,7 @@ Dermech II basilica · *basilique de Dermech II* · كنيسة · باقي جز�
 - **الألوان:** دوّرت وما لقيت
 - **الباقي اليوم:** جزء منها تحت شوارع اليوم  
   «L'édifice est méconnu car une partie se trouve sous les routes modernes et a néanmoins pu être daté du Ve siècle et de l'époque byzantine.» [fr/Basilique de Dermech I](https://fr.wikipedia.org/w/index.php?title=Basilique_de_Dermech_I&oldid=235155304)
-- **بالـ3D:** لسا ما انبنى
+- **بالـ3D:** المكان الدقيق والسنة متخيّلين. مرسومة بطول 30 مترًا.
 
 ## B12 · بازيليكا درمش الثالثة
 
@@ -429,7 +429,7 @@ Dermech III basilica · *basilique de Dermech III* · كنيسة · باقي ج�
 - **الألوان:** دوّرت وما لقيت
 - **الباقي اليوم:** انلقت بحالة سيئة كثير: محرابين وقطع حيطان  
   «La basilique dite Dermech III est située au nord-ouest des thermes d'Antonin, entre le cardo XVII et le mur des latrines, mais a été retrouvée en très mauvais état, avec seulement deux absides et des éléments de murs.» [fr/Basilique de Dermech I](https://fr.wikipedia.org/w/index.php?title=Basilique_de_Dermech_I&oldid=235155304)
-- **بالـ3D:** لسا ما انبنى
+- **بالـ3D:** المكان الدقيق والسنة متخيّلين.
 
 ## B13 · بازيليكا قرطاجنة (درمش البيزنطية)
 
@@ -461,7 +461,7 @@ Carthagenna basilica · *basilique de Carthagenna* · كنيسة · باقي ج�
 - **الألوان:** دوّرت وما لقيت
 - **الباقي اليوم:** الكنيسة والمعمودية باينين بمكانهم جنب المتحف  
   «Sur le site actuel, à Carthage-Dermech, se trouvent un complexe ecclésiastique, avec basilique et baptistère visibles in situ, et le musée stricto sensu.» [fr/Musée paléo-chrétien de Carthage](https://fr.wikipedia.org/w/index.php?title=Mus%C3%A9e_pal%C3%A9o-chr%C3%A9tien_de_Carthage&oldid=240750647)
-- **بالـ3D:** لسا ما انبنى
+- **بالـ3D:** المقاس كله متخيّل (25 × 36 مترًا)؛ الأروقة الخمس والمحرابين حقيقيين.
 
 ## B14 · كنيسة الأعمدة من أواخر القرن الرابع
 
@@ -486,7 +486,7 @@ Columned church of the late 4th century · *bâtiment à colonnes de Carthagenna
 - **المواد:** دوّرت وما لقيت
 - **الألوان:** دوّرت وما لقيت
 - **الباقي اليوم:** دوّرت وما لقيت
-- **بالـ3D:** لسا ما انبنى
+- **بالـ3D:** المقاس والشكل متخيّلين.
 
 ## B15 · بيت سائقي العربات اليونان
 
@@ -514,7 +514,7 @@ House of the Greek Charioteers · *maison des auriges grecs* · بيت · باق
   «Chacun représente une équipe : Euphumos (bleu), Domninos (blanc), Euthumis (vert) et Kephalon (rouge).» [fr/Musée paléo-chrétien de Carthage](https://fr.wikipedia.org/w/index.php?title=Mus%C3%A9e_pal%C3%A9o-chr%C3%A9tien_de_Carthage&oldid=240750647)
 - **الباقي اليوم:** الفسيفساء بالمتحف الصغير بالموقع  
   «Entre autres éléments remarquables, figurent une mosaïque portant des inscriptions grecques, la mosaïque dite des auriges grecs qui donna son nom à la villa où on la trouva, et une statuette représentant Ganymède, découverte brisée dans une citerne, probablement cassée lors de sa mise en place et jetée aussitôt dans le lieu d'où elle est exhumée.» [fr/Site archéologique de Carthage](https://fr.wikipedia.org/w/index.php?title=Site_arch%C3%A9ologique_de_Carthage&oldid=241377862)
-- **بالـ3D:** لسا ما انبنى
+- **بالـ3D:** المكان الدقيق والجزء الفوقاني متخيّلين.
 
 ## B16 · مصلى أستيريوس
 
@@ -553,7 +553,7 @@ Asterius chapel · *chapelle d'Astérius* · كنيسة · باقي جزء
 - **الألوان:** دوّرت وما لقيت
 - **الباقي اليوم:** معاد بناؤه بحديقة الحمامات  
   «The chapel of Asterius, the best preserved but condemned to destruction for the construction of the Lyceum, was relocated; the decorative elements were more precisely replaced in a building of similar plan erected in the archaeological park of Antonin's baths.» [en/Asterius Chapel](https://en.wikipedia.org/wiki/Asterius_Chapel)
-- **بالـ3D:** لسا ما انبنى
+- **بالـ3D:** المكان الدقيق على هضبة صيدا متخيّل؛ المقاس حقيقي.
 
 ## B17 · مصلى ريدمبتوس
 
@@ -581,7 +581,7 @@ Redemptus chapel · *chapelle de Redemptus* · كنيسة · باقي جزء
 - **المواد:** دوّرت وما لقيت
 - **الألوان:** دوّرت وما لقيت
 - **الباقي اليوم:** دوّرت وما لقيت
-- **بالـ3D:** لسا ما انبنى
+- **بالـ3D:** السنة والمكان الدقيق متخيّلين؛ المقاس حقيقي.
 
 ## B18 · دير القديس إسطفانوس
 
@@ -607,7 +607,7 @@ Monastery of Saint Stephen · *monastère Saint-Étienne* · كنيسة · را�
 - **المواد:** دوّرت وما لقيت
 - **الألوان:** دوّرت وما لقيت
 - **الباقي اليوم:** دوّرت وما لقيت
-- **بالـ3D:** لسا ما انبنى
+- **بالـ3D:** الشكل كله متخيّل.
 
 ## B19 · بازيليكا بئر الكنيسية
 
@@ -633,7 +633,7 @@ Bir el Knissia basilica · *basilique de Bir el Knissia* · كنيسة · باق
 - **المواد:** دوّرت وما لقيت
 - **الألوان:** دوّرت وما لقيت
 - **الباقي اليوم:** دوّرت وما لقيت
-- **بالـ3D:** لسا ما انبنى
+- **بالـ3D:** الشكل والمقاس والسنين متخيّلين؛ المكان بس مسجّل.
 
 ## B20 · بازيليكا بئر فتوحة
 
@@ -656,7 +656,7 @@ Bir Ftouha basilica · *basilique de Bir Ftouha* · كنيسة · مش معرو�
 - **المواد:** دوّرت وما لقيت
 - **الألوان:** دوّرت وما لقيت
 - **الباقي اليوم:** دوّرت وما لقيت
-- **بالـ3D:** لسا ما انبنى
+- **بالـ3D:** مش مرسومة: المكان ما لقيناه بالمصادر اللي فتحناها.
 
 ## B21 · بازيليكا ريستيتوتا (الكاتدرائية، مكانها مجهول)
 
@@ -681,7 +681,7 @@ Basilica Perpetua Restituta (cathedral, place unknown) · *Perpetua Restituta* �
 - **المواد:** دوّرت وما لقيت
 - **الألوان:** دوّرت وما لقيت
 - **الباقي اليوم:** دوّرت وما لقيت
-- **بالـ3D:** لسا ما انبنى
+- **بالـ3D:** مش مرسومة: المكان مش معروف.
 
 ## B22 · بازيليكا نوفاروم (مكانها مجهول)
 
@@ -704,7 +704,7 @@ Basilica Novarum (place unknown) · *basilica Novarum* · كنيسة · راح
 - **المواد:** دوّرت وما لقيت
 - **الألوان:** دوّرت وما لقيت
 - **الباقي اليوم:** دوّرت وما لقيت
-- **بالـ3D:** لسا ما انبنى
+- **بالـ3D:** مش مرسومة: المكان مش معروف.
 
 ## B23 · مبنى ليلة القديسة مونيكا
 
@@ -729,7 +729,7 @@ Building where Saint Monica spent the night · *oratoire de sainte Monique* · �
 - **المواد:** دوّرت وما لقيت
 - **الألوان:** دوّرت وما لقيت
 - **الباقي اليوم:** دوّرت وما لقيت
-- **بالـ3D:** لسا ما انبنى
+- **بالـ3D:** مصلى بسيط متخيّل، قبل الكنيسة الكبيرة (370-390).
 
 ## B24 · سكن متأخر داخل خرائب المسرح والأوديون
 
@@ -753,7 +753,7 @@ Vandal and late dwellings in theatre and odeon ruins · *habitat dans les ruines
 - **المواد:** دوّرت وما لقيت
 - **الألوان:** دوّرت وما لقيت
 - **الباقي اليوم:** دوّرت وما لقيت
-- **بالـ3D:** لسا ما انبنى
+- **بالـ3D:** الأكواخ متخيّلة.
 
 ## B25 · قبور متأخرة في السيرك
 
@@ -777,7 +777,7 @@ Late burials in the circus · *sépultures tardives du cirque* · مقبرة · 
 - **المواد:** دوّرت وما لقيت
 - **الألوان:** دوّرت وما لقيت
 - **الباقي اليوم:** دوّرت وما لقيت
-- **بالـ3D:** لسا ما انبنى
+- **بالـ3D:** أماكن القبور متخيّلة.
 
 ## B26 · أعمال الميناء من القرن الرابع إلى السادس
 
@@ -801,7 +801,7 @@ Harbour works of the 4th to 6th centuries · *quais tardifs* · ميناء · م
 - **المواد:** دوّرت وما لقيت
 - **الألوان:** دوّرت وما لقيت
 - **الباقي اليوم:** دوّرت وما لقيت
-- **بالـ3D:** لسا ما انبنى
+- **بالـ3D:** مرسومة بالمينا نفسه (R56) من غير فرق ظاهر.
 
 ## B27 · بيت لوحة «سيدة قرطاج»
 
@@ -831,7 +831,7 @@ Lady of Carthage house · *édifice de la Dame de Carthage* · بيت · مش م
   «Le tableau central est situé dans un cadre sur un fond rouge dans lequel sont alternés des losanges et des cercles, avec également des perles.» [fr/Mosaïque de la Dame de Carthage](https://fr.wikipedia.org/w/index.php?title=Mosa%C3%AFque_de_la_Dame_de_Carthage&oldid=222260352)
 - **الباقي اليوم:** الفسيفساء بمتحف قرطاج  
   «Difficile d'interprétation car issue d'un contexte largement méconnu, l'œuvre, d'une « finesse d'exécution remarquable » selon l'historien de l'art Mohamed Yacoub, est conservée au musée national de Carthage et en constitue l'un des joyaux.» [fr/Mosaïque de la Dame de Carthage](https://fr.wikipedia.org/w/index.php?title=Mosa%C3%AFque_de_la_Dame_de_Carthage&oldid=222260352)
-- **بالـ3D:** لسا ما انبنى
+- **بالـ3D:** البيت كله متخيّل، ومكانه الدقيق على تلة صيدا كمان.
 
 ## B28 · المقبرة المسيحية في داموس الكريطة
 
@@ -856,4 +856,4 @@ Christian cemetery of Damous El Karita · *cimetière chrétien* · كنيسة �
 - **الألوان:** دوّرت وما لقيت
 - **الباقي اليوم:** مقبرة الآباء البيض شمال شرق المبنى  
   «Un cimetière catholique a été placé au nord-est du bâtiment pour abriter les sépultures des pères blancs.» [fr/Basilique de Damous El Karita](https://fr.wikipedia.org/w/index.php?title=Basilique_de_Damous_El_Karita&oldid=240911334)
-- **بالـ3D:** لسا ما انبنى
+- **بالـ3D:** صفوف القبور متخيّلة.
