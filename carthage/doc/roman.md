@@ -29,7 +29,7 @@ Colony Junonia of Gaius Gracchus · *Colonia Iunonia* · حي · راح
 - **المواد:** دوّرت وما لقيت
 - **الألوان:** دوّرت وما لقيت
 - **الباقي اليوم:** دوّرت وما لقيت
-- **بالـ3D:** لسا ما انبنى
+- **بالـ3D:** مش مرسومة: ما في مكان ولا وصف لمبانيها.
 
 ## R02 · شبكة شوارع المدينة الرومانية
 
@@ -63,7 +63,7 @@ Street grid of the Roman colony · *cadastration, insulae* · شارع · باق
 - **الألوان:** دوّرت وما لقيت
 - **الباقي اليوم:** مخطط المدينة معروف من شغل شارل سومان سنة 1924 ولسا أغلبه صحيح  
   «Quant à Charles Saumagne, grâce à ses observations du terrain, il trace le plan de la ville romaine dès 1924, plan qui reste pour une grande partie valide même après les dernières campagnes de fouilles.» [fr/Site archéologique de Carthage](https://fr.wikipedia.org/w/index.php?title=Site_arch%C3%A9ologique_de_Carthage&oldid=241377862)
-- **بالـ3D:** لسا ما انبنى
+- **بالـ3D:** اتجاه الشبكة مقيوس على الخريطة: صف دعامات القناة، حيطان بيت القفص، حيطان صهاريج برج الجديد، وساحة المدرّج، وكلها متفقة بفرق درجة. البلوك 141 × 35 من المصدر، وضلعه الطويل مع الكاردو قراءتي. عرض الشوارع (6 أمتار، و9 للشارعين الرئيسيين)، ونقطة البداية على بيرصا، ولوين وصلت المدينة بكل فترة: متخيّلين.
 
 ## R03 · منصة بيرصا الرومانية المسوّاة
 
@@ -95,7 +95,7 @@ Levelled platform of Byrsa · *plate-forme de Byrsa* · ساحة · باقي ج�
 - **الألوان:** دوّرت وما لقيت
 - **الباقي اليوم:** قواعد الأساسات مبعثرة بالحي، وشوي من حيطان السند  
   «Les piles de fondations parsèment pour leur part le quartier et des éléments du soutènement ont été conservés.» [fr/Byrsa](https://fr.wikipedia.org/w/index.php?title=Byrsa&oldid=239072680)
-- **بالـ3D:** لسا ما انبنى
+- **بالـ3D:** العرض 160 مترًا من المصدر. الطول 232 مترًا متخيّل من مجموع الساحات والمباني. علو المنصة 57.5 مترًا تقريبي من أرض اليوم.
 
 ## R04 · الفوروم على بيرصا (الساحة الأولى)
 
@@ -125,7 +125,7 @@ Forum on Byrsa (first square) · *forum* · ساحة · باقي جزء
 - **الألوان:** دوّرت وما لقيت
 - **الباقي اليوم:** ما بينشاف: فوقه الكاتدرائية ومباني المتحف  
   «Les vestiges romains visibles sont paradoxalement très modestes en regard des travaux d'urbanisme effectués afin de bâtir les bâtiments propres à remplir « les multiples fonctions administratives, politiques et religieuses d'un centre urbain qui est aussi une capitale de province » : le centre du forum et le Capitole ne sont pas visibles du fait de la présence de la cathédrale et des bâtiments du musée actuel.» [fr/Byrsa](https://fr.wikipedia.org/w/index.php?title=Byrsa&oldid=239072680)
-- **بالـ3D:** لسا ما انبنى
+- **بالـ3D:** المساحة من المصدر. الأعمدة والتماثيل وترتيب المباني متخيّلين.
 
 ## R05 · الساحة الثانية على بيرصا
 
@@ -149,7 +149,7 @@ Second square on Byrsa · *seconde place* · ساحة · راح
 - **المواد:** دوّرت وما لقيت
 - **الألوان:** دوّرت وما لقيت
 - **الباقي اليوم:** دوّرت وما لقيت
-- **بالـ3D:** لسا ما انبنى
+- **بالـ3D:** مرسومة قطعة وحدة مع الساحة الأولى والمعبد بينهم. الترتيب متخيّل.
 
 ## R06 · المعبد الكبير على الفوروم (الكابيتول)
 
@@ -180,7 +180,7 @@ Great temple of the forum (Capitol) · *Capitole, temple périptère* · معب�
 - **الألوان:** دوّرت وما لقيت
 - **الباقي اليوم:** ما بينشاف شي منه  
   «Les vestiges romains visibles sont paradoxalement très modestes en regard des travaux d'urbanisme effectués afin de bâtir les bâtiments propres à remplir « les multiples fonctions administratives, politiques et religieuses d'un centre urbain qui est aussi une capitale de province » : le centre du forum et le Capitole ne sont pas visibles du fait de la présence de la cathédrale et des bâtiments du musée actuel.» [fr/Byrsa](https://fr.wikipedia.org/w/index.php?title=Byrsa&oldid=239072680)
-- **بالـ3D:** لسا ما انبنى
+- **بالـ3D:** 26 × 57 مترًا من المصدر. مكانه على المنصة وعلوه (13 مترًا للعمود) وعدد أعمدته متخيّلين.
 
 ## R07 · البازيليكا القضائية
 
@@ -207,7 +207,7 @@ Judicial basilica · *basilique judiciaire* · مبنى عام · باقي جز�
 - **الألوان:** دوّرت وما لقيت
 - **الباقي اليوم:** آثار قدام المتحف  
   «Face au musée, les vestiges de la basilique judiciaire ont pu être identifiés tout comme les « absides de Beulé » contre lesquelles elle s'appuie.» [fr/Byrsa](https://fr.wikipedia.org/w/index.php?title=Byrsa&oldid=239072680)
-- **بالـ3D:** لسا ما انبنى
+- **بالـ3D:** القياس (120 × 30 مترًا) والعلو متخيّلين.
 
 ## R08 · المكتبة على بيرصا
 
@@ -232,7 +232,7 @@ Library on Byrsa · *bibliothèque* · مبنى عام · راح
 - **المواد:** دوّرت وما لقيت
 - **الألوان:** دوّرت وما لقيت
 - **الباقي اليوم:** دوّرت وما لقيت
-- **بالـ3D:** لسا ما انبنى
+- **بالـ3D:** القياس متخيّل. الزاوية من المصدر.
 
 ## R09 · البناء الغربي 65×22 مترًا
 
@@ -257,7 +257,7 @@ Building 65 by 22 metres, west side · *grande construction occidentale* · مب
 - **المواد:** دوّرت وما لقيت
 - **الألوان:** دوّرت وما لقيت
 - **الباقي اليوم:** دوّرت وما لقيت
-- **بالـ3D:** لسا ما انبنى
+- **بالـ3D:** 65 × 22 مترًا من المصدر. العلو متخيّل.
 
 ## R10 · قاعة مجلس المدينة (الكوريا)
 
@@ -280,7 +280,7 @@ Curia · *curie* · مبنى عام · راح
 - **المواد:** دوّرت وما لقيت
 - **الألوان:** دوّرت وما لقيت
 - **الباقي اليوم:** دوّرت وما لقيت
-- **بالـ3D:** لسا ما انبنى
+- **بالـ3D:** المكان والشكل متخيّلين.
 
 ## R11 · دار السجلات (التابولاريوم)
 
@@ -303,7 +303,7 @@ Tabularium (archive) · *tabularium* · مبنى عام · راح
 - **المواد:** دوّرت وما لقيت
 - **الألوان:** دوّرت وما لقيت
 - **الباقي اليوم:** دوّرت وما لقيت
-- **بالـ3D:** لسا ما انبنى
+- **بالـ3D:** المكان والشكل متخيّلين.
 
 ## R12 · قصر البروقنصل
 
@@ -328,7 +328,7 @@ Palace of the proconsul · *palais des proconsuls* · قصر · باقي جزء
 - **الألوان:** دوّرت وما لقيت
 - **الباقي اليوم:** آثار قليلة جنوب الكاتدرائية  
   «Des éléments romains apparaissent au sud de l'ancienne cathédrale, identifiés comme une salle basilicale et une salle à trifolium.» [fr/Byrsa](https://fr.wikipedia.org/w/index.php?title=Byrsa&oldid=239072680)
-- **بالـ3D:** لسا ما انبنى
+- **بالـ3D:** مش مرسوم: ما لقينا قياس ولا مكان دقيق.
 
 ## R13 · حنيّات بوليه (جدار السند)
 
@@ -357,7 +357,7 @@ Beulé's apses (retaining wall) · *absides de Beulé* · سور · باقي ج�
 - **الألوان:** دوّرت وما لقيت
 - **الباقي اليوم:** أغلبها راح  
   «La plupart n'existent plus de nos jours.» [fr/Byrsa](https://fr.wikipedia.org/w/index.php?title=Byrsa&oldid=239072680)
-- **بالـ3D:** لسا ما انبنى
+- **بالـ3D:** الحنيّات مرسومة قناطر على وجه الجدار، مش حنيّات نص دائرية. العلو من نزول الأرض.
 
 ## R14 · جدار الجرار في بيرصا
 
@@ -381,7 +381,7 @@ Amphora wall of Byrsa · *mur d'amphores* · سور · مش معروف
   «Le père Delattre met au jour dans la même zone un mur fait de remploi d'amphores pour soutenir le remblai particulièrement épais à cet endroit.» [fr/Byrsa](https://fr.wikipedia.org/w/index.php?title=Byrsa&oldid=239072680)
 - **الألوان:** دوّرت وما لقيت
 - **الباقي اليوم:** دوّرت وما لقيت
-- **بالـ3D:** لسا ما انبنى
+- **بالـ3D:** مش مرسوم: مدفون تحت الردم.
 
 ## R15 · درجا المنصة
 
@@ -404,7 +404,7 @@ Two stairways up to the platform · *escaliers de la plate-forme* · شارع ·
 - **المواد:** دوّرت وما لقيت
 - **الألوان:** دوّرت وما لقيت
 - **الباقي اليوم:** دوّرت وما لقيت
-- **بالـ3D:** لسا ما انبنى
+- **بالـ3D:** درجين زي المصدر. المكان والعرض (11 مترًا) متخيّلين.
 
 ## R16 · معبد آل أغسطس
 
@@ -429,7 +429,7 @@ Temple of the Gens Augusta · *temple de la Gens Augusta* · معبد · راح
 - **المواد:** دوّرت وما لقيت
 - **الألوان:** دوّرت وما لقيت
 - **الباقي اليوم:** دوّرت وما لقيت
-- **بالـ3D:** لسا ما انبنى
+- **بالـ3D:** الشكل والقياس متخيّلين، والمكان على السفح تقريبي.
 
 ## R17 · مذبح آل أغسطس
 
@@ -455,7 +455,7 @@ Altar of the Gens Augusta · *autel de la Gens Augusta* · معبد · باقي
 - **الألوان:** دوّرت وما لقيت
 - **الباقي اليوم:** بمتحف باردو  
   «It is now kept in the Bardo National Museum in Tunis.» [en/Altar of the Gens Augusta](https://en.wikipedia.org/wiki/Altar_of_the_Gens_Augusta)
-- **بالـ3D:** لسا ما انبنى
+- **بالـ3D:** مرسوم قدام المعبد. القياس متخيّل.
 
 ## R18 · معبد الوئام (كونكورديا)
 
@@ -478,7 +478,7 @@ Temple of Concord · *temple de la Concorde* · معبد · راح
 - **المواد:** دوّرت وما لقيت
 - **الألوان:** دوّرت وما لقيت
 - **الباقي اليوم:** دوّرت وما لقيت
-- **بالـ3D:** لسا ما انبنى
+- **بالـ3D:** مش مرسوم: ما في عنه إلا الاسم.
 
 ## R19 · معبد كيبيلي (المترون)
 
@@ -502,7 +502,7 @@ Metroon, temple of Cybele · *Metroôn* · معبد · راح
 - **الألوان:** دوّرت وما لقيت
 - **الباقي اليوم:** صف أعمدة انكشف على السفح الشرقي  
   «Le même dégage des murs qu'il croit puniques mais qui appartiennent à l'aménagement romain ; il a également dégagé un alignement de colonnes sur le versant oriental, appartenant à l'édifice dénommé Metroôn, édifice déjà reconnu par Saumagne.» [fr/Byrsa](https://fr.wikipedia.org/w/index.php?title=Byrsa&oldid=239072680)
-- **بالـ3D:** لسا ما انبنى
+- **بالـ3D:** الشكل والقياس والمكان على السفح والتواريخ متخيّلين.
 
 ## R20 · المسرح الروماني
 
@@ -538,7 +538,7 @@ Theatre · *théâtre* · مسرح · باقي جزء
 - **الألوان:** دوّرت وما لقيت
 - **الباقي اليوم:** شوي من الأصل؛ المدرّج اليوم معاد بناؤه  
   «Il y a très peu de vestiges romains des gradins dans le bâtiment actuel, la restitution ayant été effectuée uniquement pour les besoins du Festival international de Carthage.» [fr/Colline de l'odéon et parc des villas romaines de Carthage](https://fr.wikipedia.org/w/index.php?title=Colline_de_l'od%C3%A9on_et_parc_des_villas_romaines_de_Carthage&oldid=238119562)
-- **بالـ3D:** لسا ما انبنى
+- **بالـ3D:** المكان من الخريطة، والاتجاه مع نزول الأرض. القياس (104 × 84 مترًا) وواجهة المسرح متخيّلين.
 
 ## R21 · الأوديون
 
@@ -571,7 +571,7 @@ Odeon · *odéon* · مسرح · باقي جزء
   «L'odéon était orné de marbre rose et vert, les colonnes étant terminées par des chapiteaux corinthiens.» [fr/Colline de l'odéon et parc des villas romaines de Carthage](https://fr.wikipedia.org/w/index.php?title=Colline_de_l'od%C3%A9on_et_parc_des_villas_romaines_de_Carthage&oldid=238119562)
 - **الباقي اليوم:** آثار أساسات بس  
   «Pour l'odéon, la situation actuelle est pire encore que pour le théâtre : ne subsistent que des traces de substructions, à peine dégagées au début du XXe siècle.» [fr/Colline de l'odéon et parc des villas romaines de Carthage](https://fr.wikipedia.org/w/index.php?title=Colline_de_l'od%C3%A9on_et_parc_des_villas_romaines_de_Carthage&oldid=238119562)
-- **بالـ3D:** لسا ما انبنى
+- **بالـ3D:** المكان من الخريطة. ظهره للمسرح متل المصدر. القياس (84 × 70 مترًا) والسقف متخيّلين.
 
 ## R22 · حمامات أنطونيوس
 
@@ -617,7 +617,7 @@ Antonine Baths · *thermes d'Antonin* · حمّام · باقي جزء
 - **الألوان:** دوّرت وما لقيت
 - **الباقي اليوم:** بقايا الطابق الأرضي، وعمود واحد واقف من جديد  
   «Des installations d'origine ne demeurent que quelques vestiges du rez-de-chaussée, constitué par les espaces de service, à proximité du rivage.» [fr/Site archéologique de Carthage](https://fr.wikipedia.org/w/index.php?title=Site_arch%C3%A9ologique_de_Carthage&oldid=241377862)
-- **بالـ3D:** لسا ما انبنى
+- **بالـ3D:** 200 × 100 متر من المصدر، والمكان من الخريطة. القبوات وتوزيع الغرف مبسّطين. وقت الخراب (638) واحد من ثلاث أرقام بالوثيقة.
 
 ## R23 · حمامات غارغيليوس
 
@@ -642,7 +642,7 @@ Baths of Gargilius · *thermes de Gargilius* · حمّام · مش معروف
 - **المواد:** دوّرت وما لقيت
 - **الألوان:** دوّرت وما لقيت
 - **الباقي اليوم:** دوّرت وما لقيت
-- **بالـ3D:** لسا ما انبنى
+- **بالـ3D:** مش مرسومة: مكانها مش مؤكد.
 
 ## R24 · المدرّج (الأمفيثياتر)
 
@@ -691,7 +691,7 @@ Amphitheatre · *amphithéâtre* · مسرح · باقي جزء
 - **الألوان:** دوّرت وما لقيت
 - **الباقي اليوم:** الساحة بس، بين شجر صنوبر، والحيط المرمّم  
   «Aussi, seule l'arène, dégagée à la fin du XIXe et au début du XXe siècle, subsiste aujourd'hui au milieu d'un bocage de pins, de même que le mur d'enceinte qui a été restauré.» [fr/Amphithéâtre de Carthage](https://fr.wikipedia.org/w/index.php?title=Amphith%C3%A9%C3%A2tre_de_Carthage&oldid=241341170)
-- **بالـ3D:** لسا ما انبنى
+- **بالـ3D:** المكان والاتجاه مقيوسين من حافة الساحة على خريطة اليوم. الأبعاد والـ54 فتحة من المصدر. العلو (16 مترًا) والواجهة متخيّلين. سنة التكبير بالنموذج 230 (المصدر: القرن الثالث).
 
 ## R25 · مدرّج المعسكر (مكانه مجهول)
 
@@ -714,7 +714,7 @@ Camp amphitheatre (place unknown) · *amphitheatrum castrense* · مسرح · ر
 - **المواد:** دوّرت وما لقيت
 - **الألوان:** دوّرت وما لقيت
 - **الباقي اليوم:** دوّرت وما لقيت
-- **بالـ3D:** لسا ما انبنى
+- **بالـ3D:** مش مرسوم: ما في مكان ولا وصف.
 
 ## R26 · السيرك (ميدان العربات)
 
@@ -770,7 +770,7 @@ Circus · *cirque* · سيرك · باقي جزء
   «Mal connu du fait de la destruction de ses structures, il n'est plus guère visible que par une dépression perceptible au niveau du sol.» [fr/Cirque de Carthage](https://fr.wikipedia.org/w/index.php?title=Cirque_de_Carthage&oldid=238121558)
 - **الباقي اليوم:** شارع قاطعه  
   «La construction, en périphérie de la ville romaine, est désormais traversée par une route.» [fr/Cirque de Carthage](https://fr.wikipedia.org/w/index.php?title=Cirque_de_Carthage&oldid=238121558)
-- **بالـ3D:** لسا ما انبنى
+- **بالـ3D:** 580 × 129 مترًا والحلبة 77.5 مترًا من المصدر. الاتجاه متخيّل على أكتر أرض مستوية. تماثيل الوسط من فسيفساء السيرك. بداية البناء بالنموذج 150 (المصادر: الأنطونيين، أو حوالي 238).
 
 ## R27 · صهاريج المعلقة
 
@@ -816,7 +816,7 @@ La Malga cisterns · *citernes de La Malga* · ماء · باقي
 - **الألوان:** دوّرت وما لقيت
 - **الباقي اليوم:** من أحسن الآثار الرومانية حالة، وضمن تراث اليونسكو  
   «Il s'agit de l'un des ensembles les mieux conservés de l'époque romaine et le plus grand en capacité.» [fr/Citernes de La Malga](https://fr.wikipedia.org/w/index.php?title=Citernes_de_La_Malga&oldid=238118890)
-- **بالـ3D:** لسا ما انبنى
+- **بالـ3D:** 127 × 102 متر و15 صهريج من المصدر. الاتجاه مع شبكة الشوارع متخيّل. مرسومة فوق الأرض عشان تبيّن.
 
 ## R28 · صهاريج برج الجديد
 
@@ -841,7 +841,7 @@ Bordj Djedid cisterns · *citernes de Bordj Djedid* · ماء · مش معروف
 - **المواد:** دوّرت وما لقيت
 - **الألوان:** دوّرت وما لقيت
 - **الباقي اليوم:** دوّرت وما لقيت
-- **بالـ3D:** لسا ما انبنى
+- **بالـ3D:** 18 حوض من المصدر. الطول 113 والعرض 30 مترًا مقيوسين من حيطانها على الخريطة. التاريخ (100) متخيّل: المصدر بس بيقول قبل الحمامات.
 
 ## R29 · «أحواض أميلكار»
 
@@ -864,7 +864,7 @@ Bordj Djedid cisterns · *citernes de Bordj Djedid* · ماء · مش معروف
 - **المواد:** دوّرت وما لقيت
 - **الألوان:** دوّرت وما لقيت
 - **الباقي اليوم:** دوّرت وما لقيت
-- **بالـ3D:** لسا ما انبنى
+- **بالـ3D:** مش مرسومة: ما في إلا الاسم.
 
 ## R30 · قناة زغوان (الحنايا)
 
@@ -908,7 +908,7 @@ Zaghouan aqueduct · *aqueduc de Zaghouan* · قناة · باقي جزء
 - **الألوان:** دوّرت وما لقيت
 - **الباقي اليوم:** أول 60 كم لسا شغّالة  
   «Quant à l'aqueduc romain, ses soixante premiers kilomètres, jusqu'à Bou Naouara, sont toujours exploités de nos jours.» [fr/Aqueduc de Zaghouan](https://fr.wikipedia.org/w/index.php?title=Aqueduc_de_Zaghouan&oldid=240648299)
-- **بالـ3D:** لسا ما انبنى
+- **بالـ3D:** صف الدعامات عند الأوديون بمكانه الحقيقي. آخر 1.2 كم قبل الصهاريج خطّه وعلوه متخيّلين. السهل: لحد 20 مترًا من المصدر، والخط مبسّط.
 
 ## R31 · مبنى الأعمدة
 
@@ -938,7 +938,7 @@ Building with columns · *édifice à colonnes* · مبنى عام · باقي �
   «Les archéologues ont dégagé des colonnes corinthiennes jumelées alors que le sol est pavé de mosaïques.» [fr/Édifice à colonnes de Carthage](https://fr.wikipedia.org/w/index.php?title=%C3%89difice_%C3%A0_colonnes_de_Carthage&oldid=241834977)
 - **الألوان:** دوّرت وما لقيت
 - **الباقي اليوم:** دوّرت وما لقيت
-- **بالـ3D:** لسا ما انبنى
+- **بالـ3D:** المكان من الخريطة. القياس (40 × 26 مترًا) والسقف والاتجاه متخيّلين. التاريخ بالنموذج 130، واحد من ثلاث آراء.
 
 ## R32 · المبنى الدائري
 
@@ -961,7 +961,7 @@ Circular monument · *monument circulaire* · مبنى عام · باقي جزء
 - **المواد:** دوّرت وما لقيت
 - **الألوان:** دوّرت وما لقيت
 - **الباقي اليوم:** دوّرت وما لقيت
-- **بالـ3D:** لسا ما انبنى
+- **بالـ3D:** القاعدة المربعة والشكل الدائري من المصدر. القياس والعلو والقبة والتاريخ متخيّلين.
 
 ## R33 · بيت الخيول
 
@@ -989,7 +989,7 @@ House of the Horses · *maison des chevaux* · بيت · باقي جزء
   «Among the identified marbles, the only confirmed types are yellow marble from Chemtou and white-pink veined marble, which, according to Lézine, may have originated from Thuburbo Majus.» [en/Mosaic of the Horses of Carthage](https://en.wikipedia.org/wiki/Mosaic_of_the_Horses_of_Carthage)
 - **الباقي اليوم:** الفسيفساء بحديقة الفيلات الرومانية  
   «It was later moved to the archaeological park of the Roman villas, near the so-called "Aviary Villa."» [en/Mosaic of the Horses of Carthage](https://en.wikipedia.org/wiki/Mosaic_of_the_Horses_of_Carthage)
-- **بالـ3D:** لسا ما انبنى
+- **بالـ3D:** الشكل متخيّل، مثل بيت القفص.
 
 ## R34 · بيت القفص (الطيور)
 
@@ -1023,7 +1023,7 @@ Villa of the Aviary · *villa de la volière* · بيت · باقي جزء
   «Le nom de la villa provient de la mosaïque de la volière, marquée par la présence d'oiseaux parmi les feuillages, qui occupe le jardin, au centre du viridarium, cœur d'une cour carrée encadrée par un portique orné de colonnes de marbre rose.» [fr/Colline de l'odéon et parc des villas romaines de Carthage](https://fr.wikipedia.org/w/index.php?title=Colline_de_l'od%C3%A9on_et_parc_des_villas_romaines_de_Carthage&oldid=238119562)
 - **الباقي اليوم:** أحسن فيلا رومانية باقية بقرطاج  
   «Le parc comporte en particulier la villa de la volière, villa romaine la mieux conservée du site de Carthage, et une très belle mosaïque découverte à proximité du monument à colonnes, la mosaïque des chevaux, y a été déplacée.» [fr/Colline de l'odéon et parc des villas romaines de Carthage](https://fr.wikipedia.org/w/index.php?title=Colline_de_l'od%C3%A9on_et_parc_des_villas_romaines_de_Carthage&oldid=238119562)
-- **بالـ3D:** لسا ما انبنى
+- **بالـ3D:** الساحة المربعة وأعمدة الرخام الوردي من المصدر. القياس والطوابق متخيّلين.
 
 ## R35 · بيت الرواق المقبو
 
@@ -1049,7 +1049,7 @@ House of the Cryptoporticus · *maison du cryptoportique* · بيت · باقي 
 - **الألوان:** دوّرت وما لقيت
 - **الباقي اليوم:** كان مخزن لقطع من نقوش متحف باردو  
   «La pente à cet endroit est assez forte et certains éléments intéressants de plusieurs villas ont été dégagés, dont un cryptoportique qui abritait une partie des objets que l'on peut voir désormais dans les collections épigraphiques du musée national du Bardo.» [fr/Site archéologique de Carthage](https://fr.wikipedia.org/w/index.php?title=Site_arch%C3%A9ologique_de_Carthage&oldid=241377862)
-- **بالـ3D:** لسا ما انبنى
+- **بالـ3D:** الشكل متخيّل.
 
 ## R36 · حي البيوت الرومانية
 
@@ -1078,7 +1078,7 @@ Roman villas quarter · *quartier des villas romaines* · حي · باقي جز�
 - **الألوان:** دوّرت وما لقيت
 - **الباقي اليوم:** حالتها وسط، إلا بيت القفص  
   «Les vestiges des villas sont dans un état médiocre sauf pour ceux de la « villa de la volière ».» [fr/Colline de l'odéon et parc des villas romaines de Carthage](https://fr.wikipedia.org/w/index.php?title=Colline_de_l'od%C3%A9on_et_parc_des_villas_romaines_de_Carthage&oldid=238119562)
-- **بالـ3D:** لسا ما انبنى
+- **بالـ3D:** البيوت وحدة وحدة متخيّلة، إلا بيت القفص وبيت الرواق المقبو.
 
 ## R37 · بيت صيد الخنزير
 
@@ -1104,7 +1104,7 @@ House of the Boar Hunt · *maison de la chasse au sanglier* · بيت · باق�
 - **المواد:** دوّرت وما لقيت
 - **الألوان:** دوّرت وما لقيت
 - **الباقي اليوم:** دوّرت وما لقيت
-- **بالـ3D:** لسا ما انبنى
+- **بالـ3D:** الشكل والتاريخ متخيّلين.
 
 ## R38 · بيت سباق العربات
 
@@ -1130,7 +1130,7 @@ House of the Chariot Race · *maison de la course des chars* · بيت · باق
 - **المواد:** دوّرت وما لقيت
 - **الألوان:** دوّرت وما لقيت
 - **الباقي اليوم:** دوّرت وما لقيت
-- **بالـ3D:** لسا ما انبنى
+- **بالـ3D:** الشكل والتاريخ متخيّلين.
 
 ## R39 · أرض البيت الروماني
 
@@ -1156,7 +1156,7 @@ Land of the Roman house · *terrain de la maison romaine* · بيت · باقي 
 - **المواد:** دوّرت وما لقيت
 - **الألوان:** دوّرت وما لقيت
 - **الباقي اليوم:** دوّرت وما لقيت
-- **بالـ3D:** لسا ما انبنى
+- **بالـ3D:** الشكل والتاريخ متخيّلين.
 
 ## R40 · نافورة الألف جرّة
 
@@ -1184,7 +1184,7 @@ Fountain of the Thousand Amphorae · *fontaine aux mille amphores* · ماء · 
 - **الألوان:** دوّرت وما لقيت
 - **الباقي اليوم:** جوّا منطقة قصر الرئاسة، ممنوعة على الزوار  
   «Discovered in 1919-1920 by Louis Carton, the site is inaccessible to visitors because it is inside the security zone of the Carthage Palace, the official residence of the president of Tunisia.» [en/Fountain with a thousand amphorae](https://en.wikipedia.org/wiki/Fountain_with_a_thousand_amphorae)
-- **بالـ3D:** لسا ما انبنى
+- **بالـ3D:** الشكل والمكان الدقيق متخيّلين.
 
 ## R41 · بيوت أميلكار الرومانية
 
@@ -1210,7 +1210,7 @@ Roman houses of Amilcar · *maisons romaines d'Amilcar* · بيت · باقي ج
 - **المواد:** دوّرت وما لقيت
 - **الألوان:** دوّرت وما لقيت
 - **الباقي اليوم:** دوّرت وما لقيت
-- **بالـ3D:** لسا ما انبنى
+- **بالـ3D:** بيت واحد مرسوم. الشكل والتاريخ متخيّلين.
 
 ## R42 · بيت سكوربيانوس سائق العربات
 
@@ -1233,7 +1233,7 @@ Villa of the charioteer Scorpianus · *villa de Scorpianus* · بيت · مش م
 - **المواد:** دوّرت وما لقيت
 - **الألوان:** دوّرت وما لقيت
 - **الباقي اليوم:** دوّرت وما لقيت
-- **بالـ3D:** لسا ما انبنى
+- **بالـ3D:** المكان الدقيق والشكل والتاريخ متخيّلين. المنطقة من المصدر.
 
 ## R43 · بيت السيد يوليوس
 
@@ -1258,7 +1258,7 @@ House of the Lord Julius · *maison du seigneur Julius* · بيت · مش معر
 - **الألوان:** دوّرت وما لقيت
 - **الباقي اليوم:** الفسيفساء بمتحف باردو  
   «It has since been removed from the home in Carthage, and is now kept at the Bardo Museum in Tunis.» [en/Mosaic of Dominus Julius, Carthage](https://en.wikipedia.org/wiki/Mosaic_of_Dominus_Julius,_Carthage)
-- **بالـ3D:** لسا ما انبنى
+- **بالـ3D:** مش مرسوم: معروف من فسيفساء، مكانه مش معروف.
 
 ## R44 · بيت تتويج أريادني
 
@@ -1282,7 +1282,7 @@ House of the crowning of Ariadne · *maison du couronnement d'Ariane* · بيت 
 - **الألوان:** دوّرت وما لقيت
 - **الباقي اليوم:** فسيفساؤه بمتحف باردو، منها تتويج فينوس  
   «Ce dernier dégage la maison du couronnement d'Ariane, dont les mosaïques sont déposées au musée national du Bardo, parmi lesquelles la mosaïque du couronnement de Vénus.» [fr/Byrsa](https://fr.wikipedia.org/w/index.php?title=Byrsa&oldid=239072680)
-- **بالـ3D:** لسا ما انبنى
+- **بالـ3D:** مش مرسوم: ما في عنه وصف كافي.
 
 ## R45 · قبة بنت الراي
 
@@ -1313,7 +1313,7 @@ Kobba Bent el Rey · *Kobba Bent el Rey* · بيت · باقي
   «En dépit de l'absence de preuves formelles sur la destination du monument, le monument supposé d'usage résidentiel est celui qui est le mieux conservé sur le site de Carthage.» [fr/Kobba Bent el Rey](https://fr.wikipedia.org/w/index.php?title=Kobba_Bent_el_Rey&oldid=238867195)
 - **الباقي اليوم:** جوّا مدرسة قرطاج  
   «Elle est située sur la colline de Bordj Djedid, dans l'enceinte du lycée de Carthage.» [fr/Kobba Bent el Rey](https://fr.wikipedia.org/w/index.php?title=Kobba_Bent_el_Rey&oldid=238867195)
-- **بالـ3D:** لسا ما انبنى
+- **بالـ3D:** مش مرسومة: غرف تحت الأرض.
 
 ## R46 · معبد سيرابيس
 
@@ -1344,7 +1344,7 @@ Serapeum · *Serapeum* · معبد · راح
 - **الألوان:** دوّرت وما لقيت
 - **الباقي اليوم:** القطع موزعة بين باردو وقرطاج والجزائر واللوفر  
   «Les artefacts retrouvés lors des fouilles du temple sont répartis entre le musée national du Bardo, le musée national de Carthage, le musée des antiquités d'Alger et le musée du Louvre,.» [fr/Serapeum de Carthage](https://fr.wikipedia.org/w/index.php?title=Serapeum_de_Carthage&oldid=235976130)
-- **بالـ3D:** لسا ما انبنى
+- **بالـ3D:** مرسوم على 1,244 م² عند الكاردو 9-10. الشكل ووقت النهاية متخيّلين.
 
 ## R47 · معبد إيزيس
 
@@ -1367,7 +1367,7 @@ Iseum, temple of Isis · *Iseum* · معبد · راح
 - **المواد:** دوّرت وما لقيت
 - **الألوان:** دوّرت وما لقيت
 - **الباقي اليوم:** دوّرت وما لقيت
-- **بالـ3D:** لسا ما انبنى
+- **بالـ3D:** مش مرسوم: ما في مكان ولا قياس.
 
 ## R48 · معبد يونو كايلستيس (السماوية)
 
@@ -1397,7 +1397,7 @@ Temple of Juno Caelestis · *temple de Junon Caelestis* · معبد · راح
 - **الألوان:** دوّرت وما لقيت
 - **الباقي اليوم:** ما انلقى منه شي  
   «No remains of the temple have been found.» [en/Temple of Juno Caelestis, Carthage](https://en.wikipedia.org/wiki/Temple_of_Juno_Caelestis,_Carthage)
-- **بالـ3D:** لسا ما انبنى
+- **بالـ3D:** مكانه وقياسه وشكله متخيّلين. التواريخ (161-180، 399، 421) من المصدر.
 
 ## R49 · معبد ساتورن
 
@@ -1422,7 +1422,7 @@ Temple of Saturn · *temple de Saturne* · معبد · راح
 - **الألوان:** دوّرت وما لقيت
 - **الباقي اليوم:** أساسات  
   «À l'époque romaine, le site est réutilisé : les fondations d'un temple dédié à Saturne sont découvertes dans les fouilles, de nombreuses fondations d'édifices ultérieurs ayant percé les couches archéologiques.» [fr/Tophet de Carthage](https://fr.wikipedia.org/w/index.php?title=Tophet_de_Carthage&oldid=238122401)
-- **بالـ3D:** لسا ما انبنى
+- **بالـ3D:** الشكل والتواريخ متخيّلين.
 
 ## R50 · معبد سيريس
 
@@ -1446,7 +1446,7 @@ Temple of Ceres · *temple de Cérès* · معبد · راح
 - **المواد:** دوّرت وما لقيت
 - **الألوان:** دوّرت وما لقيت
 - **الباقي اليوم:** دوّرت وما لقيت
-- **بالـ3D:** لسا ما انبنى
+- **بالـ3D:** مش مرسوم: ما في إلا الاسم.
 
 ## R51 · معبد أسكولابيوس
 
@@ -1470,7 +1470,7 @@ Temple of Aesculapius · *temple d'Esculape* · معبد · راح
 - **المواد:** دوّرت وما لقيت
 - **الألوان:** دوّرت وما لقيت
 - **الباقي اليوم:** دوّرت وما لقيت
-- **بالـ3D:** لسا ما انبنى
+- **بالـ3D:** مش مرسوم: ما في مكان ولا وصف.
 
 ## R52 · الدرج الكبير على برج الجديد
 
@@ -1494,7 +1494,7 @@ Monumental stairway of Bordj Djedid · *escalier monumental de Bordj Djedid* · 
 - **المواد:** دوّرت وما لقيت
 - **الألوان:** دوّرت وما لقيت
 - **الباقي اليوم:** دوّرت وما لقيت
-- **بالـ3D:** لسا ما انبنى
+- **بالـ3D:** مش مرسوم: ما في وصف ولا قياس.
 
 ## R53 · ساحة الميناء الدائري الرومانية
 
@@ -1519,7 +1519,7 @@ Round-harbour square with portico · *place à colonnade de l'îlot* · ساحة
 - **المواد:** دوّرت وما لقيت
 - **الألوان:** دوّرت وما لقيت
 - **الباقي اليوم:** دوّرت وما لقيت
-- **بالـ3D:** لسا ما انبنى
+- **بالـ3D:** الرواق مرسوم حوالين الحوض كله. قياسه متخيّل.
 
 ## R54 · معبد ساحة الجزيرة
 
@@ -1543,7 +1543,7 @@ Temple on the island square · *temple de l'îlot* · معبد · مش معرو�
 - **المواد:** دوّرت وما لقيت
 - **الألوان:** دوّرت وما لقيت
 - **الباقي اليوم:** دوّرت وما لقيت
-- **بالـ3D:** لسا ما انبنى
+- **بالـ3D:** القياس متخيّل.
 
 ## R55 · المبنى المثمّن على الجزيرة
 
@@ -1567,7 +1567,7 @@ Octagonal building on the island · *bâtiment octogonal* · مبنى عام · 
 - **المواد:** دوّرت وما لقيت
 - **الألوان:** دوّرت وما لقيت
 - **الباقي اليوم:** دوّرت وما لقيت
-- **بالـ3D:** لسا ما انبنى
+- **بالـ3D:** القياس متخيّل.
 
 ## R56 · الميناء التجاري الروماني
 
@@ -1593,7 +1593,7 @@ Roman commercial harbour · *port marchand romain* · ميناء · باقي ج�
 - **المواد:** دوّرت وما لقيت
 - **الألوان:** دوّرت وما لقيت
 - **الباقي اليوم:** دوّرت وما لقيت
-- **بالـ3D:** لسا ما انبنى
+- **بالـ3D:** المكان من بحيرة اليوم. المخازن متخيّلة.
 
 ## R57 · مقبرة الموظفين (الأوفيسياليس)
 
@@ -1620,7 +1620,7 @@ Cemetery of the officials · *cimetière des officiales* · مقبرة · مش �
   «Les tombes étaient constituées de cippes ornés de stuc décoré de motifs divers.» [fr/Cimetière des officiales de Carthage](https://fr.wikipedia.org/w/index.php?title=Cimeti%C3%A8re_des_officiales_de_Carthage&oldid=238105678)
 - **الألوان:** دوّرت وما لقيت
 - **الباقي اليوم:** دوّرت وما لقيت
-- **بالـ3D:** لسا ما انبنى
+- **بالـ3D:** المكان الدقيق وترتيب القبور متخيّلين.
 
 ## R58 · أضرحة الجص المنقوش
 
@@ -1646,7 +1646,7 @@ Stucco mausoleums · *mausolées à stucs* · مقبرة · باقي
 - **الألوان:** دوّرت وما لقيت
 - **الباقي اليوم:** واحد منهم بمتحف باردو  
   «D'abord mis au jour par le père Alfred Louis Delattre, il a livré des mausolées de stuc et de plâtre finement ciselé dont l'un constitue l'une des pièces maîtresses du musée national du Bardo.» [fr/Cimetière des officiales de Carthage](https://fr.wikipedia.org/w/index.php?title=Cimeti%C3%A8re_des_officiales_de_Carthage&oldid=238105678)
-- **بالـ3D:** لسا ما انبنى
+- **بالـ3D:** القياس متخيّل.
 
 ## R59 · المقبرة الوثنية تحت بازيليكا ماجوروم
 
@@ -1670,7 +1670,7 @@ Pagan cemetery under Basilica Majorum · *cimetière païen de Mcidfa* · مقب
 - **المواد:** دوّرت وما لقيت
 - **الألوان:** دوّرت وما لقيت
 - **الباقي اليوم:** دوّرت وما لقيت
-- **بالـ3D:** لسا ما انبنى
+- **بالـ3D:** مش مرسومة: خارج حدود المشهد.
 
 ## R60 · مدفن الجرار تحت داموس الكريطة
 
@@ -1694,7 +1694,7 @@ Columbarium under Damous El Karita · *columbarium* · مقبرة · مش معر
 - **المواد:** دوّرت وما لقيت
 - **الألوان:** دوّرت وما لقيت
 - **الباقي اليوم:** دوّرت وما لقيت
-- **بالـ3D:** لسا ما انبنى
+- **بالـ3D:** مرسوم كقبور على السطح. الشكل متخيّل.
 
 ## R61 · مخازن وأفران فوق التوفة
 
@@ -1719,7 +1719,7 @@ Warehouses and kilns over the tophet · *entrepôts et fours* · ورشة · ب�
 - **الألوان:** دوّرت وما لقيت
 - **الباقي اليوم:** قواعد وقبوات رومانية بمكان التوفة، وفسيفساء الفصول بباردو  
   «Sont également visibles sur le site des piles des fondations romaines, à l'endroit du tophet qui fut fouillé par Pierre Cintas, des ateliers d'artisans (potiers) et des hangars, ainsi que des maisons ayant livré des mosaïques dont une mosaïque des Saisons actuellement au musée du Bardo.» [fr/Tophet de Carthage](https://fr.wikipedia.org/w/index.php?title=Tophet_de_Carthage&oldid=238122401)
-- **بالـ3D:** لسا ما انبنى
+- **بالـ3D:** الترتيب متخيّل.
 
 ## R62 · حي إيزيس
 
@@ -1742,7 +1742,7 @@ Vicus of Isis · *vicus Isidis* · حي · راح
 - **المواد:** دوّرت وما لقيت
 - **الألوان:** دوّرت وما لقيت
 - **الباقي اليوم:** دوّرت وما لقيت
-- **بالـ3D:** لسا ما انبنى
+- **بالـ3D:** مش مرسوم لحاله: بيوت الحي ضمن الشبكة.
 
 ## R63 · حي المعسكرات
 
@@ -1765,7 +1765,7 @@ Vicus Castrorum · *vicus castrorum* · حي · مش معروف
 - **المواد:** دوّرت وما لقيت
 - **الألوان:** دوّرت وما لقيت
 - **الباقي اليوم:** دوّرت وما لقيت
-- **بالـ3D:** لسا ما انبنى
+- **بالـ3D:** مش مرسوم: المكان مش معروف.
 
 ## R64 · سور ثيودوسيوس
 
@@ -1789,7 +1789,7 @@ Theodosian wall · *muraille de Théodose* · سور · مش معروف
 - **المواد:** دوّرت وما لقيت
 - **الألوان:** دوّرت وما لقيت
 - **الباقي اليوم:** دوّرت وما لقيت
-- **بالـ3D:** لسا ما انبنى
+- **بالـ3D:** الخط متخيّل إلا إنه مارق 150 مترًا من داموس الكريطة. العلو (9 أمتار) والأبراج والبوابات متخيّلين.
 
 ## R65 · المقبرة اليهودية في قمرت
 
@@ -1816,7 +1816,7 @@ Jewish cemetery of Gammarth · *nécropole juive de Gammarth* · مقبرة · �
 - **المواد:** دوّرت وما لقيت
 - **الألوان:** دوّرت وما لقيت
 - **الباقي اليوم:** دوّرت وما لقيت
-- **بالـ3D:** لسا ما انبنى
+- **بالـ3D:** مش مرسومة: بقمرت، خارج حدود المشهد.
 
 ## R66 · صهاريج تحت الأوديون
 
@@ -1839,7 +1839,7 @@ Collective cisterns under the Odeon · *citernes sous l'odéon* · ماء · م�
 - **المواد:** دوّرت وما لقيت
 - **الألوان:** دوّرت وما لقيت
 - **الباقي اليوم:** دوّرت وما لقيت
-- **بالـ3D:** لسا ما انبنى
+- **بالـ3D:** مش مرسومة: تحت الأرض.
 
 ## R67 · أرض المبزع
 
@@ -1865,4 +1865,4 @@ El Mbazaa field · *terrain El Mbazaa* · حي · باقي جزء
 - **المواد:** دوّرت وما لقيت
 - **الألوان:** دوّرت وما لقيت
 - **الباقي اليوم:** دوّرت وما لقيت
-- **بالـ3D:** لسا ما انبنى
+- **بالـ3D:** مش مرسوم لحاله: بيوت ضمن الشبكة.

@@ -42,7 +42,7 @@ TM.docOf = (v, y) => { const o = v && v.o; if (!o || !o.docs) return null; const
 TM.isDoc = n => { const k = (TM.known || []).find(k => k.n === n); return !!(k && k.o.doc); };
 TM.docs = {}; const wait = {};
 // the city's own files, fetched when someone travels there
-TM.loadCity = id => wait[id] || (wait[id] = Promise.all([fetch(`cities/${id}.json`).then(r => { if (!r.ok) throw Error(id); return r.json(); }), id === 'tenochtitlan' ? 0 : TM.script(`lm/${id}.js`)]).then(async ([d]) => { if (d.dem) d.dem.data = new Int16Array(await (await fetch('cities/' + d.dem.file)).arrayBuffer()); return TM.docs[id] = d; }).catch(e => { delete wait[id]; throw e; }));
+TM.loadCity = id => wait[id] || (wait[id] = Promise.all([fetch(`cities/${id}.json`).then(r => { if (!r.ok) throw Error(id); return r.json(); }), id === 'tenochtitlan' ? 0 : TM.script(`lm/${id}.js`)]).then(async ([d]) => { if (d.dem) d.dem.data = new Int16Array(await (await fetch('cities/' + d.dem.file)).arrayBuffer()); for (const f of d.lm || []) await TM.script(`lm/${f}.js`); return TM.docs[id] = d; }).catch(e => { delete wait[id]; throw e; }));
 TM.script = u => new Promise((ok, no) => { const s = document.createElement('script'); s.src = u; s.onload = ok; s.onerror = () => no(Error(u)); document.head.append(s); });
 const inY = (o, y) => (o.from === undefined || y >= o.from) && (o.to === undefined || y < o.to);
 TM.cityAt = (doc, year) => {
