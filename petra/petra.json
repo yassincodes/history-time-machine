@@ -308,6 +308,33 @@
    "kind": "height model, 30 m cells",
    "read": "2026-12-29",
    "local": "petra/sources/dem-copernicus-30m.tif"
+  },
+  "robinson-1930": {
+   "title": "G. L. Robinson, The Sarcophagus of an Ancient Civilization: Petra, Edom and the Edomites (1930)",
+   "url": "https://archive.org/stream/sarcophagusofanc00robi/sarcophagusofanc00robi_djvu.txt",
+   "kind": "survey book",
+   "read": "2026-12-29",
+   "note": "Scanned book, text made by machine: line-end hyphens are taken out of the quotes."
+  },
+  "dalman-1908": {
+   "title": "G. Dalman, Petra und seine Felsheiligtümer (1908)",
+   "url": "https://archive.org/stream/petraundseinefel00dalmuoft/petraundseinefel00dalmuoft_djvu.txt",
+   "kind": "survey book, German",
+   "read": "2026-12-29",
+   "note": "Scanned book, text made by machine: line-end hyphens are taken out of the quotes."
+  },
+  "hammond-1965": {
+   "title": "P. C. Hammond, The Excavation of the Main Theater at Petra 1961-1962, Final Report (1965)",
+   "url": "https://archive.org/details/hammond-1965-the-excavation-of-the-main-theater-at-petra-1961to-1962-final-report-searchable",
+   "kind": "excavation report",
+   "read": "2026-12-29",
+   "note": "Scanned book, text made by machine: line-end hyphens are taken out of the quotes."
+  },
+  "dewp-petra": {
+   "title": "Petra (Jordanien) (German Wikipedia)",
+   "url": "https://de.wikipedia.org/wiki/Petra_(Jordanien)",
+   "kind": "encyclopedia",
+   "read": "2026-12-29"
   }
  },
  "landmarks": [
@@ -477,18 +504,45 @@
     "found": false,
     "note": "Looked and did not find"
    },
-   "length": {
-    "found": false,
-    "note": "Looked and did not find"
-   },
-   "width": {
-    "found": false,
-    "note": "Looked and did not find"
-   },
-   "height": {
-    "found": false,
-    "note": "Looked and did not find"
-   },
+   "length": [
+    {
+     "value": [
+      4.6,
+      6.1
+     ],
+     "unit": "m",
+     "precision": "approximate",
+     "source": "robinson-1930",
+     "quote": "They stand some fifteen to twenty feet square, and from twenty to thirty feet high",
+     "note": "15 to 20 feet, square"
+    }
+   ],
+   "width": [
+    {
+     "value": [
+      4.6,
+      6.1
+     ],
+     "unit": "m",
+     "precision": "approximate",
+     "source": "robinson-1930",
+     "quote": "They stand some fifteen to twenty feet square, and from twenty to thirty feet high",
+     "note": "15 to 20 feet"
+    }
+   ],
+   "height": [
+    {
+     "value": [
+      6.1,
+      9.1
+     ],
+     "unit": "m",
+     "precision": "approximate",
+     "source": "robinson-1930",
+     "quote": "They stand some fifteen to twenty feet square, and from twenty to thirty feet high",
+     "note": "20 to 30 feet"
+    }
+   ],
    "area": {
     "found": false,
     "note": "Looked and did not find"
@@ -512,9 +566,6 @@
     "before",
     "after",
     "description",
-    "length",
-    "width",
-    "height",
     "area",
     "colours",
     "today"
@@ -526,8 +577,8 @@
       "x": 1540,
       "z": 650,
       "looks": 186,
-      "w": 6.2,
-      "h": 7.6,
+      "w": 5.6,
+      "h": 7.4,
       "i": 0
      },
      {
@@ -535,8 +586,8 @@
       "x": 1555,
       "z": 643,
       "looks": 177,
-      "w": 6.8,
-      "h": 8.6,
+      "w": 6.1,
+      "h": 8.8,
       "i": 1
      },
      {
@@ -544,13 +595,13 @@
       "x": 1572,
       "z": 648,
       "looks": 187,
-      "w": 6,
-      "h": 6.4,
+      "w": 4.8,
+      "h": 6.2,
       "i": 2
      }
     ],
     "imagined": [
-     "How many blocks, their sizes and single places."
+     "How many blocks, which size each one has between the published limits, and their single places."
     ]
    }
   },
@@ -608,6 +659,11 @@
      "text": "Its obelisks are nepheshes, standing stones that stand for the dead.",
      "source": "wp-nefesh",
      "quote": "An example of this type of funerary marker can be found in the Obelisk Tomb and Bab el-Siq Triclinium, Petra, Jordan."
+    },
+    {
+     "text": "One room of about 6 by 5 m, with two grave places on each side and one in the back wall.",
+     "source": "robinson-1930",
+     "quote": "The tomb has an inner chamber some twenty by sixteen feet in size."
     }
    ],
    "length": {
@@ -618,10 +674,16 @@
     "found": false,
     "note": "Looked and did not find"
    },
-   "height": {
-    "found": false,
-    "note": "Looked and did not find"
-   },
+   "height": [
+    {
+     "value": 7,
+     "unit": "m",
+     "precision": "approximate",
+     "source": "robinson-1930",
+     "quote": "The four obelisks of the upper tomb are slender, truncated pyramids, some twenty-three feet in height",
+     "note": "23 feet; height of the four obelisks only, not of the whole front"
+    }
+   ],
    "area": {
     "found": false,
     "note": "Looked and did not find"
@@ -650,7 +712,6 @@
     "after",
     "length",
     "width",
-    "height",
     "area",
     "colours"
    ],
@@ -665,7 +726,7 @@
      }
     ],
     "imagined": [
-     "The size, 17 m wide and 16 m high.",
+     "The width of the upper front, 17 m, and the height of its base, 6 m.",
      "The way it looks: toward the road."
     ]
    }
@@ -681,8 +742,13 @@
     ]
    },
    "position": {
-    "found": false,
-    "note": "Looked and did not find"
+    "lat": 30.321135,
+    "lon": 35.463432,
+    "scene_x": 1502,
+    "scene_z": 761,
+    "precision": "approximate",
+    "source": "dalman-1908",
+    "note": "Below the Obelisk Tomb and a little further east: \"unterhalb des Spitzpfeilergrabes, aber ein wenig weiter östlich\"."
    },
    "start": {
     "found": false,
@@ -714,24 +780,52 @@
      "text": "A dining hall for the dead with nepheshes, named together with the Obelisk Tomb.",
      "source": "wp-nefesh",
      "quote": "An example of this type of funerary marker can be found in the Obelisk Tomb and Bab el-Siq Triclinium, Petra, Jordan."
+    },
+    {
+     "text": "Four half-columns, quarter columns at the corners, a broken gable below and a low storey with small pilasters above.",
+     "source": "dalman-1908",
+     "quote": "Die Fassade ist im Unterstock durch vier Halbsäulen"
     }
    ],
-   "length": {
-    "found": false,
-    "note": "Looked and did not find"
-   },
-   "width": {
-    "found": false,
-    "note": "Looked and did not find"
-   },
-   "height": {
-    "found": false,
-    "note": "Looked and did not find"
-   },
-   "area": {
-    "found": false,
-    "note": "Looked and did not find"
-   },
+   "length": [
+    {
+     "value": 7.3,
+     "unit": "m",
+     "precision": "approximate",
+     "source": "robinson-1930",
+     "quote": "The tomb has a central chamber, twenty-four by twenty-one feet in size",
+     "note": "24 feet; the room inside"
+    }
+   ],
+   "width": [
+    {
+     "value": 15.5,
+     "unit": "m",
+     "precision": "exact",
+     "source": "dalman-1908",
+     "quote": "Die 15,50 m lange und in der Mitte etwa 10 m hohe Front"
+    }
+   ],
+   "height": [
+    {
+     "value": 10,
+     "unit": "m",
+     "precision": "approximate",
+     "source": "dalman-1908",
+     "quote": "Die 15,50 m lange und in der Mitte etwa 10 m hohe Front",
+     "note": "in the middle"
+    }
+   ],
+   "area": [
+    {
+     "value": 46.8,
+     "unit": "m²",
+     "precision": "inferred",
+     "source": "robinson-1930",
+     "quote": "The tomb has a central chamber, twenty-four by twenty-one feet in size",
+     "note": "the room inside, 24 by 21 feet"
+    }
+   ],
    "materials": {
     "found": false,
     "note": "Looked and did not find"
@@ -745,14 +839,9 @@
     "note": "Looked and did not find"
    },
    "missing": [
-    "position",
     "start",
     "before",
     "after",
-    "length",
-    "width",
-    "height",
-    "area",
     "materials",
     "colours",
     "today"
@@ -760,7 +849,7 @@
    "scene": {
     "pieces": [],
     "imagined": [
-     "It has no place in the sources. The scene shows it as the lower storey under the Obelisk Tomb."
+     "The scene shows it right under the Obelisk Tomb."
     ],
     "shown_with": "obelisk-tomb"
    }
@@ -1050,16 +1139,44 @@
      "precision": "approximate",
      "source": "wp-arch",
      "quote": "A little before the entry into the Siq, a Nabatean structure under the mountain, of an 80 m diversion tunnel, is found, this structure which directed the waters of wadi Mousa towards wadi Muhlima, made it possible to reduce the risk of flooding in the center of Petra, whose waters previously passed directly through the Siq."
+    },
+    {
+     "value": 91,
+     "unit": "m",
+     "precision": "approximate",
+     "source": "robinson-1930",
+     "quote": "To the south of the head of this valley is a tunnel, some three hundred feet long, twenty feet wide, and approximately twenty-five feet high.",
+     "note": "300 feet"
     }
    ],
-   "width": {
-    "found": false,
-    "note": "Looked and did not find"
-   },
-   "height": {
-    "found": false,
-    "note": "Looked and did not find"
-   },
+   "width": [
+    {
+     "value": 6.1,
+     "unit": "m",
+     "precision": "approximate",
+     "source": "robinson-1930",
+     "quote": "To the south of the head of this valley is a tunnel, some three hundred feet long, twenty feet wide, and approximately twenty-five feet high.",
+     "note": "20 feet; the same book also says about 40 feet on average"
+    },
+    {
+     "value": 12.2,
+     "unit": "m",
+     "precision": "approximate",
+     "source": "robinson-1930",
+     "quote": "on the average about forty feet wide",
+     "note": "40 feet"
+    }
+   ],
+   "height": [
+    {
+     "value": 7.6,
+     "unit": "m",
+     "precision": "approximate",
+     "source": "robinson-1930",
+     "quote": "To the south of the head of this valley is a tunnel, some three hundred feet long, twenty feet wide, and approximately twenty-five feet high.",
+     "note": "25 feet"
+    }
+   ],
    "area": {
     "found": false,
     "note": "Looked and did not find"
@@ -1084,8 +1201,6 @@
    "missing": [
     "before",
     "after",
-    "width",
-    "height",
     "area",
     "colours"
    ],
@@ -1099,7 +1214,7 @@
      }
     ],
     "imagined": [
-     "The size of the mouth, 5 m wide and 8 m high."
+     "The shape of the mouth. It is 6.1 m wide and 7.6 m high, the first of the two sizes in the sources."
     ]
    }
   },
@@ -1403,6 +1518,13 @@
      "precision": "approximate",
      "source": "osm",
      "note": "measured along the mapped path from the dam to the Treasury; longer than the published 1.2 km"
+    },
+    {
+     "value": 1.5,
+     "unit": "km",
+     "precision": "approximate",
+     "source": "dewp-petra",
+     "quote": "eine etwa 1,5 Kilometer lange und etwa 70 Meter tiefe Felsschlucht"
     }
    ],
    "width": [
@@ -1421,6 +1543,14 @@
      "source": "un-168269",
      "quote": "The 'Siq' - a 1.2 km gorge serving as the only tourist entrance to the property - is especially dangerous: its narrow pathway (3.4 m wide at the narrowest point), high rock walls (up to 70 m), and limited access points, make it hard to evacuate casualties in the event of emergencies.",
      "note": "at its narrowest"
+    },
+    {
+     "value": 2,
+     "unit": "m",
+     "precision": "approximate",
+     "source": "dewp-petra",
+     "quote": "der an seiner engsten Stelle nur 2 Meter breit ist",
+     "note": "narrowest place"
     }
    ],
    "height": [
@@ -2414,6 +2544,11 @@
      "text": "A solid stone urn high on the second level.",
      "source": "wp-khazneh",
      "quote": "Al-Khazneh means \"The Treasury\" in Arabic, a name derived from legends regarding the decorative stone urn high on the second level, which in reality is solid sandstone."
+    },
+    {
+     "text": "The great door is 7.9 m high, 4.1 m wide at the bottom and 3.9 m at the top.",
+     "source": "robinson-1930",
+     "quote": "Its height is 26 feet; its width at the bottom, 13 feet, 4 inches and at the top, 12 feet, 8 inches."
     }
    ],
    "length": {
@@ -3795,20 +3930,45 @@
      "text": "Seats cut in the rock; stage and outer wall built.",
      "source": "wp-theater",
      "quote": "Substantial part of the theater was carved out of solid rock, while the scaena and exterior wall were constructed."
+    },
+    {
+     "text": "Forty rows that could be counted: ten below, nineteen in the middle, eleven above.",
+     "source": "hammond-1965",
+     "quote": "the media cavea nineteen rows, and the ima cavea ten rows that could be calculated."
     }
    ],
-   "length": {
-    "found": false,
-    "note": "Looked and did not find"
-   },
+   "length": [
+    {
+     "value": 24.5,
+     "unit": "m",
+     "precision": "inferred",
+     "source": "hammond-1965",
+     "quote": "to secure an impost height of 4.08 m. (one-sixth diameter)",
+     "note": "diameter of the orchestra: six times 4.08 m"
+    }
+   ],
    "width": {
     "found": false,
     "note": "Looked and did not find"
    },
-   "height": {
-    "found": false,
-    "note": "Looked and did not find"
-   },
+   "height": [
+    {
+     "value": 18.8,
+     "unit": "m",
+     "precision": "approximate",
+     "source": "hammond-1965",
+     "quote": "the scaena was apparently carried to its full height, some 18.8 m. above the orchestra floor level.",
+     "note": "height of the stage building"
+    },
+    {
+     "value": 25,
+     "unit": "m",
+     "precision": "approximate",
+     "source": "dewp-petra",
+     "quote": "Eine 25 Meter hohe Mauer schloss das Theater nach außen ab",
+     "note": "the outer wall; does not agree with the 18.8 m of the excavation report"
+    }
+   ],
    "area": [
     {
      "value": 8500,
@@ -3816,6 +3976,16 @@
      "precision": "approximate",
      "source": "wp-theater",
      "quote": "The theater could accommodate a number of approximately 8500 people, more than the estimated number of Amman theater."
+    },
+    {
+     "value": [
+      6824,
+      8530
+     ],
+     "unit": "seats",
+     "precision": "approximate",
+     "source": "hammond-1965",
+     "quote": "could probably have accommodated between about 6,824 to about 8,530 spectators"
     }
    ],
    "materials": [
@@ -3823,6 +3993,11 @@
      "text": "Living rock for the seats, built stone for the stage.",
      "source": "wp-theater",
      "quote": "Substantial part of the theater was carved out of solid rock, while the scaena and exterior wall were constructed."
+    },
+    {
+     "text": "The stage building was faced with marble at its doors.",
+     "source": "hammond-1965",
+     "quote": "The doors of the scaenae frons had moldings of white marble"
     }
    ],
    "colours": {
@@ -3838,9 +4013,7 @@
    ],
    "missing": [
     "after",
-    "length",
     "width",
-    "height",
     "colours"
    ],
    "scene": {
@@ -3853,7 +4026,7 @@
      }
     ],
     "imagined": [
-     "The size: 41 m from the middle to the last row, 36 rows; the way it looks, taken from the mapped hollow in the cliff."
+     "The depth of each row, so the outer radius of 41 m; the shape of the stage building; the way it looks, taken from the mapped hollow in the cliff."
     ],
     "levels": [
      {
@@ -4334,16 +4507,38 @@
      "text": "Cisterns for washing.",
      "source": "wp-madhbah",
      "quote": "Cisterns, fed by rainwater, were used for ablutions and cleaning.\""
+    },
+    {
+     "text": "The court is cut 0.4 to 0.5 m deep into the rock.",
+     "source": "robinson-1930",
+     "quote": "cut down with remarkable precision from sixteen to nineteen inches deep"
+    },
+    {
+     "text": "The altar stands 4.6 m west of the court and is about 2.7 by 1.8 m, 0.9 m high.",
+     "source": "robinson-1930",
+     "quote": "It is approximately nine feet long from north to south—and six feet broad from east to west"
     }
    ],
-   "length": {
-    "found": false,
-    "note": "Looked and did not find"
-   },
-   "width": {
-    "found": false,
-    "note": "Looked and did not find"
-   },
+   "length": [
+    {
+     "value": 14.3,
+     "unit": "m",
+     "precision": "approximate",
+     "source": "robinson-1930",
+     "quote": "Its length from north to south is approximately forty-seven feet, and its breadth twenty-one feet.",
+     "note": "47 feet; the sunken court"
+    }
+   ],
+   "width": [
+    {
+     "value": 6.4,
+     "unit": "m",
+     "precision": "approximate",
+     "source": "robinson-1930",
+     "quote": "Its length from north to south is approximately forty-seven feet, and its breadth twenty-one feet.",
+     "note": "21 feet; the sunken court"
+    }
+   ],
    "height": [
     {
      "value": 1070,
@@ -4361,10 +4556,16 @@
      "note": "highest cell near the peak"
     }
    ],
-   "area": {
-    "found": false,
-    "note": "Looked and did not find"
-   },
+   "area": [
+    {
+     "value": 91.7,
+     "unit": "m²",
+     "precision": "inferred",
+     "source": "robinson-1930",
+     "quote": "Its length from north to south is approximately forty-seven feet, and its breadth twenty-one feet.",
+     "note": "47 by 21 feet; the sunken court"
+    }
+   ],
    "materials": [
     {
      "text": "Cut in the rock.",
@@ -4388,9 +4589,6 @@
     "end",
     "before",
     "after",
-    "length",
-    "width",
-    "area",
     "colours"
    ],
    "scene": {
@@ -4399,11 +4597,11 @@
       "model": "high_place",
       "x": -60,
       "z": 705,
-      "looks": 180
+      "looks": 90
      }
     ],
     "imagined": [
-     "The size of the court, 13 by 18 m, and of the altar."
+     "The width of the benches round the court."
     ]
    }
   },
@@ -4458,20 +4656,51 @@
      "text": "Two giant obelisks left standing when the rock around them was cut away.",
      "source": "wp-madhbah",
      "quote": "The French Middle East historian Maurice Sartre (b. 1944) noted that beneath the peak there are \"two gigantic obelisks, carved out of the rocky mass, [which] appear as sacred stones\", and the ritual complex at the very top \"consists of a vast rectangular esplanade hollowed out in such a way that the sides formed benches; in the middle of one long side, a natural podium (motab) was set aside for placing the gods' sacred stones."
+    },
+    {
+     "text": "The second one stands 30 m to the east-south-east of the first.",
+     "source": "dalman-1908",
+     "quote": "wurde der zweite, 30 m weiter nach Ostsüdost liegende"
     }
    ],
-   "length": {
-    "found": false,
-    "note": "Looked and did not find"
-   },
-   "width": {
-    "found": false,
-    "note": "Looked and did not find"
-   },
-   "height": {
-    "found": false,
-    "note": "Looked and did not find"
-   },
+   "length": [
+    {
+     "value": 3.6,
+     "unit": "m",
+     "precision": "exact",
+     "source": "dalman-1908",
+     "quote": "Die Westseite mißt 3,25 m, die Ostseite 3,60 m, die Südseite 2,15 m, die Nordseite 2,25 m, die Höhe etwa 7 m.",
+     "note": "the western one, east side"
+    }
+   ],
+   "width": [
+    {
+     "value": 2.25,
+     "unit": "m",
+     "precision": "exact",
+     "source": "dalman-1908",
+     "quote": "Die Westseite mißt 3,25 m, die Ostseite 3,60 m, die Südseite 2,15 m, die Nordseite 2,25 m, die Höhe etwa 7 m.",
+     "note": "the western one, north side"
+    }
+   ],
+   "height": [
+    {
+     "value": 7,
+     "unit": "m",
+     "precision": "approximate",
+     "source": "dalman-1908",
+     "quote": "Die Westseite mißt 3,25 m, die Ostseite 3,60 m, die Südseite 2,15 m, die Nordseite 2,25 m, die Höhe etwa 7 m.",
+     "note": "the western one"
+    },
+    {
+     "value": 6.5,
+     "unit": "m",
+     "precision": "approximate",
+     "source": "dalman-1908",
+     "quote": "Die Grundfläche mißt 2,05 m im Westen, 1,90 m im Osten, 1,70 m im Süden, 1,55 m im Norden, die Höhe etwa 6,50 m.",
+     "note": "the eastern one"
+    }
+   ],
    "area": {
     "found": false,
     "note": "Looked and did not find"
@@ -4498,9 +4727,6 @@
     "start",
     "before",
     "after",
-    "length",
-    "width",
-    "height",
     "area",
     "colours"
    ],
@@ -4510,17 +4736,23 @@
       "model": "obelisk",
       "x": -40,
       "z": 770,
-      "looks": 0
+      "looks": 292,
+      "w": 2.2,
+      "d": 3.4,
+      "h": 7
      },
      {
       "model": "obelisk",
       "x": -12,
-      "z": 778,
-      "looks": 0
+      "z": 781,
+      "looks": 292,
+      "w": 1.65,
+      "d": 2,
+      "h": 6.5
      }
     ],
     "imagined": [
-     "Height 6.4 m and the space between them."
+     "Their place under the peak."
     ]
    }
   },
@@ -4695,18 +4927,29 @@
      "quote": "Petra's processional way includes the Lion Fountain, a lion relief, the Garden Tomb, and the Nabataean Quarry."
     }
    ],
-   "length": {
-    "found": false,
-    "note": "Looked and did not find"
-   },
+   "length": [
+    {
+     "value": 4.55,
+     "unit": "m",
+     "precision": "exact",
+     "source": "dalman-1908",
+     "quote": "Der Löwe mißt vom Hinterbein bis zum Kopfende 4,55 m, seine Höhe beträgt beim Schwanz 2,47 m, beim Kopf 2,90 m."
+    }
+   ],
    "width": {
     "found": false,
     "note": "Looked and did not find"
    },
-   "height": {
-    "found": false,
-    "note": "Looked and did not find"
-   },
+   "height": [
+    {
+     "value": 2.9,
+     "unit": "m",
+     "precision": "exact",
+     "source": "dalman-1908",
+     "quote": "Der Löwe mißt vom Hinterbein bis zum Kopfende 4,55 m, seine Höhe beträgt beim Schwanz 2,47 m, beim Kopf 2,90 m.",
+     "note": "at the head; 2.47 m at the tail"
+    }
+   ],
    "area": {
     "found": false,
     "note": "Looked and did not find"
@@ -4729,9 +4972,7 @@
     "start",
     "before",
     "after",
-    "length",
     "width",
-    "height",
     "area",
     "colours",
     "today"
@@ -4746,7 +4987,7 @@
      }
     ],
     "imagined": [
-     "Size, about 5 m long, and the way it looks."
+     "The way it looks and the shape of the lion."
     ]
    }
   },
@@ -4796,24 +5037,52 @@
      "text": "A stop on the sacred way to the High Place.",
      "source": "wp-relig",
      "quote": "Other processional routes may have been linked to the so-called high places, such as el-Madh-bah, passing landmarks like the \"Roman Soldier\" tomb, the \"Garden Temple,\" the Lion Monument, and a rock-cut altar before reaching the high place."
+    },
+    {
+     "text": "A deep porch, then one room. Nothing shows that it was a tomb.",
+     "source": "dalman-1908",
+     "quote": "Nichts deutet an, daß dies Tempelchen ein Grab sein soll"
+    },
+    {
+     "text": "To its right a thick wall closes a gorge and holds back a pool above.",
+     "source": "dalman-1908",
+     "quote": "durch eine dicke Mauer (Nr. 245 Br.) verbaut, welche die Anlage eines Teiches (247) oberhalb ermöglichte"
     }
    ],
-   "length": {
-    "found": false,
-    "note": "Looked and did not find"
-   },
-   "width": {
-    "found": false,
-    "note": "Looked and did not find"
-   },
+   "length": [
+    {
+     "value": 11.8,
+     "unit": "m",
+     "precision": "inferred",
+     "source": "dalman-1908",
+     "quote": "Pronaos (a) von 7,50 zu 6,39 m, dann durch eine 1,55 m breite Tür in eine Cella (b) von 5,55 zu 5,45 m",
+     "note": "porch 6.39 m and room 5.45 m, without the wall between them"
+    }
+   ],
+   "width": [
+    {
+     "value": 7.5,
+     "unit": "m",
+     "precision": "exact",
+     "source": "dalman-1908",
+     "quote": "Pronaos (a) von 7,50 zu 6,39 m, dann durch eine 1,55 m breite Tür in eine Cella (b) von 5,55 zu 5,45 m",
+     "note": "the porch"
+    }
+   ],
    "height": {
     "found": false,
     "note": "Looked and did not find"
    },
-   "area": {
-    "found": false,
-    "note": "Looked and did not find"
-   },
+   "area": [
+    {
+     "value": 78.2,
+     "unit": "m²",
+     "precision": "inferred",
+     "source": "dalman-1908",
+     "quote": "Pronaos (a) von 7,50 zu 6,39 m, dann durch eine 1,55 m breite Tür in eine Cella (b) von 5,55 zu 5,45 m",
+     "note": "porch and room together"
+    }
+   ],
    "materials": {
     "found": false,
     "note": "Looked and did not find"
@@ -4831,10 +5100,7 @@
     "start",
     "before",
     "after",
-    "length",
-    "width",
     "height",
-    "area",
     "materials",
     "colours",
     "today"
@@ -4846,14 +5112,14 @@
       "x": -196,
       "z": 836,
       "looks": 270,
-      "w": 9,
+      "w": 7.5,
       "h": 8,
       "kind": "ped",
       "mass": 1
      }
     ],
     "imagined": [
-     "Its place between the Lion Monument and the Soldier tomb, its size and its front. No place was found."
+     "Its place between the Lion Monument and the Soldier tomb, its height and its front. No place was found."
     ]
    }
   },
@@ -5115,24 +5381,47 @@
      "text": "Columns and shallow niches along the walls, a bench on three sides.",
      "source": "wp-soldier",
      "quote": "Along the walls of the triclinium there are alternating columns and shallow alcoves, and in the middle of the room there are the remains of a U-shaped triple bench which in Roman society was used for sitting or reclining."
+    },
+    {
+     "text": "The front is plain, with three doors and windows over them; it is the only hall in Petra with a decorated inside.",
+     "source": "robinson-1930",
+     "quote": "It differs from all other tombs in Petra in being the only one which has any interior decorations."
     }
    ],
-   "length": {
-    "found": false,
-    "note": "Looked and did not find"
-   },
-   "width": {
-    "found": false,
-    "note": "Looked and did not find"
-   },
+   "length": [
+    {
+     "value": 10.7,
+     "unit": "m",
+     "precision": "approximate",
+     "source": "robinson-1930",
+     "quote": "Its inner chamber is at least thirty-five feet square",
+     "note": "35 feet; the room inside"
+    }
+   ],
+   "width": [
+    {
+     "value": 10.7,
+     "unit": "m",
+     "precision": "approximate",
+     "source": "robinson-1930",
+     "quote": "Its inner chamber is at least thirty-five feet square",
+     "note": "35 feet; the room inside"
+    }
+   ],
    "height": {
     "found": false,
     "note": "Looked and did not find"
    },
-   "area": {
-    "found": false,
-    "note": "Looked and did not find"
-   },
+   "area": [
+    {
+     "value": 114,
+     "unit": "m²",
+     "precision": "inferred",
+     "source": "robinson-1930",
+     "quote": "Its inner chamber is at least thirty-five feet square",
+     "note": "35 by 35 feet"
+    }
+   ],
    "materials": [
     {
      "text": "Living rock.",
@@ -5154,10 +5443,7 @@
    "missing": [
     "before",
     "after",
-    "length",
-    "width",
     "height",
-    "area",
     "colours"
    ],
    "scene": {
@@ -5171,7 +5457,7 @@
      }
     ],
     "imagined": [
-     "The size of the front, 13 by 7 m."
+     "The size of the front, 13 by 7 m, round the 10.7 m room."
     ]
    }
   },
@@ -5496,6 +5782,11 @@
      "text": "Three alcoves between four main columns, like the Roman Soldier Tomb.",
      "source": "wp-soldier",
      "quote": "Both tombs have three alcoves framed by the four main columns, and both appear (despite the more eroded nature of the Roman Soldier Tomb) to have a very similar central entrance, column, frieze, and pediment decoration."
+    },
+    {
+     "text": "A flat court more than 21 m wide in front, with Doric porticoes on both sides, held up by vaults of masonry.",
+     "source": "robinson-1930",
+     "quote": "provide a large flat area or court in front of the Tomb, over seventy feet wide, adorned with Doric porticoes on either side."
     }
    ],
    "length": {
@@ -5877,20 +6168,42 @@
      "text": "Greek Corinthian columns.",
      "source": "wp-arch",
      "quote": "The Corinthian Tomb is next, featuring Greek Corinthian columns."
+    },
+    {
+     "text": "Eight round half-columns with Corinthian capitals below; a round tower in the middle of the upper storey.",
+     "source": "robinson-1930",
+     "quote": "The lower part has eight round pilasters with Corinthian capitals"
+    },
+    {
+     "text": "Three rooms; the left one about 12 by 9 m with six grave places.",
+     "source": "robinson-1930",
+     "quote": "It contains three chambers, the one on the left hand being about forty by thirty feet in size, having six loculi."
     }
    ],
    "length": {
     "found": false,
     "note": "Looked and did not find"
    },
-   "width": {
-    "found": false,
-    "note": "Looked and did not find"
-   },
-   "height": {
-    "found": false,
-    "note": "Looked and did not find"
-   },
+   "width": [
+    {
+     "value": 24.4,
+     "unit": "m",
+     "precision": "approximate",
+     "source": "robinson-1930",
+     "quote": "It is approximately eighty feet broad and one hundred feet high",
+     "note": "80 feet"
+    }
+   ],
+   "height": [
+    {
+     "value": 30.5,
+     "unit": "m",
+     "precision": "approximate",
+     "source": "robinson-1930",
+     "quote": "It is approximately eighty feet broad and one hundred feet high",
+     "note": "100 feet"
+    }
+   ],
    "area": {
     "found": false,
     "note": "Looked and did not find"
@@ -5917,8 +6230,6 @@
     "before",
     "after",
     "length",
-    "width",
-    "height",
     "area",
     "colours"
    ],
@@ -5930,14 +6241,14 @@
      }
     ],
     "imagined": [
-     "Width 28 m and height 30 m, fitted to the cliff."
+     "The sizes of doors and columns."
     ],
     "cliff": {
      "line": "khubtha",
      "x": 145,
      "z": -37,
-     "w": 28,
-     "h": 30
+     "w": 24.4,
+     "h": 30.5
     }
    }
   },
@@ -6056,6 +6367,14 @@
      "precision": "exact",
      "source": "wp-palace",
      "quote": "At 49 meters wide and 46 meters tall, its rock-hewn façade is one of the largest in Petra."
+    },
+    {
+     "value": 38,
+     "unit": "m",
+     "precision": "approximate",
+     "source": "robinson-1930",
+     "quote": "Its breadth is fully one hundred and twenty-five feet.",
+     "note": "125 feet; does not agree with the 49 m of Wikipedia; the scene uses 49 m, which fits the mapped cliff"
     }
    ],
    "height": [
@@ -6065,6 +6384,14 @@
      "precision": "exact",
      "source": "wp-palace",
      "quote": "At 49 meters wide and 46 meters tall, its rock-hewn façade is one of the largest in Petra."
+    },
+    {
+     "value": 27.4,
+     "unit": "m",
+     "precision": "approximate",
+     "source": "robinson-1930",
+     "quote": "The extreme height of the facade when first constructed could have easily been ninety feet.",
+     "note": "90 feet; does not agree with the 46 m of Wikipedia"
     }
    ],
    "area": {
@@ -7921,7 +8248,23 @@
     ],
     "imagined": [
      "The older building of before 1 AD is not shown: nothing is known of its shape.",
-     "The height of the podium, 4.3 m, from 27 steps of 0.16 m; the roof and its gable."
+     "The height of the podium, 4.3 m, from 27 steps of 0.16 m; the roof and its gable.",
+     "The ground round the temple and its altar is made flat; the map of heights is too coarse to show the real court."
+    ],
+    "levels": [
+     {
+      "x": -732,
+      "z": -180,
+      "w": 44,
+      "d": 72,
+      "looks": 18,
+      "ref": [
+       -730,
+       -190
+      ],
+      "up": 0,
+      "blend": 12
+     }
     ]
    }
   },
@@ -12299,6 +12642,16 @@
      "text": "Seen on the way up to the Monastery.",
      "source": "wp-deir",
      "quote": "The Wadi Kharrubeh, the Lion's tomb, and small biclinia and grottos can be seen en route to the monastery.[citation needed ] From the monastery, one can view the valleys of Wadi Araba and the gorges along with the semi-arid territory immediately around Petra."
+    },
+    {
+     "text": "Two lions walk toward the door with a raised paw; about 1 m high each. Seven steps lead up to the door.",
+     "source": "dalman-1908",
+     "quote": "Rechts und links von der Giebeltüre, zu der man auf 7 Stufen emporsteigt, sind zwei nach der Mitte schreitende Löwen"
+    },
+    {
+     "text": "Two pilasters with quarter columns, a gable with three urns, a frieze with round dishes and Medusa heads.",
+     "source": "dalman-1908",
+     "quote": "über dem sich ein Giebel mit drei Konsolen, welche Urnen tragen, erhebt."
     }
    ],
    "length": {
@@ -12543,6 +12896,11 @@
      "text": "One square room with a deep niche in the back wall, four steps at each end.",
      "source": "wp-deir",
      "quote": "The interior layout of the monastery consists of a single square chamber with a broad niche in the back wall."
+    },
+    {
+     "text": "The front looks to the west by south-west.",
+     "source": "robinson-1930",
+     "quote": "The edifice faces the west by southwest."
     }
    ],
    "length": {
@@ -12570,6 +12928,21 @@
      "precision": "approximate",
      "source": "osm",
      "note": "mapped front"
+    },
+    {
+     "value": 45.7,
+     "unit": "m",
+     "precision": "approximate",
+     "source": "robinson-1930",
+     "quote": "The facade of the Temple is approximately one hundred and fifty feet wide by one hundred and thirty feet high.",
+     "note": "150 feet"
+    },
+    {
+     "value": 47,
+     "unit": "m",
+     "precision": "approximate",
+     "source": "dewp-petra",
+     "quote": "Es ist 39 Meter hoch und 47 Meter breit"
     }
    ],
    "height": [
@@ -12594,6 +12967,21 @@
      "source": "wp-deir",
      "quote": "The door to the main chamber of the monastery is 8 metres high and provides the sole portal for the entry of light into the structure.",
      "note": "the door"
+    },
+    {
+     "value": 39.6,
+     "unit": "m",
+     "precision": "approximate",
+     "source": "robinson-1930",
+     "quote": "The facade of the Temple is approximately one hundred and fifty feet wide by one hundred and thirty feet high.",
+     "note": "130 feet; does not agree with the 45-47 m of Wikipedia"
+    },
+    {
+     "value": 39,
+     "unit": "m",
+     "precision": "approximate",
+     "source": "dewp-petra",
+     "quote": "Es ist 39 Meter hoch und 47 Meter breit"
     }
    ],
    "area": {
@@ -18479,5 +18867,13 @@
    "Colours of the ground",
    "The years in which tents gave way to houses are worked out from one sentence about az-Zantur"
   ]
- }
+ },
+ "looked": [
+  {
+   "place": "OpenHistoricalMap",
+   "url": "https://www.openhistoricalmap.org",
+   "read": "2026-12-29",
+   "result": "Not checked: the site refuses automatic reading. Places come from OpenStreetMap and Wikidata instead."
+  }
+ ]
 }

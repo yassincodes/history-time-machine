@@ -51,12 +51,25 @@ city['walls'] = []; city['water'] = []; city['hills'] = []; city['treeRows'] = [
 shells = []; cut = {}
 for l in LM:
     if l['scene'].get('cliff'): cut[l['id']] = next(p['from'] for p in l['periods'] if p['state'] != 'gone')
-tags = [(q[0], q[1], s['top'] + 2, s['k']) for s in G['shells'] if s['tag'] for q in (s['p'][0], s['p'][-1])]   # the rock beside a monument rises to meet the rock above it
+for a, b in zip(G['shells'], G['shells'][1:]):   # runs of one cliff follow each other: join their ends without a gap
+    if a['k'] == b['k'] and math.dist(a['p'][-1][:2], b['p'][0][:2]) < 8:
+        t, o = (b['p'][0], a['p'][-1]) if b['tag'] else (a['p'][-1], b['p'][0]); o[0], o[1] = t[0], t[1]; o[2] = t[2] = min(o[2], t[2])
+for i, s in enumerate(G['shells']):   # the rim above a monument runs on from the rim beside it, but never below the monument
+    if s['tag'] and not s['k'].startswith('own'):
+        e = [n['p'][j][3] for n, j in ((G['shells'][i - 1], -1), (G['shells'][(i + 1) % len(G['shells'])], 0)) if n['k'] == s['k'] and not n['tag']] or [s['top'] + 2]
+        for j, q in enumerate(s['p']): f = j / (len(s['p']) - 1); q[3] = round(max(s['top'] + 2, e[0] + (e[-1] - e[0]) * f), 2)
+tags = [(q[0], q[1], q[3], s['k']) for s in G['shells'] if s['tag'] for q in (s['p'][0], s['p'][-1])]   # the rock beside a monument rises to meet the rock above it
 for s in G['shells']:
     if not s['tag']:
         for q in s['p']:
             q[3] = round(max([q[3]] + [t - .55 * math.dist(q[:2], (x, z)) for x, z, t, k in tags if k == s['k']]), 2)
             if s['k'].startswith('own'): d = min(math.dist(q[:2], (x, z)) for x, z, t, k in tags if k == s['k']); q[3] = round(max(q[2] + 3, q[3] - max(0, d - 6) * 2.4), 2)   # a front with its own cliff: the rock falls away on both sides
+for i, s in enumerate(G['shells']):   # beside a monument the rock is smooth and flat, so both runs share one edge: q[4] is how rough it is
+    P_ = s['p']; pre = G['shells'][i - 1] if i else None; nxt = G['shells'][i + 1] if i + 1 < len(G['shells']) else None
+    s['pre'] = pre['p'][-2][:2] if pre and pre['k'] == s['k'] else None; s['nxt'] = nxt['p'][1][:2] if nxt and nxt['k'] == s['k'] else None
+    inG = lambda q: s['k'] in ('south', 'khubtha') and q[0] > 402; edge = [k_ for k_ in range(1, len(P_)) if inG(P_[k_]) != inG(P_[k_ - 1])]
+    for j, q in enumerate(P_):
+        d = min([math.dist(q[:2], P_[0][:2])] * bool(s['pre']) + [math.dist(q[:2], P_[-1][:2])] * bool(s['nxt']) + [math.dist(q[:2], P_[k_][:2]) for k_ in edge] + [1e9]); q.append(round(min(.1 if s['tag'] else 1, d / 28), 2))
 for s in G['shells']:
     p = s['p']; n = 0
     while n < len(p) - 1:
@@ -66,8 +79,8 @@ for s in G['shells']:
         o = dict(p=p[n:e + 1])
         if gorge(p[n]) and not s['tag']: o['n'] = 1
         if s['tag']: o['tag'] = s['tag']; o['top'] = s['top']
-        if n: o['a'] = p[n - 1][:2]
-        if e < len(p) - 1: o['z'] = p[e + 1][:2]
+        if n or s['pre']: o['a'] = p[n - 1][:2] if n else s['pre']
+        if e < len(p) - 1 or s['nxt']: o['z'] = p[e + 1][:2] if e < len(p) - 1 else s['nxt']
         mid = o['p'][len(o['p']) // 2]; M.append(dict(model='petra_rock', x=mid[0], z=mid[1], rot=0, i=len(shells), pad=False)); shells.append(o); n = e
 for l in LM:
     S = l['scene']; per = [] if none(l['periods']) else l['periods']; pcs = []
