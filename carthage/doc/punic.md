@@ -1,1675 +1,1756 @@
-# قرطاج: العصر البونيقي
-
-الكلام بين «» منسوخ حرفيًا من الصفحة. النص الأصلي من ويكيبيديا، رخصة CC BY-SA 4.0.
-
-## P01 · النواة الأولى للمدينة الفينيقية
-
-First Phoenician settlement · *noyau urbain archaïque* · حي · مش معروف
-
-- **المكان:** دوّرت وما لقيت
-- **بداية البناء:** القرن السابع ق.م (أول نواة للمدينة)  
-  «The "first urban nucleus" dating to the seventh century, in area about 10 hectares (25 acres), was apparently located on low-lying lands along the coast (north of the later harbors).» [en/Carthage](https://en.wikipedia.org/wiki/Carthage)
-- **بداية البناء:** سنة 814 ق.م حسب الرواية القديمة  
-  «La cité est, selon la tradition, fondée par Didon (également dénommée Élyssa) en 814 av. J.-C., soit une soixantaine d'années avant sa rivale, Rome, qui finira par la surpasser.» [fr/Site archéologique de Carthage](https://fr.wikipedia.org/w/index.php?title=Site_arch%C3%A9ologique_de_Carthage&oldid=241377862)
-- **نهاية البناء:** دوّرت وما لقيت
-- **تغييرات وتجديد:** دوّرت وما لقيت
-- **الهدم:** دوّرت وما لقيت
-- **شو كان قبله:** أرض ما كان مبني عليها شي  
-  «As confirmed by archaeological excavations, Carthage was a "creation ex nihilo", built on 'virgin' land, and situated at what was then the end of a peninsula.» [en/Carthage](https://en.wikipedia.org/wiki/Carthage)
-- **شو صار بعده:** دوّرت وما لقيت
-- **الوصف:** على الأرض الواطية جنب الساحل، شمال الموانئ اللي انعملت بعدين  
-  «The "first urban nucleus" dating to the seventh century, in area about 10 hectares (25 acres), was apparently located on low-lying lands along the coast (north of the later harbors).» [en/Carthage](https://en.wikipedia.org/wiki/Carthage)
-- **المساحة:** حوالي 10 هكتار  
-  «The "first urban nucleus" dating to the seventh century, in area about 10 hectares (25 acres), was apparently located on low-lying lands along the coast (north of the later harbors).» [en/Carthage](https://en.wikipedia.org/wiki/Carthage)
-- **الطول:** دوّرت وما لقيت
-- **العرض:** دوّرت وما لقيت
-- **الارتفاع:** دوّرت وما لقيت
-- **أعداد وأبعاد ثانية:** دوّرت وما لقيت
-- **المواد:** حيطان من طوب الطين وأرضيات من طين مدكوك  
-  «Here among "mud brick walls and beaten clay floors" (recently uncovered) were also found extensive cemeteries, which yielded evocative grave goods like clay masks.» [en/Carthage](https://en.wikipedia.org/wiki/Carthage)
-- **الألوان:** دوّرت وما لقيت
-- **الباقي اليوم:** صورة ضعيفة: قليل اللي معروف عن البيوت والمباني والدفاعات  
-  «Nonetheless, only a "meager picture" of the cultural life of the earliest pioneers in the city can be conjectured, and not much about housing, monuments, or defenses.» [en/Carthage](https://en.wikipedia.org/wiki/Carthage)
-- **بالـ3D:** شكل البيوت وترتيبها وعددها متخيّل. المكان والمساحة من المصدر.
-
-## P02 · أسوار قرطاج البونيقية
-
-City walls of Punic Carthage · *enceinte punique* · سور · باقي جزء
-
-- **المكان:** دوّرت وما لقيت
-- **بداية البناء:** دوّرت وما لقيت
-- **نهاية البناء:** دوّرت وما لقيت
-- **تغييرات وتجديد:** مكان السور بالضبط لسا صعب ينعرف، وتلال المقابر كانت جوّا السور  
-  «At the Carthage site, pinpointing the exact layout of the city wall remains challenging, though the necropolis hills were strategically incorporated within the fortified area.» [en/Necropolis of the Rabs](https://en.wikipedia.org/wiki/Necropolis_of_the_Rabs)
-- **الهدم:** 146 ق.م، حرق وهدم المدينة  
-  «The city was set ablaze and razed to the ground, leaving only ruins and rubble.» [en/Carthage](https://en.wikipedia.org/wiki/Carthage)
-- **شو كان قبله:** دوّرت وما لقيت
-- **شو صار بعده:** دوّرت وما لقيت
-- **الوصف:** أغلبها على البحر وأخف من سور البرّ  
-  «Most of the walls were on the shore and so could be less impressive, as Carthaginian control of the sea made attack from that direction difficult.» [en/Carthage](https://en.wikipedia.org/wiki/Carthage)
-- **المساحة:** دوّرت وما لقيت
-- **الطول:** 37 كم  
-  «The city had massive walls, 37 km (23 mi) long, which was longer than the walls of comparable cities.» [en/Carthage](https://en.wikipedia.org/wiki/Carthage)
-- **الطول:** حوالي 33 كم (رقم مختلف بنفس الصفحة)  
-  «The walls altogether ran for about 33 kilometers (21 miles) to encircle the city.» [en/Carthage](https://en.wikipedia.org/wiki/Carthage)
-- **الطول:** أكثر من 35 كم (رقم ثالث)  
-  «It was strongly fortified with walls of more than 35 kilometres (20 mi) circumference.» [en/Siege of Carthage (Third Punic War)](https://en.wikipedia.org/wiki/Siege_of_Carthage_(Third_Punic_War))
-- **العرض:** السماكة حوالي 10 أمتار  
-  «Surrounding Carthage were walls "of great strength" said in places to rise above 13 m, being nearly 10 m thick, according to ancient authors.» [en/Carthage](https://en.wikipedia.org/wiki/Carthage)
-- **الارتفاع:** أكثر من 13 مترًا ببعض الأماكن  
-  «Surrounding Carthage were walls "of great strength" said in places to rise above 13 m, being nearly 10 m thick, according to ancient authors.» [en/Carthage](https://en.wikipedia.org/wiki/Carthage)
-- **أعداد وأبعاد ثانية:** دوّرت وما لقيت
-- **المواد:** دوّرت وما لقيت
-- **الألوان:** دوّرت وما لقيت
-- **الباقي اليوم:** دوّرت وما لقيت
-- **بالـ3D:** خط السور متخيّل: مشى مع الشط اليوم وحوالين قمرت لحد البرزخ، وطلع طوله بالنموذج حوالي 26 كم خط مبسّط، أقل من رقم المصادر (33 إلى 37).
-
-## P03 · السور الثلاثي على البرزخ
-
-Triple wall of the isthmus · *triple enceinte de l'isthme* · سور · مش معروف
-
-- **المكان:** دوّرت وما لقيت
-- **بداية البناء:** دوّرت وما لقيت
-- **نهاية البناء:** دوّرت وما لقيت
-- **تغييرات وتجديد:** دوّرت وما لقيت
-- **الهدم:** دوّرت وما لقيت
-- **شو كان قبله:** دوّرت وما لقيت
-- **شو صار بعده:** دوّرت وما لقيت
-- **الوصف:** ثلاثة خطوط متوازية من جهة الغرب  
-  «To the west, three parallel walls were built.» [en/Carthage](https://en.wikipedia.org/wiki/Carthage)
-- **المساحة:** دوّرت وما لقيت
-- **الطول:** من 4.0 إلى 4.8 كم على البرزخ  
-  «The 4.0 to 4.8 km (2.5 to 3 mi) of wall on the isthmus to the west were truly massive and were never penetrated.» [en/Carthage](https://en.wikipedia.org/wiki/Carthage)
-- **العرض:** 9 أمتار (صفحة الحصار)  
-  «Defending the main approach from the land were three lines of defences, of which the strongest was a brick-built wall 9 metres (30 ft) wide and 15–20 metres (50–70 ft) high with a 20-metre -wide (70 ft) ditch in front of it.» [en/Siege of Carthage (Third Punic War)](https://en.wikipedia.org/wiki/Siege_of_Carthage_(Third_Punic_War))
-- **العرض:** حوالي 10 أمتار (صفحة قرطاج)  
-  «Surrounding Carthage were walls "of great strength" said in places to rise above 13 m, being nearly 10 m thick, according to ancient authors.» [en/Carthage](https://en.wikipedia.org/wiki/Carthage)
-- **الارتفاع:** من 15 إلى 20 مترًا (صفحة الحصار)  
-  «Defending the main approach from the land were three lines of defences, of which the strongest was a brick-built wall 9 metres (30 ft) wide and 15–20 metres (50–70 ft) high with a 20-metre -wide (70 ft) ditch in front of it.» [en/Siege of Carthage (Third Punic War)](https://en.wikipedia.org/wiki/Siege_of_Carthage_(Third_Punic_War))
-- **الارتفاع:** أكثر من 13 مترًا (صفحة قرطاج)  
-  «Surrounding Carthage were walls "of great strength" said in places to rise above 13 m, being nearly 10 m thick, according to ancient authors.» [en/Carthage](https://en.wikipedia.org/wiki/Carthage)
-- **أعداد وأبعاد ثانية:** خندق عرضه 20 مترًا قدام السور  
-  «Defending the main approach from the land were three lines of defences, of which the strongest was a brick-built wall 9 metres (30 ft) wide and 15–20 metres (50–70 ft) high with a 20-metre -wide (70 ft) ditch in front of it.» [en/Siege of Carthage (Third Punic War)](https://en.wikipedia.org/wiki/Siege_of_Carthage_(Third_Punic_War))
-- **أعداد وأبعاد ثانية:** ثكنات جوّا السور لأكثر من 24,000 جندي  
-  «Built into this wall was a barracks capable of holding over 24,000 soldiers.» [en/Siege of Carthage (Third Punic War)](https://en.wikipedia.org/wiki/Siege_of_Carthage_(Third_Punic_War))
-- **المواد:** طوب (أقوى الخطوط الثلاثة)  
-  «Defending the main approach from the land were three lines of defences, of which the strongest was a brick-built wall 9 metres (30 ft) wide and 15–20 metres (50–70 ft) high with a 20-metre -wide (70 ft) ditch in front of it.» [en/Siege of Carthage (Third Punic War)](https://en.wikipedia.org/wiki/Siege_of_Carthage_(Third_Punic_War))
-- **الألوان:** دوّرت وما لقيت
-- **الباقي اليوم:** دوّرت وما لقيت
-- **بالـ3D:** مكانه متخيّل: حطّيناه وين عرض البرزخ على خريطة الارتفاعات حوالي 4.4 كم، يعني بين الرقمين. بيبعد 3.6 كم غرب المدينة. علوه 17 مترًا (بين 15 و20) وسماكته 9. علو الخطين التانيين متخيّل.
-
-## P04 · السور البحري (حي ماغون)
-
-Sea wall (Magon rampart) · *rempart maritime* · سور · باقي جزء
-
-- **المكان:** الإحداثيات نفسها: دوّرت وما لقيت. المصدر بحدده بالنسبة لـ P32 (حي ماغون)
-- **بداية البناء:** القرن الخامس ق.م  
-  «Ils y ont découvert un pan du rempart qui protégeait la cité au Ve siècle av. J.-C. ainsi que tout un quartier d'habitation dont ils ont pu décrypter l'évolution durant les deux siècles précédant la destruction de 146 av. J.-C.» [fr/Site archéologique de Carthage](https://fr.wikipedia.org/w/index.php?title=Site_arch%C3%A9ologique_de_Carthage&oldid=241377862)
-- **نهاية البناء:** دوّرت وما لقيت
-- **تغييرات وتجديد:** سور البحر كان متصل بالرصيف قدام الميناء بالقرن الثاني ق.م  
-  «Un chenal, le « quadrilatère de Falbe », du nom de l'archéologue danois du XIXe siècle qui l'observa pour la première fois, reliait le port à la mer en débouchant à proximité de l'avant-port qui communiquait avec le rempart maritime du IIe siècle av. J.-C.» [fr/Ports puniques de Carthage](https://fr.wikipedia.org/w/index.php?title=Ports_puniques_de_Carthage&oldid=241678143)
-- **الهدم:** دوّرت وما لقيت
-- **شو كان قبله:** دوّرت وما لقيت
-- **شو صار بعده:** دوّرت وما لقيت
-- **الوصف:** سور على البحر، أخف بكثير من سور البرزخ  
-  «Situés à l'extrémité sud, les ports étaient protégés par un dispositif de murailles sur le front de mer nettement plus léger que celui traversant l'isthme et regardant vers l'intérieur des terres.» [fr/Ports puniques de Carthage](https://fr.wikipedia.org/w/index.php?title=Ports_puniques_de_Carthage&oldid=241678143)
-- **المساحة:** دوّرت وما لقيت
-- **الطول:** دوّرت وما لقيت
-- **العرض:** دوّرت وما لقيت
-- **الارتفاع:** دوّرت وما لقيت
-- **أعداد وأبعاد ثانية:** دوّرت وما لقيت
-- **المواد:** دوّرت وما لقيت
-- **الألوان:** دوّرت وما لقيت
-- **الباقي اليوم:** قطع من أعلى السور معروضة بالموقع  
-  «Néanmoins, les fragments de colonnes puniques ainsi que plusieurs éléments supérieurs de la muraille du front de mer sont des témoignages émouvants quoique ténus.» [fr/Site archéologique de Carthage](https://fr.wikipedia.org/w/index.php?title=Site_arch%C3%A9ologique_de_Carthage&oldid=241377862)
-- **بالـ3D:** خطّه متخيّل: 16 مترًا ورا الشط. علوه 10 أمتار متخيّل. الشط قدام الميناء الدائري مرسوم أبعد من شط اليوم لأن اليوم ما بيوسع الأحواض والسور.
-
-## P05 · سور قلعة بيرصا
-
-Wall of the Byrsa citadel · *rempart de Byrsa* · سور · راح
-
-- **المكان:** الإحداثيات نفسها: دوّرت وما لقيت. المصدر بحدده بالنسبة لـ P06 (تل وقلعة بيرصا)
-- **بداية البناء:** دوّرت وما لقيت
-- **نهاية البناء:** دوّرت وما لقيت
-- **تغييرات وتجديد:** دوّرت وما لقيت
-- **الهدم:** الرومان حفروا تحته وهدموه سنة 146 ق.م  
-  «Quoi qu'il en soit, les Romains sapent méthodiquement la muraille et commencent l'investissement de la place.» [fr/Bataille de Carthage (149 av. J.-C.)](https://fr.wikipedia.org/w/index.php?title=Bataille_de_Carthage_(149_av._J.-C.)&oldid=239631900)
-- **شو كان قبله:** دوّرت وما لقيت
-- **شو صار بعده:** دوّرت وما لقيت
-- **الوصف:** سور بيلف تل بيرصا وبيعمل منه قلعة كبيرة  
-  «La colline de Byrsa est entourée d'un rempart, ce qui en fait une grande citadelle.» [fr/Bataille de Carthage (149 av. J.-C.)](https://fr.wikipedia.org/w/index.php?title=Bataille_de_Carthage_(149_av._J.-C.)&oldid=239631900)
-- **المساحة:** مساحة التل ما بتزيد عن 10 هكتار  
-  «Chiffre sans doute exagéré, car la superficie de la colline, occupée par de nombreux monuments ne dépasse pas les 10 hectares et n'est donc guère en mesure de recevoir autant de monde.» [fr/Bataille de Carthage (149 av. J.-C.)](https://fr.wikipedia.org/w/index.php?title=Bataille_de_Carthage_(149_av._J.-C.)&oldid=239631900)
-- **الطول:** دوّرت وما لقيت
-- **العرض:** دوّرت وما لقيت
-- **الارتفاع:** دوّرت وما لقيت
-- **أعداد وأبعاد ثانية:** دوّرت وما لقيت
-- **المواد:** دوّرت وما لقيت
-- **الألوان:** دوّرت وما لقيت
-- **الباقي اليوم:** ما ضل منه شي: قمة التل انشالت بالعهد الروماني  
-  «L'enceinte de l'acropole, le temple d'Eshmoun, l'escalier de soixante marches qui montait vers le sommet, tous les éléments signalés par les auteurs anciens sont donc voués à ne rester que des mots.» [fr/Byrsa](https://fr.wikipedia.org/w/index.php?title=Byrsa&oldid=239072680)
-- **بالـ3D:** شكل السور وعلوه وأبوابه متخيّلين. المبنى جوّاه متخيّل.
-
-## P06 · تل وقلعة بيرصا
-
-Byrsa hill and citadel · *colline de Byrsa* · حي · باقي جزء
-
-**الأسماء بكل اللغات** ([Wikidata](https://www.wikidata.org/wiki/Q1018648)): بيرصا (ar)، Бирса (bg)، Birsa (ca)، Byrsa (ceb)، Byrsa (de)، Βύρσα (el)، Byrsa (en)، Birsa (es)، Birsa (eu)، Byrsa (fr)، Byrsa (fy)، Βύρσα (grc)، בירסה (he)، Byrsa (it)، ビュルサ (ja)، Byrsa (nl)، Birsa (pt)، Byrsa (ro)، Бирса (ru)، Byrsa (sv)، Бірса Карфагенська (uk)، Byrsa (vi)
-
-- **اسم (grc):** βύρσα  
-  «L'appellation « Byrsa » proviendrait du terme grec βυρσα signifiant « cuir ».» [fr/Byrsa](https://fr.wikipedia.org/w/index.php?title=Byrsa&oldid=239072680)
-- **المكان:** 36.8522222, 10.3238889 [Wikidata Q1018648](https://www.wikidata.org/wiki/Q1018648)
-- **بداية البناء:** دوّرت وما لقيت
-- **نهاية البناء:** دوّرت وما لقيت
-- **تغييرات وتجديد:** دوّرت وما لقيت
-- **الهدم:** قمة التل انشالت كلها بالعهد الروماني  
-  «Le sommet de la colline a été totalement arasé, faisant disparaître à tout jamais l'espace ayant résisté le plus longtemps aux soldats de Scipion l'Africain durant la troisième guerre punique.» [fr/Byrsa](https://fr.wikipedia.org/w/index.php?title=Byrsa&oldid=239072680)
-- **شو كان قبله:** دوّرت وما لقيت
-- **شو صار بعده:** منصة وفوروم رومانيين  
-  «L'aménagement romain a permis d'installer une vaste esplanade de 13000 m² autour de laquelle furent construits les monuments du forum de la colonie, ce dès le début de la colonie augustéenne.» [fr/Byrsa](https://fr.wikipedia.org/w/index.php?title=Byrsa&oldid=239072680)
-- **الوصف:** القلعة وأهم معبد بالمدينة كانوا فوقه  
-  «Sur l'acropole se trouvaient la citadelle et le temple le plus important de la cité, celui d'Eshmoun.» [fr/Byrsa](https://fr.wikipedia.org/w/index.php?title=Byrsa&oldid=239072680)
-- **المساحة:** ما بتزيد عن 10 هكتار  
-  «Chiffre sans doute exagéré, car la superficie de la colline, occupée par de nombreux monuments ne dépasse pas les 10 hectares et n'est donc guère en mesure de recevoir autant de monde.» [fr/Bataille de Carthage (149 av. J.-C.)](https://fr.wikipedia.org/w/index.php?title=Bataille_de_Carthage_(149_av._J.-C.)&oldid=239631900)
-- **الطول:** دوّرت وما لقيت
-- **العرض:** دوّرت وما لقيت
-- **الارتفاع:** التل اليوم 57 مترًا فوق البحر  
-  «La colline fait aujourd'hui 57 mètres de hauteur.» [fr/Byrsa](https://fr.wikipedia.org/w/index.php?title=Byrsa&oldid=239072680)
-- **الارتفاع:** حوالي 50 مترًا (رقم صفحة قرطاج)  
-  «The elevation of the land at the promontory on the seashore to the north-east (now called Sidi Bou Saïd), was twice as high above sea level as that at the Byrsa (100 m and 50 m).» [en/Carthage](https://en.wikipedia.org/wiki/Carthage)
-- **أعداد وأبعاد ثانية:** دوّرت وما لقيت
-- **المواد:** دوّرت وما لقيت
-- **الألوان:** دوّرت وما لقيت
-- **الباقي اليوم:** متحف وكاتدرائية وآثار مكشوفة  
-  «La colline est désormais un espace muséal complet, avec des musées (musée archéologique et ancienne cathédrale) et une zone de vestiges en plein air.» [fr/Byrsa](https://fr.wikipedia.org/w/index.php?title=Byrsa&oldid=239072680)
-- **بالـ3D:** التل من خريطة الارتفاعات اليوم. القمة القديمة انشالت بالعهد الروماني فعلوها الأصلي مش معروف.
-
-## P07 · الباب البحري (حي ماغون)
-
-Sea gate (Magon quarter) · *porte marine* · باب · باقي جزء
-
-- **المكان:** الإحداثيات نفسها: دوّرت وما لقيت. المصدر بحدده بالنسبة لـ P32 (حي ماغون)
-- **بداية البناء:** دوّرت وما لقيت
-- **نهاية البناء:** دوّرت وما لقيت
-- **تغييرات وتجديد:** دوّرت وما لقيت
-- **الهدم:** دوّرت وما لقيت
-- **شو كان قبله:** دوّرت وما لقيت
-- **شو صار بعده:** دوّرت وما لقيت
-- **الوصف:** باب مفتوح بسور البحر، بيوصل له شارع عرضه 9 أمتار  
-  «Les archéologues ont pu déterminer un schéma d'organisation urbaine dès les aménagements les plus anciens dont on ait gardé les traces, avec des rues larges de trois mètres environ et une exception notoire : une vaste rue de neuf mètres de large se dirigeant vers une « porte marine » ouverte dans le rempart.» [fr/Site archéologique de Carthage](https://fr.wikipedia.org/w/index.php?title=Site_arch%C3%A9ologique_de_Carthage&oldid=241377862)
-- **المساحة:** دوّرت وما لقيت
-- **الطول:** دوّرت وما لقيت
-- **العرض:** دوّرت وما لقيت
-- **الارتفاع:** دوّرت وما لقيت
-- **أعداد وأبعاد ثانية:** دوّرت وما لقيت
-- **المواد:** دوّرت وما لقيت
-- **الألوان:** دوّرت وما لقيت
-- **الباقي اليوم:** دوّرت وما لقيت
-- **بالـ3D:** شكل الباب متخيّل. مكانه عند حي ماغون.
-
-## P08 · «الباب الجديد» في النقش البونيقي
-
-"New Gate" of the Punic inscription · *Porte Neuve* · باب · مش معروف
-
-- **اسم (phn):** Shaar Hadesh  
-  «Selon Fantar, elle évoque l'ouverture d'une rue qui passe par la place publique, agora de la cité punique, et arrive jusqu'à une porte de l'enceinte de la ville dénommée « Porte Neuve » (Shaar Hadesh en langue phénicienne).» [fr/Inscription édilitaire de Carthage](https://fr.wikipedia.org/w/index.php?title=Inscription_%C3%A9dilitaire_de_Carthage&oldid=238119465)
-- **المكان:** دوّرت وما لقيت
-- **بداية البناء:** النقش اللي بيذكره من القرن الرابع إلى الثاني ق.م  
-  «Its dating varies according to scholars, ranging from the fourth to the second century BC.» [en/Carthage Administration Inscription](https://en.wikipedia.org/wiki/Carthage_Administration_Inscription)
-- **نهاية البناء:** دوّرت وما لقيت
-- **تغييرات وتجديد:** دوّرت وما لقيت
-- **الهدم:** دوّرت وما لقيت
-- **شو كان قبله:** دوّرت وما لقيت
-- **شو صار بعده:** دوّرت وما لقيت
-- **الوصف:** باب بالسور قدامه ساحة، حسب دوبون-سومر  
-  «La Porte Neuve était percée, selon Dupont-Sommer, dans le rempart de la ville haute et, devant elle, se trouvait une place, siège de réunions variées, notamment politiques.» [fr/Inscription édilitaire de Carthage](https://fr.wikipedia.org/w/index.php?title=Inscription_%C3%A9dilitaire_de_Carthage&oldid=238119465)
-- **الوصف:** رأي ثاني (تلاتلي): الشارع كان على طرف المدينة وبيوصل للمنخفض بين بيرصا وجونو  
-  «Tlatli n'est pas d'accord avec le fait que la rue allait jusqu'à Byrsa, ni avec son point de départ dans la zone des ports.» [fr/Inscription édilitaire de Carthage](https://fr.wikipedia.org/w/index.php?title=Inscription_%C3%A9dilitaire_de_Carthage&oldid=238119465)
-- **المساحة:** دوّرت وما لقيت
-- **الطول:** دوّرت وما لقيت
-- **العرض:** دوّرت وما لقيت
-- **الارتفاع:** دوّرت وما لقيت
-- **أعداد وأبعاد ثانية:** دوّرت وما لقيت
-- **المواد:** دوّرت وما لقيت
-- **الألوان:** دوّرت وما لقيت
-- **الباقي اليوم:** دوّرت وما لقيت
-- **بالـ3D:** ما رسمناه كباب لحاله: مكانه عليه خلاف.
-
-## P09 · الباب الذي أخذه سكيبيو سنة 147 ق.م
-
-Gate taken by Scipio in 147 BC (Megara side) · *porte de Mégara* · باب · راح
-
-- **المكان:** دوّرت وما لقيت
-- **بداية البناء:** دوّرت وما لقيت
-- **نهاية البناء:** دوّرت وما لقيت
-- **تغييرات وتجديد:** دوّرت وما لقيت
-- **الهدم:** دوّرت وما لقيت
-- **شو كان قبله:** دوّرت وما لقيت
-- **شو صار بعده:** دوّرت وما لقيت
-- **الوصف:** أخذه 4,000 روماني بهجوم ليلي ورجعوا انسحبوا  
-  «A gate was seized and 4,000 Romans pushed into the city.» [en/Siege of Carthage (Third Punic War)](https://en.wikipedia.org/wiki/Siege_of_Carthage_(Third_Punic_War))
-- **المساحة:** دوّرت وما لقيت
-- **الطول:** دوّرت وما لقيت
-- **العرض:** دوّرت وما لقيت
-- **الارتفاع:** دوّرت وما لقيت
-- **أعداد وأبعاد ثانية:** دوّرت وما لقيت
-- **المواد:** دوّرت وما لقيت
-- **الألوان:** دوّرت وما لقيت
-- **الباقي اليوم:** دوّرت وما لقيت
-- **بالـ3D:** مش مرسوم: مكانه مش معروف.
-
-## P10 · باب صغير أخذه مانكينوس
-
-Sally port taken by Mancinus · *poterne* · باب · راح
-
-- **المكان:** دوّرت وما لقيت
-- **بداية البناء:** دوّرت وما لقيت
-- **نهاية البناء:** دوّرت وما لقيت
-- **تغييرات وتجديد:** دوّرت وما لقيت
-- **الهدم:** دوّرت وما لقيت
-- **شو كان قبله:** دوّرت وما لقيت
-- **شو صار بعده:** دوّرت وما لقيت
-- **الوصف:** باب صغير دخل منه 3,500 رجل بأول سنة 147 ق.م وانطردوا  
-  «Meanwhile, early in 147 BC Mancinius seized an unexpected opportunity to capture a sally port and forced 3,500 men into the city, 3,000 of whom were lightly armed and armoured sailors.» [en/Siege of Carthage (Third Punic War)](https://en.wikipedia.org/wiki/Siege_of_Carthage_(Third_Punic_War))
-- **المساحة:** دوّرت وما لقيت
-- **الطول:** دوّرت وما لقيت
-- **العرض:** دوّرت وما لقيت
-- **الارتفاع:** دوّرت وما لقيت
-- **أعداد وأبعاد ثانية:** دوّرت وما لقيت
-- **المواد:** دوّرت وما لقيت
-- **الألوان:** دوّرت وما لقيت
-- **الباقي اليوم:** دوّرت وما لقيت
-- **بالـ3D:** مش مرسوم: مكانه مش معروف.
-
-## P11 · الميناء الحربي الدائري
-
-Military harbour (circular cothon) · *port militaire, cothon* · ميناء · باقي جزء
-
-**الأسماء بكل اللغات** ([Wikidata](https://www.wikidata.org/wiki/Q132156407)): Cothon of Carthage (en)
-
-- **اسم (xpu):** cothon  
-  «Appien cite le terme de « cothon » pour nommer les ports, ce terme d'origine sémitique désignant un bassin artificiel creusé par la main de l'homme.» [fr/Ports puniques de Carthage](https://fr.wikipedia.org/w/index.php?title=Ports_puniques_de_Carthage&oldid=241678143)
-- **المكان:** 36.8458083, 10.32615 [en/Archaeological site of Carthage](https://en.wikipedia.org/wiki/Archaeological_site_of_Carthage)
-- **بداية البناء:** القرن الثاني ق.م (الحوضين بشكلهم الأخير)  
-  «Les fouilles récentes — américaines près de la lagune rectangulaire et britanniques dans la lagune circulaire — effectuées dans le secteur à l'occasion de la campagne internationale de l'Organisation des Nations unies pour l'éducation, la science et la culture ont confirmé l'origine punique des lagunes avec une datation au IIe siècle av. J.-C..» [fr/Ports puniques de Carthage](https://fr.wikipedia.org/w/index.php?title=Ports_puniques_de_Carthage&oldid=241678143)
-- **بداية البناء:** نص القرن الثاني ق.م حسب حفريات هيرست وستيغر  
-  «En effet, le port circulaire (325 m de diamètre et profond de 2 m) fut creusé au milieu du iie s. av.» [web/Le cothon ou port artificiel creusé](https://journals.openedition.org/mediterranee/1892)
-- **نهاية البناء:** دوّرت وما لقيت
-- **تغييرات وتجديد:** دوّرت وما لقيت
-- **الهدم:** انحرق وانأخذ سنة 146 ق.م  
-  «Or l'assaut final de Scipion Émilien partit du quartier des ports en 146 av. J.-C. : il s'empara du port militaire, à une encablure de l'agora, incendiant les docks du quai oriental du port de commerce à la veille de l'assaut final contre la colline de Byrsa,.» [fr/Ports puniques de Carthage](https://fr.wikipedia.org/w/index.php?title=Ports_puniques_de_Carthage&oldid=241678143)
-- **شو كان قبله:** دوّرت وما لقيت
-- **شو صار بعده:** ساحة عامة رومانية على الجزيرة  
-  «Le site de l'îlot de l'amirauté est occupé à l'époque romaine par une place publique cernée par une colonnade.» [fr/Ports puniques de Carthage](https://fr.wikipedia.org/w/index.php?title=Ports_puniques_de_Carthage&oldid=241678143)
-- **الوصف:** حوض دائري بنصّه جزيرة، وعلى دايره أرصفة وأحواض  
-  «L'île et le port étaient bordés de grands quais.» [fr/Ports puniques de Carthage](https://fr.wikipedia.org/w/index.php?title=Ports_puniques_de_Carthage&oldid=241678143)
-- **الوصف:** محاط بسور مزدوج حتى ما يشوفوه التجار  
-  «Même pour les marchands qui entraient sur leurs vaisseaux, les arsenaux restaient invisibles : ils étaient en effet entourés d'un double mur et de portes qui permettaient aux marchands de passer du premier port dans la ville sans qu'ils eussent à traverser les arsenaux. »» [fr/Ports puniques de Carthage](https://fr.wikipedia.org/w/index.php?title=Ports_puniques_de_Carthage&oldid=241678143)
-- **المساحة:** حوالي 8 هكتار (البحيرة اليوم)  
-  «Le site actuel de la lagune circulaire couvre une superficie d'environ huit hectares, l'autre lagune mesurant environ le double.» [fr/Ports puniques de Carthage](https://fr.wikipedia.org/w/index.php?title=Ports_puniques_de_Carthage&oldid=241678143)
-- **الطول:** دوّرت وما لقيت
-- **العرض:** قطره 325 مترًا (مقالة ثانية، وعنا كمان الرقم من الخريطة)  
-  «Son diamètre est de 325 mètres (soit 82 916 m² environ) pour une profondeur originelle de deux mètres.» [web/Kothon, cothon et ports creusés](https://journals.openedition.org/mefra/4222)
-- **الارتفاع:** دوّرت وما لقيت
-- **أعداد وأبعاد ثانية:** من 160 إلى 170 سفينة حسب الحفريات  
-  «Au total 160 à 170 cales, pouvant abriter autant de navires de guerre, ont été identifiées,.» [fr/Ports puniques de Carthage](https://fr.wikipedia.org/w/index.php?title=Ports_puniques_de_Carthage&oldid=241678143)
-- **أعداد وأبعاد ثانية:** 220 سفينة حسب أبيان (مؤرخ قديم)  
-  «Tout le long de ces quais, il y avait des loges, faites pour contenir 220 vaisseaux, et, au-dessus des loges, des magasins pour les agrès.» [fr/Ports puniques de Carthage](https://fr.wikipedia.org/w/index.php?title=Ports_puniques_de_Carthage&oldid=241678143)
-- **أعداد وأبعاد ثانية:** نقطة الخريطة 36.84507, 10.32552  
-  «2118202697 Military Harbor: 36.84507, 10.32552; start_date -0814, end_date 0650» [ohm/Carthage](https://www.openhistoricalmap.org/#map=15/36.852/10.323)
-- **المواد:** دوّرت وما لقيت
-- **الألوان:** دوّرت وما لقيت
-- **الباقي اليوم:** بحيرة دائرية  
-  «Par la seule observation des lieux, les deux lagunes actuelles — l'une circulaire et l'autre rectangulaire —, reliées toutes deux par un mince cordon et identifiées par Chateaubriand comme les ports de Carthage dès le début du XIXe siècle, ne pouvaient pas dans l'esprit des historiens de l'époque être les ports ayant abrité la flotte de la « meilleure ennemie » de Rome.» [fr/Ports puniques de Carthage](https://fr.wikipedia.org/w/index.php?title=Ports_puniques_de_Carthage&oldid=241678143)
-- **بالـ3D:** المكان والقطر من البحيرة اليوم على الخريطة (نصف القطر حوالي 150 مترًا). مساحة الدائرة كلها هيك حوالي 7 هكتار مع الجزيرة، قريب من رقم الـ8. السور المزدوج مكانه وعلوه متخيّلين.
-
-## P12 · جزيرة الأميرالية
-
-Admiralty island · *îlot de l'amirauté* · ميناء · باقي جزء
-
-**الأسماء بكل اللغات** ([Wikidata](https://www.wikidata.org/wiki/Q2743152)): الموانئ البونية بقرطاج (ar)، Puertos púnicos de Cartago (ast)، Пристанище на Картаген (bg)، ports púnics de Cartago (ca)، Punische Häfen von Karthago (de)، Punic ports of Carthage (en)، Puertos púnicos de Cartago (es)، ports puniques de Carthage (fr)، Κώθων (grc)، कार्थेज के प्यूनिक बंदरगाह (hi)، Porti punici di Cartagine (it)، Havens van Carthago (nl)، Punska pristanišča Kartagine (sl)، 迦太基港 (zh)
-
-- **المكان:** 36.8450194, 10.3255056 [en/Archaeological site of Carthage](https://en.wikipedia.org/wiki/Archaeological_site_of_Carthage)
-- **بداية البناء:** دوّرت وما لقيت
-- **نهاية البناء:** دوّرت وما لقيت
-- **تغييرات وتجديد:** دوّرت وما لقيت
-- **الهدم:** دوّرت وما لقيت
-- **شو كان قبله:** دوّرت وما لقيت
-- **شو صار بعده:** ساحة رومانية بأعمدة من عهد كومودوس، سنة 186  
-  «Cet aménagement est daté du règne de Commode, lors de la constitution de la flotte dite classis commodiana en 186, confirmant le rôle du port dans la vie de la cité.» [fr/Ports puniques de Carthage](https://fr.wikipedia.org/w/index.php?title=Ports_puniques_de_Carthage&oldid=241678143)
-- **الوصف:** 30 حوض سفن على الجزيرة وساحة مكشوفة بنصّها  
-  «Enfin, au milieu de l'îlot circulaire, se situait un espace à ciel ouvert sur le côté duquel se situait une tour, vraisemblablement la tour du navarque mentionnée par Appien.» [fr/Ports puniques de Carthage](https://fr.wikipedia.org/w/index.php?title=Ports_puniques_de_Carthage&oldid=241678143)
-- **المساحة:** دوّرت وما لقيت
-- **الطول:** دوّرت وما لقيت
-- **العرض:** قطرها 125 مترًا  
-  «Un îlot de 125 m de diamètre (soit 12 266 m²) fut surélevé avec les déblais issus du creusement.» [web/Kothon, cothon et ports creusés](https://journals.openedition.org/mefra/4222)
-- **الارتفاع:** كانت عالية: الأميرال بيشوف البحر واللي برّا ما بيشوف جوّا (بدون رقم)  
-  «L'île était située en face de l'entrée et elle s'élevait fortement : ainsi l'amiral voyait ce qui se passait en mer tandis que ceux qui venaient du large ne pouvaient pas distinguer nettement l'intérieur du port.» [fr/Ports puniques de Carthage](https://fr.wikipedia.org/w/index.php?title=Ports_puniques_de_Carthage&oldid=241678143)
-- **أعداد وأبعاد ثانية:** 30 حوضًا  
-  «Les traces archéologiques découvertes ont permis d'extrapoler les capacités d'accueil du site : 30 cales sur l'îlot circulaire et 135 à 140 cales sur le pourtour.» [fr/Ports puniques de Carthage](https://fr.wikipedia.org/w/index.php?title=Ports_puniques_de_Carthage&oldid=241678143)
-- **المواد:** دوّرت وما لقيت
-- **الألوان:** دوّرت وما لقيت
-- **الباقي اليوم:** حوض سفن ظاهر ومتحف صغير  
-  «Les deux lagunes actuelles, le long du rivage, dénommées l'une « port marchand » et l'autre « port militaire » — avec l'îlot dit « de l'amirauté » en son centre, où a été mise en valeur une cale de radoub —, ne sont peut-être pas le lieu essentiel qu'on a voulu y voir à la suite des affirmations de Chateaubriand au début du XIXe siècle et de l'interprétation abusive d'un texte d'Appien.» [fr/Site archéologique de Carthage](https://fr.wikipedia.org/w/index.php?title=Site_arch%C3%A9ologique_de_Carthage&oldid=241377862)
-- **بالـ3D:** القطر من الجزيرة اليوم (نصف القطر حوالي 64 مترًا).
-
-## P13 · برج أمير البحر
-
-Admiral's pavilion (navarch's tower) · *pavillon du navarque* · ميناء · راح
-
-- **المكان:** الإحداثيات نفسها: دوّرت وما لقيت. المصدر بحدده بالنسبة لـ P12 (جزيرة الأميرالية)
-- **بداية البناء:** دوّرت وما لقيت
-- **نهاية البناء:** دوّرت وما لقيت
-- **تغييرات وتجديد:** دوّرت وما لقيت
-- **الهدم:** دوّرت وما لقيت
-- **شو كان قبله:** دوّرت وما لقيت
-- **شو صار بعده:** دوّرت وما لقيت
-- **الوصف:** مبنى للأميرال بتطلع منه إشارات الأبواق  
-  «Sur l'île on avait construit pour l'amiral un pavillon d'où partaient les signaux des trompettes et les appels des hérauts et d'où l'amiral exerçait sa surveillance.» [fr/Ports puniques de Carthage](https://fr.wikipedia.org/w/index.php?title=Ports_puniques_de_Carthage&oldid=241678143)
-- **الوصف:** برج على جنب الساحة المكشوفة بنص الجزيرة  
-  «Enfin, au milieu de l'îlot circulaire, se situait un espace à ciel ouvert sur le côté duquel se situait une tour, vraisemblablement la tour du navarque mentionnée par Appien.» [fr/Ports puniques de Carthage](https://fr.wikipedia.org/w/index.php?title=Ports_puniques_de_Carthage&oldid=241678143)
-- **المساحة:** دوّرت وما لقيت
-- **الطول:** دوّرت وما لقيت
-- **العرض:** دوّرت وما لقيت
-- **الارتفاع:** دوّرت وما لقيت
-- **أعداد وأبعاد ثانية:** دوّرت وما لقيت
-- **المواد:** دوّرت وما لقيت
-- **الألوان:** دوّرت وما لقيت
-- **الباقي اليوم:** ولا أثر منه ظاهر  
-  «Aucune trace du pavillon du navarque n'est visible actuellement.» [fr/Site archéologique de Carthage](https://fr.wikipedia.org/w/index.php?title=Site_arch%C3%A9ologique_de_Carthage&oldid=241377862)
-- **بالـ3D:** البرج: شكله وعلوه متخيّلين.
-
-## P14 · أحواض السفن الحربية المسقوفة
-
-Ship sheds · *cales, loges à navires* · ميناء · باقي جزء
-
-- **المكان:** الإحداثيات نفسها: دوّرت وما لقيت. المصدر بحدده بالنسبة لـ P11 (الميناء الحربي الدائري)
-- **بداية البناء:** دوّرت وما لقيت
-- **نهاية البناء:** دوّرت وما لقيت
-- **تغييرات وتجديد:** دوّرت وما لقيت
-- **الهدم:** دوّرت وما لقيت
-- **شو كان قبله:** دوّرت وما لقيت
-- **شو صار بعده:** دوّرت وما لقيت
-- **الوصف:** قدام كل حوض عمودين أيونيين، فالميناء بيبين مثل رواق  
-  «En avant de chaque loge s'élevaient deux colonnes ioniques qui donnaient à la circonférence du port et de l'île l'aspect d'un portique.» [fr/Ports puniques de Carthage](https://fr.wikipedia.org/w/index.php?title=Ports_puniques_de_Carthage&oldid=241678143)
-- **الوصف:** فوقهم مخازن للحبال والعدّة  
-  «Tout le long de ces quais, il y avait des loges, faites pour contenir 220 vaisseaux, et, au-dessus des loges, des magasins pour les agrès.» [fr/Ports puniques de Carthage](https://fr.wikipedia.org/w/index.php?title=Ports_puniques_de_Carthage&oldid=241678143)
-- **المساحة:** دوّرت وما لقيت
-- **الطول:** أقصرها 30 مترًا  
-  «En longueur, les plus courtes atteignaient 30 m, d’autres 38 m et enfin les plus grandes dépassaient les 40 m.» [web/Kothon, cothon et ports creusés](https://journals.openedition.org/mefra/4222)
-- **العرض:** 5.3 متر لـ28 من 30 حوض على الجزيرة، و7.3 للحوضين الباقيين  
-  «La largeur utile des hangars atteignait 5,3 m pour 28 des 30 cales de l’îlot ; les deux dernières atteignaient 7,3 m de large.» [web/Kothon, cothon et ports creusés](https://journals.openedition.org/mefra/4222)
-- **الارتفاع:** دوّرت وما لقيت
-- **أعداد وأبعاد ثانية:** 30 على الجزيرة ومن 135 إلى 140 على الدائر  
-  «Les traces archéologiques découvertes ont permis d'extrapoler les capacités d'accueil du site : 30 cales sur l'îlot circulaire et 135 à 140 cales sur le pourtour.» [fr/Ports puniques de Carthage](https://fr.wikipedia.org/w/index.php?title=Ports_puniques_de_Carthage&oldid=241678143)
-- **أعداد وأبعاد ثانية:** 220 حسب أبيان  
-  «Tout le long de ces quais, il y avait des loges, faites pour contenir 220 vaisseaux, et, au-dessus des loges, des magasins pour les agrès.» [fr/Ports puniques de Carthage](https://fr.wikipedia.org/w/index.php?title=Ports_puniques_de_Carthage&oldid=241678143)
-- **المواد:** أرضية تراب مدكوك مايلة شوي  
-  «Les quais puniques ont été retrouvés, particulièrement les rampes des cales de radoub ou d'hivernage qui avaient un sol de terre battue légèrement incliné.» [fr/Ports puniques de Carthage](https://fr.wikipedia.org/w/index.php?title=Ports_puniques_de_Carthage&oldid=241678143)
-- **الألوان:** دوّرت وما لقيت
-- **الباقي اليوم:** دوّرت وما لقيت
-- **بالـ3D:** عدد الأحواض من الحفريات. طول الحوض وعلوه والسقف القرميد متخيّلين. المخازن فوقهم مش مرسومة.
-
-## P15 · الميناء التجاري المستطيل
-
-Commercial harbour (rectangular) · *port marchand* · ميناء · باقي جزء
-
-- **المكان:** 36.841611, 10.3249611 [en/Archaeological site of Carthage](https://en.wikipedia.org/wiki/Archaeological_site_of_Carthage)
-- **بداية البناء:** قطعة رصيف من النصف الثاني للقرن الثالث ق.م  
-  «Une mission américaine a procédé à des fouilles et retrouvé une portion de quai datant de la seconde moitié du IIIe siècle av. J.-C.» [fr/Ports puniques de Carthage](https://fr.wikipedia.org/w/index.php?title=Ports_puniques_de_Carthage&oldid=241678143)
-- **بداية البناء:** التاريخ من 814 ق.م لـ650 م؛ الموقع نفسه بيقول إن مصدره خريطة مرسومة  
-  «2118202688 Commercial Harbor: start_date -0814, end_date 0650» [ohm/Carthage](https://www.openhistoricalmap.org/#map=15/36.852/10.323)
-- **نهاية البناء:** دوّرت وما لقيت
-- **تغييرات وتجديد:** دوّرت وما لقيت
-- **الهدم:** هاسدروبال حرقه سنة 146 ق.م  
-  «Pour tenter de ralentir leur avance, Hasdrubal fait incendier le port de commerce.» [fr/Bataille de Carthage (149 av. J.-C.)](https://fr.wikipedia.org/w/index.php?title=Bataille_de_Carthage_(149_av._J.-C.)&oldid=239631900)
-- **شو كان قبله:** دوّرت وما لقيت
-- **شو صار بعده:** ضل ميناء تجاري بالعهد الروماني  
-  «Quant au port commercial, il conserve une activité mercantile, la Carthage romaine occupant une place fondamentale pour l'approvisionnement de Rome, en particulier dans le cadre du dispositif de distribution de l'annone.» [fr/Ports puniques de Carthage](https://fr.wikipedia.org/w/index.php?title=Ports_puniques_de_Carthage&oldid=241678143)
-- **الوصف:** مستطيل، حواليه أرصفة ومخازن، ومربوط بالميناء الحربي بقناة  
-  «Les fouilles ont également révélé des installations portuaires comme des quais et des hangars qui se situaient autour du port de commerce.» [fr/Ports puniques de Carthage](https://fr.wikipedia.org/w/index.php?title=Ports_puniques_de_Carthage&oldid=241678143)
-- **المساحة:** حوالي ضعف الحوض الدائري (اللي هو 8 هكتار)  
-  «Le site actuel de la lagune circulaire couvre une superficie d'environ huit hectares, l'autre lagune mesurant environ le double.» [fr/Ports puniques de Carthage](https://fr.wikipedia.org/w/index.php?title=Ports_puniques_de_Carthage&oldid=241678143)
-- **الطول:** دوّرت وما لقيت
-- **العرض:** دوّرت وما لقيت
-- **الارتفاع:** دوّرت وما لقيت
-- **أعداد وأبعاد ثانية:** دوّرت وما لقيت
-- **المواد:** دوّرت وما لقيت
-- **الألوان:** دوّرت وما لقيت
-- **الباقي اليوم:** بحيرة  
-  «Par la seule observation des lieux, les deux lagunes actuelles — l'une circulaire et l'autre rectangulaire —, reliées toutes deux par un mince cordon et identifiées par Chateaubriand comme les ports de Carthage dès le début du XIXe siècle, ne pouvaient pas dans l'esprit des historiens de l'époque être les ports ayant abrité la flotte de la « meilleure ennemie » de Rome.» [fr/Ports puniques de Carthage](https://fr.wikipedia.org/w/index.php?title=Ports_puniques_de_Carthage&oldid=241678143)
-- **بالـ3D:** المكان والحجم من البحيرة الطويلة اليوم: حوالي 137 × 316 مترًا، يعني أصغر من «ضعف الحوض الدائري» اللي بالمصدر. المخازن متخيّلة.
-
-## P16 · مدخل الميناء بسلاسل الحديد
-
-Harbour entrance with iron chains · *entrée du port* · ميناء · راح
-
-**الأسماء بكل اللغات** ([Wikidata](https://www.wikidata.org/wiki/Q65944720)): Zone of the entrance to the harbours (en)
-
-- **المكان:** 36.8373, 10.3236 [Wikidata Q65944720](https://www.wikidata.org/wiki/Q65944720)
-- **بداية البناء:** دوّرت وما لقيت
-- **نهاية البناء:** دوّرت وما لقيت
-- **تغييرات وتجديد:** دوّرت وما لقيت
-- **الهدم:** دوّرت وما لقيت
-- **شو كان قبله:** دوّرت وما لقيت
-- **شو صار بعده:** دوّرت وما لقيت
-- **الوصف:** قناة كانت تطلع على خليج الكرم  
-  «Un canal reliait le port de commerce à la mer et devait déboucher dans l'actuelle baie du Kram, et dont il n'existe plus aucune trace.» [fr/Ports puniques de Carthage](https://fr.wikipedia.org/w/index.php?title=Ports_puniques_de_Carthage&oldid=241678143)
-- **المساحة:** دوّرت وما لقيت
-- **الطول:** دوّرت وما لقيت
-- **العرض:** 70 قدمًا (حوالي 21 مترًا)  
-  «Cette description est très importante même si ce document — c'est le propre des textes rares sur des sujets donnés, tout particulièrement en histoire ancienne — pose parfois davantage de questions qu'il n'apporte de réponses : « Les ports de Carthage étaient disposés de telle sorte que les navires passaient de l'un dans l'autre; de la mer, on pénétrait par une entrée, large de 70 pieds [environ 21 mètres], qui se fermait avec des chaînes de fer.» [fr/Ports puniques de Carthage](https://fr.wikipedia.org/w/index.php?title=Ports_puniques_de_Carthage&oldid=241678143)
-- **الارتفاع:** دوّرت وما لقيت
-- **أعداد وأبعاد ثانية:** دوّرت وما لقيت
-- **المواد:** سلاسل حديد بتسكّرها  
-  «Cette description est très importante même si ce document — c'est le propre des textes rares sur des sujets donnés, tout particulièrement en histoire ancienne — pose parfois davantage de questions qu'il n'apporte de réponses : « Les ports de Carthage étaient disposés de telle sorte que les navires passaient de l'un dans l'autre; de la mer, on pénétrait par une entrée, large de 70 pieds [environ 21 mètres], qui se fermait avec des chaînes de fer.» [fr/Ports puniques de Carthage](https://fr.wikipedia.org/w/index.php?title=Ports_puniques_de_Carthage&oldid=241678143)
-- **الألوان:** دوّرت وما لقيت
-- **الباقي اليوم:** ما ضل منها أثر  
-  «Un canal reliait le port de commerce à la mer et devait déboucher dans l'actuelle baie du Kram, et dont il n'existe plus aucune trace.» [fr/Ports puniques de Carthage](https://fr.wikipedia.org/w/index.php?title=Ports_puniques_de_Carthage&oldid=241678143)
-- **بالـ3D:** العرض 21 مترًا من المصدر. خط القناة متخيّل.
-
-## P17 · رباعي فالب (رصيف التفريغ)
-
-Falbe's quadrilateral (choma) · *quadrilatère de Falbe, chôma* · ميناء · مش معروف
-
-- **المكان:** الإحداثيات نفسها: دوّرت وما لقيت. المصدر بحدده بالنسبة لـ P15 (الميناء التجاري المستطيل)
-- **بداية البناء:** دوّرت وما لقيت
-- **نهاية البناء:** دوّرت وما لقيت
-- **تغييرات وتجديد:** دوّرت وما لقيت
-- **الهدم:** دوّرت وما لقيت
-- **شو كان قبله:** دوّرت وما لقيت
-- **شو صار بعده:** دوّرت وما لقيت
-- **الوصف:** رصيف ردم قدام الميناء للمناورة والتفريغ والتخزين، وبيحمي من الريح  
-  «En lien avec le texte d'Appien, on peut sans doute reconnaître dans ce terre-plein l'espace de manœuvre, de déchargement et de stockage qui protégeait l'entrée de la passe des vents dominants.» [fr/Ports puniques de Carthage](https://fr.wikipedia.org/w/index.php?title=Ports_puniques_de_Carthage&oldid=241678143)
-- **الوصف:** ممكن يكون المكان اللي نزل عليه الرومان وبدا منه الهجوم الأخير  
-  «C'est peut-être sur ces lieux qu'ont pris pied les soldats romains lors de la troisième guerre punique, tête de pont à partir de laquelle partit l'assaut final sur la ville.» [fr/Ports puniques de Carthage](https://fr.wikipedia.org/w/index.php?title=Ports_puniques_de_Carthage&oldid=241678143)
-- **المساحة:** دوّرت وما لقيت
-- **الطول:** دوّرت وما لقيت
-- **العرض:** دوّرت وما لقيت
-- **الارتفاع:** دوّرت وما لقيت
-- **أعداد وأبعاد ثانية:** دوّرت وما لقيت
-- **المواد:** دوّرت وما لقيت
-- **الألوان:** دوّرت وما لقيت
-- **الباقي اليوم:** دوّرت وما لقيت
-- **بالـ3D:** حجم الرصيف متخيّل.
-
-## P18 · القناة القديمة قبل الموانئ
-
-Early channel through the harbour area · *ancien chenal* · ميناء · مش معروف
-
-- **المكان:** الإحداثيات نفسها: دوّرت وما لقيت. المصدر بحدده بالنسبة لـ P15 (الميناء التجاري المستطيل)
-- **بداية البناء:** دوّرت وما لقيت
-- **نهاية البناء:** دوّرت وما لقيت
-- **تغييرات وتجديد:** دوّرت وما لقيت
-- **الهدم:** انردم بالرمل بالقرن الرابع ق.م  
-  «Les archéologues ont découvert les traces d'un ancien chenal utilisé jusqu'à son ensablement au IVe siècle av. J.-C.» [fr/Ports puniques de Carthage](https://fr.wikipedia.org/w/index.php?title=Ports_puniques_de_Carthage&oldid=241678143)
-- **شو كان قبله:** دوّرت وما لقيت
-- **شو صار بعده:** دوّرت وما لقيت
-- **الوصف:** رأي ثاني: كانت لتنشيف الأرض، مش للسفن  
-  «L'hypothèse a donc été émise que le chenal ne servait pas à la navigation mais à l'assèchement d'une zone particulièrement hostile à la présence humaine.» [fr/Ports puniques de Carthage](https://fr.wikipedia.org/w/index.php?title=Ports_puniques_de_Carthage&oldid=241678143)
-- **المساحة:** دوّرت وما لقيت
-- **الطول:** حوالي 400 متر  
-  «Le chenal aménagé en s'appuyant sur un pli naturel du terrain peut être parcouru sur environ 400 mètres.» [fr/Ports puniques de Carthage](https://fr.wikipedia.org/w/index.php?title=Ports_puniques_de_Carthage&oldid=241678143)
-- **العرض:** دوّرت وما لقيت
-- **الارتفاع:** دوّرت وما لقيت
-- **أعداد وأبعاد ثانية:** دوّرت وما لقيت
-- **المواد:** دوّرت وما لقيت
-- **الألوان:** دوّرت وما لقيت
-- **الباقي اليوم:** دوّرت وما لقيت
-- **بالـ3D:** خط القناة وعرضها ووقت بدايتها متخيّلين. الطول 400 متر من المصدر.
-
-## P19 · المخرج الجديد للميناء سنة 147 ق.م
-
-New outlet cut in 147 BC · *nouvelle issue du port* · ميناء · راح
-
-- **المكان:** الإحداثيات نفسها: دوّرت وما لقيت. المصدر بحدده بالنسبة لـ P11 (الميناء الحربي الدائري)
-- **بداية البناء:** 147 ق.م  
-  «As work on this progressed, the Carthaginians responded by cutting a new channel from their harbour to the sea.» [en/Siege of Carthage (Third Punic War)](https://en.wikipedia.org/wiki/Siege_of_Carthage_(Third_Punic_War))
-- **نهاية البناء:** دوّرت وما لقيت
-- **تغييرات وتجديد:** دوّرت وما لقيت
-- **الهدم:** دوّرت وما لقيت
-- **شو كان قبله:** دوّرت وما لقيت
-- **شو صار بعده:** دوّرت وما لقيت
-- **الوصف:** من الميناء الحربي للبحر على طول، من جهة الشرق  
-  «Puisque la sortie normale des ports, qui se trouve à l'extrémité du port de commerce est fermée, ils percent une autre issue pour leur flotte à l'est, menant directement du port militaire à la mer.» [fr/Bataille de Carthage (149 av. J.-C.)](https://fr.wikipedia.org/w/index.php?title=Bataille_de_Carthage_(149_av._J.-C.)&oldid=239631900)
-- **المساحة:** دوّرت وما لقيت
-- **الطول:** دوّرت وما لقيت
-- **العرض:** دوّرت وما لقيت
-- **الارتفاع:** دوّرت وما لقيت
-- **أعداد وأبعاد ثانية:** دوّرت وما لقيت
-- **المواد:** دوّرت وما لقيت
-- **الألوان:** دوّرت وما لقيت
-- **الباقي اليوم:** دوّرت وما لقيت
-- **بالـ3D:** عرض المخرج متخيّل. الاتجاه شرق من المصدر.
-
-## P20 · أول ميناء للمدينة (مكانه مجهول)
-
-First harbour of the city (place unknown) · *port primitif* · ميناء · راح
-
-- **المكان:** دوّرت وما لقيت
-- **بداية البناء:** دوّرت وما لقيت
-- **نهاية البناء:** دوّرت وما لقيت
-- **تغييرات وتجديد:** دوّرت وما لقيت
-- **الهدم:** دوّرت وما لقيت
-- **شو كان قبله:** دوّرت وما لقيت
-- **شو صار بعده:** دوّرت وما لقيت
-- **الوصف:** مكانه لسا مش معروف، ومش مكان البحيرتين  
-  «On n'en sait pas grand-chose si ce n'est qu'on ne peut le situer à l'emplacement des lagunes.» [fr/Ports puniques de Carthage](https://fr.wikipedia.org/w/index.php?title=Ports_puniques_de_Carthage&oldid=241678143)
-- **الوصف:** أول قرنين كانوا يسحبوا السفن على الشط  
-  «En effet, durant les deux premiers siècles de l'existence de la cité, il n'y avait pas d'aménagement portuaire à Carthage, tout comme dans les autres colonies phéniciennes de cette époque, mais un simple endroit où les bateaux devaient être tirés au sec.» [fr/Ports puniques de Carthage](https://fr.wikipedia.org/w/index.php?title=Ports_puniques_de_Carthage&oldid=241678143)
-- **الوصف:** أقوى رأي: عند حمامات أنطونيوس  
-  «Le dernier état des connaissances laisse pencher la balance vers l'hypothèse du premier site, d'autant qu'il est établi que les thermes d'Antonin furent bâtis sur une zone gagnée sur la mer.» [fr/Ports puniques de Carthage](https://fr.wikipedia.org/w/index.php?title=Ports_puniques_de_Carthage&oldid=241678143)
-- **المساحة:** دوّرت وما لقيت
-- **الطول:** دوّرت وما لقيت
-- **العرض:** دوّرت وما لقيت
-- **الارتفاع:** دوّرت وما لقيت
-- **أعداد وأبعاد ثانية:** دوّرت وما لقيت
-- **المواد:** دوّرت وما لقيت
-- **الألوان:** دوّرت وما لقيت
-- **الباقي اليوم:** دوّرت وما لقيت
-- **بالـ3D:** مش مرسوم: مكانه مش معروف. المراكب واقفة على الشط بأول المدينة.
-
-## P21 · رباعي روكفوي
-
-Roquefeuil's quadrilateral · *quadrilatère de Roquefeuil* · ميناء · مش معروف
-
-- **المكان:** الإحداثيات نفسها: دوّرت وما لقيت. المصدر بحدده بالنسبة لـ R22 (حمامات أنطونيوس)
-- **بداية البناء:** دوّرت وما لقيت
-- **نهاية البناء:** دوّرت وما لقيت
-- **تغييرات وتجديد:** دوّرت وما لقيت
-- **الهدم:** دوّرت وما لقيت
-- **شو كان قبله:** دوّرت وما لقيت
-- **شو صار بعده:** دوّرت وما لقيت
-- **الوصف:** خليج صغير جنب حمامات أنطونيوس، واحد من الأماكن المحتملة للميناء الأول  
-  «* anse proche de la zone actuelle des thermes d'Antonin appelée « quadrilatère de Roquefeuil »,.» [fr/Ports puniques de Carthage](https://fr.wikipedia.org/w/index.php?title=Ports_puniques_de_Carthage&oldid=241678143)
-- **المساحة:** دوّرت وما لقيت
-- **الطول:** دوّرت وما لقيت
-- **العرض:** دوّرت وما لقيت
-- **الارتفاع:** دوّرت وما لقيت
-- **أعداد وأبعاد ثانية:** دوّرت وما لقيت
-- **المواد:** دوّرت وما لقيت
-- **الألوان:** دوّرت وما لقيت
-- **الباقي اليوم:** دوّرت وما لقيت
-- **بالـ3D:** مش مرسوم كبناء: هو خليج.
-
-## P22 · الساحة العامة (الأغورا)
-
-Agora (main square) · *agora* · ساحة · راح
-
-- **المكان:** دوّرت وما لقيت
-- **بداية البناء:** دوّرت وما لقيت
-- **نهاية البناء:** دوّرت وما لقيت
-- **تغييرات وتجديد:** دوّرت وما لقيت
-- **الهدم:** دوّرت وما لقيت
-- **شو كان قبله:** دوّرت وما لقيت
-- **شو صار بعده:** دوّرت وما لقيت
-- **الوصف:** بين الموانئ وتل بيرصا، سوق وساحات ومعابد ومباني الحكم  
-  «Between the sea-filled cothon for shipping and the Byrsa heights lay the agora [Greek: "market"], the city-state's central marketplace for business and commerce.» [en/Carthage](https://en.wikipedia.org/wiki/Carthage)
-- **الوصف:** جنب الميناء الحربي كثير  
-  «Or l'assaut final de Scipion Émilien partit du quartier des ports en 146 av. J.-C. : il s'empara du port militaire, à une encablure de l'agora, incendiant les docks du quai oriental du port de commerce à la veille de l'assaut final contre la colline de Byrsa,.» [fr/Ports puniques de Carthage](https://fr.wikipedia.org/w/index.php?title=Ports_puniques_de_Carthage&oldid=241678143)
-- **الوصف:** تحت الفوروم الروماني الواطي: حوالي 400 متر جنوب مركز الشبكة و200 متر عن الشط، ويمكن كانت ساحة المدينة البونيقية  
-  «Rakob est en train de découvrir le forum bas, bordé au Nord par le decumanus maximus, avec un axe passant à environ 400 m au Sud du groma, et à 200 m environ du rivage ; il recouvre un très grand temple punique et sans doute la place publique de la première Carthage.» [web/Encyclopédie berbère, Carthage](https://journals.openedition.org/encyclopedieberbere/2070)
-- **المساحة:** دوّرت وما لقيت
-- **الطول:** دوّرت وما لقيت
-- **العرض:** دوّرت وما لقيت
-- **الارتفاع:** دوّرت وما لقيت
-- **أعداد وأبعاد ثانية:** دوّرت وما لقيت
-- **المواد:** دوّرت وما لقيت
-- **الألوان:** دوّرت وما لقيت
-- **الباقي اليوم:** الأثريين لسا ما لقوها  
-  «↑ Modern archeologists on the site have not yet 'discovered' the ancient agora.» [en/Carthage](https://en.wikipedia.org/wiki/Carthage)
-- **بالـ3D:** المكان حوالي 430 مترًا جنوب مركز الشبكة الرومانية، يعني قريب من رقم راكوب (حوالي 400 متر، «ويمكن» كانت هناك). الحجم والمباني حواليها متخيّلين.
-
-## P23 · مجلس الشيوخ
-
-Senate house · *sénat* · مبنى عام · راح
-
-- **المكان:** الإحداثيات نفسها: دوّرت وما لقيت. المصدر بحدده بالنسبة لـ P22 (الساحة العامة (الأغورا))
-- **بداية البناء:** دوّرت وما لقيت
-- **نهاية البناء:** دوّرت وما لقيت
-- **تغييرات وتجديد:** دوّرت وما لقيت
-- **الهدم:** دوّرت وما لقيت
-- **شو كان قبله:** دوّرت وما لقيت
-- **شو صار بعده:** دوّرت وما لقيت
-- **الوصف:** على الساحة العامة  
-  «* Sénat : situé sur l'agora» [fr/Liste des monuments disparus de Carthage](https://fr.wikipedia.org/w/index.php?title=Liste_des_monuments_disparus_de_Carthage&oldid=226435934)
-- **الوصف:** المدينة كان فيها دار مجلس  
-  «It had religious areas, market places, a council house, towers, a theater, and a huge necropolis; roughly in the middle of the city stood a high citadel called the Byrsa.» [en/Carthage](https://en.wikipedia.org/wiki/Carthage)
-- **المساحة:** دوّرت وما لقيت
-- **الطول:** دوّرت وما لقيت
-- **العرض:** دوّرت وما لقيت
-- **الارتفاع:** دوّرت وما لقيت
-- **أعداد وأبعاد ثانية:** دوّرت وما لقيت
-- **المواد:** دوّرت وما لقيت
-- **الألوان:** دوّرت وما لقيت
-- **الباقي اليوم:** دوّرت وما لقيت
-- **بالـ3D:** المبنى كله متخيّل.
-
-## P24 · معبد أشمون
-
-Temple of Eshmun · *temple d'Eshmoun* · معبد · راح
-
-- **المكان:** الإحداثيات نفسها: دوّرت وما لقيت. المصدر بحدده بالنسبة لـ P06 (تل وقلعة بيرصا)
-- **بداية البناء:** حوالي 820 ق.م حسب الصفحة  
-  «Le temple remonte à la fondation même de Carthage, vers 820 av. J.-C.» [fr/Temple d'Eshmoun (Carthage)](https://fr.wikipedia.org/w/index.php?title=Temple_d'Eshmoun_(Carthage)&oldid=240267952)
-- **نهاية البناء:** دوّرت وما لقيت
-- **تغييرات وتجديد:** دوّرت وما لقيت
-- **الهدم:** انحرق بآخر يوم بالحصار سنة 146 ق.م  
-  «The last holdouts, including 900 Roman deserters in Carthaginian service, fought on from the Temple of Eshmoun and burnt it down around themselves when all hope was gone.» [en/Siege of Carthage (Third Punic War)](https://en.wikipedia.org/wiki/Siege_of_Carthage_(Third_Punic_War))
-- **شو كان قبله:** دوّرت وما لقيت
-- **شو صار بعده:** مباني رومانية، وبعدها كنيسة القديس لويس  
-  «De nouveaux édifices sont ensuite construits à cet emplacement, mais sont eux-mêmes détruits au Ve siècle.» [fr/Temple d'Eshmoun (Carthage)](https://fr.wikipedia.org/w/index.php?title=Temple_d'Eshmoun_(Carthage)&oldid=240267952)
-- **الوصف:** على قمة بيرصا، بتطلع له بدرج ستين درجة لساحة مستطيلة مكشوفة بأعمدة من ثلاث جهات  
-  «On accède au temple par un escalier de soixante marches menant à une cour rectangulaire ouverte, entourée de colonnades sur les trois autres côtés.» [fr/Temple d'Eshmoun (Carthage)](https://fr.wikipedia.org/w/index.php?title=Temple_d'Eshmoun_(Carthage)&oldid=240267952)
-- **الوصف:** رأي ثاني بمكانه: تل الأوديون، لأنهم لقوا هناك نقش كبير لأسكولابيوس  
-  «Une inscription monumentale à Esculape a également été retrouvée à proximité, ce qui laisse penser à une localisation sur ce site du temple punique d'Eshmoun.» [fr/Colline de l'odéon et parc des villas romaines de Carthage](https://fr.wikipedia.org/w/index.php?title=Colline_de_l'od%C3%A9on_et_parc_des_villas_romaines_de_Carthage&oldid=238119562)
-- **المساحة:** دوّرت وما لقيت
-- **الطول:** دوّرت وما لقيت
-- **العرض:** دوّرت وما لقيت
-- **الارتفاع:** دوّرت وما لقيت
-- **أعداد وأبعاد ثانية:** دوّرت وما لقيت
-- **المواد:** دوّرت وما لقيت
-- **الألوان:** دوّرت وما لقيت
-- **الباقي اليوم:** راح كله  
-  «Lieu de la dernière résistance face à Rome pendant la troisième guerre punique, il disparait complètement du fait des travaux de remaniements de la colline au début de l'ère commune.» [fr/Temple d'Eshmoun (Carthage)](https://fr.wikipedia.org/w/index.php?title=Temple_d'Eshmoun_(Carthage)&oldid=240267952)
-- **بالـ3D:** الحجم والمصلّى الصغير ومكانه بالضبط متخيّلين. الدرج 60 درجة، والساحة المكشوفة والأعمدة من ثلاث جهات، من المصدر.
-
-## P25 · درج الستين درجة
-
-Stairway of sixty steps · *escalier de soixante marches* · معبد · راح
-
-- **المكان:** الإحداثيات نفسها: دوّرت وما لقيت. المصدر بحدده بالنسبة لـ P24 (معبد أشمون)
-- **بداية البناء:** دوّرت وما لقيت
-- **نهاية البناء:** دوّرت وما لقيت
-- **تغييرات وتجديد:** دوّرت وما لقيت
-- **الهدم:** دوّرت وما لقيت
-- **شو كان قبله:** دوّرت وما لقيت
-- **شو صار بعده:** دوّرت وما لقيت
-- **الوصف:** دوّرت وما لقيت
-- **المساحة:** دوّرت وما لقيت
-- **الطول:** دوّرت وما لقيت
-- **العرض:** دوّرت وما لقيت
-- **الارتفاع:** دوّرت وما لقيت
-- **أعداد وأبعاد ثانية:** 60 درجة  
-  «On accède au temple par un escalier de soixante marches menant à une cour rectangulaire ouverte, entourée de colonnades sur les trois autres côtés.» [fr/Temple d'Eshmoun (Carthage)](https://fr.wikipedia.org/w/index.php?title=Temple_d'Eshmoun_(Carthage)&oldid=240267952)
-- **المواد:** دوّرت وما لقيت
-- **الألوان:** دوّرت وما لقيت
-- **الباقي اليوم:** ما ضل منه شي  
-  «L'enceinte de l'acropole, le temple d'Eshmoun, l'escalier de soixante marches qui montait vers le sommet, tous les éléments signalés par les auteurs anciens sont donc voués à ne rester que des mots.» [fr/Byrsa](https://fr.wikipedia.org/w/index.php?title=Byrsa&oldid=239072680)
-- **بالـ3D:** ارتفاع الدرجة 22 سم متخيّل.
-
-## P26 · معبد أبولو قرب الساحة
-
-Temple of Apollo (by the agora) · *temple d'Apollon* · معبد · راح
-
-- **المكان:** الإحداثيات نفسها: دوّرت وما لقيت. المصدر بحدده بالنسبة لـ P22 (الساحة العامة (الأغورا))
-- **بداية البناء:** دوّرت وما لقيت
-- **نهاية البناء:** دوّرت وما لقيت
-- **تغييرات وتجديد:** دوّرت وما لقيت
-- **الهدم:** انسرق ذهبه سنة 146 ق.م  
-  «The next morning Scipio led 4,000 men to link up with the group at the military harbour; this group was delayed when they diverted to strip the gold from the Temple of Apollo.» [en/Siege of Carthage (Third Punic War)](https://en.wikipedia.org/wiki/Siege_of_Carthage_(Third_Punic_War))
-- **شو كان قبله:** دوّرت وما لقيت
-- **شو صار بعده:** دوّرت وما لقيت
-- **الوصف:** على طريق الجنود من الساحة، وعليه ورق ذهب  
-  «Au passage, ils commencent le pillage du « temple d'Apollon » en arrachant les feuilles d'or qui l'ornent à la pointe de l'épée.» [fr/Bataille de Carthage (149 av. J.-C.)](https://fr.wikipedia.org/w/index.php?title=Bataille_de_Carthage_(149_av._J.-C.)&oldid=239631900)
-- **المساحة:** دوّرت وما لقيت
-- **الطول:** دوّرت وما لقيت
-- **العرض:** دوّرت وما لقيت
-- **الارتفاع:** دوّرت وما لقيت
-- **أعداد وأبعاد ثانية:** دوّرت وما لقيت
-- **المواد:** دوّرت وما لقيت
-- **الألوان:** ذهب  
-  «Au passage, ils commencent le pillage du « temple d'Apollon » en arrachant les feuilles d'or qui l'ornent à la pointe de l'épée.» [fr/Bataille de Carthage (149 av. J.-C.)](https://fr.wikipedia.org/w/index.php?title=Bataille_de_Carthage_(149_av._J.-C.)&oldid=239631900)
-- **الباقي اليوم:** دوّرت وما لقيت
-- **بالـ3D:** الشكل والمكان متخيّلين.
-
-## P27 · معبد تانيت على منحدر بيرصا الصغرى
-
-Temple of Tanit on the lesser Byrsa · *temple de Tanit* · معبد · راح
-
-- **المكان:** دوّرت وما لقيت
-- **بداية البناء:** دوّرت وما لقيت
-- **نهاية البناء:** دوّرت وما لقيت
-- **تغييرات وتجديد:** دوّرت وما لقيت
-- **الهدم:** دوّرت وما لقيت
-- **شو كان قبله:** دوّرت وما لقيت
-- **شو صار بعده:** معبد يونو كايلستيس الروماني انبنى مكانه حسب رأي  
-  «The Roman temple to Juno Caelestis is said to be later erected on the site of the ruined temple to Tanit.» [en/Carthage](https://en.wikipedia.org/wiki/Carthage)
-- **الوصف:** غالبًا على منحدر «بيرصا الصغرى» شرق التل، نازل للبحر  
-  «A temple of Tanit (the city's queen goddess) was likely situated on the slope of the 'lesser Byrsa' immediately to the east, which runs down toward the sea.» [en/Carthage](https://en.wikipedia.org/wiki/Carthage)
-- **المساحة:** دوّرت وما لقيت
-- **الطول:** دوّرت وما لقيت
-- **العرض:** دوّرت وما لقيت
-- **الارتفاع:** دوّرت وما لقيت
-- **أعداد وأبعاد ثانية:** دوّرت وما لقيت
-- **المواد:** دوّرت وما لقيت
-- **الألوان:** دوّرت وما لقيت
-- **الباقي اليوم:** دوّرت وما لقيت
-- **بالـ3D:** الشكل متخيّل.
-
-## P28 · معبد ديميتر وكوري
-
-Temple of Demeter and Kore · *temple de Déméter et Coré* · معبد · راح
-
-- **المكان:** دوّرت وما لقيت
-- **بداية البناء:** أوائل القرن الرابع ق.م (افتراض)  
-  «The presence of Punic-era terracotta figurines dedicated to Demeter has led to speculation about a Temple of Demeter existing there in the early 4th century BC, possibly built to address the destruction of a similar temple during the Sicilian Wars.» [en/Necropolis of the Rabs](https://en.wikipedia.org/wiki/Necropolis_of_the_Rabs)
-- **نهاية البناء:** دوّرت وما لقيت
-- **تغييرات وتجديد:** دوّرت وما لقيت
-- **الهدم:** دوّرت وما لقيت
-- **شو كان قبله:** دوّرت وما لقيت
-- **شو صار بعده:** دوّرت وما لقيت
-- **الوصف:** ممكن يكون عند مقبرة الكهنة، وغزيل رفض الرأي  
-  «While Stéphane Gsell rejected this idea, findings such as a stuccoed capital (noted by Charles Saumagne [fr]) and another architectural element (discovered by a soldier and housed in the Bardo Museum since 1926) have led Gilbert Charles-Picard, Alexandre Lézine, and Naïdé Ferchiou to support the temple hypothesis.» [en/Necropolis of the Rabs](https://en.wikipedia.org/wiki/Necropolis_of_the_Rabs)
-- **المساحة:** دوّرت وما لقيت
-- **الطول:** دوّرت وما لقيت
-- **العرض:** دوّرت وما لقيت
-- **الارتفاع:** دوّرت وما لقيت
-- **أعداد وأبعاد ثانية:** دوّرت وما لقيت
-- **المواد:** دوّرت وما لقيت
-- **الألوان:** دوّرت وما لقيت
-- **الباقي اليوم:** دوّرت وما لقيت
-- **بالـ3D:** مش مرسوم: وجوده افتراض.
-
-## P29 · معبد كارتون الصغير في صلامبو
-
-Carton chapel in Salammbô · *chapelle Carton* · معبد · مش معروف
-
-- **المكان:** دوّرت وما لقيت
-- **بداية البناء:** دوّرت وما لقيت
-- **نهاية البناء:** دوّرت وما لقيت
-- **تغييرات وتجديد:** دوّرت وما لقيت
-- **الهدم:** دوّرت وما لقيت
-- **شو كان قبله:** دوّرت وما لقيت
-- **شو صار بعده:** دوّرت وما لقيت
-- **الوصف:** معبد صغير كشفه الدكتور كارتون بعد الحرب العالمية الأولى، ولقوا فيه قناع بعل حمون وتماثيل ديميتر  
-  «Le brûle-parfum de terre cuite, en forme de tête de Ba'al Hammon, fut découvert dans une chapelle du quartier de Salammbô mise au jour par le docteur Louis Carton peu après la Première Guerre mondiale en même temps que divers autres éléments cultuels, dont des représentations de Déméter.» [fr/Musée national de Carthage](https://fr.wikipedia.org/w/index.php?title=Mus%C3%A9e_national_de_Carthage&oldid=241342630)
-- **المساحة:** دوّرت وما لقيت
-- **الطول:** دوّرت وما لقيت
-- **العرض:** دوّرت وما لقيت
-- **الارتفاع:** دوّرت وما لقيت
-- **أعداد وأبعاد ثانية:** دوّرت وما لقيت
-- **المواد:** دوّرت وما لقيت
-- **الألوان:** دوّرت وما لقيت
-- **الباقي اليوم:** دوّرت وما لقيت
-- **بالـ3D:** الشكل والمكان بالضبط متخيّلين.
-
-## P30 · توفة صلامبو
-
-Tophet of Salammbô · *tophet de Salammbô* · توفة · باقي جزء
-
-**الأسماء بكل اللغات** ([Wikidata](https://www.wikidata.org/wiki/Q3108571)): توفاة قرطاج (ar)، Tofet de Cartago (ast)، Картагенски тофет (bg)، Tofet de Salambó (ca)، Tophet of Carthage (en)، Tofet de Cartago (es)، توفت کارتاژ (fa)، tophet de Carthage (fr)، Tophet Sanctuary (nl)، kartažanski tofet (sl)
-
-- **المكان:** 36.84125, 10.3226639 [en/Archaeological site of Carthage](https://en.wikipedia.org/wiki/Archaeological_site_of_Carthage)
-- **بداية البناء:** القرن التاسع ق.م (جدول الصفحة الإنجليزية)  
-  «Built | 9th century BC |» [en/Carthage tophet](https://en.wikipedia.org/wiki/Carthage_tophet)
-- **بداية البناء:** من 750 ق.م (طبقة تانيت 1)  
-  «Les fouilles ont permis de caractériser les diverses périodes d'utilisation du tophet, passant d'une influence égyptienne à un style hellénistique : La première, dite Tanit I (750 av. J.-C.-600 av. J.-C.) présente des cippes et bétyles de grès, les urnes étant déposées dans des anfractuosités du sol natif avec également un cippe-trône de grès.» [fr/Tophet de Carthage](https://fr.wikipedia.org/w/index.php?title=Tophet_de_Carthage&oldid=238122401)
-- **نهاية البناء:** انستعمل ست قرون بلا انقطاع حتى 146 ق.م  
-  «En guise de bilan des fouilles a été prouvée une utilisation continue du site sur six siècles, avec une surface estimée à 6000 m², 20000 urnes ayant été découvertes sur diverses strates : Dès que l'aire sacrée était totalement occupée, elle était recouverte de terre et les dépositions recommençaient au niveau supérieur.» [fr/Tophet de Carthage](https://fr.wikipedia.org/w/index.php?title=Tophet_de_Carthage&oldid=238122401)
-- **تغييرات وتجديد:** لما تمتلي الأرض يغطوها بتراب ويبدوا طبقة جديدة  
-  «As soon as the sacred area was fully occupied, it was covered with earth, and the depositions began again at the next level.» [en/Carthage tophet](https://en.wikipedia.org/wiki/Carthage_tophet)
-- **الهدم:** دوّرت وما لقيت
-- **شو كان قبله:** دوّرت وما لقيت
-- **شو صار بعده:** بالعهد الروماني مخازن وأفران وبيوت ومعبد لساتورن  
-  «À l'époque romaine, cet espace servait à d'autres usages : entrepôts, fours de potier et maisons, mais on y remarque également un sanctuaire dédié à Saturne, équivalent romain de Ba'al Hammon et divinité principale du panthéon africain.» [fr/Site archéologique de Carthage](https://fr.wikipedia.org/w/index.php?title=Site_arch%C3%A9ologique_de_Carthage&oldid=241377862)
-- **الوصف:** أرض مكشوفة عليها نُصب، مش معبد ببناء  
-  «Here the Salammbô was located, the Sanctuary of Tanit, not a temple but an enclosure for placing stone stelae.» [en/Carthage](https://en.wikipedia.org/wiki/Carthage)
-- **المساحة:** حوالي 6,000 م²  
-  «As a result of the excavations, it was proven that the site had been in continuous use for six centuries, with an estimated surface area of 6,000 m2, 20,000 urns having been discovered in various strata:» [en/Carthage tophet](https://en.wikipedia.org/wiki/Carthage_tophet)
-- **الطول:** دوّرت وما لقيت
-- **العرض:** دوّرت وما لقيت
-- **الارتفاع:** دوّرت وما لقيت
-- **أعداد وأبعاد ثانية:** حوالي 20,000 جرّة  
-  «As a result of the excavations, it was proven that the site had been in continuous use for six centuries, with an estimated surface area of 6,000 m2, 20,000 urns having been discovered in various strata:» [en/Carthage tophet](https://en.wikipedia.org/wiki/Carthage_tophet)
-- **المواد:** نُصب من حجر رملي من الهوارية، وبعدها حجر كلس  
-  «Toutefois, la présentation actuelle du site, même si elle est hétéroclite et artificielle, met surtout en valeur des stèles anciennes de grès d'El Haouaria et un petit nombre de stèles tardives plus travaillées mais plus fragiles, car elles sont composées de calcaire.» [fr/Site archéologique de Carthage](https://fr.wikipedia.org/w/index.php?title=Site_arch%C3%A9ologique_de_Carthage&oldid=241377862)
-- **الألوان:** دوّرت وما لقيت
-- **الباقي اليوم:** حديقة فيها نُصب مصفوفة  
-  «Current presentation of the tophet: stelae and cippes in El Haouaria sandstone.» [en/Carthage tophet](https://en.wikipedia.org/wiki/Carthage_tophet)
-- **بالـ3D:** السياج وترتيب النُصب متخيّلين. مرسوم حوالي 600 نصب، مش 20,000.
-
-## P31 · معبد سنتاس الصغير
-
-Cintas chapel · *chapelle Cintas* · توفة · مش معروف
-
-- **المكان:** الإحداثيات نفسها: دوّرت وما لقيت. المصدر بحدده بالنسبة لـ P30 (توفة صلامبو)
-- **بداية البناء:** القرن السابع ق.م (الصفحة الإنجليزية)  
-  «Surrounded by masonry in a chamber measuring approximately 1 m², what was interpreted as a high-period foundation deposit was made up of ceramic pieces of various origins dating from the 7th century BC, the earliest evidence of the Phoenician presence on this land.» [en/Carthage tophet](https://en.wikipedia.org/wiki/Carthage_tophet)
-- **بداية البناء:** القرن الثامن ق.م (الصفحة الفرنسية)  
-  «Entouré de maçonnerie dans une chambre d'environ 1 m², ce qui fut interprété comme un dépôt de fondation de haute époque était constitué de pièces de céramique de diverses origines du VIIIe siècle av. J.-C., soit le plus ancien élément de la présence des Phéniciens sur cette terre.» [fr/Tophet de Carthage](https://fr.wikipedia.org/w/index.php?title=Tophet_de_Carthage&oldid=238122401)
-- **نهاية البناء:** دوّرت وما لقيت
-- **تغييرات وتجديد:** دوّرت وما لقيت
-- **الهدم:** دوّرت وما لقيت
-- **شو كان قبله:** دوّرت وما لقيت
-- **شو صار بعده:** دوّرت وما لقيت
-- **الوصف:** دوّرت وما لقيت
-- **المساحة:** حوالي 1 م²  
-  «Surrounded by masonry in a chamber measuring approximately 1 m², what was interpreted as a high-period foundation deposit was made up of ceramic pieces of various origins dating from the 7th century BC, the earliest evidence of the Phoenician presence on this land.» [en/Carthage tophet](https://en.wikipedia.org/wiki/Carthage_tophet)
-- **الطول:** دوّرت وما لقيت
-- **العرض:** دوّرت وما لقيت
-- **الارتفاع:** دوّرت وما لقيت
-- **أعداد وأبعاد ثانية:** دوّرت وما لقيت
-- **المواد:** دوّرت وما لقيت
-- **الألوان:** دوّرت وما لقيت
-- **الباقي اليوم:** دوّرت وما لقيت
-- **بالـ3D:** مش مرسومة: كانت مدفونة تحت الأرض وحجمها متر مربع.
-
-## P32 · حي ماغون
-
-Magon quarter · *quartier Magon* · حي · باقي جزء
-
-**الأسماء بكل اللغات** ([Wikidata](https://www.wikidata.org/wiki/Q962131)): حي ماغون (ar)، Barri Magó (ca)، District of Magon (Carthage) (en)، Barrio de Magón (es)، quartier Magon (fr)، District of Magon (nl)
-
-- **المكان:** 36.851278, 10.33115 [en/Archaeological site of Carthage](https://en.wikipedia.org/wiki/Archaeological_site_of_Carthage)
-- **بداية البناء:** القرن الخامس ق.م (السور)  
-  «Ils y ont découvert un pan du rempart qui protégeait la cité au Ve siècle av. J.-C. ainsi que tout un quartier d'habitation dont ils ont pu décrypter l'évolution durant les deux siècles précédant la destruction de 146 av. J.-C.» [fr/Site archéologique de Carthage](https://fr.wikipedia.org/w/index.php?title=Site_arch%C3%A9ologique_de_Carthage&oldid=241377862)
-- **نهاية البناء:** دوّرت وما لقيت
-- **تغييرات وتجديد:** دوّرت وما لقيت
-- **الهدم:** 146 ق.م  
-  «Ils y ont découvert un pan du rempart qui protégeait la cité au Ve siècle av. J.-C. ainsi que tout un quartier d'habitation dont ils ont pu décrypter l'évolution durant les deux siècles précédant la destruction de 146 av. J.-C.» [fr/Site archéologique de Carthage](https://fr.wikipedia.org/w/index.php?title=Site_arch%C3%A9ologique_de_Carthage&oldid=241377862)
-- **شو كان قبله:** دوّرت وما لقيت
-- **شو صار بعده:** دوّرت وما لقيت
-- **الوصف:** حي بيوت على البحر، شوارعه عرضها حوالي 3 أمتار  
-  «Les archéologues ont pu déterminer un schéma d'organisation urbaine dès les aménagements les plus anciens dont on ait gardé les traces, avec des rues larges de trois mètres environ et une exception notoire : une vaste rue de neuf mètres de large se dirigeant vers une « porte marine » ouverte dans le rempart.» [fr/Site archéologique de Carthage](https://fr.wikipedia.org/w/index.php?title=Site_arch%C3%A9ologique_de_Carthage&oldid=241377862)
-- **المساحة:** الموقع المسجّل 2.75 هكتار  
-  «District of Magon (Carthage): coordinate location 36.8512, 10.3313; area 2.75 ha» [Wikidata Q962131](https://www.wikidata.org/wiki/Q962131)
-- **الطول:** دوّرت وما لقيت
-- **العرض:** شارع واحد كبير عرضه 9 أمتار  
-  «Les archéologues ont pu déterminer un schéma d'organisation urbaine dès les aménagements les plus anciens dont on ait gardé les traces, avec des rues larges de trois mètres environ et une exception notoire : une vaste rue de neuf mètres de large se dirigeant vers une « porte marine » ouverte dans le rempart.» [fr/Site archéologique de Carthage](https://fr.wikipedia.org/w/index.php?title=Site_arch%C3%A9ologique_de_Carthage&oldid=241377862)
-- **الارتفاع:** دوّرت وما لقيت
-- **أعداد وأبعاد ثانية:** دوّرت وما لقيت
-- **المواد:** دوّرت وما لقيت
-- **الألوان:** دوّرت وما لقيت
-- **الباقي اليوم:** قواعد حيطان وقطع أعمدة ومتحف صغير  
-  «Néanmoins, les fragments de colonnes puniques ainsi que plusieurs éléments supérieurs de la muraille du front de mer sont des témoignages émouvants quoique ténus.» [fr/Site archéologique de Carthage](https://fr.wikipedia.org/w/index.php?title=Site_arch%C3%A9ologique_de_Carthage&oldid=241377862)
-- **بالـ3D:** البيوت مرسومة على شبكة شوارع 3 أمتار، مش بيت ببيت.
-
-## P33 · حي حنبعل على منحدر بيرصا
-
-Hannibal quarter (Byrsa slope) · *quartier Hannibal* · حي · باقي جزء
-
-**الأسماء بكل اللغات** ([Wikidata](https://www.wikidata.org/wiki/Q16175298)): Barri púnic (ca)، District of Hannibal (en)، quartier Hannibal (fr)
-
-- **المكان:** 36.85235, 10.323972 [en/Archaeological site of Carthage](https://en.wikipedia.org/wiki/Archaeological_site_of_Carthage)
-- **بداية البناء:** أول القرن الثاني ق.م  
-  «The neighborhood can be dated back to early second century BC, and with its houses, shops, and private spaces, is significant for what it reveals about daily life of the Punic Carthage.» [en/Carthage](https://en.wikipedia.org/wiki/Carthage)
-- **نهاية البناء:** دوّرت وما لقيت
-- **تغييرات وتجديد:** دوّرت وما لقيت
-- **الهدم:** 146 ق.م  
-  «La troisième guerre punique aboutit à la chute de la cité punique.» [fr/Byrsa](https://fr.wikipedia.org/w/index.php?title=Byrsa&oldid=239072680)
-- **شو كان قبله:** مقبرة قديمة وورش معادن  
-  «Des ateliers métallurgiques du IIIe siècle av. J.-C. ont pu y être reconnus.» [fr/Byrsa](https://fr.wikipedia.org/w/index.php?title=Byrsa&oldid=239072680)
-- **شو صار بعده:** ردم روماني فوقه أساسات الفوروم  
-  «The remains have been preserved under embankments, the substructures of the later Roman forum, whose foundation piles dot the district.» [en/Carthage](https://en.wikipedia.org/wiki/Carthage)
-- **الوصف:** مربعات بيوت بشبكة شوارع مستقيمة عرضها حوالي 6 أمتار، وفيها درج لأن الأرض مايلة  
-  «The housing blocks are separated by a grid of straight streets about 6 m (20 ft) wide, with a roadway consisting of clay; in situ stairs compensate for the slope of the hill.» [en/Carthage](https://en.wikipedia.org/wiki/Carthage)
-- **المساحة:** دوّرت وما لقيت
-- **الطول:** دوّرت وما لقيت
-- **العرض:** الشوارع حوالي 6 أمتار  
-  «The housing blocks are separated by a grid of straight streets about 6 m (20 ft) wide, with a roadway consisting of clay; in situ stairs compensate for the slope of the hill.» [en/Carthage](https://en.wikipedia.org/wiki/Carthage)
-- **الارتفاع:** ست طوابق حسب أبيان، والحفريات ما أثبتتها  
-  «Un manque toutefois doit être signalé : la preuve d'un développement de la cité en hauteur cité par Appien, avec des immeubles de six étages, n'a pu être retrouvée même si les débris de destruction laissent à penser à plusieurs niveaux.» [fr/Byrsa](https://fr.wikipedia.org/w/index.php?title=Byrsa&oldid=239072680)
-- **أعداد وأبعاد ثانية:** ثلاث بلوكات قياسها 31 × 15.65 مترًا (60 × 30 ذراع بونيقي)  
-  «s d’un habitat « collectif » dense établi directement sur les restes des ateliers métallurgiques ; il présente un grand intérêt avec ses îlots quadrangulaires, dont trois mesurent 31 x 15,65 m, soit 60 coudées puniques sur 30, selon une numération à base sexagésimale coutumière chez les peuples orientaux, les deux autres étant plus petits, en raison des servitudes imposées par la pente du terrain.» [web/Mission archéologique de Carthage-Byrsa](https://journals.openedition.org/nda/1472)
-- **المواد:** الشارع تراب مدكوك  
-  «Les différents îlots d'habitation sont séparés par des rues orthogonales, d'une largeur approximative de six mètres, dont la chaussée est constituée de terre battue.» [fr/Site archéologique de Carthage](https://fr.wikipedia.org/w/index.php?title=Site_arch%C3%A9ologique_de_Carthage&oldid=241377862)
-- **الألوان:** أرضيات بملاط أحمر  
-  «In some places, the ground is covered with mosaics called punica pavement, sometimes using a characteristic red mortar.» [en/Carthage](https://en.wikipedia.org/wiki/Carthage)
-- **الباقي اليوم:** حيطان وشوارع ظاهرة على المنحدر الجنوبي  
-  «Les vestiges ont été conservés grâce aux remblais romains, substruction du forum dont les piles de fondations parsèment le quartier.» [fr/Site archéologique de Carthage](https://fr.wikipedia.org/w/index.php?title=Site_arch%C3%A9ologique_de_Carthage&oldid=241377862)
-- **بالـ3D:** البيوت مرسومة على شبكة شوارع 6 أمتار، مش بيت ببيت. علوها من طابقين لأربعة.
-
-## P34 · حي ديدون (عليسة)
-
-Dido quarter · *quartier Didon* · حي · باقي جزء
-
-**الأسماء بكل اللغات** ([Wikidata](https://www.wikidata.org/wiki/Q56304411)): District of Dido (en)، quartier Didon (fr)
-
-- **المكان:** 36.8507397, 10.3286406 [Wikidata Q56304411](https://www.wikidata.org/wiki/Q56304411)
-- **بداية البناء:** دوّرت وما لقيت
-- **نهاية البناء:** دوّرت وما لقيت
-- **تغييرات وتجديد:** دوّرت وما لقيت
-- **الهدم:** دوّرت وما لقيت
-- **شو كان قبله:** دوّرت وما لقيت
-- **شو صار بعده:** دوّرت وما لقيت
-- **الوصف:** موقع أثري مسجّل، بدون وصف بالمصادر اللي فتحناها  
-  «District of Dido: coordinate location 36.8507397, 10.3286406» [Wikidata Q56304411](https://www.wikidata.org/wiki/Q56304411)
-- **المساحة:** دوّرت وما لقيت
-- **الطول:** دوّرت وما لقيت
-- **العرض:** دوّرت وما لقيت
-- **الارتفاع:** دوّرت وما لقيت
-- **أعداد وأبعاد ثانية:** دوّرت وما لقيت
-- **المواد:** دوّرت وما لقيت
-- **الألوان:** دوّرت وما لقيت
-- **الباقي اليوم:** دوّرت وما لقيت
-- **بالـ3D:** مبني كجزء من بيوت المدينة.
-
-## P35 · بئر مسعودة
-
-Bir Messaouda · *Bir Messaouda* · حي · باقي جزء
-
-**الأسماء بكل اللغات** ([Wikidata](https://www.wikidata.org/wiki/Q65944715)): Bir Messaouda (de)، Bir Messaouda (en)، Bir Messaouda (fr)
-
-- **المكان:** 36.8493, 10.3283 [Wikidata Q65944715](https://www.wikidata.org/wiki/Q65944715)
-- **بداية البناء:** دوّرت وما لقيت
-- **نهاية البناء:** دوّرت وما لقيت
-- **تغييرات وتجديد:** دوّرت وما لقيت
-- **الهدم:** دوّرت وما لقيت
-- **شو كان قبله:** دوّرت وما لقيت
-- **شو صار بعده:** دوّرت وما لقيت
-- **الوصف:** موقع أثري مسجّل، بدون وصف بالمصادر اللي فتحناها  
-  «Bir Messaouda: coordinate location 36.8493, 10.3283; area 7.1 ha» [Wikidata Q65944715](https://www.wikidata.org/wiki/Q65944715)
-- **المساحة:** 7.1 هكتار مسجّلة  
-  «Bir Messaouda: coordinate location 36.8493, 10.3283; area 7.1 ha» [Wikidata Q65944715](https://www.wikidata.org/wiki/Q65944715)
-- **الطول:** دوّرت وما لقيت
-- **العرض:** دوّرت وما لقيت
-- **الارتفاع:** دوّرت وما لقيت
-- **أعداد وأبعاد ثانية:** دوّرت وما لقيت
-- **المواد:** دوّرت وما لقيت
-- **الألوان:** دوّرت وما لقيت
-- **الباقي اليوم:** دوّرت وما لقيت
-- **بالـ3D:** مبني كجزء من بيوت المدينة.
-
-## P36 · ميغارا، ضاحية البساتين
-
-Megara, the garden suburb · *Mégara* · حي · راح
-
-- **المكان:** دوّرت وما لقيت
-- **بداية البناء:** دوّرت وما لقيت
-- **نهاية البناء:** دوّرت وما لقيت
-- **تغييرات وتجديد:** دوّرت وما لقيت
-- **الهدم:** دوّرت وما لقيت
-- **شو كان قبله:** دوّرت وما لقيت
-- **شو صار بعده:** دوّرت وما لقيت
-- **الوصف:** ضاحية بيوتها متباعدة أكثر من بيرصا  
-  «Les sources mettent en parallèle Byrsa, citadelle et zone d'habitat dense, et Mégara, un faubourg moins dense : « Au milieu de la ville se situait l'acropole, qu'on appelait Byrsa ».» [fr/Byrsa](https://fr.wikipedia.org/w/index.php?title=Byrsa&oldid=239072680)
-- **الوصف:** جهة المرسى على بعد حوالي 3 كم  
-  «Serge Lancel a également évoqué La Marsa, dont le nom signifie « port », en dépit de l'éloignement relatif de la cité punique (distante de trois kilomètres) mais de la proximité immédiate du quartier de Mégara.» [fr/Ports puniques de Carthage](https://fr.wikipedia.org/w/index.php?title=Ports_puniques_de_Carthage&oldid=241678143)
-- **الوصف:** فيها صهاريج بونيقية كثيرة، بيعرفوا منها كثافة السكن  
-  «De nombreuses citernes puniques ont traversé les siècles et permettent aux chercheurs de travailler sur la densité du peuplement de l'antique cité, notamment dans le quartier de Mégara.» [fr/Site archéologique de Carthage](https://fr.wikipedia.org/w/index.php?title=Site_arch%C3%A9ologique_de_Carthage&oldid=241377862)
-- **المساحة:** دوّرت وما لقيت
-- **الطول:** دوّرت وما لقيت
-- **العرض:** دوّرت وما لقيت
-- **الارتفاع:** دوّرت وما لقيت
-- **أعداد وأبعاد ثانية:** دوّرت وما لقيت
-- **المواد:** دوّرت وما لقيت
-- **الألوان:** دوّرت وما لقيت
-- **الباقي اليوم:** دوّرت وما لقيت
-- **بالـ3D:** البيوت والحقول متخيّلين.
-
-## P37 · بيت الأعمدة في حي ماغون
-
-Peristyle villa of the Magon quarter · *villa à péristyle* · بيت · باقي جزء
-
-- **المكان:** الإحداثيات نفسها: دوّرت وما لقيت. المصدر بحدده بالنسبة لـ P32 (حي ماغون)
-- **بداية البناء:** دوّرت وما لقيت
-- **نهاية البناء:** دوّرت وما لقيت
-- **تغييرات وتجديد:** دوّرت وما لقيت
-- **الهدم:** دوّرت وما لقيت
-- **شو كان قبله:** دوّرت وما لقيت
-- **شو صار بعده:** دوّرت وما لقيت
-- **الوصف:** بيت حوالين ساحة بأعمدة  
-  «On y voit notamment une villa à péristyle.» [fr/Site archéologique de Carthage](https://fr.wikipedia.org/w/index.php?title=Site_arch%C3%A9ologique_de_Carthage&oldid=241377862)
-- **المساحة:** دوّرت وما لقيت
-- **الطول:** دوّرت وما لقيت
-- **العرض:** دوّرت وما لقيت
-- **الارتفاع:** دوّرت وما لقيت
-- **أعداد وأبعاد ثانية:** دوّرت وما لقيت
-- **المواد:** دوّرت وما لقيت
-- **الألوان:** دوّرت وما لقيت
-- **الباقي اليوم:** دوّرت وما لقيت
-- **بالـ3D:** مبني كجزء من البيوت، مش لحاله.
-
-## P38 · بيت المربع 4ج في حي حنبعل
-
-House in block 4c, Hannibal quarter · *maison de l'îlot 4c* · بيت · باقي جزء
-
-- **المكان:** الإحداثيات نفسها: دوّرت وما لقيت. المصدر بحدده بالنسبة لـ P33 (حي حنبعل على منحدر بيرصا)
-- **بداية البناء:** دوّرت وما لقيت
-- **نهاية البناء:** دوّرت وما لقيت
-- **تغييرات وتجديد:** دوّرت وما لقيت
-- **الهدم:** دوّرت وما لقيت
-- **شو كان قبله:** دوّرت وما لقيت
-- **شو صار بعده:** دوّرت وما لقيت
-- **الوصف:** محل على الشارع، ممر طويل على اليمين، ساحة فيها بئر تصريف وحواليها غرف صغيرة، وصهريج تحت  
-  «L'habitat est typique et même stéréotypé, avec un local sur la rue pouvant être utilisé comme magasin, une citerne étant installée au sous-sol afin de récupérer l'eau destinée à l'utilisation domestique, et un long couloir sur le côté droit qui mène à une cour percée d'un puisard et autour de laquelle se succèdent de petites pièces en nombre variable.» [fr/Site archéologique de Carthage](https://fr.wikipedia.org/w/index.php?title=Site_arch%C3%A9ologique_de_Carthage&oldid=241377862)
-- **المساحة:** البيت حوالي 75 مترًا مربعًا  
-  «Chacun d’eux est divisé en habitations fondamentalement semblables (quoique différentes dans les détails), d’une superficie de quelque 75 m2, centrées sur une cour surmontant une citerne et composées de pièces petites ou minuscules (fig.» [web/Mission archéologique de Carthage-Byrsa](https://journals.openedition.org/nda/1472)
-- **الطول:** دوّرت وما لقيت
-- **العرض:** دوّرت وما لقيت
-- **الارتفاع:** دوّرت وما لقيت
-- **أعداد وأبعاد ثانية:** دوّرت وما لقيت
-- **المواد:** دوّرت وما لقيت
-- **الألوان:** بيض من برّا، بدون شبابيك على الشارع  
-  «Houses usually were whitewashed and blank to the street, but within were courtyards open to the sky.» [en/Carthage](https://en.wikipedia.org/wiki/Carthage)
-- **الباقي اليوم:** دوّرت وما لقيت
-- **بالـ3D:** البيوت نوع واحد عام: ساحة بالنص وسقف مسطّح وحيطان فاتحة.
-
-## P39 · الشوارع الثلاثة من الساحة إلى بيرصا
-
-Three avenues from the agora to Byrsa · *trois avenues* · شارع · راح
-
-- **المكان:** دوّرت وما لقيت
-- **بداية البناء:** دوّرت وما لقيت
-- **نهاية البناء:** دوّرت وما لقيت
-- **تغييرات وتجديد:** دوّرت وما لقيت
-- **الهدم:** دوّرت وما لقيت
-- **شو كان قبله:** دوّرت وما لقيت
-- **شو صار بعده:** دوّرت وما لقيت
-- **الوصف:** ثلاثة شوارع واسعة من الساحة لتحت بيرصا، على جنابها عمارات ست طوابق حسب أبيان  
-  «Trois larges avenues, bordées d'immeubles de six étages, s'ouvrent devant eux.» [fr/Bataille de Carthage (149 av. J.-C.)](https://fr.wikipedia.org/w/index.php?title=Bataille_de_Carthage_(149_av._J.-C.)&oldid=239631900)
-- **المساحة:** دوّرت وما لقيت
-- **الطول:** دوّرت وما لقيت
-- **العرض:** دوّرت وما لقيت
-- **الارتفاع:** دوّرت وما لقيت
-- **أعداد وأبعاد ثانية:** دوّرت وما لقيت
-- **المواد:** دوّرت وما لقيت
-- **الألوان:** دوّرت وما لقيت
-- **الباقي اليوم:** دوّرت وما لقيت
-- **بالـ3D:** خط الشوارع متخيّل. علو العمارات من 3 إلى 5 طوابق.
-
-## P40 · شارع التسعة أمتار إلى الباب البحري
-
-Nine-metre street to the sea gate · *rue de neuf mètres* · شارع · باقي جزء
-
-- **المكان:** الإحداثيات نفسها: دوّرت وما لقيت. المصدر بحدده بالنسبة لـ P32 (حي ماغون)
-- **بداية البناء:** دوّرت وما لقيت
-- **نهاية البناء:** دوّرت وما لقيت
-- **تغييرات وتجديد:** دوّرت وما لقيت
-- **الهدم:** دوّرت وما لقيت
-- **شو كان قبله:** دوّرت وما لقيت
-- **شو صار بعده:** دوّرت وما لقيت
-- **الوصف:** دوّرت وما لقيت
-- **المساحة:** دوّرت وما لقيت
-- **الطول:** دوّرت وما لقيت
-- **العرض:** 9 أمتار  
-  «Les archéologues ont pu déterminer un schéma d'organisation urbaine dès les aménagements les plus anciens dont on ait gardé les traces, avec des rues larges de trois mètres environ et une exception notoire : une vaste rue de neuf mètres de large se dirigeant vers une « porte marine » ouverte dans le rempart.» [fr/Site archéologique de Carthage](https://fr.wikipedia.org/w/index.php?title=Site_arch%C3%A9ologique_de_Carthage&oldid=241377862)
-- **الارتفاع:** دوّرت وما لقيت
-- **أعداد وأبعاد ثانية:** دوّرت وما لقيت
-- **المواد:** دوّرت وما لقيت
-- **الألوان:** دوّرت وما لقيت
-- **الباقي اليوم:** دوّرت وما لقيت
-- **بالـ3D:** خط الشارع متخيّل، عرضه 9 أمتار من المصدر.
-
-## P41 · الشارع المذكور في نقش «الباب الجديد»
-
-Street of the "New Gate" inscription · *rue de l'inscription édilitaire* · شارع · مش معروف
-
-- **المكان:** دوّرت وما لقيت
-- **بداية البناء:** من القرن الرابع إلى الثاني ق.م  
-  «Its dating varies according to scholars, ranging from the fourth to the second century BC.» [en/Carthage Administration Inscription](https://en.wikipedia.org/wiki/Carthage_Administration_Inscription)
-- **نهاية البناء:** دوّرت وما لقيت
-- **تغييرات وتجديد:** دوّرت وما لقيت
-- **الهدم:** دوّرت وما لقيت
-- **شو كان قبله:** دوّرت وما لقيت
-- **شو صار بعده:** دوّرت وما لقيت
-- **الوصف:** دوّرت وما لقيت
-- **المساحة:** دوّرت وما لقيت
-- **الطول:** من 700 إلى 900 متر حسب دوبون-سومر  
-  «Cette rue devait avoir une longueur de 700 à 900 mètres.» [fr/Inscription édilitaire de Carthage](https://fr.wikipedia.org/w/index.php?title=Inscription_%C3%A9dilitaire_de_Carthage&oldid=238119465)
-- **العرض:** دوّرت وما لقيت
-- **الارتفاع:** دوّرت وما لقيت
-- **أعداد وأبعاد ثانية:** دوّرت وما لقيت
-- **المواد:** دوّرت وما لقيت
-- **الألوان:** دوّرت وما لقيت
-- **الباقي اليوم:** دوّرت وما لقيت
-- **بالـ3D:** خط الشارع متخيّل على رأي دوبون-سومر.
-
-## P42 · ورش المعادن
-
-Metal workshops · *ateliers métallurgiques* · ورشة · باقي جزء
-
-- **المكان:** دوّرت وما لقيت
-- **بداية البناء:** على منحدرات بيرصا من القرن الخامس إلى الثالث ق.م  
-  «Des installations métallurgiques des Ve au IIIe siècle av. J.-C. ont toutefois été dégagées sur les flancs de la colline.» [fr/Byrsa](https://fr.wikipedia.org/w/index.php?title=Byrsa&oldid=239072680)
-- **نهاية البناء:** دوّرت وما لقيت
-- **تغييرات وتجديد:** دوّرت وما لقيت
-- **الهدم:** دوّرت وما لقيت
-- **شو كان قبله:** دوّرت وما لقيت
-- **شو صار بعده:** دوّرت وما لقيت
-- **الوصف:** دوّرت وما لقيت
-- **المساحة:** دوّرت وما لقيت
-- **الطول:** دوّرت وما لقيت
-- **العرض:** دوّرت وما لقيت
-- **الارتفاع:** دوّرت وما لقيت
-- **أعداد وأبعاد ثانية:** ثلاث ورش جنب الموانئ واثنتين أعلى باتجاه بيرصا  
-  «The location of three metal workshops (implied from iron slag and other vestiges of such activity) were found adjacent to the naval and commercial harbors, and another two were further up the hill toward the Byrsa citadel.» [en/Carthage](https://en.wikipedia.org/wiki/Carthage)
-- **المواد:** دوّرت وما لقيت
-- **الألوان:** دوّرت وما لقيت
-- **الباقي اليوم:** دوّرت وما لقيت
-- **بالـ3D:** شكل الورش ومكانها بالضبط متخيّلين.
-
-## P43 · أفران الفخار
-
-Potters' kilns · *fours de potiers* · ورشة · مش معروف
-
-- **المكان:** دوّرت وما لقيت
-- **بداية البناء:** دوّرت وما لقيت
-- **نهاية البناء:** دوّرت وما لقيت
-- **تغييرات وتجديد:** دوّرت وما لقيت
-- **الهدم:** دوّرت وما لقيت
-- **شو كان قبله:** دوّرت وما لقيت
-- **شو صار بعده:** دوّرت وما لقيت
-- **الوصف:** بين الساحة والموانئ، وناس ثانيين أبعد للشمال  
-  «Sites of pottery kilns have been identified, between the agora and the harbors, and further north.» [en/Carthage](https://en.wikipedia.org/wiki/Carthage)
-- **المساحة:** دوّرت وما لقيت
-- **الطول:** دوّرت وما لقيت
-- **العرض:** دوّرت وما لقيت
-- **الارتفاع:** دوّرت وما لقيت
-- **أعداد وأبعاد ثانية:** دوّرت وما لقيت
-- **المواد:** دوّرت وما لقيت
-- **الألوان:** دوّرت وما لقيت
-- **الباقي اليوم:** دوّرت وما لقيت
-- **بالـ3D:** شكل الأفران ومكانها بالضبط متخيّلين.
-
-## P44 · ورشة القصّار (تجهيز الصوف)
-
-Fuller's shop · *atelier de foulon* · ورشة · مش معروف
-
-- **المكان:** دوّرت وما لقيت
-- **بداية البناء:** دوّرت وما لقيت
-- **نهاية البناء:** دوّرت وما لقيت
-- **تغييرات وتجديد:** دوّرت وما لقيت
-- **الهدم:** دوّرت وما لقيت
-- **شو كان قبله:** دوّرت وما لقيت
-- **شو صار بعده:** دوّرت وما لقيت
-- **الوصف:** ورشة تجهيز الصوف، غرب وجنوب عند طرف المدينة  
-  «A fuller's shop for preparing woolen cloth (shrink and thicken) was evidently situated further to the west and south, then by the edge of the city.» [en/Carthage](https://en.wikipedia.org/wiki/Carthage)
-- **المساحة:** دوّرت وما لقيت
-- **الطول:** دوّرت وما لقيت
-- **العرض:** دوّرت وما لقيت
-- **الارتفاع:** دوّرت وما لقيت
-- **أعداد وأبعاد ثانية:** دوّرت وما لقيت
-- **المواد:** دوّرت وما لقيت
-- **الألوان:** دوّرت وما لقيت
-- **الباقي اليوم:** دوّرت وما لقيت
-- **بالـ3D:** الشكل والمكان متخيّلين.
-
-## P45 · ورش صبغ الأرجوان
-
-Purple-dye works · *teintureries de pourpre* · ورشة · مش معروف
-
-- **المكان:** دوّرت وما لقيت
-- **بداية البناء:** القرن الثامن ق.م  
-  «Already in the eighth century, fabric dyeing operations had been established, evident from crushed shells of murex (from which the 'Phoenician purple' was derived).» [en/Carthage](https://en.wikipedia.org/wiki/Carthage)
-- **نهاية البناء:** دوّرت وما لقيت
-- **تغييرات وتجديد:** دوّرت وما لقيت
-- **الهدم:** دوّرت وما لقيت
-- **شو كان قبله:** دوّرت وما لقيت
-- **شو صار بعده:** دوّرت وما لقيت
-- **الوصف:** معروفة من صدف الموركس المكسّر  
-  «Already in the eighth century, fabric dyeing operations had been established, evident from crushed shells of murex (from which the 'Phoenician purple' was derived).» [en/Carthage](https://en.wikipedia.org/wiki/Carthage)
-- **المساحة:** دوّرت وما لقيت
-- **الطول:** دوّرت وما لقيت
-- **العرض:** دوّرت وما لقيت
-- **الارتفاع:** دوّرت وما لقيت
-- **أعداد وأبعاد ثانية:** دوّرت وما لقيت
-- **المواد:** دوّرت وما لقيت
-- **الألوان:** دوّرت وما لقيت
-- **الباقي اليوم:** دوّرت وما لقيت
-- **بالـ3D:** الشكل والمكان متخيّلين.
-
-## P46 · منشأة النبع البونيقية (ألف جرّة)
-
-Punic spring under the Thousand Amphorae · *installation punique de la source* · ماء · مش معروف
-
-- **المكان:** الإحداثيات نفسها: دوّرت وما لقيت. المصدر بحدده بالنسبة لـ R40 (نافورة الألف جرّة)
-- **بداية البناء:** دوّرت وما لقيت
-- **نهاية البناء:** دوّرت وما لقيت
-- **تغييرات وتجديد:** دوّرت وما لقيت
-- **الهدم:** دوّرت وما لقيت
-- **شو كان قبله:** دوّرت وما لقيت
-- **شو صار بعده:** النافورة الرومانية  
-  «On a spring developed since the time of Ancient Carthage, the structure was made during the Roman era.» [en/Fountain with a thousand amphorae](https://en.wikipedia.org/wiki/Fountain_with_a_thousand_amphorae)
-- **الوصف:** النبع الوحيد المعروف بموقع قرطاج، والبناء الروماني إجا بعد بناء بونيقي  
-  «The Roman construction succeeds a Punic installation according to the discoverer of the site.» [en/Fountain with a thousand amphorae](https://en.wikipedia.org/wiki/Fountain_with_a_thousand_amphorae)
-- **المساحة:** دوّرت وما لقيت
-- **الطول:** دوّرت وما لقيت
-- **العرض:** دوّرت وما لقيت
-- **الارتفاع:** دوّرت وما لقيت
-- **أعداد وأبعاد ثانية:** دوّرت وما لقيت
-- **المواد:** دوّرت وما لقيت
-- **الألوان:** دوّرت وما لقيت
-- **الباقي اليوم:** دوّرت وما لقيت
-- **بالـ3D:** شكل المبنى متخيّل.
-
-## P47 · صهاريج البيوت
-
-House cisterns · *citernes domestiques* · ماء · باقي جزء
-
-- **المكان:** الإحداثيات نفسها: دوّرت وما لقيت. المصدر بحدده بالنسبة لـ P33 (حي حنبعل على منحدر بيرصا)
-- **بداية البناء:** دوّرت وما لقيت
-- **نهاية البناء:** دوّرت وما لقيت
-- **تغييرات وتجديد:** دوّرت وما لقيت
-- **الهدم:** دوّرت وما لقيت
-- **شو كان قبله:** دوّرت وما لقيت
-- **شو صار بعده:** دوّرت وما لقيت
-- **الوصف:** لكل بيت صهريج تحت الأرض لماء المطر  
-  «The street was often used as a storefront/shopfront; cisterns were installed in basements to collect water for domestic use, and a long corridor on the right side of each residence led to a courtyard containing a sump, around which various other elements may be found.» [en/Carthage](https://en.wikipedia.org/wiki/Carthage)
-- **المساحة:** دوّرت وما لقيت
-- **الطول:** دوّرت وما لقيت
-- **العرض:** دوّرت وما لقيت
-- **الارتفاع:** دوّرت وما لقيت
-- **أعداد وأبعاد ثانية:** دوّرت وما لقيت
-- **المواد:** دوّرت وما لقيت
-- **الألوان:** دوّرت وما لقيت
-- **الباقي اليوم:** كثير منها ضل وبيستعملوها الباحثين  
-  «De nombreuses citernes puniques ont traversé les siècles et permettent aux chercheurs de travailler sur la densité du peuplement de l'antique cité, notamment dans le quartier de Mégara.» [fr/Site archéologique de Carthage](https://fr.wikipedia.org/w/index.php?title=Site_arch%C3%A9ologique_de_Carthage&oldid=241377862)
-- **بالـ3D:** مش مرسومة: تحت البيوت.
-
-## P48 · مقبرة بيرصا
-
-Cemetery of Byrsa · *nécropole de Byrsa* · مقبرة · باقي جزء
-
-- **المكان:** الإحداثيات نفسها: دوّرت وما لقيت. المصدر بحدده بالنسبة لـ P06 (تل وقلعة بيرصا)
-- **بداية البناء:** القرن السابع أو السادس ق.م  
-  «Une nécropole des VIIe ou VIe siècle av. J.-C. a été fouillée dès le temps des pionniers de l'archéologie punique dans la zone sud-ouest de la colline : « Un peu avant et un peu après 1900, près d'une centaine [de tombeaux] ont été l'objet de fouilles parfois prétextes à des cérémonies mondaines ».» [fr/Byrsa](https://fr.wikipedia.org/w/index.php?title=Byrsa&oldid=239072680)
-- **نهاية البناء:** دوّرت وما لقيت
-- **تغييرات وتجديد:** دوّرت وما لقيت
-- **الهدم:** دوّرت وما لقيت
-- **شو كان قبله:** دوّرت وما لقيت
-- **شو صار بعده:** دوّرت وما لقيت
-- **الوصف:** دوّرت وما لقيت
-- **المساحة:** دوّرت وما لقيت
-- **الطول:** دوّرت وما لقيت
-- **العرض:** دوّرت وما لقيت
-- **الارتفاع:** دوّرت وما لقيت
-- **أعداد وأبعاد ثانية:** حوالي مية قبر انحفروا حوالي سنة 1900  
-  «Une nécropole des VIIe ou VIe siècle av. J.-C. a été fouillée dès le temps des pionniers de l'archéologie punique dans la zone sud-ouest de la colline : « Un peu avant et un peu après 1900, près d'une centaine [de tombeaux] ont été l'objet de fouilles parfois prétextes à des cérémonies mondaines ».» [fr/Byrsa](https://fr.wikipedia.org/w/index.php?title=Byrsa&oldid=239072680)
-- **المواد:** حجارة مستطيلة بلا ملاط، وسقف ألواح حجر مسنودة على بعض  
-  «Construits en blocs rectangulaires sans mortier, avec un plafond en pierres plates avec dalles formant arcs de décharge, les tombeaux étaient fermés par des dalles monolithiques.» [fr/Byrsa](https://fr.wikipedia.org/w/index.php?title=Byrsa&oldid=239072680)
-- **الألوان:** دوّرت وما لقيت
-- **الباقي اليوم:** قبور ظاهرة على المنحدر الجنوبي  
-  «Les nécropoles de la cité antique sont assez difficiles à reconnaître sur le site actuel, les seuls vestiges relativement significatifs découverts et encore visibles étant un certain nombre de tombes puniques présentes en particulier dans le parc des thermes d'Antonin et sur le flanc sud de la colline de Byrsa.» [fr/Site archéologique de Carthage](https://fr.wikipedia.org/w/index.php?title=Site_arch%C3%A9ologique_de_Carthage&oldid=241377862)
-- **بالـ3D:** صفوف القبور وشكلها على وجه الأرض متخيّلين.
-
-## P49 · قبر شاب بيرصا (أريش)
-
-Tomb of the Young Man of Byrsa · *tombe du jeune homme de Byrsa* · مقبرة · باقي جزء
-
-- **المكان:** الإحداثيات نفسها: دوّرت وما لقيت. المصدر بحدده بالنسبة لـ P06 (تل وقلعة بيرصا)
-- **بداية البناء:** أواخر القرن السادس ق.م  
-  «The Young Man of Byrsa specimen dates from the late 6th century BC, and his lineage is believed to represent early gene flow from Iberia to the Maghreb.» [en/Carthage](https://en.wikipedia.org/wiki/Carthage)
-- **نهاية البناء:** دوّرت وما لقيت
-- **تغييرات وتجديد:** دوّرت وما لقيت
-- **الهدم:** دوّرت وما لقيت
-- **شو كان قبله:** دوّرت وما لقيت
-- **شو صار بعده:** دوّرت وما لقيت
-- **الوصف:** قبر ببئر، انكشف سنة 1994، لشاب عمره من 19 إلى 24 سنة  
-  «En 1994, Jean-Paul Morel découvre lors d'un aménagement paysager la tombe à puits du jeune homme de Byrsa qui livre, outre le matériel funéraire dont les restes d'une oie, un squelette en bon état d'un jeune homme de 19 à 24 ans qui permet d'envisager une reconstitution anthropologique.» [fr/Byrsa](https://fr.wikipedia.org/w/index.php?title=Byrsa&oldid=239072680)
-- **المساحة:** دوّرت وما لقيت
-- **الطول:** دوّرت وما لقيت
-- **العرض:** دوّرت وما لقيت
-- **الارتفاع:** دوّرت وما لقيت
-- **أعداد وأبعاد ثانية:** دوّرت وما لقيت
-- **المواد:** دوّرت وما لقيت
-- **الألوان:** دوّرت وما لقيت
-- **الباقي اليوم:** دوّرت وما لقيت
-- **بالـ3D:** مش مرسوم لحاله: ضمن مقبرة بيرصا.
-
-## P50 · مقابر الموتى الجماعية (146 ق.م)
-
-Mass graves of 146 BC · *fosses communes* · مقبرة · راح
-
-- **المكان:** الإحداثيات نفسها: دوّرت وما لقيت. المصدر بحدده بالنسبة لـ P06 (تل وقلعة بيرصا)
-- **بداية البناء:** معها أكثر من 200 قطعة نقد من أول القرن الثاني ق.م  
-  «En outre furent trouvées plus de 200 monnaies du début du IIe siècle av. J.-C..» [fr/Byrsa](https://fr.wikipedia.org/w/index.php?title=Byrsa&oldid=239072680)
-- **نهاية البناء:** دوّرت وما لقيت
-- **تغييرات وتجديد:** دوّرت وما لقيت
-- **الهدم:** دوّرت وما لقيت
-- **شو كان قبله:** دوّرت وما لقيت
-- **شو صار بعده:** دوّرت وما لقيت
-- **الوصف:** حفرتين فيهم مئات الجثث  
-  «À proximité, quelques dizaines de mètres tout au plus, a été découvert ce qui reste l'un des témoignages les plus prenants du drame qui s'est joué ici : deux fosses communes contenant plusieurs centaines de corps ont été fouillées par le père Alfred Louis Delattre.» [fr/Byrsa](https://fr.wikipedia.org/w/index.php?title=Byrsa&oldid=239072680)
-- **المساحة:** دوّرت وما لقيت
-- **الطول:** دوّرت وما لقيت
-- **العرض:** دوّرت وما لقيت
-- **الارتفاع:** دوّرت وما لقيت
-- **أعداد وأبعاد ثانية:** دوّرت وما لقيت
-- **المواد:** دوّرت وما لقيت
-- **الألوان:** دوّرت وما لقيت
-- **الباقي اليوم:** دوّرت وما لقيت
-- **بالـ3D:** مش مرسومة.
-
-## P51 · مقبرة تل جونو
-
-Cemetery of Juno hill · *nécropole de Junon* · مقبرة · مش معروف
-
-- **المكان:** الإحداثيات نفسها: دوّرت وما لقيت. المصدر بحدده بالنسبة لـ R31 (مبنى الأعمدة)
-- **بداية البناء:** من القرن الثامن إلى الخامس ق.م  
-  «Les premières nécropoles de Carthage sont localisées sur les collines de Byrsa, Junon, Dermech et Douimès du VIIIe siècle av. J.-C. au Ve siècle av. J.-C.» [fr/Site archéologique de Carthage](https://fr.wikipedia.org/w/index.php?title=Site_arch%C3%A9ologique_de_Carthage&oldid=241377862)
-- **نهاية البناء:** دوّرت وما لقيت
-- **تغييرات وتجديد:** دوّرت وما لقيت
-- **الهدم:** دوّرت وما لقيت
-- **شو كان قبله:** دوّرت وما لقيت
-- **شو صار بعده:** دوّرت وما لقيت
-- **الوصف:** دوّرت وما لقيت
-- **المساحة:** دوّرت وما لقيت
-- **الطول:** دوّرت وما لقيت
-- **العرض:** دوّرت وما لقيت
-- **الارتفاع:** دوّرت وما لقيت
-- **أعداد وأبعاد ثانية:** دوّرت وما لقيت
-- **المواد:** دوّرت وما لقيت
-- **الألوان:** دوّرت وما لقيت
-- **الباقي اليوم:** دوّرت وما لقيت
-- **بالـ3D:** صفوف القبور متخيّلة.
-
-## P52 · مقبرة درمش
-
-Cemetery of Dermech · *nécropole de Dermech* · مقبرة · باقي جزء
-
-- **المكان:** الإحداثيات نفسها: دوّرت وما لقيت. المصدر بحدده بالنسبة لـ R22 (حمامات أنطونيوس)
-- **بداية البناء:** قبل القرن السادس ق.م  
-  «* aire nord de l'actuel parc des thermes d'Antonin, les tombes étant antérieures au VIe siècle av. J.-C. ;» [fr/Site archéologique de Carthage](https://fr.wikipedia.org/w/index.php?title=Site_arch%C3%A9ologique_de_Carthage&oldid=241377862)
-- **نهاية البناء:** دوّرت وما لقيت
-- **تغييرات وتجديد:** دوّرت وما لقيت
-- **الهدم:** دوّرت وما لقيت
-- **شو كان قبله:** دوّرت وما لقيت
-- **شو صار بعده:** دوّرت وما لقيت
-- **الوصف:** دوّرت وما لقيت
-- **المساحة:** دوّرت وما لقيت
-- **الطول:** دوّرت وما لقيت
-- **العرض:** دوّرت وما لقيت
-- **الارتفاع:** دوّرت وما لقيت
-- **أعداد وأبعاد ثانية:** دوّرت وما لقيت
-- **المواد:** دوّرت وما لقيت
-- **الألوان:** دوّرت وما لقيت
-- **الباقي اليوم:** قبور ظاهرة بحديقة الحمامات  
-  «Les nécropoles de la cité antique sont assez difficiles à reconnaître sur le site actuel, les seuls vestiges relativement significatifs découverts et encore visibles étant un certain nombre de tombes puniques présentes en particulier dans le parc des thermes d'Antonin et sur le flanc sud de la colline de Byrsa.» [fr/Site archéologique de Carthage](https://fr.wikipedia.org/w/index.php?title=Site_arch%C3%A9ologique_de_Carthage&oldid=241377862)
-- **بالـ3D:** صفوف القبور متخيّلة.
-
-## P53 · مقبرة دويمس
-
-Cemetery of Douimès · *nécropole de Douïmès* · مقبرة · مش معروف
-
-- **المكان:** دوّرت وما لقيت
-- **بداية البناء:** من القرن الثامن إلى الخامس ق.م  
-  «Les premières nécropoles de Carthage sont localisées sur les collines de Byrsa, Junon, Dermech et Douimès du VIIIe siècle av. J.-C. au Ve siècle av. J.-C.» [fr/Site archéologique de Carthage](https://fr.wikipedia.org/w/index.php?title=Site_arch%C3%A9ologique_de_Carthage&oldid=241377862)
-- **نهاية البناء:** دوّرت وما لقيت
-- **تغييرات وتجديد:** دوّرت وما لقيت
-- **الهدم:** دوّرت وما لقيت
-- **شو كان قبله:** دوّرت وما لقيت
-- **شو صار بعده:** دوّرت وما لقيت
-- **الوصف:** لاصقة بمكان معبد سيرابيس الروماني  
-  «Le site du serapeum était contigu à celui de la nécropole punique de Douïmès.» [fr/Serapeum de Carthage](https://fr.wikipedia.org/w/index.php?title=Serapeum_de_Carthage&oldid=235976130)
-- **المساحة:** دوّرت وما لقيت
-- **الطول:** دوّرت وما لقيت
-- **العرض:** دوّرت وما لقيت
-- **الارتفاع:** دوّرت وما لقيت
-- **أعداد وأبعاد ثانية:** دوّرت وما لقيت
-- **المواد:** دوّرت وما لقيت
-- **الألوان:** دوّرت وما لقيت
-- **الباقي اليوم:** دوّرت وما لقيت
-- **بالـ3D:** صفوف القبور متخيّلة.
-
-## P54 · مقبرة تل المسرح
-
-Cemetery of the theatre hill · *nécropole de la colline du théâtre* · مقبرة · مش معروف
-
-- **المكان:** الإحداثيات نفسها: دوّرت وما لقيت. المصدر بحدده بالنسبة لـ R20 (المسرح الروماني)
-- **بداية البناء:** من القرن الرابع ق.م  
-  «À partir du IVe siècle av. J.-C., des nécropoles occupent les collines du théâtre, de l'odéon et de Sainte-Monique mais également des secteurs plus proches de la mer, comme au lieu-dit Ard el-Khéraïb.» [fr/Site archéologique de Carthage](https://fr.wikipedia.org/w/index.php?title=Site_arch%C3%A9ologique_de_Carthage&oldid=241377862)
-- **نهاية البناء:** دوّرت وما لقيت
-- **تغييرات وتجديد:** دوّرت وما لقيت
-- **الهدم:** دوّرت وما لقيت
-- **شو كان قبله:** دوّرت وما لقيت
-- **شو صار بعده:** دوّرت وما لقيت
-- **الوصف:** دوّرت وما لقيت
-- **المساحة:** دوّرت وما لقيت
-- **الطول:** دوّرت وما لقيت
-- **العرض:** دوّرت وما لقيت
-- **الارتفاع:** دوّرت وما لقيت
-- **أعداد وأبعاد ثانية:** دوّرت وما لقيت
-- **المواد:** دوّرت وما لقيت
-- **الألوان:** دوّرت وما لقيت
-- **الباقي اليوم:** دوّرت وما لقيت
-- **بالـ3D:** صفوف القبور متخيّلة.
-
-## P55 · مقبرة تل الأوديون
-
-Cemetery of the Odeon hill · *nécropole de la colline de l'odéon* · مقبرة · باقي جزء
-
-- **المكان:** الإحداثيات نفسها: دوّرت وما لقيت. المصدر بحدده بالنسبة لـ R21 (الأوديون)
-- **بداية البناء:** من القرن الرابع ق.م  
-  «À partir du IVe siècle av. J.-C., des nécropoles occupent les collines du théâtre, de l'odéon et de Sainte-Monique mais également des secteurs plus proches de la mer, comme au lieu-dit Ard el-Khéraïb.» [fr/Site archéologique de Carthage](https://fr.wikipedia.org/w/index.php?title=Site_arch%C3%A9ologique_de_Carthage&oldid=241377862)
-- **نهاية البناء:** دوّرت وما لقيت
-- **تغييرات وتجديد:** دوّرت وما لقيت
-- **الهدم:** دوّرت وما لقيت
-- **شو كان قبله:** دوّرت وما لقيت
-- **شو صار بعده:** دوّرت وما لقيت
-- **الوصف:** أبسط بكثير من مقبرة الكهنة وبلا حلي  
-  «The necropolises that follow that of the Rabs, particularly on the Odeon Hill, are significantly less elaborate and lack jewelry.» [en/Necropolis of the Rabs](https://en.wikipedia.org/wiki/Necropolis_of_the_Rabs)
-- **المساحة:** دوّرت وما لقيت
-- **الطول:** دوّرت وما لقيت
-- **العرض:** دوّرت وما لقيت
-- **الارتفاع:** دوّرت وما لقيت
-- **أعداد وأبعاد ثانية:** دوّرت وما لقيت
-- **المواد:** دوّرت وما لقيت
-- **الألوان:** دوّرت وما لقيت
-- **الباقي اليوم:** دوّرت وما لقيت
-- **بالـ3D:** صفوف القبور متخيّلة.
-
-## P56 · مقبرة الكهنة (سانت مونيك)
-
-Cemetery of the Rabs (Sainte-Monique) · *nécropole des Rabs* · مقبرة · راح
-
-- **المكان:** دوّرت وما لقيت
-- **بداية البناء:** القرن الخامس ق.م  
-  «According to Abdelmajid Ennabli [fr], the Necropolis of the Rabs was in use from the 5th to the 2nd century BC, with peak activity during the 4th and 3rd centuries BC.» [en/Necropolis of the Rabs](https://en.wikipedia.org/wiki/Necropolis_of_the_Rabs)
-- **نهاية البناء:** القرن الثاني ق.م  
-  «According to Abdelmajid Ennabli [fr], the Necropolis of the Rabs was in use from the 5th to the 2nd century BC, with peak activity during the 4th and 3rd centuries BC.» [en/Necropolis of the Rabs](https://en.wikipedia.org/wiki/Necropolis_of_the_Rabs)
-- **تغييرات وتجديد:** دوّرت وما لقيت
-- **الهدم:** دوّرت وما لقيت
-- **شو كان قبله:** دوّرت وما لقيت
-- **شو صار بعده:** دوّرت وما لقيت
-- **الوصف:** 13 تابوت، أربعة عليهم تماثيل  
-  «In total, Alfred Louis Delattre discovered thirteen sarcophagi in the necropolis, four of which contained statues and the others "architectural in style."» [en/Necropolis of the Rabs](https://en.wikipedia.org/wiki/Necropolis_of_the_Rabs)
-- **المساحة:** دوّرت وما لقيت
-- **الطول:** الغرفة 2.80 × 2.20 متر وعلوها 1.90  
-  «Ces chambres mesurent 2.20 m sur 2.80 m sur une hauteur de 1.90 m.» [fr/Site archéologique de Carthage](https://fr.wikipedia.org/w/index.php?title=Site_arch%C3%A9ologique_de_Carthage&oldid=241377862)
-- **العرض:** دوّرت وما لقيت
-- **الارتفاع:** الآبار عمقها بالمتوسط 12 مترًا ولحد 27  
-  «In the Sainte-Monique necropolis, these wells average 12 meters deep, though some reach depths of up to 27 meters.» [en/Necropolis of the Rabs](https://en.wikipedia.org/wiki/Necropolis_of_the_Rabs)
-- **أعداد وأبعاد ثانية:** حوالي 1,000 غرفة دفن مصفوفة صفوف  
-  «The excavators of the necropolis of the Rabs explored approximately 1,000 burial chambers at this site alone, which were aligned in rows.» [en/Necropolis of the Rabs](https://en.wikipedia.org/wiki/Necropolis_of_the_Rabs)
-- **المواد:** دوّرت وما لقيت
-- **الألوان:** دوّرت وما لقيت
-- **الباقي اليوم:** الموقع ما عاد موجود، انبنى فوقه  
-  «The archaeological site of the necropolis no longer exists in the early 21st century, as extensive urban development [fr], including the construction of the presidential palace along the coast, has altered the area.» [en/Necropolis of the Rabs](https://en.wikipedia.org/wiki/Necropolis_of_the_Rabs)
-- **بالـ3D:** وجه الأرض متخيّل. الغرف تحت الأرض مش مرسومة.
-
-## P57 · مقبرة أرض الخرائب
-
-Cemetery of Ard el-Khéraïb · *nécropole d'Ard el-Khéraïb* · مقبرة · مش معروف
-
-- **المكان:** دوّرت وما لقيت
-- **بداية البناء:** من القرن الرابع ق.م  
-  «À partir du IVe siècle av. J.-C., des nécropoles occupent les collines du théâtre, de l'odéon et de Sainte-Monique mais également des secteurs plus proches de la mer, comme au lieu-dit Ard el-Khéraïb.» [fr/Site archéologique de Carthage](https://fr.wikipedia.org/w/index.php?title=Site_arch%C3%A9ologique_de_Carthage&oldid=241377862)
-- **نهاية البناء:** دوّرت وما لقيت
-- **تغييرات وتجديد:** دوّرت وما لقيت
-- **الهدم:** دوّرت وما لقيت
-- **شو كان قبله:** دوّرت وما لقيت
-- **شو صار بعده:** دوّرت وما لقيت
-- **الوصف:** على تل برج الجديد، قريبة من مقبرة الكهنة  
-  «The Carthage site contains other necropolises, some of which are near the Rabs Necropolis, such as the one known as Ard el-Khéraïb, also located on the hill of Bordj Djedid.» [en/Necropolis of the Rabs](https://en.wikipedia.org/wiki/Necropolis_of_the_Rabs)
-- **الوصف:** لقوا فيها قطع عمارة، ويمكن كان فيها أضرحة كبيرة  
-  «It is possible that monumental structures, such as mausoleums similar to those at Dougga, Sabratha, or Medracen, once existed, as architectural fragments have been uncovered at nearby sites like Ard el-Khéraïb and Byrsa.» [en/Necropolis of the Rabs](https://en.wikipedia.org/wiki/Necropolis_of_the_Rabs)
-- **المساحة:** دوّرت وما لقيت
-- **الطول:** دوّرت وما لقيت
-- **العرض:** دوّرت وما لقيت
-- **الارتفاع:** دوّرت وما لقيت
-- **أعداد وأبعاد ثانية:** دوّرت وما لقيت
-- **المواد:** دوّرت وما لقيت
-- **الألوان:** دوّرت وما لقيت
-- **الباقي اليوم:** دوّرت وما لقيت
-- **بالـ3D:** صفوف القبور متخيّلة.
-
-## P58 · مقبرة أرض المرالي
-
-Cemetery of Ard el-Mourali · *nécropole d'Ard el-Mourali* · مقبرة · مش معروف
-
-- **المكان:** دوّرت وما لقيت
-- **بداية البناء:** دوّرت وما لقيت
-- **نهاية البناء:** دوّرت وما لقيت
-- **تغييرات وتجديد:** دوّرت وما لقيت
-- **الهدم:** دوّرت وما لقيت
-- **شو كان قبله:** دوّرت وما لقيت
-- **شو صار بعده:** دوّرت وما لقيت
-- **الوصف:** صفاتها بين القديم والجديد  
-  «The necropolises of Ard el-Mourali and Ard el-Khéraïb display transitional characteristics.» [en/Necropolis of the Rabs](https://en.wikipedia.org/wiki/Necropolis_of_the_Rabs)
-- **المساحة:** دوّرت وما لقيت
-- **الطول:** دوّرت وما لقيت
-- **العرض:** دوّرت وما لقيت
-- **الارتفاع:** دوّرت وما لقيت
-- **أعداد وأبعاد ثانية:** دوّرت وما لقيت
-- **المواد:** دوّرت وما لقيت
-- **الألوان:** دوّرت وما لقيت
-- **الباقي اليوم:** دوّرت وما لقيت
-- **بالـ3D:** مش مرسومة لحالها: حدّ مقبرة أرض الخرايب.
-
-## P59 · قبر يدعملك
-
-Tomb of Yada'milk · *tombe de Yada'milk* · مقبرة · مش معروف
-
-- **المكان:** دوّرت وما لقيت
-- **بداية البناء:** دوّرت وما لقيت
-- **نهاية البناء:** دوّرت وما لقيت
-- **تغييرات وتجديد:** دوّرت وما لقيت
-- **الهدم:** دوّرت وما لقيت
-- **شو كان قبله:** دوّرت وما لقيت
-- **شو صار بعده:** دوّرت وما لقيت
-- **الوصف:** قبر غني سقفه من جوّا خشب  
-  «Le plafond des tombes les plus riches peut éventuellement posséder un lambris de bois comme dans la tombe de Yada'milk constitué de bois d'essences variées des forêts de Kroumirie ou de Cyrénaïque mais au caractère imputrescible.» [fr/Site archéologique de Carthage](https://fr.wikipedia.org/w/index.php?title=Site_arch%C3%A9ologique_de_Carthage&oldid=241377862)
-- **المساحة:** دوّرت وما لقيت
-- **الطول:** دوّرت وما لقيت
-- **العرض:** دوّرت وما لقيت
-- **الارتفاع:** دوّرت وما لقيت
-- **أعداد وأبعاد ثانية:** دوّرت وما لقيت
-- **المواد:** دوّرت وما لقيت
-- **الألوان:** دوّرت وما لقيت
-- **الباقي اليوم:** دوّرت وما لقيت
-- **بالـ3D:** مش مرسوم: القبر تحت الأرض.
-
-## P60 · سور حصار سكيبيو على البرزخ
-
-Scipio's siege wall across the isthmus · *retranchement de Scipion* · حصار · راح
-
-- **المكان:** دوّرت وما لقيت
-- **بداية البناء:** 147 ق.م، انبنى بعشرين يوم وعشرين ليلة  
-  «En vingt jours et vingt nuits, il fait construire des fortifications qui barrent le passage situé entre le lac de Tunis et la Sebkha de l'Ariana.» [fr/Bataille de Carthage (149 av. J.-C.)](https://fr.wikipedia.org/w/index.php?title=Bataille_de_Carthage_(149_av._J.-C.)&oldid=239631900)
-- **نهاية البناء:** دوّرت وما لقيت
-- **تغييرات وتجديد:** دوّرت وما لقيت
-- **الهدم:** دوّرت وما لقيت
-- **شو كان قبله:** دوّرت وما لقيت
-- **شو صار بعده:** دوّرت وما لقيت
-- **الوصف:** بيسكّر الطريق بين بحيرة تونس وسبخة أريانة  
-  «En vingt jours et vingt nuits, il fait construire des fortifications qui barrent le passage situé entre le lac de Tunis et la Sebkha de l'Ariana.» [fr/Bataille de Carthage (149 av. J.-C.)](https://fr.wikipedia.org/w/index.php?title=Bataille_de_Carthage_(149_av._J.-C.)&oldid=239631900)
-- **المساحة:** دوّرت وما لقيت
-- **الطول:** 25 ستاديون (حوالي 4.5 كم)، خندقين متوازيين بينهم خندقين على الزوايا  
-  «Appien en a laissé une description précise et admirative : « Maître de tout l'isthme, il [Scipion Émilien] fit creuser une tranchée d'un bord de la mer à l'autre, séparée de l'ennemi par la distance d'un jet de javelot… sur un front de 25 stades (4.5 km).» [fr/Bataille de Carthage (149 av. J.-C.)](https://fr.wikipedia.org/w/index.php?title=Bataille_de_Carthage_(149_av._J.-C.)&oldid=239631900)
-- **العرض:** دوّرت وما لقيت
-- **الارتفاع:** 12 قدمًا (3.6 متر) بدون الشرفات والأبراج  
-  «En plus des pieux, il fit aussi garnir les fossés de palissades, et le long de celui qui se trouvait face à Carthage, il fit construire un mur de 25 stades de long et de 12 pieds (3.6 mètres) de haut, sans compter les merlons et les tours qui surmontaient le mur à intervalles réguliers. »» [fr/Bataille de Carthage (149 av. J.-C.)](https://fr.wikipedia.org/w/index.php?title=Bataille_de_Carthage_(149_av._J.-C.)&oldid=239631900)
-- **أعداد وأبعاد ثانية:** دوّرت وما لقيت
-- **المواد:** خنادق فيها أوتاد وسياج خشب، وسور عليه أبراج كل مسافة  
-  «En plus des pieux, il fit aussi garnir les fossés de palissades, et le long de celui qui se trouvait face à Carthage, il fit construire un mur de 25 stades de long et de 12 pieds (3.6 mètres) de haut, sans compter les merlons et les tours qui surmontaient le mur à intervalles réguliers. »» [fr/Bataille de Carthage (149 av. J.-C.)](https://fr.wikipedia.org/w/index.php?title=Bataille_de_Carthage_(149_av._J.-C.)&oldid=239631900)
-- **الألوان:** دوّرت وما لقيت
-- **الباقي اليوم:** دوّرت وما لقيت
-- **بالـ3D:** خطّه متخيّل: قدام سور البرزخ بحوالي 250 مترًا.
-
-## P61 · رصيف سكيبيو لسد الميناء
-
-Scipio's mole · *digue de Scipion* · حصار · راح
-
-- **المكان:** الإحداثيات نفسها: دوّرت وما لقيت. المصدر بحدده بالنسبة لـ P16 (مدخل الميناء بسلاسل الحديد)
-- **بداية البناء:** 147 ق.م  
-  «Frustrated at the amount of food being shipped into the city, Scipio started to build an immense mole to cut off access to the harbour.» [en/Siege of Carthage (Third Punic War)](https://en.wikipedia.org/wiki/Siege_of_Carthage_(Third_Punic_War))
-- **نهاية البناء:** دوّرت وما لقيت
-- **تغييرات وتجديد:** دوّرت وما لقيت
-- **الهدم:** دوّرت وما لقيت
-- **شو كان قبله:** دوّرت وما لقيت
-- **شو صار بعده:** دوّرت وما لقيت
-- **الوصف:** رصيف ضخم بيسكّر مدخل الميناء  
-  «Frustrated at the amount of food being shipped into the city, Scipio started to build an immense mole to cut off access to the harbour.» [en/Siege of Carthage (Third Punic War)](https://en.wikipedia.org/wiki/Siege_of_Carthage_(Third_Punic_War))
-- **المساحة:** دوّرت وما لقيت
-- **الطول:** دوّرت وما لقيت
-- **العرض:** دوّرت وما لقيت
-- **الارتفاع:** دوّرت وما لقيت
-- **أعداد وأبعاد ثانية:** دوّرت وما لقيت
-- **المواد:** دوّرت وما لقيت
-- **الألوان:** دوّرت وما لقيت
-- **الباقي اليوم:** دوّرت وما لقيت
-- **بالـ3D:** خطّه وعرضه متخيّلين.
-
-## P62 · الجدار الروماني على الرصيف
-
-Roman brick wall on the quay · *mur de briques romain* · حصار · راح
-
-- **المكان:** الإحداثيات نفسها: دوّرت وما لقيت. المصدر بحدده بالنسبة لـ P17 (رباعي فالب (رصيف التفريغ))
-- **بداية البناء:** دوّرت وما لقيت
-- **نهاية البناء:** دوّرت وما لقيت
-- **تغييرات وتجديد:** دوّرت وما لقيت
-- **الهدم:** دوّرت وما لقيت
-- **شو كان قبله:** دوّرت وما لقيت
-- **شو صار بعده:** دوّرت وما لقيت
-- **الوصف:** دوّرت وما لقيت
-- **المساحة:** دوّرت وما لقيت
-- **الطول:** دوّرت وما لقيت
-- **العرض:** دوّرت وما لقيت
-- **الارتفاع:** بعلو سور المدينة  
-  «Nevertheless, the Romans eventually gained control of the quay and constructed a brick wall as high as the city wall.» [en/Siege of Carthage (Third Punic War)](https://en.wikipedia.org/wiki/Siege_of_Carthage_(Third_Punic_War))
-- **أعداد وأبعاد ثانية:** بيوسع 4,000 جندي يرموا على السور  
-  «This took months to complete, but once in place it enabled 4,000 Romans to shoot onto the Carthaginian ramparts from short range.» [en/Siege of Carthage (Third Punic War)](https://en.wikipedia.org/wiki/Siege_of_Carthage_(Third_Punic_War))
-- **المواد:** طوب  
-  «Nevertheless, the Romans eventually gained control of the quay and constructed a brick wall as high as the city wall.» [en/Siege of Carthage (Third Punic War)](https://en.wikipedia.org/wiki/Siege_of_Carthage_(Third_Punic_War))
-- **الألوان:** دوّرت وما لقيت
-- **الباقي اليوم:** دوّرت وما لقيت
-- **بالـ3D:** الطول متخيّل. العلو مثل سور المدينة بالنموذج.
-
-## P63 · معسكرات الحصار الرومانية
-
-Roman siege camps of 149-146 BC · *camps romains du siège* · حصار · راح
-
-- **المكان:** دوّرت وما لقيت
-- **بداية البناء:** 149 ق.م  
-  «Les consuls, qui comprennent que les opérations vont se prolonger, établissent chacun leur camp.» [fr/Bataille de Carthage (149 av. J.-C.)](https://fr.wikipedia.org/w/index.php?title=Bataille_de_Carthage_(149_av._J.-C.)&oldid=239631900)
-- **نهاية البناء:** دوّرت وما لقيت
-- **تغييرات وتجديد:** دوّرت وما لقيت
-- **الهدم:** دوّرت وما لقيت
-- **شو كان قبله:** دوّرت وما لقيت
-- **شو صار بعده:** دوّرت وما لقيت
-- **الوصف:** معسكر على البرزخ ومعسكر على لسان الرمل عند خير الدين  
-  «Manilius place ses quartiers sur l'isthme qui sépare Carthage de Tunis, Censorius sans doute près de l'ancien aéroport de Khérédine, puis près de la plage du même nom, sur le cordon littoral.» [fr/Bataille de Carthage (149 av. J.-C.)](https://fr.wikipedia.org/w/index.php?title=Bataille_de_Carthage_(149_av._J.-C.)&oldid=239631900)
-- **المساحة:** دوّرت وما لقيت
-- **الطول:** دوّرت وما لقيت
-- **العرض:** دوّرت وما لقيت
-- **الارتفاع:** دوّرت وما لقيت
-- **أعداد وأبعاد ثانية:** دوّرت وما لقيت
-- **المواد:** دوّرت وما لقيت
-- **الألوان:** دوّرت وما لقيت
-- **الباقي اليوم:** دوّرت وما لقيت
-- **بالـ3D:** شكل المعسكرات وحجمها متخيّلين.
-
-## P64 · مسرح مذكور في المدينة البونيقية
-
-Theatre mentioned in the Punic city · *théâtre punique* · مبنى عام · مش معروف
-
-- **المكان:** دوّرت وما لقيت
-- **بداية البناء:** دوّرت وما لقيت
-- **نهاية البناء:** دوّرت وما لقيت
-- **تغييرات وتجديد:** دوّرت وما لقيت
-- **الهدم:** دوّرت وما لقيت
-- **شو كان قبله:** دوّرت وما لقيت
-- **شو صار بعده:** دوّرت وما لقيت
-- **الوصف:** كلمة واحدة بصفحة قرطاج، بلا مكان ولا وصف  
-  «It had religious areas, market places, a council house, towers, a theater, and a huge necropolis; roughly in the middle of the city stood a high citadel called the Byrsa.» [en/Carthage](https://en.wikipedia.org/wiki/Carthage)
-- **المساحة:** دوّرت وما لقيت
-- **الطول:** دوّرت وما لقيت
-- **العرض:** دوّرت وما لقيت
-- **الارتفاع:** دوّرت وما لقيت
-- **أعداد وأبعاد ثانية:** دوّرت وما لقيت
-- **المواد:** دوّرت وما لقيت
-- **الألوان:** دوّرت وما لقيت
-- **الباقي اليوم:** دوّرت وما لقيت
-- **بالـ3D:** مش مرسوم: ما في عنه وصف.
+# Carthage: Punic
+
+> **This document is the standard.** Whoever builds or changes something in Carthage starts here. A fact changes in the document first, with its source, and only then in the 3D.
+
+The words in “ ” are copied from the page, in its own language. Text from Wikipedia is under CC BY-SA 4.0.
+
+## P01 · First Phoenician settlement
+
+النواة الأولى للمدينة الفينيقية · *noyau urbain archaïque* · quarter · not known
+
+- **Place:** Looked and did not find
+- **Building began:** 7th century BC (first core of the city) (approximate)  
+  “The "first urban nucleus" dating to the seventh century, in area about 10 hectares (25 acres), was apparently located on low-lying lands along the coast (north of the later harbors).” [en/Carthage](https://en.wikipedia.org/wiki/Carthage)
+- **Building began:** 814 BC by the ancient tradition  
+  “La cité est, selon la tradition, fondée par Didon (également dénommée Élyssa) en 814 av. J.-C., soit une soixantaine d'années avant sa rivale, Rome, qui finira par la surpasser.” [fr/Site archéologique de Carthage](https://fr.wikipedia.org/w/index.php?title=Site_arch%C3%A9ologique_de_Carthage&oldid=241377862)
+- **Building finished:** Looked and did not find
+- **Changes and repairs:** Looked and did not find
+- **Ruin:** Looked and did not find
+- **What was there before:** Ground with nothing built on it  
+  “As confirmed by archaeological excavations, Carthage was a "creation ex nihilo", built on 'virgin' land, and situated at what was then the end of a peninsula.” [en/Carthage](https://en.wikipedia.org/wiki/Carthage)
+- **What came after:** Looked and did not find
+- **Description:** On the low ground by the coast, north of where the harbours were made later  
+  “The "first urban nucleus" dating to the seventh century, in area about 10 hectares (25 acres), was apparently located on low-lying lands along the coast (north of the later harbors).” [en/Carthage](https://en.wikipedia.org/wiki/Carthage)
+- **Area:** About 10 hectares (approximate)  
+  “The "first urban nucleus" dating to the seventh century, in area about 10 hectares (25 acres), was apparently located on low-lying lands along the coast (north of the later harbors).” [en/Carthage](https://en.wikipedia.org/wiki/Carthage)
+- **Length:** Looked and did not find
+- **Width:** Looked and did not find
+- **Height:** Looked and did not find
+- **Counts and other sizes:** Looked and did not find
+- **Materials:** Mud-brick walls and floors of beaten earth  
+  “Here among "mud brick walls and beaten clay floors" (recently uncovered) were also found extensive cemeteries, which yielded evocative grave goods like clay masks.” [en/Carthage](https://en.wikipedia.org/wiki/Carthage)
+- **Colours:** Looked and did not find
+- **Left today:** A faint picture: little is known of the houses, the buildings and the defences  
+  “Nonetheless, only a "meager picture" of the cultural life of the earliest pioneers in the city can be conjectured, and not much about housing, monuments, or defenses.” [en/Carthage](https://en.wikipedia.org/wiki/Carthage)
+- **In the 3D, what is imagined:** The form, order and number of the houses are imagined. The place and the area are from the source.
+  - carthage: drawn as houses near the shore
+
+## P02 · City walls of Punic Carthage
+
+أسوار قرطاج البونيقية · *enceinte punique* · wall · partly there
+
+- **Place:** Looked and did not find
+- **Building began:** Looked and did not find
+- **Building finished:** Looked and did not find
+- **Changes and repairs:** The exact line of the wall is still hard to fix; the cemetery hills were inside it  
+  “At the Carthage site, pinpointing the exact layout of the city wall remains challenging, though the necropolis hills were strategically incorporated within the fortified area.” [en/Necropolis of the Rabs](https://en.wikipedia.org/wiki/Necropolis_of_the_Rabs)
+- **Ruin:** 146 BC, when the city was burnt and torn down  
+  “The city was set ablaze and razed to the ground, leaving only ruins and rubble.” [en/Carthage](https://en.wikipedia.org/wiki/Carthage)
+- **What was there before:** Looked and did not find
+- **What came after:** Looked and did not find
+- **Description:** Mostly along the sea, and lighter than the land wall  
+  “Most of the walls were on the shore and so could be less impressive, as Carthaginian control of the sea made attack from that direction difficult.” [en/Carthage](https://en.wikipedia.org/wiki/Carthage)
+- **Area:** Looked and did not find
+- **Length:** 37 km  
+  “The city had massive walls, 37 km (23 mi) long, which was longer than the walls of comparable cities.” [en/Carthage](https://en.wikipedia.org/wiki/Carthage)
+- **Length:** About 33 km (a different figure on the same page) (approximate)  
+  “The walls altogether ran for about 33 kilometers (21 miles) to encircle the city.” [en/Carthage](https://en.wikipedia.org/wiki/Carthage)
+- **Length:** More than 35 km (a third figure) (approximate)  
+  “It was strongly fortified with walls of more than 35 kilometres (20 mi) circumference.” [en/Siege of Carthage (Third Punic War)](https://en.wikipedia.org/wiki/Siege_of_Carthage_(Third_Punic_War))
+- **Width:** About 10 metres thick (approximate)  
+  “Surrounding Carthage were walls "of great strength" said in places to rise above 13 m, being nearly 10 m thick, according to ancient authors.” [en/Carthage](https://en.wikipedia.org/wiki/Carthage)
+- **Height:** More than 13 metres in some places (approximate)  
+  “Surrounding Carthage were walls "of great strength" said in places to rise above 13 m, being nearly 10 m thick, according to ancient authors.” [en/Carthage](https://en.wikipedia.org/wiki/Carthage)
+- **Counts and other sizes:** Looked and did not find
+- **Materials:** Looked and did not find
+- **Colours:** Looked and did not find
+- **Left today:** Looked and did not find
+- **In the 3D, what is imagined:** The line of the wall is imagined: it follows the shore of today and goes around Gammarth to the isthmus. In the model it is about 26 km as a simplified line, less than the sources say (33 to 37).
+  - carthage: drawn as wall
+
+## P03 · Triple wall of the isthmus
+
+السور الثلاثي على البرزخ · *triple enceinte de l'isthme* · wall · not known
+
+- **Place:** Looked and did not find
+- **Building began:** Looked and did not find
+- **Building finished:** Looked and did not find
+- **Changes and repairs:** Looked and did not find
+- **Ruin:** Looked and did not find
+- **What was there before:** Looked and did not find
+- **What came after:** Looked and did not find
+- **Description:** Three parallel lines on the west side  
+  “To the west, three parallel walls were built.” [en/Carthage](https://en.wikipedia.org/wiki/Carthage)
+- **Area:** Looked and did not find
+- **Length:** 4.0 to 4.8 km across the isthmus (approximate)  
+  “The 4.0 to 4.8 km (2.5 to 3 mi) of wall on the isthmus to the west were truly massive and were never penetrated.” [en/Carthage](https://en.wikipedia.org/wiki/Carthage)
+- **Width:** 9 metres (siege page)  
+  “Defending the main approach from the land were three lines of defences, of which the strongest was a brick-built wall 9 metres (30 ft) wide and 15–20 metres (50–70 ft) high with a 20-metre -wide (70 ft) ditch in front of it.” [en/Siege of Carthage (Third Punic War)](https://en.wikipedia.org/wiki/Siege_of_Carthage_(Third_Punic_War))
+- **Width:** About 10 metres (Carthage page) (approximate)  
+  “Surrounding Carthage were walls "of great strength" said in places to rise above 13 m, being nearly 10 m thick, according to ancient authors.” [en/Carthage](https://en.wikipedia.org/wiki/Carthage)
+- **Height:** 15 to 20 metres (siege page) (approximate)  
+  “Defending the main approach from the land were three lines of defences, of which the strongest was a brick-built wall 9 metres (30 ft) wide and 15–20 metres (50–70 ft) high with a 20-metre -wide (70 ft) ditch in front of it.” [en/Siege of Carthage (Third Punic War)](https://en.wikipedia.org/wiki/Siege_of_Carthage_(Third_Punic_War))
+- **Height:** More than 13 metres (Carthage page) (approximate)  
+  “Surrounding Carthage were walls "of great strength" said in places to rise above 13 m, being nearly 10 m thick, according to ancient authors.” [en/Carthage](https://en.wikipedia.org/wiki/Carthage)
+- **Counts and other sizes:** A ditch 20 metres wide in front of the wall  
+  “Defending the main approach from the land were three lines of defences, of which the strongest was a brick-built wall 9 metres (30 ft) wide and 15–20 metres (50–70 ft) high with a 20-metre -wide (70 ft) ditch in front of it.” [en/Siege of Carthage (Third Punic War)](https://en.wikipedia.org/wiki/Siege_of_Carthage_(Third_Punic_War))
+- **Counts and other sizes:** Barracks inside the wall for more than 24,000 soldiers  
+  “Built into this wall was a barracks capable of holding over 24,000 soldiers.” [en/Siege of Carthage (Third Punic War)](https://en.wikipedia.org/wiki/Siege_of_Carthage_(Third_Punic_War))
+- **Materials:** Brick (the strongest of the three lines)  
+  “Defending the main approach from the land were three lines of defences, of which the strongest was a brick-built wall 9 metres (30 ft) wide and 15–20 metres (50–70 ft) high with a 20-metre -wide (70 ft) ditch in front of it.” [en/Siege of Carthage (Third Punic War)](https://en.wikipedia.org/wiki/Siege_of_Carthage_(Third_Punic_War))
+- **Colours:** Looked and did not find
+- **Left today:** Looked and did not find
+- **In the 3D, what is imagined:** The place is imagined: it stands where the isthmus is about 4.4 km wide on the height map, between the two figures. It is 3.6 km west of the city. It is 17 metres high (between 15 and 20) and 9 thick. The height of the two other lines is imagined.
+  - carthage: drawn as wall
+
+## P04 · Sea wall (Magon rampart)
+
+السور البحري (حي ماغون) · *rempart maritime* · wall · partly there
+
+- **Place:** no coordinates of its own: looked and did not find. The source puts it by P32 (Magon quarter)
+- **Building began:** 5th century BC (approximate)  
+  “Ils y ont découvert un pan du rempart qui protégeait la cité au Ve siècle av. J.-C. ainsi que tout un quartier d'habitation dont ils ont pu décrypter l'évolution durant les deux siècles précédant la destruction de 146 av. J.-C.” [fr/Site archéologique de Carthage](https://fr.wikipedia.org/w/index.php?title=Site_arch%C3%A9ologique_de_Carthage&oldid=241377862)
+- **Building finished:** Looked and did not find
+- **Changes and repairs:** The sea wall was joined to the quay in front of the harbour in the 2nd century BC (approximate)  
+  “Un chenal, le « quadrilatère de Falbe », du nom de l'archéologue danois du XIXe siècle qui l'observa pour la première fois, reliait le port à la mer en débouchant à proximité de l'avant-port qui communiquait avec le rempart maritime du IIe siècle av. J.-C.” [fr/Ports puniques de Carthage](https://fr.wikipedia.org/w/index.php?title=Ports_puniques_de_Carthage&oldid=241678143)
+- **Ruin:** Looked and did not find
+- **What was there before:** Looked and did not find
+- **What came after:** Looked and did not find
+- **Description:** A wall along the sea, much lighter than the wall of the isthmus  
+  “Situés à l'extrémité sud, les ports étaient protégés par un dispositif de murailles sur le front de mer nettement plus léger que celui traversant l'isthme et regardant vers l'intérieur des terres.” [fr/Ports puniques de Carthage](https://fr.wikipedia.org/w/index.php?title=Ports_puniques_de_Carthage&oldid=241678143)
+- **Area:** Looked and did not find
+- **Length:** Looked and did not find
+- **Width:** Looked and did not find
+- **Height:** Looked and did not find
+- **Counts and other sizes:** Looked and did not find
+- **Materials:** Looked and did not find
+- **Colours:** Looked and did not find
+- **Left today:** Pieces of the top of the wall are shown on the site  
+  “Néanmoins, les fragments de colonnes puniques ainsi que plusieurs éléments supérieurs de la muraille du front de mer sont des témoignages émouvants quoique ténus.” [fr/Site archéologique de Carthage](https://fr.wikipedia.org/w/index.php?title=Site_arch%C3%A9ologique_de_Carthage&oldid=241377862)
+- **In the 3D, what is imagined:** The line is imagined: 16 metres behind the shore. The height of 10 metres is imagined. The shore in front of the round harbour is drawn further out than today, because the shore of today has no room for the sheds and the wall.
+  - carthage: drawn as wall
+
+## P05 · Wall of the Byrsa citadel
+
+سور قلعة بيرصا · *rempart de Byrsa* · wall · gone
+
+- **Place:** no coordinates of its own: looked and did not find. The source puts it by P06 (Byrsa hill and citadel)
+- **Building began:** Looked and did not find
+- **Building finished:** Looked and did not find
+- **Changes and repairs:** Looked and did not find
+- **Ruin:** The Romans undermined it and tore it down in 146 BC  
+  “Quoi qu'il en soit, les Romains sapent méthodiquement la muraille et commencent l'investissement de la place.” [fr/Bataille de Carthage (149 av. J.-C.)](https://fr.wikipedia.org/w/index.php?title=Bataille_de_Carthage_(149_av._J.-C.)&oldid=239631900)
+- **What was there before:** Looked and did not find
+- **What came after:** Looked and did not find
+- **Description:** A wall around the hill of Byrsa that makes it a large citadel  
+  “La colline de Byrsa est entourée d'un rempart, ce qui en fait une grande citadelle.” [fr/Bataille de Carthage (149 av. J.-C.)](https://fr.wikipedia.org/w/index.php?title=Bataille_de_Carthage_(149_av._J.-C.)&oldid=239631900)
+- **Area:** The hill is no more than 10 hectares (approximate)  
+  “Chiffre sans doute exagéré, car la superficie de la colline, occupée par de nombreux monuments ne dépasse pas les 10 hectares et n'est donc guère en mesure de recevoir autant de monde.” [fr/Bataille de Carthage (149 av. J.-C.)](https://fr.wikipedia.org/w/index.php?title=Bataille_de_Carthage_(149_av._J.-C.)&oldid=239631900)
+- **Length:** Looked and did not find
+- **Width:** Looked and did not find
+- **Height:** Looked and did not find
+- **Counts and other sizes:** Looked and did not find
+- **Materials:** Looked and did not find
+- **Colours:** Looked and did not find
+- **Left today:** Nothing is left: the top of the hill was cut away in Roman times  
+  “L'enceinte de l'acropole, le temple d'Eshmoun, l'escalier de soixante marches qui montait vers le sommet, tous les éléments signalés par les auteurs anciens sont donc voués à ne rester que des mots.” [fr/Byrsa](https://fr.wikipedia.org/w/index.php?title=Byrsa&oldid=239072680)
+- **In the 3D, what is imagined:** The form, height and gates of the wall are imagined. The building inside it is imagined.
+  - carthage, court: 36.853534, 10.323268, front to 173.1°, w 52, d 40, h 8; 400 BC to 145 BC whole
+
+## P06 · Byrsa hill and citadel
+
+تل وقلعة بيرصا · *colline de Byrsa* · quarter · partly there
+
+**Names in all languages** ([Wikidata](https://www.wikidata.org/wiki/Q1018648)): بيرصا (ar), Бирса (bg), Birsa (ca), Byrsa (ceb), Byrsa (de), Βύρσα (el), Byrsa (en), Birsa (es), Birsa (eu), Byrsa (fr), Byrsa (fy), Βύρσα (grc), בירסה (he), Byrsa (it), ビュルサ (ja), Byrsa (nl), Birsa (pt), Byrsa (ro), Бирса (ru), Byrsa (sv), Бірса Карфагенська (uk), Byrsa (vi)
+
+- **Name (grc):** βύρσα  
+  “L'appellation « Byrsa » proviendrait du terme grec βυρσα signifiant « cuir ».” [fr/Byrsa](https://fr.wikipedia.org/w/index.php?title=Byrsa&oldid=239072680)
+- **Place:** 36.8522222, 10.3238889 [Wikidata Q1018648](https://www.wikidata.org/wiki/Q1018648)
+- **Building began:** Looked and did not find
+- **Building finished:** Looked and did not find
+- **Changes and repairs:** Looked and did not find
+- **Ruin:** The whole top of the hill was cut away in Roman times  
+  “Le sommet de la colline a été totalement arasé, faisant disparaître à tout jamais l'espace ayant résisté le plus longtemps aux soldats de Scipion l'Africain durant la troisième guerre punique.” [fr/Byrsa](https://fr.wikipedia.org/w/index.php?title=Byrsa&oldid=239072680)
+- **What was there before:** Looked and did not find
+- **What came after:** A Roman platform and forum  
+  “L'aménagement romain a permis d'installer une vaste esplanade de 13000 m² autour de laquelle furent construits les monuments du forum de la colonie, ce dès le début de la colonie augustéenne.” [fr/Byrsa](https://fr.wikipedia.org/w/index.php?title=Byrsa&oldid=239072680)
+- **Description:** The citadel and the most important temple of the city stood on it  
+  “Sur l'acropole se trouvaient la citadelle et le temple le plus important de la cité, celui d'Eshmoun.” [fr/Byrsa](https://fr.wikipedia.org/w/index.php?title=Byrsa&oldid=239072680)
+- **Area:** No more than 10 hectares (approximate)  
+  “Chiffre sans doute exagéré, car la superficie de la colline, occupée par de nombreux monuments ne dépasse pas les 10 hectares et n'est donc guère en mesure de recevoir autant de monde.” [fr/Bataille de Carthage (149 av. J.-C.)](https://fr.wikipedia.org/w/index.php?title=Bataille_de_Carthage_(149_av._J.-C.)&oldid=239631900)
+- **Length:** Looked and did not find
+- **Width:** Looked and did not find
+- **Height:** The hill today is 57 metres above the sea  
+  “La colline fait aujourd'hui 57 mètres de hauteur.” [fr/Byrsa](https://fr.wikipedia.org/w/index.php?title=Byrsa&oldid=239072680)
+- **Height:** About 50 metres (figure of the Carthage page) (approximate)  
+  “The elevation of the land at the promontory on the seashore to the north-east (now called Sidi Bou Saïd), was twice as high above sea level as that at the Byrsa (100 m and 50 m).” [en/Carthage](https://en.wikipedia.org/wiki/Carthage)
+- **Counts and other sizes:** Looked and did not find
+- **Materials:** Looked and did not find
+- **Colours:** Looked and did not find
+- **Left today:** A museum, a cathedral and uncovered ruins  
+  “La colline est désormais un espace muséal complet, avec des musées (musée archéologique et ancienne cathédrale) et une zone de vestiges en plein air.” [fr/Byrsa](https://fr.wikipedia.org/w/index.php?title=Byrsa&oldid=239072680)
+- **In the 3D, what is imagined:** The hill is from the height map of today. The old top was cut away in Roman times, so its first height is not known.
+  - carthage, court: 36.853534, 10.323268, front to 173.1°, w 52, d 40, h 8; 400 BC to 145 BC whole
+
+## P07 · Sea gate (Magon quarter)
+
+الباب البحري (حي ماغون) · *porte marine* · gate · partly there
+
+- **Place:** no coordinates of its own: looked and did not find. The source puts it by P32 (Magon quarter)
+- **Building began:** Looked and did not find
+- **Building finished:** Looked and did not find
+- **Changes and repairs:** Looked and did not find
+- **Ruin:** Looked and did not find
+- **What was there before:** Looked and did not find
+- **What came after:** Looked and did not find
+- **Description:** An opening in the sea wall, reached by a street 9 metres wide  
+  “Les archéologues ont pu déterminer un schéma d'organisation urbaine dès les aménagements les plus anciens dont on ait gardé les traces, avec des rues larges de trois mètres environ et une exception notoire : une vaste rue de neuf mètres de large se dirigeant vers une « porte marine » ouverte dans le rempart.” [fr/Site archéologique de Carthage](https://fr.wikipedia.org/w/index.php?title=Site_arch%C3%A9ologique_de_Carthage&oldid=241377862)
+- **Area:** Looked and did not find
+- **Length:** Looked and did not find
+- **Width:** Looked and did not find
+- **Height:** Looked and did not find
+- **Counts and other sizes:** Looked and did not find
+- **Materials:** Looked and did not find
+- **Colours:** Looked and did not find
+- **Left today:** Looked and did not find
+- **In the 3D, what is imagined:** The form of the gate is imagined. It stands at the Magon quarter.
+  - carthage: drawn as gate of the sea wall
+
+## P08 · "New Gate" of the Punic inscription
+
+«الباب الجديد» في النقش البونيقي · *Porte Neuve* · gate · not known
+
+- **Name (phn):** Shaar Hadesh  
+  “Selon Fantar, elle évoque l'ouverture d'une rue qui passe par la place publique, agora de la cité punique, et arrive jusqu'à une porte de l'enceinte de la ville dénommée « Porte Neuve » (Shaar Hadesh en langue phénicienne).” [fr/Inscription édilitaire de Carthage](https://fr.wikipedia.org/w/index.php?title=Inscription_%C3%A9dilitaire_de_Carthage&oldid=238119465)
+- **Place:** Looked and did not find
+- **Building began:** The inscription that names it is of the 4th to 2nd century BC (approximate)  
+  “Its dating varies according to scholars, ranging from the fourth to the second century BC.” [en/Carthage Administration Inscription](https://en.wikipedia.org/wiki/Carthage_Administration_Inscription)
+- **Building finished:** Looked and did not find
+- **Changes and repairs:** Looked and did not find
+- **Ruin:** Looked and did not find
+- **What was there before:** Looked and did not find
+- **What came after:** Looked and did not find
+- **Description:** A gate in the wall with a square in front of it, according to Dupont-Sommer  
+  “La Porte Neuve était percée, selon Dupont-Sommer, dans le rempart de la ville haute et, devant elle, se trouvait une place, siège de réunions variées, notamment politiques.” [fr/Inscription édilitaire de Carthage](https://fr.wikipedia.org/w/index.php?title=Inscription_%C3%A9dilitaire_de_Carthage&oldid=238119465)
+- **Description:** Another view (Tlatli): the street was at the edge of the city and led to the low ground between Byrsa and Juno  
+  “Tlatli n'est pas d'accord avec le fait que la rue allait jusqu'à Byrsa, ni avec son point de départ dans la zone des ports.” [fr/Inscription édilitaire de Carthage](https://fr.wikipedia.org/w/index.php?title=Inscription_%C3%A9dilitaire_de_Carthage&oldid=238119465)
+- **Area:** Looked and did not find
+- **Length:** Looked and did not find
+- **Width:** Looked and did not find
+- **Height:** Looked and did not find
+- **Counts and other sizes:** Looked and did not find
+- **Materials:** Looked and did not find
+- **Colours:** Looked and did not find
+- **Left today:** Looked and did not find
+- **In the 3D, what is imagined:** Not drawn as a gate of its own: its place is disputed.
+
+## P09 · Gate taken by Scipio in 147 BC (Megara side)
+
+الباب الذي أخذه سكيبيو سنة 147 ق.م · *porte de Mégara* · gate · gone
+
+- **Place:** Looked and did not find
+- **Building began:** Looked and did not find
+- **Building finished:** Looked and did not find
+- **Changes and repairs:** Looked and did not find
+- **Ruin:** Looked and did not find
+- **What was there before:** Looked and did not find
+- **What came after:** Looked and did not find
+- **Description:** 4,000 Romans took it in a night attack and then withdrew  
+  “A gate was seized and 4,000 Romans pushed into the city.” [en/Siege of Carthage (Third Punic War)](https://en.wikipedia.org/wiki/Siege_of_Carthage_(Third_Punic_War))
+- **Area:** Looked and did not find
+- **Length:** Looked and did not find
+- **Width:** Looked and did not find
+- **Height:** Looked and did not find
+- **Counts and other sizes:** Looked and did not find
+- **Materials:** Looked and did not find
+- **Colours:** Looked and did not find
+- **Left today:** Looked and did not find
+- **In the 3D, what is imagined:** Not drawn: its place is not known.
+
+## P10 · Sally port taken by Mancinus
+
+باب صغير أخذه مانكينوس · *poterne* · gate · gone
+
+- **Place:** Looked and did not find
+- **Building began:** Looked and did not find
+- **Building finished:** Looked and did not find
+- **Changes and repairs:** Looked and did not find
+- **Ruin:** Looked and did not find
+- **What was there before:** Looked and did not find
+- **What came after:** Looked and did not find
+- **Description:** A small gate through which 3,500 men entered early in 147 BC and were driven out  
+  “Meanwhile, early in 147 BC Mancinius seized an unexpected opportunity to capture a sally port and forced 3,500 men into the city, 3,000 of whom were lightly armed and armoured sailors.” [en/Siege of Carthage (Third Punic War)](https://en.wikipedia.org/wiki/Siege_of_Carthage_(Third_Punic_War))
+- **Area:** Looked and did not find
+- **Length:** Looked and did not find
+- **Width:** Looked and did not find
+- **Height:** Looked and did not find
+- **Counts and other sizes:** Looked and did not find
+- **Materials:** Looked and did not find
+- **Colours:** Looked and did not find
+- **Left today:** Looked and did not find
+- **In the 3D, what is imagined:** Not drawn: its place is not known.
+
+## P11 · Military harbour (circular cothon)
+
+الميناء الحربي الدائري · *port militaire, cothon* · port · partly there
+
+**Names in all languages** ([Wikidata](https://www.wikidata.org/wiki/Q132156407)): Cothon of Carthage (en)
+
+- **Name (xpu):** cothon  
+  “Appien cite le terme de « cothon » pour nommer les ports, ce terme d'origine sémitique désignant un bassin artificiel creusé par la main de l'homme.” [fr/Ports puniques de Carthage](https://fr.wikipedia.org/w/index.php?title=Ports_puniques_de_Carthage&oldid=241678143)
+- **Place:** 36.8458083, 10.32615 [en/Archaeological site of Carthage](https://en.wikipedia.org/wiki/Archaeological_site_of_Carthage)
+- **Building began:** 2nd century BC (both basins in their last form) (approximate)  
+  “Les fouilles récentes — américaines près de la lagune rectangulaire et britanniques dans la lagune circulaire — effectuées dans le secteur à l'occasion de la campagne internationale de l'Organisation des Nations unies pour l'éducation, la science et la culture ont confirmé l'origine punique des lagunes avec une datation au IIe siècle av. J.-C..” [fr/Ports puniques de Carthage](https://fr.wikipedia.org/w/index.php?title=Ports_puniques_de_Carthage&oldid=241678143)
+- **Building began:** Middle of the 2nd century BC according to the excavations of Hurst and Stager (approximate)  
+  “En effet, le port circulaire (325 m de diamètre et profond de 2 m) fut creusé au milieu du iie s. av.” [web/Le cothon ou port artificiel creusé](https://journals.openedition.org/mediterranee/1892)
+- **Building finished:** Looked and did not find
+- **Changes and repairs:** Looked and did not find
+- **Ruin:** Burnt and captured in 146 BC  
+  “Or l'assaut final de Scipion Émilien partit du quartier des ports en 146 av. J.-C. : il s'empara du port militaire, à une encablure de l'agora, incendiant les docks du quai oriental du port de commerce à la veille de l'assaut final contre la colline de Byrsa,.” [fr/Ports puniques de Carthage](https://fr.wikipedia.org/w/index.php?title=Ports_puniques_de_Carthage&oldid=241678143)
+- **What was there before:** Looked and did not find
+- **What came after:** A Roman public square on the island  
+  “Le site de l'îlot de l'amirauté est occupé à l'époque romaine par une place publique cernée par une colonnade.” [fr/Ports puniques de Carthage](https://fr.wikipedia.org/w/index.php?title=Ports_puniques_de_Carthage&oldid=241678143)
+- **Description:** A round basin with an island in the middle, with quays and ship sheds all around  
+  “L'île et le port étaient bordés de grands quais.” [fr/Ports puniques de Carthage](https://fr.wikipedia.org/w/index.php?title=Ports_puniques_de_Carthage&oldid=241678143)
+- **Description:** Enclosed by a double wall so that the merchants could not see in  
+  “Même pour les marchands qui entraient sur leurs vaisseaux, les arsenaux restaient invisibles : ils étaient en effet entourés d'un double mur et de portes qui permettaient aux marchands de passer du premier port dans la ville sans qu'ils eussent à traverser les arsenaux. »” [fr/Ports puniques de Carthage](https://fr.wikipedia.org/w/index.php?title=Ports_puniques_de_Carthage&oldid=241678143)
+- **Area:** About 8 hectares (the lagoon today) (approximate)  
+  “Le site actuel de la lagune circulaire couvre une superficie d'environ huit hectares, l'autre lagune mesurant environ le double.” [fr/Ports puniques de Carthage](https://fr.wikipedia.org/w/index.php?title=Ports_puniques_de_Carthage&oldid=241678143)
+- **Length:** Looked and did not find
+- **Width:** 325 metres across (a second article; the map gives its own figure)  
+  “Son diamètre est de 325 mètres (soit 82 916 m² environ) pour une profondeur originelle de deux mètres.” [web/Kothon, cothon et ports creusés](https://journals.openedition.org/mefra/4222)
+- **Height:** Looked and did not find
+- **Counts and other sizes:** 160 to 170 ships according to the excavations (approximate)  
+  “Au total 160 à 170 cales, pouvant abriter autant de navires de guerre, ont été identifiées,.” [fr/Ports puniques de Carthage](https://fr.wikipedia.org/w/index.php?title=Ports_puniques_de_Carthage&oldid=241678143)
+- **Counts and other sizes:** 220 ships according to Appian (ancient historian)  
+  “Tout le long de ces quais, il y avait des loges, faites pour contenir 220 vaisseaux, et, au-dessus des loges, des magasins pour les agrès.” [fr/Ports puniques de Carthage](https://fr.wikipedia.org/w/index.php?title=Ports_puniques_de_Carthage&oldid=241678143)
+- **Counts and other sizes:** Map point 36.84507, 10.32552  
+  “2118202697 Military Harbor: 36.84507, 10.32552; start_date -0814, end_date 0650” [ohm/Carthage](https://www.openhistoricalmap.org/#map=15/36.852/10.323)
+- **Materials:** Looked and did not find
+- **Colours:** Looked and did not find
+- **Left today:** A round lagoon  
+  “Par la seule observation des lieux, les deux lagunes actuelles — l'une circulaire et l'autre rectangulaire —, reliées toutes deux par un mince cordon et identifiées par Chateaubriand comme les ports de Carthage dès le début du XIXe siècle, ne pouvaient pas dans l'esprit des historiens de l'époque être les ports ayant abrité la flotte de la « meilleure ennemie » de Rome.” [fr/Ports puniques de Carthage](https://fr.wikipedia.org/w/index.php?title=Ports_puniques_de_Carthage&oldid=241678143)
+- **In the 3D, what is imagined:** Place and width are from the lagoon of today on the map (radius about 150 metres). The full circle is then about 7 hectares with the island, near the figure of 8. The place and height of the double wall are imagined.
+  - carthage, shedring: 36.844992, 10.32549, front to 180.0°, h 6.4, r 150, len 36; 200 BC to 145 BC whole
+  - carthage, shedring: 36.844992, 10.32549, front to 180.0°, h 6, r 62, len 32; 200 BC to 145 BC whole
+  - carthage2, carthage2_harbor: 36.844992, 10.32549, front to 180.0°, r 159; 29 BC to 186 ruin
+
+## P12 · Admiralty island
+
+جزيرة الأميرالية · *îlot de l'amirauté* · port · partly there
+
+**Names in all languages** ([Wikidata](https://www.wikidata.org/wiki/Q2743152)): الموانئ البونية بقرطاج (ar), Puertos púnicos de Cartago (ast), Пристанище на Картаген (bg), ports púnics de Cartago (ca), Punische Häfen von Karthago (de), Punic ports of Carthage (en), Puertos púnicos de Cartago (es), ports puniques de Carthage (fr), Κώθων (grc), कार्थेज के प्यूनिक बंदरगाह (hi), Porti punici di Cartagine (it), Havens van Carthago (nl), Punska pristanišča Kartagine (sl), 迦太基港 (zh)
+
+- **Place:** 36.8450194, 10.3255056 [en/Archaeological site of Carthage](https://en.wikipedia.org/wiki/Archaeological_site_of_Carthage)
+- **Building began:** Looked and did not find
+- **Building finished:** Looked and did not find
+- **Changes and repairs:** Looked and did not find
+- **Ruin:** Looked and did not find
+- **What was there before:** Looked and did not find
+- **What came after:** A Roman square with columns from the time of Commodus, the year 186  
+  “Cet aménagement est daté du règne de Commode, lors de la constitution de la flotte dite classis commodiana en 186, confirmant le rôle du port dans la vie de la cité.” [fr/Ports puniques de Carthage](https://fr.wikipedia.org/w/index.php?title=Ports_puniques_de_Carthage&oldid=241678143)
+- **Description:** 30 ship sheds on the island with an open yard in the middle  
+  “Enfin, au milieu de l'îlot circulaire, se situait un espace à ciel ouvert sur le côté duquel se situait une tour, vraisemblablement la tour du navarque mentionnée par Appien.” [fr/Ports puniques de Carthage](https://fr.wikipedia.org/w/index.php?title=Ports_puniques_de_Carthage&oldid=241678143)
+- **Area:** Looked and did not find
+- **Length:** Looked and did not find
+- **Width:** 125 metres across  
+  “Un îlot de 125 m de diamètre (soit 12 266 m²) fut surélevé avec les déblais issus du creusement.” [web/Kothon, cothon et ports creusés](https://journals.openedition.org/mefra/4222)
+- **Height:** It was high: the admiral saw the sea and those outside could not see in (no figure given)  
+  “L'île était située en face de l'entrée et elle s'élevait fortement : ainsi l'amiral voyait ce qui se passait en mer tandis que ceux qui venaient du large ne pouvaient pas distinguer nettement l'intérieur du port.” [fr/Ports puniques de Carthage](https://fr.wikipedia.org/w/index.php?title=Ports_puniques_de_Carthage&oldid=241678143)
+- **Counts and other sizes:** 30 sheds  
+  “Les traces archéologiques découvertes ont permis d'extrapoler les capacités d'accueil du site : 30 cales sur l'îlot circulaire et 135 à 140 cales sur le pourtour.” [fr/Ports puniques de Carthage](https://fr.wikipedia.org/w/index.php?title=Ports_puniques_de_Carthage&oldid=241678143)
+- **Materials:** Looked and did not find
+- **Colours:** Looked and did not find
+- **Left today:** One ship shed can be seen, and a small museum  
+  “Les deux lagunes actuelles, le long du rivage, dénommées l'une « port marchand » et l'autre « port militaire » — avec l'îlot dit « de l'amirauté » en son centre, où a été mise en valeur une cale de radoub —, ne sont peut-être pas le lieu essentiel qu'on a voulu y voir à la suite des affirmations de Chateaubriand au début du XIXe siècle et de l'interprétation abusive d'un texte d'Appien.” [fr/Site archéologique de Carthage](https://fr.wikipedia.org/w/index.php?title=Site_arch%C3%A9ologique_de_Carthage&oldid=241377862)
+- **In the 3D, what is imagined:** The width is from the island of today (radius about 64 metres).
+  - carthage, carthage_tower: 36.844992, 10.32549, front to 180.0°; 200 BC to 145 BC whole
+  - carthage2, carthage2_harbor: 36.844992, 10.32549, front to 180.0°, r 159; 29 BC to 186 ruin
+  - carthage3, carthage2_ruinfield: 36.845064, 10.325434, front to 180.0°, w 44, d 40; 901 to 2027 whole
+
+## P13 · Admiral's pavilion (navarch's tower)
+
+برج أمير البحر · *pavillon du navarque* · port · gone
+
+- **Place:** no coordinates of its own: looked and did not find. The source puts it by P12 (Admiralty island)
+- **Building began:** Looked and did not find
+- **Building finished:** Looked and did not find
+- **Changes and repairs:** Looked and did not find
+- **Ruin:** Looked and did not find
+- **What was there before:** Looked and did not find
+- **What came after:** Looked and did not find
+- **Description:** A building for the admiral from which trumpet signals were given  
+  “Sur l'île on avait construit pour l'amiral un pavillon d'où partaient les signaux des trompettes et les appels des hérauts et d'où l'amiral exerçait sa surveillance.” [fr/Ports puniques de Carthage](https://fr.wikipedia.org/w/index.php?title=Ports_puniques_de_Carthage&oldid=241678143)
+- **Description:** A tower beside the open yard in the middle of the island  
+  “Enfin, au milieu de l'îlot circulaire, se situait un espace à ciel ouvert sur le côté duquel se situait une tour, vraisemblablement la tour du navarque mentionnée par Appien.” [fr/Ports puniques de Carthage](https://fr.wikipedia.org/w/index.php?title=Ports_puniques_de_Carthage&oldid=241678143)
+- **Area:** Looked and did not find
+- **Length:** Looked and did not find
+- **Width:** Looked and did not find
+- **Height:** Looked and did not find
+- **Counts and other sizes:** Looked and did not find
+- **Materials:** Looked and did not find
+- **Colours:** Looked and did not find
+- **Left today:** No trace of it can be seen  
+  “Aucune trace du pavillon du navarque n'est visible actuellement.” [fr/Site archéologique de Carthage](https://fr.wikipedia.org/w/index.php?title=Site_arch%C3%A9ologique_de_Carthage&oldid=241377862)
+- **In the 3D, what is imagined:** The form and height of the tower are imagined.
+  - carthage, carthage_tower: 36.844992, 10.32549, front to 180.0°; 200 BC to 145 BC whole
+
+## P14 · Ship sheds
+
+أحواض السفن الحربية المسقوفة · *cales, loges à navires* · port · partly there
+
+- **Place:** no coordinates of its own: looked and did not find. The source puts it by P11 (Military harbour (circular cothon))
+- **Building began:** Looked and did not find
+- **Building finished:** Looked and did not find
+- **Changes and repairs:** Looked and did not find
+- **Ruin:** Looked and did not find
+- **What was there before:** Looked and did not find
+- **What came after:** Looked and did not find
+- **Description:** Two Ionic columns in front of each shed, so that the harbour looked like a portico  
+  “En avant de chaque loge s'élevaient deux colonnes ioniques qui donnaient à la circonférence du port et de l'île l'aspect d'un portique.” [fr/Ports puniques de Carthage](https://fr.wikipedia.org/w/index.php?title=Ports_puniques_de_Carthage&oldid=241678143)
+- **Description:** Stores above them for ropes and gear  
+  “Tout le long de ces quais, il y avait des loges, faites pour contenir 220 vaisseaux, et, au-dessus des loges, des magasins pour les agrès.” [fr/Ports puniques de Carthage](https://fr.wikipedia.org/w/index.php?title=Ports_puniques_de_Carthage&oldid=241678143)
+- **Area:** Looked and did not find
+- **Length:** The shortest were 30 metres  
+  “En longueur, les plus courtes atteignaient 30 m, d’autres 38 m et enfin les plus grandes dépassaient les 40 m.” [web/Kothon, cothon et ports creusés](https://journals.openedition.org/mefra/4222)
+- **Width:** 5.3 metres for 28 of the 30 sheds on the island, and 7.3 for the other two  
+  “La largeur utile des hangars atteignait 5,3 m pour 28 des 30 cales de l’îlot ; les deux dernières atteignaient 7,3 m de large.” [web/Kothon, cothon et ports creusés](https://journals.openedition.org/mefra/4222)
+- **Height:** Looked and did not find
+- **Counts and other sizes:** 30 on the island and 135 to 140 around the edge  
+  “Les traces archéologiques découvertes ont permis d'extrapoler les capacités d'accueil du site : 30 cales sur l'îlot circulaire et 135 à 140 cales sur le pourtour.” [fr/Ports puniques de Carthage](https://fr.wikipedia.org/w/index.php?title=Ports_puniques_de_Carthage&oldid=241678143)
+- **Counts and other sizes:** 220 according to Appian  
+  “Tout le long de ces quais, il y avait des loges, faites pour contenir 220 vaisseaux, et, au-dessus des loges, des magasins pour les agrès.” [fr/Ports puniques de Carthage](https://fr.wikipedia.org/w/index.php?title=Ports_puniques_de_Carthage&oldid=241678143)
+- **Materials:** A floor of beaten earth with a slight slope  
+  “Les quais puniques ont été retrouvés, particulièrement les rampes des cales de radoub ou d'hivernage qui avaient un sol de terre battue légèrement incliné.” [fr/Ports puniques de Carthage](https://fr.wikipedia.org/w/index.php?title=Ports_puniques_de_Carthage&oldid=241678143)
+- **Colours:** Looked and did not find
+- **Left today:** Looked and did not find
+- **In the 3D, what is imagined:** The number of sheds is from the excavations. Their length, height and tiled roof are imagined. The stores above them are not drawn.
+  - carthage, shedring: 36.844992, 10.32549, front to 180.0°, h 6.4, r 150, len 36; 200 BC to 145 BC whole
+  - carthage, shedring: 36.844992, 10.32549, front to 180.0°, h 6, r 62, len 32; 200 BC to 145 BC whole
+
+## P15 · Commercial harbour (rectangular)
+
+الميناء التجاري المستطيل · *port marchand* · port · partly there
+
+- **Place:** 36.841611, 10.3249611 [en/Archaeological site of Carthage](https://en.wikipedia.org/wiki/Archaeological_site_of_Carthage)
+- **Building began:** A piece of quay from the second half of the 3rd century BC (approximate)  
+  “Une mission américaine a procédé à des fouilles et retrouvé une portion de quai datant de la seconde moitié du IIIe siècle av. J.-C.” [fr/Ports puniques de Carthage](https://fr.wikipedia.org/w/index.php?title=Ports_puniques_de_Carthage&oldid=241678143)
+- **Building began:** Dated from 814 BC to AD 650; the site itself says its source is a drawn map  
+  “2118202688 Commercial Harbor: start_date -0814, end_date 0650” [ohm/Carthage](https://www.openhistoricalmap.org/#map=15/36.852/10.323)
+- **Building finished:** Looked and did not find
+- **Changes and repairs:** Looked and did not find
+- **Ruin:** Hasdrubal burnt it in 146 BC  
+  “Pour tenter de ralentir leur avance, Hasdrubal fait incendier le port de commerce.” [fr/Bataille de Carthage (149 av. J.-C.)](https://fr.wikipedia.org/w/index.php?title=Bataille_de_Carthage_(149_av._J.-C.)&oldid=239631900)
+- **What was there before:** Looked and did not find
+- **What came after:** It stayed a trading harbour in Roman times  
+  “Quant au port commercial, il conserve une activité mercantile, la Carthage romaine occupant une place fondamentale pour l'approvisionnement de Rome, en particulier dans le cadre du dispositif de distribution de l'annone.” [fr/Ports puniques de Carthage](https://fr.wikipedia.org/w/index.php?title=Ports_puniques_de_Carthage&oldid=241678143)
+- **Description:** Rectangular, with quays and stores around it, joined to the military harbour by a channel  
+  “Les fouilles ont également révélé des installations portuaires comme des quais et des hangars qui se situaient autour du port de commerce.” [fr/Ports puniques de Carthage](https://fr.wikipedia.org/w/index.php?title=Ports_puniques_de_Carthage&oldid=241678143)
+- **Area:** About twice the round basin (which is 8 hectares) (approximate)  
+  “Le site actuel de la lagune circulaire couvre une superficie d'environ huit hectares, l'autre lagune mesurant environ le double.” [fr/Ports puniques de Carthage](https://fr.wikipedia.org/w/index.php?title=Ports_puniques_de_Carthage&oldid=241678143)
+- **Length:** Looked and did not find
+- **Width:** Looked and did not find
+- **Height:** Looked and did not find
+- **Counts and other sizes:** Looked and did not find
+- **Materials:** Looked and did not find
+- **Colours:** Looked and did not find
+- **Left today:** A lagoon  
+  “Par la seule observation des lieux, les deux lagunes actuelles — l'une circulaire et l'autre rectangulaire —, reliées toutes deux par un mince cordon et identifiées par Chateaubriand comme les ports de Carthage dès le début du XIXe siècle, ne pouvaient pas dans l'esprit des historiens de l'époque être les ports ayant abrité la flotte de la « meilleure ennemie » de Rome.” [fr/Ports puniques de Carthage](https://fr.wikipedia.org/w/index.php?title=Ports_puniques_de_Carthage&oldid=241678143)
+- **In the 3D, what is imagined:** Place and size are from the long lagoon of today: about 137 × 316 metres, smaller than the "twice the round basin" of the source. The stores are imagined.
+  - carthage, warehouse: 36.841821, 10.323863, front to 103.2°, w 120, d 15; 250 BC to 145 BC whole
+  - carthage, warehouse: 36.84164, 10.326759, front to 270.0°, w 84, d 14; 250 BC to 145 BC whole
+  - carthage, warehouse: 36.840649, 10.326759, front to 270.0°, w 84, d 14; 250 BC to 145 BC whole
+  - carthage, warehouse: 36.840649, 10.323481, front to 103.2°, w 70, d 14; 250 BC to 145 BC whole
+  - carthage2, warehouse: 36.841821, 10.323863, front to 103.1°, w 120, d 15; 30 to 698 whole
+  - carthage2, warehouse: 36.84164, 10.326759, front to 270.0°, w 84, d 14; 30 to 698 whole
+  - and 2 more in carthage.json
+
+## P16 · Harbour entrance with iron chains
+
+مدخل الميناء بسلاسل الحديد · *entrée du port* · port · gone
+
+**Names in all languages** ([Wikidata](https://www.wikidata.org/wiki/Q65944720)): Zone of the entrance to the harbours (en)
+
+- **Place:** 36.8373, 10.3236 [Wikidata Q65944720](https://www.wikidata.org/wiki/Q65944720)
+- **Building began:** Looked and did not find
+- **Building finished:** Looked and did not find
+- **Changes and repairs:** Looked and did not find
+- **Ruin:** Looked and did not find
+- **What was there before:** Looked and did not find
+- **What came after:** Looked and did not find
+- **Description:** A channel that opened on the bay of Le Kram  
+  “Un canal reliait le port de commerce à la mer et devait déboucher dans l'actuelle baie du Kram, et dont il n'existe plus aucune trace.” [fr/Ports puniques de Carthage](https://fr.wikipedia.org/w/index.php?title=Ports_puniques_de_Carthage&oldid=241678143)
+- **Area:** Looked and did not find
+- **Length:** Looked and did not find
+- **Width:** 70 feet (about 21 metres) (approximate)  
+  “Cette description est très importante même si ce document — c'est le propre des textes rares sur des sujets donnés, tout particulièrement en histoire ancienne — pose parfois davantage de questions qu'il n'apporte de réponses : « Les ports de Carthage étaient disposés de telle sorte que les navires passaient de l'un dans l'autre; de la mer, on pénétrait par une entrée, large de 70 pieds [environ 21 mètres], qui se fermait avec des chaînes de fer.” [fr/Ports puniques de Carthage](https://fr.wikipedia.org/w/index.php?title=Ports_puniques_de_Carthage&oldid=241678143)
+- **Height:** Looked and did not find
+- **Counts and other sizes:** Looked and did not find
+- **Materials:** Closed with iron chains  
+  “Cette description est très importante même si ce document — c'est le propre des textes rares sur des sujets donnés, tout particulièrement en histoire ancienne — pose parfois davantage de questions qu'il n'apporte de réponses : « Les ports de Carthage étaient disposés de telle sorte que les navires passaient de l'un dans l'autre; de la mer, on pénétrait par une entrée, large de 70 pieds [environ 21 mètres], qui se fermait avec des chaînes de fer.” [fr/Ports puniques de Carthage](https://fr.wikipedia.org/w/index.php?title=Ports_puniques_de_Carthage&oldid=241678143)
+- **Colours:** Looked and did not find
+- **Left today:** No trace of it is left  
+  “Un canal reliait le port de commerce à la mer et devait déboucher dans l'actuelle baie du Kram, et dont il n'existe plus aucune trace.” [fr/Ports puniques de Carthage](https://fr.wikipedia.org/w/index.php?title=Ports_puniques_de_Carthage&oldid=241678143)
+- **In the 3D, what is imagined:** The width of 21 metres is from the source. The line of the channel is imagined.
+  - carthage: drawn as channel
+
+## P17 · Falbe's quadrilateral (choma)
+
+رباعي فالب (رصيف التفريغ) · *quadrilatère de Falbe, chôma* · port · not known
+
+- **Place:** no coordinates of its own: looked and did not find. The source puts it by P15 (Commercial harbour (rectangular))
+- **Building began:** Looked and did not find
+- **Building finished:** Looked and did not find
+- **Changes and repairs:** Looked and did not find
+- **Ruin:** Looked and did not find
+- **What was there before:** Looked and did not find
+- **What came after:** Looked and did not find
+- **Description:** A made quay in front of the harbour for turning, unloading and storing, and for shelter from the wind  
+  “En lien avec le texte d'Appien, on peut sans doute reconnaître dans ce terre-plein l'espace de manœuvre, de déchargement et de stockage qui protégeait l'entrée de la passe des vents dominants.” [fr/Ports puniques de Carthage](https://fr.wikipedia.org/w/index.php?title=Ports_puniques_de_Carthage&oldid=241678143)
+- **Description:** It may be where the Romans landed and began the last attack  
+  “C'est peut-être sur ces lieux qu'ont pris pied les soldats romains lors de la troisième guerre punique, tête de pont à partir de laquelle partit l'assaut final sur la ville.” [fr/Ports puniques de Carthage](https://fr.wikipedia.org/w/index.php?title=Ports_puniques_de_Carthage&oldid=241678143)
+- **Area:** Looked and did not find
+- **Length:** Looked and did not find
+- **Width:** Looked and did not find
+- **Height:** Looked and did not find
+- **Counts and other sizes:** Looked and did not find
+- **Materials:** Looked and did not find
+- **Colours:** Looked and did not find
+- **Left today:** Looked and did not find
+- **In the 3D, what is imagined:** The size of the quay is imagined.
+  - carthage: drawn as quay
+
+## P18 · Early channel through the harbour area
+
+القناة القديمة قبل الموانئ · *ancien chenal* · port · not known
+
+- **Place:** no coordinates of its own: looked and did not find. The source puts it by P15 (Commercial harbour (rectangular))
+- **Building began:** Looked and did not find
+- **Building finished:** Looked and did not find
+- **Changes and repairs:** Looked and did not find
+- **Ruin:** Filled with sand in the 4th century BC (approximate)  
+  “Les archéologues ont découvert les traces d'un ancien chenal utilisé jusqu'à son ensablement au IVe siècle av. J.-C.” [fr/Ports puniques de Carthage](https://fr.wikipedia.org/w/index.php?title=Ports_puniques_de_Carthage&oldid=241678143)
+- **What was there before:** Looked and did not find
+- **What came after:** Looked and did not find
+- **Description:** Another view: it was for draining the land, not for ships  
+  “L'hypothèse a donc été émise que le chenal ne servait pas à la navigation mais à l'assèchement d'une zone particulièrement hostile à la présence humaine.” [fr/Ports puniques de Carthage](https://fr.wikipedia.org/w/index.php?title=Ports_puniques_de_Carthage&oldid=241678143)
+- **Area:** Looked and did not find
+- **Length:** About 400 metres (approximate)  
+  “Le chenal aménagé en s'appuyant sur un pli naturel du terrain peut être parcouru sur environ 400 mètres.” [fr/Ports puniques de Carthage](https://fr.wikipedia.org/w/index.php?title=Ports_puniques_de_Carthage&oldid=241678143)
+- **Width:** Looked and did not find
+- **Height:** Looked and did not find
+- **Counts and other sizes:** Looked and did not find
+- **Materials:** Looked and did not find
+- **Colours:** Looked and did not find
+- **Left today:** Looked and did not find
+- **In the 3D, what is imagined:** The line of the channel, its width and the time it began are imagined. The length of 400 metres is from the source.
+  - carthage: drawn as channel
+
+## P19 · New outlet cut in 147 BC
+
+المخرج الجديد للميناء سنة 147 ق.م · *nouvelle issue du port* · port · gone
+
+- **Place:** no coordinates of its own: looked and did not find. The source puts it by P11 (Military harbour (circular cothon))
+- **Building began:** 147 BC  
+  “As work on this progressed, the Carthaginians responded by cutting a new channel from their harbour to the sea.” [en/Siege of Carthage (Third Punic War)](https://en.wikipedia.org/wiki/Siege_of_Carthage_(Third_Punic_War))
+- **Building finished:** Looked and did not find
+- **Changes and repairs:** Looked and did not find
+- **Ruin:** Looked and did not find
+- **What was there before:** Looked and did not find
+- **What came after:** Looked and did not find
+- **Description:** From the military harbour straight to the sea, on the east side  
+  “Puisque la sortie normale des ports, qui se trouve à l'extrémité du port de commerce est fermée, ils percent une autre issue pour leur flotte à l'est, menant directement du port militaire à la mer.” [fr/Bataille de Carthage (149 av. J.-C.)](https://fr.wikipedia.org/w/index.php?title=Bataille_de_Carthage_(149_av._J.-C.)&oldid=239631900)
+- **Area:** Looked and did not find
+- **Length:** Looked and did not find
+- **Width:** Looked and did not find
+- **Height:** Looked and did not find
+- **Counts and other sizes:** Looked and did not find
+- **Materials:** Looked and did not find
+- **Colours:** Looked and did not find
+- **Left today:** Looked and did not find
+- **In the 3D, what is imagined:** The width of the outlet is imagined. The direction, east, is from the source.
+  - carthage: drawn as channel
+
+## P20 · First harbour of the city (place unknown)
+
+أول ميناء للمدينة (مكانه مجهول) · *port primitif* · port · gone
+
+- **Place:** Looked and did not find
+- **Building began:** Looked and did not find
+- **Building finished:** Looked and did not find
+- **Changes and repairs:** Looked and did not find
+- **Ruin:** Looked and did not find
+- **What was there before:** Looked and did not find
+- **What came after:** Looked and did not find
+- **Description:** Its place is still not known, and it was not where the two lagoons are  
+  “On n'en sait pas grand-chose si ce n'est qu'on ne peut le situer à l'emplacement des lagunes.” [fr/Ports puniques de Carthage](https://fr.wikipedia.org/w/index.php?title=Ports_puniques_de_Carthage&oldid=241678143)
+- **Description:** In the first two centuries ships were pulled up on the beach  
+  “En effet, durant les deux premiers siècles de l'existence de la cité, il n'y avait pas d'aménagement portuaire à Carthage, tout comme dans les autres colonies phéniciennes de cette époque, mais un simple endroit où les bateaux devaient être tirés au sec.” [fr/Ports puniques de Carthage](https://fr.wikipedia.org/w/index.php?title=Ports_puniques_de_Carthage&oldid=241678143)
+- **Description:** Strongest view: by the Antonine Baths  
+  “Le dernier état des connaissances laisse pencher la balance vers l'hypothèse du premier site, d'autant qu'il est établi que les thermes d'Antonin furent bâtis sur une zone gagnée sur la mer.” [fr/Ports puniques de Carthage](https://fr.wikipedia.org/w/index.php?title=Ports_puniques_de_Carthage&oldid=241678143)
+- **Area:** Looked and did not find
+- **Length:** Looked and did not find
+- **Width:** Looked and did not find
+- **Height:** Looked and did not find
+- **Counts and other sizes:** Looked and did not find
+- **Materials:** Looked and did not find
+- **Colours:** Looked and did not find
+- **Left today:** Looked and did not find
+- **In the 3D, what is imagined:** Not drawn: its place is not known. In the first city the boats stand on the beach.
+
+## P21 · Roquefeuil's quadrilateral
+
+رباعي روكفوي · *quadrilatère de Roquefeuil* · port · not known
+
+- **Place:** no coordinates of its own: looked and did not find. The source puts it by R22 (Antonine Baths)
+- **Building began:** Looked and did not find
+- **Building finished:** Looked and did not find
+- **Changes and repairs:** Looked and did not find
+- **Ruin:** Looked and did not find
+- **What was there before:** Looked and did not find
+- **What came after:** Looked and did not find
+- **Description:** A small bay beside the Antonine Baths, one of the possible places of the first harbour  
+  “* anse proche de la zone actuelle des thermes d'Antonin appelée « quadrilatère de Roquefeuil »,.” [fr/Ports puniques de Carthage](https://fr.wikipedia.org/w/index.php?title=Ports_puniques_de_Carthage&oldid=241678143)
+- **Area:** Looked and did not find
+- **Length:** Looked and did not find
+- **Width:** Looked and did not find
+- **Height:** Looked and did not find
+- **Counts and other sizes:** Looked and did not find
+- **Materials:** Looked and did not find
+- **Colours:** Looked and did not find
+- **Left today:** Looked and did not find
+- **In the 3D, what is imagined:** Not drawn as a building: it is a bay.
+
+## P22 · Agora (main square)
+
+الساحة العامة (الأغورا) · *agora* · square · gone
+
+- **Place:** Looked and did not find
+- **Building began:** Looked and did not find
+- **Building finished:** Looked and did not find
+- **Changes and repairs:** Looked and did not find
+- **Ruin:** Looked and did not find
+- **What was there before:** Looked and did not find
+- **What came after:** Looked and did not find
+- **Description:** Between the harbours and the hill of Byrsa: market, squares, temples and buildings of government  
+  “Between the sea-filled cothon for shipping and the Byrsa heights lay the agora [Greek: "market"], the city-state's central marketplace for business and commerce.” [en/Carthage](https://en.wikipedia.org/wiki/Carthage)
+- **Description:** Very close to the military harbour  
+  “Or l'assaut final de Scipion Émilien partit du quartier des ports en 146 av. J.-C. : il s'empara du port militaire, à une encablure de l'agora, incendiant les docks du quai oriental du port de commerce à la veille de l'assaut final contre la colline de Byrsa,.” [fr/Ports puniques de Carthage](https://fr.wikipedia.org/w/index.php?title=Ports_puniques_de_Carthage&oldid=241678143)
+- **Description:** Under the lower Roman forum: about 400 metres south of the centre of the grid and 200 metres from the shore; it may have been the square of the Punic city (inferred)  
+  “Rakob est en train de découvrir le forum bas, bordé au Nord par le decumanus maximus, avec un axe passant à environ 400 m au Sud du groma, et à 200 m environ du rivage ; il recouvre un très grand temple punique et sans doute la place publique de la première Carthage.” [web/Encyclopédie berbère, Carthage](https://journals.openedition.org/encyclopedieberbere/2070)
+- **Area:** Looked and did not find
+- **Length:** Looked and did not find
+- **Width:** Looked and did not find
+- **Height:** Looked and did not find
+- **Counts and other sizes:** Looked and did not find
+- **Materials:** Looked and did not find
+- **Colours:** Looked and did not find
+- **Left today:** Archaeologists have not found it yet  
+  “↑ Modern archeologists on the site have not yet 'discovered' the ancient agora.” [en/Carthage](https://en.wikipedia.org/wiki/Carthage)
+- **In the 3D, what is imagined:** It lies about 430 metres south of the centre of the Roman grid, close to Rakob's figure (about 400 metres, and it only "may" have been there). The size and the buildings around it are imagined.
+  - carthage, stoa: 36.848002, 10.325524, front to 180.0°, w 70, d 10, h 4.4; 400 BC to 145 BC whole
+
+## P23 · Senate house
+
+مجلس الشيوخ · *sénat* · civic · gone
+
+- **Place:** no coordinates of its own: looked and did not find. The source puts it by P22 (Agora (main square))
+- **Building began:** Looked and did not find
+- **Building finished:** Looked and did not find
+- **Changes and repairs:** Looked and did not find
+- **Ruin:** Looked and did not find
+- **What was there before:** Looked and did not find
+- **What came after:** Looked and did not find
+- **Description:** On the public square  
+  “* Sénat : situé sur l'agora” [fr/Liste des monuments disparus de Carthage](https://fr.wikipedia.org/w/index.php?title=Liste_des_monuments_disparus_de_Carthage&oldid=226435934)
+- **Description:** The city had a house for its council  
+  “It had religious areas, market places, a council house, towers, a theater, and a huge necropolis; roughly in the middle of the city stood a high citadel called the Byrsa.” [en/Carthage](https://en.wikipedia.org/wiki/Carthage)
+- **Area:** Looked and did not find
+- **Length:** Looked and did not find
+- **Width:** Looked and did not find
+- **Height:** Looked and did not find
+- **Counts and other sizes:** Looked and did not find
+- **Materials:** Looked and did not find
+- **Colours:** Looked and did not find
+- **Left today:** Looked and did not find
+- **In the 3D, what is imagined:** The whole building is imagined.
+  - carthage, court: 36.847533, 10.32649, front to 270.0°, w 40, d 32, h 8; 400 BC to 145 BC whole
+
+## P24 · Temple of Eshmun
+
+معبد أشمون · *temple d'Eshmoun* · temple · gone
+
+- **Place:** no coordinates of its own: looked and did not find. The source puts it by P06 (Byrsa hill and citadel)
+- **Building began:** About 820 BC according to the page (approximate)  
+  “Le temple remonte à la fondation même de Carthage, vers 820 av. J.-C.” [fr/Temple d'Eshmoun (Carthage)](https://fr.wikipedia.org/w/index.php?title=Temple_d'Eshmoun_(Carthage)&oldid=240267952)
+- **Building finished:** Looked and did not find
+- **Changes and repairs:** Looked and did not find
+- **Ruin:** Burnt on the last day of the siege in 146 BC  
+  “The last holdouts, including 900 Roman deserters in Carthaginian service, fought on from the Temple of Eshmoun and burnt it down around themselves when all hope was gone.” [en/Siege of Carthage (Third Punic War)](https://en.wikipedia.org/wiki/Siege_of_Carthage_(Third_Punic_War))
+- **What was there before:** Looked and did not find
+- **What came after:** Roman buildings, and later the church of Saint Louis  
+  “De nouveaux édifices sont ensuite construits à cet emplacement, mais sont eux-mêmes détruits au Ve siècle.” [fr/Temple d'Eshmoun (Carthage)](https://fr.wikipedia.org/w/index.php?title=Temple_d'Eshmoun_(Carthage)&oldid=240267952)
+- **Description:** On top of Byrsa, reached by a stairway of sixty steps, with a rectangular open court with columns on three sides  
+  “On accède au temple par un escalier de soixante marches menant à une cour rectangulaire ouverte, entourée de colonnades sur les trois autres côtés.” [fr/Temple d'Eshmoun (Carthage)](https://fr.wikipedia.org/w/index.php?title=Temple_d'Eshmoun_(Carthage)&oldid=240267952)
+- **Description:** Another view of its place: the hill of the Odeon, because a large inscription to Aesculapius was found there  
+  “Une inscription monumentale à Esculape a également été retrouvée à proximité, ce qui laisse penser à une localisation sur ce site du temple punique d'Eshmoun.” [fr/Colline de l'odéon et parc des villas romaines de Carthage](https://fr.wikipedia.org/w/index.php?title=Colline_de_l'od%C3%A9on_et_parc_des_villas_romaines_de_Carthage&oldid=238119562)
+- **Area:** Looked and did not find
+- **Length:** Looked and did not find
+- **Width:** Looked and did not find
+- **Height:** Looked and did not find
+- **Counts and other sizes:** Looked and did not find
+- **Materials:** Looked and did not find
+- **Colours:** Looked and did not find
+- **Left today:** All gone  
+  “Lieu de la dernière résistance face à Rome pendant la troisième guerre punique, il disparait complètement du fait des travaux de remaniements de la colline au début de l'ère commune.” [fr/Temple d'Eshmoun (Carthage)](https://fr.wikipedia.org/w/index.php?title=Temple_d'Eshmoun_(Carthage)&oldid=240267952)
+- **In the 3D, what is imagined:** The size, the small shrine and the exact spot are imagined. The sixty steps, the open court and the columns on three sides are from the source.
+  - carthage, carthage_eshmun: 36.853534, 10.324536, front to 174.3°, w 46, d 48; 500 BC to 146 BC whole, 146 BC to 145 BC ruin
+
+## P25 · Stairway of sixty steps
+
+درج الستين درجة · *escalier de soixante marches* · temple · gone
+
+- **Place:** no coordinates of its own: looked and did not find. The source puts it by P24 (Temple of Eshmun)
+- **Building began:** Looked and did not find
+- **Building finished:** Looked and did not find
+- **Changes and repairs:** Looked and did not find
+- **Ruin:** Looked and did not find
+- **What was there before:** Looked and did not find
+- **What came after:** Looked and did not find
+- **Description:** Looked and did not find
+- **Area:** Looked and did not find
+- **Length:** Looked and did not find
+- **Width:** Looked and did not find
+- **Height:** Looked and did not find
+- **Counts and other sizes:** 60 steps  
+  “On accède au temple par un escalier de soixante marches menant à une cour rectangulaire ouverte, entourée de colonnades sur les trois autres côtés.” [fr/Temple d'Eshmoun (Carthage)](https://fr.wikipedia.org/w/index.php?title=Temple_d'Eshmoun_(Carthage)&oldid=240267952)
+- **Materials:** Looked and did not find
+- **Colours:** Looked and did not find
+- **Left today:** Nothing is left of it  
+  “L'enceinte de l'acropole, le temple d'Eshmoun, l'escalier de soixante marches qui montait vers le sommet, tous les éléments signalés par les auteurs anciens sont donc voués à ne rester que des mots.” [fr/Byrsa](https://fr.wikipedia.org/w/index.php?title=Byrsa&oldid=239072680)
+- **In the 3D, what is imagined:** The step height of 22 cm is imagined.
+  - carthage, carthage_eshmun: 36.853534, 10.324536, front to 174.3°, w 46, d 48; 500 BC to 146 BC whole, 146 BC to 145 BC ruin
+
+## P26 · Temple of Apollo (by the agora)
+
+معبد أبولو قرب الساحة · *temple d'Apollon* · temple · gone
+
+- **Place:** no coordinates of its own: looked and did not find. The source puts it by P22 (Agora (main square))
+- **Building began:** Looked and did not find
+- **Building finished:** Looked and did not find
+- **Changes and repairs:** Looked and did not find
+- **Ruin:** Its gold was looted in 146 BC  
+  “The next morning Scipio led 4,000 men to link up with the group at the military harbour; this group was delayed when they diverted to strip the gold from the Temple of Apollo.” [en/Siege of Carthage (Third Punic War)](https://en.wikipedia.org/wiki/Siege_of_Carthage_(Third_Punic_War))
+- **What was there before:** Looked and did not find
+- **What came after:** Looked and did not find
+- **Description:** On the soldiers' way up from the square, and covered with sheets of gold  
+  “Au passage, ils commencent le pillage du « temple d'Apollon » en arrachant les feuilles d'or qui l'ornent à la pointe de l'épée.” [fr/Bataille de Carthage (149 av. J.-C.)](https://fr.wikipedia.org/w/index.php?title=Bataille_de_Carthage_(149_av._J.-C.)&oldid=239631900)
+- **Area:** Looked and did not find
+- **Length:** Looked and did not find
+- **Width:** Looked and did not find
+- **Height:** Looked and did not find
+- **Counts and other sizes:** Looked and did not find
+- **Materials:** Looked and did not find
+- **Colours:** Gold  
+  “Au passage, ils commencent le pillage du « temple d'Apollon » en arrachant les feuilles d'or qui l'ornent à la pointe de l'épée.” [fr/Bataille de Carthage (149 av. J.-C.)](https://fr.wikipedia.org/w/index.php?title=Bataille_de_Carthage_(149_av._J.-C.)&oldid=239631900)
+- **Left today:** Looked and did not find
+- **In the 3D, what is imagined:** The form and the place are imagined.
+  - carthage, temple: 36.847533, 10.324581, front to 90.0°, w 15, d 24, h 7.5; 400 BC to 145 BC whole
+
+## P27 · Temple of Tanit on the lesser Byrsa
+
+معبد تانيت على منحدر بيرصا الصغرى · *temple de Tanit* · temple · gone
+
+- **Place:** Looked and did not find
+- **Building began:** Looked and did not find
+- **Building finished:** Looked and did not find
+- **Changes and repairs:** Looked and did not find
+- **Ruin:** Looked and did not find
+- **What was there before:** Looked and did not find
+- **What came after:** The Roman temple of Juno Caelestis was built in its place, by one view  
+  “The Roman temple to Juno Caelestis is said to be later erected on the site of the ruined temple to Tanit.” [en/Carthage](https://en.wikipedia.org/wiki/Carthage)
+- **Description:** Probably on the slope of the "lesser Byrsa" east of the hill, going down to the sea  
+  “A temple of Tanit (the city's queen goddess) was likely situated on the slope of the 'lesser Byrsa' immediately to the east, which runs down toward the sea.” [en/Carthage](https://en.wikipedia.org/wiki/Carthage)
+- **Area:** Looked and did not find
+- **Length:** Looked and did not find
+- **Width:** Looked and did not find
+- **Height:** Looked and did not find
+- **Counts and other sizes:** Looked and did not find
+- **Materials:** Looked and did not find
+- **Colours:** Looked and did not find
+- **Left today:** Looked and did not find
+- **In the 3D, what is imagined:** The form is imagined.
+  - carthage, temple: 36.853534, 10.326916, front to 90.0°, w 16, d 26, h 7.5; 500 BC to 145 BC whole
+
+## P28 · Temple of Demeter and Kore
+
+معبد ديميتر وكوري · *temple de Déméter et Coré* · temple · gone
+
+- **Place:** Looked and did not find
+- **Building began:** Early 4th century BC (supposed) (inferred)  
+  “The presence of Punic-era terracotta figurines dedicated to Demeter has led to speculation about a Temple of Demeter existing there in the early 4th century BC, possibly built to address the destruction of a similar temple during the Sicilian Wars.” [en/Necropolis of the Rabs](https://en.wikipedia.org/wiki/Necropolis_of_the_Rabs)
+- **Building finished:** Looked and did not find
+- **Changes and repairs:** Looked and did not find
+- **Ruin:** Looked and did not find
+- **What was there before:** Looked and did not find
+- **What came after:** Looked and did not find
+- **Description:** It may have been by the cemetery of the priests; Gsell rejected the view  
+  “While Stéphane Gsell rejected this idea, findings such as a stuccoed capital (noted by Charles Saumagne [fr]) and another architectural element (discovered by a soldier and housed in the Bardo Museum since 1926) have led Gilbert Charles-Picard, Alexandre Lézine, and Naïdé Ferchiou to support the temple hypothesis.” [en/Necropolis of the Rabs](https://en.wikipedia.org/wiki/Necropolis_of_the_Rabs)
+- **Area:** Looked and did not find
+- **Length:** Looked and did not find
+- **Width:** Looked and did not find
+- **Height:** Looked and did not find
+- **Counts and other sizes:** Looked and did not find
+- **Materials:** Looked and did not find
+- **Colours:** Looked and did not find
+- **Left today:** Looked and did not find
+- **In the 3D, what is imagined:** Not drawn: that it existed is only supposed.
+
+## P29 · Carton chapel in Salammbô
+
+معبد كارتون الصغير في صلامبو · *chapelle Carton* · temple · not known
+
+- **Place:** Looked and did not find
+- **Building began:** Looked and did not find
+- **Building finished:** Looked and did not find
+- **Changes and repairs:** Looked and did not find
+- **Ruin:** Looked and did not find
+- **What was there before:** Looked and did not find
+- **What came after:** Looked and did not find
+- **Description:** A small temple uncovered by Dr Carton after the First World War, with a mask of Baal Hammon and statues of Demeter in it  
+  “Le brûle-parfum de terre cuite, en forme de tête de Ba'al Hammon, fut découvert dans une chapelle du quartier de Salammbô mise au jour par le docteur Louis Carton peu après la Première Guerre mondiale en même temps que divers autres éléments cultuels, dont des représentations de Déméter.” [fr/Musée national de Carthage](https://fr.wikipedia.org/w/index.php?title=Mus%C3%A9e_national_de_Carthage&oldid=241342630)
+- **Area:** Looked and did not find
+- **Length:** Looked and did not find
+- **Width:** Looked and did not find
+- **Height:** Looked and did not find
+- **Counts and other sizes:** Looked and did not find
+- **Materials:** Looked and did not find
+- **Colours:** Looked and did not find
+- **Left today:** Looked and did not find
+- **In the 3D, what is imagined:** The form and the exact spot are imagined.
+  - carthage, temple: 36.839928, 10.321752, front to 90.0°, w 8, d 11, h 4.4; 200 BC to 145 BC whole
+
+## P30 · Tophet of Salammbô
+
+توفة صلامبو · *tophet de Salammbô* · tophet · partly there
+
+**Names in all languages** ([Wikidata](https://www.wikidata.org/wiki/Q3108571)): توفاة قرطاج (ar), Tofet de Cartago (ast), Картагенски тофет (bg), Tofet de Salambó (ca), Tophet of Carthage (en), Tofet de Cartago (es), توفت کارتاژ (fa), tophet de Carthage (fr), Tophet Sanctuary (nl), kartažanski tofet (sl)
+
+- **Place:** 36.84125, 10.3226639 [en/Archaeological site of Carthage](https://en.wikipedia.org/wiki/Archaeological_site_of_Carthage)
+- **Building began:** 9th century BC (table of the English page) (approximate)  
+  “Built | 9th century BC |” [en/Carthage tophet](https://en.wikipedia.org/wiki/Carthage_tophet)
+- **Building began:** From 750 BC (layer Tanit I)  
+  “Les fouilles ont permis de caractériser les diverses périodes d'utilisation du tophet, passant d'une influence égyptienne à un style hellénistique : La première, dite Tanit I (750 av. J.-C.-600 av. J.-C.) présente des cippes et bétyles de grès, les urnes étant déposées dans des anfractuosités du sol natif avec également un cippe-trône de grès.” [fr/Tophet de Carthage](https://fr.wikipedia.org/w/index.php?title=Tophet_de_Carthage&oldid=238122401)
+- **Building finished:** Used for six centuries without a break until 146 BC  
+  “En guise de bilan des fouilles a été prouvée une utilisation continue du site sur six siècles, avec une surface estimée à 6000 m², 20000 urnes ayant été découvertes sur diverses strates : Dès que l'aire sacrée était totalement occupée, elle était recouverte de terre et les dépositions recommençaient au niveau supérieur.” [fr/Tophet de Carthage](https://fr.wikipedia.org/w/index.php?title=Tophet_de_Carthage&oldid=238122401)
+- **Changes and repairs:** When the ground was full it was covered with earth and a new layer was begun  
+  “As soon as the sacred area was fully occupied, it was covered with earth, and the depositions began again at the next level.” [en/Carthage tophet](https://en.wikipedia.org/wiki/Carthage_tophet)
+- **Ruin:** Looked and did not find
+- **What was there before:** Looked and did not find
+- **What came after:** In Roman times stores, kilns, houses and a temple of Saturn  
+  “À l'époque romaine, cet espace servait à d'autres usages : entrepôts, fours de potier et maisons, mais on y remarque également un sanctuaire dédié à Saturne, équivalent romain de Ba'al Hammon et divinité principale du panthéon africain.” [fr/Site archéologique de Carthage](https://fr.wikipedia.org/w/index.php?title=Site_arch%C3%A9ologique_de_Carthage&oldid=241377862)
+- **Description:** Open ground with standing stones, not a temple building  
+  “Here the Salammbô was located, the Sanctuary of Tanit, not a temple but an enclosure for placing stone stelae.” [en/Carthage](https://en.wikipedia.org/wiki/Carthage)
+- **Area:** About 6,000 m² (approximate)  
+  “As a result of the excavations, it was proven that the site had been in continuous use for six centuries, with an estimated surface area of 6,000 m2, 20,000 urns having been discovered in various strata:” [en/Carthage tophet](https://en.wikipedia.org/wiki/Carthage_tophet)
+- **Length:** Looked and did not find
+- **Width:** Looked and did not find
+- **Height:** Looked and did not find
+- **Counts and other sizes:** About 20,000 urns  
+  “As a result of the excavations, it was proven that the site had been in continuous use for six centuries, with an estimated surface area of 6,000 m2, 20,000 urns having been discovered in various strata:” [en/Carthage tophet](https://en.wikipedia.org/wiki/Carthage_tophet)
+- **Materials:** Standing stones of sandstone from El Haouaria, and later of limestone  
+  “Toutefois, la présentation actuelle du site, même si elle est hétéroclite et artificielle, met surtout en valeur des stèles anciennes de grès d'El Haouaria et un petit nombre de stèles tardives plus travaillées mais plus fragiles, car elles sont composées de calcaire.” [fr/Site archéologique de Carthage](https://fr.wikipedia.org/w/index.php?title=Site_arch%C3%A9ologique_de_Carthage&oldid=241377862)
+- **Colours:** Looked and did not find
+- **Left today:** A garden with standing stones set in rows  
+  “Current presentation of the tophet: stelae and cippes in El Haouaria sandstone.” [en/Carthage tophet](https://en.wikipedia.org/wiki/Carthage_tophet)
+- **In the 3D, what is imagined:** The fence and the order of the stones are imagined. About 600 stones are drawn, not 20,000.
+  - carthage, carthage_tophet: 36.841172, 10.322426, front to 90.0°, w 48, d 36; 750 BC to 600 BC whole
+  - carthage, carthage_tophet: 36.841172, 10.322426, front to 90.0°, w 86, d 70; 600 BC to 145 BC whole
+  - carthage, carthage_tophet: 36.841172, 10.322426, front to 90.0°, w 86, d 70; 145 BC to 28 BC whole
+  - carthage2, carthage_tophet: 36.841172, 10.322426, front to 90.0°, w 86, d 70; 29 BC to 100 whole
+
+## P31 · Cintas chapel
+
+معبد سنتاس الصغير · *chapelle Cintas* · tophet · not known
+
+- **Place:** no coordinates of its own: looked and did not find. The source puts it by P30 (Tophet of Salammbô)
+- **Building began:** 7th century BC (English page) (approximate)  
+  “Surrounded by masonry in a chamber measuring approximately 1 m², what was interpreted as a high-period foundation deposit was made up of ceramic pieces of various origins dating from the 7th century BC, the earliest evidence of the Phoenician presence on this land.” [en/Carthage tophet](https://en.wikipedia.org/wiki/Carthage_tophet)
+- **Building began:** 8th century BC (French page) (approximate)  
+  “Entouré de maçonnerie dans une chambre d'environ 1 m², ce qui fut interprété comme un dépôt de fondation de haute époque était constitué de pièces de céramique de diverses origines du VIIIe siècle av. J.-C., soit le plus ancien élément de la présence des Phéniciens sur cette terre.” [fr/Tophet de Carthage](https://fr.wikipedia.org/w/index.php?title=Tophet_de_Carthage&oldid=238122401)
+- **Building finished:** Looked and did not find
+- **Changes and repairs:** Looked and did not find
+- **Ruin:** Looked and did not find
+- **What was there before:** Looked and did not find
+- **What came after:** Looked and did not find
+- **Description:** Looked and did not find
+- **Area:** About 1 m² (approximate)  
+  “Surrounded by masonry in a chamber measuring approximately 1 m², what was interpreted as a high-period foundation deposit was made up of ceramic pieces of various origins dating from the 7th century BC, the earliest evidence of the Phoenician presence on this land.” [en/Carthage tophet](https://en.wikipedia.org/wiki/Carthage_tophet)
+- **Length:** Looked and did not find
+- **Width:** Looked and did not find
+- **Height:** Looked and did not find
+- **Counts and other sizes:** Looked and did not find
+- **Materials:** Looked and did not find
+- **Colours:** Looked and did not find
+- **Left today:** Looked and did not find
+- **In the 3D, what is imagined:** Not drawn: it was buried under the ground and is one square metre.
+
+## P32 · Magon quarter
+
+حي ماغون · *quartier Magon* · quarter · partly there
+
+**Names in all languages** ([Wikidata](https://www.wikidata.org/wiki/Q962131)): حي ماغون (ar), Barri Magó (ca), District of Magon (Carthage) (en), Barrio de Magón (es), quartier Magon (fr), District of Magon (nl)
+
+- **Place:** 36.851278, 10.33115 [en/Archaeological site of Carthage](https://en.wikipedia.org/wiki/Archaeological_site_of_Carthage)
+- **Building began:** 5th century BC (the wall) (approximate)  
+  “Ils y ont découvert un pan du rempart qui protégeait la cité au Ve siècle av. J.-C. ainsi que tout un quartier d'habitation dont ils ont pu décrypter l'évolution durant les deux siècles précédant la destruction de 146 av. J.-C.” [fr/Site archéologique de Carthage](https://fr.wikipedia.org/w/index.php?title=Site_arch%C3%A9ologique_de_Carthage&oldid=241377862)
+- **Building finished:** Looked and did not find
+- **Changes and repairs:** Looked and did not find
+- **Ruin:** 146 BC  
+  “Ils y ont découvert un pan du rempart qui protégeait la cité au Ve siècle av. J.-C. ainsi que tout un quartier d'habitation dont ils ont pu décrypter l'évolution durant les deux siècles précédant la destruction de 146 av. J.-C.” [fr/Site archéologique de Carthage](https://fr.wikipedia.org/w/index.php?title=Site_arch%C3%A9ologique_de_Carthage&oldid=241377862)
+- **What was there before:** Looked and did not find
+- **What came after:** Looked and did not find
+- **Description:** A quarter of houses on the sea, with streets about 3 metres wide (approximate)  
+  “Les archéologues ont pu déterminer un schéma d'organisation urbaine dès les aménagements les plus anciens dont on ait gardé les traces, avec des rues larges de trois mètres environ et une exception notoire : une vaste rue de neuf mètres de large se dirigeant vers une « porte marine » ouverte dans le rempart.” [fr/Site archéologique de Carthage](https://fr.wikipedia.org/w/index.php?title=Site_arch%C3%A9ologique_de_Carthage&oldid=241377862)
+- **Area:** The registered site is 2.75 hectares  
+  “District of Magon (Carthage): coordinate location 36.8512, 10.3313; area 2.75 ha” [Wikidata Q962131](https://www.wikidata.org/wiki/Q962131)
+- **Length:** Looked and did not find
+- **Width:** One large street 9 metres wide  
+  “Les archéologues ont pu déterminer un schéma d'organisation urbaine dès les aménagements les plus anciens dont on ait gardé les traces, avec des rues larges de trois mètres environ et une exception notoire : une vaste rue de neuf mètres de large se dirigeant vers une « porte marine » ouverte dans le rempart.” [fr/Site archéologique de Carthage](https://fr.wikipedia.org/w/index.php?title=Site_arch%C3%A9ologique_de_Carthage&oldid=241377862)
+- **Height:** Looked and did not find
+- **Counts and other sizes:** Looked and did not find
+- **Materials:** Looked and did not find
+- **Colours:** Looked and did not find
+- **Left today:** Feet of walls, pieces of columns and a small museum  
+  “Néanmoins, les fragments de colonnes puniques ainsi que plusieurs éléments supérieurs de la muraille du front de mer sont des témoignages émouvants quoique ténus.” [fr/Site archéologique de Carthage](https://fr.wikipedia.org/w/index.php?title=Site_arch%C3%A9ologique_de_Carthage&oldid=241377862)
+- **In the 3D, what is imagined:** The houses are drawn on a grid of 3-metre streets, not house by house.
+  - carthage2, carthage2_ruinfield: 36.848579, 10.326018, front to 180.0°, w 240, d 200; 29 BC to 60 whole
+  - carthage2, carthage2_ruinfield: 36.846776, 10.321977, front to 180.0°, w 220, d 260; 29 BC to 60 whole
+  - carthage2, carthage2_ruinfield: 36.848128, 10.328488, front to 180.0°, w 140, d 160; 29 BC to 60 whole
+  - carthage2, carthage2_ruinfield: 36.850291, 10.322201, front to 180.0°, w 200, d 180; 29 BC to 60 whole
+  - carthage2, carthage2_ruinfield: 36.856057, 10.329386, front to 180.0°, w 200, d 120; 29 BC to 60 whole
+  - carthage: drawn as houses
+
+## P33 · Hannibal quarter (Byrsa slope)
+
+حي حنبعل على منحدر بيرصا · *quartier Hannibal* · quarter · partly there
+
+**Names in all languages** ([Wikidata](https://www.wikidata.org/wiki/Q16175298)): Barri púnic (ca), District of Hannibal (en), quartier Hannibal (fr)
+
+- **Place:** 36.85235, 10.323972 [en/Archaeological site of Carthage](https://en.wikipedia.org/wiki/Archaeological_site_of_Carthage)
+- **Building began:** Early 2nd century BC (approximate)  
+  “The neighborhood can be dated back to early second century BC, and with its houses, shops, and private spaces, is significant for what it reveals about daily life of the Punic Carthage.” [en/Carthage](https://en.wikipedia.org/wiki/Carthage)
+- **Building finished:** Looked and did not find
+- **Changes and repairs:** Looked and did not find
+- **Ruin:** 146 BC  
+  “La troisième guerre punique aboutit à la chute de la cité punique.” [fr/Byrsa](https://fr.wikipedia.org/w/index.php?title=Byrsa&oldid=239072680)
+- **What was there before:** An old cemetery and metal workshops  
+  “Des ateliers métallurgiques du IIIe siècle av. J.-C. ont pu y être reconnus.” [fr/Byrsa](https://fr.wikipedia.org/w/index.php?title=Byrsa&oldid=239072680)
+- **What came after:** Roman fill with the foundations of the forum on it  
+  “The remains have been preserved under embankments, the substructures of the later Roman forum, whose foundation piles dot the district.” [en/Carthage](https://en.wikipedia.org/wiki/Carthage)
+- **Description:** Blocks of houses on a straight street grid about 6 metres wide, with steps because the ground slopes (approximate)  
+  “The housing blocks are separated by a grid of straight streets about 6 m (20 ft) wide, with a roadway consisting of clay; in situ stairs compensate for the slope of the hill.” [en/Carthage](https://en.wikipedia.org/wiki/Carthage)
+- **Area:** Looked and did not find
+- **Length:** Looked and did not find
+- **Width:** The streets are about 6 metres (approximate)  
+  “The housing blocks are separated by a grid of straight streets about 6 m (20 ft) wide, with a roadway consisting of clay; in situ stairs compensate for the slope of the hill.” [en/Carthage](https://en.wikipedia.org/wiki/Carthage)
+- **Height:** Six storeys according to Appian; the excavations did not confirm it  
+  “Un manque toutefois doit être signalé : la preuve d'un développement de la cité en hauteur cité par Appien, avec des immeubles de six étages, n'a pu être retrouvée même si les débris de destruction laissent à penser à plusieurs niveaux.” [fr/Byrsa](https://fr.wikipedia.org/w/index.php?title=Byrsa&oldid=239072680)
+- **Counts and other sizes:** Three blocks measure 31 × 15.65 metres (60 × 30 Punic cubits)  
+  “s d’un habitat « collectif » dense établi directement sur les restes des ateliers métallurgiques ; il présente un grand intérêt avec ses îlots quadrangulaires, dont trois mesurent 31 x 15,65 m, soit 60 coudées puniques sur 30, selon une numération à base sexagésimale coutumière chez les peuples orientaux, les deux autres étant plus petits, en raison des servitudes imposées par la pente du terrain.” [web/Mission archéologique de Carthage-Byrsa](https://journals.openedition.org/nda/1472)
+- **Materials:** The street is beaten earth  
+  “Les différents îlots d'habitation sont séparés par des rues orthogonales, d'une largeur approximative de six mètres, dont la chaussée est constituée de terre battue.” [fr/Site archéologique de Carthage](https://fr.wikipedia.org/w/index.php?title=Site_arch%C3%A9ologique_de_Carthage&oldid=241377862)
+- **Colours:** Floors of red mortar  
+  “In some places, the ground is covered with mosaics called punica pavement, sometimes using a characteristic red mortar.” [en/Carthage](https://en.wikipedia.org/wiki/Carthage)
+- **Left today:** Walls and streets can be seen on the southern slope  
+  “Les vestiges ont été conservés grâce aux remblais romains, substruction du forum dont les piles de fondations parsèment le quartier.” [fr/Site archéologique de Carthage](https://fr.wikipedia.org/w/index.php?title=Site_arch%C3%A9ologique_de_Carthage&oldid=241377862)
+- **In the 3D, what is imagined:** The houses are drawn on a grid of 6-metre streets, not house by house. They have two to four storeys.
+  - carthage2, carthage2_ruinfield: 36.848579, 10.326018, front to 180.0°, w 240, d 200; 29 BC to 60 whole
+  - carthage2, carthage2_ruinfield: 36.846776, 10.321977, front to 180.0°, w 220, d 260; 29 BC to 60 whole
+  - carthage2, carthage2_ruinfield: 36.848128, 10.328488, front to 180.0°, w 140, d 160; 29 BC to 60 whole
+  - carthage2, carthage2_ruinfield: 36.850291, 10.322201, front to 180.0°, w 200, d 180; 29 BC to 60 whole
+  - carthage2, carthage2_ruinfield: 36.856057, 10.329386, front to 180.0°, w 200, d 120; 29 BC to 60 whole
+  - carthage: drawn as houses
+
+## P34 · Dido quarter
+
+حي ديدون (عليسة) · *quartier Didon* · quarter · partly there
+
+**Names in all languages** ([Wikidata](https://www.wikidata.org/wiki/Q56304411)): District of Dido (en), quartier Didon (fr)
+
+- **Place:** 36.8507397, 10.3286406 [Wikidata Q56304411](https://www.wikidata.org/wiki/Q56304411)
+- **Building began:** Looked and did not find
+- **Building finished:** Looked and did not find
+- **Changes and repairs:** Looked and did not find
+- **Ruin:** Looked and did not find
+- **What was there before:** Looked and did not find
+- **What came after:** Looked and did not find
+- **Description:** A registered archaeological site, not described in the sources we opened  
+  “District of Dido: coordinate location 36.8507397, 10.3286406” [Wikidata Q56304411](https://www.wikidata.org/wiki/Q56304411)
+- **Area:** Looked and did not find
+- **Length:** Looked and did not find
+- **Width:** Looked and did not find
+- **Height:** Looked and did not find
+- **Counts and other sizes:** Looked and did not find
+- **Materials:** Looked and did not find
+- **Colours:** Looked and did not find
+- **Left today:** Looked and did not find
+- **In the 3D, what is imagined:** Built as part of the houses of the city.
+  - carthage: drawn as houses
+
+## P35 · Bir Messaouda
+
+بئر مسعودة · *Bir Messaouda* · quarter · partly there
+
+**Names in all languages** ([Wikidata](https://www.wikidata.org/wiki/Q65944715)): Bir Messaouda (de), Bir Messaouda (en), Bir Messaouda (fr)
+
+- **Place:** 36.8493, 10.3283 [Wikidata Q65944715](https://www.wikidata.org/wiki/Q65944715)
+- **Building began:** Looked and did not find
+- **Building finished:** Looked and did not find
+- **Changes and repairs:** Looked and did not find
+- **Ruin:** Looked and did not find
+- **What was there before:** Looked and did not find
+- **What came after:** Looked and did not find
+- **Description:** A registered archaeological site, not described in the sources we opened  
+  “Bir Messaouda: coordinate location 36.8493, 10.3283; area 7.1 ha” [Wikidata Q65944715](https://www.wikidata.org/wiki/Q65944715)
+- **Area:** 7.1 hectares registered  
+  “Bir Messaouda: coordinate location 36.8493, 10.3283; area 7.1 ha” [Wikidata Q65944715](https://www.wikidata.org/wiki/Q65944715)
+- **Length:** Looked and did not find
+- **Width:** Looked and did not find
+- **Height:** Looked and did not find
+- **Counts and other sizes:** Looked and did not find
+- **Materials:** Looked and did not find
+- **Colours:** Looked and did not find
+- **Left today:** Looked and did not find
+- **In the 3D, what is imagined:** Built as part of the houses of the city.
+  - carthage: drawn as houses
+
+## P36 · Megara, the garden suburb
+
+ميغارا، ضاحية البساتين · *Mégara* · quarter · gone
+
+- **Place:** Looked and did not find
+- **Building began:** Looked and did not find
+- **Building finished:** Looked and did not find
+- **Changes and repairs:** Looked and did not find
+- **Ruin:** Looked and did not find
+- **What was there before:** Looked and did not find
+- **What came after:** Looked and did not find
+- **Description:** A suburb whose houses stood further apart than on Byrsa  
+  “Les sources mettent en parallèle Byrsa, citadelle et zone d'habitat dense, et Mégara, un faubourg moins dense : « Au milieu de la ville se situait l'acropole, qu'on appelait Byrsa ».” [fr/Byrsa](https://fr.wikipedia.org/w/index.php?title=Byrsa&oldid=239072680)
+- **Description:** Towards La Marsa, about 3 km away (approximate)  
+  “Serge Lancel a également évoqué La Marsa, dont le nom signifie « port », en dépit de l'éloignement relatif de la cité punique (distante de trois kilomètres) mais de la proximité immédiate du quartier de Mégara.” [fr/Ports puniques de Carthage](https://fr.wikipedia.org/w/index.php?title=Ports_puniques_de_Carthage&oldid=241678143)
+- **Description:** It has many Punic cisterns, from which the density of housing is judged  
+  “De nombreuses citernes puniques ont traversé les siècles et permettent aux chercheurs de travailler sur la densité du peuplement de l'antique cité, notamment dans le quartier de Mégara.” [fr/Site archéologique de Carthage](https://fr.wikipedia.org/w/index.php?title=Site_arch%C3%A9ologique_de_Carthage&oldid=241377862)
+- **Area:** Looked and did not find
+- **Length:** Looked and did not find
+- **Width:** Looked and did not find
+- **Height:** Looked and did not find
+- **Counts and other sizes:** Looked and did not find
+- **Materials:** Looked and did not find
+- **Colours:** Looked and did not find
+- **Left today:** Looked and did not find
+- **In the 3D, what is imagined:** The houses and the fields are imagined.
+  - carthage: drawn as houses and fields
+
+## P37 · Peristyle villa of the Magon quarter
+
+بيت الأعمدة في حي ماغون · *villa à péristyle* · house · partly there
+
+- **Place:** no coordinates of its own: looked and did not find. The source puts it by P32 (Magon quarter)
+- **Building began:** Looked and did not find
+- **Building finished:** Looked and did not find
+- **Changes and repairs:** Looked and did not find
+- **Ruin:** Looked and did not find
+- **What was there before:** Looked and did not find
+- **What came after:** Looked and did not find
+- **Description:** A house around a court with columns  
+  “On y voit notamment une villa à péristyle.” [fr/Site archéologique de Carthage](https://fr.wikipedia.org/w/index.php?title=Site_arch%C3%A9ologique_de_Carthage&oldid=241377862)
+- **Area:** Looked and did not find
+- **Length:** Looked and did not find
+- **Width:** Looked and did not find
+- **Height:** Looked and did not find
+- **Counts and other sizes:** Looked and did not find
+- **Materials:** Looked and did not find
+- **Colours:** Looked and did not find
+- **Left today:** Looked and did not find
+- **In the 3D, what is imagined:** Built as part of the houses, not on its own.
+  - carthage: drawn as houses
+
+## P38 · House in block 4c, Hannibal quarter
+
+بيت المربع 4ج في حي حنبعل · *maison de l'îlot 4c* · house · partly there
+
+- **Place:** no coordinates of its own: looked and did not find. The source puts it by P33 (Hannibal quarter (Byrsa slope))
+- **Building began:** Looked and did not find
+- **Building finished:** Looked and did not find
+- **Changes and repairs:** Looked and did not find
+- **Ruin:** Looked and did not find
+- **What was there before:** Looked and did not find
+- **What came after:** Looked and did not find
+- **Description:** A shop on the street, a long passage on the right, a court with a drain well and small rooms around it, and a cistern below  
+  “L'habitat est typique et même stéréotypé, avec un local sur la rue pouvant être utilisé comme magasin, une citerne étant installée au sous-sol afin de récupérer l'eau destinée à l'utilisation domestique, et un long couloir sur le côté droit qui mène à une cour percée d'un puisard et autour de laquelle se succèdent de petites pièces en nombre variable.” [fr/Site archéologique de Carthage](https://fr.wikipedia.org/w/index.php?title=Site_arch%C3%A9ologique_de_Carthage&oldid=241377862)
+- **Area:** The house is about 75 square metres  
+  “Chacun d’eux est divisé en habitations fondamentalement semblables (quoique différentes dans les détails), d’une superficie de quelque 75 m2, centrées sur une cour surmontant une citerne et composées de pièces petites ou minuscules (fig.” [web/Mission archéologique de Carthage-Byrsa](https://journals.openedition.org/nda/1472)
+- **Length:** Looked and did not find
+- **Width:** Looked and did not find
+- **Height:** Looked and did not find
+- **Counts and other sizes:** Looked and did not find
+- **Materials:** Looked and did not find
+- **Colours:** White outside, with no windows on the street  
+  “Houses usually were whitewashed and blank to the street, but within were courtyards open to the sky.” [en/Carthage](https://en.wikipedia.org/wiki/Carthage)
+- **Left today:** Looked and did not find
+- **In the 3D, what is imagined:** The houses are of one general kind: a court in the middle, a flat roof and light walls.
+  - carthage: drawn as houses
+
+## P39 · Three avenues from the agora to Byrsa
+
+الشوارع الثلاثة من الساحة إلى بيرصا · *trois avenues* · street · gone
+
+- **Place:** Looked and did not find
+- **Building began:** Looked and did not find
+- **Building finished:** Looked and did not find
+- **Changes and repairs:** Looked and did not find
+- **Ruin:** Looked and did not find
+- **What was there before:** Looked and did not find
+- **What came after:** Looked and did not find
+- **Description:** Three wide streets from the square to the foot of Byrsa, with six-storey buildings on both sides according to Appian  
+  “Trois larges avenues, bordées d'immeubles de six étages, s'ouvrent devant eux.” [fr/Bataille de Carthage (149 av. J.-C.)](https://fr.wikipedia.org/w/index.php?title=Bataille_de_Carthage_(149_av._J.-C.)&oldid=239631900)
+- **Area:** Looked and did not find
+- **Length:** Looked and did not find
+- **Width:** Looked and did not find
+- **Height:** Looked and did not find
+- **Counts and other sizes:** Looked and did not find
+- **Materials:** Looked and did not find
+- **Colours:** Looked and did not find
+- **Left today:** Looked and did not find
+- **In the 3D, what is imagined:** The line of the streets is imagined. The buildings have 3 to 5 storeys.
+  - carthage: drawn as streets
+
+## P40 · Nine-metre street to the sea gate
+
+شارع التسعة أمتار إلى الباب البحري · *rue de neuf mètres* · street · partly there
+
+- **Place:** no coordinates of its own: looked and did not find. The source puts it by P32 (Magon quarter)
+- **Building began:** Looked and did not find
+- **Building finished:** Looked and did not find
+- **Changes and repairs:** Looked and did not find
+- **Ruin:** Looked and did not find
+- **What was there before:** Looked and did not find
+- **What came after:** Looked and did not find
+- **Description:** Looked and did not find
+- **Area:** Looked and did not find
+- **Length:** Looked and did not find
+- **Width:** 9 metres  
+  “Les archéologues ont pu déterminer un schéma d'organisation urbaine dès les aménagements les plus anciens dont on ait gardé les traces, avec des rues larges de trois mètres environ et une exception notoire : une vaste rue de neuf mètres de large se dirigeant vers une « porte marine » ouverte dans le rempart.” [fr/Site archéologique de Carthage](https://fr.wikipedia.org/w/index.php?title=Site_arch%C3%A9ologique_de_Carthage&oldid=241377862)
+- **Height:** Looked and did not find
+- **Counts and other sizes:** Looked and did not find
+- **Materials:** Looked and did not find
+- **Colours:** Looked and did not find
+- **Left today:** Looked and did not find
+- **In the 3D, what is imagined:** The line of the street is imagined; its width of 9 metres is from the source.
+  - carthage: drawn as street
+
+## P41 · Street of the "New Gate" inscription
+
+الشارع المذكور في نقش «الباب الجديد» · *rue de l'inscription édilitaire* · street · not known
+
+- **Place:** Looked and did not find
+- **Building began:** 4th to 2nd century BC (approximate)  
+  “Its dating varies according to scholars, ranging from the fourth to the second century BC.” [en/Carthage Administration Inscription](https://en.wikipedia.org/wiki/Carthage_Administration_Inscription)
+- **Building finished:** Looked and did not find
+- **Changes and repairs:** Looked and did not find
+- **Ruin:** Looked and did not find
+- **What was there before:** Looked and did not find
+- **What came after:** Looked and did not find
+- **Description:** Looked and did not find
+- **Area:** Looked and did not find
+- **Length:** 700 to 900 metres according to Dupont-Sommer (approximate)  
+  “Cette rue devait avoir une longueur de 700 à 900 mètres.” [fr/Inscription édilitaire de Carthage](https://fr.wikipedia.org/w/index.php?title=Inscription_%C3%A9dilitaire_de_Carthage&oldid=238119465)
+- **Width:** Looked and did not find
+- **Height:** Looked and did not find
+- **Counts and other sizes:** Looked and did not find
+- **Materials:** Looked and did not find
+- **Colours:** Looked and did not find
+- **Left today:** Looked and did not find
+- **In the 3D, what is imagined:** The line of the street is imagined, after the view of Dupont-Sommer.
+  - carthage: drawn as street
+
+## P42 · Metal workshops
+
+ورش المعادن · *ateliers métallurgiques* · workshop · partly there
+
+- **Place:** Looked and did not find
+- **Building began:** On the slopes of Byrsa from the 5th to the 3rd century BC (approximate)  
+  “Des installations métallurgiques des Ve au IIIe siècle av. J.-C. ont toutefois été dégagées sur les flancs de la colline.” [fr/Byrsa](https://fr.wikipedia.org/w/index.php?title=Byrsa&oldid=239072680)
+- **Building finished:** Looked and did not find
+- **Changes and repairs:** Looked and did not find
+- **Ruin:** Looked and did not find
+- **What was there before:** Looked and did not find
+- **What came after:** Looked and did not find
+- **Description:** Looked and did not find
+- **Area:** Looked and did not find
+- **Length:** Looked and did not find
+- **Width:** Looked and did not find
+- **Height:** Looked and did not find
+- **Counts and other sizes:** Three workshops by the harbours and two further up towards Byrsa  
+  “The location of three metal workshops (implied from iron slag and other vestiges of such activity) were found adjacent to the naval and commercial harbors, and another two were further up the hill toward the Byrsa citadel.” [en/Carthage](https://en.wikipedia.org/wiki/Carthage)
+- **Materials:** Looked and did not find
+- **Colours:** Looked and did not find
+- **Left today:** Looked and did not find
+- **In the 3D, what is imagined:** The form and exact spots of the workshops are imagined.
+  - carthage, carthage_work: 36.851462, 10.324671, front to 170.8°, w 30, d 22; 500 BC to 200 BC whole
+  - carthage, carthage_work: 36.851102, 10.325457, front to 170.8°, w 26, d 20; 300 BC to 200 BC whole
+  - carthage, carthage_work: 36.843983, 10.323234, front to 99.8°, w 28, d 20; 200 BC to 146 BC whole
+
+## P43 · Potters' kilns
+
+أفران الفخار · *fours de potiers* · workshop · not known
+
+- **Place:** Looked and did not find
+- **Building began:** Looked and did not find
+- **Building finished:** Looked and did not find
+- **Changes and repairs:** Looked and did not find
+- **Ruin:** Looked and did not find
+- **What was there before:** Looked and did not find
+- **What came after:** Looked and did not find
+- **Description:** Between the square and the harbours, and others further north  
+  “Sites of pottery kilns have been identified, between the agora and the harbors, and further north.” [en/Carthage](https://en.wikipedia.org/wiki/Carthage)
+- **Area:** Looked and did not find
+- **Length:** Looked and did not find
+- **Width:** Looked and did not find
+- **Height:** Looked and did not find
+- **Counts and other sizes:** Looked and did not find
+- **Materials:** Looked and did not find
+- **Colours:** Looked and did not find
+- **Left today:** Looked and did not find
+- **In the 3D, what is imagined:** The form and exact spots of the kilns are imagined.
+  - carthage, carthage_work: 36.846596, 10.327725, front to 294.6°, w 30, d 22; 400 BC to 146 BC whole
+
+## P44 · Fuller's shop
+
+ورشة القصّار (تجهيز الصوف) · *atelier de foulon* · workshop · not known
+
+- **Place:** Looked and did not find
+- **Building began:** Looked and did not find
+- **Building finished:** Looked and did not find
+- **Changes and repairs:** Looked and did not find
+- **Ruin:** Looked and did not find
+- **What was there before:** Looked and did not find
+- **What came after:** Looked and did not find
+- **Description:** A workshop for treating wool, west and south at the edge of the city  
+  “A fuller's shop for preparing woolen cloth (shrink and thicken) was evidently situated further to the west and south, then by the edge of the city.” [en/Carthage](https://en.wikipedia.org/wiki/Carthage)
+- **Area:** Looked and did not find
+- **Length:** Looked and did not find
+- **Width:** Looked and did not find
+- **Height:** Looked and did not find
+- **Counts and other sizes:** Looked and did not find
+- **Materials:** Looked and did not find
+- **Colours:** Looked and did not find
+- **Left today:** Looked and did not find
+- **In the 3D, what is imagined:** The form and the place are imagined.
+  - carthage, carthage_work: 36.847047, 10.319844, front to 111.2°, w 26, d 22; 400 BC to 146 BC whole
+
+## P45 · Purple-dye works
+
+ورش صبغ الأرجوان · *teintureries de pourpre* · workshop · not known
+
+- **Place:** Looked and did not find
+- **Building began:** 8th century BC (approximate)  
+  “Already in the eighth century, fabric dyeing operations had been established, evident from crushed shells of murex (from which the 'Phoenician purple' was derived).” [en/Carthage](https://en.wikipedia.org/wiki/Carthage)
+- **Building finished:** Looked and did not find
+- **Changes and repairs:** Looked and did not find
+- **Ruin:** Looked and did not find
+- **What was there before:** Looked and did not find
+- **What came after:** Looked and did not find
+- **Description:** Known from broken murex shells  
+  “Already in the eighth century, fabric dyeing operations had been established, evident from crushed shells of murex (from which the 'Phoenician purple' was derived).” [en/Carthage](https://en.wikipedia.org/wiki/Carthage)
+- **Area:** Looked and did not find
+- **Length:** Looked and did not find
+- **Width:** Looked and did not find
+- **Height:** Looked and did not find
+- **Counts and other sizes:** Looked and did not find
+- **Materials:** Looked and did not find
+- **Colours:** Looked and did not find
+- **Left today:** Looked and did not find
+- **In the 3D, what is imagined:** The form and the place are imagined.
+  - carthage, carthage_work: 36.85002, 10.330733, front to 61.4°, w 26, d 22; 750 BC to 450 BC whole
+
+## P46 · Punic spring under the Thousand Amphorae
+
+منشأة النبع البونيقية (ألف جرّة) · *installation punique de la source* · water · not known
+
+- **Place:** no coordinates of its own: looked and did not find. The source puts it by R40 (Fountain of the Thousand Amphorae)
+- **Building began:** Looked and did not find
+- **Building finished:** Looked and did not find
+- **Changes and repairs:** Looked and did not find
+- **Ruin:** Looked and did not find
+- **What was there before:** Looked and did not find
+- **What came after:** The Roman fountain  
+  “On a spring developed since the time of Ancient Carthage, the structure was made during the Roman era.” [en/Fountain with a thousand amphorae](https://en.wikipedia.org/wiki/Fountain_with_a_thousand_amphorae)
+- **Description:** The only known spring on the site of Carthage; the Roman building followed a Punic one  
+  “The Roman construction succeeds a Punic installation according to the discoverer of the site.” [en/Fountain with a thousand amphorae](https://en.wikipedia.org/wiki/Fountain_with_a_thousand_amphorae)
+- **Area:** Looked and did not find
+- **Length:** Looked and did not find
+- **Width:** Looked and did not find
+- **Height:** Looked and did not find
+- **Counts and other sizes:** Looked and did not find
+- **Materials:** Looked and did not find
+- **Colours:** Looked and did not find
+- **Left today:** Looked and did not find
+- **In the 3D, what is imagined:** The form of the building is imagined.
+  - carthage, carthage_spring: 36.853985, 10.334101, front to 151.4°; 400 BC to 28 BC whole
+
+## P47 · House cisterns
+
+صهاريج البيوت · *citernes domestiques* · water · partly there
+
+- **Place:** no coordinates of its own: looked and did not find. The source puts it by P33 (Hannibal quarter (Byrsa slope))
+- **Building began:** Looked and did not find
+- **Building finished:** Looked and did not find
+- **Changes and repairs:** Looked and did not find
+- **Ruin:** Looked and did not find
+- **What was there before:** Looked and did not find
+- **What came after:** Looked and did not find
+- **Description:** Each house had a cistern under the ground for rain water  
+  “The street was often used as a storefront/shopfront; cisterns were installed in basements to collect water for domestic use, and a long corridor on the right side of each residence led to a courtyard containing a sump, around which various other elements may be found.” [en/Carthage](https://en.wikipedia.org/wiki/Carthage)
+- **Area:** Looked and did not find
+- **Length:** Looked and did not find
+- **Width:** Looked and did not find
+- **Height:** Looked and did not find
+- **Counts and other sizes:** Looked and did not find
+- **Materials:** Looked and did not find
+- **Colours:** Looked and did not find
+- **Left today:** Many of them are left and researchers use them  
+  “De nombreuses citernes puniques ont traversé les siècles et permettent aux chercheurs de travailler sur la densité du peuplement de l'antique cité, notamment dans le quartier de Mégara.” [fr/Site archéologique de Carthage](https://fr.wikipedia.org/w/index.php?title=Site_arch%C3%A9ologique_de_Carthage&oldid=241377862)
+- **In the 3D, what is imagined:** Not drawn: they are under the houses.
+
+## P48 · Cemetery of Byrsa
+
+مقبرة بيرصا · *nécropole de Byrsa* · cemetery · partly there
+
+- **Place:** no coordinates of its own: looked and did not find. The source puts it by P06 (Byrsa hill and citadel)
+- **Building began:** 7th or 6th century BC (approximate)  
+  “Une nécropole des VIIe ou VIe siècle av. J.-C. a été fouillée dès le temps des pionniers de l'archéologie punique dans la zone sud-ouest de la colline : « Un peu avant et un peu après 1900, près d'une centaine [de tombeaux] ont été l'objet de fouilles parfois prétextes à des cérémonies mondaines ».” [fr/Byrsa](https://fr.wikipedia.org/w/index.php?title=Byrsa&oldid=239072680)
+- **Building finished:** Looked and did not find
+- **Changes and repairs:** Looked and did not find
+- **Ruin:** Looked and did not find
+- **What was there before:** Looked and did not find
+- **What came after:** Looked and did not find
+- **Description:** Looked and did not find
+- **Area:** Looked and did not find
+- **Length:** Looked and did not find
+- **Width:** Looked and did not find
+- **Height:** Looked and did not find
+- **Counts and other sizes:** About a hundred graves were dug around 1900  
+  “Une nécropole des VIIe ou VIe siècle av. J.-C. a été fouillée dès le temps des pionniers de l'archéologie punique dans la zone sud-ouest de la colline : « Un peu avant et un peu après 1900, près d'une centaine [de tombeaux] ont été l'objet de fouilles parfois prétextes à des cérémonies mondaines ».” [fr/Byrsa](https://fr.wikipedia.org/w/index.php?title=Byrsa&oldid=239072680)
+- **Materials:** Rectangular stones without mortar, and a roof of stone slabs leaning on each other  
+  “Construits en blocs rectangulaires sans mortier, avec un plafond en pierres plates avec dalles formant arcs de décharge, les tombeaux étaient fermés par des dalles monolithiques.” [fr/Byrsa](https://fr.wikipedia.org/w/index.php?title=Byrsa&oldid=239072680)
+- **Colours:** Looked and did not find
+- **Left today:** Graves can be seen on the southern slope  
+  “Les nécropoles de la cité antique sont assez difficiles à reconnaître sur le site actuel, les seuls vestiges relativement significatifs découverts et encore visibles étant un certain nombre de tombes puniques présentes en particulier dans le parc des thermes d'Antonin et sur le flanc sud de la colline de Byrsa.” [fr/Site archéologique de Carthage](https://fr.wikipedia.org/w/index.php?title=Site_arch%C3%A9ologique_de_Carthage&oldid=241377862)
+- **In the 3D, what is imagined:** The rows of graves and their form above the ground are imagined.
+  - carthage, carthage_graves: 36.851687, 10.322987, front to 162.8°, w 74, d 46; 700 BC to 500 BC whole
+
+## P49 · Tomb of the Young Man of Byrsa
+
+قبر شاب بيرصا (أريش) · *tombe du jeune homme de Byrsa* · cemetery · partly there
+
+- **Place:** no coordinates of its own: looked and did not find. The source puts it by P06 (Byrsa hill and citadel)
+- **Building began:** Late 6th century BC (approximate)  
+  “The Young Man of Byrsa specimen dates from the late 6th century BC, and his lineage is believed to represent early gene flow from Iberia to the Maghreb.” [en/Carthage](https://en.wikipedia.org/wiki/Carthage)
+- **Building finished:** Looked and did not find
+- **Changes and repairs:** Looked and did not find
+- **Ruin:** Looked and did not find
+- **What was there before:** Looked and did not find
+- **What came after:** Looked and did not find
+- **Description:** A shaft grave, found in 1994, of a young man aged 19 to 24  
+  “En 1994, Jean-Paul Morel découvre lors d'un aménagement paysager la tombe à puits du jeune homme de Byrsa qui livre, outre le matériel funéraire dont les restes d'une oie, un squelette en bon état d'un jeune homme de 19 à 24 ans qui permet d'envisager une reconstitution anthropologique.” [fr/Byrsa](https://fr.wikipedia.org/w/index.php?title=Byrsa&oldid=239072680)
+- **Area:** Looked and did not find
+- **Length:** Looked and did not find
+- **Width:** Looked and did not find
+- **Height:** Looked and did not find
+- **Counts and other sizes:** Looked and did not find
+- **Materials:** Looked and did not find
+- **Colours:** Looked and did not find
+- **Left today:** Looked and did not find
+- **In the 3D, what is imagined:** Not drawn on its own: it is part of the Byrsa cemetery.
+  - carthage, carthage_graves: 36.851687, 10.322987, front to 162.8°, w 74, d 46; 700 BC to 500 BC whole
+
+## P50 · Mass graves of 146 BC
+
+مقابر الموتى الجماعية (146 ق.م) · *fosses communes* · cemetery · gone
+
+- **Place:** no coordinates of its own: looked and did not find. The source puts it by P06 (Byrsa hill and citadel)
+- **Building began:** With more than 200 coins of the early 2nd century BC (approximate)  
+  “En outre furent trouvées plus de 200 monnaies du début du IIe siècle av. J.-C..” [fr/Byrsa](https://fr.wikipedia.org/w/index.php?title=Byrsa&oldid=239072680)
+- **Building finished:** Looked and did not find
+- **Changes and repairs:** Looked and did not find
+- **Ruin:** Looked and did not find
+- **What was there before:** Looked and did not find
+- **What came after:** Looked and did not find
+- **Description:** Two pits with hundreds of bodies  
+  “À proximité, quelques dizaines de mètres tout au plus, a été découvert ce qui reste l'un des témoignages les plus prenants du drame qui s'est joué ici : deux fosses communes contenant plusieurs centaines de corps ont été fouillées par le père Alfred Louis Delattre.” [fr/Byrsa](https://fr.wikipedia.org/w/index.php?title=Byrsa&oldid=239072680)
+- **Area:** Looked and did not find
+- **Length:** Looked and did not find
+- **Width:** Looked and did not find
+- **Height:** Looked and did not find
+- **Counts and other sizes:** Looked and did not find
+- **Materials:** Looked and did not find
+- **Colours:** Looked and did not find
+- **Left today:** Looked and did not find
+- **In the 3D, what is imagined:** Not drawn.
+
+## P51 · Cemetery of Juno hill
+
+مقبرة تل جونو · *nécropole de Junon* · cemetery · not known
+
+- **Place:** no coordinates of its own: looked and did not find. The source puts it by R31 (Building with columns)
+- **Building began:** 8th to 5th century BC (approximate)  
+  “Les premières nécropoles de Carthage sont localisées sur les collines de Byrsa, Junon, Dermech et Douimès du VIIIe siècle av. J.-C. au Ve siècle av. J.-C.” [fr/Site archéologique de Carthage](https://fr.wikipedia.org/w/index.php?title=Site_arch%C3%A9ologique_de_Carthage&oldid=241377862)
+- **Building finished:** Looked and did not find
+- **Changes and repairs:** Looked and did not find
+- **Ruin:** Looked and did not find
+- **What was there before:** Looked and did not find
+- **What came after:** Looked and did not find
+- **Description:** Looked and did not find
+- **Area:** Looked and did not find
+- **Length:** Looked and did not find
+- **Width:** Looked and did not find
+- **Height:** Looked and did not find
+- **Counts and other sizes:** Looked and did not find
+- **Materials:** Looked and did not find
+- **Colours:** Looked and did not find
+- **Left today:** Looked and did not find
+- **In the 3D, what is imagined:** The rows of graves are imagined.
+  - carthage, carthage_graves: 36.855517, 10.326692, front to 174.3°, w 100, d 60; 750 BC to 400 BC whole
+
+## P52 · Cemetery of Dermech
+
+مقبرة درمش · *nécropole de Dermech* · cemetery · partly there
+
+- **Place:** no coordinates of its own: looked and did not find. The source puts it by R22 (Antonine Baths)
+- **Building began:** Before the 6th century BC (approximate)  
+  “* aire nord de l'actuel parc des thermes d'Antonin, les tombes étant antérieures au VIe siècle av. J.-C. ;” [fr/Site archéologique de Carthage](https://fr.wikipedia.org/w/index.php?title=Site_arch%C3%A9ologique_de_Carthage&oldid=241377862)
+- **Building finished:** Looked and did not find
+- **Changes and repairs:** Looked and did not find
+- **Ruin:** Looked and did not find
+- **What was there before:** Looked and did not find
+- **What came after:** Looked and did not find
+- **Description:** Looked and did not find
+- **Area:** Looked and did not find
+- **Length:** Looked and did not find
+- **Width:** Looked and did not find
+- **Height:** Looked and did not find
+- **Counts and other sizes:** Looked and did not find
+- **Materials:** Looked and did not find
+- **Colours:** Looked and did not find
+- **Left today:** Graves can be seen in the park of the baths  
+  “Les nécropoles de la cité antique sont assez difficiles à reconnaître sur le site actuel, les seuls vestiges relativement significatifs découverts et encore visibles étant un certain nombre de tombes puniques présentes en particulier dans le parc des thermes d'Antonin et sur le flanc sud de la colline de Byrsa.” [fr/Site archéologique de Carthage](https://fr.wikipedia.org/w/index.php?title=Site_arch%C3%A9ologique_de_Carthage&oldid=241377862)
+- **In the 3D, what is imagined:** The rows of graves are imagined.
+  - carthage, carthage_graves: 36.853985, 10.332417, front to 151.4°, w 110, d 60; 780 BC to 400 BC whole
+
+## P53 · Cemetery of Douimès
+
+مقبرة دويمس · *nécropole de Douïmès* · cemetery · not known
+
+- **Place:** Looked and did not find
+- **Building began:** 8th to 5th century BC (approximate)  
+  “Les premières nécropoles de Carthage sont localisées sur les collines de Byrsa, Junon, Dermech et Douimès du VIIIe siècle av. J.-C. au Ve siècle av. J.-C.” [fr/Site archéologique de Carthage](https://fr.wikipedia.org/w/index.php?title=Site_arch%C3%A9ologique_de_Carthage&oldid=241377862)
+- **Building finished:** Looked and did not find
+- **Changes and repairs:** Looked and did not find
+- **Ruin:** Looked and did not find
+- **What was there before:** Looked and did not find
+- **What came after:** Looked and did not find
+- **Description:** Next to the place of the Roman temple of Serapis  
+  “Le site du serapeum était contigu à celui de la nécropole punique de Douïmès.” [fr/Serapeum de Carthage](https://fr.wikipedia.org/w/index.php?title=Serapeum_de_Carthage&oldid=235976130)
+- **Area:** Looked and did not find
+- **Length:** Looked and did not find
+- **Width:** Looked and did not find
+- **Height:** Looked and did not find
+- **Counts and other sizes:** Looked and did not find
+- **Materials:** Looked and did not find
+- **Colours:** Looked and did not find
+- **Left today:** Looked and did not find
+- **In the 3D, what is imagined:** The rows of graves are imagined.
+  - carthage, carthage_graves: 36.854796, 10.328825, front to 168.5°, w 90, d 60; 750 BC to 400 BC whole
+
+## P54 · Cemetery of the theatre hill
+
+مقبرة تل المسرح · *nécropole de la colline du théâtre* · cemetery · not known
+
+- **Place:** no coordinates of its own: looked and did not find. The source puts it by R20 (Theatre)
+- **Building began:** From the 4th century BC (approximate)  
+  “À partir du IVe siècle av. J.-C., des nécropoles occupent les collines du théâtre, de l'odéon et de Sainte-Monique mais également des secteurs plus proches de la mer, comme au lieu-dit Ard el-Khéraïb.” [fr/Site archéologique de Carthage](https://fr.wikipedia.org/w/index.php?title=Site_arch%C3%A9ologique_de_Carthage&oldid=241377862)
+- **Building finished:** Looked and did not find
+- **Changes and repairs:** Looked and did not find
+- **Ruin:** Looked and did not find
+- **What was there before:** Looked and did not find
+- **What came after:** Looked and did not find
+- **Description:** Looked and did not find
+- **Area:** Looked and did not find
+- **Length:** Looked and did not find
+- **Width:** Looked and did not find
+- **Height:** Looked and did not find
+- **Counts and other sizes:** Looked and did not find
+- **Materials:** Looked and did not find
+- **Colours:** Looked and did not find
+- **Left today:** Looked and did not find
+- **In the 3D, what is imagined:** The rows of graves are imagined.
+  - carthage, carthage_graves: 36.857589, 10.329476, front to 162.8°, w 80, d 60; 400 BC to 145 BC whole
+
+## P55 · Cemetery of the Odeon hill
+
+مقبرة تل الأوديون · *nécropole de la colline de l'odéon* · cemetery · partly there
+
+- **Place:** no coordinates of its own: looked and did not find. The source puts it by R21 (Odeon)
+- **Building began:** From the 4th century BC (approximate)  
+  “À partir du IVe siècle av. J.-C., des nécropoles occupent les collines du théâtre, de l'odéon et de Sainte-Monique mais également des secteurs plus proches de la mer, comme au lieu-dit Ard el-Khéraïb.” [fr/Site archéologique de Carthage](https://fr.wikipedia.org/w/index.php?title=Site_arch%C3%A9ologique_de_Carthage&oldid=241377862)
+- **Building finished:** Looked and did not find
+- **Changes and repairs:** Looked and did not find
+- **Ruin:** Looked and did not find
+- **What was there before:** Looked and did not find
+- **What came after:** Looked and did not find
+- **Description:** Much simpler than the cemetery of the priests, and without jewels  
+  “The necropolises that follow that of the Rabs, particularly on the Odeon Hill, are significantly less elaborate and lack jewelry.” [en/Necropolis of the Rabs](https://en.wikipedia.org/wiki/Necropolis_of_the_Rabs)
+- **Area:** Looked and did not find
+- **Length:** Looked and did not find
+- **Width:** Looked and did not find
+- **Height:** Looked and did not find
+- **Counts and other sizes:** Looked and did not find
+- **Materials:** Looked and did not find
+- **Colours:** Looked and did not find
+- **Left today:** Looked and did not find
+- **In the 3D, what is imagined:** The rows of graves are imagined.
+  - carthage, carthage_graves: 36.858761, 10.330733, front to 168.5°, w 110, d 80; 400 BC to 145 BC whole
+
+## P56 · Cemetery of the Rabs (Sainte-Monique)
+
+مقبرة الكهنة (سانت مونيك) · *nécropole des Rabs* · cemetery · gone
+
+- **Place:** Looked and did not find
+- **Building began:** 5th century BC (approximate)  
+  “According to Abdelmajid Ennabli [fr], the Necropolis of the Rabs was in use from the 5th to the 2nd century BC, with peak activity during the 4th and 3rd centuries BC.” [en/Necropolis of the Rabs](https://en.wikipedia.org/wiki/Necropolis_of_the_Rabs)
+- **Building finished:** 2nd century BC (approximate)  
+  “According to Abdelmajid Ennabli [fr], the Necropolis of the Rabs was in use from the 5th to the 2nd century BC, with peak activity during the 4th and 3rd centuries BC.” [en/Necropolis of the Rabs](https://en.wikipedia.org/wiki/Necropolis_of_the_Rabs)
+- **Changes and repairs:** Looked and did not find
+- **Ruin:** Looked and did not find
+- **What was there before:** Looked and did not find
+- **What came after:** Looked and did not find
+- **Description:** 13 sarcophagi, four of them with statues  
+  “In total, Alfred Louis Delattre discovered thirteen sarcophagi in the necropolis, four of which contained statues and the others "architectural in style."” [en/Necropolis of the Rabs](https://en.wikipedia.org/wiki/Necropolis_of_the_Rabs)
+- **Area:** Looked and did not find
+- **Length:** The chamber is 2.80 × 2.20 metres and 1.90 high  
+  “Ces chambres mesurent 2.20 m sur 2.80 m sur une hauteur de 1.90 m.” [fr/Site archéologique de Carthage](https://fr.wikipedia.org/w/index.php?title=Site_arch%C3%A9ologique_de_Carthage&oldid=241377862)
+- **Width:** Looked and did not find
+- **Height:** The shafts are 12 metres deep on average and up to 27 (approximate)  
+  “In the Sainte-Monique necropolis, these wells average 12 meters deep, though some reach depths of up to 27 meters.” [en/Necropolis of the Rabs](https://en.wikipedia.org/wiki/Necropolis_of_the_Rabs)
+- **Counts and other sizes:** About 1,000 burial chambers set in rows  
+  “The excavators of the necropolis of the Rabs explored approximately 1,000 burial chambers at this site alone, which were aligned in rows.” [en/Necropolis of the Rabs](https://en.wikipedia.org/wiki/Necropolis_of_the_Rabs)
+- **Materials:** Looked and did not find
+- **Colours:** Looked and did not find
+- **Left today:** The site no longer exists; it was built over  
+  “The archaeological site of the necropolis no longer exists in the early 21st century, as extensive urban development [fr], including the construction of the presidential palace along the coast, has altered the area.” [en/Necropolis of the Rabs](https://en.wikipedia.org/wiki/Necropolis_of_the_Rabs)
+- **In the 3D, what is imagined:** The surface is imagined. The chambers under the ground are not drawn.
+  - carthage, carthage_graves: 36.858175, 10.33848, front to 174.3°, w 130, d 110; 500 BC to 145 BC whole
+
+## P57 · Cemetery of Ard el-Khéraïb
+
+مقبرة أرض الخرائب · *nécropole d'Ard el-Khéraïb* · cemetery · not known
+
+- **Place:** Looked and did not find
+- **Building began:** From the 4th century BC (approximate)  
+  “À partir du IVe siècle av. J.-C., des nécropoles occupent les collines du théâtre, de l'odéon et de Sainte-Monique mais également des secteurs plus proches de la mer, comme au lieu-dit Ard el-Khéraïb.” [fr/Site archéologique de Carthage](https://fr.wikipedia.org/w/index.php?title=Site_arch%C3%A9ologique_de_Carthage&oldid=241377862)
+- **Building finished:** Looked and did not find
+- **Changes and repairs:** Looked and did not find
+- **Ruin:** Looked and did not find
+- **What was there before:** Looked and did not find
+- **What came after:** Looked and did not find
+- **Description:** On the hill of Bordj Djedid, close to the cemetery of the priests  
+  “The Carthage site contains other necropolises, some of which are near the Rabs Necropolis, such as the one known as Ard el-Khéraïb, also located on the hill of Bordj Djedid.” [en/Necropolis of the Rabs](https://en.wikipedia.org/wiki/Necropolis_of_the_Rabs)
+- **Description:** Pieces of architecture were found there; it may have had large tombs above ground  
+  “It is possible that monumental structures, such as mausoleums similar to those at Dougga, Sabratha, or Medracen, once existed, as architectural fragments have been uncovered at nearby sites like Ard el-Khéraïb and Byrsa.” [en/Necropolis of the Rabs](https://en.wikipedia.org/wiki/Necropolis_of_the_Rabs)
+- **Area:** Looked and did not find
+- **Length:** Looked and did not find
+- **Width:** Looked and did not find
+- **Height:** Looked and did not find
+- **Counts and other sizes:** Looked and did not find
+- **Materials:** Looked and did not find
+- **Colours:** Looked and did not find
+- **Left today:** Looked and did not find
+- **In the 3D, what is imagined:** The rows of graves are imagined.
+  - carthage, carthage_graves: 36.855517, 10.335897, front to 157.1°, w 80, d 60; 400 BC to 145 BC whole
+
+## P58 · Cemetery of Ard el-Mourali
+
+مقبرة أرض المرالي · *nécropole d'Ard el-Mourali* · cemetery · not known
+
+- **Place:** Looked and did not find
+- **Building began:** Looked and did not find
+- **Building finished:** Looked and did not find
+- **Changes and repairs:** Looked and did not find
+- **Ruin:** Looked and did not find
+- **What was there before:** Looked and did not find
+- **What came after:** Looked and did not find
+- **Description:** Its features are between the old and the new  
+  “The necropolises of Ard el-Mourali and Ard el-Khéraïb display transitional characteristics.” [en/Necropolis of the Rabs](https://en.wikipedia.org/wiki/Necropolis_of_the_Rabs)
+- **Area:** Looked and did not find
+- **Length:** Looked and did not find
+- **Width:** Looked and did not find
+- **Height:** Looked and did not find
+- **Counts and other sizes:** Looked and did not find
+- **Materials:** Looked and did not find
+- **Colours:** Looked and did not find
+- **Left today:** Looked and did not find
+- **In the 3D, what is imagined:** Not drawn on its own: it is next to the cemetery of Ard el-Khéraïb.
+  - carthage, carthage_graves: 36.855517, 10.335897, front to 157.1°, w 80, d 60; 400 BC to 145 BC whole
+
+## P59 · Tomb of Yada'milk
+
+قبر يدعملك · *tombe de Yada'milk* · cemetery · not known
+
+- **Place:** Looked and did not find
+- **Building began:** Looked and did not find
+- **Building finished:** Looked and did not find
+- **Changes and repairs:** Looked and did not find
+- **Ruin:** Looked and did not find
+- **What was there before:** Looked and did not find
+- **What came after:** Looked and did not find
+- **Description:** A rich grave with a wooden ceiling inside  
+  “Le plafond des tombes les plus riches peut éventuellement posséder un lambris de bois comme dans la tombe de Yada'milk constitué de bois d'essences variées des forêts de Kroumirie ou de Cyrénaïque mais au caractère imputrescible.” [fr/Site archéologique de Carthage](https://fr.wikipedia.org/w/index.php?title=Site_arch%C3%A9ologique_de_Carthage&oldid=241377862)
+- **Area:** Looked and did not find
+- **Length:** Looked and did not find
+- **Width:** Looked and did not find
+- **Height:** Looked and did not find
+- **Counts and other sizes:** Looked and did not find
+- **Materials:** Looked and did not find
+- **Colours:** Looked and did not find
+- **Left today:** Looked and did not find
+- **In the 3D, what is imagined:** Not drawn: the tomb is under the ground.
+
+## P60 · Scipio's siege wall across the isthmus
+
+سور حصار سكيبيو على البرزخ · *retranchement de Scipion* · siege · gone
+
+- **Place:** Looked and did not find
+- **Building began:** 147 BC, built in twenty days and twenty nights  
+  “En vingt jours et vingt nuits, il fait construire des fortifications qui barrent le passage situé entre le lac de Tunis et la Sebkha de l'Ariana.” [fr/Bataille de Carthage (149 av. J.-C.)](https://fr.wikipedia.org/w/index.php?title=Bataille_de_Carthage_(149_av._J.-C.)&oldid=239631900)
+- **Building finished:** Looked and did not find
+- **Changes and repairs:** Looked and did not find
+- **Ruin:** Looked and did not find
+- **What was there before:** Looked and did not find
+- **What came after:** Looked and did not find
+- **Description:** It closed the way between the Lake of Tunis and the Sebkha of Ariana  
+  “En vingt jours et vingt nuits, il fait construire des fortifications qui barrent le passage situé entre le lac de Tunis et la Sebkha de l'Ariana.” [fr/Bataille de Carthage (149 av. J.-C.)](https://fr.wikipedia.org/w/index.php?title=Bataille_de_Carthage_(149_av._J.-C.)&oldid=239631900)
+- **Area:** Looked and did not find
+- **Length:** 25 stadia (about 4.5 km), two parallel ditches with two more between them at the corners (approximate)  
+  “Appien en a laissé une description précise et admirative : « Maître de tout l'isthme, il [Scipion Émilien] fit creuser une tranchée d'un bord de la mer à l'autre, séparée de l'ennemi par la distance d'un jet de javelot… sur un front de 25 stades (4.5 km).” [fr/Bataille de Carthage (149 av. J.-C.)](https://fr.wikipedia.org/w/index.php?title=Bataille_de_Carthage_(149_av._J.-C.)&oldid=239631900)
+- **Width:** Looked and did not find
+- **Height:** 12 feet (3.6 metres) without the battlements and towers  
+  “En plus des pieux, il fit aussi garnir les fossés de palissades, et le long de celui qui se trouvait face à Carthage, il fit construire un mur de 25 stades de long et de 12 pieds (3.6 mètres) de haut, sans compter les merlons et les tours qui surmontaient le mur à intervalles réguliers. »” [fr/Bataille de Carthage (149 av. J.-C.)](https://fr.wikipedia.org/w/index.php?title=Bataille_de_Carthage_(149_av._J.-C.)&oldid=239631900)
+- **Counts and other sizes:** Looked and did not find
+- **Materials:** Ditches with stakes and a wooden fence, and a wall with towers at intervals  
+  “En plus des pieux, il fit aussi garnir les fossés de palissades, et le long de celui qui se trouvait face à Carthage, il fit construire un mur de 25 stades de long et de 12 pieds (3.6 mètres) de haut, sans compter les merlons et les tours qui surmontaient le mur à intervalles réguliers. »” [fr/Bataille de Carthage (149 av. J.-C.)](https://fr.wikipedia.org/w/index.php?title=Bataille_de_Carthage_(149_av._J.-C.)&oldid=239631900)
+- **Colours:** Looked and did not find
+- **Left today:** Looked and did not find
+- **In the 3D, what is imagined:** The line is imagined: about 250 metres in front of the wall of the isthmus.
+  - carthage: drawn as ditches and wall
+
+## P61 · Scipio's mole
+
+رصيف سكيبيو لسد الميناء · *digue de Scipion* · siege · gone
+
+- **Place:** no coordinates of its own: looked and did not find. The source puts it by P16 (Harbour entrance with iron chains)
+- **Building began:** 147 BC  
+  “Frustrated at the amount of food being shipped into the city, Scipio started to build an immense mole to cut off access to the harbour.” [en/Siege of Carthage (Third Punic War)](https://en.wikipedia.org/wiki/Siege_of_Carthage_(Third_Punic_War))
+- **Building finished:** Looked and did not find
+- **Changes and repairs:** Looked and did not find
+- **Ruin:** Looked and did not find
+- **What was there before:** Looked and did not find
+- **What came after:** Looked and did not find
+- **Description:** A huge mole that closed the entrance of the harbour  
+  “Frustrated at the amount of food being shipped into the city, Scipio started to build an immense mole to cut off access to the harbour.” [en/Siege of Carthage (Third Punic War)](https://en.wikipedia.org/wiki/Siege_of_Carthage_(Third_Punic_War))
+- **Area:** Looked and did not find
+- **Length:** Looked and did not find
+- **Width:** Looked and did not find
+- **Height:** Looked and did not find
+- **Counts and other sizes:** Looked and did not find
+- **Materials:** Looked and did not find
+- **Colours:** Looked and did not find
+- **Left today:** Looked and did not find
+- **In the 3D, what is imagined:** The line and the width are imagined.
+  - carthage, carthage_bank: 36.835423, 10.325232, front to 169.7°, w 430, d 24; 147 BC to 28 BC whole
+
+## P62 · Roman brick wall on the quay
+
+الجدار الروماني على الرصيف · *mur de briques romain* · siege · gone
+
+- **Place:** no coordinates of its own: looked and did not find. The source puts it by P17 (Falbe's quadrilateral (choma))
+- **Building began:** Looked and did not find
+- **Building finished:** Looked and did not find
+- **Changes and repairs:** Looked and did not find
+- **Ruin:** Looked and did not find
+- **What was there before:** Looked and did not find
+- **What came after:** Looked and did not find
+- **Description:** Looked and did not find
+- **Area:** Looked and did not find
+- **Length:** Looked and did not find
+- **Width:** Looked and did not find
+- **Height:** As high as the city wall  
+  “Nevertheless, the Romans eventually gained control of the quay and constructed a brick wall as high as the city wall.” [en/Siege of Carthage (Third Punic War)](https://en.wikipedia.org/wiki/Siege_of_Carthage_(Third_Punic_War))
+- **Counts and other sizes:** Room for 4,000 soldiers to shoot at the wall  
+  “This took months to complete, but once in place it enabled 4,000 Romans to shoot onto the Carthaginian ramparts from short range.” [en/Siege of Carthage (Third Punic War)](https://en.wikipedia.org/wiki/Siege_of_Carthage_(Third_Punic_War))
+- **Materials:** Brick  
+  “Nevertheless, the Romans eventually gained control of the quay and constructed a brick wall as high as the city wall.” [en/Siege of Carthage (Third Punic War)](https://en.wikipedia.org/wiki/Siege_of_Carthage_(Third_Punic_War))
+- **Colours:** Looked and did not find
+- **Left today:** Looked and did not find
+- **In the 3D, what is imagined:** The length is imagined. The height is that of the city wall in the model.
+  - carthage, carthage_siegewall: 36.839568, 10.3275, front to 270.0°, w 150, h 11; 147 BC to 145 BC whole
+
+## P63 · Roman siege camps of 149-146 BC
+
+معسكرات الحصار الرومانية · *camps romains du siège* · siege · gone
+
+- **Place:** Looked and did not find
+- **Building began:** 149 BC  
+  “Les consuls, qui comprennent que les opérations vont se prolonger, établissent chacun leur camp.” [fr/Bataille de Carthage (149 av. J.-C.)](https://fr.wikipedia.org/w/index.php?title=Bataille_de_Carthage_(149_av._J.-C.)&oldid=239631900)
+- **Building finished:** Looked and did not find
+- **Changes and repairs:** Looked and did not find
+- **Ruin:** Looked and did not find
+- **What was there before:** Looked and did not find
+- **What came after:** Looked and did not find
+- **Description:** One camp on the isthmus and one on the sand spit by Khaireddine  
+  “Manilius place ses quartiers sur l'isthme qui sépare Carthage de Tunis, Censorius sans doute près de l'ancien aéroport de Khérédine, puis près de la plage du même nom, sur le cordon littoral.” [fr/Bataille de Carthage (149 av. J.-C.)](https://fr.wikipedia.org/w/index.php?title=Bataille_de_Carthage_(149_av._J.-C.)&oldid=239631900)
+- **Area:** Looked and did not find
+- **Length:** Looked and did not find
+- **Width:** Looked and did not find
+- **Height:** Looked and did not find
+- **Counts and other sizes:** Looked and did not find
+- **Materials:** Looked and did not find
+- **Colours:** Looked and did not find
+- **Left today:** Looked and did not find
+- **In the 3D, what is imagined:** The form and size of the camps are imagined.
+  - carthage: drawn as two camps in the distance
+
+## P64 · Theatre mentioned in the Punic city
+
+مسرح مذكور في المدينة البونيقية · *théâtre punique* · civic · not known
+
+- **Place:** Looked and did not find
+- **Building began:** Looked and did not find
+- **Building finished:** Looked and did not find
+- **Changes and repairs:** Looked and did not find
+- **Ruin:** Looked and did not find
+- **What was there before:** Looked and did not find
+- **What came after:** Looked and did not find
+- **Description:** One word on the Carthage page, with no place and no description  
+  “It had religious areas, market places, a council house, towers, a theater, and a huge necropolis; roughly in the middle of the city stood a high citadel called the Byrsa.” [en/Carthage](https://en.wikipedia.org/wiki/Carthage)
+- **Area:** Looked and did not find
+- **Length:** Looked and did not find
+- **Width:** Looked and did not find
+- **Height:** Looked and did not find
+- **Counts and other sizes:** Looked and did not find
+- **Materials:** Looked and did not find
+- **Colours:** Looked and did not find
+- **Left today:** Looked and did not find
+- **In the 3D, what is imagined:** Not drawn: there is no description of it.

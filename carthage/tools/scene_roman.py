@@ -6,6 +6,7 @@ The street grid: decumani run to the sea along U, cardines along V. The directio
 of the Aviary, the walls of the Bordj Djedid cisterns and the arena of the amphitheatre, which agree within one degree. Needs shapely.
 """
 import json, math
+import docid
 from shapely.geometry import Polygon, LineString, box, MultiPolygon
 from shapely.affinity import affine_transform
 from scene_punic import R, land, old, CX, CZ, RO, RI, rect, quayrot
@@ -238,5 +239,6 @@ spec = {
   'sources': [['Roman Carthage', 'https://en.wikipedia.org/wiki/Roman_Carthage'], ['Site archéologique de Carthage', 'https://fr.wikipedia.org/wiki/Site_arch%C3%A9ologique_de_Carthage'], ['Byrsa', 'https://fr.wikipedia.org/wiki/Byrsa'], ['Baths of Antoninus', 'https://en.wikipedia.org/wiki/Baths_of_Antoninus'], ['Amphithéâtre de Carthage', 'https://fr.wikipedia.org/wiki/Amphith%C3%A9%C3%A2tre_de_Carthage'], ['Carthage Circus Mosaic', 'https://en.wikipedia.org/wiki/Carthage_Circus_Mosaic'], ['Basilique de Damous El Karita', 'https://fr.wikipedia.org/wiki/Basilique_de_Damous_El_Karita'], ['Basilica of Saint-Cyprien', 'https://en.wikipedia.org/wiki/Basilica_of_Saint-Cyprien'], ['Basilica of Dermech I', 'https://en.wikipedia.org/wiki/Basilica_of_Dermech_I'], ['Zaghouan Aqueduct', 'https://en.wikipedia.org/wiki/Zaghouan_Aqueduct'], ['Shore, lagoons and ruins: © OpenStreetMap contributors, Overture Maps', 'https://overturemaps.org/'], ['Heights: Terrain Tiles', 'https://registry.opendata.aws/terrain-tiles/']],
 }
 if __name__ == '__main__':
+    docid.tag(spec['landmarks'], docid.PUNIC, docid.ROMAN)
     json.dump(spec, open(R + 'site/cities/carthage2.json', 'w'), ensure_ascii=False, separators=(',', ':'))
     print('carthage2.json', len(landmarks), 'landmarks', len(districts), 'districts', len(streets), 'streets; wall', round(sum(math.dist(a, b) for a, b in zip(wp, wp[1:])) / 1000, 1), 'km', wp)

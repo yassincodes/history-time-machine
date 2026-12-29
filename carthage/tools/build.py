@@ -4,15 +4,15 @@
   python3 carthage/tools/build.py count    how many landmarks are finished
 Every fact names a page and a few words of it; this program takes the whole sentence from the
 saved page itself, so a quoted sentence can only be one that is really there."""
-import json, os, re, sys, glob
+import json, math, os, re, sys, glob
 from urllib.parse import quote
 R = os.path.dirname(os.path.dirname(os.path.abspath(__file__))) + '/'
-NOT = 'دوّرت وما لقيت'
-ERAS = [('P', 'البونيقي', 'punic'), ('R', 'الروماني', 'roman'), ('B', 'المسيحي والوندالي والبيزنطي', 'christian'), ('I', 'الإسلامي حتى 1881', 'islamic'), ('M', 'الحديث', 'modern')]
-FIELDS = [('start', 'بداية البناء'), ('end', 'نهاية البناء'), ('change', 'تغييرات وتجديد'), ('ruin', 'الهدم'), ('before', 'شو كان قبله'), ('after', 'شو صار بعده'),
-          ('desc', 'الوصف'), ('area', 'المساحة'), ('length', 'الطول'), ('width', 'العرض'), ('height', 'الارتفاع'), ('count', 'أعداد وأبعاد ثانية'), ('material', 'المواد'), ('color', 'الألوان'), ('today', 'الباقي اليوم')]
-KINDS = dict(quarter='حي', wall='سور', gate='باب', port='ميناء', square='ساحة', civic='مبنى عام', temple='معبد', tophet='توفة', house='بيت', street='شارع', workshop='ورشة', water='ماء', cemetery='مقبرة', siege='حصار', palace='قصر', theatre='مسرح', bath='حمّام', circus='سيرك', aqueduct='قناة', church='كنيسة', fort='حصن', mosque='جامع', museum='متحف', station='محطة', park='حديقة')
-SURV = {'yes': 'باقي', 'part': 'باقي جزء', 'no': 'راح', '?': 'مش معروف'}
+NOT = 'Looked and did not find'
+ERAS = [('P', 'Punic', 'punic'), ('R', 'Roman', 'roman'), ('B', 'Christian, Vandal and Byzantine', 'christian'), ('I', 'Islamic, to 1881', 'islamic'), ('M', 'Modern', 'modern')]
+FIELDS = [('start', 'Building began'), ('end', 'Building finished'), ('change', 'Changes and repairs'), ('ruin', 'Ruin'), ('before', 'What was there before'), ('after', 'What came after'),
+          ('desc', 'Description'), ('area', 'Area'), ('length', 'Length'), ('width', 'Width'), ('height', 'Height'), ('count', 'Counts and other sizes'), ('material', 'Materials'), ('color', 'Colours'), ('today', 'Left today')]
+KINDS = {k: k for k in 'quarter wall gate port square civic temple tophet house street workshop water cemetery siege palace theatre bath circus aqueduct church fort mosque museum station park'.split()}
+SURV = {'yes': 'still there', 'part': 'partly there', 'no': 'gone', '?': 'not known'}
 errs = []
 def lines(f):
     for n, l in enumerate(open(R + 'data/' + f, encoding='utf8'), 1):
@@ -53,7 +53,7 @@ def place(s, where):
         if s not in WD: errs.append(f'{where}: no {s}'); return None
         la, lo = WD[s]['pos'][0]; return dict(lat=la, lon=lo, q=s, **sentence('W', s, where))
     c, k = s.split('@'); la, lo = map(float, c.split(',')); p = PG[k.strip()]
-    return dict(lat=la, lon=lo, url=url(p), page=p, quote='جدول الإحداثيات في الصفحة' if k.strip() == 'S' else 'Coordinates')
+    return dict(lat=la, lon=lo, url=url(p), page=p, quote='Table of coordinates on the page' if k.strip() == 'S' else 'Coordinates')
 def load():
     L = {}
     for n, l in lines('list.txt'):
@@ -96,39 +96,119 @@ def load():
             else: L[i.strip()]['imagined'] = r.strip()
     for x in L.values():
         if x.get('wikidata'): x['wdnames'] = WD.get(x['wikidata'], {}).get('names', {})
+        for f in x['facts']: f.update(read(f['field'], f['value']))
+    drawn(L)
     return L
+RULE = '> **This document is the standard.** Whoever builds or changes something in Carthage starts here. A fact changes in the document first, with its source, and only then in the 3D.'
+ABOUT = dict(
+    rule='This document is the standard for the 3D and for any agent. A fact changes here first, with its source, and only then in the 3D.',
+    unknown='A field with no fact was looked for and not found. Do not fill it from memory.',
+    conflict='Several facts under one field are all kept. They may differ.',
+    fact='field, value (English), quote (exact words of the source, in its own language), page, url. numbers: value (or from and to), unit. years: from and to, BC is negative; only to = before it, only from = after it. precision: exact = the source gives it plainly, approximate = the source says about or gives a range, inferred = the source itself calls it a guess.',
+    place='lat, lon (WGS84); or near = id of the landmark the source puts it beside; or null = not known.',
+    model='How the 3D shows it now. lat, lon, front = compass bearing the front faces in degrees, size in metres, periods = state in each span of years (from is included, to is not). These follow the facts where there are facts. All the rest is imagined, and imagined says what.',
+    drawn_as='Drawn as part of the streets, houses, walls or water in site/cities/<scene>.json, not as one building.',
+    states='build = being built, whole, changed, ruin. Before the first and after the last period it is not there.')
+UNIT = {'metres': 'm', 'metre': 'm', 'm': 'm', 'km': 'km', 'm²': 'm²', 'km²': 'km²', 'm³': 'm³', 'cm': 'cm', 'hectares': 'ha', 'hectare': 'ha', 'feet': 'ft', 'acres': 'acre', 'tonnes': 't', 'litres': 'l', 'spectators': 'spectators', 'graves': 'graves', 'ships': 'ships'}
+NUM = r'\d[\d,]*(?:\.\d+)?'
+val = lambda t: float(t.replace(',', '')) if '.' in t else int(t.replace(',', ''))
+def read(k, v):
+    """numbers, years and precision, read from the value"""
+    o = {}; U = '|'.join(sorted(UNIT, key=len, reverse=True)); N = []; Y = []
+    for m in re.finditer(rf'({NUM}(?: × {NUM})+|{NUM})(?: ?(?:to|-) ?({NUM}))? ?({U})(?![\w²³])', v):
+        if ' × ' in m.group(1): N.append(dict(value=[val(t) for t in m.group(1).split(' × ')], unit=UNIT[m.group(3)]))
+        elif m.group(2): N.append({'from': val(m.group(1)), 'to': val(m.group(2)), 'unit': UNIT[m.group(3)]})
+        else: N.append(dict(value=val(m.group(1)), unit=UNIT[m.group(3)]))
+    if k in ('start', 'end', 'change', 'ruin'):
+        C = r'(early |late |middle of the |the middle of the )?\b(\d+)(?:st|nd|rd|th)'
+        def one(q, n, bc):
+            n = int(n); a, b = (-n * 100, -n * 100 + 99) if bc else (n * 100 - 99, n * 100); q = (q or '').strip().lower()
+            return (a, a + 33) if q == 'early' else (b - 33, b) if q == 'late' else (a + 33, b - 33) if q else (a, b)
+        def add(a, b, before):
+            q = re.search(r'(?i)\b(before|after)(?: the)? $', before); q = q and q.group(1).lower()
+            Y.append({'to': a - 1} if q == 'before' else {'from': b} if q == 'after' else {'from': a, 'to': b}); return ' '
+        def cen(m):
+            bc = bool(m.group(6)); a = one(m.group(1), m.group(2), bc)
+            if not m.group(5): return add(*a, m.string[:m.start()])
+            c = one(m.group(4), m.group(5), bc)
+            if m.group(3).strip().startswith('or'): add(*a, ''); return add(*c, '')
+            return add(a[0], c[1], '')
+        w = re.sub(rf'(?i){C}(?:( to| or| and)(?: the)? {C})?[ -]century( BC)?', cen, v)
+        for m in re.finditer(rf'(?<![\d,.])(\d{{2,4}})(?: ?(-|to|and) ?(\d{{2,4}}))?( BC)?(?![\d,.]\d|\d|s\b| ?(?:{U}|metres|×|francs|men|coins|Roman|years)\b)', w):
+            a = int(m.group(1)); b = int(m.group(3) or a); bc = bool(m.group(4))
+            if not bc and b < 100 and 'AD' not in v: continue
+            if m.group(2) == 'and' and not re.search(r'(?i)between $', w[:m.start()]): add(-a if bc else a, -a if bc else a, ''); add(-b if bc else b, -b if bc else b, ''); continue
+            add(-a if bc else a, -b if bc else b, w[:m.start()])
+    if N: o['numbers'] = N
+    if Y: o['years'] = Y
+    if N or Y:
+        A = r'(?i)\b(about|around|more than|higher than|wider than|up to|at least|no more|twice)\b|\d to \d' + (r'|\b(middle|early|late|before|after|between)\b|century' if Y else '')
+        o['precision'] = 'inferred' if re.search(r'\b([Pp]erhaps|may|[Ss]uppos\w*|guess|likely|hypothesis|estimate)\b', v) else 'approximate' if re.search(A, v) else 'exact'
+    return o
+def drawn(L):
+    import docid
+    for x in L.values(): x['model'] = []; x['drawn_as'] = []
+    SIZE = ('w', 'd', 'h', 'w0', 'd0', 'aw', 'ad', 'nw', 'r', 'len')
+    for c in ('carthage', 'carthage2', 'carthage3'):
+        S = json.load(open(R + f'../site/cities/{c}.json', encoding='utf8')); y0, y1 = S['years'][0], S['years'][1] + 1
+        for m in S['landmarks']:
+            a, b = max(y0, m.get('from', y0)), min(y1, m.get('to', y1)); P = []; t = a
+            if a >= b: continue
+            cuts = sorted({a, b, *[y for s in m.get('states', []) for y in (s.get('from', a), s.get('to', b)) if a < y < b]})
+            for p, q in zip(cuts, cuts[1:]):
+                s = next((s for s in m.get('states', []) if s.get('from', a) <= p < s.get('to', b)), {}); st = s.get('state', 'whole'); size = {k: s[k] for k in SIZE if k in s and s[k] != m.get(k)}
+                if st == 'gone': continue
+                if P and P[-1]['state'] == st and P[-1]['to'] == p and P[-1].get('size', {}) == size: P[-1]['to'] = q
+                else: P.append({'from': p, 'to': q, 'state': {'build': 'build', 'ruin': 'ruin', 'changed': 'changed'}.get(st, 'whole'), **({'size': size} if size else {})})
+            for i in m['doc']:
+                L[i]['model'].append(dict(scene=c, shape=m['model'], **({'name': m['name']} if m.get('name') else {}), main=m['doc'][0] == i, lat=round(36.84975 - m['z'] / 110980, 6), lon=round(10.32512 + m['x'] / 89075, 6), front=round((180 - math.degrees(m.get('rot', 0))) % 360, 1), size={k: m[k] for k in SIZE if k in m}, periods=P))
+        for i, how in docid.LINES[c].items(): L[i]['drawn_as'].append(dict(scene=c, how=how))
+    for x in L.values():
+        no = (x['imagined'] or '').startswith('Not drawn'); d = bool(x['model'] or x['drawn_as'])
+        if no and d and 'on its own' not in x['imagined'] and 'as a' not in x['imagined']: errs.append(f"{x['id']}: models.txt says not drawn, but the 3D has it")
+        if not no and not d: errs.append(f"{x['id']}: models.txt says drawn, but the 3D does not have it")
+        if x['imagined'] is None: errs.append(f"{x['id']}: no line in models.txt")
+def yr(y): return f'{-y} BC' if y < 0 else str(y)
 def md(x, L):
-    o = [f"## {x['id']} · {x['names']['ar']}", '', f"{x['names']['en']} · *{x['names']['fr']}* · {KINDS[x['kind']]} · {SURV[x['remains']]}", '']
+    o = [f"## {x['id']} · {x['names']['en']}", '', f"{x['names']['ar']} · *{x['names']['fr']}* · {KINDS[x['kind']]} · {SURV[x['remains']]}", '']
     wn = x.get('wdnames') or {}
-    if wn: o += ['**الأسماء بكل اللغات** ([Wikidata](https://www.wikidata.org/wiki/%s)): ' % x['wikidata'] + '، '.join(f'{v} ({k})' for k, v in wn.items()), '']
-    for m in x.get('morenames', []): o += [f"- **اسم ({m['lang']}):** {m['name']}  ", f"  «{m['quote']}» [{m['page']}]({m['url']})"]
+    if wn: o += ['**Names in all languages** ([Wikidata](https://www.wikidata.org/wiki/%s)): ' % x['wikidata'] + ', '.join(f'{v} ({k})' for k, v in wn.items()), '']
+    for m in x.get('morenames', []): o += [f"- **Name ({m['lang']}):** {m['name']}  ", f"  “{m['quote']}” [{m['page']}]({m['url']})"]
     P = x['place']
-    if not P: o.append(f'- **المكان:** {NOT}')
-    elif 'near' in P: o.append(f"- **المكان:** الإحداثيات نفسها: {NOT}. المصدر بحدده بالنسبة لـ {P['near']} ({L[P['near']]['names']['ar']})")
-    else: o.append(f"- **المكان:** {P['lat']}, {P['lon']} [{P['page']}]({P['url']})")
-    if not x['done']: o += ['', '*بالقائمة. تفاصيله لسا ما انكتبت.*', f"> {x['proof']['quote']} [{x['proof']['page']}]({x['proof']['url']})" if x['proof'] else '', '']; return '\n'.join(o)
+    if not P: o.append(f'- **Place:** {NOT}')
+    elif 'near' in P: o.append(f"- **Place:** no coordinates of its own: {NOT.lower()}. The source puts it by {P['near']} ({L[P['near']]['names']['en']})")
+    else: o.append(f"- **Place:** {P['lat']}, {P['lon']} [{P['page']}]({P['url']})")
     for k, t in FIELDS:
         fs = [f for f in x['facts'] if f['field'] == k]
         if not fs: o.append(f'- **{t}:** {NOT}')
-        for f in fs: o += [f"- **{t}:** {f['value']}  ", f"  «{f['quote']}» [{f['page']}]({f['url']})"]
-    o.append(f"- **بالـ3D:** {x['imagined'] or 'لسا ما انبنى'}"); o.append(''); return '\n'.join(o)
+        for f in fs: o += [f"- **{t}:** {f['value']}" + (f" ({f['precision']})" if f.get('precision') in ('approximate', 'inferred') else '') + '  ', f"  “{f['quote']}” [{f['page']}]({f['url']})"]
+    o.append(f"- **In the 3D, what is imagined:** {x['imagined']}")
+    for m in x['model'][:6]:
+        z = ', '.join(f'{k} {v}' for k, v in m['size'].items())
+        o.append(f"  - {m['scene']}, {m['shape']}: {m['lat']}, {m['lon']}, front to {m['front']}°" + (f', {z}' if z else '') + '; ' + ', '.join(f"{yr(p['from'])} to {yr(p['to'])} {p['state']}" for p in m['periods']))
+    if len(x['model']) > 6: o.append(f"  - and {len(x['model']) - 6} more in carthage.json")
+    for m in x['drawn_as']: o.append(f"  - {m['scene']}: drawn as {m['how']}")
+    o.append(''); return '\n'.join(o)
 if __name__ == '__main__':
     L = load()
+    for x in L.values():
+        t = json.dumps([x['imagined'], [f['value'] for f in x['facts']], x['names']['en']], ensure_ascii=False)
+        if re.search('[\u0600-\u06ff]', t): errs.append(f"{x['id']}: text that is not English")
     if errs: print('\n'.join(errs)); print(len(errs), 'errors'); sys.exit(1)
-    for e, ar, en in ERAS:
+    for e, t, en in ERAS:
         z = [x for x in L.values() if x['id'][0] == e]; d = sum(x['done'] for x in z); print(f'{en:10} {d:3} of {len(z)}')
-    print(f"{'all':10} {sum(x['done'] for x in L.values()):3} of {len(L)}   facts {sum(len(x['facts']) for x in L.values())}")
+    print(f"{'all':10} {sum(x['done'] for x in L.values()):3} of {len(L)}   facts {sum(len(x['facts']) for x in L.values())}   in the 3D {sum(bool(x['model'] or x['drawn_as']) for x in L.values())}")
     if 'count' in sys.argv: sys.exit()
-    json.dump(list(L.values()), open(R + 'carthage.json', 'w', encoding='utf8'), ensure_ascii=False, indent=0)
-    os.makedirs(R + 'doc', exist_ok=True); T = ['# قائمة معالم قرطاج', '', 'مكتوبة من `carthage/data/`. لا تعدّلها باليد.', '', '| العصر | خلص | المجموع |', '|---|---|---|']
-    for e, ar, en in ERAS:
-        z = [x for x in L.values() if x['id'][0] == e]; T.append(f"| {ar} | {sum(x['done'] for x in z)} | {len(z)} |")
-        open(R + f'doc/{en}.md', 'w', encoding='utf8').write(f'# قرطاج: العصر {ar}\n\nالكلام بين «» منسوخ حرفيًا من الصفحة. النص الأصلي من ويكيبيديا، رخصة CC BY-SA 4.0.\n\n' + '\n'.join(md(x, L) for x in z))
-    T += [f"| **الكل** | **{sum(x['done'] for x in L.values())}** | **{len(L)}** |", '']
-    for e, ar, en in ERAS:
-        T += [f'## {ar}', '', '| الرقم | المعلم | النوع | الباقي | المكان | خلص |', '|---|---|---|---|---|---|']
+    json.dump(dict(about=ABOUT, landmarks=list(L.values())), open(R + 'carthage.json', 'w', encoding='utf8'), ensure_ascii=False, indent=0)
+    os.makedirs(R + 'doc', exist_ok=True); T = ["# Carthage: the list of landmarks", '', RULE, '', 'Written from `carthage/data/` by `carthage/tools/build.py`. Do not edit by hand.', '', '| Age | Done | Total |', '|---|---|---|']
+    for e, t, en in ERAS:
+        z = [x for x in L.values() if x['id'][0] == e]; T.append(f"| [{t}](doc/{en}.md) | {sum(x['done'] for x in z)} | {len(z)} |")
+        open(R + f'doc/{en}.md', 'w', encoding='utf8').write(f'# Carthage: {t}\n\n{RULE}\n\nThe words in “ ” are copied from the page, in its own language. Text from Wikipedia is under CC BY-SA 4.0.\n\n' + '\n'.join(md(x, L) for x in z))
+    T += [f"| **All** | **{sum(x['done'] for x in L.values())}** | **{len(L)}** |", '']
+    for e, t, en in ERAS:
+        T += [f'## {t}', '', '| Id | Landmark | Kind | Left today | Place | In the 3D |', '|---|---|---|---|---|---|']
         for x in L.values():
             if x['id'][0] != e: continue
-            P = x['place']; T.append(f"| {x['id']} | {x['names']['ar']} · {x['names']['en']} | {KINDS[x['kind']]} | {SURV[x['remains']]} | {NOT if not P else ('عند ' + P['near'] if 'near' in P else '%.5f, %.5f' % (P['lat'], P['lon']))} | {'✓' if x['done'] else ''} |")
+            P = x['place']; T.append(f"| {x['id']} | {x['names']['en']} | {KINDS[x['kind']]} | {SURV[x['remains']]} | {NOT if not P else ('by ' + P['near'] if 'near' in P else '%.5f, %.5f' % (P['lat'], P['lon']))} | {'yes' if x['model'] or x['drawn_as'] else 'no'} |")
         T.append('')
     open(R + 'LIST.md', 'w', encoding='utf8').write('\n'.join(T))

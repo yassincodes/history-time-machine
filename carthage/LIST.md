@@ -1,236 +1,238 @@
-# قائمة معالم قرطاج
+# Carthage: the list of landmarks
 
-مكتوبة من `carthage/data/`. لا تعدّلها باليد.
+> **This document is the standard.** Whoever builds or changes something in Carthage starts here. A fact changes in the document first, with its source, and only then in the 3D.
 
-| العصر | خلص | المجموع |
+Written from `carthage/data/` by `carthage/tools/build.py`. Do not edit by hand.
+
+| Age | Done | Total |
 |---|---|---|
-| البونيقي | 64 | 64 |
-| الروماني | 67 | 67 |
-| المسيحي والوندالي والبيزنطي | 28 | 28 |
-| الإسلامي حتى 1881 | 14 | 14 |
-| الحديث | 26 | 26 |
-| **الكل** | **199** | **199** |
+| [Punic](doc/punic.md) | 64 | 64 |
+| [Roman](doc/roman.md) | 67 | 67 |
+| [Christian, Vandal and Byzantine](doc/christian.md) | 28 | 28 |
+| [Islamic, to 1881](doc/islamic.md) | 14 | 14 |
+| [Modern](doc/modern.md) | 26 | 26 |
+| **All** | **199** | **199** |
 
-## البونيقي
+## Punic
 
-| الرقم | المعلم | النوع | الباقي | المكان | خلص |
+| Id | Landmark | Kind | Left today | Place | In the 3D |
 |---|---|---|---|---|---|
-| P01 | النواة الأولى للمدينة الفينيقية · First Phoenician settlement | حي | مش معروف | دوّرت وما لقيت | ✓ |
-| P02 | أسوار قرطاج البونيقية · City walls of Punic Carthage | سور | باقي جزء | دوّرت وما لقيت | ✓ |
-| P03 | السور الثلاثي على البرزخ · Triple wall of the isthmus | سور | مش معروف | دوّرت وما لقيت | ✓ |
-| P04 | السور البحري (حي ماغون) · Sea wall (Magon rampart) | سور | باقي جزء | عند P32 | ✓ |
-| P05 | سور قلعة بيرصا · Wall of the Byrsa citadel | سور | راح | عند P06 | ✓ |
-| P06 | تل وقلعة بيرصا · Byrsa hill and citadel | حي | باقي جزء | 36.85222, 10.32389 | ✓ |
-| P07 | الباب البحري (حي ماغون) · Sea gate (Magon quarter) | باب | باقي جزء | عند P32 | ✓ |
-| P08 | «الباب الجديد» في النقش البونيقي · "New Gate" of the Punic inscription | باب | مش معروف | دوّرت وما لقيت | ✓ |
-| P09 | الباب الذي أخذه سكيبيو سنة 147 ق.م · Gate taken by Scipio in 147 BC (Megara side) | باب | راح | دوّرت وما لقيت | ✓ |
-| P10 | باب صغير أخذه مانكينوس · Sally port taken by Mancinus | باب | راح | دوّرت وما لقيت | ✓ |
-| P11 | الميناء الحربي الدائري · Military harbour (circular cothon) | ميناء | باقي جزء | 36.84581, 10.32615 | ✓ |
-| P12 | جزيرة الأميرالية · Admiralty island | ميناء | باقي جزء | 36.84502, 10.32551 | ✓ |
-| P13 | برج أمير البحر · Admiral's pavilion (navarch's tower) | ميناء | راح | عند P12 | ✓ |
-| P14 | أحواض السفن الحربية المسقوفة · Ship sheds | ميناء | باقي جزء | عند P11 | ✓ |
-| P15 | الميناء التجاري المستطيل · Commercial harbour (rectangular) | ميناء | باقي جزء | 36.84161, 10.32496 | ✓ |
-| P16 | مدخل الميناء بسلاسل الحديد · Harbour entrance with iron chains | ميناء | راح | 36.83730, 10.32360 | ✓ |
-| P17 | رباعي فالب (رصيف التفريغ) · Falbe's quadrilateral (choma) | ميناء | مش معروف | عند P15 | ✓ |
-| P18 | القناة القديمة قبل الموانئ · Early channel through the harbour area | ميناء | مش معروف | عند P15 | ✓ |
-| P19 | المخرج الجديد للميناء سنة 147 ق.م · New outlet cut in 147 BC | ميناء | راح | عند P11 | ✓ |
-| P20 | أول ميناء للمدينة (مكانه مجهول) · First harbour of the city (place unknown) | ميناء | راح | دوّرت وما لقيت | ✓ |
-| P21 | رباعي روكفوي · Roquefeuil's quadrilateral | ميناء | مش معروف | عند R22 | ✓ |
-| P22 | الساحة العامة (الأغورا) · Agora (main square) | ساحة | راح | دوّرت وما لقيت | ✓ |
-| P23 | مجلس الشيوخ · Senate house | مبنى عام | راح | عند P22 | ✓ |
-| P24 | معبد أشمون · Temple of Eshmun | معبد | راح | عند P06 | ✓ |
-| P25 | درج الستين درجة · Stairway of sixty steps | معبد | راح | عند P24 | ✓ |
-| P26 | معبد أبولو قرب الساحة · Temple of Apollo (by the agora) | معبد | راح | عند P22 | ✓ |
-| P27 | معبد تانيت على منحدر بيرصا الصغرى · Temple of Tanit on the lesser Byrsa | معبد | راح | دوّرت وما لقيت | ✓ |
-| P28 | معبد ديميتر وكوري · Temple of Demeter and Kore | معبد | راح | دوّرت وما لقيت | ✓ |
-| P29 | معبد كارتون الصغير في صلامبو · Carton chapel in Salammbô | معبد | مش معروف | دوّرت وما لقيت | ✓ |
-| P30 | توفة صلامبو · Tophet of Salammbô | توفة | باقي جزء | 36.84125, 10.32266 | ✓ |
-| P31 | معبد سنتاس الصغير · Cintas chapel | توفة | مش معروف | عند P30 | ✓ |
-| P32 | حي ماغون · Magon quarter | حي | باقي جزء | 36.85128, 10.33115 | ✓ |
-| P33 | حي حنبعل على منحدر بيرصا · Hannibal quarter (Byrsa slope) | حي | باقي جزء | 36.85235, 10.32397 | ✓ |
-| P34 | حي ديدون (عليسة) · Dido quarter | حي | باقي جزء | 36.85074, 10.32864 | ✓ |
-| P35 | بئر مسعودة · Bir Messaouda | حي | باقي جزء | 36.84930, 10.32830 | ✓ |
-| P36 | ميغارا، ضاحية البساتين · Megara, the garden suburb | حي | راح | دوّرت وما لقيت | ✓ |
-| P37 | بيت الأعمدة في حي ماغون · Peristyle villa of the Magon quarter | بيت | باقي جزء | عند P32 | ✓ |
-| P38 | بيت المربع 4ج في حي حنبعل · House in block 4c, Hannibal quarter | بيت | باقي جزء | عند P33 | ✓ |
-| P39 | الشوارع الثلاثة من الساحة إلى بيرصا · Three avenues from the agora to Byrsa | شارع | راح | دوّرت وما لقيت | ✓ |
-| P40 | شارع التسعة أمتار إلى الباب البحري · Nine-metre street to the sea gate | شارع | باقي جزء | عند P32 | ✓ |
-| P41 | الشارع المذكور في نقش «الباب الجديد» · Street of the "New Gate" inscription | شارع | مش معروف | دوّرت وما لقيت | ✓ |
-| P42 | ورش المعادن · Metal workshops | ورشة | باقي جزء | دوّرت وما لقيت | ✓ |
-| P43 | أفران الفخار · Potters' kilns | ورشة | مش معروف | دوّرت وما لقيت | ✓ |
-| P44 | ورشة القصّار (تجهيز الصوف) · Fuller's shop | ورشة | مش معروف | دوّرت وما لقيت | ✓ |
-| P45 | ورش صبغ الأرجوان · Purple-dye works | ورشة | مش معروف | دوّرت وما لقيت | ✓ |
-| P46 | منشأة النبع البونيقية (ألف جرّة) · Punic spring under the Thousand Amphorae | ماء | مش معروف | عند R40 | ✓ |
-| P47 | صهاريج البيوت · House cisterns | ماء | باقي جزء | عند P33 | ✓ |
-| P48 | مقبرة بيرصا · Cemetery of Byrsa | مقبرة | باقي جزء | عند P06 | ✓ |
-| P49 | قبر شاب بيرصا (أريش) · Tomb of the Young Man of Byrsa | مقبرة | باقي جزء | عند P06 | ✓ |
-| P50 | مقابر الموتى الجماعية (146 ق.م) · Mass graves of 146 BC | مقبرة | راح | عند P06 | ✓ |
-| P51 | مقبرة تل جونو · Cemetery of Juno hill | مقبرة | مش معروف | عند R31 | ✓ |
-| P52 | مقبرة درمش · Cemetery of Dermech | مقبرة | باقي جزء | عند R22 | ✓ |
-| P53 | مقبرة دويمس · Cemetery of Douimès | مقبرة | مش معروف | دوّرت وما لقيت | ✓ |
-| P54 | مقبرة تل المسرح · Cemetery of the theatre hill | مقبرة | مش معروف | عند R20 | ✓ |
-| P55 | مقبرة تل الأوديون · Cemetery of the Odeon hill | مقبرة | باقي جزء | عند R21 | ✓ |
-| P56 | مقبرة الكهنة (سانت مونيك) · Cemetery of the Rabs (Sainte-Monique) | مقبرة | راح | دوّرت وما لقيت | ✓ |
-| P57 | مقبرة أرض الخرائب · Cemetery of Ard el-Khéraïb | مقبرة | مش معروف | دوّرت وما لقيت | ✓ |
-| P58 | مقبرة أرض المرالي · Cemetery of Ard el-Mourali | مقبرة | مش معروف | دوّرت وما لقيت | ✓ |
-| P59 | قبر يدعملك · Tomb of Yada'milk | مقبرة | مش معروف | دوّرت وما لقيت | ✓ |
-| P60 | سور حصار سكيبيو على البرزخ · Scipio's siege wall across the isthmus | حصار | راح | دوّرت وما لقيت | ✓ |
-| P61 | رصيف سكيبيو لسد الميناء · Scipio's mole | حصار | راح | عند P16 | ✓ |
-| P62 | الجدار الروماني على الرصيف · Roman brick wall on the quay | حصار | راح | عند P17 | ✓ |
-| P63 | معسكرات الحصار الرومانية · Roman siege camps of 149-146 BC | حصار | راح | دوّرت وما لقيت | ✓ |
-| P64 | مسرح مذكور في المدينة البونيقية · Theatre mentioned in the Punic city | مبنى عام | مش معروف | دوّرت وما لقيت | ✓ |
+| P01 | First Phoenician settlement | quarter | not known | Looked and did not find | yes |
+| P02 | City walls of Punic Carthage | wall | partly there | Looked and did not find | yes |
+| P03 | Triple wall of the isthmus | wall | not known | Looked and did not find | yes |
+| P04 | Sea wall (Magon rampart) | wall | partly there | by P32 | yes |
+| P05 | Wall of the Byrsa citadel | wall | gone | by P06 | yes |
+| P06 | Byrsa hill and citadel | quarter | partly there | 36.85222, 10.32389 | yes |
+| P07 | Sea gate (Magon quarter) | gate | partly there | by P32 | yes |
+| P08 | "New Gate" of the Punic inscription | gate | not known | Looked and did not find | no |
+| P09 | Gate taken by Scipio in 147 BC (Megara side) | gate | gone | Looked and did not find | no |
+| P10 | Sally port taken by Mancinus | gate | gone | Looked and did not find | no |
+| P11 | Military harbour (circular cothon) | port | partly there | 36.84581, 10.32615 | yes |
+| P12 | Admiralty island | port | partly there | 36.84502, 10.32551 | yes |
+| P13 | Admiral's pavilion (navarch's tower) | port | gone | by P12 | yes |
+| P14 | Ship sheds | port | partly there | by P11 | yes |
+| P15 | Commercial harbour (rectangular) | port | partly there | 36.84161, 10.32496 | yes |
+| P16 | Harbour entrance with iron chains | port | gone | 36.83730, 10.32360 | yes |
+| P17 | Falbe's quadrilateral (choma) | port | not known | by P15 | yes |
+| P18 | Early channel through the harbour area | port | not known | by P15 | yes |
+| P19 | New outlet cut in 147 BC | port | gone | by P11 | yes |
+| P20 | First harbour of the city (place unknown) | port | gone | Looked and did not find | no |
+| P21 | Roquefeuil's quadrilateral | port | not known | by R22 | no |
+| P22 | Agora (main square) | square | gone | Looked and did not find | yes |
+| P23 | Senate house | civic | gone | by P22 | yes |
+| P24 | Temple of Eshmun | temple | gone | by P06 | yes |
+| P25 | Stairway of sixty steps | temple | gone | by P24 | yes |
+| P26 | Temple of Apollo (by the agora) | temple | gone | by P22 | yes |
+| P27 | Temple of Tanit on the lesser Byrsa | temple | gone | Looked and did not find | yes |
+| P28 | Temple of Demeter and Kore | temple | gone | Looked and did not find | no |
+| P29 | Carton chapel in Salammbô | temple | not known | Looked and did not find | yes |
+| P30 | Tophet of Salammbô | tophet | partly there | 36.84125, 10.32266 | yes |
+| P31 | Cintas chapel | tophet | not known | by P30 | no |
+| P32 | Magon quarter | quarter | partly there | 36.85128, 10.33115 | yes |
+| P33 | Hannibal quarter (Byrsa slope) | quarter | partly there | 36.85235, 10.32397 | yes |
+| P34 | Dido quarter | quarter | partly there | 36.85074, 10.32864 | yes |
+| P35 | Bir Messaouda | quarter | partly there | 36.84930, 10.32830 | yes |
+| P36 | Megara, the garden suburb | quarter | gone | Looked and did not find | yes |
+| P37 | Peristyle villa of the Magon quarter | house | partly there | by P32 | yes |
+| P38 | House in block 4c, Hannibal quarter | house | partly there | by P33 | yes |
+| P39 | Three avenues from the agora to Byrsa | street | gone | Looked and did not find | yes |
+| P40 | Nine-metre street to the sea gate | street | partly there | by P32 | yes |
+| P41 | Street of the "New Gate" inscription | street | not known | Looked and did not find | yes |
+| P42 | Metal workshops | workshop | partly there | Looked and did not find | yes |
+| P43 | Potters' kilns | workshop | not known | Looked and did not find | yes |
+| P44 | Fuller's shop | workshop | not known | Looked and did not find | yes |
+| P45 | Purple-dye works | workshop | not known | Looked and did not find | yes |
+| P46 | Punic spring under the Thousand Amphorae | water | not known | by R40 | yes |
+| P47 | House cisterns | water | partly there | by P33 | no |
+| P48 | Cemetery of Byrsa | cemetery | partly there | by P06 | yes |
+| P49 | Tomb of the Young Man of Byrsa | cemetery | partly there | by P06 | yes |
+| P50 | Mass graves of 146 BC | cemetery | gone | by P06 | no |
+| P51 | Cemetery of Juno hill | cemetery | not known | by R31 | yes |
+| P52 | Cemetery of Dermech | cemetery | partly there | by R22 | yes |
+| P53 | Cemetery of Douimès | cemetery | not known | Looked and did not find | yes |
+| P54 | Cemetery of the theatre hill | cemetery | not known | by R20 | yes |
+| P55 | Cemetery of the Odeon hill | cemetery | partly there | by R21 | yes |
+| P56 | Cemetery of the Rabs (Sainte-Monique) | cemetery | gone | Looked and did not find | yes |
+| P57 | Cemetery of Ard el-Khéraïb | cemetery | not known | Looked and did not find | yes |
+| P58 | Cemetery of Ard el-Mourali | cemetery | not known | Looked and did not find | yes |
+| P59 | Tomb of Yada'milk | cemetery | not known | Looked and did not find | no |
+| P60 | Scipio's siege wall across the isthmus | siege | gone | Looked and did not find | yes |
+| P61 | Scipio's mole | siege | gone | by P16 | yes |
+| P62 | Roman brick wall on the quay | siege | gone | by P17 | yes |
+| P63 | Roman siege camps of 149-146 BC | siege | gone | Looked and did not find | yes |
+| P64 | Theatre mentioned in the Punic city | civic | not known | Looked and did not find | no |
 
-## الروماني
+## Roman
 
-| الرقم | المعلم | النوع | الباقي | المكان | خلص |
+| Id | Landmark | Kind | Left today | Place | In the 3D |
 |---|---|---|---|---|---|
-| R01 | مستعمرة يونونيا (غايوس غراكوس) · Colony Junonia of Gaius Gracchus | حي | راح | دوّرت وما لقيت | ✓ |
-| R02 | شبكة شوارع المدينة الرومانية · Street grid of the Roman colony | شارع | باقي جزء | عند P06 | ✓ |
-| R03 | منصة بيرصا الرومانية المسوّاة · Levelled platform of Byrsa | ساحة | باقي جزء | عند P06 | ✓ |
-| R04 | الفوروم على بيرصا (الساحة الأولى) · Forum on Byrsa (first square) | ساحة | باقي جزء | عند P06 | ✓ |
-| R05 | الساحة الثانية على بيرصا · Second square on Byrsa | ساحة | راح | عند P06 | ✓ |
-| R06 | المعبد الكبير على الفوروم (الكابيتول) · Great temple of the forum (Capitol) | معبد | راح | عند R04 | ✓ |
-| R07 | البازيليكا القضائية · Judicial basilica | مبنى عام | باقي جزء | عند R04 | ✓ |
-| R08 | المكتبة على بيرصا · Library on Byrsa | مبنى عام | راح | عند R05 | ✓ |
-| R09 | البناء الغربي 65×22 مترًا · Building 65 by 22 metres, west side | مبنى عام | راح | عند R05 | ✓ |
-| R10 | قاعة مجلس المدينة (الكوريا) · Curia | مبنى عام | راح | عند R04 | ✓ |
-| R11 | دار السجلات (التابولاريوم) · Tabularium (archive) | مبنى عام | راح | عند R04 | ✓ |
-| R12 | قصر البروقنصل · Palace of the proconsul | قصر | باقي جزء | عند P06 | ✓ |
-| R13 | حنيّات بوليه (جدار السند) · Beulé's apses (retaining wall) | سور | باقي جزء | عند P06 | ✓ |
-| R14 | جدار الجرار في بيرصا · Amphora wall of Byrsa | سور | مش معروف | عند P06 | ✓ |
-| R15 | درجا المنصة · Two stairways up to the platform | شارع | راح | عند R03 | ✓ |
-| R16 | معبد آل أغسطس · Temple of the Gens Augusta | معبد | راح | عند P06 | ✓ |
-| R17 | مذبح آل أغسطس · Altar of the Gens Augusta | معبد | باقي | عند R16 | ✓ |
-| R18 | معبد الوئام (كونكورديا) · Temple of Concord | معبد | راح | عند P06 | ✓ |
-| R19 | معبد كيبيلي (المترون) · Metroon, temple of Cybele | معبد | راح | عند P06 | ✓ |
-| R20 | المسرح الروماني · Theatre | مسرح | باقي جزء | 36.85776, 10.32948 | ✓ |
-| R21 | الأوديون · Odeon | مسرح | باقي جزء | 36.85881, 10.33051 | ✓ |
-| R22 | حمامات أنطونيوس · Antonine Baths | حمّام | باقي جزء | 36.85430, 10.33510 | ✓ |
-| R23 | حمامات غارغيليوس · Baths of Gargilius | حمّام | مش معروف | عند R31 | ✓ |
-| R24 | المدرّج (الأمفيثياتر) · Amphitheatre | مسرح | باقي جزء | 36.85611, 10.31497 | ✓ |
-| R25 | مدرّج المعسكر (مكانه مجهول) · Camp amphitheatre (place unknown) | مسرح | راح | دوّرت وما لقيت | ✓ |
-| R26 | السيرك (ميدان العربات) · Circus | سيرك | باقي جزء | 36.85080, 10.31370 | ✓ |
-| R27 | صهاريج المعلقة · La Malga cisterns | ماء | باقي | 36.85931, 10.31891 | ✓ |
-| R28 | صهاريج برج الجديد · Bordj Djedid cisterns | ماء | مش معروف | دوّرت وما لقيت | ✓ |
-| R29 | «أحواض أميلكار» · "Basins of Hamilcar" | ماء | مش معروف | دوّرت وما لقيت | ✓ |
-| R30 | قناة زغوان (الحنايا) · Zaghouan aqueduct | قناة | باقي جزء | 36.86197, 10.25015 | ✓ |
-| R31 | مبنى الأعمدة · Building with columns | مبنى عام | باقي جزء | 36.85651, 10.32535 | ✓ |
-| R32 | المبنى الدائري · Circular monument | مبنى عام | باقي جزء | 36.85757, 10.32799 | ✓ |
-| R33 | بيت الخيول · House of the Horses | بيت | باقي جزء | عند R31 | ✓ |
-| R34 | بيت القفص (الطيور) · Villa of the Aviary | بيت | باقي جزء | 36.85792, 10.33139 | ✓ |
-| R35 | بيت الرواق المقبو · House of the Cryptoporticus | بيت | باقي جزء | 36.85723, 10.33155 | ✓ |
-| R36 | حي البيوت الرومانية · Roman villas quarter | حي | باقي جزء | 36.85740, 10.33166 | ✓ |
-| R37 | بيت صيد الخنزير · House of the Boar Hunt | بيت | باقي جزء | 36.85590, 10.32800 | ✓ |
-| R38 | بيت سباق العربات · House of the Chariot Race | بيت | باقي جزء | 36.85550, 10.32720 | ✓ |
-| R39 | أرض البيت الروماني · Land of the Roman house | بيت | باقي جزء | 36.85420, 10.32690 | ✓ |
-| R40 | نافورة الألف جرّة · Fountain of the Thousand Amphorae | ماء | باقي جزء | عند M02 | ✓ |
-| R41 | بيوت أميلكار الرومانية · Roman houses of Amilcar | بيت | باقي جزء | 36.85860, 10.33920 | ✓ |
-| R42 | بيت سكوربيانوس سائق العربات · Villa of the charioteer Scorpianus | بيت | مش معروف | عند R27 | ✓ |
-| R43 | بيت السيد يوليوس · House of the Lord Julius | بيت | مش معروف | دوّرت وما لقيت | ✓ |
-| R44 | بيت تتويج أريادني · House of the crowning of Ariadne | بيت | راح | عند R19 | ✓ |
-| R45 | قبة بنت الراي · Kobba Bent el Rey | بيت | باقي | عند M10 | ✓ |
-| R46 | معبد سيرابيس · Serapeum | معبد | راح | دوّرت وما لقيت | ✓ |
-| R47 | معبد إيزيس · Iseum, temple of Isis | معبد | راح | دوّرت وما لقيت | ✓ |
-| R48 | معبد يونو كايلستيس (السماوية) · Temple of Juno Caelestis | معبد | راح | دوّرت وما لقيت | ✓ |
-| R49 | معبد ساتورن · Temple of Saturn | معبد | راح | عند P30 | ✓ |
-| R50 | معبد سيريس · Temple of Ceres | معبد | راح | دوّرت وما لقيت | ✓ |
-| R51 | معبد أسكولابيوس · Temple of Aesculapius | معبد | راح | دوّرت وما لقيت | ✓ |
-| R52 | الدرج الكبير على برج الجديد · Monumental stairway of Bordj Djedid | شارع | راح | دوّرت وما لقيت | ✓ |
-| R53 | ساحة الميناء الدائري الرومانية · Round-harbour square with portico | ساحة | باقي جزء | عند P12 | ✓ |
-| R54 | معبد ساحة الجزيرة · Temple on the island square | معبد | مش معروف | عند P12 | ✓ |
-| R55 | المبنى المثمّن على الجزيرة · Octagonal building on the island | مبنى عام | مش معروف | عند P12 | ✓ |
-| R56 | الميناء التجاري الروماني · Roman commercial harbour | ميناء | باقي جزء | عند P15 | ✓ |
-| R57 | مقبرة الموظفين (الأوفيسياليس) · Cemetery of the officials | مقبرة | مش معروف | عند R27 | ✓ |
-| R58 | أضرحة الجص المنقوش · Stucco mausoleums | مقبرة | باقي | عند R57 | ✓ |
-| R59 | المقبرة الوثنية تحت بازيليكا ماجوروم · Pagan cemetery under Basilica Majorum | مقبرة | مش معروف | عند B03 | ✓ |
-| R60 | مدفن الجرار تحت داموس الكريطة · Columbarium under Damous El Karita | مقبرة | مش معروف | عند B01 | ✓ |
-| R61 | مخازن وأفران فوق التوفة · Warehouses and kilns over the tophet | ورشة | باقي جزء | عند P30 | ✓ |
-| R62 | حي إيزيس · Vicus of Isis | حي | راح | عند R46 | ✓ |
-| R63 | حي المعسكرات · Vicus Castrorum | حي | مش معروف | دوّرت وما لقيت | ✓ |
-| R64 | سور ثيودوسيوس · Theodosian wall | سور | مش معروف | دوّرت وما لقيت | ✓ |
-| R65 | المقبرة اليهودية في قمرت · Jewish cemetery of Gammarth | مقبرة | مش معروف | 36.89780, 10.31220 | ✓ |
-| R66 | صهاريج تحت الأوديون · Collective cisterns under the Odeon | ماء | مش معروف | عند R21 | ✓ |
-| R67 | أرض المبزع · El Mbazaa field | حي | باقي جزء | 36.85600, 10.32980 | ✓ |
+| R01 | Colony Junonia of Gaius Gracchus | quarter | gone | Looked and did not find | no |
+| R02 | Street grid of the Roman colony | street | partly there | by P06 | yes |
+| R03 | Levelled platform of Byrsa | square | partly there | by P06 | yes |
+| R04 | Forum on Byrsa (first square) | square | partly there | by P06 | yes |
+| R05 | Second square on Byrsa | square | gone | by P06 | yes |
+| R06 | Great temple of the forum (Capitol) | temple | gone | by R04 | yes |
+| R07 | Judicial basilica | civic | partly there | by R04 | yes |
+| R08 | Library on Byrsa | civic | gone | by R05 | yes |
+| R09 | Building 65 by 22 metres, west side | civic | gone | by R05 | yes |
+| R10 | Curia | civic | gone | by R04 | yes |
+| R11 | Tabularium (archive) | civic | gone | by R04 | yes |
+| R12 | Palace of the proconsul | palace | partly there | by P06 | no |
+| R13 | Beulé's apses (retaining wall) | wall | partly there | by P06 | yes |
+| R14 | Amphora wall of Byrsa | wall | not known | by P06 | no |
+| R15 | Two stairways up to the platform | street | gone | by R03 | yes |
+| R16 | Temple of the Gens Augusta | temple | gone | by P06 | yes |
+| R17 | Altar of the Gens Augusta | temple | still there | by R16 | yes |
+| R18 | Temple of Concord | temple | gone | by P06 | no |
+| R19 | Metroon, temple of Cybele | temple | gone | by P06 | yes |
+| R20 | Theatre | theatre | partly there | 36.85776, 10.32948 | yes |
+| R21 | Odeon | theatre | partly there | 36.85881, 10.33051 | yes |
+| R22 | Antonine Baths | bath | partly there | 36.85430, 10.33510 | yes |
+| R23 | Baths of Gargilius | bath | not known | by R31 | no |
+| R24 | Amphitheatre | theatre | partly there | 36.85611, 10.31497 | yes |
+| R25 | Camp amphitheatre (place unknown) | theatre | gone | Looked and did not find | no |
+| R26 | Circus | circus | partly there | 36.85080, 10.31370 | yes |
+| R27 | La Malga cisterns | water | still there | 36.85931, 10.31891 | yes |
+| R28 | Bordj Djedid cisterns | water | not known | Looked and did not find | yes |
+| R29 | "Basins of Hamilcar" | water | not known | Looked and did not find | no |
+| R30 | Zaghouan aqueduct | aqueduct | partly there | 36.86197, 10.25015 | yes |
+| R31 | Building with columns | civic | partly there | 36.85651, 10.32535 | yes |
+| R32 | Circular monument | civic | partly there | 36.85757, 10.32799 | yes |
+| R33 | House of the Horses | house | partly there | by R31 | yes |
+| R34 | Villa of the Aviary | house | partly there | 36.85792, 10.33139 | yes |
+| R35 | House of the Cryptoporticus | house | partly there | 36.85723, 10.33155 | yes |
+| R36 | Roman villas quarter | quarter | partly there | 36.85740, 10.33166 | yes |
+| R37 | House of the Boar Hunt | house | partly there | 36.85590, 10.32800 | yes |
+| R38 | House of the Chariot Race | house | partly there | 36.85550, 10.32720 | yes |
+| R39 | Land of the Roman house | house | partly there | 36.85420, 10.32690 | yes |
+| R40 | Fountain of the Thousand Amphorae | water | partly there | by M02 | yes |
+| R41 | Roman houses of Amilcar | house | partly there | 36.85860, 10.33920 | yes |
+| R42 | Villa of the charioteer Scorpianus | house | not known | by R27 | yes |
+| R43 | House of the Lord Julius | house | not known | Looked and did not find | no |
+| R44 | House of the crowning of Ariadne | house | gone | by R19 | no |
+| R45 | Kobba Bent el Rey | house | still there | by M10 | no |
+| R46 | Serapeum | temple | gone | Looked and did not find | yes |
+| R47 | Iseum, temple of Isis | temple | gone | Looked and did not find | no |
+| R48 | Temple of Juno Caelestis | temple | gone | Looked and did not find | yes |
+| R49 | Temple of Saturn | temple | gone | by P30 | yes |
+| R50 | Temple of Ceres | temple | gone | Looked and did not find | no |
+| R51 | Temple of Aesculapius | temple | gone | Looked and did not find | no |
+| R52 | Monumental stairway of Bordj Djedid | street | gone | Looked and did not find | no |
+| R53 | Round-harbour square with portico | square | partly there | by P12 | yes |
+| R54 | Temple on the island square | temple | not known | by P12 | yes |
+| R55 | Octagonal building on the island | civic | not known | by P12 | yes |
+| R56 | Roman commercial harbour | port | partly there | by P15 | yes |
+| R57 | Cemetery of the officials | cemetery | not known | by R27 | yes |
+| R58 | Stucco mausoleums | cemetery | still there | by R57 | yes |
+| R59 | Pagan cemetery under Basilica Majorum | cemetery | not known | by B03 | no |
+| R60 | Columbarium under Damous El Karita | cemetery | not known | by B01 | yes |
+| R61 | Warehouses and kilns over the tophet | workshop | partly there | by P30 | yes |
+| R62 | Vicus of Isis | quarter | gone | by R46 | yes |
+| R63 | Vicus Castrorum | quarter | not known | Looked and did not find | no |
+| R64 | Theodosian wall | wall | not known | Looked and did not find | yes |
+| R65 | Jewish cemetery of Gammarth | cemetery | not known | 36.89780, 10.31220 | no |
+| R66 | Collective cisterns under the Odeon | water | not known | by R21 | no |
+| R67 | El Mbazaa field | quarter | partly there | 36.85600, 10.32980 | yes |
 
-## المسيحي والوندالي والبيزنطي
+## Christian, Vandal and Byzantine
 
-| الرقم | المعلم | النوع | الباقي | المكان | خلص |
+| Id | Landmark | Kind | Left today | Place | In the 3D |
 |---|---|---|---|---|---|
-| B01 | بازيليكا داموس الكريطة · Damous El Karita basilica | كنيسة | باقي جزء | 36.86155, 10.33103 | ✓ |
-| B02 | القاعة المستديرة في داموس الكريطة · Rotunda of Damous El Karita | كنيسة | باقي جزء | 36.86084, 10.33002 | ✓ |
-| B03 | بازيليكا ماجوروم (مسيدفة) · Basilica Majorum (Mcidfa) | كنيسة | باقي جزء | 36.86774, 10.33305 | ✓ |
-| B04 | مزار الشهداء في ماجوروم · Confession of the martyrs, Majorum | كنيسة | باقي | عند B03 | ✓ |
-| B05 | الكنيسة الثانية في داموس الكريطة · Second church of Damous El Karita | كنيسة | باقي جزء | عند B01 | ✓ |
-| B06 | المصلى الثلاثي في داموس الكريطة · Trefoil chapel of Damous El Karita | كنيسة | باقي جزء | عند B01 | ✓ |
-| B07 | قاعة المجامع (السكريتاريوم) · Secretarium of Damous El Karita | كنيسة | باقي جزء | عند B01 | ✓ |
-| B08 | بازيليكا القديس قبريانوس · Basilica of Saint Cyprian | كنيسة | باقي جزء | 36.86388, 10.33754 | ✓ |
-| B09 | بازيليكا درمش الأولى (دويمس) · Dermech I basilica (Douimès) | كنيسة | باقي جزء | 36.85502, 10.33219 | ✓ |
-| B10 | معمودية ومصلى درمش الأولى · Dermech I baptistery and chapel | كنيسة | باقي جزء | عند B09 | ✓ |
-| B11 | بازيليكا درمش الثانية · Dermech II basilica | كنيسة | باقي جزء | عند B09 | ✓ |
-| B12 | بازيليكا درمش الثالثة · Dermech III basilica | كنيسة | باقي جزء | عند R22 | ✓ |
-| B13 | بازيليكا قرطاجنة (درمش البيزنطية) · Carthagenna basilica | كنيسة | باقي جزء | 36.84865, 10.32527 | ✓ |
-| B14 | كنيسة الأعمدة من أواخر القرن الرابع · Columned church of the late 4th century | كنيسة | باقي جزء | عند B13 | ✓ |
-| B15 | بيت سائقي العربات اليونان · House of the Greek Charioteers | بيت | باقي جزء | عند B13 | ✓ |
-| B16 | مصلى أستيريوس · Asterius chapel | كنيسة | باقي جزء | 36.85454, 10.33255 | ✓ |
-| B17 | مصلى ريدمبتوس · Redemptus chapel | كنيسة | باقي جزء | عند R22 | ✓ |
-| B18 | دير القديس إسطفانوس · Monastery of Saint Stephen | كنيسة | راح | عند B09 | ✓ |
-| B19 | بازيليكا بئر الكنيسية · Bir el Knissia basilica | كنيسة | باقي جزء | 36.84360, 10.31930 | ✓ |
-| B20 | بازيليكا بئر فتوحة · Bir Ftouha basilica | كنيسة | مش معروف | دوّرت وما لقيت | ✓ |
-| B21 | بازيليكا ريستيتوتا (الكاتدرائية، مكانها مجهول) · Basilica Perpetua Restituta (cathedral, place unknown) | كنيسة | راح | دوّرت وما لقيت | ✓ |
-| B22 | بازيليكا نوفاروم (مكانها مجهول) · Basilica Novarum (place unknown) | كنيسة | راح | دوّرت وما لقيت | ✓ |
-| B23 | مبنى ليلة القديسة مونيكا · Building where Saint Monica spent the night | كنيسة | راح | عند B08 | ✓ |
-| B24 | سكن متأخر داخل خرائب المسرح والأوديون · Vandal and late dwellings in theatre and odeon ruins | بيت | مش معروف | عند R20 | ✓ |
-| B25 | قبور متأخرة في السيرك · Late burials in the circus | مقبرة | مش معروف | عند R26 | ✓ |
-| B26 | أعمال الميناء من القرن الرابع إلى السادس · Harbour works of the 4th to 6th centuries | ميناء | مش معروف | عند P11 | ✓ |
-| B27 | بيت لوحة «سيدة قرطاج» · Lady of Carthage house | بيت | مش معروف | دوّرت وما لقيت | ✓ |
-| B28 | المقبرة المسيحية في داموس الكريطة · Christian cemetery of Damous El Karita | كنيسة | باقي جزء | عند B01 | ✓ |
+| B01 | Damous El Karita basilica | church | partly there | 36.86155, 10.33103 | yes |
+| B02 | Rotunda of Damous El Karita | church | partly there | 36.86084, 10.33002 | yes |
+| B03 | Basilica Majorum (Mcidfa) | church | partly there | 36.86774, 10.33305 | no |
+| B04 | Confession of the martyrs, Majorum | church | still there | by B03 | no |
+| B05 | Second church of Damous El Karita | church | partly there | by B01 | yes |
+| B06 | Trefoil chapel of Damous El Karita | church | partly there | by B01 | yes |
+| B07 | Secretarium of Damous El Karita | church | partly there | by B01 | yes |
+| B08 | Basilica of Saint Cyprian | church | partly there | 36.86388, 10.33754 | yes |
+| B09 | Dermech I basilica (Douimès) | church | partly there | 36.85502, 10.33219 | yes |
+| B10 | Dermech I baptistery and chapel | church | partly there | by B09 | yes |
+| B11 | Dermech II basilica | church | partly there | by B09 | yes |
+| B12 | Dermech III basilica | church | partly there | by R22 | yes |
+| B13 | Carthagenna basilica | church | partly there | 36.84865, 10.32527 | yes |
+| B14 | Columned church of the late 4th century | church | partly there | by B13 | yes |
+| B15 | House of the Greek Charioteers | house | partly there | by B13 | yes |
+| B16 | Asterius chapel | church | partly there | 36.85454, 10.33255 | yes |
+| B17 | Redemptus chapel | church | partly there | by R22 | yes |
+| B18 | Monastery of Saint Stephen | church | gone | by B09 | yes |
+| B19 | Bir el Knissia basilica | church | partly there | 36.84360, 10.31930 | yes |
+| B20 | Bir Ftouha basilica | church | not known | Looked and did not find | no |
+| B21 | Basilica Perpetua Restituta (cathedral, place unknown) | church | gone | Looked and did not find | no |
+| B22 | Basilica Novarum (place unknown) | church | gone | Looked and did not find | no |
+| B23 | Building where Saint Monica spent the night | church | gone | by B08 | yes |
+| B24 | Vandal and late dwellings in theatre and odeon ruins | house | not known | by R20 | yes |
+| B25 | Late burials in the circus | cemetery | not known | by R26 | yes |
+| B26 | Harbour works of the 4th to 6th centuries | port | not known | by P11 | yes |
+| B27 | Lady of Carthage house | house | not known | Looked and did not find | yes |
+| B28 | Christian cemetery of Damous El Karita | church | partly there | by B01 | yes |
 
-## الإسلامي حتى 1881
+## Islamic, to 1881
 
-| الرقم | المعلم | النوع | الباقي | المكان | خلص |
+| Id | Landmark | Kind | Left today | Place | In the 3D |
 |---|---|---|---|---|---|
-| I01 | حصن قرطاج (من الأمويين إلى الحفصيين) · Fortress of Carthage (Umayyad to Hafsid) | حصن | راح | دوّرت وما لقيت | ✓ |
-| I02 | السكن في برج الجديد بعد 698 · Settlement of Bordj Djedid after 698 | حي | مش معروف | دوّرت وما لقيت | ✓ |
-| I03 | سكن الناس في صهاريج المعلقة · La Malga reused as homes, stables and barns | ماء | باقي جزء | عند R27 | ✓ |
-| I04 | قرية المعلقة · Village of La Malga | حي | باقي | عند R27 | ✓ |
-| I05 | قرية دوار الشط · Village of Douar Chott | حي | باقي | عند I06 | ✓ |
-| I06 | جامع دوار الشط · Douar El Chott mosque | جامع | باقي | 36.84646, 10.31864 | ✓ |
-| I07 | ترميم القناة الفاطمي والحفصي · Fatimid and Hafsid repair of the aqueduct | قناة | باقي جزء | عند R30 | ✓ |
-| I08 | احتلال الصليبيين ومعسكر لويس التاسع 1270 · Crusader occupation and camp of Louis IX, 1270 | حصار | راح | دوّرت وما لقيت | ✓ |
-| I09 | رباط قرطاج (مفترض) · Ribat of Carthage (supposed) | حصن | مش معروف | عند P06 | ✓ |
-| I10 | حصن من العهد التركي عند القديس قبريانوس · Turkish-period fort at Saint Cyprian | حصن | مش معروف | عند B08 | ✓ |
-| I11 | قصر زروق · Zarrouk palace (royal palace) | قصر | باقي | 36.85202, 10.33243 | ✓ |
-| I12 | قصر مصطفى بن إسماعيل · Palace of Mustapha Ben Ismaïl, Douar Chott | قصر | باقي | عند I05 | ✓ |
-| I13 | كنيسة القديس لويس الصغيرة · Chapel of Saint Louis | كنيسة | راح | 36.85300, 10.32490 | ✓ |
-| I14 | صهاريج ومطامير متأخرة على بيرصا · Late cisterns and silos on Byrsa | مقبرة | راح | عند P06 | ✓ |
+| I01 | Fortress of Carthage (Umayyad to Hafsid) | fort | gone | Looked and did not find | yes |
+| I02 | Settlement of Bordj Djedid after 698 | quarter | not known | Looked and did not find | yes |
+| I03 | La Malga reused as homes, stables and barns | water | partly there | by R27 | yes |
+| I04 | Village of La Malga | quarter | still there | by R27 | yes |
+| I05 | Village of Douar Chott | quarter | still there | by I06 | yes |
+| I06 | Douar El Chott mosque | mosque | still there | 36.84646, 10.31864 | yes |
+| I07 | Fatimid and Hafsid repair of the aqueduct | aqueduct | partly there | by R30 | yes |
+| I08 | Crusader occupation and camp of Louis IX, 1270 | siege | gone | Looked and did not find | yes |
+| I09 | Ribat of Carthage (supposed) | fort | not known | by P06 | no |
+| I10 | Turkish-period fort at Saint Cyprian | fort | not known | by B08 | yes |
+| I11 | Zarrouk palace (royal palace) | palace | still there | 36.85202, 10.33243 | yes |
+| I12 | Palace of Mustapha Ben Ismaïl, Douar Chott | palace | still there | by I05 | yes |
+| I13 | Chapel of Saint Louis | church | gone | 36.85300, 10.32490 | yes |
+| I14 | Late cisterns and silos on Byrsa | cemetery | gone | by P06 | yes |
 
-## الحديث
+## Modern
 
-| الرقم | المعلم | النوع | الباقي | المكان | خلص |
+| Id | Landmark | Kind | Left today | Place | In the 3D |
 |---|---|---|---|---|---|
-| M01 | كاتدرائية القديس لويس (الأكروبوليوم) · Cathedral of Saint Louis (Acropolium) | كنيسة | باقي | 36.85378, 10.32336 | ✓ |
-| M02 | قصر قرطاج الرئاسي · Carthage Palace (presidential) | قصر | باقي | 36.85694, 10.33861 | ✓ |
-| M03 | المتحف الوطني بقرطاج (دير الآباء البيض) · Carthage National Museum (White Fathers' seminary) | متحف | باقي | 36.85314, 10.32440 | ✓ |
-| M04 | المتحف المسيحي المبكر · Paleo-Christian Museum | متحف | باقي | 36.84840, 10.32470 | ✓ |
-| M05 | المتحف الأوقيانوغرافي بصلامبو · Oceanographic Museum, Salammbô | متحف | باقي | 36.84345, 10.32586 | ✓ |
-| M06 | جامع مالك بن أنس (العابدين) · Malik ibn Anas mosque (El Abidine) | جامع | باقي | 36.85940, 10.32900 | ✓ |
-| M07 | كنيسة ودير القديسة مونيكا · Sainte-Monique chapel and convent | كنيسة | باقي | 36.85820, 10.33850 | ✓ |
-| M08 | المقبرة الأمريكية · North Africa American Cemetery | مقبرة | باقي | 36.86542, 10.32953 | ✓ |
-| M09 | فيلا بيزو (لو كوربوزييه) · Villa Baizeau (Le Corbusier) | بيت | باقي | 36.85825, 10.33908 | ✓ |
-| M10 | معهد قرطاج الرئاسة · Carthage Présidence high school | مبنى عام | باقي | 36.85939, 10.33540 | ✓ |
-| M11 | خط قطار تونس-حلق الوادي-المرسى · TGM railway | محطة | باقي | عند M14 | ✓ |
-| M12 | محطة قرطاج صلامبو · Carthage Salammbô station | محطة | باقي | 36.84170, 10.31912 | ✓ |
-| M13 | محطة قرطاج بيرصا · Carthage Byrsa station | محطة | باقي | 36.84623, 10.32184 | ✓ |
-| M14 | محطة قرطاج درمش · Carthage Dermech station | محطة | باقي | 36.85020, 10.32569 | ✓ |
-| M15 | محطة قرطاج حنبعل · Carthage Hannibal station | محطة | باقي | 36.85355, 10.32899 | ✓ |
-| M16 | محطة قرطاج الرئاسة · Carthage Présidence station | محطة | باقي | 36.86166, 10.33504 | ✓ |
-| M17 | محطة قرطاج أميلكار · Carthage Amilcar station | محطة | باقي | 36.86662, 10.33751 | ✓ |
-| M18 | بيت الحكمة · Beit al-Hikma academy | مبنى عام | باقي | 36.85203, 10.33245 | ✓ |
-| M19 | مقبرة الآباء البيض · White Fathers' cemetery | مقبرة | مش معروف | عند B01 | ✓ |
-| M20 | مصلى بربتوا وفيليسيتي في المدرّج · Perpetua and Felicity chapel in the amphitheatre | كنيسة | باقي | عند R24 | ✓ |
-| M21 | المسرح المرمّم (مهرجان قرطاج) · Restored theatre (Carthage Festival) | مسرح | باقي | عند R20 | ✓ |
-| M22 | حديقة البيوت الرومانية · Park of the Roman villas | حديقة | باقي | 36.85810, 10.33080 | ✓ |
-| M23 | حديقة حمامات أنطونيوس · Park of the Antonine Baths | حديقة | باقي | عند R22 | ✓ |
-| M24 | متحف ماغون الصغير · Magon antiquarium | متحف | باقي | عند P32 | ✓ |
-| M25 | متحف جزيرة الأميرالية · Admiralty island museum | متحف | باقي | عند P12 | ✓ |
-| M26 | بلدية قرطاج الحديثة · Modern municipality of Carthage | حي | باقي | 36.85500, 10.33056 | ✓ |
+| M01 | Cathedral of Saint Louis (Acropolium) | church | still there | 36.85378, 10.32336 | yes |
+| M02 | Carthage Palace (presidential) | palace | still there | 36.85694, 10.33861 | yes |
+| M03 | Carthage National Museum (White Fathers' seminary) | museum | still there | 36.85314, 10.32440 | yes |
+| M04 | Paleo-Christian Museum | museum | still there | 36.84840, 10.32470 | yes |
+| M05 | Oceanographic Museum, Salammbô | museum | still there | 36.84345, 10.32586 | yes |
+| M06 | Malik ibn Anas mosque (El Abidine) | mosque | still there | 36.85940, 10.32900 | yes |
+| M07 | Sainte-Monique chapel and convent | church | still there | 36.85820, 10.33850 | yes |
+| M08 | North Africa American Cemetery | cemetery | still there | 36.86542, 10.32953 | yes |
+| M09 | Villa Baizeau (Le Corbusier) | house | still there | 36.85825, 10.33908 | yes |
+| M10 | Carthage Présidence high school | civic | still there | 36.85939, 10.33540 | yes |
+| M11 | TGM railway | station | still there | by M14 | yes |
+| M12 | Carthage Salammbô station | station | still there | 36.84170, 10.31912 | yes |
+| M13 | Carthage Byrsa station | station | still there | 36.84623, 10.32184 | yes |
+| M14 | Carthage Dermech station | station | still there | 36.85020, 10.32569 | yes |
+| M15 | Carthage Hannibal station | station | still there | 36.85355, 10.32899 | yes |
+| M16 | Carthage Présidence station | station | still there | 36.86166, 10.33504 | yes |
+| M17 | Carthage Amilcar station | station | still there | 36.86662, 10.33751 | no |
+| M18 | Beit al-Hikma academy | civic | still there | 36.85203, 10.33245 | yes |
+| M19 | White Fathers' cemetery | cemetery | not known | by B01 | yes |
+| M20 | Perpetua and Felicity chapel in the amphitheatre | church | still there | by R24 | yes |
+| M21 | Restored theatre (Carthage Festival) | theatre | still there | by R20 | yes |
+| M22 | Park of the Roman villas | park | still there | 36.85810, 10.33080 | yes |
+| M23 | Park of the Antonine Baths | park | still there | by R22 | yes |
+| M24 | Magon antiquarium | museum | still there | by P32 | yes |
+| M25 | Admiralty island museum | museum | still there | by P12 | yes |
+| M26 | Modern municipality of Carthage | quarter | still there | 36.85500, 10.33056 | yes |

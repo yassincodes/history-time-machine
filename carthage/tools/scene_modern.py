@@ -6,6 +6,7 @@ Same ground, shore and origin as scene_punic.py; the ruins come from scene_roman
 import json, math, random
 from scene_punic import R, land, old, cut, CX, CZ
 import scene_roman as ro
+import docid
 A, LAST = 901, 2027
 now = json.load(open(R + 'carthage/data/today.json'))
 def lm(model, p, rot=0, a=A, b=LAST, **k): return {'model': model, 'x': round(p[0], 1), 'z': round(p[1], 1), 'rot': round(rot, 4), 'from': a, 'to': b, **k}
@@ -185,5 +186,6 @@ spec = {
   'sources': [['Carthage', 'https://fr.wikipedia.org/wiki/Carthage'], ['Eighth Crusade', 'https://en.wikipedia.org/wiki/Eighth_Crusade'], ['Cathédrale Saint-Louis de Carthage', 'https://fr.wikipedia.org/wiki/Cath%C3%A9drale_Saint-Louis_de_Carthage'], ['Palais Zarrouk', 'https://fr.wikipedia.org/wiki/Palais_Zarrouk'], ['Palais présidentiel de Carthage', 'https://fr.wikipedia.org/wiki/Palais_pr%C3%A9sidentiel_de_Carthage'], ['Chapelle Sainte-Monique de Carthage', 'https://fr.wikipedia.org/wiki/Chapelle_Sainte-Monique_de_Carthage'], ['Musée océanographique de Salammbô', 'https://fr.wikipedia.org/wiki/Mus%C3%A9e_oc%C3%A9anographique_de_Salammb%C3%B4'], ['Cimetière américain de Carthage', 'https://fr.wikipedia.org/wiki/Cimeti%C3%A8re_am%C3%A9ricain_de_Carthage'], ['Streets, houses and shore: © OpenStreetMap contributors, Overture Maps, Microsoft, Google', 'https://www.openstreetmap.org/copyright'], ro.spec['sources'][-1]],
 }
 if __name__ == '__main__':
+    docid.tag(spec['landmarks'], docid.ROMAN, docid.MODERN)
     json.dump(spec, open(R + 'site/cities/carthage3.json', 'w'), ensure_ascii=False, separators=(',', ':'))
     print('carthage3.json', len(landmarks), 'landmarks', len(houses), 'houses', len(streets), 'streets', line[:3], [(round(h['x']), round(h['z']), h['rot']) for h in halts])

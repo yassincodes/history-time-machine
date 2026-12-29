@@ -5,6 +5,7 @@ Metres from 36.84975 N, 10.32512 E; +x east, +z south. The shore, lagoons and he
 IDs in the comments (P11 ...) are those of carthage/LIST.md. What is a guess is said in data/models.txt.
 """
 import json, math, os
+import docid
 R = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__)))) + '/'
 land = json.load(open(R + 'carthage/data/land.json'))
 H, END = 1800, -29
@@ -195,7 +196,7 @@ landmarks += [
   lm('carthage_siegewall', 212, 1130, -math.pi / 2, FALL - 1, FALL + 1, w=150, h=11, name='Roman siege wall', info='On the quay the Romans raised a brick wall as high as the city wall. From it 4,000 men could shoot at the defenders.', sure='The wall is from the sources. Its length is imagined.'),
   lm('carthage_bank', 10, 1590, .18, FALL - 1, None, w=430, d=24, top=1.7, name='The siege mole', info='Scipio built a great mole of stone in 147 BC to close the harbour mouth.', sure='The mole is from the sources. Its line is imagined.'),
 ]
-landmarks = [{k: v for k, v in o.items() if v is not None} for o in landmarks]
+landmarks = docid.tag([{k: v for k, v in o.items() if v is not None} for o in landmarks], docid.PUNIC)
 
 water = [
   sea(old),

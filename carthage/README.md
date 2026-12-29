@@ -1,27 +1,32 @@
-# قرطاج كاملة
+# All of Carthage
 
-رحلة بالزمن من أول المدينة لآخرها: وثيقة لكل معلم، ونفس الأرقام بتنبنى بالـ3D.
+A journey through time from the first city to the last: a document with every landmark, and the same figures built in 3D.
 
-- `LIST.md`: القائمة الثابتة، وكم خلص من كم.
-- `doc/`: الوثيقة، ملف لكل عصر. كل معلومة معها رابطها والجملة اللي طلعت منها.
-- `data/`: الأصل اللي بنكتب فيه. `list.txt` القائمة، `facts-*.txt` المعلومات، `pages.txt` أسماء الصفحات المختصرة.
-- `pages/`: نسخة محفوظة من كل صفحة قريناها (ويكيبيديا، CC BY-SA 4.0، ونص المؤلفين الأصليين) وبيانات Wikidata (CC0).
-- `pages/web/` و`pages/ohm/`: من تقارير الحفريات والدراسات ومن OpenHistoricalMap محفوظة بس الجمل والأرقام اللي استعملناها، والروابط بـ`pages/web.tsv`. من مقالات Persée قرينا الصفحة الأولى بس، لأن الموقع بيعرض هيك للبرامج.
-- `tools/build.py`: بيكتب الوثيقة وبيفحصها. الجملة المقتبسة بياخدها البرنامج من الصفحة نفسها، فما بصير نقتبس جملة مش موجودة.
+> **The document is the standard.** Whoever wants to go on building or to change something starts here. A fact changes in the document first, with its source, and only then in the 3D.
 
-    python3 carthage/tools/build.py
+## The document
 
-## الـ3D
+- `LIST.md`: the fixed list of 199 landmarks.
+- `doc/`: the readable document, one file for each age. Each fact has its link and the exact sentence it comes from.
+- `carthage.json`: the same document for programs. `about` at the top explains every field. An agent that has only this file can build a landmark for a given year: place, sizes, materials, colours, states over time, and what is imagined.
+- `data/`: where we write. `list.txt` is the list, `facts-*.txt` the facts, `models.txt` what is imagined in the 3D, `pages.txt` the short names of the pages.
+- `pages/`: a saved copy of each page we read (Wikipedia, CC BY-SA 4.0, with its authors) and Wikidata (CC0). In `pages/web/` and `pages/ohm/` only the sentences and figures we used from excavation reports, studies and OpenHistoricalMap are kept; the links are in `pages/web.tsv`. Of the articles on Persée we read only the first page, because that is what the site shows to programs.
 
-ثلاث مشاهد ورا بعض: `scene_punic.py` (814 لـ30 ق.م)، `scene_roman.py` (29 ق.م لـ900)، `scene_modern.py` (901 لـ2026). `tools/shoot.js` بيصوّر، والصور بـ`pictures/`. المتخيَّل من كل معلم مكتوب بـ`data/models.txt` وبيطلع بالوثيقة، والمهم منه بصفحة About.
+## To change a fact
 
-## القواعد
+1. Write it in `data/facts-<age>.txt`, under the landmark: `field: value in English ~ page key ~ a few exact words from the page`.
+2. Run `python3 carthage/tools/build.py`. It takes the full sentence from the saved page and refuses words that are not there. It also refuses text that is not English, and a landmark whose line in `models.txt` does not agree with the 3D.
+3. Change the 3D in the scene script, and write in `data/models.txt` what is imagined.
+4. Run the scene script, then `build.py` again.
 
-- المعلومة من الصفحة، مش من الذاكرة. اللي ما لقيناه مكتوب «دوّرت وما لقيت».
-- إذا المصادر مختلفة، الرقمين مكتوبين.
-- حدود القائمة: مدينة قرطاج، وأسوارها على البرزخ، والقناة اللي بتسقيها، ومقبرة قمرت اليهودية لأن المصدر بيحسبها لأهل قرطاج. سيدي بوسعيد والمرسى وحلق الوادي مدن لحالها، مش بالقائمة.
-- `site/atlas` أرشيف قديم. ولا معلومة هون مأخوذة منه.
+## Rules
 
-## In English, for an agent
+- A fact comes from the page, never from memory. What was not found says "Looked and did not find".
+- When the sources differ, all the figures are kept.
+- Everything is written in English. Names and quotes also keep their own language.
+- Limits of the list: the city of Carthage, its walls on the isthmus, the aqueduct that fed it, and the Jewish cemetery of Gammarth, because the source counts it to the people of Carthage. Sidi Bou Said, La Marsa and La Goulette are cities of their own.
+- `site/atlas` is an old archive. No fact here is taken from it.
 
-`data/list.txt` is the fixed list. To finish a landmark add a block to `data/facts-<era>.txt`: `[ID] Q-number done`, then lines `field: value in Arabic ~ page key ~ a few exact words from the page`. Then run the build; it refuses words that are not in the page. `imagined:` says what in the 3D model is a guess.
+## The 3D
+
+Three scenes one after another: `tools/scene_punic.py` (814 to 30 BC), `tools/scene_roman.py` (29 BC to 900), `tools/scene_modern.py` (901 to 2026). They write `site/cities/carthage.json`, `carthage2.json` and `carthage3.json`; streets, houses, walls and water are there. Every landmark of a scene carries `doc`, the ids of its entries in the document; `tools/docid.py` holds that table and stops a landmark that has no entry. `tools/shoot.js` takes pictures, and the pictures are in `pictures/`.
