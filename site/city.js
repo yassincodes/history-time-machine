@@ -24,6 +24,7 @@ TM.DOCS = {
   carthage: ['Carthage', -814, -30, 'marks'],
   tenochtitlan: ['Tenochtitlan', 1487, 1521, 'doc'],
   carthage2: ['Carthage', -29, 900, 'marks'],
+  carthage3: ['Carthage', 901, 2026, 'marks'],
   tunis: ['Tunis', 698, 1900, 'marks'],
   alexandria: ['Alexandria', -331, 1900, 'marks'],
   damascus: ['Damascus', -300, 1900, 'marks'],
@@ -39,6 +40,8 @@ TM.DOCS = {
 for (const id in TM.DOCS) { const k = (TM.known || []).find(k => k.n === TM.DOCS[id][0]); if (k) { (k.o.docs = k.o.docs || []).push(id); k.o.doc = k.o.docs[0]; } }
 // a place may have several files, each for its own years: point the row at the one for this year
 TM.docOf = (v, y) => { const o = v && v.o; if (!o || !o.docs) return null; const id = o.docs.find(i => y >= TM.DOCS[i][1] && y <= TM.DOCS[i][2]); if (id) o.doc = id; return id || null; };
+// the last year of a place: 1900, or later where a file goes on to today
+TM.maxOf = v => Math.max(TM.MAX, ...((v && v.o && v.o.docs) || []).map(i => TM.DOCS[i][2]));
 TM.isDoc = n => { const k = (TM.known || []).find(k => k.n === n); return !!(k && k.o.doc); };
 TM.docs = {}; const wait = {};
 // the city's own files, fetched when someone travels there
@@ -48,6 +51,7 @@ const inY = (o, y) => (o.from === undefined || y >= o.from) && (o.to === undefin
 TM.cityAt = (doc, year) => {
   const { dem, ...rest } = doc, S = JSON.parse(JSON.stringify(rest)); if (dem) S.dem = dem; S.year = year; S.doc = 1; if (S.lat === undefined) { const k = (TM.known || []).find(k => (k.o.docs || []).includes(doc.id)); if (k) S.lat = k.la; } const e = (S.eras || []).find(e => inY(e, year)); if (e) { const { from, to, ...x } = e; Object.assign(S, x); }
   for (const k of ['hills', 'water', 'streets', 'plazas', 'districts', 'walls', 'landmarks', 'notes', 'boats', 'fields', 'treeRows', 'horizon', 'far']) if (Array.isArray(S[k])) S[k] = S[k].filter(o => inY(o, year));
+  if (S.houses) S.houses = S.houses.filter(h => year >= h[5]);
   for (const w of S.walls || []) if (w.gates) w.gates = w.gates.filter(o => inY(o, year));
   S.landmarks = (S.landmarks || []).map(m => { const s = (m.states || []).find(s => inY(s, year)); if (!s) return { ...m, state: 'whole', p: 1, year }; const { from, to, ...x } = s; return { ...m, state: 'whole', ...x, p: s.state === 'build' ? TM.clamp((year - from) / Math.max(1, to - from), .05, .95) : 1, year }; }).filter(m => m.state !== 'gone');
   if (S.spawns) { const s = S.spawns.find(s => inY(s, year)); if (s) S.spawn = s; }

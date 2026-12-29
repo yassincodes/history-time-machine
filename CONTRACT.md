@@ -57,3 +57,11 @@ Testing
 - tests/run.sh walk.js <id> <year> : must say stuck 0, under ground 0, inside something 0 (the script's random walkers may get "stuck" only inside a genuinely tiny closed court; fix it by closing the court with a solid or widening it).
 - Look at each famous building from the ground and once from the air, compare with what you read, and fix what looks wrong. Test at least 4 different years, including one before the main landmark existed.
 - The lighting and materials are being replaced meanwhile; judge shapes and colours, not the light.
+
+Added for Carthage (optional, any city may use them)
+- dem:{file,n,half,fn,fhalf}: real heights from a binary file beside the JSON, for the scene and the land beyond it; low: water level margin. half may be 1800.
+- lm:["carthage"]: more model files to load besides the city's own.
+- districts: grid:[x,z] = a corner where four blocks meet, for one exact street grid; ruin:1 or 0-1, burnt:1 = ruined houses.
+- houses:[[x,z,w,d,angle in degrees,first year,floors,last year]]: houses with a known outline; +z turned by the angle is the front.
+- far:[{type,pts,...}]: large things outside the scene at their real distance (walls, arches, camps). horizon:[{prof}] = measured skyline.
+- landmarks: foot, pad:false, y, blend, open:1 in the model = houses and grass may stand on its ground.

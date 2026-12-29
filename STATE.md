@@ -23,8 +23,13 @@ Cities with a talk file: baghdad. All others run on the travel guide only until 
 Tests: tests/chat1.js W H City year (whole flow in jsdom, fake Claude), tests/gen.js (exact prompts to file), tests/flow.sh.
 
 ## Integrated and live
-31 cities with landmarks (Carthage has two files: carthage to -146, carthage2 from -145), all 32 guides, 541 states / 6,088 reigns, 10,652 places with names by year, engine pieces speed/life/look/house.
+31 cities with landmarks (Carthage has three files: carthage -814 to -30, carthage2 -29 to 900, carthage3 901 to 2026; see carthage/README.md), all 32 guides, 541 states / 6,088 reigns, 10,652 places with names by year, engine pieces speed/life/look/house.
 The folders engine/, data/, batch2/ are the pieces as delivered; batch2/carthage2 has windows floating in the air, fixed only in site/.
+
+## Carthage, all of it (December 2026)
+`carthage/` holds the fixed list of 199 landmarks, the document with a link and the exact sentence for every fact, and the tools. The three scenes are written by `carthage/tools/scene_punic.py`, `scene_roman.py` and `scene_modern.py` (needs shapely); do not edit the JSON by hand. Real ground, shore and distances; the houses and streets after 1906 stand on their real outlines (`carthage/data/today.json`).
+The year dial ends at 1900 for every place except where a file goes further (`TM.maxOf`), today only Carthage.
+Not done: no excavation reports read yet; blocked hosts were OpenHistoricalMap, Pleiades, Persee and OpenEdition. The `shedring` model has 25,780 triangles, above the limit in CONTRACT.md.
 
 ## Never tested
 A real phone, a real graphics card, sound by ear, real answers from inside the page (they were tested with the same prompts outside it).

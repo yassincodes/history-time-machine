@@ -76,8 +76,8 @@ T = lambda a, b, s, **k: {'from': a, 'to': b, 'state': s, **k}
 def lm(model, p, rot=G, a=BC, b=LAST, **k): return {'model': model, 'x': round(p[0], 1), 'z': round(p[1], 1), 'rot': round(rot, 4), 'from': a, 'to': b, **k}
 def ruined(y, **k): return [T(y, LAST, 'ruin', **k)]
 AM = (-907, -705)
-DA = math.atan2(129, -76)                                            # B01: from the apse to the court, north-east
-def dp(x, z): return (round(534 + x * math.cos(DA) + z * math.sin(DA), 1), round(-1294 - x * math.sin(DA) + z * math.cos(DA), 1))
+DA = math.atan2(129, -76)                                            # B01: from the apse to the court, north-east. Direction and centre fit the outline on the map of today (106 by 53 m, bearing 58)
+def dp(x, z): return (round(549 + x * math.cos(DA) + z * math.sin(DA), 1), round(-1321 - x * math.sin(DA) + z * math.cos(DA), 1))
 def dm(up, u): return (round(630 + V[0] * up + U[0] * u, 1), round(-585 + V[1] * up + U[1] * u, 1))   # metres up the cardo and towards the sea from Dermech I
 landmarks = [
   # R03, R04, R05, R08, R09, R10, R11, R13, R15
@@ -136,12 +136,12 @@ landmarks = [
   lm('carthage2_officiales', (-690, -905), a=60, b=ARAB, name='Cemetery of the officials', info='Workers of the emperor were buried here under small pillars of plaster, with the ashes in urns inside. Two tombs had carved plaster walls.', sure='The pillars and the two tombs are from excavations. The exact spot and the rows are imagined.'),
   lm('carthage2_officiales', (534, -1294), a=60, b=385, w=30, d=22, name='Old cemetery', info='Jars with the dead were placed in a tomb here before the church was built.', sure='Known from excavations. The surface is imagined.'),
   # B01, B05, B06, B07, B28: the axis of the great church is measured on the map of the ruins (bearing 60 degrees)
-  lm('carthage2_damous', (534, -1294), DA, y=40, a=390, blend=16, name='Damous el Karita', info='The largest group of churches known in Carthage, outside the walls. The great church was 65 metres long and 45 wide, with nine aisles and columns of green marble. In front lay a half-round court with a fountain and a small chapel shaped like a clover leaf.', sure='Size, direction, aisles and court are from excavations. The heights and the roof over the crossing are imagined.',
+  lm('carthage2_damous', dp(0, 0), DA, y=40, a=390, blend=16, name='Damous el Karita', info='The largest group of churches known in Carthage, outside the walls. The great church was 65 metres long and 45 wide, with nine aisles and columns of green marble. In front lay a half-round court with a fountain and a small chapel shaped like a clover leaf.', sure='Size, direction, aisles and court are from excavations. The heights and the roof over the crossing are imagined.',
      states=[T(390, 398, 'build'), T(620, ARAB, 'changed', info='In its last form the great church was much smaller, with three aisles and five bays. No one knows why it shrank.', sure='The smaller last form is known. Its date is an estimate.'), T(ARAB, LAST, 'ruin', info='Rows of broken columns mark the great church.')]),
-  lm('carthage2_damous2', dp(43, -34), DA, y=40, a=430, name='Second church of Damous el Karita', info='A smaller church of 36 by 25 metres, with a square baptistery and a six-sided basin of green marble.', sure='The size is from excavations. The exact spot and the date are imagined.', states=ruined(ARAB)),
-  lm('carthage2_hall', dp(-14, -84), DA, y=40, w=24, d=16, a=405, b=ARAB, name='Secretarium', info='In a building between the great church and the round chapel the bishops of Africa met for their councils.', sure='That it stood between the two is known. Its form is imagined.'),
-  lm('carthage2_graves', dp(-44, 10), DA, a=390, w=30, d=84, fill=.55, seed=18, name='Christian cemetery', info='Thousands of people were buried around and inside the church. By 1892 about 14,000 pieces of their inscriptions had been found.', sure='The number is from excavations. The rows of graves are imagined.'),
-  lm('carthage2_graves', dp(0, 108), DA, a=390, w=60, d=24, fill=.45, seed=19),
+  lm('carthage2_damous2', dp(-43, -34), DA, y=40, a=430, name='Second church of Damous el Karita', info='A smaller church of 36 by 25 metres, with a square baptistery and a six-sided basin of green marble.', sure='The size is from excavations. The exact spot and the date are imagined.', states=ruined(ARAB)),
+  lm('carthage2_hall', dp(-6, -88), DA, y=40, w=24, d=16, a=405, b=ARAB, name='Secretarium', info='In a building between the great church and the round chapel the bishops of Africa met for their councils.', sure='That it stood between the two is known. Its form is imagined.'),
+  lm('carthage2_graves', dp(48, 10), DA, a=390, w=30, d=84, fill=.55, seed=18, name='Christian cemetery', info='Thousands of people were buried around and inside the church. By 1892 about 14,000 pieces of their inscriptions had been found.', sure='The number is from excavations. The rows of graves are imagined.'),
+  lm('carthage2_graves', dp(0, 66), DA, a=390, w=60, d=24, fill=.45, seed=19),
   # B02
   lm('carthage2_tholos', (437, -1250), DA, a=400, blend=8, name='Rotunda of Damous el Karita', info='Two stairs led down to a round room under the ground, 9 metres wide, with 16 columns of pink marble. Pilgrims may have visited the grave of a martyr here. Above stood a round building with a passage around it.', sure='The room under the ground is known. The upper building is drawn from proposals of scholars.', states=[T(400, 405, 'build'), T(ARAB, LAST, 'ruin')]),
   # B08, B23

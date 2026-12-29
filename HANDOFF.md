@@ -22,3 +22,5 @@ Rules for the page
 
 Paused: new 3D scenes, and deeper facts for the cities other than Baghdad, for the talks (TALK.md).
 Never tested: a real phone, sound by ear.
+
+Carthage: read carthage/README.md first. The list, the document and the 3D scenes share the same numbers.

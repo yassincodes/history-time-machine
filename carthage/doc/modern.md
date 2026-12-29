@@ -46,7 +46,7 @@ Cathedral of Saint Louis (Acropolium) · *cathédrale Saint-Louis* · كنيسة
   «La façade expose une rosace sculptée dans une pierre de taille ocre rapportée de Malte, qui compose l'ensemble du bâtiment, et se trouve encadrée à chaque angle de deux tours carrées.» [fr/Cathédrale Saint-Louis de Carthage](https://fr.wikipedia.org/w/index.php?title=Cath%C3%A9drale_Saint-Louis_de_Carthage&oldid=240340978)
 - **الباقي اليوم:** واقفة  
   «Désaffectée pour le culte, elle est connue dès 1993 sous le nom d'Acropolium comme un lieu culturel accueillant rencontres, expositions ou concerts.» [fr/Cathédrale Saint-Louis de Carthage](https://fr.wikipedia.org/w/index.php?title=Cath%C3%A9drale_Saint-Louis_de_Carthage&oldid=240340978)
-- **بالـ3D:** لسا ما انبنى
+- **بالـ3D:** الطول 65 والعرض 30 من المصدر، وخط البناء على خريطة اليوم 61 × 32. العلو متخيّل. الواجهة مرسومة لجهة الشمال الغربي حسب شكل خط البناء، وهاد مش مؤكد.
 
 ## M02 · قصر قرطاج الرئاسي
 
@@ -81,7 +81,7 @@ Carthage Palace (presidential) · *palais présidentiel de Carthage* · قصر �
 - **الألوان:** دوّرت وما لقيت
 - **الباقي اليوم:** مقر الرئيس  
   «Carthage Palace (Arabic: قصر قرطاج) is the presidential palace of Tunisia, and the official residence and seat of the President of Tunisia.» [en/Carthage Palace](https://en.wikipedia.org/wiki/Carthage_Palace)
-- **بالـ3D:** لسا ما انبنى
+- **بالـ3D:** خط البناء من خريطة اليوم، والطوابق الأربعة من المصدر. العلو والشبابيك والقبة متخيّلين. ويكيداتا بتعطي نقطة تبعد حوالي 20 مترًا عن وسط البناء.
 
 ## M03 · المتحف الوطني بقرطاج (دير الآباء البيض)
 
@@ -114,7 +114,7 @@ Carthage National Museum (White Fathers' seminary) · *musée national de Cartha
 - **الألوان:** دوّرت وما لقيت
 - **الباقي اليوم:** واقف، وعم يترمّم  
   «Le musée national de Carthage (en arabe : المتحف الوطني بقرطاج), actuellement en travaux, est un musée archéologique situé sur la colline de Byrsa au cœur de la ville de Carthage en Tunisie.» [fr/Musée national de Carthage](https://fr.wikipedia.org/w/index.php?title=Mus%C3%A9e_national_de_Carthage&oldid=241342630)
-- **بالـ3D:** لسا ما انبنى
+- **بالـ3D:** خط البناء 50 × 20 مترًا من خريطة اليوم. العلو والأقواس متخيّلين.
 
 ## M04 · المتحف المسيحي المبكر
 
@@ -145,7 +145,7 @@ Paleo-Christian Museum · *musée paléo-chrétien* · متحف · باقي
 - **الألوان:** دوّرت وما لقيت
 - **الباقي اليوم:** واقف  
   «Il est rouvert le 3 décembre 2025 après des travaux estimés à 600000 dinars et placés sous la supervision de l'Institut national du patrimoine.» [fr/Musée paléo-chrétien de Carthage](https://fr.wikipedia.org/w/index.php?title=Mus%C3%A9e_pal%C3%A9o-chr%C3%A9tien_de_Carthage&oldid=240750647)
-- **بالـ3D:** لسا ما انبنى
+- **بالـ3D:** المكان والمساحة 17 × 11 مترًا من خريطة اليوم. العلو متخيّل.
 
 ## M05 · المتحف الأوقيانوغرافي بصلامبو
 
@@ -183,7 +183,7 @@ Oceanographic Museum, Salammbô · *musée océanographique* · متحف · با
   «Les deux avant-corps sont garnis de tuiles vertes et présentent des balustrades à croisillons sur les deux côtés.» [fr/Musée océanographique de Salammbô](https://fr.wikipedia.org/w/index.php?title=Mus%C3%A9e_oc%C3%A9anographique_de_Salammb%C3%B4&oldid=229076840)
 - **الباقي اليوم:** واقف وشغّال  
   «Le musée est ouvert tous les jours de la semaine sauf le lundi selon l'horaire suivant :» [fr/Musée océanographique de Salammbô](https://fr.wikipedia.org/w/index.php?title=Mus%C3%A9e_oc%C3%A9anographique_de_Salammb%C3%B4&oldid=229076840)
-- **بالـ3D:** لسا ما انبنى
+- **بالـ3D:** المكان واللون الأبيض والقرميد الأخضر والدرج المزدوج من المصادر. المقاسات مبسّطة (40 × 26 تقريبًا) والعلو متخيّل. خط البناء على الخريطة 42 × 35.
 
 ## M06 · جامع مالك بن أنس (العابدين)
 
@@ -217,7 +217,7 @@ Malik ibn Anas mosque (El Abidine) · *mosquée Mâlik ibn Anas* · جامع · 
 - **المواد:** دوّرت وما لقيت
 - **الألوان:** دوّرت وما لقيت
 - **الباقي اليوم:** دوّرت وما لقيت
-- **بالـ3D:** لسا ما انبنى
+- **بالـ3D:** المكان والاتجاه من خريطة اليوم، والمئذنة 55 مترًا من المصدر. شكل الصالة والساحة والقبة متخيّل.
 
 ## M07 · كنيسة ودير القديسة مونيكا
 
@@ -248,7 +248,7 @@ Sainte-Monique chapel and convent · *chapelle Sainte-Monique* · كنيسة · 
 - **الألوان:** دوّرت وما لقيت
 - **الباقي اليوم:** واقفة  
   «La chapelle et l'école sont désormais intégrées dans le site de l'Institut des hautes études commerciales de Carthage.» [fr/Chapelle Sainte-Monique de Carthage](https://fr.wikipedia.org/w/index.php?title=Chapelle_Sainte-Monique_de_Carthage&oldid=240958063)
-- **بالـ3D:** لسا ما انبنى
+- **بالـ3D:** المكان والاتجاه من خريطة اليوم. ويكيداتا بتعطي نقطة ثانية تبعد حوالي 400 متر جنوبًا، وأخدنا الخريطة. الشكل والعلو والبرج متخيّلين.
 
 ## M08 · المقبرة الأمريكية
 
@@ -283,7 +283,7 @@ North Africa American Cemetery · *cimetière américain* · مقبرة · با�
 - **الألوان:** دوّرت وما لقيت
 - **الباقي اليوم:** مفتوح كل يوم  
   «Le cimetière est ouvert quotidiennement au public de 9 à 17, à l'exception de Noël et du Jour de l'an ; il reste ouvert durant les jours fériés tunisiens.» [fr/Cimetière américain de Carthage](https://fr.wikipedia.org/w/index.php?title=Cimeti%C3%A8re_am%C3%A9ricain_de_Carthage&oldid=234645525)
-- **بالـ3D:** لسا ما انبنى
+- **بالـ3D:** المربعات التسعة وعدد القبور من المصدر. المربعات مرسومة أقرب لبعض من الواقع لأن المشهد بيخلص هناك. الأبنية مبسّطة.
 
 ## M09 · فيلا بيزو (لو كوربوزييه)
 
@@ -311,7 +311,7 @@ Villa Baizeau (Le Corbusier) · *villa Baizeau* · بيت · باقي
 - **الألوان:** دوّرت وما لقيت
 - **الباقي اليوم:** جوّا أرض القصر الرئاسي  
   «A house by Le Corbusier sits within the site.» [en/Carthage Palace](https://en.wikipedia.org/wiki/Carthage_Palace)
-- **بالـ3D:** لسا ما انبنى
+- **بالـ3D:** المكان والسنين من المصادر. الشكل مبسّط ومتخيّل.
 
 ## M10 · معهد قرطاج الرئاسة
 
@@ -337,7 +337,7 @@ Carthage Présidence high school · *lycée de Carthage Présidence* · مبنى
 - **المواد:** دوّرت وما لقيت
 - **الألوان:** دوّرت وما لقيت
 - **الباقي اليوم:** دوّرت وما لقيت
-- **بالـ3D:** لسا ما انبنى
+- **بالـ3D:** أرض المدرسة 325 × 172 مترًا وأبنيتها من خريطة اليوم. سنة 1953 متخيّلة، المصدر بيقول الخمسينات.
 
 ## M11 · خط قطار تونس-حلق الوادي-المرسى
 
@@ -363,7 +363,7 @@ TGM railway · *ligne du TGM* · محطة · باقي
 - **الألوان:** دوّرت وما لقيت
 - **الباقي اليوم:** شغّال  
   «Carthage est desservie par la ligne ferroviaire du TGM qui traverse la ville et la relie à La Goulette et Tunis au sud-ouest et Sidi Bou Saïd et La Marsa au nord.» [fr/Carthage](https://fr.wikipedia.org/w/index.php?title=Carthage&oldid=241091828)
-- **بالـ3D:** لسا ما انبنى
+- **بالـ3D:** خط السكة الحقيقي من خريطة اليوم بخطين. القطار مرسوم بسيط.
 
 ## M12 · محطة قرطاج صلامبو
 
@@ -388,7 +388,7 @@ Carthage Salammbô station · *gare de Carthage Salammbô* · محطة · باق
 - **المواد:** دوّرت وما لقيت
 - **الألوان:** دوّرت وما لقيت
 - **الباقي اليوم:** دوّرت وما لقيت
-- **بالـ3D:** لسا ما انبنى
+- **بالـ3D:** المكان حقيقي. شكل المحطة وسنتها متخيّلين.
 
 ## M13 · محطة قرطاج بيرصا
 
@@ -413,7 +413,7 @@ Carthage Byrsa station · *gare de Carthage Byrsa* · محطة · باقي
 - **المواد:** دوّرت وما لقيت
 - **الألوان:** دوّرت وما لقيت
 - **الباقي اليوم:** دوّرت وما لقيت
-- **بالـ3D:** لسا ما انبنى
+- **بالـ3D:** المكان حقيقي. شكل المحطة وسنتها متخيّلين.
 
 ## M14 · محطة قرطاج درمش
 
@@ -438,7 +438,7 @@ Carthage Dermech station · *gare de Carthage Dermech* · محطة · باقي
 - **المواد:** دوّرت وما لقيت
 - **الألوان:** دوّرت وما لقيت
 - **الباقي اليوم:** دوّرت وما لقيت
-- **بالـ3D:** لسا ما انبنى
+- **بالـ3D:** المكان حقيقي. شكل المحطة وسنتها متخيّلين.
 
 ## M15 · محطة قرطاج حنبعل
 
@@ -463,7 +463,7 @@ Carthage Hannibal station · *gare de Carthage Hannibal* · محطة · باقي
 - **المواد:** دوّرت وما لقيت
 - **الألوان:** دوّرت وما لقيت
 - **الباقي اليوم:** دوّرت وما لقيت
-- **بالـ3D:** لسا ما انبنى
+- **بالـ3D:** المكان حقيقي. شكل المحطة وسنتها متخيّلين.
 
 ## M16 · محطة قرطاج الرئاسة
 
@@ -488,7 +488,7 @@ Carthage Présidence station · *gare de Carthage Présidence* · محطة · ب
 - **المواد:** دوّرت وما لقيت
 - **الألوان:** دوّرت وما لقيت
 - **الباقي اليوم:** دوّرت وما لقيت
-- **بالـ3D:** لسا ما انبنى
+- **بالـ3D:** المكان حقيقي. شكل المحطة وسنتها متخيّلين.
 
 ## M17 · محطة قرطاج أميلكار
 
@@ -514,7 +514,7 @@ Carthage Amilcar station · *gare de Carthage Amilcar* · محطة · باقي
 - **المواد:** دوّرت وما لقيت
 - **الألوان:** دوّرت وما لقيت
 - **الباقي اليوم:** دوّرت وما لقيت
-- **بالـ3D:** لسا ما انبنى
+- **بالـ3D:** برا حدود المشهد (بعيدة 70 مترًا عن طرفه)، فمش مرسومة.
 
 ## M18 · بيت الحكمة
 
@@ -541,7 +541,7 @@ Beit al-Hikma academy · *Beït al-Hikma* · مبنى عام · باقي
 - **الألوان:** دوّرت وما لقيت
 - **الباقي اليوم:** شغّالة  
   «Après la création de l'Académie tunisienne des sciences, des lettres et des arts en 1983, il en devient le siège.» [fr/Palais Zarrouk](https://fr.wikipedia.org/w/index.php?title=Palais_Zarrouk&oldid=241075399)
-- **بالـ3D:** لسا ما انبنى
+- **بالـ3D:** نفس بناية قصر زروق (I11)، بيتغيّر اسمها من 1983.
 
 ## M19 · مقبرة الآباء البيض
 
@@ -565,7 +565,7 @@ White Fathers' cemetery · *cimetière des pères blancs* · مقبرة · مش 
 - **المواد:** دوّرت وما لقيت
 - **الألوان:** دوّرت وما لقيت
 - **الباقي اليوم:** دوّرت وما لقيت
-- **بالـ3D:** لسا ما انبنى
+- **بالـ3D:** المكان والمساحة 55 × 50 مترًا من خريطة اليوم. القبور وسنة 1881 متخيّلة.
 
 ## M20 · مصلى بربتوا وفيليسيتي في المدرّج
 
@@ -590,7 +590,7 @@ Perpetua and Felicity chapel in the amphitheatre · *chapelle Sainte-Perpétue* 
 - **المواد:** دوّرت وما لقيت
 - **الألوان:** دوّرت وما لقيت
 - **الباقي اليوم:** دوّرت وما لقيت
-- **بالـ3D:** لسا ما انبنى
+- **بالـ3D:** الصليب من 1887. سنة الكنيسة (1903) وشكلهم متخيّلين.
 
 ## M21 · المسرح المرمّم (مهرجان قرطاج)
 
@@ -617,7 +617,7 @@ Restored theatre (Carthage Festival) · *théâtre restauré* · مسرح · ب�
 - **الألوان:** دوّرت وما لقيت
 - **الباقي اليوم:** مهرجان كل صيف  
   «Le Festival international de Carthage est un événement culturel renommé qui est organisé chaque été au théâtre antique.» [fr/Carthage](https://fr.wikipedia.org/w/index.php?title=Carthage&oldid=241091828)
-- **بالـ3D:** لسا ما انبنى
+- **بالـ3D:** المسرح المرمم من 1967 بنفس مكان الروماني ومقاسه. شكل المدرجات مبسّط.
 
 ## M22 · حديقة البيوت الرومانية
 
@@ -645,7 +645,7 @@ Park of the Roman villas · *parc des villas romaines* · حديقة · باقي
 - **المواد:** دوّرت وما لقيت
 - **الألوان:** دوّرت وما لقيت
 - **الباقي اليوم:** دوّرت وما لقيت
-- **بالـ3D:** لسا ما انبنى
+- **بالـ3D:** الحديقة مبيّنة ببيوتها الرومانية وبلافتة. سنة 1960 والأشجار متخيّلة.
 
 ## M23 · حديقة حمامات أنطونيوس
 
@@ -670,7 +670,7 @@ Park of the Antonine Baths · *parc des thermes d'Antonin* · حديقة · با
 - **المواد:** دوّرت وما لقيت
 - **الألوان:** دوّرت وما لقيت
 - **الباقي اليوم:** دوّرت وما لقيت
-- **بالـ3D:** لسا ما انبنى
+- **بالـ3D:** العمود المرفوع بمكانه الحقيقي. سنته 1960 والأشجار متخيّلة.
 
 ## M24 · متحف ماغون الصغير
 
@@ -694,7 +694,7 @@ Magon antiquarium · *antiquarium de Magon* · متحف · باقي
 - **المواد:** دوّرت وما لقيت
 - **الألوان:** دوّرت وما لقيت
 - **الباقي اليوم:** دوّرت وما لقيت
-- **بالـ3D:** لسا ما انبنى
+- **بالـ3D:** المكان بالزبط والسنة والشكل متخيّلين.
 
 ## M25 · متحف جزيرة الأميرالية
 
@@ -718,7 +718,7 @@ Admiralty island museum · *musée de l'îlot de l'amirauté* · متحف · ب�
 - **المواد:** دوّرت وما لقيت
 - **الألوان:** دوّرت وما لقيت
 - **الباقي اليوم:** دوّرت وما لقيت
-- **بالـ3D:** لسا ما انبنى
+- **بالـ3D:** المكان على الجزيرة. السنة والشكل متخيّلين.
 
 ## M26 · بلدية قرطاج الحديثة
 
@@ -754,4 +754,4 @@ Modern municipality of Carthage · *municipalité de Carthage* · حي · باق
 - **المواد:** دوّرت وما لقيت
 - **الألوان:** دوّرت وما لقيت
 - **الباقي اليوم:** دوّرت وما لقيت
-- **بالـ3D:** لسا ما انبنى
+- **بالـ3D:** كل بيت بمكانه ومقاسه من خريطة اليوم (7,164 بيت من OpenStreetMap وMicrosoft وGoogle)، والشوارع كمان. سنة كل بيت وعلوه ولونه متخيّلة. شلنا 3 أشكال كبيرة لأنها أكبر من 7,000 م² وشكلها مش بيوت. السيارات والأسلاك مش مرسومة.
