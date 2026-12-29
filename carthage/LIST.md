@@ -6,10 +6,10 @@
 |---|---|---|
 | البونيقي | 64 | 64 |
 | الروماني | 67 | 67 |
-| المسيحي والوندالي والبيزنطي | 0 | 28 |
+| المسيحي والوندالي والبيزنطي | 28 | 28 |
 | الإسلامي حتى 1881 | 0 | 14 |
 | الحديث | 0 | 26 |
-| **الكل** | **131** | **199** |
+| **الكل** | **159** | **199** |
 
 ## البونيقي
 
@@ -156,34 +156,34 @@
 
 | الرقم | المعلم | النوع | الباقي | المكان | خلص |
 |---|---|---|---|---|---|
-| B01 | بازيليكا داموس الكريطة · Damous El Karita basilica | كنيسة | باقي جزء | 36.86155, 10.33103 |  |
-| B02 | القاعة المستديرة في داموس الكريطة · Rotunda of Damous El Karita | كنيسة | باقي جزء | 36.86084, 10.33002 |  |
-| B03 | بازيليكا ماجوروم (مسيدفة) · Basilica Majorum (Mcidfa) | كنيسة | باقي جزء | 36.86774, 10.33305 |  |
-| B04 | مزار الشهداء في ماجوروم · Confession of the martyrs, Majorum | كنيسة | باقي | عند B03 |  |
-| B05 | الكنيسة الثانية في داموس الكريطة · Second church of Damous El Karita | كنيسة | باقي جزء | عند B01 |  |
-| B06 | المصلى الثلاثي في داموس الكريطة · Trefoil chapel of Damous El Karita | كنيسة | باقي جزء | عند B01 |  |
-| B07 | قاعة المجامع (السكريتاريوم) · Secretarium of Damous El Karita | كنيسة | باقي جزء | عند B01 |  |
-| B08 | بازيليكا القديس قبريانوس · Basilica of Saint Cyprian | كنيسة | باقي جزء | 36.86388, 10.33754 |  |
-| B09 | بازيليكا درمش الأولى (دويمس) · Dermech I basilica (Douimès) | كنيسة | باقي جزء | 36.85502, 10.33219 |  |
-| B10 | معمودية ومصلى درمش الأولى · Dermech I baptistery and chapel | كنيسة | باقي جزء | عند B09 |  |
-| B11 | بازيليكا درمش الثانية · Dermech II basilica | كنيسة | باقي جزء | عند B09 |  |
-| B12 | بازيليكا درمش الثالثة · Dermech III basilica | كنيسة | باقي جزء | عند R22 |  |
-| B13 | بازيليكا قرطاجنة (درمش البيزنطية) · Carthagenna basilica | كنيسة | باقي جزء | 36.84865, 10.32527 |  |
-| B14 | كنيسة الأعمدة من أواخر القرن الرابع · Columned church of the late 4th century | كنيسة | باقي جزء | عند B13 |  |
-| B15 | بيت سائقي العربات اليونان · House of the Greek Charioteers | بيت | باقي جزء | عند B13 |  |
-| B16 | مصلى أستيريوس · Asterius chapel | كنيسة | باقي جزء | 36.85454, 10.33255 |  |
-| B17 | مصلى ريدمبتوس · Redemptus chapel | كنيسة | باقي جزء | عند R22 |  |
-| B18 | دير القديس إسطفانوس · Monastery of Saint Stephen | كنيسة | راح | عند B09 |  |
-| B19 | بازيليكا بئر الكنيسية · Bir el Knissia basilica | كنيسة | باقي جزء | 36.84360, 10.31930 |  |
-| B20 | بازيليكا بئر فتوحة · Bir Ftouha basilica | كنيسة | مش معروف | دوّرت وما لقيت |  |
-| B21 | بازيليكا ريستيتوتا (الكاتدرائية، مكانها مجهول) · Basilica Perpetua Restituta (cathedral, place unknown) | كنيسة | راح | دوّرت وما لقيت |  |
-| B22 | بازيليكا نوفاروم (مكانها مجهول) · Basilica Novarum (place unknown) | كنيسة | راح | دوّرت وما لقيت |  |
-| B23 | مبنى ليلة القديسة مونيكا · Building where Saint Monica spent the night | كنيسة | راح | عند B08 |  |
-| B24 | سكن متأخر داخل خرائب المسرح والأوديون · Vandal and late dwellings in theatre and odeon ruins | بيت | مش معروف | عند R20 |  |
-| B25 | قبور متأخرة في السيرك · Late burials in the circus | مقبرة | مش معروف | عند R26 |  |
-| B26 | أعمال الميناء من القرن الرابع إلى السادس · Harbour works of the 4th to 6th centuries | ميناء | مش معروف | عند P11 |  |
-| B27 | بيت لوحة «سيدة قرطاج» · Lady of Carthage house | بيت | مش معروف | دوّرت وما لقيت |  |
-| B28 | المقبرة المسيحية في داموس الكريطة · Christian cemetery of Damous El Karita | كنيسة | باقي جزء | عند B01 |  |
+| B01 | بازيليكا داموس الكريطة · Damous El Karita basilica | كنيسة | باقي جزء | 36.86155, 10.33103 | ✓ |
+| B02 | القاعة المستديرة في داموس الكريطة · Rotunda of Damous El Karita | كنيسة | باقي جزء | 36.86084, 10.33002 | ✓ |
+| B03 | بازيليكا ماجوروم (مسيدفة) · Basilica Majorum (Mcidfa) | كنيسة | باقي جزء | 36.86774, 10.33305 | ✓ |
+| B04 | مزار الشهداء في ماجوروم · Confession of the martyrs, Majorum | كنيسة | باقي | عند B03 | ✓ |
+| B05 | الكنيسة الثانية في داموس الكريطة · Second church of Damous El Karita | كنيسة | باقي جزء | عند B01 | ✓ |
+| B06 | المصلى الثلاثي في داموس الكريطة · Trefoil chapel of Damous El Karita | كنيسة | باقي جزء | عند B01 | ✓ |
+| B07 | قاعة المجامع (السكريتاريوم) · Secretarium of Damous El Karita | كنيسة | باقي جزء | عند B01 | ✓ |
+| B08 | بازيليكا القديس قبريانوس · Basilica of Saint Cyprian | كنيسة | باقي جزء | 36.86388, 10.33754 | ✓ |
+| B09 | بازيليكا درمش الأولى (دويمس) · Dermech I basilica (Douimès) | كنيسة | باقي جزء | 36.85502, 10.33219 | ✓ |
+| B10 | معمودية ومصلى درمش الأولى · Dermech I baptistery and chapel | كنيسة | باقي جزء | عند B09 | ✓ |
+| B11 | بازيليكا درمش الثانية · Dermech II basilica | كنيسة | باقي جزء | عند B09 | ✓ |
+| B12 | بازيليكا درمش الثالثة · Dermech III basilica | كنيسة | باقي جزء | عند R22 | ✓ |
+| B13 | بازيليكا قرطاجنة (درمش البيزنطية) · Carthagenna basilica | كنيسة | باقي جزء | 36.84865, 10.32527 | ✓ |
+| B14 | كنيسة الأعمدة من أواخر القرن الرابع · Columned church of the late 4th century | كنيسة | باقي جزء | عند B13 | ✓ |
+| B15 | بيت سائقي العربات اليونان · House of the Greek Charioteers | بيت | باقي جزء | عند B13 | ✓ |
+| B16 | مصلى أستيريوس · Asterius chapel | كنيسة | باقي جزء | 36.85454, 10.33255 | ✓ |
+| B17 | مصلى ريدمبتوس · Redemptus chapel | كنيسة | باقي جزء | عند R22 | ✓ |
+| B18 | دير القديس إسطفانوس · Monastery of Saint Stephen | كنيسة | راح | عند B09 | ✓ |
+| B19 | بازيليكا بئر الكنيسية · Bir el Knissia basilica | كنيسة | باقي جزء | 36.84360, 10.31930 | ✓ |
+| B20 | بازيليكا بئر فتوحة · Bir Ftouha basilica | كنيسة | مش معروف | دوّرت وما لقيت | ✓ |
+| B21 | بازيليكا ريستيتوتا (الكاتدرائية، مكانها مجهول) · Basilica Perpetua Restituta (cathedral, place unknown) | كنيسة | راح | دوّرت وما لقيت | ✓ |
+| B22 | بازيليكا نوفاروم (مكانها مجهول) · Basilica Novarum (place unknown) | كنيسة | راح | دوّرت وما لقيت | ✓ |
+| B23 | مبنى ليلة القديسة مونيكا · Building where Saint Monica spent the night | كنيسة | راح | عند B08 | ✓ |
+| B24 | سكن متأخر داخل خرائب المسرح والأوديون · Vandal and late dwellings in theatre and odeon ruins | بيت | مش معروف | عند R20 | ✓ |
+| B25 | قبور متأخرة في السيرك · Late burials in the circus | مقبرة | مش معروف | عند R26 | ✓ |
+| B26 | أعمال الميناء من القرن الرابع إلى السادس · Harbour works of the 4th to 6th centuries | ميناء | مش معروف | عند P11 | ✓ |
+| B27 | بيت لوحة «سيدة قرطاج» · Lady of Carthage house | بيت | مش معروف | دوّرت وما لقيت | ✓ |
+| B28 | المقبرة المسيحية في داموس الكريطة · Christian cemetery of Damous El Karita | كنيسة | باقي جزء | عند B01 | ✓ |
 
 ## الإسلامي حتى 1881
 
