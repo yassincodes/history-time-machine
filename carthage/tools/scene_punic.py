@@ -38,7 +38,7 @@ def shore_line(r):
     a = min(range(len(r)), key=lambda i: math.dist(r[i], (2126, -1843))); return [p for p in r[a:]]
 sea = lambda r, **k: {'type': 'poly', 'pts': [[round(x), round(z)] for x, z in r], **k}
 
-CX, CZ, RO, RI = 33, 528, 150, 64                                    # P11, P12: measured on today's lagoon
+CX, CZ, RO, RI = 33, 528, 162.5, 62.5                                # P11, P12: 325 and 125 metres across (the study of the harbours); the centre is that of today's lagoon
 rect = [[-42, 744], [-112, 1046], [20, 1076], [91, 774]]              # P15: the elongated lagoon today
 W = -200                                                             # both basins: 2nd century BC (P11); quay from the second half of the 3rd (P15)
 
@@ -150,9 +150,9 @@ landmarks = [
   lm('carthage_eshmun', -52, -420, .1, -500, w=46, d=48, rise=13.2, y=52, blend=16, states=[{'from': FALL, 'to': FALL + 1, 'state': 'ruin'}], name='Temple of Eshmun', info='The greatest temple of the city, on top of Byrsa. Sixty steps led up to an open court with columns on three sides. The last defenders burned it over themselves in 146 BC.', sure='The steps and the court are from the sources. Its size, the shrine and the exact spot are imagined.'),
   lm('court', -165, -420, .12, -400, FALL + 1, w=52, d=40, h=8, style='ionic', col='#e6d6b4', trim='#7a2142', y=53, name='Byrsa citadel', info='The citadel of Carthage stood on this hill, inside its own wall.', sure='The citadel and its wall are from the sources. This building is imagined.'),
   # P11 to P14: the war harbour
-  lm('shedring', CX, CZ, 0, W, r=RO, n=138, low=3, len=36, h=6.4, skip=[[0, .16], [2.99, 3.29], [6.12, 6.3]], lz=-RO, lh=13, name='War harbour', info='A round harbour for the fleet. Excavators count 160 to 170 ship sheds in all, 30 on the island and 135 to 140 around it. The ancient writer Appian says 220.', sure='Place and size are those of the lagoon of today. The sheds are drawn from Appian and the excavations.'),
-  lm('shedring', CX, CZ, 0, W, r=RI - 2, n=32, low=3, len=32, h=6, out=1, ships=True, skip=[[2.98, 3.31], [0, .1], [6.18, 6.3]]),
-  lm('carthage_tower', CX, CZ, 0, W, name="Admiral's Island", info='The admiral watched the sea from here, and trumpets gave the signals. The middle of the island was an open space with a tower at its side.', sure='The open space and a tower are from the sources. How the tower looked is imagined.'),
+  lm('shedring', CX, CZ, 0, W, y=2.2, round=RO + 42, blend=40, r=RO, n=153, low=3, len=38, h=5.6, store=2.6, skip=[[0, .16], [2.99, 3.29], [6.12, 6.3]], lz=-RO, lh=13, name='War harbour', info='A round harbour for the fleet. Excavators count 160 to 170 ship sheds in all, 30 on the island and 135 to 140 around it. The ancient writer Appian says 220.', sure='The size, the number of sheds and their columns are from the excavations and Appian, who also tells of stores above the sheds. The heights and roofs are imagined. The studies date the basin to the early or the middle of the 2nd century BC; here it stands from 200.'),
+  lm('shedring', CX, CZ, 0, W, y=2.2, r=RI - .5, n=34, low=3, len=30, h=5.4, store=2.4, out=1, ships=True, skip=[[2.98, 3.31], [0, .1], [6.18, 6.3]]),
+  lm('carthage_tower', CX, CZ, 0, W, y=2.2, name="Admiral's Island", info='The admiral watched the sea from here, and trumpets gave the signals. The middle of the island was an open space with a tower at its side.', sure='The open space and a tower are from the sources. How the tower looked is imagined.'),
   # P15: the merchant harbour and its stores
   lm('warehouse', -112, 880, math.pi / 2 - .23 + .0, -250, w=120, d=15, name='Merchant harbour', lx=70, lh=9, info='Quays and stores were found around it, and a quay from the second half of the 3rd century BC. A channel joined it to the war harbour.', sure='Place and size are those of the long lagoon of today. The stores are imagined.'),
   lm('warehouse', 146, 900, -math.pi / 2, -250, w=84, d=14), lm('warehouse', 146, 1010, -math.pi / 2, -250, w=84, d=14), lm('warehouse', -146, 1010, math.pi / 2 - .23, -250, w=70, d=14),

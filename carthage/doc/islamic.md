@@ -28,13 +28,14 @@ The words in “ ” are copied from the page, in its own language. Text from Wi
 - **Length:** Looked and did not find
 - **Width:** Looked and did not find
 - **Height:** Looked and did not find
-- **Counts and other sizes:** Looked and did not find
+- **Other sizes:** Looked and did not find
+- **Counts:** Looked and did not find
 - **Materials:** Looked and did not find
 - **Colours:** Looked and did not find
 - **Left today:** Looked and did not find
-- **In the 3D, what is imagined:** The place of the fort (hill of Bordj Djedid), its form and its size are all imagined. The source only says that there was a fort.
-  - carthage3, carthage3_fort: 36.857409, 10.336459, front to 151.4°; 901 to 1271 whole
-  - carthage3, carthage3_fort: 36.857409, 10.336459, front to 151.4°; 1271 to 1960 ruin
+- **In the 3D, what is imagined:** The place of the fort (hill of Bordj Djedid), its form and its size are all imagined. The source only says that there was a fort. No source gives the direction of the front.
+  - carthage3, carthage3_fort: 36.857409, 10.336459, front to 151.4°; ground 36.8 m above the sea, drawn 73.1 × 73.1 m and 10.4 high; 901 to 1271 whole
+  - carthage3, carthage3_fort: 36.857409, 10.336459, front to 151.4°; ground 36.8 m above the sea, drawn 65.7 × 71.1 m and 14.7 high; 1271 to 1960 ruin
 
 ## I02 · Settlement of Bordj Djedid after 698
 
@@ -60,17 +61,18 @@ The words in “ ” are copied from the page, in its own language. Text from Wi
 - **Length:** Looked and did not find
 - **Width:** Looked and did not find
 - **Height:** Looked and did not find
-- **Counts and other sizes:** Looked and did not find
+- **Other sizes:** Looked and did not find
+- **Counts:** Looked and did not find
 - **Materials:** Looked and did not find
 - **Colours:** Looked and did not find
 - **Left today:** Looked and did not find
-- **In the 3D, what is imagined:** The homes after 901, their place and number are imagined. The village of the early 16th century (mosque, school, shops and huts) is in the source, but its place, form and exact years (1500 to 1535) are imagined.
-  - carthage2, carthage2_ruinfield: 36.852453, 10.328039, front to 180.0°, w 300, d 240; 698 to 901 whole
-  - carthage2, carthage2_ruinfield: 36.84939, 10.327927, front to 180.0°, w 220, d 230; 698 to 901 whole
-  - carthage2, carthage2_ruinfield: 36.848308, 10.323324, front to 180.0°, w 230, d 300; 698 to 901 whole
-  - carthage3, carthage3_mosque: 36.848669, 10.321752, front to 293.0°, w 20, d 20; 1500 to 1535 whole, 1535 to 1540 ruin
-  - carthage3, court: 36.8482, 10.322179, front to 293.0°, w 26, d 26, h 4.4; 1500 to 1535 whole
-  - carthage3, carthage2_ruinfield: 36.852453, 10.328039, front to 180.0°, w 300, d 240; 901 to 1906 whole
+- **In the 3D, what is imagined:** The homes after 901, their place and number are imagined. The village of the early 16th century (mosque, school, shops and huts) is in the source, but its place, form and exact years (1500 to 1535) are imagined. No source gives the direction of the front.
+  - carthage2, carthage2_ruinfield: 36.852453, 10.328039, front to 180.0°, w 300, d 240; ground 16.3 m above the sea, drawn 294.1 × 236 m and 25.3 high; 698 to 901 whole
+  - carthage2, carthage2_ruinfield: 36.84939, 10.327927, front to 180.0°, w 220, d 230; ground 6.5 m above the sea, drawn 209.7 × 224.7 m and 26.6 high; 698 to 901 whole
+  - carthage2, carthage2_ruinfield: 36.848308, 10.323324, front to 180.0°, w 230, d 300; ground 6.4 m above the sea, drawn 208.8 × 289.3 m and 27.9 high; 698 to 901 whole
+  - carthage3, carthage3_mosque: 36.848669, 10.321752, front to 293.0°, w 20, d 20; ground 8 m above the sea, drawn 20 × 20 m and 15 high; 1500 to 1535 whole, 1535 to 1540 ruin
+  - carthage3, court: 36.8482, 10.322179, front to 293.0°, w 26, d 26, h 4.4; ground 8 m above the sea, drawn 26 × 26.7 m and 5.9 high; 1500 to 1535 whole
+  - carthage3, carthage2_ruinfield: 36.852453, 10.328039, front to 180.0°, w 300, d 240; ground 16.3 m above the sea, drawn 294.1 × 236 m and 25.3 high; 901 to 1906 whole
   - and 2 more in carthage.json
   - carthage3: drawn as houses
 
@@ -96,17 +98,18 @@ The words in “ ” are copied from the page, in its own language. Text from Wi
   “According to Christian Tuxen Falbe, there were fifteen cisterns which were 430 ft (130 m) in width and four ruined cisterns a little to the west and each of these nineteen cisterns had a length of 300 ft (91 m).” [en/Cisterns of La Malga](https://en.wikipedia.org/wiki/Cisterns_of_La_Malga)
 - **Width:** Looked and did not find
 - **Height:** Looked and did not find
-- **Counts and other sizes:** Al-Idrisi (12th century): at least 24 cisterns in one row  
+- **Other sizes:** Looked and did not find
+- **Counts:** Al-Idrisi (12th century): at least 24 cisterns in one row (approximate)  
   “According to Al Idrisi, there were at least 24 cisterns in a single line, each with a length of 130 pace and a width of 26 pace - though Henri Saladin considered this width too high.” [en/Cisterns of La Malga](https://en.wikipedia.org/wiki/Cisterns_of_La_Malga)
-- **Counts and other sizes:** Falbe: 15 cisterns, and four ruined ones to the west of them  
+- **Counts:** Falbe: 15 cisterns, and four ruined ones to the west of them  
   “According to Christian Tuxen Falbe, there were fifteen cisterns which were 430 ft (130 m) in width and four ruined cisterns a little to the west and each of these nineteen cisterns had a length of 300 ft (91 m).” [en/Cisterns of La Malga](https://en.wikipedia.org/wiki/Cisterns_of_La_Malga)
 - **Materials:** Looked and did not find
 - **Colours:** Looked and did not find
 - **Left today:** Among the best preserved Roman cisterns  
   “They are some of the best preserved Roman cisterns.” [en/Cisterns of La Malga](https://en.wikipedia.org/wiki/Cisterns_of_La_Malga)
-- **In the 3D, what is imagined:** People living in the cisterns are from the source. The huts beside them are imagined.
-  - carthage2, carthage2_cisterns: 36.85931, 10.318912, front to 119.8°; 60 to 70 build, 70 to 698 whole, 698 to 901 ruin
-  - carthage3, carthage2_cisterns: 36.85931, 10.318912, front to 119.8°; 901 to 2027 ruin
+- **In the 3D, what is imagined:** People living in the cisterns are from the source. The huts beside them are imagined. No source gives the direction of the front.
+  - carthage2, carthage2_cisterns: 36.85931, 10.318912, front to 119.8°; ground 25.8 m above the sea, drawn 123.9 × 102 m and 6.9 high; 60 to 70 build, 70 to 698 whole, 698 to 901 ruin
+  - carthage3, carthage2_cisterns: 36.85931, 10.318912, front to 119.8°; ground 25.8 m above the sea, drawn 128.4 × 102 m and 6.9 high; 901 to 2027 ruin
   - carthage3: drawn as houses
 
 ## I04 · Village of La Malga
@@ -129,7 +132,8 @@ The words in “ ” are copied from the page, in its own language. Text from Wi
 - **Length:** Looked and did not find
 - **Width:** Looked and did not find
 - **Height:** Looked and did not find
-- **Counts and other sizes:** Looked and did not find
+- **Other sizes:** Looked and did not find
+- **Counts:** Looked and did not find
 - **Materials:** Looked and did not find
 - **Colours:** Looked and did not find
 - **Left today:** Looked and did not find
@@ -155,7 +159,8 @@ The words in “ ” are copied from the page, in its own language. Text from Wi
 - **Length:** Looked and did not find
 - **Width:** Looked and did not find
 - **Height:** Looked and did not find
-- **Counts and other sizes:** Looked and did not find
+- **Other sizes:** Looked and did not find
+- **Counts:** Looked and did not find
 - **Materials:** Looked and did not find
 - **Colours:** Looked and did not find
 - **Left today:** Looked and did not find
@@ -181,12 +186,13 @@ The words in “ ” are copied from the page, in its own language. Text from Wi
 - **Length:** Looked and did not find
 - **Width:** Looked and did not find
 - **Height:** Looked and did not find
-- **Counts and other sizes:** Looked and did not find
+- **Other sizes:** Looked and did not find
+- **Counts:** Looked and did not find
 - **Materials:** Looked and did not find
 - **Colours:** Looked and did not find
 - **Left today:** Looked and did not find
-- **In the 3D, what is imagined:** The place and the size of 20 × 20 metres are from the map of today (where it is named Mosquée Moustapha Agha). The year it appears (1850) and the form are imagined.
-  - carthage3, carthage3_mosque: 36.846425, 10.318642, front to 307.0°, w 20, d 20; 1850 to 2027 whole
+- **In the 3D, what is imagined:** The place and the size of 20 × 20 metres are from the map of today (where it is named Mosquée Moustapha Agha). The year it appears (1850) and the form are imagined. No source gives the direction of the front.
+  - carthage3, carthage3_mosque: 36.846425, 10.318642, front to 307.0°, w 20, d 20; ground 8.3 m above the sea, drawn 20 × 20 m and 17 high; 1850 to 2027 whole
 
 ## I07 · Fatimid and Hafsid repair of the aqueduct
 
@@ -208,15 +214,16 @@ The words in “ ” are copied from the page, in its own language. Text from Wi
 - **Length:** Looked and did not find
 - **Width:** Looked and did not find
 - **Height:** Looked and did not find
-- **Counts and other sizes:** Looked and did not find
+- **Other sizes:** Looked and did not find
+- **Counts:** Looked and did not find
 - **Materials:** Looked and did not find
 - **Colours:** Looked and did not find
 - **Left today:** Looked and did not find
-- **In the 3D, what is imagined:** In the model the aqueduct works again from 950 to 1574. The 10th century and 1574 are from the source; the year 950 is an estimate. The branch to Tunis is not drawn because it is outside the scene.
-  - carthage2, carthage2_aqueduct: 36.859148, 10.311581, front to 176.6°, w 1160, h 9; 120 to 131 build, 131 to 698 whole, 698 to 901 ruin
-  - carthage2, carthage2_aqueduct: 36.858535, 10.331104, front to 119.8°, w 135, h 6; 131 to 698 whole, 698 to 901 ruin
-  - carthage3, carthage2_aqueduct: 36.859148, 10.311581, front to 176.6°, w 1160, h 9; 901 to 950 ruin, 950 to 1574 whole, 1574 to 2027 ruin
-  - carthage3, carthage2_aqueduct: 36.858535, 10.331104, front to 119.8°, w 135, h 6; 901 to 2027 ruin
+- **In the 3D, what is imagined:** In the model the aqueduct works again from 950 to 1574. The 10th century and 1574 are from the source; the year 950 is an estimate. The branch to Tunis is not drawn because it is outside the scene. No source gives the direction of the front.
+  - carthage2, carthage2_aqueduct: 36.859148, 10.311581, front to 176.6°, w 1160, h 9; ground 10.6 m above the sea, drawn 175.4 × 3.3 m and 10.9 high; 120 to 131 build, 131 to 698 whole, 698 to 901 ruin
+  - carthage2, carthage2_aqueduct: 36.858535, 10.331104, front to 119.8°, w 135, h 6; ground 51.4 m above the sea, drawn 134.3 × 3.1 m and 7.9 high; 131 to 698 whole, 698 to 901 ruin
+  - carthage3, carthage2_aqueduct: 36.859148, 10.311581, front to 176.6°, w 1160, h 9; ground 10.6 m above the sea, drawn 1163.9 × 3.1 m and 10.9 high; 901 to 950 ruin, 950 to 1574 whole, 1574 to 2027 ruin
+  - carthage3, carthage2_aqueduct: 36.858535, 10.331104, front to 119.8°, w 135, h 6; ground 51.4 m above the sea, drawn 134.3 × 3.1 m and 7.9 high; 901 to 2027 ruin
 
 ## I08 · Crusader occupation and camp of Louis IX, 1270
 
@@ -240,12 +247,13 @@ The words in “ ” are copied from the page, in its own language. Text from Wi
 - **Length:** Looked and did not find
 - **Width:** Looked and did not find
 - **Height:** Looked and did not find
-- **Counts and other sizes:** Looked and did not find
+- **Other sizes:** Looked and did not find
+- **Counts:** Looked and did not find
 - **Materials:** Looked and did not find
 - **Colours:** Looked and did not find
 - **Left today:** Looked and did not find
-- **In the 3D, what is imagined:** The place and form of the camp are imagined. It is seen only in 1270.
-  - carthage3, carthage3_camp: 36.852724, 10.332979, front to 157.1°, w 150, d 90; 1270 to 1271 whole
+- **In the 3D, what is imagined:** The place and form of the camp are imagined. It is seen only in 1270. No source gives the direction of the front.
+  - carthage3, carthage3_camp: 36.852724, 10.332979, front to 157.1°, w 150, d 90; ground 4.4 m above the sea, drawn 146 × 86.5 m and 19.7 high; 1270 to 1271 whole
 
 ## I09 · Ribat of Carthage (supposed)
 
@@ -264,7 +272,8 @@ The words in “ ” are copied from the page, in its own language. Text from Wi
 - **Length:** Looked and did not find
 - **Width:** Looked and did not find
 - **Height:** Looked and did not find
-- **Counts and other sizes:** Looked and did not find
+- **Other sizes:** Looked and did not find
+- **Counts:** Looked and did not find
 - **Materials:** Looked and did not find
 - **Colours:** Looked and did not find
 - **Left today:** Looked and did not find
@@ -288,12 +297,13 @@ The words in “ ” are copied from the page, in its own language. Text from Wi
 - **Length:** Looked and did not find
 - **Width:** Looked and did not find
 - **Height:** Looked and did not find
-- **Counts and other sizes:** Looked and did not find
+- **Other sizes:** Looked and did not find
+- **Counts:** Looked and did not find
 - **Materials:** Looked and did not find
 - **Colours:** Looked and did not find
 - **Left today:** Looked and did not find
-- **In the 3D, what is imagined:** Its place beside Saint Cyprian is from the source. Its exact spot, form and years (1600 to 1830) are imagined.
-  - carthage3, carthage3_fort: 36.864527, 10.338255, front to 168.5°; 1600 to 1830 whole
+- **In the 3D, what is imagined:** Its place beside Saint Cyprian is from the source. Its exact spot, form and years (1600 to 1830) are imagined. No source gives the direction of the front.
+  - carthage3, carthage3_fort: 36.864527, 10.338255, front to 168.5°; ground 38.6 m above the sea, drawn 73.1 × 73.1 m and 15.5 high; 1600 to 1830 whole
 
 ## I11 · Zarrouk palace (royal palace)
 
@@ -329,13 +339,14 @@ The words in “ ” are copied from the page, in its own language. Text from Wi
 - **Length:** Looked and did not find
 - **Width:** Looked and did not find
 - **Height:** Looked and did not find
-- **Counts and other sizes:** Looked and did not find
+- **Other sizes:** Looked and did not find
+- **Counts:** Looked and did not find
 - **Materials:** Looked and did not find
 - **Colours:** Looked and did not find
 - **Left today:** Standing, the seat of the Tunisian academy  
   “It became the seat of the Tunisian Academy of Sciences, Letters, and Arts (Beit al-Hikma Foundation) in 1983.” [en/Carthage Royal Palace](https://en.wikipedia.org/wiki/Carthage_Royal_Palace)
-- **In the 3D, what is imagined:** The place, area and U form open to the sea are from the map of today. The arches, windows and height are imagined.
-  - carthage3, carthage3_zarrouk: 36.851958, 10.332518, front to 118.0°; 1855 to 1860 build, 1860 to 2027 whole
+- **In the 3D, what is imagined:** The place, area and U form open to the sea are from the map of today. The arches, windows and height are imagined. No source gives the direction of the front.
+  - carthage3, carthage3_zarrouk: 36.851958, 10.332518, front to 118.0°; ground 2.2 m above the sea, drawn 42 × 38 m and 10.8 high; 1855 to 1860 build, 1860 to 2027 whole
 
 ## I12 · Palace of Mustapha Ben Ismaïl, Douar Chott
 
@@ -357,12 +368,13 @@ The words in “ ” are copied from the page, in its own language. Text from Wi
 - **Length:** Looked and did not find
 - **Width:** Looked and did not find
 - **Height:** Looked and did not find
-- **Counts and other sizes:** Looked and did not find
+- **Other sizes:** Looked and did not find
+- **Counts:** Looked and did not find
 - **Materials:** Looked and did not find
 - **Colours:** Looked and did not find
 - **Left today:** Looked and did not find
-- **In the 3D, what is imagined:** Drawn in Douar Chott at an imagined spot. The year 1870 and the form are imagined.
-  - carthage3, carthage3_ministerpalace: 36.84565, 10.317374, front to 151.4°; 1870 to 2027 whole
+- **In the 3D, what is imagined:** Drawn in Douar Chott at an imagined spot. The year 1870 and the form are imagined. No source gives the direction of the front.
+  - carthage3, carthage3_ministerpalace: 36.84565, 10.317374, front to 151.4°; ground 9 m above the sea, drawn 42.1 × 42.1 m and 11.2 high; 1870 to 2027 whole
 
 ## I13 · Chapel of Saint Louis
 
@@ -383,30 +395,30 @@ The words in “ ” are copied from the page, in its own language. Text from Wi
   “The chapel was closed to the public in 1943.” [en/Chapelle Saint-Louis de Carthage](https://en.wikipedia.org/wiki/Chapelle_Saint-Louis_de_Carthage)
 - **Ruin:** Demolition began on 11 January 1950  
   “Some funds were allocated for the work and the demolition of the chapel began on 11 January 1950.” [en/Chapelle Saint-Louis de Carthage](https://en.wikipedia.org/wiki/Chapelle_Saint-Louis_de_Carthage)
-- **What was there before:** The place of the temple of Eshmun, as was believed at the time  
+- **What was there before:** The temple of Eshmun, according to the page  
   “The location was chosen beforehand by the consular agent Jules de Lesseps, son of the consul general of France Mathieu de Lesseps: it is the site of the ancient Punic temple of Eshmoun on the Byrsa, which was renamed "Mount Louis-Philippe".” [en/Chapelle Saint-Louis de Carthage](https://en.wikipedia.org/wiki/Chapelle_Saint-Louis_de_Carthage)
 - **What came after:** Looked and did not find
 - **Description:** Small, a mix of Gothic and Byzantine, and like the domed tomb of a Muslim saint  
   “Concernant la chapelle, le parti pris par l'architecte est celui d'un bâtiment aux proportions modestes doté d'une architecture où se mêlent les styles gothique et byzantin.” [fr/Cathédrale Saint-Louis de Carthage](https://fr.wikipedia.org/w/index.php?title=Cath%C3%A9drale_Saint-Louis_de_Carthage&oldid=240340978)  
   “Il réussit, en tout cas, à lui donner l'aspect d'un riche marabout tout en rappelant la Chapelle royale de Dreux.” [fr/Cathédrale Saint-Louis de Carthage](https://fr.wikipedia.org/w/index.php?title=Cath%C3%A9drale_Saint-Louis_de_Carthage&oldid=240340978)
-- **Description:** Its plan was taken from the royal chapel in the town of Dreux  
+- **Description:** Its plan was inspired by the royal chapel in the town of Dreux; the source does not describe that plan  
   “The plan is inspired by that of the Chapelle royale de Dreux.” [en/Chapelle Saint-Louis de Carthage](https://en.wikipedia.org/wiki/Chapelle_Saint-Louis_de_Carthage)
 - **Description:** In the middle of an eight-sided wall, with a garden around it  
   “Le site est dépouillé au moment de la visite de Chateaubriand et connaît une première emprise avec la construction de la chapelle Saint-Louis élevée au milieu d'une enceinte octogonale, à partir de 1840, à la suite d'une décision prise en 1830.” [fr/Byrsa](https://fr.wikipedia.org/w/index.php?title=Byrsa&oldid=239072680)  
-  “The chapel was located in an enclosure.” [en/Chapelle Saint-Louis de Carthage](https://en.wikipedia.org/wiki/Chapelle_Saint-Louis_de_Carthage)  
-  “The garden of the chapel was further devastated by a storm in December 1931.” [en/Chapelle Saint-Louis de Carthage](https://en.wikipedia.org/wiki/Chapelle_Saint-Louis_de_Carthage)
+  “Chapel with surrounding garden on an old postcard” [en/Chapelle Saint-Louis de Carthage](https://en.wikipedia.org/wiki/Chapelle_Saint-Louis_de_Carthage)
 - **Area:** Looked and did not find
 - **Length:** Looked and did not find
 - **Width:** Looked and did not find
 - **Height:** Looked and did not find
-- **Counts and other sizes:** Looked and did not find
-- **Materials:** Material from the place itself, and a dome of brick  
+- **Other sizes:** Looked and did not find
+- **Counts:** Looked and did not find
+- **Materials:** Material found on the place itself (the source does not say which), and a dome of brick  
   “The materials were found on location, except for the dome which was built in brick.” [en/Chapelle Saint-Louis de Carthage](https://en.wikipedia.org/wiki/Chapelle_Saint-Louis_de_Carthage)
 - **Colours:** Looked and did not find
 - **Left today:** Nothing is left of it  
   “Même si un projet de reconstruction est un temps envisagé, il n'en est rien et il ne reste plus de trace de cette chapelle.” [fr/Byrsa](https://fr.wikipedia.org/w/index.php?title=Byrsa&oldid=239072680)
-- **In the 3D, what is imagined:** The place, the brick dome and the eight-sided garden wall are from the source. The form of the chapel itself, drawn with eight sides, and all sizes are imagined.
-  - carthage3, carthage3_chapel: 36.853003, 10.324895, front to 300.0°; 1840 to 1841 build, 1841 to 1951 whole
+- **In the 3D, what is imagined:** The place, the brick dome and the eight-sided garden wall are from the source. The form of the chapel itself, drawn with eight sides, and all sizes are imagined. No source gives any size of it. The direction of the front is imagined.
+  - carthage3, carthage3_chapel: 36.853003, 10.324895, front to 300.0°; ground 57.5 m above the sea, drawn 58.7 × 58.7 m and 8.5 high; 1840 to 1841 build, 1841 to 1951 whole
 
 ## I14 · Late cisterns and silos on Byrsa
 
@@ -427,9 +439,10 @@ The words in “ ” are copied from the page, in its own language. Text from Wi
 - **Length:** Looked and did not find
 - **Width:** Looked and did not find
 - **Height:** Looked and did not find
-- **Counts and other sizes:** Looked and did not find
+- **Other sizes:** Looked and did not find
+- **Counts:** Looked and did not find
 - **Materials:** Looked and did not find
 - **Colours:** Looked and did not find
 - **Left today:** Looked and did not find
-- **In the 3D, what is imagined:** The place under the cathedral is from the source. The number of cisterns and pits and the form of their openings are imagined.
-  - carthage3, carthage3_silos: 36.853688, 10.32338, front to 293.0°; 901 to 1884 whole
+- **In the 3D, what is imagined:** The place under the cathedral is from the source. The number of cisterns and pits and the form of their openings are imagined. No source gives the direction of the front.
+  - carthage3, carthage3_silos: 36.853688, 10.32338, front to 293.0°; ground 57.5 m above the sea, drawn 18.6 × 15.9 m and 0.5 high; 901 to 1884 whole

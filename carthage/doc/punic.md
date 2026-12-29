@@ -26,7 +26,8 @@ The words in “ ” are copied from the page, in its own language. Text from Wi
 - **Length:** Looked and did not find
 - **Width:** Looked and did not find
 - **Height:** Looked and did not find
-- **Counts and other sizes:** Looked and did not find
+- **Other sizes:** Looked and did not find
+- **Counts:** Looked and did not find
 - **Materials:** Mud-brick walls and floors of beaten earth  
   “Here among "mud brick walls and beaten clay floors" (recently uncovered) were also found extensive cemeteries, which yielded evocative grave goods like clay masks.” [en/Carthage](https://en.wikipedia.org/wiki/Carthage)
 - **Colours:** Looked and did not find
@@ -62,10 +63,12 @@ The words in “ ” are copied from the page, in its own language. Text from Wi
   “Surrounding Carthage were walls "of great strength" said in places to rise above 13 m, being nearly 10 m thick, according to ancient authors.” [en/Carthage](https://en.wikipedia.org/wiki/Carthage)
 - **Height:** More than 13 metres in some places (approximate)  
   “Surrounding Carthage were walls "of great strength" said in places to rise above 13 m, being nearly 10 m thick, according to ancient authors.” [en/Carthage](https://en.wikipedia.org/wiki/Carthage)
-- **Counts and other sizes:** Looked and did not find
+- **Other sizes:** Looked and did not find
+- **Counts:** Looked and did not find
 - **Materials:** Looked and did not find
 - **Colours:** Looked and did not find
 - **Left today:** Looked and did not find
+- **Where the facts differ, the 3D follows:** Length: the 3D follows none of the three figures (33, more than 35 and 37 km). Its simplified line is about 26 km, because the course of the wall is not known.
 - **In the 3D, what is imagined:** The line of the wall is imagined: it follows the shore of today and goes around Gammarth to the isthmus. In the model it is about 26 km as a simplified line, less than the sources say (33 to 37).
   - carthage: drawn as wall
 
@@ -93,9 +96,9 @@ The words in “ ” are copied from the page, in its own language. Text from Wi
   “Defending the main approach from the land were three lines of defences, of which the strongest was a brick-built wall 9 metres (30 ft) wide and 15–20 metres (50–70 ft) high with a 20-metre -wide (70 ft) ditch in front of it.” [en/Siege of Carthage (Third Punic War)](https://en.wikipedia.org/wiki/Siege_of_Carthage_(Third_Punic_War))
 - **Height:** More than 13 metres (Carthage page) (approximate)  
   “Surrounding Carthage were walls "of great strength" said in places to rise above 13 m, being nearly 10 m thick, according to ancient authors.” [en/Carthage](https://en.wikipedia.org/wiki/Carthage)
-- **Counts and other sizes:** A ditch 20 metres wide in front of the wall  
+- **Other sizes:** The ditch in front of the wall is 20 metres wide  
   “Defending the main approach from the land were three lines of defences, of which the strongest was a brick-built wall 9 metres (30 ft) wide and 15–20 metres (50–70 ft) high with a 20-metre -wide (70 ft) ditch in front of it.” [en/Siege of Carthage (Third Punic War)](https://en.wikipedia.org/wiki/Siege_of_Carthage_(Third_Punic_War))
-- **Counts and other sizes:** Barracks inside the wall for more than 24,000 soldiers  
+- **Counts:** Barracks inside the wall for more than 24,000 soldiers (approximate)  
   “Built into this wall was a barracks capable of holding over 24,000 soldiers.” [en/Siege of Carthage (Third Punic War)](https://en.wikipedia.org/wiki/Siege_of_Carthage_(Third_Punic_War))
 - **Materials:** Brick (the strongest of the three lines)  
   “Defending the main approach from the land were three lines of defences, of which the strongest was a brick-built wall 9 metres (30 ft) wide and 15–20 metres (50–70 ft) high with a 20-metre -wide (70 ft) ditch in front of it.” [en/Siege of Carthage (Third Punic War)](https://en.wikipedia.org/wiki/Siege_of_Carthage_(Third_Punic_War))
@@ -123,7 +126,8 @@ The words in “ ” are copied from the page, in its own language. Text from Wi
 - **Length:** Looked and did not find
 - **Width:** Looked and did not find
 - **Height:** Looked and did not find
-- **Counts and other sizes:** Looked and did not find
+- **Other sizes:** Looked and did not find
+- **Counts:** Looked and did not find
 - **Materials:** Looked and did not find
 - **Colours:** Looked and did not find
 - **Left today:** Pieces of the top of the wall are shown on the site  
@@ -151,13 +155,14 @@ The words in “ ” are copied from the page, in its own language. Text from Wi
 - **Length:** Looked and did not find
 - **Width:** Looked and did not find
 - **Height:** Looked and did not find
-- **Counts and other sizes:** Looked and did not find
+- **Other sizes:** Looked and did not find
+- **Counts:** Looked and did not find
 - **Materials:** Looked and did not find
 - **Colours:** Looked and did not find
 - **Left today:** Nothing is left: the top of the hill was cut away in Roman times  
   “L'enceinte de l'acropole, le temple d'Eshmoun, l'escalier de soixante marches qui montait vers le sommet, tous les éléments signalés par les auteurs anciens sont donc voués à ne rester que des mots.” [fr/Byrsa](https://fr.wikipedia.org/w/index.php?title=Byrsa&oldid=239072680)
-- **In the 3D, what is imagined:** The form, height and gates of the wall are imagined. The building inside it is imagined.
-  - carthage, court: 36.853534, 10.323268, front to 173.1°, w 52, d 40, h 8; 400 BC to 145 BC whole
+- **In the 3D, what is imagined:** The form, height and gates of the wall are imagined. The building inside it is imagined. No source gives the direction of the front.
+  - carthage, court: 36.853534, 10.323268, front to 173.1°, w 52, d 40, h 8; ground 53 m above the sea, drawn 52 × 40.7 m and 10.8 high; 400 BC to 145 BC whole
 
 ## P06 · Byrsa hill and citadel
 
@@ -182,17 +187,19 @@ The words in “ ” are copied from the page, in its own language. Text from Wi
   “Chiffre sans doute exagéré, car la superficie de la colline, occupée par de nombreux monuments ne dépasse pas les 10 hectares et n'est donc guère en mesure de recevoir autant de monde.” [fr/Bataille de Carthage (149 av. J.-C.)](https://fr.wikipedia.org/w/index.php?title=Bataille_de_Carthage_(149_av._J.-C.)&oldid=239631900)
 - **Length:** Looked and did not find
 - **Width:** Looked and did not find
-- **Height:** The hill today is 57 metres above the sea  
+- **Height:** The hill today is 57 metres high  
   “La colline fait aujourd'hui 57 mètres de hauteur.” [fr/Byrsa](https://fr.wikipedia.org/w/index.php?title=Byrsa&oldid=239072680)
-- **Height:** About 50 metres (figure of the Carthage page) (approximate)  
+- **Height:** About 50 metres above the sea (figure of the Carthage page) (approximate)  
   “The elevation of the land at the promontory on the seashore to the north-east (now called Sidi Bou Saïd), was twice as high above sea level as that at the Byrsa (100 m and 50 m).” [en/Carthage](https://en.wikipedia.org/wiki/Carthage)
-- **Counts and other sizes:** Looked and did not find
+- **Other sizes:** Looked and did not find
+- **Counts:** Looked and did not find
 - **Materials:** Looked and did not find
 - **Colours:** Looked and did not find
 - **Left today:** A museum, a cathedral and uncovered ruins  
   “La colline est désormais un espace muséal complet, avec des musées (musée archéologique et ancienne cathédrale) et une zone de vestiges en plein air.” [fr/Byrsa](https://fr.wikipedia.org/w/index.php?title=Byrsa&oldid=239072680)
-- **In the 3D, what is imagined:** The hill is from the height map of today. The old top was cut away in Roman times, so its first height is not known.
-  - carthage, court: 36.853534, 10.323268, front to 173.1°, w 52, d 40, h 8; 400 BC to 145 BC whole
+- **Where the facts differ, the 3D follows:** Ground height: the hill of today, 57 metres. The old top was cut away in Roman times and its height is not known, so the ground under every Punic building on Byrsa is a guess. Place: the point of the source is the hill; the building of the 3D stands on its western part.
+- **In the 3D, what is imagined:** The hill is from the height map of today. The old top was cut away in Roman times, so its first height is not known. No source gives the direction of the front.
+  - carthage, court: 36.853534, 10.323268, front to 173.1°, w 52, d 40, h 8; ground 53 m above the sea, drawn 52 × 40.7 m and 10.8 high; 400 BC to 145 BC whole
 
 ## P07 · Sea gate (Magon quarter)
 
@@ -211,7 +218,8 @@ The words in “ ” are copied from the page, in its own language. Text from Wi
 - **Length:** Looked and did not find
 - **Width:** Looked and did not find
 - **Height:** Looked and did not find
-- **Counts and other sizes:** Looked and did not find
+- **Other sizes:** Looked and did not find
+- **Counts:** Looked and did not find
 - **Materials:** Looked and did not find
 - **Colours:** Looked and did not find
 - **Left today:** Looked and did not find
@@ -240,7 +248,8 @@ The words in “ ” are copied from the page, in its own language. Text from Wi
 - **Length:** Looked and did not find
 - **Width:** Looked and did not find
 - **Height:** Looked and did not find
-- **Counts and other sizes:** Looked and did not find
+- **Other sizes:** Looked and did not find
+- **Counts:** Looked and did not find
 - **Materials:** Looked and did not find
 - **Colours:** Looked and did not find
 - **Left today:** Looked and did not find
@@ -264,7 +273,8 @@ The words in “ ” are copied from the page, in its own language. Text from Wi
 - **Length:** Looked and did not find
 - **Width:** Looked and did not find
 - **Height:** Looked and did not find
-- **Counts and other sizes:** Looked and did not find
+- **Other sizes:** Looked and did not find
+- **Counts:** Looked and did not find
 - **Materials:** Looked and did not find
 - **Colours:** Looked and did not find
 - **Left today:** Looked and did not find
@@ -288,7 +298,8 @@ The words in “ ” are copied from the page, in its own language. Text from Wi
 - **Length:** Looked and did not find
 - **Width:** Looked and did not find
 - **Height:** Looked and did not find
-- **Counts and other sizes:** Looked and did not find
+- **Other sizes:** Looked and did not find
+- **Counts:** Looked and did not find
 - **Materials:** Looked and did not find
 - **Colours:** Looked and did not find
 - **Left today:** Looked and did not find
@@ -302,11 +313,15 @@ The words in “ ” are copied from the page, in its own language. Text from Wi
 
 - **Name (xpu):** cothon  
   “Appien cite le terme de « cothon » pour nommer les ports, ce terme d'origine sémitique désignant un bassin artificiel creusé par la main de l'homme.” [fr/Ports puniques de Carthage](https://fr.wikipedia.org/w/index.php?title=Ports_puniques_de_Carthage&oldid=241678143)
-- **Place:** 36.8458083, 10.32615 [en/Archaeological site of Carthage](https://en.wikipedia.org/wiki/Archaeological_site_of_Carthage)
-- **Building began:** 2nd century BC (both basins in their last form) (approximate)  
+- **Place:** 36.84507, 10.32552 [ohm/Carthage](https://www.openhistoricalmap.org/#map=15/36.852/10.323)
+- **Building began:** 2nd century BC (both lagoons, the round and the long one) (approximate)  
   “Les fouilles récentes — américaines près de la lagune rectangulaire et britanniques dans la lagune circulaire — effectuées dans le secteur à l'occasion de la campagne internationale de l'Organisation des Nations unies pour l'éducation, la science et la culture ont confirmé l'origine punique des lagunes avec une datation au IIe siècle av. J.-C..” [fr/Ports puniques de Carthage](https://fr.wikipedia.org/w/index.php?title=Ports_puniques_de_Carthage&oldid=241678143)
-- **Building began:** Middle of the 2nd century BC according to the excavations of Hurst and Stager (approximate)  
+- **Building began:** Middle of the 2nd century BC (a second study) (approximate)  
   “En effet, le port circulaire (325 m de diamètre et profond de 2 m) fut creusé au milieu du iie s. av.” [web/Le cothon ou port artificiel creusé](https://journals.openedition.org/mediterranee/1892)
+- **Building began:** Early 2nd century BC for the basin, the island and the ship ramps (from the finds of the excavation) (approximate)  
+  “Le matériel découvert durant la fouille a permis de dater l’aménagement du bassin circulaire, de l’îlot de l’Amirauté et des rampes à navires du début du IIe s. av.” [web/Kothon, cothon et ports creusés](https://journals.openedition.org/mefra/4222)
+- **Building began:** On OpenHistoricalMap 814 BC to AD 650, and its point is 36.84507, 10.32552  
+  “2118202697 Military Harbor: 36.84507, 10.32552; start_date -0814, end_date 0650” [ohm/Carthage](https://www.openhistoricalmap.org/#map=15/36.852/10.323)
 - **Building finished:** Looked and did not find
 - **Changes and repairs:** Looked and did not find
 - **Ruin:** Captured in the last assault of 146 BC (the docks that burnt were those of the trading harbour)  
@@ -323,23 +338,25 @@ The words in “ ” are copied from the page, in its own language. Text from Wi
 - **Area:** About 8 hectares (the lagoon today) (approximate)  
   “Le site actuel de la lagune circulaire couvre une superficie d'environ huit hectares, l'autre lagune mesurant environ le double.” [fr/Ports puniques de Carthage](https://fr.wikipedia.org/w/index.php?title=Ports_puniques_de_Carthage&oldid=241678143)
 - **Length:** Looked and did not find
-- **Width:** 325 metres across (a second article; the map gives its own figure)  
+- **Width:** The basin is 325 metres across from water edge to water edge, with the island inside it  
   “Son diamètre est de 325 mètres (soit 82 916 m² environ) pour une profondeur originelle de deux mètres.” [web/Kothon, cothon et ports creusés](https://journals.openedition.org/mefra/4222)
 - **Height:** Looked and did not find
-- **Counts and other sizes:** 160 to 170 ships according to the excavations (approximate)  
+- **Other sizes:** The water was 2 metres deep  
+  “Son diamètre est de 325 mètres (soit 82 916 m² environ) pour une profondeur originelle de deux mètres.” [web/Kothon, cothon et ports creusés](https://journals.openedition.org/mefra/4222)
+- **Counts:** 160 to 170 sheds for warships according to the excavations, island and shore together (approximate)  
   “Au total 160 à 170 cales, pouvant abriter autant de navires de guerre, ont été identifiées,.” [fr/Ports puniques de Carthage](https://fr.wikipedia.org/w/index.php?title=Ports_puniques_de_Carthage&oldid=241678143)
-- **Counts and other sizes:** 220 ships according to Appian (ancient historian)  
-  “Tout le long de ces quais, il y avait des loges, faites pour contenir 220 vaisseaux, et, au-dessus des loges, des magasins pour les agrès.” [fr/Ports puniques de Carthage](https://fr.wikipedia.org/w/index.php?title=Ports_puniques_de_Carthage&oldid=241678143)
-- **Counts and other sizes:** Map point 36.84507, 10.32552  
-  “2118202697 Military Harbor: 36.84507, 10.32552; start_date -0814, end_date 0650” [ohm/Carthage](https://www.openhistoricalmap.org/#map=15/36.852/10.323)
+- **Counts:** 220 ships according to the ancient text of Appian  
+  “Tout le long de ces quais, il y avait des loges, faites pour contenir 220 vaisseaux, et, au-dessus des loges, des magasins pour les agrès.” [fr/Ports puniques de Carthage](https://fr.wikipedia.org/w/index.php?title=Ports_puniques_de_Carthage&oldid=241678143)  
+  “Pour apporter une réponse à cette problématique, il s'agit de confronter la principale source antique, le texte d'Appien, avec les structures dont des traces ont été retrouvées par les archéologues dès le XIXe siècle.” [fr/Ports puniques de Carthage](https://fr.wikipedia.org/w/index.php?title=Ports_puniques_de_Carthage&oldid=241678143)
 - **Materials:** Looked and did not find
 - **Colours:** Looked and did not find
 - **Left today:** A round lagoon  
   “Par la seule observation des lieux, les deux lagunes actuelles — l'une circulaire et l'autre rectangulaire —, reliées toutes deux par un mince cordon et identifiées par Chateaubriand comme les ports de Carthage dès le début du XIXe siècle, ne pouvaient pas dans l'esprit des historiens de l'époque être les ports ayant abrité la flotte de la « meilleure ennemie » de Rome.” [fr/Ports puniques de Carthage](https://fr.wikipedia.org/w/index.php?title=Ports_puniques_de_Carthage&oldid=241678143)
-- **In the 3D, what is imagined:** Place and width are from the lagoon of today on the map (radius about 150 metres). The full circle is then about 7 hectares with the island, near the figure of 8. The place and height of the double wall are imagined.
-  - carthage, shedring: 36.844992, 10.32549, front to 180.0°, h 6.4, r 150, len 36; 200 BC to 145 BC whole
-  - carthage, shedring: 36.844992, 10.32549, front to 180.0°, h 6, r 62, len 32; 200 BC to 145 BC whole
-  - carthage2, carthage2_harbor: 36.844992, 10.32549, front to 180.0°, r 159; 29 BC to 186 ruin
+- **Where the facts differ, the 3D follows:** Start: 200 BC. The studies say 2nd century, early 2nd century and middle of the 2nd century BC; the 3D takes the earliest so that the harbour can be seen before the war. The date of 814 BC on OpenHistoricalMap is that of the city, not of the harbour. Sheds: the count of the excavations (160 to 170), not Appian's 220. Place: the point of OpenHistoricalMap, which agrees with the island; the coordinate table of another page gives a point about 105 metres north-east of the island, and that cannot be the centre of a basin around the island.
+- **In the 3D, what is imagined:** The width of 325 metres is from the source and the centre is that of the lagoon of today, which is only about 300 metres across on the map. The ground around it is drawn level, 2.2 metres above the sea; that height is imagined, and so are the place and height of the double wall. The starting year of 200 BC is the earliest reading of "early 2nd century". The direction of the entrance, south, is from the source: a channel to the other harbour.
+  - carthage, shedring: 36.844992, 10.32549, front to 180.0°, h 5.6, r 162.5, len 38; ground 2.2 m above the sea, drawn 401.2 × 396.4 m and 11.8 high; 200 BC to 145 BC whole
+  - carthage, shedring: 36.844992, 10.32549, front to 180.0°, h 5.4, r 62.0, len 30; ground 2.2 m above the sea, drawn 130 × 128.2 m and 11.4 high; 200 BC to 145 BC whole
+  - carthage2, carthage2_harbor: 36.844992, 10.32549, front to 180.0°, r 171.5, ri 50; ground 2.2 m above the sea, drawn 336.5 × 329.5 m and 32.5 high; 29 BC to 186 ruin
 
 ## P12 · Admiralty island
 
@@ -360,21 +377,22 @@ The words in “ ” are copied from the page, in its own language. Text from Wi
   “Enfin, au milieu de l'îlot circulaire, se situait un espace à ciel ouvert sur le côté duquel se situait une tour, vraisemblablement la tour du navarque mentionnée par Appien.” [fr/Ports puniques de Carthage](https://fr.wikipedia.org/w/index.php?title=Ports_puniques_de_Carthage&oldid=241678143)
 - **Area:** Looked and did not find
 - **Length:** Looked and did not find
-- **Width:** 125 metres across  
+- **Width:** The island is 125 metres across  
   “Un îlot de 125 m de diamètre (soit 12 266 m²) fut surélevé avec les déblais issus du creusement.” [web/Kothon, cothon et ports creusés](https://journals.openedition.org/mefra/4222)
 - **Height:** It was high: the admiral saw the sea and those outside could not see in (no figure given)  
   “L'île était située en face de l'entrée et elle s'élevait fortement : ainsi l'amiral voyait ce qui se passait en mer tandis que ceux qui venaient du large ne pouvaient pas distinguer nettement l'intérieur du port.” [fr/Ports puniques de Carthage](https://fr.wikipedia.org/w/index.php?title=Ports_puniques_de_Carthage&oldid=241678143)
-- **Counts and other sizes:** 30 sheds  
+- **Other sizes:** Looked and did not find
+- **Counts:** 30 sheds  
   “Les traces archéologiques découvertes ont permis d'extrapoler les capacités d'accueil du site : 30 cales sur l'îlot circulaire et 135 à 140 cales sur le pourtour.” [fr/Ports puniques de Carthage](https://fr.wikipedia.org/w/index.php?title=Ports_puniques_de_Carthage&oldid=241678143)
 - **Materials:** Looked and did not find
 - **Colours:** Looked and did not find
 - **Left today:** One ship shed can be seen, and a small museum  
   “Les deux lagunes actuelles, le long du rivage, dénommées l'une « port marchand » et l'autre « port militaire » — avec l'îlot dit « de l'amirauté » en son centre, où a été mise en valeur une cale de radoub —, ne sont peut-être pas le lieu essentiel qu'on a voulu y voir à la suite des affirmations de Chateaubriand au début du XIXe siècle et de l'interprétation abusive d'un texte d'Appien.” [fr/Site archéologique de Carthage](https://fr.wikipedia.org/w/index.php?title=Site_arch%C3%A9ologique_de_Carthage&oldid=241377862)  
   “La tradition littéraire a pu être vérifiée par l'archéologie, les spécialistes ayant réalisé des maquettes reconstituant le site aux diverses époques de l'histoire, maquettes situées dans le petit musée de l'îlot de l'amirauté.” [fr/Ports puniques de Carthage](https://fr.wikipedia.org/w/index.php?title=Ports_puniques_de_Carthage&oldid=241678143)
-- **In the 3D, what is imagined:** The width is from the island of today (radius about 64 metres).
-  - carthage, carthage_tower: 36.844992, 10.32549, front to 180.0°; 200 BC to 145 BC whole
-  - carthage2, carthage2_harbor: 36.844992, 10.32549, front to 180.0°, r 159; 29 BC to 186 ruin
-  - carthage3, carthage2_ruinfield: 36.845064, 10.325434, front to 180.0°, w 44, d 40; 901 to 2027 whole
+- **In the 3D, what is imagined:** The width of 125 metres is from the source. The height of the ground (2.2 metres above the sea) is imagined. No source gives the direction of the front.
+  - carthage, carthage_tower: 36.844992, 10.32549, front to 180.0°; ground 2.2 m above the sea, drawn 48 × 48 m and 21.8 high; 200 BC to 145 BC whole
+  - carthage2, carthage2_harbor: 36.844992, 10.32549, front to 180.0°, r 171.5, ri 50; ground 2.2 m above the sea, drawn 336.5 × 329.5 m and 32.5 high; 29 BC to 186 ruin
+  - carthage3, carthage2_ruinfield: 36.845064, 10.325434, front to 180.0°, w 44, d 40; ground 4.3 m above the sea, drawn 41.7 × 33.1 m and 14.4 high; 901 to 2027 whole
 
 ## P13 · Admiral's pavilion (navarch's tower)
 
@@ -395,13 +413,14 @@ The words in “ ” are copied from the page, in its own language. Text from Wi
 - **Length:** Looked and did not find
 - **Width:** Looked and did not find
 - **Height:** Looked and did not find
-- **Counts and other sizes:** Looked and did not find
+- **Other sizes:** Looked and did not find
+- **Counts:** Looked and did not find
 - **Materials:** Looked and did not find
 - **Colours:** Looked and did not find
 - **Left today:** No trace of it can be seen  
   “Aucune trace du pavillon du navarque n'est visible actuellement.” [fr/Site archéologique de Carthage](https://fr.wikipedia.org/w/index.php?title=Site_arch%C3%A9ologique_de_Carthage&oldid=241377862)
-- **In the 3D, what is imagined:** The form and height of the tower are imagined.
-  - carthage, carthage_tower: 36.844992, 10.32549, front to 180.0°; 200 BC to 145 BC whole
+- **In the 3D, what is imagined:** The form and height of the tower are imagined. No source gives the direction of the front.
+  - carthage, carthage_tower: 36.844992, 10.32549, front to 180.0°; ground 2.2 m above the sea, drawn 48 × 48 m and 21.8 high; 200 BC to 145 BC whole
 
 ## P14 · Ship sheds
 
@@ -415,26 +434,37 @@ The words in “ ” are copied from the page, in its own language. Text from Wi
 - **What was there before:** Looked and did not find
 - **What came after:** Looked and did not find
 - **Description:** Two Ionic columns in front of each shed, so that the harbour looked like a portico  
-  “En avant de chaque loge s'élevaient deux colonnes ioniques qui donnaient à la circonférence du port et de l'île l'aspect d'un portique.” [fr/Ports puniques de Carthage](https://fr.wikipedia.org/w/index.php?title=Ports_puniques_de_Carthage&oldid=241678143)
+  “En avant de chaque loge s'élevaient deux colonnes ioniques qui donnaient à la circonférence du port et de l'île l'aspect d'un portique.” [fr/Ports puniques de Carthage](https://fr.wikipedia.org/w/index.php?title=Ports_puniques_de_Carthage&oldid=241678143)  
+  “Pour apporter une réponse à cette problématique, il s'agit de confronter la principale source antique, le texte d'Appien, avec les structures dont des traces ont été retrouvées par les archéologues dès le XIXe siècle.” [fr/Ports puniques de Carthage](https://fr.wikipedia.org/w/index.php?title=Ports_puniques_de_Carthage&oldid=241678143)
 - **Description:** Stores above them for ropes and gear  
-  “Tout le long de ces quais, il y avait des loges, faites pour contenir 220 vaisseaux, et, au-dessus des loges, des magasins pour les agrès.” [fr/Ports puniques de Carthage](https://fr.wikipedia.org/w/index.php?title=Ports_puniques_de_Carthage&oldid=241678143)
+  “Tout le long de ces quais, il y avait des loges, faites pour contenir 220 vaisseaux, et, au-dessus des loges, des magasins pour les agrès.” [fr/Ports puniques de Carthage](https://fr.wikipedia.org/w/index.php?title=Ports_puniques_de_Carthage&oldid=241678143)  
+  “Pour apporter une réponse à cette problématique, il s'agit de confronter la principale source antique, le texte d'Appien, avec les structures dont des traces ont été retrouvées par les archéologues dès le XIXe siècle.” [fr/Ports puniques de Carthage](https://fr.wikipedia.org/w/index.php?title=Ports_puniques_de_Carthage&oldid=241678143)
 - **Area:** Looked and did not find
-- **Length:** The shortest were 30 metres  
+- **Length:** The shortest sheds are 30 metres, others 38 metres (the source does not say which stood on the island)  
   “En longueur, les plus courtes atteignaient 30 m, d’autres 38 m et enfin les plus grandes dépassaient les 40 m.” [web/Kothon, cothon et ports creusés](https://journals.openedition.org/mefra/4222)
-- **Width:** 5.3 metres for 28 of the 30 sheds on the island, and 7.3 for the other two  
+- **Length:** The longest sheds are more than 40 metres (approximate)  
+  “En longueur, les plus courtes atteignaient 30 m, d’autres 38 m et enfin les plus grandes dépassaient les 40 m.” [web/Kothon, cothon et ports creusés](https://journals.openedition.org/mefra/4222)
+- **Width:** 28 of the 30 sheds on the island are 5.3 metres wide inside  
+  “La largeur utile des hangars atteignait 5,3 m pour 28 des 30 cales de l’îlot ; les deux dernières atteignaient 7,3 m de large.” [web/Kothon, cothon et ports creusés](https://journals.openedition.org/mefra/4222)
+- **Width:** The other 2 sheds on the island are 7.3 metres wide inside  
   “La largeur utile des hangars atteignait 5,3 m pour 28 des 30 cales de l’îlot ; les deux dernières atteignaient 7,3 m de large.” [web/Kothon, cothon et ports creusés](https://journals.openedition.org/mefra/4222)
 - **Height:** Looked and did not find
-- **Counts and other sizes:** 30 on the island and 135 to 140 around the edge  
+- **Other sizes:** Looked and did not find
+- **Counts:** 30 sheds on the island  
   “Les traces archéologiques découvertes ont permis d'extrapoler les capacités d'accueil du site : 30 cales sur l'îlot circulaire et 135 à 140 cales sur le pourtour.” [fr/Ports puniques de Carthage](https://fr.wikipedia.org/w/index.php?title=Ports_puniques_de_Carthage&oldid=241678143)
-- **Counts and other sizes:** 220 according to Appian  
-  “Tout le long de ces quais, il y avait des loges, faites pour contenir 220 vaisseaux, et, au-dessus des loges, des magasins pour les agrès.” [fr/Ports puniques de Carthage](https://fr.wikipedia.org/w/index.php?title=Ports_puniques_de_Carthage&oldid=241678143)
+- **Counts:** 220 sheds according to the ancient text of Appian  
+  “Tout le long de ces quais, il y avait des loges, faites pour contenir 220 vaisseaux, et, au-dessus des loges, des magasins pour les agrès.” [fr/Ports puniques de Carthage](https://fr.wikipedia.org/w/index.php?title=Ports_puniques_de_Carthage&oldid=241678143)  
+  “Pour apporter une réponse à cette problématique, il s'agit de confronter la principale source antique, le texte d'Appien, avec les structures dont des traces ont été retrouvées par les archéologues dès le XIXe siècle.” [fr/Ports puniques de Carthage](https://fr.wikipedia.org/w/index.php?title=Ports_puniques_de_Carthage&oldid=241678143)
+- **Counts:** 135 to 140 sheds around the edge of the basin (approximate)  
+  “Les traces archéologiques découvertes ont permis d'extrapoler les capacités d'accueil du site : 30 cales sur l'îlot circulaire et 135 à 140 cales sur le pourtour.” [fr/Ports puniques de Carthage](https://fr.wikipedia.org/w/index.php?title=Ports_puniques_de_Carthage&oldid=241678143)
 - **Materials:** A floor of beaten earth with a slight slope  
   “Les quais puniques ont été retrouvés, particulièrement les rampes des cales de radoub ou d'hivernage qui avaient un sol de terre battue légèrement incliné.” [fr/Ports puniques de Carthage](https://fr.wikipedia.org/w/index.php?title=Ports_puniques_de_Carthage&oldid=241678143)
 - **Colours:** Looked and did not find
 - **Left today:** Looked and did not find
-- **In the 3D, what is imagined:** The number of sheds is from the excavations. Their length, height and tiled roof are imagined. The stores above them are not drawn.
-  - carthage, shedring: 36.844992, 10.32549, front to 180.0°, h 6.4, r 150, len 36; 200 BC to 145 BC whole
-  - carthage, shedring: 36.844992, 10.32549, front to 180.0°, h 6, r 62, len 32; 200 BC to 145 BC whole
+- **Where the facts differ, the 3D follows:** Count: 30 on the island and 138 around the edge, from the excavations, not Appian's 220. Length: 30 metres on the island and 38 around the edge; the source gives both figures but does not say where. Thirty sheds longer than about 36 metres do not fit around an island of 125 metres.
+- **In the 3D, what is imagined:** The number of sheds is from the excavations: 30 on the island and 138 around the edge. The lengths of 30 and 38 metres are from the source, but which stood where is our choice. The width of the outer sheds follows from their number. The height, the tiled roof and the form of the stores above are imagined. The two wider sheds on the island are not drawn, because the source does not say which they were. No source gives the direction of the front.
+  - carthage, shedring: 36.844992, 10.32549, front to 180.0°, h 5.6, r 162.5, len 38; ground 2.2 m above the sea, drawn 401.2 × 396.4 m and 11.8 high; 200 BC to 145 BC whole
+  - carthage, shedring: 36.844992, 10.32549, front to 180.0°, h 5.4, r 62.0, len 30; ground 2.2 m above the sea, drawn 130 × 128.2 m and 11.4 high; 200 BC to 145 BC whole
 
 ## P15 · Commercial harbour (rectangular)
 
@@ -461,18 +491,20 @@ The words in “ ” are copied from the page, in its own language. Text from Wi
 - **Length:** Looked and did not find
 - **Width:** Looked and did not find
 - **Height:** Looked and did not find
-- **Counts and other sizes:** Looked and did not find
+- **Other sizes:** Looked and did not find
+- **Counts:** Looked and did not find
 - **Materials:** Looked and did not find
 - **Colours:** Looked and did not find
 - **Left today:** A lagoon  
   “Par la seule observation des lieux, les deux lagunes actuelles — l'une circulaire et l'autre rectangulaire —, reliées toutes deux par un mince cordon et identifiées par Chateaubriand comme les ports de Carthage dès le début du XIXe siècle, ne pouvaient pas dans l'esprit des historiens de l'époque être les ports ayant abrité la flotte de la « meilleure ennemie » de Rome.” [fr/Ports puniques de Carthage](https://fr.wikipedia.org/w/index.php?title=Ports_puniques_de_Carthage&oldid=241678143)
-- **In the 3D, what is imagined:** Place and size are from the long lagoon of today: about 137 × 316 metres, smaller than the "twice the round basin" of the source. The stores are imagined.
-  - carthage, warehouse: 36.841821, 10.323863, front to 103.2°, w 120, d 15; 250 BC to 145 BC whole
-  - carthage, warehouse: 36.84164, 10.326759, front to 270.0°, w 84, d 14; 250 BC to 145 BC whole
-  - carthage, warehouse: 36.840649, 10.326759, front to 270.0°, w 84, d 14; 250 BC to 145 BC whole
-  - carthage, warehouse: 36.840649, 10.323481, front to 103.2°, w 70, d 14; 250 BC to 145 BC whole
-  - carthage2, warehouse: 36.841821, 10.323863, front to 103.1°, w 120, d 15; 30 to 698 whole
-  - carthage2, warehouse: 36.84164, 10.326759, front to 270.0°, w 84, d 14; 30 to 698 whole
+- **Where the facts differ, the 3D follows:** Place: the point of the source lies in the basin. The stores of the 3D stand on its quays, 100 metres and more from it.
+- **In the 3D, what is imagined:** Place and size are from the long lagoon of today: about 137 × 316 metres, smaller than the "twice the round basin" of the source. The stores are imagined. No source gives the direction of the front.
+  - carthage, warehouse: 36.841821, 10.323863, front to 103.2°, w 120, d 15; ground 5.5 m above the sea, drawn 121 × 16 m and 8.7 high; 250 BC to 145 BC whole
+  - carthage, warehouse: 36.84164, 10.326759, front to 270.0°, w 84, d 14; ground 1.7 m above the sea, drawn 85 × 15 m and 8.5 high; 250 BC to 145 BC whole
+  - carthage, warehouse: 36.840649, 10.326759, front to 270.0°, w 84, d 14; ground 1.7 m above the sea, drawn 85 × 15 m and 8.5 high; 250 BC to 145 BC whole
+  - carthage, warehouse: 36.840649, 10.323481, front to 103.2°, w 70, d 14; ground 7.6 m above the sea, drawn 71 × 15 m and 8.5 high; 250 BC to 145 BC whole
+  - carthage2, warehouse: 36.841821, 10.323863, front to 103.1°, w 120, d 15; ground 5.5 m above the sea, drawn 121 × 16 m and 8.7 high; 30 to 698 whole
+  - carthage2, warehouse: 36.84164, 10.326759, front to 270.0°, w 84, d 14; ground 1.7 m above the sea, drawn 85 × 15 m and 8.5 high; 30 to 698 whole
   - and 2 more in carthage.json
 
 ## P16 · Harbour entrance with iron chains
@@ -495,7 +527,8 @@ The words in “ ” are copied from the page, in its own language. Text from Wi
 - **Width:** 70 feet (about 21 metres) (approximate)  
   “Cette description est très importante même si ce document — c'est le propre des textes rares sur des sujets donnés, tout particulièrement en histoire ancienne — pose parfois davantage de questions qu'il n'apporte de réponses : « Les ports de Carthage étaient disposés de telle sorte que les navires passaient de l'un dans l'autre; de la mer, on pénétrait par une entrée, large de 70 pieds [environ 21 mètres], qui se fermait avec des chaînes de fer.” [fr/Ports puniques de Carthage](https://fr.wikipedia.org/w/index.php?title=Ports_puniques_de_Carthage&oldid=241678143)
 - **Height:** Looked and did not find
-- **Counts and other sizes:** Looked and did not find
+- **Other sizes:** Looked and did not find
+- **Counts:** Looked and did not find
 - **Materials:** Closed with iron chains  
   “Cette description est très importante même si ce document — c'est le propre des textes rares sur des sujets donnés, tout particulièrement en histoire ancienne — pose parfois davantage de questions qu'il n'apporte de réponses : « Les ports de Carthage étaient disposés de telle sorte que les navires passaient de l'un dans l'autre; de la mer, on pénétrait par une entrée, large de 70 pieds [environ 21 mètres], qui se fermait avec des chaînes de fer.” [fr/Ports puniques de Carthage](https://fr.wikipedia.org/w/index.php?title=Ports_puniques_de_Carthage&oldid=241678143)
 - **Colours:** Looked and did not find
@@ -523,7 +556,8 @@ The words in “ ” are copied from the page, in its own language. Text from Wi
 - **Length:** Looked and did not find
 - **Width:** Looked and did not find
 - **Height:** Looked and did not find
-- **Counts and other sizes:** Looked and did not find
+- **Other sizes:** Looked and did not find
+- **Counts:** Looked and did not find
 - **Materials:** Looked and did not find
 - **Colours:** Looked and did not find
 - **Left today:** Looked and did not find
@@ -549,7 +583,8 @@ The words in “ ” are copied from the page, in its own language. Text from Wi
   “Le chenal aménagé en s'appuyant sur un pli naturel du terrain peut être parcouru sur environ 400 mètres.” [fr/Ports puniques de Carthage](https://fr.wikipedia.org/w/index.php?title=Ports_puniques_de_Carthage&oldid=241678143)
 - **Width:** Looked and did not find
 - **Height:** Looked and did not find
-- **Counts and other sizes:** Looked and did not find
+- **Other sizes:** Looked and did not find
+- **Counts:** Looked and did not find
 - **Materials:** Looked and did not find
 - **Colours:** Looked and did not find
 - **Left today:** Looked and did not find
@@ -575,7 +610,8 @@ The words in “ ” are copied from the page, in its own language. Text from Wi
 - **Length:** Looked and did not find
 - **Width:** Looked and did not find
 - **Height:** Looked and did not find
-- **Counts and other sizes:** Looked and did not find
+- **Other sizes:** Looked and did not find
+- **Counts:** Looked and did not find
 - **Materials:** Looked and did not find
 - **Colours:** Looked and did not find
 - **Left today:** Looked and did not find
@@ -603,7 +639,8 @@ The words in “ ” are copied from the page, in its own language. Text from Wi
 - **Length:** Looked and did not find
 - **Width:** Looked and did not find
 - **Height:** Looked and did not find
-- **Counts and other sizes:** Looked and did not find
+- **Other sizes:** Looked and did not find
+- **Counts:** Looked and did not find
 - **Materials:** Looked and did not find
 - **Colours:** Looked and did not find
 - **Left today:** Looked and did not find
@@ -626,7 +663,8 @@ The words in “ ” are copied from the page, in its own language. Text from Wi
 - **Length:** Looked and did not find
 - **Width:** Looked and did not find
 - **Height:** Looked and did not find
-- **Counts and other sizes:** Looked and did not find
+- **Other sizes:** Looked and did not find
+- **Counts:** Looked and did not find
 - **Materials:** Looked and did not find
 - **Colours:** Looked and did not find
 - **Left today:** Looked and did not find
@@ -653,13 +691,14 @@ The words in “ ” are copied from the page, in its own language. Text from Wi
 - **Length:** Looked and did not find
 - **Width:** Looked and did not find
 - **Height:** Looked and did not find
-- **Counts and other sizes:** Looked and did not find
+- **Other sizes:** Looked and did not find
+- **Counts:** Looked and did not find
 - **Materials:** Looked and did not find
 - **Colours:** Looked and did not find
 - **Left today:** Archaeologists have not found it yet  
   “↑ Modern archeologists on the site have not yet 'discovered' the ancient agora.” [en/Carthage](https://en.wikipedia.org/wiki/Carthage)
-- **In the 3D, what is imagined:** It lies about 430 metres south of the centre of the Roman grid, close to Rakob's figure (about 400 metres, and it only "may" have been there). The size and the buildings around it are imagined.
-  - carthage, stoa: 36.848002, 10.325524, front to 180.0°, w 70, d 10, h 4.4; 400 BC to 145 BC whole
+- **In the 3D, what is imagined:** It lies about 430 metres south of the centre of the Roman grid, close to Rakob's figure (about 400 metres, and it only "may" have been there). The size and the buildings around it are imagined. No source gives the direction of the front.
+  - carthage, stoa: 36.848002, 10.325524, front to 180.0°, w 70, d 10, h 4.4; ground 6 m above the sea, drawn 70.6 × 10.5 m and 11.2 high; 400 BC to 145 BC whole
 
 ## P23 · Senate house
 
@@ -680,12 +719,13 @@ The words in “ ” are copied from the page, in its own language. Text from Wi
 - **Length:** Looked and did not find
 - **Width:** Looked and did not find
 - **Height:** Looked and did not find
-- **Counts and other sizes:** Looked and did not find
+- **Other sizes:** Looked and did not find
+- **Counts:** Looked and did not find
 - **Materials:** Looked and did not find
 - **Colours:** Looked and did not find
 - **Left today:** Looked and did not find
-- **In the 3D, what is imagined:** The whole building is imagined.
-  - carthage, court: 36.847533, 10.32649, front to 270.0°, w 40, d 32, h 8; 400 BC to 145 BC whole
+- **In the 3D, what is imagined:** The whole building is imagined. No source gives the direction of the front.
+  - carthage, court: 36.847533, 10.32649, front to 270.0°, w 40, d 32, h 8; ground 6 m above the sea, drawn 40 × 32.7 m and 10.8 high; 400 BC to 145 BC whole
 
 ## P24 · Temple of Eshmun
 
@@ -703,21 +743,24 @@ The words in “ ” are copied from the page, in its own language. Text from Wi
 - **What came after:** New buildings, destroyed in the 5th century; the cathedral of Saint Louis stands there now  
   “De nouveaux édifices sont ensuite construits à cet emplacement, mais sont eux-mêmes détruits au Ve siècle.” [fr/Temple d'Eshmoun (Carthage)](https://fr.wikipedia.org/w/index.php?title=Temple_d'Eshmoun_(Carthage)&oldid=240267952)  
   “La cathédrale Saint-Louis de Carthage se dresse désormais à cet endroit.” [fr/Temple d'Eshmoun (Carthage)](https://fr.wikipedia.org/w/index.php?title=Temple_d'Eshmoun_(Carthage)&oldid=240267952)
-- **Description:** On top of Byrsa, reached by a stairway of sixty steps, with a rectangular open court with columns on three sides  
-  “On accède au temple par un escalier de soixante marches menant à une cour rectangulaire ouverte, entourée de colonnades sur les trois autres côtés.” [fr/Temple d'Eshmoun (Carthage)](https://fr.wikipedia.org/w/index.php?title=Temple_d'Eshmoun_(Carthage)&oldid=240267952)
+- **Description:** On top of Byrsa, reached by a stairway of sixty steps, with a rectangular open court with columns on the three other sides  
+  “On accède au temple par un escalier de soixante marches menant à une cour rectangulaire ouverte, entourée de colonnades sur les trois autres côtés.” [fr/Temple d'Eshmoun (Carthage)](https://fr.wikipedia.org/w/index.php?title=Temple_d'Eshmoun_(Carthage)&oldid=240267952)  
+  “Le temple d'Eshmoun était le temple principal situé dans la ville de Carthage (actuelle Tunisie), au sommet de la colline de Byrsa.” [fr/Temple d'Eshmoun (Carthage)](https://fr.wikipedia.org/w/index.php?title=Temple_d'Eshmoun_(Carthage)&oldid=240267952)
 - **Description:** Another view of its place: it may have been on the hill of the Odeon, because a large inscription to Aesculapius was found there (inferred)  
   “Une inscription monumentale à Esculape a également été retrouvée à proximité, ce qui laisse penser à une localisation sur ce site du temple punique d'Eshmoun.” [fr/Colline de l'odéon et parc des villas romaines de Carthage](https://fr.wikipedia.org/w/index.php?title=Colline_de_l'od%C3%A9on_et_parc_des_villas_romaines_de_Carthage&oldid=238119562)
 - **Area:** Looked and did not find
 - **Length:** Looked and did not find
 - **Width:** Looked and did not find
 - **Height:** Looked and did not find
-- **Counts and other sizes:** Looked and did not find
+- **Other sizes:** Looked and did not find
+- **Counts:** Looked and did not find
 - **Materials:** Looked and did not find
 - **Colours:** Looked and did not find
 - **Left today:** All gone  
   “Lieu de la dernière résistance face à Rome pendant la troisième guerre punique, il disparait complètement du fait des travaux de remaniements de la colline au début de l'ère commune.” [fr/Temple d'Eshmoun (Carthage)](https://fr.wikipedia.org/w/index.php?title=Temple_d'Eshmoun_(Carthage)&oldid=240267952)
-- **In the 3D, what is imagined:** The size, the small shrine and the exact spot are imagined. The sixty steps, the open court and the columns on three sides are from the source.
-  - carthage, carthage_eshmun: 36.853534, 10.324536, front to 174.3°, w 46, d 48; 500 BC to 146 BC whole, 146 BC to 145 BC ruin
+- **Where the facts differ, the 3D follows:** Place: on top of Byrsa, not on the hill of the Odeon. The page puts the temple where the cathedral stands (M01) and another page where the chapel stood (I13); the two are about 150 metres apart, so the exact spot is not known. Start: drawn from 500 BC, not from about 820, because no source describes the first building; that year is imagined.
+- **In the 3D, what is imagined:** The size, the small shrine and the exact spot are imagined. The sixty steps, the open court and the columns on three sides are from the source. The starting year of 500 BC, the height of the ground and the direction of the front are imagined.
+  - carthage, carthage_eshmun: 36.853534, 10.324536, front to 174.3°, w 46, d 48; ground 52 m above the sea, drawn 49 × 73.5 m and 21.9 high; 500 BC to 146 BC whole, 146 BC to 145 BC ruin
 
 ## P25 · Stairway of sixty steps
 
@@ -735,14 +778,15 @@ The words in “ ” are copied from the page, in its own language. Text from Wi
 - **Length:** Looked and did not find
 - **Width:** Looked and did not find
 - **Height:** Looked and did not find
-- **Counts and other sizes:** 60 steps  
+- **Other sizes:** Looked and did not find
+- **Counts:** 60 steps  
   “On accède au temple par un escalier de soixante marches menant à une cour rectangulaire ouverte, entourée de colonnades sur les trois autres côtés.” [fr/Temple d'Eshmoun (Carthage)](https://fr.wikipedia.org/w/index.php?title=Temple_d'Eshmoun_(Carthage)&oldid=240267952)
 - **Materials:** Looked and did not find
 - **Colours:** Looked and did not find
 - **Left today:** Nothing is left of it  
   “L'enceinte de l'acropole, le temple d'Eshmoun, l'escalier de soixante marches qui montait vers le sommet, tous les éléments signalés par les auteurs anciens sont donc voués à ne rester que des mots.” [fr/Byrsa](https://fr.wikipedia.org/w/index.php?title=Byrsa&oldid=239072680)
-- **In the 3D, what is imagined:** The step height of 22 cm is imagined.
-  - carthage, carthage_eshmun: 36.853534, 10.324536, front to 174.3°, w 46, d 48; 500 BC to 146 BC whole, 146 BC to 145 BC ruin
+- **In the 3D, what is imagined:** The step height of 22 cm is imagined. No source gives the direction of the front.
+  - carthage, carthage_eshmun: 36.853534, 10.324536, front to 174.3°, w 46, d 48; ground 52 m above the sea, drawn 49 × 73.5 m and 21.9 high; 500 BC to 146 BC whole, 146 BC to 145 BC ruin
 
 ## P26 · Temple of Apollo (by the agora)
 
@@ -763,13 +807,14 @@ The words in “ ” are copied from the page, in its own language. Text from Wi
 - **Length:** Looked and did not find
 - **Width:** Looked and did not find
 - **Height:** Looked and did not find
-- **Counts and other sizes:** Looked and did not find
+- **Other sizes:** Looked and did not find
+- **Counts:** Looked and did not find
 - **Materials:** Looked and did not find
 - **Colours:** Gold  
   “Au passage, ils commencent le pillage du « temple d'Apollon » en arrachant les feuilles d'or qui l'ornent à la pointe de l'épée.” [fr/Bataille de Carthage (149 av. J.-C.)](https://fr.wikipedia.org/w/index.php?title=Bataille_de_Carthage_(149_av._J.-C.)&oldid=239631900)
 - **Left today:** Looked and did not find
-- **In the 3D, what is imagined:** The form and the place are imagined.
-  - carthage, temple: 36.847533, 10.324581, front to 90.0°, w 15, d 24, h 7.5; 400 BC to 145 BC whole
+- **In the 3D, what is imagined:** The form and the place are imagined. No source gives the direction of the front.
+  - carthage, temple: 36.847533, 10.324581, front to 90.0°, w 15, d 24, h 7.5; ground 6.6 m above the sea, drawn 17 × 29 m and 12.6 high; 400 BC to 145 BC whole
 
 ## P27 · Temple of Tanit on the lesser Byrsa
 
@@ -789,12 +834,13 @@ The words in “ ” are copied from the page, in its own language. Text from Wi
 - **Length:** Looked and did not find
 - **Width:** Looked and did not find
 - **Height:** Looked and did not find
-- **Counts and other sizes:** Looked and did not find
+- **Other sizes:** Looked and did not find
+- **Counts:** Looked and did not find
 - **Materials:** Looked and did not find
 - **Colours:** Looked and did not find
 - **Left today:** Looked and did not find
-- **In the 3D, what is imagined:** The form is imagined.
-  - carthage, temple: 36.853534, 10.326916, front to 90.0°, w 16, d 26, h 7.5; 500 BC to 145 BC whole
+- **In the 3D, what is imagined:** The form is imagined. No source gives the direction of the front.
+  - carthage, temple: 36.853534, 10.326916, front to 90.0°, w 16, d 26, h 7.5; ground 29.9 m above the sea, drawn 18 × 31 m and 12.8 high; 500 BC to 145 BC whole
 
 ## P28 · Temple of Demeter and Kore
 
@@ -815,7 +861,8 @@ The words in “ ” are copied from the page, in its own language. Text from Wi
 - **Length:** Looked and did not find
 - **Width:** Looked and did not find
 - **Height:** Looked and did not find
-- **Counts and other sizes:** Looked and did not find
+- **Other sizes:** Looked and did not find
+- **Counts:** Looked and did not find
 - **Materials:** Looked and did not find
 - **Colours:** Looked and did not find
 - **Left today:** Looked and did not find
@@ -838,12 +885,13 @@ The words in “ ” are copied from the page, in its own language. Text from Wi
 - **Length:** Looked and did not find
 - **Width:** Looked and did not find
 - **Height:** Looked and did not find
-- **Counts and other sizes:** Looked and did not find
+- **Other sizes:** Looked and did not find
+- **Counts:** Looked and did not find
 - **Materials:** Looked and did not find
 - **Colours:** Looked and did not find
 - **Left today:** Looked and did not find
-- **In the 3D, what is imagined:** The form and the exact spot are imagined.
-  - carthage, temple: 36.839928, 10.321752, front to 90.0°, w 8, d 11, h 4.4; 200 BC to 145 BC whole
+- **In the 3D, what is imagined:** The form and the exact spot are imagined. No source gives the direction of the front.
+  - carthage, temple: 36.839928, 10.321752, front to 90.0°, w 8, d 11, h 4.4; ground 6 m above the sea, drawn 10 × 16 m and 7.9 high; 200 BC to 145 BC whole
 
 ## P30 · Tophet of Salammbô
 
@@ -872,18 +920,19 @@ The words in “ ” are copied from the page, in its own language. Text from Wi
 - **Length:** Looked and did not find
 - **Width:** Looked and did not find
 - **Height:** Looked and did not find
-- **Counts and other sizes:** About 20,000 urns  
+- **Other sizes:** Looked and did not find
+- **Counts:** About 20,000 urns (approximate)  
   “As a result of the excavations, it was proven that the site had been in continuous use for six centuries, with an estimated surface area of 6,000 m2, 20,000 urns having been discovered in various strata:” [en/Carthage tophet](https://en.wikipedia.org/wiki/Carthage_tophet)
 - **Materials:** Standing stones of sandstone from El Haouaria, and later of limestone  
   “Toutefois, la présentation actuelle du site, même si elle est hétéroclite et artificielle, met surtout en valeur des stèles anciennes de grès d'El Haouaria et un petit nombre de stèles tardives plus travaillées mais plus fragiles, car elles sont composées de calcaire.” [fr/Site archéologique de Carthage](https://fr.wikipedia.org/w/index.php?title=Site_arch%C3%A9ologique_de_Carthage&oldid=241377862)
 - **Colours:** Looked and did not find
 - **Left today:** A garden with standing stones set in rows  
   “Current presentation of the tophet: stelae and cippes in El Haouaria sandstone.” [en/Carthage tophet](https://en.wikipedia.org/wiki/Carthage_tophet)
-- **In the 3D, what is imagined:** The fence and the order of the stones are imagined. About 600 stones are drawn, not 20,000.
-  - carthage, carthage_tophet: 36.841172, 10.322426, front to 90.0°, w 48, d 36; 750 BC to 600 BC whole
-  - carthage, carthage_tophet: 36.841172, 10.322426, front to 90.0°, w 86, d 70; 600 BC to 145 BC whole
-  - carthage, carthage_tophet: 36.841172, 10.322426, front to 90.0°, w 86, d 70; 145 BC to 28 BC whole
-  - carthage2, carthage_tophet: 36.841172, 10.322426, front to 90.0°, w 86, d 70; 29 BC to 100 whole
+- **In the 3D, what is imagined:** The fence and the order of the stones are imagined. About 600 stones are drawn, not 20,000. No source gives the direction of the front.
+  - carthage, carthage_tophet: 36.841172, 10.322426, front to 90.0°, w 48, d 36; ground 7 m above the sea, drawn 48.8 × 36.8 m and 1.6 high; 750 BC to 600 BC whole
+  - carthage, carthage_tophet: 36.841172, 10.322426, front to 90.0°, w 86, d 70; ground 7 m above the sea, drawn 86.8 × 70.8 m and 1.6 high; 600 BC to 145 BC whole
+  - carthage, carthage_tophet: 36.841172, 10.322426, front to 90.0°, w 86, d 70; ground 7 m above the sea, drawn 86.8 × 70.8 m and 1.6 high; 145 BC to 28 BC whole
+  - carthage2, carthage_tophet: 36.841172, 10.322426, front to 90.0°, w 86, d 70; ground 7 m above the sea, drawn 86.8 × 70.8 m and 1.6 high; 29 BC to 100 whole
 
 ## P31 · Cintas chapel
 
@@ -905,7 +954,8 @@ The words in “ ” are copied from the page, in its own language. Text from Wi
 - **Length:** Looked and did not find
 - **Width:** Looked and did not find
 - **Height:** Looked and did not find
-- **Counts and other sizes:** Looked and did not find
+- **Other sizes:** Looked and did not find
+- **Counts:** Looked and did not find
 - **Materials:** Looked and did not find
 - **Colours:** Looked and did not find
 - **Left today:** Looked and did not find
@@ -934,18 +984,20 @@ The words in “ ” are copied from the page, in its own language. Text from Wi
 - **Width:** One large street 9 metres wide  
   “Les archéologues ont pu déterminer un schéma d'organisation urbaine dès les aménagements les plus anciens dont on ait gardé les traces, avec des rues larges de trois mètres environ et une exception notoire : une vaste rue de neuf mètres de large se dirigeant vers une « porte marine » ouverte dans le rempart.” [fr/Site archéologique de Carthage](https://fr.wikipedia.org/w/index.php?title=Site_arch%C3%A9ologique_de_Carthage&oldid=241377862)
 - **Height:** Looked and did not find
-- **Counts and other sizes:** Looked and did not find
+- **Other sizes:** Looked and did not find
+- **Counts:** Looked and did not find
 - **Materials:** Looked and did not find
 - **Colours:** Looked and did not find
 - **Left today:** Pieces of columns and of the top of the sea wall, and a small museum  
   “Néanmoins, les fragments de colonnes puniques ainsi que plusieurs éléments supérieurs de la muraille du front de mer sont des témoignages émouvants quoique ténus.” [fr/Site archéologique de Carthage](https://fr.wikipedia.org/w/index.php?title=Site_arch%C3%A9ologique_de_Carthage&oldid=241377862)  
   “Dans un petit antiquarium sont exposées des restitutions du site à diverses époques de la ville punique ainsi qu'une maquette d'un puits d'extraction de blocs de pierre qui se trouve à El Haouaria.” [fr/Site archéologique de Carthage](https://fr.wikipedia.org/w/index.php?title=Site_arch%C3%A9ologique_de_Carthage&oldid=241377862)
-- **In the 3D, what is imagined:** The houses are drawn on a grid of 3-metre streets, not house by house.
-  - carthage2, carthage2_ruinfield: 36.848579, 10.326018, front to 180.0°, w 240, d 200; 29 BC to 60 whole
-  - carthage2, carthage2_ruinfield: 36.846776, 10.321977, front to 180.0°, w 220, d 260; 29 BC to 60 whole
-  - carthage2, carthage2_ruinfield: 36.848128, 10.328488, front to 180.0°, w 140, d 160; 29 BC to 60 whole
-  - carthage2, carthage2_ruinfield: 36.850291, 10.322201, front to 180.0°, w 200, d 180; 29 BC to 60 whole
-  - carthage2, carthage2_ruinfield: 36.856057, 10.329386, front to 180.0°, w 200, d 120; 29 BC to 60 whole
+- **Where the facts differ, the 3D follows:** Place: the source gives one point for a whole quarter, and the houses around it are drawn as part of the streets. The distance named in place is to the ruins of the burned city, not to the quarter.
+- **In the 3D, what is imagined:** The houses are drawn on a grid of 3-metre streets, not house by house. No source gives the direction of the front.
+  - carthage2, carthage2_ruinfield: 36.848579, 10.326018, front to 180.0°, w 240, d 200; ground 6.9 m above the sea, drawn 237.2 × 199.1 m and 24.4 high; 29 BC to 60 whole
+  - carthage2, carthage2_ruinfield: 36.846776, 10.321977, front to 180.0°, w 220, d 260; ground 7.5 m above the sea, drawn 218.3 × 257.5 m and 24.8 high; 29 BC to 60 whole
+  - carthage2, carthage2_ruinfield: 36.848128, 10.328488, front to 180.0°, w 140, d 160; ground 3.2 m above the sea, drawn 136.4 × 157 m and 20.8 high; 29 BC to 60 whole
+  - carthage2, carthage2_ruinfield: 36.850291, 10.322201, front to 180.0°, w 200, d 180; ground 14.8 m above the sea, drawn 199.9 × 176.6 m and 22 high; 29 BC to 60 whole
+  - carthage2, carthage2_ruinfield: 36.856057, 10.329386, front to 180.0°, w 200, d 120; ground 28.1 m above the sea, drawn 188.3 × 115.9 m and 17.2 high; 29 BC to 60 whole
   - carthage: drawn as houses
 
 ## P33 · Hannibal quarter (Byrsa slope)
@@ -975,21 +1027,23 @@ The words in “ ” are copied from the page, in its own language. Text from Wi
   “The housing blocks are separated by a grid of straight streets about 6 m (20 ft) wide, with a roadway consisting of clay; in situ stairs compensate for the slope of the hill.” [en/Carthage](https://en.wikipedia.org/wiki/Carthage)
 - **Height:** Six storeys according to Appian; the excavations did not confirm it  
   “Un manque toutefois doit être signalé : la preuve d'un développement de la cité en hauteur cité par Appien, avec des immeubles de six étages, n'a pu être retrouvée même si les débris de destruction laissent à penser à plusieurs niveaux.” [fr/Byrsa](https://fr.wikipedia.org/w/index.php?title=Byrsa&oldid=239072680)
-- **Counts and other sizes:** Three blocks measure 31 × 15.65 metres (60 × 30 Punic cubits)  
+- **Other sizes:** Three blocks measure 31 × 15.65 metres (60 × 30 Punic cubits)  
   “s d’un habitat « collectif » dense établi directement sur les restes des ateliers métallurgiques ; il présente un grand intérêt avec ses îlots quadrangulaires, dont trois mesurent 31 x 15,65 m, soit 60 coudées puniques sur 30, selon une numération à base sexagésimale coutumière chez les peuples orientaux, les deux autres étant plus petits, en raison des servitudes imposées par la pente du terrain.” [web/Mission archéologique de Carthage-Byrsa](https://journals.openedition.org/nda/1472)
+- **Counts:** Looked and did not find
 - **Materials:** The street is beaten earth  
   “Les différents îlots d'habitation sont séparés par des rues orthogonales, d'une largeur approximative de six mètres, dont la chaussée est constituée de terre battue.” [fr/Site archéologique de Carthage](https://fr.wikipedia.org/w/index.php?title=Site_arch%C3%A9ologique_de_Carthage&oldid=241377862)
 - **Colours:** Floors of red mortar  
   “In some places, the ground is covered with mosaics called punica pavement, sometimes using a characteristic red mortar.” [en/Carthage](https://en.wikipedia.org/wiki/Carthage)
 - **Left today:** Walls and streets can be seen on the southern slope  
   “Les vestiges ont été conservés grâce aux remblais romains, substruction du forum dont les piles de fondations parsèment le quartier.” [fr/Site archéologique de Carthage](https://fr.wikipedia.org/w/index.php?title=Site_arch%C3%A9ologique_de_Carthage&oldid=241377862)
-- **In the 3D, what is imagined:** The houses are drawn on a grid of 6-metre streets, not house by house. They have two to four storeys. The ground is beaten earth as in the source.
-  - carthage, carthage_steps: 36.847948, 10.325232, front to 180.0°, w 7; 400 BC to 145 BC whole
-  - carthage, carthage_steps: 36.847948, 10.325906, front to 180.0°, w 7; 400 BC to 145 BC whole
-  - carthage, carthage_steps: 36.84784, 10.324851, front to 180.0°, w 7; 400 BC to 145 BC whole
-  - carthage2, carthage2_ruinfield: 36.848579, 10.326018, front to 180.0°, w 240, d 200; 29 BC to 60 whole
-  - carthage2, carthage2_ruinfield: 36.846776, 10.321977, front to 180.0°, w 220, d 260; 29 BC to 60 whole
-  - carthage2, carthage2_ruinfield: 36.848128, 10.328488, front to 180.0°, w 140, d 160; 29 BC to 60 whole
+- **Where the facts differ, the 3D follows:** Storeys: two to four, not the six of Appian, because the excavations did not confirm six. Place: the source gives one point for a whole quarter, and the houses around it are drawn as part of the streets.
+- **In the 3D, what is imagined:** The houses are drawn on a grid of 6-metre streets, not house by house. They have two to four storeys. The ground is beaten earth as in the source. No source gives the direction of the front.
+  - carthage, carthage_steps: 36.847948, 10.325232, front to 180.0°, w 7; ground 6.2 m above the sea, drawn 97.5 × 493.4 m and 52.8 high; 400 BC to 145 BC whole
+  - carthage, carthage_steps: 36.847948, 10.325906, front to 180.0°, w 7; ground 6 m above the sea, drawn 54.6 × 288.4 m and 47.3 high; 400 BC to 145 BC whole
+  - carthage, carthage_steps: 36.84784, 10.324851, front to 180.0°, w 7; ground 7 m above the sea, drawn 127.1 × 352.8 m and 50.3 high; 400 BC to 145 BC whole
+  - carthage2, carthage2_ruinfield: 36.848579, 10.326018, front to 180.0°, w 240, d 200; ground 6.9 m above the sea, drawn 237.2 × 199.1 m and 24.4 high; 29 BC to 60 whole
+  - carthage2, carthage2_ruinfield: 36.846776, 10.321977, front to 180.0°, w 220, d 260; ground 7.5 m above the sea, drawn 218.3 × 257.5 m and 24.8 high; 29 BC to 60 whole
+  - carthage2, carthage2_ruinfield: 36.848128, 10.328488, front to 180.0°, w 140, d 160; ground 3.2 m above the sea, drawn 136.4 × 157 m and 20.8 high; 29 BC to 60 whole
   - and 2 more in carthage.json
   - carthage: drawn as houses
 
@@ -1012,7 +1066,8 @@ The words in “ ” are copied from the page, in its own language. Text from Wi
 - **Length:** Looked and did not find
 - **Width:** Looked and did not find
 - **Height:** Looked and did not find
-- **Counts and other sizes:** Looked and did not find
+- **Other sizes:** Looked and did not find
+- **Counts:** Looked and did not find
 - **Materials:** Looked and did not find
 - **Colours:** Looked and did not find
 - **Left today:** Looked and did not find
@@ -1039,7 +1094,8 @@ The words in “ ” are copied from the page, in its own language. Text from Wi
 - **Length:** Looked and did not find
 - **Width:** Looked and did not find
 - **Height:** Looked and did not find
-- **Counts and other sizes:** Looked and did not find
+- **Other sizes:** Looked and did not find
+- **Counts:** Looked and did not find
 - **Materials:** Looked and did not find
 - **Colours:** Looked and did not find
 - **Left today:** Looked and did not find
@@ -1067,7 +1123,8 @@ The words in “ ” are copied from the page, in its own language. Text from Wi
 - **Length:** Looked and did not find
 - **Width:** Looked and did not find
 - **Height:** Looked and did not find
-- **Counts and other sizes:** Looked and did not find
+- **Other sizes:** Looked and did not find
+- **Counts:** Looked and did not find
 - **Materials:** Looked and did not find
 - **Colours:** Looked and did not find
 - **Left today:** Looked and did not find
@@ -1091,7 +1148,8 @@ The words in “ ” are copied from the page, in its own language. Text from Wi
 - **Length:** Looked and did not find
 - **Width:** Looked and did not find
 - **Height:** Looked and did not find
-- **Counts and other sizes:** Looked and did not find
+- **Other sizes:** Looked and did not find
+- **Counts:** Looked and did not find
 - **Materials:** Looked and did not find
 - **Colours:** Looked and did not find
 - **Left today:** Looked and did not find
@@ -1116,7 +1174,8 @@ The words in “ ” are copied from the page, in its own language. Text from Wi
 - **Length:** Looked and did not find
 - **Width:** Looked and did not find
 - **Height:** Looked and did not find
-- **Counts and other sizes:** Looked and did not find
+- **Other sizes:** Looked and did not find
+- **Counts:** Looked and did not find
 - **Materials:** Looked and did not find
 - **Colours:** White outside, with no windows on the street  
   “Houses usually were whitewashed and blank to the street, but within were courtyards open to the sky.” [en/Carthage](https://en.wikipedia.org/wiki/Carthage)
@@ -1142,14 +1201,15 @@ The words in “ ” are copied from the page, in its own language. Text from Wi
 - **Length:** Looked and did not find
 - **Width:** Looked and did not find
 - **Height:** Looked and did not find
-- **Counts and other sizes:** Looked and did not find
+- **Other sizes:** Looked and did not find
+- **Counts:** Looked and did not find
 - **Materials:** Looked and did not find
 - **Colours:** Looked and did not find
 - **Left today:** Looked and did not find
-- **In the 3D, what is imagined:** The line of the streets is imagined. The buildings have 3 to 5 storeys. The ground of beaten earth and the low stone steps are taken from the Hannibal quarter (P33); on these three streets they are imagined.
-  - carthage, carthage_steps: 36.847948, 10.325232, front to 180.0°, w 7; 400 BC to 145 BC whole
-  - carthage, carthage_steps: 36.847948, 10.325906, front to 180.0°, w 7; 400 BC to 145 BC whole
-  - carthage, carthage_steps: 36.84784, 10.324851, front to 180.0°, w 7; 400 BC to 145 BC whole
+- **In the 3D, what is imagined:** The line of the streets is imagined. The buildings have 3 to 5 storeys. The ground of beaten earth and the low stone steps are taken from the Hannibal quarter (P33); on these three streets they are imagined. No source gives the direction of the front.
+  - carthage, carthage_steps: 36.847948, 10.325232, front to 180.0°, w 7; ground 6.2 m above the sea, drawn 97.5 × 493.4 m and 52.8 high; 400 BC to 145 BC whole
+  - carthage, carthage_steps: 36.847948, 10.325906, front to 180.0°, w 7; ground 6 m above the sea, drawn 54.6 × 288.4 m and 47.3 high; 400 BC to 145 BC whole
+  - carthage, carthage_steps: 36.84784, 10.324851, front to 180.0°, w 7; ground 7 m above the sea, drawn 127.1 × 352.8 m and 50.3 high; 400 BC to 145 BC whole
   - carthage: drawn as streets
 
 ## P40 · Nine-metre street to the sea gate
@@ -1169,7 +1229,8 @@ The words in “ ” are copied from the page, in its own language. Text from Wi
 - **Width:** 9 metres  
   “Les archéologues ont pu déterminer un schéma d'organisation urbaine dès les aménagements les plus anciens dont on ait gardé les traces, avec des rues larges de trois mètres environ et une exception notoire : une vaste rue de neuf mètres de large se dirigeant vers une « porte marine » ouverte dans le rempart.” [fr/Site archéologique de Carthage](https://fr.wikipedia.org/w/index.php?title=Site_arch%C3%A9ologique_de_Carthage&oldid=241377862)
 - **Height:** Looked and did not find
-- **Counts and other sizes:** Looked and did not find
+- **Other sizes:** Looked and did not find
+- **Counts:** Looked and did not find
 - **Materials:** Looked and did not find
 - **Colours:** Looked and did not find
 - **Left today:** Looked and did not find
@@ -1194,7 +1255,8 @@ The words in “ ” are copied from the page, in its own language. Text from Wi
   “Cette rue devait avoir une longueur de 700 à 900 mètres.” [fr/Inscription édilitaire de Carthage](https://fr.wikipedia.org/w/index.php?title=Inscription_%C3%A9dilitaire_de_Carthage&oldid=238119465)
 - **Width:** Looked and did not find
 - **Height:** Looked and did not find
-- **Counts and other sizes:** Looked and did not find
+- **Other sizes:** Looked and did not find
+- **Counts:** Looked and did not find
 - **Materials:** Looked and did not find
 - **Colours:** Looked and did not find
 - **Left today:** Looked and did not find
@@ -1218,15 +1280,16 @@ The words in “ ” are copied from the page, in its own language. Text from Wi
 - **Length:** Looked and did not find
 - **Width:** Looked and did not find
 - **Height:** Looked and did not find
-- **Counts and other sizes:** Three workshops by the harbours and two further up towards Byrsa  
+- **Other sizes:** Looked and did not find
+- **Counts:** Three workshops by the harbours and two further up towards Byrsa  
   “The location of three metal workshops (implied from iron slag and other vestiges of such activity) were found adjacent to the naval and commercial harbors, and another two were further up the hill toward the Byrsa citadel.” [en/Carthage](https://en.wikipedia.org/wiki/Carthage)
 - **Materials:** Looked and did not find
 - **Colours:** Looked and did not find
 - **Left today:** Looked and did not find
-- **In the 3D, what is imagined:** The form and exact spots of the workshops, and the people at work in them, are imagined.
-  - carthage, carthage_work: 36.851462, 10.324671, front to 170.8°, w 30, d 22; 500 BC to 200 BC whole
-  - carthage, carthage_work: 36.851102, 10.325457, front to 170.8°, w 26, d 20; 300 BC to 200 BC whole
-  - carthage, carthage_work: 36.843983, 10.323234, front to 99.8°, w 28, d 20; 200 BC to 146 BC whole
+- **In the 3D, what is imagined:** The form and exact spots of the workshops, and the people at work in them, are imagined. No source gives the direction of the front.
+  - carthage, carthage_work: 36.851462, 10.324671, front to 170.8°, w 30, d 22; ground 32.6 m above the sea, drawn 30 × 22 m and 3.6 high; 500 BC to 200 BC whole
+  - carthage, carthage_work: 36.851102, 10.325457, front to 170.8°, w 26, d 20; ground 23.1 m above the sea, drawn 26 × 20 m and 3.6 high; 300 BC to 200 BC whole
+  - carthage, carthage_work: 36.843983, 10.323234, front to 99.8°, w 28, d 20; ground 7.9 m above the sea, drawn 28 × 20 m and 3.6 high; 200 BC to 146 BC whole
 
 ## P43 · Potters' kilns
 
@@ -1245,12 +1308,13 @@ The words in “ ” are copied from the page, in its own language. Text from Wi
 - **Length:** Looked and did not find
 - **Width:** Looked and did not find
 - **Height:** Looked and did not find
-- **Counts and other sizes:** Looked and did not find
+- **Other sizes:** Looked and did not find
+- **Counts:** Looked and did not find
 - **Materials:** Looked and did not find
 - **Colours:** Looked and did not find
 - **Left today:** Looked and did not find
-- **In the 3D, what is imagined:** The form and exact spots of the kilns, and the people at work at them, are imagined.
-  - carthage, carthage_work: 36.846596, 10.327725, front to 294.6°, w 30, d 22; 400 BC to 146 BC whole
+- **In the 3D, what is imagined:** The form and exact spots of the kilns, and the people at work at them, are imagined. No source gives the direction of the front.
+  - carthage, carthage_work: 36.846596, 10.327725, front to 294.6°, w 30, d 22; ground 4.3 m above the sea, drawn 30 × 22 m and 3.6 high; 400 BC to 146 BC whole
 
 ## P44 · Fuller's shop
 
@@ -1269,12 +1333,13 @@ The words in “ ” are copied from the page, in its own language. Text from Wi
 - **Length:** Looked and did not find
 - **Width:** Looked and did not find
 - **Height:** Looked and did not find
-- **Counts and other sizes:** Looked and did not find
+- **Other sizes:** Looked and did not find
+- **Counts:** Looked and did not find
 - **Materials:** Looked and did not find
 - **Colours:** Looked and did not find
 - **Left today:** Looked and did not find
-- **In the 3D, what is imagined:** The form and the place are imagined.
-  - carthage, carthage_work: 36.847047, 10.319844, front to 111.2°, w 26, d 22; 400 BC to 146 BC whole
+- **In the 3D, what is imagined:** The form and the place are imagined. No source gives the direction of the front.
+  - carthage, carthage_work: 36.847047, 10.319844, front to 111.2°, w 26, d 22; ground 9.9 m above the sea, drawn 26 × 22 m and 3.6 high; 400 BC to 146 BC whole
 
 ## P45 · Purple-dye works
 
@@ -1294,12 +1359,13 @@ The words in “ ” are copied from the page, in its own language. Text from Wi
 - **Length:** Looked and did not find
 - **Width:** Looked and did not find
 - **Height:** Looked and did not find
-- **Counts and other sizes:** Looked and did not find
+- **Other sizes:** Looked and did not find
+- **Counts:** Looked and did not find
 - **Materials:** Looked and did not find
 - **Colours:** Looked and did not find
 - **Left today:** Looked and did not find
-- **In the 3D, what is imagined:** The form and the place are imagined.
-  - carthage, carthage_work: 36.85002, 10.330733, front to 61.4°, w 26, d 22; 750 BC to 450 BC whole
+- **In the 3D, what is imagined:** The form and the place are imagined. No source gives the direction of the front.
+  - carthage, carthage_work: 36.85002, 10.330733, front to 61.4°, w 26, d 22; ground 4.3 m above the sea, drawn 26 × 22 m and 3.6 high; 750 BC to 450 BC whole
 
 ## P46 · Punic spring under the Thousand Amphorae
 
@@ -1320,12 +1386,13 @@ The words in “ ” are copied from the page, in its own language. Text from Wi
 - **Length:** Looked and did not find
 - **Width:** Looked and did not find
 - **Height:** Looked and did not find
-- **Counts and other sizes:** Looked and did not find
+- **Other sizes:** Looked and did not find
+- **Counts:** Looked and did not find
 - **Materials:** Looked and did not find
 - **Colours:** Looked and did not find
 - **Left today:** Looked and did not find
-- **In the 3D, what is imagined:** The form of the building is imagined.
-  - carthage, carthage_spring: 36.853985, 10.334101, front to 151.4°; 400 BC to 28 BC whole
+- **In the 3D, what is imagined:** The form of the building is imagined. No source gives the direction of the front.
+  - carthage, carthage_spring: 36.853985, 10.334101, front to 151.4°; ground 3.7 m above the sea, drawn 7.6 × 23.3 m and 3.9 high; 400 BC to 28 BC whole
 
 ## P47 · House cisterns
 
@@ -1344,7 +1411,8 @@ The words in “ ” are copied from the page, in its own language. Text from Wi
 - **Length:** Looked and did not find
 - **Width:** Looked and did not find
 - **Height:** Looked and did not find
-- **Counts and other sizes:** Looked and did not find
+- **Other sizes:** Looked and did not find
+- **Counts:** Looked and did not find
 - **Materials:** Looked and did not find
 - **Colours:** Looked and did not find
 - **Left today:** Many of them are left and researchers use them  
@@ -1368,15 +1436,16 @@ The words in “ ” are copied from the page, in its own language. Text from Wi
 - **Length:** Looked and did not find
 - **Width:** Looked and did not find
 - **Height:** Looked and did not find
-- **Counts and other sizes:** About a hundred graves were dug around 1900  
+- **Other sizes:** Looked and did not find
+- **Counts:** About a hundred graves were dug around 1900  
   “Une nécropole des VIIe ou VIe siècle av. J.-C. a été fouillée dès le temps des pionniers de l'archéologie punique dans la zone sud-ouest de la colline : « Un peu avant et un peu après 1900, près d'une centaine [de tombeaux] ont été l'objet de fouilles parfois prétextes à des cérémonies mondaines ».” [fr/Byrsa](https://fr.wikipedia.org/w/index.php?title=Byrsa&oldid=239072680)
 - **Materials:** Rectangular stones without mortar, and a roof of stone slabs leaning on each other  
   “Construits en blocs rectangulaires sans mortier, avec un plafond en pierres plates avec dalles formant arcs de décharge, les tombeaux étaient fermés par des dalles monolithiques.” [fr/Byrsa](https://fr.wikipedia.org/w/index.php?title=Byrsa&oldid=239072680)
 - **Colours:** Looked and did not find
 - **Left today:** Graves can be seen on the southern slope  
   “Les nécropoles de la cité antique sont assez difficiles à reconnaître sur le site actuel, les seuls vestiges relativement significatifs découverts et encore visibles étant un certain nombre de tombes puniques présentes en particulier dans le parc des thermes d'Antonin et sur le flanc sud de la colline de Byrsa.” [fr/Site archéologique de Carthage](https://fr.wikipedia.org/w/index.php?title=Site_arch%C3%A9ologique_de_Carthage&oldid=241377862)
-- **In the 3D, what is imagined:** The rows of graves and their form above the ground are imagined.
-  - carthage, carthage_graves: 36.851687, 10.322987, front to 162.8°, w 74, d 46; 700 BC to 500 BC whole
+- **In the 3D, what is imagined:** The rows of graves and their form above the ground are imagined. No source gives the direction of the front.
+  - carthage, carthage_graves: 36.851687, 10.322987, front to 162.8°, w 74, d 46; ground 35 m above the sea, drawn 70.3 × 40.1 m and 13.9 high; 700 BC to 500 BC whole
 
 ## P49 · Tomb of the Young Man of Byrsa
 
@@ -1396,12 +1465,13 @@ The words in “ ” are copied from the page, in its own language. Text from Wi
 - **Length:** Looked and did not find
 - **Width:** Looked and did not find
 - **Height:** Looked and did not find
-- **Counts and other sizes:** Looked and did not find
+- **Other sizes:** Looked and did not find
+- **Counts:** Looked and did not find
 - **Materials:** Looked and did not find
 - **Colours:** Looked and did not find
 - **Left today:** Looked and did not find
-- **In the 3D, what is imagined:** Not drawn on its own: it is part of the Byrsa cemetery.
-  - carthage, carthage_graves: 36.851687, 10.322987, front to 162.8°, w 74, d 46; 700 BC to 500 BC whole
+- **In the 3D, what is imagined:** Not drawn on its own: it is part of the Byrsa cemetery. No source gives the direction of the front.
+  - carthage, carthage_graves: 36.851687, 10.322987, front to 162.8°, w 74, d 46; ground 35 m above the sea, drawn 70.3 × 40.1 m and 13.9 high; 700 BC to 500 BC whole
 
 ## P50 · Mass graves of 146 BC
 
@@ -1421,7 +1491,8 @@ The words in “ ” are copied from the page, in its own language. Text from Wi
 - **Length:** Looked and did not find
 - **Width:** Looked and did not find
 - **Height:** Looked and did not find
-- **Counts and other sizes:** Looked and did not find
+- **Other sizes:** Looked and did not find
+- **Counts:** Looked and did not find
 - **Materials:** Looked and did not find
 - **Colours:** Looked and did not find
 - **Left today:** Looked and did not find
@@ -1444,12 +1515,13 @@ The words in “ ” are copied from the page, in its own language. Text from Wi
 - **Length:** Looked and did not find
 - **Width:** Looked and did not find
 - **Height:** Looked and did not find
-- **Counts and other sizes:** Looked and did not find
+- **Other sizes:** Looked and did not find
+- **Counts:** Looked and did not find
 - **Materials:** Looked and did not find
 - **Colours:** Looked and did not find
 - **Left today:** Looked and did not find
-- **In the 3D, what is imagined:** The rows of graves are imagined.
-  - carthage, carthage_graves: 36.855517, 10.326692, front to 174.3°, w 100, d 60; 750 BC to 400 BC whole
+- **In the 3D, what is imagined:** The rows of graves are imagined. No source gives the direction of the front.
+  - carthage, carthage_graves: 36.855517, 10.326692, front to 174.3°, w 100, d 60; ground 51.9 m above the sea, drawn 96.4 × 56.5 m and 14.8 high; 750 BC to 400 BC whole
 
 ## P52 · Cemetery of Dermech
 
@@ -1468,13 +1540,14 @@ The words in “ ” are copied from the page, in its own language. Text from Wi
 - **Length:** Looked and did not find
 - **Width:** Looked and did not find
 - **Height:** Looked and did not find
-- **Counts and other sizes:** Looked and did not find
+- **Other sizes:** Looked and did not find
+- **Counts:** Looked and did not find
 - **Materials:** Looked and did not find
 - **Colours:** Looked and did not find
 - **Left today:** Graves can be seen in the park of the baths  
   “Les nécropoles de la cité antique sont assez difficiles à reconnaître sur le site actuel, les seuls vestiges relativement significatifs découverts et encore visibles étant un certain nombre de tombes puniques présentes en particulier dans le parc des thermes d'Antonin et sur le flanc sud de la colline de Byrsa.” [fr/Site archéologique de Carthage](https://fr.wikipedia.org/w/index.php?title=Site_arch%C3%A9ologique_de_Carthage&oldid=241377862)
-- **In the 3D, what is imagined:** The rows of graves are imagined.
-  - carthage, carthage_graves: 36.853985, 10.332417, front to 151.4°, w 110, d 60; 780 BC to 400 BC whole
+- **In the 3D, what is imagined:** The rows of graves are imagined. No source gives the direction of the front.
+  - carthage, carthage_graves: 36.853985, 10.332417, front to 151.4°, w 110, d 60; ground 9.4 m above the sea, drawn 106.4 × 56.6 m and 14.8 high; 780 BC to 400 BC whole
 
 ## P53 · Cemetery of Douimès
 
@@ -1494,12 +1567,13 @@ The words in “ ” are copied from the page, in its own language. Text from Wi
 - **Length:** Looked and did not find
 - **Width:** Looked and did not find
 - **Height:** Looked and did not find
-- **Counts and other sizes:** Looked and did not find
+- **Other sizes:** Looked and did not find
+- **Counts:** Looked and did not find
 - **Materials:** Looked and did not find
 - **Colours:** Looked and did not find
 - **Left today:** Looked and did not find
-- **In the 3D, what is imagined:** The rows of graves are imagined.
-  - carthage, carthage_graves: 36.854796, 10.328825, front to 168.5°, w 90, d 60; 750 BC to 400 BC whole
+- **In the 3D, what is imagined:** The rows of graves are imagined. No source gives the direction of the front.
+  - carthage, carthage_graves: 36.854796, 10.328825, front to 168.5°, w 90, d 60; ground 28.7 m above the sea, drawn 86 × 56.5 m and 14.4 high; 750 BC to 400 BC whole
 
 ## P54 · Cemetery of the theatre hill
 
@@ -1518,12 +1592,13 @@ The words in “ ” are copied from the page, in its own language. Text from Wi
 - **Length:** Looked and did not find
 - **Width:** Looked and did not find
 - **Height:** Looked and did not find
-- **Counts and other sizes:** Looked and did not find
+- **Other sizes:** Looked and did not find
+- **Counts:** Looked and did not find
 - **Materials:** Looked and did not find
 - **Colours:** Looked and did not find
 - **Left today:** Looked and did not find
-- **In the 3D, what is imagined:** The rows of graves are imagined.
-  - carthage, carthage_graves: 36.857589, 10.329476, front to 162.8°, w 80, d 60; 400 BC to 145 BC whole
+- **In the 3D, what is imagined:** The rows of graves are imagined. No source gives the direction of the front.
+  - carthage, carthage_graves: 36.857589, 10.329476, front to 162.8°, w 80, d 60; ground 34.9 m above the sea, drawn 75.5 × 56.2 m and 14.4 high; 400 BC to 145 BC whole
 
 ## P55 · Cemetery of the Odeon hill
 
@@ -1543,12 +1618,13 @@ The words in “ ” are copied from the page, in its own language. Text from Wi
 - **Length:** Looked and did not find
 - **Width:** Looked and did not find
 - **Height:** Looked and did not find
-- **Counts and other sizes:** Looked and did not find
+- **Other sizes:** Looked and did not find
+- **Counts:** Looked and did not find
 - **Materials:** Looked and did not find
 - **Colours:** Looked and did not find
 - **Left today:** Looked and did not find
-- **In the 3D, what is imagined:** The rows of graves are imagined.
-  - carthage, carthage_graves: 36.858761, 10.330733, front to 168.5°, w 110, d 80; 400 BC to 145 BC whole
+- **In the 3D, what is imagined:** The rows of graves are imagined. No source gives the direction of the front.
+  - carthage, carthage_graves: 36.858761, 10.330733, front to 168.5°, w 110, d 80; ground 51.6 m above the sea, drawn 106.6 × 78 m and 15.7 high; 400 BC to 145 BC whole
 
 ## P56 · Cemetery of the Rabs (Sainte-Monique)
 
@@ -1566,19 +1642,20 @@ The words in “ ” are copied from the page, in its own language. Text from Wi
 - **Description:** 13 sarcophagi, four of them with statues  
   “In total, Alfred Louis Delattre discovered thirteen sarcophagi in the necropolis, four of which contained statues and the others "architectural in style."” [en/Necropolis of the Rabs](https://en.wikipedia.org/wiki/Necropolis_of_the_Rabs)
 - **Area:** Looked and did not find
-- **Length:** The chamber is 2.80 × 2.20 metres and 1.90 high  
-  “Ces chambres mesurent 2.20 m sur 2.80 m sur une hauteur de 1.90 m.” [fr/Site archéologique de Carthage](https://fr.wikipedia.org/w/index.php?title=Site_arch%C3%A9ologique_de_Carthage&oldid=241377862)
+- **Length:** Looked and did not find
 - **Width:** Looked and did not find
 - **Height:** The shafts are 12 metres deep on average and up to 27 (approximate)  
   “In the Sainte-Monique necropolis, these wells average 12 meters deep, though some reach depths of up to 27 meters.” [en/Necropolis of the Rabs](https://en.wikipedia.org/wiki/Necropolis_of_the_Rabs)
-- **Counts and other sizes:** About 1,000 burial chambers set in rows  
+- **Other sizes:** A burial chamber is 2.80 × 2.20 metres and 1.90 metres high  
+  “Ces chambres mesurent 2.20 m sur 2.80 m sur une hauteur de 1.90 m.” [fr/Site archéologique de Carthage](https://fr.wikipedia.org/w/index.php?title=Site_arch%C3%A9ologique_de_Carthage&oldid=241377862)
+- **Counts:** About 1,000 burial chambers set in rows (approximate)  
   “The excavators of the necropolis of the Rabs explored approximately 1,000 burial chambers at this site alone, which were aligned in rows.” [en/Necropolis of the Rabs](https://en.wikipedia.org/wiki/Necropolis_of_the_Rabs)
 - **Materials:** Looked and did not find
 - **Colours:** Looked and did not find
 - **Left today:** The site no longer exists; it was built over  
   “The archaeological site of the necropolis no longer exists in the early 21st century, as extensive urban development [fr], including the construction of the presidential palace along the coast, has altered the area.” [en/Necropolis of the Rabs](https://en.wikipedia.org/wiki/Necropolis_of_the_Rabs)
-- **In the 3D, what is imagined:** The surface is imagined. The chambers under the ground are not drawn.
-  - carthage, carthage_graves: 36.858175, 10.33848, front to 174.3°, w 130, d 110; 500 BC to 145 BC whole
+- **In the 3D, what is imagined:** The surface is imagined. The chambers under the ground are not drawn. No source gives the direction of the front.
+  - carthage, carthage_graves: 36.858175, 10.33848, front to 174.3°, w 130, d 110; ground 27.5 m above the sea, drawn 127 × 108.3 m and 17.7 high; 500 BC to 145 BC whole
 
 ## P57 · Cemetery of Ard el-Khéraïb
 
@@ -1600,12 +1677,13 @@ The words in “ ” are copied from the page, in its own language. Text from Wi
 - **Length:** Looked and did not find
 - **Width:** Looked and did not find
 - **Height:** Looked and did not find
-- **Counts and other sizes:** Looked and did not find
+- **Other sizes:** Looked and did not find
+- **Counts:** Looked and did not find
 - **Materials:** Looked and did not find
 - **Colours:** Looked and did not find
 - **Left today:** Looked and did not find
-- **In the 3D, what is imagined:** The rows of graves are imagined.
-  - carthage, carthage_graves: 36.855517, 10.335897, front to 157.1°, w 80, d 60; 400 BC to 145 BC whole
+- **In the 3D, what is imagined:** The rows of graves are imagined. No source gives the direction of the front.
+  - carthage, carthage_graves: 36.855517, 10.335897, front to 157.1°, w 80, d 60; ground 10.1 m above the sea, drawn 75.6 × 56.3 m and 14.7 high; 400 BC to 145 BC whole
 
 ## P58 · Cemetery of Ard el-Mourali
 
@@ -1624,12 +1702,13 @@ The words in “ ” are copied from the page, in its own language. Text from Wi
 - **Length:** Looked and did not find
 - **Width:** Looked and did not find
 - **Height:** Looked and did not find
-- **Counts and other sizes:** Looked and did not find
+- **Other sizes:** Looked and did not find
+- **Counts:** Looked and did not find
 - **Materials:** Looked and did not find
 - **Colours:** Looked and did not find
 - **Left today:** Looked and did not find
-- **In the 3D, what is imagined:** Not drawn on its own: it is next to the cemetery of Ard el-Khéraïb.
-  - carthage, carthage_graves: 36.855517, 10.335897, front to 157.1°, w 80, d 60; 400 BC to 145 BC whole
+- **In the 3D, what is imagined:** Not drawn on its own: it is next to the cemetery of Ard el-Khéraïb. No source gives the direction of the front.
+  - carthage, carthage_graves: 36.855517, 10.335897, front to 157.1°, w 80, d 60; ground 10.1 m above the sea, drawn 75.6 × 56.3 m and 14.7 high; 400 BC to 145 BC whole
 
 ## P59 · Tomb of Yada'milk
 
@@ -1648,7 +1727,8 @@ The words in “ ” are copied from the page, in its own language. Text from Wi
 - **Length:** Looked and did not find
 - **Width:** Looked and did not find
 - **Height:** Looked and did not find
-- **Counts and other sizes:** Looked and did not find
+- **Other sizes:** Looked and did not find
+- **Counts:** Looked and did not find
 - **Materials:** Looked and did not find
 - **Colours:** Looked and did not find
 - **Left today:** Looked and did not find
@@ -1675,7 +1755,8 @@ The words in “ ” are copied from the page, in its own language. Text from Wi
 - **Width:** Looked and did not find
 - **Height:** 12 feet (3.6 metres) without the battlements and towers  
   “En plus des pieux, il fit aussi garnir les fossés de palissades, et le long de celui qui se trouvait face à Carthage, il fit construire un mur de 25 stades de long et de 12 pieds (3.6 mètres) de haut, sans compter les merlons et les tours qui surmontaient le mur à intervalles réguliers. »” [fr/Bataille de Carthage (149 av. J.-C.)](https://fr.wikipedia.org/w/index.php?title=Bataille_de_Carthage_(149_av._J.-C.)&oldid=239631900)
-- **Counts and other sizes:** Looked and did not find
+- **Other sizes:** Looked and did not find
+- **Counts:** Looked and did not find
 - **Materials:** Ditches with stakes and a wooden fence, and a wall with towers at intervals  
   “En plus des pieux, il fit aussi garnir les fossés de palissades, et le long de celui qui se trouvait face à Carthage, il fit construire un mur de 25 stades de long et de 12 pieds (3.6 mètres) de haut, sans compter les merlons et les tours qui surmontaient le mur à intervalles réguliers. »” [fr/Bataille de Carthage (149 av. J.-C.)](https://fr.wikipedia.org/w/index.php?title=Bataille_de_Carthage_(149_av._J.-C.)&oldid=239631900)
 - **Colours:** Looked and did not find
@@ -1702,12 +1783,13 @@ The words in “ ” are copied from the page, in its own language. Text from Wi
 - **Length:** Looked and did not find
 - **Width:** Looked and did not find
 - **Height:** Looked and did not find
-- **Counts and other sizes:** Looked and did not find
+- **Other sizes:** Looked and did not find
+- **Counts:** Looked and did not find
 - **Materials:** Looked and did not find
 - **Colours:** Looked and did not find
 - **Left today:** Looked and did not find
-- **In the 3D, what is imagined:** The line, the width and the material are imagined.
-  - carthage, carthage_bank: 36.835423, 10.325232, front to 169.7°, w 430, d 24; 147 BC to 28 BC whole
+- **In the 3D, what is imagined:** The line, the width and the material are imagined. No source gives the direction of the front.
+  - carthage, carthage_bank: 36.835423, 10.325232, front to 169.7°, w 430, d 24; ground -5 m above the sea, drawn 439 × 33 m and 1.7 high; 147 BC to 28 BC whole
 
 ## P62 · Roman brick wall on the quay
 
@@ -1726,14 +1808,15 @@ The words in “ ” are copied from the page, in its own language. Text from Wi
 - **Width:** Looked and did not find
 - **Height:** As high as the city wall  
   “Nevertheless, the Romans eventually gained control of the quay and constructed a brick wall as high as the city wall.” [en/Siege of Carthage (Third Punic War)](https://en.wikipedia.org/wiki/Siege_of_Carthage_(Third_Punic_War))
-- **Counts and other sizes:** Room for 4,000 soldiers to shoot at the wall  
+- **Other sizes:** Looked and did not find
+- **Counts:** Room for 4,000 soldiers to shoot at the wall  
   “This took months to complete, but once in place it enabled 4,000 Romans to shoot onto the Carthaginian ramparts from short range.” [en/Siege of Carthage (Third Punic War)](https://en.wikipedia.org/wiki/Siege_of_Carthage_(Third_Punic_War))
 - **Materials:** Brick  
   “Nevertheless, the Romans eventually gained control of the quay and constructed a brick wall as high as the city wall.” [en/Siege of Carthage (Third Punic War)](https://en.wikipedia.org/wiki/Siege_of_Carthage_(Third_Punic_War))
 - **Colours:** Looked and did not find
 - **Left today:** Looked and did not find
-- **In the 3D, what is imagined:** The length is imagined. The height is that of the city wall in the model.
-  - carthage, carthage_siegewall: 36.839568, 10.3275, front to 270.0°, w 150, h 11; 147 BC to 145 BC whole
+- **In the 3D, what is imagined:** The length is imagined. The height is that of the city wall in the model. No source gives the direction of the front.
+  - carthage, carthage_siegewall: 36.839568, 10.3275, front to 270.0°, w 150, h 11; ground 1.7 m above the sea, drawn 150 × 11.1 m and 12 high; 147 BC to 145 BC whole
 
 ## P63 · Roman siege camps of 149-146 BC
 
@@ -1754,7 +1837,8 @@ The words in “ ” are copied from the page, in its own language. Text from Wi
 - **Length:** Looked and did not find
 - **Width:** Looked and did not find
 - **Height:** Looked and did not find
-- **Counts and other sizes:** Looked and did not find
+- **Other sizes:** Looked and did not find
+- **Counts:** Looked and did not find
 - **Materials:** Looked and did not find
 - **Colours:** Looked and did not find
 - **Left today:** Looked and did not find
@@ -1778,7 +1862,8 @@ The words in “ ” are copied from the page, in its own language. Text from Wi
 - **Length:** Looked and did not find
 - **Width:** Looked and did not find
 - **Height:** Looked and did not find
-- **Counts and other sizes:** Looked and did not find
+- **Other sizes:** Looked and did not find
+- **Counts:** Looked and did not find
 - **Materials:** Looked and did not find
 - **Colours:** Looked and did not find
 - **Left today:** Looked and did not find

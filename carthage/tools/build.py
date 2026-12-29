@@ -10,7 +10,7 @@ R = os.path.dirname(os.path.dirname(os.path.abspath(__file__))) + '/'
 NOT = 'Looked and did not find'
 ERAS = [('P', 'Punic', 'punic'), ('R', 'Roman', 'roman'), ('B', 'Christian, Vandal and Byzantine', 'christian'), ('I', 'Islamic, to 1881', 'islamic'), ('M', 'Modern', 'modern')]
 FIELDS = [('start', 'Building began'), ('end', 'Building finished'), ('change', 'Changes and repairs'), ('ruin', 'Ruin'), ('before', 'What was there before'), ('after', 'What came after'),
-          ('desc', 'Description'), ('area', 'Area'), ('length', 'Length'), ('width', 'Width'), ('height', 'Height'), ('count', 'Counts and other sizes'), ('material', 'Materials'), ('color', 'Colours'), ('today', 'Left today')]
+          ('desc', 'Description'), ('area', 'Area'), ('length', 'Length'), ('width', 'Width'), ('height', 'Height'), ('size', 'Other sizes'), ('count', 'Counts'), ('material', 'Materials'), ('color', 'Colours'), ('today', 'Left today')]
 KINDS = {k: k for k in 'quarter wall gate port square civic temple tophet house street workshop water cemetery siege palace theatre bath circus aqueduct church fort mosque museum station park'.split()}
 SURV = {'yes': 'still there', 'part': 'partly there', 'no': 'gone', '?': 'not known'}
 errs = []
@@ -94,6 +94,10 @@ def load():
             i, _, r = l.partition(':')
             if i.strip() not in L: errs.append(f'models.txt:{n}: {i}')
             else: L[i.strip()]['imagined'] = r.strip()
+    for n, l in lines('choices.txt'):
+        i, _, r = l.partition(':')
+        if i.strip() not in L: errs.append(f'choices.txt:{n}: {i}')
+        else: L[i.strip()]['choice'] = r.strip()
     for x in L.values():
         if x.get('wikidata'): x['wdnames'] = WD.get(x['wikidata'], {}).get('names', {})
         for f in x['facts']: f.update(read(f['field'], f['value']))
@@ -106,7 +110,16 @@ ABOUT = dict(
     conflict='Several facts under one field are all kept. They may differ.',
     fact='field, value (English), quote (exact words of the source, in its own language), page, url. also: more sentences, when the value stands on more than one. numbers: value (or from and to), unit. years: from and to, BC is negative; only to = before it, only from = after it. precision: exact = the source gives it plainly, approximate = the source says about or gives a range, inferred = the source itself calls it a guess or an estimate, or says it seems so.',
     place='lat, lon (WGS84); or near = id of the landmark the source puts it beside; or null = not known.',
-    model='How the 3D shows it now. lat, lon, front = compass bearing the front faces in degrees, size in metres, periods = state in each span of years (from is included, to is not). These follow the facts where there are facts. All the rest is imagined, and imagined says what.',
+    choice='Where the facts of a landmark differ: which of them the 3D follows, and why. Build with this one unless you have a better source.',
+    missing='Fields for which the sources we read give nothing, so whatever stands in the 3D there is imagined. place = no coordinates of its own.',
+    front_known='true = imagined says where the direction comes from. false = no source gives it, and the bearing in model is imagined, after the shape of the ground, the streets or the map.',
+    far='In place: the point of the source and the place in the 3D are more than 25 metres apart. A point in a table can be a label or an entrance, not the centre.',
+    size='In model, metres. w = along the front, d = front to back, h = height of the walls or columns as the model needs it (not the top of the roof), r = radius (for the sheds: the line of their open fronts, for the round harbour: the back of the colonnade), ri = radius of the inner ring, len = length of one shed, nw = width of the middle aisle, ap = radius of the apse, court = depth of the court in front, w0 d0 aw ad = inner sizes. For the whole drawn size use built.',
+    built='In model, measured in the finished 3D, metres. from = year, ground = height of the ground above the sea, across = along the front, deep = front to back, tall = from the ground to the highest point. This is what is drawn, with stairs, courts and scaffolds, and much of it is imagined; it is not a fact.',
+    ground='Heights of the ground are those of the height map of today. No source gives the ancient ground, except where a fact says so.',
+    words='In years, early and late in a century mean its first and last third (33 years), and middle the third between them. The value keeps the words of the source.',
+    see='A landmark can need another one: P11 to P14 are one harbour, P24 and P25 stand on P06, R53 to R55 stand on the island of P12, I13 and M01 stand on P06.',
+    model='How the 3D shows it now. lat, lon, front = compass bearing the front faces in degrees, size and built = metres, periods = state in each span of years (from is included, to is not). These follow the facts where there are facts. All the rest is imagined, and imagined says what.',
     drawn_as='Drawn as part of the streets, houses, walls or water in site/cities/<scene>.json, not as one building.',
     states='build = being built, whole, changed, ruin. Before the first and after the last period it is not there.')
 UNIT = {'metres': 'm', 'metre': 'm', 'm': 'm', 'km': 'km', 'm²': 'm²', 'km²': 'km²', 'm³': 'm³', 'cm': 'cm', 'hectares': 'ha', 'hectare': 'ha', 'feet': 'ft', 'acres': 'acre', 'tonnes': 't', 'litres': 'l', 'spectators': 'spectators', 'graves': 'graves', 'ships': 'ships'}
@@ -120,6 +133,8 @@ def read(k, v):
         if ' × ' in m.group(1): N.append(dict(value=[val(t) for t in m.group(1).split(' × ')], unit=UNIT[m.group(3)]))
         elif m.group(2): N.append({'from': val(m.group(1)), 'to': val(m.group(2)), 'unit': UNIT[m.group(3)]})
         else: N.append(dict(value=val(m.group(1)), unit=UNIT[m.group(3)]))
+    if k == 'count' and not N:
+        for m in re.finditer(rf'(?<![\d,.])({NUM})(?: ?(?:to|-) ?({NUM}))? ([A-Za-z]\w+)', v): N.append({**({'from': val(m.group(1)), 'to': val(m.group(2))} if m.group(2) else {'value': val(m.group(1))}), 'unit': m.group(3)})
     if k in ('start', 'end', 'change', 'ruin'):
         C = r'(early |late |middle of the |the middle of the )?\b(\d+)(?:st|nd|rd|th)'
         def one(q, n, bc):
@@ -146,10 +161,12 @@ def read(k, v):
         A = r'(?i)\b(about|around|more than|higher than|wider than|up to|at least|no more|twice)\b|\d to \d' + (r'|\b(middle|early|late|before|after|between)\b|century' if Y else '')
         o['precision'] = 'inferred' if GUESS else 'approximate' if re.search(A, v) else 'exact'
     return o
+def metres(la1, lo1, la2, lo2): return round(math.hypot((la1 - la2) * 110980, (lo1 - lo2) * 89075))
 def drawn(L):
     import docid
+    MEAS = json.load(open(R + 'data/measured.json', encoding='utf8'))
     for x in L.values(): x['model'] = []; x['drawn_as'] = []
-    SIZE = ('w', 'd', 'h', 'w0', 'd0', 'aw', 'ad', 'nw', 'r', 'len')
+    SIZE = ('w', 'd', 'h', 'w0', 'd0', 'aw', 'ad', 'nw', 'ap', 'court', 'r', 'ri', 'len')
     for c in ('carthage', 'carthage2', 'carthage3'):
         S = json.load(open(R + f'../site/cities/{c}.json', encoding='utf8')); y0, y1 = S['years'][0], S['years'][1] + 1
         for m in S['landmarks']:
@@ -161,10 +178,18 @@ def drawn(L):
                 if st == 'gone': continue
                 if P and P[-1]['state'] == st and P[-1]['to'] == p and P[-1].get('size', {}) == size: P[-1]['to'] = q
                 else: P.append({'from': p, 'to': q, 'state': {'build': 'build', 'ruin': 'ruin', 'changed': 'changed'}.get(st, 'whole'), **({'size': size} if size else {})})
+            key = '|'.join([m['model'], *(('%g' % m[k]) for k in 'xz' + ('r' if m.get('r') else ''))]); ms = MEAS.get(c, {}).get(key)
+            if not ms: errs.append(f"{c} {key} ({m['doc'][0]}): not measured. Run: node carthage/tools/measure.js"); ms = []
+            built = [dict({'from': max(a, q[0])}, ground=q[1], **(dict(across=q[2], deep=q[3], tall=q[4]) if len(q) > 2 else {})) for n, q in enumerate(ms) if q[0] < b and (n + 1 == len(ms) or ms[n + 1][0] > a)]
             for i in m['doc']:
-                L[i]['model'].append(dict(scene=c, shape=m['model'], **({'name': m['name']} if m.get('name') else {}), main=m['doc'][0] == i, lat=round(36.84975 - m['z'] / 110980, 6), lon=round(10.32512 + m['x'] / 89075, 6), front=round((180 - math.degrees(m.get('rot', 0))) % 360, 1), size={k: m[k] for k in SIZE if k in m}, periods=P))
+                L[i]['model'].append(dict(scene=c, shape=m['model'], **({'name': m['name']} if m.get('name') else {}), main=m['doc'][0] == i, lat=round(36.84975 - m['z'] / 110980, 6), lon=round(10.32512 + m['x'] / 89075, 6), front=round((180 - math.degrees(m.get('rot', 0))) % 360, 1), size={k: m[k] for k in SIZE if k in m}, built=built, periods=P))
         for i, how in docid.LINES[c].items(): L[i]['drawn_as'].append(dict(scene=c, how=how))
     for x in L.values():
+        x['missing'] = [k for k, _ in FIELDS if k not in {f['field'] for f in x['facts']}] + (['place'] if not (x['place'] or {}).get('lat') else []); P = x['place'] or {}
+        x['front_known'] = bool(re.search(r'(?i)\b(direction|front is)\b', x['imagined'] or ''))
+        if P.get('lat'):
+            D = [metres(P['lat'], P['lon'], m['lat'], m['lon']) for m in x['model']]
+            if D and min(D) > 25: P['far'] = f'The 3D stands {min(D)} metres from this point. See imagined and choice.'
         no = (x['imagined'] or '').startswith('Not drawn'); d = bool(x['model'] or x['drawn_as'])
         if no and d and 'on its own' not in x['imagined'] and 'as a' not in x['imagined']: errs.append(f"{x['id']}: models.txt says not drawn, but the 3D has it")
         if not no and not d: errs.append(f"{x['id']}: models.txt says drawn, but the 3D does not have it")
@@ -183,10 +208,11 @@ def md(x, L):
         fs = [f for f in x['facts'] if f['field'] == k]
         if not fs: o.append(f'- **{t}:** {NOT}')
         for f in fs: o += [f"- **{t}:** {f['value']}" + (f" ({f['precision']})" if f.get('precision') in ('approximate', 'inferred') else '') + '  ', '  \n'.join(f"  “{q['quote']}” [{q['page']}]({q['url']})" for q in [f, *f.get('also', [])])]
-    o.append(f"- **In the 3D, what is imagined:** {x['imagined']}")
+    if x.get('choice'): o.append(f"- **Where the facts differ, the 3D follows:** {x['choice']}")
+    o.append(f"- **In the 3D, what is imagined:** {x['imagined']}" + ('' if x['front_known'] or not x['model'] else ' No source gives the direction of the front.'))
     for m in x['model'][:6]:
         z = ', '.join(f'{k} {v}' for k, v in m['size'].items())
-        o.append(f"  - {m['scene']}, {m['shape']}: {m['lat']}, {m['lon']}, front to {m['front']}°" + (f', {z}' if z else '') + '; ' + ', '.join(f"{yr(p['from'])} to {yr(p['to'])} {p['state']}" for p in m['periods']))
+        o.append(f"  - {m['scene']}, {m['shape']}: {m['lat']}, {m['lon']}, front to {m['front']}°" + (f', {z}' if z else '') + ''.join(f"; ground {q['ground']} m above the sea" + (f", drawn {q['across']} × {q['deep']} m and {q['tall']} high" if 'tall' in q else '') for q in m['built'][:1]) + '; ' + ', '.join(f"{yr(p['from'])} to {yr(p['to'])} {p['state']}" for p in m['periods']))
     if len(x['model']) > 6: o.append(f"  - and {len(x['model']) - 6} more in carthage.json")
     for m in x['drawn_as']: o.append(f"  - {m['scene']}: drawn as {m['how']}")
     o.append(''); return '\n'.join(o)

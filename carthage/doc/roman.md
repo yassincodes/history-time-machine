@@ -27,7 +27,8 @@ The words in “ ” are copied from the page, in its own language. Text from Wi
 - **Length:** Looked and did not find
 - **Width:** Looked and did not find
 - **Height:** Looked and did not find
-- **Counts and other sizes:** Looked and did not find
+- **Other sizes:** Looked and did not find
+- **Counts:** Looked and did not find
 - **Materials:** Looked and did not find
 - **Colours:** Looked and did not find
 - **Left today:** Looked and did not find
@@ -55,12 +56,12 @@ The words in “ ” are copied from the page, in its own language. Text from Wi
 - **Area:** Looked and did not find
 - **Length:** The block is 141 metres long  
   “Sur Byrsa se situe le groma, centre géométrique de toute cité romaine, à l'intersection du cardo et du decumanus, à partir duquel se déploient les insulae de 141 mètres sur 35.” [fr/Byrsa](https://fr.wikipedia.org/w/index.php?title=Byrsa&oldid=239072680)
-- **Length:** 142 × 35.50 metres (figure of the horse mosaic page)  
-  “The city was divided into urban blocks measuring 142 meters by 35.50 meters, reconstructed from the overall layout of the site.” [en/Mosaic of the Horses of Carthage](https://en.wikipedia.org/wiki/Mosaic_of_the_Horses_of_Carthage)
 - **Width:** The block is 35 metres wide  
   “Sur Byrsa se situe le groma, centre géométrique de toute cité romaine, à l'intersection du cardo et du decumanus, à partir duquel se déploient les insulae de 141 mètres sur 35.” [fr/Byrsa](https://fr.wikipedia.org/w/index.php?title=Byrsa&oldid=239072680)
 - **Height:** Looked and did not find
-- **Counts and other sizes:** The block was 480 Roman feet long and must have been divided into 16 equal plots (inferred)  
+- **Other sizes:** A block is 142 × 35.50 metres (figure of the horse mosaic page)  
+  “The city was divided into urban blocks measuring 142 meters by 35.50 meters, reconstructed from the overall layout of the site.” [en/Mosaic of the Horses of Carthage](https://en.wikipedia.org/wiki/Mosaic_of_the_Horses_of_Carthage)
+- **Counts:** The block was 480 Roman feet long and must have been divided into 16 equal plots (inferred)  
   “Les insulae ayant une longueur de 480 pieds, chacune d’entre elles devait donc être divisée en 16 lots d’égales dimensions.” [web/Broise 2006, insula de la Maison de la rotonde](https://www.persee.fr/doc/crai_0065-0536_2006_num_150_1_86969)
 - **Materials:** Looked and did not find
 - **Colours:** Looked and did not find
@@ -92,16 +93,17 @@ The words in “ ” are copied from the page, in its own language. Text from Wi
   “La plate-forme mesure environ 160 mètres de largeur, l'aménagement datant du début de la Colonia Iulia selon les fragments d'amphores retrouvés.” [fr/Byrsa](https://fr.wikipedia.org/w/index.php?title=Byrsa&oldid=239072680)
 - **Height:** The fill is more than eight metres high in places  
   “Byrsa change radicalement d'aspect avec la Colonia Iulia : l'arasement de la colline est complété par une vaste opération de remblaiement, remblais parfois haut de plus de huit mètres.” [fr/Byrsa](https://fr.wikipedia.org/w/index.php?title=Byrsa&oldid=239072680)
-- **Counts and other sizes:** Piers of lime concrete, 4.60 metres from one to the next  
+- **Other sizes:** Piers of lime concrete, 4.60 metres from one to the next  
   “Les piles constituées de béton de chaux s'enfoncent dans le sol en tuf de la colline et sont distantes de 4.60 m les unes des autres.” [fr/Byrsa](https://fr.wikipedia.org/w/index.php?title=Byrsa&oldid=239072680)
+- **Counts:** Looked and did not find
 - **Materials:** Retaining walls and foundations that go down to the first ground  
   “Des murs de soutènement et des fondations atteignant le sol originel permettent la stabilité de la structure.” [fr/Byrsa](https://fr.wikipedia.org/w/index.php?title=Byrsa&oldid=239072680)
 - **Colours:** Looked and did not find
 - **Left today:** Foundation piers lie scattered in the quarter, with a little of the retaining walls  
   “Les piles de fondations parsèment pour leur part le quartier et des éléments du soutènement ont été conservés.” [fr/Byrsa](https://fr.wikipedia.org/w/index.php?title=Byrsa&oldid=239072680)
-- **In the 3D, what is imagined:** The width of 160 metres is from the source. The length of 232 metres is imagined from the sum of the squares and buildings. The platform height of 57.5 metres is approximate, from the ground of today.
-  - carthage2, carthage2_forum: 36.853264, 10.323885, front to 119.8°; 29 BC to 0 build, 0 to 698 whole, 698 to 901 ruin
-  - carthage3, carthage2_forum: 36.853264, 10.323885, front to 119.8°; 901 to 2027 ruin
+- **In the 3D, what is imagined:** The width of 160 metres is from the source. The length of 232 metres is imagined from the sum of the squares and buildings. The platform height of 57.5 metres is approximate, from the ground of today. No source gives the direction of the front.
+  - carthage2, carthage2_forum: 36.853264, 10.323885, front to 119.8°; ground 57.5 m above the sea, drawn 162.9 × 234.9 m and 8.5 high; 29 BC to 0 build, 0 to 698 whole, 698 to 901 ruin
+  - carthage3, carthage2_forum: 36.853264, 10.323885, front to 119.8°; ground 57.5 m above the sea, drawn 162.3 × 232.1 m and 22.9 high; 901 to 2027 ruin
 
 ## R04 · Forum on Byrsa (first square)
 
@@ -124,16 +126,17 @@ The words in “ ” are copied from the page, in its own language. Text from Wi
 - **Length:** Looked and did not find
 - **Width:** Looked and did not find
 - **Height:** Looked and did not find
-- **Counts and other sizes:** The two squares together are about 3 hectares: three times the Forum of Augustus in Rome (approximate)  
+- **Other sizes:** The two squares together are about 3 hectares: three times the Forum of Augustus in Rome (approximate)  
   “La taille voisine de trois hectares était considérable, trois fois plus importante que celle du Forum d'Auguste à Rome et dix fois plus que la plupart des centres civiques des cités de l'Afrique romaine.” [fr/Byrsa](https://fr.wikipedia.org/w/index.php?title=Byrsa&oldid=239072680)
+- **Counts:** Looked and did not find
 - **Materials:** In the first phase reused Punic material, some of it sandstone from El Haouaria  
   “Lors de la première phase, des matériaux puniques sont utilisés, dont du grès d'El Haouaria.” [fr/Byrsa](https://fr.wikipedia.org/w/index.php?title=Byrsa&oldid=239072680)
 - **Colours:** Looked and did not find
 - **Left today:** Cannot be seen: the cathedral and the museum buildings are on it  
   “Les vestiges romains visibles sont paradoxalement très modestes en regard des travaux d'urbanisme effectués afin de bâtir les bâtiments propres à remplir « les multiples fonctions administratives, politiques et religieuses d'un centre urbain qui est aussi une capitale de province » : le centre du forum et le Capitole ne sont pas visibles du fait de la présence de la cathédrale et des bâtiments du musée actuel.” [fr/Byrsa](https://fr.wikipedia.org/w/index.php?title=Byrsa&oldid=239072680)
-- **In the 3D, what is imagined:** The area is from the source. The columns, statues and order of the buildings are imagined.
-  - carthage2, carthage2_forum: 36.853264, 10.323885, front to 119.8°; 29 BC to 0 build, 0 to 698 whole, 698 to 901 ruin
-  - carthage3, carthage2_forum: 36.853264, 10.323885, front to 119.8°; 901 to 2027 ruin
+- **In the 3D, what is imagined:** The area is from the source. The columns, statues and order of the buildings are imagined. No source gives the direction of the front.
+  - carthage2, carthage2_forum: 36.853264, 10.323885, front to 119.8°; ground 57.5 m above the sea, drawn 162.9 × 234.9 m and 8.5 high; 29 BC to 0 build, 0 to 698 whole, 698 to 901 ruin
+  - carthage3, carthage2_forum: 36.853264, 10.323885, front to 119.8°; ground 57.5 m above the sea, drawn 162.3 × 232.1 m and 22.9 high; 901 to 2027 ruin
 
 ## R05 · Second square on Byrsa
 
@@ -153,13 +156,14 @@ The words in “ ” are copied from the page, in its own language. Text from Wi
 - **Length:** Looked and did not find
 - **Width:** Looked and did not find
 - **Height:** Looked and did not find
-- **Counts and other sizes:** Looked and did not find
+- **Other sizes:** Looked and did not find
+- **Counts:** Looked and did not find
 - **Materials:** Looked and did not find
 - **Colours:** Looked and did not find
 - **Left today:** Looked and did not find
-- **In the 3D, what is imagined:** Drawn as one piece with the first square, with the temple between them. The order is imagined.
-  - carthage2, carthage2_forum: 36.853264, 10.323885, front to 119.8°; 29 BC to 0 build, 0 to 698 whole, 698 to 901 ruin
-  - carthage3, carthage2_forum: 36.853264, 10.323885, front to 119.8°; 901 to 2027 ruin
+- **In the 3D, what is imagined:** Drawn as one piece with the first square, with the temple between them. The order is imagined. No source gives the direction of the front.
+  - carthage2, carthage2_forum: 36.853264, 10.323885, front to 119.8°; ground 57.5 m above the sea, drawn 162.9 × 234.9 m and 8.5 high; 29 BC to 0 build, 0 to 698 whole, 698 to 901 ruin
+  - carthage3, carthage2_forum: 36.853264, 10.323885, front to 119.8°; ground 57.5 m above the sea, drawn 162.3 × 232.1 m and 22.9 high; 901 to 2027 ruin
 
 ## R06 · Great temple of the forum (Capitol)
 
@@ -185,13 +189,14 @@ The words in “ ” are copied from the page, in its own language. Text from Wi
 - **Width:** 26 metres  
   “Un temple périptère de 26 mètres sur 57 en est l'élément essentiel, « élément en fonction duquel cet espace monumental a été prévu et réalisé ».” [fr/Byrsa](https://fr.wikipedia.org/w/index.php?title=Byrsa&oldid=239072680)
 - **Height:** Looked and did not find
-- **Counts and other sizes:** Looked and did not find
+- **Other sizes:** Looked and did not find
+- **Counts:** Looked and did not find
 - **Materials:** Looked and did not find
 - **Colours:** Looked and did not find
 - **Left today:** Nothing of it can be seen  
   “Les vestiges romains visibles sont paradoxalement très modestes en regard des travaux d'urbanisme effectués afin de bâtir les bâtiments propres à remplir « les multiples fonctions administratives, politiques et religieuses d'un centre urbain qui est aussi une capitale de province » : le centre du forum et le Capitole ne sont pas visibles du fait de la présence de la cathédrale et des bâtiments du musée actuel.” [fr/Byrsa](https://fr.wikipedia.org/w/index.php?title=Byrsa&oldid=239072680)
-- **In the 3D, what is imagined:** 26 × 57 metres are from the source. Its spot on the platform, its height (columns of 13 metres) and the number of its columns are imagined.
-  - carthage2, temple: 36.853434, 10.323515, front to 119.8°, w 26, d 57, h 13; 15 BC to 500 whole
+- **In the 3D, what is imagined:** 26 × 57 metres are from the source. Its spot on the platform, its height (columns of 13 metres) and the number of its columns are imagined. No source gives the direction of the front.
+  - carthage2, temple: 36.853434, 10.323515, front to 119.8°, w 26, d 57, h 13; ground 57.5 m above the sea, drawn 27.2 × 66.6 m and 24.7 high; 15 BC to 500 whole
 
 ## R07 · Judicial basilica
 
@@ -214,14 +219,15 @@ The words in “ ” are copied from the page, in its own language. Text from Wi
 - **Length:** Looked and did not find
 - **Width:** Looked and did not find
 - **Height:** Looked and did not find
-- **Counts and other sizes:** Looked and did not find
+- **Other sizes:** Looked and did not find
+- **Counts:** Looked and did not find
 - **Materials:** Looked and did not find
 - **Colours:** Looked and did not find
 - **Left today:** Ruins in front of the museum  
   “Face au musée, les vestiges de la basilique judiciaire ont pu être identifiés tout comme les « absides de Beulé » contre lesquelles elle s'appuie.” [fr/Byrsa](https://fr.wikipedia.org/w/index.php?title=Byrsa&oldid=239072680)
-- **In the 3D, what is imagined:** The size (120 × 30 metres) and the height are imagined.
-  - carthage2, carthage2_basilica: 36.852839, 10.32481, front to 299.8°, w 120, d 30; 0 to 698 whole, 698 to 901 ruin
-  - carthage3, carthage2_basilica: 36.852839, 10.32481, front to 299.8°, w 120, d 30; 901 to 1840 ruin
+- **In the 3D, what is imagined:** The size (120 × 30 metres) and the height are imagined. No source gives the direction of the front.
+  - carthage2, carthage2_basilica: 36.852839, 10.32481, front to 299.8°, w 120, d 30; ground 57.5 m above the sea, drawn 127.4 × 32.9 m and 21.2 high; 0 to 698 whole, 698 to 901 ruin
+  - carthage3, carthage2_basilica: 36.852839, 10.32481, front to 299.8°, w 120, d 30; ground 57.5 m above the sea, drawn 120 × 31.2 m and 4 high; 901 to 1840 ruin
 
 ## R08 · Library on Byrsa
 
@@ -242,13 +248,14 @@ The words in “ ” are copied from the page, in its own language. Text from Wi
 - **Length:** Looked and did not find
 - **Width:** Looked and did not find
 - **Height:** Looked and did not find
-- **Counts and other sizes:** Looked and did not find
+- **Other sizes:** Looked and did not find
+- **Counts:** Looked and did not find
 - **Materials:** Looked and did not find
 - **Colours:** Looked and did not find
 - **Left today:** Looked and did not find
-- **In the 3D, what is imagined:** The size is imagined. The corner is from the source.
-  - carthage2, carthage2_forum: 36.853264, 10.323885, front to 119.8°; 29 BC to 0 build, 0 to 698 whole, 698 to 901 ruin
-  - carthage3, carthage2_forum: 36.853264, 10.323885, front to 119.8°; 901 to 2027 ruin
+- **In the 3D, what is imagined:** The size is imagined. The corner is from the source. No source gives the direction of the front.
+  - carthage2, carthage2_forum: 36.853264, 10.323885, front to 119.8°; ground 57.5 m above the sea, drawn 162.9 × 234.9 m and 8.5 high; 29 BC to 0 build, 0 to 698 whole, 698 to 901 ruin
+  - carthage3, carthage2_forum: 36.853264, 10.323885, front to 119.8°; ground 57.5 m above the sea, drawn 162.3 × 232.1 m and 22.9 high; 901 to 2027 ruin
 
 ## R09 · Building 65 by 22 metres, west side
 
@@ -269,13 +276,14 @@ The words in “ ” are copied from the page, in its own language. Text from Wi
 - **Width:** 22 metres  
   “Une grande construction de 65 mètres sur 22 ferme la seconde place sur son côté ouest.” [fr/Byrsa](https://fr.wikipedia.org/w/index.php?title=Byrsa&oldid=239072680)
 - **Height:** Looked and did not find
-- **Counts and other sizes:** Looked and did not find
+- **Other sizes:** Looked and did not find
+- **Counts:** Looked and did not find
 - **Materials:** Looked and did not find
 - **Colours:** Looked and did not find
 - **Left today:** Looked and did not find
-- **In the 3D, what is imagined:** 65 × 22 metres are from the source. The height is imagined.
-  - carthage2, carthage2_forum: 36.853264, 10.323885, front to 119.8°; 29 BC to 0 build, 0 to 698 whole, 698 to 901 ruin
-  - carthage3, carthage2_forum: 36.853264, 10.323885, front to 119.8°; 901 to 2027 ruin
+- **In the 3D, what is imagined:** 65 × 22 metres are from the source. The height is imagined. No source gives the direction of the front.
+  - carthage2, carthage2_forum: 36.853264, 10.323885, front to 119.8°; ground 57.5 m above the sea, drawn 162.9 × 234.9 m and 8.5 high; 29 BC to 0 build, 0 to 698 whole, 698 to 901 ruin
+  - carthage3, carthage2_forum: 36.853264, 10.323885, front to 119.8°; ground 57.5 m above the sea, drawn 162.3 × 232.1 m and 22.9 high; 901 to 2027 ruin
 
 ## R10 · Curia
 
@@ -294,13 +302,14 @@ The words in “ ” are copied from the page, in its own language. Text from Wi
 - **Length:** Looked and did not find
 - **Width:** Looked and did not find
 - **Height:** Looked and did not find
-- **Counts and other sizes:** Looked and did not find
+- **Other sizes:** Looked and did not find
+- **Counts:** Looked and did not find
 - **Materials:** Looked and did not find
 - **Colours:** Looked and did not find
 - **Left today:** Looked and did not find
-- **In the 3D, what is imagined:** The place and the form are imagined.
-  - carthage2, carthage2_forum: 36.853264, 10.323885, front to 119.8°; 29 BC to 0 build, 0 to 698 whole, 698 to 901 ruin
-  - carthage3, carthage2_forum: 36.853264, 10.323885, front to 119.8°; 901 to 2027 ruin
+- **In the 3D, what is imagined:** The place and the form are imagined. No source gives the direction of the front.
+  - carthage2, carthage2_forum: 36.853264, 10.323885, front to 119.8°; ground 57.5 m above the sea, drawn 162.9 × 234.9 m and 8.5 high; 29 BC to 0 build, 0 to 698 whole, 698 to 901 ruin
+  - carthage3, carthage2_forum: 36.853264, 10.323885, front to 119.8°; ground 57.5 m above the sea, drawn 162.3 × 232.1 m and 22.9 high; 901 to 2027 ruin
 
 ## R11 · Tabularium (archive)
 
@@ -319,13 +328,14 @@ The words in “ ” are copied from the page, in its own language. Text from Wi
 - **Length:** Looked and did not find
 - **Width:** Looked and did not find
 - **Height:** Looked and did not find
-- **Counts and other sizes:** Looked and did not find
+- **Other sizes:** Looked and did not find
+- **Counts:** Looked and did not find
 - **Materials:** Looked and did not find
 - **Colours:** Looked and did not find
 - **Left today:** Looked and did not find
-- **In the 3D, what is imagined:** The place and the form are imagined.
-  - carthage2, carthage2_forum: 36.853264, 10.323885, front to 119.8°; 29 BC to 0 build, 0 to 698 whole, 698 to 901 ruin
-  - carthage3, carthage2_forum: 36.853264, 10.323885, front to 119.8°; 901 to 2027 ruin
+- **In the 3D, what is imagined:** The place and the form are imagined. No source gives the direction of the front.
+  - carthage2, carthage2_forum: 36.853264, 10.323885, front to 119.8°; ground 57.5 m above the sea, drawn 162.9 × 234.9 m and 8.5 high; 29 BC to 0 build, 0 to 698 whole, 698 to 901 ruin
+  - carthage3, carthage2_forum: 36.853264, 10.323885, front to 119.8°; ground 57.5 m above the sea, drawn 162.3 × 232.1 m and 22.9 high; 901 to 2027 ruin
 
 ## R12 · Palace of the proconsul
 
@@ -345,7 +355,8 @@ The words in “ ” are copied from the page, in its own language. Text from Wi
 - **Length:** Looked and did not find
 - **Width:** Looked and did not find
 - **Height:** Looked and did not find
-- **Counts and other sizes:** Looked and did not find
+- **Other sizes:** Looked and did not find
+- **Counts:** Looked and did not find
 - **Materials:** Looked and did not find
 - **Colours:** Looked and did not find
 - **Left today:** A few remains south of the cathedral  
@@ -373,15 +384,16 @@ The words in “ ” are copied from the page, in its own language. Text from Wi
   “Six absides sont dégagées au sud-est par Beulé en 1859, Delattre en dégageant ou en supposant d'autres, le mur de soutènement étant connu sur une longueur de 90 m en 1892.” [fr/Byrsa](https://fr.wikipedia.org/w/index.php?title=Byrsa&oldid=239072680)
 - **Width:** Looked and did not find
 - **Height:** Looked and did not find
-- **Counts and other sizes:** Six apses were uncovered in 1859  
+- **Other sizes:** Looked and did not find
+- **Counts:** Six apses were uncovered in 1859  
   “Six absides sont dégagées au sud-est par Beulé en 1859, Delattre en dégageant ou en supposant d'autres, le mur de soutènement étant connu sur une longueur de 90 m en 1892.” [fr/Byrsa](https://fr.wikipedia.org/w/index.php?title=Byrsa&oldid=239072680)
 - **Materials:** Looked and did not find
 - **Colours:** Looked and did not find
 - **Left today:** Most of it is gone  
   “La plupart n'existent plus de nos jours.” [fr/Byrsa](https://fr.wikipedia.org/w/index.php?title=Byrsa&oldid=239072680)
-- **In the 3D, what is imagined:** The apses are drawn as arches on the face of the wall, not as half-round apses. The height follows the fall of the ground.
-  - carthage2, carthage2_forum: 36.853264, 10.323885, front to 119.8°; 29 BC to 0 build, 0 to 698 whole, 698 to 901 ruin
-  - carthage3, carthage2_forum: 36.853264, 10.323885, front to 119.8°; 901 to 2027 ruin
+- **In the 3D, what is imagined:** The apses are drawn as arches on the face of the wall, not as half-round apses. The height follows the fall of the ground. No source gives the direction of the front.
+  - carthage2, carthage2_forum: 36.853264, 10.323885, front to 119.8°; ground 57.5 m above the sea, drawn 162.9 × 234.9 m and 8.5 high; 29 BC to 0 build, 0 to 698 whole, 698 to 901 ruin
+  - carthage3, carthage2_forum: 36.853264, 10.323885, front to 119.8°; ground 57.5 m above the sea, drawn 162.3 × 232.1 m and 22.9 high; 901 to 2027 ruin
 
 ## R14 · Amphora wall of Byrsa
 
@@ -400,7 +412,8 @@ The words in “ ” are copied from the page, in its own language. Text from Wi
 - **Length:** Looked and did not find
 - **Width:** Looked and did not find
 - **Height:** Looked and did not find
-- **Counts and other sizes:** Looked and did not find
+- **Other sizes:** Looked and did not find
+- **Counts:** Looked and did not find
 - **Materials:** Reused jars (amphoras)  
   “Le père Delattre met au jour dans la même zone un mur fait de remploi d'amphores pour soutenir le remblai particulièrement épais à cet endroit.” [fr/Byrsa](https://fr.wikipedia.org/w/index.php?title=Byrsa&oldid=239072680)
 - **Colours:** Looked and did not find
@@ -423,14 +436,15 @@ The words in “ ” are copied from the page, in its own language. Text from Wi
 - **Length:** Looked and did not find
 - **Width:** Looked and did not find
 - **Height:** Looked and did not find
-- **Counts and other sizes:** Two stairways, on the side of the cardo  
+- **Other sizes:** Looked and did not find
+- **Counts:** Two stairways, on the side of the cardo  
   “L'accès à la plate-forme se faisait à partir du cardo par deux escaliers.” [fr/Byrsa](https://fr.wikipedia.org/w/index.php?title=Byrsa&oldid=239072680)
 - **Materials:** Looked and did not find
 - **Colours:** Looked and did not find
 - **Left today:** Looked and did not find
-- **In the 3D, what is imagined:** Two stairways as in the source. Their place and width (11 metres) are imagined.
-  - carthage2, carthage2_forum: 36.853264, 10.323885, front to 119.8°; 29 BC to 0 build, 0 to 698 whole, 698 to 901 ruin
-  - carthage3, carthage2_forum: 36.853264, 10.323885, front to 119.8°; 901 to 2027 ruin
+- **In the 3D, what is imagined:** Two stairways as in the source. Their place and width (11 metres) are imagined. No source gives the direction of the front.
+  - carthage2, carthage2_forum: 36.853264, 10.323885, front to 119.8°; ground 57.5 m above the sea, drawn 162.9 × 234.9 m and 8.5 high; 29 BC to 0 build, 0 to 698 whole, 698 to 901 ruin
+  - carthage3, carthage2_forum: 36.853264, 10.323885, front to 119.8°; ground 57.5 m above the sea, drawn 162.3 × 232.1 m and 22.9 high; 901 to 2027 ruin
 
 ## R16 · Temple of the Gens Augusta
 
@@ -451,12 +465,13 @@ The words in “ ” are copied from the page, in its own language. Text from Wi
 - **Length:** Looked and did not find
 - **Width:** Looked and did not find
 - **Height:** Looked and did not find
-- **Counts and other sizes:** Looked and did not find
+- **Other sizes:** Looked and did not find
+- **Counts:** Looked and did not find
 - **Materials:** Looked and did not find
 - **Colours:** Looked and did not find
 - **Left today:** Looked and did not find
-- **In the 3D, what is imagined:** The form and size are imagined, and the spot on the slope is approximate.
-  - carthage2, carthage2_augusta: 36.852997, 10.325868, front to 119.8°; 5 to 698 whole
+- **In the 3D, what is imagined:** The form and size are imagined, and the spot on the slope is approximate. No source gives the direction of the front.
+  - carthage2, carthage2_augusta: 36.852997, 10.325868, front to 119.8°; ground 45.4 m above the sea, drawn 13.2 × 31.6 m and 13 high; 5 to 698 whole
 
 ## R17 · Altar of the Gens Augusta
 
@@ -478,14 +493,15 @@ The words in “ ” are copied from the page, in its own language. Text from Wi
 - **Length:** Looked and did not find
 - **Width:** Looked and did not find
 - **Height:** Looked and did not find
-- **Counts and other sizes:** Looked and did not find
+- **Other sizes:** Looked and did not find
+- **Counts:** Looked and did not find
 - **Materials:** Carrara marble  
   “The altar is made from Carrara marble and is decorated with shallow relief on all four sides.” [en/Altar of the Gens Augusta](https://en.wikipedia.org/wiki/Altar_of_the_Gens_Augusta)
 - **Colours:** Looked and did not find
 - **Left today:** In the Bardo museum  
   “It is now kept in the Bardo National Museum in Tunis.” [en/Altar of the Gens Augusta](https://en.wikipedia.org/wiki/Altar_of_the_Gens_Augusta)
-- **In the 3D, what is imagined:** Drawn in front of the temple. The size is imagined.
-  - carthage2, carthage2_augusta: 36.852997, 10.325868, front to 119.8°; 5 to 698 whole
+- **In the 3D, what is imagined:** Drawn in front of the temple. The size is imagined. No source gives the direction of the front.
+  - carthage2, carthage2_augusta: 36.852997, 10.325868, front to 119.8°; ground 45.4 m above the sea, drawn 13.2 × 31.6 m and 13 high; 5 to 698 whole
 
 ## R18 · Temple of Concord
 
@@ -504,7 +520,8 @@ The words in “ ” are copied from the page, in its own language. Text from Wi
 - **Length:** Looked and did not find
 - **Width:** Looked and did not find
 - **Height:** Looked and did not find
-- **Counts and other sizes:** Looked and did not find
+- **Other sizes:** Looked and did not find
+- **Counts:** Looked and did not find
 - **Materials:** Looked and did not find
 - **Colours:** Looked and did not find
 - **Left today:** Looked and did not find
@@ -527,13 +544,14 @@ The words in “ ” are copied from the page, in its own language. Text from Wi
 - **Length:** Looked and did not find
 - **Width:** Looked and did not find
 - **Height:** Looked and did not find
-- **Counts and other sizes:** Looked and did not find
+- **Other sizes:** Looked and did not find
+- **Counts:** Looked and did not find
 - **Materials:** Looked and did not find
 - **Colours:** Looked and did not find
 - **Left today:** A row of columns uncovered on the eastern slope  
   “Le même dégage des murs qu'il croit puniques mais qui appartiennent à l'aménagement romain ; il a également dégagé un alignement de colonnes sur le versant oriental, appartenant à l'édifice dénommé Metroôn, édifice déjà reconnu par Saumagne.” [fr/Byrsa](https://fr.wikipedia.org/w/index.php?title=Byrsa&oldid=239072680)
-- **In the 3D, what is imagined:** The form, size, spot on the slope and years are imagined.
-  - carthage2, temple: 36.852027, 10.325176, front to 119.8°, w 13, d 20, h 7; 60 to 410 whole
+- **In the 3D, what is imagined:** The form, size, spot on the slope and years are imagined. No source gives the direction of the front.
+  - carthage2, temple: 36.852027, 10.325176, front to 119.8°, w 13, d 20, h 7; ground 40.9 m above the sea, drawn 14.2 × 25.6 m and 13.4 high; 60 to 410 whole
 
 ## R20 · Theatre
 
@@ -568,18 +586,19 @@ The words in “ ” are copied from the page, in its own language. Text from Wi
 - **Length:** Looked and did not find
 - **Width:** Looked and did not find
 - **Height:** Looked and did not find
-- **Counts and other sizes:** 5,000 spectators  
-  “De l'édifice conçu pour accueillir 5000 spectateurs ne subsistaient que de faibles ruines au début du XXe siècle, tant des gradins que de la scène ou du frons scaenae.” [fr/Site archéologique de Carthage](https://fr.wikipedia.org/w/index.php?title=Site_arch%C3%A9ologique_de_Carthage&oldid=241377862)
-- **Counts and other sizes:** On OpenHistoricalMap 99 × 59 metres  
+- **Other sizes:** On OpenHistoricalMap 99 × 59 metres  
   “200160809 Theatrum: outline 99 x 59 m, centre 36.85781, 10.32958” [ohm/Carthage](https://www.openhistoricalmap.org/#map=15/36.852/10.323)
+- **Counts:** 5,000 spectators  
+  “De l'édifice conçu pour accueillir 5000 spectateurs ne subsistaient que de faibles ruines au début du XXe siècle, tant des gradins que de la scène ou du frons scaenae.” [fr/Site archéologique de Carthage](https://fr.wikipedia.org/w/index.php?title=Site_arch%C3%A9ologique_de_Carthage&oldid=241377862)
 - **Materials:** Columns of marble and porphyry on the stage wall, and many statues  
   “Il existait ainsi une colonnade de marbre et de porphyre sur le frons scænae, de nombreuses statues et des ornements épigraphiques de qualité.” [fr/Colline de l'odéon et parc des villas romaines de Carthage](https://fr.wikipedia.org/w/index.php?title=Colline_de_l'od%C3%A9on_et_parc_des_villas_romaines_de_Carthage&oldid=238119562)
 - **Colours:** Looked and did not find
 - **Left today:** Little of the original; the seats today are rebuilt  
   “Il y a très peu de vestiges romains des gradins dans le bâtiment actuel, la restitution ayant été effectuée uniquement pour les besoins du Festival international de Carthage.” [fr/Colline de l'odéon et parc des villas romaines de Carthage](https://fr.wikipedia.org/w/index.php?title=Colline_de_l'od%C3%A9on_et_parc_des_villas_romaines_de_Carthage&oldid=238119562)
+- **Where the facts differ, the 3D follows:** Size: 104 × 84 metres, close to the 99 metres of OpenHistoricalMap in width. No other source gives a size.
 - **In the 3D, what is imagined:** The place is from the map, and the direction follows the fall of the ground. The size (104 × 84 metres) and the stage wall are imagined.
-  - carthage2, carthage2_theater: 36.85767, 10.32942, front to 209.8°; 115 to 125 build, 125 to 439 whole, 439 to 901 ruin
-  - carthage3, carthage2_theater: 36.85767, 10.32942, front to 209.8°; 901 to 1967 ruin, 1967 to 2027 changed
+  - carthage2, carthage2_theater: 36.85767, 10.32942, front to 209.8°; ground 35.2 m above the sea, drawn 80.6 × 52.4 m and 3 high; 115 to 125 build, 125 to 439 whole, 439 to 901 ruin
+  - carthage3, carthage2_theater: 36.85767, 10.32942, front to 209.8°; ground 35.2 m above the sea, drawn 97.5 × 73.2 m and 13.4 high; 901 to 1967 ruin, 1967 to 2027 changed
 
 ## R21 · Odeon
 
@@ -606,17 +625,18 @@ The words in “ ” are copied from the page, in its own language. Text from Wi
 - **Width:** About 100 metres across, the largest odeon known after that of Domitian in Rome (approximate)  
   “10) n’est nullement petit – avec un diamètre qui avoisine les 100 m28, c’est le plus grand odéon connu après celui de Domitien à Rome – et la question de sa couverture reste difficile à trancher ; il oblige donc à reposer la question de la définition très problématique des odéons29.” [web/Le théâtre et l’odéon de Carthage, fonds Poinssot](https://books.openedition.org/inha/7169)
 - **Height:** Looked and did not find
-- **Counts and other sizes:** On OpenHistoricalMap 90 × 43 metres  
+- **Other sizes:** On OpenHistoricalMap 90 × 43 metres  
   “200160808 Odeon: outline 90 x 43 m, centre 36.85872, 10.33044” [ohm/Carthage](https://www.openhistoricalmap.org/#map=15/36.852/10.323)
+- **Counts:** Looked and did not find
 - **Materials:** Marble, and columns with Corinthian capitals  
   “L'odéon était orné de marbre rose et vert, les colonnes étant terminées par des chapiteaux corinthiens.” [fr/Colline de l'odéon et parc des villas romaines de Carthage](https://fr.wikipedia.org/w/index.php?title=Colline_de_l'od%C3%A9on_et_parc_des_villas_romaines_de_Carthage&oldid=238119562)
 - **Colours:** Pink and green  
   “L'odéon était orné de marbre rose et vert, les colonnes étant terminées par des chapiteaux corinthiens.” [fr/Colline de l'odéon et parc des villas romaines de Carthage](https://fr.wikipedia.org/w/index.php?title=Colline_de_l'od%C3%A9on_et_parc_des_villas_romaines_de_Carthage&oldid=238119562)
 - **Left today:** Only traces of foundations  
   “Pour l'odéon, la situation actuelle est pire encore que pour le théâtre : ne subsistent que des traces de substructions, à peine dégagées au début du XXe siècle.” [fr/Colline de l'odéon et parc des villas romaines de Carthage](https://fr.wikipedia.org/w/index.php?title=Colline_de_l'od%C3%A9on_et_parc_des_villas_romaines_de_Carthage&oldid=238119562)
-- **In the 3D, what is imagined:** The place is from the map. It stands back to back with the theatre as in the source. The size (84 × 70 metres) and the roof are imagined.
-  - carthage2, carthage2_odeon: 36.858788, 10.330441, front to 29.8°; 200 to 208 build, 208 to 439 whole, 439 to 901 ruin
-  - carthage3, carthage2_odeon: 36.858788, 10.330441, front to 29.8°; 901 to 2027 ruin
+- **In the 3D, what is imagined:** The place is from the map. It stands back to back with the theatre as in the source. The width of about 100 metres is from the source. The depth and the roof are imagined. No source gives the direction of the front.
+  - carthage2, carthage2_odeon: 36.858788, 10.330441, front to 29.8°; ground 51.3 m above the sea, drawn 101.6 × 72.1 m and 5.3 high; 200 to 208 build, 208 to 439 whole, 439 to 901 ruin
+  - carthage3, carthage2_odeon: 36.858788, 10.330441, front to 29.8°; ground 51.3 m above the sea, drawn 99.9 × 80.5 m and 6 high; 901 to 2027 ruin
 
 ## R22 · Antonine Baths
 
@@ -660,17 +680,19 @@ The words in “ ” are copied from the page, in its own language. Text from Wi
   “L'anastylose d'une colonne du frigidarium par une mission archéologique tunisienne pendant la campagne internationale menée par l'Unesco (1972-1992) donne une idée de la magnificence des lieux à l'apogée de la ville romaine, les voûtes disparues s'élevant à une hauteur supérieure à 29 mètres, c'est-à-dire l'équivalent d'un immeuble de six étages.” [fr/Site archéologique de Carthage](https://fr.wikipedia.org/w/index.php?title=Site_arch%C3%A9ologique_de_Carthage&oldid=241377862)
 - **Height:** 40 metres (figure of the English page)  
   “Height | 40 m (130 ft) |” [en/Baths of Antoninus](https://en.wikipedia.org/wiki/Baths_of_Antoninus)
-- **Counts and other sizes:** The cold hall is 47 × 22 metres (1,034 m²)  
+- **Other sizes:** The cold hall is 47 × 22 metres (1,034 m²)  
   “140Le frigidarium (47 × 22 m) couvre 1 034 m2.” [web/Thermes romains d’Afrique du Nord, Tunisie](https://books.openedition.org/efr/2173)
-- **Counts and other sizes:** On OpenHistoricalMap the outline is 236 × 88 metres, with its end in 698  
+- **Other sizes:** On OpenHistoricalMap the outline is 236 × 88 metres, with its end in 698  
   “200160737 Thermae Antoninianae: outline 236 x 88 m, centre 36.85434, 10.33508; end_date 0698” [ohm/Carthage](https://www.openhistoricalmap.org/#map=15/36.852/10.323)
+- **Counts:** Looked and did not find
 - **Materials:** Looked and did not find
 - **Colours:** Looked and did not find
 - **Left today:** Remains of the ground floor, and one column set up again  
   “Des installations d'origine ne demeurent que quelques vestiges du rez-de-chaussée, constitué par les espaces de service, à proximité du rivage.” [fr/Site archéologique de Carthage](https://fr.wikipedia.org/w/index.php?title=Site_arch%C3%A9ologique_de_Carthage&oldid=241377862)
-- **In the 3D, what is imagined:** 200 × 100 metres are from the source, and the place is from the map. The vaults and the order of the rooms are simplified. The time of ruin (638) is one of three figures in the document.
-  - carthage2, carthage2_baths: 36.854436, 10.335145, front to 119.8°; 145 to 162 build, 162 to 400 whole, 400 to 638 changed, 638 to 901 ruin
-  - carthage3, carthage2_baths: 36.854436, 10.335145, front to 119.8°; 901 to 2027 ruin
+- **Where the facts differ, the 3D follows:** End: ruin from 638, the date of Lézine, not 698. Size: more than 200 by 100 metres as in the text, not 236 × 88 of OpenHistoricalMap.
+- **In the 3D, what is imagined:** 200 × 100 metres are from the source, and the place is from the map. The vaults and the order of the rooms are simplified. The time of ruin (638) is one of three figures in the document. No source gives the direction of the front.
+  - carthage2, carthage2_baths: 36.854436, 10.335145, front to 119.8°; ground 1.7 m above the sea, drawn 200.6 × 102.8 m and 8.5 high; 145 to 162 build, 162 to 400 whole, 400 to 638 changed, 638 to 901 ruin
+  - carthage3, carthage2_baths: 36.854436, 10.335145, front to 119.8°; ground 1.7 m above the sea, drawn 192.3 × 100.6 m and 14.9 high; 901 to 2027 ruin
 
 ## R23 · Baths of Gargilius
 
@@ -691,7 +713,8 @@ The words in “ ” are copied from the page, in its own language. Text from Wi
 - **Length:** Looked and did not find
 - **Width:** Looked and did not find
 - **Height:** Looked and did not find
-- **Counts and other sizes:** Looked and did not find
+- **Other sizes:** Looked and did not find
+- **Counts:** Looked and did not find
 - **Materials:** Looked and did not find
 - **Colours:** Looked and did not find
 - **Left today:** Looked and did not find
@@ -704,9 +727,9 @@ The words in “ ” are copied from the page, in its own language. Text from Wi
 - **Place:** 36.8561139, 10.3149667 [en/Archaeological site of Carthage](https://en.wikipedia.org/wiki/Archaeological_site_of_Carthage)
 - **Building began:** Late 1st or early 2nd century (approximate)  
   “The amphitheatre of Carthage was built at the end of the 1st century or the beginning of the 2nd century, to the west of the hill of Byrsa.” [en/Carthage amphitheatre](https://en.wikipedia.org/wiki/Carthage_amphitheatre)
-- **Building began:** In use from 133-139 according to an inscription  
-  “Une inscription datée atteste qu'il est en service en 133-139.” [fr/Amphithéâtre de Carthage](https://fr.wikipedia.org/w/index.php?title=Amphith%C3%A9%C3%A2tre_de_Carthage&oldid=241341170)
 - **Building finished:** Looked and did not find
+- **Changes and repairs:** In use in 133-139 according to a dated inscription  
+  “Une inscription datée atteste qu'il est en service en 133-139.” [fr/Amphithéâtre de Carthage](https://fr.wikipedia.org/w/index.php?title=Amphith%C3%A9%C3%A2tre_de_Carthage&oldid=241341170)
 - **Changes and repairs:** Enlarged in the 3rd century (approximate)  
   “Il est agrandi au cours du IIIe siècle.” [fr/Amphithéâtre de Carthage](https://fr.wikipedia.org/w/index.php?title=Amphith%C3%A9%C3%A2tre_de_Carthage&oldid=241341170)
 - **Changes and repairs:** Still used in the early 6th century, in Vandal times (approximate)  
@@ -723,33 +746,36 @@ The words in “ ” are copied from the page, in its own language. Text from Wi
 - **Description:** Built on flat ground, not on a hill  
   “C'est l'un des trois amphithéâtres africains, avec ceux d'El Jem et de Thapsus, à être construit sur un terrain plat, sans adossement à une colline.” [fr/Amphithéâtre de Carthage](https://fr.wikipedia.org/w/index.php?title=Amphith%C3%A9%C3%A2tre_de_Carthage&oldid=241341170)
 - **Area:** Looked and did not find
-- **Length:** The arena is 64.66 metres  
+- **Length:** The arena is 64.66 metres long  
   “L'amphithéâtre offre une arène de 64.66 sur 36,70 mètres, entourée d'un podium construit en opus quadratum de 2,5 mètres de hauteur, et des gradins reposant sur une série de 54 travées.” [fr/Amphithéâtre de Carthage](https://fr.wikipedia.org/w/index.php?title=Amphith%C3%A9%C3%A2tre_de_Carthage&oldid=241341170)
-- **Length:** 156 metres after it was enlarged  
+- **Length:** The whole building is 156 metres long after it was enlarged  
   “Lors de son agrandissement, son grand axe est porté à 156 mètres pour une largeur de 128 mètres, avec une façade faite de blocs de calcaire (kadhal).” [fr/Amphithéâtre de Carthage](https://fr.wikipedia.org/w/index.php?title=Amphith%C3%A9%C3%A2tre_de_Carthage&oldid=241341170)
-- **Length:** The first building was 120 × 93 metres  
+- **Width:** The whole building is 128 metres wide after it was enlarged  
+  “Lors de son agrandissement, son grand axe est porté à 156 mètres pour une largeur de 128 mètres, avec une façade faite de blocs de calcaire (kadhal).” [fr/Amphithéâtre de Carthage](https://fr.wikipedia.org/w/index.php?title=Amphith%C3%A9%C3%A2tre_de_Carthage&oldid=241341170)
+- **Width:** The arena is 36.70 metres wide  
+  “L'amphithéâtre offre une arène de 64.66 sur 36,70 mètres, entourée d'un podium construit en opus quadratum de 2,5 mètres de hauteur, et des gradins reposant sur une série de 54 travées.” [fr/Amphithéâtre de Carthage](https://fr.wikipedia.org/w/index.php?title=Amphith%C3%A9%C3%A2tre_de_Carthage&oldid=241341170)
+- **Height:** The wall around the arena is 2.5 metres (approximate)  
+  “L'amphithéâtre offre une arène de 64.66 sur 36,70 mètres, entourée d'un podium construit en opus quadratum de 2,5 mètres de hauteur, et des gradins reposant sur une série de 54 travées.” [fr/Amphithéâtre de Carthage](https://fr.wikipedia.org/w/index.php?title=Amphith%C3%A9%C3%A2tre_de_Carthage&oldid=241341170)
+- **Other sizes:** The first building was 120 × 93 metres outside  
   “Son périmètre extérieur est de 120 mètres sur 93.” [fr/Amphithéâtre de Carthage](https://fr.wikipedia.org/w/index.php?title=Amphith%C3%A9%C3%A2tre_de_Carthage&oldid=241341170)
-- **Width:** 128 metres after it was enlarged  
-  “Lors de son agrandissement, son grand axe est porté à 156 mètres pour une largeur de 128 mètres, avec une façade faite de blocs de calcaire (kadhal).” [fr/Amphithéâtre de Carthage](https://fr.wikipedia.org/w/index.php?title=Amphith%C3%A9%C3%A2tre_de_Carthage&oldid=241341170)
-- **Width:** The arena is 36.70 metres  
-  “L'amphithéâtre offre une arène de 64.66 sur 36,70 mètres, entourée d'un podium construit en opus quadratum de 2,5 mètres de hauteur, et des gradins reposant sur une série de 54 travées.” [fr/Amphithéâtre de Carthage](https://fr.wikipedia.org/w/index.php?title=Amphith%C3%A9%C3%A2tre_de_Carthage&oldid=241341170)
-- **Height:** The arena wall is 2.5 metres  
-  “L'amphithéâtre offre une arène de 64.66 sur 36,70 mètres, entourée d'un podium construit en opus quadratum de 2,5 mètres de hauteur, et des gradins reposant sur une série de 54 travées.” [fr/Amphithéâtre de Carthage](https://fr.wikipedia.org/w/index.php?title=Amphith%C3%A9%C3%A2tre_de_Carthage&oldid=241341170)
-- **Counts and other sizes:** 30,000 spectators (an estimate) (inferred)  
-  “Sa capacité est estimée à 30000 places.” [fr/Amphithéâtre de Carthage](https://fr.wikipedia.org/w/index.php?title=Amphith%C3%A9%C3%A2tre_de_Carthage&oldid=241341170)
-- **Counts and other sizes:** 54 openings under the seats  
-  “L'amphithéâtre offre une arène de 64.66 sur 36,70 mètres, entourée d'un podium construit en opus quadratum de 2,5 mètres de hauteur, et des gradins reposant sur une série de 54 travées.” [fr/Amphithéâtre de Carthage](https://fr.wikipedia.org/w/index.php?title=Amphith%C3%A9%C3%A2tre_de_Carthage&oldid=241341170)
-- **Counts and other sizes:** On OpenHistoricalMap 130 × 101 metres with an arena of 84 × 54. These differ from the other source  
+- **Other sizes:** On OpenHistoricalMap the outline is 130 × 101 metres; it fits neither phase of the other source  
   “2807486 Amphitheatre: outer outline 130 x 101 m, arena 84 x 54 m, centre 36.8561, 10.31493” [ohm/Carthage](https://www.openhistoricalmap.org/#map=15/36.852/10.323)
+- **Other sizes:** On OpenHistoricalMap the arena is 84 × 54 metres  
+  “2807486 Amphitheatre: outer outline 130 x 101 m, arena 84 x 54 m, centre 36.8561, 10.31493” [ohm/Carthage](https://www.openhistoricalmap.org/#map=15/36.852/10.323)
+- **Counts:** 30,000 spectators (an estimate) (inferred)  
+  “Sa capacité est estimée à 30000 places.” [fr/Amphithéâtre de Carthage](https://fr.wikipedia.org/w/index.php?title=Amphith%C3%A9%C3%A2tre_de_Carthage&oldid=241341170)
+- **Counts:** 54 bays that carry the seats (the source gives them with the first building)  
+  “L'amphithéâtre offre une arène de 64.66 sur 36,70 mètres, entourée d'un podium construit en opus quadratum de 2,5 mètres de hauteur, et des gradins reposant sur une série de 54 travées.” [fr/Amphithéâtre de Carthage](https://fr.wikipedia.org/w/index.php?title=Amphith%C3%A9%C3%A2tre_de_Carthage&oldid=241341170)
 - **Materials:** A front of limestone (kadhel)  
   “Lors de son agrandissement, son grand axe est porté à 156 mètres pour une largeur de 128 mètres, avec une façade faite de blocs de calcaire (kadhal).” [fr/Amphithéâtre de Carthage](https://fr.wikipedia.org/w/index.php?title=Amphith%C3%A9%C3%A2tre_de_Carthage&oldid=241341170)
 - **Colours:** Looked and did not find
 - **Left today:** Only the arena, among pine trees, and the repaired wall  
   “Aussi, seule l'arène, dégagée à la fin du XIXe et au début du XXe siècle, subsiste aujourd'hui au milieu d'un bocage de pins, de même que le mur d'enceinte qui a été restauré.” [fr/Amphithéâtre de Carthage](https://fr.wikipedia.org/w/index.php?title=Amphith%C3%A9%C3%A2tre_de_Carthage&oldid=241341170)
+- **Where the facts differ, the 3D follows:** Size: 120 × 93 metres until 230 and 156 × 128 after it. The source says only "3rd century" for the change, so in a year like 250 either size is possible. The outline of OpenHistoricalMap fits neither and is not used. Front: the long axis runs at right angles to the front.
 - **In the 3D, what is imagined:** Place and direction are measured from the edge of the arena on the map of today. The sizes and the 54 openings are from the source. The height (16 metres) and the front are imagined. In the model it is enlarged in 230 (the source: 3rd century).
-  - carthage2, carthage2_amphitheater: 36.856102, 10.314938, front to 119.8°, w 120, d 93; 100 to 112 build, 112 to 230 whole
-  - carthage2, carthage2_amphitheater: 36.856102, 10.314938, front to 119.8°, w 156, d 128; 230 to 540 whole, 540 to 901 ruin
-  - carthage3, carthage2_amphitheater: 36.856102, 10.314938, front to 119.8°, w 156, d 128; 901 to 2027 ruin
+  - carthage2, carthage2_amphitheater: 36.856102, 10.314938, front to 119.8°, w 120, d 93; ground 13 m above the sea, drawn 119.4 × 95.2 m and 15.5 high; 100 to 112 build, 112 to 230 whole
+  - carthage2, carthage2_amphitheater: 36.856102, 10.314938, front to 119.8°, w 156, d 128; ground 13 m above the sea, drawn 155.3 × 127.8 m and 17 high; 230 to 540 whole, 540 to 901 ruin
+  - carthage3, carthage2_amphitheater: 36.856102, 10.314938, front to 119.8°, w 156, d 128; ground 13 m above the sea, drawn 154.7 × 127.2 m and 9.9 high; 901 to 2027 ruin
 
 ## R25 · Camp amphitheatre (place unknown)
 
@@ -768,7 +794,8 @@ The words in “ ” are copied from the page, in its own language. Text from Wi
 - **Length:** Looked and did not find
 - **Width:** Looked and did not find
 - **Height:** Looked and did not find
-- **Counts and other sizes:** Looked and did not find
+- **Other sizes:** Looked and did not find
+- **Counts:** Looked and did not find
 - **Materials:** Looked and did not find
 - **Colours:** Looked and did not find
 - **Left today:** Looked and did not find
@@ -815,14 +842,14 @@ The words in “ ” are copied from the page, in its own language. Text from Wi
 - **Width:** 30 metres  
   “Measuring more than 470 m in length and 30 m in width, it could house up to 45,000 spectators, roughly one third of the Circus Maximus.” [en/Circus of Carthage](https://en.wikipedia.org/wiki/Circus_of_Carthage)
 - **Height:** Looked and did not find
-- **Counts and other sizes:** 60,000 to 70,000 spectators according to Samir Aounallah (approximate)  
-  “It was "the largest circus in Africa " and could accommodate 60,000 to 70,000 spectators according to Samir Aounallah.” [en/Carthage Circus Mosaic](https://en.wikipedia.org/wiki/Carthage_Circus_Mosaic)
-- **Counts and other sizes:** 40,000 to 45,000 spectators according to Adeline Pichot (approximate)  
-  “According to Adeline Pichot, it could hold 40,000 to 45,000 spectators.” [en/Carthage Circus Mosaic](https://en.wikipedia.org/wiki/Carthage_Circus_Mosaic)
-- **Counts and other sizes:** Up to 45,000 spectators (approximate)  
-  “Measuring more than 470 m in length and 30 m in width, it could house up to 45,000 spectators, roughly one third of the Circus Maximus.” [en/Circus of Carthage](https://en.wikipedia.org/wiki/Circus_of_Carthage)
-- **Counts and other sizes:** Drawn on OpenHistoricalMap as only 310 × 67 metres, dated 238  
+- **Other sizes:** Drawn on OpenHistoricalMap as only 310 × 67 metres, dated 238  
   “200160740 Circus: outline 310 x 67 m, centre 36.85106, 10.31381; start_date 0238” [ohm/Carthage](https://www.openhistoricalmap.org/#map=15/36.852/10.323)
+- **Counts:** 60,000 to 70,000 spectators according to Samir Aounallah (approximate)  
+  “It was "the largest circus in Africa " and could accommodate 60,000 to 70,000 spectators according to Samir Aounallah.” [en/Carthage Circus Mosaic](https://en.wikipedia.org/wiki/Carthage_Circus_Mosaic)
+- **Counts:** 40,000 to 45,000 spectators according to Adeline Pichot (approximate)  
+  “According to Adeline Pichot, it could hold 40,000 to 45,000 spectators.” [en/Carthage Circus Mosaic](https://en.wikipedia.org/wiki/Carthage_Circus_Mosaic)
+- **Counts:** Up to 45,000 spectators (approximate)  
+  “Measuring more than 470 m in length and 30 m in width, it could house up to 45,000 spectators, roughly one third of the Circus Maximus.” [en/Circus of Carthage](https://en.wikipedia.org/wiki/Circus_of_Carthage)
 - **Materials:** Remains of the spina in marble  
   “These remains of the spina are marble.” [en/Circus of Carthage](https://en.wikipedia.org/wiki/Circus_of_Carthage)
 - **Colours:** Looked and did not find
@@ -830,9 +857,10 @@ The words in “ ” are copied from the page, in its own language. Text from Wi
   “Mal connu du fait de la destruction de ses structures, il n'est plus guère visible que par une dépression perceptible au niveau du sol.” [fr/Cirque de Carthage](https://fr.wikipedia.org/w/index.php?title=Cirque_de_Carthage&oldid=238121558)
 - **Left today:** A street cuts across it  
   “La construction, en périphérie de la ville romaine, est désormais traversée par une route.” [fr/Cirque de Carthage](https://fr.wikipedia.org/w/index.php?title=Cirque_de_Carthage&oldid=238121558)
+- **Where the facts differ, the 3D follows:** Size: 580 × 129 metres with a track of 496, not the 310 × 67 of OpenHistoricalMap. Start: 150, for the Antonine date, not 238.
 - **In the 3D, what is imagined:** 580 × 129 metres and a track of 77.5 metres are from the source. The direction is imagined, along the most level ground. The statues in the middle are from the circus mosaic. In the model building begins in 150 (the sources: Antonine times, or about 238).
-  - carthage2, carthage2_circus: 36.850804, 10.313703, front to 140.0°; 150 to 165 build, 165 to 560 whole, 560 to 901 ruin
-  - carthage3, carthage2_circus: 36.850804, 10.313703, front to 140.0°; 901 to 2027 ruin
+  - carthage2, carthage2_circus: 36.850804, 10.313703, front to 140.0°; ground 6.4 m above the sea, drawn 496.5 × 131.6 m and 13.5 high; 150 to 165 build, 165 to 560 whole, 560 to 901 ruin
+  - carthage3, carthage2_circus: 36.850804, 10.313703, front to 140.0°; ground 6.4 m above the sea, drawn 522.1 × 129.7 m and 5.3 high; 901 to 2027 ruin
 
 ## R27 · La Malga cisterns
 
@@ -864,24 +892,25 @@ The words in “ ” are copied from the page, in its own language. Text from Wi
   “Chaque citerne est composée d'un compartiment voûté de 102 mètres de long, 7.4 mètres de large et sept mètres de hauteur (sans la voûte) d'une capacité totale de 60000 m³.” [fr/Citernes de La Malga](https://fr.wikipedia.org/w/index.php?title=Citernes_de_La_Malga&oldid=238118890)
 - **Height:** 7 metres without the vault  
   “Chaque citerne est composée d'un compartiment voûté de 102 mètres de long, 7.4 mètres de large et sept mètres de hauteur (sans la voûte) d'une capacité totale de 60000 m³.” [fr/Citernes de La Malga](https://fr.wikipedia.org/w/index.php?title=Citernes_de_La_Malga&oldid=238118890)
-- **Counts and other sizes:** 15 cisterns  
-  “Les compartiments dégagés sont au nombre de quinze, disposés de façon parallèle.” [fr/Citernes de La Malga](https://fr.wikipedia.org/w/index.php?title=Citernes_de_La_Malga&oldid=238118890)
-- **Counts and other sizes:** 24 according to Al-Idrisi  
-  “Selon Al Idrissi, le nombre de citernes s'élève à 24 sur une seule ligne, la longueur de chacune d'elles étant de 130 pas et sa largeur de 26, une largeur jugée trop importante par Henri Saladin.” [fr/Citernes de La Malga](https://fr.wikipedia.org/w/index.php?title=Citernes_de_La_Malga&oldid=238118890)
-- **Counts and other sizes:** 50,000 to 60,000 m³ (approximate)  
+- **Other sizes:** The cisterns hold 50,000 to 60,000 m³ (approximate)  
   “D'une contenance de 50 à 60000 m³, ces citernes prévues initialement pour recueillir l'eau de pluie ont servi à partir de 131 à recevoir l'eau provenant d'une branche de l'aqueduc de Zaghouan, branche dont le tracé précis reste à étudier.” [fr/Citernes de La Malga](https://fr.wikipedia.org/w/index.php?title=Citernes_de_La_Malga&oldid=238118890)
-- **Counts and other sizes:** 25,000 m³ (figure of the aqueduct page)  
+- **Other sizes:** The cisterns hold 25,000 m³ (figure of the aqueduct page)  
   “Selon les historiens, les Romains, comme les Carthaginois avant eux, doivent se contenter, dans un premier temps, d'utiliser des puits et de l'eau de pluie conservée dans de citernes comme celles de La Malga, réservoirs pouvant contenir 25000 m³ d'eau, situés sur une partie élevée de la colline de Carthage.” [fr/Aqueduc de Zaghouan](https://fr.wikipedia.org/w/index.php?title=Aqueduc_de_Zaghouan&oldid=240648299)
-- **Counts and other sizes:** About ten round openings in each vault  
+- **Counts:** 15 cisterns  
+  “Les compartiments dégagés sont au nombre de quinze, disposés de façon parallèle.” [fr/Citernes de La Malga](https://fr.wikipedia.org/w/index.php?title=Citernes_de_La_Malga&oldid=238118890)
+- **Counts:** 24 according to Al-Idrisi  
+  “Selon Al Idrissi, le nombre de citernes s'élève à 24 sur une seule ligne, la longueur de chacune d'elles étant de 130 pas et sa largeur de 26, une largeur jugée trop importante par Henri Saladin.” [fr/Citernes de La Malga](https://fr.wikipedia.org/w/index.php?title=Citernes_de_La_Malga&oldid=238118890)
+- **Counts:** About ten round openings in each vault  
   “Chaque voûte est percée par une dizaine d'ouvertures circulaires.” [fr/Citernes de La Malga](https://fr.wikipedia.org/w/index.php?title=Citernes_de_La_Malga&oldid=238118890)
 - **Materials:** Looked and did not find
 - **Colours:** Looked and did not find
 - **Left today:** Among the best preserved Roman remains, and part of the UNESCO site  
   “Il s'agit de l'un des ensembles les mieux conservés de l'époque romaine et le plus grand en capacité.” [fr/Citernes de La Malga](https://fr.wikipedia.org/w/index.php?title=Citernes_de_La_Malga&oldid=238118890)  
   “Elles sont classées au sein du site de Carthage sur la liste du patrimoine mondial de l'Unesco.” [fr/Citernes de La Malga](https://fr.wikipedia.org/w/index.php?title=Citernes_de_La_Malga&oldid=238118890)
+- **Where the facts differ, the 3D follows:** Count: 15 cisterns, as in the excavation, not the 24 of Al-Idrisi.
 - **In the 3D, what is imagined:** 127 × 102 metres and 15 cisterns are from the source. The direction, with the street grid, is imagined. They are drawn above the ground so that they can be seen.
-  - carthage2, carthage2_cisterns: 36.85931, 10.318912, front to 119.8°; 60 to 70 build, 70 to 698 whole, 698 to 901 ruin
-  - carthage3, carthage2_cisterns: 36.85931, 10.318912, front to 119.8°; 901 to 2027 ruin
+  - carthage2, carthage2_cisterns: 36.85931, 10.318912, front to 119.8°; ground 25.8 m above the sea, drawn 123.9 × 102 m and 6.9 high; 60 to 70 build, 70 to 698 whole, 698 to 901 ruin
+  - carthage3, carthage2_cisterns: 36.85931, 10.318912, front to 119.8°; ground 25.8 m above the sea, drawn 128.4 × 102 m and 6.9 high; 901 to 2027 ruin
 
 ## R28 · Bordj Djedid cisterns
 
@@ -901,14 +930,15 @@ The words in “ ” are copied from the page, in its own language. Text from Wi
 - **Length:** Looked and did not find
 - **Width:** Looked and did not find
 - **Height:** Looked and did not find
-- **Counts and other sizes:** 18 basins side by side, 25 to 30 million litres  
+- **Other sizes:** Looked and did not find
+- **Counts:** 18 basins side by side, 25 to 30 million litres (approximate)  
   “The cistern of Bordj Djedid is made up of 18 barrel-shaped basins arranged in parallel and held between 25 and 30 million liters.” [en/Zaghouan Aqueduct](https://en.wikipedia.org/wiki/Zaghouan_Aqueduct)
 - **Materials:** Looked and did not find
 - **Colours:** Looked and did not find
 - **Left today:** Looked and did not find
-- **In the 3D, what is imagined:** 18 basins are from the source. The length of 113 and the width of 30 metres are measured from its walls on the map. The date (100) is imagined: the source only says before the baths.
-  - carthage2, carthage2_cisterns: 36.856841, 10.33455, front to 119.8°, w 113, d 30; 100 to 110 build, 110 to 698 whole, 698 to 901 ruin
-  - carthage3, carthage2_cisterns: 36.856841, 10.33455, front to 119.8°, w 113, d 30; 901 to 2027 ruin
+- **In the 3D, what is imagined:** 18 basins are from the source. The length of 113 and the width of 30 metres are measured from its walls on the map. The date (100) is imagined: the source only says before the baths. No source gives the direction of the front.
+  - carthage2, carthage2_cisterns: 36.856841, 10.33455, front to 119.8°, w 113, d 30; ground 25.8 m above the sea, drawn 111 × 30 m and 6.9 high; 100 to 110 build, 110 to 698 whole, 698 to 901 ruin
+  - carthage3, carthage2_cisterns: 36.856841, 10.33455, front to 119.8°, w 113, d 30; ground 25.8 m above the sea, drawn 114.4 × 30 m and 6.9 high; 901 to 2027 ruin
 
 ## R29 · "Basins of Hamilcar"
 
@@ -927,7 +957,8 @@ The words in “ ” are copied from the page, in its own language. Text from Wi
 - **Length:** Looked and did not find
 - **Width:** Looked and did not find
 - **Height:** Looked and did not find
-- **Counts and other sizes:** Looked and did not find
+- **Other sizes:** Looked and did not find
+- **Counts:** Looked and did not find
 - **Materials:** Looked and did not find
 - **Colours:** Looked and did not find
 - **Left today:** Looked and did not find
@@ -968,18 +999,20 @@ The words in “ ” are copied from the page, in its own language. Text from Wi
   “In cross-section, the channel measures about 90 cm in width and 130 cm in height.” [en/Zaghouan Aqueduct](https://en.wikipedia.org/wiki/Zaghouan_Aqueduct)
 - **Height:** Up to 20 metres in the plain of Soukra (approximate)  
   “The plain of La Soukra, before Carthage: 10 km, the arcade reaches up to 20 m in height.” [en/Zaghouan Aqueduct](https://en.wikipedia.org/wiki/Zaghouan_Aqueduct)
-- **Counts and other sizes:** Up to 32,000 m³ a day (approximate)  
+- **Other sizes:** The aqueduct could carry up to 32,000 m³ a day (approximate)  
   “Les sources ont un débit très variable, allant de 5000 m³ à plus de 25000 m³ par jour, l'aqueduc ayant une capacité maximale d'écoulement de 32000 m³ par jour.” [fr/Aqueduc de Zaghouan](https://fr.wikipedia.org/w/index.php?title=Aqueduc_de_Zaghouan&oldid=240648299)
+- **Counts:** Looked and did not find
 - **Materials:** Roman mortar faced with sandstone  
   “The walls were made from Roman cement and were clad with sandstone bossage.” [en/Zaghouan Aqueduct](https://en.wikipedia.org/wiki/Zaghouan_Aqueduct)
 - **Colours:** Looked and did not find
 - **Left today:** The first 60 km still work  
   “Quant à l'aqueduc romain, ses soixante premiers kilomètres, jusqu'à Bou Naouara, sont toujours exploités de nos jours.” [fr/Aqueduc de Zaghouan](https://fr.wikipedia.org/w/index.php?title=Aqueduc_de_Zaghouan&oldid=240648299)
-- **In the 3D, what is imagined:** The row of piers by the Odeon is in its true place. The line and height of the last 1.2 km before the cisterns are imagined. In the plain it is up to 20 metres, from the source, and the line is simplified.
-  - carthage2, carthage2_aqueduct: 36.859148, 10.311581, front to 176.6°, w 1160, h 9; 120 to 131 build, 131 to 698 whole, 698 to 901 ruin
-  - carthage2, carthage2_aqueduct: 36.858535, 10.331104, front to 119.8°, w 135, h 6; 131 to 698 whole, 698 to 901 ruin
-  - carthage3, carthage2_aqueduct: 36.859148, 10.311581, front to 176.6°, w 1160, h 9; 901 to 950 ruin, 950 to 1574 whole, 1574 to 2027 ruin
-  - carthage3, carthage2_aqueduct: 36.858535, 10.331104, front to 119.8°, w 135, h 6; 901 to 2027 ruin
+- **Where the facts differ, the 3D follows:** Place: Wikidata gives a point far out on the line of the aqueduct. The 3D shows its last stretch, inside the city.
+- **In the 3D, what is imagined:** The row of piers by the Odeon is in its true place. The line and height of the last 1.2 km before the cisterns are imagined. In the plain it is up to 20 metres, from the source, and the line is simplified. No source gives the direction of the front.
+  - carthage2, carthage2_aqueduct: 36.859148, 10.311581, front to 176.6°, w 1160, h 9; ground 10.6 m above the sea, drawn 175.4 × 3.3 m and 10.9 high; 120 to 131 build, 131 to 698 whole, 698 to 901 ruin
+  - carthage2, carthage2_aqueduct: 36.858535, 10.331104, front to 119.8°, w 135, h 6; ground 51.4 m above the sea, drawn 134.3 × 3.1 m and 7.9 high; 131 to 698 whole, 698 to 901 ruin
+  - carthage3, carthage2_aqueduct: 36.859148, 10.311581, front to 176.6°, w 1160, h 9; ground 10.6 m above the sea, drawn 1163.9 × 3.1 m and 10.9 high; 901 to 950 ruin, 950 to 1574 whole, 1574 to 2027 ruin
+  - carthage3, carthage2_aqueduct: 36.858535, 10.331104, front to 119.8°, w 135, h 6; ground 51.4 m above the sea, drawn 134.3 × 3.1 m and 7.9 high; 901 to 2027 ruin
 
 ## R31 · Building with columns
 
@@ -1007,14 +1040,16 @@ The words in “ ” are copied from the page, in its own language. Text from Wi
 - **Length:** Looked and did not find
 - **Width:** Looked and did not find
 - **Height:** Looked and did not find
-- **Counts and other sizes:** Looked and did not find
+- **Other sizes:** Looked and did not find
+- **Counts:** Looked and did not find
 - **Materials:** A mosaic floor  
   “Les archéologues ont dégagé des colonnes corinthiennes jumelées alors que le sol est pavé de mosaïques.” [fr/Édifice à colonnes de Carthage](https://fr.wikipedia.org/w/index.php?title=%C3%89difice_%C3%A0_colonnes_de_Carthage&oldid=241834977)
 - **Colours:** Looked and did not find
 - **Left today:** Looked and did not find
+- **Where the facts differ, the 3D follows:** Start: 130, the date of Lézine (early 2nd century), not the two later ones.
 - **In the 3D, what is imagined:** The place is from the map. The size (40 × 26 metres), roof and direction are imagined. In the model it is dated 130, one of three views.
-  - carthage2, carthage2_columns: 36.856517, 10.325345, front to 119.8°; 130 to 560 whole, 560 to 901 ruin
-  - carthage3, carthage2_columns: 36.856517, 10.325345, front to 119.8°; 901 to 2027 ruin
+  - carthage2, carthage2_columns: 36.856517, 10.325345, front to 119.8°; ground 44.5 m above the sea, drawn 38 × 24.2 m and 12 high; 130 to 560 whole, 560 to 901 ruin
+  - carthage3, carthage2_columns: 36.856517, 10.325345, front to 119.8°; ground 44.5 m above the sea, drawn 38 × 24.5 m and 6.7 high; 901 to 2027 ruin
 
 ## R32 · Circular monument
 
@@ -1033,13 +1068,15 @@ The words in “ ” are copied from the page, in its own language. Text from Wi
 - **Length:** Looked and did not find
 - **Width:** Looked and did not find
 - **Height:** Looked and did not find
-- **Counts and other sizes:** Looked and did not find
+- **Other sizes:** Looked and did not find
+- **Counts:** Looked and did not find
 - **Materials:** Looked and did not find
 - **Colours:** Looked and did not find
 - **Left today:** Looked and did not find
-- **In the 3D, what is imagined:** The square base and the round form are from the source. The size, height, dome and date are imagined.
-  - carthage2, carthage2_rotunda: 36.85795, 10.327904, front to 119.8°; 180 to 560 whole, 560 to 901 ruin
-  - carthage3, carthage2_rotunda: 36.85795, 10.327904, front to 119.8°; 901 to 2027 ruin
+- **Where the facts differ, the 3D follows:** Place: the point of the table on the page.
+- **In the 3D, what is imagined:** The square base and the round form are from the source. The size, height, dome and date are imagined. No source gives the direction of the front.
+  - carthage2, carthage2_rotunda: 36.857571, 10.327983, front to 119.8°; ground 40 m above the sea, drawn 20 × 24.5 m and 14.2 high; 180 to 560 whole, 560 to 901 ruin
+  - carthage3, carthage2_rotunda: 36.857571, 10.327983, front to 119.8°; ground 40 m above the sea, drawn 20 × 20 m and 4.6 high; 901 to 2027 ruin
 
 ## R33 · House of the Horses
 
@@ -1059,17 +1096,18 @@ The words in “ ” are copied from the page, in its own language. Text from Wi
 - **Length:** Looked and did not find
 - **Width:** Looked and did not find
 - **Height:** Looked and did not find
-- **Counts and other sizes:** The mosaic is 12.12 × 9.08 metres  
+- **Other sizes:** The mosaic is 12.12 × 9.08 metres  
   “The mosaic measures 12.12 m by 9.08 m.” [en/Mosaic of the Horses of Carthage](https://en.wikipedia.org/wiki/Mosaic_of_the_Horses_of_Carthage)
+- **Counts:** Looked and did not find
 - **Materials:** Marble, limestone and coloured glass  
   “The mosaic panels, featuring 12 to 18 tesserae per linear decimeter, are made from marble, limestone, and colored glass paste.” [en/Mosaic of the Horses of Carthage](https://en.wikipedia.org/wiki/Mosaic_of_the_Horses_of_Carthage)
 - **Colours:** Yellow marble from Chemtou and white marble with pink veins  
   “Among the identified marbles, the only confirmed types are yellow marble from Chemtou and white-pink veined marble, which, according to Lézine, may have originated from Thuburbo Majus.” [en/Mosaic of the Horses of Carthage](https://en.wikipedia.org/wiki/Mosaic_of_the_Horses_of_Carthage)
 - **Left today:** The mosaic is in the park of the Roman villas  
   “It was later moved to the archaeological park of the Roman villas, near the so-called "Aviary Villa."” [en/Mosaic of the Horses of Carthage](https://en.wikipedia.org/wiki/Mosaic_of_the_Horses_of_Carthage)
-- **In the 3D, what is imagined:** The form is imagined, like the House of the Aviary.
-  - carthage2, carthage2_villa: 36.856868, 10.325861, front to 209.8°; 300 to 560 whole, 560 to 901 ruin
-  - carthage3, carthage2_villa: 36.856868, 10.325861, front to 209.8°; 901 to 2027 ruin
+- **In the 3D, what is imagined:** The form is imagined, like the House of the Aviary. No source gives the direction of the front.
+  - carthage2, carthage2_villa: 36.856868, 10.325861, front to 209.8°; ground 40.8 m above the sea, drawn 35 × 38.5 m and 11.5 high; 300 to 560 whole, 560 to 901 ruin
+  - carthage3, carthage2_villa: 36.856868, 10.325861, front to 209.8°; ground 40.8 m above the sea, drawn 34.1 × 37.3 m and 2.4 high; 901 to 2027 ruin
 
 ## R34 · Villa of the Aviary
 
@@ -1099,16 +1137,17 @@ The words in “ ” are copied from the page, in its own language. Text from Wi
 - **Length:** Looked and did not find
 - **Width:** Looked and did not find
 - **Height:** Looked and did not find
-- **Counts and other sizes:** Looked and did not find
+- **Other sizes:** Looked and did not find
+- **Counts:** Looked and did not find
 - **Materials:** Columns of marble  
   “Le nom de la villa provient de la mosaïque de la volière, marquée par la présence d'oiseaux parmi les feuillages, qui occupe le jardin, au centre du viridarium, cœur d'une cour carrée encadrée par un portique orné de colonnes de marbre rose.” [fr/Colline de l'odéon et parc des villas romaines de Carthage](https://fr.wikipedia.org/w/index.php?title=Colline_de_l'od%C3%A9on_et_parc_des_villas_romaines_de_Carthage&oldid=238119562)
 - **Colours:** Pink  
   “Le nom de la villa provient de la mosaïque de la volière, marquée par la présence d'oiseaux parmi les feuillages, qui occupe le jardin, au centre du viridarium, cœur d'une cour carrée encadrée par un portique orné de colonnes de marbre rose.” [fr/Colline de l'odéon et parc des villas romaines de Carthage](https://fr.wikipedia.org/w/index.php?title=Colline_de_l'od%C3%A9on_et_parc_des_villas_romaines_de_Carthage&oldid=238119562)
 - **Left today:** The best preserved Roman villa in Carthage  
   “Le parc comporte en particulier la villa de la volière, villa romaine la mieux conservée du site de Carthage, et une très belle mosaïque découverte à proximité du monument à colonnes, la mosaïque des chevaux, y a été déplacée.” [fr/Colline de l'odéon et parc des villas romaines de Carthage](https://fr.wikipedia.org/w/index.php?title=Colline_de_l'od%C3%A9on_et_parc_des_villas_romaines_de_Carthage&oldid=238119562)
-- **In the 3D, what is imagined:** The square court and the pink marble columns are from the source. The size and the storeys are imagined.
-  - carthage2, carthage2_villa: 36.857905, 10.33153, front to 209.8°; 160 to 439 whole, 439 to 901 ruin
-  - carthage3, carthage2_villa: 36.857905, 10.33153, front to 209.8°; 901 to 2027 ruin
+- **In the 3D, what is imagined:** The square court and the pink marble columns are from the source. The size and the storeys are imagined. No source gives the direction of the front.
+  - carthage2, carthage2_villa: 36.857905, 10.33153, front to 209.8°; ground 44.3 m above the sea, drawn 35 × 38.5 m and 11.5 high; 160 to 439 whole, 439 to 901 ruin
+  - carthage3, carthage2_villa: 36.857905, 10.33153, front to 209.8°; ground 44.3 m above the sea, drawn 34.1 × 37.3 m and 2.4 high; 901 to 2027 ruin
 
 ## R35 · House of the Cryptoporticus
 
@@ -1129,14 +1168,15 @@ The words in “ ” are copied from the page, in its own language. Text from Wi
 - **Length:** Looked and did not find
 - **Width:** Looked and did not find
 - **Height:** Looked and did not find
-- **Counts and other sizes:** Looked and did not find
+- **Other sizes:** Looked and did not find
+- **Counts:** Looked and did not find
 - **Materials:** Looked and did not find
 - **Colours:** Looked and did not find
 - **Left today:** It was a store for pieces of inscriptions of the Bardo museum  
   “La pente à cet endroit est assez forte et certains éléments intéressants de plusieurs villas ont été dégagés, dont un cryptoportique qui abritait une partie des objets que l'on peut voir désormais dans les collections épigraphiques du musée national du Bardo.” [fr/Site archéologique de Carthage](https://fr.wikipedia.org/w/index.php?title=Site_arch%C3%A9ologique_de_Carthage&oldid=241377862)
-- **In the 3D, what is imagined:** The form is imagined.
-  - carthage2, carthage2_villa: 36.857229, 10.331553, front to 209.8°; 160 to 439 whole, 439 to 901 ruin
-  - carthage3, carthage2_villa: 36.857229, 10.331553, front to 209.8°; 901 to 2027 ruin
+- **In the 3D, what is imagined:** The form is imagined. No source gives the direction of the front.
+  - carthage2, carthage2_villa: 36.857229, 10.331553, front to 209.8°; ground 39.1 m above the sea, drawn 35 × 38.5 m and 11.5 high; 160 to 439 whole, 439 to 901 ruin
+  - carthage3, carthage2_villa: 36.857229, 10.331553, front to 209.8°; ground 39.1 m above the sea, drawn 34.1 × 37.3 m and 2.4 high; 901 to 2027 ruin
 
 ## R36 · Roman villas quarter
 
@@ -1160,19 +1200,21 @@ The words in “ ” are copied from the page, in its own language. Text from Wi
 - **Length:** Looked and did not find
 - **Width:** Looked and did not find
 - **Height:** Looked and did not find
-- **Counts and other sizes:** Blocks of 35 × 141 metres  
+- **Other sizes:** Blocks of 35 × 141 metres  
   “L'intérêt principal du quartier consiste en la vision d'un quartier de la Colonia Iulia Carthago, organisé en insulae ou ilôts de 35 mètres sur 141 mètres.” [fr/Colline de l'odéon et parc des villas romaines de Carthage](https://fr.wikipedia.org/w/index.php?title=Colline_de_l'od%C3%A9on_et_parc_des_villas_romaines_de_Carthage&oldid=238119562)
+- **Counts:** Looked and did not find
 - **Materials:** Looked and did not find
 - **Colours:** Looked and did not find
 - **Left today:** In fair condition, except the House of the Aviary  
   “Les vestiges des villas sont dans un état médiocre sauf pour ceux de la « villa de la volière ».” [fr/Colline de l'odéon et parc des villas romaines de Carthage](https://fr.wikipedia.org/w/index.php?title=Colline_de_l'od%C3%A9on_et_parc_des_villas_romaines_de_Carthage&oldid=238119562)
-- **In the 3D, what is imagined:** The houses one by one are imagined, except the House of the Aviary and the House of the Cryptoporticus.
-  - carthage2, carthage2_ruinfield: 36.852453, 10.328039, front to 180.0°, w 300, d 240; 698 to 901 whole
-  - carthage2, carthage2_ruinfield: 36.84939, 10.327927, front to 180.0°, w 220, d 230; 698 to 901 whole
-  - carthage2, carthage2_ruinfield: 36.848308, 10.323324, front to 180.0°, w 230, d 300; 698 to 901 whole
-  - carthage3, carthage2_ruinfield: 36.852453, 10.328039, front to 180.0°, w 300, d 240; 901 to 1906 whole
-  - carthage3, carthage2_ruinfield: 36.84939, 10.327927, front to 180.0°, w 220, d 230; 901 to 1906 whole
-  - carthage3, carthage2_ruinfield: 36.848308, 10.323324, front to 180.0°, w 230, d 300; 901 to 1906 whole
+- **Where the facts differ, the 3D follows:** Place: the source gives one point for a whole quarter, and the houses around it are drawn as part of the streets. The distance named in place is to the ruins after 698.
+- **In the 3D, what is imagined:** The houses one by one are imagined, except the House of the Aviary and the House of the Cryptoporticus. No source gives the direction of the front.
+  - carthage2, carthage2_ruinfield: 36.852453, 10.328039, front to 180.0°, w 300, d 240; ground 16.3 m above the sea, drawn 294.1 × 236 m and 25.3 high; 698 to 901 whole
+  - carthage2, carthage2_ruinfield: 36.84939, 10.327927, front to 180.0°, w 220, d 230; ground 6.5 m above the sea, drawn 209.7 × 224.7 m and 26.6 high; 698 to 901 whole
+  - carthage2, carthage2_ruinfield: 36.848308, 10.323324, front to 180.0°, w 230, d 300; ground 6.4 m above the sea, drawn 208.8 × 289.3 m and 27.9 high; 698 to 901 whole
+  - carthage3, carthage2_ruinfield: 36.852453, 10.328039, front to 180.0°, w 300, d 240; ground 16.3 m above the sea, drawn 294.1 × 236 m and 25.3 high; 901 to 1906 whole
+  - carthage3, carthage2_ruinfield: 36.84939, 10.327927, front to 180.0°, w 220, d 230; ground 6.5 m above the sea, drawn 209.7 × 224.7 m and 26.6 high; 901 to 1906 whole
+  - carthage3, carthage2_ruinfield: 36.848308, 10.323324, front to 180.0°, w 230, d 300; ground 6.4 m above the sea, drawn 208.8 × 289.3 m and 27.9 high; 901 to 1906 whole
   - carthage2: drawn as houses
 
 ## R37 · House of the Boar Hunt
@@ -1195,13 +1237,14 @@ The words in “ ” are copied from the page, in its own language. Text from Wi
 - **Length:** Looked and did not find
 - **Width:** Looked and did not find
 - **Height:** Looked and did not find
-- **Counts and other sizes:** Looked and did not find
+- **Other sizes:** Looked and did not find
+- **Counts:** Looked and did not find
 - **Materials:** Looked and did not find
 - **Colours:** Looked and did not find
 - **Left today:** Looked and did not find
-- **In the 3D, what is imagined:** The form and the date are imagined.
-  - carthage2, carthage2_villa: 36.855904, 10.328005, front to 209.8°; 200 to 600 whole, 600 to 901 ruin
-  - carthage3, carthage2_villa: 36.855904, 10.328005, front to 209.8°; 901 to 2027 ruin
+- **In the 3D, what is imagined:** The form and the date are imagined. No source gives the direction of the front.
+  - carthage2, carthage2_villa: 36.855904, 10.328005, front to 209.8°; ground 38.6 m above the sea, drawn 35 × 38.5 m and 11.5 high; 200 to 600 whole, 600 to 901 ruin
+  - carthage3, carthage2_villa: 36.855904, 10.328005, front to 209.8°; ground 38.6 m above the sea, drawn 34.1 × 37.3 m and 2.4 high; 901 to 2027 ruin
 
 ## R38 · House of the Chariot Race
 
@@ -1223,13 +1266,14 @@ The words in “ ” are copied from the page, in its own language. Text from Wi
 - **Length:** Looked and did not find
 - **Width:** Looked and did not find
 - **Height:** Looked and did not find
-- **Counts and other sizes:** Looked and did not find
+- **Other sizes:** Looked and did not find
+- **Counts:** Looked and did not find
 - **Materials:** Looked and did not find
 - **Colours:** Looked and did not find
 - **Left today:** Looked and did not find
-- **In the 3D, what is imagined:** The form and the date are imagined.
-  - carthage2, carthage2_villa: 36.855499, 10.327197, front to 209.8°; 200 to 600 whole, 600 to 901 ruin
-  - carthage3, carthage2_villa: 36.855499, 10.327197, front to 209.8°; 901 to 2027 ruin
+- **In the 3D, what is imagined:** The form and the date are imagined. No source gives the direction of the front.
+  - carthage2, carthage2_villa: 36.855499, 10.327197, front to 209.8°; ground 51.7 m above the sea, drawn 35 × 38.5 m and 11.5 high; 200 to 600 whole, 600 to 901 ruin
+  - carthage3, carthage2_villa: 36.855499, 10.327197, front to 209.8°; ground 51.7 m above the sea, drawn 34.1 × 37.3 m and 2.4 high; 901 to 2027 ruin
 
 ## R39 · Land of the Roman house
 
@@ -1251,13 +1295,14 @@ The words in “ ” are copied from the page, in its own language. Text from Wi
 - **Length:** Looked and did not find
 - **Width:** Looked and did not find
 - **Height:** Looked and did not find
-- **Counts and other sizes:** Looked and did not find
+- **Other sizes:** Looked and did not find
+- **Counts:** Looked and did not find
 - **Materials:** Looked and did not find
 - **Colours:** Looked and did not find
 - **Left today:** Looked and did not find
-- **In the 3D, what is imagined:** The form and the date are imagined.
-  - carthage2, carthage2_villa: 36.854201, 10.326905, front to 209.8°; 150 to 600 whole, 600 to 901 ruin
-  - carthage3, carthage2_villa: 36.854201, 10.326905, front to 209.8°; 901 to 2027 ruin
+- **In the 3D, what is imagined:** The form and the date are imagined. No source gives the direction of the front.
+  - carthage2, carthage2_villa: 36.854201, 10.326905, front to 209.8°; ground 34.8 m above the sea, drawn 35 × 38.5 m and 11.5 high; 150 to 600 whole, 600 to 901 ruin
+  - carthage3, carthage2_villa: 36.854201, 10.326905, front to 209.8°; ground 34.8 m above the sea, drawn 34.1 × 37.3 m and 2.4 high; 901 to 2027 ruin
 
 ## R40 · Fountain of the Thousand Amphorae
 
@@ -1279,14 +1324,15 @@ The words in “ ” are copied from the page, in its own language. Text from Wi
   “corridor (20 meters long).” [en/Fountain with a thousand amphorae](https://en.wikipedia.org/wiki/Fountain_with_a_thousand_amphorae)
 - **Width:** Looked and did not find
 - **Height:** Looked and did not find
-- **Counts and other sizes:** 2,000 jars were found beside it  
+- **Other sizes:** Looked and did not find
+- **Counts:** 2,000 jars were found beside it  
   “Prior to the discovery, Alfred Louis Delattre had discovered in the immediate vicinity a pile of 2,000 amphoras, hence the name.” [en/Fountain with a thousand amphorae](https://en.wikipedia.org/wiki/Fountain_with_a_thousand_amphorae)
 - **Materials:** Looked and did not find
 - **Colours:** Looked and did not find
 - **Left today:** Inside the grounds of the presidential palace, closed to visitors  
   “Discovered in 1919-1920 by Louis Carton, the site is inaccessible to visitors because it is inside the security zone of the Carthage Palace, the official residence of the president of Tunisia.” [en/Fountain with a thousand amphorae](https://en.wikipedia.org/wiki/Fountain_with_a_thousand_amphorae)
-- **In the 3D, what is imagined:** The form and the exact spot are imagined.
-  - carthage2, carthage_spring: 36.855967, 10.336178, front to 151.4°; 29 BC to 698 whole
+- **In the 3D, what is imagined:** The form and the exact spot are imagined. No source gives the direction of the front.
+  - carthage2, carthage_spring: 36.855967, 10.336178, front to 151.4°; ground 21.9 m above the sea, drawn 7.6 × 23.3 m and 3.9 high; 29 BC to 698 whole
 
 ## R41 · Roman houses of Amilcar
 
@@ -1308,13 +1354,14 @@ The words in “ ” are copied from the page, in its own language. Text from Wi
 - **Length:** Looked and did not find
 - **Width:** Looked and did not find
 - **Height:** Looked and did not find
-- **Counts and other sizes:** Looked and did not find
+- **Other sizes:** Looked and did not find
+- **Counts:** Looked and did not find
 - **Materials:** Looked and did not find
 - **Colours:** Looked and did not find
 - **Left today:** Looked and did not find
-- **In the 3D, what is imagined:** One house is drawn. The form and the date are imagined.
-  - carthage2, carthage2_villa: 36.858598, 10.339198, front to 119.8°; 150 to 600 whole, 600 to 901 ruin
-  - carthage3, carthage2_villa: 36.858598, 10.339198, front to 119.8°; 901 to 2027 ruin
+- **In the 3D, what is imagined:** One house is drawn. The form and the date are imagined. No source gives the direction of the front.
+  - carthage2, carthage2_villa: 36.858598, 10.339198, front to 119.8°; ground 25.6 m above the sea, drawn 35 × 38.5 m and 11.5 high; 150 to 600 whole, 600 to 901 ruin
+  - carthage3, carthage2_villa: 36.858598, 10.339198, front to 119.8°; ground 25.6 m above the sea, drawn 34.1 × 37.3 m and 2.4 high; 901 to 2027 ruin
 
 ## R42 · Villa of the charioteer Scorpianus
 
@@ -1333,13 +1380,14 @@ The words in “ ” are copied from the page, in its own language. Text from Wi
 - **Length:** Looked and did not find
 - **Width:** Looked and did not find
 - **Height:** Looked and did not find
-- **Counts and other sizes:** Looked and did not find
+- **Other sizes:** Looked and did not find
+- **Counts:** Looked and did not find
 - **Materials:** Looked and did not find
 - **Colours:** Looked and did not find
 - **Left today:** Looked and did not find
-- **In the 3D, what is imagined:** The exact spot, form and date are imagined. The area is from the source.
-  - carthage2, carthage2_villa: 36.858625, 10.317767, front to 119.8°; 200 to 600 whole, 600 to 901 ruin
-  - carthage3, carthage2_villa: 36.858625, 10.317767, front to 119.8°; 901 to 2027 ruin
+- **In the 3D, what is imagined:** The exact spot, form and date are imagined. The area is from the source. No source gives the direction of the front.
+  - carthage2, carthage2_villa: 36.858625, 10.317767, front to 119.8°; ground 21.2 m above the sea, drawn 35 × 38.5 m and 11.5 high; 200 to 600 whole, 600 to 901 ruin
+  - carthage3, carthage2_villa: 36.858625, 10.317767, front to 119.8°; ground 21.2 m above the sea, drawn 34.1 × 37.3 m and 2.4 high; 901 to 2027 ruin
 
 ## R43 · House of the Lord Julius
 
@@ -1359,7 +1407,8 @@ The words in “ ” are copied from the page, in its own language. Text from Wi
 - **Length:** Looked and did not find
 - **Width:** Looked and did not find
 - **Height:** Looked and did not find
-- **Counts and other sizes:** Looked and did not find
+- **Other sizes:** Looked and did not find
+- **Counts:** Looked and did not find
 - **Materials:** Looked and did not find
 - **Colours:** Looked and did not find
 - **Left today:** The mosaic is in the Bardo museum  
@@ -1383,7 +1432,8 @@ The words in “ ” are copied from the page, in its own language. Text from Wi
 - **Length:** Looked and did not find
 - **Width:** Looked and did not find
 - **Height:** Looked and did not find
-- **Counts and other sizes:** Looked and did not find
+- **Other sizes:** Looked and did not find
+- **Counts:** Looked and did not find
 - **Materials:** Looked and did not find
 - **Colours:** Looked and did not find
 - **Left today:** Its mosaics are in the Bardo museum, among them the crowning of Venus  
@@ -1411,7 +1461,8 @@ The words in “ ” are copied from the page, in its own language. Text from Wi
 - **Width:** The hall is 3 metres, the two rooms 2.75 metres  
   “La construction est constituée d'une grande salle de sept mètres sur trois et de deux salles adjacentes de 3.20 m sur 2.75 m réutilisant une ancienne citerne.” [fr/Kobba Bent el Rey](https://fr.wikipedia.org/w/index.php?title=Kobba_Bent_el_Rey&oldid=238867195)
 - **Height:** Looked and did not find
-- **Counts and other sizes:** Looked and did not find
+- **Other sizes:** Looked and did not find
+- **Counts:** Looked and did not find
 - **Materials:** Vaults of clay tubes  
   “Les voûtes sont particulièrement bien conservées et permettent l'étude du système des voûtes dites à tubulure de terre cuite et aussi de la voûte en trompes.” [fr/Kobba Bent el Rey](https://fr.wikipedia.org/w/index.php?title=Kobba_Bent_el_Rey&oldid=238867195)
 - **Colours:** Looked and did not find
@@ -1445,13 +1496,14 @@ The words in “ ” are copied from the page, in its own language. Text from Wi
 - **Length:** Looked and did not find
 - **Width:** Looked and did not find
 - **Height:** Looked and did not find
-- **Counts and other sizes:** Looked and did not find
+- **Other sizes:** Looked and did not find
+- **Counts:** Looked and did not find
 - **Materials:** Looked and did not find
 - **Colours:** Looked and did not find
 - **Left today:** The pieces are divided between the Bardo, Carthage, Algiers and the Louvre  
   “Les artefacts retrouvés lors des fouilles du temple sont répartis entre le musée national du Bardo, le musée national de Carthage, le musée des antiquités d'Alger et le musée du Louvre,.” [fr/Serapeum de Carthage](https://fr.wikipedia.org/w/index.php?title=Serapeum_de_Carthage&oldid=235976130)
-- **In the 3D, what is imagined:** Drawn on 1,244 m² at cardo 9-10. The form and the time it ended are imagined.
-  - carthage2, carthage2_serapeum: 36.854859, 10.330396, front to 119.8°; 110 to 115 build, 115 to 400 whole
+- **In the 3D, what is imagined:** Drawn on 1,244 m² at cardo 9-10. The form and the time it ended are imagined. No source gives the direction of the front.
+  - carthage2, carthage2_serapeum: 36.854859, 10.330396, front to 119.8°; ground 18.6 m above the sea, drawn 35.3 × 35.3 m and 0.5 high; 110 to 115 build, 115 to 400 whole
 
 ## R47 · Iseum, temple of Isis
 
@@ -1470,7 +1522,8 @@ The words in “ ” are copied from the page, in its own language. Text from Wi
 - **Length:** Looked and did not find
 - **Width:** Looked and did not find
 - **Height:** Looked and did not find
-- **Counts and other sizes:** Looked and did not find
+- **Other sizes:** Looked and did not find
+- **Counts:** Looked and did not find
 - **Materials:** Looked and did not find
 - **Colours:** Looked and did not find
 - **Left today:** Looked and did not find
@@ -1500,13 +1553,14 @@ The words in “ ” are copied from the page, in its own language. Text from Wi
 - **Length:** Looked and did not find
 - **Width:** Looked and did not find
 - **Height:** Looked and did not find
-- **Counts and other sizes:** Looked and did not find
+- **Other sizes:** Looked and did not find
+- **Counts:** Looked and did not find
 - **Materials:** Looked and did not find
 - **Colours:** Looked and did not find
 - **Left today:** Nothing of it has been found  
   “No remains of the temple have been found.” [en/Temple of Juno Caelestis, Carthage](https://en.wikipedia.org/wiki/Temple_of_Juno_Caelestis,_Carthage)
-- **In the 3D, what is imagined:** The place, size and form are imagined. The years (161-180, 399, 421) are from the source.
-  - carthage2, carthage2_caelestis: 36.857591, 10.321927, front to 119.8°; 165 to 172 build, 172 to 399 whole, 399 to 421 changed
+- **In the 3D, what is imagined:** The place, size and form are imagined. The years (161-180, 399, 421) are from the source. No source gives the direction of the front.
+  - carthage2, carthage2_caelestis: 36.857591, 10.321927, front to 119.8°; ground 33.9 m above the sea, drawn 100 × 118 m and 13.8 high; 165 to 172 build, 172 to 399 whole, 399 to 421 changed
 
 ## R49 · Temple of Saturn
 
@@ -1526,13 +1580,14 @@ The words in “ ” are copied from the page, in its own language. Text from Wi
 - **Length:** Looked and did not find
 - **Width:** Looked and did not find
 - **Height:** Looked and did not find
-- **Counts and other sizes:** Looked and did not find
+- **Other sizes:** Looked and did not find
+- **Counts:** Looked and did not find
 - **Materials:** Looked and did not find
 - **Colours:** Looked and did not find
 - **Left today:** Foundations  
   “À l'époque romaine, le site est réutilisé : les fondations d'un temple dédié à Saturne sont découvertes dans les fouilles, de nombreuses fondations d'édifices ultérieurs ayant percé les couches archéologiques.” [fr/Tophet de Carthage](https://fr.wikipedia.org/w/index.php?title=Tophet_de_Carthage&oldid=238122401)
-- **In the 3D, what is imagined:** The form and the years are imagined.
-  - carthage2, temple: 36.841235, 10.322179, front to 90.0°, w 13, d 20, h 6.6; 100 to 400 whole
+- **In the 3D, what is imagined:** The form and the years are imagined. No source gives the direction of the front.
+  - carthage2, temple: 36.841235, 10.322179, front to 90.0°, w 13, d 20, h 6.6; ground 6.9 m above the sea, drawn 14.2 × 24.6 m and 12.7 high; 100 to 400 whole
 
 ## R50 · Temple of Ceres
 
@@ -1552,7 +1607,8 @@ The words in “ ” are copied from the page, in its own language. Text from Wi
 - **Length:** Looked and did not find
 - **Width:** Looked and did not find
 - **Height:** Looked and did not find
-- **Counts and other sizes:** Looked and did not find
+- **Other sizes:** Looked and did not find
+- **Counts:** Looked and did not find
 - **Materials:** Looked and did not find
 - **Colours:** Looked and did not find
 - **Left today:** Looked and did not find
@@ -1576,7 +1632,8 @@ The words in “ ” are copied from the page, in its own language. Text from Wi
 - **Length:** Looked and did not find
 - **Width:** Looked and did not find
 - **Height:** Looked and did not find
-- **Counts and other sizes:** Looked and did not find
+- **Other sizes:** Looked and did not find
+- **Counts:** Looked and did not find
 - **Materials:** Looked and did not find
 - **Colours:** Looked and did not find
 - **Left today:** Looked and did not find
@@ -1600,7 +1657,8 @@ The words in “ ” are copied from the page, in its own language. Text from Wi
 - **Length:** Looked and did not find
 - **Width:** Looked and did not find
 - **Height:** Looked and did not find
-- **Counts and other sizes:** Looked and did not find
+- **Other sizes:** Looked and did not find
+- **Counts:** Looked and did not find
 - **Materials:** Looked and did not find
 - **Colours:** Looked and did not find
 - **Left today:** Looked and did not find
@@ -1625,12 +1683,13 @@ The words in “ ” are copied from the page, in its own language. Text from Wi
 - **Length:** Looked and did not find
 - **Width:** Looked and did not find
 - **Height:** Looked and did not find
-- **Counts and other sizes:** Looked and did not find
+- **Other sizes:** Looked and did not find
+- **Counts:** Looked and did not find
 - **Materials:** Looked and did not find
 - **Colours:** Looked and did not find
 - **Left today:** Looked and did not find
-- **In the 3D, what is imagined:** The portico is drawn around the whole basin. Its size is imagined.
-  - carthage2, carthage2_harbor: 36.844992, 10.32549, front to 180.0°, r 159; 186 to 192 build, 192 to 698 whole, 698 to 901 ruin
+- **In the 3D, what is imagined:** The portico is drawn around the whole basin. Its size is imagined. No source gives the direction of the front.
+  - carthage2, carthage2_harbor: 36.844992, 10.32549, front to 180.0°, r 171.5, ri 50; ground 2.2 m above the sea, drawn 358.3 × 353.4 m and 8.9 high; 186 to 192 build, 192 to 698 whole, 698 to 901 ruin
 
 ## R54 · Temple on the island square
 
@@ -1650,12 +1709,13 @@ The words in “ ” are copied from the page, in its own language. Text from Wi
 - **Length:** Looked and did not find
 - **Width:** Looked and did not find
 - **Height:** Looked and did not find
-- **Counts and other sizes:** Looked and did not find
+- **Other sizes:** Looked and did not find
+- **Counts:** Looked and did not find
 - **Materials:** Looked and did not find
 - **Colours:** Looked and did not find
 - **Left today:** Looked and did not find
-- **In the 3D, what is imagined:** The size is imagined.
-  - carthage2, carthage2_harbor: 36.844992, 10.32549, front to 180.0°, r 159; 186 to 192 build, 192 to 698 whole, 698 to 901 ruin
+- **In the 3D, what is imagined:** The size is imagined. No source gives the direction of the front.
+  - carthage2, carthage2_harbor: 36.844992, 10.32549, front to 180.0°, r 171.5, ri 50; ground 2.2 m above the sea, drawn 358.3 × 353.4 m and 8.9 high; 186 to 192 build, 192 to 698 whole, 698 to 901 ruin
 
 ## R55 · Octagonal building on the island
 
@@ -1675,12 +1735,13 @@ The words in “ ” are copied from the page, in its own language. Text from Wi
 - **Length:** Looked and did not find
 - **Width:** Looked and did not find
 - **Height:** Looked and did not find
-- **Counts and other sizes:** Looked and did not find
+- **Other sizes:** Looked and did not find
+- **Counts:** Looked and did not find
 - **Materials:** Looked and did not find
 - **Colours:** Looked and did not find
 - **Left today:** Looked and did not find
-- **In the 3D, what is imagined:** The size is imagined.
-  - carthage2, carthage2_harbor: 36.844992, 10.32549, front to 180.0°, r 159; 186 to 192 build, 192 to 698 whole, 698 to 901 ruin
+- **In the 3D, what is imagined:** The size is imagined. No source gives the direction of the front.
+  - carthage2, carthage2_harbor: 36.844992, 10.32549, front to 180.0°, r 171.5, ri 50; ground 2.2 m above the sea, drawn 358.3 × 353.4 m and 8.9 high; 186 to 192 build, 192 to 698 whole, 698 to 901 ruin
 
 ## R56 · Roman commercial harbour
 
@@ -1703,15 +1764,16 @@ The words in “ ” are copied from the page, in its own language. Text from Wi
 - **Length:** Looked and did not find
 - **Width:** Looked and did not find
 - **Height:** Looked and did not find
-- **Counts and other sizes:** Looked and did not find
+- **Other sizes:** Looked and did not find
+- **Counts:** Looked and did not find
 - **Materials:** Looked and did not find
 - **Colours:** Looked and did not find
 - **Left today:** Looked and did not find
-- **In the 3D, what is imagined:** The place is from the lagoon of today. The stores are imagined.
-  - carthage2, warehouse: 36.841821, 10.323863, front to 103.1°, w 120, d 15; 30 to 698 whole
-  - carthage2, warehouse: 36.84164, 10.326759, front to 270.0°, w 84, d 14; 30 to 698 whole
-  - carthage2, warehouse: 36.840649, 10.326759, front to 270.0°, w 84, d 14; 30 to 698 whole
-  - carthage2, warehouse: 36.840649, 10.323481, front to 103.2°, w 70, d 14; 60 to 698 whole
+- **In the 3D, what is imagined:** The place is from the lagoon of today. The stores are imagined. No source gives the direction of the front.
+  - carthage2, warehouse: 36.841821, 10.323863, front to 103.1°, w 120, d 15; ground 5.5 m above the sea, drawn 121 × 16 m and 8.7 high; 30 to 698 whole
+  - carthage2, warehouse: 36.84164, 10.326759, front to 270.0°, w 84, d 14; ground 1.7 m above the sea, drawn 85 × 15 m and 8.5 high; 30 to 698 whole
+  - carthage2, warehouse: 36.840649, 10.326759, front to 270.0°, w 84, d 14; ground 1.7 m above the sea, drawn 85 × 15 m and 8.5 high; 30 to 698 whole
+  - carthage2, warehouse: 36.840649, 10.323481, front to 103.2°, w 70, d 14; ground 7.6 m above the sea, drawn 71 × 15 m and 8.5 high; 60 to 698 whole
 
 ## R57 · Cemetery of the officials
 
@@ -1734,13 +1796,14 @@ The words in “ ” are copied from the page, in its own language. Text from Wi
 - **Length:** Looked and did not find
 - **Width:** Looked and did not find
 - **Height:** Looked and did not find
-- **Counts and other sizes:** Looked and did not find
+- **Other sizes:** Looked and did not find
+- **Counts:** Looked and did not find
 - **Materials:** Carved stucco  
   “Les tombes étaient constituées de cippes ornés de stuc décoré de motifs divers.” [fr/Cimetière des officiales de Carthage](https://fr.wikipedia.org/w/index.php?title=Cimeti%C3%A8re_des_officiales_de_Carthage&oldid=238105678)
 - **Colours:** Looked and did not find
 - **Left today:** Looked and did not find
-- **In the 3D, what is imagined:** The exact spot and the order of the graves are imagined.
-  - carthage2, carthage2_officiales: 36.857905, 10.317374, front to 119.8°; 60 to 698 whole
+- **In the 3D, what is imagined:** The exact spot and the order of the graves are imagined. No source gives the direction of the front.
+  - carthage2, carthage2_officiales: 36.857905, 10.317374, front to 119.8°; ground 23.4 m above the sea, drawn 51.8 × 39.5 m and 18.3 high; 60 to 698 whole
 
 ## R58 · Stucco mausoleums
 
@@ -1759,15 +1822,16 @@ The words in “ ” are copied from the page, in its own language. Text from Wi
 - **Length:** Looked and did not find
 - **Width:** Looked and did not find
 - **Height:** Looked and did not find
-- **Counts and other sizes:** Two mausoleums  
+- **Other sizes:** Looked and did not find
+- **Counts:** Two mausoleums  
   “Les fouilles ont livré en particulier deux mausolées de stuc et de marbre.” [fr/Cimetière des officiales de Carthage](https://fr.wikipedia.org/w/index.php?title=Cimeti%C3%A8re_des_officiales_de_Carthage&oldid=238105678)
 - **Materials:** Stucco and marble  
   “Les fouilles ont livré en particulier deux mausolées de stuc et de marbre.” [fr/Cimetière des officiales de Carthage](https://fr.wikipedia.org/w/index.php?title=Cimeti%C3%A8re_des_officiales_de_Carthage&oldid=238105678)
 - **Colours:** Looked and did not find
 - **Left today:** One of them is in the Bardo museum  
   “D'abord mis au jour par le père Alfred Louis Delattre, il a livré des mausolées de stuc et de plâtre finement ciselé dont l'un constitue l'une des pièces maîtresses du musée national du Bardo.” [fr/Cimetière des officiales de Carthage](https://fr.wikipedia.org/w/index.php?title=Cimeti%C3%A8re_des_officiales_de_Carthage&oldid=238105678)
-- **In the 3D, what is imagined:** The size is imagined.
-  - carthage2, carthage2_officiales: 36.857905, 10.317374, front to 119.8°; 60 to 698 whole
+- **In the 3D, what is imagined:** The size is imagined. No source gives the direction of the front.
+  - carthage2, carthage2_officiales: 36.857905, 10.317374, front to 119.8°; ground 23.4 m above the sea, drawn 51.8 × 39.5 m and 18.3 high; 60 to 698 whole
 
 ## R59 · Pagan cemetery under Basilica Majorum
 
@@ -1787,7 +1851,8 @@ The words in “ ” are copied from the page, in its own language. Text from Wi
 - **Length:** Looked and did not find
 - **Width:** Looked and did not find
 - **Height:** Looked and did not find
-- **Counts and other sizes:** Looked and did not find
+- **Other sizes:** Looked and did not find
+- **Counts:** Looked and did not find
 - **Materials:** Looked and did not find
 - **Colours:** Looked and did not find
 - **Left today:** Looked and did not find
@@ -1811,12 +1876,13 @@ The words in “ ” are copied from the page, in its own language. Text from Wi
 - **Length:** Looked and did not find
 - **Width:** Looked and did not find
 - **Height:** Looked and did not find
-- **Counts and other sizes:** Looked and did not find
+- **Other sizes:** Looked and did not find
+- **Counts:** Looked and did not find
 - **Materials:** Looked and did not find
 - **Colours:** Looked and did not find
 - **Left today:** Looked and did not find
-- **In the 3D, what is imagined:** Drawn as graves on the surface. The form is imagined.
-  - carthage2, carthage2_officiales: 36.86141, 10.331115, front to 119.8°, w 30, d 22; 60 to 385 whole
+- **In the 3D, what is imagined:** Drawn as graves on the surface. The form is imagined. No source gives the direction of the front.
+  - carthage2, carthage2_officiales: 36.86141, 10.331115, front to 119.8°, w 30, d 22; ground 39.1 m above the sea, drawn 28.8 × 21.1 m and 18 high; 60 to 385 whole
 
 ## R61 · Warehouses and kilns over the tophet
 
@@ -1836,13 +1902,14 @@ The words in “ ” are copied from the page, in its own language. Text from Wi
 - **Length:** Looked and did not find
 - **Width:** Looked and did not find
 - **Height:** Looked and did not find
-- **Counts and other sizes:** Looked and did not find
+- **Other sizes:** Looked and did not find
+- **Counts:** Looked and did not find
 - **Materials:** Looked and did not find
 - **Colours:** Looked and did not find
 - **Left today:** Roman piers and vaults on the place of the tophet; the mosaic of the seasons is in the Bardo  
   “Sont également visibles sur le site des piles des fondations romaines, à l'endroit du tophet qui fut fouillé par Pierre Cintas, des ateliers d'artisans (potiers) et des hangars, ainsi que des maisons ayant livré des mosaïques dont une mosaïque des Saisons actuellement au musée du Bardo.” [fr/Tophet de Carthage](https://fr.wikipedia.org/w/index.php?title=Tophet_de_Carthage&oldid=238122401)
-- **In the 3D, what is imagined:** The order is imagined.
-  - carthage2, carthage_work: 36.840875, 10.322819, front to 111.2°, w 30, d 22; 100 to 439 whole
+- **In the 3D, what is imagined:** The order is imagined. No source gives the direction of the front.
+  - carthage2, carthage_work: 36.840875, 10.322819, front to 111.2°, w 30, d 22; ground 6.9 m above the sea, drawn 30 × 22 m and 3.6 high; 100 to 439 whole
 
 ## R62 · Vicus of Isis
 
@@ -1861,7 +1928,8 @@ The words in “ ” are copied from the page, in its own language. Text from Wi
 - **Length:** Looked and did not find
 - **Width:** Looked and did not find
 - **Height:** Looked and did not find
-- **Counts and other sizes:** Looked and did not find
+- **Other sizes:** Looked and did not find
+- **Counts:** Looked and did not find
 - **Materials:** Looked and did not find
 - **Colours:** Looked and did not find
 - **Left today:** Looked and did not find
@@ -1885,7 +1953,8 @@ The words in “ ” are copied from the page, in its own language. Text from Wi
 - **Length:** Looked and did not find
 - **Width:** Looked and did not find
 - **Height:** Looked and did not find
-- **Counts and other sizes:** Looked and did not find
+- **Other sizes:** Looked and did not find
+- **Counts:** Looked and did not find
 - **Materials:** Looked and did not find
 - **Colours:** Looked and did not find
 - **Left today:** Looked and did not find
@@ -1909,7 +1978,8 @@ The words in “ ” are copied from the page, in its own language. Text from Wi
 - **Length:** Looked and did not find
 - **Width:** Looked and did not find
 - **Height:** Looked and did not find
-- **Counts and other sizes:** Looked and did not find
+- **Other sizes:** Looked and did not find
+- **Counts:** Looked and did not find
 - **Materials:** Looked and did not find
 - **Colours:** Looked and did not find
 - **Left today:** Looked and did not find
@@ -1936,7 +2006,8 @@ The words in “ ” are copied from the page, in its own language. Text from Wi
 - **Length:** Looked and did not find
 - **Width:** Looked and did not find
 - **Height:** Looked and did not find
-- **Counts and other sizes:** 105 rooms, each with about 15 graves (approximate)  
+- **Other sizes:** Looked and did not find
+- **Counts:** 105 rooms, each with about 15 graves (approximate)  
   “The French archaeologist Alfred Louis Delattre uncovered a large Jewish necropolis dating to the early 3rd century CE at Gammarth consisting of 105 chambers, each with roughly 15 loculi, which would have allowed burial for 1500 people.” [en/History of the Jews in Carthage](https://en.wikipedia.org/wiki/History_of_the_Jews_in_Carthage)
 - **Materials:** Looked and did not find
 - **Colours:** Looked and did not find
@@ -1960,7 +2031,8 @@ The words in “ ” are copied from the page, in its own language. Text from Wi
 - **Length:** Looked and did not find
 - **Width:** Looked and did not find
 - **Height:** Looked and did not find
-- **Counts and other sizes:** Looked and did not find
+- **Other sizes:** Looked and did not find
+- **Counts:** Looked and did not find
 - **Materials:** Looked and did not find
 - **Colours:** Looked and did not find
 - **Left today:** Looked and did not find
@@ -1986,7 +2058,8 @@ The words in “ ” are copied from the page, in its own language. Text from Wi
 - **Length:** Looked and did not find
 - **Width:** Looked and did not find
 - **Height:** Looked and did not find
-- **Counts and other sizes:** Looked and did not find
+- **Other sizes:** Looked and did not find
+- **Counts:** Looked and did not find
 - **Materials:** Looked and did not find
 - **Colours:** Looked and did not find
 - **Left today:** Looked and did not find
