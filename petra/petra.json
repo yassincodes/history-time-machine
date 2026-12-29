@@ -33,7 +33,7 @@
   "placed": {
    "what": "\"placed\" is worked out by petra/tools/placed.py from the scene: where the 3D really puts the landmark. Use this point to build; \"position\" is the point the source gives. They can differ by some metres, because a map point marks the middle or a label and a front must stand on its rock face.",
    "x, z": "metres east and south of the origin of the scene named in \"scene\"",
-   "point": "the middle of the building on the ground; for a front cut in rock, the middle of its foot",
+   "point": "the point the model is set on: for a building its middle on the ground, for a front cut in rock the middle of its foot, for a complex of several parts the middle of the whole at the height of its lowest part; the places of its parts are then under \"scene\", \"imagined\" and \"levels\"",
    "looks_degrees": "compass direction the front looks, 0 north, 90 east",
    "ground_m_above_sea": "height of the foot",
    "facing": "measured when the entry has the field \"facing\"; otherwise chosen for the scene from the line of the rock and so imagined",
@@ -62,8 +62,13 @@
    "gorge.widths": "pairs: metres along the path from its entrance, width in metres",
    "gorge.floor": "pairs: metres along the path, height above sea",
    "gorge.rim": "lowest and highest height of the rock walls above the floor",
-   "peaks.top": "height above sea"
-  }
+   "peaks.top": "height above sea",
+   "cliff": "the rock face behind a front: x, z = middle of its foot; w, h = the smooth cut face; court = depth of flat ground before it; back = depth of the rock behind; wing = metres of rock on each side; line = name of the mapped cliff line, \"own\" = a face made for this front; face, flip = used by the program only",
+   "front": "1 = stands on the point of its own cliff; a name = stands on the cliff of that entry",
+   "levels.up": "metres above the ground at the point ref",
+   "blend": "metres over which the flat ground runs out into the slope"
+  },
+  "use": "\"use\": true marks the value the 3D follows where sources disagree; the others are kept as they were read"
  },
  "place": {
   "origin": {
@@ -88,8 +93,6 @@
   ],
   "sources_not_opened": [
    "www.openhistoricalmap.org",
-   "de.wikipedia.org",
-   "archive.org",
    "commons.wikimedia.org",
    "pleiades.stoa.org",
    "visitpetra.jo",
@@ -1225,7 +1228,8 @@
      "precision": "approximate",
      "source": "wp-arch",
      "quote": "A little before the entry into the Siq, a Nabatean structure under the mountain, of an 80 m diversion tunnel, is found, this structure which directed the waters of wadi Mousa towards wadi Muhlima, made it possible to reduce the risk of flooding in the center of Petra, whose waters previously passed directly through the Siq.",
-     "of": "whole, along the way"
+     "of": "whole, along the way",
+     "use": true
     },
     {
      "value": 91,
@@ -1245,7 +1249,8 @@
      "source": "robinson-1930",
      "quote": "To the south of the head of this valley is a tunnel, some three hundred feet long, twenty feet wide, and approximately twenty-five feet high.",
      "note": "20 feet; the same book also says about 40 feet on average",
-     "of": "tunnel"
+     "of": "tunnel",
+     "use": true
     },
     {
      "value": 12.2,
@@ -1627,7 +1632,8 @@
      "precision": "approximate",
      "source": "osm",
      "note": "measured along the mapped path from the dam to the Treasury; longer than the published 1.2 km",
-     "of": "whole, along the way"
+     "of": "whole, along the way",
+     "use": true
     },
     {
      "value": 1.5,
@@ -1646,12 +1652,13 @@
      "source": "wp-siq",
      "quote": "Also known as Siqit, it is a dim, narrow gorge (in some points no more than 3 metres (10 ft) wide) and winds its way approximately 1.2 kilometres (3⁄4 mi) and ends at Petra's most elaborate ruin, Al-Khazneh (the Treasury).",
      "note": "at its narrowest",
-     "of": "gorge at its narrowest"
+     "of": "gorge at its narrowest",
+     "use": true
     },
     {
      "value": 3.4,
      "unit": "m",
-     "precision": "exact",
+     "precision": "approximate",
      "source": "un-168269",
      "quote": "The 'Siq' - a 1.2 km gorge serving as the only tourist entrance to the property - is especially dangerous: its narrow pathway (3.4 m wide at the narrowest point), high rock walls (up to 70 m), and limited access points, make it hard to evacuate casualties in the event of emergencies.",
      "note": "at its narrowest",
@@ -1678,7 +1685,8 @@
      "source": "wp-siq",
      "quote": "The walls that enclose the Siq stand between 91–182 metres (299–597 ft) in height.",
      "note": "height of the walls",
-     "of": "rock walls"
+     "of": "rock walls",
+     "use": true
     },
     {
      "value": 70,
@@ -2720,10 +2728,11 @@
     {
      "value": 25.3,
      "unit": "m",
-     "precision": "exact",
+     "precision": "approximate",
      "source": "wp-khazneh",
      "quote": "25.3 metres (83 ft)",
-     "of": "front"
+     "of": "front",
+     "use": true
     },
     {
      "value": 24,
@@ -2738,10 +2747,11 @@
     {
      "value": 39.1,
      "unit": "m",
-     "precision": "exact",
+     "precision": "approximate",
      "source": "wp-khazneh",
      "quote": "39.1 metres (128 ft)",
-     "of": "front"
+     "of": "front",
+     "use": true
     },
     {
      "value": 37,
@@ -4768,7 +4778,8 @@
      "source": "wp-madhbah",
      "quote": "The mountain is c. 1,070 m (3,510 ft) high.",
      "note": "height of the mountain",
-     "of": "mountain top"
+     "of": "mountain top",
+     "use": true
     },
     {
      "value": 1059,
@@ -6717,10 +6728,11 @@
     {
      "value": 49,
      "unit": "m",
-     "precision": "exact",
+     "precision": "approximate",
      "source": "wp-palace",
      "quote": "At 49 meters wide and 46 meters tall, its rock-hewn façade is one of the largest in Petra.",
-     "of": "front"
+     "of": "front",
+     "use": true
     },
     {
      "value": 38,
@@ -6736,10 +6748,11 @@
     {
      "value": 46,
      "unit": "m",
-     "precision": "exact",
+     "precision": "approximate",
      "source": "wp-palace",
      "quote": "At 49 meters wide and 46 meters tall, its rock-hewn façade is one of the largest in Petra.",
-     "of": "front"
+     "of": "front",
+     "use": true
     },
     {
      "value": 27.4,
@@ -8101,7 +8114,7 @@
     "precision": "exact",
     "source": "osm",
     "ref": "w115512708",
-    "note": "middle of the upper court; lower court at (-524, -90)"
+    "note": "middle of the upper court; the middle of the lower court is at (-524, -85.7)"
    },
    "facing": {
     "value": 6,
@@ -8111,7 +8124,7 @@
     "note": "compass direction the front looks: 0 north, 90 east; from the mapped courts and walls"
    },
    "start": {
-    "text": "Begun in the mid to late 1st century BC, finished probably in the early 1st century AD.",
+    "text": "Begun in the mid to late 1st century BC.",
     "source": "wp-gt",
     "quote": "These artifacts point towards the construction of the \"Great Temple\" as beginning in the mid-late first century BCE."
    },
@@ -8125,9 +8138,10 @@
      "to": 20,
      "state": "build",
      "text": "Being built.",
-     "basis": "sourced",
+     "basis": "inferred",
      "source": "wp-gt",
-     "quote": "These artifacts point towards the construction of the \"Great Temple\" as beginning in the mid-late first century BCE."
+     "quote": "These artifacts point towards the construction of the \"Great Temple\" as beginning in the mid-late first century BCE.",
+     "note": "The quote gives the beginning only; that it was finished about AD 20 is worked out."
     },
     {
      "from": 20,
@@ -8137,22 +8151,23 @@
      "basis": "inferred",
      "source": "wp-gt",
      "quote": "The temple itself was built with four frontal columns stuccoed in red, yellow, and white for stark contrast against the sandstone environment, and would hypothetically have stood at 20m.",
-     "note": "The quote carries only a part of this line; the years or the rest are worked out from the other fields of this entry."
+     "note": "The quote gives the columns and the height, which it calls hypothetical; the courts are from the description. Whether the theatre inside was already there was not found."
     },
     {
      "from": 106,
      "to": 363,
      "state": "changed",
-     "text": "A small theatre fills the inside; the stair is rebuilt with the street. When the seats were put in was not found.",
+     "text": "A small theatre fills the inside. When its seats were put in was not found.",
      "basis": "inferred",
      "source": "wp-gt",
-     "quote": "A theater-like structure (theatron) with about 600 seats dominates the interior of the temple beyond the Upper Temenos, where traces of extensive decoration remain in gold leaf and colored stucco."
+     "quote": "A theater-like structure (theatron) with about 600 seats dominates the interior of the temple beyond the Upper Temenos, where traces of extensive decoration remain in gold leaf and colored stucco.",
+     "note": "The year 106 is the start of Roman rule, chosen for the scene. The source says only that the seats are older than the stage."
     },
     {
      "from": 363,
      "to": 1993,
      "state": "ruin",
-     "text": "A field of fallen drums.",
+     "text": "A field of broken carved stones.",
      "basis": "inferred",
      "source": "wp-gt",
      "quote": "Even before systematic excavation, carved architectural fragments (debris from earthquakes) were scattered around the precinct."
@@ -8178,14 +8193,19 @@
    },
    "description": [
     {
-     "text": "From the street a stair about 17 m wide climbs to a gate hall, then the lower court, then the upper court with the temple.",
+     "text": "From the street a stair about 17 m wide climbs about 8 m to the lower court; the upper court with the temple is 6 m higher.",
      "source": "wp-gt",
      "quote": "From the colonnaded street, one ascends about ~8 m up a flight of stairs that is about 17 m wide into the Propylaeum."
     },
     {
-     "text": "Two half-round benches beside the stair between the courts.",
+     "text": "One wide stair joins the lower and the upper court, with a half-round recess and benches on each side.",
      "source": "wp-gt",
      "quote": "Two exedra (semicircular recesses with benches) lie to the east and west of the monumental stairway that joins the Lower and Upper Temenos."
+    },
+    {
+     "text": "The gate hall (Propylaeum): the source puts it once at the top of the stair and once at street level. The scene puts it at the top.",
+     "source": "wp-gt",
+     "quote": "The Propylaeum and street sit at ~8 m under the Lower Temenos, which itself is 6 m beneath the Upper Temenos and the bulk of the temple."
     }
    ],
    "length": [
@@ -8223,6 +8243,14 @@
      "quote": "From the colonnaded street, one ascends about ~8 m up a flight of stairs that is about 17 m wide into the Propylaeum.",
      "note": "stair from the street",
      "of": "stair from the street, side to side"
+    },
+    {
+     "value": 55,
+     "unit": "m",
+     "precision": "approximate",
+     "source": "osm",
+     "note": "lower court on the map",
+     "of": "lower court, side to side"
     }
    ],
    "height": [
@@ -8271,20 +8299,25 @@
      "note": "theatre inside"
     },
     {
-     "value": [
-      59,
-      327
-     ],
+     "value": 59,
+     "note": "room in the first of two cisterns",
      "unit": "m³",
      "precision": "exact",
      "source": "wp-gt",
-     "quote": "Water management also plays a significant role in the architecture of the \"Great Temple,\" as two sizable cisterns of 59 m3 and 327 m3 (approximately 59,000 and 327,000 liters' capacity respectively) have been found.",
-     "note": "two cisterns"
+     "quote": "two sizable cisterns of 59 m3 and 327 m3"
+    },
+    {
+     "value": 327,
+     "note": "room in the second of two cisterns",
+     "unit": "m³",
+     "precision": "exact",
+     "source": "wp-gt",
+     "quote": "two sizable cisterns of 59 m3 and 327 m3"
     }
    ],
    "materials": [
     {
-     "text": "Built of stone, covered with stucco; capitals with elephant heads.",
+     "text": "Capitals with four elephant heads.",
      "source": "wp-gt",
      "quote": "Among the most spectacular finds discovered through excavation are two largely intact elephant-headed capitals, with four heads in place of an Ionic capital's volutes."
     },
@@ -8292,6 +8325,11 @@
      "text": "Eight limestone panels with busts.",
      "source": "wp-gt",
      "quote": "In addition to the capitals, excavators found eight limestone relief panels depicting male and female busts, speculatively identified as in reference to Apollo/Ares, Aphrodite/Amazon, Tyche/Fortuna, and others."
+    },
+    {
+     "text": "Built of stone.",
+     "precision": "inferred",
+     "note": "Not said in one sentence; from the carved stones and the limestone panels."
     }
    ],
    "colours": [
@@ -8327,8 +8365,12 @@
      }
     ],
     "imagined": [
-     "Column places, the gate hall and the roof.",
-     "The size of the temple house, 28 by 42 m."
+     "The gate hall at the top of the street stair, 21 m wide; column sizes and places; the roof.",
+     "The temple house, 28 m side to side and 42 m front to back. It stands in the upper court with its middle at (-530, -26), 14 m above the street.",
+     "The width of the stair between the courts, 17 m, and the size of the half-round recesses, 11 m.",
+     "For today: walls 3 to 6 m high, columns broken at different heights, loose stones on the lower court.",
+     "The scene makes the two courts flat at 7.6 and 13.6 m above the street; paving brings them to 8 and 14 m.",
+     "The ground is flat only from 7 m behind the front edge of the upper court, so that the recesses beside the stair stay free."
     ],
     "levels": [
      {
@@ -8345,10 +8387,10 @@
       "blend": 6
      },
      {
-      "x": -530,
-      "z": -29,
+      "x": -530.3,
+      "z": -25.5,
       "w": 57,
-      "d": 59,
+      "d": 52,
       "looks": 6,
       "ref": [
        -519,
@@ -8359,6 +8401,44 @@
      }
     ]
    },
+   "parts": [
+    {
+     "part": "courts and terraces",
+     "before": "standing",
+     "now": {
+      "text": "standing",
+      "precision": "inferred",
+      "note": "From the map, which still shows both courts."
+     }
+    },
+    {
+     "part": "front columns",
+     "before": "4, painted stucco",
+     "now": {
+      "text": "set up again in part; how many and how high was not found",
+      "source": "wp-petra",
+      "quote": "1993–2000 Excavation, conservation and restoration of the Great Temple, funded by the Brown University, USA."
+     }
+    },
+    {
+     "part": "carved stones",
+     "before": "on the building",
+     "now": {
+      "text": "were scattered around the place before the dig",
+      "source": "wp-gt",
+      "quote": "carved architectural fragments (debris from earthquakes) were scattered around the precinct"
+     }
+    },
+    {
+     "part": "roof",
+     "before": "not known",
+     "now": {
+      "text": "gone",
+      "precision": "inferred",
+      "note": "Looked and did not find."
+     }
+    }
+   ],
    "placed": {
     "scene": "Petra",
     "x": -527.6,
@@ -13530,9 +13610,10 @@
     "note": "compass direction the front looks: 0 north, 90 east; from the front line of the mapped building"
    },
    "start": {
-    "text": "Probably the middle of the 1st century AD. The Petra page says 1st century BC; both are kept.",
+    "text": "Probably the middle of the 1st century AD.",
     "source": "wp-deir",
-    "quote": "The Deir was probably carved in the mid-first century AD."
+    "quote": "The Deir was probably carved in the mid-first century AD.",
+    "note": "The page Petra of Wikipedia gives another date, the 1st century BC."
    },
    "end": {
     "found": false,
@@ -13559,11 +13640,11 @@
      "from": 60,
      "to": 400,
      "state": "whole",
-     "text": "A hall for sacred meals, with columns and a round enclosure outside.",
+     "text": "A hall with columns and a round enclosure outside.",
      "basis": "inferred",
      "source": "wp-deir",
      "quote": "Outside there are remains of a colonnade, a possible altar, and a round enclosure, possibly offering the frame for ritual performances which could be observed from a platform up on the plateau opposite the facade.",
-     "note": "The quote carries only a part of this line; the years or the rest are worked out from the other fields of this entry."
+     "note": "The years are worked out: from the cutting until the crosses of the Christian time."
     },
     {
      "from": 400,
@@ -13599,9 +13680,14 @@
    ],
    "description": [
     {
-     "text": "Two storeys, a broken gable, a round tholos with a cone roof and an urn.",
+     "text": "A broken gable with a round tholos in the middle.",
      "source": "wp-deir",
      "quote": "The rock-cut façade of the monastery, 47 m (154 ft) high and 48 m (157 ft) wide, has a broken pediment, the two sides of which flank a central tholos-shaped element."
+    },
+    {
+     "text": "Two storeys.",
+     "precision": "inferred",
+     "note": "Looked and did not find a sentence that says it; the band above the lower columns and the gable above it need two."
     },
     {
      "text": "Cone roof and urn.",
@@ -13614,7 +13700,7 @@
      "quote": "The façade as a whole boasts a Doric entablature (superstructure containing moldings and bands lying above the capitals), but does not have figures in the metope, only simple roundels."
     },
     {
-     "text": "One square room with a deep niche in the back wall, four steps at each end.",
+     "text": "One square room with a wide niche in the back wall.",
      "source": "wp-deir",
      "quote": "The interior layout of the monastery consists of a single square chamber with a broad niche in the back wall."
     },
@@ -13622,6 +13708,16 @@
      "text": "The front looks to the west by south-west.",
      "source": "robinson-1930",
      "quote": "The edifice faces the west by southwest."
+    },
+    {
+     "text": "The niche has four steps at each end and stands in a frame of pillars and a flat arch.",
+     "source": "wp-deir",
+     "quote": "Each end of this niche contains four steps, and the niche itself is framed by pillars and a segmental arch."
+    },
+    {
+     "text": "Two low benches along the side walls: perhaps a hall for shared sacred meals.",
+     "source": "wp-deir",
+     "quote": "two low benches along the side walls, which suggest that the chamber was built to serve as a biclinium"
     }
    ],
    "length": {
@@ -13632,10 +13728,11 @@
     {
      "value": 48,
      "unit": "m",
-     "precision": "exact",
+     "precision": "approximate",
      "source": "wp-deir",
      "quote": "The rock-cut façade of the monastery, 47 m (154 ft) high and 48 m (157 ft) wide, has a broken pediment, the two sides of which flank a central tholos-shaped element.",
-     "of": "front"
+     "of": "front",
+     "use": true
     },
     {
      "value": 50,
@@ -13675,10 +13772,11 @@
     {
      "value": 47,
      "unit": "m",
-     "precision": "exact",
+     "precision": "approximate",
      "source": "wp-deir",
      "quote": "The rock-cut façade of the monastery, 47 m (154 ft) high and 48 m (157 ft) wide, has a broken pediment, the two sides of which flank a central tholos-shaped element.",
-     "of": "front"
+     "of": "front",
+     "use": true
     },
     {
      "value": 45,
@@ -13751,7 +13849,7 @@
      }
     ],
     "imagined": [
-     "Column sizes and the depth of the cut, 5 m."
+     "The depth of the cut, 5 m; the height of the two storeys, the sizes and number of the columns, the size of the tholos and the urn."
     ],
     "cliff": {
      "line": "own",
@@ -13912,7 +14010,7 @@
     "z": -1128.0,
     "looks_degrees": 238,
     "ground_m_above_sea": 1062,
-    "facing": "imagined"
+    "facing": "measured"
    }
   },
   {
@@ -13932,7 +14030,7 @@
     "scene_z": -1050,
     "precision": "inferred",
     "source": "un-135113",
-    "note": "on the plateau before the front; exact place not found"
+    "note": "Exact place not found; put on the lower ground before the court, 22 m below the foot of the front. The \"round enclosure\" that Wikipedia names outside the Monastery may be this pool or another thing; that was not found."
    },
    "start": {
     "found": false,
@@ -14913,7 +15011,8 @@
      "source": "wp-little",
      "quote": "As its name suggests, it is much smaller, consisting of three wider open areas connected by a 450-metre (1,480 ft) canyon.",
      "note": "the canyon",
-     "of": "whole gorge"
+     "of": "whole gorge",
+     "use": true
     },
     {
      "value": 35,
@@ -16322,7 +16421,8 @@
      "source": "wp-aaron",
      "quote": "The site is marked by a small mosque serving as a shrine to the Muslim prophet Haroun (Aaron), located at the summit of Jabal Hārūn ('Mount Aaron') at an altitude of 1,350 metres (4,430 ft), the highest point near Petra, in the Ma'an Governorate of Jordan.",
      "note": "the summit",
-     "of": "mountain top"
+     "of": "mountain top",
+     "use": true
     },
     {
      "value": 1317,

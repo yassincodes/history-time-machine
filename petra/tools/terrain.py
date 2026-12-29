@@ -65,8 +65,8 @@ for k_, w_ in dict(habis_w='w216067030', habis_e='w783554725', habis_s='w2162256
 
 # ---- monuments cut into a cliff: their straight fronts replace the cliff line (positions and sizes come from the document)
 DOC = json.load(open(os.path.join(HERE, '..', 'petra.json')))
-FR = [dict(l['scene']['cliff'], id=l['id']) for l in DOC['landmarks'] if (l.get('scene') or {}).get('cliff')]   # tomb fronts set into a cliff line
-LEV = [q for l in DOC['landmarks'] for q in (l.get('scene') or {}).get('levels', [])]   # ground made flat under a building: {x,z,w,d,looks,ref:[x,z],up}
+FR = [dict(l['scene']['cliff'], id=l['id']) for l in DOC['landmarks'] if (l.get('scene') or {}).get('cliff') and not l['scene'].get('in')]   # tomb fronts set into a cliff line
+LEV = [q for l in DOC['landmarks'] if not (l.get('scene') or {}).get('in') for q in (l.get('scene') or {}).get('levels', [])]   # ground made flat under a building: {x,z,w,d,looks,ref:[x,z],up}
 def project(pts, x, z):
     l = LineString(pts); return l.project(Point(x, z))
 def cut(pts, L0, L1):
