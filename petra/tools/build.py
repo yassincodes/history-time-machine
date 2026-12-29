@@ -34,6 +34,7 @@ for l in LM:
         for a, b in zip(l['periods'], l['periods'][1:]):
             if a['to'] != b['from']: w('periods do not join at %s' % a['to'])
     if 'scene' not in l: w('no scene block')
+    elif 'in' in l['scene'] and l['scene']['in'] not in D['scenes']: w('unknown scene')
 if bad: print('\n'.join(bad)); sys.exit('%d faults in the document; nothing written' % len(bad))
 # ---------- the ground
 H = struct.unpack('<%dh' % (G['n'] ** 2), base64.b64decode(G['h']))
@@ -84,7 +85,7 @@ for s in G['shells']:
         mid = o['p'][len(o['p']) // 2]; M.append(dict(model='petra_rock', x=mid[0], z=mid[1], rot=0, i=len(shells), pad=False)); shells.append(o); n = e
 for l in LM:
     S = l['scene']; per = [] if none(l['periods']) else l['periods']; pcs = []
-    if not per or 'not_shown' in S: continue
+    if not per or 'not_shown' in S or 'in' in S: continue
     img = S['imagined']; text = lambda f: '' if none(l[f]) else l[f][0]['text']
     pp = {} if none(l['position']) else l['position']; basis = {'sourced': 'the years come from the sources', 'inferred': 'the years are worked out from the sources', 'imagined': 'the years are imagined'}
     sure = ('Place: %s. ' % pp['precision'] if pp.get('precision') else 'Place: not found. ') + 'Imagined: ' + (' '.join(img) if img else 'nothing.')
@@ -113,9 +114,9 @@ for l in LM:
         for p in per:
             if p['state'] != 'ruin': city['walls'].append(clean(dict(pts=w_['pts'], h=1.6, t=.8, kind='low', doc=l['id'], **{'from': p['from'], 'to': p['to']})))
 city['horizon'] = [dict(az=a, width=w, h=h, seed=s, dist=4200, haze=.35) for a, w, h, s in ((0, 90, 260, 3), (80, 80, 520, 8), (170, 90, 420, 13), (262, 90, 300, 19))]
-shown = [l for l in LM if 'not_shown' not in l['scene']]
+shown = [l for l in LM if 'not_shown' not in l['scene'] and 'in' not in l['scene']]; outer = [l for l in LM if 'in' in l['scene']]
 city['known'] = ['Places, distances and the ground are real: 1 metre here is 1 metre in Petra', 'Heights of the ground come from the Copernicus height model, cliff lines and paths from OpenStreetMap', 'Every monument carries the id of its entry in petra/petra.json, where each number stands with its source and the exact sentence', '%d of the %d landmarks in that document stand in this scene' % (len(shown), len(LM))]
-city['guess'] = [l['name'] + ': ' + ' '.join(l['scene']['imagined']) for l in shown if l['scene']['imagined']] + [t for t in sc['imagined']] + ['Not in the scene: ' + l['name'] + ' (' + l['scene']['not_shown'] + ')' for l in LM if 'not_shown' in l['scene']]
+city['guess'] = [l['name'] + ': ' + ' '.join(l['scene']['imagined']) for l in shown if l['scene']['imagined']] + [t for t in sc['imagined']] + ['Not in the scene: ' + l['name'] + ' (' + l['scene']['not_shown'] + ')' for l in LM if 'not_shown' in l['scene']] + ['In a scene of its own: %s (choose %s)' % (l['name'], D['scenes'][l['scene']['in']]['name']) for l in outer]
 city['sources'] = [[s['title'], s['url']] for s in SRC.values()]
 city['land'] = dict(n=G['n'], g=G['g'], half=G['half'], cut=cut, siq=G['siq'], shells=shells, h=G['h'])
 json.dump(city, open(os.path.join(ROOT, 'site', 'cities', 'petra.json'), 'w'), ensure_ascii=False, separators=(',', ':'))
@@ -138,7 +139,7 @@ def card(l):
     add('Building began', stmt(l['start'])); add('Ended', stmt(l['end']))
     add('Periods', stmt(l['periods']) if none(l['periods']) else '<table><tr><th>From<th>To<th>State<th>What it was</tr>' + ''.join('<tr><td>%s<td>%s<td>%s<td>%s</tr>' % (yr(p['from']), yr(p['to']), p['state'], stmt(p)) for p in l['periods']) + '</table>')
     for f, t in (('before', 'Before it'), ('after', 'After it'), ('description', 'Description'), ('length', 'Length'), ('width', 'Width'), ('height', 'Height'), ('area', 'Area and amounts'), ('materials', 'Materials'), ('colours', 'Colours'), ('today', 'Left today')): add(t, stmt(l[f]))
-    s = l['scene']; add('In the 3D scene', 'Not shown: ' + E(s['not_shown']) if 'not_shown' in s else ''.join('<p><i class=imagined>imagined</i> %s</p>' % E(t) for t in s['imagined']) + ('<p>Shown together with <a href="#%s">%s</a>.</p>' % (s['shown_with'], s['shown_with']) if s.get('shown_with') else '') + ('<details><summary>%d pieces</summary><code>%s</code></details>' % (len(s['pieces']), E(json.dumps(s['pieces'], ensure_ascii=False))) if s['pieces'] else ''))
+    s = l['scene']; add('In the 3D scene', 'Not shown: ' + E(s['not_shown']) if 'not_shown' in s else ''.join('<p><i class=imagined>imagined</i> %s</p>' % E(t) for t in s['imagined']) + ('<p>Shown together with <a href="#%s">%s</a>.</p>' % (s['shown_with'], s['shown_with']) if s.get('shown_with') else '') + ('<details><summary>%d pieces</summary><code>%s</code></details>' % (len(s['pieces']), E(json.dumps(s['pieces'], ensure_ascii=False))) if s['pieces'] else '') + ('<p>Stands in the scene <b>%s</b>; x and z count from its origin, lat %s, lon %s.</p>' % (E(D['scenes'][s['in']]['name']), D['scenes'][s['in']]['origin']['lat'], D['scenes'][s['in']]['origin']['lon']) if 'in' in s else ''))
     return ''.join(r) + '</dl></section>'
 gr = D['groups']; full = sum(len(FIELDS) - len(l['missing']) for l in LM); tot = len(FIELDS) * len(LM)
 page = '<!doctype html><html lang=en><meta charset=utf-8><meta name=viewport content="width=device-width,initial-scale=1"><title>Petra: the document</title><style>:root{--b:#fbf6ef;--t:#33241c;--l:#a4492f;--m:#806c5e;--r:#e4d6c6}@media(prefers-color-scheme:dark){:root{--b:#1d1613;--t:#efe3d6;--l:#e8967a;--m:#ab9787;--r:#443530}}body{background:var(--b);color:var(--t);font:16px/1.55 Georgia,serif;margin:0 auto;max-width:60rem;padding:1.5rem}a{color:var(--l)}h1{font-size:2.2rem;margin:.2em 0}h2{margin-top:2.5rem;border-bottom:2px solid var(--l)}section{border-top:1px solid var(--r);padding:.6rem 0 1.4rem}h3{margin:.4rem 0 0;font-size:1.3rem}.k,small,span,.no{color:var(--m)}small{display:block;font-size:.82rem;overflow-wrap:anywhere}dl{display:grid;grid-template-columns:9rem minmax(0,1fr);gap:.35rem 1rem;margin:.6rem 0}dt{color:var(--m)}dd{margin:0;min-width:0}dd p{margin:0 0 .4rem}i{font:italic .8rem Georgia;border:1px solid var(--r);border-radius:3px;padding:0 .3rem}.imagined{border-color:var(--l);color:var(--l)}table{border-collapse:collapse;width:100%}td,th{text-align:left;vertical-align:top;padding:.25rem .6rem .25rem 0;border-top:1px solid var(--r)}code{font-size:.82rem;overflow-wrap:anywhere}@media(max-width:600px){dl{display:block}dt{margin-top:.6rem}}</style>'
@@ -149,4 +150,4 @@ page += '<h2>The list</h2>' + ''.join('<h3>%s (%d)</h3><p>%s</p>' % (E(t), sum(l
 page += ''.join('<h2>%s</h2>' % E(t) + ''.join(card(l) for l in LM if l['group'] == g) for g, t in gr.items())
 page += '<h2>Sources</h2><ul>' + ''.join('<li><code>%s</code> %s, %s, read %s</li>' % (k, src(k), E(s['kind']), s['read']) for k, s in SRC.items()) + '</ul></html>'
 open(os.path.join(P, 'PETRA.html'), 'w').write(page)
-print('%d landmarks, %d in the scene, %d of %d fields filled; %d models placed' % (len(LM), len(shown), full, tot, len(M)))
+print('%d landmarks, %d in the scene, %d in scenes of their own, %d of %d fields filled; %d models placed' % (len(LM), len(shown), len(outer), full, tot, len(M)))
