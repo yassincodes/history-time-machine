@@ -14,7 +14,7 @@ A journey through time from the first city to the last: a document with every la
 
 ## To change a fact
 
-1. Write it in `data/facts-<age>.txt`, under the landmark: `field: value in English ~ page key ~ a few exact words from the page`.
+1. Write it in `data/facts-<age>.txt`, under the landmark: `field: value in English ~ page key ~ a few exact words from the page`. If one sentence does not carry the whole value, add more pairs of `~ page key ~ words`, or cut the value down to what the sentence says.
 2. Run `python3 carthage/tools/build.py`. It takes the full sentence from the saved page and refuses words that are not there. It also refuses text that is not English, and a landmark whose line in `models.txt` does not agree with the 3D.
 3. Change the 3D in the scene script, and write in `data/models.txt` what is imagined.
 4. Run the scene script, then `build.py` again.

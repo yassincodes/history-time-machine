@@ -3,7 +3,7 @@
 "rule": "This document is the standard for the 3D and for any agent. A fact changes here first, with its source, and only then in the 3D.",
 "unknown": "A field with no fact was looked for and not found. Do not fill it from memory.",
 "conflict": "Several facts under one field are all kept. They may differ.",
-"fact": "field, value (English), quote (exact words of the source, in its own language), page, url. numbers: value (or from and to), unit. years: from and to, BC is negative; only to = before it, only from = after it. precision: exact = the source gives it plainly, approximate = the source says about or gives a range, inferred = the source itself calls it a guess.",
+"fact": "field, value (English), quote (exact words of the source, in its own language), page, url. also: more sentences, when the value stands on more than one. numbers: value (or from and to), unit. years: from and to, BC is negative; only to = before it, only from = after it. precision: exact = the source gives it plainly, approximate = the source says about or gives a range, inferred = the source itself calls it a guess or an estimate, or says it seems so.",
 "place": "lat, lon (WGS84); or near = id of the landmark the source puts it beside; or null = not known.",
 "model": "How the 3D shows it now. lat, lon, front = compass bearing the front faces in degrees, size in metres, periods = state in each span of years (from is included, to is not). These follow the facts where there are facts. All the rest is imagined, and imagined says what.",
 "drawn_as": "Drawn as part of the streets, houses, walls or water in site/cities/<scene>.json, not as one building.",
@@ -72,10 +72,11 @@
 },
 {
 "field": "desc",
-"value": "On the low ground by the coast, north of where the harbours were made later",
+"value": "On the low ground by the coast, it seems, north of where the harbours were made later",
 "url": "https://en.wikipedia.org/wiki/Carthage",
 "page": "en/Carthage",
-"quote": "The \"first urban nucleus\" dating to the seventh century, in area about 10 hectares (25 acres), was apparently located on low-lying lands along the coast (north of the later harbors)."
+"quote": "The \"first urban nucleus\" dating to the seventh century, in area about 10 hectares (25 acres), was apparently located on low-lying lands along the coast (north of the later harbors).",
+"precision": "inferred"
 },
 {
 "field": "before",
@@ -215,6 +216,13 @@
 "url": "https://en.wikipedia.org/wiki/Carthage",
 "page": "en/Carthage",
 "quote": "The city was set ablaze and razed to the ground, leaving only ruins and rubble.",
+"also": [
+{
+"url": "https://en.wikipedia.org/wiki/Siege_of_Carthage_(Third_Punic_War)",
+"page": "en/Siege of Carthage (Third Punic War)",
+"quote": "In early 146 BC the Romans launched their final assault, and over one week systematically destroyed the city and killed its inhabitants; only on the last day did they take prisoners – 50,000, who were sold into slavery."
+}
+],
 "years": [
 {
 "from": -146,
@@ -480,10 +488,17 @@
 },
 {
 "field": "ruin",
-"value": "The Romans undermined it and tore it down in 146 BC",
+"value": "The Romans undermined it methodically in the last assault of 146 BC",
 "url": "https://fr.wikipedia.org/w/index.php?title=Bataille_de_Carthage_(149_av._J.-C.)&oldid=239631900",
 "page": "fr/Bataille de Carthage (149 av. J.-C.)",
 "quote": "Quoi qu'il en soit, les Romains sapent méthodiquement la muraille et commencent l'investissement de la place.",
+"also": [
+{
+"url": "https://en.wikipedia.org/wiki/Siege_of_Carthage_(Third_Punic_War)",
+"page": "en/Siege of Carthage (Third Punic War)",
+"quote": "In early 146 BC the Romans launched their final assault, and over one week systematically destroyed the city and killed its inhabitants; only on the last day did they take prisoners – 50,000, who were sold into slavery."
+}
+],
 "years": [
 {
 "from": -146,
@@ -764,10 +779,10 @@
 },
 {
 "field": "desc",
-"value": "Another view (Tlatli): the street was at the edge of the city and led to the low ground between Byrsa and Juno",
+"value": "Another view (Tlatli): the street was at the edge of the city, from Dermech to the low ground between Byrsa and Juno",
 "url": "https://fr.wikipedia.org/w/index.php?title=Inscription_%C3%A9dilitaire_de_Carthage&oldid=238119465",
 "page": "fr/Inscription édilitaire de Carthage",
-"quote": "Tlatli n'est pas d'accord avec le fait que la rue allait jusqu'à Byrsa, ni avec son point de départ dans la zone des ports."
+"quote": "Selon lui, cette rue était périphérique et allait du quartier de Dermech vers la « dépression qui sépare la colline de Byrsa de celle de Junon » pour buter sur la place de la Porte Neuve."
 }
 ],
 "morenames": [
@@ -805,7 +820,14 @@
 "value": "4,000 Romans took it in a night attack and then withdrew",
 "url": "https://en.wikipedia.org/wiki/Siege_of_Carthage_(Third_Punic_War)",
 "page": "en/Siege of Carthage (Third Punic War)",
-"quote": "A gate was seized and 4,000 Romans pushed into the city."
+"quote": "A gate was seized and 4,000 Romans pushed into the city.",
+"also": [
+{
+"url": "https://en.wikipedia.org/wiki/Siege_of_Carthage_(Third_Punic_War)",
+"page": "en/Siege of Carthage (Third Punic War)",
+"quote": "However, Scipio decided that his position would be indefensible once the Carthaginians reorganised themselves in daylight, and so withdrew."
+}
+]
 }
 ],
 "model": [],
@@ -834,7 +856,14 @@
 "value": "A small gate through which 3,500 men entered early in 147 BC and were driven out",
 "url": "https://en.wikipedia.org/wiki/Siege_of_Carthage_(Third_Punic_War)",
 "page": "en/Siege of Carthage (Third Punic War)",
-"quote": "Meanwhile, early in 147 BC Mancinius seized an unexpected opportunity to capture a sally port and forced 3,500 men into the city, 3,000 of whom were lightly armed and armoured sailors."
+"quote": "Meanwhile, early in 147 BC Mancinius seized an unexpected opportunity to capture a sally port and forced 3,500 men into the city, 3,000 of whom were lightly armed and armoured sailors.",
+"also": [
+{
+"url": "https://en.wikipedia.org/wiki/Siege_of_Carthage_(Third_Punic_War)",
+"page": "en/Siege of Carthage (Third Punic War)",
+"quote": "He sailed overnight for Carthage and arrived just in time to evacuate Mancinius's hard-pressed force as it was expelled by a Carthaginian counterattack."
+}
+]
 }
 ],
 "model": [],
@@ -894,10 +923,22 @@
 },
 {
 "field": "desc",
-"value": "A round basin with an island in the middle, with quays and ship sheds all around",
+"value": "A round basin with an island in the middle, with large quays and ship sheds along them",
 "url": "https://fr.wikipedia.org/w/index.php?title=Ports_puniques_de_Carthage&oldid=241678143",
 "page": "fr/Ports puniques de Carthage",
-"quote": "L'île et le port étaient bordés de grands quais."
+"quote": "L'île et le port étaient bordés de grands quais.",
+"also": [
+{
+"url": "https://fr.wikipedia.org/w/index.php?title=Ports_puniques_de_Carthage&oldid=241678143",
+"page": "fr/Ports puniques de Carthage",
+"quote": "Au milieu du port intérieur était une île."
+},
+{
+"url": "https://fr.wikipedia.org/w/index.php?title=Ports_puniques_de_Carthage&oldid=241678143",
+"page": "fr/Ports puniques de Carthage",
+"quote": "Tout le long de ces quais, il y avait des loges, faites pour contenir 220 vaisseaux, et, au-dessus des loges, des magasins pour les agrès."
+}
+]
 },
 {
 "field": "desc",
@@ -937,7 +978,7 @@
 },
 {
 "field": "ruin",
-"value": "Burnt and captured in 146 BC",
+"value": "Captured in the last assault of 146 BC (the docks that burnt were those of the trading harbour)",
 "url": "https://fr.wikipedia.org/w/index.php?title=Ports_puniques_de_Carthage&oldid=241678143",
 "page": "fr/Ports puniques de Carthage",
 "quote": "Or l'assaut final de Scipion Émilien partit du quartier des ports en 146 av. J.-C. : il s'empara du port militaire, à une encablure de l'agora, incendiant les docks du quai oriental du port de commerce à la veille de l'assaut final contre la colline de Byrsa,.",
@@ -1102,7 +1143,7 @@
 "facts": [
 {
 "field": "desc",
-"value": "30 ship sheds on the island with an open yard in the middle",
+"value": "An open yard in the middle of the island, with a tower beside it",
 "url": "https://fr.wikipedia.org/w/index.php?title=Ports_puniques_de_Carthage&oldid=241678143",
 "page": "fr/Ports puniques de Carthage",
 "quote": "Enfin, au milieu de l'îlot circulaire, se situait un espace à ciel ouvert sur le côté duquel se situait une tour, vraisemblablement la tour du navarque mentionnée par Appien."
@@ -1126,14 +1167,28 @@
 "value": "A Roman square with columns from the time of Commodus, the year 186",
 "url": "https://fr.wikipedia.org/w/index.php?title=Ports_puniques_de_Carthage&oldid=241678143",
 "page": "fr/Ports puniques de Carthage",
-"quote": "Cet aménagement est daté du règne de Commode, lors de la constitution de la flotte dite classis commodiana en 186, confirmant le rôle du port dans la vie de la cité."
+"quote": "Cet aménagement est daté du règne de Commode, lors de la constitution de la flotte dite classis commodiana en 186, confirmant le rôle du port dans la vie de la cité.",
+"also": [
+{
+"url": "https://fr.wikipedia.org/w/index.php?title=Ports_puniques_de_Carthage&oldid=241678143",
+"page": "fr/Ports puniques de Carthage",
+"quote": "Le site de l'îlot de l'amirauté est occupé à l'époque romaine par une place publique cernée par une colonnade."
+}
+]
 },
 {
 "field": "today",
 "value": "One ship shed can be seen, and a small museum",
 "url": "https://fr.wikipedia.org/w/index.php?title=Site_arch%C3%A9ologique_de_Carthage&oldid=241377862",
 "page": "fr/Site archéologique de Carthage",
-"quote": "Les deux lagunes actuelles, le long du rivage, dénommées l'une « port marchand » et l'autre « port militaire » — avec l'îlot dit « de l'amirauté » en son centre, où a été mise en valeur une cale de radoub —, ne sont peut-être pas le lieu essentiel qu'on a voulu y voir à la suite des affirmations de Chateaubriand au début du XIXe siècle et de l'interprétation abusive d'un texte d'Appien."
+"quote": "Les deux lagunes actuelles, le long du rivage, dénommées l'une « port marchand » et l'autre « port militaire » — avec l'îlot dit « de l'amirauté » en son centre, où a été mise en valeur une cale de radoub —, ne sont peut-être pas le lieu essentiel qu'on a voulu y voir à la suite des affirmations de Chateaubriand au début du XIXe siècle et de l'interprétation abusive d'un texte d'Appien.",
+"also": [
+{
+"url": "https://fr.wikipedia.org/w/index.php?title=Ports_puniques_de_Carthage&oldid=241678143",
+"page": "fr/Ports puniques de Carthage",
+"quote": "La tradition littéraire a pu être vérifiée par l'archéologie, les spécialistes ayant réalisé des maquettes reconstituant le site aux diverses époques de l'histoire, maquettes situées dans le petit musée de l'îlot de l'amirauté."
+}
+]
 },
 {
 "field": "width",
@@ -1256,10 +1311,11 @@
 },
 {
 "field": "desc",
-"value": "A tower beside the open yard in the middle of the island",
+"value": "A tower beside the open yard in the middle of the island, most likely that of the admiral",
 "url": "https://fr.wikipedia.org/w/index.php?title=Ports_puniques_de_Carthage&oldid=241678143",
 "page": "fr/Ports puniques de Carthage",
-"quote": "Enfin, au milieu de l'îlot circulaire, se situait un espace à ciel ouvert sur le côté duquel se situait une tour, vraisemblablement la tour du navarque mentionnée par Appien."
+"quote": "Enfin, au milieu de l'îlot circulaire, se situait un espace à ciel ouvert sur le côté duquel se situait une tour, vraisemblablement la tour du navarque mentionnée par Appien.",
+"precision": "inferred"
 },
 {
 "field": "today",
@@ -1473,10 +1529,17 @@
 },
 {
 "field": "desc",
-"value": "Rectangular, with quays and stores around it, joined to the military harbour by a channel",
+"value": "Rectangular, with quays and stores around it, joined to the round one by a narrow strip of water",
 "url": "https://fr.wikipedia.org/w/index.php?title=Ports_puniques_de_Carthage&oldid=241678143",
 "page": "fr/Ports puniques de Carthage",
-"quote": "Les fouilles ont également révélé des installations portuaires comme des quais et des hangars qui se situaient autour du port de commerce."
+"quote": "Les fouilles ont également révélé des installations portuaires comme des quais et des hangars qui se situaient autour du port de commerce.",
+"also": [
+{
+"url": "https://fr.wikipedia.org/w/index.php?title=Ports_puniques_de_Carthage&oldid=241678143",
+"page": "fr/Ports puniques de Carthage",
+"quote": "Par la seule observation des lieux, les deux lagunes actuelles — l'une circulaire et l'autre rectangulaire —, reliées toutes deux par un mince cordon et identifiées par Chateaubriand comme les ports de Carthage dès le début du XIXe siècle, ne pouvaient pas dans l'esprit des historiens de l'époque être les ports ayant abrité la flotte de la « meilleure ennemie » de Rome."
+}
+]
 },
 {
 "field": "ruin",
@@ -1484,6 +1547,13 @@
 "url": "https://fr.wikipedia.org/w/index.php?title=Bataille_de_Carthage_(149_av._J.-C.)&oldid=239631900",
 "page": "fr/Bataille de Carthage (149 av. J.-C.)",
 "quote": "Pour tenter de ralentir leur avance, Hasdrubal fait incendier le port de commerce.",
+"also": [
+{
+"url": "https://en.wikipedia.org/wiki/Siege_of_Carthage_(Third_Punic_War)",
+"page": "en/Siege of Carthage (Third Punic War)",
+"quote": "Scipio's position as the Roman commander in Africa was extended for a year in 146 BC, and in the spring he launched the final assault."
+}
+],
 "years": [
 {
 "from": -146,
@@ -1735,10 +1805,11 @@
 },
 {
 "field": "desc",
-"value": "A channel that opened on the bay of Le Kram",
+"value": "A channel that most likely opened on the bay of Le Kram",
 "url": "https://fr.wikipedia.org/w/index.php?title=Ports_puniques_de_Carthage&oldid=241678143",
 "page": "fr/Ports puniques de Carthage",
-"quote": "Un canal reliait le port de commerce à la mer et devait déboucher dans l'actuelle baie du Kram, et dont il n'existe plus aucune trace."
+"quote": "Un canal reliait le port de commerce à la mer et devait déboucher dans l'actuelle baie du Kram, et dont il n'existe plus aucune trace.",
+"precision": "inferred"
 },
 {
 "field": "today",
@@ -1782,17 +1853,19 @@
 "facts": [
 {
 "field": "desc",
-"value": "A made quay in front of the harbour for turning, unloading and storing, and for shelter from the wind",
+"value": "Most likely a made quay in front of the harbour for turning, unloading and storing, which sheltered the entrance from the wind",
 "url": "https://fr.wikipedia.org/w/index.php?title=Ports_puniques_de_Carthage&oldid=241678143",
 "page": "fr/Ports puniques de Carthage",
-"quote": "En lien avec le texte d'Appien, on peut sans doute reconnaître dans ce terre-plein l'espace de manœuvre, de déchargement et de stockage qui protégeait l'entrée de la passe des vents dominants."
+"quote": "En lien avec le texte d'Appien, on peut sans doute reconnaître dans ce terre-plein l'espace de manœuvre, de déchargement et de stockage qui protégeait l'entrée de la passe des vents dominants.",
+"precision": "inferred"
 },
 {
 "field": "desc",
 "value": "It may be where the Romans landed and began the last attack",
 "url": "https://fr.wikipedia.org/w/index.php?title=Ports_puniques_de_Carthage&oldid=241678143",
 "page": "fr/Ports puniques de Carthage",
-"quote": "C'est peut-être sur ces lieux qu'ont pris pied les soldats romains lors de la troisième guerre punique, tête de pont à partir de laquelle partit l'assaut final sur la ville."
+"quote": "C'est peut-être sur ces lieux qu'ont pris pied les soldats romains lors de la troisième guerre punique, tête de pont à partir de laquelle partit l'assaut final sur la ville.",
+"precision": "inferred"
 }
 ],
 "model": [],
@@ -1893,6 +1966,13 @@
 "url": "https://en.wikipedia.org/wiki/Siege_of_Carthage_(Third_Punic_War)",
 "page": "en/Siege of Carthage (Third Punic War)",
 "quote": "As work on this progressed, the Carthaginians responded by cutting a new channel from their harbour to the sea.",
+"also": [
+{
+"url": "https://en.wikipedia.org/wiki/Siege_of_Carthage_(Third_Punic_War)",
+"page": "en/Siege of Carthage (Third Punic War)",
+"quote": "At the annual election of Roman magistrates in early 147 BC, the public support for Scipio was so great that the usual age restrictions were lifted to allow him to be appointed commander in Africa."
+}
+],
 "years": [
 {
 "from": -147,
@@ -2011,7 +2091,7 @@
 "facts": [
 {
 "field": "desc",
-"value": "Between the harbours and the hill of Byrsa: market, squares, temples and buildings of government",
+"value": "Between the harbours and the hill of Byrsa: the central market of the city",
 "url": "https://en.wikipedia.org/wiki/Carthage",
 "page": "en/Carthage",
 "quote": "Between the sea-filled cothon for shipping and the Byrsa heights lay the agora [Greek: \"market\"], the city-state's central marketplace for business and commerce."
@@ -2036,6 +2116,7 @@
 "url": "https://journals.openedition.org/encyclopedieberbere/2070",
 "page": "web/Encyclopédie berbère, Carthage",
 "quote": "Rakob est en train de découvrir le forum bas, bordé au Nord par le decumanus maximus, avec un axe passant à environ 400 m au Sud du groma, et à 200 m environ du rivage ; il recouvre un très grand temple punique et sans doute la place publique de la première Carthage.",
+"precision": "inferred",
 "numbers": [
 {
 "value": 400,
@@ -2045,8 +2126,7 @@
 "value": 200,
 "unit": "m"
 }
-],
-"precision": "inferred"
+]
 }
 ],
 "model": [
@@ -2177,10 +2257,11 @@
 },
 {
 "field": "desc",
-"value": "Another view of its place: the hill of the Odeon, because a large inscription to Aesculapius was found there",
+"value": "Another view of its place: it may have been on the hill of the Odeon, because a large inscription to Aesculapius was found there",
 "url": "https://fr.wikipedia.org/w/index.php?title=Colline_de_l'od%C3%A9on_et_parc_des_villas_romaines_de_Carthage&oldid=238119562",
 "page": "fr/Colline de l'odéon et parc des villas romaines de Carthage",
-"quote": "Une inscription monumentale à Esculape a également été retrouvée à proximité, ce qui laisse penser à une localisation sur ce site du temple punique d'Eshmoun."
+"quote": "Une inscription monumentale à Esculape a également été retrouvée à proximité, ce qui laisse penser à une localisation sur ce site du temple punique d'Eshmoun.",
+"precision": "inferred"
 },
 {
 "field": "ruin",
@@ -2188,6 +2269,13 @@
 "url": "https://en.wikipedia.org/wiki/Siege_of_Carthage_(Third_Punic_War)",
 "page": "en/Siege of Carthage (Third Punic War)",
 "quote": "The last holdouts, including 900 Roman deserters in Carthaginian service, fought on from the Temple of Eshmoun and burnt it down around themselves when all hope was gone.",
+"also": [
+{
+"url": "https://en.wikipedia.org/wiki/Siege_of_Carthage_(Third_Punic_War)",
+"page": "en/Siege of Carthage (Third Punic War)",
+"quote": "In early 146 BC the Romans launched their final assault, and over one week systematically destroyed the city and killed its inhabitants; only on the last day did they take prisoners – 50,000, who were sold into slavery."
+}
+],
 "years": [
 {
 "from": -146,
@@ -2198,10 +2286,17 @@
 },
 {
 "field": "after",
-"value": "Roman buildings, and later the church of Saint Louis",
+"value": "New buildings, destroyed in the 5th century; the cathedral of Saint Louis stands there now",
 "url": "https://fr.wikipedia.org/w/index.php?title=Temple_d'Eshmoun_(Carthage)&oldid=240267952",
 "page": "fr/Temple d'Eshmoun (Carthage)",
-"quote": "De nouveaux édifices sont ensuite construits à cet emplacement, mais sont eux-mêmes détruits au Ve siècle."
+"quote": "De nouveaux édifices sont ensuite construits à cet emplacement, mais sont eux-mêmes détruits au Ve siècle.",
+"also": [
+{
+"url": "https://fr.wikipedia.org/w/index.php?title=Temple_d'Eshmoun_(Carthage)&oldid=240267952",
+"page": "fr/Temple d'Eshmoun (Carthage)",
+"quote": "La cathédrale Saint-Louis de Carthage se dresse désormais à cet endroit."
+}
+]
 },
 {
 "field": "today",
@@ -2344,6 +2439,13 @@
 "url": "https://en.wikipedia.org/wiki/Siege_of_Carthage_(Third_Punic_War)",
 "page": "en/Siege of Carthage (Third Punic War)",
 "quote": "The next morning Scipio led 4,000 men to link up with the group at the military harbour; this group was delayed when they diverted to strip the gold from the Temple of Apollo.",
+"also": [
+{
+"url": "https://en.wikipedia.org/wiki/Siege_of_Carthage_(Third_Punic_War)",
+"page": "en/Siege of Carthage (Third Punic War)",
+"quote": "Scipio's position as the Roman commander in Africa was extended for a year in 146 BC, and in the spring he launched the final assault."
+}
+],
 "years": [
 {
 "from": -146,
@@ -2401,7 +2503,8 @@
 "value": "Probably on the slope of the \"lesser Byrsa\" east of the hill, going down to the sea",
 "url": "https://en.wikipedia.org/wiki/Carthage",
 "page": "en/Carthage",
-"quote": "A temple of Tanit (the city's queen goddess) was likely situated on the slope of the 'lesser Byrsa' immediately to the east, which runs down toward the sea."
+"quote": "A temple of Tanit (the city's queen goddess) was likely situated on the slope of the 'lesser Byrsa' immediately to the east, which runs down toward the sea.",
+"precision": "inferred"
 },
 {
 "field": "after",
@@ -2460,20 +2563,28 @@
 "url": "https://en.wikipedia.org/wiki/Necropolis_of_the_Rabs",
 "page": "en/Necropolis of the Rabs",
 "quote": "The presence of Punic-era terracotta figurines dedicated to Demeter has led to speculation about a Temple of Demeter existing there in the early 4th century BC, possibly built to address the destruction of a similar temple during the Sicilian Wars.",
+"precision": "inferred",
 "years": [
 {
 "from": -400,
 "to": -367
 }
-],
-"precision": "inferred"
+]
 },
 {
 "field": "desc",
-"value": "It may have been by the cemetery of the priests; Gsell rejected the view",
+"value": "It may have been in the cemetery of the Rabs; Gsell rejected the view",
 "url": "https://en.wikipedia.org/wiki/Necropolis_of_the_Rabs",
 "page": "en/Necropolis of the Rabs",
-"quote": "While Stéphane Gsell rejected this idea, findings such as a stuccoed capital (noted by Charles Saumagne [fr]) and another architectural element (discovered by a soldier and housed in the Bardo Museum since 1926) have led Gilbert Charles-Picard, Alexandre Lézine, and Naïdé Ferchiou to support the temple hypothesis."
+"quote": "While Stéphane Gsell rejected this idea, findings such as a stuccoed capital (noted by Charles Saumagne [fr]) and another architectural element (discovered by a soldier and housed in the Bardo Museum since 1926) have led Gilbert Charles-Picard, Alexandre Lézine, and Naïdé Ferchiou to support the temple hypothesis.",
+"also": [
+{
+"url": "https://en.wikipedia.org/wiki/Necropolis_of_the_Rabs",
+"page": "en/Necropolis of the Rabs",
+"quote": "The presence of Punic-era terracotta figurines dedicated to Demeter has led to speculation about a Temple of Demeter existing there in the early 4th century BC, possibly built to address the destruction of a similar temple during the Sicilian Wars."
+}
+],
+"precision": "inferred"
 }
 ],
 "model": [],
@@ -2499,7 +2610,7 @@
 "facts": [
 {
 "field": "desc",
-"value": "A small temple uncovered by Dr Carton after the First World War, with a mask of Baal Hammon and statues of Demeter in it",
+"value": "A chapel uncovered by Dr Carton soon after the First World War, with a clay perfume burner shaped like the head of Baal Hammon and figures of Demeter in it",
 "url": "https://fr.wikipedia.org/w/index.php?title=Mus%C3%A9e_national_de_Carthage&oldid=241342630",
 "page": "fr/Musée national de Carthage",
 "quote": "Le brûle-parfum de terre cuite, en forme de tête de Ba'al Hammon, fut découvert dans une chapelle du quartier de Salammbô mise au jour par le docteur Louis Carton peu après la Première Guerre mondiale en même temps que divers autres éléments cultuels, dont des représentations de Déméter."
@@ -2588,6 +2699,13 @@
 "url": "https://fr.wikipedia.org/w/index.php?title=Tophet_de_Carthage&oldid=238122401",
 "page": "fr/Tophet de Carthage",
 "quote": "En guise de bilan des fouilles a été prouvée une utilisation continue du site sur six siècles, avec une surface estimée à 6000 m², 20000 urnes ayant été découvertes sur diverses strates : Dès que l'aire sacrée était totalement occupée, elle était recouverte de terre et les dépositions recommençaient au niveau supérieur.",
+"also": [
+{
+"url": "https://fr.wikipedia.org/w/index.php?title=Tophet_de_Carthage&oldid=238122401",
+"page": "fr/Tophet de Carthage",
+"quote": "La dernière période d'usage du site, Tanit III (IIIe siècle av. J.-C.-146 av. J.-C.), présente des stèles de calcaire (IIe siècle av. J.-C.) fines avec acrotères, riches parfois en décorations sculptées selon des motifs divers."
+}
+],
 "years": [
 {
 "from": -146,
@@ -2912,10 +3030,17 @@
 },
 {
 "field": "today",
-"value": "Feet of walls, pieces of columns and a small museum",
+"value": "Pieces of columns and of the top of the sea wall, and a small museum",
 "url": "https://fr.wikipedia.org/w/index.php?title=Site_arch%C3%A9ologique_de_Carthage&oldid=241377862",
 "page": "fr/Site archéologique de Carthage",
-"quote": "Néanmoins, les fragments de colonnes puniques ainsi que plusieurs éléments supérieurs de la muraille du front de mer sont des témoignages émouvants quoique ténus."
+"quote": "Néanmoins, les fragments de colonnes puniques ainsi que plusieurs éléments supérieurs de la muraille du front de mer sont des témoignages émouvants quoique ténus.",
+"also": [
+{
+"url": "https://fr.wikipedia.org/w/index.php?title=Site_arch%C3%A9ologique_de_Carthage&oldid=241377862",
+"page": "fr/Site archéologique de Carthage",
+"quote": "Dans un petit antiquarium sont exposées des restitutions du site à diverses époques de la ville punique ainsi qu'une maquette d'un puits d'extraction de blocs de pierre qui se trouve à El Haouaria."
+}
+]
 }
 ],
 "wikidata": "Q962131",
@@ -3124,7 +3249,14 @@
 "value": "An old cemetery and metal workshops",
 "url": "https://fr.wikipedia.org/w/index.php?title=Byrsa&oldid=239072680",
 "page": "fr/Byrsa",
-"quote": "Des ateliers métallurgiques du IIIe siècle av. J.-C. ont pu y être reconnus."
+"quote": "Des ateliers métallurgiques du IIIe siècle av. J.-C. ont pu y être reconnus.",
+"also": [
+{
+"url": "https://fr.wikipedia.org/w/index.php?title=Byrsa&oldid=239072680",
+"page": "fr/Byrsa",
+"quote": "Toute la ville archaïque s'est développée entre la mer et la colline alors que le sud de la colline a vu apparaître une nécropole à l'époque archaïque."
+}
+]
 },
 {
 "field": "ruin",
@@ -3132,6 +3264,13 @@
 "url": "https://fr.wikipedia.org/w/index.php?title=Byrsa&oldid=239072680",
 "page": "fr/Byrsa",
 "quote": "La troisième guerre punique aboutit à la chute de la cité punique.",
+"also": [
+{
+"url": "https://en.wikipedia.org/wiki/Siege_of_Carthage_(Third_Punic_War)",
+"page": "en/Siege of Carthage (Third Punic War)",
+"quote": "In early 146 BC the Romans launched their final assault, and over one week systematically destroyed the city and killed its inhabitants; only on the last day did they take prisoners – 50,000, who were sold into slavery."
+}
+],
 "years": [
 {
 "from": -146,
@@ -3608,7 +3747,14 @@
 "value": "Three wide streets from the square to the foot of Byrsa, with six-storey buildings on both sides according to Appian",
 "url": "https://fr.wikipedia.org/w/index.php?title=Bataille_de_Carthage_(149_av._J.-C.)&oldid=239631900",
 "page": "fr/Bataille de Carthage (149 av. J.-C.)",
-"quote": "Trois larges avenues, bordées d'immeubles de six étages, s'ouvrent devant eux."
+"quote": "Trois larges avenues, bordées d'immeubles de six étages, s'ouvrent devant eux.",
+"also": [
+{
+"url": "https://fr.wikipedia.org/w/index.php?title=Bataille_de_Carthage_(149_av._J.-C.)&oldid=239631900",
+"page": "fr/Bataille de Carthage (149 av. J.-C.)",
+"quote": "Les Romains doivent progresser de l'agora jusqu'au pied de la colline de Byrsa."
+}
+]
 }
 ],
 "model": [
@@ -3946,10 +4092,11 @@
 "facts": [
 {
 "field": "desc",
-"value": "A workshop for treating wool, west and south at the edge of the city",
+"value": "A workshop for treating wool, it seems west and south at the edge of the city",
 "url": "https://en.wikipedia.org/wiki/Carthage",
 "page": "en/Carthage",
-"quote": "A fuller's shop for preparing woolen cloth (shrink and thicken) was evidently situated further to the west and south, then by the edge of the city."
+"quote": "A fuller's shop for preparing woolen cloth (shrink and thicken) was evidently situated further to the west and south, then by the edge of the city.",
+"precision": "inferred"
 }
 ],
 "model": [
@@ -4065,7 +4212,14 @@
 "value": "The only known spring on the site of Carthage; the Roman building followed a Punic one",
 "url": "https://en.wikipedia.org/wiki/Fountain_with_a_thousand_amphorae",
 "page": "en/Fountain with a thousand amphorae",
-"quote": "The Roman construction succeeds a Punic installation according to the discoverer of the site."
+"quote": "The Roman construction succeeds a Punic installation according to the discoverer of the site.",
+"also": [
+{
+"url": "https://en.wikipedia.org/wiki/Fountain_with_a_thousand_amphorae",
+"page": "en/Fountain with a thousand amphorae",
+"quote": "Indeed, it is there that outcrops the only known spring in the site of Carthage."
+}
+]
 },
 {
 "field": "after",
@@ -4809,7 +4963,8 @@
 "value": "Pieces of architecture were found there; it may have had large tombs above ground",
 "url": "https://en.wikipedia.org/wiki/Necropolis_of_the_Rabs",
 "page": "en/Necropolis of the Rabs",
-"quote": "It is possible that monumental structures, such as mausoleums similar to those at Dougga, Sabratha, or Medracen, once existed, as architectural fragments have been uncovered at nearby sites like Ard el-Khéraïb and Byrsa."
+"quote": "It is possible that monumental structures, such as mausoleums similar to those at Dougga, Sabratha, or Medracen, once existed, as architectural fragments have been uncovered at nearby sites like Ard el-Khéraïb and Byrsa.",
+"precision": "inferred"
 }
 ],
 "model": [
@@ -4939,6 +5094,13 @@
 "url": "https://fr.wikipedia.org/w/index.php?title=Bataille_de_Carthage_(149_av._J.-C.)&oldid=239631900",
 "page": "fr/Bataille de Carthage (149 av. J.-C.)",
 "quote": "En vingt jours et vingt nuits, il fait construire des fortifications qui barrent le passage situé entre le lac de Tunis et la Sebkha de l'Ariana.",
+"also": [
+{
+"url": "https://en.wikipedia.org/wiki/Siege_of_Carthage_(Third_Punic_War)",
+"page": "en/Siege of Carthage (Third Punic War)",
+"quote": "At the annual election of Roman magistrates in early 147 BC, the public support for Scipio was so great that the usual age restrictions were lifted to allow him to be appointed commander in Africa."
+}
+],
 "years": [
 {
 "from": -147,
@@ -5020,7 +5182,7 @@
 "quote": "Frustrated at the amount of food being shipped into the city, Scipio started to build an immense mole to cut off access to the harbour."
 },
 "done": true,
-"imagined": "The line and the width are imagined.",
+"imagined": "The line, the width and the material are imagined.",
 "facts": [
 {
 "field": "start",
@@ -5028,6 +5190,13 @@
 "url": "https://en.wikipedia.org/wiki/Siege_of_Carthage_(Third_Punic_War)",
 "page": "en/Siege of Carthage (Third Punic War)",
 "quote": "Frustrated at the amount of food being shipped into the city, Scipio started to build an immense mole to cut off access to the harbour.",
+"also": [
+{
+"url": "https://en.wikipedia.org/wiki/Siege_of_Carthage_(Third_Punic_War)",
+"page": "en/Siege of Carthage (Third Punic War)",
+"quote": "At the annual election of Roman magistrates in early 147 BC, the public support for Scipio was so great that the usual age restrictions were lifted to allow him to be appointed commander in Africa."
+}
+],
 "years": [
 {
 "from": -147,
@@ -5158,6 +5327,13 @@
 "url": "https://fr.wikipedia.org/w/index.php?title=Bataille_de_Carthage_(149_av._J.-C.)&oldid=239631900",
 "page": "fr/Bataille de Carthage (149 av. J.-C.)",
 "quote": "Les consuls, qui comprennent que les opérations vont se prolonger, établissent chacun leur camp.",
+"also": [
+{
+"url": "https://en.wikipedia.org/wiki/Siege_of_Carthage_(Third_Punic_War)",
+"page": "en/Siege of Carthage (Third Punic War)",
+"quote": "A large Roman army landed at Utica in 149 BC under both consuls for the year, Manius Manilius commanding the army and Lucius Censorius the fleet."
+}
+],
 "years": [
 {
 "from": -149,
@@ -5168,10 +5344,11 @@
 },
 {
 "field": "desc",
-"value": "One camp on the isthmus and one on the sand spit by Khaireddine",
+"value": "One camp on the isthmus and one most likely on the sand spit by Khaireddine",
 "url": "https://fr.wikipedia.org/w/index.php?title=Bataille_de_Carthage_(149_av._J.-C.)&oldid=239631900",
 "page": "fr/Bataille de Carthage (149 av. J.-C.)",
-"quote": "Manilius place ses quartiers sur l'isthme qui sépare Carthage de Tunis, Censorius sans doute près de l'ancien aéroport de Khérédine, puis près de la plage du même nom, sur le cordon littoral."
+"quote": "Manilius place ses quartiers sur l'isthme qui sépare Carthage de Tunis, Censorius sans doute près de l'ancien aéroport de Khérédine, puis près de la plage du même nom, sur le cordon littoral.",
+"precision": "inferred"
 }
 ],
 "model": [],
@@ -5412,10 +5589,11 @@
 },
 {
 "field": "count",
-"value": "The block was 120 × 480 Roman feet, with 16 plots of 60 × 60",
+"value": "The block was 480 Roman feet long and must have been divided into 16 equal plots",
 "url": "https://www.persee.fr/doc/crai_0065-0536_2006_num_150_1_86969",
 "page": "web/Broise 2006, insula de la Maison de la rotonde",
-"quote": "Les insulae ayant une longueur de 480 pieds, chacune d’entre elles devait donc être divisée en 16 lots d’égales dimensions."
+"quote": "Les insulae ayant une longueur de 480 pieds, chacune d’entre elles devait donc être divisée en 16 lots d’égales dimensions.",
+"precision": "inferred"
 }
 ],
 "model": [],
@@ -5960,7 +6138,14 @@
 "value": "On the east side of the forum; the proconsul judged people there in the name of the emperor",
 "url": "https://fr.wikipedia.org/w/index.php?title=Byrsa&oldid=239072680",
 "page": "fr/Byrsa",
-"quote": "Le proconsul y rendait la justice au nom de l'empereur."
+"quote": "Le proconsul y rendait la justice au nom de l'empereur.",
+"also": [
+{
+"url": "https://fr.wikipedia.org/w/index.php?title=Byrsa&oldid=239072680",
+"page": "fr/Byrsa",
+"quote": "Le forum, situé dans l'axe du decumanus, était bordé de portiques sur ses côtés nord et sud et d'une basilique sur son côté est."
+}
+]
 },
 {
 "field": "desc",
@@ -6065,7 +6250,8 @@
 "value": "In the museum's model: behind the Capitol, and \"perhaps\" a library",
 "url": "https://fr.wikipedia.org/w/index.php?title=Byrsa&oldid=239072680",
 "page": "fr/Byrsa",
-"quote": "Maquette du forum à la fin du IIe siècle : Capitole, portiques et temple occidental ; la bâtisse derrière le Capitole était peut-être une bibliothèque."
+"quote": "Maquette du forum à la fin du IIe siècle : Capitole, portiques et temple occidental ; la bâtisse derrière le Capitole était peut-être une bibliothèque.",
+"precision": "inferred"
 }
 ],
 "model": [
@@ -6397,7 +6583,8 @@
 "value": "Remains of a basilica-shaped hall and a hall with three apses south of the cathedral, \"supposed\" to be part of it",
 "url": "https://fr.wikipedia.org/w/index.php?title=Byrsa&oldid=239072680",
 "page": "fr/Byrsa",
-"quote": "Il a été supposé que ces vestiges minimes appartenaient au palais proconsulaire."
+"quote": "Il a été supposé que ces vestiges minimes appartenaient au palais proconsulaire.",
+"precision": "inferred"
 },
 {
 "field": "today",
@@ -6751,7 +6938,19 @@
 "value": "Reliefs on the four sides: sacrifice of a bull, the flight of Aeneas, Roma, and Apollo",
 "url": "https://en.wikipedia.org/wiki/Altar_of_the_Gens_Augusta",
 "page": "en/Altar of the Gens Augusta",
-"quote": "On the first side there are five human figures and a bull which is to be prepared for a taurobolium (ritual sacrifice)."
+"quote": "On the first side there are five human figures and a bull which is to be prepared for a taurobolium (ritual sacrifice).",
+"also": [
+{
+"url": "https://en.wikipedia.org/wiki/Altar_of_the_Gens_Augusta",
+"page": "en/Altar of the Gens Augusta",
+"quote": "The second side shows the flight of Aeneas."
+},
+{
+"url": "https://en.wikipedia.org/wiki/Altar_of_the_Gens_Augusta",
+"page": "en/Altar of the Gens Augusta",
+"quote": "The two remaining sides show Rome personified in the form of an Amazon and Apollo with a cithara, a god closely connected with Augustus."
+}
+]
 },
 {
 "field": "change",
@@ -6979,7 +7178,14 @@
 "value": "Poor people lived in it; today it serves the international festival",
 "url": "https://fr.wikipedia.org/w/index.php?title=Site_arch%C3%A9ologique_de_Carthage&oldid=241377862",
 "page": "fr/Site archéologique de Carthage",
-"quote": "Les fouilles ont révélé une destruction précoce par les Vandales, suivie d'une occupation du site par une population indigente."
+"quote": "Les fouilles ont révélé une destruction précoce par les Vandales, suivie d'une occupation du site par une population indigente.",
+"also": [
+{
+"url": "https://fr.wikipedia.org/w/index.php?title=Colline_de_l'od%C3%A9on_et_parc_des_villas_romaines_de_Carthage&oldid=238119562",
+"page": "fr/Colline de l'odéon et parc des villas romaines de Carthage",
+"quote": "Plus récemment, le théâtre est restauré en 1967 pour pouvoir accueillir le Festival international de Carthage."
+}
+]
 },
 {
 "field": "desc",
@@ -7029,6 +7235,13 @@
 "url": "https://www.persee.fr/doc/crai_0065-0536_1904_num_48_4_19850",
 "page": "web/Gauckler 1904, théâtre",
 "quote": "Gauckler, directeur des antiquités et arts de Tunisie correspondant de l'Institut, annonce à l'Académie qu'il vient de découvrir à Garthage le théâtre romain que l'on croyait détruit et qui existe au contraire tout entier sous 8 mètres de terre, à 150 mètres au sud de l'Odéon déblayé par lui-même en 1900- 1901 .",
+"also": [
+{
+"url": "https://fr.wikipedia.org/w/index.php?title=Colline_de_l'od%C3%A9on_et_parc_des_villas_romaines_de_Carthage&oldid=238119562",
+"page": "fr/Colline de l'odéon et parc des villas romaines de Carthage",
+"quote": "L'odéon est fouillé en 1900-1901, le théâtre étant déblayé pour sa part en 1904."
+}
+],
 "numbers": [
 {
 "value": 8,
@@ -7458,7 +7671,14 @@
 "value": "The service rooms are not in a basement because the ground is clay, so the building stood higher than others",
 "url": "https://en.wikipedia.org/wiki/Baths_of_Antoninus",
 "page": "en/Baths of Antoninus",
-"quote": "The typical structure of the bathhouses had service areas in the basement, but the soft clay would not accommodate such developments."
+"quote": "The typical structure of the bathhouses had service areas in the basement, but the soft clay would not accommodate such developments.",
+"also": [
+{
+"url": "https://en.wikipedia.org/wiki/Baths_of_Antoninus",
+"page": "en/Baths of Antoninus",
+"quote": "The designers had to adapt and raise the structure of this particular bath, making the Baths of Antoninus taller than other Roman bathhouses."
+}
+]
 },
 {
 "field": "area",
@@ -7685,14 +7905,16 @@
 "value": "The name was given to the building with columns as a guess (court of the baths), according to Lézine",
 "url": "https://fr.wikipedia.org/w/index.php?title=%C3%89difice_%C3%A0_colonnes_de_Carthage&oldid=241834977",
 "page": "fr/Édifice à colonnes de Carthage",
-"quote": "Les chercheurs envisagent deux hypothèses pour son utilisation comme édifice civil : soit en tant que basilique civile, soit en tant que palestre de thermes dits de Gargilius dont il serait le dernier vestige selon Alexandre Lézine."
+"quote": "Les chercheurs envisagent deux hypothèses pour son utilisation comme édifice civil : soit en tant que basilique civile, soit en tant que palestre de thermes dits de Gargilius dont il serait le dernier vestige selon Alexandre Lézine.",
+"precision": "inferred"
 },
 {
 "field": "desc",
 "value": "Road works in 1990 made the guess unlikely",
 "url": "https://fr.wikipedia.org/w/index.php?title=%C3%89difice_%C3%A0_colonnes_de_Carthage&oldid=241834977",
 "page": "fr/Édifice à colonnes de Carthage",
-"quote": "Des travaux de voirie en 1990 ont écarté l'hypothèse de par l'absence de vestiges de canalisations entre la salle voûtée et l'édifice à colonnes."
+"quote": "Des travaux de voirie en 1990 ont écarté l'hypothèse de par l'absence de vestiges de canalisations entre la salle voûtée et l'édifice à colonnes.",
+"precision": "inferred"
 }
 ],
 "model": [],
@@ -7892,17 +8114,17 @@
 },
 {
 "field": "count",
-"value": "30,000 spectators",
+"value": "30,000 spectators (an estimate)",
 "url": "https://fr.wikipedia.org/w/index.php?title=Amphith%C3%A9%C3%A2tre_de_Carthage&oldid=241341170",
 "page": "fr/Amphithéâtre de Carthage",
 "quote": "Sa capacité est estimée à 30000 places.",
+"precision": "inferred",
 "numbers": [
 {
 "value": 30000,
 "unit": "spectators"
 }
-],
-"precision": "exact"
+]
 },
 {
 "field": "count",
@@ -8054,7 +8276,8 @@
 "value": "An amphitheatre for the army, its place unknown; Perpetua and Felicity most likely died here in 203",
 "url": "https://fr.wikipedia.org/w/index.php?title=Site_arch%C3%A9ologique_de_Carthage&oldid=241377862",
 "page": "fr/Site archéologique de Carthage",
-"quote": "De l'amphithéâtre d'une capacité de 30000 personnes qui aurait vu le martyre des saintes Perpétue et Félicité le 7 mars 203, — tradition selon toute vraisemblance erronée, les chercheurs s'accordant à placer cet événement dans un autre lieu, un amphitheatrum castrense dont la localisation est inconnue —, il ne demeure que l'arène, le reste ayant disparu en raison des pilleurs de monuments qui ont sévi à Carthage pendant plus d'un millénaire."
+"quote": "De l'amphithéâtre d'une capacité de 30000 personnes qui aurait vu le martyre des saintes Perpétue et Félicité le 7 mars 203, — tradition selon toute vraisemblance erronée, les chercheurs s'accordant à placer cet événement dans un autre lieu, un amphitheatrum castrense dont la localisation est inconnue —, il ne demeure que l'arène, le reste ayant disparu en raison des pilleurs de monuments qui ont sévi à Carthage pendant plus d'un millénaire.",
+"precision": "inferred"
 }
 ],
 "model": [],
@@ -8598,7 +8821,14 @@
 "value": "Among the best preserved Roman remains, and part of the UNESCO site",
 "url": "https://fr.wikipedia.org/w/index.php?title=Citernes_de_La_Malga&oldid=238118890",
 "page": "fr/Citernes de La Malga",
-"quote": "Il s'agit de l'un des ensembles les mieux conservés de l'époque romaine et le plus grand en capacité."
+"quote": "Il s'agit de l'un des ensembles les mieux conservés de l'époque romaine et le plus grand en capacité.",
+"also": [
+{
+"url": "https://fr.wikipedia.org/w/index.php?title=Citernes_de_La_Malga&oldid=238118890",
+"page": "fr/Citernes de La Malga",
+"quote": "Elles sont classées au sein du site de Carthage sur la liste du patrimoine mondial de l'Unesco."
+}
+]
 }
 ],
 "model": [
@@ -8803,13 +9033,13 @@
 "url": "https://fr.wikipedia.org/w/index.php?title=Aqueduc_de_Zaghouan&oldid=240648299",
 "page": "fr/Aqueduc de Zaghouan",
 "quote": "Constructeur avisé, l'empereur Hadrien décide de capter des sources existant dans le massif montagneux du djebel Zaghouan, à 56 kilomètres au sud (en ligne droite), et fait construire, peut-être de 120 à 131, un aqueduc les reliant aux citernes de Carthage.",
+"precision": "inferred",
 "years": [
 {
 "from": 120,
 "to": 120
 }
-],
-"precision": "inferred"
+]
 },
 {
 "field": "end",
@@ -8817,27 +9047,27 @@
 "url": "https://fr.wikipedia.org/w/index.php?title=Aqueduc_de_Zaghouan&oldid=240648299",
 "page": "fr/Aqueduc de Zaghouan",
 "quote": "Constructeur avisé, l'empereur Hadrien décide de capter des sources existant dans le massif montagneux du djebel Zaghouan, à 56 kilomètres au sud (en ligne droite), et fait construire, peut-être de 120 à 131, un aqueduc les reliant aux citernes de Carthage.",
+"precision": "inferred",
 "years": [
 {
 "from": 131,
 "to": 131
 }
-],
-"precision": "inferred"
+]
 },
 {
 "field": "change",
-"value": "A second branch from Jebel Ben Saidane, late 2nd century",
+"value": "A second branch from Jebel Ben Saidane, most likely late 2nd century",
 "url": "https://fr.wikipedia.org/w/index.php?title=Aqueduc_de_Zaghouan&oldid=240648299",
 "page": "fr/Aqueduc de Zaghouan",
 "quote": "Sans doute vers la fin du IIe siècle, une branche (aqueduc de Septime Sévère) est construite pour capter les sources du djebel Ben Saïdane (région de Jouggar,).",
+"precision": "inferred",
 "years": [
 {
 "from": 167,
 "to": 200
 }
-],
-"precision": "approximate"
+]
 },
 {
 "field": "change",
@@ -9188,6 +9418,13 @@
 "url": "https://fr.wikipedia.org/w/index.php?title=%C3%89difice_%C3%A0_colonnes_de_Carthage&oldid=241834977",
 "page": "fr/Édifice à colonnes de Carthage",
 "quote": "L'anastylose en est achevée en 1926 et l'édifice fait très tôt l'objet de visites de la part de touristes.",
+"also": [
+{
+"url": "https://fr.wikipedia.org/w/index.php?title=%C3%89difice_%C3%A0_colonnes_de_Carthage&oldid=241834977",
+"page": "fr/Édifice à colonnes de Carthage",
+"quote": "Une équipe du Service des antiquités de Louis Poinssot dégage la construction en 1921-1922."
+}
+],
 "years": [
 {
 "from": 1921,
@@ -9202,10 +9439,22 @@
 },
 {
 "field": "desc",
-"value": "A hall of double Corinthian columns with a domed hall beside it; its use is not known",
+"value": "A hall of double Corinthian columns with a vaulted hall beside it; its use is not known",
 "url": "https://fr.wikipedia.org/w/index.php?title=%C3%89difice_%C3%A0_colonnes_de_Carthage&oldid=241834977",
 "page": "fr/Édifice à colonnes de Carthage",
-"quote": "Les archéologues ont dégagé des colonnes corinthiennes jumelées alors que le sol est pavé de mosaïques."
+"quote": "Les archéologues ont dégagé des colonnes corinthiennes jumelées alors que le sol est pavé de mosaïques.",
+"also": [
+{
+"url": "https://fr.wikipedia.org/w/index.php?title=%C3%89difice_%C3%A0_colonnes_de_Carthage&oldid=241834977",
+"page": "fr/Édifice à colonnes de Carthage",
+"quote": "À proximité immédiate se situait une salle voûtée."
+},
+{
+"url": "https://fr.wikipedia.org/w/index.php?title=%C3%89difice_%C3%A0_colonnes_de_Carthage&oldid=241834977",
+"page": "fr/Édifice à colonnes de Carthage",
+"quote": "Situé sur la colline de Junon, sur la route de La Malga à Carthage, cet édifice hypostyle avait une fonction à ce jour inconnue."
+}
+]
 },
 {
 "field": "material",
@@ -9495,6 +9744,13 @@
 "url": "https://fr.wikipedia.org/w/index.php?title=Colline_de_l'od%C3%A9on_et_parc_des_villas_romaines_de_Carthage&oldid=238119562",
 "page": "fr/Colline de l'odéon et parc des villas romaines de Carthage",
 "quote": "Un vaste quartier d'habitations luxueuses, dont la « villa de la volière », est édifié à cette occasion.",
+"also": [
+{
+"url": "https://fr.wikipedia.org/w/index.php?title=Colline_de_l'od%C3%A9on_et_parc_des_villas_romaines_de_Carthage&oldid=238119562",
+"page": "fr/Colline de l'odéon et parc des villas romaines de Carthage",
+"quote": "Le grand incendie du IIe siècle, qui ravage la capitale du procurateur de la province, permet un aménagement de cet espace de collines au sein d'un important projet urbanistique."
+}
+],
 "years": [
 {
 "from": 101,
@@ -9522,7 +9778,19 @@
 "value": "North: reception rooms; east: the atrium; west: a vaulted gallery; south-west: a terrace on the street",
 "url": "https://fr.wikipedia.org/w/index.php?title=Colline_de_l'od%C3%A9on_et_parc_des_villas_romaines_de_Carthage&oldid=238119562",
 "page": "fr/Colline de l'odéon et parc des villas romaines de Carthage",
-"quote": "Au nord se localisent toutes les pièces de prestige, les appartements d'apparat, le laraire et le vestibule."
+"quote": "Au nord se localisent toutes les pièces de prestige, les appartements d'apparat, le laraire et le vestibule.",
+"also": [
+{
+"url": "https://fr.wikipedia.org/w/index.php?title=Colline_de_l'od%C3%A9on_et_parc_des_villas_romaines_de_Carthage&oldid=238119562",
+"page": "fr/Colline de l'odéon et parc des villas romaines de Carthage",
+"quote": "Au sud-ouest se situe une terrasse ouverte sur la rue."
+},
+{
+"url": "https://fr.wikipedia.org/w/index.php?title=Colline_de_l'od%C3%A9on_et_parc_des_villas_romaines_de_Carthage&oldid=238119562",
+"page": "fr/Colline de l'odéon et parc des villas romaines de Carthage",
+"quote": "À l'ouest, une galerie voûtée a également la fonction de décharge pour la poussée du terrain ; l'atrium de la construction se situe pour sa part à l'est."
+}
+]
 },
 {
 "field": "desc",
@@ -9721,6 +9989,13 @@
 "url": "https://fr.wikipedia.org/w/index.php?title=Colline_de_l'od%C3%A9on_et_parc_des_villas_romaines_de_Carthage&oldid=238119562",
 "page": "fr/Colline de l'odéon et parc des villas romaines de Carthage",
 "quote": "Un vaste quartier d'habitations luxueuses, dont la « villa de la volière », est édifié à cette occasion.",
+"also": [
+{
+"url": "https://fr.wikipedia.org/w/index.php?title=Colline_de_l'od%C3%A9on_et_parc_des_villas_romaines_de_Carthage&oldid=238119562",
+"page": "fr/Colline de l'odéon et parc des villas romaines de Carthage",
+"quote": "Le grand incendie du IIe siècle, qui ravage la capitale du procurateur de la province, permet un aménagement de cet espace de collines au sein d'un important projet urbanistique."
+}
+],
 "years": [
 {
 "from": 101,
@@ -10707,13 +10982,13 @@
 "url": "https://fr.wikipedia.org/w/index.php?title=Serapeum_de_Carthage&oldid=235976130",
 "page": "fr/Serapeum de Carthage",
 "quote": "Dans une hypothèse, quatre lots de module d'insula (chaque module mesurant 17.64 m sur 17.64 m, soit 311 m²), ont peut-être constitué la superficie du sanctuaire qui aurait occupé 1244 m², une surface équivalente occupée par le sanctuaire de la divinité à Sabratha.",
+"precision": "inferred",
 "numbers": [
 {
 "value": 1244,
 "unit": "m²"
 }
-],
-"precision": "inferred"
+]
 },
 {
 "field": "area",
@@ -10721,13 +10996,13 @@
 "url": "https://fr.wikipedia.org/w/index.php?title=Serapeum_de_Carthage&oldid=235976130",
 "page": "fr/Serapeum de Carthage",
 "quote": "Une autre hypothèse pourrait évoquer une surface de deux lots (622 m²).",
+"precision": "inferred",
 "numbers": [
 {
 "value": 622,
 "unit": "m²"
 }
-],
-"precision": "inferred"
+]
 },
 {
 "field": "ruin",
@@ -10863,6 +11138,13 @@
 "url": "https://en.wikipedia.org/wiki/Temple_of_Juno_Caelestis,_Carthage",
 "page": "en/Temple of Juno Caelestis, Carthage",
 "quote": "The same year, not long after this request, the emperor ordered the former temple (then in use as Christian cathedral), to be dismantled.",
+"also": [
+{
+"url": "https://en.wikipedia.org/wiki/Temple_of_Juno_Caelestis,_Carthage",
+"page": "en/Temple of Juno Caelestis, Carthage",
+"quote": "It was destroyed by the Christians in 421 under big protests from the Pagans, an act viewed as the victory of Christianity over Paganism."
+}
+],
 "years": [
 {
 "from": 421,
@@ -11057,7 +11339,8 @@
 "value": "A large inscription to Aesculapius was found on the hill of the Odeon; the temple may be there",
 "url": "https://fr.wikipedia.org/w/index.php?title=Colline_de_l'od%C3%A9on_et_parc_des_villas_romaines_de_Carthage&oldid=238119562",
 "page": "fr/Colline de l'odéon et parc des villas romaines de Carthage",
-"quote": "Une inscription monumentale à Esculape a également été retrouvée à proximité, ce qui laisse penser à une localisation sur ce site du temple punique d'Eshmoun."
+"quote": "Une inscription monumentale à Esculape a également été retrouvée à proximité, ce qui laisse penser à une localisation sur ce site du temple punique d'Eshmoun.",
+"precision": "inferred"
 },
 {
 "field": "before",
@@ -11364,6 +11647,13 @@
 "url": "https://fr.wikipedia.org/w/index.php?title=Ports_puniques_de_Carthage&oldid=241678143",
 "page": "fr/Ports puniques de Carthage",
 "quote": "Toutefois, Carthage subit en 306 un tremblement de terre qui ravage surtout la zone littorale et à la suite duquel la ville a sans doute du mal à se relever, la topographie des lieux ayant changé.",
+"also": [
+{
+"url": "https://fr.wikipedia.org/w/index.php?title=Ports_puniques_de_Carthage&oldid=241678143",
+"page": "fr/Ports puniques de Carthage",
+"quote": "L'activité portuaire reprend toutefois peu à peu, les archéologues ayant retrouvé des traces d'aménagement de quais et de dallage du IVe siècle dans la zone de l'ancien port militaire."
+}
+],
 "years": [
 {
 "from": 301,
@@ -11501,10 +11791,17 @@
 },
 {
 "field": "desc",
-"value": "Graves like a small pillar with the ash urn in it and a place for offerings",
+"value": "Graves like a small pillar with the ash urns built into it; some have a place for offerings",
 "url": "https://fr.wikipedia.org/w/index.php?title=Cimeti%C3%A8re_des_officiales_de_Carthage&oldid=238105678",
 "page": "fr/Cimetière des officiales de Carthage",
-"quote": "Les tombes étaient constituées de cippes ornés de stuc décoré de motifs divers."
+"quote": "Les tombes étaient constituées de cippes ornés de stuc décoré de motifs divers.",
+"also": [
+{
+"url": "https://fr.wikipedia.org/w/index.php?title=Cimeti%C3%A8re_des_officiales_de_Carthage&oldid=238105678",
+"page": "fr/Cimetière des officiales de Carthage",
+"quote": "Les urnes étaient intégrées à la maçonnerie et le cippe pouvait possédait un endroit pour le dépôt d'offrandes, une dédicace étant déposée au-dessus."
+}
+]
 },
 {
 "field": "material",
@@ -12096,17 +12393,17 @@
 "facts": [
 {
 "field": "start",
-"value": "Late 4th century",
+"value": "Late 4th century, it seems",
 "url": "https://fr.wikipedia.org/w/index.php?title=Basilique_de_Damous_El_Karita&oldid=240911334",
 "page": "fr/Basilique de Damous El Karita",
 "quote": "Les documents anciens ont permis d'identifier les diverses phases du bâtiment, dont le premier état semble dater de la fin du IVe siècle.",
+"precision": "inferred",
 "years": [
 {
 "from": 367,
 "to": 400
 }
-],
-"precision": "approximate"
+]
 },
 {
 "field": "start",
@@ -12135,13 +12432,13 @@
 "url": "https://fr.wikipedia.org/w/index.php?title=Basilique_de_Damous_El_Karita&oldid=240911334",
 "page": "fr/Basilique de Damous El Karita",
 "quote": "L'apogée de la construction semble avoir été le VIe siècle même si le complexe semble avoir eu une histoire difficile à appréhender.",
+"precision": "inferred",
 "years": [
 {
 "from": 501,
 "to": 600
 }
-],
-"precision": "inferred"
+]
 },
 {
 "field": "change",
@@ -12197,7 +12494,14 @@
 "value": "In front of it a half-round court with columns, with an eight-sided fountain in the middle",
 "url": "https://fr.wikipedia.org/w/index.php?title=Basilique_de_Damous_El_Karita&oldid=240911334",
 "page": "fr/Basilique de Damous El Karita",
-"quote": "Au nord-est de la basilique se trouve un atrium semi-circulaire avec un portique entouré d'une galerie couverte."
+"quote": "Au nord-est de la basilique se trouve un atrium semi-circulaire avec un portique entouré d'une galerie couverte.",
+"also": [
+{
+"url": "https://fr.wikipedia.org/w/index.php?title=Basilique_de_Damous_El_Karita&oldid=240911334",
+"page": "fr/Basilique de Damous El Karita",
+"quote": "Au milieu de la cour avec portique se trouvait une fontaine octogonale qui a servi aux ablutions."
+}
+]
 },
 {
 "field": "desc",
@@ -12310,7 +12614,7 @@
 },
 {
 "field": "count",
-"value": "A building beside the church, 40 × 20 metres, with three aisles",
+"value": "Another building of the complex, 40 × 20 metres",
 "url": "https://www.persee.fr/doc/crai_0065-0536_1911_num_55_7_72905",
 "page": "web/Delattre 1911, Damous-el-Karita",
 "quote": "Les nouveaux travaux nous ont fait explorer un édifice long de 40 mètres et large de 20 mètres.",
@@ -12469,14 +12773,22 @@
 "value": "A round domed hall under the ground with two vaulted stairways facing each other",
 "url": "https://fr.wikipedia.org/w/index.php?title=Basilique_de_Damous_El_Karita&oldid=240911334",
 "page": "fr/Basilique de Damous El Karita",
-"quote": "L'élément le plus important des annexes connues est localisé au sud-ouest : il s'agit d'une rotonde souterraine de 9.15 mètres de diamètre intérieur avec une coupole."
+"quote": "L'élément le plus important des annexes connues est localisé au sud-ouest : il s'agit d'une rotonde souterraine de 9.15 mètres de diamètre intérieur avec une coupole.",
+"also": [
+{
+"url": "https://fr.wikipedia.org/w/index.php?title=Basilique_de_Damous_El_Karita&oldid=240911334",
+"page": "fr/Basilique de Damous El Karita",
+"quote": "Deux escaliers symétriques, voûtés et en équerre permettent d'y accéder ; le plafond est encore partiellement recouvert de tubes de terre cuite."
+}
+]
 },
 {
 "field": "desc",
 "value": "Its use is not certain: perhaps a martyr's grave for pilgrims",
 "url": "https://fr.wikipedia.org/w/index.php?title=Basilique_de_Damous_El_Karita&oldid=240911334",
 "page": "fr/Basilique de Damous El Karita",
-"quote": "Noël Duval pour sa part cite une conduite d'eau mise en valeur par Alexandre Lézine, pouvant étayer une fonction de baptistère mais considère finalement dans le même article un « tombeau de martyr ou de saint, organisé pour les pèlerinages et à côté duquel aurait été construite une basilique funéraire »."
+"quote": "Noël Duval pour sa part cite une conduite d'eau mise en valeur par Alexandre Lézine, pouvant étayer une fonction de baptistère mais considère finalement dans le même article un « tombeau de martyr ou de saint, organisé pour les pèlerinages et à côté duquel aurait été construite une basilique funéraire ».",
+"precision": "inferred"
 },
 {
 "field": "desc",
@@ -12487,7 +12799,7 @@
 },
 {
 "field": "length",
-"value": "9.15 metres across inside, and the ring 10.40 metres",
+"value": "9.15 metres across inside",
 "url": "https://fr.wikipedia.org/w/index.php?title=Basilique_de_Damous_El_Karita&oldid=240911334",
 "page": "fr/Basilique de Damous El Karita",
 "quote": "L'élément le plus important des annexes connues est localisé au sud-ouest : il s'agit d'une rotonde souterraine de 9.15 mètres de diamètre intérieur avec une coupole.",
@@ -12495,17 +12807,13 @@
 {
 "value": 9.15,
 "unit": "m"
-},
-{
-"value": 10.4,
-"unit": "m"
 }
 ],
 "precision": "exact"
 },
 {
 "field": "length",
-"value": "The ring is 10.40 metres",
+"value": "The passage that leads down to it is 10.40 metres and turns a corner",
 "url": "https://fr.wikipedia.org/w/index.php?title=Basilique_de_Damous_El_Karita&oldid=240911334",
 "page": "fr/Basilique de Damous El Karita",
 "quote": "Le corridor est long de 10.40 mètres et forme un angle avant d'accéder à la salle souterraine.",
@@ -12547,7 +12855,7 @@
 },
 {
 "field": "material",
-"value": "Pink marble for the columns, and clay tubes in the ceiling",
+"value": "Clay tubes in the ceiling",
 "url": "https://fr.wikipedia.org/w/index.php?title=Basilique_de_Damous_El_Karita&oldid=240911334",
 "page": "fr/Basilique de Damous El Karita",
 "quote": "Deux escaliers symétriques, voûtés et en équerre permettent d'y accéder ; le plafond est encore partiellement recouvert de tubes de terre cuite."
@@ -12981,7 +13289,8 @@
 "value": "A burial chapel shaped like a clover leaf at the edge of the half-round court, perhaps for the martyrs",
 "url": "https://fr.wikipedia.org/w/index.php?title=Basilique_de_Damous_El_Karita&oldid=240911334",
 "page": "fr/Basilique de Damous El Karita",
-"quote": "Sur son extrémité se situe une chapelle funéraire en forme de trèfle, peut-être un martyrium dédié aux martyrs des IIe siècle-IIIe siècle siècles."
+"quote": "Sur son extrémité se situe une chapelle funéraire en forme de trèfle, peut-être un martyrium dédié aux martyrs des IIe siècle-IIIe siècle siècles.",
+"precision": "inferred"
 },
 {
 "field": "before",
@@ -13217,17 +13526,17 @@
 "url": "https://en.wikipedia.org/wiki/Basilica_of_Saint-Cyprien",
 "page": "en/Basilica of Saint-Cyprien",
 "quote": "The building and adjacent cemetery were probably in use until the Arab-Muslim conquest of 698.",
+"precision": "inferred",
 "years": [
 {
 "from": 698,
 "to": 698
 }
-],
-"precision": "inferred"
+]
 },
 {
 "field": "before",
-"value": "A cemetery, and perhaps a pagan temple",
+"value": "A cemetery",
 "url": "https://en.wikipedia.org/wiki/Basilica_of_Saint-Cyprien",
 "page": "en/Basilica of Saint-Cyprien",
 "quote": "The site was used as a cemetery before the construction of the building, as sarcophagi are located under the northeast wall."
@@ -13251,7 +13560,8 @@
 "value": "A large church on the edge of the sea outside the city grid; the identification is likely, not certain",
 "url": "https://en.wikipedia.org/wiki/Basilica_of_Saint-Cyprien",
 "page": "en/Basilica of Saint-Cyprien",
-"quote": "This identification, proposed at the time of the excavations, has been confirmed by most researchers, including Charles Saumagne, based on ancient texts."
+"quote": "This identification, proposed at the time of the excavations, has been confirmed by most researchers, including Charles Saumagne, based on ancient texts.",
+"precision": "inferred"
 },
 {
 "field": "desc",
@@ -13412,7 +13722,7 @@
 },
 {
 "field": "length",
-"value": "71.34 metres inside, and 35.55 wide",
+"value": "71.34 metres inside",
 "url": "https://www.persee.fr/doc/crai_0065-0536_1917_num_61_6_73922",
 "page": "web/Delattre 1917, basilique près de Sainte-Monique",
 "quote": "La longueur intérieure de l'édifice est de 71 m34.",
@@ -13641,7 +13951,7 @@
 },
 {
 "field": "length",
-"value": "35.50 metres, and the whole complex 40",
+"value": "35.50 metres",
 "url": "https://fr.wikipedia.org/w/index.php?title=Basilique_de_Dermech_I&oldid=235155304",
 "page": "fr/Basilique de Dermech I",
 "quote": "La basilique est large de 21 m et longue de 35.50 m, pour une surface de 750 m².",
@@ -13703,7 +14013,8 @@
 "value": "Thin walls of opus africanum, and most likely a tiled roof",
 "url": "https://fr.wikipedia.org/w/index.php?title=Basilique_de_Dermech_I&oldid=235155304",
 "page": "fr/Basilique de Dermech I",
-"quote": "Les murs sont en opus africanum et peu épais et le toit devait être en tuiles et à double pente."
+"quote": "Les murs sont en opus africanum et peu épais et le toit devait être en tuiles et à double pente.",
+"precision": "inferred"
 },
 {
 "field": "color",
@@ -14520,10 +14831,17 @@
 },
 {
 "field": "desc",
-"value": "A house with a colonnaded court, named after a mosaic of four charioteers with Greek names",
+"value": "A house with a colonnaded court, named after a mosaic of four charioteers",
 "url": "https://fr.wikipedia.org/w/index.php?title=Mus%C3%A9e_pal%C3%A9o-chr%C3%A9tien_de_Carthage&oldid=240750647",
 "page": "fr/Musée paléo-chrétien de Carthage",
-"quote": "* Mosaïque des auriges vainqueurs (fin du IVe siècle) : Elle est trouvée dans une maison à péristyle qui lui donne son nom."
+"quote": "* Mosaïque des auriges vainqueurs (fin du IVe siècle) : Elle est trouvée dans une maison à péristyle qui lui donne son nom.",
+"also": [
+{
+"url": "https://fr.wikipedia.org/w/index.php?title=Mus%C3%A9e_pal%C3%A9o-chr%C3%A9tien_de_Carthage&oldid=240750647",
+"page": "fr/Musée paléo-chrétien de Carthage",
+"quote": "Quatre auriges sont debout dans leurs chars, qui ne sont pas conservés, et sont prêts au départ, chacun tenant un fouet et les rênes."
+}
+]
 },
 {
 "field": "desc",
@@ -14683,7 +15001,8 @@
 "value": "Perhaps a cistern",
 "url": "https://en.wikipedia.org/wiki/Asterius_Chapel",
 "page": "en/Asterius Chapel",
-"quote": "It may have reused a cistern, and the vaulting was built before the internal fittings."
+"quote": "It may have reused a cistern, and the vaulting was built before the internal fittings.",
+"precision": "inferred"
 },
 {
 "field": "desc",
@@ -14829,7 +15148,14 @@
 "value": "A small burial chapel with little decoration, with its owner's name on it",
 "url": "https://en.wikipedia.org/wiki/Asterius_Chapel",
 "page": "en/Asterius Chapel",
-"quote": "Another burial chapel, known as the Chapel of Redemptus, measured 4 m by 6.50 m and was sparsely decorated."
+"quote": "Another burial chapel, known as the Chapel of Redemptus, measured 4 m by 6.50 m and was sparsely decorated.",
+"also": [
+{
+"url": "https://en.wikipedia.org/wiki/Asterius_Chapel",
+"page": "en/Asterius Chapel",
+"quote": "The sarcophagus bears the name of the chapel's owner."
+}
+]
 },
 {
 "field": "desc",
@@ -15084,7 +15410,7 @@
 },
 {
 "field": "width",
-"value": "25.60 metres, with a middle aisle of 12",
+"value": "25.60 metres",
 "url": "https://www.persee.fr/doc/crai_0065-0536_1923_num_67_5_74875",
 "page": "web/Delattre 1923, Bir-el-Knissia",
 "quote": "Sa longueur totale était de 46 m 60 et sa largeur de 25 m 60.",
@@ -15122,7 +15448,8 @@
 "value": "The apse was most likely on the west, and there may have been a court in front",
 "url": "https://journals.openedition.org/encyclopedieberbere/2070",
 "page": "web/Encyclopédie berbère, Carthage",
-"quote": "64Au sud, à Bir Knissia, une grande église à trois nefs, sans doute occidentée et peut-être précédée d’un atrium, a été très sommairement décrite par le P."
+"quote": "64Au sud, à Bir Knissia, une grande église à trois nefs, sans doute occidentée et peut-être précédée d’un atrium, a été très sommairement décrite par le P.",
+"precision": "inferred"
 }
 ],
 "wikidata": "Q65944718",
@@ -15203,11 +15530,12 @@
 "value": "It may have stayed in use after the conquest",
 "url": "https://en.wikipedia.org/wiki/Carthage",
 "page": "en/Carthage",
-"quote": "The Bir Ftouha church may have continued to remain in use although it is not clear when it became uninhabited."
+"quote": "The Bir Ftouha church may have continued to remain in use although it is not clear when it became uninhabited.",
+"precision": "inferred"
 },
 {
 "field": "length",
-"value": "A small church with three apses, 12 metres long inside",
+"value": "A chapel 12 metres long inside",
 "url": "https://www.persee.fr/doc/crai_0065-0536_1929_num_73_1_75695",
 "page": "web/Delattre 1929, Bir-Ftouha",
 "quote": "La longueur totale intérieure de la chapelle était de 12 mètres. •",
@@ -15300,7 +15628,7 @@
 "facts": [
 {
 "field": "desc",
-"value": "A church outside the city that received captives from the sack of Rome",
+"value": "A church outside the city that is said to have received captives from the sack of Rome",
 "url": "https://fr.wikipedia.org/w/index.php?title=Basilique_de_Damous_El_Karita&oldid=240911334",
 "page": "fr/Basilique de Damous El Karita",
 "quote": "Du fait de sa taille, elle aurait servi à l'évêque Deogratias de Carthage pour accueillir avec une autre basilique suburbaine de Carthage, la basilica novarum, des prisonniers capturés lors du sac de Rome par Genséric,."
@@ -15331,13 +15659,14 @@
 "facts": [
 {
 "field": "start",
-"value": "Before 383, the year Augustine left",
+"value": "383, the night before Augustine left for Italy",
 "url": "https://en.wikipedia.org/wiki/Basilica_of_Saint-Cyprien",
 "page": "en/Basilica of Saint-Cyprien",
 "quote": "In an extract from his Confessions, he describes the scene as having taken place in 383.",
 "years": [
 {
-"to": 382
+"from": 383,
+"to": 383
 }
 ],
 "precision": "approximate"
@@ -15347,7 +15676,8 @@
 "value": "Saint Monica slept here on the night her son left, most likely in a chapel older than the church",
 "url": "https://en.wikipedia.org/wiki/Basilica_of_Saint-Cyprien",
 "page": "en/Basilica of Saint-Cyprien",
-"quote": "Saint Monica, the mother of Saint Augustine, is said to have spent the night before Augustine departs for Italy, but in an earlier building, probably a chapel."
+"quote": "Saint Monica, the mother of Saint Augustine, is said to have spent the night before Augustine departs for Italy, but in an earlier building, probably a chapel.",
+"precision": "inferred"
 },
 {
 "field": "after",
@@ -15410,10 +15740,17 @@
 },
 {
 "field": "desc",
-"value": "Poor people lived in the ruins",
+"value": "Poor people lived in the ruins of the theatre; people went on living in the ruins of the houses on the hill",
 "url": "https://fr.wikipedia.org/w/index.php?title=Colline_de_l'od%C3%A9on_et_parc_des_villas_romaines_de_Carthage&oldid=238119562",
 "page": "fr/Colline de l'odéon et parc des villas romaines de Carthage",
-"quote": "Cependant, une population résiduelle y a vécu et un habitat a perduré dans les ruines."
+"quote": "Cependant, une population résiduelle y a vécu et un habitat a perduré dans les ruines.",
+"also": [
+{
+"url": "https://fr.wikipedia.org/w/index.php?title=Site_arch%C3%A9ologique_de_Carthage&oldid=241377862",
+"page": "fr/Site archéologique de Carthage",
+"quote": "Les fouilles ont révélé une destruction précoce par les Vandales, suivie d'une occupation du site par une population indigente."
+}
+]
 }
 ],
 "model": [
@@ -15551,6 +15888,13 @@
 "url": "https://fr.wikipedia.org/w/index.php?title=Ports_puniques_de_Carthage&oldid=241678143",
 "page": "fr/Ports puniques de Carthage",
 "quote": "L'activité portuaire reprend toutefois peu à peu, les archéologues ayant retrouvé des traces d'aménagement de quais et de dallage du IVe siècle dans la zone de l'ancien port militaire.",
+"also": [
+{
+"url": "https://fr.wikipedia.org/w/index.php?title=Ports_puniques_de_Carthage&oldid=241678143",
+"page": "fr/Ports puniques de Carthage",
+"quote": "Toutefois, Carthage subit en 306 un tremblement de terre qui ravage surtout la zone littorale et à la suite duquel la ville a sans doute du mal à se relever, la topographie des lieux ayant changé."
+}
+],
 "years": [
 {
 "from": 301,
@@ -15649,6 +15993,18 @@
 "url": "https://fr.wikipedia.org/w/index.php?title=Mosa%C3%AFque_de_la_Dame_de_Carthage&oldid=222260352",
 "page": "fr/Mosaïque de la Dame de Carthage",
 "quote": "La mosaïque est découverte en 1953 dans une villa d'époque tardive fouillée à l'occasion de l'urbanisation du quartier.",
+"also": [
+{
+"url": "https://fr.wikipedia.org/w/index.php?title=Mosa%C3%AFque_de_la_Dame_de_Carthage&oldid=222260352",
+"page": "fr/Mosaïque de la Dame de Carthage",
+"quote": "La mosaïque de la Dame de Carthage est une mosaïque romaine découverte sur le site archéologique de Carthage, lors de fouilles effectuées en 1953 sur la colline de Sayda."
+},
+{
+"url": "https://fr.wikipedia.org/w/index.php?title=Mosa%C3%AFque_de_la_Dame_de_Carthage&oldid=222260352",
+"page": "fr/Mosaïque de la Dame de Carthage",
+"quote": "Cependant, il est complexe d'en préciser la datation car la villa n'a pu être fouillée en intégralité, le quartier de Sayda restant encore très largement méconnu."
+}
+],
 "years": [
 {
 "from": 1953,
@@ -15908,6 +16264,13 @@
 "url": "https://en.wikipedia.org/wiki/Carthage",
 "page": "en/Carthage",
 "quote": "The fortress of Carthage was used by the Muslims until Hafsid era and was captured by the Crusaders during the Eighth Crusade. The inhabitants of Carthage were slaughtered by the Crusaders after they took it, and it was used as a base of operations against the Hafsids.",
+"also": [
+{
+"url": "https://en.wikipedia.org/wiki/Roman_Carthage",
+"page": "en/Roman Carthage",
+"quote": "A fortress on the site was garrisoned by Muslim forces until the Hafsid period, when it was captured by Crusaders during the Eighth Crusade (1270)."
+}
+],
 "years": [
 {
 "from": 1270,
@@ -16290,6 +16653,13 @@
 "url": "https://en.wikipedia.org/wiki/Cisterns_of_La_Malga",
 "page": "en/Cisterns of La Malga",
 "quote": "According to Al Idrisi, there were at least 24 cisterns in a single line, each with a length of 130 pace and a width of 26 pace - though Henri Saladin considered this width too high.",
+"also": [
+{
+"url": "https://en.wikipedia.org/wiki/Cisterns_of_La_Malga",
+"page": "en/Cisterns of La Malga",
+"quote": "According to Christian Tuxen Falbe, there were fifteen cisterns which were 430 ft (130 m) in width and four ruined cisterns a little to the west and each of these nineteen cisterns had a length of 300 ft (91 m)."
+}
+],
 "numbers": [
 {
 "value": 91,
@@ -16404,7 +16774,14 @@
 "value": "A village of farmers, with houses in and on the cisterns",
 "url": "https://fr.wikipedia.org/w/index.php?title=Citernes_de_La_Malga&oldid=238118890",
 "page": "fr/Citernes de La Malga",
-"quote": "À partir du Moyen Âge, les citernes furent utilisées comme logis de fortune, étables, granges ou caves par les populations locales, et encore tardivement au XXe siècle."
+"quote": "À partir du Moyen Âge, les citernes furent utilisées comme logis de fortune, étables, granges ou caves par les populations locales, et encore tardivement au XXe siècle.",
+"also": [
+{
+"url": "https://fr.wikipedia.org/w/index.php?title=Carthage&oldid=241091828",
+"page": "fr/Carthage",
+"quote": "Comme lieu d'habitation à cette époque, il ne reste que deux hameaux, peuplés de paysans et d'agriculteurs, situés à Douar Chott et à La Malga."
+}
+]
 }
 ],
 "model": [],
@@ -16833,7 +17210,8 @@
 "value": "Only a hypothesis: scholars have said it may have been on the hill of Byrsa",
 "url": "https://fr.wikipedia.org/w/index.php?title=Byrsa&oldid=239072680",
 "page": "fr/Byrsa",
-"quote": "Certains auteurs ont évoqué l'hypothèse que se situait sur la colline le ribat de Carthage."
+"quote": "Certains auteurs ont évoqué l'hypothèse que se situait sur la colline le ribat de Carthage.",
+"precision": "inferred"
 }
 ],
 "model": [],
@@ -17176,7 +17554,7 @@
 "quote": "It was built between 1840 and 1841 on land donated by the Bey of Tunis to the King of France in 1830."
 },
 "done": true,
-"imagined": "The place, eight-sided form, dome and garden wall are from the source. The sizes are imagined because the source gives no figures.",
+"imagined": "The place, the brick dome and the eight-sided garden wall are from the source. The form of the chapel itself, drawn with eight sides, and all sizes are imagined.",
 "facts": [
 {
 "field": "start",
@@ -17279,10 +17657,17 @@
 },
 {
 "field": "desc",
-"value": "Small, neo-Gothic with Byzantine, and like the domed tomb of a Muslim saint",
+"value": "Small, a mix of Gothic and Byzantine, and like the domed tomb of a Muslim saint",
+"url": "https://fr.wikipedia.org/w/index.php?title=Cath%C3%A9drale_Saint-Louis_de_Carthage&oldid=240340978",
+"page": "fr/Cathédrale Saint-Louis de Carthage",
+"quote": "Concernant la chapelle, le parti pris par l'architecte est celui d'un bâtiment aux proportions modestes doté d'une architecture où se mêlent les styles gothique et byzantin.",
+"also": [
+{
 "url": "https://fr.wikipedia.org/w/index.php?title=Cath%C3%A9drale_Saint-Louis_de_Carthage&oldid=240340978",
 "page": "fr/Cathédrale Saint-Louis de Carthage",
 "quote": "Il réussit, en tout cas, à lui donner l'aspect d'un riche marabout tout en rappelant la Chapelle royale de Dreux."
+}
+]
 },
 {
 "field": "desc",
@@ -17293,10 +17678,22 @@
 },
 {
 "field": "desc",
-"value": "Inside a wall with a garden around it",
+"value": "In the middle of an eight-sided wall, with a garden around it",
+"url": "https://fr.wikipedia.org/w/index.php?title=Byrsa&oldid=239072680",
+"page": "fr/Byrsa",
+"quote": "Le site est dépouillé au moment de la visite de Chateaubriand et connaît une première emprise avec la construction de la chapelle Saint-Louis élevée au milieu d'une enceinte octogonale, à partir de 1840, à la suite d'une décision prise en 1830.",
+"also": [
+{
 "url": "https://en.wikipedia.org/wiki/Chapelle_Saint-Louis_de_Carthage",
 "page": "en/Chapelle Saint-Louis de Carthage",
 "quote": "The chapel was located in an enclosure."
+},
+{
+"url": "https://en.wikipedia.org/wiki/Chapelle_Saint-Louis_de_Carthage",
+"page": "en/Chapelle Saint-Louis de Carthage",
+"quote": "The garden of the chapel was further devastated by a storm in December 1931."
+}
+]
 },
 {
 "field": "material",
@@ -17371,7 +17768,8 @@
 "value": "Perhaps from the Middle Ages",
 "url": "https://fr.wikipedia.org/w/index.php?title=Byrsa&oldid=239072680",
 "page": "fr/Byrsa",
-"quote": "Le père Alfred Louis Delattre a découvert des citernes, peut-être d'époque médiévale donc susceptibles de témoigner d'une continuation de l'occupation du site."
+"quote": "Le père Alfred Louis Delattre a découvert des citernes, peut-être d'époque médiévale donc susceptibles de témoigner d'une continuation de l'occupation du site.",
+"precision": "inferred"
 },
 {
 "field": "change",
@@ -17488,6 +17886,13 @@
 "url": "https://fr.wikipedia.org/w/index.php?title=Cath%C3%A9drale_Saint-Louis_de_Carthage&oldid=240340978",
 "page": "fr/Cathédrale Saint-Louis de Carthage",
 "quote": "Désaffectée et cédée à l'État tunisien en août 1964, plusieurs années après l'indépendance de la Tunisie (1956), la cathédrale est reconvertie en 1993 en un lieu de culture.",
+"also": [
+{
+"url": "https://en.wikipedia.org/wiki/Acropolium_of_Carthage",
+"page": "en/Acropolium of Carthage",
+"quote": "The space has been a cultural centre since 1992."
+}
+],
 "years": [
 {
 "from": 1993,
@@ -17506,6 +17911,13 @@
 "url": "https://fr.wikipedia.org/w/index.php?title=Cath%C3%A9drale_Saint-Louis_de_Carthage&oldid=240340978",
 "page": "fr/Cathédrale Saint-Louis de Carthage",
 "quote": "La cathédrale rouvre aux visites le 8 mars 2024 à titre provisoire et partiel en attente du chantier du musée voisin.",
+"also": [
+{
+"url": "https://fr.wikipedia.org/w/index.php?title=Cath%C3%A9drale_Saint-Louis_de_Carthage&oldid=240340978",
+"page": "fr/Cathédrale Saint-Louis de Carthage",
+"quote": "Un litige entre le promoteur culturel et l'Agence de mise en valeur du patrimoine et de promotion culturelle au sujet de la concession donne gain de cause au ministère de tutelle en 2019, ce qui conduit à la fermeture de l'espace en 2021."
+}
+],
 "years": [
 {
 "from": 2021,
@@ -17590,10 +18002,17 @@
 },
 {
 "field": "count",
-"value": "174 marble columns, 284 stained glass windows and a bell of 6 tonnes",
+"value": "174 marble columns and a great bell of 6 tonnes",
 "url": "https://fr.wikipedia.org/w/index.php?title=Cath%C3%A9drale_Saint-Louis_de_Carthage&oldid=240340978",
 "page": "fr/Cathédrale Saint-Louis de Carthage",
 "quote": "Les 174 colonnes de marbre surmontées de chapiteaux dorés soutiennent les balustrades et les plafonds fait de caissons en bois importé de Hongrie, de Hollande et de Russie et décorés au moyen d'arabesques sculptées, peintes et dorées par des artisans d'Alep et de Venise.",
+"also": [
+{
+"url": "https://fr.wikipedia.org/w/index.php?title=Cath%C3%A9drale_Saint-Louis_de_Carthage&oldid=240340978",
+"page": "fr/Cathédrale Saint-Louis de Carthage",
+"quote": "La cathédrale est dotée d'un bourdon de six tonnes et d'un carillon de quatre cloches."
+}
+],
 "numbers": [
 {
 "value": 6,
@@ -17724,7 +18143,14 @@
 "value": "A house of Mustapha Khaznadar, then a villa in European style for the secretary general",
 "url": "https://fr.wikipedia.org/w/index.php?title=Palais_pr%C3%A9sidentiel_de_Carthage&oldid=232167888",
 "page": "fr/Palais présidentiel de Carthage",
-"quote": "À l'origine, le parc du palais abrite une résidence de Mustapha Khaznadar."
+"quote": "À l'origine, le parc du palais abrite une résidence de Mustapha Khaznadar.",
+"also": [
+{
+"url": "https://fr.wikipedia.org/w/index.php?title=Palais_pr%C3%A9sidentiel_de_Carthage&oldid=232167888",
+"page": "fr/Palais présidentiel de Carthage",
+"quote": "Devenue propriété d'un Italien en 1937, la résidence est occupée par les Alliés en 1943, puis devient la résidence du secrétaire général du gouvernement tunisien, fonctionnaire français chargé de contrôler les ministres et le gouvernement du bey de Tunis."
+}
+]
 },
 {
 "field": "desc",
@@ -18185,10 +18611,17 @@
 },
 {
 "field": "desc",
-"value": "A long building standing on the shore, art deco with local architecture",
+"value": "A long building at right angles to the shore, early art deco with local architecture",
 "url": "https://fr.wikipedia.org/w/index.php?title=Mus%C3%A9e_oc%C3%A9anographique_de_Salammb%C3%B4&oldid=229076840",
 "page": "fr/Musée océanographique de Salammbô",
-"quote": "Le musée est un long parallélépipède perpendiculaire au rivage avec une façade donnant sur les anciens ports puniques."
+"quote": "Le musée est un long parallélépipède perpendiculaire au rivage avec une façade donnant sur les anciens ports puniques.",
+"also": [
+{
+"url": "https://fr.wikipedia.org/w/index.php?title=Mus%C3%A9e_oc%C3%A9anographique_de_Salammb%C3%B4&oldid=229076840",
+"page": "fr/Musée océanographique de Salammbô",
+"quote": "Le bâtiment est un mélange d'Art déco primitif et d'emprunts à l'architecture locale."
+}
+]
 },
 {
 "field": "desc",
@@ -18349,7 +18782,7 @@
 },
 {
 "field": "area",
-"value": "The land is 3 hectares, the court 2,500 m²",
+"value": "The land is 3 hectares",
 "url": "https://fr.wikipedia.org/w/index.php?title=Carthage&oldid=241091828",
 "page": "fr/Carthage",
 "quote": "La mosquée Mâlik ibn Anas a été érigée au lieu-dit « la colline de l'odéon », sur un site d'une superficie de trois hectares.",
@@ -18357,10 +18790,6 @@
 {
 "value": 3,
 "unit": "ha"
-},
-{
-"value": 2500,
-"unit": "m²"
 }
 ],
 "precision": "exact"
@@ -18506,7 +18935,14 @@
 "value": "The cube-shaped house of a keeper of the seals, where the nuns lived from 1885",
 "url": "https://fr.wikipedia.org/w/index.php?title=Chapelle_Sainte-Monique_de_Carthage&oldid=240958063",
 "page": "fr/Chapelle Sainte-Monique de Carthage",
-"quote": "Elles élisent domicile dans une construction cubique, ancienne habitation d'un garde des sceaux (saheb ettabaâ), qu'on leur a réservée sur une colline à proximité de la basilique de Saint-Cyprien."
+"quote": "Elles élisent domicile dans une construction cubique, ancienne habitation d'un garde des sceaux (saheb ettabaâ), qu'on leur a réservée sur une colline à proximité de la basilique de Saint-Cyprien.",
+"also": [
+{
+"url": "https://fr.wikipedia.org/w/index.php?title=Chapelle_Sainte-Monique_de_Carthage&oldid=240958063",
+"page": "fr/Chapelle Sainte-Monique de Carthage",
+"quote": "Les premières sœurs franciscaines arrivent dès 1885 en Tunisie."
+}
+]
 },
 {
 "field": "after",
@@ -18641,17 +19077,10 @@
 },
 {
 "field": "count",
-"value": "2,841 graves, and 3,724 names on the wall",
+"value": "3,724 names on the wall",
 "url": "https://en.wikipedia.org/wiki/North_Africa_American_Cemetery_and_Memorial",
 "page": "en/North Africa American Cemetery and Memorial",
-"quote": "On this wall 3,724 names are engraved.",
-"numbers": [
-{
-"value": 2841,
-"unit": "graves"
-}
-],
-"precision": "exact"
+"quote": "On this wall 3,724 names are engraved."
 },
 {
 "field": "count",
@@ -18913,6 +19342,13 @@
 "url": "https://en.wikipedia.org/wiki/Villa_Baizeau",
 "page": "en/Villa Baizeau",
 "quote": "Villa Baizeau is a residential home in the Carthage Palace, Tunis, Tunisia designed by Swiss modernist architect Le Corbusier in 1928.",
+"also": [
+{
+"url": "https://en.wikipedia.org/wiki/Villa_Baizeau",
+"page": "en/Villa Baizeau",
+"quote": "Groundbreaking | 1930 |"
+}
+],
 "years": [
 {
 "from": 1928,
@@ -19139,6 +19575,13 @@
 "url": "https://www.openhistoricalmap.org/#map=15/36.852/10.323",
 "page": "ohm/Carthage",
 "quote": "210615800 TGM: railway rail, start_date 1872-08-02, gauge 1435",
+"also": [
+{
+"url": "https://fr.wikipedia.org/w/index.php?title=Chapelle_Sainte-Monique_de_Carthage&oldid=240958063",
+"page": "fr/Chapelle Sainte-Monique de Carthage",
+"quote": "Heureusement, l'extension de la ligne du TGM arrive en 1908 à proximité de l'établissement avec la construction de l'arrêt « Sainte Monique »."
+}
+],
 "years": [
 {
 "from": 1872,
@@ -19981,7 +20424,7 @@
 "quote": "Ce dernier a travaillé en particulier avec Gilbert Charles-Picard durant l'après-guerre au dégagement, à l'étude et à la mise en valeur des ruines au sein du parc archéologique."
 },
 "done": true,
-"imagined": "The raised column is in its true place. Its year, 1960, and the trees are imagined.",
+"imagined": "The raised column is in its true place. Its height, its year, 1960, and the trees are imagined.",
 "facts": [
 {
 "field": "start",
@@ -20236,24 +20679,25 @@
 },
 {
 "field": "count",
-"value": "People in 2014: 17,010 according to the French page, and 24,216 according to the English",
+"value": "People in 2014: 17,010 according to the French page",
 "url": "https://fr.wikipedia.org/w/index.php?title=Carthage&oldid=241091828",
 "page": "fr/Carthage",
 "quote": "La municipalité de Carthage, qui compte 17010 habitants en 2014, abrite le palais présidentiel, la mosquée Mâlik ibn Anas, le musée national de Carthage, l'université de Carthage ou encore l'Académie tunisienne des sciences, des lettres et des arts."
 },
 {
 "field": "count",
-"value": "24,216",
+"value": "People: 24,216 according to the English page",
 "url": "https://en.wikipedia.org/wiki/Carthage_(municipality)",
 "page": "en/Carthage (municipality)",
 "quote": "| 24,216 |"
 },
 {
 "field": "count",
-"value": "21,277, estimate of early 2013",
+"value": "People: 21,277, estimate of early 2013",
 "url": "https://en.wikipedia.org/wiki/Carthage_(municipality)",
 "page": "en/Carthage (municipality)",
-"quote": "The population as of January 2013 was estimated at 21,277, mostly attracting the wealthier residents."
+"quote": "The population as of January 2013 was estimated at 21,277, mostly attracting the wealthier residents.",
+"precision": "inferred"
 },
 {
 "field": "desc",

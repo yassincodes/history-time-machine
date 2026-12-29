@@ -103,7 +103,7 @@ landmarks = [
   # I12
   lm('carthage3_ministerpalace', (-690, 455), .5, 1870, name='Ben Ismail palace', info='Mustapha Ben Ismail, a powerful minister, built a palace in Douar Chott. Later it belonged to Hedi Bey and then became a police academy.', sure='The village and the owners are known. The exact spot, the year and the form are imagined.'),
   # I13
-  lm('carthage3_chapel', (-20, -361), face(300), 1840, 1951, y=BY, blend=8, name='Chapel of Saint Louis', info='A small eight-sided chapel with a brick dome, built in 1840 and 1841 for King Louis IX, who died at Carthage. The architect simply chose the most beautiful spot.', sure='The place, the form and the garden wall are known. The sizes are read from descriptions and are imagined. It was pulled down in 1950.', states=[T(1840, 1841, 'build', p=.6)]),
+  lm('carthage3_chapel', (-20, -361), face(300), 1840, 1951, y=BY, blend=8, name='Chapel of Saint Louis', info='A small chapel with a brick dome inside an eight-sided garden wall, built in 1840 and 1841 for King Louis IX, who died at Carthage. The architect simply chose the most beautiful spot.', sure='The place, the dome and the form of the garden wall are known. The form and size of the chapel are imagined. It was pulled down in 1950.', states=[T(1840, 1841, 'build', p=.6)]),
   # M03
   lm('carthage3_seminary', (-63, -384), face(300), 1875, y=BY, blend=4, w=50, d=20, name='House of the White Fathers', info='The monks called White Fathers lived here from 1875 and collected finds from the ruins.', sure='The outline of 50 by 20 metres is on the map of today. The height and the arches are imagined.', states=[T(1875, 1876, 'build'), T(1899, 1964, 'whole', name='Lavigerie Museum'), T(1964, LAST, 'whole', name='National Museum', info='The finds of Carthage are kept here, in the old house of the White Fathers.')]),
   lm('carthage3_pavilion', (-104, -375), face(210), 1875, y=BY, blend=2, w=35, d=7, h=4.4, col='#efe3c8', tile='#b9694a'), lm('carthage3_pavilion', (-79, -352), face(210), 1899, y=BY, blend=2, w=22, d=10, h=5, col='#efe3c8', tile='#b9694a'),
@@ -134,7 +134,7 @@ landmarks = [
   lm('carthage3_pavilion', (46, 548), .4, 1985, w=9, d=7, h=3.6, name='Harbour display', info='A small house on the round island shows models of the Punic war harbour.', sure='The display is known. Its exact spot, year and form are imagined.'),
   lm('carthage2_ruinfield', (28, 520), 0, A, w=44, d=40, n=9, seed=61, drums=5, rh=1, name='Island of the war harbour', info='Low walls of the ship sheds and of the Roman temple are left on the island.', sure='The island is measured on the map of today. The remains are drawn simply.'),
   # M23
-  lm('carthage3_column', (900, -532), 0, 1960, pad=False, name='Raised column', info='One column of the cold hall of the baths was put up again, 15 metres high.', sure='The place is on the map of today. The year is imagined.'),
+  lm('carthage3_column', (900, -532), 0, 1960, pad=False, name='Raised column', info='One column of the cold hall of the baths was put up again.', sure='The place is on the map of today. The year and the height are imagined.'),
   # M06
   lm('carthage3_elabidine', (356, -1068), QI, 2003, blend=16, name='Malik ibn Anas mosque', info='This mosque opened on 11 November 2003. Its minaret is 55 metres high and the hall holds more than 1,000 people.', sure='The place, the direction and the height of the minaret are known. The hall, court and dome are drawn simply.'),
 ] + [lm('carthage3_rails', (0, 0), 0, 1908, pts=line)] + halts + ruins   # the newer places first, so the city guide names them first
@@ -180,7 +180,7 @@ spec = {
     'The year, height, colour and windows of each modern house, and the year of each street',
     'The place and form of the old fort, of the camp of 1270, of the Turkish fort and of the village mosque',
     'The houses of the old villages',
-    'The size of the chapel of Saint Louis, and the heights and details of the cathedral, palaces, museums and mosque',
+    'The form and size of the chapel of Saint Louis, and the heights and details of the cathedral, palaces, museums and mosque',
     'The fields of the American cemetery are drawn closer together, because the scene ends there',
     'Cars, wires and shop signs are left out. How much of each ruin stood in a given year is imagined'],
   'sources': [['Carthage', 'https://fr.wikipedia.org/wiki/Carthage'], ['Eighth Crusade', 'https://en.wikipedia.org/wiki/Eighth_Crusade'], ['Cathédrale Saint-Louis de Carthage', 'https://fr.wikipedia.org/wiki/Cath%C3%A9drale_Saint-Louis_de_Carthage'], ['Palais Zarrouk', 'https://fr.wikipedia.org/wiki/Palais_Zarrouk'], ['Palais présidentiel de Carthage', 'https://fr.wikipedia.org/wiki/Palais_pr%C3%A9sidentiel_de_Carthage'], ['Chapelle Sainte-Monique de Carthage', 'https://fr.wikipedia.org/wiki/Chapelle_Sainte-Monique_de_Carthage'], ['Musée océanographique de Salammbô', 'https://fr.wikipedia.org/wiki/Mus%C3%A9e_oc%C3%A9anographique_de_Salammb%C3%B4'], ['Cimetière américain de Carthage', 'https://fr.wikipedia.org/wiki/Cimeti%C3%A8re_am%C3%A9ricain_de_Carthage'], ['Streets, houses and shore: © OpenStreetMap contributors, Overture Maps, Microsoft, Google', 'https://www.openstreetmap.org/copyright'], ro.spec['sources'][-1]],

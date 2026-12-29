@@ -28,6 +28,7 @@ The folders engine/, data/, batch2/ are the pieces as delivered; batch2/carthage
 
 ## Carthage, all of it (December 2026)
 `carthage/` holds the fixed list of 199 landmarks, the document with a link and the exact sentence for every fact, and the tools. The three scenes are written by `carthage/tools/scene_punic.py`, `scene_roman.py` and `scene_modern.py` (needs shapely); do not edit the JSON by hand. Streets are lived in: shopkeepers, buyers, workers and hammer sounds (`lively`, imagined and marked so); Punic streets are beaten earth with steps, Punic walls white with no ground-floor windows, as the document says. Real ground, shore and distances; the houses and streets after 1906 stand on their real outlines (`carthage/data/today.json`).
+All 919 facts of the Carthage document were read against their sentences (29 December 2026): 57 now carry a second sentence (`also`), values that said more than their source were cut down or corrected, and what the source only supposes is marked `inferred`.
 The year dial ends at 1900 for every place except where a file goes further (`TM.maxOf`), today only Carthage.
 OpenHistoricalMap and twelve excavation reports or studies (Persee, OpenEdition) are used; of the Persee articles only the first page was readable. Books such as Hurst, Lezine and Rakob were not read. The `shedring` model has 25,780 triangles, above the limit in CONTRACT.md.
 

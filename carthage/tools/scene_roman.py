@@ -162,7 +162,7 @@ landmarks = [
   lm('carthage2_crypt', uv(690, 585), LANDW, a=560, w=4, d=6.5, name='Chapel of Redemptus', info='A small plain grave chapel, 6.5 by 4 metres, with the name of Redemptus.', sure='The size is known. The date and the exact spot are imagined.', states=ruined(ARAB)),
   lm('carthage2_monastery', dm(64, 44), LANDW, a=540, name='Monastery of Saint Stephen', info='A monastery north of the Dermech church. It was lost when the railway was built.', sure='Only its place is known. Its form and date are imagined.', states=ruined(ARAB)),
   # B19
-  lm('carthage2_church', (-518, 683), math.atan2(math.sin(math.radians(157.5)), -math.cos(math.radians(157.5))), a=420, w=25.6, d=46.6, nw=12, k=1, bays=10, name='Bir el Knissia', info='A cemetery church in the south of the city, 46.6 by 25.6 metres, with three aisles. Its middle aisle was 12 metres wide.', sure='The size and direction were measured in the excavation of 1923. The date and the height are imagined.', states=ruined(ARAB, seed=12)),
+  lm('carthage2_church', (-518, 683), math.atan2(math.sin(math.radians(157.5)), -math.cos(math.radians(157.5))), a=420, w=25.6, d=46.6, nw=12, k=1, bays=10, name='Bir el Knissia', info='A cemetery church in the south of the city, 46.6 by 25.6 metres, with three aisles. Each side aisle was 6.8 metres wide.', sure='The size and direction were measured in the excavation of 1923. The date and the height are imagined.', states=ruined(ARAB, seed=12)),
   # B24, B25
   lm('carthage2_huts', (376, -867), 0, a=VAN + 5, b=ARAB, w=22, d=20, n=6, seed=4, name='Homes in the theatre', info='After the Vandals ruined the theatre and the odeon, poor people lived in the ruins.', sure='Known from excavations. The huts are imagined.'),
   lm('carthage2_huts', (480, -1013), 0, a=VAN + 5, b=ARAB, w=20, d=18, n=5, seed=5),
@@ -218,7 +218,7 @@ spec = {
     {'from': VAN, 'to': BYZ, 'kit': 'roman', 'folk': 80, 'sub': 'Capital of the Vandal kingdom'}, {'from': BYZ, 'to': ARAB, 'kit': 'byzantine', 'folk': 60, 'sub': 'Capital of Byzantine Africa'}, {'from': ARAB, 'kit': 'mudvillage', 'folk': 10, 'trees': 3, 'sub': 'Quarried ruins after the conquest of 698'}],
   'hills': [], 'water': water, 'walls': walls, 'streets': streets, 'plazas': plazas, 'districts': districts, 'fields': fields, 'landmarks': landmarks, 'notes': notes, 'boats': boats, 'far': far,
   'horizon': [{'prof': land['skyline']}],
-  'spawns': [{'to': 145, 'x': uv(200, 0)[0], 'z': uv(200, 0)[1], 'yaw': round(G, 3)}, {'from': 145, 'x': 800, 'z': -600, 'yaw': -2.25}],
+  'spawns': [{'to': 145, 'x': uv(200, 0)[0], 'z': uv(200, 0)[1], 'yaw': round(G, 3)}, {'from': 145, 'x': uv(265, 0)[0], 'z': uv(265, 0)[1], 'yaw': round(G - math.pi, 3)}],
   'known': [
     'Places and distances are real: the shore, the hills and the harbour lagoons are measured on the map of today',
     'The street grid with blocks of 35 by 141 metres. Its direction is measured on walls that still stand',

@@ -60,7 +60,7 @@ The words in “ ” are copied from the page, in its own language. Text from Wi
 - **Width:** The block is 35 metres wide  
   “Sur Byrsa se situe le groma, centre géométrique de toute cité romaine, à l'intersection du cardo et du decumanus, à partir duquel se déploient les insulae de 141 mètres sur 35.” [fr/Byrsa](https://fr.wikipedia.org/w/index.php?title=Byrsa&oldid=239072680)
 - **Height:** Looked and did not find
-- **Counts and other sizes:** The block was 120 × 480 Roman feet, with 16 plots of 60 × 60  
+- **Counts and other sizes:** The block was 480 Roman feet long and must have been divided into 16 equal plots (inferred)  
   “Les insulae ayant une longueur de 480 pieds, chacune d’entre elles devait donc être divisée en 16 lots d’égales dimensions.” [web/Broise 2006, insula de la Maison de la rotonde](https://www.persee.fr/doc/crai_0065-0536_2006_num_150_1_86969)
 - **Materials:** Looked and did not find
 - **Colours:** Looked and did not find
@@ -206,7 +206,8 @@ The words in “ ” are copied from the page, in its own language. Text from Wi
 - **What was there before:** Looked and did not find
 - **What came after:** Looked and did not find
 - **Description:** On the east side of the forum; the proconsul judged people there in the name of the emperor  
-  “Le proconsul y rendait la justice au nom de l'empereur.” [fr/Byrsa](https://fr.wikipedia.org/w/index.php?title=Byrsa&oldid=239072680)
+  “Le proconsul y rendait la justice au nom de l'empereur.” [fr/Byrsa](https://fr.wikipedia.org/w/index.php?title=Byrsa&oldid=239072680)  
+  “Le forum, situé dans l'axe du decumanus, était bordé de portiques sur ses côtés nord et sud et d'une basilique sur son côté est.” [fr/Byrsa](https://fr.wikipedia.org/w/index.php?title=Byrsa&oldid=239072680)
 - **Description:** Rests on the apses found by Beulé  
   “Face au musée, les vestiges de la basilique judiciaire ont pu être identifiés tout comme les « absides de Beulé » contre lesquelles elle s'appuie.” [fr/Byrsa](https://fr.wikipedia.org/w/index.php?title=Byrsa&oldid=239072680)
 - **Area:** Looked and did not find
@@ -235,7 +236,7 @@ The words in “ ” are copied from the page, in its own language. Text from Wi
 - **What came after:** Looked and did not find
 - **Description:** A building at the north-west corner said to be a library  
   “Sur l'angle nord-ouest, une construction a été identifiée comme une bibliothèque.” [fr/Byrsa](https://fr.wikipedia.org/w/index.php?title=Byrsa&oldid=239072680)
-- **Description:** In the museum's model: behind the Capitol, and "perhaps" a library  
+- **Description:** In the museum's model: behind the Capitol, and "perhaps" a library (inferred)  
   “Maquette du forum à la fin du IIe siècle : Capitole, portiques et temple occidental ; la bâtisse derrière le Capitole était peut-être une bibliothèque.” [fr/Byrsa](https://fr.wikipedia.org/w/index.php?title=Byrsa&oldid=239072680)
 - **Area:** Looked and did not find
 - **Length:** Looked and did not find
@@ -338,7 +339,7 @@ The words in “ ” are copied from the page, in its own language. Text from Wi
 - **Ruin:** Looked and did not find
 - **What was there before:** Looked and did not find
 - **What came after:** Looked and did not find
-- **Description:** Remains of a basilica-shaped hall and a hall with three apses south of the cathedral, "supposed" to be part of it  
+- **Description:** Remains of a basilica-shaped hall and a hall with three apses south of the cathedral, "supposed" to be part of it (inferred)  
   “Il a été supposé que ces vestiges minimes appartenaient au palais proconsulaire.” [fr/Byrsa](https://fr.wikipedia.org/w/index.php?title=Byrsa&oldid=239072680)
 - **Area:** Looked and did not find
 - **Length:** Looked and did not find
@@ -470,7 +471,9 @@ The words in “ ” are copied from the page, in its own language. Text from Wi
 - **What was there before:** Looked and did not find
 - **What came after:** Looked and did not find
 - **Description:** Reliefs on the four sides: sacrifice of a bull, the flight of Aeneas, Roma, and Apollo  
-  “On the first side there are five human figures and a bull which is to be prepared for a taurobolium (ritual sacrifice).” [en/Altar of the Gens Augusta](https://en.wikipedia.org/wiki/Altar_of_the_Gens_Augusta)
+  “On the first side there are five human figures and a bull which is to be prepared for a taurobolium (ritual sacrifice).” [en/Altar of the Gens Augusta](https://en.wikipedia.org/wiki/Altar_of_the_Gens_Augusta)  
+  “The second side shows the flight of Aeneas.” [en/Altar of the Gens Augusta](https://en.wikipedia.org/wiki/Altar_of_the_Gens_Augusta)  
+  “The two remaining sides show Rome personified in the form of an Amazon and Apollo with a cithara, a god closely connected with Augustus.” [en/Altar of the Gens Augusta](https://en.wikipedia.org/wiki/Altar_of_the_Gens_Augusta)
 - **Area:** Looked and did not find
 - **Length:** Looked and did not find
 - **Width:** Looked and did not find
@@ -549,10 +552,12 @@ The words in “ ” are copied from the page, in its own language. Text from Wi
 - **Ruin:** Damaged early by the Vandals  
   “Les fouilles ont révélé une destruction précoce par les Vandales, suivie d'une occupation du site par une population indigente.” [fr/Site archéologique de Carthage](https://fr.wikipedia.org/w/index.php?title=Site_arch%C3%A9ologique_de_Carthage&oldid=241377862)
 - **Ruin:** When it was uncovered in 1904 it lay under 8 metres of earth, 150 metres south of the Odeon  
-  “Gauckler, directeur des antiquités et arts de Tunisie correspondant de l'Institut, annonce à l'Académie qu'il vient de découvrir à Garthage le théâtre romain que l'on croyait détruit et qui existe au contraire tout entier sous 8 mètres de terre, à 150 mètres au sud de l'Odéon déblayé par lui-même en 1900- 1901 .” [web/Gauckler 1904, théâtre](https://www.persee.fr/doc/crai_0065-0536_1904_num_48_4_19850)
+  “Gauckler, directeur des antiquités et arts de Tunisie correspondant de l'Institut, annonce à l'Académie qu'il vient de découvrir à Garthage le théâtre romain que l'on croyait détruit et qui existe au contraire tout entier sous 8 mètres de terre, à 150 mètres au sud de l'Odéon déblayé par lui-même en 1900- 1901 .” [web/Gauckler 1904, théâtre](https://www.persee.fr/doc/crai_0065-0536_1904_num_48_4_19850)  
+  “L'odéon est fouillé en 1900-1901, le théâtre étant déblayé pour sa part en 1904.” [fr/Colline de l'odéon et parc des villas romaines de Carthage](https://fr.wikipedia.org/w/index.php?title=Colline_de_l'od%C3%A9on_et_parc_des_villas_romaines_de_Carthage&oldid=238119562)
 - **What was there before:** Looked and did not find
 - **What came after:** Poor people lived in it; today it serves the international festival  
-  “Les fouilles ont révélé une destruction précoce par les Vandales, suivie d'une occupation du site par une population indigente.” [fr/Site archéologique de Carthage](https://fr.wikipedia.org/w/index.php?title=Site_arch%C3%A9ologique_de_Carthage&oldid=241377862)
+  “Les fouilles ont révélé une destruction précoce par les Vandales, suivie d'une occupation du site par une population indigente.” [fr/Site archéologique de Carthage](https://fr.wikipedia.org/w/index.php?title=Site_arch%C3%A9ologique_de_Carthage&oldid=241377862)  
+  “Plus récemment, le théâtre est restauré en 1967 pour pouvoir accueillir le Festival international de Carthage.” [fr/Colline de l'odéon et parc des villas romaines de Carthage](https://fr.wikipedia.org/w/index.php?title=Colline_de_l'od%C3%A9on_et_parc_des_villas_romaines_de_Carthage&oldid=238119562)
 - **Description:** A mix of the Greek and the Roman theatre: the seats rest on vaults and on the slope of the hill  
   “Le théâtre constitue un mélange du théâtre grec et du théâtre romain : les gradins sont appuyés sur un système de voûtes mais profitent du dénivelé de la colline.” [fr/Colline de l'odéon et parc des villas romaines de Carthage](https://fr.wikipedia.org/w/index.php?title=Colline_de_l'od%C3%A9on_et_parc_des_villas_romaines_de_Carthage&oldid=238119562)
 - **Description:** The seats are divided in sections with stairs between them  
@@ -641,7 +646,8 @@ The words in “ ” are copied from the page, in its own language. Text from Wi
 - **Description:** The largest Roman baths in Africa  
   “The Baths of Antoninus or Baths of Carthage, located in Carthage, Tunisia, are the largest set of Roman thermae built on the African continent and one of three largest built in the Roman Empire.” [en/Baths of Antoninus](https://en.wikipedia.org/wiki/Baths_of_Antoninus)
 - **Description:** The service rooms are not in a basement because the ground is clay, so the building stood higher than others  
-  “The typical structure of the bathhouses had service areas in the basement, but the soft clay would not accommodate such developments.” [en/Baths of Antoninus](https://en.wikipedia.org/wiki/Baths_of_Antoninus)
+  “The typical structure of the bathhouses had service areas in the basement, but the soft clay would not accommodate such developments.” [en/Baths of Antoninus](https://en.wikipedia.org/wiki/Baths_of_Antoninus)  
+  “The designers had to adapt and raise the structure of this particular bath, making the Baths of Antoninus taller than other Roman bathhouses.” [en/Baths of Antoninus](https://en.wikipedia.org/wiki/Baths_of_Antoninus)
 - **Area:** 35,000 m²  
   “Area | 35,000 m2 (380,000 sq ft) |” [en/Baths of Antoninus](https://en.wikipedia.org/wiki/Baths_of_Antoninus)
 - **Area:** According to Lézine 17,850 m², and 19,711 with the halls of the lower floor  
@@ -677,9 +683,9 @@ The words in “ ” are copied from the page, in its own language. Text from Wi
 - **Ruin:** Looked and did not find
 - **What was there before:** Looked and did not find
 - **What came after:** Looked and did not find
-- **Description:** The name was given to the building with columns as a guess (court of the baths), according to Lézine  
+- **Description:** The name was given to the building with columns as a guess (court of the baths), according to Lézine (inferred)  
   “Les chercheurs envisagent deux hypothèses pour son utilisation comme édifice civil : soit en tant que basilique civile, soit en tant que palestre de thermes dits de Gargilius dont il serait le dernier vestige selon Alexandre Lézine.” [fr/Édifice à colonnes de Carthage](https://fr.wikipedia.org/w/index.php?title=%C3%89difice_%C3%A0_colonnes_de_Carthage&oldid=241834977)
-- **Description:** Road works in 1990 made the guess unlikely  
+- **Description:** Road works in 1990 made the guess unlikely (inferred)  
   “Des travaux de voirie en 1990 ont écarté l'hypothèse de par l'absence de vestiges de canalisations entre la salle voûtée et l'édifice à colonnes.” [fr/Édifice à colonnes de Carthage](https://fr.wikipedia.org/w/index.php?title=%C3%89difice_%C3%A0_colonnes_de_Carthage&oldid=241834977)
 - **Area:** Looked and did not find
 - **Length:** Looked and did not find
@@ -729,7 +735,7 @@ The words in “ ” are copied from the page, in its own language. Text from Wi
   “L'amphithéâtre offre une arène de 64.66 sur 36,70 mètres, entourée d'un podium construit en opus quadratum de 2,5 mètres de hauteur, et des gradins reposant sur une série de 54 travées.” [fr/Amphithéâtre de Carthage](https://fr.wikipedia.org/w/index.php?title=Amphith%C3%A9%C3%A2tre_de_Carthage&oldid=241341170)
 - **Height:** The arena wall is 2.5 metres  
   “L'amphithéâtre offre une arène de 64.66 sur 36,70 mètres, entourée d'un podium construit en opus quadratum de 2,5 mètres de hauteur, et des gradins reposant sur une série de 54 travées.” [fr/Amphithéâtre de Carthage](https://fr.wikipedia.org/w/index.php?title=Amphith%C3%A9%C3%A2tre_de_Carthage&oldid=241341170)
-- **Counts and other sizes:** 30,000 spectators  
+- **Counts and other sizes:** 30,000 spectators (an estimate) (inferred)  
   “Sa capacité est estimée à 30000 places.” [fr/Amphithéâtre de Carthage](https://fr.wikipedia.org/w/index.php?title=Amphith%C3%A9%C3%A2tre_de_Carthage&oldid=241341170)
 - **Counts and other sizes:** 54 openings under the seats  
   “L'amphithéâtre offre une arène de 64.66 sur 36,70 mètres, entourée d'un podium construit en opus quadratum de 2,5 mètres de hauteur, et des gradins reposant sur une série de 54 travées.” [fr/Amphithéâtre de Carthage](https://fr.wikipedia.org/w/index.php?title=Amphith%C3%A9%C3%A2tre_de_Carthage&oldid=241341170)
@@ -756,7 +762,7 @@ The words in “ ” are copied from the page, in its own language. Text from Wi
 - **Ruin:** Looked and did not find
 - **What was there before:** Looked and did not find
 - **What came after:** Looked and did not find
-- **Description:** An amphitheatre for the army, its place unknown; Perpetua and Felicity most likely died here in 203  
+- **Description:** An amphitheatre for the army, its place unknown; Perpetua and Felicity most likely died here in 203 (inferred)  
   “De l'amphithéâtre d'une capacité de 30000 personnes qui aurait vu le martyre des saintes Perpétue et Félicité le 7 mars 203, — tradition selon toute vraisemblance erronée, les chercheurs s'accordant à placer cet événement dans un autre lieu, un amphitheatrum castrense dont la localisation est inconnue —, il ne demeure que l'arène, le reste ayant disparu en raison des pilleurs de monuments qui ont sévi à Carthage pendant plus d'un millénaire.” [fr/Site archéologique de Carthage](https://fr.wikipedia.org/w/index.php?title=Site_arch%C3%A9ologique_de_Carthage&oldid=241377862)
 - **Area:** Looked and did not find
 - **Length:** Looked and did not find
@@ -871,7 +877,8 @@ The words in “ ” are copied from the page, in its own language. Text from Wi
 - **Materials:** Looked and did not find
 - **Colours:** Looked and did not find
 - **Left today:** Among the best preserved Roman remains, and part of the UNESCO site  
-  “Il s'agit de l'un des ensembles les mieux conservés de l'époque romaine et le plus grand en capacité.” [fr/Citernes de La Malga](https://fr.wikipedia.org/w/index.php?title=Citernes_de_La_Malga&oldid=238118890)
+  “Il s'agit de l'un des ensembles les mieux conservés de l'époque romaine et le plus grand en capacité.” [fr/Citernes de La Malga](https://fr.wikipedia.org/w/index.php?title=Citernes_de_La_Malga&oldid=238118890)  
+  “Elles sont classées au sein du site de Carthage sur la liste du patrimoine mondial de l'Unesco.” [fr/Citernes de La Malga](https://fr.wikipedia.org/w/index.php?title=Citernes_de_La_Malga&oldid=238118890)
 - **In the 3D, what is imagined:** 127 × 102 metres and 15 cisterns are from the source. The direction, with the street grid, is imagined. They are drawn above the ground so that they can be seen.
   - carthage2, carthage2_cisterns: 36.85931, 10.318912, front to 119.8°; 60 to 70 build, 70 to 698 whole, 698 to 901 ruin
   - carthage3, carthage2_cisterns: 36.85931, 10.318912, front to 119.8°; 901 to 2027 ruin
@@ -937,7 +944,7 @@ The words in “ ” are copied from the page, in its own language. Text from Wi
   “Constructeur avisé, l'empereur Hadrien décide de capter des sources existant dans le massif montagneux du djebel Zaghouan, à 56 kilomètres au sud (en ligne droite), et fait construire, peut-être de 120 à 131, un aqueduc les reliant aux citernes de Carthage.” [fr/Aqueduc de Zaghouan](https://fr.wikipedia.org/w/index.php?title=Aqueduc_de_Zaghouan&oldid=240648299)
 - **Building finished:** Perhaps 131 (inferred)  
   “Constructeur avisé, l'empereur Hadrien décide de capter des sources existant dans le massif montagneux du djebel Zaghouan, à 56 kilomètres au sud (en ligne droite), et fait construire, peut-être de 120 à 131, un aqueduc les reliant aux citernes de Carthage.” [fr/Aqueduc de Zaghouan](https://fr.wikipedia.org/w/index.php?title=Aqueduc_de_Zaghouan&oldid=240648299)
-- **Changes and repairs:** A second branch from Jebel Ben Saidane, late 2nd century (approximate)  
+- **Changes and repairs:** A second branch from Jebel Ben Saidane, most likely late 2nd century (inferred)  
   “Sans doute vers la fin du IIe siècle, une branche (aqueduc de Septime Sévère) est construite pour capter les sources du djebel Ben Saïdane (région de Jouggar,).” [fr/Aqueduc de Zaghouan](https://fr.wikipedia.org/w/index.php?title=Aqueduc_de_Zaghouan&oldid=240648299)
 - **Changes and repairs:** Repaired in Fatimid and Hafsid times  
   “L'ouvrage est restauré sous les Fatimides au Xe siècle, puis consolidé sous les Hafsides au XIIIe siècle, avec la construction de la dérivation de Tunis (aqueduc hafside du Bardo), mais son entretien est négligé et il cesse de fonctionner au XVIe siècle après que, vers 1574, les eaux soient détournées de leurs sources pour irriguer les cultures situées près du djebel Zaghouan.” [fr/Aqueduc de Zaghouan](https://fr.wikipedia.org/w/index.php?title=Aqueduc_de_Zaghouan&oldid=240648299)
@@ -987,12 +994,15 @@ The words in “ ” are copied from the page, in its own language. Text from Wi
   “Picard propose de dater l'édifice du début du règne de Constantin ou de la Tétrarchie.” [fr/Édifice à colonnes de Carthage](https://fr.wikipedia.org/w/index.php?title=%C3%89difice_%C3%A0_colonnes_de_Carthage&oldid=241834977)
 - **Building finished:** Looked and did not find
 - **Changes and repairs:** Uncovered in 1921-1922; the columns were set up until 1926  
-  “L'anastylose en est achevée en 1926 et l'édifice fait très tôt l'objet de visites de la part de touristes.” [fr/Édifice à colonnes de Carthage](https://fr.wikipedia.org/w/index.php?title=%C3%89difice_%C3%A0_colonnes_de_Carthage&oldid=241834977)
+  “L'anastylose en est achevée en 1926 et l'édifice fait très tôt l'objet de visites de la part de touristes.” [fr/Édifice à colonnes de Carthage](https://fr.wikipedia.org/w/index.php?title=%C3%89difice_%C3%A0_colonnes_de_Carthage&oldid=241834977)  
+  “Une équipe du Service des antiquités de Louis Poinssot dégage la construction en 1921-1922.” [fr/Édifice à colonnes de Carthage](https://fr.wikipedia.org/w/index.php?title=%C3%89difice_%C3%A0_colonnes_de_Carthage&oldid=241834977)
 - **Ruin:** Looked and did not find
 - **What was there before:** Looked and did not find
 - **What came after:** Looked and did not find
-- **Description:** A hall of double Corinthian columns with a domed hall beside it; its use is not known  
-  “Les archéologues ont dégagé des colonnes corinthiennes jumelées alors que le sol est pavé de mosaïques.” [fr/Édifice à colonnes de Carthage](https://fr.wikipedia.org/w/index.php?title=%C3%89difice_%C3%A0_colonnes_de_Carthage&oldid=241834977)
+- **Description:** A hall of double Corinthian columns with a vaulted hall beside it; its use is not known  
+  “Les archéologues ont dégagé des colonnes corinthiennes jumelées alors que le sol est pavé de mosaïques.” [fr/Édifice à colonnes de Carthage](https://fr.wikipedia.org/w/index.php?title=%C3%89difice_%C3%A0_colonnes_de_Carthage&oldid=241834977)  
+  “À proximité immédiate se situait une salle voûtée.” [fr/Édifice à colonnes de Carthage](https://fr.wikipedia.org/w/index.php?title=%C3%89difice_%C3%A0_colonnes_de_Carthage&oldid=241834977)  
+  “Situé sur la colline de Junon, sur la route de La Malga à Carthage, cet édifice hypostyle avait une fonction à ce jour inconnue.” [fr/Édifice à colonnes de Carthage](https://fr.wikipedia.org/w/index.php?title=%C3%89difice_%C3%A0_colonnes_de_Carthage&oldid=241834977)
 - **Area:** Looked and did not find
 - **Length:** Looked and did not find
 - **Width:** Looked and did not find
@@ -1069,7 +1079,8 @@ The words in “ ” are copied from the page, in its own language. Text from Wi
 
 - **Place:** 36.857916, 10.331388 [Wikidata Q67195010](https://www.wikidata.org/wiki/Q67195010)
 - **Building began:** 2nd century, after the great fire (approximate)  
-  “Un vaste quartier d'habitations luxueuses, dont la « villa de la volière », est édifié à cette occasion.” [fr/Colline de l'odéon et parc des villas romaines de Carthage](https://fr.wikipedia.org/w/index.php?title=Colline_de_l'od%C3%A9on_et_parc_des_villas_romaines_de_Carthage&oldid=238119562)
+  “Un vaste quartier d'habitations luxueuses, dont la « villa de la volière », est édifié à cette occasion.” [fr/Colline de l'odéon et parc des villas romaines de Carthage](https://fr.wikipedia.org/w/index.php?title=Colline_de_l'od%C3%A9on_et_parc_des_villas_romaines_de_Carthage&oldid=238119562)  
+  “Le grand incendie du IIe siècle, qui ravage la capitale du procurateur de la province, permet un aménagement de cet espace de collines au sein d'un important projet urbanistique.” [fr/Colline de l'odéon et parc des villas romaines de Carthage](https://fr.wikipedia.org/w/index.php?title=Colline_de_l'od%C3%A9on_et_parc_des_villas_romaines_de_Carthage&oldid=238119562)
 - **Building finished:** Looked and did not find
 - **Changes and repairs:** Restored in the 1960s  
   “La villa est l'élément principal du parc, de par la qualité de la restauration effectuée dans les années 1960.” [fr/Colline de l'odéon et parc des villas romaines de Carthage](https://fr.wikipedia.org/w/index.php?title=Colline_de_l'od%C3%A9on_et_parc_des_villas_romaines_de_Carthage&oldid=238119562)
@@ -1079,7 +1090,9 @@ The words in “ ” are copied from the page, in its own language. Text from Wi
 - **Description:** A square court with a portico around it, a garden in the middle and a mosaic of birds  
   “Le nom de la villa provient de la mosaïque de la volière, marquée par la présence d'oiseaux parmi les feuillages, qui occupe le jardin, au centre du viridarium, cœur d'une cour carrée encadrée par un portique orné de colonnes de marbre rose.” [fr/Colline de l'odéon et parc des villas romaines de Carthage](https://fr.wikipedia.org/w/index.php?title=Colline_de_l'od%C3%A9on_et_parc_des_villas_romaines_de_Carthage&oldid=238119562)
 - **Description:** North: reception rooms; east: the atrium; west: a vaulted gallery; south-west: a terrace on the street  
-  “Au nord se localisent toutes les pièces de prestige, les appartements d'apparat, le laraire et le vestibule.” [fr/Colline de l'odéon et parc des villas romaines de Carthage](https://fr.wikipedia.org/w/index.php?title=Colline_de_l'od%C3%A9on_et_parc_des_villas_romaines_de_Carthage&oldid=238119562)
+  “Au nord se localisent toutes les pièces de prestige, les appartements d'apparat, le laraire et le vestibule.” [fr/Colline de l'odéon et parc des villas romaines de Carthage](https://fr.wikipedia.org/w/index.php?title=Colline_de_l'od%C3%A9on_et_parc_des_villas_romaines_de_Carthage&oldid=238119562)  
+  “Au sud-ouest se situe une terrasse ouverte sur la rue.” [fr/Colline de l'odéon et parc des villas romaines de Carthage](https://fr.wikipedia.org/w/index.php?title=Colline_de_l'od%C3%A9on_et_parc_des_villas_romaines_de_Carthage&oldid=238119562)  
+  “À l'ouest, une galerie voûtée a également la fonction de décharge pour la poussée du terrain ; l'atrium de la construction se situe pour sa part à l'est.” [fr/Colline de l'odéon et parc des villas romaines de Carthage](https://fr.wikipedia.org/w/index.php?title=Colline_de_l'od%C3%A9on_et_parc_des_villas_romaines_de_Carthage&oldid=238119562)
 - **Description:** Above: the rooms of the owners; shops under the gallery  
   “À l'étage supérieur se situaient les appartements privés des propriétaires, des boutiques se trouvant sous le portique en terrasse.” [fr/Colline de l'odéon et parc des villas romaines de Carthage](https://fr.wikipedia.org/w/index.php?title=Colline_de_l'od%C3%A9on_et_parc_des_villas_romaines_de_Carthage&oldid=238119562)
 - **Area:** Looked and did not find
@@ -1131,7 +1144,8 @@ The words in “ ” are copied from the page, in its own language. Text from Wi
 
 - **Place:** 36.8574, 10.3316556 [en/Archaeological site of Carthage](https://en.wikipedia.org/wiki/Archaeological_site_of_Carthage)
 - **Building began:** 2nd century, after the fire (approximate)  
-  “Un vaste quartier d'habitations luxueuses, dont la « villa de la volière », est édifié à cette occasion.” [fr/Colline de l'odéon et parc des villas romaines de Carthage](https://fr.wikipedia.org/w/index.php?title=Colline_de_l'od%C3%A9on_et_parc_des_villas_romaines_de_Carthage&oldid=238119562)
+  “Un vaste quartier d'habitations luxueuses, dont la « villa de la volière », est édifié à cette occasion.” [fr/Colline de l'odéon et parc des villas romaines de Carthage](https://fr.wikipedia.org/w/index.php?title=Colline_de_l'od%C3%A9on_et_parc_des_villas_romaines_de_Carthage&oldid=238119562)  
+  “Le grand incendie du IIe siècle, qui ravage la capitale du procurateur de la province, permet un aménagement de cet espace de collines au sein d'un important projet urbanistique.” [fr/Colline de l'odéon et parc des villas romaines de Carthage](https://fr.wikipedia.org/w/index.php?title=Colline_de_l'od%C3%A9on_et_parc_des_villas_romaines_de_Carthage&oldid=238119562)
 - **Building finished:** Looked and did not find
 - **Changes and repairs:** Looked and did not find
 - **Ruin:** Damaged by the Vandals according to Victor of Vita  
@@ -1473,7 +1487,8 @@ The words in “ ” are copied from the page, in its own language. Text from Wi
 - **Changes and repairs:** Closed in 399 and made a church  
   “In 399 it was converted to the cathedral of the newly Christian Carthage.” [en/Temple of Juno Caelestis, Carthage](https://en.wikipedia.org/wiki/Temple_of_Juno_Caelestis,_Carthage)
 - **Ruin:** 421  
-  “The same year, not long after this request, the emperor ordered the former temple (then in use as Christian cathedral), to be dismantled.” [en/Temple of Juno Caelestis, Carthage](https://en.wikipedia.org/wiki/Temple_of_Juno_Caelestis,_Carthage)
+  “The same year, not long after this request, the emperor ordered the former temple (then in use as Christian cathedral), to be dismantled.” [en/Temple of Juno Caelestis, Carthage](https://en.wikipedia.org/wiki/Temple_of_Juno_Caelestis,_Carthage)  
+  “It was destroyed by the Christians in 421 under big protests from the Pagans, an act viewed as the victory of Christianity over Paganism.” [en/Temple of Juno Caelestis, Carthage](https://en.wikipedia.org/wiki/Temple_of_Juno_Caelestis,_Carthage)
 - **What was there before:** Looked and did not find
 - **What came after:** A Christian cemetery  
   “Under the direction of the Imperial tribune Ursus, who were sent to Carthage by the emperor to address the continuing religious tensions in the city and persecute Paganism and Manichaeism, the temple and all buildings belonging to the temple area complex was deliberately dismantled and made in to a Christian cemetery.” [en/Temple of Juno Caelestis, Carthage](https://en.wikipedia.org/wiki/Temple_of_Juno_Caelestis,_Carthage)
@@ -1555,7 +1570,7 @@ The words in “ ” are copied from the page, in its own language. Text from Wi
 - **What was there before:** The temple of Eshmun in the same place, according to the texts  
   “En effet, des textes indiquent que les Romains ont bâti le temple à la divinité correspondante de leur panthéon au même emplacement.” [fr/Colline de l'odéon et parc des villas romaines de Carthage](https://fr.wikipedia.org/w/index.php?title=Colline_de_l'od%C3%A9on_et_parc_des_villas_romaines_de_Carthage&oldid=238119562)
 - **What came after:** Looked and did not find
-- **Description:** A large inscription to Aesculapius was found on the hill of the Odeon; the temple may be there  
+- **Description:** A large inscription to Aesculapius was found on the hill of the Odeon; the temple may be there (inferred)  
   “Une inscription monumentale à Esculape a également été retrouvée à proximité, ce qui laisse penser à une localisation sur ce site du temple punique d'Eshmoun.” [fr/Colline de l'odéon et parc des villas romaines de Carthage](https://fr.wikipedia.org/w/index.php?title=Colline_de_l'od%C3%A9on_et_parc_des_villas_romaines_de_Carthage&oldid=238119562)
 - **Area:** Looked and did not find
 - **Length:** Looked and did not find
@@ -1675,7 +1690,8 @@ The words in “ ” are copied from the page, in its own language. Text from Wi
 - **Building began:** Looked and did not find
 - **Building finished:** Looked and did not find
 - **Changes and repairs:** An earthquake in 306, then new quays and paving in the 4th century (approximate)  
-  “Toutefois, Carthage subit en 306 un tremblement de terre qui ravage surtout la zone littorale et à la suite duquel la ville a sans doute du mal à se relever, la topographie des lieux ayant changé.” [fr/Ports puniques de Carthage](https://fr.wikipedia.org/w/index.php?title=Ports_puniques_de_Carthage&oldid=241678143)
+  “Toutefois, Carthage subit en 306 un tremblement de terre qui ravage surtout la zone littorale et à la suite duquel la ville a sans doute du mal à se relever, la topographie des lieux ayant changé.” [fr/Ports puniques de Carthage](https://fr.wikipedia.org/w/index.php?title=Ports_puniques_de_Carthage&oldid=241678143)  
+  “L'activité portuaire reprend toutefois peu à peu, les archéologues ayant retrouvé des traces d'aménagement de quais et de dallage du IVe siècle dans la zone de l'ancien port militaire.” [fr/Ports puniques de Carthage](https://fr.wikipedia.org/w/index.php?title=Ports_puniques_de_Carthage&oldid=241678143)
 - **Ruin:** 698, Hassan ibn al-Nu'man  
   “La destruction finale des installations portuaires a lieu lors de la conquête de la cité par Hassan Ibn Numan en 698.” [fr/Ports puniques de Carthage](https://fr.wikipedia.org/w/index.php?title=Ports_puniques_de_Carthage&oldid=241678143)
 - **What was there before:** The Punic trading harbour  
@@ -1711,8 +1727,9 @@ The words in “ ” are copied from the page, in its own language. Text from Wi
 - **What came after:** Looked and did not find
 - **Description:** A cemetery for officials of the province, freedmen and slaves  
   “Le cimetière était destiné aux membres de l'administration de la Proconsulaire, aux affranchis et esclaves du bureau du procurateur,.” [fr/Cimetière des officiales de Carthage](https://fr.wikipedia.org/w/index.php?title=Cimeti%C3%A8re_des_officiales_de_Carthage&oldid=238105678)
-- **Description:** Graves like a small pillar with the ash urn in it and a place for offerings  
-  “Les tombes étaient constituées de cippes ornés de stuc décoré de motifs divers.” [fr/Cimetière des officiales de Carthage](https://fr.wikipedia.org/w/index.php?title=Cimeti%C3%A8re_des_officiales_de_Carthage&oldid=238105678)
+- **Description:** Graves like a small pillar with the ash urns built into it; some have a place for offerings  
+  “Les tombes étaient constituées de cippes ornés de stuc décoré de motifs divers.” [fr/Cimetière des officiales de Carthage](https://fr.wikipedia.org/w/index.php?title=Cimeti%C3%A8re_des_officiales_de_Carthage&oldid=238105678)  
+  “Les urnes étaient intégrées à la maçonnerie et le cippe pouvait possédait un endroit pour le dépôt d'offrandes, une dédicace étant déposée au-dessus.” [fr/Cimetière des officiales de Carthage](https://fr.wikipedia.org/w/index.php?title=Cimeti%C3%A8re_des_officiales_de_Carthage&oldid=238105678)
 - **Area:** Looked and did not find
 - **Length:** Looked and did not find
 - **Width:** Looked and did not find
