@@ -218,7 +218,7 @@ spec = {
     {'from': VAN, 'to': BYZ, 'kit': 'roman', 'folk': 80, 'sub': 'Capital of the Vandal kingdom'}, {'from': BYZ, 'to': ARAB, 'kit': 'byzantine', 'folk': 60, 'sub': 'Capital of Byzantine Africa'}, {'from': ARAB, 'kit': 'mudvillage', 'folk': 10, 'trees': 3, 'sub': 'Quarried ruins after the conquest of 698'}],
   'hills': [], 'water': water, 'walls': walls, 'streets': streets, 'plazas': plazas, 'districts': districts, 'fields': fields, 'landmarks': landmarks, 'notes': notes, 'boats': boats, 'far': far,
   'horizon': [{'prof': land['skyline']}],
-  'spawns': [{'to': 145, 'x': uv(200, 0)[0], 'z': uv(200, 0)[1], 'yaw': round(G, 3)}, {'from': 145, 'x': 800, 'z': -600, 'yaw': -2.25}],
+  'spawns': [{'to': 145, 'x': uv(200, 0)[0], 'z': uv(200, 0)[1], 'yaw': round(G, 3)}, {'from': 145, 'x': uv(265, 0)[0], 'z': uv(265, 0)[1], 'yaw': round(G - math.pi, 3)}],
   'known': [
     'Places and distances are real: the shore, the hills and the harbour lagoons are measured on the map of today',
     'The street grid with blocks of 35 by 141 metres. Its direction is measured on walls that still stand',

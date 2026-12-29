@@ -29,7 +29,10 @@ TM.DOCS = {
   alexandria: ['Alexandria', -331, 1900, 'marks'],
   damascus: ['Damascus', -300, 1900, 'marks'],
   granada: ['Granada', 1013, 1900, 'marks'],
-  petra: ['Petra', -300, 1900, 'marks'],
+  petra: ['Petra', -7000, 2026, 'marks'],
+  littlepetra: ['Little Petra', -7000, 2026, 'marks', 'petra'], // the fifth entry names the model file when it is not the city's own
+  aaron: ['Mount Aaron', -7000, 2026, 'marks', 'petra'],
+  wadimusa: ['Wadi Musa', -7000, 2026, 'marks', 'petra'],
   isfahan: ['Isfahan', 770, 1900, 'marks'],
   timbuktu: ['Timbuktu', 1100, 1900, 'marks'],
   newyork: ['New York', 1500, 1900, 'marks'],
@@ -45,7 +48,7 @@ TM.maxOf = v => Math.max(TM.MAX, ...((v && v.o && v.o.docs) || []).map(i => TM.D
 TM.isDoc = n => { const k = (TM.known || []).find(k => k.n === n); return !!(k && k.o.doc); };
 TM.docs = {}; const wait = {};
 // the city's own files, fetched when someone travels there
-TM.loadCity = id => wait[id] || (wait[id] = Promise.all([fetch(`cities/${id}.json`).then(r => { if (!r.ok) throw Error(id); return r.json(); }), id === 'tenochtitlan' ? 0 : TM.script(`lm/${id}.js`)]).then(async ([d]) => { if (d.dem) d.dem.data = new Int16Array(await (await fetch('cities/' + d.dem.file)).arrayBuffer()); for (const f of d.lm || []) await TM.script(`lm/${f}.js`); return TM.docs[id] = d; }).catch(e => { delete wait[id]; throw e; }));
+TM.loadCity = id => wait[id] || (wait[id] = Promise.all([fetch(`cities/${id}.json`).then(r => { if (!r.ok) throw Error(id); return r.json(); }), id === 'tenochtitlan' ? 0 : TM.script(`lm/${(TM.DOCS[id] || [])[4] || id}.js`)]).then(async ([d]) => { if (d.dem) d.dem.data = d.dem.b64 ? new Int16Array(Uint8Array.from(atob(d.dem.b64), c => c.charCodeAt(0)).buffer) : new Int16Array(await (await fetch('cities/' + d.dem.file)).arrayBuffer()); for (const f of d.lm || []) await TM.script(`lm/${f}.js`); return TM.docs[id] = d; }).catch(e => { delete wait[id]; throw e; }));
 TM.script = u => new Promise((ok, no) => { const s = document.createElement('script'); s.src = u; s.onload = ok; s.onerror = () => no(Error(u)); document.head.append(s); });
 const inY = (o, y) => (o.from === undefined || y >= o.from) && (o.to === undefined || y < o.to);
 TM.cityAt = (doc, year) => {

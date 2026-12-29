@@ -23,4 +23,5 @@ Rules for the page
 Paused: new 3D scenes, and deeper facts for the cities other than Baghdad, for the talks (TALK.md).
 Never tested: a real phone, sound by ear.
 
+Carthage and Petra joined: this branch holds both. `python3 tools/page.py <empty folder>` makes their own private page (the whole site, both documents as pages); it is separate from the live page. Petra: read petra/ first, its document is the standard there.
 Carthage: read carthage/README.md first. The document is the standard: the list, the document and the 3D scenes share the same numbers.

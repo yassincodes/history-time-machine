@@ -22,3 +22,7 @@ Single facts looked up on other pages name the page next to the fact, in each fi
 - Shore, lagoons and outlines of ruins: Overture Maps 2026-12-16.0, base theme, made from OpenStreetMap (© OpenStreetMap contributors, ODbL). Used in `carthage/data/land.json` and the city files of Carthage.
 - Heights: Terrain Tiles on AWS (Mapzen/Tilezen; SRTM, GMTED and others). Used in `site/cities/carthage.dem`. These are the heights of today.
 - Facts: Wikipedia (CC BY-SA 4.0) and Wikidata (CC0), each with its page and sentence in `carthage/`.
+
+## Petra, Little Petra, Mount Aaron and Wadi Musa: ground and buildings
+- Heights: Copernicus DEM GLO-30, © DLR/Airbus, provided by ESA. These are the heights of today.
+- Shapes on the ground and building outlines: Overture Maps 2026-12-16.0, made from OpenStreetMap (© OpenStreetMap contributors, ODbL) and other building data.
