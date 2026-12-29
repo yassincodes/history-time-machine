@@ -58,7 +58,8 @@ Street grid of the Roman colony · *cadastration, insulae* · شارع · باق
 - **العرض:** عرض البلوك 35 مترًا  
   «Sur Byrsa se situe le groma, centre géométrique de toute cité romaine, à l'intersection du cardo et du decumanus, à partir duquel se déploient les insulae de 141 mètres sur 35.» [fr/Byrsa](https://fr.wikipedia.org/w/index.php?title=Byrsa&oldid=239072680)
 - **الارتفاع:** دوّرت وما لقيت
-- **أعداد وأبعاد ثانية:** دوّرت وما لقيت
+- **أعداد وأبعاد ثانية:** البلوك 120 × 480 قدم رومانية، و16 قطعة 60 × 60  
+  «Les insulae ayant une longueur de 480 pieds, chacune d’entre elles devait donc être divisée en 16 lots d’égales dimensions.» [web/Broise 2006, insula de la Maison de la rotonde](https://www.persee.fr/doc/crai_0065-0536_2006_num_150_1_86969)
 - **المواد:** دوّرت وما لقيت
 - **الألوان:** دوّرت وما لقيت
 - **الباقي اليوم:** مخطط المدينة معروف من شغل شارل سومان سنة 1924 ولسا أغلبه صحيح  
@@ -520,6 +521,8 @@ Theatre · *théâtre* · مسرح · باقي جزء
   «Plus récemment, le théâtre est restauré en 1967 pour pouvoir accueillir le Festival international de Carthage.» [fr/Colline de l'odéon et parc des villas romaines de Carthage](https://fr.wikipedia.org/w/index.php?title=Colline_de_l'od%C3%A9on_et_parc_des_villas_romaines_de_Carthage&oldid=238119562)
 - **الهدم:** خرّبه الوندال بكير  
   «Les fouilles ont révélé une destruction précoce par les Vandales, suivie d'une occupation du site par une population indigente.» [fr/Site archéologique de Carthage](https://fr.wikipedia.org/w/index.php?title=Site_arch%C3%A9ologique_de_Carthage&oldid=241377862)
+- **الهدم:** لما انكشف سنة 1904 كان تحت 8 أمتار تراب، و150 مترًا جنوب الأوديون  
+  «Gauckler, directeur des antiquités et arts de Tunisie correspondant de l'Institut, annonce à l'Académie qu'il vient de découvrir à Garthage le théâtre romain que l'on croyait détruit et qui existe au contraire tout entier sous 8 mètres de terre, à 150 mètres au sud de l'Odéon déblayé par lui-même en 1900- 1901 .» [web/Gauckler 1904, théâtre](https://www.persee.fr/doc/crai_0065-0536_1904_num_48_4_19850)
 - **شو كان قبله:** دوّرت وما لقيت
 - **شو صار بعده:** سكن فيه ناس فقراء، واليوم للمهرجان الدولي  
   «Les fouilles ont révélé une destruction précoce par les Vandales, suivie d'une occupation du site par une population indigente.» [fr/Site archéologique de Carthage](https://fr.wikipedia.org/w/index.php?title=Site_arch%C3%A9ologique_de_Carthage&oldid=241377862)
@@ -527,12 +530,16 @@ Theatre · *théâtre* · مسرح · باقي جزء
   «Le théâtre constitue un mélange du théâtre grec et du théâtre romain : les gradins sont appuyés sur un système de voûtes mais profitent du dénivelé de la colline.» [fr/Colline de l'odéon et parc des villas romaines de Carthage](https://fr.wikipedia.org/w/index.php?title=Colline_de_l'od%C3%A9on_et_parc_des_villas_romaines_de_Carthage&oldid=238119562)
 - **الوصف:** المدرّج مقسّم أقسام بينها أدراج  
   «La cavea était constituée de sections avec gradins séparés par des escaliers.» [fr/Colline de l'odéon et parc des villas romaines de Carthage](https://fr.wikipedia.org/w/index.php?title=Colline_de_l'od%C3%A9on_et_parc_des_villas_romaines_de_Carthage&oldid=238119562)
+- **الوصف:** أربع ممرات دائرية فوق بعض، وفوقها رواق بأعمدة  
+  «Gauckler de reconnaître que l'édifice comportait quatre galeries concentriques superposées, reliées par des escaliers voûtés et surmontés d'un portique et pourtour, à colonnades ornées d'acrotères avec têtes d'acteurs masqués.» [web/Gauckler 1904, théâtre](https://www.persee.fr/doc/crai_0065-0536_1904_num_48_4_19850)
 - **المساحة:** دوّرت وما لقيت
 - **الطول:** دوّرت وما لقيت
 - **العرض:** دوّرت وما لقيت
 - **الارتفاع:** دوّرت وما لقيت
 - **أعداد وأبعاد ثانية:** 5,000 متفرج  
   «De l'édifice conçu pour accueillir 5000 spectateurs ne subsistaient que de faibles ruines au début du XXe siècle, tant des gradins que de la scène ou du frons scaenae.» [fr/Site archéologique de Carthage](https://fr.wikipedia.org/w/index.php?title=Site_arch%C3%A9ologique_de_Carthage&oldid=241377862)
+- **أعداد وأبعاد ثانية:** على OpenHistoricalMap 99 × 59 مترًا  
+  «200160809 Theatrum: outline 99 x 59 m, centre 36.85781, 10.32958» [ohm/Carthage](https://www.openhistoricalmap.org/#map=15/36.852/10.323)
 - **المواد:** أعمدة رخام وبورفير على حيط المسرح، وتماثيل كثيرة  
   «Il existait ainsi une colonnade de marbre et de porphyre sur le frons scænae, de nombreuses statues et des ornements épigraphiques de qualité.» [fr/Colline de l'odéon et parc des villas romaines de Carthage](https://fr.wikipedia.org/w/index.php?title=Colline_de_l'od%C3%A9on_et_parc_des_villas_romaines_de_Carthage&oldid=238119562)
 - **الألوان:** دوّرت وما لقيت
@@ -562,9 +569,11 @@ Odeon · *odéon* · مسرح · باقي جزء
   «Adossé au théâtre et construit entièrement au-dessus du sol, l'édifice possédait des couloirs demi-circulaires destinés à la circulation des spectateurs.» [fr/Colline de l'odéon et parc des villas romaines de Carthage](https://fr.wikipedia.org/w/index.php?title=Colline_de_l'od%C3%A9on_et_parc_des_villas_romaines_de_Carthage&oldid=238119562)
 - **المساحة:** دوّرت وما لقيت
 - **الطول:** دوّرت وما لقيت
-- **العرض:** دوّرت وما لقيت
+- **العرض:** قطره حوالي 100 متر، أكبر أوديون معروف بعد أوديون دوميتيان بروما  
+  «10) n’est nullement petit – avec un diamètre qui avoisine les 100 m28, c’est le plus grand odéon connu après celui de Domitien à Rome – et la question de sa couverture reste difficile à trancher ; il oblige donc à reposer la question de la définition très problématique des odéons29.» [web/Le théâtre et l’odéon de Carthage, fonds Poinssot](https://books.openedition.org/inha/7169)
 - **الارتفاع:** دوّرت وما لقيت
-- **أعداد وأبعاد ثانية:** دوّرت وما لقيت
+- **أعداد وأبعاد ثانية:** على OpenHistoricalMap 90 × 43 مترًا  
+  «200160808 Odeon: outline 90 x 43 m, centre 36.85872, 10.33044» [ohm/Carthage](https://www.openhistoricalmap.org/#map=15/36.852/10.323)
 - **المواد:** رخام وأعمدة بتيجان كورنثية  
   «L'odéon était orné de marbre rose et vert, les colonnes étant terminées par des chapiteaux corinthiens.» [fr/Colline de l'odéon et parc des villas romaines de Carthage](https://fr.wikipedia.org/w/index.php?title=Colline_de_l'od%C3%A9on_et_parc_des_villas_romaines_de_Carthage&oldid=238119562)
 - **الألوان:** زهري وأخضر  
@@ -604,6 +613,8 @@ Antonine Baths · *thermes d'Antonin* · حمّام · باقي جزء
   «The typical structure of the bathhouses had service areas in the basement, but the soft clay would not accommodate such developments.» [en/Baths of Antoninus](https://en.wikipedia.org/wiki/Baths_of_Antoninus)
 - **المساحة:** 35,000 م²  
   «Area | 35,000 m2 (380,000 sq ft) |» [en/Baths of Antoninus](https://en.wikipedia.org/wiki/Baths_of_Antoninus)
+- **المساحة:** حسب لوزين 17,850 م²، و19,711 مع صالات الطابق الواطي  
+  «Le bâtiment proprement dit, y compris les deux palestres qu’il enclôt, couvre 17 850 m2 et même 19 711 si l’on tient compte des six salles ouvertes au public mais logées au niveau inférieur, réservé pour l’essentiel aux services (Lézine, p.» [web/Thermes romains d’Afrique du Nord, Tunisie](https://books.openedition.org/efr/2173)
 - **الطول:** أكثر من 200 متر على الشط  
   «Les ruines s'étendent sur une longueur supérieure à 200 mètres le long du littoral.» [fr/Site archéologique de Carthage](https://fr.wikipedia.org/w/index.php?title=Site_arch%C3%A9ologique_de_Carthage&oldid=241377862)
 - **العرض:** 100 متر  
@@ -612,7 +623,10 @@ Antonine Baths · *thermes d'Antonin* · حمّام · باقي جزء
   «L'anastylose d'une colonne du frigidarium par une mission archéologique tunisienne pendant la campagne internationale menée par l'Unesco (1972-1992) donne une idée de la magnificence des lieux à l'apogée de la ville romaine, les voûtes disparues s'élevant à une hauteur supérieure à 29 mètres, c'est-à-dire l'équivalent d'un immeuble de six étages.» [fr/Site archéologique de Carthage](https://fr.wikipedia.org/w/index.php?title=Site_arch%C3%A9ologique_de_Carthage&oldid=241377862)
 - **الارتفاع:** 40 مترًا (رقم الصفحة الإنجليزية)  
   «Height | 40 m (130 ft) |» [en/Baths of Antoninus](https://en.wikipedia.org/wiki/Baths_of_Antoninus)
-- **أعداد وأبعاد ثانية:** دوّرت وما لقيت
+- **أعداد وأبعاد ثانية:** صالة المي الباردة 47 × 22 مترًا (1,034 م²)  
+  «140Le frigidarium (47 × 22 m) couvre 1 034 m2.» [web/Thermes romains d’Afrique du Nord, Tunisie](https://books.openedition.org/efr/2173)
+- **أعداد وأبعاد ثانية:** على OpenHistoricalMap المخطط 236 × 88 مترًا، ونهايتها 698  
+  «200160737 Thermae Antoninianae: outline 236 x 88 m, centre 36.85434, 10.33508; end_date 0698» [ohm/Carthage](https://www.openhistoricalmap.org/#map=15/36.852/10.323)
 - **المواد:** دوّرت وما لقيت
 - **الألوان:** دوّرت وما لقيت
 - **الباقي اليوم:** بقايا الطابق الأرضي، وعمود واحد واقف من جديد  
@@ -686,6 +700,8 @@ Amphitheatre · *amphithéâtre* · مسرح · باقي جزء
   «Sa capacité est estimée à 30000 places.» [fr/Amphithéâtre de Carthage](https://fr.wikipedia.org/w/index.php?title=Amphith%C3%A9%C3%A2tre_de_Carthage&oldid=241341170)
 - **أعداد وأبعاد ثانية:** 54 فتحة تحت المدرّج  
   «L'amphithéâtre offre une arène de 64.66 sur 36,70 mètres, entourée d'un podium construit en opus quadratum de 2,5 mètres de hauteur, et des gradins reposant sur une série de 54 travées.» [fr/Amphithéâtre de Carthage](https://fr.wikipedia.org/w/index.php?title=Amphith%C3%A9%C3%A2tre_de_Carthage&oldid=241341170)
+- **أعداد وأبعاد ثانية:** على OpenHistoricalMap 130 × 101 مترًا والساحة 84 × 54. أرقام مختلفة عن المصدر الثاني  
+  «2807486 Amphitheatre: outer outline 130 x 101 m, arena 84 x 54 m, centre 36.8561, 10.31493» [ohm/Carthage](https://www.openhistoricalmap.org/#map=15/36.852/10.323)
 - **المواد:** واجهة من حجر كلسي (كذّال)  
   «Lors de son agrandissement, son grand axe est porté à 156 mètres pour une largeur de 128 mètres, avec une façade faite de blocs de calcaire (kadhal).» [fr/Amphithéâtre de Carthage](https://fr.wikipedia.org/w/index.php?title=Amphith%C3%A9%C3%A2tre_de_Carthage&oldid=241341170)
 - **الألوان:** دوّرت وما لقيت
@@ -763,6 +779,8 @@ Circus · *cirque* · سيرك · باقي جزء
   «According to Adeline Pichot, it could hold 40,000 to 45,000 spectators.» [en/Carthage Circus Mosaic](https://en.wikipedia.org/wiki/Carthage_Circus_Mosaic)
 - **أعداد وأبعاد ثانية:** لحد 45,000 متفرج  
   «Measuring more than 470 m in length and 30 m in width, it could house up to 45,000 spectators, roughly one third of the Circus Maximus.» [en/Circus of Carthage](https://en.wikipedia.org/wiki/Circus_of_Carthage)
+- **أعداد وأبعاد ثانية:** على OpenHistoricalMap مرسوم 310 × 67 مترًا بس، وتاريخه 238  
+  «200160740 Circus: outline 310 x 67 m, centre 36.85106, 10.31381; start_date 0238» [ohm/Carthage](https://www.openhistoricalmap.org/#map=15/36.852/10.323)
 - **المواد:** بقايا السبينا من رخام  
   «These remains of the spina are marble.» [en/Circus of Carthage](https://en.wikipedia.org/wiki/Circus_of_Carthage)
 - **الألوان:** دوّرت وما لقيت

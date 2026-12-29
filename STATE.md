@@ -29,7 +29,7 @@ The folders engine/, data/, batch2/ are the pieces as delivered; batch2/carthage
 ## Carthage, all of it (December 2026)
 `carthage/` holds the fixed list of 199 landmarks, the document with a link and the exact sentence for every fact, and the tools. The three scenes are written by `carthage/tools/scene_punic.py`, `scene_roman.py` and `scene_modern.py` (needs shapely); do not edit the JSON by hand. Real ground, shore and distances; the houses and streets after 1906 stand on their real outlines (`carthage/data/today.json`).
 The year dial ends at 1900 for every place except where a file goes further (`TM.maxOf`), today only Carthage.
-Not done: no excavation reports read yet; blocked hosts were OpenHistoricalMap, Pleiades, Persee and OpenEdition. The `shedring` model has 25,780 triangles, above the limit in CONTRACT.md.
+OpenHistoricalMap and twelve excavation reports or studies (Persee, OpenEdition) are used; of the Persee articles only the first page was readable. Books such as Hurst, Lezine and Rakob were not read. The `shedring` model has 25,780 triangles, above the limit in CONTRACT.md.
 
 ## Never tested
 A real phone, a real graphics card, sound by ear, real answers from inside the page (they were tested with the same prompts outside it).

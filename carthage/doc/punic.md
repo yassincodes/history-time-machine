@@ -292,6 +292,8 @@ Military harbour (circular cothon) · *port militaire, cothon* · ميناء · 
 - **المكان:** 36.8458083, 10.32615 [en/Archaeological site of Carthage](https://en.wikipedia.org/wiki/Archaeological_site_of_Carthage)
 - **بداية البناء:** القرن الثاني ق.م (الحوضين بشكلهم الأخير)  
   «Les fouilles récentes — américaines près de la lagune rectangulaire et britanniques dans la lagune circulaire — effectuées dans le secteur à l'occasion de la campagne internationale de l'Organisation des Nations unies pour l'éducation, la science et la culture ont confirmé l'origine punique des lagunes avec une datation au IIe siècle av. J.-C..» [fr/Ports puniques de Carthage](https://fr.wikipedia.org/w/index.php?title=Ports_puniques_de_Carthage&oldid=241678143)
+- **بداية البناء:** نص القرن الثاني ق.م حسب حفريات هيرست وستيغر  
+  «En effet, le port circulaire (325 m de diamètre et profond de 2 m) fut creusé au milieu du iie s. av.» [web/Le cothon ou port artificiel creusé](https://journals.openedition.org/mediterranee/1892)
 - **نهاية البناء:** دوّرت وما لقيت
 - **تغييرات وتجديد:** دوّرت وما لقيت
 - **الهدم:** انحرق وانأخذ سنة 146 ق.م  
@@ -306,12 +308,15 @@ Military harbour (circular cothon) · *port militaire, cothon* · ميناء · 
 - **المساحة:** حوالي 8 هكتار (البحيرة اليوم)  
   «Le site actuel de la lagune circulaire couvre une superficie d'environ huit hectares, l'autre lagune mesurant environ le double.» [fr/Ports puniques de Carthage](https://fr.wikipedia.org/w/index.php?title=Ports_puniques_de_Carthage&oldid=241678143)
 - **الطول:** دوّرت وما لقيت
-- **العرض:** دوّرت وما لقيت
+- **العرض:** قطره 325 مترًا (مقالة ثانية، وعنا كمان الرقم من الخريطة)  
+  «Son diamètre est de 325 mètres (soit 82 916 m² environ) pour une profondeur originelle de deux mètres.» [web/Kothon, cothon et ports creusés](https://journals.openedition.org/mefra/4222)
 - **الارتفاع:** دوّرت وما لقيت
 - **أعداد وأبعاد ثانية:** من 160 إلى 170 سفينة حسب الحفريات  
   «Au total 160 à 170 cales, pouvant abriter autant de navires de guerre, ont été identifiées,.» [fr/Ports puniques de Carthage](https://fr.wikipedia.org/w/index.php?title=Ports_puniques_de_Carthage&oldid=241678143)
 - **أعداد وأبعاد ثانية:** 220 سفينة حسب أبيان (مؤرخ قديم)  
   «Tout le long de ces quais, il y avait des loges, faites pour contenir 220 vaisseaux, et, au-dessus des loges, des magasins pour les agrès.» [fr/Ports puniques de Carthage](https://fr.wikipedia.org/w/index.php?title=Ports_puniques_de_Carthage&oldid=241678143)
+- **أعداد وأبعاد ثانية:** نقطة الخريطة 36.84507, 10.32552  
+  «2118202697 Military Harbor: 36.84507, 10.32552; start_date -0814, end_date 0650» [ohm/Carthage](https://www.openhistoricalmap.org/#map=15/36.852/10.323)
 - **المواد:** دوّرت وما لقيت
 - **الألوان:** دوّرت وما لقيت
 - **الباقي اليوم:** بحيرة دائرية  
@@ -336,7 +341,8 @@ Admiralty island · *îlot de l'amirauté* · ميناء · باقي جزء
   «Enfin, au milieu de l'îlot circulaire, se situait un espace à ciel ouvert sur le côté duquel se situait une tour, vraisemblablement la tour du navarque mentionnée par Appien.» [fr/Ports puniques de Carthage](https://fr.wikipedia.org/w/index.php?title=Ports_puniques_de_Carthage&oldid=241678143)
 - **المساحة:** دوّرت وما لقيت
 - **الطول:** دوّرت وما لقيت
-- **العرض:** دوّرت وما لقيت
+- **العرض:** قطرها 125 مترًا  
+  «Un îlot de 125 m de diamètre (soit 12 266 m²) fut surélevé avec les déblais issus du creusement.» [web/Kothon, cothon et ports creusés](https://journals.openedition.org/mefra/4222)
 - **الارتفاع:** كانت عالية: الأميرال بيشوف البحر واللي برّا ما بيشوف جوّا (بدون رقم)  
   «L'île était située en face de l'entrée et elle s'élevait fortement : ainsi l'amiral voyait ce qui se passait en mer tandis que ceux qui venaient du large ne pouvaient pas distinguer nettement l'intérieur du port.» [fr/Ports puniques de Carthage](https://fr.wikipedia.org/w/index.php?title=Ports_puniques_de_Carthage&oldid=241678143)
 - **أعداد وأبعاد ثانية:** 30 حوضًا  
@@ -389,8 +395,10 @@ Ship sheds · *cales, loges à navires* · ميناء · باقي جزء
 - **الوصف:** فوقهم مخازن للحبال والعدّة  
   «Tout le long de ces quais, il y avait des loges, faites pour contenir 220 vaisseaux, et, au-dessus des loges, des magasins pour les agrès.» [fr/Ports puniques de Carthage](https://fr.wikipedia.org/w/index.php?title=Ports_puniques_de_Carthage&oldid=241678143)
 - **المساحة:** دوّرت وما لقيت
-- **الطول:** دوّرت وما لقيت
-- **العرض:** دوّرت وما لقيت
+- **الطول:** أقصرها 30 مترًا  
+  «En longueur, les plus courtes atteignaient 30 m, d’autres 38 m et enfin les plus grandes dépassaient les 40 m.» [web/Kothon, cothon et ports creusés](https://journals.openedition.org/mefra/4222)
+- **العرض:** 5.3 متر لـ28 من 30 حوض على الجزيرة، و7.3 للحوضين الباقيين  
+  «La largeur utile des hangars atteignait 5,3 m pour 28 des 30 cales de l’îlot ; les deux dernières atteignaient 7,3 m de large.» [web/Kothon, cothon et ports creusés](https://journals.openedition.org/mefra/4222)
 - **الارتفاع:** دوّرت وما لقيت
 - **أعداد وأبعاد ثانية:** 30 على الجزيرة ومن 135 إلى 140 على الدائر  
   «Les traces archéologiques découvertes ont permis d'extrapoler les capacités d'accueil du site : 30 cales sur l'îlot circulaire et 135 à 140 cales sur le pourtour.» [fr/Ports puniques de Carthage](https://fr.wikipedia.org/w/index.php?title=Ports_puniques_de_Carthage&oldid=241678143)
@@ -409,6 +417,8 @@ Commercial harbour (rectangular) · *port marchand* · ميناء · باقي ج
 - **المكان:** 36.841611, 10.3249611 [en/Archaeological site of Carthage](https://en.wikipedia.org/wiki/Archaeological_site_of_Carthage)
 - **بداية البناء:** قطعة رصيف من النصف الثاني للقرن الثالث ق.م  
   «Une mission américaine a procédé à des fouilles et retrouvé une portion de quai datant de la seconde moitié du IIIe siècle av. J.-C.» [fr/Ports puniques de Carthage](https://fr.wikipedia.org/w/index.php?title=Ports_puniques_de_Carthage&oldid=241678143)
+- **بداية البناء:** التاريخ من 814 ق.م لـ650 م؛ الموقع نفسه بيقول إن مصدره خريطة مرسومة  
+  «2118202688 Commercial Harbor: start_date -0814, end_date 0650» [ohm/Carthage](https://www.openhistoricalmap.org/#map=15/36.852/10.323)
 - **نهاية البناء:** دوّرت وما لقيت
 - **تغييرات وتجديد:** دوّرت وما لقيت
 - **الهدم:** هاسدروبال حرقه سنة 146 ق.م  
@@ -597,6 +607,8 @@ Agora (main square) · *agora* · ساحة · راح
   «Between the sea-filled cothon for shipping and the Byrsa heights lay the agora [Greek: "market"], the city-state's central marketplace for business and commerce.» [en/Carthage](https://en.wikipedia.org/wiki/Carthage)
 - **الوصف:** جنب الميناء الحربي كثير  
   «Or l'assaut final de Scipion Émilien partit du quartier des ports en 146 av. J.-C. : il s'empara du port militaire, à une encablure de l'agora, incendiant les docks du quai oriental du port de commerce à la veille de l'assaut final contre la colline de Byrsa,.» [fr/Ports puniques de Carthage](https://fr.wikipedia.org/w/index.php?title=Ports_puniques_de_Carthage&oldid=241678143)
+- **الوصف:** تحت الفوروم الروماني الواطي: حوالي 400 متر جنوب مركز الشبكة و200 متر عن الشط، ويمكن كانت ساحة المدينة البونيقية  
+  «Rakob est en train de découvrir le forum bas, bordé au Nord par le decumanus maximus, avec un axe passant à environ 400 m au Sud du groma, et à 200 m environ du rivage ; il recouvre un très grand temple punique et sans doute la place publique de la première Carthage.» [web/Encyclopédie berbère, Carthage](https://journals.openedition.org/encyclopedieberbere/2070)
 - **المساحة:** دوّرت وما لقيت
 - **الطول:** دوّرت وما لقيت
 - **العرض:** دوّرت وما لقيت
@@ -606,7 +618,7 @@ Agora (main square) · *agora* · ساحة · راح
 - **الألوان:** دوّرت وما لقيت
 - **الباقي اليوم:** الأثريين لسا ما لقوها  
   «↑ Modern archeologists on the site have not yet 'discovered' the ancient agora.» [en/Carthage](https://en.wikipedia.org/wiki/Carthage)
-- **بالـ3D:** المكان والحجم والمباني حواليها متخيّلين.
+- **بالـ3D:** المكان حوالي 430 مترًا جنوب مركز الشبكة الرومانية، يعني قريب من رقم راكوب (حوالي 400 متر، «ويمكن» كانت هناك). الحجم والمباني حواليها متخيّلين.
 
 ## P23 · مجلس الشيوخ
 
@@ -898,7 +910,8 @@ Hannibal quarter (Byrsa slope) · *quartier Hannibal* · حي · باقي جزء
   «The housing blocks are separated by a grid of straight streets about 6 m (20 ft) wide, with a roadway consisting of clay; in situ stairs compensate for the slope of the hill.» [en/Carthage](https://en.wikipedia.org/wiki/Carthage)
 - **الارتفاع:** ست طوابق حسب أبيان، والحفريات ما أثبتتها  
   «Un manque toutefois doit être signalé : la preuve d'un développement de la cité en hauteur cité par Appien, avec des immeubles de six étages, n'a pu être retrouvée même si les débris de destruction laissent à penser à plusieurs niveaux.» [fr/Byrsa](https://fr.wikipedia.org/w/index.php?title=Byrsa&oldid=239072680)
-- **أعداد وأبعاد ثانية:** دوّرت وما لقيت
+- **أعداد وأبعاد ثانية:** ثلاث بلوكات قياسها 31 × 15.65 مترًا (60 × 30 ذراع بونيقي)  
+  «s d’un habitat « collectif » dense établi directement sur les restes des ateliers métallurgiques ; il présente un grand intérêt avec ses îlots quadrangulaires, dont trois mesurent 31 x 15,65 m, soit 60 coudées puniques sur 30, selon une numération à base sexagésimale coutumière chez les peuples orientaux, les deux autres étant plus petits, en raison des servitudes imposées par la pente du terrain.» [web/Mission archéologique de Carthage-Byrsa](https://journals.openedition.org/nda/1472)
 - **المواد:** الشارع تراب مدكوك  
   «Les différents îlots d'habitation sont séparés par des rues orthogonales, d'une largeur approximative de six mètres, dont la chaussée est constituée de terre battue.» [fr/Site archéologique de Carthage](https://fr.wikipedia.org/w/index.php?title=Site_arch%C3%A9ologique_de_Carthage&oldid=241377862)
 - **الألوان:** أرضيات بملاط أحمر  
@@ -1021,7 +1034,8 @@ House in block 4c, Hannibal quarter · *maison de l'îlot 4c* · بيت · با�
 - **شو صار بعده:** دوّرت وما لقيت
 - **الوصف:** محل على الشارع، ممر طويل على اليمين، ساحة فيها بئر تصريف وحواليها غرف صغيرة، وصهريج تحت  
   «L'habitat est typique et même stéréotypé, avec un local sur la rue pouvant être utilisé comme magasin, une citerne étant installée au sous-sol afin de récupérer l'eau destinée à l'utilisation domestique, et un long couloir sur le côté droit qui mène à une cour percée d'un puisard et autour de laquelle se succèdent de petites pièces en nombre variable.» [fr/Site archéologique de Carthage](https://fr.wikipedia.org/w/index.php?title=Site_arch%C3%A9ologique_de_Carthage&oldid=241377862)
-- **المساحة:** دوّرت وما لقيت
+- **المساحة:** البيت حوالي 75 مترًا مربعًا  
+  «Chacun d’eux est divisé en habitations fondamentalement semblables (quoique différentes dans les détails), d’une superficie de quelque 75 m2, centrées sur une cour surmontant une citerne et composées de pièces petites ou minuscules (fig.» [web/Mission archéologique de Carthage-Byrsa](https://journals.openedition.org/nda/1472)
 - **الطول:** دوّرت وما لقيت
 - **العرض:** دوّرت وما لقيت
 - **الارتفاع:** دوّرت وما لقيت

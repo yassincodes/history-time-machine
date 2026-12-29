@@ -161,7 +161,7 @@ landmarks = [
   lm('carthage2_crypt', uv(690, 585), LANDW, a=560, w=4, d=6.5, name='Chapel of Redemptus', info='A small plain grave chapel, 6.5 by 4 metres, with the name of Redemptus.', sure='The size is known. The date and the exact spot are imagined.', states=ruined(ARAB)),
   lm('carthage2_monastery', dm(64, 44), LANDW, a=540, name='Monastery of Saint Stephen', info='A monastery north of the Dermech church. It was lost when the railway was built.', sure='Only its place is known. Its form and date are imagined.', states=ruined(ARAB)),
   # B19
-  lm('carthage2_church', (-518, 683), G, a=420, w=22, d=36, nw=9, k=1, bays=8, name='Bir el Knissia', info='A church stood here in the south of the city.', sure='The place is registered. Its form, size and dates are imagined.', states=ruined(ARAB, seed=12)),
+  lm('carthage2_church', (-518, 683), math.atan2(math.sin(math.radians(157.5)), -math.cos(math.radians(157.5))), a=420, w=25.6, d=46.6, nw=12, k=1, bays=10, name='Bir el Knissia', info='A cemetery church in the south of the city, 46.6 by 25.6 metres, with three aisles. Its middle aisle was 12 metres wide.', sure='The size and direction were measured in the excavation of 1923. The date and the height are imagined.', states=ruined(ARAB, seed=12)),
   # B24, B25
   lm('carthage2_huts', (376, -867), 0, a=VAN + 5, b=ARAB, w=22, d=20, n=6, seed=4, name='Homes in the theatre', info='After the Vandals ruined the theatre and the odeon, poor people lived in the ruins.', sure='Known from excavations. The huts are imagined.'),
   lm('carthage2_huts', (480, -1013), 0, a=VAN + 5, b=ARAB, w=20, d=18, n=5, seed=5),
@@ -233,7 +233,7 @@ spec = {
     'The temple of Juno Caelestis: its place was never found',
     'The upper parts of the villas, the hall with columns and the round monument',
     'The line of the wall of 425, except near the church of Damous el Karita',
-    'The heights and roofs of the churches. The size of the Carthagenna church, and the whole form of Bir el Knissia and of the monastery of Saint Stephen',
+    'The heights and roofs of the churches. The size of the Carthagenna church, the date of Bir el Knissia, and the whole form of the monastery of Saint Stephen',
     'How ruined each building was in a given year, and the small village after 698'],
   'sources': [['Roman Carthage', 'https://en.wikipedia.org/wiki/Roman_Carthage'], ['Site archéologique de Carthage', 'https://fr.wikipedia.org/wiki/Site_arch%C3%A9ologique_de_Carthage'], ['Byrsa', 'https://fr.wikipedia.org/wiki/Byrsa'], ['Baths of Antoninus', 'https://en.wikipedia.org/wiki/Baths_of_Antoninus'], ['Amphithéâtre de Carthage', 'https://fr.wikipedia.org/wiki/Amphith%C3%A9%C3%A2tre_de_Carthage'], ['Carthage Circus Mosaic', 'https://en.wikipedia.org/wiki/Carthage_Circus_Mosaic'], ['Basilique de Damous El Karita', 'https://fr.wikipedia.org/wiki/Basilique_de_Damous_El_Karita'], ['Basilica of Saint-Cyprien', 'https://en.wikipedia.org/wiki/Basilica_of_Saint-Cyprien'], ['Basilica of Dermech I', 'https://en.wikipedia.org/wiki/Basilica_of_Dermech_I'], ['Zaghouan Aqueduct', 'https://en.wikipedia.org/wiki/Zaghouan_Aqueduct'], ['Shore, lagoons and ruins: © OpenStreetMap contributors, Overture Maps', 'https://overturemaps.org/'], ['Heights: Terrain Tiles', 'https://registry.opendata.aws/terrain-tiles/']],
 }

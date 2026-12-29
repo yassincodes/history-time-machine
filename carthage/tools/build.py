@@ -26,7 +26,9 @@ def page(k):
     p = PG[k]
     if p not in _t: _t[p] = open(R + f'pages/{p}.txt', encoding='utf8').read()
     return p, _t[p]
+WEB = dict(l.rstrip('\n').split('\t') for l in open(R + 'pages/web.tsv', encoding='utf8'))
 def url(p):
+    if p in WEB: return WEB[p]
     l, t = p.split('/', 1); r = REV.get(p); q = quote(t.replace(' ', '_'), safe="_(),'")
     return f'https://{l}.wikipedia.org/w/index.php?title={q}&oldid={r}' if r else f'https://{l}.wikipedia.org/wiki/{q}'
 END = re.compile(r'(?<!\bav)(?<!\bapr)(?<!\bSt)(?<!\bc)(?<!\bca)(?<!\bno)(?<!\bp)(?<!\s[A-Z])[.!?؟](?:["”»)]| »)?\s+(?=[A-ZÀ-Ý«“"(\[*\u0600-\u06ff])|\n')

@@ -346,6 +346,8 @@ TGM railway · *ligne du TGM* · محطة · باقي
 - **المكان:** الإحداثيات نفسها: دوّرت وما لقيت. المصدر بحدده بالنسبة لـ M14 (محطة قرطاج درمش)
 - **بداية البناء:** وصل الخط لجهة القديسة مونيكا سنة 1908  
   «Heureusement, l'extension de la ligne du TGM arrive en 1908 à proximité de l'établissement avec la construction de l'arrêt « Sainte Monique ».» [fr/Chapelle Sainte-Monique de Carthage](https://fr.wikipedia.org/w/index.php?title=Chapelle_Sainte-Monique_de_Carthage&oldid=240958063)
+- **بداية البناء:** خط تونس حلق الوادي المرسى بدأ 2 آب 1872؛ الفرع لقرطاج سنة 1908 حسب المصدر الثاني  
+  «210615800 TGM: railway rail, start_date 1872-08-02, gauge 1435» [ohm/Carthage](https://www.openhistoricalmap.org/#map=15/36.852/10.323)
 - **نهاية البناء:** دوّرت وما لقيت
 - **تغييرات وتجديد:** دوّرت وما لقيت
 - **الهدم:** دوّرت وما لقيت

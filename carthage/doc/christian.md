@@ -42,11 +42,17 @@ Damous El Karita basilica · *basilique de Damous El Karita* · كنيسة · ب
   «La surface connue du complexe en est cependant de 15000 m² dont 2925 m² pour le quadratum populi.» [fr/Basilique de Damous El Karita](https://fr.wikipedia.org/w/index.php?title=Basilique_de_Damous_El_Karita&oldid=240911334)
 - **الطول:** 65 مترًا  
   «Immense édifice au départ (mesurant 65 mètres sur 45 avec neuf nefs et onze travées pour l'espace central), le site se compose, outre la basilique, d'un baptistère et d'un ensemble pouvant avoir abrité des moines (ou des religieuses selon Delattre).» [fr/Basilique de Damous El Karita](https://fr.wikipedia.org/w/index.php?title=Basilique_de_Damous_El_Karita&oldid=240911334)
+- **الطول:** كل مجمّع داموس الكريطة أكثر من 200 متر  
+  «L'ensemble des constructions de Damous-el-Karita, découvertes jusqu'à ce jour, s'étend sur une longueur de plus de 200 mètres.» [web/Delattre 1911, Damous-el-Karita](https://www.persee.fr/doc/crai_0065-0536_1911_num_55_7_72905)
 - **العرض:** 45 مترًا  
   «Immense édifice au départ (mesurant 65 mètres sur 45 avec neuf nefs et onze travées pour l'espace central), le site se compose, outre la basilique, d'un baptistère et d'un ensemble pouvant avoir abrité des moines (ou des religieuses selon Delattre).» [fr/Basilique de Damous El Karita](https://fr.wikipedia.org/w/index.php?title=Basilique_de_Damous_El_Karita&oldid=240911334)
 - **الارتفاع:** دوّرت وما لقيت
 - **أعداد وأبعاد ثانية:** تسع أروقة (بعدين 11) و11 بحر، وأوسع رواق 12.80 مترًا  
   «L'élément le plus massif du complexe est une église à neuf (puis onze) nefs, dont la plus large mesure 12.80 mètres et onze travées dont les piliers sont à chapiteaux corinthiens, les fûts des colonnes en marbre vert et les chapiteaux et bases en marbre blanc.» [fr/Basilique de Damous El Karita](https://fr.wikipedia.org/w/index.php?title=Basilique_de_Damous_El_Karita&oldid=240911334)
+- **أعداد وأبعاد ثانية:** بناية جنب الكنيسة 40 × 20 مترًا بثلاث أروقة  
+  «Les nouveaux travaux nous ont fait explorer un édifice long de 40 mètres et large de 20 mètres.» [web/Delattre 1911, Damous-el-Karita](https://www.persee.fr/doc/crai_0065-0536_1911_num_55_7_72905)
+- **أعداد وأبعاد ثانية:** على OpenHistoricalMap 92 × 49 مترًا  
+  «202379290 Basilica of Damous el Karita: outline 92 x 49 m, centre 36.86161, 10.33117; start_date 0400, end_date 0800» [ohm/Carthage](https://www.openhistoricalmap.org/#map=15/36.852/10.323)
 - **المواد:** أعمدة رخام أخضر، وتيجان وقواعد رخام أبيض  
   «L'élément le plus massif du complexe est une église à neuf (puis onze) nefs, dont la plus large mesure 12.80 mètres et onze travées dont les piliers sont à chapiteaux corinthiens, les fûts des colonnes en marbre vert et les chapiteaux et bases en marbre blanc.» [fr/Basilique de Damous El Karita](https://fr.wikipedia.org/w/index.php?title=Basilique_de_Damous_El_Karita&oldid=240911334)
 - **الألوان:** أخضر للأعمدة وأبيض للتيجان  
@@ -84,6 +90,8 @@ Rotunda of Damous El Karita · *rotonde de Damous El Karita* · كنيسة · ب
   «La crypte contenait seize colonnes de marbre rose, hautes de 3.45 mètres et distantes l'une de l'autre de 1.60 mètre, ainsi que des niches.» [fr/Basilique de Damous El Karita](https://fr.wikipedia.org/w/index.php?title=Basilique_de_Damous_El_Karita&oldid=240911334)
 - **أعداد وأبعاد ثانية:** 16 عمود، بين الواحد والثاني 1.60 مترًا  
   «La crypte contenait seize colonnes de marbre rose, hautes de 3.45 mètres et distantes l'une de l'autre de 1.60 mètre, ainsi que des niches.» [fr/Basilique de Damous El Karita](https://fr.wikipedia.org/w/index.php?title=Basilique_de_Damous_El_Karita&oldid=240911334)
+- **أعداد وأبعاد ثانية:** على OpenHistoricalMap 11 × 11 مترًا  
+  «202379293 Rotunda: outline 11 x 11 m, centre 36.86085, 10.33006» [ohm/Carthage](https://www.openhistoricalmap.org/#map=15/36.852/10.323)
 - **المواد:** رخام زهري للأعمدة، وأنابيب فخار بالسقف  
   «Deux escaliers symétriques, voûtés et en équerre permettent d'y accéder ; le plafond est encore partiellement recouvert de tubes de terre cuite.» [fr/Basilique de Damous El Karita](https://fr.wikipedia.org/w/index.php?title=Basilique_de_Damous_El_Karita&oldid=240911334)
 - **المواد:** رخام زهري  
@@ -124,6 +132,8 @@ Basilica Majorum (Mcidfa) · *basilica Majorum* · كنيسة · باقي جزء
 - **الارتفاع:** دوّرت وما لقيت
 - **أعداد وأبعاد ثانية:** سبع أروقة و13 بحر  
   «L'édifice retrouvé se composait de sept nefs et treize travées ; il a subi quelques transformations sous la domination byzantine.» [fr/Basilique Majorum](https://fr.wikipedia.org/w/index.php?title=Basilique_Majorum&oldid=241678189)
+- **أعداد وأبعاد ثانية:** على OpenHistoricalMap 91 × 85 مترًا  
+  «202379292 Basilica Majorum: outline 91 x 85 m, centre 36.86783, 10.33254» [ohm/Carthage](https://www.openhistoricalmap.org/#map=15/36.852/10.323)
 - **المواد:** دوّرت وما لقيت
 - **الألوان:** دوّرت وما لقيت
 - **الباقي اليوم:** بقايا أعمدة وكم حيط  
@@ -266,6 +276,8 @@ Basilica of Saint Cyprian · *basilique de Saint-Cyprien* · كنيسة · با�
   «The building had an atrium with porticoes on three sides and cisterns, and perhaps a porch.» [en/Basilica of Saint-Cyprien](https://en.wikipedia.org/wiki/Basilica_of_Saint-Cyprien)
 - **الوصف:** الواجهة على خليج تونس  
   «The basilica is a five-aisled edifice oriented to the west, The building's façade overlooked the Gulf of Tunis.» [en/Basilica of Saint-Cyprien](https://en.wikipedia.org/wiki/Basilica_of_Saint-Cyprien)
+- **الوصف:** سبع أروقة وست صفوف دعامات  
+  «Le déblaiement montre nettement l'édifice sacré avec ses sept nefs séparées par six rangées de piliers.» [web/Delattre 1917, basilique près de Sainte-Monique](https://www.persee.fr/doc/crai_0065-0536_1917_num_61_6_73922)
 - **المساحة:** 2,500 م²  
   «The monument was 81 meters long by 35,55 meters wide, for a total surface area of 2,500 square meters: it was divided between a building measuring 71,34 meters by 35,55 meters and an apse measuring 9,58 meters by 9,74 meters deep.» [en/Basilica of Saint-Cyprien](https://en.wikipedia.org/wiki/Basilica_of_Saint-Cyprien)
 - **المساحة:** 0.25 هكتار مسجّلة  
@@ -274,6 +286,8 @@ Basilica of Saint Cyprian · *basilique de Saint-Cyprien* · كنيسة · با�
   «The monument was 81 meters long by 35,55 meters wide, for a total surface area of 2,500 square meters: it was divided between a building measuring 71,34 meters by 35,55 meters and an apse measuring 9,58 meters by 9,74 meters deep.» [en/Basilica of Saint-Cyprien](https://en.wikipedia.org/wiki/Basilica_of_Saint-Cyprien)
 - **الطول:** المبنى بدون المحراب 71.34 مترًا  
   «The monument was 81 meters long by 35,55 meters wide, for a total surface area of 2,500 square meters: it was divided between a building measuring 71,34 meters by 35,55 meters and an apse measuring 9,58 meters by 9,74 meters deep.» [en/Basilica of Saint-Cyprien](https://en.wikipedia.org/wiki/Basilica_of_Saint-Cyprien)
+- **الطول:** من جوّا 71.34 مترًا، والعرض 35.55  
+  «La longueur intérieure de l'édifice est de 71 m34.» [web/Delattre 1917, basilique près de Sainte-Monique](https://www.persee.fr/doc/crai_0065-0536_1917_num_61_6_73922)
 - **العرض:** 35.55 مترًا  
   «The monument was 81 meters long by 35,55 meters wide, for a total surface area of 2,500 square meters: it was divided between a building measuring 71,34 meters by 35,55 meters and an apse measuring 9,58 meters by 9,74 meters deep.» [en/Basilica of Saint-Cyprien](https://en.wikipedia.org/wiki/Basilica_of_Saint-Cyprien)
 - **الارتفاع:** دوّرت وما لقيت
@@ -285,6 +299,8 @@ Basilica of Saint Cyprian · *basilique de Saint-Cyprien* · كنيسة · با�
   «The central nave was over eleven meters wide, and an altar with a ciborium was located between the ninth and tenth bays.» [en/Basilica of Saint-Cyprien](https://en.wikipedia.org/wiki/Basilica_of_Saint-Cyprien)
 - **أعداد وأبعاد ثانية:** الصهريج 18 × 4.25 مترًا وعمقه 5  
   «This cistern, measuring 18 by 4.25 meters and five meters deep, was later used as a dwelling.» [en/Basilica of Saint-Cyprien](https://en.wikipedia.org/wiki/Basilica_of_Saint-Cyprien)
+- **أعداد وأبعاد ثانية:** على OpenHistoricalMap 71 × 30 مترًا  
+  «202379291 Basilica of Saint Cyprian: outline 71 x 30 m, centre 36.86382, 10.33769» [ohm/Carthage](https://www.openhistoricalmap.org/#map=15/36.852/10.323)
 - **المواد:** سقف خشب، وأعمدة مأخوذة من مباني أقدم  
   «The building had a wooden roof frame.» [en/Basilica of Saint-Cyprien](https://en.wikipedia.org/wiki/Basilica_of_Saint-Cyprien)
 - **المواد:** أعمدة وتيجان من مباني أقدم  
@@ -624,16 +640,23 @@ Bir el Knissia basilica · *basilique de Bir el Knissia* · كنيسة · باق
 - **شو صار بعده:** دوّرت وما لقيت
 - **الوصف:** موقع أثري مسجّل، بدون وصف بالمصادر اللي فتحناها  
   «Sector of Bib Knissia Basilica: coordinate location 36.8436, 10.3193; area 7.67 ha» [Wikidata Q65944718](https://www.wikidata.org/wiki/Q65944718)
+- **الوصف:** ثلاث أروقة، واتجاهها شمال شمال غرب لجنوب جنوب شرق  
+  «Cette basilique, orientée du Nord-Nord-Ouest au Sud- Sud-Est avait trois nefs.» [web/Delattre 1923, Bir-el-Knissia](https://www.persee.fr/doc/crai_0065-0536_1923_num_67_5_74875)
+- **الوصف:** المحراب على الأغلب لجهة الغرب، ويمكن كان قدامها ساحة  
+  «64Au sud, à Bir Knissia, une grande église à trois nefs, sans doute occidentée et peut-être précédée d’un atrium, a été très sommairement décrite par le P.» [web/Encyclopédie berbère, Carthage](https://journals.openedition.org/encyclopedieberbere/2070)
 - **المساحة:** 7.67 هكتار مسجّلة لكل القطاع  
   «Sector of Bib Knissia Basilica: coordinate location 36.8436, 10.3193; area 7.67 ha» [Wikidata Q65944718](https://www.wikidata.org/wiki/Q65944718)
-- **الطول:** دوّرت وما لقيت
-- **العرض:** دوّرت وما لقيت
+- **الطول:** 46.60 مترًا  
+  «Sa longueur totale était de 46 m 60 et sa largeur de 25 m 60.» [web/Delattre 1923, Bir-el-Knissia](https://www.persee.fr/doc/crai_0065-0536_1923_num_67_5_74875)
+- **العرض:** 25.60 مترًا، والرواق النص 12  
+  «Sa longueur totale était de 46 m 60 et sa largeur de 25 m 60.» [web/Delattre 1923, Bir-el-Knissia](https://www.persee.fr/doc/crai_0065-0536_1923_num_67_5_74875)
 - **الارتفاع:** دوّرت وما لقيت
-- **أعداد وأبعاد ثانية:** دوّرت وما لقيت
+- **أعداد وأبعاد ثانية:** كل رواق جانبي 6.80 متر  
+  «La largeur des nefs latérales était de 6 m 80.» [web/Delattre 1923, Bir-el-Knissia](https://www.persee.fr/doc/crai_0065-0536_1923_num_67_5_74875)
 - **المواد:** دوّرت وما لقيت
 - **الألوان:** دوّرت وما لقيت
 - **الباقي اليوم:** دوّرت وما لقيت
-- **بالـ3D:** الشكل والمقاس والسنين متخيّلين؛ المكان بس مسجّل.
+- **بالـ3D:** المقاسات والاتجاه من حفرية 1923. مكان المحراب حسب الموسوعة البربرية «على الأغلب» لجهة الغرب. العلو والسقف والتاريخ متخيّلين.
 
 ## B20 · بازيليكا بئر فتوحة
 
@@ -647,12 +670,15 @@ Bir Ftouha basilica · *basilique de Bir Ftouha* · كنيسة · مش معرو�
 - **الهدم:** دوّرت وما لقيت
 - **شو كان قبله:** دوّرت وما لقيت
 - **شو صار بعده:** دوّرت وما لقيت
-- **الوصف:** دوّرت وما لقيت
+- **الوصف:** انحفر ثلاث مرات وما إله مخطط كامل  
+  «Plus à l’ouest, le lieu-dit Bir Ftouha marquait l’emplacement d’un autre complexe, fouillé en trois fois (et actuellement en cours de réexamen), dont on ne possède aucun plan d’ensemble : on en connaît un grand bassin qu’on a cru, sans preuve, être un baptistère, un triconque re» [web/Encyclopédie berbère, Carthage](https://journals.openedition.org/encyclopedieberbere/2070)
 - **المساحة:** دوّرت وما لقيت
-- **الطول:** دوّرت وما لقيت
+- **الطول:** كنيسة صغيرة بثلاث محاريب طولها 12 مترًا من جوّا  
+  «La longueur totale intérieure de la chapelle était de 12 mètres. •» [web/Delattre 1929, Bir-Ftouha](https://www.persee.fr/doc/crai_0065-0536_1929_num_73_1_75695)
 - **العرض:** دوّرت وما لقيت
 - **الارتفاع:** دوّرت وما لقيت
-- **أعداد وأبعاد ثانية:** دوّرت وما لقيت
+- **أعداد وأبعاد ثانية:** قطر كل محراب صغير 4.60 متر  
+  «Chacune des absidioles mesurait 4 m. 60 de diamètre.» [web/Delattre 1929, Bir-Ftouha](https://www.persee.fr/doc/crai_0065-0536_1929_num_73_1_75695)
 - **المواد:** دوّرت وما لقيت
 - **الألوان:** دوّرت وما لقيت
 - **الباقي اليوم:** دوّرت وما لقيت
