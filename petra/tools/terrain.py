@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Real ground of Petra for the 3D scene. Reads petra/sources, writes site/cities/petra-land.js.
+"""Real ground of Petra for the 3D scene. Reads petra/petra.json (scene.cliff, scene.levels) and petra/sources, writes petra/land.json. Run petra/tools/build.py after it.
 Heights: Copernicus DEM 30 m. Cliff lines, paths, stream beds: OpenStreetMap. Nothing is shortened: 1 unit = 1 metre.
 x = east, z = south, metres from the scene origin (lat 30.3280, lon 35.4478). y = metres above 860 m above sea level."""
 import json, math, base64, os
@@ -64,7 +64,9 @@ CL['khubtha'] = N_ # north side of the gorge, Khubtha with the royal tombs
 for k_, w_ in dict(habis_w='w216067030', habis_e='w783554725', habis_s='w216225671', north='w216225670', biy1='w1146902843', biy2='w1146902849', biy3='w1146902851', biy4='w1146902845', biy5='w1146902844', biy6='w1146902846', biy7='w1146902847', biy8='w1146902848', kh_e1='w488839858', kh_e2='w488821493', bab='w488839863', deir1='w216067033', deir2='w714020394', urn1='w488821497', urn2='w488821495').items(): CL[k_] = LineString(way(k_ and w_))
 
 # ---- monuments cut into a cliff: their straight fronts replace the cliff line (positions and sizes come from the document)
-FR = json.load(open(os.path.join(HERE, '..', 'fronts.json')))   # [{id, line, x, z, w, h, y?}], written by build.py from petra.json
+DOC = json.load(open(os.path.join(HERE, '..', 'petra.json')))
+FR = [dict(l['scene']['cliff'], id=l['id']) for l in DOC['landmarks'] if (l.get('scene') or {}).get('cliff')]   # tomb fronts set into a cliff line
+LEV = [q for l in DOC['landmarks'] for q in (l.get('scene') or {}).get('levels', [])]   # ground made flat under a building: {x,z,w,d,looks,ref:[x,z],up}
 def project(pts, x, z):
     l = LineString(pts); return l.project(Point(x, z))
 def cut(pts, L0, L1):
@@ -135,6 +137,10 @@ for f in FR:
     f['Y'] = y; w_ = f['w'] / 2; fd = f.get('court', 14)
     front = (np.abs(u) < w_ + 6) & (v > -SH) & (v < fd); near_ = np.clip(np.maximum(np.abs(u) - w_ - 6, np.maximum(v - fd, -SH - v)) / 16, 0, 1)
     zone = (v > -SH) & (near_ < 1) & ~(rock & (D2 >= SH) & (v <= 0)); H = np.where(zone, y * (1 - near_) + H * near_, H)
+    if f.get('back'): H = np.where((np.abs(u) < w_ - 1) & (v <= 0) & (v > -f['back']), y - 1, H)   # rooms cut deep into the rock
+for q in LEV:
+    fx, fz = [int(round((v + HALF) / G)) for v in q['ref']]; y = float(H[fz, fx]) + q['up']; a = math.pi - math.radians(q['looks']); u = np.abs((X - q['x']) * math.cos(a) - (Z - q['z']) * math.sin(a)) - q['w'] / 2; v = np.abs((X - q['x']) * math.sin(a) + (Z - q['z']) * math.cos(a)) - q['d'] / 2
+    e = smooth(0, q.get('blend', 8), np.maximum(u, v)); H = y * (1 - e) + H * e
 # the weathered sandstone: domes and ribs the 30 m model cannot show (inferred texture, never on the valley floor)
 gy, gx = np.gradient(H0, G); steep = smooth(.22, .6, np.hypot(gx, gy)); r1 = (1 - np.abs(2 * noise(X / 19 + 9, Z / 19 + 4) - 1)) ** 1.4; r2 = (1 - np.abs(2 * noise(X / 47 + 3, Z / 61 + 8) - 1)) ** 1.4
 far = smooth(10, 30, np.where(low_ok | gor, np.where(rock, D2, 0), MD)) * smooth(16, 34, np.where(D2 < 60, D2, 60)); H = H + steep * far * (r1 * 5 + r2 * 9 - 6)
@@ -163,8 +169,8 @@ fronts = {f['id']: [round(f['cx'], 2), round(f['cz'], 2), round(f['Y'], 2), roun
 siq = []
 for s in np.arange(IN + 12, KH - 14, 5): p = MAIN.interpolate(s); siq.append([round(p.x, 2), round(p.y, 2)])
 b64 = base64.b64encode(np.clip(np.round(H * 50), -32768, 32767).astype('<i2').tobytes()).decode()
-js = '// Made by petra/tools/terrain.py. Do not edit by hand. Heights: Copernicus DEM (c) ESA/DLR/Airbus. Lines: (c) OpenStreetMap contributors, ODbL.\nwindow.TM.petraLand=' + json.dumps(dict(n=n, g=G, half=HALF, base=BASE, fronts=fronts, siq=dict(path=siq, s=[list(map(lambda v: round(v, 2), p)) for p in Lf], n=[list(map(lambda v: round(v, 2), p)) for p in Rt]), shells=shells), separators=(',', ':'))[:-1] + ',"h":"' + b64 + '"};\n'
-open(os.path.join(ROOT, 'site', 'lm', 'petra-land.js'), 'w').write(js); print('grid', n, 'file', len(js) // 1024, 'KB', 'shell runs', len(shells), 'points', sum(len(s['p']) for s in shells)); print(fronts)
+js = json.dumps(dict(about='Made by petra/tools/terrain.py. Do not edit by hand. Heights: Copernicus DEM (c) ESA/DLR/Airbus. Lines: (c) OpenStreetMap contributors, ODbL.', n=n, g=G, half=HALF, base=BASE, fronts=fronts, siq=dict(path=siq, s=[list(map(lambda v: round(v, 2), p)) for p in Lf], n=[list(map(lambda v: round(v, 2), p)) for p in Rt]), shells=shells, h=b64), separators=(',', ':'))
+open(os.path.join(HERE, '..', 'land.json'), 'w').write(js); print('grid', n, 'file', len(js) // 1024, 'KB', 'shell runs', len(shells), 'points', sum(len(s['p']) for s in shells)); print(fronts)
 if os.environ.get('MAP'):
     from PIL import Image
     gy, gx = np.gradient(H, G); im = np.clip(150 + (gx + gy) * 60, 10, 245); im = np.stack([im * (.75 + .25 * np.clip(H / 250, 0, 1)), im * .85, im * .75], -1).astype('uint8'); Image.fromarray(im).resize((1503, 1503)).save(os.environ['MAP'])
