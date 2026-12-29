@@ -7,9 +7,9 @@
 | البونيقي | 64 | 64 |
 | الروماني | 67 | 67 |
 | المسيحي والوندالي والبيزنطي | 28 | 28 |
-| الإسلامي حتى 1881 | 0 | 14 |
-| الحديث | 0 | 26 |
-| **الكل** | **159** | **199** |
+| الإسلامي حتى 1881 | 14 | 14 |
+| الحديث | 26 | 26 |
+| **الكل** | **199** | **199** |
 
 ## البونيقي
 
@@ -189,48 +189,48 @@
 
 | الرقم | المعلم | النوع | الباقي | المكان | خلص |
 |---|---|---|---|---|---|
-| I01 | حصن قرطاج (من الأمويين إلى الحفصيين) · Fortress of Carthage (Umayyad to Hafsid) | حصن | راح | دوّرت وما لقيت |  |
-| I02 | السكن في برج الجديد بعد 698 · Settlement of Bordj Djedid after 698 | حي | مش معروف | دوّرت وما لقيت |  |
-| I03 | سكن الناس في صهاريج المعلقة · La Malga reused as homes, stables and barns | ماء | باقي جزء | عند R27 |  |
-| I04 | قرية المعلقة · Village of La Malga | حي | باقي | عند R27 |  |
-| I05 | قرية دوار الشط · Village of Douar Chott | حي | باقي | عند I06 |  |
-| I06 | جامع دوار الشط · Douar El Chott mosque | جامع | باقي | 36.84646, 10.31864 |  |
-| I07 | ترميم القناة الفاطمي والحفصي · Fatimid and Hafsid repair of the aqueduct | قناة | باقي جزء | عند R30 |  |
-| I08 | احتلال الصليبيين ومعسكر لويس التاسع 1270 · Crusader occupation and camp of Louis IX, 1270 | حصار | راح | دوّرت وما لقيت |  |
-| I09 | رباط قرطاج (مفترض) · Ribat of Carthage (supposed) | حصن | مش معروف | عند P06 |  |
-| I10 | حصن من العهد التركي عند القديس قبريانوس · Turkish-period fort at Saint Cyprian | حصن | مش معروف | عند B08 |  |
-| I11 | قصر زروق · Zarrouk palace (royal palace) | قصر | باقي | 36.85202, 10.33243 |  |
-| I12 | قصر مصطفى بن إسماعيل · Palace of Mustapha Ben Ismaïl, Douar Chott | قصر | باقي | عند I05 |  |
-| I13 | كنيسة القديس لويس الصغيرة · Chapel of Saint Louis | كنيسة | راح | 36.85300, 10.32490 |  |
-| I14 | صهاريج ومطامير متأخرة على بيرصا · Late cisterns and silos on Byrsa | مقبرة | راح | عند P06 |  |
+| I01 | حصن قرطاج (من الأمويين إلى الحفصيين) · Fortress of Carthage (Umayyad to Hafsid) | حصن | راح | دوّرت وما لقيت | ✓ |
+| I02 | السكن في برج الجديد بعد 698 · Settlement of Bordj Djedid after 698 | حي | مش معروف | دوّرت وما لقيت | ✓ |
+| I03 | سكن الناس في صهاريج المعلقة · La Malga reused as homes, stables and barns | ماء | باقي جزء | عند R27 | ✓ |
+| I04 | قرية المعلقة · Village of La Malga | حي | باقي | عند R27 | ✓ |
+| I05 | قرية دوار الشط · Village of Douar Chott | حي | باقي | عند I06 | ✓ |
+| I06 | جامع دوار الشط · Douar El Chott mosque | جامع | باقي | 36.84646, 10.31864 | ✓ |
+| I07 | ترميم القناة الفاطمي والحفصي · Fatimid and Hafsid repair of the aqueduct | قناة | باقي جزء | عند R30 | ✓ |
+| I08 | احتلال الصليبيين ومعسكر لويس التاسع 1270 · Crusader occupation and camp of Louis IX, 1270 | حصار | راح | دوّرت وما لقيت | ✓ |
+| I09 | رباط قرطاج (مفترض) · Ribat of Carthage (supposed) | حصن | مش معروف | عند P06 | ✓ |
+| I10 | حصن من العهد التركي عند القديس قبريانوس · Turkish-period fort at Saint Cyprian | حصن | مش معروف | عند B08 | ✓ |
+| I11 | قصر زروق · Zarrouk palace (royal palace) | قصر | باقي | 36.85202, 10.33243 | ✓ |
+| I12 | قصر مصطفى بن إسماعيل · Palace of Mustapha Ben Ismaïl, Douar Chott | قصر | باقي | عند I05 | ✓ |
+| I13 | كنيسة القديس لويس الصغيرة · Chapel of Saint Louis | كنيسة | راح | 36.85300, 10.32490 | ✓ |
+| I14 | صهاريج ومطامير متأخرة على بيرصا · Late cisterns and silos on Byrsa | مقبرة | راح | عند P06 | ✓ |
 
 ## الحديث
 
 | الرقم | المعلم | النوع | الباقي | المكان | خلص |
 |---|---|---|---|---|---|
-| M01 | كاتدرائية القديس لويس (الأكروبوليوم) · Cathedral of Saint Louis (Acropolium) | كنيسة | باقي | 36.85378, 10.32336 |  |
-| M02 | قصر قرطاج الرئاسي · Carthage Palace (presidential) | قصر | باقي | 36.85694, 10.33861 |  |
-| M03 | المتحف الوطني بقرطاج (دير الآباء البيض) · Carthage National Museum (White Fathers' seminary) | متحف | باقي | 36.85314, 10.32440 |  |
-| M04 | المتحف المسيحي المبكر · Paleo-Christian Museum | متحف | باقي | 36.84840, 10.32470 |  |
-| M05 | المتحف الأوقيانوغرافي بصلامبو · Oceanographic Museum, Salammbô | متحف | باقي | 36.84345, 10.32586 |  |
-| M06 | جامع مالك بن أنس (العابدين) · Malik ibn Anas mosque (El Abidine) | جامع | باقي | 36.85940, 10.32900 |  |
-| M07 | كنيسة ودير القديسة مونيكا · Sainte-Monique chapel and convent | كنيسة | باقي | 36.85820, 10.33850 |  |
-| M08 | المقبرة الأمريكية · North Africa American Cemetery | مقبرة | باقي | 36.86542, 10.32953 |  |
-| M09 | فيلا بيزو (لو كوربوزييه) · Villa Baizeau (Le Corbusier) | بيت | باقي | 36.85825, 10.33908 |  |
-| M10 | معهد قرطاج الرئاسة · Carthage Présidence high school | مبنى عام | باقي | 36.85939, 10.33540 |  |
-| M11 | خط قطار تونس-حلق الوادي-المرسى · TGM railway | محطة | باقي | عند M14 |  |
-| M12 | محطة قرطاج صلامبو · Carthage Salammbô station | محطة | باقي | 36.84170, 10.31912 |  |
-| M13 | محطة قرطاج بيرصا · Carthage Byrsa station | محطة | باقي | 36.84623, 10.32184 |  |
-| M14 | محطة قرطاج درمش · Carthage Dermech station | محطة | باقي | 36.85020, 10.32569 |  |
-| M15 | محطة قرطاج حنبعل · Carthage Hannibal station | محطة | باقي | 36.85355, 10.32899 |  |
-| M16 | محطة قرطاج الرئاسة · Carthage Présidence station | محطة | باقي | 36.86166, 10.33504 |  |
-| M17 | محطة قرطاج أميلكار · Carthage Amilcar station | محطة | باقي | 36.86662, 10.33751 |  |
-| M18 | بيت الحكمة · Beit al-Hikma academy | مبنى عام | باقي | 36.85203, 10.33245 |  |
-| M19 | مقبرة الآباء البيض · White Fathers' cemetery | مقبرة | مش معروف | عند B01 |  |
-| M20 | مصلى بربتوا وفيليسيتي في المدرّج · Perpetua and Felicity chapel in the amphitheatre | كنيسة | باقي | عند R24 |  |
-| M21 | المسرح المرمّم (مهرجان قرطاج) · Restored theatre (Carthage Festival) | مسرح | باقي | عند R20 |  |
-| M22 | حديقة البيوت الرومانية · Park of the Roman villas | حديقة | باقي | 36.85810, 10.33080 |  |
-| M23 | حديقة حمامات أنطونيوس · Park of the Antonine Baths | حديقة | باقي | عند R22 |  |
-| M24 | متحف ماغون الصغير · Magon antiquarium | متحف | باقي | عند P32 |  |
-| M25 | متحف جزيرة الأميرالية · Admiralty island museum | متحف | باقي | عند P12 |  |
-| M26 | بلدية قرطاج الحديثة · Modern municipality of Carthage | حي | باقي | 36.85500, 10.33056 |  |
+| M01 | كاتدرائية القديس لويس (الأكروبوليوم) · Cathedral of Saint Louis (Acropolium) | كنيسة | باقي | 36.85378, 10.32336 | ✓ |
+| M02 | قصر قرطاج الرئاسي · Carthage Palace (presidential) | قصر | باقي | 36.85694, 10.33861 | ✓ |
+| M03 | المتحف الوطني بقرطاج (دير الآباء البيض) · Carthage National Museum (White Fathers' seminary) | متحف | باقي | 36.85314, 10.32440 | ✓ |
+| M04 | المتحف المسيحي المبكر · Paleo-Christian Museum | متحف | باقي | 36.84840, 10.32470 | ✓ |
+| M05 | المتحف الأوقيانوغرافي بصلامبو · Oceanographic Museum, Salammbô | متحف | باقي | 36.84345, 10.32586 | ✓ |
+| M06 | جامع مالك بن أنس (العابدين) · Malik ibn Anas mosque (El Abidine) | جامع | باقي | 36.85940, 10.32900 | ✓ |
+| M07 | كنيسة ودير القديسة مونيكا · Sainte-Monique chapel and convent | كنيسة | باقي | 36.85820, 10.33850 | ✓ |
+| M08 | المقبرة الأمريكية · North Africa American Cemetery | مقبرة | باقي | 36.86542, 10.32953 | ✓ |
+| M09 | فيلا بيزو (لو كوربوزييه) · Villa Baizeau (Le Corbusier) | بيت | باقي | 36.85825, 10.33908 | ✓ |
+| M10 | معهد قرطاج الرئاسة · Carthage Présidence high school | مبنى عام | باقي | 36.85939, 10.33540 | ✓ |
+| M11 | خط قطار تونس-حلق الوادي-المرسى · TGM railway | محطة | باقي | عند M14 | ✓ |
+| M12 | محطة قرطاج صلامبو · Carthage Salammbô station | محطة | باقي | 36.84170, 10.31912 | ✓ |
+| M13 | محطة قرطاج بيرصا · Carthage Byrsa station | محطة | باقي | 36.84623, 10.32184 | ✓ |
+| M14 | محطة قرطاج درمش · Carthage Dermech station | محطة | باقي | 36.85020, 10.32569 | ✓ |
+| M15 | محطة قرطاج حنبعل · Carthage Hannibal station | محطة | باقي | 36.85355, 10.32899 | ✓ |
+| M16 | محطة قرطاج الرئاسة · Carthage Présidence station | محطة | باقي | 36.86166, 10.33504 | ✓ |
+| M17 | محطة قرطاج أميلكار · Carthage Amilcar station | محطة | باقي | 36.86662, 10.33751 | ✓ |
+| M18 | بيت الحكمة · Beit al-Hikma academy | مبنى عام | باقي | 36.85203, 10.33245 | ✓ |
+| M19 | مقبرة الآباء البيض · White Fathers' cemetery | مقبرة | مش معروف | عند B01 | ✓ |
+| M20 | مصلى بربتوا وفيليسيتي في المدرّج · Perpetua and Felicity chapel in the amphitheatre | كنيسة | باقي | عند R24 | ✓ |
+| M21 | المسرح المرمّم (مهرجان قرطاج) · Restored theatre (Carthage Festival) | مسرح | باقي | عند R20 | ✓ |
+| M22 | حديقة البيوت الرومانية · Park of the Roman villas | حديقة | باقي | 36.85810, 10.33080 | ✓ |
+| M23 | حديقة حمامات أنطونيوس · Park of the Antonine Baths | حديقة | باقي | عند R22 | ✓ |
+| M24 | متحف ماغون الصغير · Magon antiquarium | متحف | باقي | عند P32 | ✓ |
+| M25 | متحف جزيرة الأميرالية · Admiralty island museum | متحف | باقي | عند P12 | ✓ |
+| M26 | بلدية قرطاج الحديثة · Modern municipality of Carthage | حي | باقي | 36.85500, 10.33056 | ✓ |
