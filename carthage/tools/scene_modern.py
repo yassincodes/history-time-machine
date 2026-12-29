@@ -163,7 +163,7 @@ notes = [
   {'x': 700, 'z': -560, 'h': 10, 'name': 'Park of the baths', 'info': 'After the Second World War the ground round the Antonine Baths became an open museum with the churches of Dermech.', 'sure': 'Known. The trees are imagined.', 'from': 1946},
   {'x': 520, 'z': -930, 'h': 11, 'name': 'Park of the Roman villas', 'info': 'A park on the hill with the Villa of the Aviary, other Roman houses and the mosaic of the horses.', 'sure': 'Known. The trees are imagined.', 'from': 1960}]
 spec = {
-  'id': 'carthage3', 'name': 'Carthage', 'years': [A, LAST - 1], 'level': 'marks', 'kit': 'medina', 'climate': 'med', 'lat': 36.85, 'lm': ['carthage', 'carthage2'],
+  'id': 'carthage3', 'name': 'Carthage', 'years': [A, LAST - 1], 'level': 'marks', 'kit': 'medina', 'pinkFrom': 1800, 'climate': 'med', 'lat': 36.85, 'lm': ['carthage', 'carthage2'],
   'half': 1800, 'dem': land['dem'], 'low': 1.7, 'beach': 12, 'open': 'es', 'folk': 30, 'trees': 2, 'clear': 5,
   'eras': [{'to': 1271, 'kit': 'medina', 'folk': 14, 'trees': 2.6, 'sub': 'A fort and villages among the ruins'}, {'from': 1271, 'to': 1500, 'kit': 'mudvillage', 'folk': 6, 'trees': 3, 'sub': 'Farmers in the ruins'}, {'from': 1500, 'to': 1535, 'kit': 'medina', 'folk': 26, 'trees': 2.4, 'sub': 'A village of 500 peasants'},
     {'from': 1535, 'to': 1840, 'kit': 'medina', 'folk': 8, 'trees': 3, 'sub': 'Two villages among the ruins'}, {'from': 1840, 'to': 1906, 'kit': 'medina', 'folk': 14, 'trees': 2.4, 'sub': 'Palaces, a chapel and diggers in the ruins'}, {'from': 1906, 'to': 1957, 'kit': 'villa', 'folk': 34, 'trees': 4, 'sub': 'A garden suburb on the railway'}, {'from': 1957, 'kit': 'villa', 'folk': 44, 'trees': 7, 'sub': 'A quiet suburb of Tunis over the ruins'}],

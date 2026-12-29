@@ -3054,7 +3054,7 @@
 "quote": "Il est baptisé « quartier Hannibal » car supposé lié à l'activité édilitaire de ce dernier lors de son suffétat après la deuxième guerre punique."
 },
 "done": true,
-"imagined": "The houses are drawn on a grid of 6-metre streets, not house by house. They have two to four storeys.",
+"imagined": "The houses are drawn on a grid of 6-metre streets, not house by house. They have two to four storeys. The ground is beaten earth as in the source.",
 "facts": [
 {
 "field": "start",
@@ -3179,6 +3179,60 @@
 "fr": "quartier Hannibal"
 },
 "model": [
+{
+"scene": "carthage",
+"shape": "carthage_steps",
+"main": false,
+"lat": 36.847948,
+"lon": 10.325232,
+"front": 180.0,
+"size": {
+"w": 7
+},
+"periods": [
+{
+"from": -400,
+"to": -145,
+"state": "whole"
+}
+]
+},
+{
+"scene": "carthage",
+"shape": "carthage_steps",
+"main": false,
+"lat": 36.847948,
+"lon": 10.325906,
+"front": 180.0,
+"size": {
+"w": 7
+},
+"periods": [
+{
+"from": -400,
+"to": -145,
+"state": "whole"
+}
+]
+},
+{
+"scene": "carthage",
+"shape": "carthage_steps",
+"main": false,
+"lat": 36.84784,
+"lon": 10.324851,
+"front": 180.0,
+"size": {
+"w": 7
+},
+"periods": [
+{
+"from": -400,
+"to": -145,
+"state": "whole"
+}
+]
+},
 {
 "scene": "carthage2",
 "shape": "carthage2_ruinfield",
@@ -3499,7 +3553,7 @@
 "quote": "Maison punique de Byrsa, îlot 4c."
 },
 "done": true,
-"imagined": "The houses are of one general kind: a court in the middle, a flat roof and light walls.",
+"imagined": "The houses are of one general kind: a court in the middle, a flat roof and white walls. The ground floor has no windows on the street; the few small openings higher up, the shops and the people in them are imagined.",
 "facts": [
 {
 "field": "desc",
@@ -3547,7 +3601,7 @@
 "quote": "Trois larges avenues, bordées d'immeubles de six étages, s'ouvrent devant eux."
 },
 "done": true,
-"imagined": "The line of the streets is imagined. The buildings have 3 to 5 storeys.",
+"imagined": "The line of the streets is imagined. The buildings have 3 to 5 storeys. The ground of beaten earth and the low stone steps are taken from the Hannibal quarter (P33); on these three streets they are imagined.",
 "facts": [
 {
 "field": "desc",
@@ -3557,7 +3611,62 @@
 "quote": "Trois larges avenues, bordées d'immeubles de six étages, s'ouvrent devant eux."
 }
 ],
-"model": [],
+"model": [
+{
+"scene": "carthage",
+"shape": "carthage_steps",
+"main": true,
+"lat": 36.847948,
+"lon": 10.325232,
+"front": 180.0,
+"size": {
+"w": 7
+},
+"periods": [
+{
+"from": -400,
+"to": -145,
+"state": "whole"
+}
+]
+},
+{
+"scene": "carthage",
+"shape": "carthage_steps",
+"main": true,
+"lat": 36.847948,
+"lon": 10.325906,
+"front": 180.0,
+"size": {
+"w": 7
+},
+"periods": [
+{
+"from": -400,
+"to": -145,
+"state": "whole"
+}
+]
+},
+{
+"scene": "carthage",
+"shape": "carthage_steps",
+"main": true,
+"lat": 36.84784,
+"lon": 10.324851,
+"front": 180.0,
+"size": {
+"w": 7
+},
+"periods": [
+{
+"from": -400,
+"to": -145,
+"state": "whole"
+}
+]
+}
+],
 "drawn_as": [
 {
 "scene": "carthage",
@@ -3680,7 +3789,7 @@
 "quote": "The location of three metal workshops (implied from iron slag and other vestiges of such activity) were found adjacent to the naval and commercial harbors, and another two were further up the hill toward the Byrsa citadel."
 },
 "done": true,
-"imagined": "The form and exact spots of the workshops are imagined.",
+"imagined": "The form and exact spots of the workshops, and the people at work in them, are imagined.",
 "facts": [
 {
 "field": "count",
@@ -3783,7 +3892,7 @@
 "quote": "Sites of pottery kilns have been identified, between the agora and the harbors, and further north."
 },
 "done": true,
-"imagined": "The form and exact spots of the kilns are imagined.",
+"imagined": "The form and exact spots of the kilns, and the people at work at them, are imagined.",
 "facts": [
 {
 "field": "desc",
@@ -5198,7 +5307,7 @@
 "quote": "Sur Byrsa se situe le groma, centre géométrique de toute cité romaine, à l'intersection du cardo et du decumanus, à partir duquel se déploient les insulae de 141 mètres sur 35."
 },
 "done": true,
-"imagined": "The direction of the grid is measured on the map from the row of aqueduct piers, the walls of the House of the Aviary, the walls of the Bordj Djedid cisterns and the arena; all agree within one degree. The block of 141 × 35 is from the source; that its long side runs with the cardo is my reading. The width of the streets (6 metres, and 9 for the two main ones), the starting point on Byrsa, and how far the city reached in each period are imagined.",
+"imagined": "The direction of the grid is measured on the map from the row of aqueduct piers, the walls of the House of the Aviary, the walls of the Bordj Djedid cisterns and the arena; all agree within one degree. The block of 141 × 35 is from the source; that its long side runs with the cardo is my reading. The width of the streets (6 metres, and 9 for the two main ones), the starting point on Byrsa, and how far the city reached in each period are imagined. So are the houses with shops at both ends of every block, and the people.",
 "facts": [
 {
 "field": "start",
@@ -12237,14 +12346,14 @@
 "morenames": [
 {
 "lang": "Latin",
-"name": "domus caritatis (الأصل المفترض)",
+"name": "domus caritatis (supposed origin)",
 "url": "https://fr.wikipedia.org/w/index.php?title=Basilique_de_Damous_El_Karita&oldid=240911334",
 "page": "fr/Basilique de Damous El Karita",
 "quote": "On suppose que le nom actuel provient du roman africain domus caritatis ou « maison de la charité »."
 },
 {
 "lang": "Latin",
-"name": "basilica Fausti (تعريف مقترح)",
+"name": "basilica Fausti (proposed identification)",
 "url": "https://fr.wikipedia.org/w/index.php?title=Basilique_de_Damous_El_Karita&oldid=240911334",
 "page": "fr/Basilique de Damous El Karita",
 "quote": "L'identification de la basilique est complexe mais, à la suite des derniers travaux, certains auteurs en acceptent l'identification avec une basilique connue par les sources littéraires comme la basilica Fausti."

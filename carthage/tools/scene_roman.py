@@ -28,7 +28,7 @@ def polys(g):
 b0 = ((893 - O[0]) * U[0] + (-520 - O[1]) * U[1], (893 - O[0]) * V[0] + (-520 - O[1]) * V[1])   # the baths in street coordinates
 core = lambda *b: uvbox(*b).intersection(ground).difference(port).difference(uvbox(b0[0] - 20, b0[1] - 118, b0[0] + 400, b0[1] + 118))
 corner = uv(3, 3)                                                     # where four blocks meet: half a street from the axis
-def grid(shape, a, b, **k): return [{'poly': p, 'angle': round(G, 4), 'block': [141, 35], 'lane': 6, 'grid': corner, **k, 'from': a, 'to': b} for p in polys(shape)]
+def grid(shape, a, b, **k): return [{'poly': p, 'angle': round(G, 4), 'block': [141, 35], 'lane': 6, 'grid': corner, 'ends': 13, **k, 'from': a, 'to': b} for p in polys(shape)]
 
 S1 = core(-240, -430, 1500, 440)
 S2 = core(-480, -735, 1500, 735)
@@ -64,10 +64,10 @@ streets = []
 for shape, y0, y1 in ((S1, BC, 60), (S2, 60, 145), (S3.union(WEST), 145, VAN), (S3, VAN, BYZ), (S5, BYZ, ARAB)):
     sh = shape.buffer(4).union(port.intersection(uvbox(-900, -900, 1500, 0)) if y0 >= 60 else shape).buffer(0)
     for i in range(-6, 7):
-        n = len(streets); streets += street(uv(-900, i * PV), uv(1500, i * PV), sh.difference(port), 9 if i == 0 else 6, y0, y1)
+        n = len(streets); streets += street(uv(-900, i * PV), uv(1500, i * PV), sh.difference(port), 9 if i == 0 else 6, y0, y1, front=False)
         if i == 0:
             for s in streets[n:]: s['name'] = 'Decumanus maximus'
-    n = len(streets); streets += street(uv(0, -900), uv(0, 1100), sh.difference(port), 9, y0, y1)
+    n = len(streets); streets += street(uv(0, -900), uv(0, 1100), sh.difference(port), 9, y0, y1, front=False)
     for s in streets[n:]: s['name'] = 'Cardo maximus'
     for u in (246, 451, 656): streets += street(uv(u, -900), uv(u, 1100), sh.difference(port), 6, y0, y1, front=False)
 roads = [[uv(-900, 0), (-1300, -900), (-1795, -1010)], [uv(0, 890), (430, -1420), (720, -1790)], [uv(0, -890), (-640, 640), (-1200, 800), (-1795, 960)], [uv(451, -900), (-60, 1160), (-140, 1420), (-300, 1600)]]
@@ -211,11 +211,11 @@ notes = [
   {'x': f0(0)[0], 'z': f0(0)[1], 'h': 15, 'name': 'Theodosian wall', 'info': 'Roman Carthage long had no wall. This one was built in 425, when the empire was under attack.', 'sure': 'The date is known, and that it passed 150 metres from the church of Damous el Karita. The rest of its line is imagined.', 'from': 425, 'to': ARAB},
   {'x': 552, 'z': -860, 'h': 12, 'name': 'Quarter of the villas', 'info': 'A quarter of rich houses on the hill, built in the 2nd century after a great fire.', 'sure': 'Known from excavations.', 'from': 160, 'to': VAN}]
 spec = {
-  'id': 'carthage2', 'name': 'Carthage', 'years': [BC, 900], 'level': 'marks', 'kit': 'roman', 'climate': 'med', 'lat': 36.85, 'lm': ['carthage'],
+  'id': 'carthage2', 'name': 'Carthage', 'years': [BC, 900], 'level': 'marks', 'kit': 'roman', 'lively': 1, 'pinkFrom': 1800, 'climate': 'med', 'lat': 36.85, 'lm': ['carthage'],
   'half': 1800, 'dem': land['dem'], 'low': 1.7, 'beach': 12, 'open': 'es', 'folk': 60, 'trees': 1.6, 'clear': 5,
   'eras': [
-    {'to': 60, 'kit': 'roman', 'folk': 40, 'trees': 2, 'sub': 'A new Roman colony on the ruins'}, {'from': 60, 'to': 145, 'kit': 'roman', 'folk': 54, 'sub': 'Capital of the Roman province of Africa'}, {'from': 145, 'to': VAN, 'kit': 'roman', 'folk': 62, 'sub': 'One of the largest cities of the Roman Empire'},
-    {'from': VAN, 'to': BYZ, 'kit': 'roman', 'folk': 48, 'sub': 'Capital of the Vandal kingdom'}, {'from': BYZ, 'to': ARAB, 'kit': 'byzantine', 'folk': 38, 'sub': 'Capital of Byzantine Africa'}, {'from': ARAB, 'kit': 'mudvillage', 'folk': 10, 'trees': 3, 'sub': 'Quarried ruins after the conquest of 698'}],
+    {'to': 60, 'kit': 'roman', 'folk': 60, 'trees': 2, 'sub': 'A new Roman colony on the ruins'}, {'from': 60, 'to': 145, 'kit': 'roman', 'folk': 85, 'sub': 'Capital of the Roman province of Africa'}, {'from': 145, 'to': VAN, 'kit': 'roman', 'folk': 100, 'sub': 'One of the largest cities of the Roman Empire'},
+    {'from': VAN, 'to': BYZ, 'kit': 'roman', 'folk': 80, 'sub': 'Capital of the Vandal kingdom'}, {'from': BYZ, 'to': ARAB, 'kit': 'byzantine', 'folk': 60, 'sub': 'Capital of Byzantine Africa'}, {'from': ARAB, 'kit': 'mudvillage', 'folk': 10, 'trees': 3, 'sub': 'Quarried ruins after the conquest of 698'}],
   'hills': [], 'water': water, 'walls': walls, 'streets': streets, 'plazas': plazas, 'districts': districts, 'fields': fields, 'landmarks': landmarks, 'notes': notes, 'boats': boats, 'far': far,
   'horizon': [{'prof': land['skyline']}],
   'spawns': [{'to': 145, 'x': uv(200, 0)[0], 'z': uv(200, 0)[1], 'yaw': round(G, 3)}, {'from': 145, 'x': 800, 'z': -600, 'yaw': -2.25}],
@@ -229,6 +229,7 @@ spec = {
     'The churches of Damous el Karita, Saint Cyprian and Dermech stand where they were found, with their real plans and sizes'],
   'guess': [
     'Ordinary houses, their colours and heights. How far the city reached at each time',
+    'The people, their clothes and their work, and the shops at the ends of the blocks',
     'Where the halls stood on the forum, and how high all great buildings were above their floors',
     'The direction of the circus, and the last stretch of the aqueduct to the cisterns',
     'The temple of Juno Caelestis: its place was never found',

@@ -964,12 +964,14 @@ The words in “ ” are copied from the page, in its own language. Text from Wi
   “In some places, the ground is covered with mosaics called punica pavement, sometimes using a characteristic red mortar.” [en/Carthage](https://en.wikipedia.org/wiki/Carthage)
 - **Left today:** Walls and streets can be seen on the southern slope  
   “Les vestiges ont été conservés grâce aux remblais romains, substruction du forum dont les piles de fondations parsèment le quartier.” [fr/Site archéologique de Carthage](https://fr.wikipedia.org/w/index.php?title=Site_arch%C3%A9ologique_de_Carthage&oldid=241377862)
-- **In the 3D, what is imagined:** The houses are drawn on a grid of 6-metre streets, not house by house. They have two to four storeys.
+- **In the 3D, what is imagined:** The houses are drawn on a grid of 6-metre streets, not house by house. They have two to four storeys. The ground is beaten earth as in the source.
+  - carthage, carthage_steps: 36.847948, 10.325232, front to 180.0°, w 7; 400 BC to 145 BC whole
+  - carthage, carthage_steps: 36.847948, 10.325906, front to 180.0°, w 7; 400 BC to 145 BC whole
+  - carthage, carthage_steps: 36.84784, 10.324851, front to 180.0°, w 7; 400 BC to 145 BC whole
   - carthage2, carthage2_ruinfield: 36.848579, 10.326018, front to 180.0°, w 240, d 200; 29 BC to 60 whole
   - carthage2, carthage2_ruinfield: 36.846776, 10.321977, front to 180.0°, w 220, d 260; 29 BC to 60 whole
   - carthage2, carthage2_ruinfield: 36.848128, 10.328488, front to 180.0°, w 140, d 160; 29 BC to 60 whole
-  - carthage2, carthage2_ruinfield: 36.850291, 10.322201, front to 180.0°, w 200, d 180; 29 BC to 60 whole
-  - carthage2, carthage2_ruinfield: 36.856057, 10.329386, front to 180.0°, w 200, d 120; 29 BC to 60 whole
+  - and 2 more in carthage.json
   - carthage: drawn as houses
 
 ## P34 · Dido quarter
@@ -1100,7 +1102,7 @@ The words in “ ” are copied from the page, in its own language. Text from Wi
 - **Colours:** White outside, with no windows on the street  
   “Houses usually were whitewashed and blank to the street, but within were courtyards open to the sky.” [en/Carthage](https://en.wikipedia.org/wiki/Carthage)
 - **Left today:** Looked and did not find
-- **In the 3D, what is imagined:** The houses are of one general kind: a court in the middle, a flat roof and light walls.
+- **In the 3D, what is imagined:** The houses are of one general kind: a court in the middle, a flat roof and white walls. The ground floor has no windows on the street; the few small openings higher up, the shops and the people in them are imagined.
   - carthage: drawn as houses
 
 ## P39 · Three avenues from the agora to Byrsa
@@ -1124,7 +1126,10 @@ The words in “ ” are copied from the page, in its own language. Text from Wi
 - **Materials:** Looked and did not find
 - **Colours:** Looked and did not find
 - **Left today:** Looked and did not find
-- **In the 3D, what is imagined:** The line of the streets is imagined. The buildings have 3 to 5 storeys.
+- **In the 3D, what is imagined:** The line of the streets is imagined. The buildings have 3 to 5 storeys. The ground of beaten earth and the low stone steps are taken from the Hannibal quarter (P33); on these three streets they are imagined.
+  - carthage, carthage_steps: 36.847948, 10.325232, front to 180.0°, w 7; 400 BC to 145 BC whole
+  - carthage, carthage_steps: 36.847948, 10.325906, front to 180.0°, w 7; 400 BC to 145 BC whole
+  - carthage, carthage_steps: 36.84784, 10.324851, front to 180.0°, w 7; 400 BC to 145 BC whole
   - carthage: drawn as streets
 
 ## P40 · Nine-metre street to the sea gate
@@ -1198,7 +1203,7 @@ The words in “ ” are copied from the page, in its own language. Text from Wi
 - **Materials:** Looked and did not find
 - **Colours:** Looked and did not find
 - **Left today:** Looked and did not find
-- **In the 3D, what is imagined:** The form and exact spots of the workshops are imagined.
+- **In the 3D, what is imagined:** The form and exact spots of the workshops, and the people at work in them, are imagined.
   - carthage, carthage_work: 36.851462, 10.324671, front to 170.8°, w 30, d 22; 500 BC to 200 BC whole
   - carthage, carthage_work: 36.851102, 10.325457, front to 170.8°, w 26, d 20; 300 BC to 200 BC whole
   - carthage, carthage_work: 36.843983, 10.323234, front to 99.8°, w 28, d 20; 200 BC to 146 BC whole
@@ -1224,7 +1229,7 @@ The words in “ ” are copied from the page, in its own language. Text from Wi
 - **Materials:** Looked and did not find
 - **Colours:** Looked and did not find
 - **Left today:** Looked and did not find
-- **In the 3D, what is imagined:** The form and exact spots of the kilns are imagined.
+- **In the 3D, what is imagined:** The form and exact spots of the kilns, and the people at work at them, are imagined.
   - carthage, carthage_work: 36.846596, 10.327725, front to 294.6°, w 30, d 22; 400 BC to 146 BC whole
 
 ## P44 · Fuller's shop

@@ -8,9 +8,9 @@ The words in “ ” are copied from the page, in its own language. Text from Wi
 
 بازيليكا داموس الكريطة · *basilique de Damous El Karita* · church · partly there
 
-- **Name (Latin):** domus caritatis (الأصل المفترض)  
+- **Name (Latin):** domus caritatis (supposed origin)  
   “On suppose que le nom actuel provient du roman africain domus caritatis ou « maison de la charité ».” [fr/Basilique de Damous El Karita](https://fr.wikipedia.org/w/index.php?title=Basilique_de_Damous_El_Karita&oldid=240911334)
-- **Name (Latin):** basilica Fausti (تعريف مقترح)  
+- **Name (Latin):** basilica Fausti (proposed identification)  
   “L'identification de la basilique est complexe mais, à la suite des derniers travaux, certains auteurs en acceptent l'identification avec une basilique connue par les sources littéraires comme la basilica Fausti.” [fr/Basilique de Damous El Karita](https://fr.wikipedia.org/w/index.php?title=Basilique_de_Damous_El_Karita&oldid=240911334)
 - **Place:** 36.8615528, 10.3310333 [en/Archaeological site of Carthage](https://en.wikipedia.org/wiki/Archaeological_site_of_Carthage)
 - **Building began:** Late 4th century (approximate)  

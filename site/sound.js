@@ -100,6 +100,7 @@ const set = s => new Set(s.split(' ')), AM = set('mexico maya mexN carib andes c
 const since = (y, r) => { const am = AM.has(r), au = r === 'aus', oc = OC.has(r), at = (o, a, ea, sa, af) => am ? a : au ? 1800 : oc ? 1845 : EASTA.has(r) ? ea : SOUTHA.has(r) ? sa : AFR.has(r) ? af : o; // old world, Americas, east Asia, south Asia, Africa
   return { old: !am && !au && !oc, am, dog: y >= (au ? -1500 : oc && r !== 'papua' ? -900 : -9500), cock: y >= (oc && r !== 'nz' ? -900 : COLD0.has(r) ? 1700 : at(NEAR.has(r) ? -700 : -450, 1520, -1000, -1500, 500)), donkey: y >= (NEAR.has(r) ? -3600 : ASSA.has(r) ? -500 : r === 'mexico' || r === 'andes' || r === 'colomb' || r === 'usSW' || r === 'mexN' ? 1560 : r ? 1e9 : -500), cart: y >= at(-3000, 1560, -1200, -2500, 1800) && r !== 'arctic', metal: y >= at(-3000, 1530, -1800, -2500, -300), pot: y >= at(-6500, -1800, -9000, -5000, -4000), saw: y >= at(-2500, 1530, -1000, -2000, 1500), house: !am && !au && !oc || y > 1875 }; };
 
+SHOT.anvil = SHOT.smith; // the same hammer, but beside you
 // ---------- occasional sounds: [gain, nearest, farthest (0 at your feet, 1 far off), times a minute] ----------
 const is = (c, s) => s.split(' ').includes(c.cl) ? 1 : 0;
 const EV = {
@@ -128,13 +129,13 @@ const EV = {
   cart: [.12, .35, .85, c => c.k.cart && !c.wild ? c.work * (.15 + .4 * c.market) : 0],
   knock: [.11, .3, .9, c => c.work * (7 * c.market + (c.wild ? 0 : .8))],
   stone: [.07, .4, .95, c => c.work * (c.k.metal ? 1.4 : 3) * c.market],
-  smith: [.055, .6, 1, c => c.k.metal ? c.work * 2.2 * c.market : 0],
+  smith: [.055, .6, 1, c => c.k.metal ? c.work * 2.2 * c.market : 0], anvil: [.12, .1, .6, c => c.k.metal ? c.work * 26 * c.smith * c.smith : 0],
   pot: [.07, .25, .8, c => c.k.pot ? c.work * 5 * c.market + (c.wild ? 0 : .3 * c.day) : 0],
   saw: [.06, .45, .9, c => c.k.saw ? c.work * 1.1 * c.market : 0],
 };
 
 TM.Sound = class {
-  constructor() { this.on = false; this.t = { hour: 12, wind: .25, water: 0, crowd: 0, market: 0, fire: 0, trees: .3, climate: 'med', wild: false, era: 1000, region: '', sea: undefined }; this.s = null; this.L = {}; this.B = {}; this.Q = []; this.busy = 0; this.foot = 0; this.g = { v: .4, to: .4, at: 0 }; this.kept = {}; this.later = []; }
+  constructor() { this.on = false; this.t = { hour: 12, wind: .25, water: 0, crowd: 0, market: 0, fire: 0, trees: .3, climate: 'med', wild: false, era: 1000, region: '', sea: undefined, smith: 0 }; this.s = null; this.L = {}; this.B = {}; this.Q = []; this.busy = 0; this.foot = 0; this.g = { v: .4, to: .4, at: 0 }; this.kept = {}; this.later = []; }
   set(o) { if (o) for (const k in o) if (o[k] !== undefined && k in this.t) this.t[k] = o[k]; }
 
   // ---------- life: start inside a tap, stop, and sleep while the page is hidden ----------
@@ -185,7 +186,7 @@ TM.Sound = class {
     const c = this.c, now = c.currentTime, dt = cl(now - this.last, 0, .6), T = this.t, first = !this.s, s = this.s = this.s || {}; this.last = now;
     for (const k of ['wind', 'water', 'crowd', 'market', 'fire', 'trees']) { const v = cl(num(T[k], 0), 0, 1); s[k] = first ? v : s[k] + (v - s[k]) * (1 - Math.exp(-dt / .9)); }
     const h = ((num(T.hour, 12) % 24) + 24) % 24, w = s.wind, C = T.climate || 'med', y = num(T.era, 1000), G = this.g; if (this.ky !== y + T.region) { this.ky = y + T.region; this.k_ = since(y, T.region || ''); }
-    const x = { ...s, h, cl: C, wild: !!T.wild, k: this.k_, day: span(h, 5.4, 7.2, 17.6, 19.4), dawn: span(h, 4.2, 5.3, 6.3, 7.8), dusk: span(h, 17.6, 18.6, 19.3, 20.2), night: h < 12 ? span(h, -1, 0, 3.8, 5) : span(h, 19.3, 21, 24, 25), work: span(h, 6.2, 8, 17, 19) };
+    const x = { ...s, h, cl: C, smith: cl(num(T.smith, 0), 0, 1), wild: !!T.wild, k: this.k_, day: span(h, 5.4, 7.2, 17.6, 19.4), dawn: span(h, 4.2, 5.3, 6.3, 7.8), dusk: span(h, 17.6, 18.6, 19.3, 20.2), night: h < 12 ? span(h, -1, 0, 3.8, 5) : span(h, 19.3, 21, 24, 25), work: span(h, 6.2, 8, 17, 19) };
     x.sea = T.sea === undefined ? (is(x, 'river savanna highland steppe') ? 0 : 1) : T.sea ? 1 : 0;
     if (now > G.at) { G.to = Math.pow(rnd(), 1.4); G.at = now + U(1.4, 5.5); } G.v += (G.to - G.v) * (1 - Math.exp(-dt / 1.3)); const gu = G.v, open = is(x, 'steppe desert ice') ? 1.35 : x.wild ? 1 : .8, W = (.17 + .83 * w) * (.4 + .85 * gu) * open;
     this.layer('low', 'air', .75 * W, 'lowpass', 210 + 260 * W, .4); this.layer('gust', 'air', .8 * W * (.25 + .75 * gu * (.3 + .7 * w)), 'bandpass', 380 + 560 * gu * (.4 + .6 * w), .8);

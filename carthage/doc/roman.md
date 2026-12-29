@@ -66,7 +66,7 @@ The words in “ ” are copied from the page, in its own language. Text from Wi
 - **Colours:** Looked and did not find
 - **Left today:** The plan of the city is known from the work of Charles Saumagne in 1924 and most of it still holds  
   “Quant à Charles Saumagne, grâce à ses observations du terrain, il trace le plan de la ville romaine dès 1924, plan qui reste pour une grande partie valide même après les dernières campagnes de fouilles.” [fr/Site archéologique de Carthage](https://fr.wikipedia.org/w/index.php?title=Site_arch%C3%A9ologique_de_Carthage&oldid=241377862)
-- **In the 3D, what is imagined:** The direction of the grid is measured on the map from the row of aqueduct piers, the walls of the House of the Aviary, the walls of the Bordj Djedid cisterns and the arena; all agree within one degree. The block of 141 × 35 is from the source; that its long side runs with the cardo is my reading. The width of the streets (6 metres, and 9 for the two main ones), the starting point on Byrsa, and how far the city reached in each period are imagined.
+- **In the 3D, what is imagined:** The direction of the grid is measured on the map from the row of aqueduct piers, the walls of the House of the Aviary, the walls of the Bordj Djedid cisterns and the arena; all agree within one degree. The block of 141 × 35 is from the source; that its long side runs with the cardo is my reading. The width of the streets (6 metres, and 9 for the two main ones), the starting point on Byrsa, and how far the city reached in each period are imagined. So are the houses with shops at both ends of every block, and the people.
   - carthage2: drawn as streets
 
 ## R03 · Levelled platform of Byrsa

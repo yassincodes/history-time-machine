@@ -24,7 +24,7 @@ MODERN = {
  'Cross in the arena': 'M20', 'Oceanographic Museum': 'M05', 'Villa Baizeau': 'M09', 'Lycee of Carthage': 'M10', 'American cemetery': 'M08', 'Presidential palace': 'M02', 'Early Christian Museum': 'M04',
  'Magon quarter museum': 'M24', 'Harbour display': 'M25', 'Island of the war harbour': 'P12', 'Raised column': 'M23', 'Malik ibn Anas mosque': 'M06', 'Salammbo station': 'M12', 'Byrsa station': 'M13', 'Dermech station': 'M14',
  'Hannibal station': 'M15', 'Presidence station': 'M16'}
-MODELS = {'carthage3_rails': 'M11'}  # drawn without a name of its own
+MODELS = {'carthage3_rails': 'M11', 'carthage_steps': 'P39 P33'}  # drawn without a name of its own
 # Drawn as streets, walls, water or fields of the scene, not as one building: entry -> how
 LINES = {
  'carthage': dict(P01='houses near the shore', P02='wall', P03='wall', P04='wall', P07='gate of the sea wall', P16='channel', P17='quay', P18='channel', P19='channel', P32='houses', P33='houses', P34='houses', P35='houses', P36='houses and fields', P37='houses', P38='houses', P39='streets', P40='street', P41='street', P60='ditches and wall', P63='two camps in the distance'),

@@ -78,8 +78,8 @@ av = [  # P39: three avenues from the square to Byrsa (Appian)
   [[10, 200], [-16, 90], [-34, -20], [-52, -130], [-74, -235], [-85, -311]],
   [[70, 200], [92, 90], [100, -30], [92, -150], [78, -262], [50, -350]],
   [[-24, 212], [-86, 110], [-140, 10], [-176, -100], [-214, -210], [-268, -330], [-233, -378]]]
-streets = [{'pts': p, 'w': 7.5, 'paved': 1, 'from': -400, 'name': 'The climbing street'} for p in av[:2]] + [{'pts': av[2], 'w': 7, 'paved': 1, 'from': -400}] + [
-  {'pts': [[round(G1[0] - .875 * 330, 1), round(G1[1] - .485 * 330 + 40, 1)], [round(G1[0] - .875 * 150), round(G1[1] - .485 * 150)], G1, [round(G1[0] + 14), round(G1[1] + 8)]], 'w': 9, 'paved': 1, 'from': -450, 'name': 'Sea Gate street'},   # P40
+streets = [{'pts': p, 'w': 7.5, 'from': -400, 'name': 'The climbing street'} for p in av[:2]] + [{'pts': av[2], 'w': 7, 'from': -400}] + [
+  {'pts': [[round(G1[0] - .875 * 330, 1), round(G1[1] - .485 * 330 + 40, 1)], [round(G1[0] - .875 * 150), round(G1[1] - .485 * 150)], G1, [round(G1[0] + 14), round(G1[1] + 8)]], 'w': 9, 'from': -450, 'name': 'Sea Gate street'},   # P40
   {'pts': [[96, 232], [180, 250], [260, 290], G2, [round(G2[0] + 14), round(G2[1] + 6)]], 'w': 6.5, 'from': -350},
   {'pts': [[36, 285], [CX, CZ - 206], [CX, CZ - 188]], 'w': 7, 'paved': 1, 'from': W, 'front': False, 'props': False},
   # P41: Dupont-Sommer's reading of the inscription, 700 to 900 m from the harbours up to a gate of the upper city
@@ -169,9 +169,9 @@ landmarks = [
   # P29: the small chapel of Salammbo
   lm('temple', -300, 1090, math.pi / 2, -200, FALL + 1, w=8, d=11, h=4.4, n=2, style='ionic', podium=.8, per=False, roof='flat', col='#ece0c4', trim='#7a2142', name='Salammbo chapel', info='A small shrine found after the First World War, with an incense burner shaped like the head of Baal Hammon.', sure='The exact spot and the form are imagined.'),
   # P42 to P46: work
-  lm('carthage_work', -40, -190, .16, -500, W, kind='iron', w=30, d=22, seed=3, name='Iron workshops', info='Metal was worked on the slopes of Byrsa from the 5th to the 3rd century BC.', sure='The workshops are from excavations. Their arrangement is imagined.'),
-  lm('carthage_work', 30, -150, .16, -300, W, kind='iron', w=26, d=20, seed=4),
-  lm('carthage_work', -168, 640, 1.4, W, FALL, kind='iron', w=28, d=20, seed=5, name='Iron workshops', info='Three metal workshops were found beside the harbours.', sure='The exact spot is imagined.'),
+  lm('carthage_work', -40, -190, .16, -500, W, kind='iron', noise='smith', w=30, d=22, seed=3, name='Iron workshops', info='Metal was worked on the slopes of Byrsa from the 5th to the 3rd century BC.', sure='The workshops are from excavations. Their arrangement is imagined.'),
+  lm('carthage_work', 30, -150, .16, -300, W, kind='iron', noise='smith', w=26, d=20, seed=4),
+  lm('carthage_work', -168, 640, 1.4, W, FALL, kind='iron', noise='smith', w=28, d=20, seed=5, name='Iron workshops', info='Three metal workshops were found beside the harbours.', sure='The exact spot is imagined.'),
   lm('carthage_work', 232, 350, -2.0, -400, FALL, kind='kiln', w=30, d=22, seed=6, name="Potters' kilns", info='Kilns were found between the square and the harbours.', sure='The exact spot is imagined.'),
   lm('carthage_work', 500, -30, 2.07, -750, -450, kind='purple', w=26, d=22, seed=7, name='Purple dye works', info='Crushed murex shells show that cloth was dyed here already in the 8th century BC.', sure='The shells are from excavations. The spot is imagined.'),
   lm('carthage_work', -470, 300, 1.2, -400, FALL, kind='wool', w=26, d=22, seed=8, name="Fuller's shop", info='Woollen cloth was washed and thickened here, at the edge of the city.', sure='The spot is imagined.'),
@@ -196,6 +196,7 @@ landmarks += [
   lm('carthage_siegewall', 212, 1130, -math.pi / 2, FALL - 1, FALL + 1, w=150, h=11, name='Roman siege wall', info='On the quay the Romans raised a brick wall as high as the city wall. From it 4,000 men could shoot at the defenders.', sure='The wall is from the sources. Its length is imagined.'),
   lm('carthage_bank', 10, 1590, .18, FALL - 1, None, w=430, d=24, top=1.7, name='The siege mole', info='Scipio built a great mole of stone in 147 BC to close the harbour mouth.', sure='The mole is from the sources. Its line is imagined.'),
 ]
+for p in av: landmarks.append(lm('carthage_steps', p[0][0], p[0][1], 0, -400, FALL + 1, pts=p, w=7))      # P33: "in situ stairs compensate for the slope of the hill"
 landmarks = docid.tag([{k: v for k, v in o.items() if v is not None} for o in landmarks], docid.PUNIC)
 
 water = [
@@ -248,10 +249,10 @@ for i in range(74):
     fields.append({'x': round(x), 'z': round(z), 'w': rr.randrange(70, 160), 'd': rr.randrange(60, 130), 'rot': round(rr.uniform(-.3, .3), 2)})
 yr = lambda y: f'{-y} BC'
 spec = {
-  'id': 'carthage', 'name': 'Carthage', 'years': [-814, END], 'level': 'marks', 'kit': 'punic', 'climate': 'med', 'lat': 36.85,
-  'half': H, 'dem': land['dem'], 'low': 1.7, 'beach': 12, 'open': 'es', 'folk': 60, 'trees': 1.6, 'clear': 5,
+  'id': 'carthage', 'name': 'Carthage', 'years': [-814, END], 'level': 'marks', 'kit': 'punicwhite', 'lively': 1, 'pinkFrom': 1800, 'climate': 'med', 'lat': 36.85,
+  'half': H, 'dem': land['dem'], 'low': 1.7, 'beach': 12, 'open': 'es', 'folk': 100, 'trees': 1.6, 'clear': 5,
   'eras': [
-    {'to': -760, 'sub': 'A few houses on the shore', 'folk': 24}, {'from': -760, 'to': -600, 'sub': 'The first city, about 10 hectares by the sea', 'folk': 36}, {'from': -600, 'to': -450, 'sub': 'The city grows along the shore'},
+    {'to': -760, 'sub': 'A few houses on the shore', 'folk': 36}, {'from': -760, 'to': -600, 'sub': 'The first city, about 10 hectares by the sea', 'folk': 60}, {'from': -600, 'to': -450, 'sub': 'The city grows along the shore'},
     {'from': -450, 'to': -300, 'sub': 'The sea wall stands'}, {'from': -300, 'to': W, 'sub': 'A great city of the sea'}, {'from': W, 'to': FALL - 3, 'sub': 'The two harbours and the last Punic generations'},
     {'from': FALL - 3, 'to': FALL, 'sub': 'The city under siege'}, {'from': FALL, 'to': FALL + 1, 'sub': 'The year the city burned', 'fire': .3, 'folk': 0, 'clear': 1.5}, {'from': FALL + 1, 'sub': 'Ruins', 'folk': 0, 'trees': 2.6}],
   'hills': [], 'water': water, 'walls': walls, 'streets': streets, 'plazas': plazas, 'districts': districts, 'fields': fields, 'landmarks': landmarks, 'notes': notes, 'boats': boats, 'far': far,
@@ -260,7 +261,7 @@ spec = {
   'known': [
     'Places and distances are real: the shore, the hills and the harbour lagoons are measured on the map of today',
     'The round war harbour with its island and sheds, and the merchant harbour joined to it',
-    'Byrsa with its citadel, the houses of the Hannibal quarter and the straight streets with steps',
+    'Byrsa with its citadel, the houses of the Hannibal quarter and the straight streets of beaten earth with steps',
     'The sea wall of the 5th century BC, the Sea Gate street 9 metres wide and the narrow streets of the Magon quarter',
     'The Tophet, about 6,000 square metres, and the cemeteries on the hills',
     'The triple wall across the isthmus, 4.0 to 4.8 kilometres long. It stands to the west at its real distance',
@@ -271,6 +272,9 @@ spec = {
     'The hilltop: the Romans cut it away, so its old height is not known',
     'The exact line of the city wall, and the height of houses. Appian says six storeys, excavations have not proven it',
     'The old shoreline in front of the harbours, and the course of the early channel',
+    'The people, their clothes and their work, the shops on the streets and what they sell',
+    'The steps on the three streets up to Byrsa: steps were found on the southern slope, but not on these streets',
+    'The few small openings high in the white walls. The source says the houses were blank to the street',
     'Workshops, stores, the houses one by one, and all colours',
     'The city before 450 BC: very little of it is known'],
   'sources': [['Carthage', 'https://en.wikipedia.org/wiki/Carthage'], ['Ports puniques de Carthage', 'https://fr.wikipedia.org/wiki/Ports_puniques_de_Carthage'], ['Site archéologique de Carthage', 'https://fr.wikipedia.org/wiki/Site_arch%C3%A9ologique_de_Carthage'], ['Byrsa', 'https://fr.wikipedia.org/wiki/Byrsa'], ["Temple d'Eshmoun", 'https://fr.wikipedia.org/wiki/Temple_d%27Eshmoun_(Carthage)'], ['Siege of Carthage', 'https://en.wikipedia.org/wiki/Siege_of_Carthage_(Third_Punic_War)'], ['Tophet of Carthage', 'https://en.wikipedia.org/wiki/Carthage_tophet'], ['Shore, lagoons and ruins: © OpenStreetMap contributors, Overture Maps', 'https://overturemaps.org/'], ['Heights: Terrain Tiles', 'https://registry.opendata.aws/terrain-tiles/']],
