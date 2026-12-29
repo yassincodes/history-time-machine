@@ -29,6 +29,9 @@ TM.DOCS = {
   damascus: ['Damascus', -300, 1900, 'marks'],
   granada: ['Granada', 1013, 1900, 'marks'],
   petra: ['Petra', -7000, 2026, 'marks'],
+  littlepetra: ['Little Petra', -7000, 2026, 'marks', 'petra'], // the fifth entry names the model file when it is not the city's own
+  aaron: ['Mount Aaron', -7000, 2026, 'marks', 'petra'],
+  wadimusa: ['Wadi Musa', -7000, 2026, 'marks', 'petra'],
   isfahan: ['Isfahan', 770, 1900, 'marks'],
   timbuktu: ['Timbuktu', 1100, 1900, 'marks'],
   newyork: ['New York', 1500, 1900, 'marks'],
@@ -42,7 +45,7 @@ TM.docOf = (v, y) => { const o = v && v.o; if (!o || !o.docs) return null; const
 TM.isDoc = n => { const k = (TM.known || []).find(k => k.n === n); return !!(k && k.o.doc); };
 TM.docs = {}; const wait = {};
 // the city's own files, fetched when someone travels there
-TM.loadCity = id => wait[id] || (wait[id] = Promise.all([fetch(`cities/${id}.json`).then(r => { if (!r.ok) throw Error(id); return r.json(); }), id === 'carthage' || id === 'tenochtitlan' ? 0 : TM.script(`lm/${id}.js`)]).then(([d]) => TM.docs[id] = d).catch(e => { delete wait[id]; throw e; }));
+TM.loadCity = id => wait[id] || (wait[id] = Promise.all([fetch(`cities/${id}.json`).then(r => { if (!r.ok) throw Error(id); return r.json(); }), id === 'carthage' || id === 'tenochtitlan' ? 0 : TM.script(`lm/${(TM.DOCS[id] || [])[4] || id}.js`)]).then(([d]) => TM.docs[id] = d).catch(e => { delete wait[id]; throw e; }));
 TM.script = u => new Promise((ok, no) => { const s = document.createElement('script'); s.src = u; s.onload = ok; s.onerror = () => no(Error(u)); document.head.append(s); });
 const inY = (o, y) => (o.from === undefined || y >= o.from) && (o.to === undefined || y < o.to);
 TM.cityAt = (doc, year) => {
