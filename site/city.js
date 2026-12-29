@@ -28,7 +28,7 @@ TM.DOCS = {
   alexandria: ['Alexandria', -331, 1900, 'marks'],
   damascus: ['Damascus', -300, 1900, 'marks'],
   granada: ['Granada', 1013, 1900, 'marks'],
-  petra: ['Petra', -300, 1900, 'marks'],
+  petra: ['Petra', -7000, 2026, 'marks'],
   isfahan: ['Isfahan', 770, 1900, 'marks'],
   timbuktu: ['Timbuktu', 1100, 1900, 'marks'],
   newyork: ['New York', 1500, 1900, 'marks'],
@@ -36,7 +36,7 @@ TM.DOCS = {
   teotihuacan: ['Teotihuacan', -150, 1900, 'marks'],
   delhi: ['Delhi', 1050, 1900, 'marks'],
 };
-for (const id in TM.DOCS) { const k = (TM.known || []).find(k => k.n === TM.DOCS[id][0]); if (k) { (k.o.docs = k.o.docs || []).push(id); k.o.doc = k.o.docs[0]; } }
+for (const id in TM.DOCS) { const k = (TM.known || []).find(k => k.n === TM.DOCS[id][0]); if (k) { (k.o.docs = k.o.docs || []).push(id); k.o.doc = k.o.docs[0]; if (TM.DOCS[id][2] > TM.MAX) k.o.last = TM.DOCS[id][2]; } } // last: the year counter of this place goes on past TM.MAX
 // a place may have several files, each for its own years: point the row at the one for this year
 TM.docOf = (v, y) => { const o = v && v.o; if (!o || !o.docs) return null; const id = o.docs.find(i => y >= TM.DOCS[i][1] && y <= TM.DOCS[i][2]); if (id) o.doc = id; return id || null; };
 TM.isDoc = n => { const k = (TM.known || []).find(k => k.n === n); return !!(k && k.o.doc); };
