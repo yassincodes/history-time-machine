@@ -2811,7 +2811,8 @@
      "text": "Cut from the top of the cliff down. The years of work are not known.",
      "basis": "inferred",
      "source": "wp-khazneh",
-     "quote": "It is thought that Al-Khazneh was built as a mausoleum and crypt at the beginning of the 1st century AD during the reign of Aretas IV Philopatris."
+     "quote": "It is thought that Al-Khazneh was built as a mausoleum and crypt at the beginning of the 1st century AD during the reign of Aretas IV Philopatris.",
+     "note": "The end of the work, 20, is chosen inside the reign of Aretas IV."
     },
     {
      "from": 20,
@@ -2821,7 +2822,7 @@
      "basis": "inferred",
      "source": "wp-khazneh",
      "quote": "It is thought that Al-Khazneh was built as a mausoleum and crypt at the beginning of the 1st century AD during the reign of Aretas IV Philopatris.",
-     "note": "The quote carries only a part of this line; the years or the rest are worked out from the other fields of this entry."
+     "note": "The end of the work, 20, is chosen inside the reign of Aretas IV."
     },
     {
      "from": 363,
@@ -2830,7 +2831,8 @@
      "text": "One pillar of the porch is lost, the statues are worn, and later bullets scar the urn. The year the pillar fell was not found.",
      "basis": "inferred",
      "source": "wp-petra",
-     "quote": "1958 Restoration of the third pillar of the Treasury building (Al-Khazneh)."
+     "quote": "1958 Restoration of the third pillar of the Treasury building (Al-Khazneh).",
+     "note": "The quote carries only the lost pillar. Wear and bullets are told under \"today\"; when they began is not known. 363 is the year of the great earthquake, taken as a guess for the fall."
     },
     {
      "from": 1958,
@@ -2898,9 +2900,19 @@
      "quote": "Its height is 26 feet; its width at the bottom, 13 feet, 4 inches and at the top, 12 feet, 8 inches."
     },
     {
-     "text": "The two temple-like middle parts are as high as wide, 15 to 16 m, without the gable.",
+     "text": "The temple front of the lower storey, with four columns, is as high as wide, 15 to 16 m, without its gable.",
      "source": "dalman-1912",
      "quote": "Die viersäulige Tempelfassade ist ohne Giebel ebenso hoch als breit, nämlich 15 — 16 m."
+    },
+    {
+     "text": "The lower storey has six columns in one row: the four of the temple front and one more on each side.",
+     "source": "dalman-1912",
+     "quote": "Auf diese Weise wurde aus den vier Säulen des Tempelgiebels eine gegliederte Reihe von sechs Säulen"
+    },
+    {
+     "text": "Eight steps lead from the porch up to the main door.",
+     "source": "dalman-1912",
+     "quote": "Auf acht Stufen steigt man empor zu dem 4,18 m breiten"
     }
    ],
    "length": [
@@ -2914,15 +2926,15 @@
     },
     {
      "value": [
-      11.7,
-      12.1
+      12.32,
+      12.65
      ],
      "unit": "m",
      "precision": "exact",
      "source": "dalman-1912",
      "quote": "Der gewaltige Hauptsaal mißt im Osten 11,70 m, im Westen 12,10 m, im Süden 12,65 m, im Norden 12,32 m, und in der Höhe ebenfalls 12 m",
      "of": "main room inside, front to back",
-     "note": "east and west side"
+     "note": "north and south wall; the front looks about east, so these walls run front to back"
     },
     {
      "value": 6.5,
@@ -2931,6 +2943,28 @@
      "source": "dalman-1912",
      "quote": "führt vom sik her ein 4,55 m breiter Gang, welcher 6,50 m lang",
      "of": "passage from the Siq north of the front"
+    },
+    {
+     "value": [
+      8.5,
+      8.73
+     ],
+     "unit": "m",
+     "precision": "exact",
+     "source": "dalman-1912",
+     "quote": "Die rechte Seitenkammer, 6,80 m breit, links 8,50, rechts 8,73 m tief",
+     "of": "right side room inside, front to back"
+    },
+    {
+     "value": [
+      8.1,
+      9.3
+     ],
+     "unit": "m",
+     "precision": "exact",
+     "source": "dalman-1912",
+     "quote": "Die linke Seitenkammer ist vorn 7,50, hinten 6,80 m breit und links 9,30, rechts 8,10 m tief.",
+     "of": "left side room inside, front to back"
     }
    ],
    "width": [
@@ -2986,15 +3020,53 @@
     },
     {
      "value": [
-      12.32,
-      12.65
+      11.7,
+      12.1
      ],
      "unit": "m",
      "precision": "exact",
      "source": "dalman-1912",
      "quote": "Der gewaltige Hauptsaal mißt im Osten 11,70 m, im Westen 12,10 m, im Süden 12,65 m, im Norden 12,32 m, und in der Höhe ebenfalls 12 m",
      "of": "main room inside, side to side",
-     "note": "north and south side"
+     "note": "east wall (with the door) 11.7 m, west wall 12.1 m; they run side to side"
+    },
+    {
+     "value": 4.55,
+     "unit": "m",
+     "precision": "exact",
+     "source": "dalman-1912",
+     "quote": "führt vom sik her ein 4,55 m breiter Gang, welcher 6,50 m lang",
+     "of": "passage from the Siq north of the front"
+    },
+    {
+     "value": 6.8,
+     "unit": "m",
+     "precision": "exact",
+     "source": "dalman-1912",
+     "quote": "Die rechte Seitenkammer, 6,80 m breit, links 8,50, rechts 8,73 m tief",
+     "of": "right side room inside"
+    },
+    {
+     "value": [
+      6.8,
+      7.5
+     ],
+     "unit": "m",
+     "precision": "exact",
+     "source": "dalman-1912",
+     "quote": "Die linke Seitenkammer ist vorn 7,50, hinten 6,80 m breit und links 9,30, rechts 8,10 m tief.",
+     "of": "left side room inside"
+    },
+    {
+     "value": [
+      3.2,
+      3.22
+     ],
+     "unit": "m",
+     "precision": "exact",
+     "source": "dalman-1912",
+     "quote": "zu einer Kammer von 3,20 zu 3,22 m bei 4,40 m Höhe",
+     "of": "small room behind the main room"
     }
    ],
    "height": [
@@ -3112,6 +3184,30 @@
      "source": "dalman-1912",
      "quote": "Der gewaltige Hauptsaal mißt im Osten 11,70 m, im Westen 12,10 m, im Süden 12,65 m, im Norden 12,32 m, und in der Höhe ebenfalls 12 m",
      "of": "main room inside"
+    },
+    {
+     "value": 5.1,
+     "unit": "m",
+     "precision": "exact",
+     "source": "dalman-1912",
+     "quote": "Verschließbare Eingänge von 5,10 m lichter Höhe führen rechts und links durch kurze Gänge",
+     "of": "side doors in the porch"
+    },
+    {
+     "value": 7,
+     "unit": "m",
+     "precision": "approximate",
+     "source": "dalman-1912",
+     "quote": "Beide Kammern sind 7 m hoch",
+     "of": "both side rooms inside"
+    },
+    {
+     "value": 4.4,
+     "unit": "m",
+     "precision": "exact",
+     "source": "dalman-1912",
+     "quote": "zu einer Kammer von 3,20 zu 3,22 m bei 4,40 m Höhe",
+     "of": "small room behind the main room"
     }
    ],
    "area": [
@@ -3154,7 +3250,10 @@
      }
     ],
     "imagined": [
-     "The depth of the porch, column sizes and the shape of the figures."
+     "Middle of each lower column, metres from the middle of the front: 2.35, 6.25 and 11.1 on each side.",
+     "The gables, the width of the round tholos, the obelisks and the shape of the figures.",
+     "How deep the front stands in the rock.",
+     "Dalman's parts add up to 38.62 m, the front is 39.1 m high: the 0.5 m that is over is in the base."
     ],
     "cliff": {
      "line": "south",
@@ -4445,10 +4544,11 @@
      "from": 30,
      "to": 363,
      "state": "whole",
-     "text": "In use. The Romans later rebuilt the outer wall.",
-     "basis": "sourced",
+     "text": "In use. The Romans later rebuilt the outer wall; the year is not known, so in AD 100 it is still the first one.",
+     "basis": "inferred",
      "source": "wp-theater",
-     "quote": "Minor alterations of the theater were made by Aretas son Malichus II and later on the Romans who re-built the exterior wall."
+     "quote": "Minor alterations of the theater were made by Aretas son Malichus II and later on the Romans who re-built the exterior wall.",
+     "note": "The year 30 is chosen: the work belongs to the time of Aretas IV, who died in 40."
     },
     {
      "from": 363,
@@ -4487,6 +4587,11 @@
      "text": "Forty rows that could be counted: ten below, nineteen in the middle, eleven above.",
      "source": "hammond-1965",
      "quote": "the media cavea nineteen rows, and the ima cavea ten rows that could be calculated."
+    },
+    {
+     "text": "Of the stage building only the lowest part of its front wall was left standing after the fall; a higher piece stands at its north end.",
+     "source": "hammond-1965",
+     "quote": "Destruction was complete, even though the lowest podia and wall levels of the scaenae frons remained standing."
     }
    ],
    "length": [
@@ -4518,12 +4623,79 @@
      "quote": "the diameter of the inner row at the stage-level has been measured as 125 feet",
      "of": "orchestra, diameter",
      "note": "125 feet; the book doubts it: \"If the dimensions are correct\""
+    },
+    {
+     "value": 6.32,
+     "unit": "m",
+     "precision": "approximate",
+     "source": "hammond-1965",
+     "quote": "The stage depth (from the finitio proscenii to the line of the scaenae frons) is about 6.32-6.36 m., or 26% of the orchestra diameter.",
+     "of": "stage, front to back"
+    },
+    {
+     "value": 3.1,
+     "unit": "m",
+     "precision": "approximate",
+     "source": "hammond-1965",
+     "quote": "The stage area of the Theater is on a line parallel to the diameter of the orchestra circle, set back 3.10 m.",
+     "of": "from the middle line of the orchestra to the edge of the stage"
+    },
+    {
+     "value": 0.7,
+     "unit": "m",
+     "precision": "approximate",
+     "source": "hammond-1965",
+     "quote": "being generally c. 70 cm. wide",
+     "of": "one row of seats in the middle ring, front to back"
+    },
+    {
+     "value": [
+      0.65,
+      1
+     ],
+     "unit": "m",
+     "precision": "approximate",
+     "source": "hammond-1965",
+     "quote": "vary from c. 1 m. to as narrow as c. 65 cm.",
+     "of": "one row of seats in the upper ring, front to back"
     }
    ],
-   "width": {
-    "found": false,
-    "note": "Looked and did not find"
-   },
+   "width": [
+    {
+     "value": 54.85,
+     "unit": "m",
+     "precision": "exact",
+     "source": "hammond-1965",
+     "quote": "These measurements make a total of 54.85 m. for the distance across the scaenae frons.",
+     "of": "front wall of the stage building",
+     "note": "the sum of doors, niches and wall pieces below"
+    },
+    {
+     "value": 9.72,
+     "unit": "m",
+     "precision": "exact",
+     "source": "hammond-1965",
+     "quote": "Main Door 9.72 m.",
+     "of": "main door of the stage building"
+    },
+    {
+     "value": 3.92,
+     "unit": "m",
+     "precision": "exact",
+     "source": "hammond-1965",
+     "quote": "Stairwell 3.92 m. Stairwell 3.95",
+     "of": "each of the two side doors of the stage building",
+     "note": "north 3.92 m, south 3.95 m"
+    },
+    {
+     "value": 2.1,
+     "unit": "m",
+     "precision": "approximate",
+     "source": "hammond-1965",
+     "quote": "The passage floor measures about 2.1 m., with a back wall about 1.8 m. high",
+     "of": "walkway between the lower and the middle ring"
+    }
+   ],
    "height": [
     {
      "value": 18.8,
@@ -4540,7 +4712,7 @@
      "precision": "approximate",
      "source": "dewp-petra",
      "quote": "Eine 25 Meter hohe Mauer schloss das Theater nach außen ab",
-     "note": "the outer wall; does not agree with the 18.8 m of the excavation report",
+     "note": "Not used in the scene: the source does not say where the wall stood. The excavation report gives only the 18.8 m of the stage building.",
      "of": "outer wall"
     },
     {
@@ -4549,7 +4721,37 @@
      "precision": "exact",
      "source": "musil-1907",
      "quote": "Es sind deren 34 angeordnet worden und jede mißt 0,52 Höhe.",
-     "of": "one row of seats"
+     "of": "one row of seats",
+     "note": "Musil counted 34 rows and Kennedy 33; Hammond's 40 from the excavation is the number to build with. The scene uses 0.42 m a row: Hammond gives 0.40 to 0.48 m for the middle ring."
+    },
+    {
+     "value": 1.2,
+     "unit": "m",
+     "precision": "approximate",
+     "source": "hammond-1965",
+     "quote": "The present height of the stage floor is roughly 1.20 m. above the orchestra floor level.",
+     "of": "stage floor above the orchestra",
+     "note": "printed as 1.20; the machine text has \"z.20\", and 8.30 less 7.10 m in the same book gives 1.2 too"
+    },
+    {
+     "value": [
+      8.3,
+      8.4
+     ],
+     "unit": "m",
+     "precision": "approximate",
+     "source": "hammond-1965",
+     "quote": "it appears to have been c. 8.30-8.40 m. above the orchestra floor level, or c. 7.10-7.20 m. above the stage floor",
+     "of": "two side blocks of the stage building, above the orchestra"
+    },
+    {
+     "value": 4.22,
+     "unit": "m",
+     "precision": "approximate",
+     "source": "hammond-1965",
+     "quote": "podia 1.9 m. columns 3.70 m. columns 4.22 m.",
+     "of": "columns of the lower order of the stage front",
+     "note": "they stand on a podium of 1.9 m; the upper columns are 3.70 m. Worked out by the excavator from the fallen pieces"
     }
    ],
    "area": [
@@ -4589,15 +4791,14 @@
    },
    "today": [
     {
-     "text": "The seats stand; the stage is a ruin.",
+     "text": "The seats stand, with gaps where older tombs were cut.",
      "source": "wp-petra",
      "quote": "Rectangular gaps in the seating are still visible."
     }
    ],
    "missing": [
     "after",
-    "colours",
-    "width"
+    "colours"
    ],
    "scene": {
     "pieces": [
@@ -4609,7 +4810,10 @@
      }
     ],
     "imagined": [
-     "The depth of each row, so the outer radius of 41 m; the shape of the stage building; the way it looks, taken from the mapped hollow in the cliff."
+     "The outer radius of the seats, 41 m. The depths of the rows add up to about 43 m; the hollow in the mapped cliff gives 41.",
+     "The roof, the thickness of the walls and the place of the niches in the stage building.",
+     "The way it looks: from the seats over the stage, 60 degrees, taken from the mapped hollow in the cliff.",
+     "The point given is the middle of the orchestra circle."
     ],
     "levels": [
      {
@@ -4627,6 +4831,26 @@
      }
     ]
    },
+   "parts": [
+    {
+     "part": "rows of seats",
+     "before": "forty rows cut in the rock",
+     "now": {
+      "text": "Still there, worn, with gaps where older tombs were cut.",
+      "source": "wp-petra",
+      "quote": "Rectangular gaps in the seating are still visible."
+     }
+    },
+    {
+     "part": "stage building",
+     "before": "18.8 m high, 54.85 m across, with three doors and two rows of columns, one above the other",
+     "now": {
+      "text": "Only the podium and the lowest part of the wall. In the scene 1 to 2.5 m high; that height is imagined.",
+      "source": "hammond-1965",
+      "quote": "Destruction was complete, even though the lowest podia and wall levels of the scaenae frons remained standing."
+     }
+    }
+   ],
    "placed": {
     "scene": "Petra",
     "x": -106,
@@ -5823,7 +6047,23 @@
      }
     ],
     "imagined": [
-     "Its place between the Lion Monument and the Soldier tomb, its height and its front. No place was found."
+     "Its place between the Lion Monument and the Soldier tomb, its height and its front. No place was found.",
+     "A flat terrace of 26 by 30 m round it on the slope."
+    ],
+    "levels": [
+     {
+      "x": -191,
+      "z": 836,
+      "w": 26,
+      "d": 30,
+      "looks": 270,
+      "ref": [
+       -198,
+       836
+      ],
+      "up": 0,
+      "blend": 8
+     }
     ]
    },
    "placed": {
@@ -5831,7 +6071,7 @@
     "x": -196,
     "z": 836,
     "looks_degrees": 270,
-    "ground_m_above_sea": 985,
+    "ground_m_above_sea": 979,
     "facing": "imagined"
    }
   },
@@ -6468,7 +6708,7 @@
     "precision": "exact",
     "source": "osm",
     "ref": "w629034791",
-    "note": "front set on the mapped cliff line; Wikidata has (140, 50)"
+    "note": "front set on the mapped cliff line; Wikidata has (140, 50). The number under \"ref\" is the cliff line, which carries the other royal tombs too."
    },
    "start": {
     "text": "Perhaps the tomb of King Malichus II, who died in 70 AD.",
@@ -6481,6 +6721,13 @@
     "note": "Looked and did not find"
    },
    "periods": [
+    {
+     "from": -7000,
+     "to": 40,
+     "state": "gone",
+     "text": "Plain cliff.",
+     "basis": "inferred"
+    },
     {
      "from": 40,
      "to": 70,
@@ -6495,18 +6742,20 @@
      "to": 446,
      "state": "whole",
      "text": "A royal tomb with a large yard in front, high above the valley.",
-     "basis": "sourced",
+     "basis": "inferred",
      "source": "wp-petra",
-     "quote": "The Urn Tomb features a large yard in its front, and was turned into a church in 446 AD after the expansion of Christianity."
+     "quote": "The Urn Tomb features a large yard in its front, and was turned into a church in 446 AD after the expansion of Christianity.",
+     "note": "The quote carries the yard and the year 446. The year 70 is from the death of Malichus II, the king it may belong to."
     },
     {
      "from": 446,
      "to": 630,
      "state": "changed",
-     "text": "A church.",
-     "basis": "sourced",
-     "source": "wp-petra",
-     "quote": "The Urn Tomb features a large yard in its front, and was turned into a church in 446 AD after the expansion of Christianity."
+     "text": "A church. Inside, a painted Greek inscription on the back wall names the bishop, and grave niches in the back wall were joined to three large ones. The front stayed as it was.",
+     "basis": "inferred",
+     "source": "kennedy-1925",
+     "quote": "The back recesses have been reduced to three by removing subdivisions, and the hall has been used at some time for Christian worship.",
+     "note": "The year 446 is from Wikipedia; Kennedy says 447. The year 630 is the time after which no bishop of Petra is known. That the front was left alone is inferred."
     },
     {
      "from": 630,
@@ -6547,9 +6796,24 @@
      "quote": "provide a large flat area or court in front of the Tomb, over seventy feet wide, adorned with Doric porticoes on either side."
     },
     {
-     "text": "Two half-round columns in the middle and two flat pillars with quarter columns at the sides; an urn on top.",
+     "text": "Two half-round columns in the middle and two flat pillars with quarter columns at the sides.",
      "source": "kennedy-1925",
-     "quote": "The monument itself carries four tall pilasters on its face, two being half-round engaged columns"
+     "quote": "The monument itself carries four tall pilasters on its face, two being half-round engaged columns, and the two outer ones (as in many other cases at Petra) composed of a flat-faced pilaster combined with a quarter column."
+    },
+    {
+     "text": "An urn stands on top.",
+     "source": "kennedy-1925",
+     "quote": "with al Khazna and al Dair, surmounted by an urn"
+    },
+    {
+     "text": "The court is carried by arches in two tiers, one above the other. On each side of it is a narrow covered walk behind a row of columns with plain tops.",
+     "source": "kennedy-1925",
+     "quote": "shows how the court in front had been supported on arches in two tiers, one above the other"
+    },
+    {
+     "text": "The door has a straight classical beam on two flat pillars, with triglyphs and round discs.",
+     "source": "kennedy-1925",
+     "quote": "The door has a classical architrave over two pilasters with Nabataean capitals"
     }
    ],
    "length": [
@@ -6580,7 +6844,7 @@
      "source": "kennedy-1925",
      "quote": "The front of the recess is levelled out into a platform over 70 feet wide",
      "of": "court before the front, side to side",
-     "note": "70 feet, \"over\""
+     "note": "70 feet, \"over\": a lowest number. The scene makes the court as wide as the cut in the rock, 27 m."
     }
    ],
    "height": {
@@ -6624,7 +6888,13 @@
      }
     ],
     "imagined": [
-     "Width 27 m and height 30 m, fitted to the mapped cliff; the vaults and the stairs."
+     "Width 27 m and height 30 m of the cut in the rock, fitted to the mapped cliff. The front itself is 15 m wide and 25 m high in it, with column middles 2.1 and 5.9 m from its middle.",
+     "The court lies 8.5 m above the ground before it and is 17 m deep from the front to its edge.",
+     "Five arches side by side in each of the two tiers, 2.7 to 2.9 m wide.",
+     "One stair at the left end, 4 m wide.",
+     "Four columns, 4.8 m high, on each side of the court.",
+     "The colours; the size of the door, 2.2 by 5 m.",
+     "A source calls the yard \"Byzantine forecourt\", so the arches may belong to the church. The scene shows them from the beginning, which is not proved."
     ],
     "cliff": {
      "line": "khubtha",
@@ -9764,6 +10034,13 @@
    },
    "periods": [
     {
+     "from": -7000,
+     "to": -9,
+     "state": "gone",
+     "text": "Not built yet.",
+     "basis": "inferred"
+    },
+    {
      "from": -9,
      "to": 28,
      "state": "build",
@@ -9776,11 +10053,11 @@
      "from": 28,
      "to": 363,
      "state": "whole",
-     "text": "Bright paint inside; later painted over in quiet colours.",
+     "text": "Bright paint inside.",
      "basis": "inferred",
      "source": "wp-lions",
      "quote": "The interior walls of the temple were originally decorated with stucco, marble, and/or plaster and painted in bright reds, greens, yellows, black and white as well as adorned with intricate frescos reminiscent of Greek \"initiation\" scenes at Pompeii.",
-     "note": "The quote carries only a part of this line; the years or the rest are worked out from the other fields of this entry."
+     "note": "The quote carries only the first paint. The year 28 is chosen inside the reign of Aretas IV; the later paint was not found in a source sentence, so do not build on it."
     },
     {
      "from": 363,
@@ -9811,9 +10088,14 @@
    },
    "description": [
     {
-     "text": "A long double row of columns leads to a porch and a square main room with a raised altar.",
+     "text": "A long double row of columns leads to a porch with large columns on both sides.",
      "source": "wp-lions",
      "quote": "The grand entrance of the temple consists of a large double colonnade running 85m in length and ending in a porch 9.5m in length flanked on either side by large columns."
+    },
+    {
+     "text": "A door leads from the porch into the main room, which has columns standing free and others joined to the wall.",
+     "source": "wp-lions",
+     "quote": "This doorway then leads into a 100 m2 cella flanked by a mixture of engaged and standing columns."
     },
     {
      "text": "Twelve columns had winged lions on top.",
@@ -9821,7 +10103,7 @@
      "quote": "Within the temple were found fragments of twelve columns topped with winged lion figures, giving the temple its modern name."
     },
     {
-     "text": "Workshops for paint, metal and marble on the west side.",
+     "text": "Workshops for paint, metal, marble and grain on the west and southwest side.",
      "source": "wp-lions",
      "quote": "To the southwest and west within the temple are located a complex of room-dividing wall structures within a singular, massive space, thought to have housed a variety of different workshops dedicated to painting, metal-working, marble-working, and grain processing, as well as the production of other objects for use both inside of the temple itself and for export."
     }
@@ -9833,7 +10115,7 @@
      "precision": "exact",
      "source": "wp-lions",
      "quote": "The grand entrance of the temple consists of a large double colonnade running 85m in length and ending in a porch 9.5m in length flanked on either side by large columns.",
-     "note": "double row of columns before the temple",
+     "note": "The sentence can mean with or without the porch. The scene counts the 85 m from the front wall of the hall, so the open columns are 71 m long; else they would run into the stream.",
      "of": "double row of columns before the temple, front to back"
     },
     {
@@ -9844,12 +10126,34 @@
      "quote": "The grand entrance of the temple consists of a large double colonnade running 85m in length and ending in a porch 9.5m in length flanked on either side by large columns.",
      "note": "porch",
      "of": "porch, front to back"
+    },
+    {
+     "value": 16.5,
+     "unit": "m",
+     "precision": "approximate",
+     "source": "osm",
+     "note": "measured on the mapped walls (way 206388785)",
+     "of": "main hall, outside, front to back"
     }
    ],
-   "width": {
-    "found": false,
-    "note": "Looked and did not find"
-   },
+   "width": [
+    {
+     "value": 17.2,
+     "unit": "m",
+     "precision": "approximate",
+     "source": "osm",
+     "note": "measured on the mapped walls (way 206388785)",
+     "of": "main hall, outside"
+    },
+    {
+     "value": 4.8,
+     "unit": "m",
+     "precision": "approximate",
+     "source": "osm",
+     "note": "the gap between the ends of the mapped wall",
+     "of": "opening in the front wall of the main hall"
+    }
+   ],
    "height": {
     "found": false,
     "note": "Looked and did not find"
@@ -9861,7 +10165,8 @@
      "precision": "exact",
      "source": "wp-lions",
      "quote": "This doorway then leads into a 100 m2 cella flanked by a mixture of engaged and standing columns.",
-     "note": "cella"
+     "note": "The mapped hall is about 284 m² outside. So the 100 m² must be the inner part, taken here as the square between the columns, 10 by 10 m.",
+     "of": "main room (cella)"
     }
    ],
    "materials": [
@@ -9888,28 +10193,32 @@
    "missing": [
     "before",
     "after",
-    "width",
     "height"
    ],
    "scene": {
     "pieces": [
      {
       "model": "lions",
-      "x": -501,
-      "z": -267,
+      "x": -505,
+      "z": -252,
       "looks": 198
      }
     ],
     "imagined": [
-     "The height, 9.5 m to the roof line; the columns of the long approach."
+     "The height: 9.5 m from floor to roof line. It is a choice, not the 9.5 m length of the porch.",
+     "The floor, 1.6 m above the ground, and its stairs; the walls, 1.5 m thick.",
+     "Twelve lion columns set as a square of 10 by 10 m, four on each side, round a raised altar 3.4 m wide. No source sentence was found for the place of the altar.",
+     "The columns of the approach: four rows, 5.4 and 9 m from the middle line, 5 m high, 4.4 m apart; they follow the slope down.",
+     "The workshops are not built.",
+     "The point given is the middle of the temple with its porch, without the approach."
     ]
    },
    "placed": {
     "scene": "Petra",
-    "x": -501,
-    "z": -267,
+    "x": -505,
+    "z": -252,
     "looks_degrees": 198,
-    "ground_m_above_sea": 894,
+    "ground_m_above_sea": 892,
     "facing": "measured"
    }
   },
