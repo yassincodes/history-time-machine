@@ -36,6 +36,9 @@ OpenHistoricalMap and twelve excavation reports or studies (Persee, OpenEdition)
 ## The place from above (30 December 2026)
 A tap on the small round map lifts the eye above the same 3D scene (`view.air`, `rise`, `land` in view.js; `above`, `goDown` in app.js). Drag, pinch, twist, wheel, arrow keys and three buttons move the picture. A tap on the ground, a roof or water lands at the nearest place where one can stand (`sight` and `findFree` in world.js). "Back to where I was" or Escape returns without moving. The year stays. It is shared code, so it works in every scene; it replaces the old flat map card.
 
+## The trial copy of the whole site (30 December 2026)
+`python3 tools/page.py <empty folder> <city folder>` makes the whole Time Machine with Carthage, Petra and one more finished city. Pompeii joins this way: it was made on this same engine, so it opens as a city like the others (`TM.addDoc` in city.js), with the same walk, guide, people and view from above. Its files are NOT in this repository, because the repository is public: they are read from its private page. The head of tools/page.py says what a city folder holds; Athens can come the same way and take the place of the scene it has now. `stops` in a city file names the years worth seeing: a tap on the year while walking lists them.
+
 ## Never tested
 A real phone, a real graphics card, sound by ear, real answers from inside the page (they were tested with the same prompts outside it).
 

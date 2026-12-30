@@ -247,7 +247,7 @@ class World {
     this.lights(); yield; { const gs = b => Object.values(b.g), { all: _, ...own } = Object.fromEntries(cells); yield* this.bakeG(Object.values(own).flatMap(gs), gs(all)); } yield;
     this.fixed = []; for (const b of cells.values()) { for (const m of b.meshes(M, true)) { this.fixed.push(m); this.group.add(m); } yield; }
     this.makeChunks(); yield; yield* this.farG();
-    if (this.soft.length || this.hard.length) this.group.add(this.water = TM.waterMesh(this)); this.group.add(this.sky = TM.skyMesh(this)); this.group.add(TM.horizonMesh(this)); yield;
+    if (this.soft.length || this.hard.length) this.group.add(this.water = TM.waterMesh(this)); this.group.add(this.sky = TM.skyMesh(this)); { const h = TM.horizonMesh(this); this.land = h.name === 'far'; this.group.add(h); } yield;
     const s = S.spawn || { x: 0, z: 0, yaw: 0 }, p = this.start = { ...this.findFree(s.x, s.z), yaw: s.yaw || 0 }; yield; for (const c of this.chunks.values()) if (this.wants(c, p.x, p.z)) { this.nearChunk(c); yield; }
     this.folk = new TM.Folk(this, this.env.level); yield; this.fx = new TM.FX(this, this.env.level); this.labels = this.marks.filter(m => m.name).map(m => ({ x: m.x + (m.lx || 0), y: (m.y !== undefined ? m.y : this.height(m.x, m.z)) + (m.lh || TM.models[m.model].h && TM.models[m.model].h(m) || 8), z: m.z + (m.lz || 0), m })).concat((this.spec.notes || []).map(n => ({ x: n.x, y: this.height(n.x, n.z) + (n.h || 4), z: n.z, m: n })));
   }

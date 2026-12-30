@@ -1,5 +1,8 @@
 #!/usr/bin/env python3
-"""Makes the page that joins Carthage and Petra: python3 tools/page.py <empty folder>.
+"""Makes the page that joins Carthage and Petra: python3 tools/page.py <empty folder> [<city folder> ...].
+Each city folder brings one more finished city, and with one the page is the trial copy of the Time Machine. It holds:
+  city.json    {"id", "row": as in TM.DOCS, "trips": [[place, year], ...], "stops": [[year, text], ...], "document": title}
+  scene.json   the city file    scene.js   its models    document.html   its document    data/   files that the document links to
 It is the whole site plus the two documents as pages. It is not the live Time Machine page and never replaces it."""
 import html, json, base64, os, re, shutil, subprocess, sys
 R = os.path.join(os.path.dirname(os.path.abspath(__file__)), '..'); O = sys.argv[1]
@@ -40,12 +43,27 @@ def page(md):
             elif s.startswith('>'): continue
             else: out.append('<p>' + inline(s) + '</p>')
     close(); return '\n'.join(out) + ('</details>' if any(x.startswith('<details') for x in out) else '')
+G = []
+for g in sys.argv[2:]:
+    c = json.loads(rd(g + '/city.json')); i = c['id']; assert re.fullmatch('[a-z0-9]+', i); d = json.loads(rd(g + '/scene.json')); assert d['id'] == i; d['stops'] = c.get('stops', [])
+    wr(f'cities/{i}.json', json.dumps(d, ensure_ascii=False, separators=(',', ':'))); shutil.copy(g + '/scene.js', f'{O}/lm/{i}.js')
+    t = rd(g + '/document.html'); a = t.index('<body'); a = t.index('>', a) + 1; wr(f'{i}-document.html', t[:a] + '<p style="margin:0;padding:12px 16px"><a href="index.html">Back to the city</a></p>' + t[a:])
+    for x in os.listdir(g + '/data') if os.path.isdir(g + '/data') else []: assert not os.path.exists(f'{O}/{x}'), x; shutil.copy(f'{g}/data/{x}', f'{O}/{x}')
+    G.append(c)
 L = [('punic', 'Punic'), ('roman', 'Roman'), ('christian', 'Christian, Vandal and Byzantine'), ('islamic', 'Islamic, to 1881'), ('modern', 'Modern')]
 body = ''.join(f'<h2 id="{k}">{t}</h2>' + page(rd(f'{R}/carthage/doc/{k}.md')) for k, t in L)
 n = len(json.loads(rd(R + '/carthage/carthage.json'))['landmarks']); assert body.count('<details') == n, (body.count('<details'), n)
 wr('carthage-document.html', '<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Carthage: the document</title>' + css + f'</head><body>{BACK}<h1>Carthage: the document</h1><p>{n} landmarks. This document is the standard: a fact changes here first, with its source, and only then in the 3D.</p><nav>' + ' '.join(f'<a href="#{k}">{t}</a>' for k, t in L) + '</nav>' + body + '</body></html>')
 h = rd(O + '/index.html')
-h = once(h, '<title>Time Machine</title>', '<title>Carthage and Petra</title>\n<meta name="claude:search" content="A walk in 3D through ancient cities, first of all Carthage and Petra. Pick a place and a year, press Go, and walk its streets by thumb or keyboard. Both cities run from their beginning to 2026, and their documents with sources can be read here.">')
+NAME = 'Time Machine trial' if G else 'Carthage and Petra'
+h = once(h, '<title>Time Machine</title>', f'<title>{NAME}</title>\n<meta name="claude:search" content="A walk in 3D through ancient cities, first of all Carthage and Petra. Pick a place and a year, press Go, and walk its streets by thumb or keyboard. Both cities run from their beginning to 2026, and their documents with sources can be read here.">')
 h = once(h, '<script src="app.js"></script>', "<script>TM.TRIPS = [['Carthage', -200], ['Carthage', 250], ['Carthage', 2026], ['Petra', 50], ['Petra', 2026], ['Little Petra', 50], ['Mount Aaron', 50], ['Wadi Musa', 2026]]; TM.DOCPAGES = [['Carthage: the document', 'carthage-document.html'], ['Petra: the document', 'petra-document.html']];</script>\n<script src=\"app.js\"></script>")
+if G:
+    J = lambda v: json.dumps(v, ensure_ascii=False).replace('<', '\\u003c')
+    h = once(h, '<script src="city.js"></script>', '<script src="city.js"></script>\n<script>' + ' '.join(f"TM.addDoc({J(c['id'])}, {J(c['row'])});" for c in G) + '</script>')
+    h = once(h, 'TM.TRIPS = [', 'TM.TRIPS = [' + ''.join(J(t) + ', ' for c in G for t in c['trips']))
+    h = once(h, "'petra-document.html']]", "'petra-document.html']" + ''.join(', ' + J([c['document'], c['id'] + '-document.html']) for c in G) + ']')
+    h = once(h, 'first of all Carthage and Petra.', 'first of all Carthage, Petra and ' + ' and '.join(c['row'][0] for c in G) + '.')
+    h = once(h, 'Both cities run', 'They run')
 wr('index.html', h)
 N = [os.path.join(a, f) for a, _, F in os.walk(O) for f in F]; print(len(N), 'files', sum(map(os.path.getsize, N)) // 1024, 'KB')

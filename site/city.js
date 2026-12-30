@@ -40,7 +40,10 @@ TM.DOCS = {
   teotihuacan: ['Teotihuacan', -150, 1900, 'marks'],
   delhi: ['Delhi', 1050, 1900, 'marks'],
 };
-for (const id in TM.DOCS) { const k = (TM.known || []).find(k => k.n === TM.DOCS[id][0]); if (k) { (k.o.docs = k.o.docs || []).push(id); k.o.doc = k.o.docs[0]; } }
+const link = id => { const k = (TM.known || []).find(k => k.n === TM.DOCS[id][0]); if (k) { const D = k.o.docs = k.o.docs || []; if (!D.includes(id)) D.push(id); k.o.doc = D[0]; } };
+for (const id in TM.DOCS) link(id);
+// a city that comes in a folder of its own (tools/page.py): it joins the list like the others, or takes the place of the scene with the same id
+TM.addDoc = (id, row) => { TM.DOCS[id] = row; link(id); };
 // a place may have several files, each for its own years: point the row at the one for this year
 TM.docOf = (v, y) => { const o = v && v.o; if (!o || !o.docs) return null; const id = o.docs.find(i => y >= TM.DOCS[i][1] && y <= TM.DOCS[i][2]); if (id) o.doc = id; return id || null; };
 // the last year of a place: 1900, or later where a file goes on to today

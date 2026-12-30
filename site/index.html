@@ -77,7 +77,8 @@ button{cursor:pointer;border:0;background:none;touch-action:manipulation}
 #here strong{font:700 26px/1.05 var(--big);padding-inline:8px}
 #jump{display:flex;align-items:center;gap:4px}
 #jump button{height:44px;padding:0 10px;border-radius:16px;background:var(--deep);font-size:14px;font-weight:600;white-space:nowrap}
-#jump output{padding-inline:6px;font-weight:600;white-space:nowrap}
+#jump #hyear{padding-inline:6px;background:none;font-size:inherit}#jump #hyear:disabled{opacity:1}#jump #hyear:not(:disabled){text-decoration:underline;text-underline-offset:4px}
+#stops{list-style:none;margin:8px 0 0;padding:0}#stops button{display:grid;grid-template-columns:84px 1fr;gap:10px;width:100%;min-height:48px;padding:8px 6px;text-align:start;align-items:center;border-radius:12px;background:none;color:inherit}#stops button[aria-current]{background:#0000001a}
 #mini{width:88px;height:88px;border-radius:50%;border:4px solid var(--enamel);background:var(--deep);padding:0;overflow:hidden;flex:none}
 #mini canvas{width:100%;height:100%;display:block}
 #tools{position:absolute;right:12px;top:calc(110px + env(safe-area-inset-top,0px));width:88px;display:flex;flex-direction:column;align-items:center;gap:8px;pointer-events:none}
@@ -134,7 +135,7 @@ button{cursor:pointer;border:0;background:none;touch-action:manipulation}
   <canvas id="view" aria-label="A 3D scene you can walk through"></canvas>
   <div id="tags"></div>
   <div id="bar">
-    <div id="here"><strong id="hname"></strong><div id="jump"><button id="back100" aria-label="Go back a hundred years">−100 yr</button><output id="hyear"></output><button id="fwd100" aria-label="Go forward a hundred years">+100 yr</button></div></div>
+    <div id="here"><strong id="hname"></strong><div id="jump"><button id="back100" aria-label="Go back a hundred years">−100 yr</button><button id="hyear" aria-label="Choose another year"></button><button id="fwd100" aria-label="Go forward a hundred years">+100 yr</button></div></div>
     <button id="mini" aria-label="See this place from above and choose where to walk"><canvas width="176" height="176"></canvas></button>
   </div>
   <div id="stick" aria-hidden="true"><i></i></div>
