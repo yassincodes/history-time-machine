@@ -66,9 +66,10 @@
    "cliff": "the rock face behind a front: x, z = middle of its foot; w, h = the smooth cut face; court = depth of flat ground before it; back = depth of the rock behind; wing = metres of rock on each side; line = name of the mapped cliff line, \"own\" = a face made for this front; face, flip = used by the program only",
    "front": "1 = stands on the point of its own cliff; a name = stands on the cliff of that entry",
    "levels.up": "metres above the ground at the point ref",
-   "blend": "metres over which the flat ground runs out into the slope"
+   "blend": "metres over which the flat ground runs out into the slope",
+   "disc": "1 = four round medallions in the frieze"
   },
-  "use": "\"use\": true marks the value the 3D follows where sources disagree; the others are kept as they were read"
+  "use": "\"use\": true marks the value to build with where sources disagree, and \"why\" says why; the 3D follows it. The others are kept as they were read"
  },
  "place": {
   "origin": {
@@ -382,6 +383,41 @@
    "kind": "survey book, German",
    "read": "2026-12-29",
    "note": "Scanned book, text made by machine: line-end hyphens are taken out of the quotes."
+  },
+  "dalman-1912": {
+   "title": "G. Dalman, Neue Petra-Forschungen (1912)",
+   "url": "https://archive.org/stream/neuepetraforschu00dalmuoft/neuepetraforschu00dalmuoft_djvu.txt",
+   "kind": "survey book, German; he measured the Treasury part by part",
+   "read": "2026-12-30",
+   "note": "Scanned book, text made by machine: line-end hyphens and wrong marks inside numbers are put right in the quotes."
+  },
+  "musil-1907": {
+   "title": "A. Musil, Arabia Petraea II, Edom, part 1 (1907)",
+   "url": "https://archive.org/stream/arabiapetraea21musi/arabiapetraea21musi_djvu.txt",
+   "kind": "survey book, German; measured on the spot",
+   "read": "2026-12-30",
+   "note": "Scanned book, text made by machine: line-end hyphens and wrong marks inside numbers are put right in the quotes."
+  },
+  "kennedy-1925": {
+   "title": "A. Kennedy, Petra: Its History and Monuments (1925)",
+   "url": "https://archive.org/stream/petraitshistorym0000sira/petraitshistorym0000sira_djvu.txt",
+   "kind": "survey book, English",
+   "read": "2026-12-30",
+   "note": "Scanned book, text made by machine: line-end hyphens and wrong marks inside numbers are put right in the quotes."
+  },
+  "libbey-1905": {
+   "title": "W. Libbey and F. Hoskins, The Jordan Valley and Petra II (1905)",
+   "url": "https://archive.org/stream/jordanvalleypetr02libb/jordanvalleypetr02libb_djvu.txt",
+   "kind": "travel book, English",
+   "read": "2026-12-30",
+   "note": "Scanned book, text made by machine: line-end hyphens and wrong marks inside numbers are put right in the quotes."
+  },
+  "horsfield-1938": {
+   "title": "G. and A. Horsfield, Sela-Petra, the Rock, of Edom and Nabatene (1938)",
+   "url": "https://archive.org/stream/quarterly-department-of-antiquities-palestine_1938_7/quarterly-department-of-antiquities-palestine_1938_7_djvu.txt",
+   "kind": "excavation report, English",
+   "read": "2026-12-30",
+   "note": "Chapters III to V are in https://archive.org/details/quarterly-department-of-antiquities-palestine_1938_8_3"
   }
  },
  "landmarks": [
@@ -726,10 +762,20 @@
      "quote": "The tomb has an inner chamber some twenty by sixteen feet in size."
     }
    ],
-   "length": {
-    "found": false,
-    "note": "Looked and did not find"
-   },
+   "length": [
+    {
+     "value": [
+      4.9,
+      6.1
+     ],
+     "unit": "m",
+     "precision": "approximate",
+     "source": "kennedy-1925",
+     "quote": "The upper monument contains an internal chamber about 20 feet by 16 feet",
+     "of": "room inside, its two sides",
+     "note": "20 by 16 feet"
+    }
+   ],
    "width": {
     "found": false,
     "note": "Looked and did not find"
@@ -771,7 +817,6 @@
     "start",
     "before",
     "after",
-    "length",
     "width",
     "area",
     "colours"
@@ -867,7 +912,18 @@
      "source": "robinson-1930",
      "quote": "The tomb has a central chamber, twenty-four by twenty-one feet in size",
      "note": "24 feet; the room inside",
-     "of": "room inside"
+     "of": "room inside",
+     "use": true,
+     "why": "Both books give 24 feet."
+    },
+    {
+     "value": 7.3,
+     "unit": "m",
+     "precision": "approximate",
+     "source": "kennedy-1925",
+     "quote": "The central chamber, about 21 feet broad by 24 feet deep",
+     "of": "room inside",
+     "note": "24 feet"
     }
    ],
    "width": [
@@ -878,6 +934,15 @@
      "source": "dalman-1908",
      "quote": "Die 15,50 m lange und in der Mitte etwa 10 m hohe Front",
      "of": "front"
+    },
+    {
+     "value": 6.4,
+     "unit": "m",
+     "precision": "approximate",
+     "source": "kennedy-1925",
+     "quote": "The central chamber, about 21 feet broad by 24 feet deep",
+     "of": "room inside, side to side",
+     "note": "21 feet"
     }
    ],
    "height": [
@@ -889,6 +954,15 @@
      "quote": "Die 15,50 m lange und in der Mitte etwa 10 m hohe Front",
      "note": "in the middle",
      "of": "front, in the middle"
+    },
+    {
+     "value": 3.7,
+     "unit": "m",
+     "precision": "approximate",
+     "source": "kennedy-1925",
+     "quote": "are not more than about 12 feet high",
+     "of": "the six half columns of the lower storey",
+     "note": "12 feet, \"not more than\""
     }
    ],
    "area": [
@@ -971,16 +1045,33 @@
      "text": "One of the religious high places of Petra.",
      "source": "un-list",
      "quote": "The serried rows of numerous rock-cut tombs reflecting architectural influences from the Assyrians through to monumental Hellenistic; the sacrificial and other religious high places including on Jebels Madbah, M'eisrah, Khubtha, Habis and Al Madras; the remains of the extensive water engineering system, city walls and freestanding temples; garden terraces; funerary stelae and inscriptions together with the outlying caravan staging posts on the approaches from the north (Barid or Little Petra) and south (Sabra) also containing tombs, temples, water cisterns and reservoirs are an outstanding testament to the now lost Nabataean civilization of the fourth century BC to the first century AD."
+    },
+    {
+     "text": "A court cut in a rounded rock, with benches on two sides and stairs of ten and fifteen steps up to it.",
+     "source": "dalman-1908",
+     "quote": "Nur auf zwei Seiten schließen sich daran Liegeplätze"
     }
    ],
-   "length": {
-    "found": false,
-    "note": "Looked and did not find"
-   },
-   "width": {
-    "found": false,
-    "note": "Looked and did not find"
-   },
+   "length": [
+    {
+     "value": 4.28,
+     "unit": "m",
+     "precision": "exact",
+     "source": "dalman-1908",
+     "quote": "Eine hofartige Vertiefung (a) von 4,28 m Länge und 2,12 m Breite",
+     "of": "sunken court"
+    }
+   ],
+   "width": [
+    {
+     "value": 2.12,
+     "unit": "m",
+     "precision": "exact",
+     "source": "dalman-1908",
+     "quote": "Eine hofartige Vertiefung (a) von 4,28 m Länge und 2,12 m Breite",
+     "of": "sunken court"
+    }
+   ],
    "height": {
     "found": false,
     "note": "Looked and did not find"
@@ -1008,8 +1099,6 @@
     "periods",
     "before",
     "after",
-    "length",
-    "width",
     "height",
     "area",
     "materials",
@@ -1229,7 +1318,8 @@
      "source": "wp-arch",
      "quote": "A little before the entry into the Siq, a Nabatean structure under the mountain, of an 80 m diversion tunnel, is found, this structure which directed the waters of wadi Mousa towards wadi Muhlima, made it possible to reduce the risk of flooding in the center of Petra, whose waters previously passed directly through the Siq.",
      "of": "whole, along the way",
-     "use": true
+     "use": true,
+     "why": "The newer source; both are round numbers."
     },
     {
      "value": 91,
@@ -1249,8 +1339,7 @@
      "source": "robinson-1930",
      "quote": "To the south of the head of this valley is a tunnel, some three hundred feet long, twenty feet wide, and approximately twenty-five feet high.",
      "note": "20 feet; the same book also says about 40 feet on average",
-     "of": "tunnel",
-     "use": true
+     "of": "tunnel"
     },
     {
      "value": 12.2,
@@ -1260,6 +1349,17 @@
      "quote": "on the average about forty feet wide",
      "note": "40 feet",
      "of": "tunnel"
+    },
+    {
+     "value": 6.6,
+     "unit": "m",
+     "precision": "exact",
+     "source": "musil-1907",
+     "quote": "Er ist 6,6 m breit; halbrund und etwa 6,5 m hoch.",
+     "of": "tunnel",
+     "note": "at the south mouth; 5.5 m at the north end",
+     "use": true,
+     "why": "Musil measured it to 0.1 m; Kennedy too says as wide as high. Robinson gives two numbers that do not agree with each other."
     }
    ],
    "height": [
@@ -1271,6 +1371,16 @@
      "quote": "To the south of the head of this valley is a tunnel, some three hundred feet long, twenty feet wide, and approximately twenty-five feet high.",
      "note": "25 feet",
      "of": "tunnel"
+    },
+    {
+     "value": 6.5,
+     "unit": "m",
+     "precision": "approximate",
+     "source": "musil-1907",
+     "quote": "Er ist 6,6 m breit; halbrund und etwa 6,5 m hoch.",
+     "of": "tunnel",
+     "use": true,
+     "why": "Measured on the spot, and Kennedy agrees."
     }
    ],
    "area": {
@@ -1310,7 +1420,7 @@
      }
     ],
     "imagined": [
-     "The shape of the mouth. It is 6.1 m wide and 7.6 m high, the first of the two sizes in the sources."
+     "The two straight sides under the round top."
     ]
    },
    "placed": {
@@ -1394,10 +1504,17 @@
     "found": false,
     "note": "Looked and did not find"
    },
-   "height": {
-    "found": false,
-    "note": "Looked and did not find"
-   },
+   "height": [
+    {
+     "value": 15.2,
+     "unit": "m",
+     "precision": "approximate",
+     "source": "libbey-1905",
+     "quote": "It was here that a great arch was thrown across from side to side some fifty feet above the water",
+     "of": "arch above the stream bed",
+     "note": "50 feet, \"some\""
+    }
+   ],
    "area": {
     "found": false,
     "note": "Looked and did not find"
@@ -1423,7 +1540,6 @@
     "description",
     "length",
     "width",
-    "height",
     "area",
     "materials",
     "colours"
@@ -1615,6 +1731,11 @@
      "text": "A dim, narrow, winding gorge that ends at the Treasury.",
      "source": "wp-siq",
      "quote": "Also known as Siqit, it is a dim, narrow gorge (in some points no more than 3 metres (10 ft) wide) and winds its way approximately 1.2 kilometres (3⁄4 mi) and ends at Petra's most elaborate ruin, Al-Khazneh (the Treasury)."
+    },
+    {
+     "text": "Paved with hard cube stones.",
+     "source": "musil-1907",
+     "quote": "Ihre Sohle war mit festen Steinwürfeln von 16 cm Kantenlänge gepflastert"
     }
    ],
    "length": [
@@ -1633,7 +1754,8 @@
      "source": "osm",
      "note": "measured along the mapped path from the dam to the Treasury; longer than the published 1.2 km",
      "of": "whole, along the way",
-     "use": true
+     "use": true,
+     "why": "Measured along the mapped path that the scene uses; the German page agrees."
     },
     {
      "value": 1.5,
@@ -1653,7 +1775,8 @@
      "quote": "Also known as Siqit, it is a dim, narrow gorge (in some points no more than 3 metres (10 ft) wide) and winds its way approximately 1.2 kilometres (3⁄4 mi) and ends at Petra's most elaborate ruin, Al-Khazneh (the Treasury).",
      "note": "at its narrowest",
      "of": "gorge at its narrowest",
-     "use": true
+     "use": true,
+     "why": "Three sources give 2 to 3.4 m, and 3 m lies in the middle. Kennedy's 6.1 m stands alone."
     },
     {
      "value": 3.4,
@@ -1672,6 +1795,26 @@
      "quote": "der an seiner engsten Stelle nur 2 Meter breit ist",
      "note": "narrowest place",
      "of": "gorge at its narrowest"
+    },
+    {
+     "value": [
+      4,
+      8
+     ],
+     "unit": "m",
+     "precision": "approximate",
+     "source": "musil-1907",
+     "quote": "so gelangen wir in eine 4 — 8 m breite, von 80 m hohen, oben sich fast vereinigenden Felsen eingeschlossene Schlucht",
+     "of": "gorge at its usual places"
+    },
+    {
+     "value": 6.1,
+     "unit": "m",
+     "precision": "approximate",
+     "source": "kennedy-1925",
+     "quote": "The clear breadth between walls is about 20 feet in the narrowest places",
+     "of": "gorge at its narrowest",
+     "note": "20 feet"
     }
    ],
    "height": [
@@ -1685,8 +1828,7 @@
      "source": "wp-siq",
      "quote": "The walls that enclose the Siq stand between 91–182 metres (299–597 ft) in height.",
      "note": "height of the walls",
-     "of": "rock walls",
-     "use": true
+     "of": "rock walls"
     },
     {
      "value": 70,
@@ -1695,6 +1837,16 @@
      "source": "un-168269",
      "quote": "The 'Siq' - a 1.2 km gorge serving as the only tourist entrance to the property - is especially dangerous: its narrow pathway (3.4 m wide at the narrowest point), high rock walls (up to 70 m), and limited access points, make it hard to evacuate casualties in the event of emergencies.",
      "note": "height of the walls, \"up to\"; disagrees with Wikipedia",
+     "of": "rock walls",
+     "use": true,
+     "why": "An official report, and Musil's 80 m is near it. The 91 to 182 m of Wikipedia stands alone. In the scene the walls are up to 88 m."
+    },
+    {
+     "value": 80,
+     "unit": "m",
+     "precision": "approximate",
+     "source": "musil-1907",
+     "quote": "so gelangen wir in eine 4 — 8 m breite, von 80 m hohen, oben sich fast vereinigenden Felsen eingeschlossene Schlucht",
      "of": "rock walls"
     }
    ],
@@ -1803,6 +1955,11 @@
      "text": "A clay pipe on one side and an open gutter on the other.",
      "source": "wp-arch",
      "quote": "On the opposite side of the Siq, an open gutter, perfectly well preserved, meanders over almost all of its course."
+    },
+    {
+     "text": "The pipe runs about 10 m above the open channel.",
+     "source": "musil-1907",
+     "quote": "sieht man etwa 10 m über der Wasserrinne eine aus gebrannten Tonröhren errichtete Wasserleitung"
     }
    ],
    "length": [
@@ -1828,12 +1985,34 @@
      "quote": "The short lengths of the terracotta or cut stone pipe elements – 30 cm to 60 cm or even 100 cm – made it possible to make fairly short bends and changes of direction, in particular for bypassing hills and mountains.",
      "note": "length of one pipe piece, some up to 100 cm",
      "of": "length of one pipe piece"
+    },
+    {
+     "value": 0.32,
+     "unit": "m",
+     "precision": "exact",
+     "source": "musil-1907",
+     "quote": "Diese Rinnen überragen um etwa 0,2 m das Pflaster, sind 0,32 breit und 0,28 tief.",
+     "of": "open channel cut in the rock"
+    },
+    {
+     "value": 8,
+     "unit": "cm",
+     "precision": "exact",
+     "source": "musil-1907",
+     "quote": "Die einzelnen Röhren sind je 30 cm lang, haben 8 cm im Durchmesser und stecken ineinander.",
+     "of": "clay pipe, thickness"
     }
    ],
-   "height": {
-    "found": false,
-    "note": "Looked and did not find"
-   },
+   "height": [
+    {
+     "value": 0.28,
+     "unit": "m",
+     "precision": "exact",
+     "source": "musil-1907",
+     "quote": "Diese Rinnen überragen um etwa 0,2 m das Pflaster, sind 0,32 breit und 0,28 tief.",
+     "of": "open channel, depth; its edge lies 0.2 m above the paving"
+    }
+   ],
    "area": {
     "found": false,
     "note": "Looked and did not find"
@@ -1860,7 +2039,6 @@
     "end",
     "before",
     "after",
-    "height",
     "area",
     "colours"
    ],
@@ -2718,12 +2896,43 @@
      "text": "The great door is 7.9 m high, 4.1 m wide at the bottom and 3.9 m at the top.",
      "source": "robinson-1930",
      "quote": "Its height is 26 feet; its width at the bottom, 13 feet, 4 inches and at the top, 12 feet, 8 inches."
+    },
+    {
+     "text": "The two temple-like middle parts are as high as wide, 15 to 16 m, without the gable.",
+     "source": "dalman-1912",
+     "quote": "Die viersäulige Tempelfassade ist ohne Giebel ebenso hoch als breit, nämlich 15 — 16 m."
     }
    ],
-   "length": {
-    "found": false,
-    "note": "Looked and did not find"
-   },
+   "length": [
+    {
+     "value": 6.07,
+     "unit": "m",
+     "precision": "exact",
+     "source": "dalman-1912",
+     "quote": "einen Raum von 14 m Breite, 6,07 m Tiefe (von der Säulenstellung ab) und 12,65 m Höhe",
+     "of": "porch, front to back from the columns"
+    },
+    {
+     "value": [
+      11.7,
+      12.1
+     ],
+     "unit": "m",
+     "precision": "exact",
+     "source": "dalman-1912",
+     "quote": "Der gewaltige Hauptsaal mißt im Osten 11,70 m, im Westen 12,10 m, im Süden 12,65 m, im Norden 12,32 m, und in der Höhe ebenfalls 12 m",
+     "of": "main room inside, front to back",
+     "note": "east and west side"
+    },
+    {
+     "value": 6.5,
+     "unit": "m",
+     "precision": "approximate",
+     "source": "dalman-1912",
+     "quote": "führt vom sik her ein 4,55 m breiter Gang, welcher 6,50 m lang",
+     "of": "passage from the Siq north of the front"
+    }
+   ],
    "width": [
     {
      "value": 25.3,
@@ -2732,7 +2941,8 @@
      "source": "wp-khazneh",
      "quote": "25.3 metres (83 ft)",
      "of": "front",
-     "use": true
+     "use": true,
+     "why": "The newest exact number. Dalman's 24.5 m is 0.8 m less; he does not say where on the front he measured."
     },
     {
      "value": 24,
@@ -2741,6 +2951,50 @@
      "source": "wp-petra",
      "quote": "Perhaps the best example of the Hellenistic style is seen in the Treasury, which is 24 meters (79 ft) wide and 37 meters (121 ft) tall and refers to the architecture of Alexandria.",
      "of": "front"
+    },
+    {
+     "value": 24.5,
+     "unit": "m",
+     "precision": "exact",
+     "source": "dalman-1912",
+     "quote": "Die Fassadenbreite von eg-gerra beträgt mit 24,50 m etwa vier Fünftel der Höhe ohne Bedachung",
+     "of": "front"
+    },
+    {
+     "value": 14,
+     "unit": "m",
+     "precision": "approximate",
+     "source": "dalman-1912",
+     "quote": "einen Raum von 14 m Breite, 6,07 m Tiefe (von der Säulenstellung ab) und 12,65 m Höhe",
+     "of": "porch, side to side"
+    },
+    {
+     "value": 1.48,
+     "unit": "m",
+     "precision": "exact",
+     "source": "dalman-1912",
+     "quote": "Die Säulen des Unterstocks sind unten 1,48 m dick",
+     "of": "columns of the lower storey, thickness at the foot"
+    },
+    {
+     "value": 4.18,
+     "unit": "m",
+     "precision": "exact",
+     "source": "dalman-1912",
+     "quote": "Auf acht Stufen steigt man empor zu dem 4,18 m breiten, 7,96 m hohen, durch Türen verschließbaren Eingang zum Hauptsaal der Anlage",
+     "of": "main door"
+    },
+    {
+     "value": [
+      12.32,
+      12.65
+     ],
+     "unit": "m",
+     "precision": "exact",
+     "source": "dalman-1912",
+     "quote": "Der gewaltige Hauptsaal mißt im Osten 11,70 m, im Westen 12,10 m, im Süden 12,65 m, im Norden 12,32 m, und in der Höhe ebenfalls 12 m",
+     "of": "main room inside, side to side",
+     "note": "north and south side"
     }
    ],
    "height": [
@@ -2751,7 +3005,8 @@
      "source": "wp-khazneh",
      "quote": "39.1 metres (128 ft)",
      "of": "front",
-     "use": true
+     "use": true,
+     "why": "It lies between Dalman's two sums, 38.62 m above the sand and 39.72 m with the buried base. His sizes of the single parts fit it."
     },
     {
      "value": 37,
@@ -2768,6 +3023,95 @@
      "source": "wp-gt",
      "quote": "Such a height is comparable to that of the Qasr al-Bint's current 23 m, but not as grand as the Khazneh/Treasury, whose facade reaches 39 m.",
      "of": "front"
+    },
+    {
+     "value": 39.72,
+     "unit": "m",
+     "precision": "exact",
+     "source": "dalman-1912",
+     "quote": "Die Fassade hat eine Gesamthöhe von 38,62 m, oder, wenn man die jetzt mit Sand verschüttete, aber von Dr. Mackenzie aufgedeckte Basis von 1,10 m Höhe dazurechnet, 39,72 m.",
+     "of": "front",
+     "note": "with the base that was under the sand; 38.62 m without it"
+    },
+    {
+     "value": 12.65,
+     "unit": "m",
+     "precision": "exact",
+     "source": "dalman-1912",
+     "quote": "Die Säulen des Unterstocks messen mit den Kapitalen 12,65 m, ihr Gebälk einschließlich des Gesimses 2,87 m, die Attika 3,20 m, die Säulen des Oberstocks 8,95 m",
+     "of": "columns of the lower storey, with capitals"
+    },
+    {
+     "value": 2.87,
+     "unit": "m",
+     "precision": "exact",
+     "source": "dalman-1912",
+     "quote": "Die Säulen des Unterstocks messen mit den Kapitalen 12,65 m, ihr Gebälk einschließlich des Gesimses 2,87 m, die Attika 3,20 m, die Säulen des Oberstocks 8,95 m",
+     "of": "entablature of the lower storey, with cornice"
+    },
+    {
+     "value": 3.2,
+     "unit": "m",
+     "precision": "exact",
+     "source": "dalman-1912",
+     "quote": "Die Säulen des Unterstocks messen mit den Kapitalen 12,65 m, ihr Gebälk einschließlich des Gesimses 2,87 m, die Attika 3,20 m, die Säulen des Oberstocks 8,95 m",
+     "of": "attic, the band between the storeys"
+    },
+    {
+     "value": 8.95,
+     "unit": "m",
+     "precision": "exact",
+     "source": "dalman-1912",
+     "quote": "Die Säulen des Unterstocks messen mit den Kapitalen 12,65 m, ihr Gebälk einschließlich des Gesimses 2,87 m, die Attika 3,20 m, die Säulen des Oberstocks 8,95 m",
+     "of": "columns of the upper storey"
+    },
+    {
+     "value": 2.9,
+     "unit": "m",
+     "precision": "exact",
+     "source": "dalman-1912",
+     "quote": "Gesims (an der Tholos) 2,90 m",
+     "of": "entablature of the upper storey, with cornice"
+    },
+    {
+     "value": 8.05,
+     "unit": "m",
+     "precision": "exact",
+     "source": "dalman-1912",
+     "quote": "nämlich 8,05 m, wovon 3,50 m allein auf die Urne kommen",
+     "of": "roof of the round tholos with the urn"
+    },
+    {
+     "value": 3.5,
+     "unit": "m",
+     "precision": "exact",
+     "source": "dalman-1912",
+     "quote": "nämlich 8,05 m, wovon 3,50 m allein auf die Urne kommen",
+     "of": "urn"
+    },
+    {
+     "value": 12.65,
+     "unit": "m",
+     "precision": "exact",
+     "source": "dalman-1912",
+     "quote": "einen Raum von 14 m Breite, 6,07 m Tiefe (von der Säulenstellung ab) und 12,65 m Höhe",
+     "of": "porch inside"
+    },
+    {
+     "value": 7.96,
+     "unit": "m",
+     "precision": "exact",
+     "source": "dalman-1912",
+     "quote": "Auf acht Stufen steigt man empor zu dem 4,18 m breiten, 7,96 m hohen, durch Türen verschließbaren Eingang zum Hauptsaal der Anlage",
+     "of": "main door"
+    },
+    {
+     "value": 12,
+     "unit": "m",
+     "precision": "approximate",
+     "source": "dalman-1912",
+     "quote": "Der gewaltige Hauptsaal mißt im Osten 11,70 m, im Westen 12,10 m, im Süden 12,65 m, im Norden 12,32 m, und in der Höhe ebenfalls 12 m",
+     "of": "main room inside"
     }
    ],
    "area": [
@@ -2801,9 +3145,7 @@
      "quote": "While remaining in remarkably preserved condition, the face of the structure is marked by hundreds of bullet holes made by the local Bedouin tribes that hoped to dislodge riches that were once rumoured to be hidden within it."
     }
    ],
-   "missing": [
-    "length"
-   ],
+   "missing": [],
    "scene": {
     "pieces": [
      {
@@ -4155,7 +4497,27 @@
      "source": "hammond-1965",
      "quote": "to secure an impost height of 4.08 m. (one-sixth diameter)",
      "note": "diameter of the orchestra: six times 4.08 m",
-     "of": "orchestra, diameter"
+     "of": "orchestra, diameter",
+     "use": true,
+     "why": "From the excavation; his depth of the stage, 6.32 m or 26 percent of the diameter, confirms it. The older sizes were taken before the dig and must include the lowest rows of seats."
+    },
+    {
+     "value": 44.3,
+     "unit": "m",
+     "precision": "exact",
+     "source": "musil-1907",
+     "quote": "Die Orchestra ist 44,3 m breit und 33,1 m tief.",
+     "of": "orchestra, diameter",
+     "note": "measured in 1896-1902, before the dig"
+    },
+    {
+     "value": 38.1,
+     "unit": "m",
+     "precision": "approximate",
+     "source": "kennedy-1925",
+     "quote": "the diameter of the inner row at the stage-level has been measured as 125 feet",
+     "of": "orchestra, diameter",
+     "note": "125 feet; the book doubts it: \"If the dimensions are correct\""
     }
    ],
    "width": {
@@ -4180,6 +4542,14 @@
      "quote": "Eine 25 Meter hohe Mauer schloss das Theater nach außen ab",
      "note": "the outer wall; does not agree with the 18.8 m of the excavation report",
      "of": "outer wall"
+    },
+    {
+     "value": 0.52,
+     "unit": "m",
+     "precision": "exact",
+     "source": "musil-1907",
+     "quote": "Es sind deren 34 angeordnet worden und jede mißt 0,52 Höhe.",
+     "of": "one row of seats"
     }
    ],
    "area": [
@@ -4226,8 +4596,8 @@
    ],
    "missing": [
     "after",
-    "width",
-    "colours"
+    "colours",
+    "width"
    ],
    "scene": {
     "pieces": [
@@ -4757,6 +5127,14 @@
      "quote": "Its length from north to south is approximately forty-seven feet, and its breadth twenty-one feet.",
      "note": "47 feet; the sunken court",
      "of": "sunken court"
+    },
+    {
+     "value": 2.58,
+     "unit": "m",
+     "precision": "exact",
+     "source": "musil-1907",
+     "quote": "Er ist also 2,58 m lang (S. — N.), 1,84 m breit und 1 m hoch.",
+     "of": "altar"
     }
    ],
    "width": [
@@ -4768,6 +5146,14 @@
      "quote": "Its length from north to south is approximately forty-seven feet, and its breadth twenty-one feet.",
      "note": "21 feet; the sunken court",
      "of": "sunken court"
+    },
+    {
+     "value": 1.84,
+     "unit": "m",
+     "precision": "exact",
+     "source": "musil-1907",
+     "quote": "Er ist also 2,58 m lang (S. — N.), 1,84 m breit und 1 m hoch.",
+     "of": "altar"
     }
    ],
    "height": [
@@ -4779,7 +5165,8 @@
      "quote": "The mountain is c. 1,070 m (3,510 ft) high.",
      "note": "height of the mountain",
      "of": "mountain top",
-     "use": true
+     "use": true,
+     "why": "A 30 m height model lowers sharp peaks."
     },
     {
      "value": 1059,
@@ -4788,6 +5175,14 @@
      "source": "dem",
      "note": "highest cell near the peak",
      "of": "mountain top"
+    },
+    {
+     "value": 1,
+     "unit": "m",
+     "precision": "exact",
+     "source": "musil-1907",
+     "quote": "Er ist also 2,58 m lang (S. — N.), 1,84 m breit und 1 m hoch.",
+     "of": "altar"
     }
    ],
    "area": [
@@ -4903,6 +5298,11 @@
      "text": "The second one stands 30 m to the east-south-east of the first.",
      "source": "dalman-1908",
      "quote": "wurde der zweite, 30 m weiter nach Ostsüdost liegende"
+    },
+    {
+     "text": "They stand about 30 m (100 feet) apart, one east of the other.",
+     "source": "kennedy-1925",
+     "quote": "They are due east and west of each other"
     }
    ],
    "length": [
@@ -5066,14 +5466,26 @@
     "found": false,
     "note": "Looked and did not find"
    },
-   "length": {
-    "found": false,
-    "note": "Looked and did not find"
-   },
-   "width": {
-    "found": false,
-    "note": "Looked and did not find"
-   },
+   "length": [
+    {
+     "value": 2,
+     "unit": "m",
+     "precision": "approximate",
+     "source": "musil-1907",
+     "quote": "seine 2 m starken, aus Hausteinen errichteten Mauern haben ihre Festigkeit verloren",
+     "of": "wall of the west tower, thickness"
+    }
+   ],
+   "width": [
+    {
+     "value": 4,
+     "unit": "m",
+     "precision": "approximate",
+     "source": "horsfield-1938",
+     "quote": "the ruins of four small towers or bastions, about 4 metres square, once joined by curtain walls",
+     "of": "each of the four small towers, side"
+    }
+   ],
    "height": {
     "found": false,
     "note": "Looked and did not find"
@@ -5100,8 +5512,6 @@
     "before",
     "after",
     "description",
-    "length",
-    "width",
     "height",
     "area",
     "materials",
@@ -5330,6 +5740,15 @@
      "quote": "Pronaos (a) von 7,50 zu 6,39 m, dann durch eine 1,55 m breite Tür in eine Cella (b) von 5,55 zu 5,45 m",
      "note": "porch 6.39 m and room 5.45 m, without the wall between them",
      "of": "porch and room together, front to back"
+    },
+    {
+     "value": 18.3,
+     "unit": "m",
+     "precision": "approximate",
+     "source": "kennedy-1925",
+     "quote": "to be 20 feet by 60 feet, and 12 feet deep",
+     "of": "water tank above it",
+     "note": "60 feet; 6.1 m wide and 3.7 m deep"
     }
    ],
    "width": [
@@ -5340,7 +5759,18 @@
      "source": "dalman-1908",
      "quote": "Pronaos (a) von 7,50 zu 6,39 m, dann durch eine 1,55 m breite Tür in eine Cella (b) von 5,55 zu 5,45 m",
      "note": "the porch",
-     "of": "porch, side to side"
+     "of": "porch, side to side",
+     "use": true,
+     "why": "Measured in metres on the spot; 24 feet is the same within 0.2 m."
+    },
+    {
+     "value": 7.3,
+     "unit": "m",
+     "precision": "approximate",
+     "source": "kennedy-1925",
+     "quote": "The portico itself is about 24 feet by 20 feet, and opens into a plain chamber 18 feet square",
+     "of": "porch, side to side",
+     "note": "24 feet"
     }
    ],
    "height": {
@@ -6115,16 +6545,44 @@
      "text": "A flat court more than 21 m wide in front, with Doric porticoes on both sides, held up by vaults of masonry.",
      "source": "robinson-1930",
      "quote": "provide a large flat area or court in front of the Tomb, over seventy feet wide, adorned with Doric porticoes on either side."
+    },
+    {
+     "text": "Two half-round columns in the middle and two flat pillars with quarter columns at the sides; an urn on top.",
+     "source": "kennedy-1925",
+     "quote": "The monument itself carries four tall pilasters on its face, two being half-round engaged columns"
     }
    ],
-   "length": {
-    "found": false,
-    "note": "Looked and did not find"
-   },
-   "width": {
-    "found": false,
-    "note": "Looked and did not find"
-   },
+   "length": [
+    {
+     "value": 17.1,
+     "unit": "m",
+     "precision": "approximate",
+     "source": "kennedy-1925",
+     "quote": "The interior is a huge chamber about 62 feet wide and 56 feet deep",
+     "of": "room inside, front to back",
+     "note": "56 feet"
+    }
+   ],
+   "width": [
+    {
+     "value": 18.9,
+     "unit": "m",
+     "precision": "approximate",
+     "source": "kennedy-1925",
+     "quote": "The interior is a huge chamber about 62 feet wide and 56 feet deep",
+     "of": "room inside, side to side",
+     "note": "62 feet"
+    },
+    {
+     "value": 21.3,
+     "unit": "m",
+     "precision": "approximate",
+     "source": "kennedy-1925",
+     "quote": "The front of the recess is levelled out into a platform over 70 feet wide",
+     "of": "court before the front, side to side",
+     "note": "70 feet, \"over\""
+    }
+   ],
    "height": {
     "found": false,
     "note": "Looked and did not find"
@@ -6154,8 +6612,6 @@
    "missing": [
     "end",
     "before",
-    "length",
-    "width",
     "height",
     "area",
     "colours"
@@ -6533,10 +6989,20 @@
      "quote": "It contains three chambers, the one on the left hand being about forty by thirty feet in size, having six loculi."
     }
    ],
-   "length": {
-    "found": false,
-    "note": "Looked and did not find"
-   },
+   "length": [
+    {
+     "value": [
+      9.1,
+      12.2
+     ],
+     "unit": "m",
+     "precision": "approximate",
+     "source": "kennedy-1925",
+     "quote": "opens into the left-hand side of a chamber, roughly 30 feet by 40 feet",
+     "of": "main room inside, its two sides",
+     "note": "30 by 40 feet"
+    }
+   ],
    "width": [
     {
      "value": 24.4,
@@ -6584,7 +7050,6 @@
     "start",
     "before",
     "after",
-    "length",
     "area",
     "colours"
    ],
@@ -6720,10 +7185,20 @@
      "quote": "Much of the third story is not preserved, as it extends beyond the existing rock face and had to be constructed from ashlar blocks to complete the uneven shape of the facade."
     }
    ],
-   "length": {
-    "found": false,
-    "note": "Looked and did not find"
-   },
+   "length": [
+    {
+     "value": [
+      7,
+      10.1
+     ],
+     "unit": "m",
+     "precision": "approximate",
+     "source": "kennedy-1925",
+     "quote": "The second of the chambers, about 33 feet by 23 feet",
+     "of": "second of the four rooms inside, its two sides",
+     "note": "33 by 23 feet"
+    }
+   ],
    "width": [
     {
      "value": 49,
@@ -6732,7 +7207,8 @@
      "source": "wp-palace",
      "quote": "At 49 meters wide and 46 meters tall, its rock-hewn façade is one of the largest in Petra.",
      "of": "front",
-     "use": true
+     "use": true,
+     "why": "It fits the length of the mapped rock front."
     },
     {
      "value": 38,
@@ -6752,7 +7228,8 @@
      "source": "wp-palace",
      "quote": "At 49 meters wide and 46 meters tall, its rock-hewn façade is one of the largest in Petra.",
      "of": "front",
-     "use": true
+     "use": true,
+     "why": "From the same source as the width, so that the shape stays right."
     },
     {
      "value": 27.4,
@@ -6790,7 +7267,6 @@
     "end",
     "before",
     "after",
-    "length",
     "area",
     "colours"
    ],
@@ -6889,6 +7365,11 @@
      "text": "Raised by the governor Sextius Florentinus near the end of the row of royal tombs.",
      "source": "wp-petra",
      "quote": "The province's governor, Sextius Florentinus, erected a monumental mausoleum for his son near the end of the al-Hubta (King's Wall) tombs, which had been generally reserved during the Nabataean period for the royal family."
+    },
+    {
+     "text": "Five grave niches in the back wall and two in the right wall.",
+     "source": "kennedy-1925",
+     "quote": "The chamber contains five grave niches in its back-wall and two in the right-hand wall"
     }
    ],
    "length": {
@@ -7122,10 +7603,17 @@
     "found": false,
     "note": "Looked and did not find"
    },
-   "width": {
-    "found": false,
-    "note": "Looked and did not find"
-   },
+   "width": [
+    {
+     "value": 3.4,
+     "unit": "m",
+     "precision": "approximate",
+     "source": "kennedy-1925",
+     "quote": "this gangway (which is about 11 feet wide and of considerable length)",
+     "of": "gangway cut through the rock on the way up",
+     "note": "11 feet"
+    }
+   ],
    "height": [
     {
      "value": 1117,
@@ -7157,7 +7645,6 @@
     "before",
     "after",
     "length",
-    "width",
     "area",
     "materials",
     "colours",
@@ -8720,6 +9207,15 @@
      "source": "osm",
      "note": "mapped outline with the podium and stair side",
      "of": "podium with its stair, front to back (north to south)"
+    },
+    {
+     "value": 10.1,
+     "unit": "m",
+     "precision": "approximate",
+     "source": "kennedy-1925",
+     "quote": "open across its whole breadth (about 95 feet) for a distance of some 33 feet",
+     "of": "main room inside, front to back",
+     "note": "33 feet"
     }
    ],
    "width": [
@@ -8751,6 +9247,33 @@
      "quote": "Die Säulen waren mit einem breiten Mittelintercolumnium (Achsweite ca. 7,65 m) und schmalen, annähernd gleichen Seitenintercolumnien (5,80 — 6,0 m) aufgestellt",
      "note": "the two side gaps, axis to axis",
      "of": "gap between a middle and an outer column, axis to axis"
+    },
+    {
+     "value": 1.98,
+     "unit": "m",
+     "precision": "approximate",
+     "source": "kennedy-1925",
+     "quote": "The pronaos is quite open, with four columns of 6 feet 6 inches diameter.",
+     "of": "porch columns, thickness",
+     "note": "6 feet 6 inches"
+    },
+    {
+     "value": 6.1,
+     "unit": "m",
+     "precision": "approximate",
+     "source": "kennedy-1925",
+     "quote": "is the huge arch of 20-feet span",
+     "of": "arch over the door, opening",
+     "note": "20 feet"
+    },
+    {
+     "value": 29,
+     "unit": "m",
+     "precision": "approximate",
+     "source": "kennedy-1925",
+     "quote": "open across its whole breadth (about 95 feet) for a distance of some 33 feet",
+     "of": "main room inside, side to side",
+     "note": "95 feet"
     }
    ],
    "height": [
@@ -8825,7 +9348,8 @@
     "imagined": [
      "The older building of before 1 AD is not shown: nothing is known of its shape.",
      "The height of the podium, 4.3 m, from 27 steps of 0.16 m; the height of the gable; the thickness of columns and walls.",
-     "The ground round the temple and its altar is made flat; the map of heights is too coarse to show the real court."
+     "The ground round the temple and its altar is made flat; the map of heights is too coarse to show the real court.",
+     "The place of the arch over the door in the front wall, and how high it stands."
     ],
     "levels": [
      {
@@ -8981,14 +9505,28 @@
      "quote": "The temple faces north towards a sacrificial altar that was dedicated to Dushara, the main Nabataean deity, and due to this spatial connection it has been suggested by some scholars that it was also Dushara who was worshiped at the Qasr al-bint."
     }
    ],
-   "length": {
-    "found": false,
-    "note": "Looked and did not find"
-   },
-   "width": {
-    "found": false,
-    "note": "Looked and did not find"
-   },
+   "length": [
+    {
+     "value": 12.2,
+     "unit": "m",
+     "precision": "approximate",
+     "source": "kennedy-1925",
+     "quote": "This is a mass of masonry some 40 feet square, with a square hollow in its centre.",
+     "of": "altar, each side",
+     "note": "40 feet, \"some\""
+    }
+   ],
+   "width": [
+    {
+     "value": 12.2,
+     "unit": "m",
+     "precision": "approximate",
+     "source": "kennedy-1925",
+     "quote": "This is a mass of masonry some 40 feet square, with a square hollow in its centre.",
+     "of": "altar, each side",
+     "note": "40 feet, \"some\""
+    }
+   ],
    "height": {
     "found": false,
     "note": "Looked and did not find"
@@ -9017,8 +9555,6 @@
     "end",
     "before",
     "after",
-    "length",
-    "width",
     "height",
     "area",
     "materials",
@@ -10271,18 +10807,45 @@
      "quote": "The serried rows of numerous rock-cut tombs reflecting architectural influences from the Assyrians through to monumental Hellenistic; the sacrificial and other religious high places including on Jebels Madbah, M'eisrah, Khubtha, Habis and Al Madras; the remains of the extensive water engineering system, city walls and freestanding temples; garden terraces; funerary stelae and inscriptions together with the outlying caravan staging posts on the approaches from the north (Barid or Little Petra) and south (Sabra) also containing tombs, temples, water cisterns and reservoirs are an outstanding testament to the now lost Nabataean civilization of the fourth century BC to the first century AD."
     }
    ],
-   "length": {
-    "found": false,
-    "note": "Looked and did not find"
-   },
-   "width": {
-    "found": false,
-    "note": "Looked and did not find"
-   },
-   "height": {
-    "found": false,
-    "note": "Looked and did not find"
-   },
+   "length": [
+    {
+     "value": 14,
+     "unit": "m",
+     "precision": "approximate",
+     "source": "horsfield-1938",
+     "quote": "Near el Habis eleven courses of sandstone blocks, each half a metre high and about 14 metres long, stand revealed",
+     "of": "part still seen near al-Habis"
+    }
+   ],
+   "width": [
+    {
+     "value": 2,
+     "unit": "m",
+     "precision": "approximate",
+     "source": "horsfield-1938",
+     "quote": "a curtain wall two metres thick, with square bastions at intervals",
+     "of": "curtain wall, thickness"
+    },
+    {
+     "value": 3,
+     "unit": "m",
+     "precision": "approximate",
+     "source": "horsfield-1938",
+     "quote": "Near el Habis the First Wall is three metres thick",
+     "of": "the older \"First Wall\" near al-Habis, thickness"
+    }
+   ],
+   "height": [
+    {
+     "value": 5.5,
+     "unit": "m",
+     "precision": "inferred",
+     "source": "horsfield-1938",
+     "quote": "Near el Habis eleven courses of sandstone blocks, each half a metre high and about 14 metres long, stand revealed",
+     "of": "part still seen near al-Habis",
+     "note": "eleven courses of half a metre"
+    }
+   ],
    "area": {
     "found": false,
     "note": "Looked and did not find"
@@ -10306,9 +10869,6 @@
     "periods",
     "before",
     "after",
-    "length",
-    "width",
-    "height",
     "area",
     "materials",
     "colours",
@@ -10906,10 +11466,17 @@
     "found": false,
     "note": "Looked and did not find"
    },
-   "width": {
-    "found": false,
-    "note": "Looked and did not find"
-   },
+   "width": [
+    {
+     "value": 0.6,
+     "unit": "m",
+     "precision": "approximate",
+     "source": "kennedy-1925",
+     "quote": "Their mouths are about two feet in diameter",
+     "of": "mouth of a cistern",
+     "note": "2 feet"
+    }
+   ],
    "height": {
     "found": false,
     "note": "Looked and did not find"
@@ -10937,7 +11504,6 @@
     "before",
     "after",
     "length",
-    "width",
     "height",
     "area",
     "colours",
@@ -11268,18 +11834,47 @@
      "quote": "The serried rows of numerous rock-cut tombs reflecting architectural influences from the Assyrians through to monumental Hellenistic; the sacrificial and other religious high places including on Jebels Madbah, M'eisrah, Khubtha, Habis and Al Madras; the remains of the extensive water engineering system, city walls and freestanding temples; garden terraces; funerary stelae and inscriptions together with the outlying caravan staging posts on the approaches from the north (Barid or Little Petra) and south (Sabra) also containing tombs, temples, water cisterns and reservoirs are an outstanding testament to the now lost Nabataean civilization of the fourth century BC to the first century AD."
     }
    ],
-   "length": {
-    "found": false,
-    "note": "Looked and did not find"
-   },
-   "width": {
-    "found": false,
-    "note": "Looked and did not find"
-   },
-   "height": {
-    "found": false,
-    "note": "Looked and did not find"
-   },
+   "length": [
+    {
+     "value": 8.2,
+     "unit": "m",
+     "precision": "exact",
+     "source": "dalman-1908",
+     "quote": "dessen größte Fläche 8,20 m lang und 3,80 m breit ist",
+     "of": "court on top of the rock"
+    }
+   ],
+   "width": [
+    {
+     "value": 3.8,
+     "unit": "m",
+     "precision": "exact",
+     "source": "dalman-1908",
+     "quote": "dessen größte Fläche 8,20 m lang und 3,80 m breit ist",
+     "of": "court on top of the rock"
+    }
+   ],
+   "height": [
+    {
+     "value": [
+      6,
+      7
+     ],
+     "unit": "m",
+     "precision": "approximate",
+     "source": "dalman-1908",
+     "quote": "erhebt sich ein 6 — 7 m hoher , ringsherum senkrecht abfallender Felsklotz",
+     "of": "the free rock it stands on"
+    },
+    {
+     "value": 0.75,
+     "unit": "m",
+     "precision": "exact",
+     "source": "dalman-1908",
+     "quote": "von fast genau 1,50 m im Quadrat und 0,75 m Höhe",
+     "of": "altar; its top is 1.5 by 1.5 m"
+    }
+   ],
    "area": {
     "found": false,
     "note": "Looked and did not find"
@@ -11303,9 +11898,6 @@
     "periods",
     "before",
     "after",
-    "length",
-    "width",
-    "height",
     "area",
     "materials",
     "colours",
@@ -11400,16 +11992,45 @@
      "text": "Taken once by Turks and won back when the olive trees of Wadi Musa were being cut.",
      "source": "wp-petra",
      "quote": "It is the castle that was seized by a band of Turks with the help of local Muslims and only recovered by the Crusaders after they began to destroy the olive trees of Wadi Musa."
+    },
+    {
+     "text": "The wall runs north to south along the edge, with square towers and one round tower at the drawbridge; a chapel stands over a cistern.",
+     "source": "musil-1907",
+     "quote": "Unter der Kapelle befindet sich eine"
     }
    ],
-   "length": {
-    "found": false,
-    "note": "Looked and did not find"
-   },
-   "width": {
-    "found": false,
-    "note": "Looked and did not find"
-   },
+   "length": [
+    {
+     "value": 7.3,
+     "unit": "m",
+     "precision": "exact",
+     "source": "musil-1907",
+     "quote": "so daß ein 7,3 m langer (0. — W.), 2,5 m breiter und ungefähr 3 m hoher Tunnel entstand",
+     "of": "tunnel through the gate rock",
+     "note": "2.5 m wide and about 3 m high"
+    }
+   ],
+   "width": [
+    {
+     "value": [
+      6,
+      8
+     ],
+     "unit": "m",
+     "precision": "approximate",
+     "source": "musil-1907",
+     "quote": "in einen 6— 8 m breiten und 10 — 20 m tiefen Graben umgewandelt",
+     "of": "ditch round the rock"
+    },
+    {
+     "value": 3.28,
+     "unit": "m",
+     "precision": "exact",
+     "source": "musil-1907",
+     "quote": "deren 3,28 m breite und 2 m tiefe Apsis noch erhalten ist",
+     "of": "round end of the chapel"
+    }
+   ],
    "height": [
     {
      "value": 1061,
@@ -11418,6 +12039,17 @@
      "source": "dem",
      "note": "the rock under the castle",
      "of": "ground above the sea"
+    },
+    {
+     "value": [
+      10,
+      20
+     ],
+     "unit": "m",
+     "precision": "approximate",
+     "source": "musil-1907",
+     "quote": "in einen 6— 8 m breiten und 10 — 20 m tiefen Graben umgewandelt",
+     "of": "ditch round the rock, depth"
     }
    ],
    "area": {
@@ -11442,8 +12074,6 @@
    "missing": [
     "before",
     "after",
-    "length",
-    "width",
     "area",
     "materials",
     "colours"
@@ -11688,16 +12318,53 @@
      "text": "Below cliffs about 100 m high.",
      "source": "un-168269",
      "quote": "The Wadi is a sandy valley with 100m high cliffs on its northern side."
+    },
+    {
+     "text": "Four half columns; the long inscription stands between the two middle ones.",
+     "source": "kennedy-1925",
+     "quote": "which in this case are four in number. On the flat space between the two middle columns is a long Nabataean inscription"
     }
    ],
-   "length": {
-    "found": false,
-    "note": "Looked and did not find"
-   },
-   "width": {
-    "found": false,
-    "note": "Looked and did not find"
-   },
+   "length": [
+    {
+     "value": 11,
+     "unit": "m",
+     "precision": "approximate",
+     "source": "kennedy-1925",
+     "quote": "The outer and larger is about 36 feet square",
+     "of": "outer room inside, front to back",
+     "note": "36 feet"
+    },
+    {
+     "value": 6.1,
+     "unit": "m",
+     "precision": "approximate",
+     "source": "kennedy-1925",
+     "quote": "leading into a second chamber of equal width with the first but only about 20 feet deep",
+     "of": "inner room, front to back",
+     "note": "20 feet"
+    }
+   ],
+   "width": [
+    {
+     "value": 11,
+     "unit": "m",
+     "precision": "approximate",
+     "source": "kennedy-1925",
+     "quote": "The outer and larger is about 36 feet square",
+     "of": "outer room inside, side to side",
+     "note": "36 feet"
+    },
+    {
+     "value": 2.4,
+     "unit": "m",
+     "precision": "approximate",
+     "source": "kennedy-1925",
+     "quote": "with an inner doorway, 8 feet wide and round topped",
+     "of": "inner door",
+     "note": "8 feet"
+    }
+   ],
    "height": {
     "found": false,
     "note": "Looked and did not find"
@@ -11729,8 +12396,6 @@
     "end",
     "before",
     "after",
-    "length",
-    "width",
     "height",
     "area",
     "colours"
@@ -11835,10 +12500,17 @@
     "found": false,
     "note": "Looked and did not find"
    },
-   "height": {
-    "found": false,
-    "note": "Looked and did not find"
-   },
+   "height": [
+    {
+     "value": 4.6,
+     "unit": "m",
+     "precision": "approximate",
+     "source": "kennedy-1925",
+     "quote": "besides four small niches about 15 feet up on the back-wall",
+     "of": "small niches in the back wall of tomb 676, above the floor",
+     "note": "15 feet"
+    }
+   ],
    "area": {
     "found": false,
     "note": "Looked and did not find"
@@ -11862,7 +12534,6 @@
     "description",
     "length",
     "width",
-    "height",
     "area",
     "materials",
     "colours",
@@ -13446,18 +14117,30 @@
      "quote": "über dem sich ein Giebel mit drei Konsolen, welche Urnen tragen, erhebt."
     }
    ],
-   "length": {
-    "found": false,
-    "note": "Looked and did not find"
-   },
+   "length": [
+    {
+     "value": 0.62,
+     "unit": "m",
+     "precision": "exact",
+     "source": "dalman-1908",
+     "quote": "Die Tiere sind am Rücken 0,70 m, mit dem nach vorn gewandten Kopf etwa 1 m hoch und von Hals bis Schwanz 0,62 m lang.",
+     "of": "each lion, neck to tail"
+    }
+   ],
    "width": {
     "found": false,
     "note": "Looked and did not find"
    },
-   "height": {
-    "found": false,
-    "note": "Looked and did not find"
-   },
+   "height": [
+    {
+     "value": 1,
+     "unit": "m",
+     "precision": "approximate",
+     "source": "dalman-1908",
+     "quote": "Die Tiere sind am Rücken 0,70 m, mit dem nach vorn gewandten Kopf etwa 1 m hoch und von Hals bis Schwanz 0,62 m lang.",
+     "of": "each lion, with the head"
+    }
+   ],
    "area": {
     "found": false,
     "note": "Looked and did not find"
@@ -13478,9 +14161,7 @@
     "start",
     "before",
     "after",
-    "length",
     "width",
-    "height",
     "area",
     "materials",
     "colours",
@@ -13718,12 +14399,24 @@
      "text": "Two low benches along the side walls: perhaps a hall for shared sacred meals.",
      "source": "wp-deir",
      "quote": "two low benches along the side walls, which suggest that the chamber was built to serve as a biclinium"
+    },
+    {
+     "text": "Below six half columns, three on each side of the door; beyond them two wings with flat pillars. Two shallow niches below and three above, always empty.",
+     "source": "kennedy-1925",
+     "quote": "Its central section contains six engaged columns, three on each side of the doorway"
     }
    ],
-   "length": {
-    "found": false,
-    "note": "Looked and did not find"
-   },
+   "length": [
+    {
+     "value": 11.6,
+     "unit": "m",
+     "precision": "approximate",
+     "source": "kennedy-1925",
+     "quote": "The immense doorway, 26 feet high, opens into a single great chamber about 38 feet square and 33 feet high",
+     "of": "room inside, front to back",
+     "note": "38 feet"
+    }
+   ],
    "width": [
     {
      "value": 48,
@@ -13732,7 +14425,8 @@
      "source": "wp-deir",
      "quote": "The rock-cut façade of the monastery, 47 m (154 ft) high and 48 m (157 ft) wide, has a broken pediment, the two sides of which flank a central tholos-shaped element.",
      "of": "front",
-     "use": true
+     "use": true,
+     "why": "The map gives 47.8 m, and all sources lie within 2.3 m of it."
     },
     {
      "value": 50,
@@ -13766,6 +14460,32 @@
      "source": "dewp-petra",
      "quote": "Es ist 39 Meter hoch und 47 Meter breit",
      "of": "front"
+    },
+    {
+     "value": 49.2,
+     "unit": "m",
+     "precision": "exact",
+     "source": "musil-1907",
+     "quote": "Seine Höhe beträgt 38,35 m mit der 9 m hohen Urne und seine Breite 49,2 m.",
+     "of": "front"
+    },
+    {
+     "value": 46.9,
+     "unit": "m",
+     "precision": "approximate",
+     "source": "kennedy-1925",
+     "quote": "The total width of the facade of the Dair is 154 feet, and its height about 132 feet.",
+     "of": "front",
+     "note": "154 feet"
+    },
+    {
+     "value": 11.6,
+     "unit": "m",
+     "precision": "approximate",
+     "source": "kennedy-1925",
+     "quote": "The immense doorway, 26 feet high, opens into a single great chamber about 38 feet square and 33 feet high",
+     "of": "room inside, side to side",
+     "note": "38 feet"
     }
    ],
    "height": [
@@ -13776,7 +14496,8 @@
      "source": "wp-deir",
      "quote": "The rock-cut façade of the monastery, 47 m (154 ft) high and 48 m (157 ft) wide, has a broken pediment, the two sides of which flank a central tholos-shaped element.",
      "of": "front",
-     "use": true
+     "use": true,
+     "why": "Not settled. Two pages give 45 and 47 m, four other sources 38 to 40 m, and none says where the measuring began. 47 m is from the same source as the width. With 39 m the front would be clearly wider than high."
     },
     {
      "value": 45,
@@ -13793,7 +14514,9 @@
      "source": "wp-deir",
      "quote": "The door to the main chamber of the monastery is 8 metres high and provides the sole portal for the entry of light into the structure.",
      "note": "the door",
-     "of": "door"
+     "of": "door",
+     "use": true,
+     "why": "Both agree."
     },
     {
      "value": 39.6,
@@ -13811,6 +14534,50 @@
      "source": "dewp-petra",
      "quote": "Es ist 39 Meter hoch und 47 Meter breit",
      "of": "front"
+    },
+    {
+     "value": 38.35,
+     "unit": "m",
+     "precision": "exact",
+     "source": "musil-1907",
+     "quote": "Seine Höhe beträgt 38,35 m mit der 9 m hohen Urne und seine Breite 49,2 m.",
+     "of": "front",
+     "note": "with the urn"
+    },
+    {
+     "value": 9,
+     "unit": "m",
+     "precision": "approximate",
+     "source": "musil-1907",
+     "quote": "Seine Höhe beträgt 38,35 m mit der 9 m hohen Urne und seine Breite 49,2 m.",
+     "of": "urn"
+    },
+    {
+     "value": 40.2,
+     "unit": "m",
+     "precision": "approximate",
+     "source": "kennedy-1925",
+     "quote": "The total width of the facade of the Dair is 154 feet, and its height about 132 feet.",
+     "of": "front",
+     "note": "132 feet"
+    },
+    {
+     "value": 7.9,
+     "unit": "m",
+     "precision": "approximate",
+     "source": "kennedy-1925",
+     "quote": "The immense doorway, 26 feet high, opens into a single great chamber about 38 feet square and 33 feet high",
+     "of": "door",
+     "note": "26 feet"
+    },
+    {
+     "value": 10.1,
+     "unit": "m",
+     "precision": "approximate",
+     "source": "kennedy-1925",
+     "quote": "The immense doorway, 26 feet high, opens into a single great chamber about 38 feet square and 33 feet high",
+     "of": "room inside",
+     "note": "33 feet"
     }
    ],
    "area": {
@@ -13837,7 +14604,6 @@
    ],
    "missing": [
     "end",
-    "length",
     "area",
     "colours"
    ],
@@ -13948,10 +14714,16 @@
      "quote": "Outside there are remains of a colonnade, a possible altar, and a round enclosure, possibly offering the frame for ritual performances which could be observed from a platform up on the plateau opposite the facade."
     }
    ],
-   "length": {
-    "found": false,
-    "note": "Looked and did not find"
-   },
+   "length": [
+    {
+     "value": 17,
+     "unit": "m",
+     "precision": "approximate",
+     "source": "musil-1907",
+     "quote": "Dann tritt er im rechten Winkel gegen W. 17 m weit zurück, wodurch eine Art Vorhof entstand",
+     "of": "side walls of rock before the front, front to back"
+    }
+   ],
    "width": {
     "found": false,
     "note": "Looked and did not find"
@@ -13983,7 +14755,6 @@
     "end",
     "before",
     "after",
-    "length",
     "width",
     "height",
     "area",
@@ -15012,7 +15783,8 @@
      "quote": "As its name suggests, it is much smaller, consisting of three wider open areas connected by a 450-metre (1,480 ft) canyon.",
      "note": "the canyon",
      "of": "whole gorge",
-     "use": true
+     "use": true,
+     "why": "The newer source; the book gives a round quarter of a mile."
     },
     {
      "value": 35,
@@ -15360,18 +16132,76 @@
      "quote": "and three birds amid a bower of vines with bunches of grapes"
     }
    ],
-   "length": {
-    "found": false,
-    "note": "Looked and did not find"
-   },
-   "width": {
-    "found": false,
-    "note": "Looked and did not find"
-   },
-   "height": {
-    "found": false,
-    "note": "Looked and did not find"
-   },
+   "length": [
+    {
+     "value": 5.3,
+     "unit": "m",
+     "precision": "exact",
+     "source": "dalman-1908",
+     "quote": "Saal von 6,40 zu 5,30 m bei 5 m Höhe",
+     "of": "outer room inside, other side"
+    },
+    {
+     "value": 3.38,
+     "unit": "m",
+     "precision": "exact",
+     "source": "dalman-1908",
+     "quote": "eine flach gewölbte, 3,80 m hohe Nische (c) von 3,40 zu 3,38 m",
+     "of": "inner room, other side"
+    }
+   ],
+   "width": [
+    {
+     "value": 6.4,
+     "unit": "m",
+     "precision": "exact",
+     "source": "dalman-1908",
+     "quote": "Saal von 6,40 zu 5,30 m bei 5 m Höhe",
+     "of": "outer room inside, one side"
+    },
+    {
+     "value": 3.35,
+     "unit": "m",
+     "precision": "exact",
+     "source": "dalman-1908",
+     "quote": "Oben tritt man durch einen 3,35 m breiten Eingang",
+     "of": "entrance"
+    },
+    {
+     "value": 3.4,
+     "unit": "m",
+     "precision": "exact",
+     "source": "dalman-1908",
+     "quote": "eine flach gewölbte, 3,80 m hohe Nische (c) von 3,40 zu 3,38 m",
+     "of": "inner room, one side"
+    }
+   ],
+   "height": [
+    {
+     "value": 5,
+     "unit": "m",
+     "precision": "exact",
+     "source": "dalman-1908",
+     "quote": "Saal von 6,40 zu 5,30 m bei 5 m Höhe",
+     "of": "outer room inside"
+    },
+    {
+     "value": 0.77,
+     "unit": "m",
+     "precision": "exact",
+     "source": "dalman-1908",
+     "quote": "In ihm erheben sich, 0,77 m hoch",
+     "of": "benches"
+    },
+    {
+     "value": 3.8,
+     "unit": "m",
+     "precision": "exact",
+     "source": "dalman-1908",
+     "quote": "eine flach gewölbte, 3,80 m hohe Nische (c) von 3,40 zu 3,38 m",
+     "of": "inner room"
+    }
+   ],
    "area": {
     "found": false,
     "note": "Looked and did not find"
@@ -15397,9 +16227,6 @@
    "missing": [
     "before",
     "after",
-    "length",
-    "width",
-    "height",
     "area",
     "materials"
    ],
@@ -15499,6 +16326,11 @@
      "text": "On the left-hand side, not far from the entrance.",
      "source": "robinson-1930",
      "quote": "On the left-hand side of the gorge, and not far distant from the entrance rises a temple building"
+    },
+    {
+     "text": "Two flat pillars at the sides and two free pillars between them, all with Nabataean capitals, carry a plain double beam. No gable is named.",
+     "source": "kennedy-1925",
+     "quote": "supporting a plain double architrave, whose central weight is borne by two pillars carved in the round"
     }
    ],
    "length": {
@@ -15553,7 +16385,7 @@
       "z": -172,
       "w": 9,
       "h": 10,
-      "kind": "ped",
+      "kind": "plain",
       "up": 1.8,
       "col": "#e0bf98"
      },
@@ -15767,6 +16599,11 @@
      "text": "Pilasters with Nabataean capitals on both sides of the front and of the door.",
      "source": "robinson-1930",
      "quote": "The facade is flanked by pilasters surmounted by Nabatean capitals; likewise the door."
+    },
+    {
+     "text": "A frieze of four round medallions, and over it a curved arch with stands for urns at both sides and over the middle.",
+     "source": "kennedy-1925",
+     "quote": "supporting a frieze of four medallions, over which rises a curved arch with stands for urns at each side and over the centre"
     }
    ],
    "length": [
@@ -15843,9 +16680,10 @@
       "z": -230,
       "w": 6.4,
       "h": 8,
-      "kind": "ped",
+      "kind": "arch",
       "up": 0.9,
-      "col": "#e4c49c"
+      "col": "#e4c49c",
+      "disc": 1
      },
      {
       "model": "landing",
@@ -15856,7 +16694,7 @@
      }
     ],
     "imagined": [
-     "The size of the front, 6.4 by 8 m, its gable, its direction and its colour.",
+     "The size of the front, 6.4 by 8 m, its direction and its colour.",
      "The landing and its steps, 0.9 m high.",
      "The room inside is not built."
     ]
@@ -16383,7 +17221,9 @@
      "precision": "exact",
      "source": "wp-aaron",
      "quote": "The shrine consists of a room, 10 by 8 metres (33 by 26 ft), made of sandstone, covered by a white dome, and a small courtyard.",
-     "of": "room"
+     "of": "room",
+     "use": true,
+     "why": "Wikipedia and Musil agree."
     },
     {
      "value": 9.1,
@@ -16401,6 +17241,14 @@
      "source": "osm",
      "note": "mapped outline with the court, 13.6 by 13 m (w108162949)",
      "of": "building with its court"
+    },
+    {
+     "value": 10,
+     "unit": "m",
+     "precision": "exact",
+     "source": "musil-1907",
+     "quote": "10 m langen und 9 m breiten Raum, dessen gewölbte Decke auf zwei massiven viereckigen Pfeilern ruht",
+     "of": "room"
     }
    ],
    "width": [
@@ -16410,6 +17258,16 @@
      "precision": "exact",
      "source": "wp-aaron",
      "quote": "The shrine consists of a room, 10 by 8 metres (33 by 26 ft), made of sandstone, covered by a white dome, and a small courtyard.",
+     "of": "room",
+     "use": true,
+     "why": "The newer source; Musil's 9 m differs by 1 m."
+    },
+    {
+     "value": 9,
+     "unit": "m",
+     "precision": "exact",
+     "source": "musil-1907",
+     "quote": "10 m langen und 9 m breiten Raum, dessen gewölbte Decke auf zwei massiven viereckigen Pfeilern ruht",
      "of": "room"
     }
    ],
@@ -16422,7 +17280,8 @@
      "quote": "The site is marked by a small mosque serving as a shrine to the Muslim prophet Haroun (Aaron), located at the summit of Jabal Hārūn ('Mount Aaron') at an altitude of 1,350 metres (4,430 ft), the highest point near Petra, in the Ma'an Governorate of Jordan.",
      "note": "the summit",
      "of": "mountain top",
-     "use": true
+     "use": true,
+     "why": "A 30 m height model lowers sharp peaks."
     },
     {
      "value": 1317,
@@ -16840,10 +17699,16 @@
     "found": false,
     "note": "Looked and did not find"
    },
-   "width": {
-    "found": false,
-    "note": "Looked and did not find"
-   },
+   "width": [
+    {
+     "value": 2.8,
+     "unit": "m",
+     "precision": "exact",
+     "source": "dalman-1912",
+     "quote": "denn wo ihr Pflaster erhalten ist, hat sie nur 2,80 m Breite",
+     "of": "paving where it is kept, north of Petra"
+    }
+   ],
    "height": {
     "found": false,
     "note": "Looked and did not find"
@@ -16873,7 +17738,6 @@
     "after",
     "description",
     "length",
-    "width",
     "height",
     "area",
     "materials",
@@ -20882,6 +21746,24 @@
    "url": "https://www.openhistoricalmap.org",
    "read": "2026-12-29",
    "result": "Not checked: the site refuses automatic reading. Places come from OpenStreetMap and Wikidata instead."
+  },
+  {
+   "place": "R. Brünnow and A. v. Domaszewski, Die Provincia Arabia I (1904)",
+   "url": "https://archive.org/details/dieprovinciaarab01brnn",
+   "read": "2026-12-30",
+   "result": "The book that numbers and draws the tombs of Petra. Volumes 2 and 3 can be read there, volume 1 with Petra was not found."
+  },
+  {
+   "place": "Robinson 1930, Kennedy 1925, Horsfield 1938-1942, Musil 1907, Dalman 1908 and 1912, Libbey and Hoskins 1905",
+   "url": "https://archive.org",
+   "read": "2026-12-30",
+   "result": "Searched for sizes of every landmark that has none. Where the entry still says \"Looked and did not find\", none of them gives a size."
+  },
+  {
+   "place": "Wikimedia Commons",
+   "url": "https://commons.wikimedia.org",
+   "read": "2026-12-30",
+   "result": "Not checked: the site refused the request. A straight photo of the Monastery could settle its height."
   }
  ],
  "scenes": {

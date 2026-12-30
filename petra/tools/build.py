@@ -129,7 +129,7 @@ def stmt(o):
     t = o['text'] if 'text' in o else '%s %s' % (' to '.join(map(str, o['value'])) if isinstance(o['value'], list) else o['value'], o['unit'])
     bits = [o.get('precision'), o.get('basis')]; t = '<p><b>%s</b>' % E(t) if 'value' in o else '<p>' + E(t)
     t += ''.join(' <i class=%s>%s</i>' % (b, b) for b in bits if b)
-    if o.get('use'): t += ' <b>(the value the 3D follows)</b>'
+    if o.get('use'): t += ' <b>(build with this one%s)</b>' % (': ' + E(o['why']) if o.get('why') else '')
     if o.get('of'): t += ' <span>of: ' + E(o['of']) + '.</span>'
     if o.get('note'): t += ' <span>' + E(o['note']) + '.</span>'
     if o.get('source'): t += '<small>' + src(o['source']) + (': “' + E(o['quote']) + '”' if o.get('quote') else '') + '</small>'
