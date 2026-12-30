@@ -33,6 +33,9 @@ A new agent then built six landmarks from `carthage.json` alone (29 December 202
 The year dial ends at 1900 for every place except where a file goes further (`TM.maxOf`), today only Carthage.
 OpenHistoricalMap and twelve excavation reports or studies (Persee, OpenEdition) are used; of the Persee articles only the first page was readable. Books such as Hurst, Lezine and Rakob were not read. The `shedring` model has 29,716 triangles, above the limit in CONTRACT.md.
 
+## The place from above (30 December 2026)
+A tap on the small round map lifts the eye above the same 3D scene (`view.air`, `rise`, `land` in view.js; `above`, `goDown` in app.js). Drag, pinch, twist, wheel, arrow keys and three buttons move the picture. A tap on the ground, a roof or water lands at the nearest place where one can stand (`sight` and `findFree` in world.js). "Back to where I was" or Escape returns without moving. The year stays. It is shared code, so it works in every scene; it replaces the old flat map card.
+
 ## Never tested
 A real phone, a real graphics card, sound by ear, real answers from inside the page (they were tested with the same prompts outside it).
 

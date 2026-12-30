@@ -79,7 +79,7 @@ button{cursor:pointer;border:0;background:none;touch-action:manipulation}
 #jump button{height:44px;padding:0 10px;border-radius:16px;background:var(--deep);font-size:14px;font-weight:600;white-space:nowrap}
 #jump output{padding-inline:6px;font-weight:600;white-space:nowrap}
 #mini{width:88px;height:88px;border-radius:50%;border:4px solid var(--enamel);background:var(--deep);padding:0;overflow:hidden;flex:none}
-#mini canvas,#big canvas{width:100%;height:100%;display:block}
+#mini canvas{width:100%;height:100%;display:block}
 #tools{position:absolute;right:12px;top:calc(110px + env(safe-area-inset-top,0px));width:88px;display:flex;flex-direction:column;align-items:center;gap:8px;pointer-events:none}
 #tools button{pointer-events:auto;width:48px;height:48px;border-radius:50%;background:var(--tile);display:grid;place-items:center}
 #tools svg{width:26px;height:26px;fill:none;stroke:#fff;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
@@ -105,7 +105,13 @@ button{cursor:pointer;border:0;background:none;touch-action:manipulation}
 #card .sure{font-size:15px;border-top:1px solid #0a2f2e33;padding-top:8px}
 #x{position:sticky;float:right;top:0;width:44px;height:44px;margin:-6px -8px 0 0;border-radius:50%;background:#0a2f2e14;font-size:22px;line-height:1}
 #card .act{height:48px;border-radius:24px;padding:0 20px;background:var(--tile);color:#fff;font-weight:600}
-#big{width:100%;aspect-ratio:1;border-radius:16px;overflow:hidden;cursor:pointer;touch-action:manipulation}
+/* the place from above: everything that belongs to walking steps aside */
+.above #mini,.above #stick,.above #tools,.above #foot,.above #meet,.above #hint,.above #hour,.above #jump button{display:none!important}.above #view{cursor:pointer}
+#above{position:absolute;inset:0;pointer-events:none}#above button{pointer-events:auto}
+#ask2{position:absolute;left:50%;top:calc(96px + env(safe-area-inset-top,0px));transform:translateX(-50%);margin:0;background:#0a2f2ee0;color:#fff;padding:10px 18px;border-radius:20px;font-weight:600;white-space:nowrap}
+#azoom{position:absolute;right:12px;bottom:calc(84px + env(safe-area-inset-bottom,0px));display:grid;gap:8px}#azoom button{width:52px;height:52px;border-radius:50%;background:var(--enamel);color:var(--ink);font-size:28px;line-height:1;padding:0;display:grid;place-items:center;box-shadow:0 2px 0 #0004}#azoom svg{width:24px;height:24px;fill:none;stroke:currentColor;stroke-width:2.2;stroke-linecap:round;stroke-linejoin:round}
+#aback2{position:absolute;left:50%;bottom:calc(16px + env(safe-area-inset-bottom,0px));transform:translateX(-50%);height:54px;padding:0 24px;border-radius:27px;background:var(--enamel);color:var(--ink);font-weight:700;font-size:17px;white-space:nowrap;box-shadow:0 2px 0 #0004}
+#pin{position:absolute;left:0;top:0;width:20px;height:20px;margin:-10px;border-radius:50%;background:#e8462b;border:4px solid #fff;box-shadow:0 1px 6px #0009}
 #oops{position:absolute;inset:0;display:grid;place-items:center;text-align:center;padding:30px;background:var(--tile);z-index:8}
 @media(max-width:379px){#panel{gap:8px;padding-inline:10px}#when{gap:8px}#year{width:104px;font-size:43px}#go{font-size:29px}}
 @media(max-width:339px){#year{width:92px;font-size:38px}}
@@ -129,7 +135,7 @@ button{cursor:pointer;border:0;background:none;touch-action:manipulation}
   <div id="tags"></div>
   <div id="bar">
     <div id="here"><strong id="hname"></strong><div id="jump"><button id="back100" aria-label="Go back a hundred years">−100 yr</button><output id="hyear"></output><button id="fwd100" aria-label="Go forward a hundred years">+100 yr</button></div></div>
-    <button id="mini" aria-label="Open the map"><canvas width="176" height="176"></canvas></button>
+    <button id="mini" aria-label="See this place from above and choose where to walk"><canvas width="176" height="176"></canvas></button>
   </div>
   <div id="stick" aria-hidden="true"><i></i></div>
   <div id="hint"></div>
@@ -140,6 +146,12 @@ button{cursor:pointer;border:0;background:none;touch-action:manipulation}
   </div>
   <div id="hour" hidden><div><output id="hnow"></output><button id="hplay" aria-pressed="false">Play the day</button><button id="hx" aria-label="Close">×</button></div><input id="hrange" type="range" min="0" max="24" step=".05" dir="ltr" aria-label="Hour of the day"><div id="hset"><button data-h="6.2">Sunrise</button><button data-h="12">Noon</button><button data-h="17.6">Sunset</button><button data-h="21.5">Night</button></div></div>
   <button id="meet" hidden></button>
+  <div id="above" hidden>
+    <i id="pin" aria-hidden="true"></i>
+    <p id="ask2">Tap where you want to walk</p>
+    <div id="azoom"><button id="ain" aria-label="Closer">+</button><button id="aout" aria-label="Further away">−</button><button id="aall" aria-label="Show the whole place"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9V4h5M20 9V4h-5M4 15v5h5M20 15v5h-5"/></svg></button></div>
+    <button id="aback2">Back to where I was</button>
+  </div>
   <div id="foot"><button id="tour">City guide</button><button id="leave">New trip</button></div>
   <section id="talk" aria-labelledby="tname" hidden>
     <header><h2 id="tname"></h2><p id="twork"></p><p>Imagined character, voiced by AI</p><button id="tnotes">What this person knows</button><button id="tx" aria-label="End the talk">×</button></header>
