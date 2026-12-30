@@ -55,7 +55,7 @@ for h in houses: cell.setdefault((int(h[0] // 60), int(h[1] // 60)), []).append(
 def born(pts):
     ys = [h[5] for x, z in pts for i in (-1, 0, 1) for j in (-1, 0, 1) for h in cell.get((int(x // 60) + i, int(z // 60) + j), []) if math.dist((x, z), h[:2]) < 45]
     ys.sort(); return max(1906, ys[len(ys) // 8]) if ys else 1950
-streets = [{'pts': pts, 'w': WID[c], 'paved': 1, 'col': '#8d8a83' if c in ('residential', 'living_street', 'pedestrian', 'unclassified') else '#77756f', 'front': False, 'props': False, 'from': 1906 if WID[c] >= 8 else born(pts)} for c, pts in now['streets']]
+streets = [{'pts': pts, 'w': WID[c], 'paved': 1, 'col': '#8d8a83' if c in ('residential', 'living_street', 'pedestrian', 'unclassified') else '#77756f', 'smooth': 1, 'kerb': 1.1, 'front': False, 'props': False, 'from': 1906 if WID[c] >= 8 else born(pts)} for c, pts in now['streets']]
 tracks = [[(-534, 893), (-577, 420), (-640, -300), (-620, -900)], [(-577, 420), (-300, 250), (-190, -240)], [(-620, -900), (-250, -760), (383, -800), (700, -500)], [(-190, -240), (300, -200), (640, -290)], [(-620, -960), (0, -1240), (549, -1230), (1107, -1500)], [(-577, 420), (-1200, 800), (-1795, 960)], [(-620, -960), (-1300, -900), (-1795, -1010)], [(-300, 250), (-60, 700), (-110, 1160), (-300, 1600)]]
 streets += [{'pts': [list(p) for p in t], 'w': 4, 'front': False, 'props': False, 'to': 1906} for t in tracks]
 def beside(pts, d): return [[round(p[0] + (b[1] - a[1]) / (math.dist(a, b) or 1) * d, 1), round(p[1] - (b[0] - a[0]) / (math.dist(a, b) or 1) * d, 1)] for i, p in enumerate(pts) for a, b in [(pts[max(0, i - 1)], pts[min(len(pts) - 1, i + 1)])]]
@@ -67,7 +67,7 @@ r0, r1 = now['rails']; mid = [[round((p[0] + q[0]) / 2, 1), round((p[1] + q[1]) 
 line = [mid[0]]
 for p in mid[1:]:
     if math.dist(p, line[-1]) > 25: line.append(p)
-streets.append({'pts': line, 'w': 9, 'col': '#a59a88', 'front': False, 'props': False, 'from': 1908})
+streets.append({'pts': line, 'w': 9, 'col': '#a59a88', 'rail': 1, 'front': False, 'props': False, 'from': 1908})
 def along(p):
     i = min(range(len(line) - 1), key=lambda i: math.dist(((line[i][0] + line[i + 1][0]) / 2, (line[i][1] + line[i + 1][1]) / 2), p) - math.dist(line[i], line[i + 1]) / 2)
     a, b = line[i], line[i + 1]; L = math.dist(a, b); u = ((b[0] - a[0]) / L, (b[1] - a[1]) / L); t = (p[0] - a[0]) * u[0] + (p[1] - a[1]) * u[1]
@@ -149,7 +149,11 @@ districts = [
   V(ell(-300, 170, 190, 130), 1500, 1535, density=.72, green=.3, kit='mudvillage'), V(ell(-300, 170, 190, 130), 1535, 1560, density=.5, ruin=1, burnt=1, kit='mudvillage'),
   {'poly': ell(-300, 170, 420, 330, 14), 'scatter': 170, 'floors': [1, 1], 'green': .5, 'kit': 'mudvillage', 'from': 1500, 'to': 1535},
   {'poly': [[-1500, -1500], [-100, -1500], [-100, 1300], [-1500, 1300]], 'scatter': 26, 'floors': [1, 1], 'green': .6, 'from': A, 'to': 1906}]
-plazas = [{'x': -300, 'z': 152, 'w': 46, 'd': 14, 'rot': round(QI, 3), 'stalls': 20, 'paved': False, 'from': 1500, 'to': 1535}, {'x': -108, 'z': -403, 'w': 44, 'd': 40, 'rot': round(face(300), 3), 'clean': 1, 'col': '#d9ceb4', 'from': 1890},
+# an open place in each old village, with a well, a trough and a fire: imagined
+sq = lambda x, z, w, d, rot, a, b, *put: {'x': x, 'z': z, 'w': w, 'd': d, 'rot': rot, 'paved': False, 'from': a, 'to': b, 'put': [list(p) for p in put]}
+plazas = [sq(-640, -905, 24, 18, .5, A, 1906, ('well', 0, 0), ('trough', 4, 2, .4), ('fire', -7, 3), ('cart', 8, -5, .7)), sq(-545, 440, 26, 18, .3, 1540, 1906, ('well', 1, 0), ('trough', -4, 2, .2), ('bench', 9, 3, 3.1), ('cart', -9, -4, 1.9)),
+  sq(560, -430, 28, 20, .4, A, 1270, ('well', 0, 0), ('bench', 9, 3, 3.1), ('stall', -8, -4), ('stall', -4, -4), ('stall', 0, -7)), sq(980, -720, 20, 15, .2, A, 1270, ('well', 0, 0), ('fire', 5, 3)), sq(-150, -130, 20, 16, .9, A, 1100, ('well', 0, 0), ('fire', -5, 3)),
+  {'x': -300, 'z': 152, 'w': 46, 'd': 14, 'rot': round(QI, 3), 'stalls': 20, 'paved': False, 'from': 1500, 'to': 1535}, {'x': -108, 'z': -403, 'w': 44, 'd': 40, 'rot': round(face(300), 3), 'clean': 1, 'col': '#d9ceb4', 'from': 1890},
   {'x': am(8, 56)[0], 'z': am(8, 56)[1], 'w': 176, 'd': 160, 'rot': round(AM + math.pi / 2, 3), 'paved': False, 'col': '#6f8f4a', 'grass': 1, 'from': 1960}]
 fields = [{'x': x, 'z': z, 'w': w, 'd': d, 'rot': r, 'to': t} for x, z, w, d, r, t in ((-1500, -600, 260, 180, 1.05, 1950), (-1480, 420, 260, 200, .3, 1950), (-900, 700, 240, 180, .4, 1930), (-1300, 1000, 260, 200, .4, 1950), (-1300, -1400, 280, 200, 1.05, 1950), (-300, -1500, 260, 180, 1.05, 1930), (200, -1600, 220, 160, 1.05, 1950), (-700, -1500, 220, 180, 1.05, 1950), (-300, -900, 200, 150, 1.05, 1920), (100, -120, 200, 130, 1.05, 1906), (300, 330, 160, 120, .6, 1906), (-800, 100, 220, 170, .7, 1920))]
 walls = [{**ro.walls[1], 'from': A, 'to': 1271, 'gates': []}]
@@ -164,9 +168,9 @@ notes = [
   {'x': 520, 'z': -930, 'h': 11, 'name': 'Park of the Roman villas', 'info': 'A park on the hill with the Villa of the Aviary, other Roman houses and the mosaic of the horses.', 'sure': 'Known. The trees are imagined.', 'from': 1960}]
 spec = {
   'id': 'carthage3', 'name': 'Carthage', 'years': [A, LAST - 1], 'level': 'marks', 'kit': 'medina', 'pinkFrom': 1800, 'climate': 'med', 'lat': 36.85, 'lm': ['carthage', 'carthage2'],
-  'half': 1800, 'dem': land['dem'], 'low': 1.7, 'beach': 12, 'open': 'es', 'folk': 30, 'trees': 2, 'clear': 5,
+  'lively': 1, 'half': 1800, 'dem': land['dem'], 'low': 1.7, 'beach': 12, 'open': 'es', 'folk': 30, 'trees': 2, 'clear': 5,
   'eras': [{'to': 1271, 'kit': 'medina', 'folk': 14, 'trees': 2.6, 'sub': 'A fort and villages among the ruins'}, {'from': 1271, 'to': 1500, 'kit': 'mudvillage', 'folk': 6, 'trees': 3, 'sub': 'Farmers in the ruins'}, {'from': 1500, 'to': 1535, 'kit': 'medina', 'folk': 26, 'trees': 2.4, 'sub': 'A village of 500 peasants'},
-    {'from': 1535, 'to': 1840, 'kit': 'medina', 'folk': 8, 'trees': 3, 'sub': 'Two villages among the ruins'}, {'from': 1840, 'to': 1906, 'kit': 'medina', 'folk': 14, 'trees': 2.4, 'sub': 'Palaces, a chapel and diggers in the ruins'}, {'from': 1906, 'to': 1957, 'kit': 'villa', 'folk': 34, 'trees': 4, 'sub': 'A garden suburb on the railway'}, {'from': 1957, 'kit': 'villa', 'folk': 44, 'trees': 7, 'sub': 'A quiet suburb of Tunis over the ruins'}],
+    {'from': 1535, 'to': 1840, 'kit': 'medina', 'folk': 8, 'trees': 3, 'sub': 'Two villages among the ruins'}, {'from': 1840, 'to': 1906, 'kit': 'medina', 'folk': 14, 'trees': 2.4, 'sub': 'Palaces, a chapel and diggers in the ruins'}, {'from': 1906, 'to': 1957, 'kit': 'villa', 'folk': 34, 'trees': 4, 'sub': 'A garden suburb on the railway'}, {'from': 1957, 'kit': 'villa', 'fauna': ['cat', 'dog'], 'folk': 44, 'trees': 7, 'sub': 'A quiet suburb of Tunis over the ruins'}],
   'hills': [], 'water': water, 'walls': walls, 'streets': streets, 'plazas': plazas, 'treeRows': rows, 'districts': districts, 'houses': houses, 'fields': fields, 'landmarks': landmarks, 'notes': notes, 'boats': boats, 'far': far, 'horizon': [{'prof': land['skyline']}],
   'spawns': [{'to': 1271, 'x': 880, 'z': -640, 'yaw': -2.4}, {'from': 1271, 'to': 1840, 'x': -470, 'z': 330, 'yaw': .6}, {'from': 1840, 'to': 1884, 'x': -60, 'z': -328, 'yaw': -.9}, {'from': 1884, 'x': -96, 'z': -388, 'yaw': .88}],
   'known': [
@@ -182,7 +186,9 @@ spec = {
     'The houses of the old villages',
     'The form and size of the chapel of Saint Louis, and the heights and details of the cathedral, palaces, museums and mosque',
     'The fields of the American cemetery are drawn closer together, because the scene ends there',
-    'Cars, wires and shop signs are left out. How much of each ruin stood in a given year is imagined'],
+    'Which way each modern house faces, its garden wall, gate and plants, the shops, the parked cars and the pavements. Wires and shop signs are left out',
+    'The open places, wells, stalls and people of the old villages',
+    'How much of each ruin stood in a given year'],
   'sources': [['Carthage', 'https://fr.wikipedia.org/wiki/Carthage'], ['Eighth Crusade', 'https://en.wikipedia.org/wiki/Eighth_Crusade'], ['Cathédrale Saint-Louis de Carthage', 'https://fr.wikipedia.org/wiki/Cath%C3%A9drale_Saint-Louis_de_Carthage'], ['Palais Zarrouk', 'https://fr.wikipedia.org/wiki/Palais_Zarrouk'], ['Palais présidentiel de Carthage', 'https://fr.wikipedia.org/wiki/Palais_pr%C3%A9sidentiel_de_Carthage'], ['Chapelle Sainte-Monique de Carthage', 'https://fr.wikipedia.org/wiki/Chapelle_Sainte-Monique_de_Carthage'], ['Musée océanographique de Salammbô', 'https://fr.wikipedia.org/wiki/Mus%C3%A9e_oc%C3%A9anographique_de_Salammb%C3%B4'], ['Cimetière américain de Carthage', 'https://fr.wikipedia.org/wiki/Cimeti%C3%A8re_am%C3%A9ricain_de_Carthage'], ['Streets, houses and shore: © OpenStreetMap contributors, Overture Maps, Microsoft, Google', 'https://www.openstreetmap.org/copyright'], ro.spec['sources'][-1]],
 }
 if __name__ == '__main__':
