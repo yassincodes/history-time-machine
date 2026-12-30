@@ -9,14 +9,14 @@ TM.models.carthage_eshmun = {
   build(b, m) {
     const w = m.w || 46, d = m.d || 50, H = m.rise || 13.2, z0 = -12, c = LIME, ruin = m.state === 'ruin';
     b.at(0, 0, z0, 0, b => {
-      b.taper('stone', 0, -6, 0, w + 3, d + 3, w, d, H + 6, STONE, { ao: .7, topMat: 'stone', topCol: '#d8c8a4' }); b.solid(0, -6, 0, w, H + 6, d);
-      b.stairs('stone', 0, 0, d / 2 + 24, 16, 24, H, '#e6dabd', { step: H / 60 }); // 60 steps
+      b.part('P24 Platform'); b.taper('stone', 0, -6, 0, w + 3, d + 3, w, d, H + 6, STONE, { ao: .7, topMat: 'stone', topCol: '#d8c8a4' }); b.solid(0, -6, 0, w, H + 6, d);
+      b.part('P25 Stairway of sixty steps'); b.stairs('stone', 0, 0, d / 2 + 24, 16, 24, H, '#e6dabd', { step: H / 60 }); // 60 steps
       for (const s of [-1, 1]) { b.box('stone', s * 8.8, 0, d / 2 + 12, 1.6, 1.2, 24, STONE); b.quad('stone', [s * 8.8 - .8, 1.2, d / 2 + 24], [s * 8.8 + .8, 1.2, d / 2 + 24], [s * 8.8 + .8, H + 1, d / 2], [s * 8.8 - .8, H + 1, d / 2], c); b.quad('stone', [s * (8.8 + .8 * s), 0, d / 2 + (s > 0 ? 24 : 0)], [s * (8.8 + .8 * s), 0, d / 2 + (s > 0 ? 0 : 24)], [s * (8.8 + .8 * s), s > 0 ? H + 1 : 1.2, d / 2 + (s > 0 ? 0 : 24)], [s * (8.8 + .8 * s), s > 0 ? 1.2 : H + 1, d / 2 + (s > 0 ? 24 : 0)], c); b.solid(s * 8.8, 0, d / 2 + 12, 1.6, H + 1, 24, [H + 1, 1.2]); }
-      const col = 6.2, o = 4.2, hh = ruin ? .4 : 1;
+      b.part('P24 Court with columns on the platform'); const col = 6.2, o = 4.2, hh = ruin ? .4 : 1;
       const side = (L, x, z, a) => b.at(x, H, z, a, b => { const n = Math.round(L / 3.2); for (let i = 0; i <= n; i++) { const f = ruin ? .15 + ((i * 37) % 10) / 14 : 1; b.column(lerp(-L / 2 + .6, L / 2 - .6, i / n), 0, 0, .42, col * f, c, ruin ? '' : 'ionic'); } if (!ruin) { b.box('stone', 0, col, 0, L, .8, 1, c, { bottom: 1 }); b.box('plaster', 0, col + .8, 0, L + .2, .35, 1.3, RED); b.box('plaster', 0, col, -o / 2 - .3, L, .5, o, '#d9c8a2', { bottom: 1 }); } });
       side(w - 6, 0, -d / 2 + o + 1, 0); side(d - 7, -w / 2 + o + 1, 0, PI / 2); side(d - 7, w / 2 - o - 1, 0, -PI / 2);
       for (const [x, z, W, D] of [[0, -d / 2 + .6, w, 1], [-w / 2 + .5, 0, 1, d], [w / 2 - .5, 0, 1, d], [-w / 4 - 4.5, d / 2 - .5, w / 2 - 9, 1], [w / 4 + 4.5, d / 2 - .5, w / 2 - 9, 1]]) b.box('stone', x, H, z, W, (z > d / 2 - 2 ? 1.1 : 7.2) * hh, D, '#e6d7b4', { solid: 1, ao: .8 });
-      if (!ruin) { // a small shrine at the back of the court and an altar in the middle: both imagined
+      if (!ruin) { b.part('P24 Shrine and altar in the court'); // a small shrine at the back of the court and an altar in the middle: both imagined
         b.at(0, H, -d / 2 + 12, 0, b => { b.box('stone', 0, 0, 0, 9, .8, 8, c, { solid: 1 }); b.box('plaster', 0, .8, -.8, 7.6, 6, 5.8, '#f1e8d3', { solid: 1, ao: .8 }); b.decal('door2', 0, .8, 2.16, 2.4, 3.9, 0); for (const s of [-1, 1]) b.column(s * 3.1, .8, 3.1, .36, 6, c, 'ionic'); b.box('stone', 0, 6.8, .3, 8.4, .8, 7.4, c, { bottom: 1 }); b.taper('stone', 0, 7.6, .3, 8.2, 7.2, 9.4, 8.4, .8, c); b.box('plain', 0, 8.4, .3, 9.4, .25, 8.4, RED); });
         b.box('stone', 0, H, 4, 3.2, 1.3, 2.2, '#e2d2ab', { solid: 1 }); b.lamp(0, H + 1.4, 4, 'brazier'); }
     });
@@ -36,13 +36,13 @@ TM.models.carthage_tophet = {
   foot: m => [m.w || 86, m.d || 70], h: () => 5,
   build(b, m) {
     const w = m.w || 86, d = m.d || 70, r = rng(31), y = m.year || -300, n = m.n || 700, late = clamp((y + 480) / 250, 0, .85), over = m.state === 'ruin';
-    for (const [x, z, W, D] of [[0, -d / 2, w, .8], [-w / 2, 0, .8, d], [w / 2, 0, .8, d], [-w * .27, d / 2, w * .46, .8], [w * .27, d / 2, w * .46, .8]]) b.box('rubble', x, -1, z, W, over ? 1.6 : 2.6, D, '#cbb48a', { solid: 1, ao: .8 });
+    b.part('Wall round the field'); for (const [x, z, W, D] of [[0, -d / 2, w, .8], [-w / 2, 0, .8, d], [w / 2, 0, .8, d], [-w * .27, d / 2, w * .46, .8], [w * .27, d / 2, w * .46, .8]]) b.box('rubble', x, -1, z, W, over ? 1.6 : 2.6, D, '#cbb48a', { solid: 1, ao: .8 });
     const cols = Math.round(Math.sqrt(n * w / d)), rows = Math.ceil(n / cols), gx = (w - 5) / cols, gz = (d - 5) / rows;
-    for (let j = 0; j < rows; j++) for (let i = 0; i < cols; i++) { if (r() < .1) continue; const x = -w / 2 + 2.5 + (i + .5) * gx + (r() - .5) * gx * .55, z = -d / 2 + 2.5 + (j + .5) * gz + (r() - .5) * gz * .55; if (Math.abs(x) < 1.6) continue; const lie = over && r() < .5;
+    b.part('Standing stones'); for (let j = 0; j < rows; j++) for (let i = 0; i < cols; i++) { if (r() < .1) continue; const x = -w / 2 + 2.5 + (i + .5) * gx + (r() - .5) * gx * .55, z = -d / 2 + 2.5 + (j + .5) * gz + (r() - .5) * gz * .55; if (Math.abs(x) < 1.6) continue; const lie = over && r() < .5;
       b.at(x, 0, z, (r() - .5) * .5, b => { if (lie) { b.box('stone', 0, -.1, 0, .5, .3, 1.1, '#cdbf9f'); return; }
         if (r() < late) { const h = .8 + r() * .7, c = ['#e3dac4', '#d9ceb5', '#ebe3cf'][r() * 3 | 0]; b.box('plaster', 0, -.2, 0, .42, h, .16, c, { solid: 1, top: false }); const Y = h - .2; b.quad('plaster', [-.21, Y, .08], [.21, Y, .08], [0, Y + .3, .08], [0, Y + .3, .08], c); b.quad('plaster', [.21, Y, -.08], [-.21, Y, -.08], [0, Y + .3, -.08], [0, Y + .3, -.08], c); }
         else { const h = .7 + r() * .8, c = ['#c9a86c', '#bf9c62', '#d2b67e'][r() * 3 | 0]; b.box('stone', 0, -.2, 0, .8, .5, .66, c, { solid: 1 }); b.box('stone', 0, .3, -.1, .55, h * .7, .4, c); if (r() < .4) b.box('stone', 0, .3 + h * .7, -.1, .7, .12, .5, mx(c, 1.06)); } }); }
-    b.box('stone', 0, 0, -d * .4, 3, 1.3, 1.6, '#dccaa2', { solid: 1 });
+    b.part('Altar'); b.box('stone', 0, 0, -d * .4, 3, 1.3, 1.6, '#dccaa2', { solid: 1 });
   } };
 
 // graves: shafts cut in the ground, closed with slabs, with small stones beside them. The rock-cut chambers below are not shown
