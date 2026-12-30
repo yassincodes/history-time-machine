@@ -7,16 +7,25 @@
 "place": "lat, lon (WGS84); or near = id of the landmark the source puts it beside; or null = not known.",
 "choice": "Where the facts of a landmark differ: which of them the 3D follows, and why. Build with this one unless you have a better source.",
 "missing": "Fields for which the sources we read give nothing, so whatever stands in the 3D there is imagined. place = no coordinates of its own.",
-"front_known": "true = imagined says where the direction comes from. false = no source gives it, and the bearing in model is imagined, after the shape of the ground, the streets or the map.",
+"front_from": "Where the direction in model comes from: source = a source gives it; map = measured on the map of today; ground = it follows the fall of the ground; imagined = nobody gives it. Not there when nothing is drawn.",
 "far": "In place: the point of the source and the place in the 3D are more than 25 metres apart. A point in a table can be a label or an entrance, not the centre.",
-"size": "In model, metres. w = along the front, d = front to back, h = height of the walls or columns as the model needs it (not the top of the roof), r = radius (for the sheds: the line of their open fronts, for the round harbour: the back of the colonnade), ri = radius of the inner ring, len = length of one shed, nw = width of the middle aisle, ap = radius of the apse, court = depth of the court in front, w0 d0 aw ad = inner sizes. For the whole drawn size use built.",
-"built": "In model, measured in the finished 3D, metres. from = year, ground = height of the ground above the sea, across = along the front, deep = front to back, tall = from the ground to the highest point. This is what is drawn, with stairs, courts and scaffolds, and much of it is imagined; it is not a fact.",
+"size": "In model, metres. w = along the front, d = front to back, h = height of the walls or columns as the model needs it (not the top of the roof), r = radius (for the sheds: the line of their open fronts, for the round harbour: the back of the colonnade), ri = radius of the inner ring, len = length of one shed, nw = width of the middle aisle, ap = radius of the apse, court = depth of the court in front, w0 d0 aw ad = inner sizes. For the whole drawn size use built. No size = the drawing has one fixed form: use built and parts.",
+"built": "In model, measured in the finished 3D, metres. from = year, ground = height of the ground above the sea, across = along the front, deep = front to back, tall = from the ground to the highest point. Trees are not counted in tall. This is what is drawn, with stairs, courts and scaffolds, and much of it is imagined; it is not a fact. It can be larger than the size a source gives, because the source measures the building alone.",
+"parts": "In model, the parts of a large building when it is complete, as drawn. across, deep, bottom and top in metres (bottom and top from the ground of the building, so below 0 is a foundation or a slope). right and forward = where the middle of the part lies, from the middle of the building, for someone who stands in front and looks at it: right hand, and towards the front. lat, lon = the same point on the earth. of = the landmark that this part is. The place and size of a part are facts only where a fact or imagined says so.",
+"part_of": "In model: this landmark is a part of the drawing of another one. Its own piece is in parts; built is that of the whole.",
+"with": "with = landmarks drawn together with this one, in one drawing.",
+"neighbours": "Landmarks with a drawing of their own within 200 metres, nearest first: distance between the middles, bearing from this one, and the years in which both are there. Streets, houses and walls are not in the list.",
 "ground": "Heights of the ground are those of the height map of today. No source gives the ancient ground, except where a fact says so.",
 "words": "In years, early and late in a century mean its first and last third (33 years), and middle the third between them. The value keeps the words of the source.",
-"see": "A landmark can need another one: P11 to P14 are one harbour, P24 and P25 stand on P06, R53 to R55 stand on the island of P12, I13 and M01 stand on P06.",
-"model": "How the 3D shows it now. lat, lon, front = compass bearing the front faces in degrees, size and built = metres, periods = state in each span of years (from is included, to is not). These follow the facts where there are facts. All the rest is imagined, and imagined says what.",
+"see": "A landmark can need another one: P11 to P14 are one harbour, P24 and P25 stand on P06, R53 to R55 stand on the island of P12, I13 and M01 stand on P06. with and neighbours give the rest.",
+"model": "How the 3D shows it now. lat, lon = the middle of the drawing (built), front = compass bearing the front faces in degrees, size and built = metres, periods = state in each span of years (from is included, to is not). These follow the facts where there are facts. All the rest is imagined, and imagined says what.",
 "drawn_as": "Drawn as part of the streets, houses, walls or water in site/cities/<scene>.json, not as one building.",
-"states": "build = being built, whole, changed, ruin. Before the first and after the last period it is not there."
+"states": "build = being built, whole, changed, ruin. Before the first and after the last period it is not there. changed = still in use, but not as first built. note = what is different in that period. A ruin is drawn as low walls, stumps and rubble at the old size.",
+"turns": "Years are drawn as whole years. The fall of the city is 146 BC: what was destroyed then is whole or burning in the year -146 and gone or a ruin from -145. The temple P24 burns in -146 itself, and the workshops stop in that year. There was no year 0: 0 in model stands for the turn from 1 BC to AD 1, and it is a drawn date, not a fact. A model can begin or end later than its facts because of the scene it stands in: carthage is -814 to -30, carthage2 -29 to 900, carthage3 901 to 2026.",
+"front": "The side called the front: of a temple, church or house the side of the main door; of a theatre or odeon the outer side of the stage wall, so the seats are at the back; of the Antonine Baths the sea side; of the amphitheatre and the circus one of the long sides.",
+"kind": "What sort of thing it is. names, morenames, wdnames = names (en, ar, fr; others from the pages; all languages of Wikidata). wikidata, and q in place = its number there. proof = the sentence that shows it existed. done = every field was looked for. remains = what is left today: yes, part, no or ? (not known).",
+"imagined": "What in the 3D no source gives, in words. Read it before you build: it says which numbers in model are not facts.",
+"scene": "carthage, carthage2 or carthage3 = site/cities/<scene>.json. shape = the name of the drawing in site/lm/ or site/models.js; you do not need either to build from this document."
 },
 "landmarks": [
 {
@@ -129,7 +138,9 @@
 "color",
 "place"
 ],
-"front_known": false
+"front_from": null,
+"with": [],
+"neighbours": []
 },
 {
 "id": "P02",
@@ -276,7 +287,9 @@
 "today",
 "place"
 ],
-"front_known": false
+"front_from": null,
+"with": [],
+"neighbours": []
 },
 {
 "id": "P03",
@@ -430,7 +443,9 @@
 "today",
 "place"
 ],
-"front_known": false
+"front_from": null,
+"with": [],
+"neighbours": []
 },
 {
 "id": "P04",
@@ -517,7 +532,9 @@
 "color",
 "place"
 ],
-"front_known": false
+"front_from": null,
+"with": [],
+"neighbours": []
 },
 {
 "id": "P05",
@@ -594,7 +611,7 @@
 "scene": "carthage",
 "shape": "court",
 "name": "Byrsa citadel",
-"main": false,
+"part_of": "P06",
 "lat": 36.853534,
 "lon": 10.323268,
 "front": 173.1,
@@ -637,7 +654,19 @@
 "color",
 "place"
 ],
-"front_known": false
+"front_from": "imagined",
+"with": [
+"P06"
+],
+"neighbours": [
+{
+"id": "P24",
+"metres": 113,
+"bearing": 90,
+"from": -400,
+"to": -145
+}
+]
 },
 {
 "id": "P06",
@@ -776,7 +805,6 @@
 "scene": "carthage",
 "shape": "court",
 "name": "Byrsa citadel",
-"main": true,
 "lat": 36.853534,
 "lon": 10.323268,
 "front": 173.1,
@@ -816,7 +844,19 @@
 "material",
 "color"
 ],
-"front_known": false
+"front_from": "imagined",
+"with": [
+"P05"
+],
+"neighbours": [
+{
+"id": "P24",
+"metres": 113,
+"bearing": 90,
+"from": -400,
+"to": -145
+}
+]
 },
 {
 "id": "P07",
@@ -878,7 +918,9 @@
 "today",
 "place"
 ],
-"front_known": false
+"front_from": null,
+"with": [],
+"neighbours": []
 },
 {
 "id": "P08",
@@ -955,7 +997,9 @@
 "today",
 "place"
 ],
-"front_known": false
+"front_from": null,
+"with": [],
+"neighbours": []
 },
 {
 "id": "P09",
@@ -1010,7 +1054,9 @@
 "today",
 "place"
 ],
-"front_known": false
+"front_from": null,
+"with": [],
+"neighbours": []
 },
 {
 "id": "P10",
@@ -1065,7 +1111,9 @@
 "today",
 "place"
 ],
-"front_known": false
+"front_from": null,
+"with": [],
+"neighbours": []
 },
 {
 "id": "P11",
@@ -1303,7 +1351,6 @@
 "scene": "carthage",
 "shape": "shedring",
 "name": "War harbour",
-"main": true,
 "lat": 36.844992,
 "lon": 10.32549,
 "front": 180.0,
@@ -1332,7 +1379,6 @@
 {
 "scene": "carthage",
 "shape": "shedring",
-"main": true,
 "lat": 36.844992,
 "lon": 10.32549,
 "front": 180.0,
@@ -1362,7 +1408,6 @@
 "scene": "carthage2",
 "shape": "carthage2_harbor",
 "name": "The old war harbour",
-"main": true,
 "lat": 36.844992,
 "lon": 10.32549,
 "front": 180.0,
@@ -1376,7 +1421,7 @@
 "ground": 2.2,
 "across": 336.5,
 "deep": 329.5,
-"tall": 32.5
+"tall": 3.2
 }
 ],
 "periods": [
@@ -1398,7 +1443,16 @@
 "material",
 "color"
 ],
-"front_known": true
+"front_from": "source",
+"with": [
+"B26",
+"P12",
+"P14",
+"R53",
+"R54",
+"R55"
+],
+"neighbours": []
 },
 {
 "id": "P12",
@@ -1517,11 +1571,9 @@
 "scene": "carthage",
 "shape": "carthage_tower",
 "name": "Admiral's Island",
-"main": true,
 "lat": 36.844992,
 "lon": 10.32549,
 "front": 180.0,
-"size": {},
 "built": [
 {
 "from": -200,
@@ -1543,7 +1595,7 @@
 "scene": "carthage2",
 "shape": "carthage2_harbor",
 "name": "The old war harbour",
-"main": false,
+"part_of": "P11",
 "lat": 36.844992,
 "lon": 10.32549,
 "front": 180.0,
@@ -1557,7 +1609,7 @@
 "ground": 2.2,
 "across": 336.5,
 "deep": 329.5,
-"tall": 32.5
+"tall": 3.2
 }
 ],
 "periods": [
@@ -1572,7 +1624,6 @@
 "scene": "carthage3",
 "shape": "carthage2_ruinfield",
 "name": "Island of the war harbour",
-"main": true,
 "lat": 36.845064,
 "lon": 10.325434,
 "front": 180.0,
@@ -1586,14 +1637,14 @@
 "ground": 4.3,
 "across": 41.7,
 "deep": 33.1,
-"tall": 14.4
+"tall": 1.6
 }
 ],
 "periods": [
 {
 "from": 901,
 "to": 2027,
-"state": "whole"
+"state": "ruin"
 }
 ]
 }
@@ -1611,7 +1662,24 @@
 "material",
 "color"
 ],
-"front_known": false
+"front_from": "imagined",
+"with": [
+"B26",
+"P11",
+"P13",
+"R53",
+"R54",
+"R55"
+],
+"neighbours": [
+{
+"id": "M25",
+"metres": 33,
+"bearing": 147,
+"from": 1985,
+"to": 2027
+}
+]
 },
 {
 "id": "P13",
@@ -1661,11 +1729,10 @@
 "scene": "carthage",
 "shape": "carthage_tower",
 "name": "Admiral's Island",
-"main": false,
+"part_of": "P12",
 "lat": 36.844992,
 "lon": 10.32549,
 "front": 180.0,
-"size": {},
 "built": [
 {
 "from": -200,
@@ -1702,7 +1769,19 @@
 "color",
 "place"
 ],
-"front_known": false
+"front_from": "imagined",
+"with": [
+"P12"
+],
+"neighbours": [
+{
+"id": "P11",
+"metres": 0,
+"bearing": 0,
+"from": -200,
+"to": -145
+}
+]
 },
 {
 "id": "P14",
@@ -1876,7 +1955,7 @@
 "scene": "carthage",
 "shape": "shedring",
 "name": "War harbour",
-"main": false,
+"part_of": "P11",
 "lat": 36.844992,
 "lon": 10.32549,
 "front": 180.0,
@@ -1905,7 +1984,7 @@
 {
 "scene": "carthage",
 "shape": "shedring",
-"main": false,
+"part_of": "P11",
 "lat": 36.844992,
 "lon": 10.32549,
 "front": 180.0,
@@ -1947,7 +2026,19 @@
 "today",
 "place"
 ],
-"front_known": false
+"front_from": "imagined",
+"with": [
+"P11"
+],
+"neighbours": [
+{
+"id": "P12",
+"metres": 0,
+"bearing": 0,
+"from": -200,
+"to": -145
+}
+]
 },
 {
 "id": "P15",
@@ -2076,7 +2167,6 @@
 "scene": "carthage",
 "shape": "warehouse",
 "name": "Merchant harbour",
-"main": true,
 "lat": 36.841821,
 "lon": 10.323863,
 "front": 103.2,
@@ -2104,7 +2194,6 @@
 {
 "scene": "carthage",
 "shape": "warehouse",
-"main": true,
 "lat": 36.84164,
 "lon": 10.326759,
 "front": 270.0,
@@ -2132,7 +2221,6 @@
 {
 "scene": "carthage",
 "shape": "warehouse",
-"main": true,
 "lat": 36.840649,
 "lon": 10.326759,
 "front": 270.0,
@@ -2160,7 +2248,6 @@
 {
 "scene": "carthage",
 "shape": "warehouse",
-"main": true,
 "lat": 36.840649,
 "lon": 10.323481,
 "front": 103.2,
@@ -2189,7 +2276,7 @@
 "scene": "carthage2",
 "shape": "warehouse",
 "name": "Merchant harbour",
-"main": false,
+"part_of": "R56",
 "lat": 36.841821,
 "lon": 10.323863,
 "front": 103.1,
@@ -2217,7 +2304,7 @@
 {
 "scene": "carthage2",
 "shape": "warehouse",
-"main": false,
+"part_of": "R56",
 "lat": 36.84164,
 "lon": 10.326759,
 "front": 270.0,
@@ -2245,7 +2332,7 @@
 {
 "scene": "carthage2",
 "shape": "warehouse",
-"main": false,
+"part_of": "R56",
 "lat": 36.840649,
 "lon": 10.326759,
 "front": 270.0,
@@ -2273,7 +2360,7 @@
 {
 "scene": "carthage2",
 "shape": "warehouse",
-"main": false,
+"part_of": "R56",
 "lat": 36.840649,
 "lon": 10.323481,
 "front": 103.2,
@@ -2312,7 +2399,47 @@
 "material",
 "color"
 ],
-"front_known": false
+"front_from": "imagined",
+"with": [
+"R56"
+],
+"neighbours": [
+{
+"id": "R61",
+"metres": 64,
+"bearing": 293,
+"from": 100,
+"to": 439
+},
+{
+"id": "P30",
+"metres": 110,
+"bearing": 302,
+"from": -250,
+"to": 100
+},
+{
+"id": "R49",
+"metres": 133,
+"bearing": 299,
+"from": 100,
+"to": 400
+},
+{
+"id": "P62",
+"metres": 137,
+"bearing": 151,
+"from": -147,
+"to": -145
+},
+{
+"id": "P29",
+"metres": 174,
+"bearing": 243,
+"from": -200,
+"to": -145
+}
+]
 },
 {
 "id": "P16",
@@ -2405,7 +2532,9 @@
 "count",
 "color"
 ],
-"front_known": false
+"front_from": null,
+"with": [],
+"neighbours": []
 },
 {
 "id": "P17",
@@ -2469,7 +2598,9 @@
 "today",
 "place"
 ],
-"front_known": false
+"front_from": null,
+"with": [],
+"neighbours": []
 },
 {
 "id": "P18",
@@ -2550,7 +2681,9 @@
 "today",
 "place"
 ],
-"front_known": false
+"front_from": null,
+"with": [],
+"neighbours": []
 },
 {
 "id": "P19",
@@ -2625,7 +2758,9 @@
 "today",
 "place"
 ],
-"front_known": true
+"front_from": null,
+"with": [],
+"neighbours": []
 },
 {
 "id": "P20",
@@ -2687,7 +2822,9 @@
 "today",
 "place"
 ],
-"front_known": false
+"front_from": null,
+"with": [],
+"neighbours": []
 },
 {
 "id": "P21",
@@ -2737,7 +2874,9 @@
 "today",
 "place"
 ],
-"front_known": false
+"front_from": null,
+"with": [],
+"neighbours": []
 },
 {
 "id": "P22",
@@ -2802,7 +2941,6 @@
 "scene": "carthage",
 "shape": "stoa",
 "name": "The great square",
-"main": true,
 "lat": 36.848002,
 "lon": 10.325524,
 "front": 180.0,
@@ -2847,7 +2985,31 @@
 "color",
 "place"
 ],
-"front_known": false
+"front_from": "imagined",
+"with": [],
+"neighbours": [
+{
+"id": "P39",
+"metres": 27,
+"bearing": 257,
+"from": -400,
+"to": -145
+},
+{
+"id": "P26",
+"metres": 99,
+"bearing": 238,
+"from": -400,
+"to": -145
+},
+{
+"id": "P23",
+"metres": 101,
+"bearing": 121,
+"from": -400,
+"to": -145
+}
+]
 },
 {
 "id": "P23",
@@ -2889,7 +3051,6 @@
 "scene": "carthage",
 "shape": "court",
 "name": "Senate house",
-"main": true,
 "lat": 36.847533,
 "lon": 10.32649,
 "front": 270.0,
@@ -2935,7 +3096,38 @@
 "today",
 "place"
 ],
-"front_known": false
+"front_from": "imagined",
+"with": [],
+"neighbours": [
+{
+"id": "P39",
+"metres": 69,
+"bearing": 312,
+"from": -400,
+"to": -145
+},
+{
+"id": "P22",
+"metres": 101,
+"bearing": 301,
+"from": -400,
+"to": -145
+},
+{
+"id": "P43",
+"metres": 151,
+"bearing": 133,
+"from": -400,
+"to": -146
+},
+{
+"id": "P26",
+"metres": 170,
+"bearing": 270,
+"from": -400,
+"to": -145
+}
+]
 },
 {
 "id": "P24",
@@ -3042,7 +3234,56 @@
 "scene": "carthage",
 "shape": "carthage_eshmun",
 "name": "Temple of Eshmun",
-"main": true,
+"parts": [
+{
+"of": "P24",
+"name": "Platform",
+"right": 0,
+"forward": -12,
+"across": 49,
+"deep": 51,
+"bottom": -6,
+"top": 13.2,
+"lat": 36.853642,
+"lon": 10.324523
+},
+{
+"of": "P25",
+"name": "Stairway of sixty steps",
+"right": 0,
+"forward": 24,
+"across": 19.2,
+"deep": 24,
+"bottom": 0,
+"top": 14.2,
+"lat": 36.853319,
+"lon": 10.324563
+},
+{
+"of": "P24",
+"name": "Court with columns on the platform",
+"right": 0,
+"forward": -12,
+"across": 46,
+"deep": 48,
+"bottom": 13.2,
+"top": 20.5,
+"lat": 36.853642,
+"lon": 10.324523
+},
+{
+"of": "P24",
+"name": "Shrine and altar in the court",
+"right": 0,
+"forward": -17.5,
+"across": 9.4,
+"deep": 21.1,
+"bottom": 13.2,
+"top": 21.9,
+"lat": 36.853691,
+"lon": 10.324517
+}
+],
 "lat": 36.853534,
 "lon": 10.324536,
 "front": 174.3,
@@ -3095,7 +3336,19 @@
 "color",
 "place"
 ],
-"front_known": true
+"front_from": "imagined",
+"with": [
+"P25"
+],
+"neighbours": [
+{
+"id": "P06",
+"metres": 113,
+"bearing": 270,
+"from": -400,
+"to": -145
+}
+]
 },
 {
 "id": "P25",
@@ -3144,7 +3397,21 @@
 "scene": "carthage",
 "shape": "carthage_eshmun",
 "name": "Temple of Eshmun",
-"main": false,
+"part_of": "P24",
+"parts": [
+{
+"of": "P25",
+"name": "Stairway of sixty steps",
+"right": 0,
+"forward": 24,
+"across": 19.2,
+"deep": 24,
+"bottom": 0,
+"top": 14.2,
+"lat": 36.853319,
+"lon": 10.324563
+}
+],
 "lat": 36.853534,
 "lon": 10.324536,
 "front": 174.3,
@@ -3200,7 +3467,19 @@
 "color",
 "place"
 ],
-"front_known": false
+"front_from": "imagined",
+"with": [
+"P24"
+],
+"neighbours": [
+{
+"id": "P06",
+"metres": 113,
+"bearing": 270,
+"from": -400,
+"to": -145
+}
+]
 },
 {
 "id": "P26",
@@ -3263,7 +3542,6 @@
 "scene": "carthage",
 "shape": "temple",
 "name": "Temple of Apollo",
-"main": true,
 "lat": 36.847533,
 "lon": 10.324581,
 "front": 90.0,
@@ -3307,7 +3585,31 @@
 "today",
 "place"
 ],
-"front_known": false
+"front_from": "imagined",
+"with": [],
+"neighbours": [
+{
+"id": "P39",
+"metres": 42,
+"bearing": 35,
+"from": -400,
+"to": -145
+},
+{
+"id": "P22",
+"metres": 99,
+"bearing": 58,
+"from": -400,
+"to": -145
+},
+{
+"id": "P23",
+"metres": 170,
+"bearing": 90,
+"from": -400,
+"to": -145
+}
+]
 },
 {
 "id": "P27",
@@ -3348,7 +3650,6 @@
 "scene": "carthage",
 "shape": "temple",
 "name": "Temple of Tanit",
-"main": true,
 "lat": 36.853534,
 "lon": 10.326916,
 "front": 90.0,
@@ -3393,7 +3694,9 @@
 "today",
 "place"
 ],
-"front_known": false
+"front_from": "imagined",
+"with": [],
+"neighbours": []
 },
 {
 "id": "P28",
@@ -3462,7 +3765,9 @@
 "today",
 "place"
 ],
-"front_known": false
+"front_from": null,
+"with": [],
+"neighbours": []
 },
 {
 "id": "P29",
@@ -3495,7 +3800,6 @@
 "scene": "carthage",
 "shape": "temple",
 "name": "Salammbo chapel",
-"main": true,
 "lat": 36.839928,
 "lon": 10.321752,
 "front": 90.0,
@@ -3541,7 +3845,24 @@
 "today",
 "place"
 ],
-"front_known": false
+"front_from": "imagined",
+"with": [],
+"neighbours": [
+{
+"id": "P30",
+"metres": 151,
+"bearing": 24,
+"from": -200,
+"to": -145
+},
+{
+"id": "P15",
+"metres": 174,
+"bearing": 63,
+"from": -200,
+"to": -145
+}
+]
 },
 {
 "id": "P30",
@@ -3681,6 +4002,7 @@
 }
 ],
 "wikidata": "Q3108571",
+"choice": "End: 146 BC. After it the field is only there as a ruin, until the stores and kilns of about AD 100 (R61). Stones: sandstone before the 5th century BC, then more and more limestone; the source gives no year for the change, so it is imagined.",
 "wdnames": {
 "ar": "توفاة قرطاج",
 "ast": "Tofet de Cartago",
@@ -3698,7 +4020,41 @@
 "scene": "carthage",
 "shape": "carthage_tophet",
 "name": "The Tophet",
-"main": true,
+"parts": [
+{
+"name": "Wall round the field",
+"right": 0,
+"forward": 0,
+"across": 48.8,
+"deep": 36.8,
+"bottom": -1,
+"top": 1.6,
+"lat": 36.841172,
+"lon": 10.322426
+},
+{
+"name": "Standing stones",
+"right": 0,
+"forward": 0,
+"across": 42.3,
+"deep": 30.6,
+"bottom": -0.2,
+"top": 1.5,
+"lat": 36.841172,
+"lon": 10.322426
+},
+{
+"name": "Altar",
+"right": 0,
+"forward": -14.4,
+"across": 3,
+"deep": 1.6,
+"bottom": 0,
+"top": 1.3,
+"lat": 36.841172,
+"lon": 10.322264
+}
+],
 "lat": 36.841172,
 "lon": 10.322426,
 "front": 90.0,
@@ -3727,7 +4083,41 @@
 "scene": "carthage",
 "shape": "carthage_tophet",
 "name": "The Tophet",
-"main": true,
+"parts": [
+{
+"name": "Wall round the field",
+"right": 0,
+"forward": 0,
+"across": 86.8,
+"deep": 70.8,
+"bottom": -1,
+"top": 1.6,
+"lat": 36.841172,
+"lon": 10.322426
+},
+{
+"name": "Standing stones",
+"right": -0.1,
+"forward": 0,
+"across": 80.1,
+"deep": 63.9,
+"bottom": -0.2,
+"top": 1.6,
+"lat": 36.841171,
+"lon": 10.322426
+},
+{
+"name": "Altar",
+"right": 0,
+"forward": -28,
+"across": 3,
+"deep": 1.6,
+"bottom": 0,
+"top": 1.3,
+"lat": 36.841172,
+"lon": 10.322111
+}
+],
 "lat": 36.841172,
 "lon": 10.322426,
 "front": 90.0,
@@ -3738,6 +4128,27 @@
 "built": [
 {
 "from": -600,
+"ground": 7,
+"across": 86.8,
+"deep": 70.8,
+"tall": 1.6
+},
+{
+"from": -400,
+"ground": 7,
+"across": 86.8,
+"deep": 70.8,
+"tall": 1.6
+},
+{
+"from": -300,
+"ground": 7,
+"across": 86.8,
+"deep": 70.8,
+"tall": 1.6
+},
+{
+"from": -250,
 "ground": 7,
 "across": 86.8,
 "deep": 70.8,
@@ -3756,7 +4167,6 @@
 "scene": "carthage",
 "shape": "carthage_tophet",
 "name": "The Tophet",
-"main": true,
 "lat": 36.841172,
 "lon": 10.322426,
 "front": 90.0,
@@ -3777,7 +4187,7 @@
 {
 "from": -145,
 "to": -28,
-"state": "whole"
+"state": "ruin"
 }
 ]
 },
@@ -3785,7 +4195,41 @@
 "scene": "carthage2",
 "shape": "carthage_tophet",
 "name": "The old Tophet",
-"main": true,
+"parts": [
+{
+"name": "Wall round the field",
+"right": 0,
+"forward": 0,
+"across": 86.8,
+"deep": 70.8,
+"bottom": -1,
+"top": 1.6,
+"lat": 36.841172,
+"lon": 10.322426
+},
+{
+"name": "Standing stones",
+"right": -0.1,
+"forward": 0,
+"across": 80.1,
+"deep": 63.9,
+"bottom": -0.2,
+"top": 1.6,
+"lat": 36.841171,
+"lon": 10.322426
+},
+{
+"name": "Altar",
+"right": 0,
+"forward": -28,
+"across": 3,
+"deep": 1.6,
+"bottom": 0,
+"top": 1.3,
+"lat": 36.841172,
+"lon": 10.322111
+}
+],
 "lat": 36.841172,
 "lon": 10.322426,
 "front": 90.0,
@@ -3800,13 +4244,27 @@
 "across": 86.8,
 "deep": 70.8,
 "tall": 1.6
+},
+{
+"from": 0,
+"ground": 7,
+"across": 86.8,
+"deep": 70.8,
+"tall": 1.6
+},
+{
+"from": 5,
+"ground": 7,
+"across": 86.8,
+"deep": 70.8,
+"tall": 1.6
 }
 ],
 "periods": [
 {
 "from": -29,
 "to": 100,
-"state": "whole"
+"state": "ruin"
 }
 ]
 }
@@ -3821,7 +4279,31 @@
 "size",
 "color"
 ],
-"front_known": false
+"front_from": "imagined",
+"with": [],
+"neighbours": [
+{
+"id": "P15",
+"metres": 110,
+"bearing": 122,
+"from": -250,
+"to": -145
+},
+{
+"id": "R56",
+"metres": 110,
+"bearing": 122,
+"from": 60,
+"to": 100
+},
+{
+"id": "P29",
+"metres": 151,
+"bearing": 204,
+"from": -200,
+"to": -145
+}
+]
 },
 {
 "id": "P31",
@@ -3905,7 +4387,9 @@
 "today",
 "place"
 ],
-"front_known": false
+"front_from": null,
+"with": [],
+"neighbours": []
 },
 {
 "id": "P32",
@@ -4032,7 +4516,6 @@
 "scene": "carthage2",
 "shape": "carthage2_ruinfield",
 "name": "Burned city",
-"main": true,
 "lat": 36.848579,
 "lon": 10.326018,
 "front": 180.0,
@@ -4046,21 +4529,20 @@
 "ground": 6.9,
 "across": 237.2,
 "deep": 199.1,
-"tall": 24.4
+"tall": 5.9
 }
 ],
 "periods": [
 {
 "from": -29,
 "to": 60,
-"state": "whole"
+"state": "ruin"
 }
 ]
 },
 {
 "scene": "carthage2",
 "shape": "carthage2_ruinfield",
-"main": true,
 "lat": 36.846776,
 "lon": 10.321977,
 "front": 180.0,
@@ -4074,21 +4556,20 @@
 "ground": 7.5,
 "across": 218.3,
 "deep": 257.5,
-"tall": 24.8
+"tall": 3.7
 }
 ],
 "periods": [
 {
 "from": -29,
 "to": 60,
-"state": "whole"
+"state": "ruin"
 }
 ]
 },
 {
 "scene": "carthage2",
 "shape": "carthage2_ruinfield",
-"main": true,
 "lat": 36.848128,
 "lon": 10.328488,
 "front": 180.0,
@@ -4102,21 +4583,20 @@
 "ground": 3.2,
 "across": 136.4,
 "deep": 157,
-"tall": 20.8
+"tall": 3.7
 }
 ],
 "periods": [
 {
 "from": -29,
 "to": 60,
-"state": "whole"
+"state": "ruin"
 }
 ]
 },
 {
 "scene": "carthage2",
 "shape": "carthage2_ruinfield",
-"main": true,
 "lat": 36.850291,
 "lon": 10.322201,
 "front": 180.0,
@@ -4130,21 +4610,20 @@
 "ground": 14.8,
 "across": 199.9,
 "deep": 176.6,
-"tall": 22
+"tall": 12.8
 }
 ],
 "periods": [
 {
 "from": -29,
 "to": 60,
-"state": "whole"
+"state": "ruin"
 }
 ]
 },
 {
 "scene": "carthage2",
 "shape": "carthage2_ruinfield",
-"main": true,
 "lat": 36.856057,
 "lon": 10.329386,
 "front": 180.0,
@@ -4158,14 +4637,14 @@
 "ground": 28.1,
 "across": 188.3,
 "deep": 115.9,
-"tall": 17.2
+"tall": 7.1
 }
 ],
 "periods": [
 {
 "from": -29,
 "to": 60,
-"state": "whole"
+"state": "ruin"
 }
 ]
 }
@@ -4188,7 +4667,11 @@
 "material",
 "color"
 ],
-"front_known": false
+"front_from": "imagined",
+"with": [
+"P33"
+],
+"neighbours": []
 },
 {
 "id": "P33",
@@ -4346,7 +4829,7 @@
 }
 ],
 "wikidata": "Q16175298",
-"choice": "Storeys: two to four, not the six of Appian, because the excavations did not confirm six. Place: the source gives one point for a whole quarter, and the houses around it are drawn as part of the streets.",
+"choice": "Storeys: two to four, not the six of Appian, because the excavations did not confirm six. Place: the source gives one point for a whole quarter, and the houses around it are drawn as part of the streets. Start: early 2nd century BC. The stepped streets on the slope are drawn from 400 BC, as part of the older city; that year is imagined.",
 "wdnames": {
 "ca": "Barri púnic",
 "en": "District of Hannibal",
@@ -4356,7 +4839,7 @@
 {
 "scene": "carthage",
 "shape": "carthage_steps",
-"main": false,
+"part_of": "P39",
 "lat": 36.847948,
 "lon": 10.325232,
 "front": 180.0,
@@ -4369,7 +4852,7 @@
 "ground": 6.2,
 "across": 97.5,
 "deep": 493.4,
-"tall": 52.8
+"tall": 46.7
 }
 ],
 "periods": [
@@ -4383,7 +4866,7 @@
 {
 "scene": "carthage",
 "shape": "carthage_steps",
-"main": false,
+"part_of": "P39",
 "lat": 36.847948,
 "lon": 10.325906,
 "front": 180.0,
@@ -4396,7 +4879,7 @@
 "ground": 6,
 "across": 54.6,
 "deep": 288.4,
-"tall": 47.3
+"tall": 41.3
 }
 ],
 "periods": [
@@ -4410,7 +4893,7 @@
 {
 "scene": "carthage",
 "shape": "carthage_steps",
-"main": false,
+"part_of": "P39",
 "lat": 36.84784,
 "lon": 10.324851,
 "front": 180.0,
@@ -4423,7 +4906,7 @@
 "ground": 7,
 "across": 127.1,
 "deep": 352.8,
-"tall": 50.3
+"tall": 43.3
 }
 ],
 "periods": [
@@ -4438,7 +4921,7 @@
 "scene": "carthage2",
 "shape": "carthage2_ruinfield",
 "name": "Burned city",
-"main": false,
+"part_of": "P32",
 "lat": 36.848579,
 "lon": 10.326018,
 "front": 180.0,
@@ -4452,21 +4935,21 @@
 "ground": 6.9,
 "across": 237.2,
 "deep": 199.1,
-"tall": 24.4
+"tall": 5.9
 }
 ],
 "periods": [
 {
 "from": -29,
 "to": 60,
-"state": "whole"
+"state": "ruin"
 }
 ]
 },
 {
 "scene": "carthage2",
 "shape": "carthage2_ruinfield",
-"main": false,
+"part_of": "P32",
 "lat": 36.846776,
 "lon": 10.321977,
 "front": 180.0,
@@ -4480,21 +4963,21 @@
 "ground": 7.5,
 "across": 218.3,
 "deep": 257.5,
-"tall": 24.8
+"tall": 3.7
 }
 ],
 "periods": [
 {
 "from": -29,
 "to": 60,
-"state": "whole"
+"state": "ruin"
 }
 ]
 },
 {
 "scene": "carthage2",
 "shape": "carthage2_ruinfield",
-"main": false,
+"part_of": "P32",
 "lat": 36.848128,
 "lon": 10.328488,
 "front": 180.0,
@@ -4508,21 +4991,21 @@
 "ground": 3.2,
 "across": 136.4,
 "deep": 157,
-"tall": 20.8
+"tall": 3.7
 }
 ],
 "periods": [
 {
 "from": -29,
 "to": 60,
-"state": "whole"
+"state": "ruin"
 }
 ]
 },
 {
 "scene": "carthage2",
 "shape": "carthage2_ruinfield",
-"main": false,
+"part_of": "P32",
 "lat": 36.850291,
 "lon": 10.322201,
 "front": 180.0,
@@ -4536,21 +5019,21 @@
 "ground": 14.8,
 "across": 199.9,
 "deep": 176.6,
-"tall": 22
+"tall": 12.8
 }
 ],
 "periods": [
 {
 "from": -29,
 "to": 60,
-"state": "whole"
+"state": "ruin"
 }
 ]
 },
 {
 "scene": "carthage2",
 "shape": "carthage2_ruinfield",
-"main": false,
+"part_of": "P32",
 "lat": 36.856057,
 "lon": 10.329386,
 "front": 180.0,
@@ -4564,14 +5047,14 @@
 "ground": 28.1,
 "across": 188.3,
 "deep": 115.9,
-"tall": 17.2
+"tall": 7.1
 }
 ],
 "periods": [
 {
 "from": -29,
 "to": 60,
-"state": "whole"
+"state": "ruin"
 }
 ]
 }
@@ -4589,7 +5072,34 @@
 "length",
 "count"
 ],
-"front_known": false
+"front_from": "imagined",
+"with": [
+"P32",
+"P39"
+],
+"neighbours": [
+{
+"id": "P22",
+"metres": 27,
+"bearing": 77,
+"from": -400,
+"to": -145
+},
+{
+"id": "P26",
+"metres": 42,
+"bearing": 215,
+"from": -400,
+"to": -145
+},
+{
+"id": "P23",
+"metres": 69,
+"bearing": 132,
+"from": -400,
+"to": -145
+}
+]
 },
 {
 "id": "P34",
@@ -4653,7 +5163,9 @@
 "color",
 "today"
 ],
-"front_known": false
+"front_from": null,
+"with": [],
+"neighbours": []
 },
 {
 "id": "P35",
@@ -4731,7 +5243,9 @@
 "color",
 "today"
 ],
-"front_known": false
+"front_from": null,
+"with": [],
+"neighbours": []
 },
 {
 "id": "P36",
@@ -4805,7 +5319,9 @@
 "today",
 "place"
 ],
-"front_known": false
+"front_from": null,
+"with": [],
+"neighbours": []
 },
 {
 "id": "P37",
@@ -4860,7 +5376,9 @@
 "today",
 "place"
 ],
-"front_known": false
+"front_from": null,
+"with": [],
+"neighbours": []
 },
 {
 "id": "P38",
@@ -4927,7 +5445,9 @@
 "today",
 "place"
 ],
-"front_known": false
+"front_from": null,
+"with": [],
+"neighbours": []
 },
 {
 "id": "P39",
@@ -4966,7 +5486,6 @@
 {
 "scene": "carthage",
 "shape": "carthage_steps",
-"main": true,
 "lat": 36.847948,
 "lon": 10.325232,
 "front": 180.0,
@@ -4979,7 +5498,7 @@
 "ground": 6.2,
 "across": 97.5,
 "deep": 493.4,
-"tall": 52.8
+"tall": 46.7
 }
 ],
 "periods": [
@@ -4993,7 +5512,6 @@
 {
 "scene": "carthage",
 "shape": "carthage_steps",
-"main": true,
 "lat": 36.847948,
 "lon": 10.325906,
 "front": 180.0,
@@ -5006,7 +5524,7 @@
 "ground": 6,
 "across": 54.6,
 "deep": 288.4,
-"tall": 47.3
+"tall": 41.3
 }
 ],
 "periods": [
@@ -5020,7 +5538,6 @@
 {
 "scene": "carthage",
 "shape": "carthage_steps",
-"main": true,
 "lat": 36.84784,
 "lon": 10.324851,
 "front": 180.0,
@@ -5033,7 +5550,7 @@
 "ground": 7,
 "across": 127.1,
 "deep": 352.8,
-"tall": 50.3
+"tall": 43.3
 }
 ],
 "periods": [
@@ -5069,7 +5586,33 @@
 "today",
 "place"
 ],
-"front_known": false
+"front_from": "imagined",
+"with": [
+"P33"
+],
+"neighbours": [
+{
+"id": "P22",
+"metres": 27,
+"bearing": 77,
+"from": -400,
+"to": -145
+},
+{
+"id": "P26",
+"metres": 42,
+"bearing": 215,
+"from": -400,
+"to": -145
+},
+{
+"id": "P23",
+"metres": 69,
+"bearing": 132,
+"from": -400,
+"to": -145
+}
+]
 },
 {
 "id": "P40",
@@ -5131,7 +5674,9 @@
 "today",
 "place"
 ],
-"front_known": false
+"front_from": null,
+"with": [],
+"neighbours": []
 },
 {
 "id": "P41",
@@ -5205,7 +5750,9 @@
 "today",
 "place"
 ],
-"front_known": false
+"front_from": null,
+"with": [],
+"neighbours": []
 },
 {
 "id": "P42",
@@ -5252,7 +5799,6 @@
 "scene": "carthage",
 "shape": "carthage_work",
 "name": "Iron workshops",
-"main": true,
 "lat": 36.851462,
 "lon": 10.324671,
 "front": 170.8,
@@ -5280,7 +5826,6 @@
 {
 "scene": "carthage",
 "shape": "carthage_work",
-"main": true,
 "lat": 36.851102,
 "lon": 10.325457,
 "front": 170.8,
@@ -5309,7 +5854,6 @@
 "scene": "carthage",
 "shape": "carthage_work",
 "name": "Iron workshops",
-"main": true,
 "lat": 36.843983,
 "lon": 10.323234,
 "front": 99.8,
@@ -5353,7 +5897,9 @@
 "today",
 "place"
 ],
-"front_known": false
+"front_from": "imagined",
+"with": [],
+"neighbours": []
 },
 {
 "id": "P43",
@@ -5386,7 +5932,6 @@
 "scene": "carthage",
 "shape": "carthage_work",
 "name": "Potters' kilns",
-"main": true,
 "lat": 36.846596,
 "lon": 10.327725,
 "front": 294.6,
@@ -5431,7 +5976,17 @@
 "today",
 "place"
 ],
-"front_known": false
+"front_from": "imagined",
+"with": [],
+"neighbours": [
+{
+"id": "P23",
+"metres": 151,
+"bearing": 313,
+"from": -400,
+"to": -146
+}
+]
 },
 {
 "id": "P44",
@@ -5465,7 +6020,6 @@
 "scene": "carthage",
 "shape": "carthage_work",
 "name": "Fuller's shop",
-"main": true,
 "lat": 36.847047,
 "lon": 10.319844,
 "front": 111.2,
@@ -5510,7 +6064,9 @@
 "today",
 "place"
 ],
-"front_known": false
+"front_from": "imagined",
+"with": [],
+"neighbours": []
 },
 {
 "id": "P45",
@@ -5557,7 +6113,6 @@
 "scene": "carthage",
 "shape": "carthage_work",
 "name": "Purple dye works",
-"main": true,
 "lat": 36.85002,
 "lon": 10.330733,
 "front": 61.4,
@@ -5601,7 +6156,9 @@
 "today",
 "place"
 ],
-"front_known": false
+"front_from": "imagined",
+"with": [],
+"neighbours": []
 },
 {
 "id": "P46",
@@ -5650,11 +6207,9 @@
 "scene": "carthage",
 "shape": "carthage_spring",
 "name": "The spring",
-"main": true,
 "lat": 36.853985,
 "lon": 10.334101,
 "front": 151.4,
-"size": {},
 "built": [
 {
 "from": -400,
@@ -5691,7 +6246,9 @@
 "today",
 "place"
 ],
-"front_known": false
+"front_from": "imagined",
+"with": [],
+"neighbours": []
 },
 {
 "id": "P47",
@@ -5747,7 +6304,9 @@
 "color",
 "place"
 ],
-"front_known": false
+"front_from": null,
+"with": [],
+"neighbours": []
 },
 {
 "id": "P48",
@@ -5814,7 +6373,6 @@
 "scene": "carthage",
 "shape": "carthage_graves",
 "name": "Byrsa cemetery",
-"main": true,
 "lat": 36.851687,
 "lon": 10.322987,
 "front": 162.8,
@@ -5828,7 +6386,7 @@
 "ground": 35,
 "across": 70.3,
 "deep": 40.1,
-"tall": 13.9
+"tall": 5.6
 }
 ],
 "periods": [
@@ -5856,7 +6414,11 @@
 "color",
 "place"
 ],
-"front_known": false
+"front_from": "imagined",
+"with": [
+"P49"
+],
+"neighbours": []
 },
 {
 "id": "P49",
@@ -5905,7 +6467,7 @@
 "scene": "carthage",
 "shape": "carthage_graves",
 "name": "Byrsa cemetery",
-"main": false,
+"part_of": "P48",
 "lat": 36.851687,
 "lon": 10.322987,
 "front": 162.8,
@@ -5919,7 +6481,7 @@
 "ground": 35,
 "across": 70.3,
 "deep": 40.1,
-"tall": 13.9
+"tall": 5.6
 }
 ],
 "periods": [
@@ -5949,7 +6511,11 @@
 "today",
 "place"
 ],
-"front_known": false
+"front_from": "imagined",
+"with": [
+"P48"
+],
+"neighbours": []
 },
 {
 "id": "P50",
@@ -6012,7 +6578,9 @@
 "today",
 "place"
 ],
-"front_known": false
+"front_from": null,
+"with": [],
+"neighbours": []
 },
 {
 "id": "P51",
@@ -6054,7 +6622,6 @@
 "scene": "carthage",
 "shape": "carthage_graves",
 "name": "Juno cemetery",
-"main": true,
 "lat": 36.855517,
 "lon": 10.326692,
 "front": 174.3,
@@ -6068,7 +6635,7 @@
 "ground": 51.9,
 "across": 96.4,
 "deep": 56.5,
-"tall": 14.8
+"tall": 1
 }
 ],
 "periods": [
@@ -6099,7 +6666,9 @@
 "today",
 "place"
 ],
-"front_known": false
+"front_from": "imagined",
+"with": [],
+"neighbours": []
 },
 {
 "id": "P52",
@@ -6147,7 +6716,6 @@
 "scene": "carthage",
 "shape": "carthage_graves",
 "name": "Dermech cemetery",
-"main": true,
 "lat": 36.853985,
 "lon": 10.332417,
 "front": 151.4,
@@ -6161,7 +6729,7 @@
 "ground": 9.4,
 "across": 106.4,
 "deep": 56.6,
-"tall": 14.8
+"tall": 3.4
 }
 ],
 "periods": [
@@ -6191,7 +6759,9 @@
 "color",
 "place"
 ],
-"front_known": false
+"front_from": "imagined",
+"with": [],
+"neighbours": []
 },
 {
 "id": "P53",
@@ -6238,7 +6808,6 @@
 "scene": "carthage",
 "shape": "carthage_graves",
 "name": "Douimes cemetery",
-"main": true,
 "lat": 36.854796,
 "lon": 10.328825,
 "front": 168.5,
@@ -6252,7 +6821,7 @@
 "ground": 28.7,
 "across": 86,
 "deep": 56.5,
-"tall": 14.4
+"tall": 9.2
 }
 ],
 "periods": [
@@ -6282,7 +6851,9 @@
 "today",
 "place"
 ],
-"front_known": false
+"front_from": "imagined",
+"with": [],
+"neighbours": []
 },
 {
 "id": "P54",
@@ -6324,7 +6895,6 @@
 "scene": "carthage",
 "shape": "carthage_graves",
 "name": "Theatre hill cemetery",
-"main": true,
 "lat": 36.857589,
 "lon": 10.329476,
 "front": 162.8,
@@ -6338,7 +6908,7 @@
 "ground": 34.9,
 "across": 75.5,
 "deep": 56.2,
-"tall": 14.4
+"tall": 4.6
 }
 ],
 "periods": [
@@ -6369,7 +6939,17 @@
 "today",
 "place"
 ],
-"front_known": false
+"front_from": "imagined",
+"with": [],
+"neighbours": [
+{
+"id": "P55",
+"metres": 172,
+"bearing": 41,
+"from": -400,
+"to": -145
+}
+]
 },
 {
 "id": "P55",
@@ -6418,7 +6998,6 @@
 "scene": "carthage",
 "shape": "carthage_graves",
 "name": "Odeon hill cemetery",
-"main": true,
 "lat": 36.858761,
 "lon": 10.330733,
 "front": 168.5,
@@ -6432,7 +7011,7 @@
 "ground": 51.6,
 "across": 106.6,
 "deep": 78,
-"tall": 15.7
+"tall": 1.7
 }
 ],
 "periods": [
@@ -6462,7 +7041,17 @@
 "today",
 "place"
 ],
-"front_known": false
+"front_from": "imagined",
+"with": [],
+"neighbours": [
+{
+"id": "P54",
+"metres": 172,
+"bearing": 221,
+"from": -400,
+"to": -145
+}
+]
 },
 {
 "id": "P56",
@@ -6519,7 +7108,7 @@
 "numbers": [
 {
 "value": 1000,
-"unit": "burial"
+"unit": "chambers"
 }
 ],
 "precision": "approximate"
@@ -6579,7 +7168,6 @@
 "scene": "carthage",
 "shape": "carthage_graves",
 "name": "Cemetery of the Rabs",
-"main": true,
 "lat": 36.858175,
 "lon": 10.33848,
 "front": 174.3,
@@ -6593,7 +7181,7 @@
 "ground": 27.5,
 "across": 127,
 "deep": 108.3,
-"tall": 17.7
+"tall": 9.2
 }
 ],
 "periods": [
@@ -6618,7 +7206,9 @@
 "color",
 "place"
 ],
-"front_known": false
+"front_from": "imagined",
+"with": [],
+"neighbours": []
 },
 {
 "id": "P57",
@@ -6673,7 +7263,6 @@
 "scene": "carthage",
 "shape": "carthage_graves",
 "name": "Ard el-Kheraib cemetery",
-"main": true,
 "lat": 36.855517,
 "lon": 10.335897,
 "front": 157.1,
@@ -6687,7 +7276,7 @@
 "ground": 10.1,
 "across": 75.6,
 "deep": 56.3,
-"tall": 14.7
+"tall": 10.1
 }
 ],
 "periods": [
@@ -6717,7 +7306,11 @@
 "today",
 "place"
 ],
-"front_known": false
+"front_from": "imagined",
+"with": [
+"P58"
+],
+"neighbours": []
 },
 {
 "id": "P58",
@@ -6750,7 +7343,7 @@
 "scene": "carthage",
 "shape": "carthage_graves",
 "name": "Ard el-Kheraib cemetery",
-"main": false,
+"part_of": "P57",
 "lat": 36.855517,
 "lon": 10.335897,
 "front": 157.1,
@@ -6764,7 +7357,7 @@
 "ground": 10.1,
 "across": 75.6,
 "deep": 56.3,
-"tall": 14.7
+"tall": 10.1
 }
 ],
 "periods": [
@@ -6795,7 +7388,11 @@
 "today",
 "place"
 ],
-"front_known": false
+"front_from": "imagined",
+"with": [
+"P57"
+],
+"neighbours": []
 },
 {
 "id": "P59",
@@ -6843,7 +7440,9 @@
 "today",
 "place"
 ],
-"front_known": false
+"front_from": null,
+"with": [],
+"neighbours": []
 },
 {
 "id": "P60",
@@ -6952,7 +7551,9 @@
 "today",
 "place"
 ],
-"front_known": false
+"front_from": null,
+"with": [],
+"neighbours": []
 },
 {
 "id": "P61",
@@ -7008,7 +7609,6 @@
 "scene": "carthage",
 "shape": "carthage_bank",
 "name": "The siege mole",
-"main": true,
 "lat": 36.835423,
 "lon": 10.325232,
 "front": 169.7,
@@ -7052,7 +7652,9 @@
 "today",
 "place"
 ],
-"front_known": false
+"front_from": "imagined",
+"with": [],
+"neighbours": []
 },
 {
 "id": "P62",
@@ -7108,7 +7710,6 @@
 "scene": "carthage",
 "shape": "carthage_siegewall",
 "name": "Roman siege wall",
-"main": true,
 "lat": 36.839568,
 "lon": 10.3275,
 "front": 270.0,
@@ -7151,7 +7752,17 @@
 "today",
 "place"
 ],
-"front_known": false
+"front_from": "imagined",
+"with": [],
+"neighbours": [
+{
+"id": "P15",
+"metres": 137,
+"bearing": 331,
+"from": -147,
+"to": -145
+}
+]
 },
 {
 "id": "P63",
@@ -7225,7 +7836,9 @@
 "today",
 "place"
 ],
-"front_known": false
+"front_from": null,
+"with": [],
+"neighbours": []
 },
 {
 "id": "P64",
@@ -7273,7 +7886,9 @@
 "today",
 "place"
 ],
-"front_known": false
+"front_from": null,
+"with": [],
+"neighbours": []
 },
 {
 "id": "R01",
@@ -7366,7 +7981,9 @@
 "today",
 "place"
 ],
-"front_known": false
+"front_from": null,
+"with": [],
+"neighbours": []
 },
 {
 "id": "R02",
@@ -7499,11 +8116,11 @@
 "numbers": [
 {
 "value": 480,
-"unit": "Roman"
+"unit": "Roman feet"
 },
 {
 "value": 16,
-"unit": "equal"
+"unit": "plots"
 }
 ]
 }
@@ -7526,7 +8143,9 @@
 "color",
 "place"
 ],
-"front_known": true
+"front_from": null,
+"with": [],
+"neighbours": []
 },
 {
 "id": "R03",
@@ -7638,46 +8257,60 @@
 "scene": "carthage2",
 "shape": "carthage2_forum",
 "name": "Byrsa forum",
-"main": false,
+"part_of": "R04",
+"parts": [
+{
+"of": "R03",
+"name": "Paved top of the platform",
+"right": 0,
+"forward": -8,
+"across": 136,
+"deep": 168,
+"bottom": 0.2,
+"top": 0.2,
+"lat": 36.8533,
+"lon": 10.323807
+}
+],
 "lat": 36.853264,
 "lon": 10.323885,
 "front": 119.8,
-"size": {},
 "built": [
 {
 "from": -29,
 "ground": 57.5,
-"across": 162.9,
+"across": 184.1,
 "deep": 234.9,
 "tall": 8.5
 },
 {
 "from": 0,
 "ground": 57.5,
-"across": 162.9,
+"across": 184.1,
 "deep": 234.9,
 "tall": 14.6
 },
 {
 "from": 698,
 "ground": 57.5,
-"across": 162.3,
-"deep": 232.1,
-"tall": 22.7
+"across": 184.1,
+"deep": 232.2,
+"tall": 2.6
 },
 {
 "from": 800,
 "ground": 57.5,
-"across": 162.3,
-"deep": 232.1,
-"tall": 22.9
+"across": 184.1,
+"deep": 232.2,
+"tall": 3.1
 }
 ],
 "periods": [
 {
 "from": -29,
 "to": 0,
-"state": "build"
+"state": "build",
+"note": "The top of the hill is being cut away for the main square of the new colony. The rubble was pushed down the slopes, in places more than 8 metres deep, and it buried the old Punic houses."
 },
 {
 "from": 0,
@@ -7686,8 +8319,15 @@
 },
 {
 "from": 698,
+"to": 800,
+"state": "ruin",
+"note": "The old Roman square is empty and its stones are carried away."
+},
+{
+"from": 800,
 "to": 901,
-"state": "ruin"
+"state": "ruin",
+"note": "The old Roman square is empty and its stones are carried away."
 }
 ]
 },
@@ -7695,24 +8335,23 @@
 "scene": "carthage3",
 "shape": "carthage2_forum",
 "name": "Ruins of the Byrsa",
-"main": false,
+"part_of": "R04",
 "lat": 36.853264,
 "lon": 10.323885,
 "front": 119.8,
-"size": {},
 "built": [
 {
 "from": 901,
 "ground": 57.5,
-"across": 162.3,
-"deep": 232.1,
-"tall": 22.9
+"across": 184.1,
+"deep": 232.2,
+"tall": 3.1
 },
 {
 "from": 1840,
 "ground": 57.5,
-"across": 162.3,
-"deep": 232.1,
+"across": 184.1,
+"deep": 232.2,
 "tall": 0.4
 }
 ],
@@ -7735,7 +8374,75 @@
 "color",
 "place"
 ],
-"front_known": false
+"front_from": "imagined",
+"with": [
+"R04",
+"R05",
+"R08",
+"R09",
+"R10",
+"R11",
+"R13",
+"R15"
+],
+"neighbours": [
+{
+"id": "M03",
+"metres": 16,
+"bearing": 158,
+"from": 1875,
+"to": 2027
+},
+{
+"id": "R06",
+"metres": 38,
+"bearing": 300,
+"from": -15,
+"to": 500
+},
+{
+"id": "I14",
+"metres": 65,
+"bearing": 316,
+"from": 901,
+"to": 1884
+},
+{
+"id": "M01",
+"metres": 65,
+"bearing": 316,
+"from": 1884,
+"to": 2027
+},
+{
+"id": "R07",
+"metres": 95,
+"bearing": 120,
+"from": 0,
+"to": 1840
+},
+{
+"id": "I13",
+"metres": 95,
+"bearing": 108,
+"from": 1840,
+"to": 1951
+},
+{
+"id": "R16",
+"metres": 179,
+"bearing": 100,
+"from": 5,
+"to": 698
+},
+{
+"id": "R19",
+"metres": 179,
+"bearing": 140,
+"from": 60,
+"to": 410
+}
+]
 },
 {
 "id": "R04",
@@ -7833,46 +8540,202 @@
 "scene": "carthage2",
 "shape": "carthage2_forum",
 "name": "Byrsa forum",
-"main": true,
+"parts": [
+{
+"of": "R13",
+"name": "Retaining walls and terrace",
+"right": 0,
+"forward": 0,
+"across": 162.9,
+"deep": 234.9,
+"bottom": -12.8,
+"top": 1,
+"lat": 36.853264,
+"lon": 10.323885
+},
+{
+"of": "R15",
+"name": "Stairway on the right side",
+"right": 74.9,
+"forward": 0,
+"across": 17.7,
+"deep": 13.2,
+"bottom": -3,
+"top": 0.4,
+"lat": 36.85385,
+"lon": 10.324303
+},
+{
+"of": "R15",
+"name": "Stairway on the left side",
+"right": -83.2,
+"forward": 0,
+"across": 34.3,
+"deep": 13.2,
+"bottom": -11.7,
+"top": 0.4,
+"lat": 36.852614,
+"lon": 10.323421
+},
+{
+"of": "R03",
+"name": "Paved top of the platform",
+"right": 0,
+"forward": -8,
+"across": 136,
+"deep": 168,
+"bottom": 0.2,
+"top": 0.2,
+"lat": 36.8533,
+"lon": 10.323807
+},
+{
+"of": "R04",
+"name": "Portico of the first square, right side",
+"right": 73,
+"forward": 42.5,
+"across": 11.4,
+"deep": 68,
+"bottom": -1,
+"top": 10.7,
+"lat": 36.853645,
+"lon": 10.324706
+},
+{
+"of": "R05",
+"name": "Portico of the second square, right side",
+"right": 73,
+"forward": -50.5,
+"across": 11.4,
+"deep": 84,
+"bottom": -1,
+"top": 10.7,
+"lat": 36.854061,
+"lon": 10.3238
+},
+{
+"of": "R05",
+"name": "Portico of the second square, left side",
+"right": -73,
+"forward": -50.5,
+"across": 11.4,
+"deep": 84,
+"bottom": -1,
+"top": 10.7,
+"lat": 36.852919,
+"lon": 10.322986
+},
+{
+"of": "R04",
+"name": "Portico of the first square, left side",
+"right": -73,
+"forward": 42.5,
+"across": 11.4,
+"deep": 68,
+"bottom": -1,
+"top": 10.7,
+"lat": 36.852503,
+"lon": 10.323892
+},
+{
+"of": "R09",
+"name": "Building of 65 by 22 metres",
+"right": -6,
+"forward": -104,
+"across": 66.4,
+"deep": 23.4,
+"bottom": -1,
+"top": 13.6,
+"lat": 36.853683,
+"lon": 10.322838
+},
+{
+"of": "R08",
+"name": "Library",
+"right": 50,
+"forward": -103,
+"across": 27.4,
+"deep": 21.4,
+"bottom": -1,
+"top": 14.6,
+"lat": 36.854116,
+"lon": 10.323161
+},
+{
+"of": "R10",
+"name": "Curia",
+"right": -34,
+"forward": 72,
+"across": 19,
+"deep": 13,
+"bottom": 0.2,
+"top": 11.6,
+"lat": 36.852676,
+"lon": 10.324397
+},
+{
+"of": "R11",
+"name": "Tabularium",
+"right": -56,
+"forward": 72,
+"across": 19,
+"deep": 13,
+"bottom": 0.2,
+"top": 11.6,
+"lat": 36.852504,
+"lon": 10.324274
+},
+{
+"name": "Statues",
+"right": 0,
+"forward": 34,
+"across": 62.6,
+"deep": 31.8,
+"bottom": 0,
+"top": 5.4,
+"lat": 36.853112,
+"lon": 10.324216
+}
+],
 "lat": 36.853264,
 "lon": 10.323885,
 "front": 119.8,
-"size": {},
 "built": [
 {
 "from": -29,
 "ground": 57.5,
-"across": 162.9,
+"across": 184.1,
 "deep": 234.9,
 "tall": 8.5
 },
 {
 "from": 0,
 "ground": 57.5,
-"across": 162.9,
+"across": 184.1,
 "deep": 234.9,
 "tall": 14.6
 },
 {
 "from": 698,
 "ground": 57.5,
-"across": 162.3,
-"deep": 232.1,
-"tall": 22.7
+"across": 184.1,
+"deep": 232.2,
+"tall": 2.6
 },
 {
 "from": 800,
 "ground": 57.5,
-"across": 162.3,
-"deep": 232.1,
-"tall": 22.9
+"across": 184.1,
+"deep": 232.2,
+"tall": 3.1
 }
 ],
 "periods": [
 {
 "from": -29,
 "to": 0,
-"state": "build"
+"state": "build",
+"note": "The top of the hill is being cut away for the main square of the new colony. The rubble was pushed down the slopes, in places more than 8 metres deep, and it buried the old Punic houses."
 },
 {
 "from": 0,
@@ -7881,8 +8744,15 @@
 },
 {
 "from": 698,
+"to": 800,
+"state": "ruin",
+"note": "The old Roman square is empty and its stones are carried away."
+},
+{
+"from": 800,
 "to": 901,
-"state": "ruin"
+"state": "ruin",
+"note": "The old Roman square is empty and its stones are carried away."
 }
 ]
 },
@@ -7890,24 +8760,22 @@
 "scene": "carthage3",
 "shape": "carthage2_forum",
 "name": "Ruins of the Byrsa",
-"main": true,
 "lat": 36.853264,
 "lon": 10.323885,
 "front": 119.8,
-"size": {},
 "built": [
 {
 "from": 901,
 "ground": 57.5,
-"across": 162.3,
-"deep": 232.1,
-"tall": 22.9
+"across": 184.1,
+"deep": 232.2,
+"tall": 3.1
 },
 {
 "from": 1840,
 "ground": 57.5,
-"across": 162.3,
-"deep": 232.1,
+"across": 184.1,
+"deep": 232.2,
 "tall": 0.4
 }
 ],
@@ -7932,7 +8800,75 @@
 "color",
 "place"
 ],
-"front_known": false
+"front_from": "imagined",
+"with": [
+"R03",
+"R05",
+"R08",
+"R09",
+"R10",
+"R11",
+"R13",
+"R15"
+],
+"neighbours": [
+{
+"id": "M03",
+"metres": 16,
+"bearing": 158,
+"from": 1875,
+"to": 2027
+},
+{
+"id": "R06",
+"metres": 38,
+"bearing": 300,
+"from": -15,
+"to": 500
+},
+{
+"id": "I14",
+"metres": 65,
+"bearing": 316,
+"from": 901,
+"to": 1884
+},
+{
+"id": "M01",
+"metres": 65,
+"bearing": 316,
+"from": 1884,
+"to": 2027
+},
+{
+"id": "R07",
+"metres": 95,
+"bearing": 120,
+"from": 0,
+"to": 1840
+},
+{
+"id": "I13",
+"metres": 95,
+"bearing": 108,
+"from": 1840,
+"to": 1951
+},
+{
+"id": "R16",
+"metres": 179,
+"bearing": 100,
+"from": 5,
+"to": 698
+},
+{
+"id": "R19",
+"metres": 179,
+"bearing": 140,
+"from": 60,
+"to": 410
+}
+]
 },
 {
 "id": "R05",
@@ -7981,46 +8917,72 @@
 "scene": "carthage2",
 "shape": "carthage2_forum",
 "name": "Byrsa forum",
-"main": false,
+"part_of": "R04",
+"parts": [
+{
+"of": "R05",
+"name": "Portico of the second square, right side",
+"right": 73,
+"forward": -50.5,
+"across": 11.4,
+"deep": 84,
+"bottom": -1,
+"top": 10.7,
+"lat": 36.854061,
+"lon": 10.3238
+},
+{
+"of": "R05",
+"name": "Portico of the second square, left side",
+"right": -73,
+"forward": -50.5,
+"across": 11.4,
+"deep": 84,
+"bottom": -1,
+"top": 10.7,
+"lat": 36.852919,
+"lon": 10.322986
+}
+],
 "lat": 36.853264,
 "lon": 10.323885,
 "front": 119.8,
-"size": {},
 "built": [
 {
 "from": -29,
 "ground": 57.5,
-"across": 162.9,
+"across": 184.1,
 "deep": 234.9,
 "tall": 8.5
 },
 {
 "from": 0,
 "ground": 57.5,
-"across": 162.9,
+"across": 184.1,
 "deep": 234.9,
 "tall": 14.6
 },
 {
 "from": 698,
 "ground": 57.5,
-"across": 162.3,
-"deep": 232.1,
-"tall": 22.7
+"across": 184.1,
+"deep": 232.2,
+"tall": 2.6
 },
 {
 "from": 800,
 "ground": 57.5,
-"across": 162.3,
-"deep": 232.1,
-"tall": 22.9
+"across": 184.1,
+"deep": 232.2,
+"tall": 3.1
 }
 ],
 "periods": [
 {
 "from": -29,
 "to": 0,
-"state": "build"
+"state": "build",
+"note": "The top of the hill is being cut away for the main square of the new colony. The rubble was pushed down the slopes, in places more than 8 metres deep, and it buried the old Punic houses."
 },
 {
 "from": 0,
@@ -8029,8 +8991,15 @@
 },
 {
 "from": 698,
+"to": 800,
+"state": "ruin",
+"note": "The old Roman square is empty and its stones are carried away."
+},
+{
+"from": 800,
 "to": 901,
-"state": "ruin"
+"state": "ruin",
+"note": "The old Roman square is empty and its stones are carried away."
 }
 ]
 },
@@ -8038,24 +9007,23 @@
 "scene": "carthage3",
 "shape": "carthage2_forum",
 "name": "Ruins of the Byrsa",
-"main": false,
+"part_of": "R04",
 "lat": 36.853264,
 "lon": 10.323885,
 "front": 119.8,
-"size": {},
 "built": [
 {
 "from": 901,
 "ground": 57.5,
-"across": 162.3,
-"deep": 232.1,
-"tall": 22.9
+"across": 184.1,
+"deep": 232.2,
+"tall": 3.1
 },
 {
 "from": 1840,
 "ground": 57.5,
-"across": 162.3,
-"deep": 232.1,
+"across": 184.1,
+"deep": 232.2,
 "tall": 0.4
 }
 ],
@@ -8086,7 +9054,75 @@
 "today",
 "place"
 ],
-"front_known": false
+"front_from": "imagined",
+"with": [
+"R03",
+"R04",
+"R08",
+"R09",
+"R10",
+"R11",
+"R13",
+"R15"
+],
+"neighbours": [
+{
+"id": "M03",
+"metres": 16,
+"bearing": 158,
+"from": 1875,
+"to": 2027
+},
+{
+"id": "R06",
+"metres": 38,
+"bearing": 300,
+"from": -15,
+"to": 500
+},
+{
+"id": "I14",
+"metres": 65,
+"bearing": 316,
+"from": 901,
+"to": 1884
+},
+{
+"id": "M01",
+"metres": 65,
+"bearing": 316,
+"from": 1884,
+"to": 2027
+},
+{
+"id": "R07",
+"metres": 95,
+"bearing": 120,
+"from": 0,
+"to": 1840
+},
+{
+"id": "I13",
+"metres": 95,
+"bearing": 108,
+"from": 1840,
+"to": 1951
+},
+{
+"id": "R16",
+"metres": 179,
+"bearing": 100,
+"from": 5,
+"to": 698
+},
+{
+"id": "R19",
+"metres": 179,
+"bearing": 140,
+"from": 60,
+"to": 410
+}
+]
 },
 {
 "id": "R06",
@@ -8195,7 +9231,6 @@
 "scene": "carthage2",
 "shape": "temple",
 "name": "Great temple",
-"main": true,
 "lat": 36.853434,
 "lon": 10.323515,
 "front": 119.8,
@@ -8235,7 +9270,24 @@
 "color",
 "place"
 ],
-"front_known": false
+"front_from": "imagined",
+"with": [],
+"neighbours": [
+{
+"id": "R04",
+"metres": 38,
+"bearing": 120,
+"from": -15,
+"to": 500
+},
+{
+"id": "R07",
+"metres": 133,
+"bearing": 120,
+"from": 0,
+"to": 500
+}
+]
 },
 {
 "id": "R07",
@@ -8298,7 +9350,30 @@
 "scene": "carthage2",
 "shape": "carthage2_basilica",
 "name": "Judicial basilica",
-"main": true,
+"parts": [
+{
+"name": "Hall",
+"right": 0,
+"forward": 0.9,
+"across": 120.8,
+"deep": 32.9,
+"bottom": -1,
+"top": 21.2,
+"lat": 36.852843,
+"lon": 10.324801
+},
+{
+"name": "Apse",
+"right": 3.4,
+"forward": 0.6,
+"across": 127.3,
+"deep": 28.4,
+"bottom": 0,
+"top": 14,
+"lat": 36.852815,
+"lon": 10.324785
+}
+],
 "lat": 36.852839,
 "lon": 10.32481,
 "front": 299.8,
@@ -8331,7 +9406,8 @@
 {
 "from": 698,
 "to": 901,
-"state": "ruin"
+"state": "ruin",
+"note": "Only the floor and broken columns of the great hall are left."
 }
 ]
 },
@@ -8339,7 +9415,6 @@
 "scene": "carthage3",
 "shape": "carthage2_basilica",
 "name": "Judicial basilica",
-"main": true,
 "lat": 36.852839,
 "lon": 10.32481,
 "front": 299.8,
@@ -8382,7 +9457,45 @@
 "color",
 "place"
 ],
-"front_known": false
+"front_from": "imagined",
+"with": [],
+"neighbours": [
+{
+"id": "R04",
+"metres": 95,
+"bearing": 300,
+"from": 0,
+"to": 1840
+},
+{
+"id": "R16",
+"metres": 96,
+"bearing": 79,
+"from": 5,
+"to": 698
+},
+{
+"id": "R19",
+"metres": 96,
+"bearing": 160,
+"from": 60,
+"to": 410
+},
+{
+"id": "R06",
+"metres": 133,
+"bearing": 300,
+"from": 0,
+"to": 500
+},
+{
+"id": "I14",
+"metres": 158,
+"bearing": 306,
+"from": 901,
+"to": 1840
+}
+]
 },
 {
 "id": "R08",
@@ -8425,46 +9538,60 @@
 "scene": "carthage2",
 "shape": "carthage2_forum",
 "name": "Byrsa forum",
-"main": false,
+"part_of": "R04",
+"parts": [
+{
+"of": "R08",
+"name": "Library",
+"right": 50,
+"forward": -103,
+"across": 27.4,
+"deep": 21.4,
+"bottom": -1,
+"top": 14.6,
+"lat": 36.854116,
+"lon": 10.323161
+}
+],
 "lat": 36.853264,
 "lon": 10.323885,
 "front": 119.8,
-"size": {},
 "built": [
 {
 "from": -29,
 "ground": 57.5,
-"across": 162.9,
+"across": 184.1,
 "deep": 234.9,
 "tall": 8.5
 },
 {
 "from": 0,
 "ground": 57.5,
-"across": 162.9,
+"across": 184.1,
 "deep": 234.9,
 "tall": 14.6
 },
 {
 "from": 698,
 "ground": 57.5,
-"across": 162.3,
-"deep": 232.1,
-"tall": 22.7
+"across": 184.1,
+"deep": 232.2,
+"tall": 2.6
 },
 {
 "from": 800,
 "ground": 57.5,
-"across": 162.3,
-"deep": 232.1,
-"tall": 22.9
+"across": 184.1,
+"deep": 232.2,
+"tall": 3.1
 }
 ],
 "periods": [
 {
 "from": -29,
 "to": 0,
-"state": "build"
+"state": "build",
+"note": "The top of the hill is being cut away for the main square of the new colony. The rubble was pushed down the slopes, in places more than 8 metres deep, and it buried the old Punic houses."
 },
 {
 "from": 0,
@@ -8473,8 +9600,15 @@
 },
 {
 "from": 698,
+"to": 800,
+"state": "ruin",
+"note": "The old Roman square is empty and its stones are carried away."
+},
+{
+"from": 800,
 "to": 901,
-"state": "ruin"
+"state": "ruin",
+"note": "The old Roman square is empty and its stones are carried away."
 }
 ]
 },
@@ -8482,24 +9616,23 @@
 "scene": "carthage3",
 "shape": "carthage2_forum",
 "name": "Ruins of the Byrsa",
-"main": false,
+"part_of": "R04",
 "lat": 36.853264,
 "lon": 10.323885,
 "front": 119.8,
-"size": {},
 "built": [
 {
 "from": 901,
 "ground": 57.5,
-"across": 162.3,
-"deep": 232.1,
-"tall": 22.9
+"across": 184.1,
+"deep": 232.2,
+"tall": 3.1
 },
 {
 "from": 1840,
 "ground": 57.5,
-"across": 162.3,
-"deep": 232.1,
+"across": 184.1,
+"deep": 232.2,
 "tall": 0.4
 }
 ],
@@ -8531,7 +9664,75 @@
 "today",
 "place"
 ],
-"front_known": false
+"front_from": "imagined",
+"with": [
+"R03",
+"R04",
+"R05",
+"R09",
+"R10",
+"R11",
+"R13",
+"R15"
+],
+"neighbours": [
+{
+"id": "M03",
+"metres": 16,
+"bearing": 158,
+"from": 1875,
+"to": 2027
+},
+{
+"id": "R06",
+"metres": 38,
+"bearing": 300,
+"from": -15,
+"to": 500
+},
+{
+"id": "I14",
+"metres": 65,
+"bearing": 316,
+"from": 901,
+"to": 1884
+},
+{
+"id": "M01",
+"metres": 65,
+"bearing": 316,
+"from": 1884,
+"to": 2027
+},
+{
+"id": "R07",
+"metres": 95,
+"bearing": 120,
+"from": 0,
+"to": 1840
+},
+{
+"id": "I13",
+"metres": 95,
+"bearing": 108,
+"from": 1840,
+"to": 1951
+},
+{
+"id": "R16",
+"metres": 179,
+"bearing": 100,
+"from": 5,
+"to": 698
+},
+{
+"id": "R19",
+"metres": 179,
+"bearing": 140,
+"from": 60,
+"to": 410
+}
+]
 },
 {
 "id": "R09",
@@ -8594,46 +9795,60 @@
 "scene": "carthage2",
 "shape": "carthage2_forum",
 "name": "Byrsa forum",
-"main": false,
+"part_of": "R04",
+"parts": [
+{
+"of": "R09",
+"name": "Building of 65 by 22 metres",
+"right": -6,
+"forward": -104,
+"across": 66.4,
+"deep": 23.4,
+"bottom": -1,
+"top": 13.6,
+"lat": 36.853683,
+"lon": 10.322838
+}
+],
 "lat": 36.853264,
 "lon": 10.323885,
 "front": 119.8,
-"size": {},
 "built": [
 {
 "from": -29,
 "ground": 57.5,
-"across": 162.9,
+"across": 184.1,
 "deep": 234.9,
 "tall": 8.5
 },
 {
 "from": 0,
 "ground": 57.5,
-"across": 162.9,
+"across": 184.1,
 "deep": 234.9,
 "tall": 14.6
 },
 {
 "from": 698,
 "ground": 57.5,
-"across": 162.3,
-"deep": 232.1,
-"tall": 22.7
+"across": 184.1,
+"deep": 232.2,
+"tall": 2.6
 },
 {
 "from": 800,
 "ground": 57.5,
-"across": 162.3,
-"deep": 232.1,
-"tall": 22.9
+"across": 184.1,
+"deep": 232.2,
+"tall": 3.1
 }
 ],
 "periods": [
 {
 "from": -29,
 "to": 0,
-"state": "build"
+"state": "build",
+"note": "The top of the hill is being cut away for the main square of the new colony. The rubble was pushed down the slopes, in places more than 8 metres deep, and it buried the old Punic houses."
 },
 {
 "from": 0,
@@ -8642,8 +9857,15 @@
 },
 {
 "from": 698,
+"to": 800,
+"state": "ruin",
+"note": "The old Roman square is empty and its stones are carried away."
+},
+{
+"from": 800,
 "to": 901,
-"state": "ruin"
+"state": "ruin",
+"note": "The old Roman square is empty and its stones are carried away."
 }
 ]
 },
@@ -8651,24 +9873,23 @@
 "scene": "carthage3",
 "shape": "carthage2_forum",
 "name": "Ruins of the Byrsa",
-"main": false,
+"part_of": "R04",
 "lat": 36.853264,
 "lon": 10.323885,
 "front": 119.8,
-"size": {},
 "built": [
 {
 "from": 901,
 "ground": 57.5,
-"across": 162.3,
-"deep": 232.1,
-"tall": 22.9
+"across": 184.1,
+"deep": 232.2,
+"tall": 3.1
 },
 {
 "from": 1840,
 "ground": 57.5,
-"across": 162.3,
-"deep": 232.1,
+"across": 184.1,
+"deep": 232.2,
 "tall": 0.4
 }
 ],
@@ -8698,7 +9919,75 @@
 "today",
 "place"
 ],
-"front_known": false
+"front_from": "imagined",
+"with": [
+"R03",
+"R04",
+"R05",
+"R08",
+"R10",
+"R11",
+"R13",
+"R15"
+],
+"neighbours": [
+{
+"id": "M03",
+"metres": 16,
+"bearing": 158,
+"from": 1875,
+"to": 2027
+},
+{
+"id": "R06",
+"metres": 38,
+"bearing": 300,
+"from": -15,
+"to": 500
+},
+{
+"id": "I14",
+"metres": 65,
+"bearing": 316,
+"from": 901,
+"to": 1884
+},
+{
+"id": "M01",
+"metres": 65,
+"bearing": 316,
+"from": 1884,
+"to": 2027
+},
+{
+"id": "R07",
+"metres": 95,
+"bearing": 120,
+"from": 0,
+"to": 1840
+},
+{
+"id": "I13",
+"metres": 95,
+"bearing": 108,
+"from": 1840,
+"to": 1951
+},
+{
+"id": "R16",
+"metres": 179,
+"bearing": 100,
+"from": 5,
+"to": 698
+},
+{
+"id": "R19",
+"metres": 179,
+"bearing": 140,
+"from": 60,
+"to": 410
+}
+]
 },
 {
 "id": "R10",
@@ -8733,46 +10022,60 @@
 "scene": "carthage2",
 "shape": "carthage2_forum",
 "name": "Byrsa forum",
-"main": false,
+"part_of": "R04",
+"parts": [
+{
+"of": "R10",
+"name": "Curia",
+"right": -34,
+"forward": 72,
+"across": 19,
+"deep": 13,
+"bottom": 0.2,
+"top": 11.6,
+"lat": 36.852676,
+"lon": 10.324397
+}
+],
 "lat": 36.853264,
 "lon": 10.323885,
 "front": 119.8,
-"size": {},
 "built": [
 {
 "from": -29,
 "ground": 57.5,
-"across": 162.9,
+"across": 184.1,
 "deep": 234.9,
 "tall": 8.5
 },
 {
 "from": 0,
 "ground": 57.5,
-"across": 162.9,
+"across": 184.1,
 "deep": 234.9,
 "tall": 14.6
 },
 {
 "from": 698,
 "ground": 57.5,
-"across": 162.3,
-"deep": 232.1,
-"tall": 22.7
+"across": 184.1,
+"deep": 232.2,
+"tall": 2.6
 },
 {
 "from": 800,
 "ground": 57.5,
-"across": 162.3,
-"deep": 232.1,
-"tall": 22.9
+"across": 184.1,
+"deep": 232.2,
+"tall": 3.1
 }
 ],
 "periods": [
 {
 "from": -29,
 "to": 0,
-"state": "build"
+"state": "build",
+"note": "The top of the hill is being cut away for the main square of the new colony. The rubble was pushed down the slopes, in places more than 8 metres deep, and it buried the old Punic houses."
 },
 {
 "from": 0,
@@ -8781,8 +10084,15 @@
 },
 {
 "from": 698,
+"to": 800,
+"state": "ruin",
+"note": "The old Roman square is empty and its stones are carried away."
+},
+{
+"from": 800,
 "to": 901,
-"state": "ruin"
+"state": "ruin",
+"note": "The old Roman square is empty and its stones are carried away."
 }
 ]
 },
@@ -8790,24 +10100,23 @@
 "scene": "carthage3",
 "shape": "carthage2_forum",
 "name": "Ruins of the Byrsa",
-"main": false,
+"part_of": "R04",
 "lat": 36.853264,
 "lon": 10.323885,
 "front": 119.8,
-"size": {},
 "built": [
 {
 "from": 901,
 "ground": 57.5,
-"across": 162.3,
-"deep": 232.1,
-"tall": 22.9
+"across": 184.1,
+"deep": 232.2,
+"tall": 3.1
 },
 {
 "from": 1840,
 "ground": 57.5,
-"across": 162.3,
-"deep": 232.1,
+"across": 184.1,
+"deep": 232.2,
 "tall": 0.4
 }
 ],
@@ -8839,7 +10148,75 @@
 "today",
 "place"
 ],
-"front_known": false
+"front_from": "imagined",
+"with": [
+"R03",
+"R04",
+"R05",
+"R08",
+"R09",
+"R11",
+"R13",
+"R15"
+],
+"neighbours": [
+{
+"id": "M03",
+"metres": 16,
+"bearing": 158,
+"from": 1875,
+"to": 2027
+},
+{
+"id": "R06",
+"metres": 38,
+"bearing": 300,
+"from": -15,
+"to": 500
+},
+{
+"id": "I14",
+"metres": 65,
+"bearing": 316,
+"from": 901,
+"to": 1884
+},
+{
+"id": "M01",
+"metres": 65,
+"bearing": 316,
+"from": 1884,
+"to": 2027
+},
+{
+"id": "R07",
+"metres": 95,
+"bearing": 120,
+"from": 0,
+"to": 1840
+},
+{
+"id": "I13",
+"metres": 95,
+"bearing": 108,
+"from": 1840,
+"to": 1951
+},
+{
+"id": "R16",
+"metres": 179,
+"bearing": 100,
+"from": 5,
+"to": 698
+},
+{
+"id": "R19",
+"metres": 179,
+"bearing": 140,
+"from": 60,
+"to": 410
+}
+]
 },
 {
 "id": "R11",
@@ -8874,46 +10251,60 @@
 "scene": "carthage2",
 "shape": "carthage2_forum",
 "name": "Byrsa forum",
-"main": false,
+"part_of": "R04",
+"parts": [
+{
+"of": "R11",
+"name": "Tabularium",
+"right": -56,
+"forward": 72,
+"across": 19,
+"deep": 13,
+"bottom": 0.2,
+"top": 11.6,
+"lat": 36.852504,
+"lon": 10.324274
+}
+],
 "lat": 36.853264,
 "lon": 10.323885,
 "front": 119.8,
-"size": {},
 "built": [
 {
 "from": -29,
 "ground": 57.5,
-"across": 162.9,
+"across": 184.1,
 "deep": 234.9,
 "tall": 8.5
 },
 {
 "from": 0,
 "ground": 57.5,
-"across": 162.9,
+"across": 184.1,
 "deep": 234.9,
 "tall": 14.6
 },
 {
 "from": 698,
 "ground": 57.5,
-"across": 162.3,
-"deep": 232.1,
-"tall": 22.7
+"across": 184.1,
+"deep": 232.2,
+"tall": 2.6
 },
 {
 "from": 800,
 "ground": 57.5,
-"across": 162.3,
-"deep": 232.1,
-"tall": 22.9
+"across": 184.1,
+"deep": 232.2,
+"tall": 3.1
 }
 ],
 "periods": [
 {
 "from": -29,
 "to": 0,
-"state": "build"
+"state": "build",
+"note": "The top of the hill is being cut away for the main square of the new colony. The rubble was pushed down the slopes, in places more than 8 metres deep, and it buried the old Punic houses."
 },
 {
 "from": 0,
@@ -8922,8 +10313,15 @@
 },
 {
 "from": 698,
+"to": 800,
+"state": "ruin",
+"note": "The old Roman square is empty and its stones are carried away."
+},
+{
+"from": 800,
 "to": 901,
-"state": "ruin"
+"state": "ruin",
+"note": "The old Roman square is empty and its stones are carried away."
 }
 ]
 },
@@ -8931,24 +10329,23 @@
 "scene": "carthage3",
 "shape": "carthage2_forum",
 "name": "Ruins of the Byrsa",
-"main": false,
+"part_of": "R04",
 "lat": 36.853264,
 "lon": 10.323885,
 "front": 119.8,
-"size": {},
 "built": [
 {
 "from": 901,
 "ground": 57.5,
-"across": 162.3,
-"deep": 232.1,
-"tall": 22.9
+"across": 184.1,
+"deep": 232.2,
+"tall": 3.1
 },
 {
 "from": 1840,
 "ground": 57.5,
-"across": 162.3,
-"deep": 232.1,
+"across": 184.1,
+"deep": 232.2,
 "tall": 0.4
 }
 ],
@@ -8980,7 +10377,75 @@
 "today",
 "place"
 ],
-"front_known": false
+"front_from": "imagined",
+"with": [
+"R03",
+"R04",
+"R05",
+"R08",
+"R09",
+"R10",
+"R13",
+"R15"
+],
+"neighbours": [
+{
+"id": "M03",
+"metres": 16,
+"bearing": 158,
+"from": 1875,
+"to": 2027
+},
+{
+"id": "R06",
+"metres": 38,
+"bearing": 300,
+"from": -15,
+"to": 500
+},
+{
+"id": "I14",
+"metres": 65,
+"bearing": 316,
+"from": 901,
+"to": 1884
+},
+{
+"id": "M01",
+"metres": 65,
+"bearing": 316,
+"from": 1884,
+"to": 2027
+},
+{
+"id": "R07",
+"metres": 95,
+"bearing": 120,
+"from": 0,
+"to": 1840
+},
+{
+"id": "I13",
+"metres": 95,
+"bearing": 108,
+"from": 1840,
+"to": 1951
+},
+{
+"id": "R16",
+"metres": 179,
+"bearing": 100,
+"from": 5,
+"to": 698
+},
+{
+"id": "R19",
+"metres": 179,
+"bearing": 140,
+"from": 60,
+"to": 410
+}
+]
 },
 {
 "id": "R12",
@@ -9050,7 +10515,9 @@
 "color",
 "place"
 ],
-"front_known": false
+"front_from": null,
+"with": [],
+"neighbours": []
 },
 {
 "id": "R13",
@@ -9134,46 +10601,60 @@
 "scene": "carthage2",
 "shape": "carthage2_forum",
 "name": "Byrsa forum",
-"main": false,
+"part_of": "R04",
+"parts": [
+{
+"of": "R13",
+"name": "Retaining walls and terrace",
+"right": 0,
+"forward": 0,
+"across": 162.9,
+"deep": 234.9,
+"bottom": -12.8,
+"top": 1,
+"lat": 36.853264,
+"lon": 10.323885
+}
+],
 "lat": 36.853264,
 "lon": 10.323885,
 "front": 119.8,
-"size": {},
 "built": [
 {
 "from": -29,
 "ground": 57.5,
-"across": 162.9,
+"across": 184.1,
 "deep": 234.9,
 "tall": 8.5
 },
 {
 "from": 0,
 "ground": 57.5,
-"across": 162.9,
+"across": 184.1,
 "deep": 234.9,
 "tall": 14.6
 },
 {
 "from": 698,
 "ground": 57.5,
-"across": 162.3,
-"deep": 232.1,
-"tall": 22.7
+"across": 184.1,
+"deep": 232.2,
+"tall": 2.6
 },
 {
 "from": 800,
 "ground": 57.5,
-"across": 162.3,
-"deep": 232.1,
-"tall": 22.9
+"across": 184.1,
+"deep": 232.2,
+"tall": 3.1
 }
 ],
 "periods": [
 {
 "from": -29,
 "to": 0,
-"state": "build"
+"state": "build",
+"note": "The top of the hill is being cut away for the main square of the new colony. The rubble was pushed down the slopes, in places more than 8 metres deep, and it buried the old Punic houses."
 },
 {
 "from": 0,
@@ -9182,8 +10663,15 @@
 },
 {
 "from": 698,
+"to": 800,
+"state": "ruin",
+"note": "The old Roman square is empty and its stones are carried away."
+},
+{
+"from": 800,
 "to": 901,
-"state": "ruin"
+"state": "ruin",
+"note": "The old Roman square is empty and its stones are carried away."
 }
 ]
 },
@@ -9191,24 +10679,23 @@
 "scene": "carthage3",
 "shape": "carthage2_forum",
 "name": "Ruins of the Byrsa",
-"main": false,
+"part_of": "R04",
 "lat": 36.853264,
 "lon": 10.323885,
 "front": 119.8,
-"size": {},
 "built": [
 {
 "from": 901,
 "ground": 57.5,
-"across": 162.3,
-"deep": 232.1,
-"tall": 22.9
+"across": 184.1,
+"deep": 232.2,
+"tall": 3.1
 },
 {
 "from": 1840,
 "ground": 57.5,
-"across": 162.3,
-"deep": 232.1,
+"across": 184.1,
+"deep": 232.2,
 "tall": 0.4
 }
 ],
@@ -9236,7 +10723,75 @@
 "color",
 "place"
 ],
-"front_known": false
+"front_from": "imagined",
+"with": [
+"R03",
+"R04",
+"R05",
+"R08",
+"R09",
+"R10",
+"R11",
+"R15"
+],
+"neighbours": [
+{
+"id": "M03",
+"metres": 16,
+"bearing": 158,
+"from": 1875,
+"to": 2027
+},
+{
+"id": "R06",
+"metres": 38,
+"bearing": 300,
+"from": -15,
+"to": 500
+},
+{
+"id": "I14",
+"metres": 65,
+"bearing": 316,
+"from": 901,
+"to": 1884
+},
+{
+"id": "M01",
+"metres": 65,
+"bearing": 316,
+"from": 1884,
+"to": 2027
+},
+{
+"id": "R07",
+"metres": 95,
+"bearing": 120,
+"from": 0,
+"to": 1840
+},
+{
+"id": "I13",
+"metres": 95,
+"bearing": 108,
+"from": 1840,
+"to": 1951
+},
+{
+"id": "R16",
+"metres": 179,
+"bearing": 100,
+"from": 5,
+"to": 698
+},
+{
+"id": "R19",
+"metres": 179,
+"bearing": 140,
+"from": 60,
+"to": 410
+}
+]
 },
 {
 "id": "R14",
@@ -9292,7 +10847,9 @@
 "today",
 "place"
 ],
-"front_known": false
+"front_from": null,
+"with": [],
+"neighbours": []
 },
 {
 "id": "R15",
@@ -9327,46 +10884,72 @@
 "scene": "carthage2",
 "shape": "carthage2_forum",
 "name": "Byrsa forum",
-"main": false,
+"part_of": "R04",
+"parts": [
+{
+"of": "R15",
+"name": "Stairway on the right side",
+"right": 74.9,
+"forward": 0,
+"across": 17.7,
+"deep": 13.2,
+"bottom": -3,
+"top": 0.4,
+"lat": 36.85385,
+"lon": 10.324303
+},
+{
+"of": "R15",
+"name": "Stairway on the left side",
+"right": -83.2,
+"forward": 0,
+"across": 34.3,
+"deep": 13.2,
+"bottom": -11.7,
+"top": 0.4,
+"lat": 36.852614,
+"lon": 10.323421
+}
+],
 "lat": 36.853264,
 "lon": 10.323885,
 "front": 119.8,
-"size": {},
 "built": [
 {
 "from": -29,
 "ground": 57.5,
-"across": 162.9,
+"across": 184.1,
 "deep": 234.9,
 "tall": 8.5
 },
 {
 "from": 0,
 "ground": 57.5,
-"across": 162.9,
+"across": 184.1,
 "deep": 234.9,
 "tall": 14.6
 },
 {
 "from": 698,
 "ground": 57.5,
-"across": 162.3,
-"deep": 232.1,
-"tall": 22.7
+"across": 184.1,
+"deep": 232.2,
+"tall": 2.6
 },
 {
 "from": 800,
 "ground": 57.5,
-"across": 162.3,
-"deep": 232.1,
-"tall": 22.9
+"across": 184.1,
+"deep": 232.2,
+"tall": 3.1
 }
 ],
 "periods": [
 {
 "from": -29,
 "to": 0,
-"state": "build"
+"state": "build",
+"note": "The top of the hill is being cut away for the main square of the new colony. The rubble was pushed down the slopes, in places more than 8 metres deep, and it buried the old Punic houses."
 },
 {
 "from": 0,
@@ -9375,8 +10958,15 @@
 },
 {
 "from": 698,
+"to": 800,
+"state": "ruin",
+"note": "The old Roman square is empty and its stones are carried away."
+},
+{
+"from": 800,
 "to": 901,
-"state": "ruin"
+"state": "ruin",
+"note": "The old Roman square is empty and its stones are carried away."
 }
 ]
 },
@@ -9384,24 +10974,23 @@
 "scene": "carthage3",
 "shape": "carthage2_forum",
 "name": "Ruins of the Byrsa",
-"main": false,
+"part_of": "R04",
 "lat": 36.853264,
 "lon": 10.323885,
 "front": 119.8,
-"size": {},
 "built": [
 {
 "from": 901,
 "ground": 57.5,
-"across": 162.3,
-"deep": 232.1,
-"tall": 22.9
+"across": 184.1,
+"deep": 232.2,
+"tall": 3.1
 },
 {
 "from": 1840,
 "ground": 57.5,
-"across": 162.3,
-"deep": 232.1,
+"across": 184.1,
+"deep": 232.2,
 "tall": 0.4
 }
 ],
@@ -9433,7 +11022,75 @@
 "today",
 "place"
 ],
-"front_known": false
+"front_from": "imagined",
+"with": [
+"R03",
+"R04",
+"R05",
+"R08",
+"R09",
+"R10",
+"R11",
+"R13"
+],
+"neighbours": [
+{
+"id": "M03",
+"metres": 16,
+"bearing": 158,
+"from": 1875,
+"to": 2027
+},
+{
+"id": "R06",
+"metres": 38,
+"bearing": 300,
+"from": -15,
+"to": 500
+},
+{
+"id": "I14",
+"metres": 65,
+"bearing": 316,
+"from": 901,
+"to": 1884
+},
+{
+"id": "M01",
+"metres": 65,
+"bearing": 316,
+"from": 1884,
+"to": 2027
+},
+{
+"id": "R07",
+"metres": 95,
+"bearing": 120,
+"from": 0,
+"to": 1840
+},
+{
+"id": "I13",
+"metres": 95,
+"bearing": 108,
+"from": 1840,
+"to": 1951
+},
+{
+"id": "R16",
+"metres": 179,
+"bearing": 100,
+"from": 5,
+"to": 698
+},
+{
+"id": "R19",
+"metres": 179,
+"bearing": 140,
+"from": 60,
+"to": 410
+}
+]
 },
 {
 "id": "R16",
@@ -9475,11 +11132,35 @@
 "scene": "carthage2",
 "shape": "carthage2_augusta",
 "name": "Temple of the Gens Augusta",
-"main": true,
+"parts": [
+{
+"of": "R16",
+"name": "Temple",
+"right": 0,
+"forward": -6.3,
+"across": 13.2,
+"deep": 21.6,
+"bottom": -2,
+"top": 13,
+"lat": 36.853025,
+"lon": 10.325806
+},
+{
+"of": "R17",
+"name": "Altar",
+"right": 0,
+"forward": 12,
+"across": 7,
+"deep": 5,
+"bottom": -1,
+"top": 2,
+"lat": 36.852943,
+"lon": 10.325985
+}
+],
 "lat": 36.852997,
 "lon": 10.325868,
 "front": 119.8,
-"size": {},
 "built": [
 {
 "from": 5,
@@ -9517,7 +11198,40 @@
 "today",
 "place"
 ],
-"front_known": false
+"front_from": "imagined",
+"with": [
+"R17"
+],
+"neighbours": [
+{
+"id": "R07",
+"metres": 96,
+"bearing": 259,
+"from": 5,
+"to": 698
+},
+{
+"id": "R19",
+"metres": 124,
+"bearing": 210,
+"from": 60,
+"to": 410
+},
+{
+"id": "R39",
+"metres": 162,
+"bearing": 35,
+"from": 150,
+"to": 698
+},
+{
+"id": "R04",
+"metres": 179,
+"bearing": 280,
+"from": 5,
+"to": 698
+}
+]
 },
 {
 "id": "R17",
@@ -9592,11 +11306,24 @@
 "scene": "carthage2",
 "shape": "carthage2_augusta",
 "name": "Temple of the Gens Augusta",
-"main": false,
+"part_of": "R16",
+"parts": [
+{
+"of": "R17",
+"name": "Altar",
+"right": 0,
+"forward": 12,
+"across": 7,
+"deep": 5,
+"bottom": -1,
+"top": 2,
+"lat": 36.852943,
+"lon": 10.325985
+}
+],
 "lat": 36.852997,
 "lon": 10.325868,
 "front": 119.8,
-"size": {},
 "built": [
 {
 "from": 5,
@@ -9631,7 +11358,40 @@
 "color",
 "place"
 ],
-"front_known": false
+"front_from": "imagined",
+"with": [
+"R16"
+],
+"neighbours": [
+{
+"id": "R07",
+"metres": 96,
+"bearing": 259,
+"from": 5,
+"to": 698
+},
+{
+"id": "R19",
+"metres": 124,
+"bearing": 210,
+"from": 60,
+"to": 410
+},
+{
+"id": "R39",
+"metres": 162,
+"bearing": 35,
+"from": 150,
+"to": 698
+},
+{
+"id": "R04",
+"metres": 179,
+"bearing": 280,
+"from": 5,
+"to": 698
+}
+]
 },
 {
 "id": "R18",
@@ -9681,7 +11441,9 @@
 "today",
 "place"
 ],
-"front_known": false
+"front_from": null,
+"with": [],
+"neighbours": []
 },
 {
 "id": "R19",
@@ -9723,7 +11485,6 @@
 "scene": "carthage2",
 "shape": "temple",
 "name": "Metroon",
-"main": true,
 "lat": 36.852027,
 "lon": 10.325176,
 "front": 119.8,
@@ -9768,7 +11529,31 @@
 "color",
 "place"
 ],
-"front_known": false
+"front_from": "imagined",
+"with": [],
+"neighbours": [
+{
+"id": "R07",
+"metres": 96,
+"bearing": 340,
+"from": 60,
+"to": 410
+},
+{
+"id": "R16",
+"metres": 124,
+"bearing": 30,
+"from": 60,
+"to": 410
+},
+{
+"id": "R04",
+"metres": 179,
+"bearing": 320,
+"from": 60,
+"to": 410
+}
+]
 },
 {
 "id": "R20",
@@ -9969,17 +11754,83 @@
 "precision": "exact"
 }
 ],
-"choice": "Size: 104 × 84 metres, close to the 99 metres of OpenHistoricalMap in width. No other source gives a size.",
+"choice": "Size: 104 × 84 metres, close to the 99 metres of OpenHistoricalMap in width. No other source gives a size. Drawn 99 metres wide, with 104 × 84 as the ground kept free for it.",
 "model": [
 {
 "scene": "carthage2",
 "shape": "carthage2_theater",
 "name": "Theatre",
-"main": true,
+"parts": [
+{
+"name": "Seats, half round",
+"right": 0,
+"forward": -10.8,
+"across": 99.3,
+"deep": 49.7,
+"bottom": -1.5,
+"top": 17.2,
+"lat": 36.857755,
+"lon": 10.32948
+},
+{
+"name": "Orchestra",
+"right": 0,
+"forward": 14,
+"across": 27.2,
+"deep": 27.2,
+"bottom": 0.1,
+"top": 0.2,
+"lat": 36.857561,
+"lon": 10.329342
+},
+{
+"name": "Stage",
+"right": 0,
+"forward": 23.6,
+"across": 62,
+"deep": 8,
+"bottom": -0.5,
+"top": 1.3,
+"lat": 36.857486,
+"lon": 10.329288
+},
+{
+"name": "Stage wall and its two side halls",
+"right": 0,
+"forward": 25,
+"across": 85,
+"deep": 22,
+"bottom": -1,
+"top": 17,
+"lat": 36.857475,
+"lon": 10.32928
+},
+{
+"name": "Three rows of columns before the stage wall",
+"right": 0,
+"forward": 30.6,
+"across": 70,
+"deep": 2.7,
+"bottom": 1.3,
+"top": 16.5,
+"lat": 36.857431,
+"lon": 10.329249
+},
+{
+"name": "Roof over the stage",
+"right": 0,
+"forward": 31.4,
+"across": 76.6,
+"deep": 9.4,
+"bottom": 0.2,
+"top": 19,
+"lat": 36.857425,
+"lon": 10.329245
+}
+],
 "lat": 36.85767,
 "lon": 10.32942,
 "front": 209.8,
-"size": {},
 "built": [
 {
 "from": 115,
@@ -9996,7 +11847,7 @@
 "tall": 12.5
 },
 {
-"from": 130,
+"from": 125,
 "ground": 35.2,
 "across": 99.3,
 "deep": 71.7,
@@ -10024,7 +11875,8 @@
 {
 "from": 439,
 "to": 901,
-"state": "ruin"
+"state": "ruin",
+"note": "The Vandals destroyed the theatre early. People later lived in its ruins."
 }
 ]
 },
@@ -10032,11 +11884,44 @@
 "scene": "carthage3",
 "shape": "carthage2_theater",
 "name": "Theatre",
-"main": true,
+"parts": [
+{
+"name": "Seats, half round",
+"right": 0,
+"forward": -10.8,
+"across": 99.3,
+"deep": 49.7,
+"bottom": -1.5,
+"top": 17.2,
+"lat": 36.857755,
+"lon": 10.32948
+},
+{
+"name": "Orchestra",
+"right": 0,
+"forward": 14,
+"across": 27.2,
+"deep": 27.2,
+"bottom": 0.1,
+"top": 0.2,
+"lat": 36.857561,
+"lon": 10.329342
+},
+{
+"name": "Stage",
+"right": 0.3,
+"forward": 29.1,
+"across": 68.5,
+"deep": 19,
+"bottom": -0.8,
+"top": 2,
+"lat": 36.857441,
+"lon": 10.32926
+}
+],
 "lat": 36.85767,
 "lon": 10.32942,
 "front": 209.8,
-"size": {},
 "built": [
 {
 "from": 901,
@@ -10062,7 +11947,8 @@
 {
 "from": 1967,
 "to": 2027,
-"state": "changed"
+"state": "changed",
+"note": "The theatre was rebuilt in 1967 for the International Festival of Carthage. Very little of what you see is Roman."
 }
 ]
 }
@@ -10077,7 +11963,61 @@
 "height",
 "color"
 ],
-"front_known": true
+"front_from": "ground",
+"with": [
+"M21"
+],
+"neighbours": [
+{
+"id": "B24",
+"metres": 14,
+"bearing": 210,
+"from": 444,
+"to": 698
+},
+{
+"id": "R32",
+"metres": 128,
+"bearing": 265,
+"from": 180,
+"to": 2027
+},
+{
+"id": "R21",
+"metres": 154,
+"bearing": 36,
+"from": 200,
+"to": 2027
+},
+{
+"id": "R30",
+"metres": 178,
+"bearing": 57,
+"from": 131,
+"to": 2027
+},
+{
+"id": "R34",
+"metres": 190,
+"bearing": 82,
+"from": 160,
+"to": 2027
+},
+{
+"id": "M06",
+"metres": 191,
+"bearing": 352,
+"from": 2003,
+"to": 2027
+},
+{
+"id": "R35",
+"metres": 196,
+"bearing": 104,
+"from": 160,
+"to": 2027
+}
+]
 },
 {
 "id": "R21",
@@ -10224,11 +12164,9 @@
 "scene": "carthage2",
 "shape": "carthage2_odeon",
 "name": "Odeon",
-"main": true,
 "lat": 36.858788,
 "lon": 10.330441,
 "front": 29.8,
-"size": {},
 "built": [
 {
 "from": 200,
@@ -10238,7 +12176,7 @@
 "tall": 5.3
 },
 {
-"from": 230,
+"from": 208,
 "ground": 51.3,
 "across": 103.6,
 "deep": 76.1,
@@ -10266,7 +12204,8 @@
 {
 "from": 439,
 "to": 901,
-"state": "ruin"
+"state": "ruin",
+"note": "The concert hall is a shell without its roof."
 }
 ]
 },
@@ -10274,11 +12213,9 @@
 "scene": "carthage3",
 "shape": "carthage2_odeon",
 "name": "Odeon",
-"main": true,
 "lat": 36.858788,
 "lon": 10.330441,
 "front": 29.8,
-"size": {},
 "built": [
 {
 "from": 901,
@@ -10307,7 +12244,52 @@
 "height",
 "count"
 ],
-"front_known": false
+"front_from": "imagined",
+"with": [],
+"neighbours": [
+{
+"id": "B24",
+"metres": 12,
+"bearing": 31,
+"from": 444,
+"to": 698
+},
+{
+"id": "R30",
+"metres": 65,
+"bearing": 115,
+"from": 200,
+"to": 2027
+},
+{
+"id": "M06",
+"metres": 135,
+"bearing": 299,
+"from": 2003,
+"to": 2027
+},
+{
+"id": "R34",
+"metres": 138,
+"bearing": 135,
+"from": 200,
+"to": 2027
+},
+{
+"id": "R20",
+"metres": 154,
+"bearing": 216,
+"from": 200,
+"to": 2027
+},
+{
+"id": "R35",
+"metres": 199,
+"bearing": 150,
+"from": 200,
+"to": 2027
+}
+]
 },
 {
 "id": "R22",
@@ -10594,7 +12576,7 @@
 }
 ],
 "wikidata": "Q3523842",
-"choice": "End: ruin from 638, the date of Lézine, not 698. Size: more than 200 by 100 metres as in the text, not 236 × 88 of OpenHistoricalMap.",
+"choice": "End: ruin from 638, the date of Lézine, not 698. Size: more than 200 by 100 metres as in the text, not 236 × 88 of OpenHistoricalMap. Height: higher than 29 metres, not 40. The top of the vault over the cold hall is drawn 28.4 metres above its floor and 33.4 above the shore. Area: 200 × 100 metres is 20,000 m², close to the 19,711 of Lézine; the 35,000 is not followed.",
 "wdnames": {
 "ar": "حمامات أنطونيوس بقرطاج",
 "ca": "termes d'Antoní",
@@ -10616,11 +12598,132 @@
 "scene": "carthage2",
 "shape": "carthage2_baths",
 "name": "Antonine Baths",
-"main": true,
+"parts": [
+{
+"name": "Lower storey and terrace",
+"right": 0,
+"forward": -5.7,
+"across": 200.6,
+"deep": 100.7,
+"bottom": -2,
+"top": 5.2,
+"lat": 36.854461,
+"lon": 10.33509
+},
+{
+"name": "Steps to the shore",
+"right": 0,
+"forward": 49,
+"across": 26,
+"deep": 10,
+"bottom": 0,
+"top": 5,
+"lat": 36.854216,
+"lon": 10.335623
+},
+{
+"name": "Steps to the city",
+"right": 0,
+"forward": -60.8,
+"across": 13,
+"deep": 9.5,
+"bottom": 0,
+"top": 5,
+"lat": 36.854708,
+"lon": 10.334553
+},
+{
+"name": "Cold hall",
+"right": 0,
+"forward": -4,
+"across": 53.9,
+"deep": 28.9,
+"bottom": 4.2,
+"top": 33.4,
+"lat": 36.854453,
+"lon": 10.335106
+},
+{
+"name": "Hot hall, many-sided",
+"right": 0,
+"forward": -35,
+"across": 25.1,
+"deep": 25.1,
+"bottom": 5,
+"top": 31.4,
+"lat": 36.854592,
+"lon": 10.334804
+},
+{
+"name": "Rooms, left wing",
+"right": -12.6,
+"forward": -18.5,
+"across": 116.9,
+"deep": 65.9,
+"bottom": 5,
+"top": 26.6,
+"lat": 36.85442,
+"lon": 10.334895
+},
+{
+"name": "Exercise court, left",
+"right": -1.5,
+"forward": -14.2,
+"across": 195.9,
+"deep": 78.4,
+"bottom": 5,
+"top": 17.5,
+"lat": 36.854487,
+"lon": 10.334999
+},
+{
+"name": "Rooms, right wing",
+"right": 12.6,
+"forward": -18.5,
+"across": 116.9,
+"deep": 65.9,
+"bottom": 5,
+"top": 26.6,
+"lat": 36.854617,
+"lon": 10.335035
+},
+{
+"name": "Exercise court, right",
+"right": 1.5,
+"forward": -14.2,
+"across": 195.9,
+"deep": 78.5,
+"bottom": 5,
+"top": 17.5,
+"lat": 36.854511,
+"lon": 10.335015
+},
+{
+"name": "Open-air pool",
+"right": 0,
+"forward": 24.8,
+"across": 89.7,
+"deep": 23.9,
+"bottom": 5,
+"top": 14.2,
+"lat": 36.854324,
+"lon": 10.335387
+},
+{
+"name": "Parapet on the sea side",
+"right": 0,
+"forward": 43.6,
+"across": 200,
+"deep": 0.5,
+"bottom": 5,
+"top": 6,
+"lat": 36.85424,
+"lon": 10.33557
+}
+],
 "lat": 36.854436,
 "lon": 10.335145,
 "front": 119.8,
-"size": {},
 "built": [
 {
 "from": 145,
@@ -10644,7 +12747,14 @@
 "tall": 23.2
 },
 {
-"from": 165,
+"from": 162,
+"ground": 1.7,
+"across": 200.6,
+"deep": 119.5,
+"tall": 33.4
+},
+{
+"from": 400,
 "ground": 1.7,
 "across": 200.6,
 "deep": 119.5,
@@ -10669,7 +12779,8 @@
 {
 "from": 145,
 "to": 162,
-"state": "build"
+"state": "build",
+"note": "The great baths by the sea are being built under Emperor Antoninus Pius."
 },
 {
 "from": 162,
@@ -10679,12 +12790,14 @@
 {
 "from": 400,
 "to": 638,
-"state": "changed"
+"state": "changed",
+"note": "Part of the vaults of the cold hall fell around 400. The baths stayed in use, in a smaller form."
 },
 {
 "from": 638,
 "to": 901,
-"state": "ruin"
+"state": "ruin",
+"note": "The great baths are a ruin by the sea."
 }
 ]
 },
@@ -10692,11 +12805,9 @@
 "scene": "carthage3",
 "shape": "carthage2_baths",
 "name": "Antonine Baths",
-"main": true,
 "lat": 36.854436,
 "lon": 10.335145,
 "front": 119.8,
-"size": {},
 "built": [
 {
 "from": 901,
@@ -10721,7 +12832,38 @@
 "material",
 "color"
 ],
-"front_known": false
+"front_from": "imagined",
+"with": [],
+"neighbours": [
+{
+"id": "M23",
+"metres": 14,
+"bearing": 30,
+"from": 1960,
+"to": 2027
+},
+{
+"id": "B17",
+"metres": 119,
+"bearing": 287,
+"from": 560,
+"to": 2027
+},
+{
+"id": "B12",
+"metres": 154,
+"bearing": 2,
+"from": 520,
+"to": 2027
+},
+{
+"id": "R40",
+"metres": 193,
+"bearing": 28,
+"from": 145,
+"to": 698
+}
+]
 },
 {
 "id": "R23",
@@ -10780,7 +12922,9 @@
 "today",
 "place"
 ],
-"front_known": false
+"front_from": null,
+"with": [],
+"neighbours": []
 },
 {
 "id": "R24",
@@ -11071,7 +13215,6 @@
 "scene": "carthage2",
 "shape": "carthage2_amphitheater",
 "name": "Amphitheatre",
-"main": true,
 "lat": 36.856102,
 "lon": 10.314938,
 "front": 119.8,
@@ -11088,7 +13231,7 @@
 "tall": 15.5
 },
 {
-"from": 115,
+"from": 112,
 "ground": 13,
 "across": 119.4,
 "deep": 92.8,
@@ -11112,7 +13255,6 @@
 "scene": "carthage2",
 "shape": "carthage2_amphitheater",
 "name": "Amphitheatre",
-"main": true,
 "lat": 36.856102,
 "lon": 10.314938,
 "front": 119.8,
@@ -11151,8 +13293,15 @@
 },
 {
 "from": 540,
+"to": 698,
+"state": "ruin",
+"note": "The games are over and people take stone from the empty amphitheatre."
+},
+{
+"from": 698,
 "to": 901,
-"state": "ruin"
+"state": "ruin",
+"note": "Much of its stone has been taken away."
 }
 ]
 },
@@ -11160,7 +13309,6 @@
 "scene": "carthage3",
 "shape": "carthage2_amphitheater",
 "name": "Amphitheatre",
-"main": true,
 "lat": 36.856102,
 "lon": 10.314938,
 "front": 119.8,
@@ -11193,7 +13341,17 @@
 "area",
 "color"
 ],
-"front_known": true
+"front_from": "map",
+"with": [],
+"neighbours": [
+{
+"id": "M20",
+"metres": 0,
+"bearing": 0,
+"from": 1887,
+"to": 2027
+}
+]
 },
 {
 "id": "R25",
@@ -11242,7 +13400,9 @@
 "today",
 "place"
 ],
-"front_known": false
+"front_from": null,
+"with": [],
+"neighbours": []
 },
 {
 "id": "R26",
@@ -11521,11 +13681,9 @@
 "scene": "carthage2",
 "shape": "carthage2_circus",
 "name": "Circus",
-"main": true,
 "lat": 36.850804,
 "lon": 10.313703,
 "front": 140.0,
-"size": {},
 "built": [
 {
 "from": 150,
@@ -11533,6 +13691,13 @@
 "across": 496.5,
 "deep": 131.6,
 "tall": 13.5
+},
+{
+"from": 162,
+"ground": 6.4,
+"across": 580.3,
+"deep": 132.3,
+"tall": 14.9
 },
 {
 "from": 165,
@@ -11569,8 +13734,15 @@
 },
 {
 "from": 560,
+"to": 698,
+"state": "ruin",
+"note": "The race track stands empty and is used as a source of stone."
+},
+{
+"from": 698,
 "to": 901,
-"state": "ruin"
+"state": "ruin",
+"note": "The race track is a long hollow in the ground with a few broken walls."
 }
 ]
 },
@@ -11578,11 +13750,9 @@
 "scene": "carthage3",
 "shape": "carthage2_circus",
 "name": "Circus",
-"main": true,
 "lat": 36.850804,
 "lon": 10.313703,
 "front": 140.0,
-"size": {},
 "built": [
 {
 "from": 901,
@@ -11609,7 +13779,17 @@
 "height",
 "color"
 ],
-"front_known": true
+"front_from": "imagined",
+"with": [],
+"neighbours": [
+{
+"id": "B25",
+"metres": 67,
+"bearing": 220,
+"from": 600,
+"to": 698
+}
+]
 },
 {
 "id": "R27",
@@ -11798,7 +13978,7 @@
 "numbers": [
 {
 "value": 24,
-"unit": "according"
+"unit": "cisterns"
 }
 ],
 "precision": "exact"
@@ -11860,11 +14040,9 @@
 "scene": "carthage2",
 "shape": "carthage2_cisterns",
 "name": "La Malga cisterns",
-"main": true,
 "lat": 36.85931,
 "lon": 10.318912,
 "front": 119.8,
-"size": {},
 "built": [
 {
 "from": 60,
@@ -11874,7 +14052,7 @@
 "tall": 6.9
 },
 {
-"from": 100,
+"from": 70,
 "ground": 25.8,
 "across": 128.4,
 "deep": 102,
@@ -11895,7 +14073,8 @@
 {
 "from": 698,
 "to": 901,
-"state": "ruin"
+"state": "ruin",
+"note": "The water was cut in 698 and the vaults are slowly breaking."
 }
 ]
 },
@@ -11903,11 +14082,9 @@
 "scene": "carthage3",
 "shape": "carthage2_cisterns",
 "name": "La Malga cisterns",
-"main": true,
 "lat": 36.85931,
 "lon": 10.318912,
 "front": 119.8,
-"size": {},
 "built": [
 {
 "from": 901,
@@ -11934,7 +14111,19 @@
 "material",
 "color"
 ],
-"front_known": true
+"front_from": "imagined",
+"with": [
+"I03"
+],
+"neighbours": [
+{
+"id": "R42",
+"metres": 127,
+"bearing": 233,
+"from": 200,
+"to": 2027
+}
+]
 },
 {
 "id": "R28",
@@ -11980,9 +14169,9 @@
 "unit": "basins"
 },
 {
-"from": 25,
-"to": 30,
-"unit": "million"
+"from": 25000000,
+"to": 30000000,
+"unit": "litres"
 }
 ],
 "precision": "approximate"
@@ -11993,7 +14182,6 @@
 "scene": "carthage2",
 "shape": "carthage2_cisterns",
 "name": "Bordj Djedid cisterns",
-"main": true,
 "lat": 36.856841,
 "lon": 10.33455,
 "front": 119.8,
@@ -12039,7 +14227,6 @@
 "scene": "carthage3",
 "shape": "carthage2_cisterns",
 "name": "Bordj Djedid cisterns",
-"main": true,
 "lat": 36.856841,
 "lon": 10.33455,
 "front": 119.8,
@@ -12082,7 +14269,31 @@
 "today",
 "place"
 ],
-"front_known": false
+"front_from": "imagined",
+"with": [],
+"neighbours": [
+{
+"id": "B12",
+"metres": 128,
+"bearing": 152,
+"from": 520,
+"to": 2027
+},
+{
+"id": "R40",
+"metres": 174,
+"bearing": 124,
+"from": 100,
+"to": 698
+},
+{
+"id": "I01",
+"metres": 181,
+"bearing": 70,
+"from": 901,
+"to": 1960
+}
+]
 },
 {
 "id": "R29",
@@ -12130,7 +14341,9 @@
 "today",
 "place"
 ],
-"front_known": false
+"front_from": null,
+"with": [],
+"neighbours": []
 },
 {
 "id": "R30",
@@ -12377,7 +14590,6 @@
 "scene": "carthage2",
 "shape": "carthage2_aqueduct",
 "name": "Zaghouan aqueduct",
-"main": true,
 "lat": 36.859148,
 "lon": 10.311581,
 "front": 176.6,
@@ -12389,7 +14601,14 @@
 {
 "from": 120,
 "ground": 10.6,
-"across": 175.4,
+"across": 175.5,
+"deep": 3.3,
+"tall": 10.9
+},
+{
+"from": 125,
+"ground": 10.6,
+"across": 644.1,
 "deep": 3.3,
 "tall": 10.9
 },
@@ -12422,7 +14641,8 @@
 {
 "from": 698,
 "to": 901,
-"state": "ruin"
+"state": "ruin",
+"note": "The conquerors cut the water in 698. The arches still march over the fields."
 }
 ]
 },
@@ -12430,7 +14650,6 @@
 "scene": "carthage2",
 "shape": "carthage2_aqueduct",
 "name": "Aqueduct piers",
-"main": true,
 "lat": 36.858535,
 "lon": 10.331104,
 "front": 119.8,
@@ -12464,7 +14683,6 @@
 "scene": "carthage3",
 "shape": "carthage2_aqueduct",
 "name": "Zaghouan aqueduct",
-"main": true,
 "lat": 36.859148,
 "lon": 10.311581,
 "front": 176.6,
@@ -12490,12 +14708,14 @@
 {
 "from": 950,
 "to": 1574,
-"state": "whole"
+"state": "whole",
+"note": "The Fatimids repaired the Roman aqueduct in the 10th century and the Hafsids strengthened it in the 13th, with a branch to Tunis."
 },
 {
 "from": 1574,
 "to": 2027,
-"state": "ruin"
+"state": "ruin",
+"note": "The aqueduct stopped in the 16th century. Around 1574 its water was turned away."
 }
 ]
 },
@@ -12503,7 +14723,6 @@
 "scene": "carthage3",
 "shape": "carthage2_aqueduct",
 "name": "Aqueduct piers",
-"main": true,
 "lat": 36.858535,
 "lon": 10.331104,
 "front": 119.8,
@@ -12538,7 +14757,54 @@
 "count",
 "color"
 ],
-"front_known": false
+"front_from": "imagined",
+"with": [
+"I07"
+],
+"neighbours": [
+{
+"id": "R21",
+"metres": 65,
+"bearing": 295,
+"from": 200,
+"to": 2027
+},
+{
+"id": "B24",
+"metres": 65,
+"bearing": 306,
+"from": 444,
+"to": 698
+},
+{
+"id": "R34",
+"metres": 80,
+"bearing": 152,
+"from": 160,
+"to": 2027
+},
+{
+"id": "R35",
+"metres": 150,
+"bearing": 165,
+"from": 160,
+"to": 2027
+},
+{
+"id": "R20",
+"metres": 178,
+"bearing": 237,
+"from": 131,
+"to": 2027
+},
+{
+"id": "M06",
+"metres": 200,
+"bearing": 298,
+"from": 2003,
+"to": 2027
+}
+]
 },
 {
 "id": "R31",
@@ -12661,11 +14927,9 @@
 "scene": "carthage2",
 "shape": "carthage2_columns",
 "name": "Building with columns",
-"main": true,
 "lat": 36.856517,
 "lon": 10.325345,
 "front": 119.8,
-"size": {},
 "built": [
 {
 "from": 130,
@@ -12699,11 +14963,9 @@
 "scene": "carthage3",
 "shape": "carthage2_columns",
 "name": "Building with columns",
-"main": true,
 "lat": 36.856517,
 "lon": 10.325345,
 "front": 119.8,
-"size": {},
 "built": [
 {
 "from": 901,
@@ -12737,7 +14999,24 @@
 "color",
 "today"
 ],
-"front_known": true
+"front_from": "imagined",
+"with": [],
+"neighbours": [
+{
+"id": "R33",
+"metres": 60,
+"bearing": 50,
+"from": 300,
+"to": 2027
+},
+{
+"id": "R38",
+"metres": 200,
+"bearing": 124,
+"from": 200,
+"to": 2027
+}
+]
 },
 {
 "id": "R32",
@@ -12777,11 +15056,9 @@
 "scene": "carthage2",
 "shape": "carthage2_rotunda",
 "name": "Round monument",
-"main": true,
 "lat": 36.857571,
 "lon": 10.327983,
 "front": 119.8,
-"size": {},
 "built": [
 {
 "from": 180,
@@ -12815,11 +15092,9 @@
 "scene": "carthage3",
 "shape": "carthage2_rotunda",
 "name": "Round monument",
-"main": true,
 "lat": 36.857571,
 "lon": 10.327983,
 "front": 119.8,
-"size": {},
 "built": [
 {
 "from": 901,
@@ -12856,7 +15131,31 @@
 "color",
 "today"
 ],
-"front_known": false
+"front_from": "imagined",
+"with": [],
+"neighbours": [
+{
+"id": "B24",
+"metres": 121,
+"bearing": 90,
+"from": 444,
+"to": 698
+},
+{
+"id": "R20",
+"metres": 128,
+"bearing": 85,
+"from": 180,
+"to": 2027
+},
+{
+"id": "R37",
+"metres": 185,
+"bearing": 179,
+"from": 200,
+"to": 2027
+}
+]
 },
 {
 "id": "R33",
@@ -12951,11 +15250,9 @@
 "scene": "carthage2",
 "shape": "carthage2_villa",
 "name": "House of the Horses",
-"main": true,
 "lat": 36.856868,
 "lon": 10.325861,
 "front": 209.8,
-"size": {},
 "built": [
 {
 "from": 300,
@@ -12989,11 +15286,9 @@
 "scene": "carthage3",
 "shape": "carthage2_villa",
 "name": "House of the Horses",
-"main": true,
 "lat": 36.856868,
 "lon": 10.325861,
 "front": 209.8,
-"size": {},
 "built": [
 {
 "from": 901,
@@ -13026,7 +15321,24 @@
 "count",
 "place"
 ],
-"front_known": false
+"front_from": "imagined",
+"with": [],
+"neighbours": [
+{
+"id": "R31",
+"metres": 60,
+"bearing": 230,
+"from": 300,
+"to": 2027
+},
+{
+"id": "R38",
+"metres": 193,
+"bearing": 142,
+"from": 300,
+"to": 2027
+}
+]
 },
 {
 "id": "R34",
@@ -13147,11 +15459,9 @@
 "scene": "carthage2",
 "shape": "carthage2_villa",
 "name": "Villa of the Aviary",
-"main": true,
 "lat": 36.857905,
 "lon": 10.33153,
 "front": 209.8,
-"size": {},
 "built": [
 {
 "from": 160,
@@ -13185,11 +15495,9 @@
 "scene": "carthage3",
 "shape": "carthage2_villa",
 "name": "Villa of the Aviary",
-"main": true,
 "lat": 36.857905,
 "lon": 10.33153,
 "front": 209.8,
-"size": {},
 "built": [
 {
 "from": 901,
@@ -13221,7 +15529,45 @@
 "size",
 "count"
 ],
-"front_known": false
+"front_from": "imagined",
+"with": [],
+"neighbours": [
+{
+"id": "R35",
+"metres": 75,
+"bearing": 178,
+"from": 160,
+"to": 2027
+},
+{
+"id": "R30",
+"metres": 80,
+"bearing": 332,
+"from": 160,
+"to": 2027
+},
+{
+"id": "R21",
+"metres": 138,
+"bearing": 315,
+"from": 200,
+"to": 2027
+},
+{
+"id": "B24",
+"metres": 141,
+"bearing": 320,
+"from": 444,
+"to": 698
+},
+{
+"id": "R20",
+"metres": 190,
+"bearing": 262,
+"from": 160,
+"to": 2027
+}
+]
 },
 {
 "id": "R35",
@@ -13274,11 +15620,9 @@
 "scene": "carthage2",
 "shape": "carthage2_villa",
 "name": "House of the Cryptoporticus",
-"main": true,
 "lat": 36.857229,
 "lon": 10.331553,
 "front": 209.8,
-"size": {},
 "built": [
 {
 "from": 160,
@@ -13312,11 +15656,9 @@
 "scene": "carthage3",
 "shape": "carthage2_villa",
 "name": "House of the Cryptoporticus",
-"main": true,
 "lat": 36.857229,
 "lon": 10.331553,
 "front": 209.8,
-"size": {},
 "built": [
 {
 "from": 901,
@@ -13352,7 +15694,45 @@
 "material",
 "color"
 ],
-"front_known": false
+"front_from": "imagined",
+"with": [],
+"neighbours": [
+{
+"id": "R34",
+"metres": 75,
+"bearing": 358,
+"from": 160,
+"to": 2027
+},
+{
+"id": "R30",
+"metres": 150,
+"bearing": 345,
+"from": 160,
+"to": 2027
+},
+{
+"id": "R20",
+"metres": 196,
+"bearing": 284,
+"from": 160,
+"to": 2027
+},
+{
+"id": "R21",
+"metres": 199,
+"bearing": 330,
+"from": 200,
+"to": 2027
+},
+{
+"id": "B24",
+"metres": 200,
+"bearing": 281,
+"from": 444,
+"to": 698
+}
+]
 },
 {
 "id": "R36",
@@ -13459,7 +15839,6 @@
 "scene": "carthage2",
 "shape": "carthage2_ruinfield",
 "name": "Fallen city",
-"main": true,
 "lat": 36.852453,
 "lon": 10.328039,
 "front": 180.0,
@@ -13473,21 +15852,20 @@
 "ground": 16.3,
 "across": 294.1,
 "deep": 236,
-"tall": 25.3
+"tall": 21.2
 }
 ],
 "periods": [
 {
 "from": 698,
 "to": 901,
-"state": "whole"
+"state": "ruin"
 }
 ]
 },
 {
 "scene": "carthage2",
 "shape": "carthage2_ruinfield",
-"main": true,
 "lat": 36.84939,
 "lon": 10.327927,
 "front": 180.0,
@@ -13501,21 +15879,20 @@
 "ground": 6.5,
 "across": 209.7,
 "deep": 224.7,
-"tall": 26.6
+"tall": 7.2
 }
 ],
 "periods": [
 {
 "from": 698,
 "to": 901,
-"state": "whole"
+"state": "ruin"
 }
 ]
 },
 {
 "scene": "carthage2",
 "shape": "carthage2_ruinfield",
-"main": true,
 "lat": 36.848308,
 "lon": 10.323324,
 "front": 180.0,
@@ -13529,14 +15906,14 @@
 "ground": 6.4,
 "across": 208.8,
 "deep": 289.3,
-"tall": 27.9
+"tall": 6.4
 }
 ],
 "periods": [
 {
 "from": 698,
 "to": 901,
-"state": "whole"
+"state": "ruin"
 }
 ]
 },
@@ -13544,7 +15921,6 @@
 "scene": "carthage3",
 "shape": "carthage2_ruinfield",
 "name": "Fallen city",
-"main": true,
 "lat": 36.852453,
 "lon": 10.328039,
 "front": 180.0,
@@ -13558,21 +15934,20 @@
 "ground": 16.3,
 "across": 294.1,
 "deep": 236,
-"tall": 25.3
+"tall": 21.2
 }
 ],
 "periods": [
 {
 "from": 901,
 "to": 1906,
-"state": "whole"
+"state": "ruin"
 }
 ]
 },
 {
 "scene": "carthage3",
 "shape": "carthage2_ruinfield",
-"main": true,
 "lat": 36.84939,
 "lon": 10.327927,
 "front": 180.0,
@@ -13586,21 +15961,20 @@
 "ground": 6.5,
 "across": 209.7,
 "deep": 224.7,
-"tall": 26.6
+"tall": 7.2
 }
 ],
 "periods": [
 {
 "from": 901,
 "to": 1906,
-"state": "whole"
+"state": "ruin"
 }
 ]
 },
 {
 "scene": "carthage3",
 "shape": "carthage2_ruinfield",
-"main": true,
 "lat": 36.848308,
 "lon": 10.323324,
 "front": 180.0,
@@ -13614,14 +15988,14 @@
 "ground": 6.4,
 "across": 208.8,
 "deep": 289.3,
-"tall": 27.9
+"tall": 6.4
 }
 ],
 "periods": [
 {
 "from": 901,
 "to": 1906,
-"state": "whole"
+"state": "ruin"
 }
 ]
 }
@@ -13643,7 +16017,26 @@
 "material",
 "color"
 ],
-"front_known": false
+"front_from": "imagined",
+"with": [
+"I02"
+],
+"neighbours": [
+{
+"id": "B15",
+"metres": 157,
+"bearing": 64,
+"from": 698,
+"to": 1906
+},
+{
+"id": "B13",
+"metres": 178,
+"bearing": 78,
+"from": 698,
+"to": 1906
+}
+]
 },
 {
 "id": "R37",
@@ -13702,11 +16095,9 @@
 "scene": "carthage2",
 "shape": "carthage2_villa",
 "name": "House of the Boar Hunt",
-"main": true,
 "lat": 36.855904,
 "lon": 10.328005,
 "front": 209.8,
-"size": {},
 "built": [
 {
 "from": 200,
@@ -13740,11 +16131,9 @@
 "scene": "carthage3",
 "shape": "carthage2_villa",
 "name": "House of the Boar Hunt",
-"main": true,
 "lat": 36.855904,
 "lon": 10.328005,
 "front": 209.8,
-"size": {},
 "built": [
 {
 "from": 901,
@@ -13780,7 +16169,24 @@
 "color",
 "today"
 ],
-"front_known": false
+"front_from": "imagined",
+"with": [],
+"neighbours": [
+{
+"id": "R38",
+"metres": 85,
+"bearing": 238,
+"from": 200,
+"to": 2027
+},
+{
+"id": "R32",
+"metres": 185,
+"bearing": 359,
+"from": 200,
+"to": 2027
+}
+]
 },
 {
 "id": "R38",
@@ -13839,11 +16245,9 @@
 "scene": "carthage2",
 "shape": "carthage2_villa",
 "name": "House of the Chariot Race",
-"main": true,
 "lat": 36.855499,
 "lon": 10.327197,
 "front": 209.8,
-"size": {},
 "built": [
 {
 "from": 200,
@@ -13877,11 +16281,9 @@
 "scene": "carthage3",
 "shape": "carthage2_villa",
 "name": "House of the Chariot Race",
-"main": true,
 "lat": 36.855499,
 "lon": 10.327197,
 "front": 209.8,
-"size": {},
 "built": [
 {
 "from": 901,
@@ -13917,7 +16319,38 @@
 "color",
 "today"
 ],
-"front_known": false
+"front_from": "imagined",
+"with": [],
+"neighbours": [
+{
+"id": "R37",
+"metres": 85,
+"bearing": 58,
+"from": 200,
+"to": 2027
+},
+{
+"id": "R39",
+"metres": 146,
+"bearing": 190,
+"from": 200,
+"to": 2027
+},
+{
+"id": "R33",
+"metres": 193,
+"bearing": 322,
+"from": 300,
+"to": 2027
+},
+{
+"id": "R31",
+"metres": 200,
+"bearing": 304,
+"from": 200,
+"to": 2027
+}
+]
 },
 {
 "id": "R39",
@@ -13975,11 +16408,9 @@
 "scene": "carthage2",
 "shape": "carthage2_villa",
 "name": "Roman house",
-"main": true,
 "lat": 36.854201,
 "lon": 10.326905,
 "front": 209.8,
-"size": {},
 "built": [
 {
 "from": 150,
@@ -14013,11 +16444,9 @@
 "scene": "carthage3",
 "shape": "carthage2_villa",
 "name": "Roman house",
-"main": true,
 "lat": 36.854201,
 "lon": 10.326905,
 "front": 209.8,
-"size": {},
 "built": [
 {
 "from": 901,
@@ -14053,7 +16482,31 @@
 "color",
 "today"
 ],
-"front_known": false
+"front_from": "imagined",
+"with": [],
+"neighbours": [
+{
+"id": "R38",
+"metres": 146,
+"bearing": 10,
+"from": 200,
+"to": 2027
+},
+{
+"id": "R16",
+"metres": 162,
+"bearing": 215,
+"from": 150,
+"to": 698
+},
+{
+"id": "M15",
+"metres": 200,
+"bearing": 111,
+"from": 1908,
+"to": 2027
+}
+]
 },
 {
 "id": "R40",
@@ -14144,11 +16597,9 @@
 "scene": "carthage2",
 "shape": "carthage_spring",
 "name": "Fountain of the Thousand Amphorae",
-"main": true,
 "lat": 36.855967,
 "lon": 10.336178,
 "front": 151.4,
-"size": {},
 "built": [
 {
 "from": -29,
@@ -14181,7 +16632,31 @@
 "color",
 "place"
 ],
-"front_known": false
+"front_from": "imagined",
+"with": [],
+"neighbours": [
+{
+"id": "B12",
+"metres": 87,
+"bearing": 259,
+"from": 520,
+"to": 698
+},
+{
+"id": "R28",
+"metres": 174,
+"bearing": 304,
+"from": 100,
+"to": 698
+},
+{
+"id": "R22",
+"metres": 193,
+"bearing": 208,
+"from": 145,
+"to": 698
+}
+]
 },
 {
 "id": "R41",
@@ -14239,11 +16714,9 @@
 "scene": "carthage2",
 "shape": "carthage2_villa",
 "name": "Houses of Amilcar",
-"main": true,
 "lat": 36.858598,
 "lon": 10.339198,
 "front": 119.8,
-"size": {},
 "built": [
 {
 "from": 150,
@@ -14277,11 +16750,9 @@
 "scene": "carthage3",
 "shape": "carthage2_villa",
 "name": "Houses of Amilcar",
-"main": true,
 "lat": 36.858598,
 "lon": 10.339198,
 "front": 119.8,
-"size": {},
 "built": [
 {
 "from": 901,
@@ -14317,7 +16788,24 @@
 "color",
 "today"
 ],
-"front_known": false
+"front_from": "imagined",
+"with": [],
+"neighbours": [
+{
+"id": "M09",
+"metres": 46,
+"bearing": 199,
+"from": 1928,
+"to": 2027
+},
+{
+"id": "M02",
+"metres": 183,
+"bearing": 195,
+"from": 1960,
+"to": 2027
+}
+]
 },
 {
 "id": "R42",
@@ -14352,11 +16840,9 @@
 "scene": "carthage2",
 "shape": "carthage2_villa",
 "name": "House of Scorpianus",
-"main": true,
 "lat": 36.858625,
 "lon": 10.317767,
 "front": 119.8,
-"size": {},
 "built": [
 {
 "from": 200,
@@ -14390,11 +16876,9 @@
 "scene": "carthage3",
 "shape": "carthage2_villa",
 "name": "House of Scorpianus",
-"main": true,
 "lat": 36.858625,
 "lon": 10.317767,
 "front": 119.8,
-"size": {},
 "built": [
 {
 "from": 901,
@@ -14432,7 +16916,24 @@
 "today",
 "place"
 ],
-"front_known": false
+"front_from": "imagined",
+"with": [],
+"neighbours": [
+{
+"id": "R57",
+"metres": 87,
+"bearing": 204,
+"from": 200,
+"to": 698
+},
+{
+"id": "R27",
+"metres": 127,
+"bearing": 53,
+"from": 200,
+"to": 2027
+}
+]
 },
 {
 "id": "R43",
@@ -14503,7 +17004,9 @@
 "color",
 "place"
 ],
-"front_known": false
+"front_from": null,
+"with": [],
+"neighbours": []
 },
 {
 "id": "R44",
@@ -14559,7 +17062,9 @@
 "color",
 "place"
 ],
-"front_known": false
+"front_from": null,
+"with": [],
+"neighbours": []
 },
 {
 "id": "R45",
@@ -14681,7 +17186,9 @@
 "color",
 "place"
 ],
-"front_known": false
+"front_from": null,
+"with": [],
+"neighbours": []
 },
 {
 "id": "R46",
@@ -14789,11 +17296,9 @@
 "scene": "carthage2",
 "shape": "carthage2_serapeum",
 "name": "Temple of Serapis",
-"main": true,
 "lat": 36.854859,
 "lon": 10.330396,
 "front": 119.8,
-"size": {},
 "built": [
 {
 "from": 110,
@@ -14801,6 +17306,13 @@
 "across": 35.3,
 "deep": 35.3,
 "tall": 0.5
+},
+{
+"from": 112,
+"ground": 18.6,
+"across": 35.3,
+"deep": 35.3,
+"tall": 2.4
 },
 {
 "from": 115,
@@ -14839,7 +17351,9 @@
 "color",
 "place"
 ],
-"front_known": false
+"front_from": "imagined",
+"with": [],
+"neighbours": []
 },
 {
 "id": "R47",
@@ -14887,7 +17401,9 @@
 "today",
 "place"
 ],
-"front_known": false
+"front_from": null,
+"with": [],
+"neighbours": []
 },
 {
 "id": "R48",
@@ -14990,11 +17506,44 @@
 "scene": "carthage2",
 "shape": "carthage2_caelestis",
 "name": "Temple of Juno Caelestis",
-"main": true,
+"parts": [
+{
+"name": "Court",
+"right": 0,
+"forward": 0,
+"across": 100,
+"deep": 118,
+"bottom": -2,
+"top": 7.9,
+"lat": 36.857591,
+"lon": 10.321927
+},
+{
+"name": "Temple",
+"right": 0,
+"forward": -14.3,
+"across": 25.2,
+"deep": 49.6,
+"bottom": -1.7,
+"top": 23.5,
+"lat": 36.857655,
+"lon": 10.321788
+},
+{
+"name": "Trees",
+"right": 0.3,
+"forward": 0.2,
+"across": 79.3,
+"deep": 103.3,
+"bottom": -0.1,
+"top": 11.9,
+"lat": 36.857593,
+"lon": 10.321931
+}
+],
 "lat": 36.857591,
 "lon": 10.321927,
 "front": 119.8,
-"size": {},
 "built": [
 {
 "from": 165,
@@ -15004,7 +17553,7 @@
 "tall": 13.8
 },
 {
-"from": 180,
+"from": 172,
 "ground": 33.9,
 "across": 100,
 "deep": 118,
@@ -15051,7 +17600,9 @@
 "color",
 "place"
 ],
-"front_known": false
+"front_from": "imagined",
+"with": [],
+"neighbours": []
 },
 {
 "id": "R49",
@@ -15100,7 +17651,6 @@
 "scene": "carthage2",
 "shape": "temple",
 "name": "Temple of Saturn",
-"main": true,
 "lat": 36.841235,
 "lon": 10.322179,
 "front": 90.0,
@@ -15144,7 +17694,24 @@
 "color",
 "place"
 ],
-"front_known": false
+"front_from": "imagined",
+"with": [],
+"neighbours": [
+{
+"id": "R61",
+"metres": 70,
+"bearing": 125,
+"from": 100,
+"to": 400
+},
+{
+"id": "R56",
+"metres": 133,
+"bearing": 119,
+"from": 100,
+"to": 400
+}
+]
 },
 {
 "id": "R50",
@@ -15198,7 +17765,9 @@
 "today",
 "place"
 ],
-"front_known": false
+"front_from": null,
+"with": [],
+"neighbours": []
 },
 {
 "id": "R51",
@@ -15253,7 +17822,9 @@
 "today",
 "place"
 ],
-"front_known": false
+"front_from": null,
+"with": [],
+"neighbours": []
 },
 {
 "id": "R52",
@@ -15307,7 +17878,9 @@
 "today",
 "place"
 ],
-"front_known": false
+"front_from": null,
+"with": [],
+"neighbours": []
 },
 {
 "id": "R53",
@@ -15363,7 +17936,56 @@
 "scene": "carthage2",
 "shape": "carthage2_harbor",
 "name": "Roman round harbour",
-"main": true,
+"parts": [
+{
+"of": "R53",
+"name": "Portico round the basin",
+"right": 0,
+"forward": 0,
+"across": 358.3,
+"deep": 353.4,
+"bottom": -1.2,
+"top": 9.4,
+"lat": 36.844992,
+"lon": 10.32549
+},
+{
+"of": "R53",
+"name": "Portico on the island",
+"right": 0,
+"forward": 0.3,
+"across": 102,
+"deep": 101.4,
+"bottom": -1,
+"top": 6.5,
+"lat": 36.84499,
+"lon": 10.32549
+},
+{
+"of": "R54",
+"name": "Temple on the island",
+"right": 0,
+"forward": 0.3,
+"across": 14.2,
+"deep": 23.6,
+"bottom": -1.5,
+"top": 14.7,
+"lat": 36.84499,
+"lon": 10.32549
+},
+{
+"of": "R55",
+"name": "Building with eight sides",
+"right": 0,
+"forward": 29,
+"across": 10.8,
+"deep": 10.8,
+"bottom": -0.5,
+"top": 8.2,
+"lat": 36.844731,
+"lon": 10.32549
+}
+],
 "lat": 36.844992,
 "lon": 10.32549,
 "front": 180.0,
@@ -15377,10 +17999,10 @@
 "ground": 2.2,
 "across": 358.3,
 "deep": 353.4,
-"tall": 8.9
+"tall": 8.5
 },
 {
-"from": 200,
+"from": 192,
 "ground": 2.2,
 "across": 358.3,
 "deep": 353.4,
@@ -15391,7 +18013,7 @@
 "ground": 2.2,
 "across": 336.5,
 "deep": 329.5,
-"tall": 32.5
+"tall": 3.2
 }
 ],
 "periods": [
@@ -15408,7 +18030,8 @@
 {
 "from": 698,
 "to": 901,
-"state": "ruin"
+"state": "ruin",
+"note": "The harbour was destroyed in 698, and Tunis became the port."
 }
 ]
 }
@@ -15430,7 +18053,15 @@
 "today",
 "place"
 ],
-"front_known": false
+"front_from": "imagined",
+"with": [
+"B26",
+"P11",
+"P12",
+"R54",
+"R55"
+],
+"neighbours": []
 },
 {
 "id": "R54",
@@ -15472,7 +18103,21 @@
 "scene": "carthage2",
 "shape": "carthage2_harbor",
 "name": "Roman round harbour",
-"main": false,
+"part_of": "R53",
+"parts": [
+{
+"of": "R54",
+"name": "Temple on the island",
+"right": 0,
+"forward": 0.3,
+"across": 14.2,
+"deep": 23.6,
+"bottom": -1.5,
+"top": 14.7,
+"lat": 36.84499,
+"lon": 10.32549
+}
+],
 "lat": 36.844992,
 "lon": 10.32549,
 "front": 180.0,
@@ -15486,10 +18131,10 @@
 "ground": 2.2,
 "across": 358.3,
 "deep": 353.4,
-"tall": 8.9
+"tall": 8.5
 },
 {
-"from": 200,
+"from": 192,
 "ground": 2.2,
 "across": 358.3,
 "deep": 353.4,
@@ -15500,7 +18145,7 @@
 "ground": 2.2,
 "across": 336.5,
 "deep": 329.5,
-"tall": 32.5
+"tall": 3.2
 }
 ],
 "periods": [
@@ -15517,7 +18162,8 @@
 {
 "from": 698,
 "to": 901,
-"state": "ruin"
+"state": "ruin",
+"note": "The harbour was destroyed in 698, and Tunis became the port."
 }
 ]
 }
@@ -15540,7 +18186,15 @@
 "today",
 "place"
 ],
-"front_known": false
+"front_from": "imagined",
+"with": [
+"B26",
+"P11",
+"P12",
+"R53",
+"R55"
+],
+"neighbours": []
 },
 {
 "id": "R55",
@@ -15582,7 +18236,21 @@
 "scene": "carthage2",
 "shape": "carthage2_harbor",
 "name": "Roman round harbour",
-"main": false,
+"part_of": "R53",
+"parts": [
+{
+"of": "R55",
+"name": "Building with eight sides",
+"right": 0,
+"forward": 29,
+"across": 10.8,
+"deep": 10.8,
+"bottom": -0.5,
+"top": 8.2,
+"lat": 36.844731,
+"lon": 10.32549
+}
+],
 "lat": 36.844992,
 "lon": 10.32549,
 "front": 180.0,
@@ -15596,10 +18264,10 @@
 "ground": 2.2,
 "across": 358.3,
 "deep": 353.4,
-"tall": 8.9
+"tall": 8.5
 },
 {
-"from": 200,
+"from": 192,
 "ground": 2.2,
 "across": 358.3,
 "deep": 353.4,
@@ -15610,7 +18278,7 @@
 "ground": 2.2,
 "across": 336.5,
 "deep": 329.5,
-"tall": 32.5
+"tall": 3.2
 }
 ],
 "periods": [
@@ -15627,7 +18295,8 @@
 {
 "from": 698,
 "to": 901,
-"state": "ruin"
+"state": "ruin",
+"note": "The harbour was destroyed in 698, and Tunis became the port."
 }
 ]
 }
@@ -15650,7 +18319,15 @@
 "today",
 "place"
 ],
-"front_known": false
+"front_from": "imagined",
+"with": [
+"B26",
+"P11",
+"P12",
+"R53",
+"R54"
+],
+"neighbours": []
 },
 {
 "id": "R56",
@@ -15731,7 +18408,6 @@
 "scene": "carthage2",
 "shape": "warehouse",
 "name": "Merchant harbour",
-"main": true,
 "lat": 36.841821,
 "lon": 10.323863,
 "front": 103.1,
@@ -15759,7 +18435,6 @@
 {
 "scene": "carthage2",
 "shape": "warehouse",
-"main": true,
 "lat": 36.84164,
 "lon": 10.326759,
 "front": 270.0,
@@ -15787,7 +18462,6 @@
 {
 "scene": "carthage2",
 "shape": "warehouse",
-"main": true,
 "lat": 36.840649,
 "lon": 10.326759,
 "front": 270.0,
@@ -15815,7 +18489,6 @@
 {
 "scene": "carthage2",
 "shape": "warehouse",
-"main": true,
 "lat": 36.840649,
 "lon": 10.323481,
 "front": 103.2,
@@ -15857,7 +18530,33 @@
 "today",
 "place"
 ],
-"front_known": false
+"front_from": "imagined",
+"with": [
+"P15"
+],
+"neighbours": [
+{
+"id": "R61",
+"metres": 64,
+"bearing": 293,
+"from": 100,
+"to": 439
+},
+{
+"id": "P30",
+"metres": 110,
+"bearing": 302,
+"from": 60,
+"to": 100
+},
+{
+"id": "R49",
+"metres": 133,
+"bearing": 299,
+"from": 100,
+"to": 400
+}
+]
 },
 {
 "id": "R57",
@@ -15927,18 +18626,16 @@
 "scene": "carthage2",
 "shape": "carthage2_officiales",
 "name": "Cemetery of the officials",
-"main": true,
 "lat": 36.857905,
 "lon": 10.317374,
 "front": 119.8,
-"size": {},
 "built": [
 {
 "from": 60,
 "ground": 23.4,
 "across": 51.8,
 "deep": 39.5,
-"tall": 18.3
+"tall": 5.5
 }
 ],
 "periods": [
@@ -15967,7 +18664,19 @@
 "today",
 "place"
 ],
-"front_known": false
+"front_from": "imagined",
+"with": [
+"R58"
+],
+"neighbours": [
+{
+"id": "R42",
+"metres": 87,
+"bearing": 24,
+"from": 200,
+"to": 698
+}
+]
 },
 {
 "id": "R58",
@@ -16023,18 +18732,17 @@
 "scene": "carthage2",
 "shape": "carthage2_officiales",
 "name": "Cemetery of the officials",
-"main": false,
+"part_of": "R57",
 "lat": 36.857905,
 "lon": 10.317374,
 "front": 119.8,
-"size": {},
 "built": [
 {
 "from": 60,
 "ground": 23.4,
 "across": 51.8,
 "deep": 39.5,
-"tall": 18.3
+"tall": 5.5
 }
 ],
 "periods": [
@@ -16062,7 +18770,19 @@
 "color",
 "place"
 ],
-"front_known": false
+"front_from": "imagined",
+"with": [
+"R57"
+],
+"neighbours": [
+{
+"id": "R42",
+"metres": 87,
+"bearing": 24,
+"from": 200,
+"to": 698
+}
+]
 },
 {
 "id": "R59",
@@ -16125,7 +18845,9 @@
 "today",
 "place"
 ],
-"front_known": false
+"front_from": null,
+"with": [],
+"neighbours": []
 },
 {
 "id": "R60",
@@ -16167,7 +18889,6 @@
 "scene": "carthage2",
 "shape": "carthage2_officiales",
 "name": "Old cemetery",
-"main": true,
 "lat": 36.86141,
 "lon": 10.331115,
 "front": 119.8,
@@ -16181,7 +18902,7 @@
 "ground": 39.1,
 "across": 28.8,
 "deep": 21.1,
-"tall": 18
+"tall": 6.2
 }
 ],
 "periods": [
@@ -16211,7 +18932,9 @@
 "today",
 "place"
 ],
-"front_known": false
+"front_from": "imagined",
+"with": [],
+"neighbours": []
 },
 {
 "id": "R61",
@@ -16260,7 +18983,6 @@
 "scene": "carthage2",
 "shape": "carthage_work",
 "name": "Kilns and stores",
-"main": true,
 "lat": 36.840875,
 "lon": 10.322819,
 "front": 111.2,
@@ -16303,7 +19025,24 @@
 "color",
 "place"
 ],
-"front_known": false
+"front_from": "imagined",
+"with": [],
+"neighbours": [
+{
+"id": "R56",
+"metres": 64,
+"bearing": 113,
+"from": 100,
+"to": 439
+},
+{
+"id": "R49",
+"metres": 70,
+"bearing": 305,
+"from": 100,
+"to": 400
+}
+]
 },
 {
 "id": "R62",
@@ -16358,7 +19097,9 @@
 "today",
 "place"
 ],
-"front_known": false
+"front_from": null,
+"with": [],
+"neighbours": []
 },
 {
 "id": "R63",
@@ -16406,7 +19147,9 @@
 "today",
 "place"
 ],
-"front_known": false
+"front_from": null,
+"with": [],
+"neighbours": []
 },
 {
 "id": "R64",
@@ -16479,7 +19222,9 @@
 "today",
 "place"
 ],
-"front_known": false
+"front_from": null,
+"with": [],
+"neighbours": []
 },
 {
 "id": "R65",
@@ -16566,7 +19311,9 @@
 "color",
 "today"
 ],
-"front_known": false
+"front_from": null,
+"with": [],
+"neighbours": []
 },
 {
 "id": "R66",
@@ -16616,7 +19363,9 @@
 "today",
 "place"
 ],
-"front_known": false
+"front_from": null,
+"with": [],
+"neighbours": []
 },
 {
 "id": "R67",
@@ -16692,7 +19441,9 @@
 "color",
 "today"
 ],
-"front_known": false
+"front_from": null,
+"with": [],
+"neighbours": []
 },
 {
 "id": "B01",
@@ -17010,11 +19761,47 @@
 "scene": "carthage2",
 "shape": "carthage2_damous",
 "name": "Damous el Karita",
-"main": true,
+"parts": [
+{
+"of": "B01",
+"name": "Half-round court",
+"right": 0,
+"forward": 19.4,
+"across": 57.6,
+"deep": 28.9,
+"bottom": -1.6,
+"top": 5.7,
+"lat": 36.861742,
+"lon": 10.331471
+},
+{
+"of": "B01",
+"name": "Fountain with eight sides",
+"right": 0,
+"forward": 16,
+"across": 7.4,
+"deep": 7.4,
+"bottom": 0.1,
+"top": 4.7,
+"lat": 36.861726,
+"lon": 10.331438
+},
+{
+"of": "B06",
+"name": "Trefoil chapel",
+"right": 0,
+"forward": 40,
+"across": 17.2,
+"deep": 17.2,
+"bottom": -1.6,
+"top": 11.4,
+"lat": 36.861836,
+"lon": 10.33167
+}
+],
 "lat": 36.861653,
 "lon": 10.331283,
 "front": 59.5,
-"size": {},
 "built": [
 {
 "from": 390,
@@ -17024,7 +19811,7 @@
 "tall": 8.1
 },
 {
-"from": 399,
+"from": 398,
 "ground": 40,
 "across": 57.6,
 "deep": 115.3,
@@ -17035,14 +19822,14 @@
 "ground": 40,
 "across": 57.6,
 "deep": 115.3,
-"tall": 19
+"tall": 16.5
 },
 {
 "from": 698,
 "ground": 40,
 "across": 56.9,
 "deep": 99.7,
-"tall": 18.9
+"tall": 2.2
 }
 ],
 "periods": [
@@ -17059,12 +19846,14 @@
 {
 "from": 620,
 "to": 698,
-"state": "changed"
+"state": "changed",
+"note": "In its last form the great church was much smaller, with three aisles and five bays. No one knows why it shrank."
 },
 {
 "from": 698,
 "to": 901,
-"state": "ruin"
+"state": "ruin",
+"note": "Rows of broken columns mark the great church."
 }
 ]
 },
@@ -17072,18 +19861,16 @@
 "scene": "carthage3",
 "shape": "carthage2_damous",
 "name": "Damous el Karita",
-"main": true,
 "lat": 36.861653,
 "lon": 10.331283,
 "front": 59.5,
-"size": {},
 "built": [
 {
 "from": 901,
 "ground": 40,
 "across": 56.9,
 "deep": 99.7,
-"tall": 18.9
+"tall": 2.2
 }
 ],
 "periods": [
@@ -17102,7 +19889,47 @@
 "after",
 "height"
 ],
-"front_known": false
+"front_from": "imagined",
+"with": [
+"B06"
+],
+"neighbours": [
+{
+"id": "B28",
+"metres": 49,
+"bearing": 341,
+"from": 390,
+"to": 2027
+},
+{
+"id": "B05",
+"metres": 55,
+"bearing": 188,
+"from": 430,
+"to": 2027
+},
+{
+"id": "M19",
+"metres": 70,
+"bearing": 61,
+"from": 1881,
+"to": 2027
+},
+{
+"id": "B07",
+"metres": 88,
+"bearing": 236,
+"from": 405,
+"to": 698
+},
+{
+"id": "B02",
+"metres": 133,
+"bearing": 238,
+"from": 400,
+"to": 2027
+}
+]
 },
 {
 "id": "B02",
@@ -17301,16 +20128,50 @@
 "precision": "exact"
 }
 ],
+"choice": "Size: the 9.15 metres of the source are the round hall under the ground, which is not drawn inside. What is drawn is the round storey above it, 18 metres across, with its two stairways; that size is imagined. The outline of the map is not followed.",
 "model": [
 {
 "scene": "carthage2",
 "shape": "carthage2_tholos",
 "name": "Rotunda of Damous el Karita",
-"main": true,
+"parts": [
+{
+"name": "Round building above the ground",
+"right": 0,
+"forward": 0,
+"across": 19,
+"deep": 19,
+"bottom": -1.5,
+"top": 13.7,
+"lat": 36.861013,
+"lon": 10.330026
+},
+{
+"name": "Vaulted stairway down, left",
+"right": -13,
+"forward": 0,
+"across": 7.6,
+"deep": 4.4,
+"bottom": -1.4,
+"top": 4.6,
+"lat": 36.860912,
+"lon": 10.3301
+},
+{
+"name": "Vaulted stairway down, right",
+"right": 13,
+"forward": 0,
+"across": 7.6,
+"deep": 4.4,
+"bottom": -1.4,
+"top": 4.6,
+"lat": 36.861114,
+"lon": 10.329952
+}
+],
 "lat": 36.861013,
 "lon": 10.330026,
 "front": 59.5,
-"size": {},
 "built": [
 {
 "from": 400,
@@ -17331,7 +20192,7 @@
 "ground": 41.5,
 "across": 18.7,
 "deep": 18.8,
-"tall": 14.7
+"tall": 2.8
 }
 ],
 "periods": [
@@ -17356,18 +20217,16 @@
 "scene": "carthage3",
 "shape": "carthage2_tholos",
 "name": "Rotunda of Damous el Karita",
-"main": true,
 "lat": 36.861013,
 "lon": 10.330026,
 "front": 59.5,
-"size": {},
 "built": [
 {
 "from": 901,
 "ground": 41.5,
 "across": 18.7,
 "deep": 18.8,
-"tall": 14.7
+"tall": 2.8
 }
 ],
 "periods": [
@@ -17388,7 +20247,45 @@
 "area",
 "width"
 ],
-"front_known": false
+"front_from": "imagined",
+"with": [],
+"neighbours": [
+{
+"id": "B07",
+"metres": 45,
+"bearing": 62,
+"from": 405,
+"to": 698
+},
+{
+"id": "B05",
+"metres": 106,
+"bearing": 81,
+"from": 430,
+"to": 2027
+},
+{
+"id": "B01",
+"metres": 133,
+"bearing": 58,
+"from": 400,
+"to": 2027
+},
+{
+"id": "B28",
+"metres": 152,
+"bearing": 39,
+"from": 400,
+"to": 2027
+},
+{
+"id": "M06",
+"metres": 199,
+"bearing": 204,
+"from": 2003,
+"to": 2027
+}
+]
 },
 {
 "id": "B03",
@@ -17550,7 +20447,9 @@
 "material",
 "color"
 ],
-"front_known": false
+"front_from": null,
+"with": [],
+"neighbours": []
 },
 {
 "id": "B04",
@@ -17618,7 +20517,9 @@
 "color",
 "place"
 ],
-"front_known": false
+"front_from": null,
+"with": [],
+"neighbours": []
 },
 {
 "id": "B05",
@@ -17702,11 +20603,33 @@
 "scene": "carthage2",
 "shape": "carthage2_damous2",
 "name": "Second church of Damous el Karita",
-"main": true,
+"parts": [
+{
+"name": "Church",
+"right": 6,
+"forward": -2,
+"across": 25.5,
+"deep": 40.9,
+"bottom": -2,
+"top": 15.3,
+"lat": 36.861201,
+"lon": 10.331146
+},
+{
+"name": "Baptistery",
+"right": -12,
+"forward": -6,
+"across": 11,
+"deep": 11,
+"bottom": -1.5,
+"top": 9,
+"lat": 36.861043,
+"lon": 10.331209
+}
+],
 "lat": 36.861164,
 "lon": 10.331199,
 "front": 59.5,
-"size": {},
 "built": [
 {
 "from": 430,
@@ -17720,7 +20643,7 @@
 "ground": 40,
 "across": 25.4,
 "deep": 40.8,
-"tall": 14.8
+"tall": 2
 }
 ],
 "periods": [
@@ -17740,18 +20663,16 @@
 "scene": "carthage3",
 "shape": "carthage2_damous2",
 "name": "Second church of Damous el Karita",
-"main": true,
 "lat": 36.861164,
 "lon": 10.331199,
 "front": 59.5,
-"size": {},
 "built": [
 {
 "from": 901,
 "ground": 40,
 "across": 25.4,
 "deep": 40.8,
-"tall": 14.8
+"tall": 2
 }
 ],
 "periods": [
@@ -17777,7 +20698,45 @@
 "count",
 "place"
 ],
-"front_known": false
+"front_from": "imagined",
+"with": [],
+"neighbours": [
+{
+"id": "B01",
+"metres": 55,
+"bearing": 8,
+"from": 430,
+"to": 2027
+},
+{
+"id": "B07",
+"metres": 65,
+"bearing": 274,
+"from": 430,
+"to": 698
+},
+{
+"id": "B28",
+"metres": 101,
+"bearing": 355,
+"from": 430,
+"to": 2027
+},
+{
+"id": "B02",
+"metres": 106,
+"bearing": 261,
+"from": 430,
+"to": 2027
+},
+{
+"id": "M19",
+"metres": 112,
+"bearing": 38,
+"from": 1881,
+"to": 2027
+}
+]
 },
 {
 "id": "B06",
@@ -17834,11 +20793,24 @@
 "scene": "carthage2",
 "shape": "carthage2_damous",
 "name": "Damous el Karita",
-"main": false,
+"part_of": "B01",
+"parts": [
+{
+"of": "B06",
+"name": "Trefoil chapel",
+"right": 0,
+"forward": 40,
+"across": 17.2,
+"deep": 17.2,
+"bottom": -1.6,
+"top": 11.4,
+"lat": 36.861836,
+"lon": 10.33167
+}
+],
 "lat": 36.861653,
 "lon": 10.331283,
 "front": 59.5,
-"size": {},
 "built": [
 {
 "from": 390,
@@ -17848,7 +20820,7 @@
 "tall": 8.1
 },
 {
-"from": 399,
+"from": 398,
 "ground": 40,
 "across": 57.6,
 "deep": 115.3,
@@ -17859,14 +20831,14 @@
 "ground": 40,
 "across": 57.6,
 "deep": 115.3,
-"tall": 19
+"tall": 16.5
 },
 {
 "from": 698,
 "ground": 40,
 "across": 56.9,
 "deep": 99.7,
-"tall": 18.9
+"tall": 2.2
 }
 ],
 "periods": [
@@ -17883,12 +20855,14 @@
 {
 "from": 620,
 "to": 698,
-"state": "changed"
+"state": "changed",
+"note": "In its last form the great church was much smaller, with three aisles and five bays. No one knows why it shrank."
 },
 {
 "from": 698,
 "to": 901,
-"state": "ruin"
+"state": "ruin",
+"note": "Rows of broken columns mark the great church."
 }
 ]
 },
@@ -17896,18 +20870,17 @@
 "scene": "carthage3",
 "shape": "carthage2_damous",
 "name": "Damous el Karita",
-"main": false,
+"part_of": "B01",
 "lat": 36.861653,
 "lon": 10.331283,
 "front": 59.5,
-"size": {},
 "built": [
 {
 "from": 901,
 "ground": 40,
 "across": 56.9,
 "deep": 99.7,
-"tall": 18.9
+"tall": 2.2
 }
 ],
 "periods": [
@@ -17935,7 +20908,47 @@
 "color",
 "place"
 ],
-"front_known": false
+"front_from": "imagined",
+"with": [
+"B01"
+],
+"neighbours": [
+{
+"id": "B28",
+"metres": 49,
+"bearing": 341,
+"from": 390,
+"to": 2027
+},
+{
+"id": "B05",
+"metres": 55,
+"bearing": 188,
+"from": 430,
+"to": 2027
+},
+{
+"id": "M19",
+"metres": 70,
+"bearing": 61,
+"from": 1881,
+"to": 2027
+},
+{
+"id": "B07",
+"metres": 88,
+"bearing": 236,
+"from": 405,
+"to": 698
+},
+{
+"id": "B02",
+"metres": 133,
+"bearing": 238,
+"from": 400,
+"to": 2027
+}
+]
 },
 {
 "id": "B07",
@@ -17984,7 +20997,6 @@
 "scene": "carthage2",
 "shape": "carthage2_hall",
 "name": "Secretarium",
-"main": true,
 "lat": 36.861204,
 "lon": 10.330466,
 "front": 59.5,
@@ -18028,7 +21040,38 @@
 "today",
 "place"
 ],
-"front_known": false
+"front_from": "imagined",
+"with": [],
+"neighbours": [
+{
+"id": "B02",
+"metres": 45,
+"bearing": 242,
+"from": 405,
+"to": 698
+},
+{
+"id": "B05",
+"metres": 65,
+"bearing": 94,
+"from": 430,
+"to": 698
+},
+{
+"id": "B01",
+"metres": 88,
+"bearing": 56,
+"from": 405,
+"to": 698
+},
+{
+"id": "B28",
+"metres": 112,
+"bearing": 31,
+"from": 405,
+"to": 698
+}
+]
 },
 {
 "id": "B08",
@@ -18441,7 +21484,6 @@
 "scene": "carthage2",
 "shape": "carthage2_church",
 "name": "Basilica of Saint Cyprian",
-"main": true,
 "lat": 36.863879,
 "lon": 10.337548,
 "front": 90.0,
@@ -18462,18 +21504,18 @@
 "tall": 7.9
 },
 {
-"from": 399,
+"from": 396,
 "ground": 45.6,
-"across": 36.6,
+"across": 36.5,
 "deep": 102.8,
 "tall": 16.8
 },
 {
 "from": 698,
 "ground": 45.6,
-"across": 36.3,
+"across": 36.4,
 "deep": 76.9,
-"tall": 15.9
+"tall": 2.4
 }
 ],
 "periods": [
@@ -18498,7 +21540,6 @@
 "scene": "carthage3",
 "shape": "carthage2_church",
 "name": "Basilica of Saint Cyprian",
-"main": true,
 "lat": 36.863879,
 "lon": 10.337548,
 "front": 90.0,
@@ -18514,9 +21555,9 @@
 {
 "from": 901,
 "ground": 45.6,
-"across": 36.3,
+"across": 36.4,
 "deep": 76.9,
-"tall": 15.9
+"tall": 2.4
 }
 ],
 "periods": [
@@ -18534,7 +21575,17 @@
 "height",
 "color"
 ],
-"front_known": true
+"front_from": "source",
+"with": [],
+"neighbours": [
+{
+"id": "I10",
+"metres": 96,
+"bearing": 41,
+"from": 1600,
+"to": 1830
+}
+]
 },
 {
 "id": "B09",
@@ -18751,11 +21802,47 @@
 "scene": "carthage2",
 "shape": "carthage2_dermech",
 "name": "Dermech basilica",
-"main": true,
+"parts": [
+{
+"of": "B09",
+"name": "Church",
+"right": 8,
+"forward": -1.7,
+"across": 22,
+"deep": 39.9,
+"bottom": -2,
+"top": 14.5,
+"lat": 36.854951,
+"lon": 10.332165
+},
+{
+"of": "B10",
+"name": "Baptistery",
+"right": -8.6,
+"forward": -3,
+"across": 11.3,
+"deep": 13.5,
+"bottom": -1.5,
+"top": 9.1,
+"lat": 36.855075,
+"lon": 10.33227
+},
+{
+"of": "B10",
+"name": "Chapel",
+"right": -8.4,
+"forward": 10.2,
+"across": 9.3,
+"deep": 15.2,
+"bottom": -2,
+"top": 8.5,
+"lat": 36.855133,
+"lon": 10.33214
+}
+],
 "lat": 36.855021,
 "lon": 10.332193,
 "front": 299.8,
-"size": {},
 "built": [
 {
 "from": 430,
@@ -18776,7 +21863,7 @@
 "ground": 14,
 "across": 34.2,
 "deep": 39.8,
-"tall": 15.2
+"tall": 3.1
 }
 ],
 "periods": [
@@ -18788,12 +21875,14 @@
 {
 "from": 550,
 "to": 698,
-"state": "changed"
+"state": "changed",
+"note": "In late Byzantine times a baptistery with a basin of white marble and a small chapel were added on the north side."
 },
 {
 "from": 698,
 "to": 901,
-"state": "ruin"
+"state": "ruin",
+"note": "The church burned. The digger believed it happened in 698."
 }
 ]
 },
@@ -18801,18 +21890,16 @@
 "scene": "carthage3",
 "shape": "carthage2_dermech",
 "name": "Dermech basilica",
-"main": true,
 "lat": 36.855021,
 "lon": 10.332193,
 "front": 299.8,
-"size": {},
 "built": [
 {
 "from": 901,
 "ground": 14,
 "across": 34.2,
 "deep": 39.8,
-"tall": 15.2
+"tall": 3.1
 }
 ],
 "periods": [
@@ -18830,7 +21917,33 @@
 "height",
 "count"
 ],
-"front_known": false
+"front_from": "imagined",
+"with": [
+"B10"
+],
+"neighbours": [
+{
+"id": "B11",
+"metres": 66,
+"bearing": 23,
+"from": 480,
+"to": 2027
+},
+{
+"id": "B18",
+"metres": 78,
+"bearing": 64,
+"from": 540,
+"to": 2027
+},
+{
+"id": "B17",
+"metres": 153,
+"bearing": 101,
+"from": 560,
+"to": 2027
+}
+]
 },
 {
 "id": "B10",
@@ -18956,11 +22069,36 @@
 "scene": "carthage2",
 "shape": "carthage2_dermech",
 "name": "Dermech basilica",
-"main": false,
+"part_of": "B09",
+"parts": [
+{
+"of": "B10",
+"name": "Baptistery",
+"right": -8.6,
+"forward": -3,
+"across": 11.3,
+"deep": 13.5,
+"bottom": -1.5,
+"top": 9.1,
+"lat": 36.855075,
+"lon": 10.33227
+},
+{
+"of": "B10",
+"name": "Chapel",
+"right": -8.4,
+"forward": 10.2,
+"across": 9.3,
+"deep": 15.2,
+"bottom": -2,
+"top": 8.5,
+"lat": 36.855133,
+"lon": 10.33214
+}
+],
 "lat": 36.855021,
 "lon": 10.332193,
 "front": 299.8,
-"size": {},
 "built": [
 {
 "from": 430,
@@ -18981,7 +22119,7 @@
 "ground": 14,
 "across": 34.2,
 "deep": 39.8,
-"tall": 15.2
+"tall": 3.1
 }
 ],
 "periods": [
@@ -18993,12 +22131,14 @@
 {
 "from": 550,
 "to": 698,
-"state": "changed"
+"state": "changed",
+"note": "In late Byzantine times a baptistery with a basin of white marble and a small chapel were added on the north side."
 },
 {
 "from": 698,
 "to": 901,
-"state": "ruin"
+"state": "ruin",
+"note": "The church burned. The digger believed it happened in 698."
 }
 ]
 },
@@ -19006,18 +22146,17 @@
 "scene": "carthage3",
 "shape": "carthage2_dermech",
 "name": "Dermech basilica",
-"main": false,
+"part_of": "B09",
 "lat": 36.855021,
 "lon": 10.332193,
 "front": 299.8,
-"size": {},
 "built": [
 {
 "from": 901,
 "ground": 14,
 "across": 34.2,
 "deep": 39.8,
-"tall": 15.2
+"tall": 3.1
 }
 ],
 "periods": [
@@ -19042,7 +22181,33 @@
 "today",
 "place"
 ],
-"front_known": false
+"front_from": "imagined",
+"with": [
+"B09"
+],
+"neighbours": [
+{
+"id": "B11",
+"metres": 66,
+"bearing": 23,
+"from": 480,
+"to": 2027
+},
+{
+"id": "B18",
+"metres": 78,
+"bearing": 64,
+"from": 540,
+"to": 2027
+},
+{
+"id": "B17",
+"metres": 153,
+"bearing": 101,
+"from": 560,
+"to": 2027
+}
+]
 },
 {
 "id": "B11",
@@ -19169,7 +22334,6 @@
 "scene": "carthage2",
 "shape": "carthage2_church",
 "name": "Second Dermech church",
-"main": true,
 "lat": 36.855573,
 "lon": 10.332483,
 "front": 299.8,
@@ -19193,7 +22357,7 @@
 "ground": 20.1,
 "across": 18.8,
 "deep": 34.4,
-"tall": 14.5
+"tall": 2.5
 }
 ],
 "periods": [
@@ -19213,7 +22377,6 @@
 "scene": "carthage3",
 "shape": "carthage2_church",
 "name": "Second Dermech church",
-"main": true,
 "lat": 36.855573,
 "lon": 10.332483,
 "front": 299.8,
@@ -19230,7 +22393,7 @@
 "ground": 20.1,
 "across": 18.8,
 "deep": 34.4,
-"tall": 14.5
+"tall": 2.5
 }
 ],
 "periods": [
@@ -19255,7 +22418,31 @@
 "color",
 "place"
 ],
-"front_known": false
+"front_from": "imagined",
+"with": [],
+"neighbours": [
+{
+"id": "B18",
+"metres": 52,
+"bearing": 122,
+"from": 540,
+"to": 2027
+},
+{
+"id": "B09",
+"metres": 66,
+"bearing": 203,
+"from": 480,
+"to": 2027
+},
+{
+"id": "B17",
+"metres": 154,
+"bearing": 127,
+"from": 560,
+"to": 2027
+}
+]
 },
 {
 "id": "B12",
@@ -19353,7 +22540,6 @@
 "scene": "carthage2",
 "shape": "carthage2_church",
 "name": "Third Dermech church",
-"main": true,
 "lat": 36.855821,
 "lon": 10.335218,
 "front": 119.8,
@@ -19377,7 +22563,7 @@
 "ground": 15.9,
 "across": 18.3,
 "deep": 50.7,
-"tall": 15
+"tall": 2.4
 }
 ],
 "periods": [
@@ -19397,7 +22583,6 @@
 "scene": "carthage3",
 "shape": "carthage2_church",
 "name": "Third Dermech church",
-"main": true,
 "lat": 36.855821,
 "lon": 10.335218,
 "front": 119.8,
@@ -19414,7 +22599,7 @@
 "ground": 15.9,
 "across": 18.3,
 "deep": 50.7,
-"tall": 15
+"tall": 2.4
 }
 ],
 "periods": [
@@ -19440,7 +22625,45 @@
 "color",
 "place"
 ],
-"front_known": false
+"front_from": "imagined",
+"with": [],
+"neighbours": [
+{
+"id": "R40",
+"metres": 87,
+"bearing": 79,
+"from": 520,
+"to": 698
+},
+{
+"id": "R28",
+"metres": 128,
+"bearing": 332,
+"from": 520,
+"to": 2027
+},
+{
+"id": "M23",
+"metres": 142,
+"bearing": 180,
+"from": 1960,
+"to": 2027
+},
+{
+"id": "R22",
+"metres": 154,
+"bearing": 182,
+"from": 520,
+"to": 2027
+},
+{
+"id": "B17",
+"metres": 169,
+"bearing": 225,
+"from": 560,
+"to": 2027
+}
+]
 },
 {
 "id": "B13",
@@ -19560,7 +22783,6 @@
 "scene": "carthage2",
 "shape": "carthage2_church",
 "name": "Carthagenna church",
-"main": true,
 "lat": 36.848651,
 "lon": 10.325277,
 "front": 119.8,
@@ -19578,7 +22800,7 @@
 "tall": 7.9
 },
 {
-"from": 550,
+"from": 546,
 "ground": 7.7,
 "across": 26,
 "deep": 44.7,
@@ -19589,7 +22811,7 @@
 "ground": 7.7,
 "across": 25.8,
 "deep": 40.7,
-"tall": 14.8
+"tall": 3.1
 }
 ],
 "periods": [
@@ -19614,7 +22836,6 @@
 "scene": "carthage3",
 "shape": "carthage2_church",
 "name": "Carthagenna church",
-"main": true,
 "lat": 36.848651,
 "lon": 10.325277,
 "front": 119.8,
@@ -19629,7 +22850,7 @@
 "ground": 7.7,
 "across": 25.8,
 "deep": 40.7,
-"tall": 14.8
+"tall": 3.1
 }
 ],
 "periods": [
@@ -19652,7 +22873,47 @@
 "material",
 "color"
 ],
-"front_known": false
+"front_from": "imagined",
+"with": [
+"B14"
+],
+"neighbours": [
+{
+"id": "B15",
+"metres": 44,
+"bearing": 313,
+"from": 540,
+"to": 2027
+},
+{
+"id": "M04",
+"metres": 59,
+"bearing": 240,
+"from": 1984,
+"to": 2027
+},
+{
+"id": "M11",
+"metres": 123,
+"bearing": 353,
+"from": 1908,
+"to": 2027
+},
+{
+"id": "M14",
+"metres": 175,
+"bearing": 13,
+"from": 1908,
+"to": 2027
+},
+{
+"id": "R36",
+"metres": 178,
+"bearing": 258,
+"from": 698,
+"to": 1906
+}
+]
 },
 {
 "id": "B14",
@@ -19708,7 +22969,6 @@
 "scene": "carthage2",
 "shape": "carthage2_church",
 "name": "Church with columns",
-"main": true,
 "lat": 36.848651,
 "lon": 10.325277,
 "front": 119.8,
@@ -19752,7 +23012,19 @@
 "today",
 "place"
 ],
-"front_known": false
+"front_from": "imagined",
+"with": [
+"B13"
+],
+"neighbours": [
+{
+"id": "B15",
+"metres": 44,
+"bearing": 313,
+"from": 385,
+"to": 540
+}
+]
 },
 {
 "id": "B15",
@@ -19829,11 +23101,9 @@
 "scene": "carthage2",
 "shape": "carthage2_villa",
 "name": "House of the Greek Charioteers",
-"main": true,
 "lat": 36.848921,
 "lon": 10.324918,
 "front": 209.8,
-"size": {},
 "built": [
 {
 "from": 370,
@@ -19867,11 +23137,9 @@
 "scene": "carthage3",
 "shape": "carthage2_villa",
 "name": "House of the Greek Charioteers",
-"main": true,
 "lat": 36.848921,
 "lon": 10.324918,
 "front": 209.8,
-"size": {},
 "built": [
 {
 "from": 901,
@@ -19906,7 +23174,52 @@
 "material",
 "place"
 ],
-"front_known": false
+"front_from": "imagined",
+"with": [],
+"neighbours": [
+{
+"id": "B13",
+"metres": 44,
+"bearing": 133,
+"from": 540,
+"to": 2027
+},
+{
+"id": "B14",
+"metres": 44,
+"bearing": 133,
+"from": 385,
+"to": 540
+},
+{
+"id": "M04",
+"metres": 62,
+"bearing": 198,
+"from": 1984,
+"to": 2027
+},
+{
+"id": "M11",
+"metres": 94,
+"bearing": 11,
+"from": 1908,
+"to": 2027
+},
+{
+"id": "R36",
+"metres": 157,
+"bearing": 244,
+"from": 698,
+"to": 1906
+},
+{
+"id": "M14",
+"metres": 158,
+"bearing": 26,
+"from": 1908,
+"to": 2027
+}
+]
 },
 {
 "id": "B16",
@@ -20070,7 +23383,7 @@
 }
 ],
 "wikidata": "Q89482378",
-"choice": "Place: the point of Wikidata is where the chapel stands today, after it was moved. The 3D puts it on the Saïda plateau, where it was found; the exact spot there is not known.",
+"choice": "Start: 586, the date of Liliane Ennabli. Place: the point of Wikidata is where the chapel stands today, after it was moved. The 3D puts it on the Saïda plateau, where it was found; the exact spot there is not known.",
 "wdnames": {
 "en": "Asterius Chapel",
 "fr": "chapelle d'Astérius",
@@ -20081,7 +23394,6 @@
 "scene": "carthage2",
 "shape": "carthage2_crypt",
 "name": "Chapel of Asterius",
-"main": true,
 "lat": 36.858851,
 "lon": 10.335224,
 "front": 119.8,
@@ -20122,7 +23434,6 @@
 "scene": "carthage3",
 "shape": "carthage2_crypt",
 "name": "Chapel of Asterius",
-"main": true,
 "lat": 36.858851,
 "lon": 10.335224,
 "front": 119.8,
@@ -20158,7 +23469,31 @@
 "count",
 "color"
 ],
-"front_known": false
+"front_from": "imagined",
+"with": [],
+"neighbours": [
+{
+"id": "M10",
+"metres": 47,
+"bearing": 23,
+"from": 1953,
+"to": 2027
+},
+{
+"id": "B27",
+"metres": 65,
+"bearing": 113,
+"from": 586,
+"to": 2027
+},
+{
+"id": "I01",
+"metres": 194,
+"bearing": 145,
+"from": 901,
+"to": 1960
+}
+]
 },
 {
 "id": "B17",
@@ -20249,7 +23584,6 @@
 "scene": "carthage2",
 "shape": "carthage2_crypt",
 "name": "Chapel of Redemptus",
-"main": true,
 "lat": 36.854748,
 "lon": 10.333871,
 "front": 299.8,
@@ -20290,7 +23624,6 @@
 "scene": "carthage3",
 "shape": "carthage2_crypt",
 "name": "Chapel of Redemptus",
-"main": true,
 "lat": 36.854748,
 "lon": 10.333871,
 "front": 299.8,
@@ -20332,7 +23665,52 @@
 "today",
 "place"
 ],
-"front_known": false
+"front_from": "imagined",
+"with": [],
+"neighbours": [
+{
+"id": "B18",
+"metres": 102,
+"bearing": 309,
+"from": 560,
+"to": 2027
+},
+{
+"id": "R22",
+"metres": 119,
+"bearing": 107,
+"from": 560,
+"to": 2027
+},
+{
+"id": "M23",
+"metres": 123,
+"bearing": 101,
+"from": 1960,
+"to": 2027
+},
+{
+"id": "B09",
+"metres": 153,
+"bearing": 281,
+"from": 560,
+"to": 2027
+},
+{
+"id": "B11",
+"metres": 154,
+"bearing": 307,
+"from": 560,
+"to": 2027
+},
+{
+"id": "B12",
+"metres": 169,
+"bearing": 45,
+"from": 560,
+"to": 2027
+}
+]
 },
 {
 "id": "B18",
@@ -20388,11 +23766,9 @@
 "scene": "carthage2",
 "shape": "carthage2_monastery",
 "name": "Monastery of Saint Stephen",
-"main": true,
 "lat": 36.855325,
 "lon": 10.332979,
 "front": 299.8,
-"size": {},
 "built": [
 {
 "from": 540,
@@ -20406,7 +23782,7 @@
 "ground": 19.2,
 "across": 29.5,
 "deep": 31.6,
-"tall": 14.5
+"tall": 2.5
 }
 ],
 "periods": [
@@ -20426,18 +23802,16 @@
 "scene": "carthage3",
 "shape": "carthage2_monastery",
 "name": "Monastery of Saint Stephen",
-"main": true,
 "lat": 36.855325,
 "lon": 10.332979,
 "front": 299.8,
-"size": {},
 "built": [
 {
 "from": 901,
 "ground": 19.2,
 "across": 29.5,
 "deep": 31.6,
-"tall": 14.5
+"tall": 2.5
 }
 ],
 "periods": [
@@ -20467,7 +23841,31 @@
 "today",
 "place"
 ],
-"front_known": false
+"front_from": "imagined",
+"with": [],
+"neighbours": [
+{
+"id": "B11",
+"metres": 52,
+"bearing": 302,
+"from": 540,
+"to": 2027
+},
+{
+"id": "B09",
+"metres": 78,
+"bearing": 244,
+"from": 540,
+"to": 2027
+},
+{
+"id": "B17",
+"metres": 102,
+"bearing": 129,
+"from": 560,
+"to": 2027
+}
+]
 },
 {
 "id": "B19",
@@ -20582,7 +23980,6 @@
 "scene": "carthage2",
 "shape": "carthage2_church",
 "name": "Bir el Knissia",
-"main": true,
 "lat": 36.843596,
 "lon": 10.319305,
 "front": 157.5,
@@ -20604,7 +24001,7 @@
 "ground": 5.6,
 "across": 26.4,
 "deep": 52.4,
-"tall": 14.8
+"tall": 1.8
 }
 ],
 "periods": [
@@ -20624,7 +24021,6 @@
 "scene": "carthage3",
 "shape": "carthage2_church",
 "name": "Bir el Knissia",
-"main": true,
 "lat": 36.843596,
 "lon": 10.319305,
 "front": 157.5,
@@ -20639,7 +24035,7 @@
 "ground": 5.6,
 "across": 26.4,
 "deep": 52.4,
-"tall": 14.8
+"tall": 1.8
 }
 ],
 "periods": [
@@ -20665,7 +24061,9 @@
 "color",
 "today"
 ],
-"front_known": true
+"front_from": "source",
+"with": [],
+"neighbours": []
 },
 {
 "id": "B20",
@@ -20746,7 +24144,9 @@
 "today",
 "place"
 ],
-"front_known": false
+"front_from": null,
+"with": [],
+"neighbours": []
 },
 {
 "id": "B21",
@@ -20801,7 +24201,9 @@
 "today",
 "place"
 ],
-"front_known": false
+"front_from": null,
+"with": [],
+"neighbours": []
 },
 {
 "id": "B22",
@@ -20849,7 +24251,9 @@
 "today",
 "place"
 ],
-"front_known": false
+"front_from": null,
+"with": [],
+"neighbours": []
 },
 {
 "id": "B23",
@@ -20906,7 +24310,6 @@
 "scene": "carthage2",
 "shape": "carthage2_crypt",
 "name": "Chapel of Saint Cyprian",
-"main": true,
 "lat": 36.863879,
 "lon": 10.337548,
 "front": 90.0,
@@ -20949,7 +24352,9 @@
 "today",
 "place"
 ],
-"front_known": false
+"front_from": "imagined",
+"with": [],
+"neighbours": []
 },
 {
 "id": "B24",
@@ -20998,7 +24403,6 @@
 "scene": "carthage2",
 "shape": "carthage2_huts",
 "name": "Homes in the theatre",
-"main": true,
 "lat": 36.857562,
 "lon": 10.329341,
 "front": 180.0,
@@ -21012,7 +24416,7 @@
 "ground": 35.2,
 "across": 15.1,
 "deep": 13.5,
-"tall": 14.6
+"tall": 2.6
 }
 ],
 "periods": [
@@ -21026,7 +24430,6 @@
 {
 "scene": "carthage2",
 "shape": "carthage2_huts",
-"main": true,
 "lat": 36.858878,
 "lon": 10.330509,
 "front": 180.0,
@@ -21040,7 +24443,7 @@
 "ground": 51.3,
 "across": 14.2,
 "deep": 15.1,
-"tall": 14.4
+"tall": 2.4
 }
 ],
 "periods": [
@@ -21070,7 +24473,52 @@
 "today",
 "place"
 ],
-"front_known": false
+"front_from": "imagined",
+"with": [],
+"neighbours": [
+{
+"id": "R21",
+"metres": 12,
+"bearing": 211,
+"from": 444,
+"to": 698
+},
+{
+"id": "R20",
+"metres": 14,
+"bearing": 30,
+"from": 444,
+"to": 698
+},
+{
+"id": "R30",
+"metres": 65,
+"bearing": 126,
+"from": 444,
+"to": 698
+},
+{
+"id": "R32",
+"metres": 121,
+"bearing": 270,
+"from": 444,
+"to": 698
+},
+{
+"id": "R34",
+"metres": 141,
+"bearing": 140,
+"from": 444,
+"to": 698
+},
+{
+"id": "R35",
+"metres": 200,
+"bearing": 101,
+"from": 444,
+"to": 698
+}
+]
 },
 {
 "id": "B25",
@@ -21119,7 +24567,6 @@
 "scene": "carthage2",
 "shape": "carthage2_graves",
 "name": "Graves in the circus",
-"main": true,
 "lat": 36.850345,
 "lon": 10.31322,
 "front": 140.0,
@@ -21133,7 +24580,7 @@
 "ground": 6.4,
 "across": 20,
 "deep": 78.3,
-"tall": 14.2
+"tall": 0.3
 }
 ],
 "periods": [
@@ -21163,7 +24610,17 @@
 "today",
 "place"
 ],
-"front_known": false
+"front_from": "imagined",
+"with": [],
+"neighbours": [
+{
+"id": "R26",
+"metres": 67,
+"bearing": 40,
+"from": 600,
+"to": 698
+}
+]
 },
 {
 "id": "B26",
@@ -21230,7 +24687,7 @@
 "scene": "carthage2",
 "shape": "carthage2_harbor",
 "name": "Roman round harbour",
-"main": false,
+"part_of": "R53",
 "lat": 36.844992,
 "lon": 10.32549,
 "front": 180.0,
@@ -21244,10 +24701,10 @@
 "ground": 2.2,
 "across": 358.3,
 "deep": 353.4,
-"tall": 8.9
+"tall": 8.5
 },
 {
-"from": 200,
+"from": 192,
 "ground": 2.2,
 "across": 358.3,
 "deep": 353.4,
@@ -21258,7 +24715,7 @@
 "ground": 2.2,
 "across": 336.5,
 "deep": 329.5,
-"tall": 32.5
+"tall": 3.2
 }
 ],
 "periods": [
@@ -21275,7 +24732,8 @@
 {
 "from": 698,
 "to": 901,
-"state": "ruin"
+"state": "ruin",
+"note": "The harbour was destroyed in 698, and Tunis became the port."
 }
 ]
 }
@@ -21298,7 +24756,15 @@
 "today",
 "place"
 ],
-"front_known": false
+"front_from": "imagined",
+"with": [
+"P11",
+"P12",
+"R53",
+"R54",
+"R55"
+],
+"neighbours": []
 },
 {
 "id": "B27",
@@ -21409,11 +24875,9 @@
 "scene": "carthage2",
 "shape": "carthage2_villa",
 "name": "House of the Lady of Carthage",
-"main": true,
 "lat": 36.858625,
 "lon": 10.335897,
 "front": 209.8,
-"size": {},
 "built": [
 {
 "from": 440,
@@ -21447,11 +24911,9 @@
 "scene": "carthage3",
 "shape": "carthage2_villa",
 "name": "House of the Lady of Carthage",
-"main": true,
 "lat": 36.858625,
 "lon": 10.335897,
 "front": 209.8,
-"size": {},
 "built": [
 {
 "from": 901,
@@ -21484,7 +24946,31 @@
 "count",
 "place"
 ],
-"front_known": false
+"front_from": "imagined",
+"with": [],
+"neighbours": [
+{
+"id": "B16",
+"metres": 65,
+"bearing": 293,
+"from": 586,
+"to": 2027
+},
+{
+"id": "M10",
+"metres": 80,
+"bearing": 328,
+"from": 1953,
+"to": 2027
+},
+{
+"id": "I01",
+"metres": 144,
+"bearing": 160,
+"from": 901,
+"to": 1960
+}
+]
 },
 {
 "id": "B28",
@@ -21540,7 +25026,6 @@
 "scene": "carthage2",
 "shape": "carthage2_graves",
 "name": "Christian cemetery",
-"main": true,
 "lat": 36.862071,
 "lon": 10.331107,
 "front": 59.5,
@@ -21554,7 +25039,7 @@
 "ground": 36.6,
 "across": 29.3,
 "deep": 82.6,
-"tall": 14.6
+"tall": 3.7
 }
 ],
 "periods": [
@@ -21568,7 +25053,6 @@
 {
 "scene": "carthage2",
 "shape": "carthage2_graves",
-"main": true,
 "lat": 36.861955,
 "lon": 10.331922,
 "front": 59.5,
@@ -21582,7 +25066,7 @@
 "ground": 39.7,
 "across": 58.6,
 "deep": 24.9,
-"tall": 12.9
+"tall": 0.7
 }
 ],
 "periods": [
@@ -21597,7 +25081,6 @@
 "scene": "carthage3",
 "shape": "carthage2_graves",
 "name": "Christian cemetery",
-"main": true,
 "lat": 36.862071,
 "lon": 10.331107,
 "front": 59.5,
@@ -21611,7 +25094,7 @@
 "ground": 36.6,
 "across": 29.3,
 "deep": 82.6,
-"tall": 14.6
+"tall": 3.7
 }
 ],
 "periods": [
@@ -21625,7 +25108,6 @@
 {
 "scene": "carthage3",
 "shape": "carthage2_graves",
-"main": true,
 "lat": 36.861955,
 "lon": 10.331922,
 "front": 59.5,
@@ -21639,7 +25121,7 @@
 "ground": 39.7,
 "across": 58.6,
 "deep": 24.9,
-"tall": 12.9
+"tall": 0.7
 }
 ],
 "periods": [
@@ -21668,7 +25150,45 @@
 "color",
 "place"
 ],
-"front_known": false
+"front_from": "imagined",
+"with": [],
+"neighbours": [
+{
+"id": "B01",
+"metres": 49,
+"bearing": 161,
+"from": 390,
+"to": 2027
+},
+{
+"id": "M19",
+"metres": 78,
+"bearing": 99,
+"from": 1881,
+"to": 2027
+},
+{
+"id": "B05",
+"metres": 101,
+"bearing": 175,
+"from": 430,
+"to": 2027
+},
+{
+"id": "B07",
+"metres": 112,
+"bearing": 211,
+"from": 405,
+"to": 698
+},
+{
+"id": "B02",
+"metres": 152,
+"bearing": 219,
+"from": 400,
+"to": 2027
+}
+]
 },
 {
 "id": "I01",
@@ -21752,16 +25272,15 @@
 "quote": "It remained occupied during the Muslim period as a fort until the 1200s when it was taken from the Hafsids by the Crusaders with its inhabitants massacred during the Eighth Crusade."
 }
 ],
+"choice": "Start: from 698 on there was a garrison, but the 3D shows the fort only from 901, where the scene begins. Before that the place is empty in the 3D.",
 "model": [
 {
 "scene": "carthage3",
 "shape": "carthage3_fort",
 "name": "Fort of Carthage",
-"main": true,
 "lat": 36.857409,
 "lon": 10.336459,
 "front": 151.4,
-"size": {},
 "built": [
 {
 "from": 901,
@@ -21790,18 +25309,16 @@
 "scene": "carthage3",
 "shape": "carthage3_fort",
 "name": "Ruins of the fort",
-"main": true,
 "lat": 36.857409,
 "lon": 10.336459,
 "front": 151.4,
-"size": {},
 "built": [
 {
 "from": 1271,
 "ground": 36.8,
 "across": 65.7,
 "deep": 71.1,
-"tall": 14.7
+"tall": 1.7
 }
 ],
 "periods": [
@@ -21828,7 +25345,31 @@
 "today",
 "place"
 ],
-"front_known": false
+"front_from": "imagined",
+"with": [],
+"neighbours": [
+{
+"id": "B27",
+"metres": 144,
+"bearing": 340,
+"from": 901,
+"to": 1960
+},
+{
+"id": "R28",
+"metres": 181,
+"bearing": 250,
+"from": 901,
+"to": 1960
+},
+{
+"id": "B16",
+"metres": 194,
+"bearing": 325,
+"from": 901,
+"to": 1960
+}
+]
 },
 {
 "id": "I02",
@@ -21846,7 +25387,7 @@
 "quote": "It is visible from archaeological evidence that the town of Carthage continued to be occupied, particularly the neighbourhood of Bjordi Djedid."
 },
 "done": true,
-"imagined": "The homes after 901, their place and number are imagined. The village of the early 16th century (mosque, school, shops and huts) is in the source, but its place, form and exact years (1500 to 1535) are imagined.",
+"imagined": "The homes after 901, their place and number are imagined, and so are their open places with wells and a few stalls. The workshops nearby are in the source, but it does not say what they made, so they are not drawn. The village of the early 16th century (mosque, school, shops and huts) is in the source, but its place, form and exact years (1500 to 1535) are imagined.",
 "facts": [
 {
 "field": "start",
@@ -21896,7 +25437,7 @@
 "scene": "carthage2",
 "shape": "carthage2_ruinfield",
 "name": "Fallen city",
-"main": false,
+"part_of": "R36",
 "lat": 36.852453,
 "lon": 10.328039,
 "front": 180.0,
@@ -21910,21 +25451,21 @@
 "ground": 16.3,
 "across": 294.1,
 "deep": 236,
-"tall": 25.3
+"tall": 21.2
 }
 ],
 "periods": [
 {
 "from": 698,
 "to": 901,
-"state": "whole"
+"state": "ruin"
 }
 ]
 },
 {
 "scene": "carthage2",
 "shape": "carthage2_ruinfield",
-"main": false,
+"part_of": "R36",
 "lat": 36.84939,
 "lon": 10.327927,
 "front": 180.0,
@@ -21938,21 +25479,21 @@
 "ground": 6.5,
 "across": 209.7,
 "deep": 224.7,
-"tall": 26.6
+"tall": 7.2
 }
 ],
 "periods": [
 {
 "from": 698,
 "to": 901,
-"state": "whole"
+"state": "ruin"
 }
 ]
 },
 {
 "scene": "carthage2",
 "shape": "carthage2_ruinfield",
-"main": false,
+"part_of": "R36",
 "lat": 36.848308,
 "lon": 10.323324,
 "front": 180.0,
@@ -21966,14 +25507,14 @@
 "ground": 6.4,
 "across": 208.8,
 "deep": 289.3,
-"tall": 27.9
+"tall": 6.4
 }
 ],
 "periods": [
 {
 "from": 698,
 "to": 901,
-"state": "whole"
+"state": "ruin"
 }
 ]
 },
@@ -21981,7 +25522,6 @@
 "scene": "carthage3",
 "shape": "carthage3_mosque",
 "name": "Village mosque",
-"main": true,
 "lat": 36.848669,
 "lon": 10.321752,
 "front": 293.0,
@@ -22015,7 +25555,6 @@
 "scene": "carthage3",
 "shape": "court",
 "name": "School",
-"main": true,
 "lat": 36.8482,
 "lon": 10.322179,
 "front": 293.0,
@@ -22045,7 +25584,7 @@
 "scene": "carthage3",
 "shape": "carthage2_ruinfield",
 "name": "Fallen city",
-"main": false,
+"part_of": "R36",
 "lat": 36.852453,
 "lon": 10.328039,
 "front": 180.0,
@@ -22059,21 +25598,21 @@
 "ground": 16.3,
 "across": 294.1,
 "deep": 236,
-"tall": 25.3
+"tall": 21.2
 }
 ],
 "periods": [
 {
 "from": 901,
 "to": 1906,
-"state": "whole"
+"state": "ruin"
 }
 ]
 },
 {
 "scene": "carthage3",
 "shape": "carthage2_ruinfield",
-"main": false,
+"part_of": "R36",
 "lat": 36.84939,
 "lon": 10.327927,
 "front": 180.0,
@@ -22087,21 +25626,21 @@
 "ground": 6.5,
 "across": 209.7,
 "deep": 224.7,
-"tall": 26.6
+"tall": 7.2
 }
 ],
 "periods": [
 {
 "from": 901,
 "to": 1906,
-"state": "whole"
+"state": "ruin"
 }
 ]
 },
 {
 "scene": "carthage3",
 "shape": "carthage2_ruinfield",
-"main": false,
+"part_of": "R36",
 "lat": 36.848308,
 "lon": 10.323324,
 "front": 180.0,
@@ -22115,14 +25654,14 @@
 "ground": 6.4,
 "across": 208.8,
 "deep": 289.3,
-"tall": 27.9
+"tall": 6.4
 }
 ],
 "periods": [
 {
 "from": 901,
 "to": 1906,
-"state": "whole"
+"state": "ruin"
 }
 ]
 }
@@ -22148,7 +25687,26 @@
 "today",
 "place"
 ],
-"front_known": false
+"front_from": "imagined",
+"with": [
+"R36"
+],
+"neighbours": [
+{
+"id": "B15",
+"metres": 157,
+"bearing": 64,
+"from": 698,
+"to": 1906
+},
+{
+"id": "B13",
+"metres": 178,
+"bearing": 78,
+"from": 698,
+"to": 1906
+}
+]
 },
 {
 "id": "I03",
@@ -22267,11 +25825,10 @@
 "scene": "carthage2",
 "shape": "carthage2_cisterns",
 "name": "La Malga cisterns",
-"main": false,
+"part_of": "R27",
 "lat": 36.85931,
 "lon": 10.318912,
 "front": 119.8,
-"size": {},
 "built": [
 {
 "from": 60,
@@ -22281,7 +25838,7 @@
 "tall": 6.9
 },
 {
-"from": 100,
+"from": 70,
 "ground": 25.8,
 "across": 128.4,
 "deep": 102,
@@ -22302,7 +25859,8 @@
 {
 "from": 698,
 "to": 901,
-"state": "ruin"
+"state": "ruin",
+"note": "The water was cut in 698 and the vaults are slowly breaking."
 }
 ]
 },
@@ -22310,11 +25868,10 @@
 "scene": "carthage3",
 "shape": "carthage2_cisterns",
 "name": "La Malga cisterns",
-"main": false,
+"part_of": "R27",
 "lat": 36.85931,
 "lon": 10.318912,
 "front": 119.8,
-"size": {},
 "built": [
 {
 "from": 901,
@@ -22351,7 +25908,19 @@
 "color",
 "place"
 ],
-"front_known": false
+"front_from": "imagined",
+"with": [
+"R27"
+],
+"neighbours": [
+{
+"id": "R42",
+"metres": 127,
+"bearing": 233,
+"from": 200,
+"to": 2027
+}
+]
 },
 {
 "id": "I04",
@@ -22371,7 +25940,7 @@
 "quote": "Comme lieu d'habitation à cette époque, il ne reste que deux hameaux, peuplés de paysans et d'agriculteurs, situés à Douar Chott et à La Malga."
 },
 "done": true,
-"imagined": "The place is known. The form and number of the houses are imagined.",
+"imagined": "The place is known. The form and number of the houses are imagined, and so is the open place with its well, trough and cart.",
 "facts": [
 {
 "field": "start",
@@ -22431,7 +26000,9 @@
 "today",
 "place"
 ],
-"front_known": false
+"front_from": null,
+"with": [],
+"neighbours": []
 },
 {
 "id": "I05",
@@ -22451,7 +26022,7 @@
 "quote": "Comme lieu d'habitation à cette époque, il ne reste que deux hameaux, peuplés de paysans et d'agriculteurs, situés à Douar Chott et à La Malga."
 },
 "done": true,
-"imagined": "The place is known. The form and number of the houses are imagined.",
+"imagined": "The place is known. The form and number of the houses are imagined, and so is the open place with its well, trough and cart.",
 "facts": [
 {
 "field": "start",
@@ -22504,7 +26075,9 @@
 "today",
 "place"
 ],
-"front_known": false
+"front_from": null,
+"with": [],
+"neighbours": []
 },
 {
 "id": "I06",
@@ -22547,6 +26120,7 @@
 }
 ],
 "wikidata": "Q42597862",
+"choice": "Start: 1850, a guess, because the mosque of the 16th century may be another one.",
 "wdnames": {
 "en": "Douar El Chott Mosque",
 "fr": "mosquée Douar El Chott"
@@ -22556,7 +26130,6 @@
 "scene": "carthage3",
 "shape": "carthage3_mosque",
 "name": "Mosque of Douar Chott",
-"main": true,
 "lat": 36.846425,
 "lon": 10.318642,
 "front": 307.0,
@@ -22600,7 +26173,17 @@
 "color",
 "today"
 ],
-"front_known": false
+"front_from": "imagined",
+"with": [],
+"neighbours": [
+{
+"id": "I12",
+"metres": 142,
+"bearing": 233,
+"from": 1870,
+"to": 2027
+}
+]
 },
 {
 "id": "I07",
@@ -22681,7 +26264,7 @@
 "scene": "carthage2",
 "shape": "carthage2_aqueduct",
 "name": "Zaghouan aqueduct",
-"main": false,
+"part_of": "R30",
 "lat": 36.859148,
 "lon": 10.311581,
 "front": 176.6,
@@ -22693,7 +26276,14 @@
 {
 "from": 120,
 "ground": 10.6,
-"across": 175.4,
+"across": 175.5,
+"deep": 3.3,
+"tall": 10.9
+},
+{
+"from": 125,
+"ground": 10.6,
+"across": 644.1,
 "deep": 3.3,
 "tall": 10.9
 },
@@ -22726,7 +26316,8 @@
 {
 "from": 698,
 "to": 901,
-"state": "ruin"
+"state": "ruin",
+"note": "The conquerors cut the water in 698. The arches still march over the fields."
 }
 ]
 },
@@ -22734,7 +26325,7 @@
 "scene": "carthage2",
 "shape": "carthage2_aqueduct",
 "name": "Aqueduct piers",
-"main": false,
+"part_of": "R30",
 "lat": 36.858535,
 "lon": 10.331104,
 "front": 119.8,
@@ -22768,7 +26359,7 @@
 "scene": "carthage3",
 "shape": "carthage2_aqueduct",
 "name": "Zaghouan aqueduct",
-"main": false,
+"part_of": "R30",
 "lat": 36.859148,
 "lon": 10.311581,
 "front": 176.6,
@@ -22794,12 +26385,14 @@
 {
 "from": 950,
 "to": 1574,
-"state": "whole"
+"state": "whole",
+"note": "The Fatimids repaired the Roman aqueduct in the 10th century and the Hafsids strengthened it in the 13th, with a branch to Tunis."
 },
 {
 "from": 1574,
 "to": 2027,
-"state": "ruin"
+"state": "ruin",
+"note": "The aqueduct stopped in the 16th century. Around 1574 its water was turned away."
 }
 ]
 },
@@ -22807,7 +26400,7 @@
 "scene": "carthage3",
 "shape": "carthage2_aqueduct",
 "name": "Aqueduct piers",
-"main": false,
+"part_of": "R30",
 "lat": 36.858535,
 "lon": 10.331104,
 "front": 119.8,
@@ -22849,7 +26442,54 @@
 "today",
 "place"
 ],
-"front_known": false
+"front_from": "imagined",
+"with": [
+"R30"
+],
+"neighbours": [
+{
+"id": "R21",
+"metres": 65,
+"bearing": 295,
+"from": 200,
+"to": 2027
+},
+{
+"id": "B24",
+"metres": 65,
+"bearing": 306,
+"from": 444,
+"to": 698
+},
+{
+"id": "R34",
+"metres": 80,
+"bearing": 152,
+"from": 160,
+"to": 2027
+},
+{
+"id": "R35",
+"metres": 150,
+"bearing": 165,
+"from": 160,
+"to": 2027
+},
+{
+"id": "R20",
+"metres": 178,
+"bearing": 237,
+"from": 131,
+"to": 2027
+},
+{
+"id": "M06",
+"metres": 200,
+"bearing": 298,
+"from": 2003,
+"to": 2027
+}
+]
 },
 {
 "id": "I08",
@@ -22917,7 +26557,6 @@
 "scene": "carthage3",
 "shape": "carthage3_camp",
 "name": "Camp of the Crusaders",
-"main": true,
 "lat": 36.852724,
 "lon": 10.332979,
 "front": 157.1,
@@ -22931,7 +26570,7 @@
 "ground": 4.4,
 "across": 146,
 "deep": 86.5,
-"tall": 19.7
+"tall": 6.4
 }
 ],
 "periods": [
@@ -22959,7 +26598,9 @@
 "today",
 "place"
 ],
-"front_known": false
+"front_from": "imagined",
+"with": [],
+"neighbours": []
 },
 {
 "id": "I09",
@@ -23010,7 +26651,9 @@
 "today",
 "place"
 ],
-"front_known": false
+"front_from": null,
+"with": [],
+"neighbours": []
 },
 {
 "id": "I10",
@@ -23052,11 +26695,9 @@
 "scene": "carthage3",
 "shape": "carthage3_fort",
 "name": "Turkish fort",
-"main": true,
 "lat": 36.864527,
 "lon": 10.338255,
 "front": 168.5,
-"size": {},
 "built": [
 {
 "from": 1600,
@@ -23093,7 +26734,17 @@
 "today",
 "place"
 ],
-"front_known": false
+"front_from": "imagined",
+"with": [],
+"neighbours": [
+{
+"id": "B08",
+"metres": 96,
+"bearing": 221,
+"from": 1600,
+"to": 1830
+}
+]
 },
 {
 "id": "I11",
@@ -23236,6 +26887,7 @@
 "quote": "The Royal Palace of Carthage or nowadays Zarrouk Palace was a residence of the Tunisian Kings, in Carthage, Tunisia."
 }
 ],
+"choice": "Change: the works of Lamine Bey in 1943 are not drawn, because the source does not say what he changed. The form is that of the map of today in every year.",
 "wdnames": {
 "ar": "قصر زروق",
 "en": "Zarrouk Palace",
@@ -23248,11 +26900,77 @@
 "scene": "carthage3",
 "shape": "carthage3_zarrouk",
 "name": "Zarrouk palace",
-"main": true,
+"parts": [
+{
+"name": "Main wing at the back",
+"right": 0,
+"forward": -13,
+"across": 40,
+"deep": 11,
+"bottom": -0.7,
+"top": 10,
+"lat": 36.852013,
+"lon": 10.332389
+},
+{
+"name": "Side wing, left",
+"right": -14.5,
+"forward": 3,
+"across": 11,
+"deep": 21,
+"bottom": -0.7,
+"top": 10,
+"lat": 36.85183,
+"lon": 10.332472
+},
+{
+"name": "Side wing, right",
+"right": 14.5,
+"forward": 3,
+"across": 11,
+"deep": 21,
+"bottom": -0.7,
+"top": 10,
+"lat": 36.85206,
+"lon": 10.332624
+},
+{
+"name": "Two storeys of arches on the court",
+"right": 0,
+"forward": 3.6,
+"across": 41,
+"deep": 22.6,
+"bottom": 0.3,
+"top": 10.1,
+"lat": 36.851942,
+"lon": 10.332554
+},
+{
+"name": "Fountain",
+"right": 0,
+"forward": 5,
+"across": 4.4,
+"deep": 4.4,
+"bottom": 0.3,
+"top": 1,
+"lat": 36.851936,
+"lon": 10.332568
+},
+{
+"name": "Dome on the main wing",
+"right": -9,
+"forward": -13,
+"across": 6.4,
+"deep": 6.4,
+"bottom": 10,
+"top": 12.8,
+"lat": 36.851941,
+"lon": 10.332342
+}
+],
 "lat": 36.851958,
 "lon": 10.332518,
 "front": 118.0,
-"size": {},
 "built": [
 {
 "from": 1855,
@@ -23262,7 +26980,7 @@
 "tall": 10.8
 },
 {
-"from": 1870,
+"from": 1860,
 "ground": 2.2,
 "across": 42,
 "deep": 38,
@@ -23277,8 +26995,14 @@
 },
 {
 "from": 1860,
-"to": 2027,
+"to": 1983,
 "state": "whole"
+},
+{
+"from": 1983,
+"to": 2027,
+"state": "whole",
+"note": "The old Zarrouk palace by the sea. Since 1983 it is the home of the Tunisian Academy."
 }
 ]
 }
@@ -23297,7 +27021,19 @@
 "material",
 "color"
 ],
-"front_known": false
+"front_from": "imagined",
+"with": [
+"M18"
+],
+"neighbours": [
+{
+"id": "M24",
+"metres": 144,
+"bearing": 223,
+"from": 1985,
+"to": 2027
+}
+]
 },
 {
 "id": "I12",
@@ -23367,11 +27103,9 @@
 "scene": "carthage3",
 "shape": "carthage3_ministerpalace",
 "name": "Ben Ismail palace",
-"main": true,
 "lat": 36.84565,
 "lon": 10.317374,
 "front": 151.4,
-"size": {},
 "built": [
 {
 "from": 1870,
@@ -23406,7 +27140,17 @@
 "today",
 "place"
 ],
-"front_known": false
+"front_from": "imagined",
+"with": [],
+"neighbours": [
+{
+"id": "I06",
+"metres": 142,
+"bearing": 53,
+"from": 1870,
+"to": 2027
+}
+]
 },
 {
 "id": "I13",
@@ -23594,11 +27338,33 @@
 "scene": "carthage3",
 "shape": "carthage3_chapel",
 "name": "Chapel of Saint Louis",
-"main": true,
+"parts": [
+{
+"name": "Garden wall with eight sides",
+"right": 0,
+"forward": 0,
+"across": 58.7,
+"deep": 58.7,
+"bottom": -1,
+"top": 3.6,
+"lat": 36.853003,
+"lon": 10.324895
+},
+{
+"name": "Chapel",
+"right": 0,
+"forward": 0,
+"across": 14,
+"deep": 14,
+"bottom": -1,
+"top": 15.8,
+"lat": 36.853003,
+"lon": 10.324895
+}
+],
 "lat": 36.853003,
 "lon": 10.324895,
 "front": 300.0,
-"size": {},
 "built": [
 {
 "from": 1840,
@@ -23608,7 +27374,7 @@
 "tall": 8.5
 },
 {
-"from": 1850,
+"from": 1841,
 "ground": 57.5,
 "across": 58.7,
 "deep": 58.7,
@@ -23640,7 +27406,38 @@
 "count",
 "color"
 ],
-"front_known": true
+"front_from": "imagined",
+"with": [],
+"neighbours": [
+{
+"id": "M03",
+"metres": 49,
+"bearing": 298,
+"from": 1875,
+"to": 1951
+},
+{
+"id": "R04",
+"metres": 95,
+"bearing": 288,
+"from": 1840,
+"to": 1951
+},
+{
+"id": "I14",
+"metres": 155,
+"bearing": 299,
+"from": 1840,
+"to": 1884
+},
+{
+"id": "M01",
+"metres": 155,
+"bearing": 299,
+"from": 1884,
+"to": 1951
+}
+]
 },
 {
 "id": "I14",
@@ -23697,11 +27494,9 @@
 "scene": "carthage3",
 "shape": "carthage3_silos",
 "name": "Old cisterns and pits",
-"main": true,
 "lat": 36.853688,
 "lon": 10.32338,
 "front": 293.0,
-"size": {},
 "built": [
 {
 "from": 901,
@@ -23737,7 +27532,38 @@
 "today",
 "place"
 ],
-"front_known": false
+"front_from": "imagined",
+"with": [],
+"neighbours": [
+{
+"id": "R04",
+"metres": 65,
+"bearing": 136,
+"from": 901,
+"to": 1884
+},
+{
+"id": "M03",
+"metres": 80,
+"bearing": 141,
+"from": 1875,
+"to": 1884
+},
+{
+"id": "I13",
+"metres": 155,
+"bearing": 119,
+"from": 1840,
+"to": 1884
+},
+{
+"id": "R07",
+"metres": 158,
+"bearing": 126,
+"from": 901,
+"to": 1840
+}
+]
 },
 {
 "id": "M01",
@@ -23934,7 +27760,7 @@
 "numbers": [
 {
 "value": 174,
-"unit": "marble"
+"unit": "columns"
 }
 ],
 "precision": "exact"
@@ -23948,7 +27774,7 @@
 "numbers": [
 {
 "value": 284,
-"unit": "stained"
+"unit": "windows"
 }
 ],
 "precision": "exact"
@@ -24018,11 +27844,110 @@
 "scene": "carthage3",
 "shape": "carthage3_cathedral",
 "name": "Cathedral of Saint Louis",
-"main": true,
+"parts": [
+{
+"name": "Base and steps",
+"right": 0,
+"forward": 1.7,
+"across": 34,
+"deep": 71.5,
+"bottom": -2,
+"top": 0.6,
+"lat": 36.853695,
+"lon": 10.323363
+},
+{
+"name": "Nave and aisles",
+"right": 0,
+"forward": 3,
+"across": 23.3,
+"deep": 56,
+"bottom": 0.6,
+"top": 15.6,
+"lat": 36.853701,
+"lon": 10.323351
+},
+{
+"name": "Transept",
+"right": 0,
+"forward": -13,
+"across": 30.6,
+"deep": 12,
+"bottom": 0.6,
+"top": 16.3,
+"lat": 36.853629,
+"lon": 10.323506
+},
+{
+"name": "Apse with its dome",
+"right": 0,
+"forward": -25,
+"across": 13.8,
+"deep": 14,
+"bottom": 0.6,
+"top": 22.1,
+"lat": 36.853575,
+"lon": 10.323623
+},
+{
+"name": "Great dome with eight small towers",
+"right": 0,
+"forward": -13,
+"across": 14.8,
+"deep": 14.8,
+"bottom": 0,
+"top": 30.2,
+"lat": 36.853629,
+"lon": 10.323506
+},
+{
+"name": "Roof of the nave",
+"right": 0,
+"forward": 7,
+"across": 11.6,
+"deep": 47.6,
+"bottom": 15.3,
+"top": 18.2,
+"lat": 36.853719,
+"lon": 10.323312
+},
+{
+"name": "Front with the rose window",
+"right": 0,
+"forward": 31.2,
+"across": 12,
+"deep": 3.4,
+"bottom": 0.6,
+"top": 19.4,
+"lat": 36.853828,
+"lon": 10.323077
+},
+{
+"name": "Tower, left",
+"right": -9.2,
+"forward": 30.2,
+"across": 7,
+"deep": 7,
+"bottom": 0.6,
+"top": 29,
+"lat": 36.853895,
+"lon": 10.323138
+},
+{
+"name": "Tower, right",
+"right": 9.2,
+"forward": 30.2,
+"across": 7,
+"deep": 7,
+"bottom": 0.6,
+"top": 29,
+"lat": 36.853752,
+"lon": 10.323035
+}
+],
 "lat": 36.853688,
 "lon": 10.32338,
 "front": 300.0,
-"size": {},
 "built": [
 {
 "from": 1884,
@@ -24032,7 +27957,7 @@
 "tall": 17.5
 },
 {
-"from": 1895,
+"from": 1890,
 "ground": 57.5,
 "across": 34,
 "deep": 71.5,
@@ -24047,8 +27972,14 @@
 },
 {
 "from": 1890,
-"to": 2027,
+"to": 1964,
 "state": "whole"
+},
+{
+"from": 1964,
+"to": 2027,
+"state": "whole",
+"note": "The old cathedral of Saint Louis, 65 by 30 metres. It belongs to the state since 1964 and has been used for concerts and exhibitions since the 1990s."
 }
 ]
 }
@@ -24060,7 +27991,31 @@
 "height",
 "size"
 ],
-"front_known": true
+"front_from": "map",
+"with": [],
+"neighbours": [
+{
+"id": "R04",
+"metres": 65,
+"bearing": 136,
+"from": 1884,
+"to": 2027
+},
+{
+"id": "M03",
+"metres": 80,
+"bearing": 141,
+"from": 1884,
+"to": 2027
+},
+{
+"id": "I13",
+"metres": 155,
+"bearing": 119,
+"from": 1884,
+"to": 1951
+}
+]
 },
 {
 "id": "M02",
@@ -24213,7 +28168,6 @@
 "scene": "carthage3",
 "shape": "carthage3_outline",
 "name": "Presidential palace",
-"main": true,
 "lat": 36.857012,
 "lon": 10.338652,
 "front": 180.0,
@@ -24250,7 +28204,7 @@
 "tall": 20.5
 },
 {
-"from": 1983,
+"from": 1969,
 "ground": 13.8,
 "across": 166.7,
 "deep": 218.8,
@@ -24283,7 +28237,24 @@
 "material",
 "color"
 ],
-"front_known": false
+"front_from": "imagined",
+"with": [],
+"neighbours": [
+{
+"id": "M09",
+"metres": 136,
+"bearing": 14,
+"from": 1960,
+"to": 2027
+},
+{
+"id": "R41",
+"metres": 183,
+"bearing": 15,
+"from": 1960,
+"to": 2027
+}
+]
 },
 {
 "id": "M03",
@@ -24394,7 +28365,6 @@
 "scene": "carthage3",
 "shape": "carthage3_seminary",
 "name": "House of the White Fathers",
-"main": true,
 "lat": 36.85321,
 "lon": 10.324413,
 "front": 300.0,
@@ -24411,7 +28381,7 @@
 "tall": 9.5
 },
 {
-"from": 1881,
+"from": 1876,
 "ground": 57.5,
 "across": 51,
 "deep": 20.9,
@@ -24426,15 +28396,20 @@
 },
 {
 "from": 1876,
-"to": 2027,
+"to": 1964,
 "state": "whole"
+},
+{
+"from": 1964,
+"to": 2027,
+"state": "whole",
+"note": "The finds of Carthage are kept here, in the old house of the White Fathers."
 }
 ]
 },
 {
 "scene": "carthage3",
 "shape": "carthage3_pavilion",
-"main": true,
 "lat": 36.853129,
 "lon": 10.323952,
 "front": 210.0,
@@ -24463,7 +28438,6 @@
 {
 "scene": "carthage3",
 "shape": "carthage3_pavilion",
-"main": true,
 "lat": 36.852922,
 "lon": 10.324233,
 "front": 210.0,
@@ -24504,7 +28478,38 @@
 "material",
 "color"
 ],
-"front_known": false
+"front_from": "imagined",
+"with": [],
+"neighbours": [
+{
+"id": "R04",
+"metres": 16,
+"bearing": 338,
+"from": 1875,
+"to": 2027
+},
+{
+"id": "I13",
+"metres": 49,
+"bearing": 118,
+"from": 1875,
+"to": 1951
+},
+{
+"id": "I14",
+"metres": 80,
+"bearing": 321,
+"from": 1875,
+"to": 1884
+},
+{
+"id": "M01",
+"metres": 80,
+"bearing": 321,
+"from": 1884,
+"to": 2027
+}
+]
 },
 {
 "id": "M04",
@@ -24610,7 +28615,6 @@
 "scene": "carthage3",
 "shape": "carthage3_pavilion",
 "name": "Early Christian Museum",
-"main": true,
 "lat": 36.848389,
 "lon": 10.324705,
 "front": 30.0,
@@ -24651,7 +28655,31 @@
 "material",
 "color"
 ],
-"front_known": false
+"front_from": "imagined",
+"with": [],
+"neighbours": [
+{
+"id": "B13",
+"metres": 59,
+"bearing": 60,
+"from": 1984,
+"to": 2027
+},
+{
+"id": "B15",
+"metres": 62,
+"bearing": 18,
+"from": 1984,
+"to": 2027
+},
+{
+"id": "M11",
+"metres": 156,
+"bearing": 14,
+"from": 1984,
+"to": 2027
+}
+]
 },
 {
 "id": "M05",
@@ -24807,11 +28835,9 @@
 "scene": "carthage3",
 "shape": "carthage3_ocean",
 "name": "Oceanographic Museum",
-"main": true,
 "lat": 36.843253,
 "lon": 10.326108,
 "front": 180.0,
-"size": {},
 "built": [
 {
 "from": 1924,
@@ -24841,7 +28867,17 @@
 "count",
 "material"
 ],
-"front_known": false
+"front_from": "imagined",
+"with": [],
+"neighbours": [
+{
+"id": "M25",
+"metres": 178,
+"bearing": 346,
+"from": 1985,
+"to": 2027
+}
+]
 },
 {
 "id": "M06",
@@ -24963,6 +28999,7 @@
 "quote": "(also El Abidine mosque; (جامع مالك بن أنس (سابقا جامع العابدين) )), built on an area of three hectares on Odéon hill, was inaugurated in 2003."
 }
 ],
+"choice": "Area: the court is drawn 54 × 47 metres, which is the 2,500 m² of the source. The hall behind it is imagined, and the 3 hectares are the land around, not the building.",
 "wdnames": {
 "ar": "جامع مالك بن أنس",
 "arz": "جامع مالك بن انس",
@@ -24977,11 +29014,77 @@
 "scene": "carthage3",
 "shape": "carthage3_elabidine",
 "name": "Malik ibn Anas mosque",
-"main": true,
+"parts": [
+{
+"name": "Terrace",
+"right": 0,
+"forward": 0,
+"across": 75,
+"deep": 122,
+"bottom": -5,
+"top": 0.6,
+"lat": 36.859373,
+"lon": 10.329117
+},
+{
+"name": "Steps",
+"right": 0,
+"forward": 63,
+"across": 24,
+"deep": 4,
+"bottom": -0.4,
+"top": 0.6,
+"lat": 36.859595,
+"lon": 10.328466
+},
+{
+"name": "Prayer hall",
+"right": 0,
+"forward": -38,
+"across": 54.6,
+"deep": 34.6,
+"bottom": 0.6,
+"top": 13,
+"lat": 36.85924,
+"lon": 10.329509
+},
+{
+"name": "Dome of the hall",
+"right": 0,
+"forward": -38,
+"across": 16.1,
+"deep": 16.1,
+"bottom": 12.1,
+"top": 25.2,
+"lat": 36.85924,
+"lon": 10.329509
+},
+{
+"name": "Court with arches",
+"right": 0,
+"forward": 3,
+"across": 54,
+"deep": 47.9,
+"bottom": 0.6,
+"top": 9.2,
+"lat": 36.859384,
+"lon": 10.329086
+},
+{
+"name": "Minaret",
+"right": 32,
+"forward": 21,
+"across": 8.9,
+"deep": 8.9,
+"bottom": 0.6,
+"top": 55,
+"lat": 36.859182,
+"lon": 10.328759
+}
+],
 "lat": 36.859373,
 "lon": 10.329117,
 "front": 293.0,
-"size": {},
 "built": [
 {
 "from": 2003,
@@ -25013,7 +29116,38 @@
 "color",
 "today"
 ],
-"front_known": true
+"front_from": "map",
+"with": [],
+"neighbours": [
+{
+"id": "R21",
+"metres": 135,
+"bearing": 119,
+"from": 2003,
+"to": 2027
+},
+{
+"id": "R20",
+"metres": 191,
+"bearing": 172,
+"from": 2003,
+"to": 2027
+},
+{
+"id": "B02",
+"metres": 199,
+"bearing": 24,
+"from": 2003,
+"to": 2027
+},
+{
+"id": "R30",
+"metres": 200,
+"bearing": 118,
+"from": 2003,
+"to": 2027
+}
+]
 },
 {
 "id": "M07",
@@ -25130,11 +29264,9 @@
 "scene": "carthage3",
 "shape": "carthage3_monique",
 "name": "Sainte-Monique",
-"main": true,
 "lat": 36.861779,
 "lon": 10.338839,
 "front": 131.0,
-"size": {},
 "built": [
 {
 "from": 1895,
@@ -25144,7 +29276,7 @@
 "tall": 12.5
 },
 {
-"from": 1899,
+"from": 1896,
 "ground": 46.9,
 "across": 51,
 "deep": 57.5,
@@ -25159,8 +29291,14 @@
 },
 {
 "from": 1896,
-"to": 2027,
+"to": 1966,
 "state": "whole"
+},
+{
+"from": 1966,
+"to": 2027,
+"state": "whole",
+"note": "The old chapel of the White Sisters. The state took it in 1966 and today it belongs to a business school."
 }
 ]
 }
@@ -25177,7 +29315,9 @@
 "count",
 "color"
 ],
-"front_known": true
+"front_from": "map",
+"with": [],
+"neighbours": []
 },
 {
 "id": "M08",
@@ -25313,11 +29453,9 @@
 "scene": "carthage3",
 "shape": "carthage3_memorial",
 "name": "American cemetery",
-"main": true,
 "lat": 36.864544,
 "lon": 10.32916,
 "front": 61.2,
-"size": {},
 "built": [
 {
 "from": 1960,
@@ -25338,7 +29476,6 @@
 {
 "scene": "carthage3",
 "shape": "carthage3_markers",
-"main": true,
 "lat": 36.865254,
 "lon": 10.329698,
 "front": 331.2,
@@ -25352,7 +29489,7 @@
 "ground": 40.1,
 "across": 40.4,
 "deep": 39.8,
-"tall": 14.1
+"tall": 1.8
 }
 ],
 "periods": [
@@ -25366,7 +29503,6 @@
 {
 "scene": "carthage3",
 "shape": "carthage3_markers",
-"main": true,
 "lat": 36.864859,
 "lon": 10.329969,
 "front": 331.2,
@@ -25380,7 +29516,7 @@
 "ground": 42,
 "across": 40.4,
 "deep": 39.8,
-"tall": 14.1
+"tall": 3.4
 }
 ],
 "periods": [
@@ -25394,7 +29530,6 @@
 {
 "scene": "carthage3",
 "shape": "carthage3_markers",
-"main": true,
 "lat": 36.864464,
 "lon": 10.330239,
 "front": 331.2,
@@ -25408,7 +29543,7 @@
 "ground": 46.9,
 "across": 40.4,
 "deep": 39.8,
-"tall": 14.1
+"tall": 2.9
 }
 ],
 "periods": [
@@ -25422,7 +29557,6 @@
 {
 "scene": "carthage3",
 "shape": "carthage3_markers",
-"main": true,
 "lat": 36.865497,
 "lon": 10.330249,
 "front": 331.2,
@@ -25436,7 +29570,7 @@
 "ground": 41.8,
 "across": 40.4,
 "deep": 39.8,
-"tall": 14.1
+"tall": 1.9
 }
 ],
 "periods": [
@@ -25450,7 +29584,6 @@
 {
 "scene": "carthage3",
 "shape": "carthage3_markers",
-"main": true,
 "lat": 36.865102,
 "lon": 10.33052,
 "front": 331.2,
@@ -25464,7 +29597,7 @@
 "ground": 43.1,
 "across": 40.4,
 "deep": 39.8,
-"tall": 14.1
+"tall": 3.6
 }
 ],
 "periods": [
@@ -25478,7 +29611,6 @@
 {
 "scene": "carthage3",
 "shape": "carthage3_markers",
-"main": true,
 "lat": 36.864708,
 "lon": 10.330791,
 "front": 331.2,
@@ -25492,7 +29624,7 @@
 "ground": 47.8,
 "across": 40.4,
 "deep": 39.8,
-"tall": 14.1
+"tall": 2.5
 }
 ],
 "periods": [
@@ -25506,7 +29638,6 @@
 {
 "scene": "carthage3",
 "shape": "carthage3_markers",
-"main": true,
 "lat": 36.86574,
 "lon": 10.330801,
 "front": 331.2,
@@ -25520,7 +29651,7 @@
 "ground": 42.9,
 "across": 40.4,
 "deep": 39.8,
-"tall": 14.1
+"tall": 1.5
 }
 ],
 "periods": [
@@ -25534,7 +29665,6 @@
 {
 "scene": "carthage3",
 "shape": "carthage3_markers",
-"main": true,
 "lat": 36.865346,
 "lon": 10.331071,
 "front": 331.2,
@@ -25548,7 +29678,7 @@
 "ground": 45,
 "across": 40.4,
 "deep": 39.8,
-"tall": 14.1
+"tall": 2.7
 }
 ],
 "periods": [
@@ -25562,7 +29692,6 @@
 {
 "scene": "carthage3",
 "shape": "carthage3_markers",
-"main": true,
 "lat": 36.864951,
 "lon": 10.331342,
 "front": 331.2,
@@ -25576,7 +29705,7 @@
 "ground": 48.7,
 "across": 40.4,
 "deep": 39.8,
-"tall": 14.1
+"tall": 2
 }
 ],
 "periods": [
@@ -25600,7 +29729,9 @@
 "size",
 "color"
 ],
-"front_known": false
+"front_from": "imagined",
+"with": [],
+"neighbours": []
 },
 {
 "id": "M09",
@@ -25696,11 +29827,9 @@
 "scene": "carthage3",
 "shape": "carthage3_baizeau",
 "name": "Villa Baizeau",
-"main": true,
 "lat": 36.858202,
 "lon": 10.33903,
 "front": 123.0,
-"size": {},
 "built": [
 {
 "from": 1928,
@@ -25739,7 +29868,24 @@
 "material",
 "color"
 ],
-"front_known": false
+"front_from": "imagined",
+"with": [],
+"neighbours": [
+{
+"id": "R41",
+"metres": 46,
+"bearing": 19,
+"from": 1928,
+"to": 2027
+},
+{
+"id": "M02",
+"metres": 136,
+"bearing": 194,
+"from": 1960,
+"to": 2027
+}
+]
 },
 {
 "id": "M10",
@@ -25798,7 +29944,6 @@
 "scene": "carthage3",
 "shape": "carthage3_wall4",
 "name": "Lycee of Carthage",
-"main": true,
 "lat": 36.859238,
 "lon": 10.335426,
 "front": 10.8,
@@ -25813,7 +29958,7 @@
 "ground": 47,
 "across": 172.4,
 "deep": 325.4,
-"tall": 32.5
+"tall": 5.8
 }
 ],
 "periods": [
@@ -25842,7 +29987,24 @@
 "color",
 "today"
 ],
-"front_known": false
+"front_from": "imagined",
+"with": [],
+"neighbours": [
+{
+"id": "B16",
+"metres": 47,
+"bearing": 203,
+"from": 1953,
+"to": 2027
+},
+{
+"id": "B27",
+"metres": 80,
+"bearing": 148,
+"from": 1953,
+"to": 2027
+}
+]
 },
 {
 "id": "M11",
@@ -25940,18 +30102,16 @@
 {
 "scene": "carthage3",
 "shape": "carthage3_rails",
-"main": true,
 "lat": 36.84975,
 "lon": 10.32512,
 "front": 180.0,
-"size": {},
 "built": [
 {
 "from": 1908,
 "ground": 12,
 "across": 1932.9,
 "deep": 3578.7,
-"tall": 48.9
+"tall": 36.9
 }
 ],
 "periods": [
@@ -25979,7 +30139,38 @@
 "color",
 "place"
 ],
-"front_known": false
+"front_from": "imagined",
+"with": [],
+"neighbours": [
+{
+"id": "M14",
+"metres": 72,
+"bearing": 47,
+"from": 1908,
+"to": 2027
+},
+{
+"id": "B15",
+"metres": 94,
+"bearing": 191,
+"from": 1908,
+"to": 2027
+},
+{
+"id": "B13",
+"metres": 123,
+"bearing": 173,
+"from": 1908,
+"to": 2027
+},
+{
+"id": "M04",
+"metres": 156,
+"bearing": 194,
+"from": 1984,
+"to": 2027
+}
+]
 },
 {
 "id": "M12",
@@ -26025,11 +30216,9 @@
 "scene": "carthage3",
 "shape": "carthage3_halt",
 "name": "Salammbo station",
-"main": true,
 "lat": 36.841699,
 "lon": 10.319139,
 "front": 22.4,
-"size": {},
 "built": [
 {
 "from": 1908,
@@ -26066,7 +30255,9 @@
 "color",
 "today"
 ],
-"front_known": false
+"front_from": "imagined",
+"with": [],
+"neighbours": []
 },
 {
 "id": "M13",
@@ -26111,11 +30302,9 @@
 "scene": "carthage3",
 "shape": "carthage3_halt",
 "name": "Byrsa station",
-"main": true,
 "lat": 36.846229,
 "lon": 10.321838,
 "front": 33.0,
-"size": {},
 "built": [
 {
 "from": 1908,
@@ -26152,7 +30341,9 @@
 "color",
 "today"
 ],
-"front_known": false
+"front_from": "imagined",
+"with": [],
+"neighbours": []
 },
 {
 "id": "M14",
@@ -26196,11 +30387,9 @@
 "scene": "carthage3",
 "shape": "carthage3_halt",
 "name": "Dermech station",
-"main": true,
 "lat": 36.850192,
 "lon": 10.325707,
 "front": 38.2,
-"size": {},
 "built": [
 {
 "from": 1908,
@@ -26237,7 +30426,31 @@
 "color",
 "today"
 ],
-"front_known": false
+"front_from": "imagined",
+"with": [],
+"neighbours": [
+{
+"id": "M11",
+"metres": 72,
+"bearing": 227,
+"from": 1908,
+"to": 2027
+},
+{
+"id": "B15",
+"metres": 158,
+"bearing": 206,
+"from": 1908,
+"to": 2027
+},
+{
+"id": "B13",
+"metres": 175,
+"bearing": 193,
+"from": 1908,
+"to": 2027
+}
+]
 },
 {
 "id": "M15",
@@ -26283,11 +30496,9 @@
 "scene": "carthage3",
 "shape": "carthage3_halt",
 "name": "Hannibal station",
-"main": true,
 "lat": 36.853546,
 "lon": 10.328992,
 "front": 38.2,
-"size": {},
 "built": [
 {
 "from": 1908,
@@ -26324,7 +30535,17 @@
 "color",
 "today"
 ],
-"front_known": false
+"front_from": "imagined",
+"with": [],
+"neighbours": [
+{
+"id": "R39",
+"metres": 200,
+"bearing": 291,
+"from": 1908,
+"to": 2027
+}
+]
 },
 {
 "id": "M16",
@@ -26370,11 +30591,9 @@
 "scene": "carthage3",
 "shape": "carthage3_halt",
 "name": "Presidence station",
-"main": true,
 "lat": 36.861664,
 "lon": 10.335025,
 "front": 16.4,
-"size": {},
 "built": [
 {
 "from": 1908,
@@ -26411,7 +30630,9 @@
 "color",
 "today"
 ],
-"front_known": false
+"front_from": "imagined",
+"with": [],
+"neighbours": []
 },
 {
 "id": "M17",
@@ -26484,7 +30705,9 @@
 "color",
 "today"
 ],
-"front_known": false
+"front_from": null,
+"with": [],
+"neighbours": []
 },
 {
 "id": "M18",
@@ -26568,11 +30791,78 @@
 "scene": "carthage3",
 "shape": "carthage3_zarrouk",
 "name": "Zarrouk palace",
-"main": false,
+"part_of": "I11",
+"parts": [
+{
+"name": "Main wing at the back",
+"right": 0,
+"forward": -13,
+"across": 40,
+"deep": 11,
+"bottom": -0.7,
+"top": 10,
+"lat": 36.852013,
+"lon": 10.332389
+},
+{
+"name": "Side wing, left",
+"right": -14.5,
+"forward": 3,
+"across": 11,
+"deep": 21,
+"bottom": -0.7,
+"top": 10,
+"lat": 36.85183,
+"lon": 10.332472
+},
+{
+"name": "Side wing, right",
+"right": 14.5,
+"forward": 3,
+"across": 11,
+"deep": 21,
+"bottom": -0.7,
+"top": 10,
+"lat": 36.85206,
+"lon": 10.332624
+},
+{
+"name": "Two storeys of arches on the court",
+"right": 0,
+"forward": 3.6,
+"across": 41,
+"deep": 22.6,
+"bottom": 0.3,
+"top": 10.1,
+"lat": 36.851942,
+"lon": 10.332554
+},
+{
+"name": "Fountain",
+"right": 0,
+"forward": 5,
+"across": 4.4,
+"deep": 4.4,
+"bottom": 0.3,
+"top": 1,
+"lat": 36.851936,
+"lon": 10.332568
+},
+{
+"name": "Dome on the main wing",
+"right": -9,
+"forward": -13,
+"across": 6.4,
+"deep": 6.4,
+"bottom": 10,
+"top": 12.8,
+"lat": 36.851941,
+"lon": 10.332342
+}
+],
 "lat": 36.851958,
 "lon": 10.332518,
 "front": 118.0,
-"size": {},
 "built": [
 {
 "from": 1855,
@@ -26582,7 +30872,7 @@
 "tall": 10.8
 },
 {
-"from": 1870,
+"from": 1860,
 "ground": 2.2,
 "across": 42,
 "deep": 38,
@@ -26597,8 +30887,14 @@
 },
 {
 "from": 1860,
-"to": 2027,
+"to": 1983,
 "state": "whole"
+},
+{
+"from": 1983,
+"to": 2027,
+"state": "whole",
+"note": "The old Zarrouk palace by the sea. Since 1983 it is the home of the Tunisian Academy."
 }
 ]
 }
@@ -26619,7 +30915,19 @@
 "material",
 "color"
 ],
-"front_known": false
+"front_from": "imagined",
+"with": [
+"I11"
+],
+"neighbours": [
+{
+"id": "M24",
+"metres": 144,
+"bearing": 223,
+"from": 1985,
+"to": 2027
+}
+]
 },
 {
 "id": "M19",
@@ -26661,7 +30969,6 @@
 "scene": "carthage3",
 "shape": "carthage2_graves",
 "name": "Cemetery of the White Fathers",
-"main": true,
 "lat": 36.861959,
 "lon": 10.331968,
 "front": 150.0,
@@ -26675,7 +30982,7 @@
 "ground": 39.4,
 "across": 41,
 "deep": 39.4,
-"tall": 13.2
+"tall": 1
 }
 ],
 "periods": [
@@ -26689,7 +30996,6 @@
 {
 "scene": "carthage3",
 "shape": "carthage3_wall4",
-"main": true,
 "lat": 36.861959,
 "lon": 10.331968,
 "front": 150.0,
@@ -26703,8 +31009,8 @@
 "from": 1881,
 "ground": 39.4,
 "across": 54.4,
-"deep": 49.4,
-"tall": 15.3
+"deep": 49.3,
+"tall": 2.6
 }
 ],
 "periods": [
@@ -26734,7 +31040,31 @@
 "today",
 "place"
 ],
-"front_known": false
+"front_from": "imagined",
+"with": [],
+"neighbours": [
+{
+"id": "B01",
+"metres": 70,
+"bearing": 241,
+"from": 1881,
+"to": 2027
+},
+{
+"id": "B28",
+"metres": 78,
+"bearing": 279,
+"from": 1881,
+"to": 2027
+},
+{
+"id": "B05",
+"metres": 112,
+"bearing": 218,
+"from": 1881,
+"to": 2027
+}
+]
 },
 {
 "id": "M20",
@@ -26790,11 +31120,9 @@
 "scene": "carthage3",
 "shape": "carthage3_arenachapel",
 "name": "Cross in the arena",
-"main": true,
 "lat": 36.856102,
 "lon": 10.314938,
 "front": 119.8,
-"size": {},
 "built": [
 {
 "from": 1887,
@@ -26814,8 +31142,14 @@
 "periods": [
 {
 "from": 1887,
-"to": 2027,
+"to": 1903,
 "state": "whole"
+},
+{
+"from": 1903,
+"to": 2027,
+"state": "whole",
+"note": "A small chapel in the arena for Perpetua and Felicity, Christians who were killed in Carthage. A cross was put up in 1887."
 }
 ]
 }
@@ -26837,7 +31171,17 @@
 "today",
 "place"
 ],
-"front_known": false
+"front_from": "imagined",
+"with": [],
+"neighbours": [
+{
+"id": "R24",
+"metres": 0,
+"bearing": 0,
+"from": 1887,
+"to": 2027
+}
+]
 },
 {
 "id": "M21",
@@ -26914,11 +31258,78 @@
 "scene": "carthage2",
 "shape": "carthage2_theater",
 "name": "Theatre",
-"main": false,
+"part_of": "R20",
+"parts": [
+{
+"name": "Seats, half round",
+"right": 0,
+"forward": -10.8,
+"across": 99.3,
+"deep": 49.7,
+"bottom": -1.5,
+"top": 17.2,
+"lat": 36.857755,
+"lon": 10.32948
+},
+{
+"name": "Orchestra",
+"right": 0,
+"forward": 14,
+"across": 27.2,
+"deep": 27.2,
+"bottom": 0.1,
+"top": 0.2,
+"lat": 36.857561,
+"lon": 10.329342
+},
+{
+"name": "Stage",
+"right": 0,
+"forward": 23.6,
+"across": 62,
+"deep": 8,
+"bottom": -0.5,
+"top": 1.3,
+"lat": 36.857486,
+"lon": 10.329288
+},
+{
+"name": "Stage wall and its two side halls",
+"right": 0,
+"forward": 25,
+"across": 85,
+"deep": 22,
+"bottom": -1,
+"top": 17,
+"lat": 36.857475,
+"lon": 10.32928
+},
+{
+"name": "Three rows of columns before the stage wall",
+"right": 0,
+"forward": 30.6,
+"across": 70,
+"deep": 2.7,
+"bottom": 1.3,
+"top": 16.5,
+"lat": 36.857431,
+"lon": 10.329249
+},
+{
+"name": "Roof over the stage",
+"right": 0,
+"forward": 31.4,
+"across": 76.6,
+"deep": 9.4,
+"bottom": 0.2,
+"top": 19,
+"lat": 36.857425,
+"lon": 10.329245
+}
+],
 "lat": 36.85767,
 "lon": 10.32942,
 "front": 209.8,
-"size": {},
 "built": [
 {
 "from": 115,
@@ -26935,7 +31346,7 @@
 "tall": 12.5
 },
 {
-"from": 130,
+"from": 125,
 "ground": 35.2,
 "across": 99.3,
 "deep": 71.7,
@@ -26963,7 +31374,8 @@
 {
 "from": 439,
 "to": 901,
-"state": "ruin"
+"state": "ruin",
+"note": "The Vandals destroyed the theatre early. People later lived in its ruins."
 }
 ]
 },
@@ -26971,11 +31383,45 @@
 "scene": "carthage3",
 "shape": "carthage2_theater",
 "name": "Theatre",
-"main": false,
+"part_of": "R20",
+"parts": [
+{
+"name": "Seats, half round",
+"right": 0,
+"forward": -10.8,
+"across": 99.3,
+"deep": 49.7,
+"bottom": -1.5,
+"top": 17.2,
+"lat": 36.857755,
+"lon": 10.32948
+},
+{
+"name": "Orchestra",
+"right": 0,
+"forward": 14,
+"across": 27.2,
+"deep": 27.2,
+"bottom": 0.1,
+"top": 0.2,
+"lat": 36.857561,
+"lon": 10.329342
+},
+{
+"name": "Stage",
+"right": 0.3,
+"forward": 29.1,
+"across": 68.5,
+"deep": 19,
+"bottom": -0.8,
+"top": 2,
+"lat": 36.857441,
+"lon": 10.32926
+}
+],
 "lat": 36.85767,
 "lon": 10.32942,
 "front": 209.8,
-"size": {},
 "built": [
 {
 "from": 901,
@@ -27001,7 +31447,8 @@
 {
 "from": 1967,
 "to": 2027,
-"state": "changed"
+"state": "changed",
+"note": "The theatre was rebuilt in 1967 for the International Festival of Carthage. Very little of what you see is Roman."
 }
 ]
 }
@@ -27021,7 +31468,61 @@
 "color",
 "place"
 ],
-"front_known": false
+"front_from": "imagined",
+"with": [
+"R20"
+],
+"neighbours": [
+{
+"id": "B24",
+"metres": 14,
+"bearing": 210,
+"from": 444,
+"to": 698
+},
+{
+"id": "R32",
+"metres": 128,
+"bearing": 265,
+"from": 180,
+"to": 2027
+},
+{
+"id": "R21",
+"metres": 154,
+"bearing": 36,
+"from": 200,
+"to": 2027
+},
+{
+"id": "R30",
+"metres": 178,
+"bearing": 57,
+"from": 131,
+"to": 2027
+},
+{
+"id": "R34",
+"metres": 190,
+"bearing": 82,
+"from": 160,
+"to": 2027
+},
+{
+"id": "M06",
+"metres": 191,
+"bearing": 352,
+"from": 2003,
+"to": 2027
+},
+{
+"id": "R35",
+"metres": 196,
+"bearing": 104,
+"from": 160,
+"to": 2027
+}
+]
 },
 {
 "id": "M22",
@@ -27101,7 +31602,9 @@
 "color",
 "today"
 ],
-"front_known": false
+"front_from": null,
+"with": [],
+"neighbours": []
 },
 {
 "id": "M23",
@@ -27150,11 +31653,9 @@
 "scene": "carthage3",
 "shape": "carthage3_column",
 "name": "Raised column",
-"main": true,
 "lat": 36.854544,
 "lon": 10.335224,
 "front": 180.0,
-"size": {},
 "built": [
 {
 "from": 1960,
@@ -27190,7 +31691,31 @@
 "today",
 "place"
 ],
-"front_known": false
+"front_from": "imagined",
+"with": [],
+"neighbours": [
+{
+"id": "R22",
+"metres": 14,
+"bearing": 210,
+"from": 1960,
+"to": 2027
+},
+{
+"id": "B17",
+"metres": 123,
+"bearing": 281,
+"from": 1960,
+"to": 2027
+},
+{
+"id": "B12",
+"metres": 142,
+"bearing": 360,
+"from": 1960,
+"to": 2027
+}
+]
 },
 {
 "id": "M24",
@@ -27232,7 +31757,6 @@
 "scene": "carthage3",
 "shape": "carthage3_pavilion",
 "name": "Magon quarter museum",
-"main": true,
 "lat": 36.851011,
 "lon": 10.331407,
 "front": 60.0,
@@ -27277,7 +31801,17 @@
 "today",
 "place"
 ],
-"front_known": false
+"front_from": "imagined",
+"with": [],
+"neighbours": [
+{
+"id": "I11",
+"metres": 144,
+"bearing": 43,
+"from": 1985,
+"to": 2027
+}
+]
 },
 {
 "id": "M25",
@@ -27319,7 +31853,6 @@
 "scene": "carthage3",
 "shape": "carthage3_pavilion",
 "name": "Harbour display",
-"main": true,
 "lat": 36.844812,
 "lon": 10.325636,
 "front": 157.1,
@@ -27364,7 +31897,24 @@
 "today",
 "place"
 ],
-"front_known": false
+"front_from": "imagined",
+"with": [],
+"neighbours": [
+{
+"id": "P12",
+"metres": 33,
+"bearing": 327,
+"from": 1985,
+"to": 2027
+},
+{
+"id": "M05",
+"metres": 178,
+"bearing": 166,
+"from": 1985,
+"to": 2027
+}
+]
 },
 {
 "id": "M26",
@@ -27389,7 +31939,7 @@
 "quote": "The municipality was created by a decree of the Bey of Tunis on 15 June 1919, during the rule of Naceur Bey."
 },
 "done": true,
-"imagined": "Every house is in its place and size from the map of today (7,164 houses from OpenStreetMap, Microsoft and Google), and so are the streets. The year, height and colour of each house are imagined. We left out 3 large shapes because they are over 7,000 m² and do not look like houses. Cars and wires are not drawn.",
+"imagined": "Every house is in its place and size from the map of today (7,164 houses from OpenStreetMap, Microsoft and Google), and so are the streets. The year, height and colour of each house are imagined. We left out 3 large shapes because they are over 7,000 m² and do not look like houses. So are the side each house faces, its garden wall, gate and plants, the few shops, the parked cars (from 1955 on) and the pavement along the streets. Wires are not drawn.",
 "facts": [
 {
 "field": "start",
@@ -27463,7 +32013,7 @@
 "numbers": [
 {
 "value": 17010,
-"unit": "according"
+"unit": "people"
 }
 ],
 "precision": "exact"
@@ -27477,7 +32027,7 @@
 "numbers": [
 {
 "value": 24216,
-"unit": "according"
+"unit": "people"
 }
 ],
 "precision": "exact"
@@ -27492,7 +32042,7 @@
 "numbers": [
 {
 "value": 21277,
-"unit": "estimate"
+"unit": "people"
 }
 ]
 },
@@ -27567,7 +32117,9 @@
 "color",
 "today"
 ],
-"front_known": false
+"front_from": null,
+"with": [],
+"neighbours": []
 }
 ]
 }

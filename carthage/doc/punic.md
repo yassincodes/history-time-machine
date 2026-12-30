@@ -356,7 +356,7 @@ The words in “ ” are copied from the page, in its own language. Text from Wi
 - **In the 3D, what is imagined:** The width of 325 metres is from the source and the centre is that of the lagoon of today, which is only about 300 metres across on the map. The ground around it is drawn level, 2.2 metres above the sea; that height is imagined, and so are the place and height of the double wall. The starting year of 200 BC is the earliest reading of "early 2nd century". The direction of the entrance, south, is from the source: a channel to the other harbour.
   - carthage, shedring: 36.844992, 10.32549, front to 180.0°, h 5.6, r 162.5, len 38; ground 2.2 m above the sea, drawn 401.2 × 396.4 m and 11.8 high; 200 BC to 145 BC whole
   - carthage, shedring: 36.844992, 10.32549, front to 180.0°, h 5.4, r 62.0, len 30; ground 2.2 m above the sea, drawn 130 × 128.2 m and 11.4 high; 200 BC to 145 BC whole
-  - carthage2, carthage2_harbor: 36.844992, 10.32549, front to 180.0°, r 171.5, ri 50; ground 2.2 m above the sea, drawn 336.5 × 329.5 m and 32.5 high; 29 BC to 186 ruin
+  - carthage2, carthage2_harbor: 36.844992, 10.32549, front to 180.0°, r 171.5, ri 50; ground 2.2 m above the sea, drawn 336.5 × 329.5 m and 3.2 high; 29 BC to 186 ruin
 
 ## P12 · Admiralty island
 
@@ -391,8 +391,8 @@ The words in “ ” are copied from the page, in its own language. Text from Wi
   “La tradition littéraire a pu être vérifiée par l'archéologie, les spécialistes ayant réalisé des maquettes reconstituant le site aux diverses époques de l'histoire, maquettes situées dans le petit musée de l'îlot de l'amirauté.” [fr/Ports puniques de Carthage](https://fr.wikipedia.org/w/index.php?title=Ports_puniques_de_Carthage&oldid=241678143)
 - **In the 3D, what is imagined:** The width of 125 metres is from the source. The height of the ground (2.2 metres above the sea) is imagined. No source gives the direction of the front.
   - carthage, carthage_tower: 36.844992, 10.32549, front to 180.0°; ground 2.2 m above the sea, drawn 48 × 48 m and 21.8 high; 200 BC to 145 BC whole
-  - carthage2, carthage2_harbor: 36.844992, 10.32549, front to 180.0°, r 171.5, ri 50; ground 2.2 m above the sea, drawn 336.5 × 329.5 m and 32.5 high; 29 BC to 186 ruin
-  - carthage3, carthage2_ruinfield: 36.845064, 10.325434, front to 180.0°, w 44, d 40; ground 4.3 m above the sea, drawn 41.7 × 33.1 m and 14.4 high; 901 to 2027 whole
+  - carthage2, carthage2_harbor: 36.844992, 10.32549, front to 180.0°, r 171.5, ri 50; ground 2.2 m above the sea, drawn 336.5 × 329.5 m and 3.2 high; 29 BC to 186 ruin
+  - carthage3, carthage2_ruinfield: 36.845064, 10.325434, front to 180.0°, w 44, d 40; ground 4.3 m above the sea, drawn 41.7 × 33.1 m and 1.6 high; 901 to 2027 ruin
 
 ## P13 · Admiral's pavilion (navarch's tower)
 
@@ -759,8 +759,12 @@ The words in “ ” are copied from the page, in its own language. Text from Wi
 - **Left today:** All gone  
   “Lieu de la dernière résistance face à Rome pendant la troisième guerre punique, il disparait complètement du fait des travaux de remaniements de la colline au début de l'ère commune.” [fr/Temple d'Eshmoun (Carthage)](https://fr.wikipedia.org/w/index.php?title=Temple_d'Eshmoun_(Carthage)&oldid=240267952)
 - **Where the facts differ, the 3D follows:** Place: on top of Byrsa, not on the hill of the Odeon. The page puts the temple where the cathedral stands (M01) and another page where the chapel stood (I13); the two are about 150 metres apart, so the exact spot is not known. Start: drawn from 500 BC, not from about 820, because no source describes the first building; that year is imagined.
-- **In the 3D, what is imagined:** The size, the small shrine and the exact spot are imagined. The sixty steps, the open court and the columns on three sides are from the source. The starting year of 500 BC, the height of the ground and the direction of the front are imagined.
+- **In the 3D, what is imagined:** The size, the small shrine and the exact spot are imagined. The sixty steps, the open court and the columns on three sides are from the source. The starting year of 500 BC, the height of the ground and the direction of the front are imagined. No source gives the direction of the front.
   - carthage, carthage_eshmun: 36.853534, 10.324536, front to 174.3°, w 46, d 48; ground 52 m above the sea, drawn 49 × 73.5 m and 21.9 high; 500 BC to 146 BC whole, 146 BC to 145 BC ruin
+    - Platform: 49 × 51 m, top at 13.2 m; its middle is 0 m to the right and 12 m to the back
+    - Stairway of sixty steps (P25): 19.2 × 24 m, top at 14.2 m; its middle is 0 m to the right and 24 m to the front
+    - Court with columns on the platform: 46 × 48 m, top at 20.5 m; its middle is 0 m to the right and 12 m to the back
+    - Shrine and altar in the court: 9.4 × 21.1 m, top at 21.9 m; its middle is 0 m to the right and 17.5 m to the back
 
 ## P25 · Stairway of sixty steps
 
@@ -787,6 +791,7 @@ The words in “ ” are copied from the page, in its own language. Text from Wi
   “L'enceinte de l'acropole, le temple d'Eshmoun, l'escalier de soixante marches qui montait vers le sommet, tous les éléments signalés par les auteurs anciens sont donc voués à ne rester que des mots.” [fr/Byrsa](https://fr.wikipedia.org/w/index.php?title=Byrsa&oldid=239072680)
 - **In the 3D, what is imagined:** The step height of 22 cm is imagined. No source gives the direction of the front.
   - carthage, carthage_eshmun: 36.853534, 10.324536, front to 174.3°, w 46, d 48; ground 52 m above the sea, drawn 49 × 73.5 m and 21.9 high; 500 BC to 146 BC whole, 146 BC to 145 BC ruin
+    - Stairway of sixty steps: 19.2 × 24 m, top at 14.2 m; its middle is 0 m to the right and 24 m to the front
 
 ## P26 · Temple of Apollo (by the agora)
 
@@ -928,11 +933,21 @@ The words in “ ” are copied from the page, in its own language. Text from Wi
 - **Colours:** Looked and did not find
 - **Left today:** A garden with standing stones set in rows  
   “Current presentation of the tophet: stelae and cippes in El Haouaria sandstone.” [en/Carthage tophet](https://en.wikipedia.org/wiki/Carthage_tophet)
+- **Where the facts differ, the 3D follows:** End: 146 BC. After it the field is only there as a ruin, until the stores and kilns of about AD 100 (R61). Stones: sandstone before the 5th century BC, then more and more limestone; the source gives no year for the change, so it is imagined.
 - **In the 3D, what is imagined:** The fence and the order of the stones are imagined. About 600 stones are drawn, not 20,000. No source gives the direction of the front.
   - carthage, carthage_tophet: 36.841172, 10.322426, front to 90.0°, w 48, d 36; ground 7 m above the sea, drawn 48.8 × 36.8 m and 1.6 high; 750 BC to 600 BC whole
+    - Wall round the field: 48.8 × 36.8 m, top at 1.6 m; its middle is 0 m to the right and 0 m to the front
+    - Standing stones: 42.3 × 30.6 m, top at 1.5 m; its middle is 0 m to the right and 0 m to the front
+    - Altar: 3 × 1.6 m, top at 1.3 m; its middle is 0 m to the right and 14.4 m to the back
   - carthage, carthage_tophet: 36.841172, 10.322426, front to 90.0°, w 86, d 70; ground 7 m above the sea, drawn 86.8 × 70.8 m and 1.6 high; 600 BC to 145 BC whole
-  - carthage, carthage_tophet: 36.841172, 10.322426, front to 90.0°, w 86, d 70; ground 7 m above the sea, drawn 86.8 × 70.8 m and 1.6 high; 145 BC to 28 BC whole
-  - carthage2, carthage_tophet: 36.841172, 10.322426, front to 90.0°, w 86, d 70; ground 7 m above the sea, drawn 86.8 × 70.8 m and 1.6 high; 29 BC to 100 whole
+    - Wall round the field: 86.8 × 70.8 m, top at 1.6 m; its middle is 0 m to the right and 0 m to the front
+    - Standing stones: 80.1 × 63.9 m, top at 1.6 m; its middle is 0.1 m to the left and 0 m to the front
+    - Altar: 3 × 1.6 m, top at 1.3 m; its middle is 0 m to the right and 28 m to the back
+  - carthage, carthage_tophet: 36.841172, 10.322426, front to 90.0°, w 86, d 70; ground 7 m above the sea, drawn 86.8 × 70.8 m and 1.6 high; 145 BC to 28 BC ruin
+  - carthage2, carthage_tophet: 36.841172, 10.322426, front to 90.0°, w 86, d 70; ground 7 m above the sea, drawn 86.8 × 70.8 m and 1.6 high; 29 BC to 100 ruin
+    - Wall round the field: 86.8 × 70.8 m, top at 1.6 m; its middle is 0 m to the right and 0 m to the front
+    - Standing stones: 80.1 × 63.9 m, top at 1.6 m; its middle is 0.1 m to the left and 0 m to the front
+    - Altar: 3 × 1.6 m, top at 1.3 m; its middle is 0 m to the right and 28 m to the back
 
 ## P31 · Cintas chapel
 
@@ -993,11 +1008,11 @@ The words in “ ” are copied from the page, in its own language. Text from Wi
   “Dans un petit antiquarium sont exposées des restitutions du site à diverses époques de la ville punique ainsi qu'une maquette d'un puits d'extraction de blocs de pierre qui se trouve à El Haouaria.” [fr/Site archéologique de Carthage](https://fr.wikipedia.org/w/index.php?title=Site_arch%C3%A9ologique_de_Carthage&oldid=241377862)
 - **Where the facts differ, the 3D follows:** Place: the source gives one point for a whole quarter, and the houses around it are drawn as part of the streets. The distance named in place is to the ruins of the burned city, not to the quarter.
 - **In the 3D, what is imagined:** The houses are drawn on a grid of 3-metre streets, not house by house. No source gives the direction of the front.
-  - carthage2, carthage2_ruinfield: 36.848579, 10.326018, front to 180.0°, w 240, d 200; ground 6.9 m above the sea, drawn 237.2 × 199.1 m and 24.4 high; 29 BC to 60 whole
-  - carthage2, carthage2_ruinfield: 36.846776, 10.321977, front to 180.0°, w 220, d 260; ground 7.5 m above the sea, drawn 218.3 × 257.5 m and 24.8 high; 29 BC to 60 whole
-  - carthage2, carthage2_ruinfield: 36.848128, 10.328488, front to 180.0°, w 140, d 160; ground 3.2 m above the sea, drawn 136.4 × 157 m and 20.8 high; 29 BC to 60 whole
-  - carthage2, carthage2_ruinfield: 36.850291, 10.322201, front to 180.0°, w 200, d 180; ground 14.8 m above the sea, drawn 199.9 × 176.6 m and 22 high; 29 BC to 60 whole
-  - carthage2, carthage2_ruinfield: 36.856057, 10.329386, front to 180.0°, w 200, d 120; ground 28.1 m above the sea, drawn 188.3 × 115.9 m and 17.2 high; 29 BC to 60 whole
+  - carthage2, carthage2_ruinfield: 36.848579, 10.326018, front to 180.0°, w 240, d 200; ground 6.9 m above the sea, drawn 237.2 × 199.1 m and 5.9 high; 29 BC to 60 ruin
+  - carthage2, carthage2_ruinfield: 36.846776, 10.321977, front to 180.0°, w 220, d 260; ground 7.5 m above the sea, drawn 218.3 × 257.5 m and 3.7 high; 29 BC to 60 ruin
+  - carthage2, carthage2_ruinfield: 36.848128, 10.328488, front to 180.0°, w 140, d 160; ground 3.2 m above the sea, drawn 136.4 × 157 m and 3.7 high; 29 BC to 60 ruin
+  - carthage2, carthage2_ruinfield: 36.850291, 10.322201, front to 180.0°, w 200, d 180; ground 14.8 m above the sea, drawn 199.9 × 176.6 m and 12.8 high; 29 BC to 60 ruin
+  - carthage2, carthage2_ruinfield: 36.856057, 10.329386, front to 180.0°, w 200, d 120; ground 28.1 m above the sea, drawn 188.3 × 115.9 m and 7.1 high; 29 BC to 60 ruin
   - carthage: drawn as houses
 
 ## P33 · Hannibal quarter (Byrsa slope)
@@ -1036,14 +1051,14 @@ The words in “ ” are copied from the page, in its own language. Text from Wi
   “In some places, the ground is covered with mosaics called punica pavement, sometimes using a characteristic red mortar.” [en/Carthage](https://en.wikipedia.org/wiki/Carthage)
 - **Left today:** Walls and streets can be seen on the southern slope  
   “Les vestiges ont été conservés grâce aux remblais romains, substruction du forum dont les piles de fondations parsèment le quartier.” [fr/Site archéologique de Carthage](https://fr.wikipedia.org/w/index.php?title=Site_arch%C3%A9ologique_de_Carthage&oldid=241377862)
-- **Where the facts differ, the 3D follows:** Storeys: two to four, not the six of Appian, because the excavations did not confirm six. Place: the source gives one point for a whole quarter, and the houses around it are drawn as part of the streets.
+- **Where the facts differ, the 3D follows:** Storeys: two to four, not the six of Appian, because the excavations did not confirm six. Place: the source gives one point for a whole quarter, and the houses around it are drawn as part of the streets. Start: early 2nd century BC. The stepped streets on the slope are drawn from 400 BC, as part of the older city; that year is imagined.
 - **In the 3D, what is imagined:** The houses are drawn on a grid of 6-metre streets, not house by house. They have two to four storeys. The ground is beaten earth as in the source. No source gives the direction of the front.
-  - carthage, carthage_steps: 36.847948, 10.325232, front to 180.0°, w 7; ground 6.2 m above the sea, drawn 97.5 × 493.4 m and 52.8 high; 400 BC to 145 BC whole
-  - carthage, carthage_steps: 36.847948, 10.325906, front to 180.0°, w 7; ground 6 m above the sea, drawn 54.6 × 288.4 m and 47.3 high; 400 BC to 145 BC whole
-  - carthage, carthage_steps: 36.84784, 10.324851, front to 180.0°, w 7; ground 7 m above the sea, drawn 127.1 × 352.8 m and 50.3 high; 400 BC to 145 BC whole
-  - carthage2, carthage2_ruinfield: 36.848579, 10.326018, front to 180.0°, w 240, d 200; ground 6.9 m above the sea, drawn 237.2 × 199.1 m and 24.4 high; 29 BC to 60 whole
-  - carthage2, carthage2_ruinfield: 36.846776, 10.321977, front to 180.0°, w 220, d 260; ground 7.5 m above the sea, drawn 218.3 × 257.5 m and 24.8 high; 29 BC to 60 whole
-  - carthage2, carthage2_ruinfield: 36.848128, 10.328488, front to 180.0°, w 140, d 160; ground 3.2 m above the sea, drawn 136.4 × 157 m and 20.8 high; 29 BC to 60 whole
+  - carthage, carthage_steps: 36.847948, 10.325232, front to 180.0°, w 7; ground 6.2 m above the sea, drawn 97.5 × 493.4 m and 46.7 high; 400 BC to 145 BC whole
+  - carthage, carthage_steps: 36.847948, 10.325906, front to 180.0°, w 7; ground 6 m above the sea, drawn 54.6 × 288.4 m and 41.3 high; 400 BC to 145 BC whole
+  - carthage, carthage_steps: 36.84784, 10.324851, front to 180.0°, w 7; ground 7 m above the sea, drawn 127.1 × 352.8 m and 43.3 high; 400 BC to 145 BC whole
+  - carthage2, carthage2_ruinfield: 36.848579, 10.326018, front to 180.0°, w 240, d 200; ground 6.9 m above the sea, drawn 237.2 × 199.1 m and 5.9 high; 29 BC to 60 ruin
+  - carthage2, carthage2_ruinfield: 36.846776, 10.321977, front to 180.0°, w 220, d 260; ground 7.5 m above the sea, drawn 218.3 × 257.5 m and 3.7 high; 29 BC to 60 ruin
+  - carthage2, carthage2_ruinfield: 36.848128, 10.328488, front to 180.0°, w 140, d 160; ground 3.2 m above the sea, drawn 136.4 × 157 m and 3.7 high; 29 BC to 60 ruin
   - and 2 more in carthage.json
   - carthage: drawn as houses
 
@@ -1207,9 +1222,9 @@ The words in “ ” are copied from the page, in its own language. Text from Wi
 - **Colours:** Looked and did not find
 - **Left today:** Looked and did not find
 - **In the 3D, what is imagined:** The line of the streets is imagined. The buildings have 3 to 5 storeys. The ground of beaten earth and the low stone steps are taken from the Hannibal quarter (P33); on these three streets they are imagined. No source gives the direction of the front.
-  - carthage, carthage_steps: 36.847948, 10.325232, front to 180.0°, w 7; ground 6.2 m above the sea, drawn 97.5 × 493.4 m and 52.8 high; 400 BC to 145 BC whole
-  - carthage, carthage_steps: 36.847948, 10.325906, front to 180.0°, w 7; ground 6 m above the sea, drawn 54.6 × 288.4 m and 47.3 high; 400 BC to 145 BC whole
-  - carthage, carthage_steps: 36.84784, 10.324851, front to 180.0°, w 7; ground 7 m above the sea, drawn 127.1 × 352.8 m and 50.3 high; 400 BC to 145 BC whole
+  - carthage, carthage_steps: 36.847948, 10.325232, front to 180.0°, w 7; ground 6.2 m above the sea, drawn 97.5 × 493.4 m and 46.7 high; 400 BC to 145 BC whole
+  - carthage, carthage_steps: 36.847948, 10.325906, front to 180.0°, w 7; ground 6 m above the sea, drawn 54.6 × 288.4 m and 41.3 high; 400 BC to 145 BC whole
+  - carthage, carthage_steps: 36.84784, 10.324851, front to 180.0°, w 7; ground 7 m above the sea, drawn 127.1 × 352.8 m and 43.3 high; 400 BC to 145 BC whole
   - carthage: drawn as streets
 
 ## P40 · Nine-metre street to the sea gate
@@ -1445,7 +1460,7 @@ The words in “ ” are copied from the page, in its own language. Text from Wi
 - **Left today:** Graves can be seen on the southern slope  
   “Les nécropoles de la cité antique sont assez difficiles à reconnaître sur le site actuel, les seuls vestiges relativement significatifs découverts et encore visibles étant un certain nombre de tombes puniques présentes en particulier dans le parc des thermes d'Antonin et sur le flanc sud de la colline de Byrsa.” [fr/Site archéologique de Carthage](https://fr.wikipedia.org/w/index.php?title=Site_arch%C3%A9ologique_de_Carthage&oldid=241377862)
 - **In the 3D, what is imagined:** The rows of graves and their form above the ground are imagined. No source gives the direction of the front.
-  - carthage, carthage_graves: 36.851687, 10.322987, front to 162.8°, w 74, d 46; ground 35 m above the sea, drawn 70.3 × 40.1 m and 13.9 high; 700 BC to 500 BC whole
+  - carthage, carthage_graves: 36.851687, 10.322987, front to 162.8°, w 74, d 46; ground 35 m above the sea, drawn 70.3 × 40.1 m and 5.6 high; 700 BC to 500 BC whole
 
 ## P49 · Tomb of the Young Man of Byrsa
 
@@ -1471,7 +1486,7 @@ The words in “ ” are copied from the page, in its own language. Text from Wi
 - **Colours:** Looked and did not find
 - **Left today:** Looked and did not find
 - **In the 3D, what is imagined:** Not drawn on its own: it is part of the Byrsa cemetery. No source gives the direction of the front.
-  - carthage, carthage_graves: 36.851687, 10.322987, front to 162.8°, w 74, d 46; ground 35 m above the sea, drawn 70.3 × 40.1 m and 13.9 high; 700 BC to 500 BC whole
+  - carthage, carthage_graves: 36.851687, 10.322987, front to 162.8°, w 74, d 46; ground 35 m above the sea, drawn 70.3 × 40.1 m and 5.6 high; 700 BC to 500 BC whole
 
 ## P50 · Mass graves of 146 BC
 
@@ -1521,7 +1536,7 @@ The words in “ ” are copied from the page, in its own language. Text from Wi
 - **Colours:** Looked and did not find
 - **Left today:** Looked and did not find
 - **In the 3D, what is imagined:** The rows of graves are imagined. No source gives the direction of the front.
-  - carthage, carthage_graves: 36.855517, 10.326692, front to 174.3°, w 100, d 60; ground 51.9 m above the sea, drawn 96.4 × 56.5 m and 14.8 high; 750 BC to 400 BC whole
+  - carthage, carthage_graves: 36.855517, 10.326692, front to 174.3°, w 100, d 60; ground 51.9 m above the sea, drawn 96.4 × 56.5 m and 1 high; 750 BC to 400 BC whole
 
 ## P52 · Cemetery of Dermech
 
@@ -1547,7 +1562,7 @@ The words in “ ” are copied from the page, in its own language. Text from Wi
 - **Left today:** Graves can be seen in the park of the baths  
   “Les nécropoles de la cité antique sont assez difficiles à reconnaître sur le site actuel, les seuls vestiges relativement significatifs découverts et encore visibles étant un certain nombre de tombes puniques présentes en particulier dans le parc des thermes d'Antonin et sur le flanc sud de la colline de Byrsa.” [fr/Site archéologique de Carthage](https://fr.wikipedia.org/w/index.php?title=Site_arch%C3%A9ologique_de_Carthage&oldid=241377862)
 - **In the 3D, what is imagined:** The rows of graves are imagined. No source gives the direction of the front.
-  - carthage, carthage_graves: 36.853985, 10.332417, front to 151.4°, w 110, d 60; ground 9.4 m above the sea, drawn 106.4 × 56.6 m and 14.8 high; 780 BC to 400 BC whole
+  - carthage, carthage_graves: 36.853985, 10.332417, front to 151.4°, w 110, d 60; ground 9.4 m above the sea, drawn 106.4 × 56.6 m and 3.4 high; 780 BC to 400 BC whole
 
 ## P53 · Cemetery of Douimès
 
@@ -1573,7 +1588,7 @@ The words in “ ” are copied from the page, in its own language. Text from Wi
 - **Colours:** Looked and did not find
 - **Left today:** Looked and did not find
 - **In the 3D, what is imagined:** The rows of graves are imagined. No source gives the direction of the front.
-  - carthage, carthage_graves: 36.854796, 10.328825, front to 168.5°, w 90, d 60; ground 28.7 m above the sea, drawn 86 × 56.5 m and 14.4 high; 750 BC to 400 BC whole
+  - carthage, carthage_graves: 36.854796, 10.328825, front to 168.5°, w 90, d 60; ground 28.7 m above the sea, drawn 86 × 56.5 m and 9.2 high; 750 BC to 400 BC whole
 
 ## P54 · Cemetery of the theatre hill
 
@@ -1598,7 +1613,7 @@ The words in “ ” are copied from the page, in its own language. Text from Wi
 - **Colours:** Looked and did not find
 - **Left today:** Looked and did not find
 - **In the 3D, what is imagined:** The rows of graves are imagined. No source gives the direction of the front.
-  - carthage, carthage_graves: 36.857589, 10.329476, front to 162.8°, w 80, d 60; ground 34.9 m above the sea, drawn 75.5 × 56.2 m and 14.4 high; 400 BC to 145 BC whole
+  - carthage, carthage_graves: 36.857589, 10.329476, front to 162.8°, w 80, d 60; ground 34.9 m above the sea, drawn 75.5 × 56.2 m and 4.6 high; 400 BC to 145 BC whole
 
 ## P55 · Cemetery of the Odeon hill
 
@@ -1624,7 +1639,7 @@ The words in “ ” are copied from the page, in its own language. Text from Wi
 - **Colours:** Looked and did not find
 - **Left today:** Looked and did not find
 - **In the 3D, what is imagined:** The rows of graves are imagined. No source gives the direction of the front.
-  - carthage, carthage_graves: 36.858761, 10.330733, front to 168.5°, w 110, d 80; ground 51.6 m above the sea, drawn 106.6 × 78 m and 15.7 high; 400 BC to 145 BC whole
+  - carthage, carthage_graves: 36.858761, 10.330733, front to 168.5°, w 110, d 80; ground 51.6 m above the sea, drawn 106.6 × 78 m and 1.7 high; 400 BC to 145 BC whole
 
 ## P56 · Cemetery of the Rabs (Sainte-Monique)
 
@@ -1655,7 +1670,7 @@ The words in “ ” are copied from the page, in its own language. Text from Wi
 - **Left today:** The site no longer exists; it was built over  
   “The archaeological site of the necropolis no longer exists in the early 21st century, as extensive urban development [fr], including the construction of the presidential palace along the coast, has altered the area.” [en/Necropolis of the Rabs](https://en.wikipedia.org/wiki/Necropolis_of_the_Rabs)
 - **In the 3D, what is imagined:** The surface is imagined. The chambers under the ground are not drawn. No source gives the direction of the front.
-  - carthage, carthage_graves: 36.858175, 10.33848, front to 174.3°, w 130, d 110; ground 27.5 m above the sea, drawn 127 × 108.3 m and 17.7 high; 500 BC to 145 BC whole
+  - carthage, carthage_graves: 36.858175, 10.33848, front to 174.3°, w 130, d 110; ground 27.5 m above the sea, drawn 127 × 108.3 m and 9.2 high; 500 BC to 145 BC whole
 
 ## P57 · Cemetery of Ard el-Khéraïb
 
@@ -1683,7 +1698,7 @@ The words in “ ” are copied from the page, in its own language. Text from Wi
 - **Colours:** Looked and did not find
 - **Left today:** Looked and did not find
 - **In the 3D, what is imagined:** The rows of graves are imagined. No source gives the direction of the front.
-  - carthage, carthage_graves: 36.855517, 10.335897, front to 157.1°, w 80, d 60; ground 10.1 m above the sea, drawn 75.6 × 56.3 m and 14.7 high; 400 BC to 145 BC whole
+  - carthage, carthage_graves: 36.855517, 10.335897, front to 157.1°, w 80, d 60; ground 10.1 m above the sea, drawn 75.6 × 56.3 m and 10.1 high; 400 BC to 145 BC whole
 
 ## P58 · Cemetery of Ard el-Mourali
 
@@ -1708,7 +1723,7 @@ The words in “ ” are copied from the page, in its own language. Text from Wi
 - **Colours:** Looked and did not find
 - **Left today:** Looked and did not find
 - **In the 3D, what is imagined:** Not drawn on its own: it is next to the cemetery of Ard el-Khéraïb. No source gives the direction of the front.
-  - carthage, carthage_graves: 36.855517, 10.335897, front to 157.1°, w 80, d 60; ground 10.1 m above the sea, drawn 75.6 × 56.3 m and 14.7 high; 400 BC to 145 BC whole
+  - carthage, carthage_graves: 36.855517, 10.335897, front to 157.1°, w 80, d 60; ground 10.1 m above the sea, drawn 75.6 × 56.3 m and 10.1 high; 400 BC to 145 BC whole
 
 ## P59 · Tomb of Yada'milk
 

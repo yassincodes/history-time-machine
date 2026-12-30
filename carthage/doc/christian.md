@@ -67,7 +67,10 @@ The words in “ ” are copied from the page, in its own language. Text from Wi
 - **Where the facts differ, the 3D follows:** Start: 390, for the late 4th century, not the 5th century of Duval.
 - **In the 3D, what is imagined:** The height, the roof over the crossing and the starting year of 390 are imagined. The last small form is drawn from about 620; the year is an estimate. No source gives the direction of the front.
   - carthage2, carthage2_damous: 36.861653, 10.331283, front to 59.5°; ground 40 m above the sea, drawn 49.2 × 65.6 m and 8.1 high; 390 to 398 build, 398 to 620 whole, 620 to 698 changed, 698 to 901 ruin
-  - carthage3, carthage2_damous: 36.861653, 10.331283, front to 59.5°; ground 40 m above the sea, drawn 56.9 × 99.7 m and 18.9 high; 901 to 2027 ruin
+    - Half-round court: 57.6 × 28.9 m, top at 5.7 m; its middle is 0 m to the right and 19.4 m to the front
+    - Fountain with eight sides: 7.4 × 7.4 m, top at 4.7 m; its middle is 0 m to the right and 16 m to the front
+    - Trefoil chapel (B06): 17.2 × 17.2 m, top at 11.4 m; its middle is 0 m to the right and 40 m to the front
+  - carthage3, carthage2_damous: 36.861653, 10.331283, front to 59.5°; ground 40 m above the sea, drawn 56.9 × 99.7 m and 2.2 high; 901 to 2027 ruin
 
 ## B02 · Rotunda of Damous El Karita
 
@@ -111,9 +114,13 @@ The words in “ ” are copied from the page, in its own language. Text from Wi
   “La crypte contenait seize colonnes de marbre rose, hautes de 3.45 mètres et distantes l'une de l'autre de 1.60 mètre, ainsi que des niches.” [fr/Basilique de Damous El Karita](https://fr.wikipedia.org/w/index.php?title=Basilique_de_Damous_El_Karita&oldid=240911334)
 - **Left today:** One column was whole; the excavators set up the others  
   “Une seule colonne était intacte, les autres ayant été redressées par l'équipe de fouille.” [fr/Basilique de Damous El Karita](https://fr.wikipedia.org/w/index.php?title=Basilique_de_Damous_El_Karita&oldid=240911334)
+- **Where the facts differ, the 3D follows:** Size: the 9.15 metres of the source are the round hall under the ground, which is not drawn inside. What is drawn is the round storey above it, 18 metres across, with its two stairways; that size is imagined. The outline of the map is not followed.
 - **In the 3D, what is imagined:** The room under the ground is not drawn inside. The building above it is drawn after the scholars' proposal, and its height is imagined. No source gives the direction of the front.
   - carthage2, carthage2_tholos: 36.861013, 10.330026, front to 59.5°; ground 41.5 m above the sea, drawn 18 × 19.8 m and 7.5 high; 400 to 405 build, 405 to 698 whole, 698 to 901 ruin
-  - carthage3, carthage2_tholos: 36.861013, 10.330026, front to 59.5°; ground 41.5 m above the sea, drawn 18.7 × 18.8 m and 14.7 high; 901 to 2027 ruin
+    - Round building above the ground: 19 × 19 m, top at 13.7 m; its middle is 0 m to the right and 0 m to the front
+    - Vaulted stairway down, left: 7.6 × 4.4 m, top at 4.6 m; its middle is 13 m to the left and 0 m to the front
+    - Vaulted stairway down, right: 7.6 × 4.4 m, top at 4.6 m; its middle is 13 m to the right and 0 m to the front
+  - carthage3, carthage2_tholos: 36.861013, 10.330026, front to 59.5°; ground 41.5 m above the sea, drawn 18.7 × 18.8 m and 2.8 high; 901 to 2027 ruin
 
 ## B03 · Basilica Majorum (Mcidfa)
 
@@ -209,7 +216,9 @@ The words in “ ” are copied from the page, in its own language. Text from Wi
   “Au sud se trouve une seconde église plus petite (35.75 mètres sur 24,55) avec un baptistère carré à cuve hexagonale en marbre vert, très mal conservé, même si Delattre signale trois degrés sur ses côtés ; ce baptistère est inclus dans les fondations des colonnades.” [fr/Basilique de Damous El Karita](https://fr.wikipedia.org/w/index.php?title=Basilique_de_Damous_El_Karita&oldid=240911334)
 - **In the 3D, what is imagined:** The exact spot, year and height are imagined; the size is real. No source gives the direction of the front.
   - carthage2, carthage2_damous2: 36.861164, 10.331199, front to 59.5°; ground 40 m above the sea, drawn 36.3 × 40.9 m and 15.3 high; 430 to 698 whole, 698 to 901 ruin
-  - carthage3, carthage2_damous2: 36.861164, 10.331199, front to 59.5°; ground 40 m above the sea, drawn 25.4 × 40.8 m and 14.8 high; 901 to 2027 ruin
+    - Church: 25.5 × 40.9 m, top at 15.3 m; its middle is 6 m to the right and 2 m to the back
+    - Baptistery: 11 × 11 m, top at 9 m; its middle is 12 m to the left and 6 m to the back
+  - carthage3, carthage2_damous2: 36.861164, 10.331199, front to 59.5°; ground 40 m above the sea, drawn 25.4 × 40.8 m and 2 high; 901 to 2027 ruin
 
 ## B06 · Trefoil chapel of Damous El Karita
 
@@ -238,7 +247,8 @@ The words in “ ” are copied from the page, in its own language. Text from Wi
   “Cette chapelle a abrité une tombe dont peu d'éléments subsistent.” [fr/Basilique de Damous El Karita](https://fr.wikipedia.org/w/index.php?title=Basilique_de_Damous_El_Karita&oldid=240911334)
 - **In the 3D, what is imagined:** The clover form is known; its size and domes are imagined. No source gives the direction of the front.
   - carthage2, carthage2_damous: 36.861653, 10.331283, front to 59.5°; ground 40 m above the sea, drawn 49.2 × 65.6 m and 8.1 high; 390 to 398 build, 398 to 620 whole, 620 to 698 changed, 698 to 901 ruin
-  - carthage3, carthage2_damous: 36.861653, 10.331283, front to 59.5°; ground 40 m above the sea, drawn 56.9 × 99.7 m and 18.9 high; 901 to 2027 ruin
+    - Trefoil chapel: 17.2 × 17.2 m, top at 11.4 m; its middle is 0 m to the right and 40 m to the front
+  - carthage3, carthage2_damous: 36.861653, 10.331283, front to 59.5°; ground 40 m above the sea, drawn 56.9 × 99.7 m and 2.2 high; 901 to 2027 ruin
 
 ## B07 · Secretarium of Damous El Karita
 
@@ -346,7 +356,7 @@ The words in “ ” are copied from the page, in its own language. Text from Wi
 - **Where the facts differ, the 3D follows:** Aisles: seven, because two sources give seven and one of them counts six rows of piers; the five stands alone. Length: 71.34 metres for the hall, and the apse is outside that length, so that the whole is 81. The source is not clear here: 81 minus 71.34 is 9.66, close to the depth of the apse, but the 14 bays are only 61.60 long, which would leave the same 9.74 inside the hall. Which building: the source says that the church that was dug up followed an older one of the late 4th century, and gives no year for the change; the 3D shows the later one from 390 on.
 - **In the 3D, what is imagined:** The height and the size of the colonnaded court are imagined. Drawn with seven aisles (another figure says five). The direction is from the source: the front to the gulf and the apse to the west.
   - carthage2, carthage2_church: 36.863879, 10.337548, front to 90.0°, w 35.55, d 71.3, h 6.4, nw 11.2, ap 4.8, court 26; ground 45.6 m above the sea, drawn 39.7 × 71.9 m and 7.9 high; 390 to 396 build, 396 to 698 whole, 698 to 901 ruin
-  - carthage3, carthage2_church: 36.863879, 10.337548, front to 90.0°, w 35.55, d 71.3, h 6.4, nw 11.2, ap 4.8, court 26; ground 45.6 m above the sea, drawn 36.3 × 76.9 m and 15.9 high; 901 to 2027 ruin
+  - carthage3, carthage2_church: 36.863879, 10.337548, front to 90.0°, w 35.55, d 71.3, h 6.4, nw 11.2, ap 4.8, court 26; ground 45.6 m above the sea, drawn 36.4 × 76.9 m and 2.4 high; 901 to 2027 ruin
 
 ## B09 · Dermech I basilica (Douimès)
 
@@ -393,7 +403,10 @@ The words in “ ” are copied from the page, in its own language. Text from Wi
 - **Where the facts differ, the 3D follows:** Start: 430, between the two dates.
 - **In the 3D, what is imagined:** The height is imagined. Drawn from 430, because the dates differ. No source gives the direction of the front.
   - carthage2, carthage2_dermech: 36.855021, 10.332193, front to 299.8°; ground 14 m above the sea, drawn 22 × 39.9 m and 14.5 high; 430 to 550 whole, 550 to 698 changed, 698 to 901 ruin
-  - carthage3, carthage2_dermech: 36.855021, 10.332193, front to 299.8°; ground 14 m above the sea, drawn 34.2 × 39.8 m and 15.2 high; 901 to 2027 ruin
+    - Church: 22 × 39.9 m, top at 14.5 m; its middle is 8 m to the right and 1.7 m to the back
+    - Baptistery (B10): 11.3 × 13.5 m, top at 9.1 m; its middle is 8.6 m to the left and 3 m to the back
+    - Chapel (B10): 9.3 × 15.2 m, top at 8.5 m; its middle is 8.4 m to the left and 10.2 m to the front
+  - carthage3, carthage2_dermech: 36.855021, 10.332193, front to 299.8°; ground 14 m above the sea, drawn 34.2 × 39.8 m and 3.1 high; 901 to 2027 ruin
 
 ## B10 · Dermech I baptistery and chapel
 
@@ -431,7 +444,9 @@ The words in “ ” are copied from the page, in its own language. Text from Wi
 - **Left today:** Looked and did not find
 - **In the 3D, what is imagined:** The year (550) is an estimate. No source gives the direction of the front.
   - carthage2, carthage2_dermech: 36.855021, 10.332193, front to 299.8°; ground 14 m above the sea, drawn 22 × 39.9 m and 14.5 high; 430 to 550 whole, 550 to 698 changed, 698 to 901 ruin
-  - carthage3, carthage2_dermech: 36.855021, 10.332193, front to 299.8°; ground 14 m above the sea, drawn 34.2 × 39.8 m and 15.2 high; 901 to 2027 ruin
+    - Baptistery: 11.3 × 13.5 m, top at 9.1 m; its middle is 8.6 m to the left and 3 m to the back
+    - Chapel: 9.3 × 15.2 m, top at 8.5 m; its middle is 8.4 m to the left and 10.2 m to the front
+  - carthage3, carthage2_dermech: 36.855021, 10.332193, front to 299.8°; ground 14 m above the sea, drawn 34.2 × 39.8 m and 3.1 high; 901 to 2027 ruin
 
 ## B11 · Dermech II basilica
 
@@ -466,7 +481,7 @@ The words in “ ” are copied from the page, in its own language. Text from Wi
 - **Where the facts differ, the 3D follows:** Length: 30 metres (Picard), not 20.
 - **In the 3D, what is imagined:** The exact spot and the year are imagined. Drawn 30 metres long. No source gives the direction of the front.
   - carthage2, carthage2_church: 36.855573, 10.332483, front to 299.8°, w 18, d 30, h 5.6, nw 9.8, ap 3.6; ground 20.1 m above the sea, drawn 19 × 34.5 m and 14.2 high; 480 to 698 whole, 698 to 901 ruin
-  - carthage3, carthage2_church: 36.855573, 10.332483, front to 299.8°, w 18, d 30, h 5.6, nw 9.8, ap 3.6; ground 20.1 m above the sea, drawn 18.8 × 34.4 m and 14.5 high; 901 to 2027 ruin
+  - carthage3, carthage2_church: 36.855573, 10.332483, front to 299.8°, w 18, d 30, h 5.6, nw 9.8, ap 3.6; ground 20.1 m above the sea, drawn 18.8 × 34.4 m and 2.5 high; 901 to 2027 ruin
 
 ## B12 · Dermech III basilica
 
@@ -499,7 +514,7 @@ The words in “ ” are copied from the page, in its own language. Text from Wi
   “La basilique dite Dermech III est située au nord-ouest des thermes d'Antonin, entre le cardo XVII et le mur des latrines, mais a été retrouvée en très mauvais état, avec seulement deux absides et des éléments de murs.” [fr/Basilique de Dermech I](https://fr.wikipedia.org/w/index.php?title=Basilique_de_Dermech_I&oldid=235155304)
 - **In the 3D, what is imagined:** The exact spot and the year are imagined. No source gives the direction of the front.
   - carthage2, carthage2_church: 36.855821, 10.335218, front to 119.8°, w 17.5, d 46.5, h 5.4, nw 8.6, ap 3.4; ground 15.9 m above the sea, drawn 18.5 × 54.1 m and 13.5 high; 520 to 698 whole, 698 to 901 ruin
-  - carthage3, carthage2_church: 36.855821, 10.335218, front to 119.8°, w 17.5, d 46.5, h 5.4, nw 8.6, ap 3.4; ground 15.9 m above the sea, drawn 18.3 × 50.7 m and 15 high; 901 to 2027 ruin
+  - carthage3, carthage2_church: 36.855821, 10.335218, front to 119.8°, w 17.5, d 46.5, h 5.4, nw 8.6, ap 3.4; ground 15.9 m above the sea, drawn 18.3 × 50.7 m and 2.4 high; 901 to 2027 ruin
 
 ## B13 · Carthagenna basilica
 
@@ -534,7 +549,7 @@ The words in “ ” are copied from the page, in its own language. Text from Wi
   “Sur le site actuel, à Carthage-Dermech, se trouvent un complexe ecclésiastique, avec basilique et baptistère visibles in situ, et le musée stricto sensu.” [fr/Musée paléo-chrétien de Carthage](https://fr.wikipedia.org/w/index.php?title=Mus%C3%A9e_pal%C3%A9o-chr%C3%A9tien_de_Carthage&oldid=240750647)
 - **In the 3D, what is imagined:** The whole size is imagined (25 × 36 metres); the five aisles and two apses are real. No source gives the direction of the front.
   - carthage2, carthage2_church: 36.848651, 10.325277, front to 119.8°, w 25, d 36, nw 9.4; ground 7.7 m above the sea, drawn 29.2 × 36.6 m and 7.9 high; 540 to 546 build, 546 to 698 whole, 698 to 901 ruin
-  - carthage3, carthage2_church: 36.848651, 10.325277, front to 119.8°, w 25, d 36, nw 9.4; ground 7.7 m above the sea, drawn 25.8 × 40.7 m and 14.8 high; 901 to 2027 ruin
+  - carthage3, carthage2_church: 36.848651, 10.325277, front to 119.8°, w 25, d 36, nw 9.4; ground 7.7 m above the sea, drawn 25.8 × 40.7 m and 3.1 high; 901 to 2027 ruin
 
 ## B14 · Columned church of the late 4th century
 
@@ -633,7 +648,7 @@ The words in “ ” are copied from the page, in its own language. Text from Wi
 - **Colours:** Looked and did not find
 - **Left today:** Rebuilt in the park of the baths  
   “The chapel of Asterius, the best preserved but condemned to destruction for the construction of the Lyceum, was relocated; the decorative elements were more precisely replaced in a building of similar plan erected in the archaeological park of Antonin's baths.” [en/Asterius Chapel](https://en.wikipedia.org/wiki/Asterius_Chapel)
-- **Where the facts differ, the 3D follows:** Place: the point of Wikidata is where the chapel stands today, after it was moved. The 3D puts it on the Saïda plateau, where it was found; the exact spot there is not known.
+- **Where the facts differ, the 3D follows:** Start: 586, the date of Liliane Ennabli. Place: the point of Wikidata is where the chapel stands today, after it was moved. The 3D puts it on the Saïda plateau, where it was found; the exact spot there is not known.
 - **In the 3D, what is imagined:** The exact spot on the Saïda plateau is imagined; the size is real. No source gives the direction of the front.
   - carthage2, carthage2_crypt: 36.858851, 10.335224, front to 119.8°, w 3, d 6.6; ground 43.3 m above the sea, drawn 4.4 × 10.3 m and 3.8 high; 586 to 698 whole, 698 to 901 ruin
   - carthage3, carthage2_crypt: 36.858851, 10.335224, front to 119.8°, w 3, d 6.6; ground 43.3 m above the sea, drawn 4.4 × 10.3 m and 2.2 high; 901 to 2027 ruin
@@ -697,7 +712,7 @@ The words in “ ” are copied from the page, in its own language. Text from Wi
 - **Left today:** Looked and did not find
 - **In the 3D, what is imagined:** The whole form is imagined. No source gives the direction of the front.
   - carthage2, carthage2_monastery: 36.855325, 10.332979, front to 299.8°; ground 19.2 m above the sea, drawn 30.6 × 30.6 m and 9.1 high; 540 to 698 whole, 698 to 901 ruin
-  - carthage3, carthage2_monastery: 36.855325, 10.332979, front to 299.8°; ground 19.2 m above the sea, drawn 29.5 × 31.6 m and 14.5 high; 901 to 2027 ruin
+  - carthage3, carthage2_monastery: 36.855325, 10.332979, front to 299.8°; ground 19.2 m above the sea, drawn 29.5 × 31.6 m and 2.5 high; 901 to 2027 ruin
 
 ## B19 · Bir el Knissia basilica
 
@@ -733,7 +748,7 @@ The words in “ ” are copied from the page, in its own language. Text from Wi
 - **Left today:** Looked and did not find
 - **In the 3D, what is imagined:** The size and direction are from the excavation of 1923. The apse is on the west, which the Encyclopédie berbère calls likely. The height, roof and date are imagined.
   - carthage2, carthage2_church: 36.843596, 10.319305, front to 157.5°, w 25.6, d 46.6, nw 12; ground 5.6 m above the sea, drawn 26.6 × 52.5 m and 16.4 high; 420 to 698 whole, 698 to 901 ruin
-  - carthage3, carthage2_church: 36.843596, 10.319305, front to 157.5°, w 25.6, d 46.6, nw 12; ground 5.6 m above the sea, drawn 26.4 × 52.4 m and 14.8 high; 901 to 2027 ruin
+  - carthage3, carthage2_church: 36.843596, 10.319305, front to 157.5°, w 25.6, d 46.6, nw 12; ground 5.6 m above the sea, drawn 26.4 × 52.4 m and 1.8 high; 901 to 2027 ruin
 
 ## B20 · Bir Ftouha basilica
 
@@ -864,8 +879,8 @@ The words in “ ” are copied from the page, in its own language. Text from Wi
 - **Colours:** Looked and did not find
 - **Left today:** Looked and did not find
 - **In the 3D, what is imagined:** The huts are imagined. No source gives the direction of the front.
-  - carthage2, carthage2_huts: 36.857562, 10.329341, front to 180.0°, w 22, d 20; ground 35.2 m above the sea, drawn 15.1 × 13.5 m and 14.6 high; 444 to 698 whole
-  - carthage2, carthage2_huts: 36.858878, 10.330509, front to 180.0°, w 20, d 18; ground 51.3 m above the sea, drawn 14.2 × 15.1 m and 14.4 high; 444 to 698 whole
+  - carthage2, carthage2_huts: 36.857562, 10.329341, front to 180.0°, w 22, d 20; ground 35.2 m above the sea, drawn 15.1 × 13.5 m and 2.6 high; 444 to 698 whole
+  - carthage2, carthage2_huts: 36.858878, 10.330509, front to 180.0°, w 20, d 18; ground 51.3 m above the sea, drawn 14.2 × 15.1 m and 2.4 high; 444 to 698 whole
 
 ## B25 · Late burials in the circus
 
@@ -891,7 +906,7 @@ The words in “ ” are copied from the page, in its own language. Text from Wi
 - **Colours:** Looked and did not find
 - **Left today:** Looked and did not find
 - **In the 3D, what is imagined:** The places of the graves are imagined. No source gives the direction of the front.
-  - carthage2, carthage2_graves: 36.850345, 10.31322, front to 140.0°, w 22, d 80; ground 6.4 m above the sea, drawn 20 × 78.3 m and 14.2 high; 600 to 698 whole
+  - carthage2, carthage2_graves: 36.850345, 10.31322, front to 140.0°, w 22, d 80; ground 6.4 m above the sea, drawn 20 × 78.3 m and 0.3 high; 600 to 698 whole
 
 ## B26 · Harbour works of the 4th to 6th centuries
 
@@ -918,7 +933,7 @@ The words in “ ” are copied from the page, in its own language. Text from Wi
 - **Colours:** Looked and did not find
 - **Left today:** Looked and did not find
 - **In the 3D, what is imagined:** Drawn as the harbour itself (R56), with no visible difference. No source gives the direction of the front.
-  - carthage2, carthage2_harbor: 36.844992, 10.32549, front to 180.0°, r 171.5, ri 50; ground 2.2 m above the sea, drawn 358.3 × 353.4 m and 8.9 high; 186 to 192 build, 192 to 698 whole, 698 to 901 ruin
+  - carthage2, carthage2_harbor: 36.844992, 10.32549, front to 180.0°, r 171.5, ri 50; ground 2.2 m above the sea, drawn 358.3 × 353.4 m and 8.5 high; 186 to 192 build, 192 to 698 whole, 698 to 901 ruin
 
 ## B27 · Lady of Carthage house
 
@@ -980,7 +995,7 @@ The words in “ ” are copied from the page, in its own language. Text from Wi
 - **Left today:** The cemetery of the White Fathers, north-east of the building  
   “Un cimetière catholique a été placé au nord-est du bâtiment pour abriter les sépultures des pères blancs.” [fr/Basilique de Damous El Karita](https://fr.wikipedia.org/w/index.php?title=Basilique_de_Damous_El_Karita&oldid=240911334)
 - **In the 3D, what is imagined:** The rows of graves are imagined. No source gives the direction of the front.
-  - carthage2, carthage2_graves: 36.862071, 10.331107, front to 59.5°, w 30, d 84; ground 36.6 m above the sea, drawn 29.3 × 82.6 m and 14.6 high; 390 to 901 whole
-  - carthage2, carthage2_graves: 36.861955, 10.331922, front to 59.5°, w 60, d 24; ground 39.7 m above the sea, drawn 58.6 × 24.9 m and 12.9 high; 390 to 901 whole
-  - carthage3, carthage2_graves: 36.862071, 10.331107, front to 59.5°, w 30, d 84; ground 36.6 m above the sea, drawn 29.3 × 82.6 m and 14.6 high; 901 to 2027 whole
-  - carthage3, carthage2_graves: 36.861955, 10.331922, front to 59.5°, w 60, d 24; ground 39.7 m above the sea, drawn 58.6 × 24.9 m and 12.9 high; 901 to 1881 whole
+  - carthage2, carthage2_graves: 36.862071, 10.331107, front to 59.5°, w 30, d 84; ground 36.6 m above the sea, drawn 29.3 × 82.6 m and 3.7 high; 390 to 901 whole
+  - carthage2, carthage2_graves: 36.861955, 10.331922, front to 59.5°, w 60, d 24; ground 39.7 m above the sea, drawn 58.6 × 24.9 m and 0.7 high; 390 to 901 whole
+  - carthage3, carthage2_graves: 36.862071, 10.331107, front to 59.5°, w 30, d 84; ground 36.6 m above the sea, drawn 29.3 × 82.6 m and 3.7 high; 901 to 2027 whole
+  - carthage3, carthage2_graves: 36.861955, 10.331922, front to 59.5°, w 60, d 24; ground 39.7 m above the sea, drawn 58.6 × 24.9 m and 0.7 high; 901 to 1881 whole

@@ -71,6 +71,7 @@ TM.slim = G => { for (const k in G.attributes) G.attributes[k].onUpload(drop); }
 class Builder {
   constructor(world) { this.ek = 7; this.w = world; this.g = {}; this.t = { x: 0, y: 0, z: 0, c: 1, s: 0, r: 0 }; }
   at(x, y, z, rot, fn) { const o = this.t, X = o.x + x * o.c + z * o.s, Z = o.z - x * o.s + z * o.c, r = o.r + (rot || 0); this.t = { x: X, y: o.y + y, z: Z, r, c: Math.cos(r), s: Math.sin(r) }; fn(this); this.t = o; }
+  part() {} // names the part of a landmark that is drawn from here on: only carthage/tools/measure.js listens
   geo(m) { return this.g[m] || (this.g[m] = { p: [], n: [], u: [], c: [], i: [], e: m === 'decal' || m === 'farwin' ? [] : null }); }
   // corners a,b,c,d counter-clockwise seen from the front; uv in metres
   quad(m, a, b, c, d, col, uv, dark) {
