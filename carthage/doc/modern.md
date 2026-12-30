@@ -833,5 +833,5 @@ The words in “ ” are copied from the page, in its own language. Text from Wi
 - **Materials:** Looked and did not find
 - **Colours:** Looked and did not find
 - **Left today:** Looked and did not find
-- **In the 3D, what is imagined:** Every house is in its place and size from the map of today (7,164 houses from OpenStreetMap, Microsoft and Google), and so are the streets. The year, height and colour of each house are imagined. We left out 3 large shapes because they are over 7,000 m² and do not look like houses. Cars and wires are not drawn.
+- **In the 3D, what is imagined:** Every house is in its place and size from the map of today (7,164 houses from OpenStreetMap, Microsoft and Google), and so are the streets. The year, height and colour of each house are imagined. We left out 3 large shapes because they are over 7,000 m² and do not look like houses. So are the side each house faces, its garden wall, gate and plants, the few shops, the parked cars (from 1955 on) and the pavement along the streets. Wires are not drawn.
   - carthage3: drawn as houses and streets

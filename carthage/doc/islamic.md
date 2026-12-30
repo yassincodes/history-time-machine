@@ -66,7 +66,7 @@ The words in “ ” are copied from the page, in its own language. Text from Wi
 - **Materials:** Looked and did not find
 - **Colours:** Looked and did not find
 - **Left today:** Looked and did not find
-- **In the 3D, what is imagined:** The homes after 901, their place and number are imagined. The village of the early 16th century (mosque, school, shops and huts) is in the source, but its place, form and exact years (1500 to 1535) are imagined. No source gives the direction of the front.
+- **In the 3D, what is imagined:** The homes after 901, their place and number are imagined, and so are their open places with wells and a few stalls. The workshops nearby are in the source, but it does not say what they made, so they are not drawn. The village of the early 16th century (mosque, school, shops and huts) is in the source, but its place, form and exact years (1500 to 1535) are imagined. No source gives the direction of the front.
   - carthage2, carthage2_ruinfield: 36.852453, 10.328039, front to 180.0°, w 300, d 240; ground 16.3 m above the sea, drawn 294.1 × 236 m and 25.3 high; 698 to 901 whole
   - carthage2, carthage2_ruinfield: 36.84939, 10.327927, front to 180.0°, w 220, d 230; ground 6.5 m above the sea, drawn 209.7 × 224.7 m and 26.6 high; 698 to 901 whole
   - carthage2, carthage2_ruinfield: 36.848308, 10.323324, front to 180.0°, w 230, d 300; ground 6.4 m above the sea, drawn 208.8 × 289.3 m and 27.9 high; 698 to 901 whole
@@ -137,7 +137,7 @@ The words in “ ” are copied from the page, in its own language. Text from Wi
 - **Materials:** Looked and did not find
 - **Colours:** Looked and did not find
 - **Left today:** Looked and did not find
-- **In the 3D, what is imagined:** The place is known. The form and number of the houses are imagined.
+- **In the 3D, what is imagined:** The place is known. The form and number of the houses are imagined, and so is the open place with its well, trough and cart.
   - carthage3: drawn as houses
 
 ## I05 · Village of Douar Chott
@@ -164,7 +164,7 @@ The words in “ ” are copied from the page, in its own language. Text from Wi
 - **Materials:** Looked and did not find
 - **Colours:** Looked and did not find
 - **Left today:** Looked and did not find
-- **In the 3D, what is imagined:** The place is known. The form and number of the houses are imagined.
+- **In the 3D, what is imagined:** The place is known. The form and number of the houses are imagined, and so is the open place with its well, trough and cart.
   - carthage3: drawn as houses
 
 ## I06 · Douar El Chott mosque
